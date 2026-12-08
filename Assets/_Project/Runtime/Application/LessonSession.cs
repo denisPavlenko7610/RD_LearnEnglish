@@ -13,17 +13,30 @@ namespace LearnEnglish
 		private Profile _pending;
 		private bool _saving;
 		private bool _currentIsReview;
+		private bool _isMainPractice;
 		public Profile Profile { get; private set; }
 		public Unit Unit { get; private set; }
+		public Unit CurrentExerciseUnit { get; private set; }
 		public Exercise Current { get; private set; }
 		public ReviewContext AlternateContext { get; private set; }
 		public bool Assisted { get; private set; }
 		public bool Answered { get; private set; }
 		public bool Correct { get; private set; }
+		public bool LessonFinished { get; private set; }
+		public bool CanDoConfirmed { get; private set; }
 		public bool HasPendingSave => _pending != null;
 		private bool IsFirstAttempt => Current != null && Profile.items.All(x => x.id != Current.id);
-		public bool UsesChoices => IsFirstAttempt && Current.options.Length > 0;
-		public bool UsesAssembly => IsFirstAttempt && Current.HasTokens;
+		private bool NeedsScaffolding
+		{
+			get
+			{
+				var progress = Current == null ? null : Profile.items.SingleOrDefault(x => x.id == Current.id);
+				return progress == null || progress.successes == 0 || progress.failed;
+			}
+		}
+		public bool UsesChoices => Current != null && Current.options.Length > 0 && NeedsScaffolding;
+		public bool UsesAssembly => Current != null && Current.HasTokens && NeedsScaffolding;
+		public bool UsesPairs => Current != null && Current.HasPairs && NeedsScaffolding;
 		public int PendingCount(DateTime utcNow) => Profile.items.Count(x => LearningPolicy.NeedsReview(x, utcNow));
 
 		public LessonSession(Curriculum curriculum, IProfileRepository repository, Profile profile)
@@ -43,8 +56,14 @@ namespace LearnEnglish
 				throw new ArgumentException("Unknown unit.");
 
 			Unit = unit;
+			_isMainPractice = true;
 			Current = null;
+			CurrentExerciseUnit = null;
+			Assisted = false;
 			Answered = false;
+			LessonFinished = false;
+			CanDoConfirmed = false;
+			_currentIsReview = false;
 			Next(utcNow);
 		}
 
@@ -65,9 +84,13 @@ namespace LearnEnglish
 				throw new ArgumentException("Unknown vocabulary exercise.", nameof(exerciseId));
 
 			Unit = unit;
+			_isMainPractice = false;
+			CurrentExerciseUnit = unit;
 			Current = exercise;
 			Answered = false;
 			Assisted = false;
+			LessonFinished = false;
+			CanDoConfirmed = false;
 			var evidence = Profile.items.SingleOrDefault(x => x.id == exerciseId);
 			_currentIsReview = evidence != null && LearningPolicy.NeedsReview(evidence, utcNow);
 			SetReviewContext(evidence);
@@ -78,16 +101,33 @@ namespace LearnEnglish
 			if (Current == null || Answered || HasPendingSave || string.IsNullOrWhiteSpace(answer))
 				return false;
 
-			Correct = AnswerMatcher.Matches(answer, Current.answers);
+			return Record(AnswerMatcher.Matches(answer, Current.answers), utcNow);
+		}
+
+		public bool SubmitPairs(bool withoutMistakes, DateTime utcNow)
+		{
+			if (Current == null || Answered || HasPendingSave || !UsesPairs)
+				return false;
+
+			return Record(withoutMistakes, utcNow);
+		}
+
+		private bool Record(bool correct, DateTime utcNow)
+		{
+			Correct = correct;
+			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs;
+			LessonFinished = CompletesLesson();
+			CanDoConfirmed = LessonFinished && correct && !Assisted && typedRecall;
 			_pending = LearningPolicy.Record(
 				Profile,
-				Unit.id,
+				CurrentExerciseUnit.id,
 				Current,
 				Correct,
 				Assisted,
 				utcNow,
-				!UsesChoices && !UsesAssembly,
-				_currentIsReview
+				typedRecall,
+				_currentIsReview,
+				_isMainPractice && !_currentIsReview
 			);
 			_pending.Validate(_curriculum);
 			Answered = true;
@@ -122,7 +162,8 @@ namespace LearnEnglish
 			if (Unit == null)
 				throw new InvalidOperationException("No unit selected.");
 
-			if (Answered && Unit.exercises.All(e => Profile.items.Any(p => p.id == e.id && p.recalls > 0)))
+			if (_isMainPractice && Answered && !_currentIsReview && CurrentExerciseUnit == Unit &&
+				Unit.exercises.All(e => Profile.items.Any(p => p.id == e.id && p.recalls > 0)))
 			{
 				int index = Array.IndexOf(_curriculum.units, Unit);
 				if (index + 1 < _curriculum.units.Length &&
@@ -132,12 +173,15 @@ namespace LearnEnglish
 			string previousId = Current?.id;
 			Assisted = false;
 			Answered = false;
+			LessonFinished = false;
+			CanDoConfirmed = false;
 			var review = LearningPolicy.SelectReview(_curriculum, Profile, utcNow);
 			bool canReview = Profile.recentReviews.Count(x => x) < LearningPolicy.ReviewsPerWindow;
 			_currentIsReview = canReview && review != null;
 			if (_currentIsReview)
 			{
 				Current = review;
+				CurrentExerciseUnit = _curriculum.UnitFor(review.id);
 			}
 			else
 			{
@@ -154,9 +198,17 @@ namespace LearnEnglish
 				Current = eligible.OrderBy(x => x.id == previousId)
 					.ThenBy(x => Profile.items.Any(p => p.id == x.id && p.successes > 0))
 					.ThenBy(x => Profile.items.SingleOrDefault(p => p.id == x.id)?.lastAttempt ?? 0).First();
+				CurrentExerciseUnit = Unit;
 			}
 			SetReviewContext(Profile.items.SingleOrDefault(p => p.id == Current.id));
 		}
+
+		private bool CompletesLesson() =>
+			IsFirstAttempt &&
+			Current.lesson > 0 &&
+			CurrentExerciseUnit.exercises
+				.Where(x => x.lesson == Current.lesson && x.id != Current.id)
+				.All(x => Profile.items.Any(p => p.id == x.id));
 
 		private void SetReviewContext(ExerciseProgress evidence)
 		{
@@ -167,6 +219,51 @@ namespace LearnEnglish
 					: evidence.stage % 2 == 1)
 					? Current.AlternateReview
 					: null;
+		}
+	}
+
+	public sealed class SessionBudget
+	{
+		public static readonly int[] Options = { 5, 10, 15 };
+		private readonly List<string> _canDo = new();
+		private DateTime? _startedUtc;
+		public int Minutes { get; private set; }
+		public int Lessons { get; private set; }
+		public IReadOnlyList<string> CanDo => _canDo;
+		public bool IsSet => Minutes > 0;
+
+		public void Choose(int minutes)
+		{
+			if (minutes != 0 && Array.IndexOf(Options, minutes) < 0)
+				throw new ArgumentOutOfRangeException(nameof(minutes));
+
+			Minutes = minutes;
+			_startedUtc = null;
+			Lessons = 0;
+			_canDo.Clear();
+		}
+
+		public void Begin(DateTime utcNow)
+		{
+			if (IsSet && _startedUtc == null)
+				_startedUtc = utcNow;
+		}
+
+		public bool Reached(DateTime utcNow) =>
+			IsSet && _startedUtc != null && utcNow - _startedUtc.Value >= TimeSpan.FromMinutes(Minutes);
+
+		public void LessonDone(string canDo)
+		{
+			Lessons++;
+			if (!string.IsNullOrWhiteSpace(canDo) && !_canDo.Contains(canDo))
+				_canDo.Add(canDo);
+		}
+
+		public void Restart()
+		{
+			_startedUtc = null;
+			Lessons = 0;
+			_canDo.Clear();
 		}
 	}
 }

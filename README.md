@@ -3,7 +3,7 @@
 Personal English learning for adults. Russian interface and explanations; English exercises. One integrated learning
 flow with contextual vocabulary, grammar, conversation, phrasal verbs, idioms, occasional proverbs and spaced review.
 
-The current pilot contains 72 topics and 344 exercises across A1–B2 with a C1 preview. Twenty scenario lessons move
+The current pilot contains 72 topics and 372 exercises across A1–B2 with a C1 preview. Twenty scenario lessons move
 from contextual choices and sentence assembly to typed recall, short written replies and reading. Scheduled review
 reuses selected expressions in a new situation.
 
@@ -21,7 +21,7 @@ and saved recall status. The catalog searches English headwords and Russian glos
 Requires Unity 7000.0.0a16 and a sibling UnityTemplates checkout. Before opening a fresh clone:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools/Link-UnityTemplates.ps1
+../UnityTemplates/Tools/Link-UnityTemplates.ps1
 ```
 
 Open the project, then use **Learn English > Prepare Boot and App** if intentionally recreating scene setup. Save your

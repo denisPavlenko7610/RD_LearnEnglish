@@ -10,6 +10,7 @@ namespace LearnEnglish
 	{
 		private const int VocabularyPageSize = 8;
 		private const string VocabularyRowPrefix = "vocabularyRow";
+		private const int PhrasebookScope = 3;
 		private VocabularyRow[] _vocabulary;
 		private VocabularyRow[] _visibleVocabulary;
 		private int _vocabularyPage;
@@ -69,7 +70,7 @@ namespace LearnEnglish
 				.ThenBy(x => x.Term, StringComparer.OrdinalIgnoreCase).ToArray();
 
 			foreach (Ui id in new[]
-				{ Ui.vocabularyButton, Ui.vocabularyBack, Ui.vocabularyPrevious, Ui.vocabularyNext })
+				{ Ui.vocabularyButton, Ui.phrasebookButton, Ui.vocabularyBack, Ui.vocabularyPrevious, Ui.vocabularyNext })
 			{
 				B(id).text = T(id.ToString());
 			}
@@ -78,6 +79,7 @@ namespace LearnEnglish
 				L(id).text = T(id.ToString());
 			}
 			B(Ui.vocabularyButton).clicked += OpenVocabulary;
+			B(Ui.phrasebookButton).clicked += OpenPhrasebook;
 			B(Ui.vocabularyBack).clicked += ShowHome;
 			B(Ui.vocabularyPrevious).clicked += () => MoveVocabularyPage(-1);
 			B(Ui.vocabularyNext).clicked += () => MoveVocabularyPage(1);
@@ -86,7 +88,7 @@ namespace LearnEnglish
 			var search = _root.Q<TextField>(nameof(Ui.vocabularySearch));
 			search.label = T("vocabularySearch");
 			search.RegisterValueChangedCallback(_ => RefreshVocabulary());
-			BindVocabularyFilter(Ui.vocabularyLevel, T("vocabularyAllLevels"), "A1", "A2", "B1", "B2", "C1");
+			BindVocabularyFilter(Ui.vocabularyLevel, T("vocabularyAllLevels"), "A0", "A1", "A2", "B1", "B2", "C1");
 			BindVocabularyFilter(
 				Ui.vocabularyKind,
 				T("vocabularyAllKinds"),
@@ -98,7 +100,12 @@ namespace LearnEnglish
 				Ui.vocabularyScope,
 				T("vocabularyWithPractice"),
 				T("vocabularyWholeCatalog"),
-				T("vocabularyDue")
+				T("vocabularyDue"),
+				T("vocabularyPhrasebook")
+			);
+			BindVocabularyFilter(
+				Ui.vocabularyTheme,
+				new[] { T("vocabularyAllThemes") }.Concat(Themes.Ids.Select(x => T("subject_" + x))).ToArray()
 			);
 
 			for (int i = 0; i < VocabularyPageSize; i++)
@@ -128,6 +135,16 @@ namespace LearnEnglish
 		}
 
 		private DropdownField VocabularyFilter(Ui id) => _root.Q<DropdownField>(id.ToString());
+
+		private void OpenPhrasebook()
+		{
+			foreach (Ui id in new[] { Ui.vocabularyLevel, Ui.vocabularyKind, Ui.vocabularyTheme })
+				VocabularyFilter(id).index = 0;
+
+			VocabularyFilter(Ui.vocabularyScope).index = PhrasebookScope;
+			_root.Q<TextField>(nameof(Ui.vocabularySearch)).value = string.Empty;
+			OpenVocabulary();
+		}
 
 		private void OpenVocabulary()
 		{
@@ -171,22 +188,31 @@ namespace LearnEnglish
 				_ => null
 			};
 			int scope = VocabularyFilter(Ui.vocabularyScope).index;
+			int themeIndex = VocabularyFilter(Ui.vocabularyTheme).index;
+			string theme = themeIndex > 0 ? Themes.Ids[themeIndex - 1] : null;
 			string query = _root.Q<TextField>(nameof(Ui.vocabularySearch)).value?.Trim() ?? string.Empty;
 			_visibleVocabulary = _vocabulary.Where(row =>
 					(level.index == 0 || row.Level == level.value) &&
 					(kind == null || row.Kind == kind) &&
+					(theme == null || row.Unit?.theme == theme) &&
 					(scope == 1 || row.Exercise != null) &&
+					(scope != PhrasebookScope ||
+						(evidence.TryGetValue(row.Exercise.id, out var recalledProgress) &&
+							LearningPolicy.InPhrasebook(recalledProgress))) &&
 					(scope != 2 ||
 						(evidence.TryGetValue(row.Exercise.id, out var progress) &&
 							LearningPolicy.NeedsReview(progress, now))) &&
 					(query.Length == 0 || VocabularyMatches(row.Term, query) || VocabularyMatches(row.Meaning, query))
 				)
 				.OrderByDescending(row => string.Equals(row.Term, query, StringComparison.OrdinalIgnoreCase))
+				.ThenBy(row => scope == PhrasebookScope ? Array.IndexOf(Themes.Ids, row.Unit.theme) : 0)
 				.ToArray();
 
 			int pages = Math.Max(1, (_visibleVocabulary.Length + VocabularyPageSize - 1) / VocabularyPageSize);
 			_vocabularyPage = Math.Clamp(_vocabularyPage, 0, pages - 1);
 			Show(Ui.vocabularyEmpty, _visibleVocabulary.Length == 0);
+			L(Ui.vocabularyEmpty).text = T(scope == PhrasebookScope ? "vocabularyPhrasebookEmpty" : "vocabularyEmpty");
+			L(Ui.vocabularyTitle).text = T(scope == PhrasebookScope ? "vocabularyPhrasebook" : "vocabularyTitle");
 			Show(Ui.vocabularySources, scope == 1);
 			B(Ui.vocabularyPrevious).SetEnabled(_vocabularyPage > 0);
 			B(Ui.vocabularyNext).SetEnabled(_vocabularyPage + 1 < pages);
@@ -208,7 +234,10 @@ namespace LearnEnglish
 				string type = T(
 					row.Exercise != null ? "vocabularyKind_" + row.Kind : "vocabularyPos_" + row.PartOfSpeech
 				);
-				element.Q<Label>(className: "vocabulary-term").text = T("vocabularyEntry", row.Term, row.Level, type);
+				if (scope == PhrasebookScope)
+					type += " · " + T("subject_" + row.Unit.theme);
+
+				element.Q<Label>(className: "vocabulary-term").text = T("vocabularyEntry", row.Term, LevelLabel(row.Level), type);
 				string meaning = string.IsNullOrWhiteSpace(row.Meaning) ? T("vocabularyNoGloss") : row.Meaning;
 				element.Q<Label>(className: "vocabulary-meaning").text =
 					T("vocabularyEntryDetail", meaning, VocabularyStatus(row, progress, now));
@@ -245,6 +274,7 @@ namespace LearnEnglish
 		{
 			_speechRevision++;
 			_wordSpeech?.Stop();
+			_listeningPlayback?.Stop();
 			L(Ui.vocabularySpeechStatus).text = string.Empty;
 			L(Ui.speechAnswerStatus).text = string.Empty;
 			L(Ui.modelStatus).text = string.Empty;

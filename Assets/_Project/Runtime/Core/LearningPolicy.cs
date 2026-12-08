@@ -6,6 +6,7 @@ namespace LearnEnglish.Core
 {
 	public static class LearningPolicy
 	{
+		private const int AssistedRepairDays = 1;
 		public const int ReviewStageCount = 5;
 
 		public static int ReviewInterval(int stage) => stage switch
@@ -17,24 +18,29 @@ namespace LearnEnglish.Core
 			_ => 30
 		};
 
+		public static bool InPhrasebook(ExerciseProgress progress) =>
+			progress != null && progress.recalls > 0 && !progress.failed;
+
 		public const int MistakeSpacing = 2;
 		public const int ReviewWindow = 5;
 		public const int ReviewsPerWindow = 2;
 
 		public static Profile Record(
 			Profile profile,
-			string unitId,
+			string exerciseUnitId,
 			Exercise exercise,
 			bool correct,
 			bool assisted,
 			DateTime utcNow,
 			bool typedRecall = true,
-			bool review = false
+			bool review = false,
+			bool updateResumeUnit = true
 		)
 		{
 			var next = profile.Copy();
 			next.attempts++;
-			next.lastUnit = unitId;
+			if (updateResumeUnit)
+				next.lastUnit = exerciseUnitId;
 			next.recentReviews.Add(review);
 			while (next.recentReviews.Count > ReviewWindow - 1)
 				next.recentReviews.RemoveAt(0);
@@ -50,8 +56,13 @@ namespace LearnEnglish.Core
 				item.failed = true;
 				item.stage = 0;
 				item.dueTicks = utcNow.Ticks;
+				item.repairTicks = 0;
 			}
-			else if (!assisted)
+			else if (assisted)
+			{
+				item.repairTicks = utcNow.AddDays(AssistedRepairDays).Ticks;
+			}
+			else
 			{
 				item.successes++;
 				if (typedRecall)
@@ -61,6 +72,7 @@ namespace LearnEnglish.Core
 						item.delayedRecalls++;
 				}
 				item.failed = false;
+				item.repairTicks = 0;
 				if (item.dueTicks <= utcNow.Ticks)
 				{
 					int interval = ReviewInterval(item.stage);
@@ -71,8 +83,14 @@ namespace LearnEnglish.Core
 			return next;
 		}
 
+		public static long NextDueTicks(Profile profile, DateTime utcNow) =>
+			profile.items.Where(x => !x.failed || x.repairTicks > utcNow.Ticks)
+				.Select(x => Math.Max(x.dueTicks, x.repairTicks))
+				.Where(x => x > utcNow.Ticks)
+				.DefaultIfEmpty(0).Min();
+
 		public static bool NeedsReview(ExerciseProgress item, DateTime utcNow) =>
-			item.failed || item.dueTicks <= utcNow.Ticks;
+			(item.failed || item.dueTicks <= utcNow.Ticks) && item.repairTicks <= utcNow.Ticks;
 
 		public static Exercise SelectReview(Curriculum curriculum, Profile profile, DateTime utcNow)
 		{

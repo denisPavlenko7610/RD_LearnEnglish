@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 
 namespace LearnEnglish.Core
 {
@@ -20,18 +22,83 @@ namespace LearnEnglish.Core
 	}
 
 	[Serializable]
+	public sealed class DifficultyAnswer
+	{
+		public const int TooEasy = -1;
+		public const int Right = 0;
+		public const int TooHard = 1;
+		public string theme;
+		public string level;
+		public int answer;
+
+		public void Validate()
+		{
+			if (!Themes.IsKnown(theme) || Array.IndexOf(Curriculum.Levels, level) < 0 || answer < TooEasy || answer > TooHard)
+				throw new ArgumentException("Invalid difficulty answer.");
+		}
+
+		public DifficultyAnswer Copy() => (DifficultyAnswer)MemberwiseClone();
+	}
+
+	public static class DifficultyAdvice
+	{
+		public static int For(IReadOnlyList<DifficultyAnswer> answers, string theme, string level)
+		{
+			if (answers == null)
+				return 0;
+
+			int last = int.MinValue;
+			int found = 0;
+			for (int i = answers.Count - 1; i >= 0 && found < 2; i--)
+			{
+				if (answers[i].theme != theme || answers[i].level != level)
+					continue;
+
+				if (found == 1 && answers[i].answer != last)
+					return 0;
+
+				last = answers[i].answer;
+				found++;
+			}
+			if (found < 2 || last == DifficultyAnswer.Right)
+				return 0;
+
+			return last == DifficultyAnswer.TooHard ? -1 : 1;
+		}
+	}
+
+	[Serializable]
 	public sealed class AppSettings
 	{
 		public const int CurrentVersion = 1;
 		public int version = CurrentVersion;
 		public string theme = AppThemes.Default;
+		public const int MaxDifficultyAnswers = 60;
+		public bool welcomed;
+		public List<DifficultyAnswer> difficulty = new();
 
 		public void Validate()
 		{
 			if (version != CurrentVersion || !AppThemes.IsKnown(theme))
 				throw new ArgumentException("Unsupported or invalid settings.");
+
+			if (difficulty == null)
+				return;
+
+			if (difficulty.Count > MaxDifficultyAnswers || difficulty.Any(x => x == null))
+				throw new ArgumentException("Unsupported or invalid settings.");
+
+			foreach (var answer in difficulty)
+				answer.Validate();
 		}
 
-		public AppSettings Copy() => (AppSettings)MemberwiseClone();
+		public AppSettings Copy()
+		{
+			var copy = (AppSettings)MemberwiseClone();
+			copy.difficulty = difficulty == null
+				? new List<DifficultyAnswer>()
+				: difficulty.Select(x => x.Copy()).ToList();
+			return copy;
+		}
 	}
 }

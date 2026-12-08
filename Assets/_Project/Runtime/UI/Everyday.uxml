@@ -13,11 +13,31 @@
         <ui:ScrollView name="homeScreen" mode="Vertical">
             <ui:VisualElement class="home-layout">
                 <ui:VisualElement class="dashboard">
+                    <ui:VisualElement name="welcomeCard" class="progress-card welcome-card hidden">
+                        <ui:Label name="welcomeTitle" class="card-title"/>
+                        <ui:Label name="welcomeNote" class="small"/>
+                        <ui:Button name="welcomeZero" class="primary"/>
+                        <ui:Label name="welcomeZeroNote" class="small"/>
+                        <ui:Button name="welcomeFind" class="ghost"/>
+                        <ui:Label name="welcomeFindNote" class="small"/>
+                        <ui:Button name="welcomeChoose" class="ghost"/>
+                        <ui:Label name="welcomeChooseNote" class="small"/>
+                    </ui:VisualElement>
                     <ui:VisualElement class="intro illustrated-hero">
                         <ui:Label name="eyebrow" class="eyebrow"/>
                         <ui:Label name="headline" class="headline"/>
                         <ui:Label name="subtitle" class="subtitle"/>
                         <ui:Button name="continueButton" class="accent"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="timeCard" class="progress-card time-card">
+                        <ui:Label name="timeTitle" class="card-title"/>
+                        <ui:VisualElement name="timeRow" class="tabs">
+                            <ui:Button name="time5"/>
+                            <ui:Button name="time10"/>
+                            <ui:Button name="time15"/>
+                            <ui:Button name="timeFree"/>
+                        </ui:VisualElement>
+                        <ui:Label name="timeNote" class="small"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="progress-card">
                         <ui:VisualElement class="row progress-head">
@@ -45,6 +65,8 @@
                     <ui:VisualElement class="row">
                         <ui:Label name="courseLabel" class="eyebrow"/>
                         <ui:VisualElement class="grow"/>
+                        <ui:Button name="placementButton" class="ghost"/>
+                        <ui:Button name="phrasebookButton" class="ghost"/>
                         <ui:Button name="vocabularyButton" class="ghost"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="topic-filters row">
@@ -52,12 +74,104 @@
                         <ui:Button name="filterWords"/>
                         <ui:Button name="filterPhrasal"/>
                     </ui:VisualElement>
+                    <ui:VisualElement name="subjectTabs" class="subject-grid">
+                        <ui:Button name="subjectAll" class="subject-all"/>
+                        <ui:Button name="subjectPeople" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectFood" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectHome" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectCity" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectTime" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectLeisure" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectWork" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectHealth" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectTech" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="subjectIdeas" class="subject-card">
+                            <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:Label class="subject-name" picking-mode="Ignore"/>
+                                <ui:Label class="subject-rung" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Label class="subject-range" picking-mode="Ignore"/>
+                            <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                    </ui:VisualElement>
+                    <ui:Label name="subjectNote" class="small hidden"/>
                     <ui:VisualElement name="levelTabs" class="tabs">
+                        <ui:Button name="levelA0" text="A0"/>
                         <ui:Button name="levelA1" text="A1"/>
                         <ui:Button name="levelA2" text="A2"/>
                         <ui:Button name="levelB1" text="B1"/>
                         <ui:Button name="levelB2" text="B2"/>
                         <ui:Button name="levelC1" text="C1"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="adviceCard" class="advice-card hidden">
+                        <ui:Label name="adviceNote" class="small"/>
+                        <ui:VisualElement class="row">
+                            <ui:Button name="adviceMove" class="primary grow"/>
+                            <ui:Button name="adviceStay" class="ghost"/>
+                        </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement name="topicPreview" class="topic-preview">
                         <ui:Label name="topicLevel" class="topic-level"/>
@@ -80,6 +194,201 @@
                         <ui:Label name="unitCounter" class="small"/>
                         <ui:Button name="nextUnit" class="ghost"/>
                     </ui:VisualElement>
+                    <ui:VisualElement name="ladder" class="ladder hidden">
+                        <ui:Label name="ladderTitle" class="eyebrow"/>
+                        <ui:Button name="ladderRow00" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow01" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow02" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow03" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow04" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow05" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow06" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow07" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow08" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow09" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow10" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow11" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow12" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow13" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow14" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow15" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow16" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow17" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow18" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow19" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow20" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow21" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow22" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow23" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow24" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow25" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow26" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow27" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow28" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow29" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow30" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow31" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                    </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
@@ -95,6 +404,7 @@
                     <ui:DropdownField name="vocabularyLevel"/>
                     <ui:DropdownField name="vocabularyKind"/>
                     <ui:DropdownField name="vocabularyScope"/>
+                    <ui:DropdownField name="vocabularyTheme"/>
                 </ui:VisualElement>
                 <ui:Label name="vocabularyEmpty" class="small hidden"/>
                 <ui:Label name="vocabularySpeechStatus" class="small"/>
@@ -170,6 +480,36 @@
                 <ui:Label name="vocabularySources" class="footer vocabulary-sources"/>
             </ui:VisualElement>
         </ui:ScrollView>
+        <ui:ScrollView name="placementScreen" class="hidden" mode="Vertical">
+            <ui:VisualElement class="lesson-content placement-content">
+                <ui:Label name="placementTitle" class="topic-title"/>
+                <ui:Label name="placementNote" class="small"/>
+                <ui:VisualElement name="placementQuestion">
+                    <ui:Label name="placementStep" class="eyebrow"/>
+                    <ui:Label name="placementPrompt" class="prompt"/>
+                    <ui:Label name="placementText" class="dialogue-text"/>
+                    <ui:VisualElement class="choices">
+                        <ui:Button name="place0"/>
+                        <ui:Button name="place1"/>
+                        <ui:Button name="place2"/>
+                        <ui:Button name="place3"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="placeUnknown" class="ghost"/>
+                        <ui:VisualElement class="grow"/>
+                        <ui:Button name="placeLeave" class="ghost"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="placementResult" class="hidden">
+                    <ui:Label name="placementResultTitle" class="feedback-title"/>
+                    <ui:Label name="placementReason" class="rule"/>
+                    <ui:Label name="placementResultNote" class="small"/>
+                    <ui:Button name="placementStart" class="primary"/>
+                    <ui:Button name="placementManual" class="ghost"/>
+                    <ui:Button name="placementAgain" class="ghost"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
         <ui:ScrollView name="lessonScreen" class="hidden" mode="Vertical">
             <ui:VisualElement class="lesson-content">
                 <ui:VisualElement class="row lesson-bar">
@@ -179,6 +519,7 @@
                 </ui:VisualElement>
                 <ui:Label name="lessonTopic" class="topic-title"/>
                 <ui:Label name="lessonEvidence" class="evidence-note"/>
+                <ui:Label name="lessonStep" class="small hidden"/>
                 <ui:VisualElement name="lessonIntro" class="reference hidden">
                     <ui:Label name="introTitle" class="feedback-title"/>
                     <ui:Label name="introRule" class="rule"/>
@@ -197,6 +538,24 @@
                         <ui:Label name="recordingStatus" class="small"/>
                     </ui:VisualElement>
                     <ui:Button name="beginButton" class="primary"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="lessonDone" class="reference hidden">
+                    <ui:Label name="doneTitle" class="feedback-title"/>
+                    <ui:Label name="doneCanDoTitle" class="eyebrow hidden"/>
+                    <ui:Label name="doneCanDo" class="rule hidden"/>
+                    <ui:Label name="doneCanDoNote" class="small hidden"/>
+                    <ui:Label name="doneNote" class="rule"/>
+                    <ui:Label name="rateTitle" class="small"/>
+                    <ui:VisualElement name="rateRow" class="row rate-row">
+                        <ui:Button name="rateEasy" class="ghost"/>
+                        <ui:Button name="rateRight" class="ghost"/>
+                        <ui:Button name="rateHard" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:Label name="rateThanks" class="small hidden"/>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="doneContinue" class="primary grow"/>
+                        <ui:Button name="doneHome" class="ghost"/>
+                    </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="exerciseBody">
                     <ui:Label name="prompt" class="prompt"/>
@@ -228,8 +587,24 @@
                                 <ui:Button name="token5" class="word-token"/>
                                 <ui:Button name="token6" class="word-token"/>
                                 <ui:Button name="token7" class="word-token"/>
+                                <ui:Button name="token8" class="word-token"/>
+                                <ui:Button name="token9" class="word-token"/>
                             </ui:VisualElement>
                             <ui:Button name="assemblyUndo" class="ghost"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="pairs" class="pairs hidden">
+                            <ui:VisualElement class="pair-column">
+                                <ui:Button name="pairLeft0"/>
+                                <ui:Button name="pairLeft1"/>
+                                <ui:Button name="pairLeft2"/>
+                                <ui:Button name="pairLeft3"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="pair-column">
+                                <ui:Button name="pairRight0"/>
+                                <ui:Button name="pairRight1"/>
+                                <ui:Button name="pairRight2"/>
+                                <ui:Button name="pairRight3"/>
+                            </ui:VisualElement>
                         </ui:VisualElement>
                         <ui:TextField name="answerInput"/>
                         <ui:Button name="checkButton" class="primary"/>

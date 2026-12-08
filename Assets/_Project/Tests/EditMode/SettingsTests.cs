@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using LearnEnglish.Core;
 using NUnit.Framework;
@@ -28,6 +29,84 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => new AppSettings { theme = "neon" }.Validate());
 			Assert.Throws<ArgumentException>(() => new AppSettings { theme = null }.Validate());
 			Assert.Throws<ArgumentException>(() => new AppSettings { version = 2 }.Validate());
+		}
+
+		[Test]
+		public void WelcomeIsMarkedOnceAndFilesWithoutItStartUnwelcomed()
+		{
+			Assert.That(new AppSettings().welcomed, Is.False);
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			Assert.That(session.Welcomed, Is.False);
+			Assert.That(session.MarkWelcomed(), Is.True);
+			Assert.That(session.Welcomed, Is.True);
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.MarkWelcomed(), Is.False);
+			var legacy = JsonUtility.FromJson<AppSettings>("{\"version\":1,\"theme\":\"ocean\"}");
+			Assert.That(legacy.welcomed, Is.False);
+			Assert.DoesNotThrow(() => legacy.Validate());
+		}
+
+		private static DifficultyAnswer Answer(string theme, string level, int answer) =>
+			new() { theme = theme, level = level, answer = answer };
+
+		[Test]
+		public void TwoMatchingDifficultyAnswersSuggestAMoveAndMixedAnswersDoNot()
+		{
+			var answers = new List<DifficultyAnswer> { Answer("food", "A1", 1), Answer("food", "A1", 1) };
+			Assert.That(DifficultyAdvice.For(answers, "food", "A1"), Is.EqualTo(-1));
+			Assert.That(DifficultyAdvice.For(answers, "food", "A2"), Is.Zero);
+			Assert.That(DifficultyAdvice.For(answers, "city", "A1"), Is.Zero);
+			answers.Add(Answer("food", "A1", 0));
+			Assert.That(DifficultyAdvice.For(answers, "food", "A1"), Is.Zero);
+			answers.Add(Answer("food", "A1", -1));
+			Assert.That(DifficultyAdvice.For(answers, "food", "A1"), Is.Zero);
+			answers.Add(Answer("food", "A1", -1));
+			Assert.That(DifficultyAdvice.For(answers, "food", "A1"), Is.EqualTo(1));
+			Assert.That(DifficultyAdvice.For(null, "food", "A1"), Is.Zero);
+		}
+
+		[Test]
+		public void DifficultyAnswersAreValidatedCappedAndClearable()
+		{
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			Assert.Throws<ArgumentException>(() => session.RecordDifficulty("neon", "A1", 1));
+			Assert.Throws<ArgumentException>(() => session.RecordDifficulty("food", "Z9", 1));
+			Assert.Throws<ArgumentException>(() => session.RecordDifficulty("food", "A1", 2));
+			Assert.That(session.HasPendingSave, Is.False);
+			session.RecordDifficulty("food", "A1", DifficultyAnswer.TooHard);
+			session.RecordDifficulty("food", "A1", DifficultyAnswer.TooHard);
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.Advice("food", "A1"), Is.EqualTo(-1));
+			session.ClearDifficulty("food", "A1");
+			Assert.That(session.Advice("food", "A1"), Is.Zero);
+			var many = new AppSettings();
+			for (int i = 0; i <= AppSettings.MaxDifficultyAnswers; i++)
+				many.difficulty.Add(Answer("city", "A2", 0));
+			Assert.Throws<ArgumentException>(() => many.Validate());
+			var legacy = new AppSettings { difficulty = null };
+			Assert.DoesNotThrow(() => legacy.Validate());
+			Assert.That(legacy.Copy().difficulty, Is.Empty);
+		}
+
+		[UnityTest]
+		public IEnumerator DifficultyAnswersRoundTripThroughTheSettingsFile()
+		{
+			var repository = new SettingsRepository(new SaveStore(NewDirectory()));
+			var settings = new AppSettings();
+			settings.difficulty.Add(Answer("work", "B1", -1));
+			var save = repository.SaveAsync(settings).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			var load = repository.LoadAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var loaded = load.GetResult();
+			Assert.That(loaded.difficulty, Has.Count.EqualTo(1));
+			Assert.That(loaded.difficulty[0].theme, Is.EqualTo("work"));
+			Assert.That(loaded.difficulty[0].answer, Is.EqualTo(-1));
 		}
 
 		[Test]

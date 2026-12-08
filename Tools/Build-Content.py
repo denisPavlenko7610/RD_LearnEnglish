@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -246,6 +247,47 @@ strings = {
     'subtitle': 'Слова, фразовые глаголы и практика в контексте.',
     'continueButton': 'Продолжить обучение', 'reviewButton': 'Повторить трудное',
     'courseLabel': 'ВЫБЕРИТЕ ТЕМУ', 'previousUnit': 'Назад', 'nextUnit': 'Далее',
+    'welcomeTitle': 'С чего начнём?',
+    'welcomeNote': 'Выбор можно изменить в любой момент. Все темы остаются открытыми.',
+    'welcomeZero': 'Начать с нуля',
+    'welcomeZeroNote': 'Приветствия, имя, числа, семья. Почти ничего не придётся печатать.',
+    'welcomeChoose': 'Выбрать уровень самому',
+    'welcomeChooseNote': 'Темы и уровни от «Старт» до C1 ниже, откройте любую.',
+    'doneCanDoTitle': 'Теперь вы можете',
+    'doneCanDoNote': 'Цель подтверждена самостоятельным ответом без подсказки.',
+    'rateTitle': 'Как этот урок? Можно не отвечать.',
+    'rateEasy': 'Слишком легко', 'rateRight': 'В самый раз', 'rateHard': 'Слишком сложно',
+    'rateThanks': 'Учтено',
+    'welcomeFind': 'Найти мой уровень',
+    'welcomeFindNote': 'Около десяти минут, без подсказок. «Не знаю» — нормальный ответ. Результат — рекомендация, а не оценка.',
+    'placementButton': 'Проверка уровня', 'placementTitle': 'Проверка уровня',
+    'placementNote': 'Выберите ответ или нажмите «Не знаю». Подсказок здесь нет, чтобы результат показал, что вы умеете сами. Это не экзамен, и в прогресс ничего не записывается.',
+    'placementStep': 'Вопрос {0}', 'placeUnknown': 'Не знаю', 'placeLeave': 'Выйти без результата',
+    'placementResultTitle': 'Рекомендуем начать с уровня «{0}»',
+    'placementReasonStart': 'На уровне A1 верных ответов {0} из {1}. Лучше начать с уровня «Старт» и спокойно дойти до A1.',
+    'placementReason': 'На уровне {0} верных ответов {1} из {2}, на уровне {3} — {4} из {5}.',
+    'placementReasonTop': 'На всех уровнях до B2 верных ответов достаточно (на B2 — {0} из {1}). Проверка не охватывает слушание и письмо, поэтому дальше ориентируйтесь на ответы «слишком легко» и «слишком сложно» после уроков.',
+    'placementResultNote': 'Это рекомендация, а не оценка знаний. Темы и уровни можно менять в любой момент.',
+    'placementStart': 'Начать с уровня «{0}»', 'placementManual': 'Выбрать самому',
+    'placementAgain': 'Пройти ещё раз',
+    'timeTitle': 'Сколько у вас времени?', 'timeOption': '{0} мин', 'timeFree': 'Просто продолжить',
+    'timeNote': 'Когда это время пройдёт, после ближайшего урока приложение предложит остановиться. Остановиться можно и раньше.',
+    'closingTitle': 'Здесь можно остановиться', 'closingContinue': 'Продолжить занятие',
+    'closingHome': 'На главную', 'closingSaved': 'Прогресс сохранён.',
+    'closingDue': 'Карточек к повторению сейчас: {0}.',
+    'closingNext': 'Ближайшее повторение — через {0} дн.', 'closingNone': 'Повторять пока нечего.',
+    'adviceEasier': 'Последние уроки темы «{0}» на уровне {1} показались вам сложными. Можно перейти ниже. Решаете вы.',
+    'adviceHarder': 'Последние уроки темы «{0}» на уровне {1} показались вам лёгкими. Можно перейти выше. Решаете вы.',
+    'adviceMove': 'Перейти на {0}', 'adviceStay': 'Остаться',
+    'subjectAll': 'Все темы',
+    'subjectNote': '{0} · тем: {1} · уровни: {2} · по памяти: {3} из {4}',
+    'subjectRange': 'тем: {0} · уровни: {1}', 'subjectEvidence': 'по памяти: {0} из {1}',
+    'ladderTitle': 'Лестница темы: {0}', 'ladderRung': 'Рекомендуем',
+    'lessonStep': 'Урок {0} из {1} · карточка {2} из {3}', 'lessonDoneTitle': 'Урок {0} из {1} завершён',
+    'lessonDoneLast': 'Тема «{0}»: первый проход завершён',
+    'lessonDoneNote': 'Карточек в уроке: {0}. Прогресс сохранён: можно продолжить или вернуться позже.',
+    'lessonDoneLastNote': 'Первый проход закончен. Дальше идёт повторение: те же задания, но ответ нужно вспомнить и написать самому. Можно сделать это позже.',
+    'doneContinue': 'Дальше', 'doneHome': 'К темам',
     'startButton': 'Разобрать тему', 'beginButton': 'Перейти к практике', 'homeButton': 'К темам',
     'hintButton': 'Подсказка',
     'ruleButton': 'Правило', 'checkButton': 'Проверить', 'advanceButton': 'Дальше',
@@ -262,7 +304,7 @@ strings = {
     'saving': 'Сохраняем…', 'emptyReview': 'На сегодня всё повторено. Можно выбрать новую тему.',
     'emptyAnswer': 'Сначала введите ответ.',
     'singleReview': 'Повторение · если других заданий пока нет, карточка может вернуться сразу.',
-    'levelPreview': 'Предварительная тема C1', 'lessonLabel': 'ПРАКТИКА', 'ruleTitle': 'Коротко о главном',
+    'levelPreview': 'Предварительная тема C1', 'levelStart': 'Старт', 'lessonLabel': 'ПРАКТИКА', 'ruleTitle': 'Коротко о главном',
     'hintTitle': 'Подсказка',
     'ruleAssisted': 'Обращение к правилу отмечает текущий ответ как выполненный с подсказкой.',
     'statSeenLabel': 'Встречалось', 'statRecallLabel': 'По памяти', 'statDelayedLabel': 'Через время',
@@ -299,6 +341,9 @@ strings = {
     'vocabularyAllKinds': 'Все типы', 'vocabularyKind_words': 'Слова', 'vocabularyKind_expressions': 'Выражения',
     'vocabularyKind_phrasal': 'Фразовые глаголы', 'vocabularyWithPractice': 'С заданиями',
     'vocabularyWholeCatalog': 'Весь словарь', 'vocabularyDue': 'К повторению',
+    'vocabularyPhrasebook': 'Мой разговорник', 'phrasebookButton': 'Мой разговорник',
+    'vocabularyTheme': 'Тема', 'vocabularyAllThemes': 'Все темы',
+    'vocabularyPhrasebookEmpty': 'Пока в разговорнике пусто. Сюда попадают слова и выражения, которые вы вспомнили сами, без подсказки и без ошибки.',
     'vocabularyEmpty': 'В этом разделе ничего не найдено. Измените поиск или фильтры.',
     'vocabularyPrevious': 'Назад', 'vocabularyNext': 'Далее', 'vocabularyPage': '{0} / {1} · записей: {2}',
     'vocabularyPractice': 'Проверить себя', 'vocabularyReturn': 'К словарю',
@@ -307,7 +352,7 @@ strings = {
     'speakModel': 'Послушать пример', 'speakSource': 'Послушать онлайн',
     'sourceSpeechUnavailable': 'Озвучка недоступна. Попробуйте ещё раз или откройте расшифровку.',
     'showSource': 'Показать расшифровку', 'hideSource': 'Скрыть расшифровку',
-    'modelPractice': 'Скажите вслух, чтобы уточнить маршрут:',
+    'modelPractice': 'Скажите фразу вслух:',
     'recordModel': 'Записать себя', 'stopRecording': 'Остановить запись',
     'playRecording': 'Послушать себя', 'clearRecording': 'Удалить запись',
     'recordingActive': 'Идёт запись · до 10 секунд',
@@ -328,6 +373,43 @@ strings = {
     'vocabularyPos_infinitive-to': 'частица', 'vocabularyPos_': 'слово',
 }
 
+from ContentA1Introductions import extend_introductions
+from ContentA2Listening import add_a2_recordings
+from ContentA2NewOne import build_choosing_flat, build_delays_luggage, build_invitations
+from ContentA2NewTwo import build_health_advice, build_progress_update, build_video_calls
+from ContentA2SkillsExpansion import extend_a2_skill_practice
+from ContentA2Services import extend_change_booking, extend_conversation, extend_delivery_update, extend_return_item
+from ContentA2Tech import extend_during_outage, extend_packing, extend_technical_help
+from ContentA2VocabularyExpansion import extend_a2_lexical_targets
+from ContentA2VocabularyOne import extend_a2_everyday_words, extend_phrasal_morning, extend_word_choice, extend_word_use
+from ContentA2VocabularyServices import extend_health_visit, extend_service_desk, extend_travel_changes
+from ContentA2VocabularyThree import extend_a2_forms_and_changes
+from ContentA2VocabularyTwo import extend_a2_everyday_expressions, extend_a2_everyday_phrasal
+from ContentA2Core import build_last_weekend, build_past_continuous, extend_experience, extend_past, extend_plans
+from ContentA1Basics import build_family_people, build_numbers_money, build_question_words, build_weather_clothes
+from ContentA1ContactDetails import extend_contact_details
+from ContentA1MeetUp import extend_meet_up
+from ContentA1NewLife import build_dates_and_days, build_food_shopping, build_health_basics
+from ContentA1NewWork import build_classroom, build_work_messages, build_workplace
+from ContentA1OpeningHours import extend_opening_hours
+from ContentA1RoomViewing import extend_room_viewing
+from ContentA1Routines import extend_routines
+from ContentA1Services import extend_services
+from ContentA1ShopSize import extend_shop_size
+from ContentA1VocabularyDaily import (
+    extend_everyday_expressions, extend_everyday_phrasal, extend_everyday_words, extend_home_essentials,
+    extend_ordering_food,
+)
+from ContentA1VocabularyTransport import extend_bus_vocabulary, extend_getting_around, extend_public_transport_actions
+from ContentA1WeekendHobbies import extend_weekend_hobbies
+from ContentBusUnit import extend_bus_unit
+from ContentB1Tech import build_video_support
+from ContentB2Meetings import build_meeting_actions
+from ContentB1Troubleshooting import build_troubleshooting
+from ContentB2Correspondence import build_professional_correspondence
+from ContentB1LearningProgress import build_learning_progress
+from ContentB2PresentationBrief import build_presentation_brief
+from ContentStart import build_start_band
 from ContentExpressions import extend, review_contexts
 from ContentDialogues import DIALOGUES
 from ContentScenarios import extend_scenarios
@@ -350,17 +432,141 @@ for topic, key, lines, question, answers, hint, explanation in DIALOGUES:
         options=[], hint=hint, explanation=explanation,
         dialogue='\n\n'.join(f'{name}: {line}' for name, line in lines)))
 extend_scenarios(unit, CHOICE, GAP, READ, strings['dialoguePrompt'])
+build_video_support(units)
+build_meeting_actions(units)
+build_troubleshooting(units)
+build_professional_correspondence(units)
+build_learning_progress(units)
+build_presentation_brief(units)
 extend_vocabulary(unit)
-units.sort(key=lambda x: ['A1', 'A2', 'B1', 'B2', 'C1'].index(x['level']))
+extend_bus_unit(units, CHOICE, GAP, TRANSLATE, READ, strings['dialoguePrompt'])
+extend_introductions(units)
+extend_routines(units)
+extend_services(units)
+extend_room_viewing(units)
+extend_shop_size(units)
+extend_weekend_hobbies(units)
+extend_opening_hours(units)
+extend_contact_details(units)
+extend_meet_up(units)
+extend_bus_vocabulary(units)
+extend_public_transport_actions(units)
+extend_getting_around(units)
+extend_everyday_words(units)
+extend_everyday_expressions(units)
+extend_everyday_phrasal(units)
+extend_home_essentials(units)
+extend_ordering_food(units)
+build_workplace(units)
+build_work_messages(units)
+build_classroom(units)
+build_dates_and_days(units)
+build_food_shopping(units)
+build_health_basics(units)
+build_numbers_money(units)
+build_family_people(units)
+build_weather_clothes(units)
+build_question_words(units)
+extend_past(units)
+extend_plans(units)
+extend_experience(units)
+build_last_weekend(units)
+build_past_continuous(units)
+extend_conversation(units)
+extend_delivery_update(units)
+extend_change_booking(units)
+extend_return_item(units)
+extend_during_outage(units)
+extend_packing(units)
+extend_technical_help(units)
+build_invitations(units)
+build_delays_luggage(units)
+build_choosing_flat(units)
+build_progress_update(units)
+build_health_advice(units)
+build_video_calls(units)
+extend_health_visit(units)
+extend_service_desk(units)
+extend_travel_changes(units)
+extend_word_use(units)
+extend_word_choice(units)
+extend_phrasal_morning(units)
+extend_a2_everyday_words(units)
+extend_a2_everyday_expressions(units)
+extend_a2_everyday_phrasal(units)
+extend_a2_forms_and_changes(units)
+extend_a2_lexical_targets(units)
+extend_a2_skill_practice(units)
+add_a2_recordings(units)
+build_start_band(units)
+units.sort(key=lambda x: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'].index(x['level']))
 bus_index = next(index for index, topic in enumerate(units) if topic['id'] == 'a1.bus-stop')
 for index, topic_id in enumerate(('a1.bus-vocabulary', 'a1.public-transport-actions'), start=1):
     topic = next(unit for unit in units if unit['id'] == topic_id)
     units.remove(topic)
     units.insert(bus_index + index, topic)
 
+
+def place_after(unit_id, anchor_id):
+    topic = next(u for u in units if u['id'] == unit_id)
+    units.remove(topic)
+    units.insert(next(i for i, u in enumerate(units) if u['id'] == anchor_id) + 1, topic)
+
+
+place_after('a1.dates-and-days', 'a1.opening-hours')
+place_after('a1.food-shopping', 'a1.ordering-food')
+place_after('a1.health-basics', 'a1.contact-details')
+place_after('a1.numbers-money', 'a1.introductions')
+place_after('a1.question-words', 'a1.numbers-money')
+place_after('a1.family-people', 'a1.everyday-words')
+place_after('a1.weather-clothes', 'a1.weekend-hobbies')
+place_after('a2.last-weekend', 'a2.past')
+place_after('a2.invitations', 'a2.plans')
+place_after('a2.delays-luggage', 'a2.packing')
+place_after('a2.choosing-flat', 'a2.word-choice')
+place_after('a2.progress-update', 'a2.conversation')
+place_after('a2.health-advice', 'a2.health-visit')
+place_after('a2.video-calls', 'a2.technical-help')
+place_after('a2.past-continuous', 'a2.last-weekend')
+
+from ContentA1Choices import add_lexical_choices
+from ContentA1ReadingChoices import add_comprehension_choices
+from ContentA1Tiles import add_tile_distractors
+from ContentA1Pairs import add_match_pairs
+from ContentPlacement import build_placement
+from ContentStartCanDo import CAN_DO
+from ContentClusters import CLUSTER_BY_UNIT
+from ContentThemes import THEMES, THEME_BY_UNIT
+from LessonPlan import assign_lessons
+
+strings.update({f'subject_{theme}': title for theme, title in THEMES})
+
+
+def sense_id(card):
+    slug = re.sub(r'[^a-z0-9]+', '-', card['vocabularyTerm'].lower()).strip('-')
+    return f'{card["vocabularyKind"]}.{slug}'
+
+
+add_lexical_choices(units)
+add_comprehension_choices(units)
+add_tile_distractors(units)
+add_match_pairs(units)
+
+for topic in units:
+    if topic['id'] in CLUSTER_BY_UNIT:
+        topic['cluster'] = CLUSTER_BY_UNIT[topic['id']]
+    topic['theme'] = THEME_BY_UNIT[topic['id']]
+    topic['status'] = 'draft'
+    assign_lessons(topic)
+    if topic['id'] in CAN_DO:
+        topic['canDo'] = CAN_DO[topic['id']]
+    for card in topic['exercises']:
+        if 'vocabularyTerm' in card:
+            card['senseId'] = sense_id(card)
+
 if __name__ == '__main__':
     targets = {
-        ROOT / 'Assets/_Project/Content/Resources/Curriculum.json': dict(units=units),
+        ROOT / 'Assets/_Project/Content/Resources/Curriculum.json': dict(units=units, placement=build_placement()),
         ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json': dict(
             entries=[dict(key=k, text=v) for k, v in strings.items()]),
     }

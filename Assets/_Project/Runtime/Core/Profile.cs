@@ -43,7 +43,9 @@ namespace LearnEnglish.Core
 					item.lastAttempt < 1 ||
 					item.lastAttempt > attempts ||
 					item.dueTicks < 0 ||
-					item.dueTicks > DateTime.MaxValue.Ticks)
+					item.dueTicks > DateTime.MaxValue.Ticks ||
+					item.repairTicks < 0 ||
+					item.repairTicks > DateTime.MaxValue.Ticks)
 					throw new ArgumentException("Invalid exercise progress.");
 			}
 			if (items.Count > attempts)
@@ -70,6 +72,7 @@ namespace LearnEnglish.Core
 		public int stage;
 		public bool failed;
 		public long dueTicks;
+		public long repairTicks;
 		public int lastAttempt;
 		public ExerciseProgress Copy() => (ExerciseProgress)MemberwiseClone();
 	}

@@ -23,12 +23,12 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## Architecture
 
 - Inspect sibling HelpReader and UnityTemplates before inventing reusable infrastructure. Link shared Runtime/Editor
-  sources using `Tools/Link-UnityTemplates.ps1`; never copy or fork shared services. Do not edit linked sources for
+  sources with `../UnityTemplates/Tools/Link-UnityTemplates.ps1` (units in `UnityTemplates.txt`); never copy or fork shared services. Do not edit linked sources for
   project-specific needs.
 - `Assets/_Project/Runtime`: Core is pure C# without Unity references; Application owns orchestration and ports;
   Infrastructure adapts RD.Save/RD.Localization; UI owns presentation; Bootstrap owns composition and RD.SceneFlow.
   Enforce assembly boundaries.
-- Keep RD.DependencyInjection with explicit factories at composition boundaries. No service locator in
+- Compose services by direct construction in Bootstrap (UnityTemplates removed RD.DependencyInjection). No service locator in
   domain/presenters. Dispose services with the persistent Boot owner. Use Unity Awaitable, not Task, in new runtime
   async code; catch exceptions in async void lifecycle/UI callbacks.
 - Boot initializes services and saves; App owns presentation. No static mutable runtime state. Preserve correct repeated
