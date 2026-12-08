@@ -12,7 +12,7 @@
 6. `06_TECH_DESIGN.md` — архитектура, контракты, данные, сохранения, миграция, аудио, тестирование.
 7. `07_ROADMAP.md` — последовательный backlog, критерии готовности и рамки объёма.
 8. `08_CODEX_FIRST_TASK.md` — первая ограниченная задача для агента. Передать вместе с аудитом.
-9. `09_FULL_BACKLOG.md` — the active task queue with acceptance criteria, T00–T28 links, and a Codex template. IDs LE-001–LE-118 remain stable; completed tasks are removed from the active queue. LE-003 remains blocked; LE-009 is the next unblocked task.
+9. `09_FULL_BACKLOG.md` — the active task queue with acceptance criteria, T00–T28 links, and a Codex template. IDs LE-001–LE-118 remain stable; completed tasks are removed from the active queue. LE-003 remains blocked; LE-010 is the next unblocked task.
 10. `VALIDATION.md` — dated evidence from actual checks, including failures, unrun checks, and environment limits.
 11. `ASSETS.md` — source, attribution, license, and provenance records for project content and media.
 12. `LE-004_CONTENT_INVENTORY.md` — the dated static content inventory and its review limitations.
