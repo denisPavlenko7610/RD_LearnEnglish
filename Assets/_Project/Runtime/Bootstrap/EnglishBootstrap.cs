@@ -89,7 +89,8 @@ namespace LearnEnglish
 					repository,
 					profile,
 					_strings,
-					new SettingsSession(settingsRepository, settings)
+					new SettingsSession(settingsRepository, settings),
+					new SystemClock()
 				);
 				view.ConfigureListeningPlayback(_listening);
 				if (_speech != null)

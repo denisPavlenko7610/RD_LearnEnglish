@@ -554,7 +554,7 @@ namespace LearnEnglish.PlayTests
 					Assert.That(Shown("sourceTranscript"), Is.False);
 					Assert.That(Root.Q<Button>("speakSource").text, Is.EqualTo("Послушать онлайн"));
 					Press("speakSource");
-					yield return WaitFor(() => Root.Q<Label>("sourceStatus").text.Contains("Попробуйте ещё раз"));
+					yield return WaitFor(() => Root.Q<Label>("sourceStatus").text.Contains("подключения"));
 
 					Assert.That(speaker.Term, Is.EqualTo(unit.exercises[6].speechText));
 					Assert.That(Root.Q<Button>("speakSource").enabledSelf, Is.True);
@@ -580,6 +580,54 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("choices"), Is.False);
 			Assert.That(Shown("assembly"), Is.False);
 			Assert.That(Shown("answerInput"), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator OfflineBuildWithoutWordSpeechReportsUnavailableWithoutBlockingRecall()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			const string exerciseId = "a1.bus-stop.25";
+			var unit = curriculum.UnitFor(exerciseId);
+			var exercise = unit.exercises.Single(card => card.id == exerciseId);
+			Assert.That(exercise.HasRecording, Is.False);
+			var profile = new Profile();
+			DateTime now = DateTime.UtcNow;
+			foreach (var card in unit.exercises.Where(card => card.id != exerciseId))
+				profile = LearningPolicy.Record(profile, unit.id, card, true, false, now);
+
+			Directory.CreateDirectory(_directory);
+			string path = Path.Combine(_directory, "adult-english-v1.json");
+			File.WriteAllText(path, JsonUtility.ToJson(profile));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
+			);
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			typeof(EverydayView).GetField(
+				"_wordSpeech",
+				System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic
+			).SetValue(view, null);
+			Press("continueButton");
+			Press("beginButton");
+
+			Assert.That(Shown("sourcePractice"), Is.True);
+			Assert.That(Shown("speakSource"), Is.False);
+			Assert.That(Shown("showSource"), Is.True);
+			Assert.That(Shown("sourceTranscript"), Is.False);
+			Assert.That(Root.Q<Label>("sourceStatus").text, Does.Contain("недоступна"));
+			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
+
+			Root.Q<TextField>("answerInput").value = "River Road";
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+
+			var saved = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			var progress = saved.items.Single(item => item.id == exerciseId);
+			Assert.That(progress.successes, Is.EqualTo(1));
+			Assert.That(progress.recalls, Is.EqualTo(1));
+			Press("advanceButton");
+			Assert.That(Shown("lessonDone"), Is.True);
 		}
 
 		[UnityTest]
@@ -610,11 +658,14 @@ namespace LearnEnglish.PlayTests
 			Press("beginButton");
 			Assert.That(Root.Q<Label>("context").text, Is.EqualTo(exercise.context));
 			Assert.That(Shown("sourceTranscript"), Is.False);
+			Assert.That(Shown("sourceChannelStatus"), Is.False);
 			Press("speakSource");
 			Assert.That(speaker.Term, Is.EqualTo(exercise.speechText));
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
 			Press("showSource");
 			Assert.That(Shown("sourceTranscript"), Is.True);
+			Assert.That(Shown("sourceChannelStatus"), Is.True);
+			Assert.That(Root.Q<Label>("sourceChannelStatus").text, Does.Contain("Канал чтения"));
 			Press("showSource");
 			Assert.That(Shown("sourceTranscript"), Is.False);
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Not.Empty);
@@ -634,6 +685,7 @@ namespace LearnEnglish.PlayTests
 			Press("beginButton");
 			Assert.That(Root.Q<Label>("context").text, Is.EqualTo(exercise.context));
 			Assert.That(Shown("sourceTranscript"), Is.False);
+			Assert.That(Shown("sourceChannelStatus"), Is.False);
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
 			Root.Q<TextField>("answerInput").value = "River Road";
 			Press("checkButton");
@@ -752,6 +804,46 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator VocabularyAdvanceReturnsToTheFilteredListAndPreservesCourseTopic()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
+			);
+
+			string courseTopic = Root.Q<Label>("topicTitle").text;
+			Press("vocabularyButton");
+			Root.Q<DropdownField>("vocabularyLevel").value = "C1";
+			Root.Q<DropdownField>("vocabularyKind").index = 3;
+			Root.Q<TextField>("vocabularySearch").value = "вывести";
+			Assert.That(
+				Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-term").text,
+				Does.StartWith("phase out")
+			);
+
+			PressVocabularyExercise();
+			Root.Q<TextField>("answerInput").value = "phase out";
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+			Press("advanceButton");
+
+			Assert.That(Shown("vocabularyScreen"), Is.True);
+			Assert.That(Shown("lessonScreen"), Is.False);
+			Assert.That(Root.Q<DropdownField>("vocabularyLevel").value, Is.EqualTo("C1"));
+			Assert.That(Root.Q<DropdownField>("vocabularyKind").index, Is.EqualTo(3));
+			Assert.That(Root.Q<TextField>("vocabularySearch").value, Is.EqualTo("вывести"));
+			Assert.That(
+				Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-term").text,
+				Does.StartWith("phase out")
+			);
+
+			string profilePath = Path.Combine(_directory, "adult-english-v1.json");
+			yield return WaitFor(() => File.Exists(profilePath));
+			Assert.That(JsonUtility.FromJson<Profile>(File.ReadAllText(profilePath)).lastUnit, Is.Empty);
+			Press("vocabularyBack");
+			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(courseTopic));
+		}
+
+		[UnityTest]
 		public IEnumerator DarkThemeIsDefaultSwitchesLiveAndSurvivesRestart()
 		{
 			SceneManager.LoadScene("Boot");
@@ -852,11 +944,11 @@ namespace LearnEnglish.PlayTests
 		{
 			public string Term { get; private set; }
 
-			public async Awaitable<bool> SpeakAsync(string term)
+			public async Awaitable<AudioPlaybackResult> SpeakAsync(string term)
 			{
 				Term = term;
 				await Awaitable.MainThreadAsync();
-				return false;
+				return AudioPlaybackResult.NetworkError;
 			}
 
 			public void Stop() { }

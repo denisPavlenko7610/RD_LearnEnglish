@@ -127,7 +127,7 @@ namespace LearnEnglish
 
 		private void FinishPairs()
 		{
-			if (_busy || !_session.SubmitPairs(_pairMistakes == 0, DateTime.UtcNow))
+			if (_busy || !_session.SubmitPairs(_pairMistakes == 0, _clock.UtcNow))
 				return;
 
 			ShowAnswerFeedback(null);

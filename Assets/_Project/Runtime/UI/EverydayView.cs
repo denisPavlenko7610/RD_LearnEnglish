@@ -36,6 +36,7 @@ namespace LearnEnglish
 		private LocalizationService _strings;
 		private LessonSession _session;
 		private SettingsSession _settings;
+		private IClock _clock;
 		private IListeningPlayback _listeningPlayback;
 		private bool _settingsOpen;
 		private VisualElement _root;
@@ -52,7 +53,7 @@ namespace LearnEnglish
 		private Button[] _ladderRows;
 		private int[] _ladderUnits = Array.Empty<int>();
 		private bool _closing;
-		private readonly SessionBudget _budget = new();
+		private SessionBudget _budget;
 		private string _previewUnitId;
 		private bool _rulePreviewOpen;
 		private string[] _tokens;
@@ -237,6 +238,7 @@ namespace LearnEnglish
 			speakSource,
 			showSource,
 			sourceStatus,
+			sourceChannelStatus,
 			sourceTranscript,
 			recordModel,
 			playRecording,
@@ -249,7 +251,8 @@ namespace LearnEnglish
 			IProfileRepository repository,
 			Profile profile,
 			LocalizationService strings,
-			SettingsSession settings
+			SettingsSession settings,
+			IClock clock
 		)
 		{
 			if (_session != null)
@@ -258,6 +261,8 @@ namespace LearnEnglish
 			_curriculum = curriculum;
 			_strings = strings;
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
+			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
+			_budget = new SessionBudget(_clock);
 			_session = new LessonSession(curriculum, repository, profile);
 			_root = GetComponent<UIDocument>().rootVisualElement;
 			foreach (Ui id in new[]
@@ -411,7 +416,7 @@ namespace LearnEnglish
 			L(Ui.statSeen).text = items.Count.ToString();
 			L(Ui.statRecall).text = items.Count(x => x.recalls > 0).ToString();
 			L(Ui.statDelayed).text = items.Count(x => x.delayedRecalls > 0).ToString();
-			L(Ui.reviewCount).text = T("reviewCount", _session.PendingCount(DateTime.UtcNow));
+			L(Ui.reviewCount).text = T("reviewCount", _session.PendingCount(_clock.UtcNow));
 			Show(Ui.welcomeCard, ShouldWelcome());
 			RenderTime();
 			RenderTopic();
@@ -763,8 +768,8 @@ namespace LearnEnglish
 		private void StartTopic()
 		{
 			RememberWelcome();
-			_budget.Begin(DateTime.UtcNow);
-			_session.Start(_curriculum.units[_selected], DateTime.UtcNow);
+			_budget.Begin();
+			_session.Start(_curriculum.units[_selected], _clock.UtcNow);
 			_lesson = true;
 			Show(Ui.homeScreen, false);
 			Show(Ui.lessonScreen, true);
@@ -796,6 +801,10 @@ namespace LearnEnglish
 			_intro = false;
 			Show(Ui.lessonIntro, false);
 			Show(Ui.exerciseBody, true);
+			var exercise = _session.Current;
+			bool hasSource = !string.IsNullOrEmpty(exercise.speechText);
+			bool canPlaySource = exercise.HasRecording ? _listeningPlayback != null : _wordSpeech != null;
+			L(Ui.sourceStatus).text = hasSource && !canPlaySource ? T("sourceSpeechUnavailable") : string.Empty;
 		}
 
 		private void RenderExercise()
@@ -808,10 +817,12 @@ namespace LearnEnglish
 			bool canPlaySource = exercise.HasRecording ? _listeningPlayback != null : _wordSpeech != null;
 			Show(Ui.sourcePractice, hasSource);
 			Show(Ui.speakSource, hasSource && canPlaySource);
-			Show(Ui.showSource, hasSource && canPlaySource);
+			Show(Ui.showSource, hasSource);
 			L(Ui.sourceTranscript).text = exercise.speechText;
 			L(Ui.assistedStatus).text = string.Empty;
-			SetSourceTranscript(hasSource && !canPlaySource);
+			L(Ui.sourceChannelStatus).text = string.Empty;
+			Show(Ui.sourceChannelStatus, false);
+			SetSourceTranscript(false);
 			var unit = _curriculum.UnitFor(exercise.id);
 			L(Ui.lessonLevel).text = unit.level == "C1" ? T("levelPreview") : LevelLabel(unit.level);
 			L(Ui.lessonTopic).text = unit.title;
@@ -896,19 +907,17 @@ namespace LearnEnglish
 			}
 
 			StopWordSpeech();
+			AudioPlaybackResult result;
 			try
 			{
-				if (_listeningPlayback?.Play(exercise.id) == true)
-				{
-					return;
-				}
+				result = _listeningPlayback?.Play(exercise.id) ?? AudioPlaybackResult.Unavailable;
 			}
 			catch (Exception error)
 			{
 				Debug.LogWarning("Listening playback failed: " + error.Message);
+				result = AudioPlaybackResult.PlaybackFailed;
 			}
-			L(Ui.sourceStatus).text = T("sourceSpeechUnavailable");
-			SetSourceTranscript(true);
+			L(Ui.sourceStatus).text = SpeechStatusText(result, "sourceSpeechUnavailable");
 		}
 
 		private void ToggleSourceTranscript() => SetSourceTranscript(E(Ui.sourceTranscript).ClassListContains(Hidden));
@@ -919,6 +928,8 @@ namespace LearnEnglish
 			{
 				_session.UseHint();
 				L(Ui.assistedStatus).text = T("assisted");
+				L(Ui.sourceChannelStatus).text = T("sourceReadingChannel");
+				Show(Ui.sourceChannelStatus, true);
 			}
 			Show(Ui.sourceTranscript, visible);
 			B(Ui.showSource).text = T(visible ? "hideSource" : "showSource");
@@ -989,7 +1000,7 @@ namespace LearnEnglish
 			if (_busy || _session.Answered)
 				return;
 
-			if (!_session.Submit(answer, DateTime.UtcNow))
+			if (!_session.Submit(answer, _clock.UtcNow))
 			{
 				L(Ui.saveStatus).text = T("emptyAnswer");
 				return;
@@ -1075,11 +1086,17 @@ namespace LearnEnglish
 			if (_busy || !_session.Answered || _session.HasPendingSave)
 				return;
 
+			if (_returnToVocabulary)
+			{
+				OpenVocabulary();
+				return;
+			}
+
 			var previous = _session.Current;
 			var previousUnit = _curriculum.UnitFor(previous.id);
 			bool finished = _session.LessonFinished;
 			bool canDoConfirmed = _session.CanDoConfirmed;
-			_session.Next(DateTime.UtcNow);
+			_session.Next(_clock.UtcNow);
 			if (finished)
 			{
 				ShowLessonDone(previousUnit, previous.lesson, canDoConfirmed);
@@ -1105,7 +1122,7 @@ namespace LearnEnglish
 				? unit.canDo[lesson - 1]
 				: null;
 			_budget.LessonDone(canDo);
-			_closing = _budget.Reached(DateTime.UtcNow);
+			_closing = _budget.Reached;
 			string statements = _closing ? SessionCanDo() : canDo;
 			bool hasCanDo = !string.IsNullOrEmpty(statements);
 			bool canDoPending = !canDoConfirmed && unit.canDo != null && lesson > 0 && lesson <= unit.canDo.Length;
@@ -1206,7 +1223,7 @@ namespace LearnEnglish
 
 			_closing = false;
 			_budget.Restart();
-			_budget.Begin(DateTime.UtcNow);
+			_budget.Begin();
 		}
 
 		private string SessionCanDo()
@@ -1220,7 +1237,7 @@ namespace LearnEnglish
 
 		private string ReviewSummary()
 		{
-			var now = DateTime.UtcNow;
+			var now = _clock.UtcNow;
 			int due = _session.PendingCount(now);
 			if (due > 0)
 				return T("closingDue", due);

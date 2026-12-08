@@ -1,10 +1,17 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using LearnEnglish.Core;
 using UnityEngine;
 
 namespace LearnEnglish.Tests
 {
+	internal sealed class FakeClock : IClock
+	{
+		public DateTime UtcNow { get; set; }
+		public double MonotonicSeconds { get; set; }
+	}
+
 	internal static class TestClock
 	{
 		public static readonly DateTime UtcNow = new(2026, 11, 18, 12, 0, 0, DateTimeKind.Utc);
@@ -52,6 +59,7 @@ namespace LearnEnglish.Tests
 	{
 		public bool Fail;
 		public int Writes;
+		public readonly List<Profile> Snapshots = new();
 		public Profile Snapshot;
 
 		public async Awaitable<Profile> LoadAsync()
@@ -63,6 +71,7 @@ namespace LearnEnglish.Tests
 		public async Awaitable SaveAsync(Profile snapshot)
 		{
 			Writes++;
+			Snapshots.Add(snapshot.Copy());
 			await Awaitable.MainThreadAsync();
 			if (Fail)
 				throw new IOException("Simulated unavailable disk.");

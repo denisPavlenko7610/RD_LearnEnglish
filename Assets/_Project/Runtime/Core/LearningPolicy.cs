@@ -83,14 +83,23 @@ namespace LearnEnglish.Core
 			return next;
 		}
 
-		public static long NextDueTicks(Profile profile, DateTime utcNow) =>
-			profile.items.Where(x => !x.failed || x.repairTicks > utcNow.Ticks)
-				.Select(x => Math.Max(x.dueTicks, x.repairTicks))
-				.Where(x => x > utcNow.Ticks)
+		public static long NextDueTicks(Profile profile, DateTime utcNow)
+		{
+			long nowTicks = utcNow.Ticks;
+			return profile.items
+				.Where(x => (!x.failed && x.dueTicks > nowTicks) || x.repairTicks > nowTicks)
+				.Select(x =>
+					!x.failed && x.dueTicks > nowTicks && x.repairTicks > nowTicks
+						? Math.Min(x.dueTicks, x.repairTicks)
+						: x.repairTicks > nowTicks ? x.repairTicks : x.dueTicks
+				)
 				.DefaultIfEmpty(0).Min();
+		}
 
 		public static bool NeedsReview(ExerciseProgress item, DateTime utcNow) =>
-			(item.failed || item.dueTicks <= utcNow.Ticks) && item.repairTicks <= utcNow.Ticks;
+			item.repairTicks > 0
+				? item.repairTicks <= utcNow.Ticks
+				: item.failed || item.dueTicks <= utcNow.Ticks;
 
 		public static Exercise SelectReview(Curriculum curriculum, Profile profile, DateTime utcNow)
 		{

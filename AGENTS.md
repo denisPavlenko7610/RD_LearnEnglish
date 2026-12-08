@@ -4,8 +4,8 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 ## Product and documentation
 
-- `docs/GDD.md` owns product, curriculum, learning and feedback rules. Update it before changing those rules.
-- `docs/ROADMAP.md` distinguishes implemented features from planned scope. `docs/VALIDATION.md` records actual checks
+- `docs/02_GDD.md` owns product, curriculum, learning and feedback rules. Update it before changing those rules.
+- `docs/07_ROADMAP.md` distinguishes implemented features from planned scope. `docs/VALIDATION.md` records actual checks
   and limits; `docs/ASSETS.md` records provenance and licenses.
 - Personal English learning for adults. A1 through B2 is the core path; C1 is an optional extension. Russian UI and
   explanations, English learning material. Strings live in localization/content assets.

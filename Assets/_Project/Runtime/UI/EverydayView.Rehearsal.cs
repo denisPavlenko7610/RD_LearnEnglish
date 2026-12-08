@@ -146,6 +146,14 @@ namespace LearnEnglish
 
 		private void OnApplicationPause(bool paused)
 		{
+			if (_clock != null)
+			{
+				if (paused)
+					_budget.Pause();
+				else
+					_budget.Resume();
+			}
+
 			if (paused && _root != null)
 			{
 				ClearRehearsal();

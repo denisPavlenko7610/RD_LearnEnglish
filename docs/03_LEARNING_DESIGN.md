@@ -26,7 +26,7 @@ Meet: модель + значение + аудио → Recognise: понять �
 | Assembly | SupportedProduction | Не independent recall |
 | Typed cloze/translation без подсказки | Recall, channel=Writing | Не оценка произношения |
 | Аудио → понимание без транскрипта | ListeningComprehension | Не доказательство speaking |
-| Модель/транскрипт/подсказка | Assisted | Не независимый успех |
+| Модель/транскрипт/подсказка | Assisted; транскрипт помечается как канал чтения | Не independent recall или listening evidence |
 | Новый контекст, правильный самостоятельный ответ | Transfer | Не сертификация B1/B2 |
 | Запись / self-check | SelfReportedSpeaking | Не автоматический балл |
 

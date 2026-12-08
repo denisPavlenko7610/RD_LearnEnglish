@@ -4,7 +4,7 @@ namespace LearnEnglish
 {
 	public interface IWordSpeech
 	{
-		Awaitable<bool> SpeakAsync(string term);
+		Awaitable<AudioPlaybackResult> SpeakAsync(string term);
 		void Stop();
 	}
 }

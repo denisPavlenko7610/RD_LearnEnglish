@@ -1,53 +1,35 @@
-# English / Everyday
+# English Everyday
 
-Personal English learning for adults. Russian interface and explanations; English exercises. One integrated learning
-flow with contextual vocabulary, grammar, conversation, phrasal verbs, idioms, occasional proverbs and spaced review.
+Personal English learning for adults. The interface and explanations are in Russian; learning content is in English. The core path is A1–B2, with C1 as an optional extension. Lessons integrate vocabulary, grammar, conversation, phrasal verbs, idioms and spaced review.
 
-The current pilot contains 72 topics and 372 exercises across A1–B2 with a C1 preview. Twenty scenario lessons move
-from contextual choices and sentence assembly to typed recall, short written replies and reading. Scheduled review
-reuses selected expressions in a new situation.
+The dated static inventory records 103 curriculum units and 2,828 exercises across A0–C1. All 103 units are still marked `draft`; these counts do not represent a reviewed or complete course. The offline vocabulary reference contains 8,693 entries, and the curriculum has 1,164 vocabulary-target exercises. See the [content inventory](docs/LE-004_CONTENT_INVENTORY.md) for counts, gaps and limitations.
 
-The offline A1–C1 vocabulary catalog contains 8,693 reference entries and 121 entries with contextual practice
-and saved recall status. The catalog searches English headwords and Russian glosses and surfaces entries due for review.
+## Project documents
 
-- [GDD](docs/GDD.md): product and learning design, research references and intended full-course scope.
-- [Roadmap](docs/ROADMAP.md): implementation and remaining work.
-- [Course delivery plan](docs/COURSE_PLAN.md): A1–C1 curriculum, Android milestones and release checks.
-- [Validation](docs/VALIDATION.md): executed checks and known limits.
-- [Assets](docs/ASSETS.md): source provenance and generated illustration.
+- [GDD](docs/02_GDD.md): product, curriculum and learning rules.
+- [Learning design](docs/03_LEARNING_DESIGN.md) and [content specification](docs/04_CONTENT_SPEC.md).
+- [Technical design](docs/06_TECH_DESIGN.md) and [roadmap](docs/07_ROADMAP.md).
+- [Active task backlog](docs/09_FULL_BACKLOG.md): remaining work and acceptance criteria.
+- [Validation](docs/VALIDATION.md): checks actually run and known limits.
+- [Assets](docs/ASSETS.md): provenance, attribution and licensing notes.
 
 ## Open and run
 
-Requires Unity 7000.0.0a16 and a sibling UnityTemplates checkout. Before opening a fresh clone:
+Requires Unity `7000.0.0a23` and the sibling UnityTemplates checkout. For a fresh clone, run the link script from the project root:
 
 ```powershell
-../UnityTemplates/Tools/Link-UnityTemplates.ps1
+..\UnityTemplates\Tools\Link-UnityTemplates.ps1
 ```
 
-Open the project, then use **Learn English > Prepare Boot and App** if intentionally recreating scene setup. Save your
-current scene first. Play starts from `Assets/_Project/Scenes/Boot.unity`, which composes services and loads App.
-UI hierarchies and styles are editable in UI Builder under `Assets/_Project/Runtime/UI`.
+Open the project in Unity. Play starts from `Assets/_Project/Scenes/Boot.unity`, which composes services and loads App. UI hierarchies and styles are authored in UI Toolkit under `Assets/_Project/Runtime/UI`.
 
-Build the development APK with the Unity Android module, SDK, NDK and JDK installed. Run the batch build against
-a project that is closed in the Unity Editor. An isolated project copy can be used to keep the working Editor open.
+Build and validate curriculum data with:
 
 ```powershell
-unity build . --target Android --android-export-type apk --execute-method LearnEnglish.Editor.EnglishProjectSetup.BuildAndroidPilot --output TestResults/Android/EnglishEveryday-Pilot.apk
+python Tools\Build-Content.py
+python Tools\Validate-Content.py
 ```
 
-```powershell
-python Tools/Build-Content.py
-python Tools/Validate-Content.py
-```
+Shared Runtime/Editor sources are linked from UnityTemplates; do not edit them for project-specific learning policy. Preserve upstream licenses. Android, physical-device behavior and manual Player walkthroughs have not been verified; see `docs/VALIDATION.md` before treating them as supported.
 
-Shared Runtime/Editor folders are junctions recreated by the link script, excluded from Git. Do not edit them for
-learning
-policy. Preserve their upstream licenses. The application owns its curriculum, save schema and all learning policy.
-
-Local progress uses RD.Save in `Application.persistentDataPath/EnglishEveryday/adult-english-v1.json`, independently
-from
-HelpReader. Invalid or unsupported saves are refused and preserved. Automated checks use isolated TestResults folders.
-
-Before running PlayMode tests, set `EditorSceneManager.playModeStartScene = null`; restore Boot afterwards. Tests refuse
-to
-continue if an application profile is already open. Never run them inside a live user session.
+Local progress uses RD.Save under `Application.persistentDataPath/EnglishEveryday`. Automated checks use isolated save directories; do not run them against a live user session.

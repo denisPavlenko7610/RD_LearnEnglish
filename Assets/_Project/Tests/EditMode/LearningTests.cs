@@ -133,6 +133,47 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void VocabularySessionKeepsTheMainUnitAndResumeCursor()
+		{
+			var target = _curriculum.units
+				.SelectMany(unit => unit.exercises.Select(exercise => new { Unit = unit, Exercise = exercise }))
+				.First(x => !string.IsNullOrEmpty(x.Exercise.vocabularyTerm) && x.Exercise.lesson > 0);
+			var mainUnit = _curriculum.units.First(unit => unit != target.Unit);
+			var profile = new Profile { lastUnit = mainUnit.id };
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+
+			session.Start(mainUnit, _now);
+			session.StartVocabulary(target.Exercise.id, _now);
+
+			Assert.That(session.Unit, Is.SameAs(mainUnit));
+			Assert.That(session.Profile.lastUnit, Is.EqualTo(mainUnit.id));
+			Assert.Throws<InvalidOperationException>(() => session.Next(_now));
+			Assert.That(session.Current, Is.SameAs(target.Exercise));
+		}
+
+		[Test]
+		public void VocabularyAnswerDoesNotCompleteItsCourseLesson()
+		{
+			var target = _curriculum.units
+				.SelectMany(unit => unit.exercises.Select(exercise => new { Unit = unit, Exercise = exercise }))
+				.First(x => !string.IsNullOrEmpty(x.Exercise.vocabularyTerm) && x.Exercise.lesson > 0);
+			var profile = new Profile();
+			foreach (var exercise in target.Unit.exercises.Where(x =>
+				x.lesson == target.Exercise.lesson && x.id != target.Exercise.id))
+			{
+				profile = LearningPolicy.Record(profile, target.Unit.id, exercise, true, false, _now, false, false, false);
+			}
+
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			session.Start(target.Unit, _now);
+			session.StartVocabulary(target.Exercise.id, _now);
+			Assert.That(session.Submit(target.Exercise.answers[0], _now), Is.True);
+
+			Assert.That(session.LessonFinished, Is.False);
+			Assert.That(session.CanDoConfirmed, Is.False);
+		}
+
+		[Test]
 		public void A1ComprehensionQuestionsOfferChoicesBeforeTheClosingLessonOnly()
 		{
 			_curriculum.Validate();
@@ -221,25 +262,88 @@ namespace LearnEnglish.Tests
 		[Test]
 		public void SessionBudgetOffersAStopOnlyAfterTheChosenTimeAndOnlyWhenChosen()
 		{
-			var start = new DateTime(2026, 12, 4, 10, 0, 0, DateTimeKind.Utc);
-			var budget = new SessionBudget();
-			budget.Begin(start);
+			var clock = new FakeClock
+			{
+				UtcNow = new DateTime(2026, 12, 4, 10, 0, 0, DateTimeKind.Utc),
+				MonotonicSeconds = 100d
+			};
+			var budget = new SessionBudget(clock);
+			budget.Begin();
 			Assert.That(budget.IsSet, Is.False);
-			Assert.That(budget.Reached(start.AddHours(3)), Is.False);
+			clock.MonotonicSeconds += TimeSpan.FromHours(3).TotalSeconds;
+			Assert.That(budget.Reached, Is.False);
 
 			budget.Choose(5);
-			Assert.That(budget.Reached(start.AddHours(3)), Is.False);
-			budget.Begin(start);
-			budget.Begin(start.AddMinutes(2));
-			Assert.That(budget.Reached(start.AddMinutes(4.9)), Is.False);
-			Assert.That(budget.Reached(start.AddMinutes(5)), Is.True);
+			Assert.That(budget.Reached, Is.False);
+			budget.Begin();
+			clock.MonotonicSeconds += 120d;
+			budget.Begin();
+			clock.MonotonicSeconds += 174d;
+			Assert.That(budget.Reached, Is.False);
+			clock.MonotonicSeconds += 6d;
+			Assert.That(budget.Reached, Is.True);
+		}
+
+		[Test]
+		public void SessionBudgetUsesMonotonicTimeAcrossMidnightAndUtcChanges()
+		{
+			var clock = new FakeClock
+			{
+				UtcNow = new DateTime(2026, 12, 4, 23, 58, 0, DateTimeKind.Utc),
+				MonotonicSeconds = 100d
+			};
+			var budget = new SessionBudget(clock);
+			budget.Choose(5);
+			budget.Begin();
+
+			clock.UtcNow = new DateTime(2026, 12, 5, 0, 2, 0, DateTimeKind.Utc);
+			clock.MonotonicSeconds += TimeSpan.FromMinutes(4).TotalSeconds;
+			Assert.That(budget.Reached, Is.False);
+
+			clock.UtcNow = new DateTime(2026, 12, 4, 12, 0, 0, DateTimeKind.Utc);
+			clock.MonotonicSeconds += TimeSpan.FromMinutes(1).TotalSeconds;
+			Assert.That(budget.Reached, Is.True);
+		}
+
+		[Test]
+		public void SessionBudgetExcludesPausedTimeAndResumesFromAccumulatedActiveTime()
+		{
+			var clock = new FakeClock { MonotonicSeconds = 20d };
+			var budget = new SessionBudget(clock);
+			budget.Choose(5);
+			budget.Begin();
+
+			clock.MonotonicSeconds += 120d;
+			budget.Pause();
+			clock.UtcNow = new DateTime(2026, 12, 5, 0, 0, 0, DateTimeKind.Utc);
+			clock.MonotonicSeconds += TimeSpan.FromHours(3).TotalSeconds;
+			Assert.That(budget.Reached, Is.False);
+
+			budget.Resume();
+			clock.MonotonicSeconds += 174d;
+			Assert.That(budget.Reached, Is.False);
+			clock.MonotonicSeconds += 6d;
+			Assert.That(budget.Reached, Is.True);
+		}
+
+		[Test]
+		public void DueReviewUsesUtcCalendarBoundaryAtMidnight()
+		{
+			var dueUtc = new DateTime(2026, 12, 5, 0, 0, 0, DateTimeKind.Utc);
+			var item = new ExerciseProgress { id = "due.midnight", dueTicks = dueUtc.Ticks };
+
+			Assert.That(LearningPolicy.NeedsReview(item, dueUtc.AddTicks(-1)), Is.False);
+			Assert.That(LearningPolicy.NeedsReview(item, dueUtc), Is.True);
 		}
 
 		[Test]
 		public void SessionBudgetKeepsEachCanDoOnceAndRestartKeepsTheChosenLength()
 		{
-			var budget = new SessionBudget();
+			var clock = new FakeClock();
+			var budget = new SessionBudget(clock);
 			budget.Choose(10);
+			budget.Begin();
+			clock.MonotonicSeconds = 300d;
 			budget.LessonDone("A");
 			budget.LessonDone("A");
 			budget.LessonDone(null);
@@ -251,12 +355,17 @@ namespace LearnEnglish.Tests
 			Assert.That(budget.Lessons, Is.Zero);
 			Assert.That(budget.CanDo, Is.Empty);
 			Assert.That(budget.Minutes, Is.EqualTo(10));
+			budget.Begin();
+			clock.MonotonicSeconds = 899d;
+			Assert.That(budget.Reached, Is.False);
+			clock.MonotonicSeconds = 900d;
+			Assert.That(budget.Reached, Is.True);
 		}
 
 		[Test]
 		public void SessionBudgetRejectsUnknownLengthsAndChoosingStartsAFreshSession()
 		{
-			var budget = new SessionBudget();
+			var budget = new SessionBudget(new FakeClock());
 			Assert.Throws<ArgumentOutOfRangeException>(() => budget.Choose(7));
 			Assert.Throws<ArgumentOutOfRangeException>(() => budget.Choose(-5));
 
@@ -427,7 +536,14 @@ namespace LearnEnglish.Tests
 		}
 
 		[TestCase("  WE   ARE ready!  ", "We are ready", true)]
+		[TestCase("We\u00A0are ready", "we are ready", true)]
+		[TestCase("cafe\u0301", "café", true)]
+		[TestCase("I can’t go", "I can't go", true)]
 		[TestCase("were ready", "we're ready", false)]
+		[TestCase("can", "can't", false)]
+		[TestCase("I have not arrived", "I haven't arrived", false)]
+		[TestCase("15", "50", false)]
+		[TestCase("is", "was", false)]
 		[TestCase("I work yesterday", "I worked yesterday", false)]
 		[TestCase("turn off it", "turn it off", false)]
 		[TestCase("", "am", false)]
@@ -522,6 +638,29 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void AssistedRepairIsDueTomorrowWithoutChangingIndependentSchedule()
+		{
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			profile = LearningPolicy.Record(profile, First.id, Card, true, false, _now.AddDays(1));
+			var before = profile.items.Single();
+			DateTime assistedAt = _now.AddDays(1).AddHours(1);
+			profile = LearningPolicy.Record(profile, First.id, Card, true, true, assistedAt);
+			var assisted = profile.items.Single();
+			DateTime repairAt = assistedAt.AddDays(1);
+
+			Assert.That(assisted.stage, Is.EqualTo(before.stage));
+			Assert.That(assisted.successes, Is.EqualTo(before.successes));
+			Assert.That(assisted.recalls, Is.EqualTo(before.recalls));
+			Assert.That(assisted.delayedRecalls, Is.EqualTo(before.delayedRecalls));
+			Assert.That(assisted.dueTicks, Is.EqualTo(before.dueTicks));
+			Assert.That(assisted.repairTicks, Is.EqualTo(repairAt.Ticks));
+			Assert.That(LearningPolicy.NeedsReview(assisted, assistedAt), Is.False);
+			Assert.That(LearningPolicy.NeedsReview(assisted, repairAt), Is.True);
+			Assert.That(LearningPolicy.SelectReview(_curriculum, profile, repairAt).id, Is.EqualTo(Card.id));
+			Assert.That(LearningPolicy.NextDueTicks(profile, assistedAt), Is.EqualTo(repairAt.Ticks));
+		}
+
+		[Test]
 		public void ChoiceRecognitionCannotCountAsRecallOrRetention()
 		{
 			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now, false);
@@ -549,9 +688,34 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void DueIndependentSuccessUsesOneThreeSevenFourteenAndThirtyDayIntervals()
+		{
+			var profile = new Profile();
+			DateTime reviewAt = _now;
+			int[] intervals = { 1, 3, 7, 14, 30, 30 };
+
+			for (int index = 0; index < intervals.Length; index++)
+			{
+				profile = LearningPolicy.Record(profile, First.id, Card, true, false, reviewAt);
+				var progress = profile.items.Single();
+				Assert.That(progress.stage, Is.EqualTo(Math.Min(index + 1, LearningPolicy.ReviewStageCount)));
+				Assert.That(progress.dueTicks, Is.EqualTo(reviewAt.AddDays(intervals[index]).Ticks));
+				reviewAt = new DateTime(progress.dueTicks, DateTimeKind.Utc);
+			}
+		}
+
+		[Test]
 		public void MistakeWaitsForTwoOtherAttemptsAndSurvivesCopies()
 		{
-			var profile = LearningPolicy.Record(new Profile(), First.id, Card, false, false, _now);
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now.AddDays(-1));
+			profile = LearningPolicy.Record(profile, First.id, Card, false, false, _now);
+			var failed = profile.items.Single(x => x.id == Card.id);
+			Assert.That(failed.failed, Is.True);
+			Assert.That(failed.stage, Is.Zero);
+			Assert.That(failed.successes, Is.EqualTo(1));
+			Assert.That(failed.recalls, Is.EqualTo(1));
+			Assert.That(failed.dueTicks, Is.EqualTo(_now.Ticks));
+			Assert.That(failed.repairTicks, Is.Zero);
 			Assert.That(LearningPolicy.SelectReview(_curriculum, profile.Copy(), _now), Is.Null);
 			profile = LearningPolicy.Record(profile, First.id, First.exercises[1], true, false, _now);
 			Assert.That(LearningPolicy.SelectReview(_curriculum, profile, _now), Is.Null);
@@ -560,8 +724,8 @@ namespace LearnEnglish.Tests
 			profile = LearningPolicy.Record(profile, First.id, Card, true, true, _now);
 			var assisted = profile.items.Single(x => x.id == Card.id);
 			Assert.That(assisted.failed, Is.True);
-			Assert.That(assisted.successes, Is.Zero);
-			Assert.That(assisted.recalls, Is.Zero);
+			Assert.That(assisted.successes, Is.EqualTo(1));
+			Assert.That(assisted.recalls, Is.EqualTo(1));
 			Assert.That(assisted.repairTicks, Is.EqualTo(_now.AddDays(1).Ticks));
 			Assert.That(LearningPolicy.NeedsReview(assisted, _now), Is.False);
 			Assert.That(LearningPolicy.NextDueTicks(profile, _now), Is.EqualTo(assisted.repairTicks));
@@ -593,6 +757,7 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Submit(" ", _now), Is.False);
 			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
 			Assert.That(session.Submit(session.Current.answers[0], _now), Is.False);
+			string exerciseId = session.Current.id;
 			var failed = session.PersistAsync().GetAwaiter();
 			while (!failed.IsCompleted)
 				yield return null;
@@ -600,6 +765,12 @@ namespace LearnEnglish.Tests
 			Assert.Throws<IOException>(() => failed.GetResult());
 			Assert.That(session.HasPendingSave, Is.True);
 			Assert.That(session.Profile.attempts, Is.Zero);
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.False);
+			Assert.That(repository.Snapshots, Has.Count.EqualTo(1));
+			var failedSnapshot = repository.Snapshots[0];
+			Assert.That(failedSnapshot.attempts, Is.EqualTo(1));
+			Assert.That(failedSnapshot.items.Single().id, Is.EqualTo(exerciseId));
+			Assert.That(failedSnapshot.items.Single().lastAttempt, Is.EqualTo(1));
 			Assert.Throws<InvalidOperationException>(() => session.Next(_now));
 			repository.Fail = false;
 			var retry = session.PersistAsync().GetAwaiter();
@@ -609,6 +780,11 @@ namespace LearnEnglish.Tests
 			retry.GetResult();
 			Assert.That(session.Profile.attempts, Is.EqualTo(1));
 			Assert.That(repository.Snapshot.attempts, Is.EqualTo(1));
+			Assert.That(repository.Snapshots, Has.Count.EqualTo(2));
+			Assert.That(
+				JsonUtility.ToJson(repository.Snapshots[1]),
+				Is.EqualTo(JsonUtility.ToJson(failedSnapshot))
+			);
 			Assert.That(repository.Writes, Is.EqualTo(2));
 			Assert.That(session.HasPendingSave, Is.False);
 		}
@@ -785,6 +961,7 @@ namespace LearnEnglish.Tests
 			profile.lastUnit = Second.id;
 			var repository = new MemoryRepository();
 			var session = new LessonSession(_curriculum, repository, profile);
+			session.Start(Second, _now);
 			session.StartVocabulary(vocabulary.id, _now);
 			Assert.That(session.Submit(vocabulary.answers[0], _now), Is.True);
 			var save = session.PersistAsync().GetAwaiter();
@@ -792,8 +969,9 @@ namespace LearnEnglish.Tests
 				yield return null;
 
 			save.GetResult();
-			session.Next(_now);
-			Assert.That(session.Unit, Is.SameAs(unit));
+			Assert.Throws<InvalidOperationException>(() => session.Next(_now));
+			Assert.That(session.Unit, Is.SameAs(Second));
+			Assert.That(session.Current, Is.SameAs(vocabulary));
 			Assert.That(session.Profile.lastUnit, Is.EqualTo(Second.id));
 		}
 

@@ -15,13 +15,21 @@
 | 4. Vertical slice | 12 микроуроков / 6 миссий, аудио, экран результата | 6–10 дней |
 | 5. Доработка MVP | Полный smoke, 2 недели личного использования параллельно | 3–5 дней работы |
 | 6. V1 | Истории, личный словарь, разговорная практика, 24–36 уроков | 8–15 дней |
-| 7. V2 | B2/C1 и опциональный AI/ASR только при потребности | отдельно |
+| 7. V2 | Необязательное расширение C1 и AI/ASR только при потребности | отдельно |
 
-Итого MVP: ориентировочно 22–36 сфокусированных дней без гарантии, плюс личное использование в календарном времени; оценка зависит от качества имеющегося контента, наличия тестов и аудио. V1 можно расширять постепенно. Не ждать полного A1–C1, чтобы начать пользоваться.
+Итого MVP: ориентировочно 22–36 сфокусированных дней без гарантии, плюс личное использование в календарном времени; оценка зависит от качества имеющегося контента, наличия тестов и аудио. V1 можно расширять постепенно. Не ждать завершения всего маршрута A1–B2, чтобы начать пользоваться.
+
+## Full A1–B2 course gate
+
+Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the static inventory records 103 units, all `draft`, with `canDo` statements on 7 units and descriptor links on 62; it also records no listening-quality review or learner trial (`LE-004_CONTENT_INVENTORY.md`). The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
+
+The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 100 active tasks describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
 
 ## Backlog
 
-Baseline status (2026-12-08): Unity 7 EditMode and PlayMode suites passed (65/65 and 17/17), and the `StandaloneWindows64` Player build succeeded. The build reported Rider project-generation errors because the legacy `.sln` was locked, plus a warning about the existing `.slnx`; the manual Player walkthrough was not run to protect user save data. See `VALIDATION.md`. This baseline does not close the specific acceptance gates for T01–T03; keep those milestones open until their focused criteria are confirmed.
+Baseline status (2026-12-08): Unity 7 EditMode and PlayMode suites passed (65/65 and 17/17), and the `StandaloneWindows64` Player build succeeded. The build reported Rider project-generation errors because the legacy `.sln` was locked, plus a warning about the existing `.slnx`; the manual Player walkthrough was not run to protect user save data. See `VALIDATION.md`. The baseline alone did not close T01–T03; focused regressions for those gates were later recorded under LE-006–LE-011. The manual Player walkthrough and device checks remain unrun.
+
+Progress note (2026-12-08): LE-012 adds explicit audio availability/playback/network outcomes and a release-like no-TTS path; LE-013 marks transcript use as a separate assisted reading channel and allows audio to be skipped; LE-014 implements the T05 baseline for Unicode/apostrophe normalization and exact authored answer alternatives; LE-015 isolates one-card vocabulary practice from the course cursor and returns to the filtered list after saving; LE-016 records the T00–T06 stabilization checkpoint; LE-017 adds serializable Core-only session request/plan DTOs without changing legacy curriculum JSON; LE-018 separates UTC review scheduling from monotonic session timing and excludes application-pause time; LE-019 adds a seeded, finite Core session planner over available catalog exercises. LE-003's missing save fixtures remain blocked. T04 remains open pending non-development Player and device validation; planner/UI integration remains planned under LE-025, and richer evaluation remains planned under T13. See `VALIDATION.md` for checks and limits.
 
 | ID | Задача | Depends | Критерий готовности |
 |---|---|---|---|

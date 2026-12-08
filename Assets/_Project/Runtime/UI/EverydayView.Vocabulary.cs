@@ -178,7 +178,7 @@ namespace LearnEnglish
 		{
 			StopWordSpeech();
 			var evidence = _session.Profile.items.ToDictionary(x => x.id);
-			var now = DateTime.UtcNow;
+			var now = _clock.UtcNow;
 			var level = VocabularyFilter(Ui.vocabularyLevel);
 			string kind = VocabularyFilter(Ui.vocabularyKind).index switch
 			{
@@ -249,16 +249,17 @@ namespace LearnEnglish
 
 		private async void SpeakWord(string term, Ui status, string unavailableKey = "wordSpeechUnavailable")
 		{
+			int revision = ++_speechRevision;
 			if (_wordSpeech == null)
 			{
+				L(status).text = T(unavailableKey);
 				return;
 			}
-			int revision = ++_speechRevision;
 			L(status).text = T("wordSpeechLoading");
-			bool played = false;
+			AudioPlaybackResult result = AudioPlaybackResult.PlaybackFailed;
 			try
 			{
-				played = await _wordSpeech.SpeakAsync(term);
+				result = await _wordSpeech.SpeakAsync(term);
 			}
 			catch (Exception error)
 			{
@@ -266,8 +267,19 @@ namespace LearnEnglish
 			}
 			if (this && revision == _speechRevision)
 			{
-				L(status).text = played ? string.Empty : T(unavailableKey);
+				L(status).text = SpeechStatusText(result, unavailableKey);
 			}
+		}
+
+		private string SpeechStatusText(AudioPlaybackResult result, string unavailableKey)
+		{
+			return result switch
+			{
+				AudioPlaybackResult.Started => string.Empty,
+				AudioPlaybackResult.Unavailable => T(unavailableKey),
+				AudioPlaybackResult.NetworkError => T("audioNetworkUnavailable"),
+				_ => T("audioPlaybackFailed")
+			};
 		}
 
 		private void StopWordSpeech()
@@ -313,9 +325,7 @@ namespace LearnEnglish
 
 		private void OpenVocabularyExercise(VocabularyRow row)
 		{
-			_session.StartVocabulary(row.Exercise.id, DateTime.UtcNow);
-			_track = null;
-			_selected = Array.IndexOf(_curriculum.units, row.Unit);
+			_session.StartVocabulary(row.Exercise.id, _clock.UtcNow);
 			_returnToVocabulary = true;
 			_vocabularyOpen = false;
 			_lesson = true;

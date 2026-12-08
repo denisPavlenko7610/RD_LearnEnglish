@@ -567,6 +567,7 @@
                             <ui:Button name="showSource" class="ghost hidden"/>
                         </ui:VisualElement>
                         <ui:Label name="sourceStatus" class="small"/>
+                        <ui:Label name="sourceChannelStatus" class="small hidden"/>
                         <ui:Label name="sourceTranscript" class="dialogue-text hidden"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="answerControls">

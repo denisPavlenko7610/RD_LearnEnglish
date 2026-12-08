@@ -14,6 +14,7 @@ namespace LearnEnglish
 		private bool _saving;
 		private bool _currentIsReview;
 		private bool _isMainPractice;
+		private bool _isVocabularyPractice;
 		public Profile Profile { get; private set; }
 		public Unit Unit { get; private set; }
 		public Unit CurrentExerciseUnit { get; private set; }
@@ -57,6 +58,7 @@ namespace LearnEnglish
 
 			Unit = unit;
 			_isMainPractice = true;
+			_isVocabularyPractice = false;
 			Current = null;
 			CurrentExerciseUnit = null;
 			Assisted = false;
@@ -83,8 +85,8 @@ namespace LearnEnglish
 			if (string.IsNullOrEmpty(exercise.vocabularyTerm))
 				throw new ArgumentException("Unknown vocabulary exercise.", nameof(exerciseId));
 
-			Unit = unit;
 			_isMainPractice = false;
+			_isVocabularyPractice = true;
 			CurrentExerciseUnit = unit;
 			Current = exercise;
 			Answered = false;
@@ -116,7 +118,7 @@ namespace LearnEnglish
 		{
 			Correct = correct;
 			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs;
-			LessonFinished = CompletesLesson();
+			LessonFinished = !_isVocabularyPractice && CompletesLesson();
 			CanDoConfirmed = LessonFinished && correct && !Assisted && typedRecall;
 			_pending = LearningPolicy.Record(
 				Profile,
@@ -159,6 +161,8 @@ namespace LearnEnglish
 		{
 			if (HasPendingSave)
 				throw new InvalidOperationException("Save the pending answer first.");
+			if (_isVocabularyPractice)
+				throw new InvalidOperationException("Return to the vocabulary list before starting another exercise.");
 			if (Unit == null)
 				throw new InvalidOperationException("No unit selected.");
 
@@ -225,12 +229,20 @@ namespace LearnEnglish
 	public sealed class SessionBudget
 	{
 		public static readonly int[] Options = { 5, 10, 15 };
+		private readonly IClock _clock;
 		private readonly List<string> _canDo = new();
-		private DateTime? _startedUtc;
+		private double? _startedMonotonicSeconds;
+		private double _activeSeconds;
+		private bool _paused;
 		public int Minutes { get; private set; }
 		public int Lessons { get; private set; }
 		public IReadOnlyList<string> CanDo => _canDo;
 		public bool IsSet => Minutes > 0;
+
+		public SessionBudget(IClock clock)
+		{
+			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
+		}
 
 		public void Choose(int minutes)
 		{
@@ -238,19 +250,40 @@ namespace LearnEnglish
 				throw new ArgumentOutOfRangeException(nameof(minutes));
 
 			Minutes = minutes;
-			_startedUtc = null;
+			ResetElapsedTime();
 			Lessons = 0;
 			_canDo.Clear();
 		}
 
-		public void Begin(DateTime utcNow)
+		public void Begin()
 		{
-			if (IsSet && _startedUtc == null)
-				_startedUtc = utcNow;
+			if (IsSet && !_paused && _startedMonotonicSeconds == null)
+				_startedMonotonicSeconds = _clock.MonotonicSeconds;
 		}
 
-		public bool Reached(DateTime utcNow) =>
-			IsSet && _startedUtc != null && utcNow - _startedUtc.Value >= TimeSpan.FromMinutes(Minutes);
+		public void Pause()
+		{
+			if (_startedMonotonicSeconds == null)
+				return;
+
+			_activeSeconds += Math.Max(0d, _clock.MonotonicSeconds - _startedMonotonicSeconds.Value);
+			_startedMonotonicSeconds = null;
+			_paused = true;
+		}
+
+		public void Resume()
+		{
+			if (!_paused)
+				return;
+
+			_startedMonotonicSeconds = _clock.MonotonicSeconds;
+			_paused = false;
+		}
+
+		public bool Reached => IsSet &&
+			_activeSeconds + (_startedMonotonicSeconds == null
+				? 0d
+				: Math.Max(0d, _clock.MonotonicSeconds - _startedMonotonicSeconds.Value)) >= Minutes * 60d;
 
 		public void LessonDone(string canDo)
 		{
@@ -261,9 +294,16 @@ namespace LearnEnglish
 
 		public void Restart()
 		{
-			_startedUtc = null;
+			ResetElapsedTime();
 			Lessons = 0;
 			_canDo.Clear();
+		}
+
+		private void ResetElapsedTime()
+		{
+			_startedMonotonicSeconds = null;
+			_activeSeconds = 0d;
+			_paused = false;
 		}
 	}
 }

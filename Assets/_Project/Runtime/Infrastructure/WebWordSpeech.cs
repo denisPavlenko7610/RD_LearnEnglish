@@ -8,32 +8,38 @@ namespace LearnEnglish
 	{
 		private const string Endpoint = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=";
 		private readonly AudioSource _player;
+		private readonly string _endpoint;
 		private UnityWebRequest _request;
 		private AudioClip _clip;
 		private string _term;
 
-		public WebWordSpeech(Transform owner)
+		public WebWordSpeech(Transform owner) : this(owner, Endpoint)
 		{
+		}
+
+		public WebWordSpeech(Transform owner, string endpoint)
+		{
+			if (!owner)
+				throw new ArgumentNullException(nameof(owner));
+			if (string.IsNullOrWhiteSpace(endpoint))
+				throw new ArgumentException("An audio endpoint is required.", nameof(endpoint));
+
+			_endpoint = endpoint;
 			var host = new GameObject("Vocabulary pronunciation");
 			host.transform.SetParent(owner, false);
 			_player = host.AddComponent<AudioSource>();
 			_player.playOnAwake = false;
 		}
 
-		public async Awaitable<bool> SpeakAsync(string term)
+		public async Awaitable<AudioPlaybackResult> SpeakAsync(string term)
 		{
 			Stop();
 			if (!_player || string.IsNullOrWhiteSpace(term) || term.Length > 80)
-			{
-				return false;
-			}
+				return AudioPlaybackResult.Unavailable;
 			if (_clip && term == _term)
-			{
-				_player.PlayOneShot(_clip);
-				return true;
-			}
+				return Play(_clip);
 
-			using var request = UnityWebRequestMultimedia.GetAudioClip(Endpoint + Uri.EscapeDataString(term), AudioType.MPEG);
+			using var request = UnityWebRequestMultimedia.GetAudioClip(_endpoint + Uri.EscapeDataString(term), AudioType.MPEG);
 			_request = request;
 			request.timeout = 7;
 			try
@@ -45,13 +51,18 @@ namespace LearnEnglish
 				}
 				if (_request != request || !_player || request.result != UnityWebRequest.Result.Success)
 				{
-					return false;
+					return _request != request || !_player
+						? AudioPlaybackResult.Unavailable
+						: request.result == UnityWebRequest.Result.ConnectionError ||
+						  request.result == UnityWebRequest.Result.ProtocolError
+							? AudioPlaybackResult.NetworkError
+							: AudioPlaybackResult.PlaybackFailed;
 				}
 
 				var clip = DownloadHandlerAudioClip.GetContent(request);
 				if (!clip)
 				{
-					return false;
+					return AudioPlaybackResult.PlaybackFailed;
 				}
 				if (_clip)
 				{
@@ -59,8 +70,12 @@ namespace LearnEnglish
 				}
 				_clip = clip;
 				_term = term;
-				_player.PlayOneShot(clip);
-				return true;
+				return Play(clip);
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("Pronunciation request failed: " + error.Message);
+				return AudioPlaybackResult.PlaybackFailed;
 			}
 			finally
 			{
@@ -69,6 +84,15 @@ namespace LearnEnglish
 					_request = null;
 				}
 			}
+		}
+
+		private AudioPlaybackResult Play(AudioClip clip)
+		{
+			if (!_player || !clip || !_player.isActiveAndEnabled || clip.length <= 0f)
+				return AudioPlaybackResult.PlaybackFailed;
+
+			_player.PlayOneShot(clip);
+			return AudioPlaybackResult.Started;
 		}
 
 		public void Stop()

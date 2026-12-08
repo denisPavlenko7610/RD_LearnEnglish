@@ -14,11 +14,19 @@ namespace LearnEnglish
 			_audio = new AudioService(owner);
 		}
 
-		public bool Play(string exerciseId)
+		public AudioPlaybackResult Play(string exerciseId)
 		{
 			Stop();
 			var cue = Resources.Load<AudioCue>("Listening/A2/" + exerciseId);
-			return cue != null && _audio.TryPlay(cue, out _voice);
+			if (cue == null)
+				return AudioPlaybackResult.Unavailable;
+
+			if (_audio.TryPlay(cue, out _voice, out var result))
+				return AudioPlaybackResult.Started;
+
+			return result == AudioPlayResult.NoPlayableClip || result == AudioPlayResult.InvalidCue
+				? AudioPlaybackResult.Unavailable
+				: AudioPlaybackResult.PlaybackFailed;
 		}
 
 		public void Stop()

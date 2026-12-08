@@ -1,20 +1,20 @@
 # 09. Полный последовательный backlog — RD_LearnEnglish
 
-Дата: 8 декабря 2026. LE-001, LE-002 и LE-004–LE-009 завершены и удалены из активной очереди; LE-003 остаётся заблокированной. Это детализация `07_ROADMAP.md`, а не замена GDD. Идентификаторы `LE-001` и далее постоянны; прежние `T00–T28` сохранены как ссылки на крупные задачи. Новые задачи V1/V2 разворачивают требования GDD, а не подтверждают их реализацию.
+Дата: 8 декабря 2026. LE-001, LE-002 и LE-004–LE-019 завершены и удалены из активной очереди; LE-003 остаётся заблокированной. Это детализация `07_ROADMAP.md`, а не замена GDD. Идентификаторы `LE-001` и далее постоянны; прежние `T00–T28` сохранены как ссылки на крупные задачи. Новые задачи V1/V2 разворачивают требования GDD, а не подтверждают их реализацию.
 
 ## Правила исполнения
 
-- Execute from top to bottom, one task per Codex iteration. The default dependency is the previous open mandatory task; check the previous-stage gate before starting a phase. If a task is deferred, verify that later tasks do not depend on it. V1-C/D, Android, and all V2 work are conditional; skipping optional scope does not block independent tasks. Do not start V2 before the personal trial and ADR decision. After confirming a task's DoD, record the evidence and remove its block from the active queue without renumbering stable IDs.
+- Execute from top to bottom, one task per coding-agent iteration. The default dependency is the previous open mandatory task; check the previous-stage gate before starting a phase. If a task is deferred, verify that later tasks do not depend on it. V1-C/D, Android, and all V2 work are conditional; skipping optional scope does not block independent tasks. Do not start V2 before the personal trial and ADR decision. After confirming a task's DoD, record the evidence and remove its block from the active queue without renumbering stable IDs.
 - `- [ ]` means open. Keep blocked tasks in the queue and annotate them with `BLOCKED: reason`; for conscious decisions use `DEFERRED: reason` or `CANCELLED: reason`. Content review and personal trial require an actual user; do not fabricate results.
 - До изменения читать реальные исходники и применимые документы. Дамп Runtime не включает данные, тесты, пакеты и сцены. Имена будущих типов — предлагаемые контракты, адаптировать к реальному проекту без лишнего рефакторинга.
 - Для каждой задачи: минимальный diff, тест или воспроизводимый сценарий, обновлённая документация при изменении контракта, отчёт с путями и результатами PASS/FAIL/NOT RUN. Не делать следующий пункт автоматически. Не удалять v1/старые уроки, не менять RD-модули без обоснования.
 - При конфликте между документами: актуальный пользовательский scope и подтверждённое состояние кода > согласованная спецификация > черновой план. Остановиться на конфликте, зафиксировать решение; не скрывать изменение архитектуры или учебной семантики.
 
-## Шаблон команды Codex
+## Шаблон задачи для coding agent
 
 ```text
 Work in the existing RD_LearnEnglish project. Read `00_README.md`, `09_FULL_BACKLOG.md`,
-the relevant sections of documents 01–07, and the actual source files.
+the relevant sections of `02_GDD.md`–`07_ROADMAP.md`, and the actual source files.
 Complete only LE-NNN; do not continue to the next task. Check dependencies and the baseline.
 Preserve the current architecture and data. Add only necessary tests and run available checks.
 If Unity is unavailable, report NOT RUN; do not claim PASS.
@@ -22,7 +22,7 @@ After the DoD is confirmed, record the result and remove the task block from the
 Report changed files, work completed, checks, risks, and blockers.
 ```
 
-Для первого запуска можно использовать `08_CODEX_FIRST_TASK.md` как подробную спецификацию T00–T03, но ограничить его текущим LE-ID. Не запускать одновременно весь пакет T00–T03 и отдельные LE-задачи.
+Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 remains blocked.
 
 ## Очередь задач
 
@@ -32,59 +32,14 @@ Report changed files, work completed, checks, risks, and blockers.
 Связь с roadmap: T00.
 
 - [ ] **LE-003 — Защита пользовательских данных** (`T00`)
-  - BLOCKED: В активном слоте отсутствуют `settings-v1.json` и `settings-v1.json.bak`; нельзя создать копию реальных настроек без исходника. Профиль и его `.bak` скопированы локально вне репозитория, основная копия успешно прочитана через RD.Save.
+  - BLOCKED: В активном слоте отсутствуют `settings-v1.json` и `settings-v1.json.bak`; нельзя создать копию реальных настроек без исходника. Профиль и его `.bak` скопированы локально вне репозитория, основная копия успешно прочитана через RD.Save. Recovery guide and synthetic fixture files cited below are staged for deletion and absent from the current worktree, so the fixture-load test cannot currently run.
   - Сделать: Сохранить подтверждённые реальные слоты/форматы RD.Save, получить копию settings, анонимные fixtures пустого и заполненного состояния и проверить их отдельное чтение.
   - Готово, когда: Все имеющиеся оригиналы сохранены отдельно; реальные копии читаются отдельно; исходные данные не удалены; есть инструкция восстановления.
-  - Evidence: `docs/LE-003_SAVE_RECOVERY.md`; синтетические fixtures — `docs/LE-003/fixtures/`.
-
-### 1. Исправления текущего приложения (P0/P1)
-
-Связь с roadmap: T01–T06.
-
-- [ ] **LE-010 — Исправить assisted и срок повторения** (`T03`)
-  - Сделать: В LearningPolicy разделить assisted, failed и независимый успех; назначить срок/repair без мгновенного цикла.
-  - Готово, когда: Подсказка не повышает stage и recalls; независимый due success сохраняет интервалы 1/3/7/14/30.
-
-- [ ] **LE-011 — Регрессия сохранения ответа** (`T02,T03`)
-  - Сделать: Проверить pending snapshot, двойное нажатие, запрет Next до commit и retry того же ответа.
-  - Готово, когда: При исключении репозитория pending сохраняется; retry увеличивает attempts ровно один раз.
-
-- [ ] **LE-012 — Проверять доступность аудио** (`T04`)
-  - Сделать: Различать наличие клипа, успешное воспроизведение и сетевую ошибку; устранить зависимость обычного сценария от Debug TTS.
-  - Готово, когда: В release без сети unavailable распознано; нет зависания при ошибке TTS.
-
-- [ ] **LE-013 — Честный fallback аудирования** (`T04`)
-  - Сделать: Дать чтение с транскриптом или пропуск, пометить отдельный канал; не блокировать курс при отсутствии записи.
-  - Готово, когда: Без звука можно завершить занятие; transcript не даёт listening evidence.
-
-- [ ] **LE-014 — Безопасная нормализация ответа** (`T05`)
-  - Сделать: Добавить Unicode/apostrophe, регистр и пробелы; сохранить значимые числа, отрицания, морфемы; явно описать варианты.
-  - Готово, когда: Прямой/типографский апостроф эквивалентны; can/can’t, 15/50, is/was не смешиваются.
-
-- [ ] **LE-015 — Изолировать vocabulary session** (`T06`)
-  - Сделать: Исправить StartVocabulary/Advance: один элемент либо явно конечная порция, возврат к списку и фильтрам.
-  - Готово, когда: В словаре нет перехода в общий курс; lastUnit и основной cursor не меняются.
-
-- [ ] **LE-016 — Контрольная точка стабилизации** (`T01–T06`)
-  - Сделать: Запустить регрессионные сценарии T00–T06; сверить локализацию и обычную сборку.
-  - Готово, когда: P0 закрыты подтверждёнными проверками либо записан blocker; до этого не расширять архитектуру.
-
+  - Evidence: `docs/LE-003_SAVE_RECOVERY.md` and `docs/LE-003/fixtures/` are currently staged for deletion; do not treat them as available until the staged changes are resolved.
 
 ### 2. Конечные персональные занятия
 
 Связь с roadmap: T07–T09.
-
-- [ ] **LE-017 — Описать SessionPlan и SessionRequest** (`T07`)
-  - Сделать: Ввести DTO: source, budget, seed, resumeUnitId, ordered steps, contentVersion, maxRepairs; совместимость со старым контентом.
-  - Готово, когда: План сериализуем, не хранит ссылки Unity; в Core нет engine-зависимостей.
-
-- [ ] **LE-018 — Ввести clock и активное время** (`T07`)
-  - Сделать: Передавать UTC для due; активное время считать отдельно монотонным источником, исключить паузу.
-  - Готово, когда: Тест пересечения суток и pause/resume; системное изменение часов не портит длительность.
-
-- [ ] **LE-019 — Сделать конечный SessionPlanner** (`T07`)
-  - Сделать: Выбирать шаги для 5/10/15 минут, deterministic seed, повторение + новое, учитывать доступность контента.
-  - Готово, когда: При одинаковом snapshot и seed порядок совпадает; пустой каталог и неполный набор дают конечный результат.
 
 - [ ] **LE-020 — Ограничить долю повторений** (`T07`)
   - Сделать: Для Today стремиться к 40–50% повторов, 1–3 новых цели; review-only 5–8 целей без новых; не требовать очистки долга.
@@ -517,9 +472,9 @@ Report changed files, work completed, checks, risks, and blockers.
 
 | Этап | Задачи | Количество |
 |---|---|---:|
-| 0. Baseline и защита существующего проекта | LE-003 | 1 active (LE-003 blocked; LE-001–LE-002, LE-004–LE-009 complete) |
-| 1. Исправления текущего приложения (P0/P1) | LE-010–LE-016 | 7 |
-| 2. Конечные персональные занятия | LE-017–LE-029 | 13 |
+| 0. Baseline и защита существующего проекта | LE-003 | 1 active (LE-003 blocked; LE-001–LE-002, LE-004–LE-019 complete) |
+| 1. Исправления текущего приложения (P0/P1) | — | 0 (LE-016 complete) |
+| 2. Конечные персональные занятия | LE-020–LE-029 | 10 |
 | 3. Модель навыков, миграция и оценивание | LE-030–LE-048 | 19 |
 | 4. Миссии, аудио и редактор контента | LE-049–LE-059 | 11 |
 | 5. Пилот учебного контента (MVP) | LE-060–LE-079 | 20 |
@@ -527,6 +482,6 @@ Report changed files, work completed, checks, risks, and blockers.
 | 7. V1 — разнообразие, личные материалы и B1/B2 | LE-093–LE-110 | 18 |
 | 8. V2 — только после отдельного решения (optional) | LE-111–LE-118 | 8 |
 
-Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-009 are complete and 110 tasks remain active. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
+Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-019 are complete and 100 tasks remain active. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
 
 Оценка длительности из 07_ROADMAP остаётся предварительной: дробление не означает, что каждая задача занимает целый день. По результатам baseline пересмотреть объём; trial требует календарного времени и участия пользователя.
