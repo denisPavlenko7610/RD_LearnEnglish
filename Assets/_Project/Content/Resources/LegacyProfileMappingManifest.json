@@ -1,0 +1,25 @@
+{
+  "exerciseSkills": [
+    {
+      "exerciseId": "a2.change-booking.11",
+      "skillId": "intent:request-appointment-reschedule",
+      "contextId": "health.appointment-reschedule.polite"
+    },
+    {
+      "exerciseId": "a2.change-booking.15",
+      "skillId": "intent:request-appointment-reschedule",
+      "contextId": "health.appointment-reschedule.alternative-day"
+    },
+    {
+      "exerciseId": "a2.change-booking.14",
+      "skillId": "chunk:confirm-appointment-time",
+      "contextId": "health.appointment-confirmation.friday"
+    },
+    {
+      "exerciseId": "a2.change-booking.16",
+      "skillId": "chunk:confirm-appointment-time",
+      "contextId": "health.appointment-confirmation.tuesday"
+    }
+  ],
+  "unitAliases": []
+}

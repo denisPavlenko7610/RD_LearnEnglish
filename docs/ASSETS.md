@@ -4,6 +4,7 @@
 
 - HelpReader is a sibling project used as an architectural reference; no child curriculum, characters, audio, or artwork were copied.
 - Curriculum prompts, explanations, and UI Toolkit layouts are maintained in this repository under `Assets/_Project/Content` and `Tools/Content*.py`; no external lesson-corpus source is recorded. Do not treat generated volume as editorial approval.
+- `SkillCatalog.json` and `LegacyProfileMappingManifest.json` are project-authored pilot data. Their four exercise-to-skill and context links are explicit; they are not generated from legacy `senseId`, exercise IDs, or prompt text.
 - `CafeConversation.png` is documented as generated for this project on 18 November 2026; `EveningFox.png` and `LibraryOwl.png` are documented as generated for this project on 19 November 2026. The prior provenance record states that no reference images or third-party branding were used. All three are present and referenced by UI Toolkit styles.
 - Unity's runtime font is used by the UI.
 - Shared Runtime/Editor sources from `UnityTemplates` are linked, not copied. Keep the upstream notices and licenses; source units are listed in `UnityTemplates.txt`.

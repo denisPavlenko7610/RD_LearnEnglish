@@ -1,6 +1,6 @@
 # 09. Полный последовательный backlog — RD_LearnEnglish
 
-Дата: 8 декабря 2026. LE-001, LE-002 и LE-004–LE-019 завершены и удалены из активной очереди; LE-003 остаётся заблокированной. Это детализация `07_ROADMAP.md`, а не замена GDD. Идентификаторы `LE-001` и далее постоянны; прежние `T00–T28` сохранены как ссылки на крупные задачи. Новые задачи V1/V2 разворачивают требования GDD, а не подтверждают их реализацию.
+Date: 10 December 2026. LE-001, LE-002 and LE-004–LE-050 are complete; LE-003 remains blocked and LE-051 is the next open task. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
 
 ## Правила исполнения
 
@@ -22,7 +22,7 @@ After the DoD is confirmed, record the result and remove the task block from the
 Report changed files, work completed, checks, risks, and blockers.
 ```
 
-Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 remains blocked.
+Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 remains blocked; LE-051 is next.
 
 ## Очередь задач
 
@@ -32,148 +32,169 @@ Start with the next unblocked task in the queue; do not restart the completed T0
 Связь с roadmap: T00.
 
 - [ ] **LE-003 — Защита пользовательских данных** (`T00`)
-  - BLOCKED: В активном слоте отсутствуют `settings-v1.json` и `settings-v1.json.bak`; нельзя создать копию реальных настроек без исходника. Профиль и его `.bak` скопированы локально вне репозитория, основная копия успешно прочитана через RD.Save. Recovery guide and synthetic fixture files cited below are staged for deletion and absent from the current worktree, so the fixture-load test cannot currently run.
-  - Сделать: Сохранить подтверждённые реальные слоты/форматы RD.Save, получить копию settings, анонимные fixtures пустого и заполненного состояния и проверить их отдельное чтение.
+  - BLOCKED: В активном слоте отсутствуют `settings-v1.json` и `settings-v1.json.bak`; нельзя создать копию реальных настроек без исходника. Профиль и его `.bak` скопированы локально вне репозитория, основная копия успешно прочитана через RD.Save. Synthetic fixtures теперь присутствуют в рабочей копии и проходят fixture-load test, но не заменяют реальный settings source или проверку восстановления пользовательских данных.
+  - Сделать: Сохранить подтверждённые реальные слоты/форматы RD.Save, получить копию settings и проверить её отдельное чтение; синтетические fixtures уже покрывают пустой и заполненный формат.
   - Готово, когда: Все имеющиеся оригиналы сохранены отдельно; реальные копии читаются отдельно; исходные данные не удалены; есть инструкция восстановления.
-  - Evidence: `docs/LE-003_SAVE_RECOVERY.md` and `docs/LE-003/fixtures/` are currently staged for deletion; do not treat them as available until the staged changes are resolved.
+  - Evidence: `docs/LE-003/fixtures/` contains synthetic v1 profile/settings pairs used only by automated repository tests. A real settings slot and recovery guide are still unavailable.
 
 ### 2. Конечные персональные занятия
 
 Связь с roadmap: T07–T09.
 
-- [ ] **LE-020 — Ограничить долю повторений** (`T07`)
-  - Сделать: Для Today стремиться к 40–50% повторов, 1–3 новых цели; review-only 5–8 целей без новых; не требовать очистки долга.
-  - Готово, когда: Большая overdue очередь не превращает Today в марафон; review-only конечен.
-
-- [ ] **LE-021 — Добавить bounded repair** (`T07`)
-  - Сделать: Ошибка возвращается после двух других действий, если возможно; максимум 1 repair на skill и 2 на сессию.
-  - Готово, когда: Даже при всех неверных ответах достигается Completed, нет повторения подряд без необходимости.
-
-- [ ] **LE-022 — Добавить session state machine** (`T07`)
+- [x] **LE-022 — Добавить session state machine** (`T07`)
   - Сделать: Ready/Presenting/Answered/Persisting/Next/Completed/SaveError; явно обрабатывать Skip, Empty и безопасный выход.
   - Готово, когда: Невалидные переходы запрещены, двойной Submit не засчитывается.
+  - Evidence: `docs/VALIDATION.md`.
 
-- [ ] **LE-023 — Разделить режимы занятий** (`T07`)
+- [x] **LE-023 — Разделить режимы занятий** (`T07`)
   - Сделать: Today, ReviewOnly, ManualPractice, Vocabulary; у каждого собственный source и правила resume.
   - Готово, когда: Ручная практика и словарь не ломают основной маршрут, все режимы конечны.
+  - Evidence: `docs/VALIDATION.md`; plan execution is covered by LE-025.
 
-- [ ] **LE-024 — Создать экран Сегодня** (`T08`)
+- [x] **LE-024 — Создать экран Сегодня** (`T08`)
   - Сделать: Одна главная кнопка Start/Continue, длительность, цель, краткий состав, лёгкий день.
   - Готово, когда: Начало за один клик с default 10 минут; сохранена доступность каталога.
+  - Evidence: `docs/VALIDATION.md`; route-goal/plan preview, duration refresh, one-click start and catalog visibility are covered by isolated PlayMode tests.
 
-- [ ] **LE-025 — Подключить план к текущим упражнениям** (`T08`)
+- [x] **LE-025 — Подключить план к текущим упражнениям** (`T08`)
   - Сделать: Переиспользовать существующие UXML, choice, tiles, pairs и typed; показать шаг N из M, skip/hint/exit.
   - Готово, когда: План проходит до конца независимо от количества independent recall; не требуется переписывание UI.
+  - Evidence: `docs/VALIDATION.md`; full EditMode 118/118 and full PlayMode 24/24 passed on Unity `7000.0.0a23`.
 
-- [ ] **LE-026 — Экран результата и продолжение** (`T08`)
+- [x] **LE-026 — Экран результата и продолжение** (`T08`)
   - Сделать: Показать практику, подтверждённые результаты, один совет; предложить закончить или ещё 5 минут.
   - Готово, когда: Completed не означает mastery; ещё 5 минут создаёт новый конечный план.
+  - Evidence: `docs/VALIDATION.md`; result feedback, confirmed/unconfirmed can-do, finish and a new five-minute plan capped at five total steps are covered by isolated PlayMode tests.
 
-- [ ] **LE-027 — Сохранять checkpoint** (`T09`)
+- [x] **LE-027 — Сохранять checkpoint** (`T09`)
   - Сделать: Persist plan/cursor/outcomes/activeSeconds/contentVersion и уникальный attemptId; согласовать commit с профилем через реальные возможности RD.Save.
   - Готово, когда: Перезапуск после любого commit восстанавливает шаг; двойного зачёта нет.
+  - Evidence: `docs/VALIDATION.md`; the v1 `ProfileDocument` atomically stores a validated plan checkpoint with profile state, and isolated retry/restart tests cover cursor, outcomes, active time, content version and stable attempt IDs.
 
-- [ ] **LE-028 — Восстановление и безопасная отмена** (`T09`)
+- [x] **LE-028 — Восстановление и безопасная отмена** (`T09`)
   - Сделать: Обработать pause, app close, save failure, несовместимый contentVersion и недоступный шаг; останавливать audio.
   - Готово, когда: Resume, retry и отказ от устаревшего плана сохраняют уже записанный прогресс.
+  - Evidence: `docs/VALIDATION.md`; isolated restart/retry and unavailable-plan EditMode/PlayMode checks cover profile preservation, explicit discard, failed-discard retry and pause audio stop.
 
-- [ ] **LE-029 — Контрольная точка Today** (`T07–T09`)
+- [x] **LE-029 — Контрольная точка Today** (`T07–T09`)
   - Сделать: Прогнать короткие планы, ошибки, skip, пустой список, перезапуск и review-only.
   - Готово, когда: 5/10/15 минут работают как бюджет, не лимит ответа; тесты конечности и сохранения проходят.
+  - Evidence: `docs/VALIDATION.md`; isolated PlayMode cases verify each Today duration, saved-skip exit, continuation at the next step and checkpoint restore. Full EditMode/PlayMode passed 158/158; review-only, finite plans, empty content and write retry remain covered by their focused suites.
 
 
 ### 3. Модель навыков, миграция и оценивание
 
 Связь с roadmap: T10–T13.
 
-- [ ] **LE-030 — Спроектировать SkillItem** (`T10`)
+- [x] **LE-030 — Спроектировать SkillItem** (`T10`)
   - Сделать: Типы sense, chunk, grammar, intent; стабильный ID, level, theme, prerequisites, exposure links.
-  - Готово, когда: Разные смыслы слова не объединяются; у каждого задания ровно один primarySkill для доказательства.
+  - Готово, когда: Разные смыслы слова не объединяются; обычный вариант имеет один primarySkill, а каждая Matching-пара — собственный skill mapping.
+  - Evidence: `SkillCatalog` serializes and validates distinct kind-prefixed skill IDs, metadata, prerequisites and exposure links; `SkillCatalogTests` covers all four kinds, separate senses, JSON round-trip and invalid/cyclic links. The documented ExerciseVariant contract specifies one scalar `primarySkillId`; legacy exercise mapping is intentionally separate.
 
-- [ ] **LE-031 — Спроектировать ExerciseVariant и LessonDefinition** (`T10`)
+- [x] **LE-031 — Спроектировать ExerciseVariant и LessonDefinition** (`T10`)
   - Сделать: Связать mode, skillId, contextId, lessonId, difficulty, stage, estimatedSeconds, answers и audioId.
   - Готово, когда: Старые форматы отображаются через адаптер; transfer требует нового контекста.
+  - Evidence: Core `ExerciseVariant`, `LessonDefinition` and `LegacyCurriculumAdapter` map legacy numeric lesson groups while preserving presentation/scaffold fields, alternate review context and legacy sense/transfer hints; unmapped skill, context, audio, difficulty and duration remain unset. Exact context-ID novelty is required before a variant can establish a new context. Full EditMode passed 140/140; isolated BootFlow PlayMode passed 1/1; `Tools/Validate-Content.py` passed. See `docs/VALIDATION.md`.
 
-- [ ] **LE-032 — Создать индекс каталога** (`T10`)
+- [x] **LE-032 — Создать индекс каталога** (`T10`)
   - Сделать: Проверять уникальность и ссылки до старта; dictionary lookups и explicit mapping legacy exercise→skill.
   - Готово, когда: Неизвестные ссылки диагностируются с ID; нет произвольного изменения существующих ID.
+  - Evidence: `SkillCatalogIndex.Build()` validates stable skill IDs, unique lesson/variant IDs and skill references, then creates ordinal lookup dictionaries; `LegacyExerciseSkillMapping` maps only known legacy exercise/skill IDs without mutating either ID. Full EditMode passed 149/149, including focused index coverage 9/9; see `docs/VALIDATION.md`.
 
-- [ ] **LE-033 — Ввести SkillProgress и AttemptEvidence** (`T10`)
+- [x] **LE-033 — Ввести SkillProgress и AttemptEvidence** (`T10`)
   - Сделать: Хранить recognition, independent, contexts, даты, channel, assisted, outcome, due, transfer, bounded history.
   - Готово, когда: Просмотр, choice, assembly, writing, listening, self-report различимы; exposure не создаёт mastery.
+  - Evidence: Core `SkillProgress` and `AttemptEvidence` validate separate UTC events and bounded history; Matching was added as the seventh evidence channel in LE-045 and Reading as the eighth in LE-046. Appends snapshot one skill's evidence and retain at most 100 newest events without deriving mastery from exposure or self-report. Focused EditMode passed 6/6 and full EditMode passed 155/155; see `docs/VALIDATION.md`.
 
-- [ ] **LE-034 — Реализовать v2 DTO и отдельный слот** (`T11`)
+- [x] **LE-034 — Реализовать v2 DTO и отдельный слот** (`T11`)
   - Сделать: Добавить versioned profile, оставить v1 нетронутым; определить стратегию совместного хранения с checkpoint.
   - Готово, когда: Пустой v2 round-trip валиден, v1 читабелен; несовместимая версия не сбрасывается автоматически.
+  - Evidence: Core `SkillProfile` is version 2 and validates unique per-skill progress; `SkillProfileRepository` uses a separate `profile-v2` slot, reads a missing slot as empty, and preserves/blocks writes to unsupported data. The v1 `adult-english-v1` profile and its atomic checkpoint remain independent; no migration is performed. Focused EditMode passed 3/3 and full EditMode passed 158/158; see `docs/VALIDATION.md`.
 
-- [ ] **LE-035 — Подготовить mapping и aliases** (`T11`)
+- [x] **LE-035 — Подготовить mapping и aliases** (`T11`)
   - Сделать: Явно связать legacy IDs с skills; сохранить orphan progress и lastUnit alias, если существует.
   - Готово, когда: Удалённый exercise не блокирует загрузку; неоднозначный sense не объединён автоматически.
+  - Evidence: `Profile.Validate()` and `ProfileRepository` now preserve and round-trip structurally valid legacy exercise IDs and unknown `lastUnit` strings without weakening version, uniqueness, counter or record checks. `LegacyProfileMappingIndex` applies only exact explicit exercise-to-skill mappings and legacy-to-current unit aliases; it accepts removed source IDs, validates destinations, rejects duplicate sources and performs no `legacySenseId` inference. Focused EditMode passed 5/5 and full EditMode passed 163/163; see `docs/VALIDATION.md`. No production mapping manifest is authored or wired into Boot; migration and v2 orphan archival are implemented under LE-036 below.
 
-- [ ] **LE-036 — Сделать миграцию и rollback** (`T11`)
+- [x] **LE-036 — Сделать миграцию и rollback** (`T11`)
   - Сделать: Backup, tolerant read v1, перенос legacy counters без вымышленных дат/контекстов, write/read verify v2.
   - Готово, когда: Повторная миграция idempotent; ошибка записи оставляет доступ к v1; fixture со старым ID сохранён.
+  - Evidence: `LegacyProfileMigrationSource` reads structurally valid v1 data without requiring historical IDs to exist in current content and creates/read-verifies a separate `adult-english-v1-migration-backup` slot without writing v1. `LegacyProfileMigration` archives all per-exercise counters and schedule fields with only exact explicit skill mappings; deleted/unmapped IDs remain in the archive, and no new mastery, timestamps, contexts or AttemptEvidence are fabricated. `SkillProfileMigrationService` leaves an existing v2 untouched, verifies the saved v2 by read-back, and leaves v1 plus its verified backup available on write failure. Focused migration EditMode passed 3/3; a full-suite rerun after fixing legacy-archive shell compatibility was started but its Editor/Pipeline instance disappeared before status could be collected. No production catalog/manifest is wired into Boot, so no real user profile was migrated; see `docs/VALIDATION.md`.
 
-- [ ] **LE-037 — Экспорт и импорт профиля** (`T11`)
+- [x] **LE-037 — Экспорт и импорт профиля** (`T11`)
   - Сделать: Версионированный JSON, preview при конфликте, validation перед заменой, backup.
   - Готово, когда: Битый JSON и неподдерживаемая версия не уничтожают текущие данные; round-trip проверен.
+  - Evidence: `SkillProfileTransferService` exports the complete v2 profile, previews added/replaced/removed skill IDs, rejects stale previews, and applies explicit whole-profile replacement only after a read-verified backup. The format-versioned codec rejects invalid/unsupported imports without touching the current save. Focused EditMode passed 6/6, full EditMode passed 173/173, and `Tools/Validate-Content.py` passed; UI/file-picker and Boot composition remain out of scope. See `docs/VALIDATION.md`.
 
-- [ ] **LE-038 — Реализовать ReviewPolicy v2** (`T12`)
-  - Сделать: Интервалы 1/3/7/14/30; due independent success повышает stage, ранний/assisted/recognition — нет; ошибка и подсказка планируют repair/due завтра.
+- [x] **LE-038 — Реализовать ReviewPolicy v2** (`T12`)
+  - Сделать: Интервалы 1/3/7/14/30; due independent success повышает stage, ранний/assisted/recognition/matching — нет; ошибка и подсказка планируют repair/due завтра.
   - Готово, когда: Тесты всех стадий, due boundary, early practice, failed/assisted и history retention.
+  - Evidence: Core `ReviewPolicy` validates and records v2 attempts, schedules the first due date and the next-stage interval, advances only on due unassisted independent success, separates one-day `repairDueUtc` from ordinary `dueUtc`, and retains the bounded evidence window. `ReviewPolicyTests` and the full EditMode suite passed **181/181**; full PlayMode passed **32/32**; `Tools/Validate-Content.py` and staged/unstaged `git diff --check` passed. The v2 policy remains unwired into Boot or legacy execution; planner and evaluator integration remain open under LE-048 and later integration tasks. See `docs/VALIDATION.md`.
 
-- [ ] **LE-039 — Статусы знания** (`T12`)
+- [x] **LE-039 — Статусы знания** (`T12`)
   - Сделать: New/Familiar/Recalled/Retained/Applied + NeedsRefresh; два independent успеха в разные дни, один после ≥7 дней, один новый контекст.
   - Готово, когда: Нельзя получить Applied только choices, старым recall, кнопкой «легко» или self-check; каналы отдельно.
+  - Evidence: Core `SkillKnowledgePolicy` derives New/Familiar/Recalled/Retained/Applied and a separate `NeedsRefresh` flag. Familiar requires unassisted correct Choice or Matching; independent recall requires unassisted Writing/Listening; Retained requires two successes on different UTC dates with at least seven elapsed days from first to latest; Applied additionally requires an independent success in a new stable context. Full context IDs persist independently of the bounded evidence window; old saves remain valid and previously tracked distinct-context aggregates preserve earned Applied status. Focused EditMode passed **10/10**, full EditMode **191/191**, full PlayMode **32/32**; recompile, content validation and staged/unstaged `git diff --check` passed. The policy remains Core-only and is not wired to Boot, planner or UI; see `docs/VALIDATION.md`.
 
-- [ ] **LE-040 — Вариативное повторение** (`T12`)
+- [x] **LE-040 — Вариативное повторение** (`T12`)
   - Сделать: Planner v2 учитывает primary skill, due, contextId, format, stage, ошибку и недостаточное подтверждение.
   - Готово, когда: Выбирается другой контекст при наличии; одинаковый вариант подряд не предпочтителен; лимиты сессии сохранены.
+  - Evidence: Added Core `SkillSessionPlanner` and versioned `SkillSessionPlan`/`SkillSessionStep` DTOs. Planning uses only the validated variant primary skill or exact legacy mapping; it allows new catalogued skills in Today without creating profile progress, keeps ReviewOnly due-only, prioritizes due repairs/reviews, respects future due dates and repair limits, prefers an unrecorded authored context and a non-repeated variant, and uses knowledge status plus prior format/review stage to select independent recall when confirmation is insufficient. Today stays within 5/10/15 steps and ReviewOnly within 5/8; `SkillSessionPlannerTests` passed **7/7**, full EditMode **198/198**, full PlayMode **32/32**, and Unity recompile succeeded. v1 runtime/UI integration remains separate; see `docs/VALIDATION.md`.
 
-- [ ] **LE-041 — Адаптация сложности** (`T12`)
+- [x] **LE-041 — Адаптация сложности** (`T12`)
   - Сделать: Rolling window до 10 независимых попыток; <60% или 2 ошибки → проще; >85% при ≥5 → меньше опор; иначе без смены.
   - Готово, когда: Границы порогов покрыты; один слабый навык не меняет общий уровень.
+  - Evidence: Core `SkillAdaptationPolicy` evaluates a skill's latest ten unassisted Writing/Listening `Correct`/`Incorrect` events and returns a recommendation without mutating progress. It recommends a simpler authored variant below 60% or after two consecutive eligible errors, fewer supports above 85% with at least five eligible attempts, and otherwise no change. Focused tests passed **7/7**, full EditMode **205/205**, full PlayMode **32/32**, and Unity recompile succeeded; see `docs/VALIDATION.md`.
 
-- [ ] **LE-042 — Лестница подсказок и ручная сложность** (`T12`)
+- [x] **LE-042 — Лестница подсказок и ручная сложность** (`T12`)
   - Сделать: Смысл, первое слово, банк слов, модель; сложнее/легче, skip topic; фиксировать assisted при раскрытии.
   - Готово, когда: Подсказка доступна без штрафа; «легко» предлагает cold recall, не начисляет mastery.
+  - Evidence: `LessonSession` now marks the response assisted before each of four hint rungs and forces typed input for cold recall of a previously recorded exercise. The UXML-backed UI stores difficulty ratings in settings, offers cold recall only after “too easy” in manual practice, and returns manual practice to the topic catalog without recording an attempt when “skip topic” is selected. Full EditMode passed **208/208** and full PlayMode **35/35**; content validation and staged/unstaged `git diff --check` passed. Unity Console retains the known Rider `.sln` lock error and missing `settings-v1` warning; see `docs/VALIDATION.md`.
 
-- [ ] **LE-043 — Общий AnswerEvaluation** (`T13`)
+- [x] **LE-043 — Общий AnswerEvaluation** (`T13`)
   - Сделать: Ввести Correct/MinorTypo/Incorrect/NeedsSelfCheck/Skipped/Unavailable, feedbackKey, errorCategory и evidenceKind.
   - Готово, когда: Evaluation не меняет профиль напрямую; одинаковые входы дают одинаковый результат.
+  - Evidence: Core `AnswerEvaluation` is immutable and carries all six outcomes plus feedback key, canonical answer, matched alternative, error category and evidence kind. `AnswerEvaluator` deterministically compares normalized input with authored accepted answers without receiving or mutating a profile; `LessonSession` stores the evaluation and Skip remains unrecorded. At LE-043 close, typo, self-check and listening-availability rules were deferred; typed typo and dialogue self-check were implemented in LE-044, and listening availability in LE-046.
 
-- [ ] **LE-044 — Typed recall и допустимые варианты** (`T13`)
+- [x] **LE-044 — Typed recall и допустимые варианты** (`T13`)
   - Сделать: Применить явные альтернативы/contractions и осторожную typo policy; неоднозначный свободный ответ отправлять на self-check.
   - Готово, когда: Валидные варианты проходят; смысловые ошибки не принимаются по похожести; typo не повышает mastery автоматически.
+  - Evidence: `AnswerEvaluator` accepts only normalized authored alternatives, classifies a unique one-letter edit in one long alphabetic token as `MinorTypo` only for typed recall, and routes an unlisted typed dialogue response to `NeedsSelfCheck`. `LessonSession` records typo as an unsuccessful attempt without successes/recalls, and self-check persists an unchanged profile plus a distinct backward-compatible checkpoint outcome. Focused EditMode passed **17/17**, including save-failure retry with a stable attempt ID; full EditMode/PlayMode and content validation are recorded in `docs/VALIDATION.md`.
 
-- [ ] **LE-045 — Recognition, assembly и matching** (`T13`)
+- [x] **LE-045 — Recognition, assembly и matching** (`T13`)
   - Сделать: Развести evidence; пары связывать с отдельными skills для последующей проверки, не выдавать знание всех пар по первому слову.
   - Готово, когда: Choice и tiles не дают independent; ошибка одной пары не фальсифицирует знания остальных.
+  - Evidence: `MatchPair.skillId` preserves explicit per-pair mappings in authored v2 variants; `ExerciseVariant` and `LessonDefinition` validate unique pair mappings and lesson references, while `LegacyCurriculumAdapter` deliberately leaves legacy pairs unmapped. `MatchingEvaluator` returns an exact normalized Correct/Incorrect/Skipped outcome linked only to that pair's skill; `ReviewPolicy` counts unassisted Matching as recognition without independent recall or stage advancement, and Assembly remains non-recognition supported production. Full EditMode+PlayMode passed **271/271**, recompile and `Tools/Validate-Content.py` passed, and staged/unstaged `git diff --check` passed; see `docs/VALIDATION.md`. LE-048 later connected a limited explicit pilot; broader production catalog coverage remains open.
 
-- [ ] **LE-046 — Listening evaluator и fallback** (`T13`)
+- [x] **LE-046 — Listening evaluator и fallback** (`T13`)
   - Сделать: Проверка смысла без транскрипта отдельно от writing; transcript переводит результат в assisted/reading.
   - Готово, когда: Нет записи → Unavailable/reading; не начисляется listening или speaking за текстовый ответ.
+  - Evidence: `ListeningEvaluator` requires playback to be reported as `Started`; `LessonSession` rejects answers for a listening prompt without playback and maps transcript-assisted answers to `Reading`. Legacy `speechText` prompts without `recordingVoice` use the same gate; focused EditMode and PlayMode results are recorded in `docs/VALIDATION.md`.
 
-- [ ] **LE-047 — Открытый ответ и self-check** (`T13`)
+- [x] **LE-047 — Открытый ответ и self-check** (`T13`)
   - Сделать: Сверка с моделью, intent alternatives; фиксировать SelfReported отдельно, без keyword-match оценки грамматики.
   - Готово, когда: Неизвестный парафраз не получает ложный красный крест или независимый балл.
+  - Evidence: `ExerciseVariant.intentAlternatives` is restricted to unique, non-empty authored examples on `SelfCheck` variants; `AnswerEvaluator` accepts exact normalized examples only, while unlisted paraphrases remain `NeedsSelfCheck`. The legacy dialogue feedback now displays all authored answer examples without the incorrect style or v1 progress mutation. v2 `SelfReported` evidence requires the separate `SelfCheck` mode and is retained without mastery counters or review scheduling. Focused EditMode passed **1/1**, full EditMode **246/246** and PlayMode **35/35**; see `docs/VALIDATION.md`. LE-048 later connected this behavior for explicit pilot steps; release migration remains disabled.
 
-- [ ] **LE-048 — Контрольная точка навыков** (`T10–T13`)
+- [x] **LE-048 — Контрольная точка навыков** (`T10–T13`)
   - Сделать: Проверить миграцию, повторение в новом контексте, адаптацию, канал evidence и встраивание в Today.
   - Готово, когда: Старая история сохранена; новые статусы подтверждаются только заданными правилами; нет дублирующего SRS в одном плане.
+  - Evidence: Boot loads and validates the project-authored `SkillCatalog` and explicit legacy mapping manifest but does not run v1→v2 migration before first release; the original v1 profile remains untouched and v2 starts empty. Today composes v2 skill steps for the selected route with v1 steps for unmapped exercises; mapped IDs are excluded from the legacy planner, duplicate skill steps are rejected, and due work precedes new goals. Mapped evidence and checkpoint are atomically saved in `profile-v2`; legacy steps and the same plan checkpoint are atomically saved in `adult-english-v1`. Boot resumes the newest compatible checkpoint for the same plan and offers explicit recovery for incompatible/conflicting data. Unknown dialogue responses can optionally save a separate `SelfReported` event without changing mastery or scheduling. Existing migration-service tests remain separate; no migration is invoked at runtime. The authored pilot covers two appointment skills and four explicit exercise/context links; no full course or complete B2/C1 claim. Full EditMode passed **254/254** and PlayMode **37/37**; content validation and the post-content PlayMode test are recorded in `docs/VALIDATION.md`.
 
 
 ### 4. Миссии, аудио и редактор контента
 
 Связь с roadmap: T14–T17.
 
-- [ ] **LE-049 — Определить MissionDefinition и узлы** (`T14`)
+- [x] **LE-049 — Определить MissionDefinition и узлы** (`T14`)
   - Сделать: Цель, роль, 3–6 узлов, intents, переходы, hint, fallback, primary skills, финал.
   - Готово, когда: Каждая ссылка валидна; достижим финал; циклы и бесконечные ветки отклоняются.
+  - Evidence: Core `MissionDefinition`, `MissionNode` and `MissionTransition` validate one/two primary skill links, `intent` skill references, unique node IDs, 3–6 nodes, fallback/intent destinations, a single non-interactive finale, full start/finale reachability and acyclicity across all edges. `MissionDefinitionTests` cover valid 3/6-node JSON round-trips and malformed references, duplicate IDs, cycles and unreachable nodes; see `docs/VALIDATION.md`. No MissionRunner or authored mission content was added; LE-050 is next.
 
-- [ ] **LE-050 — Реализовать MissionRunner** (`T14`)
+- [x] **LE-050 — Реализовать MissionRunner** (`T14`)
   - Сделать: Bounded branches, 2–3 намерения, уточнение при ошибке, state, skip/exit, финальное evidence.
   - Готово, когда: Корректная, ошибочная и неопределённая ветви завершаются; нет ложного can-do.
+  - Evidence: Core `MissionRunner` validates and snapshots a mission graph, exposes only authored intent branches, routes correct/incorrect/MinorTypo/NeedsSelfCheck responses, keeps Unavailable on the current node, and supports fallback skip plus explicit exit. A terminal `MissionRunResult` preserves per-node outcome/channel/assistance and never confirms can-do or mutates `SkillProgress`. Focused `MissionRunnerTests` passed **7/7**; full EditMode passed **275/275**, full PlayMode **37/37**, recompile returned `up_to_date`, and `Tools/Validate-Content.py` passed. See `docs/VALIDATION.md`; LE-051 is next.
 
 - [ ] **LE-051 — Связать миссию с SessionPlan** (`T14`)
   - Сделать: Рассчитывать стоимость, checkpoint узла, resume и будущий transfer в другом контексте.
@@ -472,16 +493,16 @@ Start with the next unblocked task in the queue; do not restart the completed T0
 
 | Этап | Задачи | Количество |
 |---|---|---:|
-| 0. Baseline и защита существующего проекта | LE-003 | 1 active (LE-003 blocked; LE-001–LE-002, LE-004–LE-019 complete) |
+| 0. Baseline и защита существующего проекта | LE-003 | 1 active (LE-003 blocked; LE-001–LE-002, LE-004–LE-050 complete) |
 | 1. Исправления текущего приложения (P0/P1) | — | 0 (LE-016 complete) |
-| 2. Конечные персональные занятия | LE-020–LE-029 | 10 |
-| 3. Модель навыков, миграция и оценивание | LE-030–LE-048 | 19 |
-| 4. Миссии, аудио и редактор контента | LE-049–LE-059 | 11 |
+| 2. Конечные персональные занятия | LE-024–LE-029 | 0 active (LE-024–LE-029 complete) |
+| 3. Модель навыков, миграция и оценивание | LE-030–LE-048 | 0 active (LE-030–LE-048 complete) |
+| 4. Миссии, аудио и редактор контента | LE-051–LE-059 | 9 active (LE-050 complete) |
 | 5. Пилот учебного контента (MVP) | LE-060–LE-079 | 20 |
 | 6. UX, диагностика, релиз MVP | LE-080–LE-092 | 13 |
 | 7. V1 — разнообразие, личные материалы и B1/B2 | LE-093–LE-110 | 18 |
 | 8. V2 — только после отдельного решения (optional) | LE-111–LE-118 | 8 |
 
-Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-019 are complete and 100 tasks remain active. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
+Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-050 are complete and 69 tasks remain in the queue, including blocked LE-003. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
 
 Оценка длительности из 07_ROADMAP остаётся предварительной: дробление не означает, что каждая задача занимает целый день. По результатам baseline пересмотреть объём; trial требует календарного времени и участия пользователя.

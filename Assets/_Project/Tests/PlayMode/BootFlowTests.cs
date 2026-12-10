@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using UnityEngine;
@@ -17,6 +18,20 @@ namespace LearnEnglish.PlayTests
 #endif
 	public sealed class BootFlowTests
 	{
+		private sealed class FakeClock : IClock
+		{
+			public DateTime UtcNow { get; set; } = DateTime.UtcNow;
+			public double MonotonicSeconds { get; set; }
+		}
+
+		private sealed class ListeningPlaybackProbe : IListeningPlayback
+		{
+			public int Stops;
+
+			public AudioPlaybackResult Play(string exerciseId) => AudioPlaybackResult.Started;
+			public void Stop() => Stops++;
+		}
+
 		private string _directory;
 		private VisualElement Root => UnityEngine.Object.FindAnyObjectByType<EverydayView>()
 			?.GetComponent<UIDocument>().rootVisualElement;
@@ -38,12 +53,103 @@ namespace LearnEnglish.PlayTests
 			if (scene.name != "Boot")
 				return;
 
-			var boot = UnityEngine.Object.FindAnyObjectByType<EnglishBootstrap>();
-			Assert.That(boot, Is.Not.Null);
-			JsonUtility.FromJsonOverwrite(
-				JsonUtility.ToJson(new SaveOverride { _saveDirectoryOverride = _directory }),
-				boot
+			var boots = UnityEngine.Object.FindObjectsByType<EnglishBootstrap>();
+			Assert.That(boots, Is.Not.Empty);
+			string saveOverride = JsonUtility.ToJson(new SaveOverride { _saveDirectoryOverride = _directory });
+			foreach (var boot in boots)
+			{
+				JsonUtility.FromJsonOverwrite(saveOverride, boot);
+				Assert.That(
+					typeof(EnglishBootstrap).GetField("_saveDirectoryOverride", BindingFlags.Instance | BindingFlags.NonPublic)
+						.GetValue(boot),
+					Is.EqualTo(_directory)
+				);
+			}
+		}
+
+		private static ProfileDocument CreateUnavailableCheckpointDocument(Curriculum curriculum)
+		{
+			var unit = curriculum.units.Single(x => x.id == "a1.introductions");
+			var profile = LearningPolicy.Record(new Profile(), unit.id, unit.exercises[0], true, false, DateTime.UtcNow);
+			var staleUnit = curriculum.units.First(x => x.id != unit.id && x.exercises.Length > 0);
+			var plan = SessionPlanner.Build(new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = profile.attempts,
+				resumeUnitId = staleUnit.id,
+				maxRepairs = 0
+			}, curriculum, profile, DateTime.UtcNow);
+			var step = plan.steps[0];
+			const string attemptId = "playmode-stale-attempt";
+			return new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				checkpoint = new SessionCheckpoint
+				{
+					plan = plan,
+					cursor = 1,
+					outcomes = new[]
+					{
+						new SessionStepOutcome
+						{
+							stepIndex = 0,
+							exerciseId = step.exerciseId,
+							attemptId = attemptId,
+							isMainPractice = true
+						}
+					},
+					activeSeconds = 7d,
+					contentVersion = "outdated-content",
+					attemptId = attemptId
+				}
+			};
+		}
+
+		private SessionPlan BuildExpectedPlan(SessionRequest request, Curriculum curriculum, Profile profile, DateTime utcNow)
+		{
+			var skillCatalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
 			);
+			var mapping = JsonUtility.FromJson<LegacyProfileMappingManifest>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource).text
+			);
+			var lessons = LegacyCurriculumAdapter.Adapt(curriculum);
+			var index = SkillCatalogIndex.Build(skillCatalog, lessons, mapping.exerciseSkills);
+			string skillPath = Path.Combine(_directory, SkillProfileRepository.Slot + ".json");
+			var skillProfile = File.Exists(skillPath)
+				? JsonUtility.FromJson<SkillProfile>(File.ReadAllText(skillPath))
+				: new SkillProfile();
+			return SkillTodayPlanBuilder.Build(request, curriculum, profile, skillProfile, index, lessons, utcNow);
+		}
+
+		private static SkillProfile CreateDueAppointmentConfirmationProfile(DateTime utcNow)
+		{
+			const string skillId = "chunk:confirm-appointment-time";
+			var progress = ReviewPolicy.Apply(
+				null,
+				new AttemptEvidence
+				{
+					attemptId = "previous-confirmation-attempt",
+					sessionId = "previous-confirmation-session",
+					variantId = "a2.change-booking.14",
+					skillId = skillId,
+					contextId = "health.appointment-confirmation.friday",
+					mode = ExerciseMode.TypedRecall,
+					channel = EvidenceChannel.Writing,
+					result = AttemptOutcome.Correct,
+					utc = utcNow.AddDays(-4).ToString("O"),
+					durationSeconds = 12
+				}
+			);
+			progress.dueUtc = utcNow.AddMinutes(-1).ToString("O");
+			var profile = new SkillProfile { skills = new System.Collections.Generic.List<SkillProgress> { progress } };
+			profile.Validate();
+			return profile;
 		}
 
 		[UnityTearDown]
@@ -61,6 +167,22 @@ namespace LearnEnglish.PlayTests
 				Assert.That(Time.realtimeSinceStartup, Is.LessThan(deadline), "Boot/UI operation timed out.");
 				yield return null;
 			}
+		}
+
+		private IEnumerator PlayListeningSource(Exercise exercise, StartedWordSpeech speaker)
+		{
+			if (!exercise.HasListeningPrompt)
+				yield break;
+
+			if (exercise.HasRecording)
+			{
+				Press("playRecording");
+				yield break;
+			}
+
+			Press("speakSource");
+			yield return WaitFor(() => speaker.Term == exercise.speechText &&
+				Root.Q<Label>("sourceStatus").text == string.Empty);
 		}
 
 		private static IEnumerator DestroyOwners()
@@ -84,6 +206,13 @@ namespace LearnEnglish.PlayTests
 			using var submit = NavigationSubmitEvent.GetPooled();
 			submit.target = button;
 			button.SendEvent(submit);
+		}
+
+		private static void SetPrivateField(object instance, string name, object value)
+		{
+			var field = instance.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic);
+			Assert.That(field, Is.Not.Null);
+			field.SetValue(instance, value);
 		}
 
 		[UnityTest]
@@ -240,19 +369,383 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator TimeChoiceIsMarkedAndJustContinueIsTheDefault()
+		public IEnumerator TimeChoiceDefaultsToTenMinutesAndCanChooseALightDayOrFreeTime()
 		{
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
 
-			Assert.That(Root.Q<Button>("timeFree").ClassListContains("selected"), Is.True);
-			Press("time10");
 			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.True);
 			Assert.That(Root.Q<Button>("timeFree").ClassListContains("selected"), Is.False);
+			Press("time5");
+			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.True);
+			StringAssert.Contains("Лёгкий день", Root.Q<Label>("timeNote").text);
 			Press("timeFree");
-			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.False);
+			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.False);
 			Assert.That(Root.Q<Button>("timeFree").ClassListContains("selected"), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator TodayCardShowsRouteGoalAndPlanPreviewAndStartsInOneClick()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var routeUnit = curriculum.units[0];
+			var profile = new Profile();
+			var request = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 10,
+				seed = profile.attempts,
+				resumeUnitId = routeUnit.id,
+				maxRepairs = 2
+			};
+			var expectedPlan = BuildExpectedPlan(request, curriculum, profile, DateTime.UtcNow);
+			Assert.That(expectedPlan.steps, Is.Not.Empty);
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.True);
+			StringAssert.Contains(routeUnit.goal, Root.Q<Label>("todayGoal").text);
+			int newGoalCount = expectedPlan.steps.Select(step => step.unitId).Distinct().Count();
+			Assert.That(
+				Root.Q<Label>("todayComposition").text,
+				Is.EqualTo($"План: {expectedPlan.steps.Length} шагов · повторений: 0 · новых целей: {newGoalCount}"));
+			Assert.That(Root.Q<Button>("continueButton").text, Is.EqualTo("Начать занятие"));
+			Assert.That(Shown("courseLabel"), Is.True);
+			Assert.That(Shown("startButton"), Is.True);
+			var lightPlan = BuildExpectedPlan(
+				new SessionRequest
+				{
+					source = SessionPlanner.TodaySource,
+					budget = 5,
+					seed = profile.attempts,
+					resumeUnitId = routeUnit.id,
+					maxRepairs = 2
+				},
+				curriculum,
+				profile,
+				DateTime.UtcNow
+			);
+			Press("time5");
+			StringAssert.Contains($"План: {lightPlan.steps.Length} шагов", Root.Q<Label>("todayComposition").text);
+			Assert.That(profile.attempts, Is.Zero);
+			Press("time10");
+
+			Press("continueButton");
+			Assert.That(Shown("lessonIntro"), Is.True);
+			Press("beginButton");
+			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг 1 из {expectedPlan.steps.Length}"));
+			Press("homeButton");
+			Assert.That(Shown("homeScreen"), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator BootPreservesV1ProfileWithoutCreatingOrMigratingV2BeforeFirstRelease()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var unit = curriculum.units.Single(item => item.id == "a2.change-booking");
+			var profile = LearningPolicy.Record(new Profile(), unit.id, unit.exercises[0], true, false, DateTime.UtcNow);
+			var document = new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews
+			};
+			Directory.CreateDirectory(_directory);
+			string v1Path = Path.Combine(_directory, ProfileRepository.Slot + ".json");
+			string originalV1 = JsonUtility.ToJson(document);
+			File.WriteAllText(v1Path, originalV1);
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Assert.That(File.ReadAllText(v1Path), Is.EqualTo(originalV1));
+			Assert.That(File.Exists(Path.Combine(_directory, SkillProfileRepository.Slot + ".json")), Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator MappedDialogueOffersSelfReportAndPersistsItWithoutChangingReviewSchedule()
+		{
+			DateTime now = DateTime.UtcNow;
+			var skillProfile = CreateDueAppointmentConfirmationProfile(now);
+			string skillPath = Path.Combine(_directory, SkillProfileRepository.Slot + ".json");
+			Directory.CreateDirectory(_directory);
+			File.WriteAllText(skillPath, JsonUtility.ToJson(skillProfile));
+			string dueUtc = skillProfile.skills[0].dueUtc;
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			int routeIndex = Array.FindIndex(curriculum.units, unit => unit.id == "a2.change-booking");
+			Assert.That(routeIndex, Is.GreaterThanOrEqualTo(0));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateField(view, "_selected", routeIndex);
+			view.GetType().GetMethod("RenderTopic", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(view, null);
+			Press("continueButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+
+			Assert.That(Root.Q<Label>("dialogueText").text, Does.Contain("Tuesday"));
+			Assert.That(Shown("dialogueText"), Is.True);
+			Assert.That(Root.Q<Label>("lessonStep").text, Does.StartWith("Шаг 1 из "));
+			Root.Q<TextField>("answerInput").value = "Wednesday at three works for me";
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton") && Shown("selfReportButton"));
+
+			var afterAnswer = JsonUtility.FromJson<SkillProfile>(File.ReadAllText(skillPath));
+			Assert.That(afterAnswer.skills.Single().history, Has.Count.EqualTo(1));
+			Assert.That(afterAnswer.skills.Single().history[0].attemptId, Is.EqualTo("previous-confirmation-attempt"));
+			Assert.That(afterAnswer.sessionCheckpoint.cursor, Is.EqualTo(1));
+			Press("selfReportButton");
+			yield return WaitFor(() => Shown("selfReportStatus") &&
+				Root.Q<Label>("selfReportStatus").text.Contains("не влияет"));
+
+			var afterSelfReport = JsonUtility.FromJson<SkillProfile>(File.ReadAllText(skillPath));
+			var updatedProgress = afterSelfReport.skills.Single();
+			Assert.That(updatedProgress.history, Has.Count.EqualTo(2));
+			Assert.That(updatedProgress.history[1].result, Is.EqualTo(AttemptOutcome.SelfReported));
+			Assert.That(updatedProgress.history[1].channel, Is.EqualTo(EvidenceChannel.SelfReported));
+			Assert.That(updatedProgress.history[1].mode, Is.EqualTo(ExerciseMode.SelfCheck));
+			Assert.That(updatedProgress.recognitionCount, Is.EqualTo(skillProfile.skills[0].recognitionCount));
+			Assert.That(updatedProgress.independentCount, Is.EqualTo(skillProfile.skills[0].independentCount));
+			Assert.That(updatedProgress.stage, Is.EqualTo(skillProfile.skills[0].stage));
+			Assert.That(updatedProgress.dueUtc, Is.EqualTo(dueUtc));
+			Assert.That(File.Exists(Path.Combine(_directory, ProfileRepository.Slot + ".json")), Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator FiveMinuteTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving()
+		{
+			yield return VerifyTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving(5);
+		}
+
+		[UnityTest]
+		public IEnumerator TenMinuteTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving()
+		{
+			yield return VerifyTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving(10);
+		}
+
+		[UnityTest]
+		public IEnumerator FifteenMinuteTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving()
+		{
+			yield return VerifyTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving(15);
+		}
+
+		private IEnumerator VerifyTodayBudgetAllowsCurrentStepThenOffersExitAfterSaving(int budgetMinutes)
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			var clock = new FakeClock();
+			SetPrivateField(view, "_clock", clock);
+			SetPrivateField(view, "_budget", new SessionBudget(clock));
+			Press("welcomeChoose");
+			Press("levelA0");
+			Press("time" + budgetMinutes);
+			Press("continueButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+
+			clock.MonotonicSeconds = budgetMinutes * 60d + 1d;
+			Assert.That(Shown("exerciseBody"), Is.True);
+			Assert.That(Shown("skipButton"), Is.True);
+			Press("skipButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+
+			string savePath = Path.Combine(_directory, ProfileRepository.Slot + ".json");
+			var saved = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(savePath));
+			Assert.That(saved.attempts, Is.Zero);
+			Assert.That(saved.checkpoint, Is.Not.Null);
+			Assert.That(saved.checkpoint.plan.steps.Length, Is.GreaterThan(1));
+			Assert.That(saved.checkpoint.cursor, Is.EqualTo(1));
+			Assert.That(saved.checkpoint.outcomes[0].skipped, Is.True);
+
+			Press("advanceButton");
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Root.Q<Label>("doneTitle").text, Is.EqualTo("Здесь можно остановиться"));
+			Assert.That(Root.Q<Label>("doneNote").text, Does.Contain("Прогресс сохранён."));
+			Assert.That(Root.Q<Button>("doneContinue").text, Is.EqualTo("Продолжить занятие"));
+			Assert.That(Root.Q<Button>("doneHome").text, Is.EqualTo("На главную"));
+
+			Press("doneContinue");
+			Assert.That(Root.Q<Label>("lessonStep").text, Does.StartWith("Шаг 2 из "));
+			Press("homeButton");
+			Assert.That(Shown("homeScreen"), Is.True);
+			yield return DestroyOwners();
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Press("continueButton");
+			Assert.That(Shown("lessonScreen"), Is.True);
+			Assert.That(Root.Q<Label>("lessonStep").text, Does.StartWith("Шаг 2 из "));
+			Press("homeButton");
+		}
+
+		[UnityTest]
+		public IEnumerator TodayPlanUsesTheExistingExerciseViewsAndAdvancesToItsEnd()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var resumeUnit = curriculum.units.First(x => x.level == "A0");
+			var request = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 10,
+				seed = 0,
+				resumeUnitId = resumeUnit.id,
+				maxRepairs = 2
+			};
+			var profile = new Profile();
+			var expectedPlan = BuildExpectedPlan(request, curriculum, profile, DateTime.UtcNow);
+			Assert.That(expectedPlan.steps.Length, Is.GreaterThan(1));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Assert.That(Shown("reviewButton"), Is.False);
+			Press("welcomeChoose");
+			Press("levelA0");
+			Press("continueButton");
+			Assert.That(Shown("lessonIntro"), Is.True);
+			Press("beginButton");
+
+			for (int index = 0; index < expectedPlan.steps.Length; index++)
+			{
+				var step = expectedPlan.steps[index];
+				var exercise = curriculum.UnitFor(step.exerciseId).exercises.Single(x => x.id == step.exerciseId);
+				Assert.That(Root.Q<Label>("lessonTopic").text, Is.EqualTo(curriculum.UnitFor(step.exerciseId).title));
+				Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг {index + 1} из {expectedPlan.steps.Length}"));
+				Assert.That(Shown(exercise.HasPairs ? "pairs" : exercise.HasTokens ? "assembly" :
+					exercise.options.Length > 0 ? "choices" : "answerInput"), Is.True);
+
+				if (index == 0)
+				{
+					Press("hintButton");
+					Assert.That(Root.Q<Label>("assistedStatus").text, Is.Not.Empty);
+					Press("dismissButton");
+				}
+
+				Press("skipButton");
+				Assert.That(Root.Q<Label>("saveStatus").text, Is.Not.Empty);
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+				if (index + 1 < expectedPlan.steps.Length && Shown("lessonIntro"))
+					Press("beginButton");
+			}
+
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Root.Q<Label>("doneTitle").text, Is.EqualTo("План занятий завершён"));
+			Assert.That(Shown("rateRow"), Is.False);
+			Assert.That(Shown("coldRecallButton"), Is.False);
+			Assert.That(Root.Q<Label>("doneNote").text, Does.Contain("не подтверждают владение темой"));
+			Assert.That(Root.Q<Label>("donePractice"), Is.Not.Null);
+			StringAssert.Contains($"В плане: {expectedPlan.steps.Length} шагов", Root.Q<Label>("donePractice").text);
+			StringAssert.Contains(resumeUnit.title, Root.Q<Label>("donePractice").text);
+			Assert.That(Shown("doneCanDoTitle"), Is.False);
+			Assert.That(Root.Q<Label>("doneTip"), Is.Not.Null);
+			Assert.That(Root.Q<Label>("doneTip").text, Is.Not.Empty);
+			Assert.That(Shown("doneContinue"), Is.True);
+			Assert.That(Root.Q<Button>("doneContinue").text, Is.EqualTo("Ещё 5 минут"));
+			Assert.That(Root.Q<Button>("doneHome").text, Is.EqualTo("Завершить"));
+			string savePath = Path.Combine(_directory, "adult-english-v1.json");
+			var savedState = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(savePath));
+			Assert.That(savedState.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(savedState.checkpoint, Is.Not.Null);
+			Assert.That(savedState.checkpoint.cursor, Is.EqualTo(expectedPlan.steps.Length));
+			var continuationRequest = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = profile.attempts,
+				resumeUnitId = resumeUnit.id,
+				maxRepairs = 2
+			};
+			var continuationPlan = BuildExpectedPlan(continuationRequest, curriculum, profile, DateTime.UtcNow);
+			continuationRequest.maxRepairs = Math.Min(
+				continuationRequest.maxRepairs,
+				Math.Max(0, 5 - continuationPlan.steps.Length)
+			);
+			continuationPlan = BuildExpectedPlan(continuationRequest, curriculum, profile, DateTime.UtcNow);
+			Assert.That(continuationPlan.steps, Is.Not.Empty.And.Length.LessThanOrEqualTo(5));
+			Assert.That(continuationPlan.maxRepairs, Is.LessThanOrEqualTo(5 - continuationPlan.steps.Length));
+			Assert.That(continuationPlan.steps.Length, Is.LessThan(expectedPlan.steps.Length));
+			Press("doneContinue");
+			yield return WaitFor(() => Shown("lessonIntro"));
+			var clearedCheckpoint = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(savePath)).CheckpointOrNull;
+			Assert.That(clearedCheckpoint, Is.Null);
+			Assert.That(
+				Root.Q<Label>("lessonStep").text,
+				Is.EqualTo($"Шаг 1 из {continuationPlan.steps.Length}")
+			);
+			Press("homeButton");
+			Assert.That(Shown("homeScreen"), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator ReviewOnlyButtonRunsDuePlanWithoutChangingSavedCourseRoute()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var dueExercises = curriculum.units.Where(x => x.exercises.Length > 0)
+				.Take(2)
+				.Select(unit => new { Unit = unit, Exercise = unit.exercises[0] })
+				.ToArray();
+			var profile = new Profile();
+			foreach (var entry in dueExercises)
+			{
+				profile = LearningPolicy.Record(
+					profile,
+					entry.Unit.id,
+					entry.Exercise,
+					true,
+					false,
+					DateTime.UtcNow.AddDays(-3),
+					false);
+				profile.items.Single(x => x.id == entry.Exercise.id).dueTicks = DateTime.UtcNow.AddDays(-1).Ticks;
+			}
+			string resumeUnitId = profile.lastUnit;
+			var request = new SessionRequest
+			{
+				source = SessionPlanner.ReviewOnlySource,
+				budget = 10,
+				seed = profile.attempts,
+				resumeUnitId = dueExercises[0].Unit.id,
+				maxRepairs = 0
+			};
+			var expectedPlan = BuildExpectedPlan(request, curriculum, profile, DateTime.UtcNow);
+			Assert.That(expectedPlan.steps, Has.Length.EqualTo(2));
+			Assert.That(expectedPlan.resumeUnitId, Is.EqualTo(resumeUnitId));
+			Directory.CreateDirectory(_directory);
+			string profilePath = Path.Combine(_directory, "adult-english-v1.json");
+			File.WriteAllText(profilePath, JsonUtility.ToJson(profile));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Assert.That(Shown("reviewButton"), Is.True);
+			Press("reviewButton");
+			Assert.That(Shown("lessonIntro"), Is.True);
+			Press("beginButton");
+			for (int index = 0; index < expectedPlan.steps.Length; index++)
+			{
+				Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг {index + 1} из {expectedPlan.steps.Length}"));
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+			}
+
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Root.Q<Label>("doneTitle").text, Is.EqualTo("План занятий завершён"));
+			var saved = JsonUtility.FromJson<Profile>(File.ReadAllText(profilePath));
+			Assert.That(saved.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(saved.lastUnit, Is.EqualTo(resumeUnitId));
+			Press("doneHome");
+			yield return WaitFor(() => Shown("homeScreen"));
 		}
 
 		[UnityTest]
@@ -268,7 +761,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Label>("topicRule").text.Length, Is.GreaterThan(50));
 			Press("levelA1");
 			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(resumeUnit.title));
-			Press("startButton");
+			Press("continueButton");
 			Assert.That(Shown("lessonIntro"), Is.True);
 			Assert.That(Shown("exerciseBody"), Is.False);
 			Press("beginButton");
@@ -283,6 +776,15 @@ namespace LearnEnglish.PlayTests
 			Press("advanceButton");
 			Press("hintButton");
 			Assert.That(Shown("reference"), Is.True);
+			Assert.That(Root.Q<Label>("referenceTitle").text, Is.EqualTo("Подсказка · смысл"));
+			Assert.That(Root.Q<Button>("hintButton").text, Is.EqualTo("Первое слово"));
+			Press("hintButton");
+			Assert.That(Root.Q<Label>("referenceTitle").text, Is.EqualTo("Подсказка · первое слово"));
+			Press("hintButton");
+			Assert.That(Root.Q<Label>("referenceTitle").text, Is.EqualTo("Подсказка · банк слов"));
+			Press("hintButton");
+			Assert.That(Root.Q<Label>("referenceTitle").text, Is.EqualTo("Модель ответа"));
+			StringAssert.Contains("is", Root.Q<Label>("referenceText").text);
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Not.Empty);
 			Root.Q<TextField>("answerInput").value = "is";
 			Press("checkButton");
@@ -295,6 +797,17 @@ namespace LearnEnglish.PlayTests
 			Assert.That(saved.lastUnit, Is.EqualTo(resumeUnit.id));
 			Assert.That(saved.items.Single(x => x.id.EndsWith(".01")).failed, Is.True);
 			Assert.That(saved.items.Single(x => x.id.EndsWith(".02")).successes, Is.Zero);
+			var saveDocument = JsonUtility.FromJson<ProfileDocument>(
+				File.ReadAllText(Path.Combine(_directory, ProfileRepository.Slot + ".json"))
+			);
+			var checkpoint = saveDocument.checkpoint;
+			Assert.That(checkpoint, Is.Not.Null);
+			Assert.That(checkpoint.cursor, Is.LessThan(checkpoint.plan.steps.Length));
+			var expectedStep = checkpoint.plan.steps[checkpoint.cursor];
+			var expectedUnit = curriculum.units.Single(unit => unit.id == expectedStep.unitId);
+			var expectedExercise = expectedUnit.exercises.Single(card => card.id == expectedStep.exerciseId);
+			var previousUnit = curriculum.UnitFor(checkpoint.outcomes[checkpoint.cursor - 1].exerciseId);
+			bool expectIntro = previousUnit != expectedUnit && saved.items.All(item => item.id != expectedExercise.id);
 			yield return DestroyOwners();
 
 			SceneManager.LoadScene("Boot");
@@ -306,8 +819,157 @@ namespace LearnEnglish.PlayTests
 			);
 			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(resumeUnit.title));
 			Press("continueButton");
+			Assert.That(Shown("lessonIntro"), Is.EqualTo(expectIntro));
+			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг {checkpoint.cursor + 1} из {checkpoint.plan.steps.Length}"));
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(expectedExercise.prompt));
+			if (expectIntro)
+				Assert.That(Root.Q<Label>("introRule").text, Is.EqualTo(expectedUnit.rule));
+		}
+
+		[UnityTest]
+		public IEnumerator ManualSkipTopicReturnsToCatalogWithoutRecordingAnAttempt()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("levelA1");
+			Press("startButton");
 			Assert.That(Shown("lessonIntro"), Is.True);
-			Assert.That(Root.Q<Label>("introRule").text, Is.EqualTo(resumeUnit.rule));
+			Assert.That(Root.Q<Button>("homeButton").text, Is.EqualTo("Пропустить тему"));
+			Press("homeButton");
+			yield return WaitFor(() => Shown("homeScreen"));
+
+			string path = Path.Combine(_directory, ProfileRepository.Slot + ".json");
+			Assert.That(File.Exists(path), Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator ManualPracticeDoesNotOfferColdRecallBeforeCompletion()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("levelA1");
+			Press("startButton");
+			Assert.That(Shown("lessonIntro"), Is.True);
+			Press("beginButton");
+			Assert.That(Shown("exerciseBody"), Is.True);
+			Assert.That(Shown("lessonDone"), Is.False);
+			Assert.That(Shown("coldRecallNote"), Is.False);
+			Assert.That(Shown("coldRecallButton"), Is.False);
+			Press("homeButton");
+			yield return WaitFor(() => Shown("homeScreen"));
+			Assert.That(File.Exists(Path.Combine(_directory, ProfileRepository.Slot + ".json")), Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator EasyRatingOffersColdRecallWithoutChangingProgressUntilTypedAnswer()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var candidate = curriculum.units
+				.Where(unit => unit.level == "A1")
+				.SelectMany(unit => unit.exercises.GroupBy(exercise => exercise.lesson)
+					.OrderBy(group => group.Key)
+					.Take(1)
+					.Select(group => new { Unit = unit, Cards = group.OrderBy(exercise => Array.IndexOf(unit.exercises, exercise)).ToArray() }))
+				.First(entry => entry.Cards.Length > 0 &&
+					entry.Cards[^1].options.Length == 0 && !entry.Cards[^1].HasTokens && !entry.Cards[^1].HasPairs);
+			var target = candidate.Cards[^1];
+			var profile = new Profile { lastUnit = candidate.Unit.id };
+			foreach (var card in candidate.Unit.exercises.Where(exercise =>
+				exercise.lesson < target.lesson || exercise.lesson == target.lesson && exercise.id != target.id))
+				profile = LearningPolicy.Record(profile, candidate.Unit.id, card, true, false, DateTime.UtcNow.AddDays(-2));
+
+			Directory.CreateDirectory(_directory);
+			string path = Path.Combine(_directory, ProfileRepository.Slot + ".json");
+			File.WriteAllText(path, JsonUtility.ToJson(profile));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("startButton");
+			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(candidate.Unit.title));
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(target.prompt));
+			Root.Q<TextField>("answerInput").value = target.answers[0];
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+			Press("advanceButton");
+			Assert.That(Shown("lessonDone"), Is.True);
+
+			var beforeRating = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			Press("rateEasy");
+			Assert.That(Shown("coldRecallNote"), Is.True);
+			Assert.That(Shown("coldRecallButton"), Is.True);
+			var afterRating = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			Assert.That(afterRating.attempts, Is.EqualTo(beforeRating.attempts));
+			Assert.That(afterRating.items.Single(item => item.id == target.id).recalls,
+				Is.EqualTo(beforeRating.items.Single(item => item.id == target.id).recalls));
+
+			Press("coldRecallButton");
+			Assert.That(Shown("lessonDone"), Is.False);
+			Assert.That(Shown("choices"), Is.False);
+			Assert.That(Shown("assembly"), Is.False);
+			Assert.That(Shown("pairs"), Is.False);
+			Assert.That(Shown("answerInput"), Is.True);
+			var beforeAnswer = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			Assert.That(beforeAnswer.attempts, Is.EqualTo(beforeRating.attempts));
+
+			Root.Q<TextField>("answerInput").value = target.answers[0];
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+			var afterRecall = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			Assert.That(afterRecall.attempts, Is.EqualTo(beforeRating.attempts + 1));
+			Assert.That(afterRecall.items.Single(item => item.id == target.id).recalls,
+				Is.EqualTo(beforeRating.items.Single(item => item.id == target.id).recalls + 1));
+			Press("advanceButton");
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Shown("rateRow"), Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator UnsupportedSavedPlanOffersDiscardAndStartsFromSavedProgress()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var document = CreateUnavailableCheckpointDocument(curriculum);
+			Directory.CreateDirectory(_directory);
+			string path = Path.Combine(_directory, ProfileRepository.Slot + ".json");
+			File.WriteAllText(path, JsonUtility.ToJson(document));
+			string savedUnitId = document.lastUnit;
+			var savedUnit = curriculum.units.Single(x => x.id == savedUnitId);
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && Shown("checkpointRecovery"));
+
+			Assert.That(Root.Q<Label>("statSeen").text, Is.EqualTo(document.items.Count.ToString()));
+			Assert.That(Root.Q<Button>("continueButton").enabledSelf, Is.False);
+			Assert.That(Root.Q<Label>("checkpointRecoveryNote").text, Does.Contain("Ваш прогресс сохранён"));
+			Press("checkpointDiscard");
+			yield return WaitFor(() => Shown("lessonScreen") && !Shown("checkpointRecovery"));
+
+			var saved = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			Assert.That(saved.CheckpointOrNull, Is.Null);
+			Assert.That(saved.attempts, Is.EqualTo(document.attempts));
+			Assert.That(saved.lastUnit, Is.EqualTo(savedUnitId));
+			Assert.That(Root.Q<Label>("lessonTopic").text, Is.EqualTo(savedUnit.title));
+			Assert.That(Root.Q<Label>("lessonStep").text, Does.StartWith("Шаг 1 из"));
+		}
+
+		[UnityTest]
+		public IEnumerator ApplicationPauseStopsListeningPlayback()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+
+			var playback = new ListeningPlaybackProbe();
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			view.ConfigureListeningPlayback(playback);
+			view.SendMessage("OnApplicationPause", true);
+
+			Assert.That(playback.Stops, Is.EqualTo(1));
 		}
 
 		[UnityTest]
@@ -511,8 +1173,10 @@ namespace LearnEnglish.PlayTests
 			for (int i = 0; i < topicIndex; i++)
 				Press("nextUnit");
 			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(unit.title));
-			var speaker = new UnavailableWordSpeech();
-			UnityEngine.Object.FindAnyObjectByType<EverydayView>().ConfigureWordSpeech(speaker);
+			var speaker = new StartedWordSpeech();
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			view.ConfigureWordSpeech(speaker);
+			view.ConfigureListeningPlayback(new ListeningPlaybackProbe());
 			Press("startButton");
 			Assert.That(Root.Q<Label>("introRule").text, Does.Contain("Get off"));
 			Assert.That(Shown("modelPractice"), Is.True);
@@ -520,6 +1184,7 @@ namespace LearnEnglish.PlayTests
 			Press("speakModel");
 			Assert.That(speaker.Term, Is.EqualTo(unit.modelPhrase));
 			Press("beginButton");
+			yield return PlayListeningSource(unit.exercises[0], speaker);
 
 			Assert.That(Shown("choices"), Is.True);
 			var option = Enumerable.Range(0, 4).Select(i => Root.Q<Button>("option" + i)).Single(x => x.text == "go");
@@ -530,6 +1195,7 @@ namespace LearnEnglish.PlayTests
 
 			Assert.That(Shown("assembly"), Is.True);
 			var assembly = unit.exercises.First(x => x.HasTokens);
+			yield return PlayListeningSource(assembly, speaker);
 			Assert.That(assembly.HasDistractors, Is.True);
 			Button[] buttons = Enumerable.Range(0, assembly.tokens.Length + assembly.distractors.Length)
 				.Select(i => Root.Q<Button>("token" + i)).ToArray();
@@ -542,9 +1208,12 @@ namespace LearnEnglish.PlayTests
 
 			Press("advanceButton");
 
+			int exerciseIndex = 2;
 			foreach (string answer in new[]
 				{ "off", "next", "6", "I will get off at the next stop.", "8", "I'll take bus 7" })
 			{
+				Exercise currentExercise = unit.exercises[exerciseIndex++];
+				yield return PlayListeningSource(currentExercise, speaker);
 				bool choice = answer is "next" or "6";
 				Assert.That(Shown("choices"), Is.EqualTo(choice));
 				Assert.That(Shown("answerInput"), Is.EqualTo(!choice));
@@ -553,9 +1222,6 @@ namespace LearnEnglish.PlayTests
 				{
 					Assert.That(Shown("sourceTranscript"), Is.False);
 					Assert.That(Root.Q<Button>("speakSource").text, Is.EqualTo("Послушать онлайн"));
-					Press("speakSource");
-					yield return WaitFor(() => Root.Q<Label>("sourceStatus").text.Contains("подключения"));
-
 					Assert.That(speaker.Term, Is.EqualTo(unit.exercises[6].speechText));
 					Assert.That(Root.Q<Button>("speakSource").enabledSelf, Is.True);
 					Assert.That(Shown("sourceTranscript"), Is.False);
@@ -583,7 +1249,7 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator OfflineBuildWithoutWordSpeechReportsUnavailableWithoutBlockingRecall()
+		public IEnumerator OfflineListeningWithoutPlaybackRequiresTranscriptAndDoesNotAwardRecall()
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
@@ -617,21 +1283,31 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("sourceTranscript"), Is.False);
 			Assert.That(Root.Q<Label>("sourceStatus").text, Does.Contain("недоступна"));
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
+			int previousAttempts = profile.attempts;
 
 			Root.Q<TextField>("answerInput").value = "River Road";
+			Press("checkButton");
+			Assert.That(Shown("advanceButton"), Is.False);
+			Assert.That(Root.Q<Label>("saveStatus").text, Does.Contain("послушайте"));
+			Assert.That(JsonUtility.FromJson<Profile>(File.ReadAllText(path)).attempts, Is.EqualTo(previousAttempts));
+
+			Press("showSource");
+			Assert.That(Shown("sourceChannelStatus"), Is.True);
+			Assert.That(Root.Q<Label>("sourceChannelStatus").text, Does.Contain("Канал чтения"));
 			Press("checkButton");
 			yield return WaitFor(() => Shown("advanceButton"));
 
 			var saved = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
 			var progress = saved.items.Single(item => item.id == exerciseId);
-			Assert.That(progress.successes, Is.EqualTo(1));
-			Assert.That(progress.recalls, Is.EqualTo(1));
+			Assert.That(saved.attempts, Is.EqualTo(previousAttempts + 1));
+			Assert.That(progress.successes, Is.Zero);
+			Assert.That(progress.recalls, Is.Zero);
 			Press("advanceButton");
 			Assert.That(Shown("lessonDone"), Is.True);
 		}
 
 		[UnityTest]
-		public IEnumerator BusDriverTranscriptCountsAsHintOnlyBeforeSubmission()
+		public IEnumerator BusDriverTranscriptIsAssistedAndListeningRecallRequiresStartedPlayback()
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
@@ -673,7 +1349,8 @@ namespace LearnEnglish.PlayTests
 			Press("checkButton");
 			yield return WaitFor(() => Shown("advanceButton"));
 
-			var assisted = JsonUtility.FromJson<Profile>(File.ReadAllText(path)).items.Single(x => x.id == exerciseId);
+			var assistedProfile = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			var assisted = assistedProfile.items.Single(x => x.id == exerciseId);
 			Assert.That(assisted.failed, Is.False);
 			Assert.That(assisted.successes, Is.Zero);
 			Assert.That(assisted.recalls, Is.Zero);
@@ -681,12 +1358,25 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("lessonDone"), Is.True);
 			Assert.That(Shown("doneCanDoTitle"), Is.False);
 			Press("doneHome");
-			Press("continueButton");
+
+			assistedProfile.items.Single(x => x.id == exerciseId).repairTicks = 0;
+			assistedProfile.items.Single(x => x.id == exerciseId).dueTicks = DateTime.UtcNow.AddMinutes(-1).Ticks;
+			File.WriteAllText(path, JsonUtility.ToJson(assistedProfile));
+			yield return DestroyOwners();
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Assert.That(Shown("reviewButton"), Is.True);
+			Press("reviewButton");
 			Press("beginButton");
 			Assert.That(Root.Q<Label>("context").text, Is.EqualTo(exercise.context));
 			Assert.That(Shown("sourceTranscript"), Is.False);
 			Assert.That(Shown("sourceChannelStatus"), Is.False);
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
+			var startedSpeaker = new StartedWordSpeech();
+			UnityEngine.Object.FindAnyObjectByType<EverydayView>().ConfigureWordSpeech(startedSpeaker);
+			Press("speakSource");
+			yield return WaitFor(() => startedSpeaker.Term == exercise.speechText &&
+				Root.Q<Label>("sourceStatus").text == string.Empty);
 			Root.Q<TextField>("answerInput").value = "River Road";
 			Press("checkButton");
 			yield return WaitFor(() => Shown("advanceButton"));
@@ -697,6 +1387,110 @@ namespace LearnEnglish.PlayTests
 				.Single(x => x.id == exerciseId);
 			Assert.That(independent.successes, Is.EqualTo(1));
 			Assert.That(independent.recalls, Is.EqualTo(1));
+		}
+
+		[UnityTest]
+		public IEnumerator PlanResultShowsCanDoConfirmedByIndependentTypedRecall()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var candidate = curriculum.units
+				.Where(unit => unit.canDo != null)
+				.SelectMany(unit => unit.exercises
+					.Where(card => card.lesson > 0 && card.options.Length == 0 && !card.HasTokens && !card.HasPairs &&
+						unit.exercises.Any(sibling => sibling.id != card.id && sibling.lesson == card.lesson))
+					.Select(card => new { Unit = unit, Card = card }))
+				.FirstOrDefault();
+			Assert.That(candidate, Is.Not.Null);
+			int targetIndex = Array.IndexOf(candidate.Unit.exercises, candidate.Card);
+			var now = DateTime.UtcNow;
+			var profile = new Profile();
+			foreach (var card in candidate.Unit.exercises.Where(card => card.id != candidate.Card.id &&
+				(Array.IndexOf(candidate.Unit.exercises, card) < targetIndex || card.lesson == candidate.Card.lesson)))
+			{
+				profile = LearningPolicy.Record(profile, candidate.Unit.id, card, true, false, now);
+				profile.items.Single(item => item.id == card.id).dueTicks = now.AddDays(1).Ticks;
+			}
+			var request = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 10,
+				seed = profile.attempts,
+				resumeUnitId = candidate.Unit.id,
+				maxRepairs = 2
+			};
+			var expectedPlan = BuildExpectedPlan(request, curriculum, profile, now);
+			Assert.That(expectedPlan.steps[0].exerciseId, Is.EqualTo(candidate.Card.id));
+			Directory.CreateDirectory(_directory);
+			string path = Path.Combine(_directory, "adult-english-v1.json");
+			File.WriteAllText(path, JsonUtility.ToJson(profile));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("continueButton");
+			Assert.That(Shown("lessonIntro"), Is.True);
+			Press("beginButton");
+			Assert.That(Shown("answerInput"), Is.True);
+			Root.Q<TextField>("answerInput").value = candidate.Card.answers[0];
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+			Press("advanceButton");
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Shown("doneCanDo"), Is.True);
+			StringAssert.Contains(candidate.Unit.canDo[candidate.Card.lesson - 1], Root.Q<Label>("doneCanDo").text);
+			Press("doneContinue");
+			yield return WaitFor(() => Shown("lessonIntro") || Shown("exerciseBody"));
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+
+			for (int index = 1; index < expectedPlan.steps.Length; index++)
+			{
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+				if (index + 1 < expectedPlan.steps.Length && Shown("lessonIntro"))
+					Press("beginButton");
+			}
+
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Shown("doneCanDo"), Is.True);
+			StringAssert.Contains(candidate.Unit.canDo[candidate.Card.lesson - 1], Root.Q<Label>("doneCanDo").text);
+			Press("doneHome");
+			yield return WaitFor(() => Shown("homeScreen"));
+			var continuationProfile = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
+			var continuationRequest = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 10,
+				seed = continuationProfile.attempts,
+				resumeUnitId = candidate.Unit.id,
+				maxRepairs = 2
+			};
+			var continuationPlan = BuildExpectedPlan(
+				continuationRequest,
+				curriculum,
+				continuationProfile,
+				DateTime.UtcNow
+			);
+			Assert.That(continuationPlan.steps, Is.Not.Empty);
+			Press("continueButton");
+			Assert.That(Shown("lessonIntro"), Is.True);
+			Assert.That(
+				Root.Q<Label>("lessonStep").text,
+				Is.EqualTo($"Шаг 1 из {continuationPlan.steps.Length}")
+			);
+			Press("beginButton");
+			for (int index = 0; index < continuationPlan.steps.Length; index++)
+			{
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+				if (index + 1 < continuationPlan.steps.Length && Shown("lessonIntro"))
+					Press("beginButton");
+			}
+
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Shown("doneCanDoTitle"), Is.False);
 		}
 
 		[UnityTest]
@@ -882,6 +1676,82 @@ namespace LearnEnglish.PlayTests
 			Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-meaning").text;
 
 		[UnityTest]
+		public IEnumerator RestartAfterPlanCommitResumesNextStepWithoutCountingAgain()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var candidate = curriculum.units
+				.SelectMany(unit => unit.exercises
+					.Where(card => card.lesson > 0 && card.options.Length == 0 && !card.HasTokens && !card.HasPairs &&
+						unit.exercises.Any(sibling => sibling.id != card.id && sibling.lesson == card.lesson &&
+							Array.IndexOf(unit.exercises, sibling) > Array.IndexOf(unit.exercises, card)))
+					.Select(card => new { Unit = unit, Card = card, Index = Array.IndexOf(unit.exercises, card) }))
+				.FirstOrDefault();
+			Assert.That(candidate, Is.Not.Null);
+
+			var now = DateTime.UtcNow;
+			var profile = new Profile { lastUnit = candidate.Unit.id };
+			foreach (var card in candidate.Unit.exercises.Take(candidate.Index))
+			{
+				profile = LearningPolicy.Record(profile, candidate.Unit.id, card, true, false, now.AddDays(-2));
+				profile.items.Single(item => item.id == card.id).dueTicks = now.AddDays(1).Ticks;
+			}
+			var request = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 10,
+				seed = profile.attempts,
+				resumeUnitId = candidate.Unit.id,
+				maxRepairs = 2
+			};
+			var expectedPlan = BuildExpectedPlan(request, curriculum, profile, now);
+			Assert.That(expectedPlan.steps[0].exerciseId, Is.EqualTo(candidate.Card.id));
+			Assert.That(expectedPlan.steps.Length, Is.GreaterThan(1));
+			Directory.CreateDirectory(_directory);
+			File.WriteAllText(
+				Path.Combine(_directory, ProfileRepository.Slot + ".json"),
+				JsonUtility.ToJson(new ProfileDocument
+				{
+					version = profile.version,
+					attempts = profile.attempts,
+					lastUnit = profile.lastUnit,
+					items = profile.items,
+					recentReviews = profile.recentReviews
+				})
+			);
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Press("continueButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			Root.Q<TextField>("answerInput").value = candidate.Card.answers[0];
+			Press("checkButton");
+			yield return WaitFor(() => Shown("advanceButton"));
+
+			int committedAttempts = profile.attempts + 1;
+			string savePath = Path.Combine(_directory, ProfileRepository.Slot + ".json");
+			var savedDocument = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(savePath));
+			Assert.That(savedDocument.attempts, Is.EqualTo(committedAttempts));
+			Assert.That(savedDocument.checkpoint, Is.Not.Null);
+			Assert.That(savedDocument.checkpoint.plan.contentVersion, Is.EqualTo(expectedPlan.contentVersion));
+			Assert.That(savedDocument.checkpoint.contentVersion, Is.EqualTo(expectedPlan.contentVersion));
+			yield return DestroyOwners();
+			savedDocument = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(savePath));
+			Assert.That(savedDocument.checkpoint.plan.contentVersion, Is.EqualTo(expectedPlan.contentVersion));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("continueButton");
+			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг 2 из {expectedPlan.steps.Length}"));
+			var nextStep = expectedPlan.steps[1];
+			var nextExercise = curriculum.units.Single(unit => unit.id == nextStep.unitId).exercises
+				.Single(card => card.id == nextStep.exerciseId);
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(nextExercise.prompt));
+			Assert.That(JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(savePath)).attempts, Is.EqualTo(committedAttempts));
+		}
+
+		[UnityTest]
 		public IEnumerator PhrasebookListsOnlyTermsRecalledWithoutHelpAndDropsOneAfterAMistake()
 		{
 			var curriculum =
@@ -949,6 +1819,20 @@ namespace LearnEnglish.PlayTests
 				Term = term;
 				await Awaitable.MainThreadAsync();
 				return AudioPlaybackResult.NetworkError;
+			}
+
+			public void Stop() { }
+		}
+
+		private sealed class StartedWordSpeech : IWordSpeech
+		{
+			public string Term { get; private set; }
+
+			public async Awaitable<AudioPlaybackResult> SpeakAsync(string term)
+			{
+				Term = term;
+				await Awaitable.MainThreadAsync();
+				return AudioPlaybackResult.Started;
 			}
 
 			public void Stop() { }

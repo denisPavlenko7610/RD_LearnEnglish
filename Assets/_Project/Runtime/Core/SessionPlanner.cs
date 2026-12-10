@@ -8,7 +8,15 @@ namespace LearnEnglish.Core
 	public static class SessionPlanner
 	{
 		public const string ContentVersion = "legacy-curriculum-v1";
+		public const string TodaySource = "today";
+		public const string ReviewOnlySource = "review-only";
+		public const string ManualPracticeSource = "manual-practice";
+		public const string VocabularySource = "vocabulary";
+		public const string SkillContentVersion = "legacy-curriculum-v1+skill-catalog-v2";
 		private const int StepsPerMinute = 1;
+		private const int MaxTodayReviews = 3;
+		private const int MaxTodayNewGoals = 3;
+		private const int MaxReviewOnlySteps = 8;
 		private const ulong FnvOffset = 14695981039346656037UL;
 		private const ulong FnvPrime = 1099511628211UL;
 
@@ -28,8 +36,24 @@ namespace LearnEnglish.Core
 				throw new ArgumentOutOfRangeException(nameof(request.maxRepairs));
 			if (utcNow.Kind != DateTimeKind.Utc)
 				throw new ArgumentException("Planning time must be UTC.", nameof(utcNow));
+			string source = request.source ?? "";
+			if (source != TodaySource && source != ReviewOnlySource &&
+				source != ManualPracticeSource && source != VocabularySource)
+				throw new ArgumentException("Unknown session source.", nameof(request.source));
 
-			var available = AvailableExercises(curriculum);
+			var excludedExerciseIds = new HashSet<string>(StringComparer.Ordinal);
+			if (request.excludedExerciseIds != null)
+			{
+				foreach (string exerciseId in request.excludedExerciseIds)
+				{
+					if (string.IsNullOrWhiteSpace(exerciseId) || !excludedExerciseIds.Add(exerciseId))
+						throw new ArgumentException("Excluded exercise IDs must be non-empty and unique.", nameof(request.excludedExerciseIds));
+				}
+			}
+
+			var available = AvailableExercises(curriculum)
+				.Where(candidate => !excludedExerciseIds.Contains(candidate.ExerciseId))
+				.ToList();
 			var progressById = ProgressById(profile);
 			var reviews = new List<Candidate>();
 			var unseen = new List<Candidate>();
@@ -50,28 +74,90 @@ namespace LearnEnglish.Core
 			var random = new DeterministicRandom(request.seed);
 			Shuffle(reviews, ref random);
 			Shuffle(unseen, ref random);
+			if (source == TodaySource && !string.IsNullOrEmpty(request.resumeUnitId))
+			{
+				var routeUnit = curriculum?.units?.FirstOrDefault(unit => unit != null && unit.id == request.resumeUnitId);
+				var availableRouteIds = new HashSet<string>(available
+					.Where(candidate => candidate.UnitId == request.resumeUnitId)
+					.Select(candidate => candidate.ExerciseId), StringComparer.Ordinal);
+				var routeExercises = routeUnit?.exercises?
+					.Where(exercise => exercise != null && availableRouteIds.Contains(exercise.id) &&
+						!progressById.ContainsKey(exercise.id))
+					.Select(exercise => new Candidate(routeUnit.id, exercise.id))
+					.ToList() ?? new List<Candidate>();
+				if (routeExercises.Count > 0)
+				{
+					var routeExerciseIds = new HashSet<string>(routeExercises.Select(candidate => candidate.ExerciseId), StringComparer.Ordinal);
+					unseen.RemoveAll(candidate => routeExerciseIds.Contains(candidate.ExerciseId));
+					unseen.InsertRange(0, routeExercises);
+				}
+			}
 
-			var steps = new List<SessionStep>(Math.Min(stepLimit, reviews.Count + unseen.Count));
+			reviews = reviews
+				.OrderByDescending(candidate => progressById[candidate.ExerciseId].failed)
+				.ThenBy(candidate => progressById[candidate.ExerciseId].dueTicks)
+				.ThenBy(candidate => progressById[candidate.ExerciseId].lastAttempt)
+				.ToList();
+
+			List<Candidate> selectedReviews;
+			List<Candidate> selectedNew;
+			if (source == ReviewOnlySource)
+			{
+				selectedReviews = OnePerGoal(reviews, Math.Min(stepLimit, MaxReviewOnlySteps));
+				selectedNew = new List<Candidate>();
+			}
+			else if (source == ManualPracticeSource)
+			{
+				selectedReviews = new List<Candidate>();
+				selectedNew = ManualPracticeCandidates(request.unitId, curriculum, progressById);
+			}
+			else if (source == VocabularySource)
+			{
+				selectedReviews = new List<Candidate>();
+				selectedNew = new List<Candidate> { VocabularyCandidate(request.exerciseId, curriculum) };
+			}
+			else
+			{
+				var availableNew = LimitToGoals(unseen, MaxTodayNewGoals);
+				if (reviews.Count == 0)
+				{
+					selectedReviews = new List<Candidate>();
+					selectedNew = availableNew.Take(stepLimit).ToList();
+				}
+				else if (availableNew.Count == 0)
+				{
+					int reviewLimit = Math.Min(stepLimit / 2, MaxTodayReviews);
+					selectedReviews = reviews.Take(reviewLimit).ToList();
+					selectedNew = new List<Candidate>();
+				}
+				else
+				{
+					int reviewTarget = stepLimit * 2 / 5;
+					int reviewCount = Math.Min(reviewTarget, Math.Min(reviews.Count, availableNew.Count));
+					int newCount = Math.Min(
+						Math.Min(availableNew.Count, stepLimit - reviewCount),
+						reviewCount + reviewCount / 2);
+					selectedReviews = reviews.Take(reviewCount).ToList();
+					selectedNew = availableNew.Take(newCount).ToList();
+				}
+			}
+
+			var steps = new List<SessionStep>(selectedReviews.Count + selectedNew.Count);
 			int reviewIndex = 0;
 			int unseenIndex = 0;
-			bool chooseReview = reviews.Count > 0;
-			while (steps.Count < stepLimit && (reviewIndex < reviews.Count || unseenIndex < unseen.Count))
+			while (reviewIndex < selectedReviews.Count || unseenIndex < selectedNew.Count)
 			{
-				Candidate next;
-				if (chooseReview && reviewIndex < reviews.Count || unseenIndex >= unseen.Count)
-					next = reviews[reviewIndex++];
-				else
-					next = unseen[unseenIndex++];
-
-				steps.Add(new SessionStep { unitId = next.UnitId, exerciseId = next.ExerciseId });
-				chooseReview = !chooseReview;
+				if (reviewIndex < selectedReviews.Count)
+					steps.Add(ToStep(selectedReviews[reviewIndex++]));
+				if (unseenIndex < selectedNew.Count)
+					steps.Add(ToStep(selectedNew[unseenIndex++]));
 			}
 
 			var availableUnitIds = new HashSet<string>(available.Select(x => x.UnitId), StringComparer.Ordinal);
-			string resumeUnitId = availableUnitIds.Contains(request.resumeUnitId ?? "")
-				? request.resumeUnitId
+			string requestedResumeUnitId = source == TodaySource ? request.resumeUnitId : null;
+			string resumeUnitId = availableUnitIds.Contains(requestedResumeUnitId ?? "")
+				? requestedResumeUnitId
 				: availableUnitIds.Contains(profile?.lastUnit ?? "") ? profile.lastUnit : "";
-			string source = request.source ?? "";
 			return new SessionPlan
 			{
 				id = PlanId(source, request, utcNow, resumeUnitId, steps),
@@ -84,6 +170,85 @@ namespace LearnEnglish.Core
 				plannedUtc = utcNow.ToString("O", CultureInfo.InvariantCulture),
 				contentVersion = ContentVersion
 			};
+		}
+
+		private static SessionStep ToStep(Candidate candidate) => new()
+		{
+			unitId = candidate.UnitId,
+			exerciseId = candidate.ExerciseId
+		};
+
+		private static List<Candidate> ManualPracticeCandidates(
+			string unitId,
+			Curriculum curriculum,
+			Dictionary<string, ExerciseProgress> progressById
+		)
+		{
+			if (string.IsNullOrWhiteSpace(unitId))
+				throw new ArgumentException("Manual practice requires a unit ID.", nameof(unitId));
+
+			var unit = curriculum?.units?.SingleOrDefault(x => x != null && x.id == unitId);
+			if (unit == null)
+				throw new ArgumentException("Manual practice unit is not in the curriculum.", nameof(unitId));
+			if (unit.exercises == null || unit.exercises.Length == 0)
+				return new List<Candidate>();
+
+			var exercises = unit.exercises.Where(x => x != null && !string.IsNullOrEmpty(x.id)).ToArray();
+			var lessons = exercises.GroupBy(x => x.lesson).OrderBy(x => x.Key).ToArray();
+			var selectedLesson = lessons.FirstOrDefault(lesson => lesson.Any(exercise => !progressById.ContainsKey(exercise.id)));
+			if (selectedLesson == null)
+				selectedLesson = lessons.FirstOrDefault();
+			if (selectedLesson == null)
+				return new List<Candidate>();
+
+			var unattempted = selectedLesson.Where(exercise => !progressById.ContainsKey(exercise.id)).ToArray();
+			var selectedExercises = unattempted.Length == 0 ? selectedLesson.ToArray() : unattempted;
+			return selectedExercises.Select(exercise => new Candidate(unit.id, exercise.id)).ToList();
+		}
+
+		private static Candidate VocabularyCandidate(string exerciseId, Curriculum curriculum)
+		{
+			if (string.IsNullOrWhiteSpace(exerciseId))
+				throw new ArgumentException("Vocabulary practice requires an exercise ID.", nameof(exerciseId));
+
+			var unit = curriculum?.units?.FirstOrDefault(x =>
+				x != null && x.exercises != null && x.exercises.Any(exercise => exercise?.id == exerciseId));
+			var exercise = unit?.exercises?.SingleOrDefault(x => x?.id == exerciseId);
+			if (exercise == null || string.IsNullOrWhiteSpace(exercise.vocabularyTerm))
+				throw new ArgumentException("Vocabulary exercise is not an authored vocabulary target.", nameof(exerciseId));
+
+			return new Candidate(unit.id, exercise.id);
+		}
+
+		private static List<Candidate> LimitToGoals(IEnumerable<Candidate> candidates, int maxGoals)
+		{
+			var result = new List<Candidate>();
+			var selectedGoals = new HashSet<string>(StringComparer.Ordinal);
+			foreach (var candidate in candidates)
+			{
+				if (selectedGoals.Contains(candidate.UnitId) || selectedGoals.Count < maxGoals)
+				{
+					selectedGoals.Add(candidate.UnitId);
+					result.Add(candidate);
+				}
+			}
+			return result;
+		}
+
+		private static List<Candidate> OnePerGoal(IEnumerable<Candidate> candidates, int maxGoals)
+		{
+			var result = new List<Candidate>();
+			var selectedGoals = new HashSet<string>(StringComparer.Ordinal);
+			foreach (var candidate in candidates)
+			{
+				if (!selectedGoals.Add(candidate.UnitId))
+					continue;
+
+				result.Add(candidate);
+				if (result.Count == maxGoals)
+					break;
+			}
+			return result;
 		}
 
 		private static List<Candidate> AvailableExercises(Curriculum curriculum)

@@ -22,15 +22,14 @@ namespace LearnEnglish.Core
 				recentReviews == null ||
 				recentReviews.Count > Math.Min(attempts, LearningPolicy.ReviewWindow - 1) ||
 				lastUnit == null ||
-				(lastUnit.Length > 0 && !curriculum.units.Any(x => x.id == lastUnit)))
+				(lastUnit.Length > 0 && string.IsNullOrWhiteSpace(lastUnit)))
 				throw new ArgumentException("Unsupported or invalid profile.");
 
-			var known = new HashSet<string>(curriculum.Exercises.Select(x => x.id));
 			var ids = new HashSet<string>();
 			foreach (var item in items)
 			{
 				if (item == null ||
-					!known.Contains(item.id ?? "") ||
+					string.IsNullOrWhiteSpace(item.id) ||
 					!ids.Add(item.id) ||
 					item.successes < 0 ||
 					item.successes > attempts ||

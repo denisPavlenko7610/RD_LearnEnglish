@@ -289,6 +289,7 @@ namespace LearnEnglish.Core
 		public bool HasPairs => pairs is { Length: > 0 };
 		public string dialogue;
 		public string speechText;
+		public bool HasListeningPrompt => !string.IsNullOrWhiteSpace(speechText);
 		public string recordingVoice;
 		public bool HasRecording => !string.IsNullOrEmpty(recordingVoice);
 		public ReviewContext reviewContext;
@@ -310,6 +311,7 @@ namespace LearnEnglish.Core
 	{
 		public string left;
 		public string right;
+		public string skillId;
 	}
 
 	[Serializable]

@@ -27,7 +27,19 @@
                         <ui:Label name="eyebrow" class="eyebrow"/>
                         <ui:Label name="headline" class="headline"/>
                         <ui:Label name="subtitle" class="subtitle"/>
-                        <ui:Button name="continueButton" class="accent"/>
+                        <ui:VisualElement class="today-focus">
+                            <ui:Label name="todayGoal" class="today-goal"/>
+                            <ui:Label name="todayComposition" class="today-composition"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="row">
+                            <ui:Button name="continueButton" class="accent grow"/>
+                            <ui:Button name="reviewButton" class="ghost hidden"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="checkpointRecovery" class="progress-card hidden">
+                        <ui:Label name="checkpointRecoveryTitle" class="card-title"/>
+                        <ui:Label name="checkpointRecoveryNote" class="small"/>
+                        <ui:Button name="checkpointDiscard" class="primary"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="timeCard" class="progress-card time-card">
                         <ui:Label name="timeTitle" class="card-title"/>
@@ -544,7 +556,9 @@
                     <ui:Label name="doneCanDoTitle" class="eyebrow hidden"/>
                     <ui:Label name="doneCanDo" class="rule hidden"/>
                     <ui:Label name="doneCanDoNote" class="small hidden"/>
+                    <ui:Label name="donePractice" class="rule hidden"/>
                     <ui:Label name="doneNote" class="rule"/>
+                    <ui:Label name="doneTip" class="small hidden"/>
                     <ui:Label name="rateTitle" class="small"/>
                     <ui:VisualElement name="rateRow" class="row rate-row">
                         <ui:Button name="rateEasy" class="ghost"/>
@@ -552,6 +566,8 @@
                         <ui:Button name="rateHard" class="ghost"/>
                     </ui:VisualElement>
                     <ui:Label name="rateThanks" class="small hidden"/>
+                    <ui:Label name="coldRecallNote" class="small hidden"/>
+                    <ui:Button name="coldRecallButton" class="primary hidden"/>
                     <ui:VisualElement class="row">
                         <ui:Button name="doneContinue" class="primary grow"/>
                         <ui:Button name="doneHome" class="ghost"/>
@@ -612,6 +628,7 @@
                     </ui:VisualElement>
                     <ui:VisualElement class="row help-row">
                         <ui:Button name="hintButton" class="ghost"/>
+                        <ui:Button name="skipButton" class="ghost"/>
                         <ui:Button name="ruleButton" class="ghost"/>
                         <ui:Label name="assistedStatus" class="small"/>
                     </ui:VisualElement>
@@ -623,6 +640,8 @@
                     <ui:VisualElement name="feedback" class="feedback hidden">
                         <ui:Label name="feedbackTitle" class="feedback-title"/>
                         <ui:Label name="expectedAnswer" class="feedback-body"/>
+                        <ui:Button name="selfReportButton" class="ghost hidden"/>
+                        <ui:Label name="selfReportStatus" class="small hidden"/>
                         <ui:VisualElement class="row">
                             <ui:Button name="speakAnswer" class="ghost hidden"/>
                             <ui:Label name="speechAnswerStatus" class="small"/>

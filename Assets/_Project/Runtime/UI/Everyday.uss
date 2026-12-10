@@ -357,6 +357,28 @@ Button:disabled {
     max-width: 52%;
 }
 
+.today-focus {
+    max-width: 63%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    background-color: rgba(18, 12, 35, 0.72);
+}
+
+.today-goal {
+    font-size: 15px;
+    -unity-font-style: bold;
+    color: #ffffff;
+    white-space: normal;
+    margin-bottom: 6px;
+}
+
+.today-composition {
+    font-size: 13px;
+    color: #dcd3f0;
+    white-space: normal;
+}
+
 .intro .eyebrow {
     color: #e6f58a;
     background-color: rgba(255, 255, 255, 0.1);

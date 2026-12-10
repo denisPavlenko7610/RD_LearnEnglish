@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using LearnEnglish.Core;
@@ -17,6 +18,43 @@ namespace LearnEnglish.Tests
 		private Unit First => _curriculum.units.Single(x => x.id == "a1.introductions");
 		private Unit Second => _curriculum.units[Array.IndexOf(_curriculum.units, First) + 1];
 		private Exercise Card => First.exercises[0];
+
+		private SessionCheckpoint CreateValidCheckpoint(Profile profile)
+		{
+			var plan = SessionPlanner.Build(
+				new SessionRequest
+				{
+					source = SessionPlanner.TodaySource,
+					budget = 5,
+					seed = profile.attempts,
+					resumeUnitId = First.id,
+					maxRepairs = 0
+				},
+				_curriculum,
+				profile,
+				_now
+			);
+			var step = plan.steps[0];
+			const string attemptId = "checkpoint-attempt";
+			return new SessionCheckpoint
+			{
+				plan = plan,
+				cursor = 1,
+				outcomes = new[]
+				{
+					new SessionStepOutcome
+					{
+						stepIndex = 0,
+						exerciseId = step.exerciseId,
+						attemptId = attemptId,
+						isMainPractice = true
+					}
+				},
+				activeSeconds = 12.5d,
+				contentVersion = plan.contentVersion,
+				attemptId = attemptId
+			};
+		}
 
 		[SetUp]
 		public void SetUp()
@@ -143,8 +181,10 @@ namespace LearnEnglish.Tests
 			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
 
 			session.Start(mainUnit, _now);
+			Assert.That(session.Source, Is.EqualTo(SessionPlanner.TodaySource));
 			session.StartVocabulary(target.Exercise.id, _now);
 
+			Assert.That(session.Source, Is.EqualTo(SessionPlanner.VocabularySource));
 			Assert.That(session.Unit, Is.SameAs(mainUnit));
 			Assert.That(session.Profile.lastUnit, Is.EqualTo(mainUnit.id));
 			Assert.Throws<InvalidOperationException>(() => session.Next(_now));
@@ -732,7 +772,7 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void UnknownIdsUnsupportedVersionsAndInvalidEvidenceAreRejected()
+		public void UnsupportedVersionsAndInvalidEvidenceAreRejected()
 		{
 			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
 			profile.version++;
@@ -744,28 +784,296 @@ namespace LearnEnglish.Tests
 			profile.items[0].repairTicks = DateTime.MaxValue.Ticks + 1;
 			Assert.Throws<ArgumentException>(() => profile.Validate(_curriculum));
 			profile.items[0].repairTicks = 0;
-			profile.items[0].id = "unknown";
+			profile.items[0].id = " ";
 			Assert.Throws<ArgumentException>(() => profile.Validate(_curriculum));
+		}
+
+		[UnityTest]
+		public IEnumerator SessionStateMachineRejectsInvalidTransitionsAndHandlesEmptyContent()
+		{
+			var repository = new MemoryRepository { HoldWrites = true };
+			var session = new LessonSession(_curriculum, repository, new Profile());
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Ready));
+			Assert.That(session.Submit("hello", _now), Is.False);
+			Assert.That(session.Skip(), Is.False);
+			Assert.Throws<InvalidOperationException>(() => session.Next(_now));
+			Assert.Throws<InvalidOperationException>(() => session.CompleteLesson());
+			Assert.That(session.TryExit(), Is.True);
+
+			session.Start(First, _now);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Presenting));
+			Assert.That(session.Submit(" ", _now), Is.False);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Presenting));
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Answered));
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.False);
+			Assert.That(session.Profile.attempts, Is.Zero);
+
+			var save = session.PersistAsync().GetAwaiter();
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Persisting));
+			Assert.That(session.TryExit(), Is.False);
+			repository.CompletePendingWrite();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Answered));
+			Assert.That(session.Profile.attempts, Is.EqualTo(1));
+			Assert.That(session.TryExit(), Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Ready));
+			Assert.That(session.Current, Is.Null);
+
+			First.exercises = Array.Empty<Exercise>();
+			session.Start(First, _now);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Empty));
+			Assert.That(session.Current, Is.Null);
+			Assert.That(session.Submit("answer", _now), Is.False);
+			Assert.That(session.TryExit(), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator PlannedSessionPreservesStepOrderAndExistingExerciseModes()
+		{
+			var exercises = new[]
+			{
+				_curriculum.Exercises.First(x => x.options.Length == 0 && !x.HasTokens && !x.HasPairs),
+				_curriculum.Exercises.First(x => x.options.Length > 0 && !x.HasTokens && !x.HasPairs),
+				_curriculum.Exercises.First(x => x.HasTokens && x.options.Length == 0 && !x.HasPairs),
+				_curriculum.Exercises.First(x => x.HasPairs && x.options.Length == 0 && !x.HasTokens)
+			};
+			var plan = new SessionPlan
+			{
+				source = SessionPlanner.TodaySource,
+				resumeUnitId = First.id,
+				id = "test.plan",
+				budget = 5,
+				maxRepairs = 0,
+				contentVersion = SessionPlanner.ContentVersion,
+				steps = exercises.Select(exercise =>
+				{
+					var unit = _curriculum.UnitFor(exercise.id);
+					return new SessionStep { unitId = unit.id, exerciseId = exercise.id };
+				}).ToArray()
+			};
+			var repository = new MemoryRepository();
+			var session = new LessonSession(_curriculum, repository, new Profile());
+
+			session.StartPlan(plan, _now);
+
+			for (int index = 0; index < exercises.Length; index++)
+			{
+				Assert.That(session.Current, Is.SameAs(exercises[index]));
+				Assert.That(session.PlanStepNumber, Is.EqualTo(index + 1));
+				Assert.That(session.PlanStepCount, Is.EqualTo(exercises.Length));
+				Assert.That(session.UsesChoices, Is.EqualTo(index == 1));
+				Assert.That(session.UsesAssembly, Is.EqualTo(index == 2));
+				Assert.That(session.UsesPairs, Is.EqualTo(index == 3));
+				Assert.That(session.Skip(), Is.True);
+				var save = session.PersistAsync().GetAwaiter();
+				while (!save.IsCompleted)
+					yield return null;
+
+				save.GetResult();
+				Assert.That(session.Profile.attempts, Is.Zero);
+				Assert.That(repository.Checkpoint.cursor, Is.EqualTo(index + 1));
+				session.Next(_now);
+			}
+
+			Assert.That(session.PlanCompleted, Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Completed));
+			Assert.That(session.Current, Is.Null);
+		}
+
+		[UnityTest]
+		public IEnumerator PlannedSessionCompletesAfterSavedIncorrectAnswerWithoutClaimingCanDo()
+		{
+			var curriculum = TestCurriculum.Create();
+			var request = new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = 42,
+				resumeUnitId = "test.greetings",
+				maxRepairs = 0
+			};
+			var plan = SessionPlanner.Build(request, curriculum, new Profile(), _now);
+			var session = new LessonSession(curriculum, new MemoryRepository(), new Profile());
+			session.StartPlan(plan, _now);
+
+			Assert.That(session.PlanStepCount, Is.EqualTo(1));
+			Assert.That(session.Submit("not hello", _now), Is.True);
+			Assert.That(session.LessonFinished, Is.True);
+			Assert.That(session.CanDoConfirmed, Is.False);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			session.CompleteLesson();
+			session.Next(_now);
+
+			Assert.That(session.PlanCompleted, Is.True);
+			Assert.That(session.Profile.attempts, Is.EqualTo(1));
+			Assert.That(session.Profile.items.Single().recalls, Is.Zero);
+			Assert.That(session.CanDoConfirmed, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator PlannedReviewAnswerPreservesSavedCourseRoute()
+		{
+			var reviewUnit = _curriculum.units.First(x => x.exercises.Length > 0);
+			var exercise = reviewUnit.exercises[0];
+			var resumeUnit = _curriculum.units.First(x => x.id != reviewUnit.id);
+			var profile = LearningPolicy.Record(
+				new Profile(), reviewUnit.id, exercise, true, false, _now.AddDays(-3), false);
+			profile.items.Single(x => x.id == exercise.id).dueTicks = _now.AddDays(-1).Ticks;
+			profile.lastUnit = resumeUnit.id;
+			var plan = SessionPlanner.Build(
+				new SessionRequest
+				{
+					source = SessionPlanner.ReviewOnlySource,
+					budget = 5,
+					seed = 42,
+					resumeUnitId = reviewUnit.id,
+					maxRepairs = 0
+				},
+				_curriculum,
+				profile,
+				_now);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			session.StartPlan(plan, _now);
+
+			Assert.That(plan.resumeUnitId, Is.EqualTo(resumeUnit.id));
+			Assert.That(session.Current, Is.SameAs(exercise));
+			Assert.That(session.Submit(exercise.answers[0], _now), Is.True);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			Assert.That(session.Profile.lastUnit, Is.EqualTo(resumeUnit.id));
+			session.Next(_now);
+			Assert.That(session.PlanCompleted, Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator PlannedSessionAddsOnlyConfiguredSpacedRepairsAndRemainsFinite()
+		{
+			var unit = _curriculum.units.First(x => x.exercises.Count(exercise => exercise.lesson == 1) >= 3);
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var plan = new SessionPlan
+			{
+				source = SessionPlanner.TodaySource,
+				resumeUnitId = unit.id,
+				budget = 15,
+				maxRepairs = 2,
+				contentVersion = SessionPlanner.ContentVersion,
+				steps = exercises.Select(exercise => new SessionStep { unitId = unit.id, exerciseId = exercise.id })
+					.ToArray()
+			};
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+			session.StartPlan(plan, _now);
+			int initialStepCount = session.PlanStepCount;
+			int completedSteps = 0;
+
+			while (!session.PlanCompleted)
+			{
+				Assert.That(session.Current, Is.Not.Null);
+				Assert.That(session.PlanStepNumber, Is.EqualTo(completedSteps + 1));
+				if (session.Current.HasListeningPrompt)
+					session.ReportListeningPlayback(session.Current.id, AudioPlaybackResult.Started);
+				Assert.That(session.Submit("not an authored answer", _now), Is.True);
+				Assert.That(session.CanDoConfirmed, Is.False);
+				var save = session.PersistAsync().GetAwaiter();
+				while (!save.IsCompleted)
+					yield return null;
+
+				save.GetResult();
+				if (session.LessonFinished)
+					session.CompleteLesson();
+
+				session.Next(_now);
+				completedSteps++;
+				Assert.That(completedSteps, Is.LessThanOrEqualTo(initialStepCount + 2));
+				Assert.That(session.PlanStepCount, Is.LessThanOrEqualTo(initialStepCount + 2));
+			}
+
+			Assert.That(completedSteps, Is.EqualTo(initialStepCount + 2));
+			Assert.That(session.Profile.attempts, Is.EqualTo(completedSteps));
+			Assert.That(session.Profile.items.All(x => x.recalls == 0), Is.True);
+		}
+
+		[Test]
+		public void SkipDoesNotRecordAnAttemptAndAllowsSafeExit()
+		{
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+			session.Start(First, _now);
+
+			Assert.That(session.Skip(), Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Answered));
+			Assert.That(session.Skipped, Is.True);
+			Assert.That(session.Correct, Is.False);
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(session.Profile.attempts, Is.Zero);
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.False);
+			Assert.That(session.Skip(), Is.False);
+			Assert.That(session.TryExit(), Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Ready));
+			Assert.That(session.Profile.attempts, Is.Zero);
+		}
+
+		[UnityTest]
+		public IEnumerator SavedLessonCompletionWaitsForExplicitContinue()
+		{
+			var cards = First.exercises.Where(x => x.lesson == 1).ToArray();
+			var profile = new Profile();
+			foreach (var card in cards.Take(cards.Length - 1))
+				profile = LearningPolicy.Record(profile, First.id, card, true, false, _now, false);
+
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			session.Start(First, _now);
+			Assert.That(session.Current, Is.SameAs(cards[^1]));
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			Assert.That(session.LessonFinished, Is.True);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			session.CompleteLesson();
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Completed));
+			Assert.That(session.Current, Is.SameAs(cards[^1]));
+			Assert.Throws<InvalidOperationException>(() => session.CompleteLesson());
+
+			session.Next(_now);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Presenting));
+			Assert.That(session.Current, Is.Not.Null);
 		}
 
 		[UnityTest]
 		public IEnumerator SaveFailureRetriesSnapshotWithoutReplayingAnswer()
 		{
-			var repository = new MemoryRepository { Fail = true };
+			var repository = new MemoryRepository { Fail = true, HoldWrites = true };
 			var session = new LessonSession(_curriculum, repository, new Profile());
 			session.Start(First, _now);
 			Assert.That(session.Submit(" ", _now), Is.False);
 			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Answered));
 			Assert.That(session.Submit(session.Current.answers[0], _now), Is.False);
 			string exerciseId = session.Current.id;
-			var failed = session.PersistAsync().GetAwaiter();
+			var failure = session.PersistAsync();
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Persisting));
+			var failed = failure.GetAwaiter();
+			repository.CompletePendingWrite();
 			while (!failed.IsCompleted)
 				yield return null;
 
 			Assert.Throws<IOException>(() => failed.GetResult());
 			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.SaveError));
 			Assert.That(session.Profile.attempts, Is.Zero);
 			Assert.That(session.Submit(session.Current.answers[0], _now), Is.False);
+			Assert.That(session.TryExit(), Is.False);
 			Assert.That(repository.Snapshots, Has.Count.EqualTo(1));
 			var failedSnapshot = repository.Snapshots[0];
 			Assert.That(failedSnapshot.attempts, Is.EqualTo(1));
@@ -774,10 +1082,13 @@ namespace LearnEnglish.Tests
 			Assert.Throws<InvalidOperationException>(() => session.Next(_now));
 			repository.Fail = false;
 			var retry = session.PersistAsync().GetAwaiter();
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Persisting));
+			repository.CompletePendingWrite();
 			while (!retry.IsCompleted)
 				yield return null;
 
 			retry.GetResult();
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Answered));
 			Assert.That(session.Profile.attempts, Is.EqualTo(1));
 			Assert.That(repository.Snapshot.attempts, Is.EqualTo(1));
 			Assert.That(repository.Snapshots, Has.Count.EqualTo(2));
@@ -787,6 +1098,121 @@ namespace LearnEnglish.Tests
 			);
 			Assert.That(repository.Writes, Is.EqualTo(2));
 			Assert.That(session.HasPendingSave, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator PlanCheckpointRetryCommitsTheSameAttemptOnlyOnce()
+		{
+			var curriculum = TestCurriculum.Create();
+			var unit = curriculum.units.Single();
+			var repository = new MemoryRepository { Fail = true };
+			var session = new LessonSession(curriculum, repository, new Profile());
+			var plan = SessionPlanner.Build(new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = 0,
+				resumeUnitId = unit.id,
+				maxRepairs = 2
+			}, curriculum, session.Profile, _now);
+			session.StartPlan(plan, _now);
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			var failedSave = session.PersistAsync(12.5d).GetAwaiter();
+			while (!failedSave.IsCompleted)
+				yield return null;
+
+			Assert.Throws<IOException>(() => failedSave.GetResult());
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.SaveError));
+			Assert.That(session.Profile.attempts, Is.Zero);
+			Assert.That(repository.SaveStates, Has.Count.EqualTo(1));
+			var failedCheckpoint = repository.SaveStates[0].checkpoint;
+			Assert.That(failedCheckpoint, Is.Not.Null);
+			Assert.That(failedCheckpoint.cursor, Is.EqualTo(1));
+			Assert.That(failedCheckpoint.activeSeconds, Is.EqualTo(12.5d));
+			Assert.That(failedCheckpoint.outcomes, Has.Length.EqualTo(1));
+
+			repository.Fail = false;
+			var retry = session.PersistAsync(17.5d).GetAwaiter();
+			while (!retry.IsCompleted)
+				yield return null;
+
+			retry.GetResult();
+			var committedCheckpoint = repository.SaveStates[1].checkpoint;
+			Assert.That(session.Profile.attempts, Is.EqualTo(1));
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(1));
+			Assert.That(committedCheckpoint.cursor, Is.EqualTo(1));
+			Assert.That(committedCheckpoint.activeSeconds, Is.EqualTo(17.5d));
+			Assert.That(committedCheckpoint.contentVersion, Is.EqualTo(SessionPlanner.ContentVersion));
+			Assert.That(committedCheckpoint.attemptId, Is.EqualTo(failedCheckpoint.attemptId));
+			Assert.That(committedCheckpoint.outcomes[0].attemptId, Is.EqualTo(failedCheckpoint.outcomes[0].attemptId));
+			Assert.That(session.HasPendingSave, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator PlanCheckpointIncludesRepairUnlockedByCommittedAction()
+		{
+			var exercises = _curriculum.Exercises
+				.Where(card => card.options.Length == 0 && !card.HasTokens && !card.HasPairs)
+				.Take(3)
+				.ToArray();
+			Assert.That(exercises, Has.Length.EqualTo(3));
+			var plan = new SessionPlan
+			{
+				id = "test.repair-checkpoint",
+				source = SessionPlanner.TodaySource,
+				resumeUnitId = _curriculum.UnitFor(exercises[0].id).id,
+				budget = 5,
+				maxRepairs = 2,
+				contentVersion = SessionPlanner.ContentVersion,
+				steps = exercises.Select(exercise => new SessionStep
+				{
+					unitId = _curriculum.UnitFor(exercise.id).id,
+					exerciseId = exercise.id
+				}).ToArray()
+			};
+			var repository = new MemoryRepository();
+			var session = new LessonSession(_curriculum, repository, new Profile());
+			session.StartPlan(plan, _now);
+
+			for (int index = 0; index < exercises.Length; index++)
+			{
+				string answer = index == 0 ? "__incorrect_checkpoint_answer__" : exercises[index].answers[0];
+				Assert.That(session.Submit(answer, _now), Is.True);
+				var save = session.PersistAsync().GetAwaiter();
+				while (!save.IsCompleted)
+					yield return null;
+
+				save.GetResult();
+				if (index + 1 < exercises.Length)
+					session.Next(_now);
+			}
+
+			var checkpoint = repository.Checkpoint;
+			Assert.That(checkpoint.cursor, Is.EqualTo(3));
+			Assert.That(checkpoint.plan.steps, Has.Length.EqualTo(4));
+			Assert.That(checkpoint.plan.steps[3].isRepair, Is.True);
+			Assert.That(checkpoint.plan.steps[3].exerciseId, Is.EqualTo(exercises[0].id));
+		}
+
+		[Test]
+		public void SessionBudgetRestoresElapsedTimeAndSessionOutcomes()
+		{
+			var clock = new FakeClock { MonotonicSeconds = 50d };
+			var budget = new SessionBudget(clock);
+			budget.Restore(10, 123.5d, new[]
+			{
+				new SessionStepOutcome { lessonFinished = true, canDoConfirmed = true, canDo = "Can do A" },
+				new SessionStepOutcome { lessonFinished = true, canDoConfirmed = true, canDo = "Can do A" },
+				new SessionStepOutcome { lessonFinished = true }
+			});
+
+			Assert.That(budget.Minutes, Is.EqualTo(10));
+			Assert.That(budget.ActiveSeconds, Is.EqualTo(123.5d));
+			Assert.That(budget.Lessons, Is.EqualTo(3));
+			Assert.That(budget.CanDo, Is.EqualTo(new[] { "Can do A" }));
+			budget.Begin();
+			clock.MonotonicSeconds += 4d;
+			Assert.That(budget.ActiveSeconds, Is.EqualTo(127.5d));
 		}
 
 		[UnityTest]
@@ -810,6 +1236,195 @@ namespace LearnEnglish.Tests
 			session.Start(First, _now.AddDays(1));
 			Assert.That(session.Current.id, Is.EqualTo(Card.id));
 			Assert.That(session.UsesChoices, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator EmptyCheckpointShellLoadsAsNoCheckpoint()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var profile = new Profile();
+			var save = repository.SaveAsync(profile).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			var path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var document = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			Assert.That(document.CheckpointOrNull, Is.Null);
+
+			File.WriteAllText(path, JsonUtility.ToJson(new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				checkpoint = new SessionCheckpoint { plan = new SessionPlan() }
+			}));
+			var load = repository.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			Assert.That(load.GetResult().checkpoint, Is.Null);
+		}
+
+		[UnityTest]
+		public IEnumerator IncompleteCheckpointRequiresExplicitDiscardAndPreservesProfile()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var document = new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				checkpoint = new SessionCheckpoint { cursor = 1, activeSeconds = 1d }
+			};
+			string damaged = JsonUtility.ToJson(document);
+			File.WriteAllText(path, damaged);
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = repository.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var saveState = load.GetResult();
+			Assert.That(saveState.checkpointUnavailable, Is.True);
+			Assert.That(saveState.checkpoint, Is.Null);
+			Assert.That(saveState.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(damaged));
+
+			var blocked = repository.SaveAsync(saveState.profile).GetAwaiter();
+			while (!blocked.IsCompleted)
+				yield return null;
+
+			Assert.Throws<InvalidOperationException>(() => blocked.GetResult());
+			Assert.That(File.ReadAllText(path), Is.EqualTo(damaged));
+
+			var session = new LessonSession(
+				_curriculum,
+				repository,
+				saveState.profile,
+				saveState.checkpoint,
+				saveState.checkpointUnavailable
+			);
+			var discard = session.DiscardUnavailableCheckpointAsync().GetAwaiter();
+			while (!discard.IsCompleted)
+				yield return null;
+
+			discard.GetResult();
+			var cleared = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			Assert.That(cleared.CheckpointOrNull, Is.Null);
+			Assert.That(cleared.ToProfile().attempts, Is.EqualTo(profile.attempts));
+			Assert.That(session.CheckpointUnavailable, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator UnsupportedCheckpointContentVersionKeepsCommittedProfile()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var checkpoint = CreateValidCheckpoint(profile);
+			var save = repository.SaveAsync(profile, checkpoint).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var document = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			document.checkpoint.contentVersion = "older-content";
+			string staleSave = JsonUtility.ToJson(document);
+			File.WriteAllText(path, staleSave);
+
+			var restarted = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = restarted.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var state = load.GetResult();
+			Assert.That(state.checkpointUnavailable, Is.True);
+			Assert.That(state.checkpoint, Is.Null);
+			Assert.That(state.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(state.profile.items.Single().id, Is.EqualTo(Card.id));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(staleSave));
+		}
+
+		[UnityTest]
+		public IEnumerator MissingCheckpointExerciseKeepsCommittedProfile()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var checkpoint = CreateValidCheckpoint(profile);
+			var save = repository.SaveAsync(profile, checkpoint).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var document = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			document.checkpoint.plan.steps[0].exerciseId = "removed.exercise";
+			string staleSave = JsonUtility.ToJson(document);
+			File.WriteAllText(path, staleSave);
+
+			var restarted = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = restarted.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var state = load.GetResult();
+			Assert.That(state.checkpointUnavailable, Is.True);
+			Assert.That(state.checkpoint, Is.Null);
+			Assert.That(state.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(state.profile.items.Single().id, Is.EqualTo(Card.id));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(staleSave));
+		}
+
+		[UnityTest]
+		public IEnumerator UnavailableCheckpointNeedsSuccessfulDiscardBeforeStarting()
+		{
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var repository = new MemoryRepository
+			{
+				Snapshot = profile.Copy(),
+				CheckpointUnavailable = true,
+				Fail = true
+			};
+			var session = new LessonSession(_curriculum, repository, profile, null, true);
+			var plan = SessionPlanner.Build(new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = profile.attempts,
+				resumeUnitId = First.id,
+				maxRepairs = 0
+			}, _curriculum, profile, _now);
+
+			Assert.Throws<InvalidOperationException>(() => session.StartPlan(plan, _now));
+			var failed = session.DiscardUnavailableCheckpointAsync().GetAwaiter();
+			while (!failed.IsCompleted)
+				yield return null;
+
+			Assert.Throws<IOException>(() => failed.GetResult());
+			Assert.That(session.CheckpointUnavailable, Is.True);
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(profile.attempts));
+
+			repository.Fail = false;
+			var retry = session.DiscardUnavailableCheckpointAsync().GetAwaiter();
+			while (!retry.IsCompleted)
+				yield return null;
+
+			retry.GetResult();
+			Assert.That(session.CheckpointUnavailable, Is.False);
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(repository.Checkpoint, Is.Null);
+			session.StartPlan(plan, _now);
+			Assert.That(session.Current, Is.Not.Null);
 		}
 
 		[UnityTest]
@@ -924,6 +1539,7 @@ namespace LearnEnglish.Tests
 			var saved = repository.Snapshot.items.Single();
 			Assert.That(saved.id, Is.EqualTo(card.id));
 			Assert.That(saved.delayedRecalls, Is.EqualTo(1));
+			Assert.That(session.TryExit(), Is.True);
 			session.Start(unit, due.AddDays(3));
 			Assert.That(session.Current.id, Is.EqualTo(card.id));
 			Assert.That(session.AlternateContext, Is.Null);
@@ -990,6 +1606,8 @@ namespace LearnEnglish.Tests
 			var session = new LessonSession(_curriculum, repository, profile);
 			session.Start(unit, _now);
 			Assert.That(session.Current, Is.SameAs(lastExercise));
+			if (session.Current.HasListeningPrompt)
+				session.ReportListeningPlayback(session.Current.id, AudioPlaybackResult.Started);
 			Assert.That(session.Submit(lastExercise.answers[0], _now), Is.True);
 			var save = session.PersistAsync().GetAwaiter();
 			while (!save.IsCompleted)
@@ -997,9 +1615,169 @@ namespace LearnEnglish.Tests
 
 			save.GetResult();
 			Assert.That(session.Profile.lastUnit, Is.EqualTo(unit.id));
+			Assert.That(session.LessonFinished, Is.True);
+			session.CompleteLesson();
 			session.Next(_now);
 			Assert.That(session.Unit, Is.SameAs(Second));
 			Assert.That(session.CurrentExerciseUnit, Is.SameAs(Second));
+		}
+
+		[UnityTest]
+		public IEnumerator ManualPracticeEndsAfterOneAuthoredLessonAndPreservesResumeUnit()
+		{
+			var cards = First.exercises.Where(x => x.lesson == 1).ToArray();
+			var profile = new Profile { lastUnit = Second.id };
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			session.StartManualPractice(First, _now);
+
+			Assert.That(session.Source, Is.EqualTo(SessionPlanner.ManualPracticeSource));
+			Assert.That(session.Current, Is.SameAs(cards[0]));
+			for (int index = 0; index < cards.Length; index++)
+			{
+				Assert.That(session.Current, Is.SameAs(cards[index]));
+				Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+				Assert.That(session.Profile.lastUnit, Is.EqualTo(Second.id));
+				var save = session.PersistAsync().GetAwaiter();
+				while (!save.IsCompleted)
+					yield return null;
+
+				save.GetResult();
+				if (index == cards.Length - 1)
+				{
+					Assert.That(session.LessonFinished, Is.True);
+					session.CompleteLesson();
+				}
+				else
+				{
+					Assert.That(session.LessonFinished, Is.False);
+				}
+
+				session.Next(_now);
+			}
+
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Completed));
+			Assert.That(session.Current, Is.Null);
+			Assert.That(session.Profile.lastUnit, Is.EqualTo(Second.id));
+		}
+
+		[Test]
+		public void ManualPracticeStartsWithOnlyUnattemptedCardsFromTheNextLesson()
+		{
+			var cards = First.exercises.Where(x => x.lesson == 1).ToArray();
+			var profile = new Profile();
+			foreach (var card in cards.Take(cards.Length - 1))
+				profile = LearningPolicy.Record(profile, First.id, card, true, false, _now);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+
+			session.StartManualPractice(First, _now);
+
+			Assert.That(session.Current, Is.SameAs(cards[^1]));
+			Assert.That(session.Submit(cards[^1].answers[0], _now), Is.True);
+			Assert.That(session.LessonFinished, Is.True);
+		}
+
+		[Test]
+		public void ManualPracticeDoesNotPullDueReviewFromAnotherUnit()
+		{
+			var dueExercise = Second.exercises[0];
+			var profile = LearningPolicy.Record(new Profile(), Second.id, dueExercise, true, false, _now);
+			profile.items.Single(x => x.id == dueExercise.id).dueTicks = _now.AddDays(-1).Ticks;
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+
+			session.StartManualPractice(First, _now);
+
+			Assert.That(session.Source, Is.EqualTo(SessionPlanner.ManualPracticeSource));
+			Assert.That(session.CurrentExerciseUnit, Is.SameAs(First));
+			Assert.That(First.exercises, Does.Contain(session.Current));
+		}
+
+		[Test]
+		public void ManualPracticeCanFinishAfterSkippingItsLastCard()
+		{
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+			session.StartManualPractice(First, _now);
+
+			while (session.Current != null)
+			{
+				Assert.That(session.Skip(), Is.True);
+				session.Next(_now);
+			}
+
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Completed));
+			Assert.That(session.TryExit(), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator HintLadderMarksResponseAssistedBeforeEveryRungAndStopsAfterModel()
+		{
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+			session.StartManualPractice(First, _now);
+
+			for (int rung = 1; rung <= 4; rung++)
+			{
+				Assert.That(session.RevealNextHint(), Is.EqualTo(rung));
+				Assert.That(session.Assisted, Is.True);
+				Assert.That(session.HintRung, Is.EqualTo(rung));
+			}
+
+			Assert.That(session.RevealNextHint(), Is.EqualTo(4));
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			Assert.That(session.Correct, Is.True);
+			Assert.That(session.CanDoConfirmed, Is.False);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			var progress = session.Profile.items.Single(x => x.id == session.Current.id);
+			Assert.That(progress.successes, Is.Zero);
+			Assert.That(progress.recalls, Is.Zero);
+			Assert.That(session.RevealNextHint(), Is.Zero);
+			Assert.That(session.HintRung, Is.EqualTo(4));
+		}
+
+		[Test]
+		public void ColdRecallRequiresAnAttemptedExerciseAndAnExitedSession()
+		{
+			var candidate = _curriculum.Exercises.First(x =>
+				x.options.Length > 0 || x.HasTokens || x.HasPairs
+			);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+			Assert.Throws<ArgumentException>(() => session.StartColdRecall(candidate.id, _now));
+			session.StartManualPractice(First, _now);
+			Assert.Throws<InvalidOperationException>(() => session.StartColdRecall(candidate.id, _now));
+			Assert.That(session.Current, Is.Not.Null);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Presenting));
+		}
+
+		[UnityTest]
+		public IEnumerator ColdRecallUsesTypedIndependentEvidenceOnlyAfterTheAnswer()
+		{
+			var candidate = _curriculum.Exercises.First(x =>
+				x.options.Length > 0 || x.HasTokens || x.HasPairs
+			);
+			var unit = _curriculum.UnitFor(candidate.id);
+			var profile = LearningPolicy.Record(new Profile(), unit.id, candidate, true, false, _now.AddDays(-2));
+			var previous = profile.items.Single(x => x.id == candidate.id).Copy();
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+
+			session.StartColdRecall(candidate.id, _now);
+
+			Assert.That(session.IsColdRecall, Is.True);
+			Assert.That(session.UsesChoices || session.UsesAssembly || session.UsesPairs, Is.False);
+			Assert.That(session.Assisted, Is.False);
+			Assert.That(session.Profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(session.Submit(candidate.answers[0], _now), Is.True);
+			Assert.That(session.CanDoConfirmed, Is.False);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			var result = session.Profile.items.Single(x => x.id == candidate.id);
+			Assert.That(result.successes, Is.EqualTo(previous.successes + 1));
+			Assert.That(result.recalls, Is.EqualTo(previous.recalls + 1));
+			Assert.That(session.Profile.attempts, Is.EqualTo(profile.attempts + 1));
 		}
 
 		[UnityTest]
@@ -1060,6 +1838,47 @@ namespace LearnEnglish.Tests
 			Assert.That(independent.Session.Submit(independent.Card.answers[0], _now), Is.True);
 			Assert.That(independent.Session.LessonFinished, Is.True);
 			Assert.That(independent.Session.CanDoConfirmed, Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator IncorrectAnswersUseAtMostTwoSpacedRepairsAndFinishLesson()
+		{
+			var curriculum = CreateRepairCurriculum();
+			var unit = curriculum.units[0];
+			var session = new LessonSession(curriculum, new MemoryRepository(), new Profile());
+			var presented = new List<string>();
+			session.Start(unit, _now);
+
+			for (int attempt = 0; attempt < 24 && !session.LessonFinished; attempt++)
+			{
+				var exercise = session.Current;
+				presented.Add(exercise.id);
+				Assert.That(session.Submit(exercise.answers[0] + " incorrect", _now), Is.True);
+				var save = session.PersistAsync().GetAwaiter();
+				while (!save.IsCompleted)
+					yield return null;
+
+				save.GetResult();
+				if (!session.LessonFinished)
+					session.Next(_now);
+			}
+
+			Assert.That(session.LessonFinished, Is.True);
+			Assert.That(presented.Distinct().Count(), Is.EqualTo(8));
+			Assert.That(presented.Count - 8, Is.InRange(1, 2));
+			Assert.That(presented.GroupBy(id => id).All(group => group.Count() <= 2), Is.True);
+			for (int index = 1; index < presented.Count; index++)
+				Assert.That(presented[index], Is.Not.EqualTo(presented[index - 1]));
+
+			foreach (var repeat in presented
+				.GroupBy(id => id)
+				.Where(group => group.Count() > 1))
+			{
+				int first = presented.IndexOf(repeat.Key);
+				int second = presented.FindIndex(first + 1, id => id == repeat.Key);
+				Assert.That(second - first, Is.GreaterThanOrEqualTo(LearningPolicy.MistakeSpacing + 1));
+			}
+			Assert.That(session.CanDoConfirmed, Is.False);
 		}
 
 		[Test]
@@ -1235,6 +2054,35 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Current, Is.SameAs(card));
 			return (session, card);
 		}
+
+		private static Curriculum CreateRepairCurriculum() => new()
+		{
+			units = new[]
+			{
+				new Unit
+				{
+					id = "repair.unit",
+					level = "A1",
+					theme = "people",
+					title = "Repair practice",
+					goal = "Answer short questions.",
+					rule = "Use the authored answer.",
+					exercises = Enumerable.Range(1, 8).Select(index => new Exercise
+					{
+						id = "repair.exercise." + index.ToString("D2"),
+						prompt = "Give answer " + index + ".",
+						context = "Practice context " + index + ".",
+						answers = new[] { "answer " + index },
+						options = Array.Empty<string>(),
+						hint = "Recall answer " + index + ".",
+						explanation = "Answer " + index + " is the expected phrase.",
+						lesson = 1,
+						stage = LessonStage.Recall
+					}).ToArray()
+				}
+			},
+			placement = Array.Empty<PlacementItem>()
+		};
 
 	}
 }

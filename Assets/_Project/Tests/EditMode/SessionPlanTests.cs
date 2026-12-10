@@ -18,6 +18,8 @@ namespace LearnEnglish.Tests
 				budget = 10,
 				seed = 42,
 				resumeUnitId = "a1.introductions",
+				unitId = "a1.services",
+				exerciseId = "a1.greeting.01",
 				maxRepairs = 2
 			};
 			var restoredRequest = JsonUtility.FromJson<SessionRequest>(JsonUtility.ToJson(request));
@@ -26,6 +28,8 @@ namespace LearnEnglish.Tests
 			Assert.That(restoredRequest.budget, Is.EqualTo(request.budget));
 			Assert.That(restoredRequest.seed, Is.EqualTo(request.seed));
 			Assert.That(restoredRequest.resumeUnitId, Is.EqualTo(request.resumeUnitId));
+			Assert.That(restoredRequest.unitId, Is.EqualTo(request.unitId));
+			Assert.That(restoredRequest.exerciseId, Is.EqualTo(request.exerciseId));
 			Assert.That(restoredRequest.maxRepairs, Is.EqualTo(request.maxRepairs));
 
 			var plan = new SessionPlan
@@ -71,16 +75,167 @@ namespace LearnEnglish.Tests
 			Assert.That(curriculum.UnitFor("legacy.exercise").id, Is.EqualTo("legacy.unit"));
 		}
 
-		[TestCase(5, 5)]
-		[TestCase(10, 10)]
-		[TestCase(15, 15)]
-		public void PlannerUsesTheRequestedBudgetAsAFiniteStepLimit(int budget, int expectedSteps)
+		[Test]
+		public void PlannerRejectsUnknownSourceInsteadOfTreatingItAsToday()
 		{
-			var exercises = Enumerable.Range(0, 20).Select(index => Exercise("new." + index)).ToArray();
-			var plan = SessionPlanner.Build(Request(budget, 27), CurriculumWith(exercises), new Profile(), Now);
+			var request = Request(5, 1, "manual-practice-typo");
 
-			Assert.That(plan.steps, Has.Length.EqualTo(expectedSteps));
-			Assert.That(plan.steps.Select(x => x.exerciseId).Distinct().Count(), Is.EqualTo(expectedSteps));
+			Assert.Throws<ArgumentException>(() =>
+				SessionPlanner.Build(request, CurriculumWith(Exercise("candidate")), new Profile(), Now));
+		}
+
+		[Test]
+		public void ManualPracticePlansOneSelectedAuthoredLessonAndPreservesResumeUnit()
+		{
+			var practiceUnit = new Unit
+			{
+				id = "manual.unit",
+				exercises = new[]
+				{
+					Exercise("manual.01", 1),
+					Exercise("manual.02", 1),
+					Exercise("manual.03", 2)
+				}
+			};
+			var resumeUnit = new Unit { id = "route.unit", exercises = new[] { Exercise("route.01") } };
+			var profile = new Profile { lastUnit = resumeUnit.id };
+			var request = Request(5, 5, SessionPlanner.ManualPracticeSource);
+			request.unitId = practiceUnit.id;
+
+			var plan = SessionPlanner.Build(request, CurriculumWithUnits(practiceUnit, resumeUnit), profile, Now);
+
+			Assert.That(plan.source, Is.EqualTo(SessionPlanner.ManualPracticeSource));
+			Assert.That(plan.steps, Has.Length.EqualTo(2));
+			Assert.That(plan.steps.All(x => x.unitId == practiceUnit.id), Is.True);
+			Assert.That(plan.steps.Select(x => x.exerciseId), Is.EqualTo(new[] { "manual.01", "manual.02" }));
+			Assert.That(plan.resumeUnitId, Is.EqualTo(resumeUnit.id));
+		}
+
+		[Test]
+		public void ManualPracticePlanOmitsAlreadyAttemptedCardsFromItsSelectedLesson()
+		{
+			var practiceUnit = new Unit
+			{
+				id = "manual.unit",
+				exercises = new[] { Exercise("manual.01"), Exercise("manual.02"), Exercise("manual.03", 2) }
+			};
+			var request = Request(5, 6, SessionPlanner.ManualPracticeSource);
+			request.unitId = practiceUnit.id;
+
+			var plan = SessionPlanner.Build(
+				request,
+				CurriculumWithUnits(practiceUnit),
+				ProfileWithDueExercises(new[] { "manual.01" }),
+				Now);
+
+			Assert.That(plan.steps.Select(x => x.exerciseId), Is.EqualTo(new[] { "manual.02" }));
+		}
+
+		[Test]
+		public void VocabularyPlannerSelectsOneAuthoredTargetAndPreservesResumeUnit()
+		{
+			var vocabularyUnit = new Unit
+			{
+				id = "words.unit",
+				exercises = new[]
+				{
+					Exercise("words.01", vocabularyTerm: "hello"),
+					Exercise("words.02", vocabularyTerm: "goodbye")
+				}
+			};
+			var resumeUnit = new Unit { id = "route.unit", exercises = new[] { Exercise("route.01") } };
+			var profile = new Profile { lastUnit = resumeUnit.id };
+			var request = Request(15, 7, SessionPlanner.VocabularySource);
+			request.exerciseId = "words.02";
+
+			var plan = SessionPlanner.Build(request, CurriculumWithUnits(vocabularyUnit, resumeUnit), profile, Now);
+
+			Assert.That(plan.source, Is.EqualTo(SessionPlanner.VocabularySource));
+			Assert.That(plan.steps, Has.Length.EqualTo(1));
+			Assert.That(plan.steps[0].unitId, Is.EqualTo(vocabularyUnit.id));
+			Assert.That(plan.steps[0].exerciseId, Is.EqualTo(request.exerciseId));
+			Assert.That(plan.resumeUnitId, Is.EqualTo(resumeUnit.id));
+		}
+
+		[Test]
+		public void ReviewOnlyPlannerKeepsTheSavedResumeUnitWhenTheRequestHasAnotherTarget()
+		{
+			var reviewUnit = new Unit { id = "review.unit", exercises = new[] { Exercise("review.01") } };
+			var resumeUnit = new Unit { id = "route.unit", exercises = new[] { Exercise("route.01") } };
+			var request = Request(5, 9, SessionPlanner.ReviewOnlySource);
+			request.resumeUnitId = "review.unit";
+			var profile = ProfileWithDueExercises(new[] { "review.01" });
+			profile.lastUnit = resumeUnit.id;
+
+			var plan = SessionPlanner.Build(request, CurriculumWithUnits(reviewUnit, resumeUnit), profile, Now);
+
+			Assert.That(plan.resumeUnitId, Is.EqualTo(resumeUnit.id));
+		}
+
+		[Test]
+		public void TodayPlannerUsesRequestedResumeUnitInsteadOfASecondaryPracticeTarget()
+		{
+			var units = new[]
+			{
+				new Unit { id = "route.unit", exercises = new[] { Exercise("route.01") } },
+				new Unit { id = "other.unit", exercises = new[] { Exercise("other.01") } }
+			};
+			var request = Request(5, 4);
+			request.resumeUnitId = "other.unit";
+
+			var plan = SessionPlanner.Build(
+				request,
+				CurriculumWithUnits(units),
+				new Profile { lastUnit = "route.unit" },
+				Now);
+
+			Assert.That(plan.resumeUnitId, Is.EqualTo("other.unit"));
+		}
+
+		[TestCase(5, 2, 3)]
+		[TestCase(10, 4, 6)]
+		[TestCase(15, 6, 9)]
+		public void TodayPlannerUsesTheRequestedBudgetAndLimitsNewGoals(int budget, int expectedReviews, int expectedNew)
+		{
+			var reviewUnits = UnitsWithExercises("review", 1, 20);
+			var newUnits = UnitsWithExercises("new", 3, 5);
+			var curriculum = CurriculumWithUnits(reviewUnits.Concat(newUnits).ToArray());
+			var reviewIds = reviewUnits.SelectMany(x => x.exercises).Select(x => x.id);
+			var plan = SessionPlanner.Build(Request(budget, 27), curriculum, ProfileWithDueExercises(reviewIds), Now);
+
+			Assert.That(plan.steps, Has.Length.EqualTo(expectedReviews + expectedNew));
+			Assert.That(plan.steps.Select(x => x.exerciseId).Distinct().Count(), Is.EqualTo(expectedReviews + expectedNew));
+			Assert.That(plan.steps.Count(x => x.exerciseId.StartsWith("review.", StringComparison.Ordinal)), Is.EqualTo(expectedReviews));
+			Assert.That(plan.steps.Count(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal)), Is.EqualTo(expectedNew));
+			int newGoalCount = plan.steps.Where(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal))
+				.Select(x => x.unitId).Distinct().Count();
+			Assert.That(newGoalCount, Is.InRange(1, 3));
+			Assert.That((double)expectedReviews / plan.steps.Length, Is.InRange(0.4, 0.5));
+		}
+
+		[Test]
+		public void TodayPlannerStartsWithUnseenExercisesFromTheRequestedRouteInAuthoredOrder()
+		{
+			var routeUnit = new Unit
+			{
+				id = "route.unit",
+				exercises = new[] { Exercise("route.03"), Exercise("route.01"), Exercise("route.02") }
+			};
+			var otherUnits = UnitsWithExercises("other", 4, 2);
+			var request = Request(5, 37);
+			request.resumeUnitId = routeUnit.id;
+
+			var plan = SessionPlanner.Build(
+				request,
+				CurriculumWithUnits(new[] { routeUnit }.Concat(otherUnits).ToArray()),
+				new Profile(),
+				Now);
+
+			Assert.That(plan.resumeUnitId, Is.EqualTo(routeUnit.id));
+			Assert.That(
+				plan.steps.Take(routeUnit.exercises.Length).Select(x => x.exerciseId),
+				Is.EqualTo(new[] { "route.03", "route.01", "route.02" }));
+			Assert.That(plan.steps.Select(x => x.unitId).Distinct().Count(), Is.LessThanOrEqualTo(3));
 		}
 
 		[Test]
@@ -134,17 +289,18 @@ namespace LearnEnglish.Tests
 		{
 			var request = Request(15, 3);
 			var empty = SessionPlanner.Build(request, new Curriculum { units = Array.Empty<Unit>() }, new Profile(), Now);
+			var partialCurriculum = new Curriculum
+			{
+				units = new[]
+				{
+					new Unit { id = "available.unit", exercises = new[] { Exercise("available.exercise"), null, Exercise("") } },
+					null,
+					new Unit { id = "", exercises = new[] { Exercise("unavailable.exercise") } }
+				}
+			};
 			var partial = SessionPlanner.Build(
 				request,
-				new Curriculum
-				{
-					units = new[]
-					{
-						new Unit { id = "available.unit", exercises = new[] { Exercise("available.exercise"), null, Exercise("") } },
-						null,
-						new Unit { id = "", exercises = new[] { Exercise("unavailable.exercise") } }
-					}
-				},
+				partialCurriculum,
 				new Profile
 				{
 					attempts = 1,
@@ -157,25 +313,146 @@ namespace LearnEnglish.Tests
 
 			Assert.That(empty.steps, Is.Empty);
 			Assert.That(partial.steps, Has.Length.EqualTo(1));
-			Assert.That(partial.steps[0].unitId, Is.EqualTo("available.unit"));
 			Assert.That(partial.steps[0].exerciseId, Is.EqualTo("available.exercise"));
+
+			var manualRequest = Request(5, 3, SessionPlanner.ManualPracticeSource);
+			manualRequest.unitId = "available.unit";
+			var manual = SessionPlanner.Build(manualRequest, partialCurriculum, new Profile(), Now);
+			Assert.That(manual.steps, Has.Length.EqualTo(1));
+			Assert.That(manual.steps[0].exerciseId, Is.EqualTo("available.exercise"));
+		}
+
+		[Test]
+		public void TodayPlannerDoesNotDrainALargeOverdueQueueOrExpandBeyondThreeNewGoals()
+		{
+			var reviewUnits = UnitsWithExercises("review", 1, 100);
+			var newUnits = UnitsWithExercises("new", 5, 5);
+			var curriculum = CurriculumWithUnits(reviewUnits.Concat(newUnits).ToArray());
+			var reviewIds = reviewUnits.SelectMany(x => x.exercises).Select(x => x.id);
+			var plan = SessionPlanner.Build(
+				Request(15, 19),
+				curriculum,
+				ProfileWithDueExercises(reviewIds),
+				Now);
+
+			int reviewCount = plan.steps.Count(x => x.exerciseId.StartsWith("review.", StringComparison.Ordinal));
+			int newCount = plan.steps.Count(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal));
+			Assert.That(plan.steps, Has.Length.EqualTo(15));
+			Assert.That(reviewCount, Is.EqualTo(6));
+			Assert.That(newCount, Is.EqualTo(9));
+			int newGoalCount = plan.steps.Where(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal))
+				.Select(x => x.unitId).Distinct().Count();
+			Assert.That(newGoalCount, Is.InRange(1, 3));
+			Assert.That((double)reviewCount / plan.steps.Length, Is.InRange(0.4, 0.5));
+		}
+
+		[TestCase(5, 5)]
+		[TestCase(10, 8)]
+		[TestCase(15, 8)]
+		public void ReviewOnlyPlannerSelectsOnlyAFiniteNumberOfDueGoals(int budget, int expectedCount)
+		{
+			var reviewUnits = UnitsWithExercises("review", 20, 1);
+			var newUnits = UnitsWithExercises("new", 10, 1);
+			var curriculum = CurriculumWithUnits(reviewUnits.Concat(newUnits).ToArray());
+			var reviewIds = reviewUnits.SelectMany(x => x.exercises).Select(x => x.id);
+			var plan = SessionPlanner.Build(
+				Request(budget, 21, SessionPlanner.ReviewOnlySource),
+				curriculum,
+				ProfileWithDueExercises(reviewIds),
+				Now);
+
+			Assert.That(plan.steps, Has.Length.EqualTo(expectedCount));
+			Assert.That(plan.steps.All(x => x.exerciseId.StartsWith("review.", StringComparison.Ordinal)), Is.True);
+			Assert.That(plan.steps.Select(x => x.unitId).Distinct().Count(), Is.EqualTo(expectedCount));
+		}
+
+		[Test]
+		public void ReviewOnlyPlannerPrioritizesEligibleFailuresThenOlderReviews()
+		{
+			var units = UnitsWithExercises("review", 5, 1);
+			var profile = new Profile
+			{
+				attempts = 5,
+				items = new List<ExerciseProgress>
+				{
+					new() { id = "review.0.0", dueTicks = Now.AddDays(-30).Ticks, lastAttempt = 1 },
+					new() { id = "review.1.0", dueTicks = Now.AddDays(-1).Ticks, lastAttempt = 2, failed = true },
+					new() { id = "review.2.0", dueTicks = Now.AddDays(-2).Ticks, lastAttempt = 3 },
+					new() { id = "review.3.0", dueTicks = Now.AddDays(-5).Ticks, lastAttempt = 4 },
+					new() { id = "review.4.0", dueTicks = Now.AddDays(-4).Ticks, lastAttempt = 5 }
+				}
+			};
+			var plan = SessionPlanner.Build(
+				Request(5, 31, SessionPlanner.ReviewOnlySource),
+				CurriculumWithUnits(units),
+				profile,
+				Now);
+
+			Assert.That(plan.steps[0].exerciseId, Is.EqualTo("review.1.0"));
+			Assert.That(plan.steps[1].exerciseId, Is.EqualTo("review.0.0"));
+		}
+
+		[TestCase(true)]
+		[TestCase(false)]
+		public void TodayPlannerKeepsSinglePoolFallbackFiniteAndGoalBounded(bool hasReviews)
+		{
+			var exercises = Enumerable.Range(0, 20).Select(index => Exercise("candidate." + index)).ToArray();
+			var profile = hasReviews ? ProfileWithDueExercises(exercises.Select(x => x.id)) : new Profile();
+			var plan = SessionPlanner.Build(Request(15, 23), CurriculumWith(exercises), profile, Now);
+
+			Assert.That(plan.steps, Has.Length.LessThanOrEqualTo(hasReviews ? 3 : 15));
+			Assert.That(plan.steps.Select(x => x.unitId).Distinct().Count(), Is.LessThanOrEqualTo(3));
 		}
 
 		private static readonly DateTime Now = new(2026, 12, 8, 12, 0, 0, DateTimeKind.Utc);
 
-		private static SessionRequest Request(int budget, int seed) => new()
+		private static SessionRequest Request(int budget, int seed, string source = SessionPlanner.TodaySource) => new()
 		{
-			source = "today",
+			source = source,
 			budget = budget,
 			seed = seed,
 			maxRepairs = 2
 		};
+
+		private static Profile ProfileWithDueExercises(IEnumerable<string> exerciseIds)
+		{
+			var ids = exerciseIds.ToArray();
+			return new Profile
+			{
+				attempts = ids.Length,
+				items = ids.Select((id, index) => new ExerciseProgress
+				{
+					id = id,
+					dueTicks = Now.AddDays(-1).Ticks,
+					lastAttempt = index + 1
+				}).ToList()
+			};
+		}
 
 		private static Curriculum CurriculumWith(params Exercise[] exercises) => new()
 		{
 			units = new[] { new Unit { id = "unit.a", exercises = exercises } }
 		};
 
-		private static Exercise Exercise(string id) => new() { id = id };
+		private static Curriculum CurriculumWithUnits(params Unit[] units) => new() { units = units };
+
+		private static Unit[] UnitsWithExercises(string prefix, int goalCount, int exercisesPerGoal) =>
+			Enumerable.Range(0, goalCount)
+				.Select(goalIndex => new Unit
+				{
+					id = prefix + ".unit." + goalIndex,
+					goal = prefix + " goal " + goalIndex,
+					exercises = Enumerable.Range(0, exercisesPerGoal)
+						.Select(exerciseIndex => Exercise(prefix + "." + goalIndex + "." + exerciseIndex))
+						.ToArray()
+				})
+				.ToArray();
+
+		private static Exercise Exercise(string id, int lesson = 1, string vocabularyTerm = null) => new()
+		{
+			id = id,
+			lesson = lesson,
+			vocabularyTerm = vocabularyTerm
+		};
 	}
 }

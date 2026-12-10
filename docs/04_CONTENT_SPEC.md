@@ -61,9 +61,11 @@
 {
   "id": "b1.work.status.recall.v1",
   "primarySkillId": "chunk:have_not_yet",
+  "exposureSkillIds": [],
   "contextId": "work.qa.status",
-  "lessonId": "L06",
+  "lessonId": "b1.work.status.lesson.06",
   "mode": "TypedRecall",
+  "stage": "recall",
   "prompt": "Скажи, что пока не протестировал сборку.",
   "context": "Коллега спрашивает о текущем статусе.",
   "answers": ["I haven't tested the build yet.", "I have not tested the build yet."],
@@ -77,7 +79,11 @@
 }
 ```
 
-Контент Unit/Skill/Exercise/Mission/Story — отдельные пакеты по назначению, стабильные ID. `audioId` необязателен для typed, обязателен для listening. Варианты ответа должны содержать только допустимые варианты для конкретного задания, а не список всего английского; допустимые contractions и парафразы перечислять явно. Для свободного текста применить self-check, а не keyword matching. В каждом MissionNode описать intent, разрешённые следующие узлы, пример, подсказку и fallback. Каждый проверяемый skill имеет хотя бы два разных contextId; если нет, не выдавать Transfer.
+Unit, Skill, Exercise, Mission and Story content use separate purpose-specific packs with stable IDs. `primarySkillId` contains exactly one ID; exposure skills receive no evidence for an answer. Different meanings of one lemma are separate SkillItems with different IDs. `audioId` is optional for typed exercises and required for listening. Answer variants must list only acceptable responses for the specific exercise; enumerate valid contractions and paraphrases explicitly. An open-response `SelfCheck` variant may also list full-utterance `intentAlternatives`; these are exact authored examples of the same communicative intent, not keywords. Compare them with the standard answer normalization only: an exact match is accepted, while an unlisted response requests self-check and shows the model and all authored examples without a grammar score or red incorrect state. A separate learner self-report is stored only as `SelfReported` evidence in `SelfCheck` mode; it is not answer correctness, recall, transfer or mastery. Never use keyword matching to score free text. Recognition Choice records only its primary skill. Authored Matching variants contain three or four pairs; each pair has a distinct `skillId` referenced by its lesson, and normalized left/right labels are unique. Evaluate each selected pair independently as Correct, Incorrect or Skipped against its authored option; a result applies only to that pair's skill, and Matching never establishes independent recall. Assembly is supported production, not recognition or independent recall. Legacy pairs remain unmapped in `LegacyCurriculumAdapter`; do not infer skill IDs from pair text or legacy exercise metadata. Each MissionNode defines its intent, allowed next nodes, example, hint and fallback. Transfer requires an independent correct answer with a non-empty `contextId` not previously recorded for that skill; prompt variation alone does not establish a new context. The adapter preserves legacy prompts, alternatives, review contexts and transfer intent but does not infer skill links, stable contexts or `audioId` from legacy fields.
+
+Mission content uses `MissionDefinition` with an ID, goal, role, introduction, explicit start/final node IDs, one or two primary skill IDs, estimated duration, and three to six nodes. Each interactive node has an NPC line, learner prompt, hint, fallback node ID, and one to three intent transitions; each transition maps a catalogued `intent` skill ID to a node ID. The final node contains only the NPC finale line. The fallback target's NPC line supplies the clarification, so fallback does not add an extra unbounded dialogue turn. All nodes must be reachable from the start and lead to the single finale; every reference must resolve and the combined intent/fallback graph must be acyclic.
+
+The current runtime pilot uses a separate `LegacyProfileMappingManifest.json` with four explicit `exerciseId` → `skillId`/`contextId` links for two appointment skills. These mappings are authored independently from legacy `senseId`, IDs and prompt text; mapped exercise IDs are excluded from the legacy Today candidate pool. The pilot is limited and is not a reviewed or complete course catalog.
 
 ## Редакционный процесс
 

@@ -148,6 +148,9 @@ namespace LearnEnglish
 
 		private void OpenVocabulary()
 		{
+			if (_session.State != LessonSessionState.Ready && !_session.TryExit())
+				return;
+
 			ClearRehearsal();
 			_vocabularyOpen = true;
 			_lesson = false;
@@ -247,12 +250,18 @@ namespace LearnEnglish
 			_root.Q<ScrollView>(nameof(Ui.vocabularyScreen)).scrollOffset = UnityEngine.Vector2.zero;
 		}
 
-		private async void SpeakWord(string term, Ui status, string unavailableKey = "wordSpeechUnavailable")
+		private async void SpeakWord(
+			string term,
+			Ui status,
+			string unavailableKey = "wordSpeechUnavailable",
+			Action<AudioPlaybackResult> playbackResult = null
+		)
 		{
 			int revision = ++_speechRevision;
 			if (_wordSpeech == null)
 			{
 				L(status).text = T(unavailableKey);
+				playbackResult?.Invoke(AudioPlaybackResult.Unavailable);
 				return;
 			}
 			L(status).text = T("wordSpeechLoading");
@@ -267,6 +276,7 @@ namespace LearnEnglish
 			}
 			if (this && revision == _speechRevision)
 			{
+				playbackResult?.Invoke(result);
 				L(status).text = SpeechStatusText(result, unavailableKey);
 			}
 		}
@@ -325,6 +335,9 @@ namespace LearnEnglish
 
 		private void OpenVocabularyExercise(VocabularyRow row)
 		{
+			if (_session.CheckpointUnavailable)
+				return;
+
 			_session.StartVocabulary(row.Exercise.id, _clock.UtcNow);
 			_returnToVocabulary = true;
 			_vocabularyOpen = false;
@@ -335,12 +348,41 @@ namespace LearnEnglish
 			RenderExercise();
 		}
 
-		private void BackFromLesson()
+		private async void BackFromLesson()
 		{
-			if (_busy || _session.HasPendingSave)
-			{
+			if (_busy)
 				return;
+
+			if (_session.PlanCompleted && _session.LastCheckpoint != null)
+			{
+				_busy = true;
+				B(Ui.doneHome).SetEnabled(false);
+				try
+				{
+					await _session.ClearCheckpointAsync();
+					if (!this)
+						return;
+				}
+				catch (Exception error)
+				{
+					UnityEngine.Debug.LogWarning("English checkpoint clear failed: " + error.Message);
+					if (this)
+						L(Ui.doneNote).text = T("saveError");
+					return;
+				}
+				finally
+				{
+					if (this)
+					{
+						_busy = false;
+						B(Ui.doneHome).SetEnabled(true);
+					}
+				}
 			}
+
+			if (!_session.TryExit())
+				return;
+
 			if (_returnToVocabulary)
 			{
 				OpenVocabulary();

@@ -1,0 +1,26 @@
+{
+  "skills": [
+    {
+      "id": "intent:request-appointment-reschedule",
+      "kind": "intent",
+      "level": "A2",
+      "theme": "health",
+      "title": "Request an appointment change",
+      "meaning": "Politely ask to move a planned appointment to another time.",
+      "tags": ["appointments", "rescheduling"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:confirm-appointment-time",
+      "kind": "chunk",
+      "level": "A2",
+      "theme": "health",
+      "title": "Confirm an appointment time",
+      "meaning": "Tell someone that a proposed appointment day and time are suitable.",
+      "tags": ["appointments", "confirmation"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    }
+  ]
+}

@@ -41,7 +41,7 @@ namespace LearnEnglish
 
 		private void OpenPlacement()
 		{
-			if (_busy || _session.HasPendingSave || !_curriculum.HasPlacement)
+			if (_busy || _session.CheckpointUnavailable || _session.HasPendingSave || !_curriculum.HasPlacement)
 				return;
 
 			ClearRehearsal();
@@ -132,7 +132,7 @@ namespace LearnEnglish
 			_track = null;
 			_subject = null;
 			SelectLevel(level);
-			StartTopic();
+			StartTopic(true);
 		}
 
 		private void ChooseAfterPlacement()

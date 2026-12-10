@@ -33,6 +33,8 @@ namespace LearnEnglish
 		private const string LadderEvidenceClass = "ladder-evidence";
 		private static readonly Ui[] TimeButtons = { Ui.time5, Ui.time10, Ui.time15 };
 		private Curriculum _curriculum;
+		private SkillCatalogIndex _skillCatalog;
+		private LessonDefinition[] _skillLessons = Array.Empty<LessonDefinition>();
 		private LocalizationService _strings;
 		private LessonSession _session;
 		private SettingsSession _settings;
@@ -46,6 +48,7 @@ namespace LearnEnglish
 		private bool _intro;
 		private bool _done;
 		private Unit _doneUnit;
+		private Exercise _doneExercise;
 		private int _adviceTarget;
 		private string[] _options;
 		private string _track;
@@ -68,6 +71,11 @@ namespace LearnEnglish
 			headline,
 			subtitle,
 			continueButton,
+			reviewButton,
+			checkpointRecovery,
+			checkpointRecoveryTitle,
+			checkpointRecoveryNote,
+			checkpointDiscard,
 			courseLabel,
 			previousUnit,
 			nextUnit,
@@ -76,6 +84,7 @@ namespace LearnEnglish
 			hintButton,
 			ruleButton,
 			checkButton,
+			skipButton,
 			advanceButton,
 			retryButton,
 			dismissButton,
@@ -122,6 +131,8 @@ namespace LearnEnglish
 			feedback,
 			feedbackTitle,
 			expectedAnswer,
+			selfReportButton,
+			selfReportStatus,
 			explanation,
 			saveStatus,
 			topicImage,
@@ -151,12 +162,16 @@ namespace LearnEnglish
 			doneCanDoTitle,
 			doneCanDo,
 			doneCanDoNote,
+			donePractice,
+			doneTip,
 			rateTitle,
 			rateRow,
 			rateEasy,
 			rateRight,
 			rateHard,
 			rateThanks,
+			coldRecallNote,
+			coldRecallButton,
 			placementScreen,
 			placementTitle,
 			placementNote,
@@ -188,6 +203,8 @@ namespace LearnEnglish
 			time15,
 			timeFree,
 			timeNote,
+			todayGoal,
+			todayComposition,
 			adviceCard,
 			adviceNote,
 			adviceMove,
@@ -252,34 +269,61 @@ namespace LearnEnglish
 			Profile profile,
 			LocalizationService strings,
 			SettingsSession settings,
-			IClock clock
+			IClock clock,
+			SessionCheckpoint checkpoint = null,
+			bool checkpointUnavailable = false,
+			ISkillProfileRepository skillRepository = null,
+			SkillProfile skillProfile = null,
+			SkillCatalogIndex skillCatalog = null,
+			LessonDefinition[] skillLessons = null,
+			bool skillCheckpointUnavailable = false,
+			bool checkpointInSkillProfile = false,
+			bool checkpointConflict = false
 		)
 		{
 			if (_session != null)
 				throw new InvalidOperationException("View already constructed.");
 
 			_curriculum = curriculum;
+			_skillCatalog = skillCatalog;
+			_skillLessons = skillLessons ?? Array.Empty<LessonDefinition>();
 			_strings = strings;
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
 			_budget = new SessionBudget(_clock);
-			_session = new LessonSession(curriculum, repository, profile);
+			_budget.Choose(10);
+			_session = new LessonSession(
+				curriculum,
+				repository,
+				profile,
+				checkpoint,
+				checkpointUnavailable,
+				skillRepository,
+				skillProfile,
+				skillCatalog,
+				skillCheckpointUnavailable,
+				checkpointInSkillProfile,
+				checkpointConflict
+			);
 			_root = GetComponent<UIDocument>().rootVisualElement;
 			foreach (Ui id in new[]
 				{
 					Ui.brand, Ui.tagline, Ui.eyebrow, Ui.headline, Ui.subtitle, Ui.courseLabel, Ui.pilotNotice,
 					Ui.progressTitle, Ui.topicDialogue, Ui.statSeenLabel, Ui.statRecallLabel, Ui.statDelayedLabel,
 					Ui.settingsTitle, Ui.settingsSubtitle, Ui.welcomeTitle, Ui.welcomeNote, Ui.welcomeZeroNote,
-					Ui.welcomeChooseNote, Ui.doneCanDoTitle, Ui.doneCanDoNote, Ui.rateTitle, Ui.rateThanks,
+					Ui.welcomeChooseNote, Ui.checkpointRecoveryTitle, Ui.checkpointRecoveryNote,
+					Ui.doneCanDoTitle, Ui.doneCanDoNote, Ui.rateTitle, Ui.rateThanks, Ui.coldRecallNote,
 					Ui.timeTitle, Ui.timeNote
 				})
 				L(id).text = T(id.ToString());
 			foreach (Ui id in new[]
 				{
-					Ui.continueButton, Ui.previousUnit, Ui.nextUnit, Ui.startButton, Ui.homeButton,
-					Ui.hintButton, Ui.ruleButton, Ui.checkButton, Ui.advanceButton, Ui.retryButton, Ui.dismissButton,
+					Ui.continueButton, Ui.reviewButton, Ui.previousUnit, Ui.nextUnit, Ui.startButton, Ui.homeButton,
+					Ui.hintButton, Ui.ruleButton, Ui.checkButton, Ui.skipButton, Ui.advanceButton, Ui.retryButton,
+					Ui.dismissButton,
 					Ui.settingsButton, Ui.settingsDone, Ui.doneContinue, Ui.doneHome, Ui.welcomeZero, Ui.welcomeChoose,
-					Ui.rateEasy, Ui.rateRight, Ui.rateHard, Ui.adviceStay, Ui.timeFree
+					Ui.checkpointDiscard, Ui.rateEasy, Ui.rateRight, Ui.rateHard, Ui.coldRecallButton, Ui.adviceStay,
+					Ui.timeFree, Ui.selfReportButton
 				})
 				B(id).text = T(id.ToString());
 			B(Ui.settingsButton).clicked += ToggleSettings;
@@ -305,6 +349,8 @@ namespace LearnEnglish
 			B(Ui.speakSource).clicked += PlaySource;
 			B(Ui.showSource).clicked += ToggleSourceTranscript;
 			B(Ui.continueButton).clicked += Continue;
+			B(Ui.checkpointDiscard).clicked += DiscardUnavailableCheckpoint;
+			B(Ui.reviewButton).clicked += StartReviewOnly;
 			B(Ui.startButton).clicked += StartTopic;
 			B(Ui.previousUnit).clicked += () => MoveTopic(-1);
 			B(Ui.nextUnit).clicked += () => MoveTopic(1);
@@ -317,7 +363,7 @@ namespace LearnEnglish
 			foreach (Ui id in TimeButtons)
 			{
 				int minutes = int.Parse(id.ToString().Substring(4));
-				B(id).text = T("timeOption", minutes);
+				B(id).text = id == Ui.time5 ? T("timeLightOption") : T("timeOption", minutes);
 				B(id).clicked += () => ChooseTime(minutes);
 			}
 			B(Ui.timeFree).clicked += () => ChooseTime(0);
@@ -325,12 +371,15 @@ namespace LearnEnglish
 			B(Ui.adviceStay).clicked += DismissAdvice;
 			B(Ui.doneContinue).clicked += ContinueLesson;
 			B(Ui.doneHome).clicked += BackFromLesson;
-			B(Ui.hintButton).clicked += () => ShowReference(false);
+			B(Ui.coldRecallButton).clicked += StartColdRecall;
+			B(Ui.hintButton).clicked += ShowNextHint;
 			B(Ui.ruleButton).clicked += () => ShowReference(true);
+			B(Ui.skipButton).clicked += SkipCurrent;
 			B(Ui.dismissButton).clicked += () => Show(Ui.reference, false);
 			B(Ui.checkButton).clicked += Check;
 			B(Ui.advanceButton).clicked += Advance;
 			B(Ui.retryButton).clicked += Save;
+			B(Ui.selfReportButton).clicked += SaveSelfReport;
 			B(Ui.previewRule).clicked += ToggleRulePreview;
 			B(Ui.filterAll).text = T("filterAll");
 			B(Ui.filterWords).text = T("filterWords");
@@ -400,6 +449,9 @@ namespace LearnEnglish
 				return;
 
 			_lesson = false;
+			_done = false;
+			_doneUnit = null;
+			_doneExercise = null;
 			ClearRehearsal();
 			StopWordSpeech();
 			_settingsOpen = false;
@@ -412,14 +464,38 @@ namespace LearnEnglish
 			Show(Ui.lessonScreen, false);
 			Show(Ui.settingsScreen, false);
 			B(Ui.settingsButton).EnableInClassList(Selected, false);
-			var items = _session.Profile.items;
-			L(Ui.statSeen).text = items.Count.ToString();
-			L(Ui.statRecall).text = items.Count(x => x.recalls > 0).ToString();
-			L(Ui.statDelayed).text = items.Count(x => x.delayedRecalls > 0).ToString();
-			L(Ui.reviewCount).text = T("reviewCount", _session.PendingCount(_clock.UtcNow));
+			var mappedExerciseIds = new HashSet<string>(_skillCatalog?.LegacyMappedExerciseIds ?? Array.Empty<string>(),
+				StringComparer.Ordinal);
+			var items = _session.Profile.items.Where(item => !mappedExerciseIds.Contains(item.id)).ToArray();
+			var skillProgress = _session.SkillProfile.skills;
+			L(Ui.statSeen).text = (items.Length + skillProgress.Count(progress =>
+				progress.history.Any(evidence => evidence.result != AttemptOutcome.SelfReported))).ToString();
+			L(Ui.statRecall).text = (items.Count(item => item.recalls > 0) +
+				skillProgress.Count(progress => progress.independentCount > 0)).ToString();
+			L(Ui.statDelayed).text = (items.Count(item => item.delayedRecalls > 0) +
+				skillProgress.Count(progress => !string.IsNullOrEmpty(progress.lastDelayedRecallUtc))).ToString();
+			int pending = _session.PendingCount(_clock.UtcNow);
+			L(Ui.reviewCount).text = T("reviewCount", pending);
+			Show(Ui.reviewButton, pending > 0);
 			Show(Ui.welcomeCard, ShouldWelcome());
+			RenderCheckpointRecovery();
 			RenderTime();
 			RenderTopic();
+		}
+
+		private void RenderCheckpointRecovery()
+		{
+			bool unavailable = _session.CheckpointUnavailable;
+			Show(Ui.checkpointRecovery, unavailable);
+			B(Ui.continueButton).SetEnabled(!unavailable);
+			B(Ui.reviewButton).SetEnabled(!unavailable);
+			B(Ui.startButton).SetEnabled(!unavailable);
+			B(Ui.welcomeZero).SetEnabled(!unavailable);
+			B(Ui.welcomeFind).SetEnabled(!unavailable);
+			B(Ui.placementButton).SetEnabled(!unavailable);
+			B(Ui.vocabularyButton).SetEnabled(!unavailable);
+			B(Ui.phrasebookButton).SetEnabled(!unavailable);
+			B(Ui.checkpointDiscard).SetEnabled(unavailable && !_busy);
 		}
 
 		private bool ShouldWelcome() =>
@@ -439,7 +515,7 @@ namespace LearnEnglish
 			_track = null;
 			_subject = null;
 			_selected = Math.Max(0, Array.FindIndex(_curriculum.units, x => x.level == "A0"));
-			StartTopic();
+			StartTopic(true);
 		}
 
 		private void ChooseMyself()
@@ -550,14 +626,16 @@ namespace LearnEnglish
 			L(Ui.topicTitle).text = unit.title;
 			L(Ui.topicGoal).text = unit.goal;
 			L(Ui.topicRule).text = unit.rule;
-			int recalled = unit.exercises.Count(e => _session.Profile.items.Any(p => p.id == e.id && p.recalls > 0));
+			var recalledIds = RecalledIds();
+			var delayedIds = DelayedRecallIds();
+			int recalled = unit.exercises.Count(exercise => recalledIds.Contains(exercise.id));
 			var meter = _root.Q<ProgressBar>(nameof(Ui.topicMeter));
 			meter.highValue = unit.exercises.Length;
 			meter.value = recalled;
 			L(Ui.topicProgress).text = T(
 				"topicEvidence",
 				recalled,
-				unit.exercises.Count(e => _session.Profile.items.Any(p => p.id == e.id && p.delayedRecalls > 0)),
+				unit.exercises.Count(exercise => delayedIds.Contains(exercise.id)),
 				unit.exercises.Length
 			);
 			var siblings = VisibleTopics();
@@ -583,6 +661,7 @@ namespace LearnEnglish
 			}
 			Show(Ui.topicImage, unit.id == CafeUnit);
 			Show(Ui.topicDialogue, unit.exercises.Any(x => x.IsDialogue));
+			RenderTodayPreview();
 		}
 
 		private void ToggleRulePreview()
@@ -609,7 +688,7 @@ namespace LearnEnglish
 				return;
 
 			var units = _curriculum.units.Where(x => x.theme == _subject).ToArray();
-			var recalled = _session.Profile.items.Where(x => x.recalls > 0).Select(x => x.id).ToHashSet();
+			var recalled = RecalledIds();
 			string first = LevelLabel(units.First().level);
 			string last = LevelLabel(units.Last().level);
 			L(Ui.subjectNote).text = T(
@@ -622,8 +701,49 @@ namespace LearnEnglish
 			);
 		}
 
-		private HashSet<string> RecalledIds() =>
-			_session.Profile.items.Where(x => x.recalls > 0).Select(x => x.id).ToHashSet();
+		private HashSet<string> RecalledIds()
+		{
+			var mappedExerciseIds = new HashSet<string>(_skillCatalog?.LegacyMappedExerciseIds ?? Array.Empty<string>(),
+				StringComparer.Ordinal);
+			var recalled = _session.Profile.items
+				.Where(item => !mappedExerciseIds.Contains(item.id) && item.recalls > 0)
+				.Select(item => item.id)
+				.ToHashSet(StringComparer.Ordinal);
+			foreach (var progress in _session.SkillProfile.skills)
+			{
+				foreach (var evidence in progress.history)
+				{
+					if (IsIndependentSkillEvidence(evidence))
+						recalled.Add(evidence.variantId);
+				}
+			}
+
+			return recalled;
+		}
+
+		private HashSet<string> DelayedRecallIds()
+		{
+			var mappedExerciseIds = new HashSet<string>(_skillCatalog?.LegacyMappedExerciseIds ?? Array.Empty<string>(),
+				StringComparer.Ordinal);
+			var delayed = _session.Profile.items
+				.Where(item => !mappedExerciseIds.Contains(item.id) && item.delayedRecalls > 0)
+				.Select(item => item.id)
+				.ToHashSet(StringComparer.Ordinal);
+			foreach (var progress in _session.SkillProfile.skills)
+			{
+				foreach (var evidence in progress.history)
+				{
+					if (evidence.isDueReview && IsIndependentSkillEvidence(evidence))
+						delayed.Add(evidence.variantId);
+				}
+			}
+
+			return delayed;
+		}
+
+		private static bool IsIndependentSkillEvidence(AttemptEvidence evidence) =>
+			evidence.result == AttemptOutcome.Correct && !evidence.assisted &&
+			evidence.channel is EvidenceChannel.Writing or EvidenceChannel.Listening;
 
 		private void RenderSubjectCards()
 		{
@@ -753,6 +873,74 @@ namespace LearnEnglish
 
 		private void Continue()
 		{
+			if (_session.CheckpointUnavailable)
+				return;
+
+			var checkpoint = _session.LastCheckpoint;
+			if (checkpoint != null)
+			{
+				ResumeCheckpoint(checkpoint);
+				return;
+			}
+
+			ContinueToday(2);
+		}
+
+		private async void DiscardUnavailableCheckpoint()
+		{
+			if (_busy || !_session.CheckpointUnavailable)
+				return;
+
+			_busy = true;
+			B(Ui.checkpointDiscard).SetEnabled(false);
+			L(Ui.checkpointRecoveryNote).text = T("saving");
+			try
+			{
+				await _session.DiscardUnavailableCheckpointAsync();
+				if (!this)
+					return;
+
+				RenderCheckpointRecovery();
+				RememberWelcome();
+				ContinueToday(2);
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("English unavailable checkpoint discard failed: " + error.Message);
+				if (this)
+					L(Ui.checkpointRecoveryNote).text = T("checkpointDiscardError");
+			}
+			finally
+			{
+				if (this)
+				{
+					_busy = false;
+					RenderCheckpointRecovery();
+				}
+			}
+		}
+
+		private void ResumeCheckpoint(SessionCheckpoint checkpoint)
+		{
+			RememberWelcome();
+			_session.RestorePlan(checkpoint, _clock.UtcNow);
+			_budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
+			_budget.Begin();
+			_lesson = true;
+			Show(Ui.homeScreen, false);
+			Show(Ui.lessonScreen, true);
+			if (_session.PlanCompleted)
+			{
+				ShowPlanDone(_session.Unit);
+				return;
+			}
+
+			var previousOutcome = checkpoint.outcomes[checkpoint.cursor - 1];
+			ShowCurrent(_curriculum.UnitFor(previousOutcome.exerciseId));
+		}
+
+		private void ContinueToday(int maxRepairs, int maxPlanSteps = 0)
+		{
 			int saved = Array.FindIndex(_curriculum.units, x => x.id == _session.Profile.lastUnit);
 			if (saved >= 0)
 			{
@@ -762,17 +950,63 @@ namespace LearnEnglish
 				if (!InSubject(_curriculum.units[saved]))
 					_subject = null;
 			}
-			StartTopic();
+			StartTopic(SessionPlanner.TodaySource, maxRepairs, maxPlanSteps);
 		}
 
-		private void StartTopic()
+		private void StartTopic() => StartTopic(SessionPlanner.ManualPracticeSource);
+		private void StartTopic(bool today) => StartTopic(
+			today ? SessionPlanner.TodaySource : SessionPlanner.ManualPracticeSource
+		);
+		private void StartReviewOnly() => StartTopic(SessionPlanner.ReviewOnlySource);
+
+		private void StartTopic(string source) => StartTopic(source, 2);
+
+		private void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0)
 		{
+			if (_session.CheckpointUnavailable)
+				return;
+
 			RememberWelcome();
+			_budget.Choose(_budget.Minutes);
 			_budget.Begin();
-			_session.Start(_curriculum.units[_selected], _clock.UtcNow);
+			if (source == SessionPlanner.TodaySource || source == SessionPlanner.ReviewOnlySource)
+			{
+				var request = new SessionRequest
+				{
+					source = source,
+					budget = _budget.Minutes == 0 ? 10 : _budget.Minutes,
+					seed = _session.Profile.attempts,
+					resumeUnitId = source == SessionPlanner.TodaySource
+						? _curriculum.units[_selected].id
+						: _session.Profile.lastUnit,
+					maxRepairs = source == SessionPlanner.TodaySource ? maxRepairs : 0
+				};
+				var plan = BuildTodayPlan(request);
+				if (source == SessionPlanner.TodaySource && maxPlanSteps > 0)
+				{
+					request.maxRepairs = Math.Min(
+						request.maxRepairs,
+						Math.Max(0, maxPlanSteps - plan.steps.Length)
+					);
+					if (request.maxRepairs != plan.maxRepairs)
+						plan = BuildTodayPlan(request);
+				}
+				_session.StartPlan(plan, _clock.UtcNow);
+			}
+			else if (source == SessionPlanner.ManualPracticeSource)
+				_session.StartManualPractice(_curriculum.units[_selected], _clock.UtcNow);
+			else
+				throw new ArgumentException("Unknown session source.", nameof(source));
+
 			_lesson = true;
 			Show(Ui.homeScreen, false);
 			Show(Ui.lessonScreen, true);
+			if (_session.State == LessonSessionState.Empty)
+			{
+				ShowEmptySession();
+				return;
+			}
+
 			RenderExercise();
 			ShowIntroduction();
 		}
@@ -813,6 +1047,11 @@ namespace LearnEnglish
 			Show(Ui.speakAnswer, false);
 			BeginPractice();
 			var exercise = _session.Current;
+			B(Ui.homeButton).text = T(
+				_returnToVocabulary ? "vocabularyReturn" :
+				_session.Source == SessionPlanner.ManualPracticeSource ? "skipTopicButton" : "homeButton"
+			);
+			UpdateHintButton();
 			bool hasSource = !string.IsNullOrEmpty(exercise.speechText);
 			bool canPlaySource = exercise.HasRecording ? _listeningPlayback != null : _wordSpeech != null;
 			Show(Ui.sourcePractice, hasSource);
@@ -829,8 +1068,10 @@ namespace LearnEnglish
 			_done = false;
 			ReopenAfterClosing();
 			Show(Ui.lessonDone, false);
-			Show(Ui.lessonStep, exercise.lesson > 0);
-			if (exercise.lesson > 0)
+			Show(Ui.lessonStep, _session.IsPlanSession || exercise.lesson > 0);
+			if (_session.IsPlanSession)
+				L(Ui.lessonStep).text = T("sessionStep", _session.PlanStepNumber, _session.PlanStepCount);
+			else if (exercise.lesson > 0)
 				L(Ui.lessonStep).text = T(
 					"lessonStep",
 					exercise.lesson,
@@ -838,13 +1079,7 @@ namespace LearnEnglish
 					unit.PositionInLesson(exercise),
 					unit.LessonSize(exercise.lesson)
 				);
-			var evidence = _session.Profile.items.SingleOrDefault(x => x.id == exercise.id);
-			L(Ui.lessonEvidence).text = T(
-				evidence == null ? "evidenceNew" :
-				evidence.failed ? "evidenceMistake" :
-				evidence.delayedRecalls > 0 ? "evidenceRetained" :
-				evidence.recalls > 0 ? "evidenceRecall" : "evidenceSeen"
-			);
+			L(Ui.lessonEvidence).text = T(EvidenceKeyForExercise(exercise.id));
 			L(Ui.prompt).text = _session.AlternateContext != null ? T("contextReviewPrompt") :
 				exercise.HasTokens && !_session.UsesAssembly ? T("assemblyRecall") :
 				(exercise.options.Length > 0 && !_session.UsesChoices) || (exercise.HasPairs && !_session.UsesPairs)
@@ -855,6 +1090,8 @@ namespace LearnEnglish
 			Show(Ui.dialogueText, exercise.IsDialogue);
 			Show(Ui.reference, false);
 			Show(Ui.feedback, false);
+			Show(Ui.selfReportButton, false);
+			Show(Ui.selfReportStatus, false);
 			Show(Ui.retryButton, false);
 			Show(Ui.advanceButton, false);
 			Show(Ui.choices, _session.UsesChoices);
@@ -863,6 +1100,7 @@ namespace LearnEnglish
 			Show(Ui.pairs, _session.UsesPairs);
 			Show(Ui.checkButton, !_session.UsesChoices && !_session.UsesPairs);
 			E(Ui.answerControls).SetEnabled(true);
+			B(Ui.skipButton).SetEnabled(true);
 			Input.SetValueWithoutNotify(string.Empty);
 			ConfigureAssembly(exercise);
 			ConfigurePairs(exercise);
@@ -880,6 +1118,28 @@ namespace LearnEnglish
 			_root.Q<ScrollView>(Ui.lessonScreen.ToString()).scrollOffset = Vector2.zero;
 		}
 
+		private string EvidenceKeyForExercise(string exerciseId)
+		{
+			if (_session.IsMappedExercise(exerciseId))
+			{
+				var progress = _session.SkillProgressForExercise(exerciseId);
+				if (progress?.history.Any(evidence => evidence.result != AttemptOutcome.SelfReported) != true)
+					return "evidenceNew";
+
+				if (progress.lastOutcome == AttemptOutcome.Incorrect)
+					return "evidenceMistake";
+				if (!string.IsNullOrEmpty(progress.lastDelayedRecallUtc))
+					return "evidenceRetained";
+				return progress.independentCount > 0 ? "evidenceRecall" : "evidenceSeen";
+			}
+
+			var evidence = _session.Profile.items.SingleOrDefault(item => item.id == exerciseId);
+			return evidence == null ? "evidenceNew" :
+				evidence.failed ? "evidenceMistake" :
+				evidence.delayedRecalls > 0 ? "evidenceRetained" :
+				evidence.recalls > 0 ? "evidenceRecall" : "evidenceSeen";
+		}
+
 		private void ShowReference(bool rule)
 		{
 			_session.UseHint();
@@ -892,6 +1152,75 @@ namespace LearnEnglish
 			Show(Ui.reference, true);
 		}
 
+		private void ShowNextHint()
+		{
+			int rung = _session.RevealNextHint();
+			if (rung == 0)
+				return;
+
+			var exercise = _session.Current;
+			string titleKey = rung switch
+			{
+				1 => "hintTitleMeaning",
+				2 => "hintTitleFirstWord",
+				3 => "hintTitleWordBank",
+				_ => "hintTitleModel"
+			};
+			string text = rung switch
+			{
+				1 => MeaningHint(exercise),
+				2 => T("hintFirstWord", FirstAnswerWord(exercise)),
+				3 => T("hintWordBank", HintWordBank(exercise)),
+				_ => T("hintModel", exercise.answers[0])
+			};
+			L(Ui.referenceTitle).text = T(titleKey);
+			L(Ui.referenceText).text = text;
+			L(Ui.assistedStatus).text = T("assisted");
+			Show(Ui.reference, true);
+			UpdateHintButton();
+		}
+
+		private string MeaningHint(Exercise exercise)
+		{
+			string hint = _session.AlternateContext?.hint;
+			if (string.IsNullOrWhiteSpace(hint))
+				hint = exercise.hint;
+			if (string.IsNullOrWhiteSpace(hint))
+				hint = exercise.explanation;
+			return hint ?? string.Empty;
+		}
+
+		private string FirstAnswerWord(Exercise exercise) =>
+			exercise.answers[0].Split((char[])null, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault() ??
+			exercise.answers[0];
+
+		private string HintWordBank(Exercise exercise)
+		{
+			var words = exercise.HasTokens
+				? exercise.tokens.Concat(exercise.distractors ?? Array.Empty<string>())
+				: exercise.options != null && exercise.options.Length > 0
+					? exercise.options
+					: exercise.answers[0].Split((char[])null, StringSplitOptions.RemoveEmptyEntries);
+			return string.Join(
+				" · ",
+				words.Where(word => !string.IsNullOrWhiteSpace(word))
+					.Distinct(StringComparer.OrdinalIgnoreCase)
+					.OrderBy(word => word, StringComparer.OrdinalIgnoreCase)
+			);
+		}
+
+		private void UpdateHintButton()
+		{
+			string key = _session.HintRung switch
+			{
+				0 => "hintButtonMeaning",
+				1 => "hintButtonFirstWord",
+				2 => "hintButtonWordBank",
+				_ => "hintButtonModel"
+			};
+			B(Ui.hintButton).text = T(key);
+		}
+
 		public void ConfigureListeningPlayback(IListeningPlayback playback)
 		{
 			_listeningPlayback = playback ?? throw new ArgumentNullException(nameof(playback));
@@ -902,7 +1231,12 @@ namespace LearnEnglish
 			var exercise = _session.Current;
 			if (!exercise.HasRecording)
 			{
-				SpeakWord(exercise.speechText, Ui.sourceStatus, "sourceSpeechUnavailable");
+				SpeakWord(
+					exercise.speechText,
+					Ui.sourceStatus,
+					"sourceSpeechUnavailable",
+					result => _session.ReportListeningPlayback(exercise.id, result)
+				);
 				return;
 			}
 
@@ -917,6 +1251,7 @@ namespace LearnEnglish
 				Debug.LogWarning("Listening playback failed: " + error.Message);
 				result = AudioPlaybackResult.PlaybackFailed;
 			}
+			_session.ReportListeningPlayback(exercise.id, result);
 			L(Ui.sourceStatus).text = SpeechStatusText(result, "sourceSpeechUnavailable");
 		}
 
@@ -926,7 +1261,7 @@ namespace LearnEnglish
 		{
 			if (visible && !_session.Answered)
 			{
-				_session.UseHint();
+				_session.RevealTranscript();
 				L(Ui.assistedStatus).text = T("assisted");
 				L(Ui.sourceChannelStatus).text = T("sourceReadingChannel");
 				Show(Ui.sourceChannelStatus, true);
@@ -995,6 +1330,15 @@ namespace LearnEnglish
 			Submit(_session.UsesAssembly ? AssembledAnswer : Input.value);
 		}
 
+		private void SaveSelfReport()
+		{
+			if (_busy || !_session.ReportSelfCheck(_clock.UtcNow))
+				return;
+
+			Show(Ui.selfReportButton, false);
+			Save();
+		}
+
 		private void Submit(string answer)
 		{
 			if (_busy || _session.Answered)
@@ -1002,7 +1346,10 @@ namespace LearnEnglish
 
 			if (!_session.Submit(answer, _clock.UtcNow))
 			{
-				L(Ui.saveStatus).text = T("emptyAnswer");
+				string statusKey = _session.Evaluation?.Outcome == AnswerOutcome.Unavailable
+					? "listeningRequired"
+					: "emptyAnswer";
+				L(Ui.saveStatus).text = T(statusKey);
 				return;
 			}
 			ShowAnswerFeedback(answer);
@@ -1012,11 +1359,23 @@ namespace LearnEnglish
 		{
 			MarkChoices(picked);
 			E(Ui.answerControls).SetEnabled(false);
+			B(Ui.skipButton).SetEnabled(false);
+			B(Ui.homeButton).text = T("homeButton");
 			Show(Ui.reference, false);
 			Show(Ui.feedback, true);
-			E(Ui.feedback).EnableInClassList("incorrect", !_session.Correct);
-			L(Ui.feedbackTitle).text = T(_session.Correct ? "correct" : "incorrect");
-			L(Ui.expectedAnswer).text = T("expected", _session.Current.answers[0]);
+			AnswerOutcome outcome = _session.Evaluation.Outcome;
+			E(Ui.feedback).EnableInClassList("incorrect", outcome == AnswerOutcome.Incorrect);
+			string feedbackKey = outcome switch
+			{
+				AnswerOutcome.Correct => "correct",
+				AnswerOutcome.MinorTypo => "minorTypo",
+				AnswerOutcome.NeedsSelfCheck => "needsSelfCheck",
+				_ => "incorrect"
+			};
+			L(Ui.feedbackTitle).text = T(feedbackKey);
+			L(Ui.expectedAnswer).text = outcome == AnswerOutcome.NeedsSelfCheck
+				? T("selfCheckExamples", string.Join("\n", _session.Current.answers))
+				: T("expected", _session.Current.answers[0]);
 			Show(Ui.expectedAnswer, !_session.UsesPairs);
 			if (!string.IsNullOrEmpty(_session.Current.speechText))
 			{
@@ -1024,7 +1383,37 @@ namespace LearnEnglish
 			}
 			Show(Ui.speakAnswer, _wordSpeech != null && !string.IsNullOrEmpty(_session.Current.vocabularyTerm));
 			L(Ui.explanation).text = _session.AlternateContext?.explanation ?? _session.Current.explanation;
+			Show(Ui.selfReportButton, _session.CanSelfReport);
+			Show(Ui.selfReportStatus, _session.SelfReportSaved);
+			if (_session.SelfReportSaved)
+				L(Ui.selfReportStatus).text = T("selfReportSaved");
 			Save();
+		}
+
+		private void SkipCurrent()
+		{
+			if (_busy || !_session.Skip())
+				return;
+
+			E(Ui.answerControls).SetEnabled(false);
+			B(Ui.skipButton).SetEnabled(false);
+			B(Ui.homeButton).text = T("homeButton");
+			Show(Ui.reference, false);
+			Show(Ui.feedback, true);
+			Show(Ui.selfReportButton, false);
+			Show(Ui.selfReportStatus, false);
+			E(Ui.feedback).EnableInClassList("incorrect", false);
+			L(Ui.feedbackTitle).text = T("skipped");
+			L(Ui.expectedAnswer).text = T("expected", _session.Current.answers[0]);
+			Show(Ui.expectedAnswer, !_session.UsesPairs);
+			Show(Ui.speakAnswer, _wordSpeech != null && !string.IsNullOrEmpty(_session.Current.vocabularyTerm));
+			L(Ui.explanation).text = _session.AlternateContext?.explanation ?? _session.Current.explanation;
+			Show(Ui.retryButton, false);
+			Show(Ui.advanceButton, !_session.IsPlanSession);
+			if (_session.IsPlanSession)
+				Save();
+			else
+				L(Ui.saveStatus).text = T("skipNoProgress");
 		}
 
 		private void MarkChoices(string picked)
@@ -1055,11 +1444,24 @@ namespace LearnEnglish
 			L(Ui.saveStatus).text = T("saving");
 			try
 			{
-				await _session.PersistAsync();
+				await _session.PersistAsync(_budget.ActiveSeconds);
 				if (!this)
 					return;
 
-				L(Ui.saveStatus).text = T("saved");
+				string saveStatusKey = _session.Skipped
+					? "skipNoProgress"
+					: _session.SelfReportSaved
+						? "selfReportSaved"
+						: _session.Evaluation?.Outcome == AnswerOutcome.MinorTypo
+							? "minorTypoSaved"
+							: _session.Evaluation?.Outcome == AnswerOutcome.NeedsSelfCheck
+								? "selfCheckNoProgress"
+								: "saved";
+				L(Ui.saveStatus).text = T(saveStatusKey);
+				Show(Ui.selfReportButton, _session.CanSelfReport);
+				Show(Ui.selfReportStatus, _session.SelfReportSaved);
+				if (_session.SelfReportSaved)
+					L(Ui.selfReportStatus).text = T("selfReportSaved");
 				Show(Ui.advanceButton, true);
 				var scroll = _root.Q<ScrollView>(Ui.lessonScreen.ToString());
 				scroll.schedule.Execute(() => scroll.ScrollTo(E(Ui.feedback)));
@@ -1096,12 +1498,37 @@ namespace LearnEnglish
 			var previousUnit = _curriculum.UnitFor(previous.id);
 			bool finished = _session.LessonFinished;
 			bool canDoConfirmed = _session.CanDoConfirmed;
-			_session.Next(_clock.UtcNow);
 			if (finished)
 			{
-				ShowLessonDone(previousUnit, previous.lesson, canDoConfirmed);
+				_session.CompleteLesson();
+				ShowLessonDone(previousUnit, previous, canDoConfirmed);
 				return;
 			}
+
+			_session.Next(_clock.UtcNow);
+			if (_session.PlanCompleted)
+			{
+				ShowPlanDone(previousUnit);
+				return;
+			}
+
+			if (_session.State == LessonSessionState.Empty)
+			{
+				ShowEmptySession();
+				return;
+			}
+			if (_session.Current == null)
+			{
+				_session.TryExit();
+				ShowHome();
+				return;
+			}
+			if (_session.Source == SessionPlanner.TodaySource && _budget.Reached)
+			{
+				ShowBudgetReached(previousUnit);
+				return;
+			}
+
 			ShowCurrent(previousUnit);
 		}
 
@@ -1109,20 +1536,23 @@ namespace LearnEnglish
 		{
 			RenderExercise();
 			var nextUnit = _curriculum.UnitFor(_session.Current.id);
-			if (previousUnit != nextUnit && !_session.Profile.items.Any(x => x.id == _session.Current.id))
+			if (previousUnit != nextUnit && !_session.HasLearningEvidenceForExercise(_session.Current.id))
 				ShowIntroduction();
 		}
 
-		private void ShowLessonDone(Unit unit, int lesson, bool canDoConfirmed)
+		private void ShowLessonDone(Unit unit, Exercise exercise, bool canDoConfirmed)
 		{
 			StopWordSpeech();
 			_done = true;
 			_doneUnit = unit;
+			_doneExercise = exercise;
+			int lesson = exercise.lesson;
 			string canDo = canDoConfirmed && unit.canDo != null && lesson <= unit.canDo.Length
 				? unit.canDo[lesson - 1]
 				: null;
-			_budget.LessonDone(canDo);
-			_closing = _budget.Reached;
+			if (_session.Source == SessionPlanner.TodaySource)
+				_budget.LessonDone(canDo);
+			_closing = _session.Source == SessionPlanner.TodaySource && _budget.Reached;
 			string statements = _closing ? SessionCanDo() : canDo;
 			bool hasCanDo = !string.IsNullOrEmpty(statements);
 			bool canDoPending = !canDoConfirmed && unit.canDo != null && lesson > 0 && lesson <= unit.canDo.Length;
@@ -1130,12 +1560,18 @@ namespace LearnEnglish
 			Show(Ui.doneCanDoTitle, showCanDoFeedback);
 			Show(Ui.doneCanDo, hasCanDo);
 			Show(Ui.doneCanDoNote, showCanDoFeedback);
+			Show(Ui.donePractice, false);
+			Show(Ui.doneTip, false);
 			L(Ui.doneCanDoTitle).text = T(hasCanDo ? "doneCanDoTitle" : "doneCanDoPendingTitle");
 			L(Ui.doneCanDo).text = statements ?? string.Empty;
 			L(Ui.doneCanDoNote).text = T(hasCanDo ? "doneCanDoNote" : "doneCanDoPendingNote");
-			Show(Ui.rateTitle, !string.IsNullOrEmpty(unit.theme));
-			Show(Ui.rateRow, !string.IsNullOrEmpty(unit.theme));
+			bool canRate = !string.IsNullOrEmpty(unit.theme) &&
+				_session.Source == SessionPlanner.ManualPracticeSource && !_session.IsColdRecall;
+			Show(Ui.rateTitle, canRate);
+			Show(Ui.rateRow, canRate);
 			Show(Ui.rateThanks, false);
+			Show(Ui.coldRecallNote, false);
+			Show(Ui.coldRecallButton, false);
 			bool last = lesson == unit.LessonCount;
 			L(Ui.doneTitle).text = _closing
 				? T("closingTitle")
@@ -1145,17 +1581,128 @@ namespace LearnEnglish
 				: last ? T("lessonDoneLastNote") : T("lessonDoneNote", unit.LessonSize(lesson));
 			B(Ui.doneContinue).text = T(_closing ? "closingContinue" : "doneContinue");
 			B(Ui.doneHome).text = T(_closing ? "closingHome" : "doneHome");
+			Show(Ui.doneContinue, true);
+			Show(Ui.doneHome, true);
 			B(Ui.doneContinue).EnableInClassList("primary", !_closing);
 			B(Ui.doneContinue).EnableInClassList("ghost", _closing);
+			B(Ui.doneContinue).EnableInClassList("grow", !_closing);
 			B(Ui.doneHome).EnableInClassList("primary", _closing);
 			B(Ui.doneHome).EnableInClassList("ghost", !_closing);
+			B(Ui.doneHome).EnableInClassList("grow", _closing);
 			Show(Ui.lessonDone, true);
 			Show(Ui.exerciseBody, false);
 		}
 
+		private void ShowBudgetReached(Unit unit)
+		{
+			StopWordSpeech();
+			_done = true;
+			_doneUnit = unit;
+			_closing = true;
+			_intro = false;
+			Show(Ui.doneCanDoTitle, false);
+			Show(Ui.doneCanDo, false);
+			Show(Ui.doneCanDoNote, false);
+			Show(Ui.donePractice, false);
+			Show(Ui.doneTip, false);
+			Show(Ui.rateTitle, false);
+			Show(Ui.rateRow, false);
+			Show(Ui.rateThanks, false);
+			Show(Ui.coldRecallNote, false);
+			Show(Ui.coldRecallButton, false);
+			L(Ui.doneTitle).text = T("closingTitle");
+			L(Ui.doneNote).text = T("closingSaved") + " " + ReviewSummary();
+			B(Ui.doneContinue).text = T("closingContinue");
+			B(Ui.doneHome).text = T("closingHome");
+			Show(Ui.doneContinue, true);
+			Show(Ui.doneHome, true);
+			B(Ui.doneContinue).EnableInClassList("primary", false);
+			B(Ui.doneContinue).EnableInClassList("ghost", true);
+			B(Ui.doneContinue).EnableInClassList("grow", false);
+			B(Ui.doneHome).EnableInClassList("primary", true);
+			B(Ui.doneHome).EnableInClassList("ghost", false);
+			B(Ui.doneHome).EnableInClassList("grow", true);
+			Show(Ui.lessonIntro, false);
+			Show(Ui.lessonDone, true);
+			Show(Ui.exerciseBody, false);
+		}
+
+		private void ShowPlanDone(Unit unit)
+		{
+			StopWordSpeech();
+			_done = true;
+			_doneUnit = unit;
+			_closing = false;
+			_intro = false;
+			string statements = _session.Source == SessionPlanner.TodaySource ? SessionCanDo() : null;
+			bool hasCanDo = !string.IsNullOrEmpty(statements);
+			Show(Ui.doneCanDoTitle, hasCanDo);
+			Show(Ui.doneCanDo, hasCanDo);
+			Show(Ui.doneCanDoNote, hasCanDo);
+			L(Ui.donePractice).text = T(
+				"sessionPlanPractice",
+				_session.PlanStepCount,
+				string.Join(" · ", _session.PlanUnitTitles)
+			);
+			Show(Ui.donePractice, true);
+			L(Ui.doneTip).text = T("sessionPlanTip");
+			Show(Ui.doneTip, true);
+			L(Ui.doneCanDoTitle).text = T("doneCanDoTitle");
+			L(Ui.doneCanDo).text = statements ?? string.Empty;
+			L(Ui.doneCanDoNote).text = T("doneCanDoNote");
+			Show(Ui.rateTitle, false);
+			Show(Ui.rateRow, false);
+			Show(Ui.rateThanks, false);
+			Show(Ui.coldRecallNote, false);
+			Show(Ui.coldRecallButton, false);
+			L(Ui.doneTitle).text = T("sessionPlanDoneTitle");
+			L(Ui.doneNote).text = T("sessionPlanDoneNote");
+			Show(Ui.doneContinue, true);
+			B(Ui.doneContinue).text = T("sessionPlanContinue");
+			B(Ui.doneContinue).EnableInClassList("primary", false);
+			B(Ui.doneContinue).EnableInClassList("ghost", true);
+			B(Ui.doneContinue).EnableInClassList("grow", false);
+			Show(Ui.doneHome, true);
+			B(Ui.doneHome).text = T("sessionPlanFinish");
+			B(Ui.doneHome).EnableInClassList("primary", true);
+			B(Ui.doneHome).EnableInClassList("ghost", false);
+			B(Ui.doneHome).EnableInClassList("grow", true);
+			Show(Ui.lessonIntro, false);
+			Show(Ui.lessonDone, true);
+			Show(Ui.exerciseBody, false);
+		}
+
+		private void ShowEmptySession()
+		{
+			StopWordSpeech();
+			_done = true;
+			_doneUnit = null;
+			_closing = false;
+			_intro = false;
+			Show(Ui.lessonIntro, false);
+			Show(Ui.exerciseBody, false);
+			Show(Ui.lessonDone, true);
+			Show(Ui.doneCanDoTitle, false);
+			Show(Ui.doneCanDo, false);
+			Show(Ui.doneCanDoNote, false);
+			Show(Ui.donePractice, false);
+			Show(Ui.doneTip, false);
+			Show(Ui.rateTitle, false);
+			Show(Ui.rateRow, false);
+			Show(Ui.rateThanks, false);
+			Show(Ui.coldRecallNote, false);
+			Show(Ui.coldRecallButton, false);
+			Show(Ui.doneContinue, false);
+			Show(Ui.doneHome, true);
+			L(Ui.doneTitle).text = T("sessionEmptyTitle");
+			L(Ui.doneNote).text = T("sessionEmptyNote");
+			B(Ui.doneHome).text = T("doneHome");
+		}
+
 		private void RateLesson(int answer)
 		{
-			if (!_done || _doneUnit == null || string.IsNullOrEmpty(_doneUnit.theme))
+			if (!_done || _doneUnit == null || _session.Source != SessionPlanner.ManualPracticeSource ||
+				string.IsNullOrEmpty(_doneUnit.theme))
 				return;
 
 			_settings.RecordDifficulty(_doneUnit.theme, _doneUnit.level, answer);
@@ -1163,6 +1710,31 @@ namespace LearnEnglish
 			Show(Ui.rateTitle, false);
 			Show(Ui.rateRow, false);
 			Show(Ui.rateThanks, true);
+			bool offerColdRecall = answer == DifficultyAnswer.TooEasy &&
+				_session.Source == SessionPlanner.ManualPracticeSource && _doneExercise != null &&
+				_session.Profile.items.Any(item => item.id == _doneExercise.id);
+			Show(Ui.coldRecallNote, offerColdRecall);
+			Show(Ui.coldRecallButton, offerColdRecall);
+		}
+
+		private void StartColdRecall()
+		{
+			if (_busy || !_done || _session.Source != SessionPlanner.ManualPracticeSource || _doneExercise == null)
+				return;
+
+			string exerciseId = _doneExercise.id;
+			if (!_session.TryExit())
+				return;
+
+			_session.StartColdRecall(exerciseId, _clock.UtcNow);
+			_done = false;
+			_doneUnit = null;
+			_intro = false;
+			_closing = false;
+			_lesson = true;
+			Show(Ui.homeScreen, false);
+			Show(Ui.lessonScreen, true);
+			RenderExercise();
 		}
 
 		private void RenderAdvice(Unit unit)
@@ -1206,6 +1778,7 @@ namespace LearnEnglish
 			_budget.Choose(minutes);
 			_closing = false;
 			RenderTime();
+			RenderTodayPreview();
 		}
 
 		private void RenderTime()
@@ -1214,7 +1787,62 @@ namespace LearnEnglish
 				B(id).EnableInClassList(Selected, _budget.Minutes == int.Parse(id.ToString().Substring(4)));
 
 			B(Ui.timeFree).EnableInClassList(Selected, !_budget.IsSet);
+			L(Ui.timeNote).text = T(
+				_budget.Minutes == 5 ? "timeLightNote" : _budget.IsSet ? "timeNote" : "timeFreeNote"
+			);
 		}
+
+		private void RenderTodayPreview()
+		{
+			var profile = _session.Profile;
+			var skillProfile = _session.SkillProfile;
+			int routeIndex = Array.FindIndex(_curriculum.units, unit => unit.id == profile.lastUnit);
+			var routeUnit = routeIndex >= 0 ? _curriculum.units[routeIndex] : _curriculum.units[_selected];
+			var plan = BuildTodayPlan(new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = _budget.Minutes == 0 ? 10 : _budget.Minutes,
+				seed = profile.attempts,
+				resumeUnitId = routeUnit.id,
+				maxRepairs = 2
+			});
+			var knownExerciseIds = profile.items.Select(item => item.id).ToHashSet(StringComparer.Ordinal);
+			var knownSkillIds = skillProfile.skills
+				.Where(progress => progress.recognitionCount > 0 || progress.independentCount > 0)
+				.Select(progress => progress.skillId)
+				.ToHashSet(StringComparer.Ordinal);
+			int reviewCount = plan.steps.Count(step => step.isSkillStep
+				? step.isDueReview || step.isRepair
+				: knownExerciseIds.Contains(step.exerciseId));
+			int newGoalCount = plan.steps
+				.Where(step => step.isSkillStep
+					? !knownSkillIds.Contains(step.skillId)
+					: !knownExerciseIds.Contains(step.exerciseId))
+				.Select(step => step.unitId)
+				.Distinct(StringComparer.Ordinal)
+				.Count();
+
+			L(Ui.todayGoal).text = T("todayGoal", routeUnit.title, routeUnit.goal);
+			L(Ui.todayComposition).text = T(
+				"todayComposition",
+				plan.steps.Length,
+				reviewCount,
+				newGoalCount
+			);
+			B(Ui.continueButton).text = T(routeIndex >= 0 ? "continueButton" : "todayStartButton");
+		}
+
+		private SessionPlan BuildTodayPlan(SessionRequest request) => _skillCatalog == null || _skillLessons.Length == 0
+			? SessionPlanner.Build(request, _curriculum, _session.Profile, _clock.UtcNow)
+			: SkillTodayPlanBuilder.Build(
+				request,
+				_curriculum,
+				_session.Profile,
+				_session.SkillProfile,
+				_skillCatalog,
+				_skillLessons,
+				_clock.UtcNow
+			);
 
 		private void ReopenAfterClosing()
 		{
@@ -1250,13 +1878,77 @@ namespace LearnEnglish
 			return T("closingNext", days);
 		}
 
-		private void ContinueLesson()
+		private async void ContinueLesson()
 		{
-			if (!_done)
+			bool budgetedPlanReady = _closing && _session.IsPlanSession &&
+				_session.State == LessonSessionState.Presenting;
+			if (_busy || !_done || (!budgetedPlanReady && _session.State != LessonSessionState.Completed))
 				return;
+			if (budgetedPlanReady)
+			{
+				_done = false;
+				ShowCurrent(_doneUnit);
+				return;
+			}
 
+			if (_session.PlanCompleted)
+			{
+				_busy = true;
+				B(Ui.doneContinue).SetEnabled(false);
+				B(Ui.doneHome).SetEnabled(false);
+				try
+				{
+					if (_session.LastCheckpoint != null)
+						await _session.ClearCheckpointAsync();
+					if (!this || !_session.TryExit())
+						return;
+
+					_budget.Choose(5);
+					RenderTime();
+					RenderTodayPreview();
+					ContinueToday(2, 5);
+				}
+				catch (Exception error)
+				{
+					Debug.LogWarning("English checkpoint clear failed: " + error.Message);
+					if (this)
+						L(Ui.doneNote).text = T("saveError");
+				}
+				finally
+				{
+					if (this)
+					{
+						_busy = false;
+						B(Ui.doneContinue).SetEnabled(true);
+						B(Ui.doneHome).SetEnabled(true);
+					}
+				}
+
+				return;
+			}
+
+			var previousUnit = _doneUnit;
+			_session.Next(_clock.UtcNow);
 			_done = false;
-			ShowCurrent(_doneUnit);
+			if (_session.PlanCompleted)
+			{
+				ShowPlanDone(previousUnit);
+				return;
+			}
+
+			if (_session.State == LessonSessionState.Empty)
+			{
+				ShowEmptySession();
+				return;
+			}
+			if (_session.Current == null)
+			{
+				_session.TryExit();
+				ShowHome();
+				return;
+			}
+
+			ShowCurrent(previousUnit);
 		}
 
 		private void OnKey(KeyDownEvent evt)

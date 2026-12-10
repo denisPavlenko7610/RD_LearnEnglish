@@ -1,6 +1,6 @@
 # 07. План разработки и backlog
 
-> Детальная рабочая очередь: `09_FULL_BACKLOG.md` (118 задач LE-001–LE-118). T00–T28 ниже остаются крупными вехами; выполнять и отмечать отдельные LE-задачи.
+> Детальная рабочая очередь: `09_FULL_BACKLOG.md` (118 задач LE-001–LE-118). Ниже перечислены только открытые/частичные вехи; завершённые LE-задачи отражаются в backlog и `VALIDATION.md`, а не дублируются в roadmap.
 
 ## Метод работы
 
@@ -23,31 +23,18 @@
 
 Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the static inventory records 103 units, all `draft`, with `canDo` statements on 7 units and descriptor links on 62; it also records no listening-quality review or learner trial (`LE-004_CONTENT_INVENTORY.md`). The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
 
-The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 100 active tasks describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
+The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 70 queued tasks, including blocked LE-003, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
 
-## Backlog
+## Active roadmap
 
-Baseline status (2026-12-08): Unity 7 EditMode and PlayMode suites passed (65/65 and 17/17), and the `StandaloneWindows64` Player build succeeded. The build reported Rider project-generation errors because the legacy `.sln` was locked, plus a warning about the existing `.slnx`; the manual Player walkthrough was not run to protect user save data. See `VALIDATION.md`. The baseline alone did not close T01–T03; focused regressions for those gates were later recorded under LE-006–LE-011. The manual Player walkthrough and device checks remain unrun.
-
-Progress note (2026-12-08): LE-012 adds explicit audio availability/playback/network outcomes and a release-like no-TTS path; LE-013 marks transcript use as a separate assisted reading channel and allows audio to be skipped; LE-014 implements the T05 baseline for Unicode/apostrophe normalization and exact authored answer alternatives; LE-015 isolates one-card vocabulary practice from the course cursor and returns to the filtered list after saving; LE-016 records the T00–T06 stabilization checkpoint; LE-017 adds serializable Core-only session request/plan DTOs without changing legacy curriculum JSON; LE-018 separates UTC review scheduling from monotonic session timing and excludes application-pause time; LE-019 adds a seeded, finite Core session planner over available catalog exercises. LE-003's missing save fixtures remain blocked. T04 remains open pending non-development Player and device validation; planner/UI integration remains planned under LE-025, and richer evaluation remains planned under T13. See `VALIDATION.md` for checks and limits.
+LE-003 remains blocked until its real settings source is available. LE-051 is next. T12 remains partial until the broader authored catalog and production coverage are validated. T04 remains open pending non-development Player/offline and device validation, and T10 remains open for its complete authored-context acceptance criteria. T14 remains partial until mission execution is connected to SessionPlan/checkpoint and authored scenarios are validated.
 
 | ID | Задача | Depends | Критерий готовности |
 |---|---|---|---|
-| T00 | Сверить проект, README, package versions, resources, existing tests, запустить текущую сборку | — | Список реальных файлов, baseline ошибок; ничего не перезаписано |
-| T01 | Отделить owner и выбранную тему, исправить lastUnit/review | T00 | Review другой Unit не меняет resume и не завершает выбранный урок |
-| T02 | Completion vs mastery | T01 | Неверный последний ответ не заявляет can-do; сохранение retry сохраняет состояние |
-| T03 | Лестница помощи после ошибки и assisted due | T01 | Неверный выбор не превращается принудительно в typing; нет бесконечного due |
-| T04 | Audio availability + fallback | T00 | В release/offline недоступное аудио не блокирует урок и не считается listening |
-| T05 | Normalize + явные варианты | T00 | Curly apostrophe проходит; wrong negation не проходит |
-| T06 | Vocabulary session изолирована | T01 | После одного задания вернуться в список; основной курс не сдвинут |
-| T07 | SessionPlan/Planner, deterministic seed, finite repair cap | T01–T04 | Нет бесконечной сессии, пустой план корректно завершён, 5/10/15 |
-| T08 | Today UI + результат | T07 | Начало за один клик; exit/continue, честный feedback |
-| T09 | Checkpoint + safe persistence | T07 | После перезапуска курсор и результаты восстановлены, без double commit |
-| T10 | SkillItem/Variant + content index | T07 | Stable links, 2 context variants для ключевых skills |
-| T11 | Profile v2 migration | T10 | Fixture v1, missing IDs, rollback, повторная миграция |
-| T12 | ReviewPolicy + adaptation | T10–T11 | Assisted не повышает stage; context transfer и delay учитываются отдельно |
-| T13 | Typed/recognition/assembly/listening evaluators | T05,T10 | Evidence разделена по режимам; ambiguous → self-check |
-| T14 | Mission runner + graph validation | T10,T13 | 3–6 узлов, fallback, bounded branches, достижим финал |
+| T04 | Audio availability + fallback | — | В release/offline недоступное аудио не блокирует урок и не считается listening |
+| T10 | SkillItem/Variant + content index | — | Stable links, 2 context variants для ключевых skills |
+| T12 | ReviewPolicy + adaptation | T10–T11 | Pilot uses explicit mappings and one Today SRS; broader authored-context coverage and release validation remain open |
+| T14 | Mission graph, bounded runner + session integration | T10,T13 | 3–6 узлов, конечные ветви, fallback, checkpoint/resume; completion не подтверждает can-do |
 | T15 | Mission UI | T14 | Чат, подсказка, запись результата, можно выйти |
 | T16 | Audio manifest + model playback | T04,T10 | Все заявленные записи доступны или корректно fallback |
 | T17 | Content tooling | T10,T14,T16 | Валидатор запускается из Editor; отчёт по IDs, ссылкам, аудио, draft |
