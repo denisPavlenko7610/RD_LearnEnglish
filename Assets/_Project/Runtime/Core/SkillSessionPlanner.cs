@@ -54,7 +54,8 @@ namespace LearnEnglish.Core
 
 					var skill = catalog.FindSkillForExercise(variant.id);
 					string contextId = catalog.FindContextIdForExercise(variant.id);
-					if (skill == null || !ExerciseVariant.IsStableContextId(contextId))
+					if (!UnitStatus.IsEligibleForToday(variant.status) || skill == null ||
+						!ExerciseVariant.IsStableContextId(contextId))
 						continue;
 					if (!progressBySkill.ContainsKey(skill.id))
 						progressBySkill.Add(skill.id, new SkillProgress { skillId = skill.id });

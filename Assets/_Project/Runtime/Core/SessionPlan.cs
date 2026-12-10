@@ -147,6 +147,8 @@ namespace LearnEnglish.Core
 			var repairIds = new HashSet<string>(StringComparer.Ordinal);
 			var attemptIds = new HashSet<string>(StringComparer.Ordinal);
 			var skillIds = new HashSet<string>(StringComparer.Ordinal);
+			bool requiresPublishedContent = plan.source == SessionPlanner.TodaySource ||
+				plan.source == SessionPlanner.ReviewOnlySource;
 			int repairs = 0;
 			bool hasSkillStep = false;
 			for (int index = 0; index < plan.steps.Length; index++)
@@ -174,9 +176,12 @@ namespace LearnEnglish.Core
 
 				var unit = curriculum.units.SingleOrDefault(x => x.id == step.unitId);
 				var exercise = unit?.exercises?.SingleOrDefault(x => x.id == step.exerciseId);
-				if (unit == null || exercise == null ||
-					(!step.isRepair && !stepIds.Add(step.exerciseId)))
-					throw new ArgumentException("Session checkpoint contains an unsupported step.");
+				if (unit == null || exercise == null)
+					throw new ArgumentException("Session checkpoint contains unsupported step " + step.exerciseId + ".");
+				if (requiresPublishedContent && !UnitStatus.IsEligibleForToday(unit.status))
+					throw new ArgumentException("Session checkpoint contains draft step " + step.exerciseId + ".");
+				if (!step.isRepair && !stepIds.Add(step.exerciseId))
+					throw new ArgumentException("Session checkpoint contains duplicate step " + step.exerciseId + ".");
 
 				if (step.isRepair)
 				{
@@ -232,15 +237,18 @@ namespace LearnEnglish.Core
 						throw new ArgumentException("Session checkpoint reuses an attempt ID across exercises and mission nodes.");
 				}
 
-				if (cursor != plan.steps.Length || missionCheckpoint.evidence.Length == 0 ||
-					missionCheckpoint.evidence[missionCheckpoint.evidence.Length - 1].attemptId != attemptId)
+				if (cursor != plan.steps.Length ||
+					(missionCheckpoint.evidence.Length == 0 && missionCheckpoint.state != MissionRunState.Exited) ||
+					(missionCheckpoint.evidence.Length > 0 &&
+						missionCheckpoint.evidence[missionCheckpoint.evidence.Length - 1].attemptId != attemptId))
 					throw new ArgumentException("Session checkpoint mission attempt ID is inconsistent.");
 			}
 			else if (cursor > 0 && (outcomes[cursor - 1] == null || outcomes[cursor - 1].attemptId != attemptId))
 				throw new ArgumentException("Session checkpoint attempt ID is inconsistent.");
 			else if (string.IsNullOrWhiteSpace(attemptId))
 				throw new ArgumentException("Session checkpoint attempt ID is missing.");
-			if (hasSkillStep != (plan.contentVersion == SessionPlanner.SkillContentVersion))
+			if (hasSkillStep != (plan.contentVersion == SessionPlanner.SkillContentVersion) &&
+				!(plan.steps.Length == 0 && plan.mission != null))
 				throw new ArgumentException("Session checkpoint plan content version does not match its skill steps.");
 		}
 

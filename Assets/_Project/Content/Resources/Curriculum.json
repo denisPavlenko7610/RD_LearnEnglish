@@ -31263,6 +31263,738 @@
       "status": "draft"
     },
     {
+      "id": "a2.ask-to-repeat",
+      "level": "A2",
+      "title": "Попросить повторить",
+      "goal": "Попросить собеседника повторить сказанное или говорить немного медленнее.",
+      "rule": "Если вы не расслышали, вежливо попросите повторить: Could you say that again? Если собеседник говорит слишком быстро, попросите его говорить a bit more slowly; вариант a bit slower тоже естественен. После could используйте глагол без to.\n\nCould you say that again, please? — Не могли бы вы повторить, пожалуйста?\nCould you speak a bit more slowly? — Не могли бы вы говорить немного медленнее?",
+      "canDo": [
+        "Я могу вежливо попросить повторить сказанное или говорить медленнее."
+      ],
+      "modelPhrase": "Could you say that again, please?",
+      "theme": "people",
+      "status": "validated",
+      "exercises": [
+        {
+          "id": "a2.ask-to-repeat.recognition.address",
+          "prompt": "Что означает эта вежливая просьба?",
+          "context": "At a reception desk, you did not hear the street name in an address. You ask: “Could you say that again, please?”",
+          "answers": [
+            "Please repeat what you said."
+          ],
+          "options": [
+            "Please repeat what you said.",
+            "Please speak more slowly.",
+            "Please write a different address.",
+            "Please show me the way."
+          ],
+          "hint": "Здесь просят повторить уже сказанную информацию.",
+          "explanation": "Could you say that again? — вежливая просьба повторить; здесь вы не расслышали название улицы.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.ask-to-repeat.assembly.address",
+          "prompt": "Соберите вежливую просьбу из слов.",
+          "context": "Вы не расслышали номер дома, который назвали на стойке регистрации. Попросите повторить.",
+          "answers": [
+            "Could you say that again, please?"
+          ],
+          "options": [],
+          "tokens": [
+            "Could",
+            "you",
+            "say",
+            "that",
+            "again,",
+            "please?"
+          ],
+          "hint": "После Could you используйте say, затем добавьте that again.",
+          "explanation": "Could you say that again? просит повторить то, что вы не расслышали.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.ask-to-repeat.recall.address",
+          "prompt": "Напишите просьбу по-английски.",
+          "context": "На стойке регистрации вам быстро назвали адрес и номер дома. Попросите повторить номер немного медленнее.",
+          "answers": [
+            "Could you say the number again a bit more slowly, please?",
+            "Could you say that number again a bit more slowly, please?",
+            "Could you repeat the number a bit slower, please?"
+          ],
+          "options": [],
+          "hint": "Начните с Could you; для скорости добавьте a bit more slowly или a bit slower.",
+          "explanation": "Say или repeat просит повторить номер; a bit more slowly и a bit slower просят говорить немного медленнее.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.ask-to-repeat.recognition.colleague",
+          "prompt": "Что именно вы просите сделать?",
+          "context": "During a video call, your colleague gives the next steps very quickly. You ask: “Could you speak a bit more slowly, please?”",
+          "answers": [
+            "Please slow down while speaking."
+          ],
+          "options": [
+            "Please slow down while speaking.",
+            "Please repeat the same sentence.",
+            "Please speak louder.",
+            "Please stop the meeting."
+          ],
+          "hint": "Речь не о повторении уже сказанной фразы, а о скорости речи.",
+          "explanation": "Could you speak a bit more slowly? просит коллегу говорить медленнее.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.ask-to-repeat.assembly.colleague",
+          "prompt": "Соберите просьбу к коллеге.",
+          "context": "Коллега быстро перечисляет шаги на видеозвонке. Попросите его говорить немного медленнее.",
+          "answers": [
+            "Could you speak a bit more slowly, please?"
+          ],
+          "options": [],
+          "tokens": [
+            "Could",
+            "you",
+            "speak",
+            "a",
+            "bit",
+            "more",
+            "slowly,",
+            "please?"
+          ],
+          "hint": "После Could you поставьте speak; a bit more slowly описывает скорость.",
+          "explanation": "Could you speak a bit more slowly, please? — вежливая просьба замедлить речь.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.ask-to-repeat.recall.colleague",
+          "prompt": "Напишите просьбу по-английски.",
+          "context": "Во время рабочего созвона коллега быстро назвал время встречи. Попросите повторить его медленнее.",
+          "answers": [
+            "Could you say that time again a bit more slowly, please?",
+            "Could you repeat that time a bit more slowly, please?",
+            "Could you repeat the time a bit slower, please?"
+          ],
+          "options": [],
+          "hint": "Начните с Could you; повторите информацию и добавьте просьбу говорить медленнее.",
+          "explanation": "В новом рабочем контексте вы используете просьбу повторить информацию и замедлить речь.",
+          "lesson": 1,
+          "stage": "recall"
+        }
+      ]
+    },
+    {
+      "id": "a2.agree-on-time",
+      "level": "A2",
+      "title": "Договориться о времени",
+      "goal": "Предложить время для встречи или визита и уточнить, подходит ли оно собеседнику.",
+      "rule": "Чтобы узнать, свободен ли собеседник, спросите Are you free on Friday afternoon? Перед днём недели обычно ставится on; в разговорной речи его можно опустить. Чтобы уточнить, подходит ли предложенное время, спросите Does 3 p.m. work for you? После does используйте work без окончания -s; в утвердительном ответе: Friday afternoon works for me. или Yes, that works for me.\n\nAre you free on Friday afternoon? — Ты свободен в пятницу днём?\nDoes 3 p.m. work for you? — Тебе подходит 15:00?",
+      "canDo": [
+        "Я могу предложить время встречи и уточнить, подходит ли оно собеседнику."
+      ],
+      "modelPhrase": "Are you free on Friday afternoon?",
+      "theme": "time",
+      "status": "validated",
+      "exercises": [
+        {
+          "id": "a2.agree-on-time.recognition.availability",
+          "prompt": "Что вы хотите узнать этим вопросом?",
+          "context": "You plan to meet a friend for a walk. You ask: “Are you free on Friday afternoon?”",
+          "answers": [
+            "Whether the person is available at that time."
+          ],
+          "options": [
+            "Whether the person is available at that time.",
+            "Where the person usually walks.",
+            "Whether the walk has already finished.",
+            "How to get to the meeting place."
+          ],
+          "hint": "Здесь спрашивают о планах собеседника на указанное время.",
+          "explanation": "Are you free on Friday afternoon? спрашивает, свободен ли человек в пятницу днём.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.agree-on-time.assembly.availability",
+          "prompt": "Соберите вопрос из слов.",
+          "context": "Предложите другу встретиться в пятницу вечером. Спросите, свободен ли он.",
+          "answers": [
+            "Are you free on Friday evening?"
+          ],
+          "options": [],
+          "tokens": [
+            "Are",
+            "you",
+            "free",
+            "on",
+            "Friday",
+            "evening?"
+          ],
+          "hint": "Начните с Are you free; перед Friday поставьте on.",
+          "explanation": "Are you free on Friday evening? — вопрос о том, свободен ли собеседник в это время.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.agree-on-time.recall.meeting",
+          "prompt": "Напишите вопрос по-английски.",
+          "context": "Вы планируете встретиться с другом после работы в пятницу вечером. Спросите, свободен ли он.",
+          "answers": [
+            "Are you free on Friday evening?",
+            "Are you free Friday evening?"
+          ],
+          "options": [],
+          "hint": "Начните с Are you free; назовите день и время встречи.",
+          "explanation": "Перед днём недели можно поставить on или опустить его в разговорной речи.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.agree-on-time.recognition-suitability",
+          "prompt": "Что означает этот вопрос?",
+          "context": "You are arranging a visit. You ask: “Does 3 p.m. work for you?”",
+          "answers": [
+            "Is 3 p.m. a convenient time for the person?"
+          ],
+          "options": [
+            "Is 3 p.m. a convenient time for the person?",
+            "Does the person work at 3 p.m.?",
+            "Has the visit already ended?",
+            "Where does the person live?"
+          ],
+          "hint": "Work for you здесь спрашивает, удобно ли человеку это время.",
+          "explanation": "Does 3 p.m. work for you? значит «Тебе подходит 15:00?», а не спрашивает о работе.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.agree-on-time.assembly-suitability",
+          "prompt": "Соберите вопрос из слов.",
+          "context": "Вы хотите зайти в гости к другу в воскресенье после обеда. Уточните, подходит ли ему это время.",
+          "answers": [
+            "Does Sunday afternoon work for you?"
+          ],
+          "options": [],
+          "tokens": [
+            "Does",
+            "Sunday",
+            "afternoon",
+            "work",
+            "for",
+            "you?"
+          ],
+          "hint": "После Does используйте work без окончания -s.",
+          "explanation": "Does Sunday afternoon work for you? проверяет, удобно ли собеседнику это время.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.agree-on-time.recognition-confirmation",
+          "prompt": "Что означает ответ собеседника?",
+          "context": "A friend suggests meeting at 4 p.m. You reply: “Yes, that works for me.”",
+          "answers": [
+            "The suggested time is suitable."
+          ],
+          "options": [
+            "The suggested time is suitable.",
+            "The meeting has to be cancelled.",
+            "The friend should choose a different day.",
+            "The speaker will be late."
+          ],
+          "hint": "That works for me — положительный ответ на предложенное время.",
+          "explanation": "Yes, that works for me. подтверждает, что предложенное время удобно.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.agree-on-time.recall-visit-reply",
+          "prompt": "Подтвердите время по-английски.",
+          "context": "Гость предлагает зайти к вам в субботу в 15:00. Это время подходит. Подтвердите договорённость.",
+          "answers": [
+            "Yes, that works for me.",
+            "Yes, 3 p.m. works for me.",
+            "Saturday at 3 p.m. works for me."
+          ],
+          "options": [],
+          "hint": "Подтвердите предложенное время фразой that works for me.",
+          "explanation": "That works for me и Saturday at 3 p.m. works for me — естественные способы подтвердить удобное время.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.agree-on-time.recall-visit-question",
+          "prompt": "Напишите вопрос по-английски.",
+          "context": "Вы хотите прийти в гости к другу в воскресенье после обеда. Уточните, подходит ли ему это время.",
+          "answers": [
+            "Does Sunday afternoon work for you?"
+          ],
+          "options": [],
+          "hint": "Начните с Does; затем назовите время и спросите work for you?",
+          "explanation": "Does Sunday afternoon work for you? — вежливый вопрос о том, удобно ли время визита.",
+          "lesson": 1,
+          "stage": "recall"
+        }
+      ]
+    },
+    {
+      "id": "a2.reschedule-meeting",
+      "level": "A2",
+      "title": "Перенести встречу",
+      "goal": "Вежливо попросить перенести уже назначенную встречу, предложить новое время и подтвердить договорённость.",
+      "rule": "Could we move ... to + новое время? — вежливая просьба изменить время уже назначенной встречи. Can we reschedule ... for + новое время? — ещё один способ предложить перенос. Например: Can we reschedule for this afternoon? — Можем перенести на сегодня после обеда. Для подтверждения подойдут Thursday afternoon works for me. или That works for me.\n\nCould we move our meeting to Thursday afternoon? — Можем перенести нашу встречу на четверг после обеда?\nThursday afternoon works for me. — Четверг после обеда мне подходит.",
+      "canDo": [
+        "Я могу попросить перенести встречу на другое время и подтвердить, что новое время мне подходит."
+      ],
+      "modelPhrase": "Could we move our meeting to Thursday afternoon?",
+      "theme": "time",
+      "status": "validated",
+      "exercises": [
+        {
+          "id": "a2.reschedule-meeting.recognition-request",
+          "prompt": "Что вы хотите сделать этой фразой?",
+          "context": "A teammate calls about a meeting already planned for Thursday. You ask: “Could we move our meeting to Thursday afternoon?”",
+          "answers": [
+            "Ask to change the meeting to a new time."
+          ],
+          "options": [
+            "Ask to change the meeting to a new time.",
+            "Cancel the meeting permanently.",
+            "Ask where the meeting will take place.",
+            "Confirm that the meeting is already over."
+          ],
+          "hint": "Move a meeting to a new time — перенести встречу.",
+          "explanation": "Could we move our meeting to Thursday afternoon? — вежливая просьба перенести встречу на другое время.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.reschedule-meeting.assembly-request",
+          "prompt": "Соберите вопрос из слов.",
+          "context": "Во время звонка попросите коллегу перенести встречу на пятницу утром.",
+          "answers": [
+            "Could we move our meeting to Friday morning?"
+          ],
+          "options": [],
+          "hint": "Начните с Could we move; после move используйте to.",
+          "explanation": "Could we move our meeting to Friday morning? — можем перенести встречу на пятницу утром?",
+          "tokens": [
+            "Could",
+            "we",
+            "move",
+            "our",
+            "meeting",
+            "to",
+            "Friday",
+            "morning?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.reschedule-meeting.recall-call-request",
+          "prompt": "Попросите перенести встречу по-английски.",
+          "context": "Во время звонка коллега говорит, что не сможет прийти на встречу в четверг после обеда. Попросите перенести её на пятницу утром.",
+          "answers": [
+            "Could we move our meeting to Friday morning?",
+            "Could we move the meeting to Friday morning?",
+            "Can we reschedule our meeting for Friday morning?"
+          ],
+          "options": [],
+          "hint": "Используйте Could we move ... to или Can we reschedule ... for.",
+          "explanation": "Обе конструкции вежливо предлагают новое время: move ... to Friday morning и reschedule ... for Friday morning.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.reschedule-meeting.recognition-reschedule",
+          "prompt": "Что означает просьба коллеги?",
+          "context": "Your teammate asks: “Can we reschedule for this afternoon?”",
+          "answers": [
+            "Can we change the planned time to this afternoon?"
+          ],
+          "options": [
+            "Can we change the planned time to this afternoon?",
+            "Can we finish the meeting this afternoon?",
+            "Can we meet at a different place this afternoon?",
+            "Can we cancel every plan for this afternoon?"
+          ],
+          "hint": "Reschedule значит перенести запланированное событие на другое время.",
+          "explanation": "Can we reschedule for this afternoon? спрашивает, можно ли перенести встречу на послеобеденное время.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.reschedule-meeting.assembly-confirmation",
+          "prompt": "Соберите ответ из слов.",
+          "context": "Коллега предлагает четверг после обеда. Подтвердите, что новое время вам подходит.",
+          "answers": [
+            "Thursday afternoon works for me."
+          ],
+          "options": [],
+          "hint": "После названия времени поставьте works for me.",
+          "explanation": "Thursday afternoon works for me. подтверждает, что предложенное время удобно.",
+          "tokens": [
+            "Thursday",
+            "afternoon",
+            "works",
+            "for",
+            "me."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.reschedule-meeting.recall-call-confirmation",
+          "prompt": "Подтвердите предложенное время по-английски.",
+          "context": "Во время звонка коллега предлагает перенести встречу на пятницу в 15:00. Это время вам подходит.",
+          "answers": [
+            "That works for me.",
+            "Friday at 3 p.m. works for me."
+          ],
+          "options": [],
+          "hint": "Подойдёт короткий ответ That works for me или фраза с новым временем.",
+          "explanation": "That works for me. и Friday at 3 p.m. works for me. подтверждают, что новое время удобно.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.reschedule-meeting.recall-booking-request",
+          "prompt": "Попросите перенести запись по-английски.",
+          "context": "Вам звонят из клиники по поводу обычной записи на среду. Попросите перенести её на пятницу утром.",
+          "answers": [
+            "Could we move my appointment to Friday morning?",
+            "Can I reschedule my appointment for Friday morning?"
+          ],
+          "options": [],
+          "hint": "Теперь речь о записи в клинику: используйте appointment вместо meeting.",
+          "explanation": "В новом контексте можно попросить перенести запись фразой Could we move my appointment to Friday morning? или Can I reschedule my appointment for Friday morning?",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.reschedule-meeting.recall-booking-confirmation",
+          "prompt": "Подтвердите время записи по-английски.",
+          "context": "Администратор клиники предлагает пятницу утром. Это время вам подходит.",
+          "answers": [
+            "Friday morning works for me.",
+            "That works for me."
+          ],
+          "options": [],
+          "hint": "Подтвердите, что предложенное время вам подходит.",
+          "explanation": "Friday morning works for me. сообщает, что пятница утром вам подходит; That works for me. тоже подтверждает предложение.",
+          "lesson": 1,
+          "stage": "recall"
+        }
+      ]
+    },
+    {
+      "id": "a2.tell-what-happened",
+      "level": "A2",
+      "title": "Рассказать, что случилось",
+      "goal": "Рассказать о завершённом событии и указать, когда оно произошло.",
+      "rule": "Past Simple описывает завершённое событие. Правильные глаголы получают -ed (report → reported), неправильные меняют форму (find → found; miss → missed). С yesterday говорим о событии вчера; ago ставится после промежутка времени: two days ago. В вопросе используйте did + начальная форма, в отрицании — didn't + начальная форма. С завершённым временем yesterday или two days ago нужен Past Simple, а не Present Perfect.\n\nI reported the bug yesterday. — Вчера я сообщил об ошибке.\nThe parcel arrived two days ago. — Посылка прибыла два дня назад.",
+      "canDo": [
+        "Я могу рассказать о завершённом событии и указать, когда оно произошло."
+      ],
+      "modelPhrase": "I reported the bug yesterday.",
+      "theme": "tech",
+      "status": "validated",
+      "exercises": [
+        {
+          "id": "a2.tell-what-happened.recognition-bug",
+          "prompt": "Что команда обнаружила во время вчерашнего теста?",
+          "context": "During yesterday's test, your teammate said: “We found a bug yesterday.”",
+          "answers": [
+            "They discovered a software problem."
+          ],
+          "options": [
+            "They discovered a software problem.",
+            "They fixed the software problem.",
+            "They tested the software last week.",
+            "They found a parcel at the office."
+          ],
+          "hint": "Found — прошедшая форма find; bug здесь означает ошибку в программе.",
+          "explanation": "We found a bug yesterday. — Мы обнаружили ошибку в программе вчера.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.tell-what-happened.assembly-parcel",
+          "prompt": "Соберите фразу о доставке.",
+          "context": "Служба доставки сообщает, что посылка прибыла два дня назад.",
+          "answers": [
+            "The parcel arrived two days ago."
+          ],
+          "options": [],
+          "hint": "Используйте arrived для завершённого события; ago поставьте после периода времени.",
+          "explanation": "The parcel arrived two days ago. — Посылка прибыла два дня назад.",
+          "tokens": [
+            "The",
+            "parcel",
+            "arrived",
+            "two",
+            "days",
+            "ago."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.tell-what-happened.recall-parcel",
+          "prompt": "Сообщите службе доставки, что произошло.",
+          "context": "Вчера статус посылки сменился на Delivered, но вы её не получили.",
+          "answers": [
+            "I didn't receive the parcel yesterday.",
+            "I didn't get the parcel yesterday."
+          ],
+          "options": [],
+          "hint": "После didn't используйте начальную форму receive или get.",
+          "explanation": "После didn't нужен receive или get, а не received или got. Yesterday указывает на завершённое прошлое.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.tell-what-happened.recognition-ago",
+          "prompt": "Когда Alex сообщил об ошибке?",
+          "context": "Alex says: “I reported the bug three days ago.”",
+          "answers": [
+            "He reported it three days ago."
+          ],
+          "options": [
+            "He reported it three days ago.",
+            "He will report it in three days.",
+            "He reports it every three days.",
+            "He is reporting it now."
+          ],
+          "hint": "Ago означает «назад», а in three days — «через три дня».",
+          "explanation": "Three days ago — три дня назад; действие уже завершилось.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.tell-what-happened.assembly-question",
+          "prompt": "Соберите вопрос о вчерашнем тесте.",
+          "context": "Уточните у коллеги, остановило ли приложение работу вчера.",
+          "answers": [
+            "Did the app stop working yesterday?"
+          ],
+          "options": [],
+          "hint": "Начните с Did; после подлежащего используйте stop без окончания.",
+          "explanation": "В вопросе Past Simple используется Did + subject + начальная форма: Did the app stop, не Did the app stopped.",
+          "tokens": [
+            "Did",
+            "the",
+            "app",
+            "stop",
+            "working",
+            "yesterday?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.tell-what-happened.recall-train",
+          "prompt": "Объясните, почему вы всё ещё ждёте на станции.",
+          "context": "Друг видит вас на платформе. Ваш поезд ушёл час назад.",
+          "answers": [
+            "I missed my train an hour ago.",
+            "I missed the train an hour ago."
+          ],
+          "options": [],
+          "hint": "Используйте missed для завершённого события; an hour ago поставьте в конец.",
+          "explanation": "I missed my train an hour ago. — Я опоздал на поезд час назад. Это новый контекст, отличный от посылки и ошибки в программе.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.tell-what-happened.recall-bug-report",
+          "prompt": "Расскажите коллеге, что вы сделали вчера.",
+          "context": "На сегодняшнем разборе теста коллега спрашивает, что произошло вчера. Вы нашли и зарегистрировали ошибку.",
+          "answers": [
+            "I found and reported a bug yesterday.",
+            "I found a bug and reported it yesterday."
+          ],
+          "options": [],
+          "hint": "Find меняется на found, report — на reported; yesterday задаёт завершённое прошлое.",
+          "explanation": "I found and reported a bug yesterday. — Вчера я обнаружил ошибку и сообщил о ней.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.tell-what-happened.use-update",
+          "prompt": "Ответьте коллеге по-английски.",
+          "context": "A teammate asks: “Did you test the update yesterday?” You did. Confirm and say when.",
+          "answers": [
+            "Yes, I tested the update yesterday.",
+            "I tested the update yesterday."
+          ],
+          "options": [],
+          "hint": "В ответе используйте tested и повторите yesterday.",
+          "explanation": "Yes, I tested the update yesterday. — Да, я проверил обновление вчера.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
+    },
+    {
+      "id": "a2.explain-problem",
+      "level": "A2",
+      "title": "Объяснить проблему",
+      "goal": "Объяснить, в чём состоит проблема, и описать, когда она возникает.",
+      "rule": "Чтобы описать неисправность, используйте The problem is (that)... — «Проблема в том, что...». Укажите условие с when: It doesn't work when I open the settings. После he/she/it ставьте doesn't + начальную форму (doesn't open), после I/you/we/they — don't + начальную форму (the buttons don't respond). Не добавляйте -s после doesn't: doesn't opens — неверно.\n\nThe problem is that the app doesn't open when I tap the icon. — Проблема в том, что приложение не открывается, когда я нажимаю значок.",
+      "canDo": [
+        "Я могу описать неисправность и сказать, когда она возникает."
+      ],
+      "modelPhrase": "The problem is that the app doesn't open when I tap the icon.",
+      "theme": "tech",
+      "status": "validated",
+      "exercises": [
+        {
+          "id": "a2.explain-problem.recognition-app",
+          "prompt": "Что именно не работает?",
+          "context": "In a support chat, a user says: “The problem is that the app doesn't open when I tap the icon.”",
+          "answers": [
+            "The app stays closed when the icon is tapped."
+          ],
+          "options": [
+            "The app stays closed when the icon is tapped.",
+            "The app opens, but the settings don't save.",
+            "The app closes when the user presses Save.",
+            "The phone cannot find the Wi-Fi network."
+          ],
+          "hint": "Open означает «открыться»; app не запускается после нажатия на значок.",
+          "explanation": "The app doesn't open when I tap the icon. — Приложение не открывается, когда я нажимаю значок.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.explain-problem.assembly-when",
+          "prompt": "Соберите фразу о неисправности.",
+          "context": "Экран настроек работает некорректно каждый раз, когда вы его открываете.",
+          "answers": [
+            "It doesn't work when I open the settings."
+          ],
+          "options": [],
+          "hint": "Начните с It doesn't work when...",
+          "explanation": "После It ставится doesn't, а после него — начальная форма work.",
+          "tokens": [
+            "It",
+            "doesn't",
+            "work",
+            "when",
+            "I",
+            "open",
+            "the",
+            "settings."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.explain-problem.recall-buttons",
+          "prompt": "Сообщите поддержке, что происходит после входа.",
+          "context": "После входа в аккаунт несколько кнопок на странице не реагируют.",
+          "answers": [
+            "The buttons don't respond after I sign in.",
+            "The buttons do not respond after I sign in."
+          ],
+          "options": [],
+          "hint": "Buttons — множественное число: используйте don't, затем начальную форму respond.",
+          "explanation": "С подлежащим во множественном числе: The buttons don't respond. Не говорите The buttons doesn't respond.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.explain-problem.recognition-plural",
+          "prompt": "Выберите грамматически правильное описание нескольких кнопок.",
+          "context": "A QA tester is describing several buttons that do not react.",
+          "answers": [
+            "The buttons don't respond."
+          ],
+          "options": [
+            "The buttons don't respond.",
+            "The buttons doesn't respond.",
+            "The button don't respond.",
+            "The buttons respond normally."
+          ],
+          "hint": "Several buttons — множественное число; выберите форму don't.",
+          "explanation": "Для buttons используйте don't. Doesn't используется с he, she или it.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.explain-problem.assembly-upload",
+          "prompt": "Соберите сообщение для службы поддержки.",
+          "context": "Файл не загружается, когда вы нажимаете Save.",
+          "answers": [
+            "The file doesn't upload when I press Save."
+          ],
+          "options": [],
+          "hint": "File — it, поэтому используйте doesn't + upload.",
+          "explanation": "The file doesn't upload when I press Save. — Файл не загружается, когда я нажимаю Save.",
+          "tokens": [
+            "The",
+            "file",
+            "doesn't",
+            "upload",
+            "when",
+            "I",
+            "press",
+            "Save."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.explain-problem.recall-sign-in",
+          "prompt": "Опишите QA-команде проблему со входом.",
+          "context": "During a test, the sign-in page stays blank after you enter your password.",
+          "answers": [
+            "The problem is that the sign-in page doesn't load when I enter my password.",
+            "The sign-in page doesn't load when I enter my password.",
+            "The login page doesn't load when I enter my password."
+          ],
+          "options": [],
+          "hint": "Sign-in page — it; опишите, что происходит после ввода пароля.",
+          "explanation": "The sign-in page doesn't load when I enter my password. — Страница входа не загружается, когда я ввожу пароль.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.explain-problem.recall-coffee-machine",
+          "prompt": "Объясните сотруднику кафе, когда возникает проблема.",
+          "context": "Кофемашина в кафе не запускается, когда вы нажимаете кнопку Start.",
+          "answers": [
+            "The coffee machine doesn't start when I press the Start button.",
+            "It doesn't start when I press the Start button."
+          ],
+          "options": [],
+          "hint": "Назовите прибор или замените его на it; после doesn't используйте start.",
+          "explanation": "The coffee machine doesn't start when I press the Start button. — Кофемашина не запускается, когда я нажимаю кнопку Start.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.explain-problem.use-wifi",
+          "prompt": "Кратко объясните оператору, в чём проблема.",
+          "context": "Your phone can see your home Wi-Fi network but cannot connect to it. Support asks: “What seems to be the problem?”",
+          "answers": [
+            "The problem is that my phone doesn't connect to my home Wi-Fi.",
+            "My phone won't connect to my home Wi-Fi."
+          ],
+          "options": [],
+          "hint": "Опишите, что именно не удаётся сделать телефону.",
+          "explanation": "The problem is that my phone doesn't connect to my home Wi-Fi. — Проблема в том, что телефон не подключается к домашнему Wi-Fi.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
+    },
+    {
       "id": "a2.progress-update",
       "level": "A2",
       "title": "Что уже сделано",
@@ -52590,6 +53322,304 @@
       "status": "draft"
     },
     {
+      "id": "b1.clarify-requirements",
+      "level": "B1",
+      "title": "Уточнить требования",
+      "goal": "Уточнить неоднозначное требование и проверить, правильно ли вы его поняли.",
+      "rule": "What do you mean by + слово или фраза? — просьба объяснить конкретную формулировку. Do you mean + ваше предположение? — проверка того, верно ли вы поняли. Во втором вопросе назовите догадку, которую нужно подтвердить.\n\nWhat do you mean by “soon”? — Что вы имеете в виду под «скоро»?\nDo you mean the main entrance? — Вы имеете в виду главный вход?",
+      "canDo": [
+        "Я могу уточнить неясную формулировку и проверить своё понимание."
+      ],
+      "modelPhrase": "What do you mean by “soon”? Do you mean today?",
+      "theme": "work",
+      "cluster": "Projects and workplace",
+      "status": "draft",
+      "exercises": [
+        {
+          "id": "b1.clarify-requirements.recognise-meaning",
+          "prompt": "Выберите вопрос, который просит объяснить конкретное слово в тикете.",
+          "context": "В тикете написано: “The change is urgent.” Вы не знаете, какой срок имеется в виду.",
+          "answers": ["What do you mean by urgent?"],
+          "options": ["What do you mean by urgent?", "When did you mark it urgent?", "Who is working on it?", "Is the change complete?"],
+          "hint": "Спросите, что автор понимает под словом urgent.",
+          "explanation": "What do you mean by urgent? просит уточнить значение конкретного слова.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.clarify-requirements.recognise-check",
+          "prompt": "Выберите вопрос, который проверяет вашу догадку.",
+          "context": "Автор тикета пишет: “Add a summary to the report.” Вы хотите проверить, что нужен короткий итог, а не полный текст.",
+          "answers": ["Do you mean a short summary rather than the full report?"],
+          "options": ["Do you mean a short summary rather than the full report?", "When should I finish the report?", "Who will read the report?", "What does a report usually contain?"],
+          "hint": "Назовите ваше предположение, чтобы собеседник мог его подтвердить или поправить.",
+          "explanation": "Do you mean...? проверяет конкретную догадку; здесь вы уточняете, нужен ли только короткий итог.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.clarify-requirements.build-meaning",
+          "prompt": "Соберите вопрос о точном значении слова soon.",
+          "context": "В комментарии к тикету срок указан только как soon.",
+          "answers": ["What do you mean by soon?"],
+          "options": [],
+          "tokens": ["What", "do", "you", "mean", "by", "soon?"],
+          "hint": "Начните с What do you mean by...",
+          "explanation": "What do you mean by soon? уточняет, какой срок автор имеет в виду.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.clarify-requirements.build-check",
+          "prompt": "Соберите вопрос, чтобы проверить своё понимание.",
+          "context": "В тикете сказано подготовить report. Вы хотите проверить, нужен ли полный отчёт.",
+          "answers": ["Do you mean the full report?"],
+          "options": [],
+          "tokens": ["Do", "you", "mean", "the", "full", "report?"],
+          "hint": "Начните с Do you mean и добавьте свою догадку.",
+          "explanation": "Do you mean the full report? проверяет, правильно ли вы поняли требование.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.clarify-requirements.recall-soon",
+          "prompt": "Напишите по-английски вопрос о точном значении soon.",
+          "context": "В тикете: “Please update the dashboard soon.” Уточняющий вопрос: ___",
+          "answers": ["What do you mean by soon?"],
+          "options": [],
+          "hint": "Начните с What do you mean by...",
+          "explanation": "Этот вопрос просит объяснить, какой срок подразумевается под soon.",
+          "reviewContext": {
+            "context": "В статусе интернет-заказа: “Your package should arrive soon.” Уточняющий вопрос: ___",
+            "hint": "Начните с What do you mean by...",
+            "explanation": "В новом контексте тот же вопрос уточняет срок доставки."
+          },
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.clarify-requirements.recall-check",
+          "prompt": "Спросите по-английски, правильно ли вы поняли требование.",
+          "context": "В тикете просят открыть отчёт команде. Вы предполагаете, что каждый участник сможет его редактировать.",
+          "answers": ["Do you mean everyone on the team can edit the report?"],
+          "options": [],
+          "hint": "Начните с Do you mean и сформулируйте свою догадку.",
+          "explanation": "Do you mean...? помогает проверить конкретное понимание, прежде чем действовать.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.clarify-requirements.use-deadline",
+          "prompt": "Напишите уточняющий вопрос по-английски.",
+          "context": "В задаче сказано: “The report should be ready for review.” Вы хотите проверить, что его нужно закончить до встречи в пятницу.",
+          "answers": ["Do you mean it should be ready before Friday's meeting?"],
+          "options": [],
+          "hint": "Сначала сформулируйте догадку, затем спросите, верна ли она.",
+          "explanation": "Do you mean it should be ready before Friday's meeting? проверяет ваше понимание срока.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.clarify-requirements.transfer-order",
+          "prompt": "Уточните по-английски, какой вход имеется в виду.",
+          "context": "Служба доставки пишет: “Your package will be left at the entrance.” Вы хотите проверить, что речь о главном входе в здание.",
+          "answers": ["Do you mean the main entrance to the building?"],
+          "options": [],
+          "hint": "Проверьте догадку с помощью Do you mean...?",
+          "explanation": "В ситуации с доставкой вы проверяете, правильно ли поняли место, куда оставят заказ.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
+    },
+    {
+      "id": "b1.propose-solutions",
+      "level": "B1",
+      "title": "Предложить решение",
+      "goal": "Предложить практичный вариант и показать, что решение ещё обсуждается.",
+      "rule": "We could + глагол в начальной форме — один из возможных вариантов. What if + подлежащее + глагол в Past Simple? — предложение рассмотреть возможный вариант; Past Simple здесь не говорит о прошлом. Обе конструкции предлагают идею, а не утверждают, что решение уже принято.\n\nWe could share the agenda first. — Мы могли бы сначала поделиться повесткой.\nWhat if we moved the review online? — Что, если мы проведём обзор онлайн?",
+      "canDo": [
+        "Я могу предложить практичный вариант решения, не выдавая его за уже принятое."
+      ],
+      "modelPhrase": "We could share the agenda first. What if we moved the review online?",
+      "theme": "work",
+      "status": "draft",
+      "exercises": [
+        {
+          "id": "b1.propose-solutions.recognise-intent",
+          "prompt": "Выберите полезное действие, которое позволит удалённым коллегам участвовать в обсуждении.",
+          "context": "Время обзора проекта уже согласовано, но часть команды будет работать из другого города.",
+          "answers": ["Hold the review online so remote colleagues can join."],
+          "options": ["Hold the review online so remote colleagues can join.", "Move the review to next week and keep it in person.", "Record the review for anyone who cannot attend.", "Send the final design without holding a review."],
+          "hint": "Оцените, какое действие решает задачу участия; здесь проверяется смысл, а не целевая грамматическая форма.",
+          "explanation": "Онлайн-обзор позволит удалённым коллегам участвовать в обсуждении. Здесь оценивается уместность действия, а не конструкция We could или What if.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.propose-solutions.recognise-we-could",
+          "prompt": "Выберите вариант с We could, который предлагает возможность, а не сообщает о готовом решении.",
+          "context": "Перед коротким design review коллегам нужно получить план обсуждения.",
+          "answers": ["We could send a short agenda first."],
+          "options": ["We could send a short agenda first.", "We sent a short agenda first.", "We must send a short agenda first.", "We have sent a short agenda first."],
+          "hint": "После We could используйте начальную форму глагола.",
+          "explanation": "We could send... предлагает возможный шаг, не утверждая, что он уже выполнен или обязателен.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.propose-solutions.build-we-could",
+          "prompt": "Соберите предложение, чтобы предложить поделиться повесткой до звонка.",
+          "context": "Участники дизайн-обсуждения хотят заранее знать, что будут рассматривать.",
+          "answers": ["We could share the agenda first."],
+          "options": [],
+          "tokens": ["We", "could", "share", "the", "agenda", "first."],
+          "hint": "Начните с We could и поставьте после него глагол в начальной форме.",
+          "explanation": "После could используется начальная форма share; эта конструкция оставляет решение открытым для обсуждения.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.propose-solutions.build-what-if",
+          "prompt": "Соберите вопрос-предложение о переносе обзора в онлайн.",
+          "context": "Не все участники смогут присутствовать в офисе.",
+          "answers": ["What if we moved the review online?"],
+          "options": [],
+          "tokens": ["What", "if", "we", "moved", "the", "review", "online?"],
+          "hint": "Начните с What if; для предложения здесь используется форма moved.",
+          "explanation": "What if we moved...? предлагает рассмотреть вариант; форма moved смягчает предложение и не обозначает прошлое.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.propose-solutions.recall-time",
+          "prompt": "Предложите по-английски перенести событие на четверг.",
+          "context": "Обзор проекта назначен на среду, но ключевые участники заняты. Предложите четверг как вариант, не объявляя окончательное решение.",
+          "answers": ["We could move it to Thursday.", "What if we moved it to Thursday?"],
+          "options": [],
+          "hint": "Представьте четверг как один из возможных вариантов.",
+          "explanation": "Обе фразы предлагают перенос, не утверждая, что новая дата уже согласована.",
+          "reviewContext": {
+            "context": "Вы с другом собирались поужинать в среду, но оба заняты. Чтобы предложить четверг, скажите: ___",
+            "hint": "Представьте четверг как один из возможных вариантов.",
+            "explanation": "Те же конструкции подходят для переноса повседневных планов; четверг остаётся предложением, а не решением."
+          },
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.propose-solutions.recall-agenda",
+          "prompt": "Предложите по-английски отправить план до начала обсуждения.",
+          "context": "Коллеги не уверены, с чего начать короткое обсуждение проекта. Вы предлагаете заранее отправить повестку.",
+          "answers": ["We could send the agenda in advance."],
+          "options": [],
+          "hint": "Скажите, какой возможный шаг поможет подготовиться.",
+          "explanation": "We could send... предлагает отправить план, не утверждая, что это уже согласованное действие.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.propose-solutions.use-work",
+          "prompt": "Предложите по-английски практичный следующий шаг; допустимы обе изученные конструкции.",
+          "context": "На короткий обзор проекта осталось десять минут, а команде нужно обсудить два нерешённых вопроса.",
+          "answers": ["We could focus on the two open questions first.", "What if we focused on the two open questions first?"],
+          "options": [],
+          "hint": "Предложите сначала сосредоточиться на вопросах, которые ещё не решены.",
+          "explanation": "Обе фразы предлагают один и тот же уместный шаг. После What if используется focused, хотя речь идёт о возможном плане.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.propose-solutions.use-everyday",
+          "prompt": "Предложите по-английски уместную альтернативу прогулке.",
+          "context": "Вы с другом планировали прогулку по городу, но прогноз обещает сильный дождь. Предложите сходить в музей.",
+          "answers": ["We could visit the museum instead.", "What if we visited the museum instead?"],
+          "options": [],
+          "hint": "Предложите музей как один из возможных планов.",
+          "explanation": "Обе конструкции подходят для предложения повседневного плана; после What if используется visited.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
+    },
+    {
+      "id": "b1.daily-standup",
+      "level": "B1",
+      "title": "Ежедневный статус работы",
+      "goal": "Сообщить, что уже сделано и что ещё предстоит проверить.",
+      "rule": "Present Perfect связывает завершённое действие с текущим результатом: I've fixed the crash — «Я исправил сбой» (сбой исправлен сейчас). В отрицании haven't + причастие + yet означает, что действие пока не выполнено. Если указан завершённый момент в прошлом, например yesterday, используйте Past Simple: I fixed it yesterday. В вопросе Have you tested the build yet? естественный краткий ответ — Not yet.\n\nI've fixed the crash, but I haven't tested the build yet. — Я исправил сбой, но пока не протестировал сборку.\nI fixed the crash yesterday. — Я исправил сбой вчера.",
+      "canDo": [
+        "Я могу сообщить, что уже исправлено и что ещё предстоит проверить."
+      ],
+      "modelPhrase": "I've fixed the crash, but I haven't tested the build yet.",
+      "theme": "work",
+      "status": "validated",
+      "exercises": [
+        {
+          "id": "b1.daily-standup.choice",
+          "prompt": "Что Алекс уже сделал?",
+          "context": "Alex: How's the build going? I've fixed the crash, but I haven't tested the build yet.",
+          "answers": ["Fixed the crash"],
+          "options": ["Fixed the crash", "Tested the build", "Sent it to QA", "Found another crash"],
+          "hint": "Найдите действие, которое уже завершено.",
+          "explanation": "I've fixed the crash сообщает о завершённом исправлении. Тестирование ещё впереди.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.daily-standup.assembly",
+          "prompt": "Соберите фразу: «Я ещё не протестировал сборку».",
+          "context": "Сообщите коллеге о текущем статусе тестирования.",
+          "answers": ["I haven't tested the build yet."],
+          "options": [],
+          "tokens": ["I", "haven't", "tested", "the", "build", "yet."],
+          "hint": "После haven't нужна третья форма глагола; yet ставится в конце.",
+          "explanation": "Haven't tested yet — «пока не протестировал». Конструктор помогает подготовиться к самостоятельному ответу.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.daily-standup.past-simple-choice",
+          "prompt": "Как ответить, если вы говорите о точном завершённом времени вчера?",
+          "context": "Alex: When did you fix the crash?",
+          "answers": ["I fixed it yesterday."],
+          "options": ["I've fixed it yesterday.", "I fixed it yesterday.", "I've fixed the crash.", "I have fix it yesterday."],
+          "hint": "Yesterday указывает на завершённый момент в прошлом; используйте Past Simple.",
+          "explanation": "I fixed it yesterday. С завершённым временем yesterday используется Past Simple; Present Perfect подходит, когда важен текущий результат без указанного завершённого времени.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.daily-standup.listening",
+          "prompt": "Послушайте и ответьте по-английски: что говорящий пока не сделал?",
+          "context": "Коллега сообщает о состоянии черновика перед завтрашней встречей.",
+          "answers": ["sent it", "sent the draft"],
+          "options": [],
+          "audioId": "a2.progress-update.18",
+          "speechText": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
+          "hint": "Вспомните, какое действие названо после but.",
+          "explanation": "Говорящий закончил черновик, но пока не отправил его. Ответ требует успешно запущенного локального аудио; текст можно открыть как отдельную опору для чтения.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.daily-standup.recall",
+          "prompt": "Напишите по-английски, что вы исправили проблему, но пока не протестировали сборку.",
+          "context": "Коллега спрашивает, готова ли сборка к проверке в QA. Вы сообщаете текущий статус.",
+          "answers": [
+            "I've fixed the problem, but I haven't tested the build yet.",
+            "I have fixed the problem, but I have not tested the build yet.",
+            "I've fixed the issue, but I haven't tested the build yet."
+          ],
+          "options": [],
+          "hint": "Для результата используйте I've fixed; для незавершённого действия — haven't tested ... yet.",
+          "explanation": "Present Perfect связывает исправление с текущим статусом. Yet показывает, что тестирование пока не завершено. С явно указанным завершённым временем, например yesterday, используйте Past Simple: I fixed it yesterday.",
+          "lesson": 1,
+          "stage": "recall"
+        }
+      ]
+    },
+    {
       "id": "b1.learning-progress",
       "level": "B1",
       "title": "Прогресс на учебном курсе",
@@ -57198,6 +58228,112 @@
       "track": "phrasal",
       "theme": "ideas",
       "status": "draft"
+    },
+    {
+      "id": "b1.explain-reasons",
+      "level": "B1",
+      "cluster": "Projects and workplace",
+      "title": "Объяснить причину решения",
+      "goal": "Объяснить, почему вы изменили план или решение.",
+      "rule": "Because вводит причину и отвечает на вопрос «почему»; после него идёт полноценная часть предложения. So вводит следствие: сначала названа причина, после so — результат. Although вводит контраст: несмотря на факт в его части, произошло другое. Не добавляйте but к той же конструкции с although.\n\nWe moved the review online because two colleagues couldn't travel. — Мы перенесли обзор в онлайн, потому что двое коллег не могли приехать.\nTwo colleagues couldn't travel, so we moved the review online. — Двое коллег не могли приехать, поэтому мы перенесли обзор в онлайн.\nAlthough it was raining, we went for a walk. — Хотя шёл дождь, мы пошли гулять.",
+      "canDo": [
+        "Я могу объяснить, почему изменил решение, используя связки причины, следствия и контраста."
+      ],
+      "modelPhrase": "Although we planned to meet in person, we held the review online.",
+      "theme": "work",
+      "status": "draft",
+      "exercises": [
+        {
+          "id": "b1.explain-reasons.recognise-because",
+          "prompt": "Выберите предложение с because, которое объясняет причину решения.",
+          "context": "Двое коллег не могут приехать, поэтому вы перенесли обзор проекта в онлайн. Почему вы так решили?",
+          "answers": ["We moved the review online because two colleagues couldn't travel."],
+          "options": ["We moved the review online because two colleagues couldn't travel.", "Two colleagues couldn't travel, so we moved the review online.", "We moved the review online although the room was free.", "We moved the review online because of two colleagues couldn't travel."],
+          "hint": "После because назовите причину переноса полным предложением.",
+          "explanation": "Because introduces the reason: two colleagues couldn't travel.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.explain-reasons.recognise-so",
+          "prompt": "Выберите предложение, в котором so вводит результат.",
+          "context": "Комната занята, и команда проводит обсуждение онлайн.",
+          "answers": ["The room was busy, so we met online."],
+          "options": ["The room was busy, so we met online.", "We met online because the room was busy.", "Although the room was busy, we met online.", "We met online, so the room was busy."],
+          "hint": "После so назовите, что произошло из-за занятой комнаты.",
+          "explanation": "So вводит результат: комната была занята, поэтому встреча прошла онлайн.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.explain-reasons.recognise-although",
+          "prompt": "Выберите предложение, в котором although показывает контраст.",
+          "context": "Вы планировали встретиться лично, но в итоге провели обзор проекта онлайн.",
+          "answers": ["Although we planned to meet in person, we held the review online."],
+          "options": ["Although we planned to meet in person, we held the review online.", "We held the review online because we planned to meet in person.", "We planned to meet in person, so we held the review online.", "We planned to meet in person, but we held the review online."],
+          "hint": "Although вводит факт, которому противопоставлено то, что произошло.",
+          "explanation": "Although показывает контраст между первоначальным планом встретиться лично и итоговым решением.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.explain-reasons.build-because",
+          "prompt": "Соберите предложение и объясните причину встречи онлайн.",
+          "context": "Комната для обзора занята; команда встретилась онлайн.",
+          "answers": ["We met online because the room was busy."],
+          "options": [],
+          "tokens": ["We", "met", "online", "because", "the", "room", "was", "busy."],
+          "hint": "Because ставьте перед причиной.",
+          "explanation": "Because связывает результат с причиной: мы встретились онлайн, потому что комната была занята.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.explain-reasons.build-so",
+          "prompt": "Соберите предложение и назовите результат.",
+          "context": "Комната для обзора занята; команда встретилась онлайн.",
+          "answers": ["The room was busy, so we met online."],
+          "options": [],
+          "tokens": ["The", "room", "was", "busy,", "so", "we", "met", "online."],
+          "hint": "So ставьте перед результатом.",
+          "explanation": "So вводит следствие: комната была занята, поэтому мы встретились онлайн.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.explain-reasons.recall-because",
+          "prompt": "Объясните по-английски, почему вы изменили план. Используйте because.",
+          "context": "Вы собирались на прогулку в парке, но прогноз обещает дождь. Вы решили встретиться в кафе.",
+          "answers": ["We changed our plan because the forecast says rain.", "Because the forecast says rain, we changed our plan."],
+          "options": [],
+          "hint": "Назовите изменённый план, затем добавьте причину с because.",
+          "explanation": "Because вводит причину изменения плана; порядок главной части и придаточной причины может меняться.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.explain-reasons.recall-although",
+          "prompt": "Скажите по-английски, что вы всё же пошли в кафе пешком, несмотря на дождь.",
+          "context": "Вы с другом собирались на прогулку; несмотря на дождь, решили дойти пешком до кафе.",
+          "answers": ["Although it was raining, we walked to the café.", "We walked to the café although it was raining."],
+          "options": [],
+          "hint": "Начните с Although и закончите тем, что произошло вопреки ожиданию.",
+          "explanation": "Although вводит контраст: шёл дождь, но вы всё равно пошли пешком.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.explain-reasons.use-changed-decision",
+          "prompt": "Объясните по-английски, почему вы изменили решение; назовите причину и результат.",
+          "context": "Вы собирались отправить отчёт сегодня, но заметили, что итоговые цифры нужно ещё раз проверить. Вы решили отложить отправку до проверки.",
+          "answers": ["I changed the plan because the figures need another check.", "The figures need another check, so I changed the plan."],
+          "options": [],
+          "hint": "Используйте because перед причиной или so перед результатом.",
+          "explanation": "Оба ответа связывают причину изменения плана с результатом; because ставит причину после связки, а so — следствие.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
     }
   ],
   "placement": [

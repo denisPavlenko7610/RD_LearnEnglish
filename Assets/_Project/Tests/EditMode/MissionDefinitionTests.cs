@@ -186,6 +186,17 @@ namespace LearnEnglish.Tests
 			StringAssert.Contains("prompt, hint and fallback node", error.Message);
 		}
 
+		[Test]
+		public void InteractiveTransitionsRequireUniqueAuthoredResponseAlternatives()
+		{
+			var mission = CreateLinearMission(3);
+			mission.nodes[0].transitions[0].responseAlternatives = new[] { "Could we move it?", " could we move it! " };
+
+			var error = Assert.Throws<ArgumentException>(() => mission.Validate(CreateCatalog()));
+
+			StringAssert.Contains("ambiguous response alternative", error.Message);
+		}
+
 		private static MissionDefinition CreateLinearMission(int nodeCount)
 		{
 			var nodes = new MissionNode[nodeCount];
@@ -225,7 +236,15 @@ namespace LearnEnglish.Tests
 		private static MissionTransition Transition(string intentId, string nextNodeId) => new()
 		{
 			intentId = intentId,
-			nextNodeId = nextNodeId
+			nextNodeId = nextNodeId,
+			responseAlternatives = new[]
+			{
+				intentId == "intent:confirm_time"
+					? "That time works for me."
+					: intentId == "intent:clarify"
+						? "Could you repeat that, please?"
+						: "Could we change the time?"
+			}
 		};
 
 		private static SkillCatalog CreateCatalog() => new()

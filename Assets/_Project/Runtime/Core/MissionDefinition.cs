@@ -10,6 +10,7 @@ namespace LearnEnglish.Core
 		private const int MinimumNodeCount = 3;
 		private const int MaximumNodeCount = 6;
 		private const int MaximumIntentTransitions = 3;
+		private const int MaximumResponseAlternatives = 6;
 		private const int MaximumPrimarySkills = 2;
 
 		public string id;
@@ -131,13 +132,25 @@ namespace LearnEnglish.Core
 
 			AddEdge(node.id, node.fallbackNodeId, outgoing, incoming);
 			var intentIds = new HashSet<string>(StringComparer.Ordinal);
+			var normalizedResponses = new HashSet<string>(StringComparer.Ordinal);
 			foreach (var transition in node.transitions)
 			{
 				if (transition == null ||
 					string.IsNullOrWhiteSpace(transition.intentId) ||
 					string.IsNullOrWhiteSpace(transition.nextNodeId) ||
-					!intentIds.Add(transition.intentId))
+					!intentIds.Add(transition.intentId) ||
+					transition.responseAlternatives == null ||
+					transition.responseAlternatives.Length == 0 ||
+					transition.responseAlternatives.Length > MaximumResponseAlternatives)
 					throw new ArgumentException("Mission node " + node.id + " contains an empty or repeated intent transition.");
+
+				foreach (string response in transition.responseAlternatives)
+				{
+					string normalizedResponse = AnswerMatcher.Normalize(response);
+					if (string.IsNullOrWhiteSpace(response) || string.IsNullOrEmpty(normalizedResponse) ||
+						!normalizedResponses.Add(normalizedResponse))
+						throw new ArgumentException("Mission node " + node.id + " contains an empty or ambiguous response alternative.");
+				}
 
 				var intent = catalog.Find(transition.intentId);
 				if (intent == null || intent.kind != SkillKind.Intent)
@@ -236,5 +249,6 @@ namespace LearnEnglish.Core
 	{
 		public string intentId;
 		public string nextNodeId;
+		public string[] responseAlternatives;
 	}
 }

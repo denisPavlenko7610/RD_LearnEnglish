@@ -263,7 +263,7 @@ namespace LearnEnglish.Core
 				.Where(x => x != null && !string.IsNullOrWhiteSpace(x.id))
 				.OrderBy(x => x.id, StringComparer.Ordinal))
 			{
-				if (!unitIds.Add(unit.id) || unit.exercises == null)
+				if (!UnitStatus.IsEligibleForToday(unit.status) || !unitIds.Add(unit.id) || unit.exercises == null)
 					continue;
 
 				foreach (var exercise in unit.exercises

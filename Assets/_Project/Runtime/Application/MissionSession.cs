@@ -37,7 +37,8 @@ namespace LearnEnglish
 			Profile profile,
 			SessionCheckpoint checkpoint = null,
 			ISkillProfileRepository skillRepository = null,
-			SkillProfile skillProfile = null
+			SkillProfile skillProfile = null,
+			bool? checkpointInSkillProfile = null
 		)
 		{
 			if (curriculum == null)
@@ -59,7 +60,8 @@ namespace LearnEnglish
 			_profile?.Validate(curriculum);
 			definition.Validate(catalog);
 			ValidatePlan(plan, definition, skillCatalog);
-			_checkpointInSkillProfile = plan.contentVersion == SessionPlanner.SkillContentVersion;
+			_checkpointInSkillProfile = checkpointInSkillProfile ??
+				plan.contentVersion == SessionPlanner.SkillContentVersion;
 			if (_checkpointInSkillProfile && _skillRepository == null)
 				throw new ArgumentException("A skill-version mission plan requires its skill profile repository.", nameof(skillRepository));
 			if (_checkpointInSkillProfile && skillProfile == null)
@@ -157,6 +159,42 @@ namespace LearnEnglish
 			await PersistPendingAsync();
 		}
 
+		public async Awaitable ClearCheckpointAsync()
+		{
+			if (_saving || _pendingCheckpoint != null)
+				throw new InvalidOperationException("Save the current mission checkpoint before closing the result.");
+			if (_runner.State == MissionRunState.Running)
+				throw new InvalidOperationException("A running mission cannot clear its checkpoint.");
+			if (_checkpoint == null)
+				return;
+
+			_saving = true;
+			try
+			{
+				var skillSnapshot = _skillProfile.Copy();
+				skillSnapshot.sessionCheckpoint = null;
+				if (_skillRepository == null)
+					await _repository.SaveAsync(_profile.Copy(), null);
+				else if (_checkpointInSkillProfile)
+				{
+					await _repository.SaveAsync(_profile.Copy(), null);
+					await _skillRepository.SaveAsync(skillSnapshot);
+				}
+				else
+				{
+					await _skillRepository.SaveAsync(skillSnapshot);
+					await _repository.SaveAsync(_profile.Copy(), null);
+				}
+
+				_skillProfile = skillSnapshot;
+				_checkpoint = null;
+			}
+			finally
+			{
+				_saving = false;
+			}
+		}
+
 		public MissionRunResult GetResult()
 		{
 			if (_saving || _pendingCheckpoint != null)
@@ -189,7 +227,9 @@ namespace LearnEnglish
 				missionCheckpoint = missionCheckpoint,
 				activeSeconds = activeSeconds,
 				contentVersion = _plan.contentVersion,
-				attemptId = missionCheckpoint.evidence[missionCheckpoint.evidence.Length - 1].attemptId
+				attemptId = missionCheckpoint.evidence.Length == 0
+					? CreateAttemptId()
+					: missionCheckpoint.evidence[missionCheckpoint.evidence.Length - 1].attemptId
 			};
 		}
 
@@ -244,7 +284,7 @@ namespace LearnEnglish
 			}
 		}
 
-		private static void ValidatePlan(SessionPlan plan, MissionDefinition definition, SkillCatalogIndex skillCatalog)
+		internal static void ValidatePlan(SessionPlan plan, MissionDefinition definition, SkillCatalogIndex skillCatalog)
 		{
 			if (string.IsNullOrWhiteSpace(plan.id) || plan.mission == null || plan.steps == null ||
 				plan.mission.missionId != definition.id || plan.mission.missionContextId != definition.contextId ||

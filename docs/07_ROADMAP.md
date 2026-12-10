@@ -1,6 +1,6 @@
 # 07. План разработки и backlog
 
-> Детальная рабочая очередь: `09_FULL_BACKLOG.md` (118 задач LE-001–LE-118). Ниже перечислены только открытые/частичные вехи; завершённые LE-задачи отражаются в backlog и `VALIDATION.md`, а не дублируются в roadmap.
+> Точка входа по задачам: `TASKS.md`. Детальная рабочая очередь и критерии: `09_FULL_BACKLOG.md` (118 задач LE-001–LE-118). Ниже перечислены только открытые/частичные вехи; завершённые LE-задачи отражаются в backlog и `VALIDATION.md`, а не дублируются в roadmap.
 
 ## Метод работы
 
@@ -21,13 +21,13 @@
 
 ## Full A1–B2 course gate
 
-Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the static inventory records 103 units, all `draft`, with `canDo` statements on 7 units and descriptor links on 62; it also records no listening-quality review or learner trial (`LE-004_CONTENT_INVENTORY.md`). The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
+Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the 8 December static inventory records 103 units, all `draft` at that time, with `canDo` statements on 7 units and descriptor links on 62 (`LE-004_CONTENT_INVENTORY.md`); the current validator reports 112 units / 2,895 exercises, including 106 draft and 6 structurally `validated` units. Neither the dated inventory nor structural validation establishes listening-quality review or learner trial; neither is recorded. The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
 
-The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 68 remaining tasks, including blocked LE-003, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
+The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 53 remaining tasks, including blocked LE-003 and LE-055, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
 
 ## Active roadmap
 
-LE-003 remains blocked until its real settings source is available. LE-052 is next. T12 remains partial until the broader authored catalog and production coverage are validated. T04 remains open pending non-development Player/offline and device validation, and T10 remains open for its complete authored-context acceptance criteria. T14 remains partial pending authored production scenarios and validation; mission planning, checkpoint and resume contracts are implemented.
+LE-003 remains blocked until its real settings source is available; LE-055 remains blocked pending verified offline pronunciation/listening assets and redistribution terms. LE-052–LE-054 and LE-056–LE-066 are implemented; LE-067 is partially implemented but blocked on human language/audio review. LE-068 has passed structural checks and four focused automated session scenarios, but remains blocked on actual-user review and trial evidence. LE-069 has a structurally checked B1 L07 draft and a focused EditMode test, but remains open pending English-proficient review of naturalness. LE-070 has a structurally checked B1 L08 draft with separate intent recognition, both suggestion forms and a focused EditMode test; it remains open pending English-proficient review of naturalness and appropriateness. LE-071's structural DoD is complete: the six-node M04 graph, fallback routes and separate leisure transfer are covered by a focused test; the mission and transfer remain draft pending English-proficient review. T16 remains partial. T17 now includes the versioned content-pack manifest, draft exclusion, Editor validator and current-schema content-authoring templates; authored production coverage remains planned under T18–T19. T12 remains partial until the broader authored catalog and production coverage are validated. T04 remains open pending non-development Player/offline and device validation, and T10 remains open for its complete authored-context acceptance criteria. T14 remains partial pending broader authored production scenarios and validation; mission planning, checkpoint/resume and the limited UI pilot are implemented. T18 remains partial: LE-059 supplies one structurally validated L06/M03 slice, LE-060 one structurally validated L01, LE-061 one structurally validated L02, LE-062 one structurally validated L03, LE-063 one structurally validated M01 mission/transfer, LE-064 one structurally validated L04, LE-065 one structurally validated L05, and LE-066 one structurally validated M02 mission/transfer; hand review, audio-quality/rights validation and the three-session gate remain open.
 
 | ID | Задача | Depends | Критерий готовности |
 |---|---|---|---|
@@ -35,7 +35,6 @@ LE-003 remains blocked until its real settings source is available. LE-052 is ne
 | T10 | SkillItem/Variant + content index | — | Stable links, 2 context variants для ключевых skills |
 | T12 | ReviewPolicy + adaptation | T10–T11 | Pilot uses explicit mappings and one Today SRS; broader authored-context coverage and release validation remain open |
 | T14 | Mission graph and bounded session execution | T10,T13 | 3–6 узлов, конечные ветви, versioned checkpoint/resume, separate uncredited transfer; production scenarios remain open |
-| T15 | Mission UI | T14 | Чат, подсказка, запись результата, можно выйти |
 | T16 | Audio manifest + model playback | T04,T10 | Все заявленные записи доступны или корректно fallback |
 | T17 | Content tooling | T10,T14,T16 | Валидатор запускается из Editor; отчёт по IDs, ссылкам, аудио, draft |
 | T18 | Пилот L01–L06 + M01–M03 | T13–T17 | Ручная проверка каждого ответа, аудио, 3 законченные сессии |

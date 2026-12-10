@@ -1,0 +1,769 @@
+{
+  "entries": [
+    {
+      "mission": {
+        "id": "mission.clinic.reschedule",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Попросите перенести запись на более позднее время.",
+        "role": "Сэм · администратор клиники",
+        "introduction": "Вам предложили время, которое не подходит. Вежливо попросите о более поздней записи и подтвердите предложенный вариант.",
+        "contextId": "clinic-appointment-desk",
+        "startNodeId": "appointment-offer",
+        "finalNodeId": "appointment-confirmed",
+        "primarySkillIds": [
+          "intent:request-appointment-reschedule",
+          "intent:confirm-appointment-time"
+        ],
+        "estimatedSeconds": 90,
+        "nodes": [
+          {
+            "id": "appointment-offer",
+            "npcLine": "I have Tuesday at 10 a.m. Would that work for you?",
+            "learnerPrompt": "Попросите перенести запись на вторую половину дня.",
+            "hint": "Начните с Could we move the appointment…",
+            "fallbackNodeId": "appointment-request-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:request-appointment-reschedule",
+                "nextNodeId": "appointment-time-offer",
+                "responseAlternatives": [
+                  "Could we move the appointment to the afternoon?",
+                  "Can I reschedule my appointment for later in the day?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "appointment-request-clarify",
+            "npcLine": "Of course. What time would be better for you?",
+            "learnerPrompt": "Ещё раз попросите о записи во второй половине дня.",
+            "hint": "Можно сказать Could I have an afternoon appointment?",
+            "fallbackNodeId": "appointment-confirm-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:request-appointment-reschedule",
+                "nextNodeId": "appointment-time-offer",
+                "responseAlternatives": [
+                  "Could I have an afternoon appointment?",
+                  "Can we move it to later in the day?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "appointment-time-offer",
+            "npcLine": "I can offer Wednesday at 2:30 p.m. Does that work for you?",
+            "learnerPrompt": "Подтвердите, что предложенное время вам подходит.",
+            "hint": "Начните с Yes, that works for me.",
+            "fallbackNodeId": "appointment-confirm-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:confirm-appointment-time",
+                "nextNodeId": "appointment-confirmed",
+                "responseAlternatives": [
+                  "Yes, Wednesday at 2:30 works for me.",
+                  "That time works for me."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "appointment-confirm-clarify",
+            "npcLine": "Just to confirm, would Wednesday at 2:30 p.m. suit you?",
+            "learnerPrompt": "Подтвердите, что среда, 14:30, вам подходит.",
+            "hint": "Можно ответить That time works for me.",
+            "fallbackNodeId": "appointment-confirmed",
+            "transitions": [
+              {
+                "intentId": "intent:confirm-appointment-time",
+                "nextNodeId": "appointment-confirmed",
+                "responseAlternatives": [
+                  "Yes, Wednesday at 2:30 works for me.",
+                  "That time works for me."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "appointment-confirmed",
+            "npcLine": "Great. Your appointment is now Wednesday at 2:30 p.m. See you then."
+          }
+        ]
+      },
+      "transferVariantId": "variant.clinic-reschedule-phone",
+      "status": "validated"
+    },
+    {
+      "mission": {
+        "id": "mission.daily-standup",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Сообщите статус исправления и назовите следующий шаг.",
+        "role": "Alex · коллега-разработчик",
+        "introduction": "You are a Unity developer. You found a crash yesterday and fixed it today. The build still needs testing. Give Alex a clear status update and say what you will do next.",
+        "contextId": "work.daily-standup",
+        "startNodeId": "report-status",
+        "finalNodeId": "standup-finished",
+        "primarySkillIds": [
+          "intent:report-work-status",
+          "intent:commit-next-step"
+        ],
+        "estimatedSeconds": 120,
+        "nodes": [
+          {
+            "id": "report-status",
+            "npcLine": "Morning! How's the crash fix going?",
+            "learnerPrompt": "Сообщите, что вы исправили сбой.",
+            "hint": "Начните с I've fixed the crash.",
+            "fallbackNodeId": "status-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:report-work-status",
+                "nextNodeId": "testing-status",
+                "responseAlternatives": [
+                  "I've fixed the crash.",
+                  "The crash is fixed."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "status-clarify",
+            "npcLine": "Just to check, has the crash been fixed?",
+            "learnerPrompt": "Ещё раз сообщите, что сбой исправлен.",
+            "hint": "Можно ответить The crash is fixed.",
+            "fallbackNodeId": "testing-status",
+            "transitions": [
+              {
+                "intentId": "intent:report-work-status",
+                "nextNodeId": "testing-status",
+                "responseAlternatives": [
+                  "Yes, I've fixed the crash.",
+                  "Yes, the crash is fixed."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "testing-status",
+            "npcLine": "Great. Have you tested the build yet?",
+            "learnerPrompt": "Скажите, что ещё не тестировали сборку и сегодня проверите её.",
+            "hint": "Начните с Not yet. Затем назовите следующий шаг.",
+            "fallbackNodeId": "testing-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:report-work-status",
+                "nextNodeId": "next-step",
+                "responseAlternatives": [
+                  "Not yet. I'll test it this morning.",
+                  "No, I haven't tested the build yet. I'll test it today."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "testing-clarify",
+            "npcLine": "Just to confirm: is the build ready for QA?",
+            "learnerPrompt": "Уточните, что проверка ещё не завершена, и назовите следующий шаг.",
+            "hint": "Скажите Not yet и добавьте, что сегодня проверите сборку.",
+            "fallbackNodeId": "next-step",
+            "transitions": [
+              {
+                "intentId": "intent:report-work-status",
+                "nextNodeId": "next-step",
+                "responseAlternatives": [
+                  "No, not yet. I'll test it this morning.",
+                  "The build isn't ready for QA yet. I'll test it today."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "next-step",
+            "npcLine": "Sounds good. Let me know when it's ready.",
+            "learnerPrompt": "Пообещайте сообщить, когда сборка будет готова.",
+            "hint": "Начните с Sure, I'll let you know.",
+            "fallbackNodeId": "standup-finished",
+            "transitions": [
+              {
+                "intentId": "intent:commit-next-step",
+                "nextNodeId": "standup-finished",
+                "responseAlternatives": [
+                  "Sure, I'll let you know.",
+                  "Of course. I'll let you know when it's ready."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "standup-finished",
+            "npcLine": "Thanks for the update. Talk to you after the tests."
+          }
+        ]
+      },
+      "transferVariantId": "variant.daily-standup-home-transfer",
+      "status": "validated"
+    },
+    {
+      "mission": {
+        "id": "mission.meeting-reschedule",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Перенесите уже назначенную встречу на пятницу утром и подтвердите новое время.",
+        "role": "Alex · коллега",
+        "introduction": "You already have a meeting with Alex on Thursday afternoon, but you have a conflict. Ask to move it to Friday morning and confirm the new time Alex offers.",
+        "contextId": "work.team-meeting-reschedule",
+        "startNodeId": "meeting-time-conflict",
+        "finalNodeId": "meeting-confirmed",
+        "primarySkillIds": [
+          "intent:request-meeting-reschedule",
+          "intent:confirm-meeting-time"
+        ],
+        "estimatedSeconds": 105,
+        "nodes": [
+          {
+            "id": "meeting-time-conflict",
+            "npcLine": "Hi! Are we still meeting on Thursday afternoon?",
+            "learnerPrompt": "Попросите перенести уже назначенную встречу на пятницу утром.",
+            "hint": "Начните с Could we move our meeting...",
+            "fallbackNodeId": "meeting-reschedule-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:request-meeting-reschedule",
+                "nextNodeId": "meeting-time-offer",
+                "responseAlternatives": [
+                  "Could we move our meeting to Friday morning?",
+                  "Can we reschedule our meeting for Friday morning?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "meeting-reschedule-clarify",
+            "npcLine": "No problem. What new time would work for you?",
+            "learnerPrompt": "Ещё раз попросите перенести встречу на пятницу утром.",
+            "hint": "Можно сказать Could we move the meeting to Friday morning?",
+            "fallbackNodeId": "meeting-time-offer",
+            "transitions": [
+              {
+                "intentId": "intent:request-meeting-reschedule",
+                "nextNodeId": "meeting-time-offer",
+                "responseAlternatives": [
+                  "Could we move the meeting to Friday morning?",
+                  "Could we reschedule for Friday morning?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "meeting-time-offer",
+            "npcLine": "Friday at 10 a.m. is free. Does that work for you?",
+            "learnerPrompt": "Подтвердите, что пятница в 10 утра вам подходит.",
+            "hint": "Скажите Friday at 10 works for me.",
+            "fallbackNodeId": "meeting-confirm-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:confirm-meeting-time",
+                "nextNodeId": "meeting-confirmed",
+                "responseAlternatives": [
+                  "Yes, Friday at 10 a.m. works for me.",
+                  "Friday at 10 a.m. works for me.",
+                  "Friday at 10 works for me.",
+                  "That works for me."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "meeting-confirm-clarify",
+            "npcLine": "Just to confirm, Friday at 10 a.m. works for you?",
+            "learnerPrompt": "Ещё раз подтвердите, что новое время вам подходит.",
+            "hint": "Начните с Yes, that works for me.",
+            "fallbackNodeId": "meeting-confirmed",
+            "transitions": [
+              {
+                "intentId": "intent:confirm-meeting-time",
+                "nextNodeId": "meeting-confirmed",
+                "responseAlternatives": [
+                  "Yes, that works for me.",
+                  "Friday at 10 a.m. works for me."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "meeting-confirmed",
+            "npcLine": "Great, we're meeting Friday at 10 a.m. See you then."
+          }
+        ]
+      },
+      "transferVariantId": "variant.meeting-time-neighbor-transfer",
+      "status": "validated"
+    },
+    {
+      "mission": {
+        "id": "mission.software-incident",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Сообщите коллеге об ошибке, найденной вчера, и уточните, когда она возникает.",
+        "role": "Alex · коллега-разработчик",
+        "introduction": "You found a problem during yesterday's app test. The app does not open when you tap its icon. Tell Alex what happened and explain when it occurs.",
+        "contextId": "work.app-test-incident",
+        "startNodeId": "incident-report",
+        "finalNodeId": "incident-complete",
+        "primarySkillIds": [
+          "intent:report-software-incident",
+          "intent:clarify-incident-details"
+        ],
+        "estimatedSeconds": 105,
+        "nodes": [
+          {
+            "id": "incident-report",
+            "npcLine": "What did you find in yesterday's app test?",
+            "learnerPrompt": "Сообщите, что вчера вы обнаружили ошибку: приложение не открывается после нажатия на значок.",
+            "hint": "Объедините I found a bug yesterday и The app doesn't open when...",
+            "fallbackNodeId": "incident-report-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:report-software-incident",
+                "nextNodeId": "incident-details",
+                "responseAlternatives": [
+                  "I found a bug yesterday. The app doesn't open when I tap the icon.",
+                  "I found a problem yesterday. The app doesn't open when I tap the icon."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "incident-report-clarify",
+            "npcLine": "Could you tell me what you found?",
+            "learnerPrompt": "Ещё раз сообщите о найденной вчера ошибке и её проявлении.",
+            "hint": "Назовите, что вы нашли вчера, и что приложение не открывается.",
+            "fallbackNodeId": "incident-details-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:report-software-incident",
+                "nextNodeId": "incident-details",
+                "responseAlternatives": [
+                  "I found a bug yesterday. The app doesn't open when I tap the icon.",
+                  "I found a problem yesterday. It doesn't open when I tap the icon."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "incident-details",
+            "npcLine": "When exactly does the problem happen?",
+            "learnerPrompt": "Уточните, когда именно повторяется сбой.",
+            "hint": "Начните с It happens every time...",
+            "fallbackNodeId": "incident-details-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-incident-details",
+                "nextNodeId": "incident-complete",
+                "responseAlternatives": [
+                  "It happens every time I tap the icon.",
+                  "It happens whenever I tap the icon."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "incident-details-clarify",
+            "npcLine": "So the app fails every time you tap the icon?",
+            "learnerPrompt": "Подтвердите, что проблема возникает при каждом нажатии.",
+            "hint": "Можно ответить Yes, it happens every time I tap the icon.",
+            "fallbackNodeId": "incident-complete",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-incident-details",
+                "nextNodeId": "incident-complete",
+                "responseAlternatives": [
+                  "Yes, it happens every time I tap the icon.",
+                  "It happens every time I tap the icon."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "incident-complete",
+            "npcLine": "Thanks. I'll add those details to the bug report."
+          }
+        ]
+      },
+      "transferVariantId": "variant.software-incident-hotel-transfer",
+      "status": "validated"
+    },
+    {
+      "mission": {
+        "id": "mission.task-clarification-solution",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Уточните требования к обновлению проекта, предложите практичный следующий шаг и подтвердите договорённость.",
+        "role": "Morgan · руководитель проекта",
+        "introduction": "Morgan asks you to prepare a short project update before Friday's review. Clarify what it should include, suggest a practical way to prepare it, and confirm the agreed next step.",
+        "contextId": "work.project-update-planning",
+        "startNodeId": "clarify-requirement",
+        "finalNodeId": "plan-confirmed",
+        "primarySkillIds": [
+          "intent:clarify-task-requirement",
+          "intent:propose-work-solution"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "clarify-requirement",
+            "npcLine": "Could you put together a short update for Friday's review?",
+            "learnerPrompt": "Уточните, что именно нужно включить в обновление.",
+            "hint": "Спросите, какую информацию нужно осветить.",
+            "fallbackNodeId": "clarify-requirement-retry",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-task-requirement",
+                "nextNodeId": "confirm-requirement",
+                "responseAlternatives": [
+                  "What should I include in the update?",
+                  "Could you clarify what you'd like me to cover?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "clarify-requirement-retry",
+            "npcLine": "I mean the latest design change and the one open question. What do you need to know?",
+            "learnerPrompt": "Ещё раз уточните, какие сведения должны войти в обновление.",
+            "hint": "Попросите уточнить содержание короткого отчёта.",
+            "fallbackNodeId": "confirm-requirement",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-task-requirement",
+                "nextNodeId": "confirm-requirement",
+                "responseAlternatives": [
+                  "Should I cover the latest design change and the open question?",
+                  "Do you mean the latest design change and the open question?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "confirm-requirement",
+            "npcLine": "Yes, those are the key points. Could you send it by Thursday afternoon, ahead of Friday's review?",
+            "learnerPrompt": "Проверьте, что правильно поняли содержание и срок.",
+            "hint": "Своими словами уточните оба пункта и срок до обзора.",
+            "fallbackNodeId": "propose-next-step",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-task-requirement",
+                "nextNodeId": "propose-next-step",
+                "responseAlternatives": [
+                  "So, a short summary of the latest design change and open question by Thursday?",
+                  "Just to confirm, you need both points in a short update before Friday's review?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "propose-next-step",
+            "npcLine": "Exactly. How would you prepare it?",
+            "learnerPrompt": "Предложите практичный способ подготовить обновление.",
+            "hint": "Предложите отправить черновик заранее, чтобы его успели проверить.",
+            "fallbackNodeId": "confirm-plan",
+            "transitions": [
+              {
+                "intentId": "intent:propose-work-solution",
+                "nextNodeId": "confirm-plan",
+                "responseAlternatives": [
+                  "We could share a first draft on Thursday morning for feedback.",
+                  "What if I sent you a short draft on Thursday so you could review it?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "confirm-plan",
+            "npcLine": "A short draft on Thursday morning would give me time to review it. Does that work?",
+            "learnerPrompt": "Подтвердите договорённость о черновике в четверг.",
+            "hint": "Согласитесь и повторите, когда отправите черновик.",
+            "fallbackNodeId": "plan-confirmed",
+            "transitions": [
+              {
+                "intentId": "intent:propose-work-solution",
+                "nextNodeId": "plan-confirmed",
+                "responseAlternatives": [
+                  "That works for me. I'll share a draft Thursday morning.",
+                  "Sure, I'll send you a short draft on Thursday."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "plan-confirmed",
+            "npcLine": "Great. I'll review the draft on Thursday, before Friday's meeting."
+          }
+        ]
+      },
+      "transferVariantId": "variant.task-planning-weekend-transfer",
+      "status": "draft"
+    }
+  ],
+  "transferLessons": [
+    {
+      "id": "lesson.clinic-reschedule-transfer",
+      "title": "Reschedule a follow-up appointment",
+      "goal": "Ask to move a follow-up appointment to the afternoon.",
+      "introduction": "You are calling a clinic about a follow-up visit.",
+      "modelPhrase": "Could we move my follow-up appointment to the afternoon?",
+      "skillIds": ["intent:request-appointment-reschedule"],
+      "level": "A2",
+      "theme": "health",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.clinic-reschedule-phone",
+          "primarySkillId": "intent:request-appointment-reschedule",
+          "exposureSkillIds": [],
+          "contextId": "clinic-follow-up-phone",
+          "lessonId": "lesson.clinic-reschedule-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "Could we move my follow-up appointment to the afternoon?",
+            "Can I reschedule my follow-up appointment for later in the day?"
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Попросите перенести контрольный приём на вторую половину дня.",
+          "context": "Вы звоните в клинику насчёт контрольного приёма.",
+          "hint": "Начните с Could we move my follow-up appointment…",
+          "explanation": "Вежливо попросите о более позднем времени; произвольная формулировка без авторского совпадения не засчитывается автоматически.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "validated",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.daily-standup-home-transfer",
+      "title": "Домашние дела: что готово",
+      "goal": "Сообщить, что уже сделано дома и что ещё предстоит.",
+      "introduction": "You have done the laundry, but the rubbish still needs to go out. Tell someone at home what is done and what you will do next.",
+      "modelPhrase": "I've done the laundry, but I haven't taken the rubbish out yet.",
+      "skillIds": ["intent:report-work-status"],
+      "level": "B1",
+      "theme": "home",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.daily-standup-home-transfer",
+          "primarySkillId": "intent:report-work-status",
+          "exposureSkillIds": [],
+          "contextId": "home.weekend-housework",
+          "lessonId": "lesson.daily-standup-home-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "I've done the laundry, but I haven't taken the rubbish out yet.",
+            "I have done the laundry, but I have not taken the rubbish out yet.",
+            "I've done the laundry, but I haven't taken out the trash yet."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Сообщите, что вы уже постирали, но ещё не вынесли мусор.",
+          "context": "Вы обсуждаете домашние дела на выходных.",
+          "hint": "Для выполненного дела используйте I've done; для второго — haven't ... yet.",
+          "explanation": "Это новый бытовой контекст для самостоятельного переноса той же схемы статуса; ответ засчитывается только при точном совпадении с авторским вариантом.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "validated",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.meeting-time-transfer",
+      "title": "Подтвердить время визита",
+      "goal": "Подтвердить соседу, что предложенное время визита вам подходит.",
+      "introduction": "Your neighbor asks if Friday at 6 p.m. works for a visit. Confirm that it does.",
+      "modelPhrase": "Friday at 6 p.m. works for me.",
+      "skillIds": ["intent:confirm-meeting-time"],
+      "level": "A2",
+      "theme": "time",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.meeting-time-neighbor-transfer",
+          "primarySkillId": "intent:confirm-meeting-time",
+          "exposureSkillIds": [],
+          "contextId": "home.neighbor-visit",
+          "lessonId": "lesson.meeting-time-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "Friday at 6 p.m. works for me.",
+            "Friday evening works for me.",
+            "That works for me."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Подтвердите соседу, что пятница в 18:00 вам подходит для визита.",
+          "context": "Сосед предлагает зайти к вам в пятницу в 18:00.",
+          "hint": "Назовите время и добавьте works for me.",
+          "explanation": "Friday at 6 p.m. works for me. подтверждает, что предложенное время визита удобно.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "validated",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.software-incident-transfer",
+      "title": "Сообщить о проблеме с бронированием",
+      "goal": "Сообщить службе отеля, что подтверждение бронирования не пришло вчера.",
+      "introduction": "You booked a hotel online. Support asks if the confirmation email arrived.",
+      "modelPhrase": "I didn't receive the confirmation email yesterday.",
+      "skillIds": ["intent:report-software-incident"],
+      "level": "A2",
+      "theme": "city",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.software-incident-hotel-transfer",
+          "primarySkillId": "intent:report-software-incident",
+          "exposureSkillIds": [],
+          "contextId": "travel.hotel-booking",
+          "lessonId": "lesson.software-incident-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "I didn't receive the confirmation email yesterday.",
+            "The confirmation email didn't arrive yesterday."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Сообщите службе поддержки, что подтверждение бронирования не пришло вчера.",
+          "context": "Вы уточняете у отеля статус письма после онлайн-бронирования.",
+          "hint": "После didn't используйте receive; yesterday указывает на завершённое прошлое.",
+          "explanation": "I didn't receive the confirmation email yesterday. — Я не получил письмо с подтверждением вчера.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "validated",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+            }
+          ]
+        },
+        {
+          "id": "lesson.task-planning-weekend-transfer",
+          "title": "План на дождливые выходные",
+          "goal": "Предложить альтернативный план на случай дождя и подтвердить договорённость.",
+          "introduction": "You and a friend planned an outdoor picnic, but rain is expected. Agree on a practical alternative.",
+          "modelPhrase": "We could meet at the museum café instead. I'll book a table for two.",
+          "skillIds": ["intent:propose-work-solution"],
+          "level": "B1",
+          "theme": "leisure",
+          "legacyLessonNumber": 0,
+          "isLegacy": false,
+          "variants": [
+            {
+              "id": "variant.task-planning-weekend-transfer",
+              "primarySkillId": "intent:propose-work-solution",
+              "exposureSkillIds": [],
+              "contextId": "leisure.rainy-weekend-plans",
+              "lessonId": "lesson.task-planning-weekend-transfer",
+              "mode": "TypedRecall",
+              "difficulty": 2,
+              "stage": "use",
+              "estimatedSeconds": 60,
+              "answers": [
+                "We could meet at the museum café instead. I'll book a table for two.",
+                "What if we met at the museum café instead? I can reserve a table."
+              ],
+              "intentAlternatives": [],
+              "audioId": "",
+              "prompt": "Предложите другу вариант на случай дождя и подтвердите договорённость.",
+              "context": "Вы договорились о пикнике, но прогноз обещает дождь. Друг готов рассмотреть другой план.",
+              "hint": "Предложите встречу в кафе вместо пикника и назовите следующий шаг.",
+              "explanation": "Предложите подходящую альтернативу и уточните конкретное действие; это бытовая ситуация, отличная от рабочего диалога миссии.",
+              "alternateContext": "",
+              "alternateHint": "",
+              "alternateExplanation": "",
+              "options": [],
+              "tokens": [],
+              "distractors": [],
+              "pairs": [],
+              "dialogue": "",
+              "speechText": "",
+              "recordingVoice": "",
+              "vocabularyTerm": "",
+              "vocabularyMeaning": "",
+              "vocabularyKind": "",
+              "status": "draft",
+              "legacySenseId": "",
+              "legacyTransferIntent": false,
+              "isLegacy": false
+            }
+          ]
+        }
+      ]
+    }

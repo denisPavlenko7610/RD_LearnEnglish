@@ -532,6 +532,87 @@
                 <ui:Label name="lessonTopic" class="topic-title"/>
                 <ui:Label name="lessonEvidence" class="evidence-note"/>
                 <ui:Label name="lessonStep" class="small hidden"/>
+                <ui:VisualElement name="missionPanel" class="reference mission-panel hidden">
+                    <ui:Label name="missionGoal" class="prompt"/>
+                    <ui:Label name="missionRole" class="small"/>
+                    <ui:Label name="missionIntroduction" class="rule"/>
+                    <ui:ScrollView name="missionHistory" class="mission-history" mode="Vertical">
+                        <ui:VisualElement name="missionMessage0" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker0" class="mission-speaker"/>
+                            <ui:Label name="missionText0" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage1" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker1" class="mission-speaker"/>
+                            <ui:Label name="missionText1" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage2" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker2" class="mission-speaker"/>
+                            <ui:Label name="missionText2" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage3" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker3" class="mission-speaker"/>
+                            <ui:Label name="missionText3" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage4" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker4" class="mission-speaker"/>
+                            <ui:Label name="missionText4" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage5" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker5" class="mission-speaker"/>
+                            <ui:Label name="missionText5" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage6" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker6" class="mission-speaker"/>
+                            <ui:Label name="missionText6" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage7" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker7" class="mission-speaker"/>
+                            <ui:Label name="missionText7" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage8" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker8" class="mission-speaker"/>
+                            <ui:Label name="missionText8" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage9" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker9" class="mission-speaker"/>
+                            <ui:Label name="missionText9" class="mission-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="missionMessage10" class="mission-message hidden">
+                            <ui:Label name="missionSpeaker10" class="mission-speaker"/>
+                            <ui:Label name="missionText10" class="mission-text"/>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                    <ui:VisualElement name="missionActive">
+                        <ui:Label name="missionProgress" class="small"/>
+                        <ui:Label name="missionPrompt" class="prompt"/>
+                        <ui:VisualElement class="row">
+                            <ui:Button name="missionSpeak" class="ghost"/>
+                            <ui:Label name="missionAudioStatus" class="small"/>
+                        </ui:VisualElement>
+                        <ui:TextField name="missionAnswer" multiline="true"/>
+                        <ui:VisualElement class="row help-row">
+                            <ui:Button name="missionHint" class="ghost"/>
+                            <ui:Button name="missionSkip" class="ghost"/>
+                            <ui:Button name="missionSubmit" class="primary grow"/>
+                        </ui:VisualElement>
+                        <ui:Label name="missionHintText" class="rule hidden"/>
+                        <ui:Label name="missionFeedback" class="small hidden"/>
+                        <ui:Label name="missionSaveStatus" class="small"/>
+                        <ui:Button name="missionRetry" class="ghost hidden"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="missionResult" class="reference hidden">
+                        <ui:Label name="missionResultTitle" class="feedback-title"/>
+                        <ui:Label name="missionResultNote" class="rule"/>
+                        <ui:Label name="missionPlanSummary" class="small hidden"/>
+                        <ui:Label name="missionPlanCanDoTitle" class="eyebrow hidden"/>
+                        <ui:Label name="missionPlanCanDo" class="rule hidden"/>
+                        <ui:Label name="missionPlanCanDoNote" class="small hidden"/>
+                        <ui:VisualElement class="row">
+                            <ui:Button name="missionContinue" class="ghost"/>
+                            <ui:Button name="missionFinish" class="primary"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
                 <ui:VisualElement name="lessonIntro" class="reference hidden">
                     <ui:Label name="introTitle" class="feedback-title"/>
                     <ui:Label name="introRule" class="rule"/>

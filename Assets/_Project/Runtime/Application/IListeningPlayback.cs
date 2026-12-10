@@ -10,7 +10,8 @@ namespace LearnEnglish
 
 	public interface IListeningPlayback
 	{
-		AudioPlaybackResult Play(string exerciseId);
+		bool IsAvailable { get; }
+		AudioPlaybackResult Play(string audioId);
 		void Stop();
 	}
 }

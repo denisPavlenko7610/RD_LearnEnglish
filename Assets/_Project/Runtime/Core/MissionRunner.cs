@@ -17,6 +17,7 @@ namespace LearnEnglish.Core
 		public string nodeId;
 		public string nextNodeId;
 		public string intentId;
+		public string responseAlternative;
 		public AnswerOutcome outcome;
 		public string evidenceKind;
 		public bool assisted;
@@ -45,7 +46,8 @@ namespace LearnEnglish.Core
 				contentVersion != plannedMission.contentVersion ||
 				string.IsNullOrWhiteSpace(currentNodeId) ||
 				!Enum.IsDefined(typeof(MissionRunState), state) ||
-				evidence == null || evidence.Length == 0 || evidence.Length > 5)
+				evidence == null || evidence.Length > 5 ||
+				(evidence.Length == 0 && state != MissionRunState.Exited))
 				throw new ArgumentException("Invalid mission run checkpoint.");
 
 			var attemptIds = new HashSet<string>(StringComparer.Ordinal);
@@ -55,6 +57,8 @@ namespace LearnEnglish.Core
 					string.IsNullOrWhiteSpace(entry.nextNodeId) ||
 					!Enum.IsDefined(typeof(AnswerOutcome), entry.outcome) ||
 					entry.outcome == AnswerOutcome.Unavailable ||
+					(entry.outcome == AnswerOutcome.Correct && string.IsNullOrWhiteSpace(entry.responseAlternative)) ||
+					(entry.outcome != AnswerOutcome.Correct && !string.IsNullOrEmpty(entry.responseAlternative)) ||
 					string.IsNullOrWhiteSpace(entry.attemptId) || !attemptIds.Add(entry.attemptId))
 					throw new ArgumentException("Mission run checkpoint contains invalid or repeated node evidence.");
 			}
@@ -77,6 +81,7 @@ namespace LearnEnglish.Core
 			string nodeId,
 			string nextNodeId,
 			string intentId,
+			string responseAlternative,
 			AnswerOutcome outcome,
 			string evidenceKind,
 			bool assisted,
@@ -86,6 +91,7 @@ namespace LearnEnglish.Core
 			NodeId = nodeId;
 			NextNodeId = nextNodeId;
 			IntentId = intentId;
+			ResponseAlternative = responseAlternative;
 			Outcome = outcome;
 			EvidenceKind = evidenceKind;
 			Assisted = assisted;
@@ -95,6 +101,7 @@ namespace LearnEnglish.Core
 		public string NodeId { get; }
 		public string NextNodeId { get; }
 		public string IntentId { get; }
+		public string ResponseAlternative { get; }
 		public AnswerOutcome Outcome { get; }
 		public string EvidenceKind { get; }
 		public bool Assisted { get; }
@@ -186,13 +193,17 @@ namespace LearnEnglish.Core
 			var currentNode = GetCurrentNode();
 			string nextNodeId;
 			string recordedIntentId = string.Empty;
+			string responseAlternative = string.Empty;
 			switch (evaluation.Outcome)
 			{
 				case AnswerOutcome.Correct:
-					if (string.IsNullOrWhiteSpace(intentId) || !currentNode.TryGetNextNode(intentId, out nextNodeId))
+					if (string.IsNullOrWhiteSpace(intentId) ||
+						!currentNode.TryGetNextNode(intentId, out nextNodeId) ||
+						!currentNode.ContainsResponseAlternative(intentId, evaluation.MatchedAlternative))
 						throw new ArgumentException("A correct mission response must select an authored intent for node " + currentNode.Id + ".", nameof(intentId));
 
 					recordedIntentId = intentId;
+					responseAlternative = evaluation.MatchedAlternative;
 					break;
 				case AnswerOutcome.MinorTypo:
 				case AnswerOutcome.Incorrect:
@@ -209,6 +220,7 @@ namespace LearnEnglish.Core
 			Advance(
 				nextNodeId,
 				recordedIntentId,
+				responseAlternative,
 				evaluation.Outcome,
 				evaluation.EvidenceKind,
 				assisted,
@@ -226,6 +238,7 @@ namespace LearnEnglish.Core
 			ValidateAttemptId(attemptId);
 			Advance(
 				GetCurrentNode().FallbackNodeId,
+				string.Empty,
 				string.Empty,
 				AnswerOutcome.Skipped,
 				string.Empty,
@@ -266,6 +279,7 @@ namespace LearnEnglish.Core
 				nodeId = entry.NodeId,
 				nextNodeId = entry.NextNodeId,
 				intentId = entry.IntentId,
+				responseAlternative = entry.ResponseAlternative,
 				outcome = entry.Outcome,
 				evidenceKind = entry.EvidenceKind,
 				assisted = entry.Assisted,
@@ -291,12 +305,15 @@ namespace LearnEnglish.Core
 				string destination;
 				if (entry.outcome == AnswerOutcome.Correct)
 				{
-					if (string.IsNullOrWhiteSpace(entry.intentId) || !GetCurrentNode().TryGetNextNode(entry.intentId, out destination))
+					if (string.IsNullOrWhiteSpace(entry.intentId) ||
+						!GetCurrentNode().TryGetNextNode(entry.intentId, out destination) ||
+						!GetCurrentNode().ContainsResponseAlternative(entry.intentId, entry.responseAlternative))
 						throw new ArgumentException("Mission checkpoint selects an unauthored intent transition.", nameof(checkpoint));
 				}
 				else if (entry.outcome is AnswerOutcome.Incorrect or AnswerOutcome.MinorTypo or AnswerOutcome.NeedsSelfCheck or AnswerOutcome.Skipped)
 				{
-					if (!string.IsNullOrEmpty(entry.intentId) || (entry.outcome == AnswerOutcome.Skipped && (entry.assisted || !string.IsNullOrEmpty(entry.evidenceKind))))
+					if (!string.IsNullOrEmpty(entry.intentId) || !string.IsNullOrEmpty(entry.responseAlternative) ||
+						(entry.outcome == AnswerOutcome.Skipped && (entry.assisted || !string.IsNullOrEmpty(entry.evidenceKind))))
 						throw new ArgumentException("Mission checkpoint has invalid fallback evidence.", nameof(checkpoint));
 					destination = GetCurrentNode().FallbackNodeId;
 				}
@@ -306,8 +323,8 @@ namespace LearnEnglish.Core
 				if (entry.nextNodeId != destination)
 					throw new ArgumentException("Mission checkpoint transition does not match the authored graph.", nameof(checkpoint));
 
-				Advance(destination, entry.intentId ?? string.Empty, entry.outcome,
-					entry.evidenceKind ?? string.Empty, entry.assisted, entry.attemptId);
+				Advance(destination, entry.intentId ?? string.Empty, entry.responseAlternative ?? string.Empty,
+					entry.outcome, entry.evidenceKind ?? string.Empty, entry.assisted, entry.attemptId);
 			}
 
 			if (_currentNodeId != checkpoint.currentNodeId ||
@@ -324,6 +341,7 @@ namespace LearnEnglish.Core
 		private void Advance(
 			string nextNodeId,
 			string intentId,
+			string responseAlternative,
 			AnswerOutcome outcome,
 			string evidenceKind,
 			bool assisted,
@@ -340,6 +358,7 @@ namespace LearnEnglish.Core
 				_currentNodeId,
 				nextNodeId,
 				intentId,
+				responseAlternative,
 				outcome,
 				evidenceKind,
 				assisted,
@@ -368,6 +387,7 @@ namespace LearnEnglish.Core
 		private sealed class MissionNodeSnapshot
 		{
 			private readonly Dictionary<string, string> _nextNodeByIntent = new(StringComparer.Ordinal);
+			private readonly Dictionary<string, string[]> _responseAlternativesByIntent = new(StringComparer.Ordinal);
 			private readonly string[] _intentIds;
 
 			public MissionNodeSnapshot(MissionNode node)
@@ -383,6 +403,7 @@ namespace LearnEnglish.Core
 					var transition = node.transitions[index];
 					_intentIds[index] = transition.intentId;
 					_nextNodeByIntent.Add(transition.intentId, transition.nextNodeId);
+					_responseAlternativesByIntent.Add(transition.intentId, (string[])transition.responseAlternatives.Clone());
 				}
 			}
 
@@ -393,6 +414,9 @@ namespace LearnEnglish.Core
 			public string FallbackNodeId { get; }
 
 			public bool TryGetNextNode(string intentId, out string nextNodeId) => _nextNodeByIntent.TryGetValue(intentId, out nextNodeId);
+			public bool ContainsResponseAlternative(string intentId, string responseAlternative) =>
+				_responseAlternativesByIntent.TryGetValue(intentId, out var alternatives) &&
+				Array.Exists(alternatives, alternative => alternative == responseAlternative);
 
 			public string[] CopyIntentIds() => (string[])_intentIds.Clone();
 		}

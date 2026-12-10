@@ -1,6 +1,7 @@
 using System;
 using System.Globalization;
 using System.Linq;
+using System.Threading;
 using UnityEngine.UIElements;
 using LearnEnglish.Core;
 
@@ -17,6 +18,7 @@ namespace LearnEnglish
 		private bool _vocabularyOpen;
 		private bool _returnToVocabulary;
 		private IWordSpeech _wordSpeech;
+		private CancellationTokenSource _speechCancellation;
 		private int _speechRevision;
 
 		public void ConfigureWordSpeech(IWordSpeech speech)
@@ -245,7 +247,8 @@ namespace LearnEnglish
 				element.Q<Label>(className: "vocabulary-meaning").text =
 					T("vocabularyEntryDetail", meaning, VocabularyStatus(row, progress, now));
 				element.Q<Button>().EnableInClassList(Hidden, row.Exercise == null);
-				element.Q<Button>(className: "vocabulary-speak").EnableInClassList(Hidden, _wordSpeech == null);
+				element.Q<Button>(className: "vocabulary-speak")
+					.EnableInClassList(Hidden, _wordSpeech?.IsAvailable != true);
 			}
 			_root.Q<ScrollView>(nameof(Ui.vocabularyScreen)).scrollOffset = UnityEngine.Vector2.zero;
 		}
@@ -257,8 +260,9 @@ namespace LearnEnglish
 			Action<AudioPlaybackResult> playbackResult = null
 		)
 		{
+			StopWordSpeech();
 			int revision = ++_speechRevision;
-			if (_wordSpeech == null)
+			if (_wordSpeech == null || !_wordSpeech.IsAvailable)
 			{
 				L(status).text = T(unavailableKey);
 				playbackResult?.Invoke(AudioPlaybackResult.Unavailable);
@@ -266,15 +270,27 @@ namespace LearnEnglish
 			}
 			L(status).text = T("wordSpeechLoading");
 			AudioPlaybackResult result = AudioPlaybackResult.PlaybackFailed;
+			bool cancelled = false;
+			var cancellation = CancellationTokenSource.CreateLinkedTokenSource(destroyCancellationToken);
+			_speechCancellation = cancellation;
 			try
 			{
-				result = await _wordSpeech.SpeakAsync(term);
+				result = await _wordSpeech.SpeakAsync(term, cancellation.Token);
 			}
 			catch (Exception error)
 			{
 				UnityEngine.Debug.LogWarning("Pronunciation playback failed: " + error.Message);
 			}
-			if (this && revision == _speechRevision)
+			finally
+			{
+				cancelled = cancellation.IsCancellationRequested;
+				if (ReferenceEquals(_speechCancellation, cancellation))
+					_speechCancellation = null;
+
+				cancellation.Dispose();
+			}
+
+			if (this && revision == _speechRevision && !cancelled)
 			{
 				playbackResult?.Invoke(result);
 				L(status).text = SpeechStatusText(result, unavailableKey);
@@ -295,8 +311,13 @@ namespace LearnEnglish
 		private void StopWordSpeech()
 		{
 			_speechRevision++;
+			var cancellation = _speechCancellation;
+			_speechCancellation = null;
+			cancellation?.Cancel();
+			cancellation?.Dispose();
 			_wordSpeech?.Stop();
-			_listeningPlayback?.Stop();
+			if (!ReferenceEquals(_wordSpeech, _listeningPlayback))
+				_listeningPlayback?.Stop();
 			L(Ui.vocabularySpeechStatus).text = string.Empty;
 			L(Ui.speechAnswerStatus).text = string.Empty;
 			L(Ui.modelStatus).text = string.Empty;
@@ -352,6 +373,11 @@ namespace LearnEnglish
 		{
 			if (_busy)
 				return;
+			if (_missionSession != null)
+			{
+				await ExitMissionAsync();
+				return;
+			}
 
 			if (_session.PlanCompleted && _session.LastCheckpoint != null)
 			{

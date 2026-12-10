@@ -311,6 +311,7 @@ namespace LearnEnglish.Core
 				pairs = Copy(exercise.pairs),
 				dialogue = exercise.dialogue,
 				speechText = exercise.speechText,
+				audioId = exercise.audioId,
 				recordingVoice = exercise.recordingVoice,
 				vocabularyTerm = exercise.vocabularyTerm,
 				vocabularyMeaning = exercise.vocabularyMeaning,

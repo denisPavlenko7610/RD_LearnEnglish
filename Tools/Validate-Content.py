@@ -1,5 +1,6 @@
 import json
 import re
+import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from collections import Counter
@@ -14,35 +15,210 @@ from ContentA2Listening import VOICES
 
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = ('draft', 'validated', 'reviewed', 'native', 'trialled')
+A2_UNITS_WITHOUT_RECORDINGS = {
+    'a2.ask-to-repeat',
+    'a2.agree-on-time',
+    'a2.reschedule-meeting',
+    'a2.tell-what-happened',
+    'a2.explain-problem'
+}
+
+
+def parse_json(text, source):
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError as exception:
+        raise ValueError(
+            f'Invalid JSON in {source}: {exception.msg} at line {exception.lineno}, column {exception.colno}'
+        ) from exception
+
+
+def read_json(path):
+    return parse_json(path.read_text(encoding='utf-8'), path)
+
+
+def validate_audio_manifest(manifest, units, project_root):
+    assert manifest.get('schemaVersion') == 1, 'Unsupported audio manifest schemaVersion'
+    records = manifest.get('records')
+    assert records, 'Audio manifest has no records'
+    cards = {card['id']: card for unit in units for card in unit['exercises']}
+    by_audio_id = {}
+    by_legacy_id = {}
+    clip_paths = set()
+    cue_paths = set()
+    for record in records:
+        audio_id = record.get('audioId', '')
+        clip_path_text = record.get('clipPath', '')
+        cue_path_text = record.get('cueResourcePath', '')
+        assert audio_id and audio_id == audio_id.strip(), 'Audio record has an invalid audioId'
+        assert audio_id not in by_audio_id, f'Duplicate audioId: {audio_id}'
+        assert record.get('source', '').strip() and record.get('license', '').strip(), \
+            f'Missing audio provenance or license status: {audio_id}'
+
+        clip_path = Path(clip_path_text)
+        assert clip_path_text and not clip_path.is_absolute() and '\\' not in clip_path_text and \
+            clip_path.parts[0] == 'Assets' and '.' not in clip_path.parts and '..' not in clip_path.parts, \
+            f'Invalid audio clip path: {audio_id}'
+        assert clip_path_text not in clip_paths, f'Duplicate audio clip path: {clip_path_text}'
+        clip_paths.add(clip_path_text)
+        clip = project_root.joinpath(*clip_path.parts)
+        assert clip.is_file(), f'Missing audio file for {audio_id}: {clip_path_text}'
+        if clip.suffix.lower() == '.ogg':
+            with clip.open('rb') as stream:
+                assert stream.read(4) == b'OggS', f'Invalid Ogg file: {clip_path_text}'
+
+        cue_path = Path(cue_path_text)
+        assert cue_path_text and not cue_path.is_absolute() and '\\' not in cue_path_text and \
+            '.' not in cue_path.parts and '..' not in cue_path.parts, \
+            f'Invalid AudioCue resource path: {audio_id}'
+        assert cue_path_text not in cue_paths, f'Duplicate AudioCue resource path: {cue_path_text}'
+        cue_paths.add(cue_path_text)
+        cue = project_root / 'Assets/_Project/Content/Resources' / (cue_path_text + '.asset')
+        assert cue.is_file(), f'Missing AudioCue for {audio_id}: {cue_path_text}'
+        assert cue.with_name(cue.name + '.meta').is_file(), f'Missing AudioCue meta: {cue}'
+        clip_meta = Path(str(clip) + '.meta')
+        assert clip_meta.is_file(), f'Missing audio clip meta: {clip_meta}'
+        guid_match = re.search(r'^guid: ([0-9a-f]{32})$', clip_meta.read_text(encoding='utf-8'), re.M)
+        assert guid_match, f'Missing audio clip GUID: {clip_meta}'
+        cue_reference = re.search(
+            r'_clip:\s*\{fileID:\s*8300000,\s*guid:\s*([0-9a-f]{32}),\s*type:\s*3\}',
+            cue.read_text(encoding='utf-8')
+        )
+        assert cue_reference and cue_reference.group(1) == guid_match.group(1), \
+            f'AudioCue does not reference manifest clip: {audio_id}'
+
+        transcript_id = record.get('transcriptExerciseId', '')
+        transcript = record.get('transcript', '')
+        assert bool(transcript.strip()) != bool(transcript_id.strip()), \
+            f'Audio record needs one transcript or transcriptExerciseId: {audio_id}'
+        if transcript_id:
+            assert transcript_id in cards and cards[transcript_id].get('speechText', '').strip(), \
+                f'Unknown transcript exercise for {audio_id}: {transcript_id}'
+            transcript = cards[transcript_id]['speechText']
+
+        voice_id = record.get('voiceExerciseId', '')
+        voice = record.get('voice', '')
+        assert bool(voice.strip()) != bool(voice_id.strip()), \
+            f'Audio record needs one voice or voiceExerciseId: {audio_id}'
+        if voice_id:
+            assert voice_id in cards and cards[voice_id].get('recordingVoice', '').strip(), \
+                f'Unknown voice exercise for {audio_id}: {voice_id}'
+            voice = cards[voice_id]['recordingVoice']
+
+        legacy_id = record.get('legacyExerciseId', '')
+        resolved_record = dict(record)
+        resolved_record['_resolvedTranscript'] = transcript
+        resolved_record['_resolvedVoice'] = voice
+        if legacy_id:
+            assert legacy_id in cards, f'Unknown legacy exercise for {audio_id}: {legacy_id}'
+            assert legacy_id not in by_legacy_id, f'Duplicate legacy audio exercise ID: {legacy_id}'
+            by_legacy_id[legacy_id] = resolved_record
+
+        by_audio_id[audio_id] = resolved_record
+
+    for legacy_id, record in by_legacy_id.items():
+        audio_id_record = by_audio_id.get(legacy_id)
+        assert audio_id_record is None or audio_id_record['audioId'] == record['audioId'], \
+            f'Legacy audio ID conflicts with audio ID: {legacy_id}'
+
+    return by_audio_id, by_legacy_id
+
+
+def validate_audio_id_references(units, by_audio_id):
+    for unit in units:
+        for card in unit['exercises']:
+            audio_id = card.get('audioId', '')
+            if not audio_id:
+                continue
+
+            assert isinstance(audio_id, str) and audio_id.strip() == audio_id, \
+                f'Invalid audioId reference: {card["id"]}'
+            record = by_audio_id.get(audio_id)
+            assert record is not None, f'Unknown audioId reference: {card["id"]}/{audio_id}'
+            assert card.get('speechText', '').strip() and \
+                card['speechText'] == record['_resolvedTranscript'], \
+                f'Audio transcript does not match explicit audioId: {card["id"]}/{audio_id}'
+
+
+def validate_content_pack(manifest, available_resources):
+    assert type(manifest.get('schemaVersion')) is int and manifest['schemaVersion'] == 1, \
+        'Unsupported content pack manifest schemaVersion'
+    pack_id = manifest.get('packId', '')
+    assert isinstance(pack_id, str) and re.fullmatch(r'[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?', pack_id), \
+        'Invalid content pack ID'
+    assert type(manifest.get('packVersion')) is int and manifest['packVersion'] > 0, \
+        f'Invalid content pack version: {pack_id}'
+    locale = manifest.get('locale')
+    assert isinstance(locale, str) and locale.strip() and locale.strip() == locale, f'Invalid pack locale: {pack_id}'
+
+    resource_names = [
+        manifest.get('unitsResource', ''),
+        manifest.get('skillsResource', ''),
+        manifest.get('missionsResource', ''),
+        manifest.get('audioResource', ''),
+        manifest.get('skillMappingResource', ''),
+        manifest.get('vocabularyResource', '')
+    ]
+    variant_resources = manifest.get('variantResources')
+    assert isinstance(variant_resources, list) and variant_resources and all(
+        isinstance(resource, str) for resource in variant_resources
+    ), f'Missing or invalid variant resources: {pack_id}'
+    assert len(set(variant_resources)) == len(variant_resources), f'Duplicate variant resource: {pack_id}'
+    assert manifest['unitsResource'] in variant_resources and manifest['missionsResource'] in variant_resources, \
+        f'Variant sources do not cover units and mission transfers: {pack_id}'
+    resource_names.extend(variant_resources)
+
+    for resource_name in resource_names:
+        assert isinstance(resource_name, str) and resource_name.strip() == resource_name and resource_name, \
+            f'Invalid resource path in content pack {pack_id}'
+        path = Path(resource_name)
+        assert not path.is_absolute() and '\\' not in resource_name and ':' not in resource_name and \
+            all(part not in ('', '.', '..') for part in resource_name.split('/')), \
+            f'Unsafe resource path in content pack {pack_id}: {resource_name}'
+        assert not resource_name.lower().endswith('.json'), \
+            f'Resources path must omit the file extension in content pack {pack_id}: {resource_name}'
+        assert resource_name in available_resources, f'Missing resource in content pack {pack_id}: {resource_name}'
+
+
+def check_content_pack(project_root=ROOT):
+    resources = project_root / 'Assets/_Project/Content/Resources'
+    manifest_path = resources / 'ContentPackManifest.json'
+    manifest = read_json(manifest_path)
+    available_resources = {
+        path.relative_to(resources).with_suffix('').as_posix() for path in resources.rglob('*.json')
+    }
+    validate_content_pack(manifest, available_resources)
+    return manifest
 
 
 def check_a2_recordings(units):
-    content = ROOT / 'Assets/_Project/Content'
-    audio = content / 'Audio/A2'
-    cues = content / 'Resources/Listening/A2'
-    ids = set()
+    manifest_path = ROOT / 'Assets/_Project/Content/Resources/AudioManifest.json'
+    manifest = read_json(manifest_path)
+    by_audio_id, by_legacy_id = validate_audio_manifest(manifest, units, ROOT)
     transcripts = set()
+    expected_legacy_ids = set()
     for unit in units:
         recordings = [card for card in unit['exercises'] if 'recordingVoice' in card]
-        assert len(recordings) == (2 if unit['level'] == 'A2' else 0), f'Invalid recording count: {unit["id"]}'
+        expected_count = 0 if unit['id'] in A2_UNITS_WITHOUT_RECORDINGS else (2 if unit['level'] == 'A2' else 0)
+        assert len(recordings) == expected_count, f'Invalid recording count: {unit["id"]}'
         for card in recordings:
             card_id = card['id']
+            record = by_legacy_id.get(card_id)
+            assert record is not None, f'Missing audio manifest mapping for legacy exercise: {card_id}'
+            assert record['transcriptExerciseId'] == card_id and record['_resolvedTranscript'] == card['speechText'], \
+                f'Audio transcript does not match curriculum: {card_id}'
+            assert record['voiceExerciseId'] == card_id and record['_resolvedVoice'] == card['recordingVoice'], \
+                f'Audio voice does not match curriculum: {card_id}'
             assert card['recordingVoice'] in VOICES
             assert card['speechText'].strip() and card['speechText'] not in transcripts
+            transcripts.add(card['speechText'])
             assert not {'tokens', 'dialogue', 'vocabularyTerm', 'reviewContext'} & card.keys()
             assert card['speechText'] not in card['context'], f'Visible listening transcript: {card_id}'
-            clip = audio / f'{card_id}.ogg'
-            with clip.open('rb') as stream:
-                assert stream.read(4) == b'OggS', f'Invalid Ogg file: {clip}'
-            clip_meta = audio / f'{card_id}.ogg.meta'
-            guid = next(line for line in clip_meta.read_text(encoding='utf-8').splitlines()
-                        if line.startswith('guid: '))
-            cue = cues / f'{card_id}.asset'
-            assert f'_clip: {{fileID: 8300000, {guid}, type: 3}}' in cue.read_text(encoding='utf-8')
-            assert cue.with_name(f'{cue.name}.meta').is_file()
-            ids.add(card_id)
-            transcripts.add(card['speechText'])
-    assert {path.stem for path in audio.glob('*.ogg')} == {path.stem for path in cues.glob('*.asset')} == ids
+            expected_legacy_ids.add(card_id)
+
+    validate_audio_id_references(units, by_audio_id)
+    assert set(by_legacy_id) == expected_legacy_ids, 'Audio manifest contains missing or stale legacy exercise mappings'
+    return len(by_legacy_id)
 
 
 INSTRUCTION_TAIL = re.compile(r'(Write|Напишите|Запишите|Выпишите)[^.]*\.$')
@@ -57,7 +233,7 @@ def normalize(value):
 
 
 def check_pilot_baseline(units):
-    baseline = json.loads((ROOT / 'Tools/PilotBaseline.json').read_text(encoding='utf-8'))
+    baseline = read_json(ROOT / 'Tools/PilotBaseline.json')
     by_id = {u['id']: u for u in units}
     cards = {c['id']: c for u in units for c in u['exercises']}
     for unit_id, expected in baseline['units'].items():
@@ -109,13 +285,160 @@ def check_placement(data, units):
             assert option == option.strip() and option, item['id']
 
 
+def check_mission_content(project_root=ROOT):
+    resources = project_root / 'Assets/_Project/Content/Resources'
+    missions = read_json(resources / 'MissionContent.json')
+    skills = read_json(resources / 'SkillCatalog.json')['skills']
+    validate_mission_content(missions, skills)
+    return missions
+
+
+def validate_mission_content(missions, skills):
+    skills_by_id = {skill['id']: skill for skill in skills}
+    assert len(skills_by_id) == len(skills), 'Duplicate skill ID'
+    entries = missions['entries']
+    transfer_lessons = missions['transferLessons']
+    assert entries and transfer_lessons, 'Mission content requires separate transfer lessons'
+    assert len({entry['mission']['id'] for entry in entries}) == len(entries), 'Duplicate mission ID'
+    variants = {}
+    lesson_ids = set()
+    for lesson in transfer_lessons:
+        assert lesson['id'] not in lesson_ids and not lesson['isLegacy'], f'Invalid transfer lesson: {lesson["id"]}'
+        lesson_ids.add(lesson['id'])
+        assert lesson['skillIds'] and lesson['variants'], f'Empty transfer lesson: {lesson["id"]}'
+        for variant in lesson['variants']:
+            assert variant['id'] not in variants, f'Duplicate transfer variant ID: {variant["id"]}'
+            variants[variant['id']] = (lesson, variant)
+
+    for entry in entries:
+        mission = entry['mission']
+        assert entry.get('status') in STATUSES, f'Unknown mission status: {mission.get("id", "<missing>")}'
+        assert mission['contentVersion'] == 'mission-graph-v1', f'Unsupported mission version: {mission["id"]}'
+        assert all(mission.get(key, '').strip() for key in ('id', 'goal', 'role', 'introduction', 'contextId'))
+        assert re.fullmatch(r'[a-z0-9][a-z0-9._-]*', mission['contextId']), mission['id']
+        assert mission['estimatedSeconds'] > 0, mission['id']
+        assert 1 <= len(mission['primarySkillIds']) <= 2, mission['id']
+        assert all(skill_id in skills_by_id for skill_id in mission['primarySkillIds']), mission['id']
+        nodes = mission['nodes']
+        node_ids = [node['id'] for node in nodes]
+        assert 3 <= len(nodes) <= 6 and len(set(node_ids)) == len(node_ids), mission['id']
+        assert mission['startNodeId'] in node_ids and mission['finalNodeId'] in node_ids, mission['id']
+        nodes_by_id = {node['id']: node for node in nodes}
+        edges = {node_id: [] for node_id in node_ids}
+        for node in nodes:
+            assert node.get('npcLine', '').strip(), f'Missing NPC line: {mission["id"]}/{node["id"]}'
+            if node['id'] == mission['finalNodeId']:
+                assert not node.get('learnerPrompt') and not node.get('hint')
+                assert not node.get('fallbackNodeId') and not node.get('transitions')
+                continue
+
+            transitions = node.get('transitions', [])
+            assert node.get('learnerPrompt', '').strip() and node.get('hint', '').strip()
+            assert 1 <= len(transitions) <= 3, f'Invalid transition count: {mission["id"]}/{node["id"]}'
+            fallback = node.get('fallbackNodeId', '')
+            assert fallback in nodes_by_id, f'Unknown fallback: {mission["id"]}/{node["id"]}'
+            edges[node['id']].append(fallback)
+            intents = set()
+            answers = set()
+            for transition in transitions:
+                intent_id = transition.get('intentId', '')
+                assert intent_id in skills_by_id and skills_by_id[intent_id]['kind'] == 'intent', intent_id
+                assert intent_id not in intents, f'Duplicate intent: {mission["id"]}/{node["id"]}'
+                intents.add(intent_id)
+                destination = transition.get('nextNodeId', '')
+                assert destination in nodes_by_id, f'Unknown transition target: {mission["id"]}/{node["id"]}'
+                edges[node['id']].append(destination)
+                alternatives = transition.get('responseAlternatives', [])
+                assert 1 <= len(alternatives) <= 6, f'Missing authored response: {mission["id"]}/{node["id"]}'
+                for alternative in alternatives:
+                    normalized = normalize(alternative)
+                    assert normalized and normalized not in answers, f'Empty or ambiguous response: {mission["id"]}/{node["id"]}'
+                    answers.add(normalized)
+
+        reachable = set()
+        pending = [mission['startNodeId']]
+        while pending:
+            node_id = pending.pop()
+            if node_id in reachable:
+                continue
+            reachable.add(node_id)
+            pending.extend(edges[node_id])
+        assert reachable == set(node_ids), f'Unreachable mission node: {mission["id"]}'
+
+        reverse_edges = {node_id: [] for node_id in node_ids}
+        indegree = {node_id: 0 for node_id in node_ids}
+        for source, destinations in edges.items():
+            for destination in destinations:
+                reverse_edges[destination].append(source)
+                indegree[destination] += 1
+        reaches_final = set()
+        pending = [mission['finalNodeId']]
+        while pending:
+            node_id = pending.pop()
+            if node_id in reaches_final:
+                continue
+            reaches_final.add(node_id)
+            pending.extend(reverse_edges[node_id])
+        assert reaches_final == set(node_ids), f'Mission branch cannot reach finale: {mission["id"]}'
+
+        ready = [node_id for node_id, count in indegree.items() if count == 0]
+        visited = 0
+        while ready:
+            source = ready.pop()
+            visited += 1
+            for destination in edges[source]:
+                indegree[destination] -= 1
+                if indegree[destination] == 0:
+                    ready.append(destination)
+        assert visited == len(node_ids), f'Mission graph contains a cycle: {mission["id"]}'
+
+        transfer_id = entry['transferVariantId']
+        assert transfer_id in variants, f'Missing mission transfer variant: {mission["id"]}/{transfer_id}'
+        lesson, variant = variants[transfer_id]
+        assert not variant['isLegacy'] and variant['lessonId'] == lesson['id']
+        assert variant['primarySkillId'] in mission['primarySkillIds'] and variant['primarySkillId'] in lesson['skillIds']
+        assert variant['primarySkillId'] in skills_by_id
+        assert variant['contextId'] != mission['contextId'] and re.fullmatch(r'[a-z0-9][a-z0-9._-]*', variant['contextId'])
+        assert variant['mode'] in ('TypedRecall', 'Listening')
+        assert variant['estimatedSeconds'] > 0
+        assert variant['answers'] and all(normalize(answer) for answer in variant['answers'])
+        assert len({normalize(answer) for answer in variant['answers']}) == len(variant['answers'])
+        assert variant['status'] in STATUSES
+
+
+def validate_curriculum_structure(units):
+    assert len({unit['id'] for unit in units}) == len(units), 'Duplicate unit ID'
+    cards = [card for unit in units for card in unit['exercises']]
+    assert len({card['id'] for card in cards}) == len(cards), 'Duplicate exercise ID'
+    for unit in units:
+        assert unit.get('status') in STATUSES, f'Unknown unit status: {unit["id"]}'
+        problems = lesson_problems(unit)
+        assert not problems, f'Curriculum problems for {unit["id"]}: {problems}'
+    return cards
+
+
+def validate_answer_alternatives(cards):
+    for card in cards:
+        answers = card['answers']
+        options = card['options']
+        assert answers and all(answer.strip() for answer in answers), card['id']
+        assert all(normalize(answer) for answer in answers), card['id']
+        assert len({normalize(option) for option in options}) == len(options), card['id']
+        if options:
+            assert 2 <= len(options) <= 4, card['id']
+            assert sum(normalize(option) in {normalize(answer) for answer in answers} for option in options) == 1, \
+                card['id']
+
+
 def validate():
-    data = json.loads((ROOT / 'Assets/_Project/Content/Resources/Curriculum.json').read_text(encoding='utf-8'))
+    pack = check_content_pack()
+    data = read_json(ROOT / 'Assets/_Project/Content/Resources/Curriculum.json')
     units = data['units']
-    cards = [c for u in units for c in u['exercises']]
+    cards = validate_curriculum_structure(units)
     check_pilot_baseline(units)
     check_placement(data, units)
-    check_a2_recordings(units)
+    audio_record_count = check_a2_recordings(units)
+    missions = check_mission_content()
     for unit_id in TEMPLATE_UNITS:
         problems = template_problems(next(u for u in units if u['id'] == unit_id))
         assert not problems, f'Unit template problems in {unit_id}: {problems}'
@@ -131,12 +454,10 @@ def validate():
     for card in dialogues:
         turns = len(card['dialogue'].split('\n\n'))
         assert turns >= (1 if card['options'] else 3), f'Short dialogue: {card["id"]}'
-    assert len({u['id'] for u in units}) == len(units), 'Duplicate unit ID'
     for u in units:
         if 'canDo' in u:
             assert len(u['canDo']) == max(c['lesson'] for c in u['exercises']), f'Can-do count: {u["id"]}'
             assert all(s.strip() and len(s) <= 110 for s in u['canDo']), f'Can-do text: {u["id"]}'
-    assert len({c['id'] for c in cards}) == len(cards), 'Duplicate exercise ID'
     vocabulary = [(u['level'], c) for u in units for c in u['exercises'] if 'vocabularyTerm' in c]
     assert all(kind in ('words', 'expressions', 'phrasal') for kind in (c['vocabularyKind'] for _, c in vocabulary))
     sense_ids = [c.get('senseId', '') for _, c in vocabulary]
@@ -145,12 +466,10 @@ def validate():
     assert len(set(sense_ids)) == len(sense_ids), 'Duplicate sense ID'
     assert not any('senseId' in c for c in cards if 'vocabularyTerm' not in c), 'Sense ID without vocabulary term'
     for u in units:
-        assert u.get('status') in STATUSES, f'Unknown unit status: {u["id"]}'
         assert u.get('cluster', '') == '' or u['cluster'] in {n for n, _ in CLUSTERS[u['level']]}, \
             f'Unknown cluster: {u["id"]}'
         assert u.get('theme') in {theme_id for theme_id, _ in THEMES} and u['theme'] == THEME_BY_UNIT[u['id']], \
             f'Missing or unknown theme: {u["id"]}'
-        assert not lesson_problems(u), lesson_problems(u)
         for d in u.get('descriptors', []):
             assert d in DESCRIPTORS and DESCRIPTORS[d]['level'] == u['level'], f'Unknown descriptor {d}: {u["id"]}'
     for u in units:
@@ -159,7 +478,7 @@ def validate():
     for c in cards:
         if 'speechText' in c:
             assert c['speechText'].strip()
-            if 'recordingVoice' not in c:
+            if 'recordingVoice' not in c and 'audioId' not in c:
                 assert len(c['speechText'].strip()) <= 80
             assert 'reviewContext' not in c
     assert len({(level, c['vocabularyTerm']) for level, c in vocabulary}) == len(vocabulary)
@@ -195,8 +514,7 @@ def validate():
             assert bool(c['options']) == expected, f'A1 comprehension choices only before the closing lesson: {c["id"]}'
             if expected:
                 assert not INSTRUCTION_TAIL.search(c['context']), f'Choice wording must suit typed recall too: {c["id"]}'
-    reference = json.loads((ROOT / 'Assets/_Project/Content/Resources/VocabularyReference.json')
-                           .read_text(encoding='utf-8'))['entries']
+    reference = read_json(ROOT / 'Assets/_Project/Content/Resources/VocabularyReference.json')['entries']
     assert len(reference) == 8693
     assert {r['level'] for r in reference} == {'A1', 'A2', 'B1', 'B2', 'C1'}
     assert len({(r['term'].lower(), r['pos']) for r in reference}) == len(reference)
@@ -212,14 +530,8 @@ def validate():
                 assert all(review.get(k, '').strip() for k in ('context', 'hint', 'explanation'))
                 assert review['context'] != c['context'] and review['context'].count('___') == 1
             assert all(c.get(k, '').strip() for k in ('id', 'prompt', 'context', 'hint', 'explanation'))
-            assert c['answers'] and all(a.strip() for a in c['answers'])
-            assert all(normalize(a) for a in c['answers'])
-            assert len({normalize(o) for o in c['options']}) == len(c['options'])
-            if c['options']:
-                assert 2 <= len(c['options']) <= 4
-                assert sum(normalize(o) in {normalize(a) for a in c['answers']} for o in c['options']) == 1
-    table = json.loads((ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json').read_text(encoding='utf-8'))[
-        'entries']
+    validate_answer_alternatives(cards)
+    table = read_json(ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json')['entries']
     strings = {e['key']: e['text'] for e in table}
     assert len(strings) == len(table), 'Duplicate localization key'
     assert all(v.strip() for v in strings.values())
@@ -246,10 +558,18 @@ def validate():
     build_settings = (ROOT / 'ProjectSettings/EditorBuildSettings.asset').read_text(encoding='utf-8')
     for scene in re.findall(r'^\s+path: (.+)$', build_settings, re.M):
         assert (ROOT / scene).is_file(), f'Unknown build scene: {scene}'
-    print(
-        'PASS: content, original IDs, answers, concise Russian explanations, localization, UXML, project metadata and build scenes')
-    print('Pilot only:', dict(Counter(u['level'] for u in units)), f'/ {len(cards)} exercises')
+    unit_statuses = Counter(unit['status'] for unit in units)
+    mission_statuses = Counter(entry['status'] for entry in missions['entries'])
+    transfer_variants = [variant for lesson in missions['transferLessons'] for variant in lesson['variants']]
+    transfer_statuses = Counter(variant['status'] for variant in transfer_variants)
+    print('PASS: JSON, pack resources, unique IDs, references, stages, alternatives, contexts, mission graphs, audio, locale/status, localization, UXML, project metadata and build scenes.')
+    print(f'REPORT: pack={pack["packId"]}@{pack["packVersion"]} locale={pack["locale"]}; units={len(units)} exercises={len(cards)} unitStatuses={dict(unit_statuses)}')
+    print(f'REPORT: missions={len(missions["entries"])} missionStatuses={dict(mission_statuses)} transfers={len(transfer_variants)} transferStatuses={dict(transfer_statuses)} audioRecords={audio_record_count}; levels={dict(Counter(u["level"] for u in units))}')
 
 
 if __name__ == '__main__':
-    validate()
+    try:
+        validate()
+    except Exception as exception:
+        print(f'FAIL: {exception}', file=sys.stderr)
+        raise SystemExit(1)

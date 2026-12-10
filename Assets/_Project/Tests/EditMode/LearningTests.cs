@@ -61,6 +61,9 @@ namespace LearnEnglish.Tests
 		{
 			_curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			foreach (var unit in _curriculum.units)
+				unit.status = UnitStatus.Validated;
+
 			_now = TestClock.UtcNow;
 		}
 
@@ -120,6 +123,206 @@ namespace LearnEnglish.Tests
 				Is.EquivalentTo(new[] { "A0", "A1", "A2", "B1", "B2", "C1" })
 			);
 			Assert.That(_curriculum.units.All(x => x.rule.Contains("\n\n")), Is.True);
+		}
+
+		[Test]
+		public void AskToRepeatLessonHasTypedRecallInAddressAndColleagueContexts()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "a2.ask-to-repeat");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recallContexts = exercises.Where(x => x.stage == "recall").Select(x => x.context).ToArray();
+
+			Assert.That(exercises.Length, Is.InRange(4, 10));
+			Assert.That(unit.modelPhrase, Is.EqualTo("Could you say that again, please?"));
+			Assert.That(recallContexts.Any(context => context.Contains("адрес")), Is.True);
+			Assert.That(recallContexts.Any(context => context.Contains("коллег")), Is.True);
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Could you say that again, please?"));
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Could you speak a bit more slowly, please?"));
+		}
+
+		[Test]
+		public void AgreeOnTimeLessonPracticesAvailabilityAndConfirmationAcrossContexts()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "a2.agree-on-time");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recallContexts = exercises.Where(x => x.stage == "recall").Select(x => x.context).ToArray();
+
+			Assert.That(exercises.Length, Is.InRange(4, 10));
+			Assert.That(unit.modelPhrase, Is.EqualTo("Are you free on Friday afternoon?"));
+			Assert.That(unit.rule, Does.Contain("Does 3 p.m. work for you?"));
+			Assert.That(recallContexts.Any(context => context.Contains("встрет")), Is.True);
+			Assert.That(recallContexts.Any(context => context.Contains("гости")), Is.True);
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Are you free on Friday evening?"));
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Does Sunday afternoon work for you?"));
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Yes, that works for me."));
+		}
+
+		[Test]
+		public void RescheduleLessonPracticesRequestsAndConfirmationInMeetingAndBookingContexts()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "a2.reschedule-meeting");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recallContexts = exercises.Where(x => x.stage == "recall").Select(x => x.context).ToArray();
+
+			Assert.That(unit.status, Is.EqualTo("validated"));
+			Assert.That(exercises.Length, Is.EqualTo(8));
+			Assert.That(unit.modelPhrase, Is.EqualTo("Could we move our meeting to Thursday afternoon?"));
+			Assert.That(unit.rule, Does.Contain("Can we reschedule for this afternoon?"));
+			Assert.That(recallContexts.Any(context => context.Contains("звон")), Is.True);
+			Assert.That(recallContexts.Any(context => context.Contains("клиник")), Is.True);
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Can I reschedule my appointment for Friday morning?"));
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("Friday morning works for me."));
+		}
+
+		[Test]
+		public void PastEventsLessonPracticesYesterdayAgoAndTransfersRecallToTravel()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "a2.tell-what-happened");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recallContexts = exercises.Where(x => x.stage == "recall").Select(x => x.context).ToArray();
+			var authoredUnit = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			).units.Single(x => x.id == unit.id);
+
+			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
+			Assert.That(authoredUnit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises.Length, Is.EqualTo(8));
+			Assert.That(unit.modelPhrase, Is.EqualTo("I reported the bug yesterday."));
+			Assert.That(unit.rule, Does.Contain("yesterday"));
+			Assert.That(unit.rule, Does.Contain("ago"));
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("The parcel arrived two days ago."));
+			Assert.That(exercises.SelectMany(x => x.answers), Does.Contain("I didn't receive the parcel yesterday."));
+			Assert.That(recallContexts.Any(context => context.Contains("платформе") && context.Contains("час назад")), Is.True);
+		}
+
+		[Test]
+		public void ProblemLessonSeparatesSingularAndPluralNegativesAndTransfersRecallToAnAppliance()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "a2.explain-problem");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recallContexts = exercises.Where(x => x.stage == "recall").Select(x => x.context).ToArray();
+			var authoredUnit = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			).units.Single(x => x.id == unit.id);
+			var answers = exercises.SelectMany(x => x.answers).ToArray();
+
+			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
+			Assert.That(authoredUnit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises.Length, Is.EqualTo(8));
+			Assert.That(unit.modelPhrase, Is.EqualTo("The problem is that the app doesn't open when I tap the icon."));
+			Assert.That(unit.rule, Does.Contain("doesn't"));
+			Assert.That(unit.rule, Does.Contain("don't"));
+			Assert.That(answers, Does.Contain("The problem is that the sign-in page doesn't load when I enter my password."));
+			Assert.That(answers, Does.Contain("The sign-in page doesn't load when I enter my password."));
+			Assert.That(answers, Does.Contain("The buttons don't respond after I sign in."));
+			Assert.That(answers, Does.Not.Contain("The app doesn't opens when I tap the icon."));
+			Assert.That(answers, Does.Not.Contain("The buttons doesn't respond after I sign in."));
+			Assert.That(recallContexts.Any(context => context.ToLowerInvariant().Contains("кофемаш")), Is.True);
+		}
+
+		[Test]
+		public void RequirementsLessonClarifiesTicketsAndReviewsTheQuestionInAnOrderContext()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.clarify-requirements");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recall = exercises.Single(x => x.id == "b1.clarify-requirements.recall-soon");
+			var authoredUnit = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			).units.Single(x => x.id == unit.id);
+			var answers = exercises.SelectMany(x => x.answers).ToArray();
+
+			Assert.That(authoredUnit.status, Is.EqualTo("draft"));
+			Assert.That(unit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises, Has.Length.EqualTo(8));
+			Assert.That(unit.modelPhrase, Is.EqualTo("What do you mean by “soon”? Do you mean today?"));
+			Assert.That(unit.rule, Does.Contain("What do you mean by"));
+			Assert.That(unit.rule, Does.Contain("Do you mean"));
+			Assert.That(answers, Does.Contain("What do you mean by soon?"));
+			Assert.That(answers, Does.Contain("Do you mean the main entrance to the building?"));
+			Assert.That(recall.context, Does.Contain("тикете"));
+			Assert.That(recall.reviewContext.context, Does.Contain("интернет-заказа"));
+			Assert.That(recall.reviewContext.context, Does.Not.EqualTo(recall.context));
+		}
+
+		[Test]
+		public void SolutionsLessonSeparatesUsefulIntentFromSuggestionFormsAndTransfersBetweenContexts()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.propose-solutions");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var intent = exercises.Single(x => x.id == "b1.propose-solutions.recognise-intent");
+			var recall = exercises.Single(x => x.id == "b1.propose-solutions.recall-time");
+			var workUse = exercises.Single(x => x.id == "b1.propose-solutions.use-work");
+			var everydayUse = exercises.Single(x => x.id == "b1.propose-solutions.use-everyday");
+			var authoredUnit = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			).units.Single(x => x.id == unit.id);
+
+			Assert.That(authoredUnit.status, Is.EqualTo("draft"));
+			Assert.That(unit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises, Has.Length.EqualTo(8));
+			Assert.That(unit.modelPhrase, Does.Contain("We could"));
+			Assert.That(unit.modelPhrase, Does.Contain("What if"));
+			Assert.That(unit.rule, Does.Contain("Past Simple"));
+			Assert.That(intent.options, Does.Contain(intent.answers.Single()));
+			Assert.That(intent.answers.Single(), Does.Not.Contain("We could"));
+			Assert.That(intent.answers.Single(), Does.Not.Contain("What if"));
+			Assert.That(recall.reviewContext.context, Does.Contain("поужинать"));
+			Assert.That(recall.reviewContext.context, Does.Not.EqualTo(recall.context));
+			Assert.That(workUse.answers, Has.Length.EqualTo(2));
+			Assert.That(workUse.answers[0], Does.StartWith("We could"));
+			Assert.That(workUse.answers[1], Does.StartWith("What if"));
+			Assert.That(everydayUse.answers, Has.Length.EqualTo(2));
+			Assert.That(everydayUse.answers[0], Does.StartWith("We could"));
+			Assert.That(everydayUse.answers[1], Does.StartWith("What if"));
+		}
+
+		[Test]
+		public void ReasonsLessonContrastsBecauseSoAndAlthoughWithTypedChangedDecisionAnswers()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.explain-reasons");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var because = exercises.Single(x => x.id == "b1.explain-reasons.recognise-because");
+			var so = exercises.Single(x => x.id == "b1.explain-reasons.recognise-so");
+			var although = exercises.Single(x => x.id == "b1.explain-reasons.recognise-although");
+			var recallAlthough = exercises.Single(x => x.id == "b1.explain-reasons.recall-although");
+			var changedDecision = exercises.Single(x => x.id == "b1.explain-reasons.use-changed-decision");
+			var authoredUnit = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			).units.Single(x => x.id == unit.id);
+
+			Assert.That(authoredUnit.status, Is.EqualTo("draft"));
+			Assert.That(unit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises, Has.Length.EqualTo(8));
+			Assert.That(unit.rule, Does.Contain("because"));
+			Assert.That(unit.rule, Does.Contain("So вводит следствие"));
+			Assert.That(unit.modelPhrase.Length, Is.LessThanOrEqualTo(80));
+			Assert.That(unit.rule, Does.Contain("Although вводит контраст"));
+			Assert.That(because.options.Count(option => option == because.answers.Single()), Is.EqualTo(1));
+			Assert.That(so.options.Count(option => option == so.answers.Single()), Is.EqualTo(1));
+			Assert.That(although.options.Count(option => option == although.answers.Single()), Is.EqualTo(1));
+			Assert.That(recallAlthough.stage, Is.EqualTo("recall"));
+			Assert.That(recallAlthough.answers, Has.Length.EqualTo(2));
+			Assert.That(changedDecision.stage, Is.EqualTo("use"));
+			Assert.That(changedDecision.options, Is.Empty);
+			Assert.That(changedDecision.answers.Any(answer => answer.Contains("because")), Is.True);
+			Assert.That(changedDecision.answers.Any(answer => answer.Contains("so")), Is.True);
+			Assert.That(changedDecision.answers.Any(answer => answer.Contains("although") && answer.Contains(", but")), Is.False);
+
+			foreach (string answer in changedDecision.answers)
+			{
+				Assert.That(
+					AnswerEvaluator.EvaluateTypedRecall(answer, changedDecision.answers, EvidenceChannel.Writing).Outcome,
+					Is.EqualTo(AnswerOutcome.Correct)
+				);
+			}
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall(
+					"Although I changed the plan, but the figures needed another check.",
+					changedDecision.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
 		}
 
 		[Test]

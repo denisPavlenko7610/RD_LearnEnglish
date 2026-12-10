@@ -65,6 +65,7 @@ namespace LearnEnglish
 		public LessonSessionState State { get; private set; }
 		public string Source { get; private set; }
 		public SessionCheckpoint LastCheckpoint => _lastCheckpoint?.Copy();
+		public bool CheckpointInSkillProfile => _checkpointInSkillProfile;
 		public bool CheckpointUnavailable => _checkpointUnavailable;
 		public bool IsPlanSession => _plan != null;
 		public bool PlanCompleted => _planCompleted;
@@ -1005,6 +1006,17 @@ namespace LearnEnglish
 			ResetRepairState();
 			State = LessonSessionState.Ready;
 			return true;
+		}
+
+		public void ConfirmExternalCheckpointCleared()
+		{
+			if (_saving || HasPendingSave || State == LessonSessionState.Persisting || State == LessonSessionState.SaveError)
+				throw new InvalidOperationException("A pending exercise checkpoint cannot be cleared externally.");
+
+			_skillProfile.sessionCheckpoint = null;
+			_lastCheckpoint = null;
+			_checkpointUnavailable = false;
+			_checkpointInSkillProfile = false;
 		}
 
 		private void SetManualExercise(DateTime utcNow)

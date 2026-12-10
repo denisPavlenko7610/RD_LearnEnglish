@@ -52,6 +52,9 @@ namespace LearnEnglish.Core
 						!exerciseIds.Add(exercise.id) ||
 						string.IsNullOrWhiteSpace(exercise.prompt) ||
 						string.IsNullOrWhiteSpace(exercise.context) ||
+						(!string.IsNullOrEmpty(exercise.audioId) &&
+							(exercise.audioId != exercise.audioId.Trim() ||
+								!exercise.HasListeningPrompt)) ||
 						string.IsNullOrWhiteSpace(exercise.hint) ||
 						string.IsNullOrWhiteSpace(exercise.explanation) ||
 						exercise.answers == null ||
@@ -245,6 +248,8 @@ namespace LearnEnglish.Core
 		public const string Trialled = "trialled";
 
 		public static bool IsKnown(string status) => status is Draft or Validated or Reviewed or Native or Trialled;
+		public static bool IsEligibleForToday(string status) =>
+			string.IsNullOrEmpty(status) || (IsKnown(status) && status != Draft);
 	}
 
 	public static class Themes
@@ -289,9 +294,12 @@ namespace LearnEnglish.Core
 		public bool HasPairs => pairs is { Length: > 0 };
 		public string dialogue;
 		public string speechText;
+		public string audioId;
 		public bool HasListeningPrompt => !string.IsNullOrWhiteSpace(speechText);
 		public string recordingVoice;
 		public bool HasRecording => !string.IsNullOrEmpty(recordingVoice);
+		public bool HasBundledAudio => HasRecording || !string.IsNullOrWhiteSpace(audioId);
+		public string AudioPlaybackId => string.IsNullOrEmpty(audioId) ? id : audioId;
 		public ReviewContext reviewContext;
 		public string hint;
 		public string explanation;

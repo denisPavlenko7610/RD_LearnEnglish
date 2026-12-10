@@ -7,6 +7,10 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - `docs/02_GDD.md` owns product, curriculum, learning and feedback rules. Update it before changing those rules.
 - `docs/07_ROADMAP.md` distinguishes implemented features from planned scope. `docs/VALIDATION.md` records actual checks
   and limits; `docs/ASSETS.md` records provenance and licenses.
+- Read the large documents by section: `docs/VALIDATION.md` ~127 KB, `docs/09_FULL_BACKLOG.md` ~63 KB,
+  `docs/06_TECH_DESIGN.md` ~41 KB and `docs/02_GDD.md` ~40 KB. Search the heading, stage or feature id and read only
+  that range; read a document end to end only when the task changes its structure. Re-read the exact section before
+  editing it and never cite a file you only searched.
 - Personal English learning for adults. A1 through B2 is the core path; C1 is an optional extension. Russian UI and
   explanations, English learning material. Strings live in localization/content assets.
 - Use practical, neutral adult topics: daily life, work, technology, travel and hobbies. Exclude sexual content, LGBT
@@ -43,6 +47,11 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
   unsupported/damaged files. Failed writes retry persistence only, never replay an answer mutation. No save migration
   before first release.
 
+## Autonomous decisions
+
+- Do not ask the user clarifying questions. Resolve ambiguity from the request, project rules and existing conventions; choose the safest minimal, reversible option and proceed.
+- If uncertainty remains, state the assumption and any limitation in the final response. Do not invent missing facts or take irreversible/destructive actions without required authorization; when blocked, explain the blocker and the safest next step without asking a question.
+
 ## Changes and checks
 
 - Read applicable nested AGENTS.md files. Inspect Git status first and preserve pre-existing work, including staged
@@ -56,4 +65,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - Run git diff --check. Record unrun checks honestly. Never claim course completion, native review, device verification
   or Play coverage without evidence.
 - Do not commit unless requested. Commit messages: one concise English title only; no body, trailers, signatures,
-  Co-Authored-By, Signed-off-by or AI attribution.
+
+## Asset selection
+
+- First search the project for existing assets and use suitable ones. Only if none fits should you download free assets that match the project's learning needs and visual direction; verify from the authoritative source that the license permits commercial use, and record provenance and license details in `docs/ASSETS.md`.

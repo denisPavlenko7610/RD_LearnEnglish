@@ -15,16 +15,17 @@ namespace LearnEnglish
 	public sealed class EnglishBootstrap : MonoBehaviour
 	{
 		public const string AppSceneId = "app";
+		public const string ContentPackManifestResource = "ContentPackManifest";
 		public const string CurriculumResource = "Curriculum";
 		public const string SkillCatalogResource = "SkillCatalog";
 		public const string SkillMappingResource = "LegacyProfileMappingManifest";
-		private const string VocabularyResource = "VocabularyReference";
+		public const string MissionContentResource = "MissionContent";
+		public const string AudioManifestResource = "AudioManifest";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
 		[SerializeField] private SceneCatalog _scenes;
 		[SerializeField] private string _saveDirectoryOverride;
-		private BundledListeningPlayback _listening;
-		private WebWordSpeech _speech;
+		private AudioPlaybackCoordinator _playback;
 		private LocalizationService _strings;
 		private bool _initializing;
 		private UIDocument _document;
@@ -49,18 +50,43 @@ namespace LearnEnglish
 			_retry.SetEnabled(false);
 			try
 			{
-				var curriculum = JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(CurriculumResource).text);
-				curriculum.vocabularyReference =
-					JsonUtility.FromJson<VocabularyReference>(Resources.Load<TextAsset>(VocabularyResource).text);
-				curriculum.Validate();
-				var skillCatalog = JsonUtility.FromJson<SkillCatalog>(Resources.Load<TextAsset>(SkillCatalogResource).text);
-				var skillMapping = JsonUtility.FromJson<LegacyProfileMappingManifest>(
-					Resources.Load<TextAsset>(SkillMappingResource).text
+				var pack = LoadRequiredResource<ContentPackManifest>(ContentPackManifestResource, "<manifest>");
+				ValidateResource(pack.packId, ContentPackManifestResource, pack.Validate);
+				foreach (string variantResource in pack.variantResources)
+					EnsureResourceExists(variantResource, pack.packId);
+
+				var curriculum = LoadRequiredResource<Curriculum>(pack.unitsResource, pack.packId);
+				curriculum.vocabularyReference = LoadRequiredResource<VocabularyReference>(pack.vocabularyResource, pack.packId);
+				ValidateResource(pack.packId, pack.unitsResource, curriculum.Validate);
+				var audioManifest = LoadRequiredResource<AudioManifest>(pack.audioResource, pack.packId);
+				var audioManifestIndex = ValidateResource(
+					pack.packId,
+					pack.audioResource,
+					() => AudioManifestIndex.Build(audioManifest)
 				);
-				var skillLessons = LegacyCurriculumAdapter.Adapt(curriculum);
-				var skillIndex = SkillCatalogIndex.Build(skillCatalog, skillLessons, skillMapping.exerciseSkills);
-				_ = LegacyProfileMappingIndex.Build(skillCatalog, skillLessons, skillMapping);
-				var table = JsonUtility.FromJson<LocalizedTable>(Resources.Load<TextAsset>(StringsResource).text);
+				var skillCatalog = LoadRequiredResource<SkillCatalog>(pack.skillsResource, pack.packId);
+				var missionContent = LoadRequiredResource<MissionContentCatalog>(pack.missionsResource, pack.packId);
+				ValidateResource(pack.packId, pack.missionsResource, () => missionContent.Validate(skillCatalog));
+				var skillMapping = LoadRequiredResource<LegacyProfileMappingManifest>(pack.skillMappingResource, pack.packId);
+				var skillLessons = ValidateResource(
+					pack.packId,
+					pack.unitsResource,
+					() => LegacyCurriculumAdapter.Adapt(curriculum)
+				);
+				var indexedLessons = skillLessons
+					.Concat(missionContent.EligibleTransferLessons)
+					.ToArray();
+				var skillIndex = ValidateResource(
+					pack.packId,
+					pack.skillsResource,
+					() => SkillCatalogIndex.Build(skillCatalog, indexedLessons, skillMapping.exerciseSkills)
+				);
+				_ = ValidateResource(
+					pack.packId,
+					pack.skillMappingResource,
+					() => LegacyProfileMappingIndex.Build(skillCatalog, indexedLessons, skillMapping)
+				);
+				var table = LoadRequiredResource<LocalizedTable>(StringsResource, pack.packId);
 				DisposeServices();
 				_strings = new LocalizationService(new JsonLocalizationProvider(table));
 				string directory = string.IsNullOrWhiteSpace(_saveDirectoryOverride)
@@ -69,10 +95,20 @@ namespace LearnEnglish
 				var store = new SaveStore(directory);
 				var repository = new ProfileRepository(store, curriculum);
 				var skillRepository = new SkillProfileRepository(store, curriculum);
+				var missionSessionFactory = new MissionSessionFactory(
+					curriculum,
+					missionContent,
+					skillCatalog,
+					skillIndex,
+					repository,
+					skillRepository
+				);
 				var settingsRepository = new SettingsRepository(store);
 				var sceneFlow = new RD.SceneFlow.SceneFlow(_scenes);
-				_listening = new BundledListeningPlayback(transform);
-				_speech = Debug.isDebugBuild ? new WebWordSpeech(transform) : null;
+				_playback = new AudioPlaybackCoordinator(
+					new BundledListeningPlayback(transform, audioManifestIndex),
+					Debug.isDebugBuild ? new WebWordSpeech(transform) : null
+				);
 				await _strings.SetLocaleAsync("ru");
 				if (!this)
 					return;
@@ -97,7 +133,7 @@ namespace LearnEnglish
 			try
 			{
 				if (skillCheckpoint != null)
-					ValidateSkillCheckpoint(skillCheckpoint, curriculum, skillIndex);
+					ValidateSkillCheckpoint(skillCheckpoint, curriculum, skillIndex, missionSessionFactory);
 			}
 			catch (ArgumentException)
 			{
@@ -110,7 +146,7 @@ namespace LearnEnglish
 			{
 				try
 				{
-					ValidateSkillCheckpoint(checkpoint, curriculum, skillIndex);
+					ValidateSkillCheckpoint(checkpoint, curriculum, skillIndex, missionSessionFactory);
 				}
 				catch (ArgumentException)
 				{
@@ -166,13 +202,11 @@ namespace LearnEnglish
 					skillLessons,
 					skillCheckpointUnavailable,
 					checkpointInSkillProfile,
-					checkpointConflict
+					checkpointConflict,
+					missionSessionFactory
 				);
-				view.ConfigureListeningPlayback(_listening);
-				if (_speech != null)
-				{
-					view.ConfigureWordSpeech(_speech);
-				}
+				view.ConfigureListeningPlayback(_playback);
+				view.ConfigureWordSpeech(_playback);
 				_document.enabled = false;
 			}
 			catch (Exception error)
@@ -183,7 +217,8 @@ namespace LearnEnglish
 
 				var root = _document.rootVisualElement;
 				var failure = root.Q<Label>("bootError");
-				failure.text = _strings?.Get("bootError") ?? error.Message;
+				string bootError = _strings?.Get("bootError");
+				failure.text = string.IsNullOrWhiteSpace(bootError) ? error.Message : bootError + "\n" + error.Message;
 				failure.RemoveFromClassList("hidden");
 				_retry.text = _strings?.Get("bootRetry") ?? "Retry";
 				_retry.RemoveFromClassList("hidden");
@@ -195,13 +230,70 @@ namespace LearnEnglish
 			}
 		}
 
+		private static T LoadRequiredResource<T>(string resourceName, string packId) where T : class
+		{
+			var resource = Resources.Load<TextAsset>(resourceName);
+			if (resource == null)
+				throw new InvalidOperationException("Content pack '" + packId + "' is missing resource '" + resourceName + "'.");
+
+			T document;
+			try
+			{
+				document = JsonUtility.FromJson<T>(resource.text);
+			}
+			catch (Exception error)
+			{
+				throw new InvalidOperationException("Content pack '" + packId + "' could not parse resource '" +
+					resourceName + "': " + error.Message, error);
+			}
+
+			if (document == null)
+				throw new InvalidOperationException("Content pack '" + packId + "' resource '" + resourceName + "' is empty.");
+
+			return document;
+		}
+
+		private static void ValidateResource(string packId, string resourceName, Action validate)
+		{
+			try
+			{
+				validate();
+			}
+			catch (Exception error)
+			{
+				throw new InvalidOperationException("Content pack '" + packId + "' resource '" + resourceName +
+					"' is invalid: " + error.Message, error);
+			}
+		}
+
+		private static T ValidateResource<T>(string packId, string resourceName, Func<T> validate)
+		{
+			try
+			{
+				return validate();
+			}
+			catch (Exception error)
+			{
+				throw new InvalidOperationException("Content pack '" + packId + "' resource '" + resourceName +
+					"' is invalid: " + error.Message, error);
+			}
+		}
+
+		private static void EnsureResourceExists(string resourceName, string packId)
+		{
+			if (Resources.Load<TextAsset>(resourceName) == null)
+				throw new InvalidOperationException("Content pack '" + packId + "' is missing variant resource '" + resourceName + "'.");
+		}
+
 		private static void ValidateSkillCheckpoint(
 			SessionCheckpoint checkpoint,
 			Curriculum curriculum,
-			SkillCatalogIndex skillCatalog
+			SkillCatalogIndex skillCatalog,
+			MissionSessionFactory missionSessionFactory
 		)
 		{
 			checkpoint.Validate(curriculum);
+			missionSessionFactory.ValidateCheckpoint(checkpoint);
 			foreach (var step in checkpoint.plan.steps)
 			{
 				var skill = skillCatalog.FindSkillForExercise(step.exerciseId);
@@ -227,10 +319,8 @@ namespace LearnEnglish
 
 		private void DisposeServices()
 		{
-			_listening?.Dispose();
-			_listening = null;
-			_speech?.Dispose();
-			_speech = null;
+			_playback?.Dispose();
+			_playback = null;
 		}
 	}
 }

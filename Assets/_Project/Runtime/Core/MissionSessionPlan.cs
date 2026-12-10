@@ -135,6 +135,9 @@ namespace LearnEnglish.Core
 				return false;
 			}
 
+			if (attached.steps.Length > 0 && !attached.steps.Any(step => step.isSkillStep))
+				attached.contentVersion = SessionPlanner.ContentVersion;
+
 			return true;
 		}
 	}

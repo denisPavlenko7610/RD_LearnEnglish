@@ -12,6 +12,39 @@
       "exposureSkillIds": []
     },
     {
+      "id": "intent:confirm-appointment-time",
+      "kind": "intent",
+      "level": "A2",
+      "theme": "health",
+      "title": "Confirm an appointment time",
+      "meaning": "Clearly say whether a proposed appointment day and time work for you.",
+      "tags": ["appointments", "confirmation"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:request-meeting-reschedule",
+      "kind": "intent",
+      "level": "A2",
+      "theme": "time",
+      "title": "Request a meeting time change",
+      "meaning": "Politely ask to move an already scheduled meeting to another time.",
+      "tags": ["meetings", "rescheduling"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:confirm-meeting-time",
+      "kind": "intent",
+      "level": "A2",
+      "theme": "time",
+      "title": "Confirm a meeting time",
+      "meaning": "Clearly confirm that a proposed meeting day and time work for you.",
+      "tags": ["meetings", "confirmation"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
       "id": "chunk:confirm-appointment-time",
       "kind": "chunk",
       "level": "A2",
@@ -19,6 +52,72 @@
       "title": "Confirm an appointment time",
       "meaning": "Tell someone that a proposed appointment day and time are suitable.",
       "tags": ["appointments", "confirmation"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:report-work-status",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Report completed and pending work",
+      "meaning": "State what has been completed and what still needs to be done.",
+      "tags": ["progress", "status"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:commit-next-step",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Commit to a next step",
+      "meaning": "Tell a colleague what action you will take and when you will follow up.",
+      "tags": ["follow-up", "next-step"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:report-software-incident",
+      "kind": "intent",
+      "level": "A2",
+      "theme": "tech",
+      "title": "Report a problem found during a test",
+      "meaning": "Tell someone what problem you found and when it happened.",
+      "tags": ["software", "problem-report"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:clarify-incident-details",
+      "kind": "intent",
+      "level": "A2",
+      "theme": "tech",
+      "title": "Clarify when a problem occurs",
+      "meaning": "Answer a follow-up by stating when a problem happens.",
+      "tags": ["support", "clarification"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:clarify-task-requirement",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Clarify a task requirement",
+      "meaning": "Ask for details about the expected content, scope or deadline of a task.",
+      "tags": ["requirements", "clarification"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:propose-work-solution",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Propose and confirm a work plan",
+      "meaning": "Suggest a practical next step and confirm the agreed action.",
+      "tags": ["planning", "suggestions"],
       "prerequisites": [],
       "exposureSkillIds": []
     }

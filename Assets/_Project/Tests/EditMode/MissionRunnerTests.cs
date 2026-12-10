@@ -13,11 +13,11 @@ namespace LearnEnglish.Tests
 
 			Assert.That(runner.CurrentNodeId, Is.EqualTo("node-start"));
 			Assert.That(runner.AvailableIntentIds, Is.EqualTo(new[] { "intent:request_change", "intent:confirm_time" }));
-			Assert.That(runner.SubmitResponse("intent:request_change", Evaluate(AnswerOutcome.Correct), false), Is.True);
+			Assert.That(runner.SubmitResponse("intent:request_change", Evaluate(AnswerOutcome.Correct, "Could we change the time?"), false), Is.True);
 			Assert.That(runner.CurrentNodeId, Is.EqualTo("node-followup"));
-			Assert.That(runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct), false), Is.True);
+			Assert.That(runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct, "That time works for me."), false), Is.True);
 			Assert.That(runner.CurrentNodeId, Is.EqualTo("node-confirm"));
-			Assert.That(runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct), false), Is.True);
+			Assert.That(runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct, "That time works for me."), false), Is.True);
 
 			Assert.That(runner.State, Is.EqualTo(MissionRunState.Completed));
 			Assert.That(runner.CurrentNodeId, Is.EqualTo("node-final"));
@@ -77,7 +77,7 @@ namespace LearnEnglish.Tests
 		public void ExplicitExitIsTerminalAndDoesNotInventFinalEvidence()
 		{
 			var runner = new MissionRunner(CreateMission(), CreateCatalog());
-			runner.SubmitResponse("intent:request_change", Evaluate(AnswerOutcome.Correct), false);
+			runner.SubmitResponse("intent:request_change", Evaluate(AnswerOutcome.Correct, "Could we change the time?"), false);
 
 			Assert.That(runner.Exit(), Is.True);
 			Assert.That(runner.State, Is.EqualTo(MissionRunState.Exited));
@@ -93,7 +93,7 @@ namespace LearnEnglish.Tests
 
 			Assert.Throws<ArgumentException>(() => runner.SubmitResponse(
 				"intent:unknown",
-				Evaluate(AnswerOutcome.Correct),
+				Evaluate(AnswerOutcome.Correct, "Could we change the time?"),
 				false
 			));
 
@@ -109,9 +109,9 @@ namespace LearnEnglish.Tests
 			mission.nodes[0].transitions[0].intentId = "intent:confirm_time";
 
 			Assert.That(runner.AvailableIntentIds, Is.EqualTo(new[] { "intent:request_change", "intent:confirm_time" }));
-			runner.SubmitResponse("intent:request_change", Evaluate(AnswerOutcome.Correct), false);
-			runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct), false);
-			runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct), false);
+			runner.SubmitResponse("intent:request_change", Evaluate(AnswerOutcome.Correct, "Could we change the time?"), false);
+			runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct, "That time works for me."), false);
+			runner.SubmitResponse("intent:confirm_time", Evaluate(AnswerOutcome.Correct, "That time works for me."), false);
 
 			Assert.Throws<InvalidOperationException>(() => runner.SubmitResponse(
 				"intent:confirm_time",
@@ -172,7 +172,13 @@ namespace LearnEnglish.Tests
 		private static MissionTransition Transition(string intentId, string nextNodeId) => new()
 		{
 			intentId = intentId,
-			nextNodeId = nextNodeId
+			nextNodeId = nextNodeId,
+			responseAlternatives = new[]
+			{
+				intentId == "intent:confirm_time"
+					? "That time works for me."
+					: "Could we change the time?"
+			}
 		};
 
 		private static SkillCatalog CreateCatalog() => new()
@@ -209,6 +215,7 @@ namespace LearnEnglish.Tests
 			}
 		};
 
-		private static AnswerEvaluation Evaluate(AnswerOutcome outcome) => new(outcome, EvidenceChannel.Writing);
+		private static AnswerEvaluation Evaluate(AnswerOutcome outcome, string responseAlternative = null) =>
+			new(outcome, EvidenceChannel.Writing, matchedAlternative: responseAlternative);
 	}
 }

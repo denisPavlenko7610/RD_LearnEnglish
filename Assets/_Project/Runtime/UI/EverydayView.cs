@@ -114,6 +114,7 @@ namespace LearnEnglish
 			lessonTopic,
 			lessonEvidence,
 			lessonStep,
+			missionAudioStatus,
 			lessonDone,
 			doneTitle,
 			doneNote,
@@ -278,7 +279,8 @@ namespace LearnEnglish
 			LessonDefinition[] skillLessons = null,
 			bool skillCheckpointUnavailable = false,
 			bool checkpointInSkillProfile = false,
-			bool checkpointConflict = false
+			bool checkpointConflict = false,
+			MissionSessionFactory missionSessionFactory = null
 		)
 		{
 			if (_session != null)
@@ -290,6 +292,7 @@ namespace LearnEnglish
 			_strings = strings;
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
+			_missionSessionFactory = missionSessionFactory;
 			_budget = new SessionBudget(_clock);
 			_budget.Choose(10);
 			_session = new LessonSession(
@@ -429,6 +432,7 @@ namespace LearnEnglish
 			BindVocabulary();
 			BindPairs();
 			BindPlacement();
+			BindMissionUi();
 			ShowHome();
 		}
 
@@ -923,6 +927,21 @@ namespace LearnEnglish
 		private void ResumeCheckpoint(SessionCheckpoint checkpoint)
 		{
 			RememberWelcome();
+			if (checkpoint.plan.mission != null &&
+				(checkpoint.missionCheckpoint != null || checkpoint.cursor == checkpoint.plan.steps.Length))
+			{
+				if (checkpoint.missionCheckpoint == null && checkpoint.plan.steps.Length > 0)
+					_session.RestorePlan(checkpoint, _clock.UtcNow);
+
+				_budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
+				_budget.Begin();
+				_lesson = true;
+				Show(Ui.homeScreen, false);
+				Show(Ui.lessonScreen, true);
+				StartMission(checkpoint.plan, checkpoint);
+				return;
+			}
+
 			_session.RestorePlan(checkpoint, _clock.UtcNow);
 			_budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
 			_budget.Begin();
@@ -961,7 +980,7 @@ namespace LearnEnglish
 
 		private void StartTopic(string source) => StartTopic(source, 2);
 
-		private void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0)
+		private void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0, bool includeMission = true)
 		{
 			if (_session.CheckpointUnavailable)
 				return;
@@ -981,7 +1000,7 @@ namespace LearnEnglish
 						: _session.Profile.lastUnit,
 					maxRepairs = source == SessionPlanner.TodaySource ? maxRepairs : 0
 				};
-				var plan = BuildTodayPlan(request);
+				var plan = BuildTodayPlan(request, includeMission);
 				if (source == SessionPlanner.TodaySource && maxPlanSteps > 0)
 				{
 					request.maxRepairs = Math.Min(
@@ -989,8 +1008,17 @@ namespace LearnEnglish
 						Math.Max(0, maxPlanSteps - plan.steps.Length)
 					);
 					if (request.maxRepairs != plan.maxRepairs)
-						plan = BuildTodayPlan(request);
+						plan = BuildTodayPlan(request, includeMission);
 				}
+				if (plan.mission != null && plan.steps.Length == 0)
+				{
+					_lesson = true;
+					Show(Ui.homeScreen, false);
+					Show(Ui.lessonScreen, true);
+					StartMission(plan, null);
+					return;
+				}
+
 				_session.StartPlan(plan, _clock.UtcNow);
 			}
 			else if (source == SessionPlanner.ManualPracticeSource)
@@ -1019,7 +1047,7 @@ namespace LearnEnglish
 			L(Ui.introRule).text = unit.rule;
 			bool hasModel = !string.IsNullOrEmpty(unit.modelPhrase);
 			Show(Ui.modelPractice, hasModel);
-			Show(Ui.speakModel, hasModel && _wordSpeech != null);
+			Show(Ui.speakModel, hasModel && _wordSpeech?.IsAvailable == true);
 			L(Ui.modelPhrase).text = unit.modelPhrase;
 			Show(Ui.lessonIntro, true);
 			Show(Ui.exerciseBody, false);
@@ -1037,12 +1065,15 @@ namespace LearnEnglish
 			Show(Ui.exerciseBody, true);
 			var exercise = _session.Current;
 			bool hasSource = !string.IsNullOrEmpty(exercise.speechText);
-			bool canPlaySource = exercise.HasRecording ? _listeningPlayback != null : _wordSpeech != null;
+			bool canPlaySource = exercise.HasBundledAudio
+				? _listeningPlayback?.IsAvailable == true
+				: _wordSpeech?.IsAvailable == true;
 			L(Ui.sourceStatus).text = hasSource && !canPlaySource ? T("sourceSpeechUnavailable") : string.Empty;
 		}
 
 		private void RenderExercise()
 		{
+			HideMissionPanel();
 			StopWordSpeech();
 			Show(Ui.speakAnswer, false);
 			BeginPractice();
@@ -1053,7 +1084,9 @@ namespace LearnEnglish
 			);
 			UpdateHintButton();
 			bool hasSource = !string.IsNullOrEmpty(exercise.speechText);
-			bool canPlaySource = exercise.HasRecording ? _listeningPlayback != null : _wordSpeech != null;
+			bool canPlaySource = exercise.HasBundledAudio
+				? _listeningPlayback?.IsAvailable == true
+				: _wordSpeech?.IsAvailable == true;
 			Show(Ui.sourcePractice, hasSource);
 			Show(Ui.speakSource, hasSource && canPlaySource);
 			Show(Ui.showSource, hasSource);
@@ -1229,7 +1262,7 @@ namespace LearnEnglish
 		private void PlaySource()
 		{
 			var exercise = _session.Current;
-			if (!exercise.HasRecording)
+			if (!exercise.HasBundledAudio)
 			{
 				SpeakWord(
 					exercise.speechText,
@@ -1244,7 +1277,7 @@ namespace LearnEnglish
 			AudioPlaybackResult result;
 			try
 			{
-				result = _listeningPlayback?.Play(exercise.id) ?? AudioPlaybackResult.Unavailable;
+				result = _listeningPlayback?.Play(exercise.AudioPlaybackId) ?? AudioPlaybackResult.Unavailable;
 			}
 			catch (Exception error)
 			{
@@ -1381,7 +1414,8 @@ namespace LearnEnglish
 			{
 				SetSourceTranscript(true);
 			}
-			Show(Ui.speakAnswer, _wordSpeech != null && !string.IsNullOrEmpty(_session.Current.vocabularyTerm));
+			Show(Ui.speakAnswer, _wordSpeech?.IsAvailable == true &&
+				!string.IsNullOrEmpty(_session.Current.vocabularyTerm));
 			L(Ui.explanation).text = _session.AlternateContext?.explanation ?? _session.Current.explanation;
 			Show(Ui.selfReportButton, _session.CanSelfReport);
 			Show(Ui.selfReportStatus, _session.SelfReportSaved);
@@ -1406,7 +1440,8 @@ namespace LearnEnglish
 			L(Ui.feedbackTitle).text = T("skipped");
 			L(Ui.expectedAnswer).text = T("expected", _session.Current.answers[0]);
 			Show(Ui.expectedAnswer, !_session.UsesPairs);
-			Show(Ui.speakAnswer, _wordSpeech != null && !string.IsNullOrEmpty(_session.Current.vocabularyTerm));
+			Show(Ui.speakAnswer, _wordSpeech?.IsAvailable == true &&
+				!string.IsNullOrEmpty(_session.Current.vocabularyTerm));
 			L(Ui.explanation).text = _session.AlternateContext?.explanation ?? _session.Current.explanation;
 			Show(Ui.retryButton, false);
 			Show(Ui.advanceButton, !_session.IsPlanSession);
@@ -1629,6 +1664,13 @@ namespace LearnEnglish
 
 		private void ShowPlanDone(Unit unit)
 		{
+			var checkpoint = _session.LastCheckpoint;
+			if (_missionSessionFactory != null && checkpoint?.plan?.mission != null)
+			{
+				StartMission(checkpoint.plan, checkpoint);
+				return;
+			}
+
 			StopWordSpeech();
 			_done = true;
 			_doneUnit = unit;
@@ -1823,18 +1865,23 @@ namespace LearnEnglish
 				.Count();
 
 			L(Ui.todayGoal).text = T("todayGoal", routeUnit.title, routeUnit.goal);
-			L(Ui.todayComposition).text = T(
+			string composition = T(
 				"todayComposition",
 				plan.steps.Length,
 				reviewCount,
 				newGoalCount
 			);
+			L(Ui.todayComposition).text = plan.mission == null
+				? composition
+				: composition + " · " + T("todayMissionIncluded");
 			B(Ui.continueButton).text = T(routeIndex >= 0 ? "continueButton" : "todayStartButton");
 		}
 
-		private SessionPlan BuildTodayPlan(SessionRequest request) => _skillCatalog == null || _skillLessons.Length == 0
-			? SessionPlanner.Build(request, _curriculum, _session.Profile, _clock.UtcNow)
-			: SkillTodayPlanBuilder.Build(
+		private SessionPlan BuildTodayPlan(SessionRequest request, bool includeMission = true)
+		{
+			var plan = _skillCatalog == null || _skillLessons.Length == 0
+				? SessionPlanner.Build(request, _curriculum, _session.Profile, _clock.UtcNow)
+				: SkillTodayPlanBuilder.Build(
 				request,
 				_curriculum,
 				_session.Profile,
@@ -1843,6 +1890,8 @@ namespace LearnEnglish
 				_skillLessons,
 				_clock.UtcNow
 			);
+			return includeMission ? (_missionSessionFactory?.AttachIfFits(plan) ?? plan) : plan;
+		}
 
 		private void ReopenAfterClosing()
 		{
@@ -1979,6 +2028,16 @@ namespace LearnEnglish
 				BackFromLesson();
 			if (evt.keyCode != KeyCode.Return && evt.keyCode != KeyCode.KeypadEnter)
 				return;
+			if (_missionSession != null)
+			{
+				if (evt.target is not Button && _missionSession.State == MissionSessionState.Running)
+				{
+					evt.StopImmediatePropagation();
+					SubmitMissionResponse();
+				}
+
+				return;
+			}
 
 			if (evt.target is Button)
 			{
@@ -2004,8 +2063,13 @@ namespace LearnEnglish
 		private void OnDestroy()
 		{
 			ReleaseRecording();
+			var cancellation = _speechCancellation;
+			_speechCancellation = null;
+			cancellation?.Cancel();
+			cancellation?.Dispose();
 			_wordSpeech?.Stop();
-			_listeningPlayback?.Stop();
+			if (!ReferenceEquals(_wordSpeech, _listeningPlayback))
+				_listeningPlayback?.Stop();
 			_root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
 			_root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
 		}

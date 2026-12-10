@@ -34,6 +34,8 @@ Meet: модель + значение + аудио → Recognise: понять �
 | Новый контекст, правильный самостоятельный ответ | Transfer | Не сертификация B1/B2 |
 | Запись / self-check | Необязательный отдельный `SelfReported` event в режиме `SelfCheck` | Не объективная оценка текста, грамматики или произношения; не влияет на mastery и расписание |
 
+Mission dialogue is scenario practice, not a mastery probe. Only exact normalized authored response alternatives select an intent; an unlisted answer is shown as a non-judgmental self-check, and neither its raw text nor a mission completion creates independent-recall, transfer, can-do, or review evidence. A revealed hint marks the submitted mission response as assisted; a skip is checkpoint history only.
+
 Statuses are evidence-derived, not lesson-completion or CEFR labels. `New` has no positive recognition/recall evidence; `Familiar` requires an unassisted correct Choice or Matching result for that skill; `Recalled` requires an unassisted correct Writing attempt or Listening attempt after playback starts successfully without transcript reveal. `Retained` requires at least two independent successes on different UTC dates, with one at least seven elapsed days after the first. `Applied` additionally requires independent success in a previously unseen authored context; that success may also satisfy the delayed-recall threshold. `NeedsRefresh` is a separate due-state flag and does not erase the underlying status or evidence. Reading, Assembly, assistance, self-report and a learner's “easy” rating do not establish independent recall or application. These are internal product thresholds, not an international standard.
 
 ## Планирование повторений

@@ -1,4 +1,5 @@
 using System;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.Networking;
 
@@ -12,6 +13,7 @@ namespace LearnEnglish
 		private UnityWebRequest _request;
 		private AudioClip _clip;
 		private string _term;
+		private bool _disposed;
 
 		public WebWordSpeech(Transform owner) : this(owner, Endpoint)
 		{
@@ -31,10 +33,12 @@ namespace LearnEnglish
 			_player.playOnAwake = false;
 		}
 
-		public async Awaitable<AudioPlaybackResult> SpeakAsync(string term)
+		public bool IsAvailable => !_disposed && _player && _player.isActiveAndEnabled && _player.gameObject.activeInHierarchy;
+
+		public async Awaitable<AudioPlaybackResult> SpeakAsync(string term, CancellationToken cancellationToken = default)
 		{
 			Stop();
-			if (!_player || string.IsNullOrWhiteSpace(term) || term.Length > 80)
+			if (!IsAvailable || cancellationToken.IsCancellationRequested || string.IsNullOrWhiteSpace(term) || term.Length > 80)
 				return AudioPlaybackResult.Unavailable;
 			if (_clip && term == _term)
 				return Play(_clip);
@@ -47,11 +51,18 @@ namespace LearnEnglish
 				var operation = request.SendWebRequest();
 				while (!operation.isDone && _request == request)
 				{
+					if (cancellationToken.IsCancellationRequested)
+					{
+						request.Abort();
+						return AudioPlaybackResult.Unavailable;
+					}
+
 					await Awaitable.NextFrameAsync();
 				}
-				if (_request != request || !_player || request.result != UnityWebRequest.Result.Success)
+				if (cancellationToken.IsCancellationRequested || _request != request || !IsAvailable ||
+					request.result != UnityWebRequest.Result.Success)
 				{
-					return _request != request || !_player
+					return cancellationToken.IsCancellationRequested || _request != request || !IsAvailable
 						? AudioPlaybackResult.Unavailable
 						: request.result == UnityWebRequest.Result.ConnectionError ||
 						  request.result == UnityWebRequest.Result.ProtocolError
@@ -108,6 +119,10 @@ namespace LearnEnglish
 
 		public void Dispose()
 		{
+			if (_disposed)
+				return;
+
+			_disposed = true;
 			Stop();
 			if (_clip)
 			{

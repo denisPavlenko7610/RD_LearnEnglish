@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.IO;
+using System.Linq;
 using LearnEnglish;
 using LearnEnglish.Core;
 using NUnit.Framework;
@@ -12,14 +13,294 @@ namespace LearnEnglish.Tests
 	public sealed class MissionSessionTests
 	{
 		[Test]
+		public void MeetingMissionRecoversFromIncorrectRescheduleAndKeepsScenarioGoalSeparateFromCanDo()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+			var entry = content.FindEntry("mission.meeting-reschedule");
+
+			Assert.That(entry, Is.Not.Null);
+			Assert.That(entry.mission.nodes, Has.Length.EqualTo(5));
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var lessonCanDos = curriculum.units
+				.Where(unit => unit.id == "a2.agree-on-time" || unit.id == "a2.reschedule-meeting")
+				.SelectMany(unit => unit.canDo);
+			Assert.That(lessonCanDos, Does.Not.Contain(entry.mission.goal));
+
+			var runner = new MissionRunner(entry.mission, catalog);
+			Assert.That(runner.SubmitResponse(
+				null,
+				new AnswerEvaluation(AnswerOutcome.Incorrect, EvidenceChannel.Writing),
+				false,
+				"meeting-reschedule-incorrect"
+			), Is.True);
+			Assert.That(runner.CurrentNodeId, Is.EqualTo("meeting-reschedule-clarify"));
+
+			var retryNode = entry.mission.nodes.Single(node => node.id == runner.CurrentNodeId);
+			var request = MissionResponseEvaluator.Evaluate(retryNode, "Could we move the meeting to Friday morning?");
+			Assert.That(request.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(runner.SubmitResponse(request.IntentId, request.Evaluation, false, "meeting-reschedule-request"), Is.True);
+			Assert.That(runner.CurrentNodeId, Is.EqualTo("meeting-time-offer"));
+
+			var offerNode = entry.mission.nodes.Single(node => node.id == runner.CurrentNodeId);
+			var confirmation = MissionResponseEvaluator.Evaluate(offerNode, "Friday at 10 a.m. works for me.");
+			Assert.That(confirmation.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(runner.SubmitResponse(
+				confirmation.IntentId,
+				confirmation.Evaluation,
+				false,
+				"meeting-time-confirmation"
+			), Is.True);
+
+			Assert.That(runner.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(runner.GetResult().CanDoConfirmed, Is.False);
+			var transfer = content.EligibleTransferLessons.Single(lesson => lesson.id == "lesson.meeting-time-transfer")
+				.variants.Single();
+			Assert.That(transfer.contextId, Is.EqualTo("home.neighbor-visit"));
+			Assert.That(transfer.contextId, Is.Not.EqualTo(entry.mission.contextId));
+		}
+
+		[Test]
+		public void DailyStandupMissionResumesAfterIncorrectAnswerAndCompletesItsSeparateTransfer()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+			var entry = content.FindEntry("mission.daily-standup");
+			var runner = new MissionRunner(entry.mission, catalog);
+
+			Assert.That(runner.SubmitResponse(
+				string.Empty,
+				new AnswerEvaluation(AnswerOutcome.Incorrect, EvidenceChannel.Writing),
+				false,
+				"daily-standup-incorrect"
+			), Is.True);
+			Assert.That(runner.CurrentNodeId, Is.EqualTo("status-clarify"));
+
+			var resumed = new MissionRunner(
+				entry.mission,
+				catalog,
+				runner.CreateCheckpoint("plan.daily-standup"),
+				"plan.daily-standup"
+			);
+			Assert.That(resumed.CurrentNodeId, Is.EqualTo("status-clarify"));
+			Assert.That(resumed.Evidence, Has.Length.EqualTo(1));
+
+			Assert.That(resumed.SubmitResponse(
+				"intent:report-work-status",
+				new AnswerEvaluation(
+					AnswerOutcome.Correct,
+					EvidenceChannel.Writing,
+					matchedAlternative: "Yes, the crash is fixed."
+				),
+				false,
+				"daily-standup-status"
+			), Is.True);
+			Assert.That(resumed.CurrentNodeId, Is.EqualTo("testing-status"));
+
+			Assert.That(resumed.SubmitResponse(
+				"intent:report-work-status",
+				new AnswerEvaluation(
+					AnswerOutcome.Correct,
+					EvidenceChannel.Writing,
+					matchedAlternative: "Not yet. I'll test it this morning."
+				),
+				false,
+				"daily-standup-testing"
+			), Is.True);
+			Assert.That(resumed.CurrentNodeId, Is.EqualTo("next-step"));
+
+			Assert.That(resumed.SubmitResponse(
+				"intent:commit-next-step",
+				new AnswerEvaluation(
+					AnswerOutcome.Correct,
+					EvidenceChannel.Writing,
+					matchedAlternative: "Sure, I'll let you know."
+				),
+				false,
+				"daily-standup-follow-up"
+			), Is.True);
+			Assert.That(resumed.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(content.EligibleTransferLessons.Single(lesson => lesson.id == "lesson.daily-standup-home-transfer")
+				.variants.Single().contextId, Is.EqualTo("home.weekend-housework"));
+		}
+
+		[Test]
+		public void TaskClarificationMissionRecoversThroughFallbacksAndUsesASeparateDraftTransfer()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+			var entry = content.entries.Single(item => item.mission.id == "mission.task-clarification-solution");
+			var transfer = content.transferLessons.Single(lesson => lesson.id == "lesson.task-planning-weekend-transfer")
+				.variants.Single();
+
+			Assert.That(entry.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(entry.mission.nodes, Has.Length.EqualTo(6));
+			Assert.That(entry.mission.primarySkillIds, Does.Contain("intent:clarify-task-requirement"));
+			Assert.That(entry.mission.primarySkillIds, Does.Contain("intent:propose-work-solution"));
+			Assert.That(content.FindEntry(entry.mission.id), Is.Null);
+			Assert.That(transfer.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(transfer.contextId, Is.EqualTo("leisure.rainy-weekend-plans"));
+			Assert.That(transfer.contextId, Is.Not.EqualTo(entry.mission.contextId));
+			Assert.That(content.EligibleTransferLessons.Any(lesson => lesson.id == "lesson.task-planning-weekend-transfer"), Is.False);
+
+			var missionResponses = entry.mission.nodes
+				.Where(node => node.transitions != null)
+				.SelectMany(node => node.transitions)
+				.SelectMany(transition => transition.responseAlternatives)
+				.ToArray();
+			Assert.That(transfer.answers.Intersect(missionResponses), Is.Empty);
+
+			var fallbackRunner = new MissionRunner(entry.mission, catalog);
+			var unclear = MissionResponseEvaluator.Evaluate(
+				entry.mission.nodes.Single(node => node.id == fallbackRunner.CurrentNodeId),
+				"I have finished the update already."
+			);
+			Assert.That(unclear.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclear.IntentId,
+				unclear.Evaluation,
+				false,
+				"m04-clarify-fallback"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("clarify-requirement-retry"));
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "clarify-requirement-retry", "confirm-requirement", "m04-clarify-retry");
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "confirm-requirement", "propose-next-step", "m04-confirm-requirement");
+
+			var unclearProposal = MissionResponseEvaluator.Evaluate(
+				entry.mission.nodes.Single(node => node.id == fallbackRunner.CurrentNodeId),
+				"I will handle it."
+			);
+			Assert.That(unclearProposal.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclearProposal.IntentId,
+				unclearProposal.Evaluation,
+				false,
+				"m04-proposal-fallback"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("confirm-plan"));
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "confirm-plan", "plan-confirmed", "m04-confirm-plan");
+			Assert.That(fallbackRunner.State, Is.EqualTo(MissionRunState.Completed));
+
+			var directRunner = new MissionRunner(entry.mission, catalog);
+			SubmitAuthoredResponse(directRunner, entry.mission, "clarify-requirement", "confirm-requirement", "m04-direct-clarify");
+			SubmitAuthoredResponse(directRunner, entry.mission, "confirm-requirement", "propose-next-step", "m04-direct-confirm-requirement");
+			SubmitAuthoredResponse(directRunner, entry.mission, "propose-next-step", "confirm-plan", "m04-direct-propose");
+			SubmitAuthoredResponse(directRunner, entry.mission, "confirm-plan", "plan-confirmed", "m04-direct-confirm-plan");
+			Assert.That(directRunner.State, Is.EqualTo(MissionRunState.Completed));
+		}
+
+		private static void SubmitAuthoredResponse(
+			MissionRunner runner,
+			MissionDefinition mission,
+			string nodeId,
+			string expectedNextNodeId,
+			string attemptId
+		)
+		{
+			Assert.That(runner.CurrentNodeId, Is.EqualTo(nodeId));
+			var node = mission.nodes.Single(item => item.id == nodeId);
+			var response = MissionResponseEvaluator.Evaluate(node, node.transitions[0].responseAlternatives[0]);
+			Assert.That(response.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(runner.SubmitResponse(response.IntentId, response.Evaluation, false, attemptId), Is.True);
+			Assert.That(runner.CurrentNodeId, Is.EqualTo(expectedNextNodeId));
+		}
+
+		[Test]
+		public void IncidentMissionClarifiesUnknownResponsesAndProvidesASeparateTransfer()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+			var entry = content.FindEntry("mission.software-incident");
+
+			Assert.That(entry, Is.Not.Null);
+			Assert.That(entry.mission.nodes, Has.Length.EqualTo(5));
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var lessonCanDos = curriculum.units
+				.Where(unit => unit.id == "a2.tell-what-happened" || unit.id == "a2.explain-problem")
+				.SelectMany(unit => unit.canDo);
+			Assert.That(lessonCanDos, Does.Not.Contain(entry.mission.goal));
+
+			var runner = new MissionRunner(entry.mission, catalog);
+			var reportNode = entry.mission.nodes.Single(node => node.id == runner.CurrentNodeId);
+			var unknown = MissionResponseEvaluator.Evaluate(reportNode, "Everything worked fine.");
+			Assert.That(unknown.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(runner.SubmitResponse(
+				unknown.IntentId,
+				unknown.Evaluation,
+				false,
+				"software-incident-unknown"
+			), Is.True);
+			Assert.That(runner.CurrentNodeId, Is.EqualTo("incident-report-clarify"));
+
+			var clarificationNode = entry.mission.nodes.Single(node => node.id == runner.CurrentNodeId);
+			var report = MissionResponseEvaluator.Evaluate(
+				clarificationNode,
+				"I found a bug yesterday. The app doesn't open when I tap the icon."
+			);
+			Assert.That(report.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(runner.SubmitResponse(
+				report.IntentId,
+				report.Evaluation,
+				false,
+				"software-incident-report"
+			), Is.True);
+			Assert.That(runner.CurrentNodeId, Is.EqualTo("incident-details"));
+
+			var detailsNode = entry.mission.nodes.Single(node => node.id == runner.CurrentNodeId);
+			var details = MissionResponseEvaluator.Evaluate(detailsNode, "It happens every time I tap the icon.");
+			Assert.That(details.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(runner.SubmitResponse(
+				details.IntentId,
+				details.Evaluation,
+				false,
+				"software-incident-details"
+			), Is.True);
+
+			Assert.That(runner.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(runner.GetResult().CanDoConfirmed, Is.False);
+			var transfer = content.EligibleTransferLessons.Single(lesson => lesson.id == "lesson.software-incident-transfer")
+				.variants.Single();
+			Assert.That(transfer.primarySkillId, Is.EqualTo("intent:report-software-incident"));
+			Assert.That(transfer.contextId, Is.EqualTo("travel.hotel-booking"));
+			Assert.That(transfer.contextId, Is.Not.EqualTo(entry.mission.contextId));
+		}
+
+		[Test]
 		public void MissionPlanPrunesExerciseStepsToFitMissionAndSeparateTransferCost()
 		{
 			var content = CreateContent();
 			var plan = CreatePlan(10);
+			plan.contentVersion = SessionPlanner.SkillContentVersion;
 			plan.steps = new[]
 			{
 				new SessionStep { unitId = "unit.test", exerciseId = "exercise.one", estimatedSeconds = 240 },
-				new SessionStep { unitId = "unit.test", exerciseId = "exercise.two", estimatedSeconds = 240 }
+				new SessionStep { unitId = "unit.test", exerciseId = "exercise.two", estimatedSeconds = 240, isSkillStep = true }
 			};
 
 			var attached = MissionSessionPlanBuilder.Attach(
@@ -31,6 +312,7 @@ namespace LearnEnglish.Tests
 			);
 
 			Assert.That(attached.steps, Has.Length.EqualTo(1));
+			Assert.That(attached.contentVersion, Is.EqualTo(SessionPlanner.ContentVersion));
 			Assert.That(attached.EstimatedSeconds, Is.EqualTo(375));
 			Assert.That(attached.EstimatedSeconds, Is.LessThanOrEqualTo(attached.budget * 60));
 			Assert.That(plan.steps, Has.Length.EqualTo(2));
@@ -147,6 +429,62 @@ namespace LearnEnglish.Tests
 		}
 
 		[UnityTest]
+		public IEnumerator ExitBeforeFirstResponseSavesTerminalCheckpointAndRetriesExplicitClear()
+		{
+			var content = CreateContent();
+			var curriculum = TestCurriculum.Create();
+			var repository = new MemoryRepository();
+			var profile = new Profile { attempts = 4 };
+			var plan = MissionSessionPlanBuilder.Attach(
+				CreatePlan(5),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				content.TransferVariant.id
+			);
+			var session = new MissionSession(
+				curriculum,
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				repository,
+				profile
+			);
+
+			var exit = session.ExitAsync(8d).GetAwaiter();
+			while (!exit.IsCompleted)
+				yield return null;
+			exit.GetResult();
+
+			var terminalCheckpoint = repository.Checkpoint;
+			Assert.That(terminalCheckpoint.missionCheckpoint.state, Is.EqualTo(MissionRunState.Exited));
+			Assert.That(terminalCheckpoint.missionCheckpoint.evidence, Is.Empty);
+			Assert.That(terminalCheckpoint.attemptId, Is.Not.Empty);
+			Assert.DoesNotThrow(() => terminalCheckpoint.Validate(curriculum));
+
+			repository.Fail = true;
+			var failedClose = session.ClearCheckpointAsync().GetAwaiter();
+			while (!failedClose.IsCompleted)
+				yield return null;
+			Assert.Throws<IOException>(() => failedClose.GetResult());
+			Assert.That(session.LastCheckpoint, Is.Not.Null);
+			Assert.That(repository.Checkpoint, Is.Not.Null);
+
+			repository.Fail = false;
+			var close = session.ClearCheckpointAsync().GetAwaiter();
+			while (!close.IsCompleted)
+				yield return null;
+			close.GetResult();
+
+			Assert.That(repository.Checkpoint, Is.Null);
+			Assert.That(session.LastCheckpoint, Is.Null);
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(4));
+			Assert.That(repository.Snapshot.items, Is.Empty);
+			Assert.That(repository.Writes, Is.EqualTo(3));
+		}
+
+		[UnityTest]
 		public IEnumerator SkillMissionCheckpointStaysInTheSkillProfileOwner()
 		{
 			var content = CreateContent();
@@ -224,6 +562,19 @@ namespace LearnEnglish.Tests
 			Assert.That(skillRepository.Writes, Is.EqualTo(1));
 			Assert.That(skillRepository.Snapshot.sessionCheckpoint.missionCheckpoint.evidence, Has.Length.EqualTo(1));
 			Assert.That(skillRepository.Snapshot.sessionCheckpoint.activeSeconds, Is.EqualTo(45d));
+
+			var exit = session.ExitAsync(46d).GetAwaiter();
+			while (!exit.IsCompleted)
+				yield return null;
+			exit.GetResult();
+			var close = session.ClearCheckpointAsync().GetAwaiter();
+			while (!close.IsCompleted)
+				yield return null;
+			close.GetResult();
+
+			Assert.That(legacyRepository.Writes, Is.EqualTo(1));
+			Assert.That(skillRepository.Writes, Is.EqualTo(3));
+			Assert.That(skillRepository.Snapshot.sessionCheckpoint, Is.Null);
 		}
 
 		private static SessionPlan CreatePlan(int budget) => new()
@@ -317,7 +668,12 @@ namespace LearnEnglish.Tests
 			fallbackNodeId = fallback,
 			transitions = new[]
 			{
-				new MissionTransition { intentId = "intent:request_change", nextNodeId = next }
+				new MissionTransition
+				{
+					intentId = "intent:request_change",
+					nextNodeId = next,
+					responseAlternatives = new[] { "Could we move the appointment?" }
+				}
 			}
 		};
 

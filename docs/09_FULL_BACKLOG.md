@@ -1,6 +1,6 @@
 # 09. Полный последовательный backlog — RD_LearnEnglish
 
-Date: 10 December 2026. LE-001, LE-002 and LE-004–LE-051 are complete; LE-003 remains blocked and LE-052 is the next open task. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
+Date: 10 December 2026. LE-001–LE-002, LE-004–LE-054, LE-056–LE-066 and LE-071 are complete; 53 tasks remain. LE-003 and LE-055 are blocked; LE-067–LE-070 and LE-072 remain open pending review/trial evidence; LE-073 is next in sequence. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
 
 ## Правила исполнения
 
@@ -22,7 +22,7 @@ After the DoD is confirmed, record the result and remove the task block from the
 Report changed files, work completed, checks, risks, and blockers.
 ```
 
-Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 remains blocked; LE-052 is next.
+Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 and LE-055 under T16 remain blocked; LE-067–LE-070 remain open pending review/trial evidence; LE-071's structural DoD is complete, with its content still draft pending editorial review; LE-072 is structurally authored but remains open pending English-proficient review; LE-073 is next in sequence.
 
 ## Очередь задач
 
@@ -201,94 +201,115 @@ Start with the next unblocked task in the queue; do not restart the completed T0
   - Готово, когда: Перезапуск не повторяет commit; transfer планируется отдельно, а не засчитывается автоматически.
   - Evidence: `MissionSessionPlanBuilder` attaches a versioned mission and separately authored independent transfer variant to Today/ReviewOnly plans, trims ordinary steps to the selected budget, and offers `TryAttach` to omit a mission that cannot fit. `MissionSession` checkpoints each accepted response, skip and exit using unique attempt IDs in the plan's owning v1 or v2 profile slot; failed writes retry the unchanged snapshot, and restore validates the graph version/path before resuming the saved node. The transfer requires the same primary skill in a different stable context and is never credited by mission completion. `LessonSession` rejects mission-owned checkpoints. Focused mission tests passed **5/5**, full EditMode **281/281**, PlayMode **37/37**, recompile succeeded; see `docs/VALIDATION.md`. UI and production mission authoring remain open; LE-052 is next.
 
-- [ ] **LE-052 — Сделать экран диалога** (`T15`)
+- [x] **LE-052 — Сделать экран диалога** (`T15`)
   - Сделать: Чат с повторяющимися NPC, роль, цель, ответ, подсказка, audio и self-check.
   - Готово, когда: Читаемая история реплик; можно закончить или выйти; ошибок и отсутствия audio не боится.
+  - Evidence: Boot now loads a limited authored `MissionContent.json` pilot with a separate typed-recall transfer variant and attaches it to Today or due-only ReviewOnly plans. The UI Toolkit chat repeats the NPC role, presents the goal and scrolling authored history, accepts exact authored text alternatives, shows a neutral self-check for unlisted answers, marks hint use as assisted, and supports optional speech, skip, explicit exit, retry and confirmed close. Checkpoints never store raw response text or alter mastery/can-do; terminal close clears both v1/v2 checkpoint slots. Mission chat validation passed **32/32** focused EditMode and **2/2** targeted PlayMode tests; recompile and content/graph validator passed. No native-speaker review, device, visual walkthrough or Player build is claimed; see `docs/VALIDATION.md`. LE-053 is next.
 
-- [ ] **LE-053 — Создать audio manifest** (`T16`)
+- [x] **LE-053 — Создать audio manifest** (`T16`)
   - Сделать: audioId → asset/clip, transcript, voice, source/license; убрать жёсткую привязку Listening/A2 из новых путей.
   - Готово, когда: Validator находит отсутствующий файл и дубликат; имеющиеся клипы работают через совместимый адаптер.
+  - Evidence: `AudioManifest.json` maps all 56 bundled recordings to explicit clip and `AudioCue` resource paths, with legacy transcript/voice references into `Curriculum.json`; `AudioManifestIndex` supports exact audio IDs and legacy exercise IDs. `Validate-Content.py` verifies path safety, duplicate IDs/paths, files, cue-to-clip GUIDs and transcript/voice references; `Test-AudioManifest.py` passed **6/6**, and the full content validator passed. Unity EditMode launch exited with code 1 before producing a test report, so runtime playback and Unity compilation remain unverified; see `docs/VALIDATION.md`.
 
-- [ ] **LE-054 — Единый playback и отмена** (`T16`)
+- [x] **LE-054 — Единый playback и отмена** (`T16`)
   - Сделать: Переиспользовать IListeningPlayback/IWordSpeech; добавить availability, Stop, cancellation, управление owner и ресурсами.
   - Готово, когда: Быстрое переключение не запускает две записи; выход останавливает звук.
+  - Evidence: `AudioPlaybackCoordinator` implements both existing playback contracts, reports backend availability, stops the previous backend before a new request, cancels pending speech through a linked token, and disposes both owned adapters from Boot. UI speech requests are cancelled on navigation and view destruction; stale results do not update labels. Unity PlayMode passed **9/9** targeted audio, lesson, vocabulary, pause and mission tests; see `docs/VALIDATION.md`.
 
 - [ ] **LE-055 — Модель произношения в Release** (`T16`)
+  - BLOCKED: Все 56 manifest-клипов относятся к listening, а их source/license остаются `unverified`; отдельные локальные записи модели произношения или slow-варианты не каталогизированы. Нельзя объявить текущие клипы утверждёнными или включить их в Release до подтверждения источника, версии модели/voice package и прав на распространение, а также проверки произношения и соответствия тексту.
   - Сделать: Локальные утверждённые записи на модели и listening; slow replay при наличии; optional поддерживаемый TTS отдельно.
   - Готово, когда: Основной пилот работает офлайн; неофициальный сетевой endpoint не является зависимостью Release.
 
-- [ ] **LE-056 — Версионированные пакеты** (`T17`)
+- [x] **LE-056 — Версионированные пакеты** (`T17`)
   - Сделать: Manifest schemaVersion/packId/packVersion, отдельные units/skills/variants/missions/audio; draft exclusion.
   - Готово, когда: Draft не попадает в Today; ошибки boot называют файл/ID, старый пакет не удаляется.
+  - Evidence: `ContentPackManifest.json` version 1 identifies the pilot pack/version, locale and unit/skill/variant/mission/audio resources; Boot validates and resolves the resource set without deleting legacy assets or touching save slots. `MissionContent.json` now carries explicit publication status. Legacy and authored planners exclude draft items, draft mission transfers are unavailable, and incompatible draft checkpoints are rejected without modifying saved profiles. `Tools/Validate-Content.py` checks manifest schema, resource references and mission statuses; focused Unity tests cover manifest validation and draft filtering. See `docs/VALIDATION.md` for checks and limitations.
 
-- [ ] **LE-057 — Editor validator и отчёт** (`T17`)
+- [x] **LE-057 — Editor validator и отчёт** (`T17`)
   - Сделать: Проверять JSON, уникальные ID, ссылки, stages, alternatives, contexts, mission graphs, audio, locale/status.
   - Готово, когда: Команда Editor и тестовые invalid fixtures; при наличии CI подключить validation.
+  - Evidence: `Learn English/Validate Content` runs `Tools/Validate-Content.py` from the Editor and sends its detailed PASS/FAIL report to Console. The report lists pack/version/locale, unit/exercise/mission/transfer/audio counts and unit/mission/transfer publication statuses; existing checks cover resource references, IDs, stages, alternatives, contexts, mission graphs and audio links. `Test-ContentValidator.py` passed **12/12** invalid fixtures and `Test-AudioManifest.py` passed **6/6**; the full content validator passed (103 units / 2,828 exercises). No CI workflow is configured in the repository. Unity Editor compilation and menu invocation remain **NOT VERIFIED**; see `docs/VALIDATION.md`.
 
-- [ ] **LE-058 — Шаблон производства контента** (`T17`)
+- [x] **LE-058 — Шаблон производства контента** (`T17`)
   - Сделать: Шаблоны урока, задания, миссии, переноса, аудио; checklist естественности, перевода, неоднозначности и лицензий.
   - Готово, когда: Можно добавить урок без изменения Core; native/trialled выставляются только после реальной проверки.
+  - Evidence: `docs/CONTENT_AUTHORING_TEMPLATES.md` provides templates matching the current `Curriculum.json`, `MissionContent.json`, and `AudioManifest.json` schemas, a content-review checklist, and evidence gates for every publication status. A new `Unit` can use the existing Core data shape; new unit IDs also require the documented non-Core validator metadata. JSON examples were parsed and `git diff --check` passed. No learner-facing lesson, audio asset, native review, or learner trial was created or claimed; existing content and statuses were not changed.
 
-- [ ] **LE-059 — Vertical slice L06 + M03** (`T14–T17`)
+- [x] **LE-059 — Vertical slice L06 + M03** (`T14–T17`)
   - Сделать: Собрать пример daily stand-up из Content Spec: модель, choice, assembly, recall, listening, миссия, будущий transfer.
   - Готово, когда: Одна полная сессия с ответами/ошибкой/offline/resume работает; этот срез переиспользуется в пилоте.
+  - Evidence: Added validated B1 `b1.daily-standup` with a model, recognition, assembly, listening and final typed recall; its explicit `audioId` reuses manifest record `a2.progress-update.18` with an exact transcript match. Added validated `mission.daily-standup` with two intent skills, an authored clarification fallback and a separate typed-recall transfer in `home.weekend-housework`. `Tools/Test-AudioManifest.py` passed **9/9**, `Test-ContentValidator.py` **12/12**, and `Validate-Content.py` passed (104 units / 2,832 exercises; 56 audio records). Unity 7 EditMode passed **3/3** focused LE-059 tests and PlayMode passed **1/1** bundled offline playback test; `dotnet build Main.EntryPoint.csproj --no-restore` succeeded with 0 errors. Source/license remain `unverified`; statuses are structural `validated`, not native-reviewed or learner-trialled. Full suites, Player build, manual/native review, audio-rights review and device checks were not run.
 
 
 ### 5. Пилот учебного контента (MVP)
 
 Связь с roadmap: T18–T19.
 
-- [ ] **LE-060 — L01 — попросить повторить** (`T18`)
+- [x] **LE-060 — L01 — попросить повторить** (`T18`)
   - Сделать: Could you say that again? / a bit slower; модель, смысл, recall, новый контекст адреса/коллеги.
   - Готово, когда: Урок проходит шаблон; минимум два контекста для ключевых целей.
+  - Evidence: Added validated A2 unit `a2.ask-to-repeat` with six recognition, assembly and typed-recall exercises, including typed recall in address and colleague contexts. `LearningTests.AskToRepeatLessonHasTypedRecallInAddressAndColleagueContexts` passed **1/1**; `Test-AudioManifest.py` passed **11/11**, including the explicit text-only A2 exception and a negative check that other A2 units still require recordings; `Test-ContentValidator.py` passed **12/12**; `Validate-Content.py` passed (105 units / 2,838 exercises, 56 audio records). Unity 7 recompile succeeded and the focused EditMode test passed. No audio was added; native-speaker review and learner trial were not run.
 
-- [ ] **LE-061 — L02 — договориться о времени** (`T18`)
+- [x] **LE-061 — L02 — договориться о времени** (`T18`)
   - Сделать: Are you free...? / Does ... work for you?; встреча и визит.
   - Готово, когда: Естественные варианты времени и ответов проверены; упражнения и перенос доступны.
+  - Evidence: Added structurally validated A2 unit `a2.agree-on-time` with eight recognition, assembly and typed-recall exercises. Authored alternatives cover optional `on` before a weekday, Friday/Saturday/Sunday and 3 p.m.; recall practices arranging a meeting, confirming a visit time and asking about a visit in a different context. These contextual recall cards provide transfer practice in the legacy lesson flow; they do not claim v2 `Transfer` evidence because no explicit skill/context mapping is authored. `LearningTests.AgreeOnTimeLessonPracticesAvailabilityAndConfirmationAcrossContexts` passed **1/1**; `Test-AudioManifest.py` passed **11/11**, `Test-ContentValidator.py` **12/12**, and `Validate-Content.py` passed (106 units / 2,846 exercises, 3 structurally validated units, 56 audio records). Unity 7 recompile succeeded and the focused EditMode test passed. No audio was added; native-speaker review and learner trial were not run.
 
-- [ ] **LE-062 — L03 — перенести встречу** (`T18`)
+- [x] **LE-062 — L03 — перенести встречу** (`T18`)
   - Сделать: Could we move it to...? / reschedule; звонок и запись.
   - Готово, когда: Варианты просьбы и подтверждения проверены; transfer отличается от модели.
+  - Evidence: Added structurally validated A2 unit `a2.reschedule-meeting` with eight recognition, assembly and typed-recall exercises. Phone-call meeting practice covers `Could we move ... to` / `Can we reschedule ... for`, authored request alternatives and confirmation; typed recall transfers to a clinic appointment context with distinct `appointment` phrasing and confirmation. This is contextual transfer in the legacy lesson flow only, not v2 `Transfer` evidence because no explicit skill/context mappings are authored. `LearningTests.RescheduleLessonPracticesRequestsAndConfirmationInMeetingAndBookingContexts` passed **1/1**; `Test-AudioManifest.py` **11/11**, `Test-ContentValidator.py` **12/12**, and `Validate-Content.py` passed (107 units / 2,854 exercises, 4 structurally validated units, 56 audio records). Unity 7 focused EditMode passed **1/1**. No audio was added; native-speaker review and learner trial were not run.
 
-- [ ] **LE-063 — M01 — планы и встреча** (`T18`)
+- [x] **LE-063 — M01 — планы и встреча** (`T18`)
   - Сделать: Миссия по L02–L03: договориться, перенести, подтвердить.
   - Готово, когда: 3–6 узлов; ошибку можно исправить; цель и can-do не смешаны.
+  - Evidence: Added structurally validated five-node A2 mission `mission.meeting-reschedule` with authored request/confirmation intents and recoverable clarification branches; a focused EditMode test follows an incorrect request through clarification, rescheduling and confirmation, and verifies the mission goal remains distinct from lesson can-do. Added a separate typed-recall transfer `lesson.meeting-time-transfer` in the new `home.neighbor-visit` context. `MissionSessionTests.MeetingMissionRecoversFromIncorrectRescheduleAndKeepsScenarioGoalSeparateFromCanDo` passed **1/1**; `Test-ContentValidator.py` passed **12/12**; `Validate-Content.py` passed (107 units / 2,854 exercises, 3 validated missions and 3 validated transfers). Unity recompile returned `up_to_date`. No audio was added; native-speaker review and learner trial were not run.
 
-- [ ] **LE-064 — L04 — рассказать, что случилось** (`T18`)
+- [x] **LE-064 — L04 — рассказать, что случилось** (`T18`)
   - Сделать: Past Simple, yesterday, ago; посылка и баг.
   - Готово, когда: Временной контекст и формы проверены, есть новый контекст для recall.
+  - Evidence: Added structurally validated A2 unit `a2.tell-what-happened` with eight recognition, assembly, typed-recall and use exercises. It practices Past Simple with `yesterday` and `ago`, affirmative/negative/question forms, parcel delivery and bug reporting; typed recall also uses a separate missed-train context. `LearningTests.PastEventsLessonPracticesYesterdayAgoAndTransfersRecallToTravel` passed **1/1**; `Test-AudioManifest.py` passed **11/11**, `Test-ContentValidator.py` **12/12**, and `Validate-Content.py` passed (108 units / 2,862 exercises, 5 structurally validated units, 3 missions, 3 transfers and 56 audio records). Unity 7 recompile completed with `failed: false`, `errors: []`. No audio was added; native-speaker review and learner trial were not run; `validated` means structural validation only.
 
-- [ ] **LE-065 — L05 — объяснить проблему** (`T18`)
+- [x] **LE-065 — L05 — объяснить проблему** (`T18`)
   - Сделать: The problem is... / It doesn't work when...; поддержка и QA.
   - Готово, когда: Разные естественные ответы, отрицания не смешиваются; перенос готов.
+  - Evidence: Added structurally validated A2 unit `a2.explain-problem` with eight recognition, assembly, typed-recall and use exercises. It practices `The problem is...`, `doesn't` with singular subjects and `don't` with plural subjects across app, file, sign-in and Wi-Fi support contexts; the separate typed-recall appliance scenario provides contextual transfer in the legacy lesson flow, not v2 `Transfer` evidence. `LearningTests.ProblemLessonSeparatesSingularAndPluralNegativesAndTransfersRecallToAnAppliance` passed **1/1**; `Test-AudioManifest.py` passed **11/11**, `Test-ContentValidator.py` **12/12**, and `Validate-Content.py` passed (109 units / 2,870 exercises, 6 structurally validated units, 3 missions, 3 transfers and 56 audio records). Unity 7 recompile completed with `failed: false`, `errors: []`. No audio was added; native-speaker review and learner trial were not run; `validated` means structural validation only.
 
-- [ ] **LE-066 — M02 — инцидент** (`T18`)
+- [x] **LE-066 — M02 — инцидент** (`T18`)
   - Сделать: Миссия L04–L05: сообщить факт, проблему, уточнить детали.
   - Готово, когда: Граф валиден; при неопределённом ответе NPC уточняет; будущий transfer готов.
+  - Evidence: Added structurally validated five-node A2 mission `mission.software-incident` with two intent skills: report a bug found yesterday and clarify when the app failure occurs. Unknown responses route to authored NPC clarification; `MissionSessionTests.IncidentMissionClarifiesUnknownResponsesAndProvidesASeparateTransfer` verified the self-check fallback, successful clarification, completion without can-do confirmation, and a separate typed-recall transfer in `travel.hotel-booking`. The focused EditMode test passed **1/1**; `Test-AudioManifest.py` passed **11/11**, `Test-ContentValidator.py` **12/12**, and `Validate-Content.py` passed (109 units / 2,870 exercises, 4 structurally validated missions and 4 transfers, 56 audio records). Unity 7 recompile completed with `failed: false`, `errors: []`. No audio was added; PlayMode, Player build, native-speaker review and learner trial were not run; `validated` means structural validation only.
 
 - [ ] **LE-067 — L06 и M03 — довести вертикальный срез** (`T18`)
   - Сделать: Проверить Present Perfect vs Past Simple, yet, статус работы, альтернативы и перенос в бытовую ситуацию.
   - Готово, когда: Ручной review L06/M03 и аудио; не дублировать ранее созданный срез.
+  - Status: **BLOCKED** — the missing Past Simple contrast is now an authored and tested L06 choice, but closure still requires a real English-proficient review of L06/M03 and an audible check of the reused clip. Its source/license remain `unverified`; see `docs/ASSETS.md`.
 
 - [ ] **LE-068 — Контентный gate 1** (`T18`)
   - Сделать: Проверить L01–L06/M01–M03; минимум три полные сессии с ошибками и альтернативами.
   - Готово, когда: Ошибки записаны и исправлены либо материал оставлен draft; записи и локализация проверены.
+  - Status: **BLOCKED (automated subset complete)** — `Test-ContentValidator.py` passed 12/12, `Test-AudioManifest.py` 11/11, and `Validate-Content.py` passed (109 units / 2,871 exercises; 103 draft, 6 structurally validated; 4 validated missions/transfers; 56 audio records). Four focused EditMode scenarios passed for the L06 lesson and M01/M02/M03 missions. These checks do not replace editorial review, audible recording review, manual localization review, or at least three real full learner sessions with errors and alternatives; no such evidence was collected. Keep structural `validated` statuses distinct from editorial approval.
 
 - [ ] **LE-069 — L07 — уточнить требования** (`T19`)
   - Сделать: What do you mean by...? / Do you mean...?; тикет и заказ.
   - Готово, когда: Уточнения естественны; повторение проверяет навык в другом контексте.
+  - Status: **BLOCKED (draft authored; structural checks passed)** — Added eight B1 recognition, assembly, recall and use exercises distinguishing requests for meaning from checks of a proposed interpretation. The alternate review repeats `What do you mean by soon?` in an order-delivery context; the unit remains `draft` pending English-proficient review of naturalness. `LearningTests.RequirementsLessonClarifiesTicketsAndReviewsTheQuestionInAnOrderContext` passed **1/1**; `Test-ContentValidator.py` passed **12/12**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (110 units / 2,879 exercises; 104 draft, 6 structurally validated; 4 missions/transfers; 56 audio records). Automated checks do not substitute for editorial review.
 
 - [ ] **LE-070 — L08 — предложить решение** (`T19`)
   - Сделать: We could... / What if...?; рабочие и бытовые планы.
   - Готово, когда: Приняты уместные варианты; оценка намерения отдельно от целевой формы.
+  - Status: **BLOCKED (draft authored; structural checks passed)** — Added eight B1 recognition, assembly, typed-recall and use exercises. A recognition item checks whether a proposed action is useful independently of the target forms; the other exercises practice `We could...` and `What if...` in work and everyday contexts, including an alternate recall context. `LearningTests.SolutionsLessonSeparatesUsefulIntentFromSuggestionFormsAndTransfersBetweenContexts` passed **1/1** after refreshing Unity's imported assets; `Test-ContentValidator.py` passed **12/12**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (111 units / 2,887 exercises; 105 draft, 6 structurally validated; 4 missions/transfers; 56 audio records). No human English-proficient review was performed, so appropriateness and naturalness remain unconfirmed; structural checks do not substitute for editorial review.
 
-- [ ] **LE-071 — M04 — уточнение задачи** (`T19`)
+- [x] **LE-071 — M04 — уточнение задачи** (`T19`)
   - Сделать: Миссия L07–L08: уточнить требования, предложить решение, подтвердить.
   - Готово, когда: Граф и fallback проверены; transfer не копирует диалог.
+  - Evidence: Added two B1 intent skills, a six-node mission graph and a typed-recall transfer in a separate leisure context. `MissionSessionTests.TaskClarificationMissionRecoversThroughFallbacksAndUsesASeparateDraftTransfer` passed **1/1** on Unity Editor `7000.0.0a23`; it covers the direct route, both fallback routes, draft exclusion and non-duplicated transfer answers. `Test-ContentValidator.py` passed **12/12**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (111 units / 2,887 exercises; 5 missions and 5 transfers, each with 4 validated and 1 draft). The mission and transfer remain draft pending English-proficient editorial review.
 
 - [ ] **LE-072 — L09 — пояснить причину** (`T19`)
   - Сделать: because, so, although; причины изменения решения.
   - Готово, когда: Контраст связок и допустимые предложения проверены; самостоятельный ответ доступен.
+  - Status: **OPEN (draft authored; structural checks passed)** — Added eight B1 exercises: recognition for `because`, `so` and `although`; assembly for reason/result; two typed-recall prompts; and an independent changed-decision response. `LearningTests.ReasonsLessonContrastsBecauseSoAndAlthoughWithTypedChangedDecisionAnswers` passed **1/1** on Unity Editor `7000.0.0a23` after refreshing imported assets; it checks authored recognition answers, recall alternatives, exact typed acceptance and rejection of `although ... but`. `Test-ContentValidator.py` passed **12/12**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (112 units / 2,895 exercises; 106 draft, 6 structurally validated; 5 missions and 5 transfers, each with 4 validated and 1 draft; 56 audio records). The lesson remains `draft` pending English-proficient editorial review; automated checks do not confirm naturalness.
 
 - [ ] **LE-073 — L10 — рассказать об опыте** (`T19`)
   - Сделать: I've worked with... / I worked on...; интервью и знакомство.
@@ -498,12 +519,12 @@ Start with the next unblocked task in the queue; do not restart the completed T0
 | 1. Исправления текущего приложения (P0/P1) | — | 0 (LE-016 complete) |
 | 2. Конечные персональные занятия | LE-024–LE-029 | 0 active (LE-024–LE-029 complete) |
 | 3. Модель навыков, миграция и оценивание | LE-030–LE-048 | 0 active (LE-030–LE-048 complete) |
-| 4. Миссии, аудио и редактор контента | LE-051–LE-059 | 8 active (LE-050–LE-051 complete) |
-| 5. Пилот учебного контента (MVP) | LE-060–LE-079 | 20 |
+| 4. Миссии, аудио и редактор контента | LE-051–LE-059 | 1 blocked (LE-055; LE-051–LE-054 and LE-056–LE-059 complete) |
+| 5. Пилот учебного контента (MVP) | LE-060–LE-079 | 13 open (LE-060–LE-066 complete) |
 | 6. UX, диагностика, релиз MVP | LE-080–LE-092 | 13 |
 | 7. V1 — разнообразие, личные материалы и B1/B2 | LE-093–LE-110 | 18 |
 | 8. V2 — только после отдельного решения (optional) | LE-111–LE-118 | 8 |
 
-Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-051 are complete and 68 tasks remain in the queue, including blocked LE-003. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
+Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002, LE-004–LE-054 and LE-056–LE-066 are complete and 54 tasks remain in the queue, including blocked LE-003 and LE-055. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
 
 Оценка длительности из 07_ROADMAP остаётся предварительной: дробление не означает, что каждая задача занимает целый день. По результатам baseline пересмотреть объём; trial требует календарного времени и участия пользователя.

@@ -936,6 +936,55 @@ Button:disabled {
     padding: 26px 34px 30px;
 }
 
+.mission-panel {
+    padding: 20px;
+}
+
+.mission-history {
+    min-height: 140px;
+    max-height: 380px;
+    margin: 12px 0 16px;
+    padding: 8px;
+    background-color: var(--surface-2);
+    border-radius: 12px;
+}
+
+.mission-message {
+    max-width: 92%;
+    margin: 5px 0;
+    padding: 10px 13px;
+    border-radius: 12px;
+}
+
+.mission-message.npc-message {
+    align-self: flex-start;
+    background-color: var(--surface-3);
+}
+
+.mission-message.learner-message {
+    align-self: flex-end;
+    background-color: var(--accent-soft);
+    border-left-width: 2px;
+    border-left-color: var(--accent-line);
+}
+
+.mission-speaker {
+    color: var(--accent-text);
+    font-size: 13px;
+    -unity-font-style: bold;
+}
+
+.mission-text {
+    color: var(--text);
+    white-space: normal;
+    margin-top: 3px;
+}
+
+.mission-panel .unity-base-field__input {
+    min-height: 86px;
+    white-space: normal;
+}
+
 .vocabulary-filters {
     flex-wrap: wrap;
     margin-bottom: 12px;
