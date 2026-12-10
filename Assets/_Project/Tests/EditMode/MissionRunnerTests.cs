@@ -123,9 +123,11 @@ namespace LearnEnglish.Tests
 		private static MissionDefinition CreateMission() => new()
 		{
 			id = "mission.test.reschedule",
+			contentVersion = MissionDefinition.CurrentContentVersion,
 			goal = "Ask to move an appointment.",
 			role = "A customer calling a clinic.",
 			introduction = "The appointment time no longer works.",
+			contextId = "clinic-appointment",
 			startNodeId = "node-start",
 			finalNodeId = "node-final",
 			primarySkillIds = new[] { "chunk:reschedule" },

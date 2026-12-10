@@ -1,6 +1,6 @@
 # 09. Полный последовательный backlog — RD_LearnEnglish
 
-Date: 10 December 2026. LE-001, LE-002 and LE-004–LE-050 are complete; LE-003 remains blocked and LE-051 is the next open task. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
+Date: 10 December 2026. LE-001, LE-002 and LE-004–LE-051 are complete; LE-003 remains blocked and LE-052 is the next open task. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
 
 ## Правила исполнения
 
@@ -22,7 +22,7 @@ After the DoD is confirmed, record the result and remove the task block from the
 Report changed files, work completed, checks, risks, and blockers.
 ```
 
-Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 remains blocked; LE-051 is next.
+Start with the next unblocked task in the queue; do not restart the completed T01–T03 regression work. LE-003 under T00 remains blocked; LE-052 is next.
 
 ## Очередь задач
 
@@ -194,11 +194,12 @@ Start with the next unblocked task in the queue; do not restart the completed T0
 - [x] **LE-050 — Реализовать MissionRunner** (`T14`)
   - Сделать: Bounded branches, 2–3 намерения, уточнение при ошибке, state, skip/exit, финальное evidence.
   - Готово, когда: Корректная, ошибочная и неопределённая ветви завершаются; нет ложного can-do.
-  - Evidence: Core `MissionRunner` validates and snapshots a mission graph, exposes only authored intent branches, routes correct/incorrect/MinorTypo/NeedsSelfCheck responses, keeps Unavailable on the current node, and supports fallback skip plus explicit exit. A terminal `MissionRunResult` preserves per-node outcome/channel/assistance and never confirms can-do or mutates `SkillProgress`. Focused `MissionRunnerTests` passed **7/7**; full EditMode passed **275/275**, full PlayMode **37/37**, recompile returned `up_to_date`, and `Tools/Validate-Content.py` passed. See `docs/VALIDATION.md`; LE-051 is next.
+  - Evidence: Core `MissionRunner` validates and snapshots a mission graph, exposes only authored intent branches, routes correct/incorrect/MinorTypo/NeedsSelfCheck responses, keeps Unavailable on the current node, and supports fallback skip plus explicit exit. A terminal `MissionRunResult` preserves per-node outcome/channel/assistance and never confirms can-do or mutates `SkillProgress`. Focused `MissionRunnerTests` passed **7/7**; full EditMode passed **275/275**, full PlayMode **37/37**, recompile returned `up_to_date`, and `Tools/Validate-Content.py` passed. See `docs/VALIDATION.md`.
 
-- [ ] **LE-051 — Связать миссию с SessionPlan** (`T14`)
+- [x] **LE-051 — Связать миссию с SessionPlan** (`T14`)
   - Сделать: Рассчитывать стоимость, checkpoint узла, resume и будущий transfer в другом контексте.
   - Готово, когда: Перезапуск не повторяет commit; transfer планируется отдельно, а не засчитывается автоматически.
+  - Evidence: `MissionSessionPlanBuilder` attaches a versioned mission and separately authored independent transfer variant to Today/ReviewOnly plans, trims ordinary steps to the selected budget, and offers `TryAttach` to omit a mission that cannot fit. `MissionSession` checkpoints each accepted response, skip and exit using unique attempt IDs in the plan's owning v1 or v2 profile slot; failed writes retry the unchanged snapshot, and restore validates the graph version/path before resuming the saved node. The transfer requires the same primary skill in a different stable context and is never credited by mission completion. `LessonSession` rejects mission-owned checkpoints. Focused mission tests passed **5/5**, full EditMode **281/281**, PlayMode **37/37**, recompile succeeded; see `docs/VALIDATION.md`. UI and production mission authoring remain open; LE-052 is next.
 
 - [ ] **LE-052 — Сделать экран диалога** (`T15`)
   - Сделать: Чат с повторяющимися NPC, роль, цель, ответ, подсказка, audio и self-check.
@@ -497,12 +498,12 @@ Start with the next unblocked task in the queue; do not restart the completed T0
 | 1. Исправления текущего приложения (P0/P1) | — | 0 (LE-016 complete) |
 | 2. Конечные персональные занятия | LE-024–LE-029 | 0 active (LE-024–LE-029 complete) |
 | 3. Модель навыков, миграция и оценивание | LE-030–LE-048 | 0 active (LE-030–LE-048 complete) |
-| 4. Миссии, аудио и редактор контента | LE-051–LE-059 | 9 active (LE-050 complete) |
+| 4. Миссии, аудио и редактор контента | LE-051–LE-059 | 8 active (LE-050–LE-051 complete) |
 | 5. Пилот учебного контента (MVP) | LE-060–LE-079 | 20 |
 | 6. UX, диагностика, релиз MVP | LE-080–LE-092 | 13 |
 | 7. V1 — разнообразие, личные материалы и B1/B2 | LE-093–LE-110 | 18 |
 | 8. V2 — только после отдельного решения (optional) | LE-111–LE-118 | 8 |
 
-Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-050 are complete and 69 tasks remain in the queue, including blocked LE-003. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
+Всего 118 stable IDs, including checkpoints, content, and optional scope; LE-001–LE-002 and LE-004–LE-051 are complete and 68 tasks remain in the queue, including blocked LE-003. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
 
 Оценка длительности из 07_ROADMAP остаётся предварительной: дробление не означает, что каждая задача занимает целый день. По результатам baseline пересмотреть объём; trial требует календарного времени и участия пользователя.

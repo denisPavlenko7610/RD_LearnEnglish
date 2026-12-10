@@ -65,6 +65,45 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void MissionOnlyCheckpointMustBeResumedThroughMissionSession()
+		{
+			var plan = new SessionPlan
+			{
+				id = "plan.mission-only",
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				steps = Array.Empty<SessionStep>(),
+				contentVersion = SessionPlanner.ContentVersion,
+				mission = new MissionSessionPlan
+				{
+					contentVersion = MissionSessionPlan.CurrentContentVersion,
+					missionId = "mission.reschedule",
+					missionContextId = "clinic-call",
+					estimatedSeconds = 120,
+					transfer = new MissionTransferPlan
+					{
+						skillId = "chunk:reschedule",
+						variantId = "variant.reschedule.transfer",
+						contextId = "dentist-call",
+						estimatedSeconds = 30
+					}
+				}
+			};
+			var checkpoint = new SessionCheckpoint
+			{
+				plan = plan,
+				cursor = 0,
+				outcomes = Array.Empty<SessionStepOutcome>(),
+				activeSeconds = 0d,
+				contentVersion = plan.contentVersion,
+				attemptId = "mission-entry-attempt"
+			};
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+
+			Assert.Throws<ArgumentException>(() => session.RestorePlan(checkpoint, _now));
+		}
+
+		[Test]
 		public void EntireCurriculumHasValidChoicesAndExplanations()
 		{
 			_curriculum.Validate();

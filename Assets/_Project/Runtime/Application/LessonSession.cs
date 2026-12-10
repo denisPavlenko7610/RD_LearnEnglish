@@ -304,6 +304,8 @@ namespace LearnEnglish
 		public void StartPlan(SessionPlan plan, DateTime utcNow)
 		{
 			var steps = ValidatePlan(plan);
+			if (plan.mission != null && steps.Count == 0)
+				throw new InvalidOperationException("Start an empty exercise plan through MissionSession.");
 			ValidateStartState();
 
 			_plan = CopyPlan(plan);
@@ -342,6 +344,10 @@ namespace LearnEnglish
 			if (checkpoint == null)
 				throw new ArgumentNullException(nameof(checkpoint));
 			checkpoint.Validate(_curriculum);
+			if (checkpoint.missionCheckpoint != null)
+				throw new ArgumentException("Resume a mission checkpoint through MissionSession.", nameof(checkpoint));
+			if (checkpoint.plan.mission != null && checkpoint.plan.steps.Length == 0)
+				throw new ArgumentException("Resume an empty exercise plan through MissionSession.", nameof(checkpoint));
 			ValidateStartState();
 
 			_plan = CopyPlan(checkpoint.plan);
@@ -418,6 +424,9 @@ namespace LearnEnglish
 				throw new ArgumentException("Session plan repair limit is invalid.", nameof(plan));
 			if (plan.steps == null)
 				throw new ArgumentException("Session plan steps are required.", nameof(plan));
+			plan.mission?.Validate();
+			if (plan.mission != null && plan.EstimatedSeconds > plan.budget * 60)
+				throw new ArgumentException("Session plan exceeds its estimated time budget.", nameof(plan));
 			if (!string.IsNullOrEmpty(plan.resumeUnitId) && !_curriculum.units.Any(x => x.id == plan.resumeUnitId))
 				throw new ArgumentException("Session plan resume unit is not in the curriculum.", nameof(plan));
 
@@ -1199,6 +1208,7 @@ namespace LearnEnglish
 		{
 			unitId = step.unitId,
 			exerciseId = step.exerciseId,
+			estimatedSeconds = step.estimatedSeconds,
 			isRepair = step.isRepair,
 			isSkillStep = step.isSkillStep,
 			skillId = step.skillId,
@@ -1218,6 +1228,7 @@ namespace LearnEnglish
 			budget = plan.budget,
 			seed = plan.seed,
 			steps = plan.steps?.Select(CopyStep).ToArray(),
+			mission = plan.mission?.Copy(),
 			maxRepairs = plan.maxRepairs,
 			plannedUtc = plan.plannedUtc,
 			contentVersion = plan.contentVersion

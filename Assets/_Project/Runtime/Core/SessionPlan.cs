@@ -26,12 +26,50 @@ namespace LearnEnglish.Core
 		public int budget;
 		public int seed;
 		public SessionStep[] steps = Array.Empty<SessionStep>();
+		public MissionSessionPlan mission;
 		public int maxRepairs;
 		public string plannedUtc;
 		public string contentVersion;
+		public int EstimatedSeconds => (steps?.Sum(step => step == null ? 0 : step.estimatedSeconds > 0 ? step.estimatedSeconds : 60) ?? 0) +
+			(mission?.EstimatedSeconds ?? 0);
 		public bool IsEmpty => string.IsNullOrEmpty(id) && string.IsNullOrEmpty(source) &&
 			string.IsNullOrEmpty(resumeUnitId) && budget == 0 && seed == 0 && (steps == null || steps.Length == 0) &&
-			maxRepairs == 0 && string.IsNullOrEmpty(plannedUtc) && string.IsNullOrEmpty(contentVersion);
+			(mission == null || mission.IsEmpty) && maxRepairs == 0 && string.IsNullOrEmpty(plannedUtc) &&
+			string.IsNullOrEmpty(contentVersion);
+
+		public void Normalize()
+		{
+			if (mission?.IsEmpty == true)
+				mission = null;
+		}
+
+		public SessionPlan Copy() => new()
+		{
+			id = id,
+			source = source,
+			resumeUnitId = resumeUnitId,
+			budget = budget,
+			seed = seed,
+			steps = steps?.Select(step => step == null ? null : new SessionStep
+			{
+				unitId = step.unitId,
+				exerciseId = step.exerciseId,
+				estimatedSeconds = step.estimatedSeconds,
+				isRepair = step.isRepair,
+				isSkillStep = step.isSkillStep,
+				skillId = step.skillId,
+				contextId = step.contextId,
+				mode = step.mode,
+				lessonStage = step.lessonStage,
+				reviewStage = step.reviewStage,
+				isDueReview = step.isDueReview,
+				needsIndependentRecall = step.needsIndependentRecall
+			}).ToArray() ?? Array.Empty<SessionStep>(),
+			mission = mission?.Copy(),
+			maxRepairs = maxRepairs,
+			plannedUtc = plannedUtc,
+			contentVersion = contentVersion
+		};
 	}
 
 	[Serializable]
@@ -39,6 +77,7 @@ namespace LearnEnglish.Core
 	{
 		public string unitId;
 		public string exerciseId;
+		public int estimatedSeconds;
 		public bool isRepair;
 		public bool isSkillStep;
 		public string skillId;
@@ -56,18 +95,30 @@ namespace LearnEnglish.Core
 		public SessionPlan plan;
 		public int cursor;
 		public SessionStepOutcome[] outcomes = Array.Empty<SessionStepOutcome>();
+		public MissionRunCheckpoint missionCheckpoint;
 		public double activeSeconds;
 		public string contentVersion;
 		public string attemptId;
 		public bool IsEmpty => (plan == null || plan.IsEmpty) && cursor == 0 &&
 			(outcomes == null || outcomes.Length == 0) &&
+			(missionCheckpoint == null || missionCheckpoint.IsEmpty) &&
 			activeSeconds == 0d &&
 			string.IsNullOrEmpty(contentVersion) && string.IsNullOrEmpty(attemptId);
+
+		public void Normalize()
+		{
+			plan?.Normalize();
+			if (missionCheckpoint?.IsEmpty == true)
+				missionCheckpoint = null;
+		}
 
 		public void Validate(Curriculum curriculum)
 		{
 			if (plan == null || plan.steps == null || outcomes == null)
 				throw new ArgumentException("Session checkpoint is missing plan steps or outcomes.");
+			plan.mission?.Validate();
+			if (missionCheckpoint != null && plan.mission == null)
+				throw new ArgumentException("Session checkpoint contains a mission run without a planned mission.");
 			if (plan.contentVersion != SessionPlanner.ContentVersion &&
 				plan.contentVersion != SessionPlanner.SkillContentVersion)
 				throw new ArgumentException($"Session checkpoint plan content version '{plan.contentVersion}' is unsupported.");
@@ -82,8 +133,11 @@ namespace LearnEnglish.Core
 				throw new ArgumentException("Session checkpoint source is unsupported.");
 			if ((plan.budget != 5 && plan.budget != 10 && plan.budget != 15) || plan.maxRepairs < 0)
 				throw new ArgumentException("Session checkpoint budget or repair limit is invalid.");
-			if (cursor < 1 || cursor > plan.steps.Length || outcomes.Length != cursor)
+			if ((plan.steps.Length == 0 && plan.mission == null) || cursor < (plan.mission == null ? 1 : 0) ||
+				cursor > plan.steps.Length || outcomes.Length != cursor)
 				throw new ArgumentException($"Session checkpoint cursor {cursor} does not match {outcomes.Length} outcomes.");
+			if (plan.mission != null && plan.EstimatedSeconds > plan.budget * 60)
+				throw new ArgumentException("Session checkpoint plan exceeds its estimated time budget.");
 			if (double.IsNaN(activeSeconds) || double.IsInfinity(activeSeconds) || activeSeconds < 0d)
 				throw new ArgumentException("Session checkpoint active time is invalid.");
 			if (string.IsNullOrWhiteSpace(attemptId))
@@ -98,7 +152,8 @@ namespace LearnEnglish.Core
 			for (int index = 0; index < plan.steps.Length; index++)
 			{
 				var step = plan.steps[index];
-				if (step == null || string.IsNullOrWhiteSpace(step.unitId) || string.IsNullOrWhiteSpace(step.exerciseId))
+				if (step == null || string.IsNullOrWhiteSpace(step.unitId) || string.IsNullOrWhiteSpace(step.exerciseId) ||
+					step.estimatedSeconds < 0)
 					throw new ArgumentException("Session checkpoint contains an incomplete step.");
 				if (step.isSkillStep)
 				{
@@ -168,8 +223,23 @@ namespace LearnEnglish.Core
 					throw new ArgumentException("Session checkpoint contains an unconfirmed can-do statement.");
 			}
 
-			if (outcomes[cursor - 1] == null || outcomes[cursor - 1].attemptId != attemptId)
+			if (missionCheckpoint != null)
+			{
+				missionCheckpoint.Validate(plan.id, plan.mission);
+				foreach (var evidence in missionCheckpoint.evidence)
+				{
+					if (!attemptIds.Add(evidence.attemptId))
+						throw new ArgumentException("Session checkpoint reuses an attempt ID across exercises and mission nodes.");
+				}
+
+				if (cursor != plan.steps.Length || missionCheckpoint.evidence.Length == 0 ||
+					missionCheckpoint.evidence[missionCheckpoint.evidence.Length - 1].attemptId != attemptId)
+					throw new ArgumentException("Session checkpoint mission attempt ID is inconsistent.");
+			}
+			else if (cursor > 0 && (outcomes[cursor - 1] == null || outcomes[cursor - 1].attemptId != attemptId))
 				throw new ArgumentException("Session checkpoint attempt ID is inconsistent.");
+			else if (string.IsNullOrWhiteSpace(attemptId))
+				throw new ArgumentException("Session checkpoint attempt ID is missing.");
 			if (hasSkillStep != (plan.contentVersion == SessionPlanner.SkillContentVersion))
 				throw new ArgumentException("Session checkpoint plan content version does not match its skill steps.");
 		}
@@ -179,6 +249,7 @@ namespace LearnEnglish.Core
 			plan = CopyPlan(plan),
 			cursor = cursor,
 			outcomes = outcomes?.Select(outcome => outcome?.Copy()).ToArray() ?? Array.Empty<SessionStepOutcome>(),
+			missionCheckpoint = missionCheckpoint?.Copy(),
 			activeSeconds = activeSeconds,
 			contentVersion = contentVersion,
 			attemptId = attemptId
@@ -195,6 +266,7 @@ namespace LearnEnglish.Core
 				{
 					unitId = step.unitId,
 					exerciseId = step.exerciseId,
+					estimatedSeconds = step.estimatedSeconds,
 					isRepair = step.isRepair,
 					isSkillStep = step.isSkillStep,
 					skillId = step.skillId,
@@ -205,6 +277,7 @@ namespace LearnEnglish.Core
 					isDueReview = step.isDueReview,
 					needsIndependentRecall = step.needsIndependentRecall
 				}).ToArray(),
+			mission = source.mission?.Copy(),
 			maxRepairs = source.maxRepairs,
 			plannedUtc = source.plannedUtc,
 			contentVersion = source.contentVersion

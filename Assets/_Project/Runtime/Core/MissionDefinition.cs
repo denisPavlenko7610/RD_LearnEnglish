@@ -6,15 +6,18 @@ namespace LearnEnglish.Core
 	[Serializable]
 	public sealed class MissionDefinition
 	{
+		public const string CurrentContentVersion = "mission-graph-v1";
 		private const int MinimumNodeCount = 3;
 		private const int MaximumNodeCount = 6;
 		private const int MaximumIntentTransitions = 3;
 		private const int MaximumPrimarySkills = 2;
 
 		public string id;
+		public string contentVersion;
 		public string goal;
 		public string role;
 		public string introduction;
+		public string contextId;
 		public string startNodeId;
 		public string finalNodeId;
 		public string[] primarySkillIds;
@@ -27,10 +30,12 @@ namespace LearnEnglish.Core
 				throw new ArgumentNullException(nameof(catalog));
 
 			catalog.Validate();
-			if (string.IsNullOrWhiteSpace(id) ||
+			if (contentVersion != CurrentContentVersion ||
+				string.IsNullOrWhiteSpace(id) ||
 				string.IsNullOrWhiteSpace(goal) ||
 				string.IsNullOrWhiteSpace(role) ||
 				string.IsNullOrWhiteSpace(introduction) ||
+				!ExerciseVariant.IsStableContextId(contextId) ||
 				estimatedSeconds <= 0 ||
 				primarySkillIds == null ||
 				primarySkillIds.Length == 0 ||

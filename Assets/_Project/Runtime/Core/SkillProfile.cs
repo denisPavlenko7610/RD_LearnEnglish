@@ -35,6 +35,7 @@ namespace LearnEnglish.Core
 
 		public void Normalize()
 		{
+			sessionCheckpoint?.Normalize();
 			if (sessionCheckpoint?.IsEmpty == true)
 				sessionCheckpoint = null;
 

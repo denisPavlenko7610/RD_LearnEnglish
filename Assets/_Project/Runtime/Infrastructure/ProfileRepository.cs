@@ -122,7 +122,14 @@ namespace LearnEnglish
 		public List<ExerciseProgress> items;
 		public List<bool> recentReviews;
 		public SessionCheckpoint checkpoint;
-		public SessionCheckpoint CheckpointOrNull => checkpoint == null || checkpoint.IsEmpty ? null : checkpoint;
+		public SessionCheckpoint CheckpointOrNull
+		{
+			get
+			{
+				checkpoint?.Normalize();
+				return checkpoint == null || checkpoint.IsEmpty ? null : checkpoint;
+			}
+		}
 
 		public Profile ToProfile() => new()
 		{

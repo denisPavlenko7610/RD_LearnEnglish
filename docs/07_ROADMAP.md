@@ -23,18 +23,18 @@
 
 Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the static inventory records 103 units, all `draft`, with `canDo` statements on 7 units and descriptor links on 62; it also records no listening-quality review or learner trial (`LE-004_CONTENT_INVENTORY.md`). The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
 
-The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 70 queued tasks, including blocked LE-003, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
+The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 68 remaining tasks, including blocked LE-003, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
 
 ## Active roadmap
 
-LE-003 remains blocked until its real settings source is available. LE-051 is next. T12 remains partial until the broader authored catalog and production coverage are validated. T04 remains open pending non-development Player/offline and device validation, and T10 remains open for its complete authored-context acceptance criteria. T14 remains partial until mission execution is connected to SessionPlan/checkpoint and authored scenarios are validated.
+LE-003 remains blocked until its real settings source is available. LE-052 is next. T12 remains partial until the broader authored catalog and production coverage are validated. T04 remains open pending non-development Player/offline and device validation, and T10 remains open for its complete authored-context acceptance criteria. T14 remains partial pending authored production scenarios and validation; mission planning, checkpoint and resume contracts are implemented.
 
 | ID | Задача | Depends | Критерий готовности |
 |---|---|---|---|
 | T04 | Audio availability + fallback | — | В release/offline недоступное аудио не блокирует урок и не считается listening |
 | T10 | SkillItem/Variant + content index | — | Stable links, 2 context variants для ключевых skills |
 | T12 | ReviewPolicy + adaptation | T10–T11 | Pilot uses explicit mappings and one Today SRS; broader authored-context coverage and release validation remain open |
-| T14 | Mission graph, bounded runner + session integration | T10,T13 | 3–6 узлов, конечные ветви, fallback, checkpoint/resume; completion не подтверждает can-do |
+| T14 | Mission graph and bounded session execution | T10,T13 | 3–6 узлов, конечные ветви, versioned checkpoint/resume, separate uncredited transfer; production scenarios remain open |
 | T15 | Mission UI | T14 | Чат, подсказка, запись результата, можно выйти |
 | T16 | Audio manifest + model playback | T04,T10 | Все заявленные записи доступны или корректно fallback |
 | T17 | Content tooling | T10,T14,T16 | Валидатор запускается из Editor; отчёт по IDs, ссылкам, аудио, draft |

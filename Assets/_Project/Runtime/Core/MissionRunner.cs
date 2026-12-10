@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace LearnEnglish.Core
 {
@@ -10,6 +11,66 @@ namespace LearnEnglish.Core
 		Exited
 	}
 
+	[Serializable]
+	public sealed class MissionNodeCheckpoint
+	{
+		public string nodeId;
+		public string nextNodeId;
+		public string intentId;
+		public AnswerOutcome outcome;
+		public string evidenceKind;
+		public bool assisted;
+		public string attemptId;
+
+		public MissionNodeCheckpoint Copy() => (MissionNodeCheckpoint)MemberwiseClone();
+	}
+
+	[Serializable]
+	public sealed class MissionRunCheckpoint
+	{
+		public string planId;
+		public string missionId;
+		public string contentVersion;
+		public string currentNodeId;
+		public MissionRunState state;
+		public MissionNodeCheckpoint[] evidence = Array.Empty<MissionNodeCheckpoint>();
+		public bool IsEmpty => string.IsNullOrEmpty(planId) && string.IsNullOrEmpty(missionId) &&
+			string.IsNullOrEmpty(contentVersion) && string.IsNullOrEmpty(currentNodeId) &&
+			state == MissionRunState.Running && (evidence == null || evidence.Length == 0);
+
+		public void Validate(string expectedPlanId, MissionSessionPlan plannedMission)
+		{
+			if (plannedMission == null || string.IsNullOrWhiteSpace(expectedPlanId) ||
+				planId != expectedPlanId || missionId != plannedMission.missionId ||
+				contentVersion != plannedMission.contentVersion ||
+				string.IsNullOrWhiteSpace(currentNodeId) ||
+				!Enum.IsDefined(typeof(MissionRunState), state) ||
+				evidence == null || evidence.Length == 0 || evidence.Length > 5)
+				throw new ArgumentException("Invalid mission run checkpoint.");
+
+			var attemptIds = new HashSet<string>(StringComparer.Ordinal);
+			foreach (var entry in evidence)
+			{
+				if (entry == null || string.IsNullOrWhiteSpace(entry.nodeId) ||
+					string.IsNullOrWhiteSpace(entry.nextNodeId) ||
+					!Enum.IsDefined(typeof(AnswerOutcome), entry.outcome) ||
+					entry.outcome == AnswerOutcome.Unavailable ||
+					string.IsNullOrWhiteSpace(entry.attemptId) || !attemptIds.Add(entry.attemptId))
+					throw new ArgumentException("Mission run checkpoint contains invalid or repeated node evidence.");
+			}
+		}
+
+		public MissionRunCheckpoint Copy() => new()
+		{
+			planId = planId,
+			missionId = missionId,
+			contentVersion = contentVersion,
+			currentNodeId = currentNodeId,
+			state = state,
+			evidence = evidence?.Select(entry => entry?.Copy()).ToArray() ?? Array.Empty<MissionNodeCheckpoint>()
+		};
+	}
+
 	public sealed class MissionNodeEvidence
 	{
 		internal MissionNodeEvidence(
@@ -18,7 +79,8 @@ namespace LearnEnglish.Core
 			string intentId,
 			AnswerOutcome outcome,
 			string evidenceKind,
-			bool assisted
+			bool assisted,
+			string attemptId
 		)
 		{
 			NodeId = nodeId;
@@ -27,6 +89,7 @@ namespace LearnEnglish.Core
 			Outcome = outcome;
 			EvidenceKind = evidenceKind;
 			Assisted = assisted;
+			AttemptId = attemptId;
 		}
 
 		public string NodeId { get; }
@@ -35,6 +98,7 @@ namespace LearnEnglish.Core
 		public AnswerOutcome Outcome { get; }
 		public string EvidenceKind { get; }
 		public bool Assisted { get; }
+		public string AttemptId { get; }
 	}
 
 	public sealed class MissionRunResult
@@ -86,6 +150,16 @@ namespace LearnEnglish.Core
 			State = MissionRunState.Running;
 		}
 
+		public MissionRunner(
+			MissionDefinition definition,
+			SkillCatalog catalog,
+			MissionRunCheckpoint checkpoint,
+			string expectedPlanId
+		) : this(definition, catalog)
+		{
+			RestoreCheckpoint(checkpoint, expectedPlanId);
+		}
+
 		public MissionRunState State { get; private set; }
 		public string CurrentNodeId => _currentNodeId;
 		public string CurrentNpcLine => GetCurrentNode().NpcLine;
@@ -95,6 +169,9 @@ namespace LearnEnglish.Core
 		public MissionNodeEvidence[] Evidence => _evidence.ToArray();
 
 		public bool SubmitResponse(string intentId, AnswerEvaluation evaluation, bool assisted)
+			=> SubmitResponse(intentId, evaluation, assisted, NewAttemptId());
+
+		public bool SubmitResponse(string intentId, AnswerEvaluation evaluation, bool assisted, string attemptId)
 		{
 			if (evaluation == null)
 				throw new ArgumentNullException(nameof(evaluation));
@@ -104,6 +181,7 @@ namespace LearnEnglish.Core
 				return false;
 			if (evaluation.Outcome == AnswerOutcome.Skipped)
 				throw new ArgumentException("Use SkipCurrent to skip a mission node.", nameof(evaluation));
+			ValidateAttemptId(attemptId);
 
 			var currentNode = GetCurrentNode();
 			string nextNodeId;
@@ -133,20 +211,26 @@ namespace LearnEnglish.Core
 				recordedIntentId,
 				evaluation.Outcome,
 				evaluation.EvidenceKind,
-				assisted
+				assisted,
+				attemptId
 			);
 			return true;
 		}
 
 		public bool SkipCurrent()
+			=> SkipCurrent(NewAttemptId());
+
+		public bool SkipCurrent(string attemptId)
 		{
 			EnsureRunning();
+			ValidateAttemptId(attemptId);
 			Advance(
 				GetCurrentNode().FallbackNodeId,
 				string.Empty,
 				AnswerOutcome.Skipped,
 				string.Empty,
-				false
+				false,
+				attemptId
 			);
 			return true;
 		}
@@ -168,6 +252,73 @@ namespace LearnEnglish.Core
 			return new MissionRunResult(_missionId, State, _currentNodeId, _evidence.ToArray());
 		}
 
+		public MissionRunCheckpoint CreateCheckpoint(string planId) => new()
+		{
+			planId = string.IsNullOrWhiteSpace(planId)
+				? throw new ArgumentException("Mission checkpoint plan ID is required.", nameof(planId))
+				: planId,
+			missionId = _missionId,
+			contentVersion = MissionDefinition.CurrentContentVersion,
+			currentNodeId = _currentNodeId,
+			state = State,
+			evidence = _evidence.ConvertAll(entry => new MissionNodeCheckpoint
+			{
+				nodeId = entry.NodeId,
+				nextNodeId = entry.NextNodeId,
+				intentId = entry.IntentId,
+				outcome = entry.Outcome,
+				evidenceKind = entry.EvidenceKind,
+				assisted = entry.Assisted,
+				attemptId = entry.AttemptId
+			}).ToArray()
+		};
+
+		private void RestoreCheckpoint(MissionRunCheckpoint checkpoint, string expectedPlanId)
+		{
+			if (checkpoint == null)
+				throw new ArgumentNullException(nameof(checkpoint));
+			checkpoint.Validate(expectedPlanId, new MissionSessionPlan
+			{
+				missionId = _missionId,
+				contentVersion = MissionDefinition.CurrentContentVersion
+			});
+
+			foreach (var entry in checkpoint.evidence)
+			{
+				if (entry.nodeId != _currentNodeId)
+					throw new ArgumentException("Mission checkpoint evidence is not a continuous node path.", nameof(checkpoint));
+
+				string destination;
+				if (entry.outcome == AnswerOutcome.Correct)
+				{
+					if (string.IsNullOrWhiteSpace(entry.intentId) || !GetCurrentNode().TryGetNextNode(entry.intentId, out destination))
+						throw new ArgumentException("Mission checkpoint selects an unauthored intent transition.", nameof(checkpoint));
+				}
+				else if (entry.outcome is AnswerOutcome.Incorrect or AnswerOutcome.MinorTypo or AnswerOutcome.NeedsSelfCheck or AnswerOutcome.Skipped)
+				{
+					if (!string.IsNullOrEmpty(entry.intentId) || (entry.outcome == AnswerOutcome.Skipped && (entry.assisted || !string.IsNullOrEmpty(entry.evidenceKind))))
+						throw new ArgumentException("Mission checkpoint has invalid fallback evidence.", nameof(checkpoint));
+					destination = GetCurrentNode().FallbackNodeId;
+				}
+				else
+					throw new ArgumentException("Mission checkpoint has an unsupported outcome.", nameof(checkpoint));
+
+				if (entry.nextNodeId != destination)
+					throw new ArgumentException("Mission checkpoint transition does not match the authored graph.", nameof(checkpoint));
+
+				Advance(destination, entry.intentId ?? string.Empty, entry.outcome,
+					entry.evidenceKind ?? string.Empty, entry.assisted, entry.attemptId);
+			}
+
+			if (_currentNodeId != checkpoint.currentNodeId ||
+				(checkpoint.state == MissionRunState.Exited && State != MissionRunState.Running) ||
+				(checkpoint.state == MissionRunState.Completed && State != MissionRunState.Completed) ||
+				(checkpoint.state == MissionRunState.Running && State != MissionRunState.Running))
+				throw new ArgumentException("Mission checkpoint state does not match its node evidence.", nameof(checkpoint));
+
+			State = checkpoint.state;
+		}
+
 		private MissionNodeSnapshot GetCurrentNode() => _nodesById[_currentNodeId];
 
 		private void Advance(
@@ -175,12 +326,14 @@ namespace LearnEnglish.Core
 			string intentId,
 			AnswerOutcome outcome,
 			string evidenceKind,
-			bool assisted
+			bool assisted,
+			string attemptId
 		)
 		{
 			if (!_nodesById.ContainsKey(nextNodeId) ||
 				_visitedNodeIds.Contains(nextNodeId) ||
-				_visitedNodeIds.Count >= _nodesById.Count)
+				_visitedNodeIds.Count >= _nodesById.Count ||
+				_evidence.Exists(entry => entry.AttemptId == attemptId))
 				throw new InvalidOperationException("Mission graph attempted to revisit or exceed its validated node limit.");
 
 			_evidence.Add(new MissionNodeEvidence(
@@ -189,13 +342,22 @@ namespace LearnEnglish.Core
 				intentId,
 				outcome,
 				evidenceKind,
-				assisted
+				assisted,
+				attemptId
 			));
 			_visitedNodeIds.Add(nextNodeId);
 			_currentNodeId = nextNodeId;
 			if (_currentNodeId == _finalNodeId)
 				State = MissionRunState.Completed;
 		}
+
+		private void ValidateAttemptId(string attemptId)
+		{
+			if (string.IsNullOrWhiteSpace(attemptId) || _evidence.Exists(entry => entry.AttemptId == attemptId))
+				throw new ArgumentException("Mission attempt ID must be non-empty and unique.", nameof(attemptId));
+		}
+
+		private static string NewAttemptId() => Guid.NewGuid().ToString("N");
 
 		private void EnsureRunning()
 		{

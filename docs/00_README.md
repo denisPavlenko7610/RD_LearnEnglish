@@ -10,7 +10,7 @@ Date: 10 December 2026. The working product name is English Everyday; the projec
 4. `05_UX_UI.md` — screens, navigation, states and feedback.
 5. `06_TECH_DESIGN.md` — architecture, data, persistence, audio and testing.
 6. `07_ROADMAP.md` — milestones and implemented-versus-planned scope.
-7. `09_FULL_BACKLOG.md` — active tasks and acceptance criteria; LE-003 is blocked and LE-051 is next.
+7. `09_FULL_BACKLOG.md` — active tasks and acceptance criteria; LE-003 is blocked and LE-052 is next.
 8. `VALIDATION.md` — checks actually run, results and limitations.
 9. `ASSETS.md` — provenance, attribution and licensing.
 10. LE-003 real-save recovery remains blocked until the missing settings source is available; synthetic fixtures are under `LE-003/fixtures/`.
