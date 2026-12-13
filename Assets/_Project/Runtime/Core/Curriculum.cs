@@ -10,9 +10,39 @@ namespace LearnEnglish.Core
 		public static readonly string[] Levels = { "A0", "A1", "A2", "B1", "B2", "C1" };
 		public Unit[] units;
 		public PlacementItem[] placement;
+		public PlacementProbeItem[] placementProbes;
 		[NonSerialized] public VocabularyReference vocabularyReference;
-		public IEnumerable<Exercise> Exercises => units.SelectMany(x => x.exercises);
+		[NonSerialized] private Unit[] _personalUnits = Array.Empty<Unit>();
+		[NonSerialized] private string _personalVocabularyVersion;
+		public IEnumerable<Unit> PlanningUnits => units.Concat(_personalUnits ?? Array.Empty<Unit>());
+		public IEnumerable<Exercise> Exercises => PlanningUnits.SelectMany(x => x.exercises);
 		public bool HasPlacement => placement != null && placement.Length > 0;
+		public string PersonalVocabularyVersion => _personalVocabularyVersion ?? string.Empty;
+
+		public void SetPersonalVocabularyEntries(PersonalEntry[] entries)
+		{
+			if (entries == null)
+				throw new ArgumentNullException(nameof(entries));
+
+			var personalUnits = PersonalVocabularyCurriculumBuilder.Build(entries);
+			var unitIds = new HashSet<string>(units.Select(unit => unit.id), StringComparer.Ordinal);
+			var exerciseIds = new HashSet<string>(units.SelectMany(unit => unit.exercises).Select(exercise => exercise.id),
+				StringComparer.Ordinal);
+			foreach (var unit in personalUnits)
+			{
+				if (!unitIds.Add(unit.id))
+					throw new ArgumentException("Personal vocabulary unit ID conflicts with the curriculum.", nameof(entries));
+
+				foreach (var exercise in unit.exercises)
+				{
+					if (!exerciseIds.Add(exercise.id))
+						throw new ArgumentException("Personal vocabulary exercise ID conflicts with the curriculum.", nameof(entries));
+				}
+			}
+
+			_personalUnits = personalUnits;
+			_personalVocabularyVersion = PersonalVocabularyCurriculumBuilder.ContentVersion(entries);
+		}
 
 		public void Validate()
 		{
@@ -148,6 +178,8 @@ namespace LearnEnglish.Core
 			}
 			if (HasPlacement)
 				ValidatePlacement(exerciseIds);
+			else if (placementProbes is { Length: > 0 })
+				throw new ArgumentException("Placement probes require a placement check.");
 		}
 
 		private void ValidatePlacement(HashSet<string> exerciseIds)
@@ -175,6 +207,21 @@ namespace LearnEnglish.Core
 			{
 				if (placement.Count(x => x.level == level) != PlacementCheck.ItemsPerLevel)
 					throw new ArgumentException("Placement needs six items for each level from A1 to B2.");
+			}
+
+			foreach (var probe in placementProbes ?? Array.Empty<PlacementProbeItem>())
+			{
+				if (probe == null || !ids.Add(probe.id) || exerciseIds.Contains(probe.id))
+					throw new ArgumentException("Invalid or duplicate placement probe.");
+
+				probe.Validate();
+			}
+
+			foreach (string level in PlacementCheck.Levels)
+			{
+				if ((placementProbes ?? Array.Empty<PlacementProbeItem>()).Count(x =>
+					x.skill == PlacementSkills.Writing && x.level == level) != 1)
+					throw new ArgumentException("Placement needs one writing probe for each level from A1 to B2.");
 			}
 		}
 
@@ -209,7 +256,17 @@ namespace LearnEnglish.Core
 			return -1;
 		}
 
-		public Unit UnitFor(string exerciseId) => units.Single(x => x.exercises.Any(e => e.id == exerciseId));
+		public Unit UnitFor(string exerciseId) => PlanningUnits.Single(x => x.exercises.Any(e => e.id == exerciseId));
+
+		public Unit UnitById(string unitId) => PlanningUnits.SingleOrDefault(x => x != null && x.id == unitId);
+
+		public Unit PersonalUnitForEntry(string entryId) =>
+			(_personalUnits ?? Array.Empty<Unit>()).SingleOrDefault(unit => unit.personalEntryId == entryId);
+
+		public string PersonalEntryIdForExercise(string exerciseId) =>
+			(_personalUnits ?? Array.Empty<Unit>())
+				.SingleOrDefault(unit => unit != null && unit.exercises != null &&
+					unit.exercises.Any(exercise => exercise?.id == exerciseId))?.personalEntryId ?? string.Empty;
 	}
 
 	[Serializable]
@@ -230,6 +287,7 @@ namespace LearnEnglish.Core
 		public string rule;
 		public string modelPhrase;
 		public Exercise[] exercises;
+		[NonSerialized] public string personalEntryId;
 
 		public int LessonCount => exercises.Length == 0 ? 0 : exercises.Max(x => x.lesson);
 

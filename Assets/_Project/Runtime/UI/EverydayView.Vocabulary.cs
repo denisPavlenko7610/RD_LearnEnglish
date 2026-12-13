@@ -115,9 +115,15 @@ namespace LearnEnglish
 				int index = i;
 				var row = _root.Q(VocabularyRowPrefix + i);
 				var action = row.Q<Button>();
+				action.AddToClassList("vocabulary-practice");
 				action.text = T("vocabularyPractice");
 				action.clicked += () =>
 					OpenVocabularyExercise(_visibleVocabulary[_vocabularyPage * VocabularyPageSize + index]);
+				var save = row.Q<Button>(className: "vocabulary-save");
+				save.text = T("personalVocabularyAdd");
+				save.clicked += () => OpenPersonalEntryFromVocabulary(
+					_visibleVocabulary[_vocabularyPage * VocabularyPageSize + index]
+				);
 				var speaker = row.Q<Button>(className: "vocabulary-speak");
 				speaker.text = T("wordSpeech");
 				speaker.clicked += () => SpeakWord(
@@ -125,6 +131,9 @@ namespace LearnEnglish
 					Ui.vocabularySpeechStatus
 				);
 			}
+			B(Ui.addExerciseToPersonalVocabulary).text = T("personalVocabularyAddFromExercise");
+			B(Ui.addExerciseToPersonalVocabulary).clicked += OpenPersonalEntryFromExercise;
+			BindPersonalVocabulary();
 		}
 
 		private void BindVocabularyFilter(Ui id, params string[] choices)
@@ -150,16 +159,20 @@ namespace LearnEnglish
 
 		private void OpenVocabulary()
 		{
+			if (_personalVocabulary.HasPendingSave)
+				return;
 			if (_session.State != LessonSessionState.Ready && !_session.TryExit())
 				return;
 
 			ClearRehearsal();
 			_vocabularyOpen = true;
+			_personalVocabularyOpen = false;
 			_lesson = false;
 			_returnToVocabulary = false;
 			Show(Ui.homeScreen, false);
 			Show(Ui.lessonScreen, false);
 			Show(Ui.vocabularyScreen, true);
+			Show(Ui.personalVocabularyScreen, false);
 			B(Ui.homeButton).text = T("homeButton");
 			RenderVocabulary();
 		}
@@ -247,6 +260,7 @@ namespace LearnEnglish
 				element.Q<Label>(className: "vocabulary-meaning").text =
 					T("vocabularyEntryDetail", meaning, VocabularyStatus(row, progress, now));
 				element.Q<Button>().EnableInClassList(Hidden, row.Exercise == null);
+				element.Q<Button>(className: "vocabulary-save").SetEnabled(_personalVocabulary.CanWrite);
 				element.Q<Button>(className: "vocabulary-speak")
 					.EnableInClassList(Hidden, _wordSpeech?.IsAvailable != true);
 			}
@@ -322,6 +336,7 @@ namespace LearnEnglish
 			L(Ui.speechAnswerStatus).text = string.Empty;
 			L(Ui.modelStatus).text = string.Empty;
 			L(Ui.sourceStatus).text = string.Empty;
+			L(Ui.personalVocabularySpeechStatus).text = string.Empty;
 		}
 
 		private static bool VocabularyMatches(string text, string query) =>
@@ -362,8 +377,10 @@ namespace LearnEnglish
 			_session.StartVocabulary(row.Exercise.id, _clock.UtcNow);
 			_returnToVocabulary = true;
 			_vocabularyOpen = false;
+			_personalVocabularyOpen = false;
 			_lesson = true;
 			Show(Ui.vocabularyScreen, false);
+			Show(Ui.personalVocabularyScreen, false);
 			Show(Ui.lessonScreen, true);
 			B(Ui.homeButton).text = T("vocabularyReturn");
 			RenderExercise();
@@ -412,6 +429,11 @@ namespace LearnEnglish
 			if (_returnToVocabulary)
 			{
 				OpenVocabulary();
+			}
+			else if (_returnToPersonalVocabulary)
+			{
+				_returnToPersonalVocabulary = false;
+				OpenPersonalVocabulary();
 			}
 			else
 			{

@@ -93,6 +93,9 @@ namespace LearnEnglish.Core
 				budget = request.budget,
 				seed = request.seed,
 				steps = steps.ToArray(),
+				personalVocabularyVersion = steps.Any(step => step.source == SessionPlanner.PersonalVocabularySource)
+					? curriculum.PersonalVocabularyVersion
+					: string.Empty,
 				maxRepairs = request.source == SessionPlanner.TodaySource ? request.maxRepairs : 0,
 				plannedUtc = utcNow.ToString("O", CultureInfo.InvariantCulture),
 				contentVersion = steps.Any(step => step.isSkillStep)
@@ -120,6 +123,8 @@ namespace LearnEnglish.Core
 		{
 			unitId = step.unitId,
 			exerciseId = step.exerciseId,
+			source = step.source,
+			personalEntryId = step.personalEntryId,
 			isRepair = step.isRepair
 		};
 

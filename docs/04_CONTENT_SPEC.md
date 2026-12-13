@@ -49,11 +49,23 @@
 - Alex: `Sounds good. Let me know when it's ready.` Действие 3: `Sure, I'll let you know.`
 - Завершение: «Ты потренировал сообщение о статусе и следующем шаге»; «самостоятельно» только по реальным независимым ответам. Перенос через 3–7 дней — статус домашнего дела или подготовки поездки.
 
+## Story content and progress
+
+`StoryContent.json` contains a `stories` array of `StoryDefinition` records. A story has a stable ID, `story-v1` content version, title, intended level (A1–B2, with optional C1 extension), publication status, and four to six ordered episodes. Status is one of `draft`, `validated`, `reviewed`, `native`, or `trialled`; only `reviewed`, `native` and `trialled` stories appear in the reader, while `validated` records structural checks only. Each episode has a stable ID, English narrative text, optional validated `audioId`, zero or more Russian term/meaning glosses, and zero to three optional choices with stable IDs and display text. A choice is not an answer key or a branch gate; the next ordered episode is always available. The B1 pilot target is 100–200 words across the complete story, not per episode.
+
+Reader progress is stored separately from authored content and learning profiles in the version-1 `story-progress-v1` save slot. It records the current/resume episode, completion state and UTC timestamps only; it does not store a quiz result, mastery evidence or selected choices. Completed stories reopen from the beginning and can be reread without clearing their completion record. Missing optional audio never blocks reading or progression.
+
 ### История S01 — The missing parcel (A2/B1)
 
 Эпизод 1: `Maya was expecting a parcel on Tuesday. The delivery app said it had arrived, but there was nothing at her door. She checked the photo. The door in the picture was blue. Hers was green. She sent a message to her neighbour.`
 
 Вопрос смысла: почему Maya написала соседу? (Посылку могли доставить не туда.) Полезные chunks: `I was expecting...`, `It looks like...`, `Could you check...?` Дальше выбрать вежливое сообщение соседу; следующий эпизод открывается без обязательного правильного ответа. Эпизоды: фотография → сосед → ошибочный номер → сообщение курьеру → найденная посылка. Для A2 упростить `said it had arrived` до `showed "Delivered"`. Для B1 оставить естественный вариант и при необходимости объяснить.
+
+## Placement probes
+
+`Curriculum.json` keeps optional skill probes in `placementProbes`, separate from the scored reading/grammar/vocabulary placement items. The current pilot has exactly one `writing` probe for each tested level A1–B2; each has a stable ID, Russian prompt and authored English `samples`. The learner's text is transient and compared only with those complete samples using the project's exact normalization; an unmatched response is not marked wrong and neither response changes the suggested level, skill progress or mastery.
+
+A `listening` probe may be authored only with a manifest `audioId` whose source and redistribution license are verified, plus a prompt, four unique options and one exact answer. The UI accepts a response only after playback reports `Started`; a missing or failed recording hides the choices and leaves the probe skippable. Speaking is a local self-report only: do not record, save or treat it as evidence. The current pilot contains no listening probe because existing audio provenance and licenses remain unverified.
 
 ## Skill-variant schema sketch (not a copyable current asset)
 

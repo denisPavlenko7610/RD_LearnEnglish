@@ -120,6 +120,83 @@
       "tags": ["planning", "suggestions"],
       "prerequisites": [],
       "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:describe-work-experience",
+      "kind": "chunk",
+      "level": "B1",
+      "theme": "work",
+      "title": "Describe relevant work experience",
+      "meaning": "Describe general relevant experience and distinguish it from a completed, dated task.",
+      "tags": ["experience", "interviews", "projects"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:describe-work-experience",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Describe relevant work experience",
+      "meaning": "Describe general relevant experience or a specific completed project.",
+      "tags": ["experience", "interviews"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:explain-work-choice",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Explain a work choice",
+      "meaning": "Give a clear reason for choosing an approach and connect it to its result.",
+      "tags": ["interviews", "reasons"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:share-project-outcome",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Share a project outcome",
+      "meaning": "Give a brief specific example of a result from a project.",
+      "tags": ["examples", "interviews"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:disagree-politely",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Disagree politely",
+      "meaning": "Acknowledge another person's view and state a different view with a brief reason.",
+      "tags": ["opinions", "disagreement", "politeness"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:disagree-politely",
+      "kind": "chunk",
+      "level": "B1",
+      "theme": "work",
+      "title": "Disagree politely",
+      "meaning": "Acknowledge another person's view and state a different view with a brief reason.",
+      "tags": ["opinions", "disagreement", "politeness"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:summarize-next-step",
+      "kind": "chunk",
+      "level": "B1",
+      "theme": "work",
+      "title": "Summarize a next step",
+      "meaning": "Summarize an agreed action and promise to update someone about the outcome.",
+      "tags": ["meetings", "next-step", "follow-up"],
+      "prerequisites": [],
+      "exposureSkillIds": []
     }
   ]
 }

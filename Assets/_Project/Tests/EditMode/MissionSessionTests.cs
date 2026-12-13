@@ -207,6 +207,201 @@ namespace LearnEnglish.Tests
 			Assert.That(directRunner.State, Is.EqualTo(MissionRunState.Completed));
 		}
 
+		[Test]
+		public void InterviewMissionSupportsMultipleIntentsSelfCheckAndSeparateTransfer()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+			var entry = content.entries.Single(item => item.mission.id == "mission.b1.work-interview");
+			var transfer = content.transferLessons
+				.Single(lesson => lesson.id == "lesson.interview-community-project-transfer")
+				.variants.Single();
+
+			Assert.That(entry.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(entry.mission.nodes, Has.Length.EqualTo(6));
+			Assert.That(entry.mission.primarySkillIds, Does.Contain("intent:describe-work-experience"));
+			Assert.That(entry.mission.primarySkillIds, Does.Contain("intent:explain-work-choice"));
+			Assert.That(content.FindEntry(entry.mission.id), Is.Null);
+			Assert.That(transfer.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(transfer.contextId, Is.EqualTo("leisure.community-garden-project"));
+			Assert.That(transfer.contextId, Is.Not.EqualTo(entry.mission.contextId));
+			Assert.That(content.EligibleTransferLessons.Any(lesson => lesson.id == "lesson.interview-community-project-transfer"), Is.False);
+
+			var followUp = entry.mission.nodes.Single(node => node.id == "short-follow-up");
+			Assert.That(followUp.transitions.Select(transition => transition.intentId), Is.EquivalentTo(new[]
+			{
+				"intent:describe-work-experience",
+				"intent:share-project-outcome"
+			}));
+
+			var directRunner = new MissionRunner(entry.mission, catalog);
+			SubmitAuthoredResponse(directRunner, entry.mission, "share-experience", "reason-for-choice", "m05-direct-experience");
+			SubmitAuthoredResponse(directRunner, entry.mission, "reason-for-choice", "short-follow-up", "m05-direct-reason");
+			var outcomeResponse = MissionResponseEvaluator.Evaluate(
+				followUp,
+				"In one release, the tests caught a sign-in issue before launch."
+			);
+			Assert.That(outcomeResponse.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(outcomeResponse.IntentId, Is.EqualTo("intent:share-project-outcome"));
+			Assert.That(directRunner.SubmitResponse(
+				outcomeResponse.IntentId,
+				outcomeResponse.Evaluation,
+				false,
+				"m05-direct-follow-up"
+			), Is.True);
+			Assert.That(directRunner.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(directRunner.GetResult().CanDoConfirmed, Is.False);
+
+			var fallbackRunner = new MissionRunner(entry.mission, catalog);
+			var unclearExperience = MissionResponseEvaluator.Evaluate(
+				entry.mission.nodes.Single(node => node.id == fallbackRunner.CurrentNodeId),
+				"I did things with a computer."
+			);
+			Assert.That(unclearExperience.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclearExperience.IntentId,
+				unclearExperience.Evaluation,
+				false,
+				"m05-experience-self-check"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("experience-clarify"));
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "experience-clarify", "reason-for-choice", "m05-experience-retry");
+
+			var unclearReason = MissionResponseEvaluator.Evaluate(
+				entry.mission.nodes.Single(node => node.id == fallbackRunner.CurrentNodeId),
+				"It was a useful tool."
+			);
+			Assert.That(unclearReason.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclearReason.IntentId,
+				unclearReason.Evaluation,
+				false,
+				"m05-reason-self-check"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("choice-clarify"));
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "choice-clarify", "short-follow-up", "m05-reason-retry");
+
+			var experienceResponse = MissionResponseEvaluator.Evaluate(
+				followUp,
+				"I added automated checks to the sign-in flow on a project last year."
+			);
+			Assert.That(experienceResponse.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(experienceResponse.IntentId, Is.EqualTo("intent:describe-work-experience"));
+			Assert.That(fallbackRunner.SubmitResponse(
+				experienceResponse.IntentId,
+				experienceResponse.Evaluation,
+				false,
+				"m05-fallback-follow-up"
+			), Is.True);
+			Assert.That(fallbackRunner.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(fallbackRunner.GetResult().CanDoConfirmed, Is.False);
+
+			var missionResponses = entry.mission.nodes
+				.Where(node => node.transitions != null)
+				.SelectMany(node => node.transitions)
+				.SelectMany(transition => transition.responseAlternatives)
+				.ToArray();
+			Assert.That(transfer.answers.Intersect(missionResponses), Is.Empty);
+		}
+
+		[Test]
+		public void CodeReviewAgreementMissionCoversDisagreementDecisionSummaryAndSeparateTransfer()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+			var entry = content.entries.Single(item => item.mission.id == "mission.b1.code-review-agreement");
+			var transfer = content.transferLessons
+				.Single(lesson => lesson.id == "lesson.code-review-community-event-transfer")
+				.variants.Single();
+
+			Assert.That(entry.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(entry.mission.nodes, Has.Length.EqualTo(6));
+			Assert.That(entry.mission.primarySkillIds, Does.Contain("intent:disagree-politely"));
+			Assert.That(entry.mission.primarySkillIds, Does.Contain("intent:commit-next-step"));
+			Assert.That(content.FindEntry(entry.mission.id), Is.Null);
+			Assert.That(transfer.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(transfer.contextId, Is.EqualTo("community.book-swap.organizing"));
+			Assert.That(transfer.contextId, Is.Not.EqualTo(entry.mission.contextId));
+			Assert.That(content.EligibleTransferLessons.Any(lesson => lesson.id == "lesson.code-review-community-event-transfer"), Is.False);
+
+			var disagreement = entry.mission.nodes.Single(node => node.id == "review-proposal");
+			Assert.That(disagreement.transitions.Single().intentId, Is.EqualTo("intent:disagree-politely"));
+			var compromise = entry.mission.nodes.Single(node => node.id == "suggest-compromise");
+			Assert.That(compromise.transitions.Single().intentId, Is.EqualTo("intent:commit-next-step"));
+			var summary = entry.mission.nodes.Single(node => node.id == "decision-summary");
+			Assert.That(summary.transitions.Single().intentId, Is.EqualTo("intent:commit-next-step"));
+
+			var directRunner = new MissionRunner(entry.mission, catalog);
+			SubmitAuthoredResponse(directRunner, entry.mission, "review-proposal", "suggest-compromise", "m06-direct-disagreement");
+			SubmitAuthoredResponse(directRunner, entry.mission, "suggest-compromise", "decision-summary", "m06-direct-compromise");
+			SubmitAuthoredResponse(directRunner, entry.mission, "decision-summary", "agreement-finished", "m06-direct-summary");
+			Assert.That(directRunner.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(directRunner.GetResult().CanDoConfirmed, Is.False);
+
+			var fallbackRunner = new MissionRunner(entry.mission, catalog);
+			var unclearDisagreement = MissionResponseEvaluator.Evaluate(disagreement, "That's fine.");
+			Assert.That(unclearDisagreement.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclearDisagreement.IntentId,
+				unclearDisagreement.Evaluation,
+				false,
+				"m06-disagreement-self-check"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("disagreement-clarify"));
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "disagreement-clarify", "suggest-compromise", "m06-disagreement-retry");
+
+			var unclearCompromise = MissionResponseEvaluator.Evaluate(compromise, "Maybe another time.");
+			Assert.That(unclearCompromise.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclearCompromise.IntentId,
+				unclearCompromise.Evaluation,
+				false,
+				"m06-compromise-self-check"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("decision-summary"));
+
+			var unclearSummary = MissionResponseEvaluator.Evaluate(summary, "Sounds good.");
+			Assert.That(unclearSummary.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(fallbackRunner.SubmitResponse(
+				unclearSummary.IntentId,
+				unclearSummary.Evaluation,
+				false,
+				"m06-summary-self-check"
+			), Is.True);
+			Assert.That(fallbackRunner.CurrentNodeId, Is.EqualTo("summary-clarify"));
+			SubmitAuthoredResponse(fallbackRunner, entry.mission, "summary-clarify", "agreement-finished", "m06-summary-retry");
+			Assert.That(fallbackRunner.State, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(fallbackRunner.GetResult().CanDoConfirmed, Is.False);
+
+			var missionResponses = entry.mission.nodes
+				.Where(node => node.transitions != null)
+				.SelectMany(node => node.transitions)
+				.SelectMany(transition => transition.responseAlternatives)
+				.ToArray();
+			Assert.That(transfer.answers.Intersect(missionResponses), Is.Empty);
+			foreach (string answer in transfer.answers)
+			{
+				Assert.That(
+					AnswerEvaluator.EvaluateTypedRecall(answer, transfer.answers, EvidenceChannel.Writing).Outcome,
+					Is.EqualTo(AnswerOutcome.Correct)
+				);
+			}
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall("We should keep the smoke tests.", transfer.answers, EvidenceChannel.Writing).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+		}
+
 		private static void SubmitAuthoredResponse(
 			MissionRunner runner,
 			MissionDefinition mission,

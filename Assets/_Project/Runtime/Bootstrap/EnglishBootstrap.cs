@@ -64,6 +64,8 @@ namespace LearnEnglish
 					pack.audioResource,
 					() => AudioManifestIndex.Build(audioManifest)
 				);
+				var stories = LoadRequiredResource<StoryContentCatalog>(pack.storiesResource, pack.packId);
+				ValidateResource(pack.packId, pack.storiesResource, () => stories.Validate(audioManifestIndex));
 				var skillCatalog = LoadRequiredResource<SkillCatalog>(pack.skillsResource, pack.packId);
 				var missionContent = LoadRequiredResource<MissionContentCatalog>(pack.missionsResource, pack.packId);
 				ValidateResource(pack.packId, pack.missionsResource, () => missionContent.Validate(skillCatalog));
@@ -103,6 +105,14 @@ namespace LearnEnglish
 					repository,
 					skillRepository
 				);
+				var personalVocabularyRepository = new PersonalVocabularyRepository(store, skillCatalog);
+				var storyProgressRepository = new StoryProgressRepository(store);
+				var personalVocabularyTransferService = new PersonalVocabularyTransferService(
+					personalVocabularyRepository,
+					new PersonalVocabularyTransferCodec(skillCatalog),
+					new PersonalVocabularyImportBackupRepository(store, skillCatalog),
+					skillCatalog
+				);
 				var settingsRepository = new SettingsRepository(store);
 				var sceneFlow = new RD.SceneFlow.SceneFlow(_scenes);
 				_playback = new AudioPlaybackCoordinator(
@@ -119,6 +129,14 @@ namespace LearnEnglish
 
 				_document.rootVisualElement.Q(className: "app")?.AddToClassList(AppThemes.ClassName(settings.theme));
 				_document.rootVisualElement.Q<Label>("bootLoading").text = _strings.Get("bootLoading");
+				var personalVocabulary = await personalVocabularyRepository.LoadAsync();
+				if (!this)
+					return;
+				var storyProgress = await storyProgressRepository.LoadAsync();
+				if (!this)
+					return;
+
+				curriculum.SetPersonalVocabularyEntries(personalVocabulary.entries.ToArray());
 				var saveState = await repository.LoadStateAsync();
 				if (!this)
 					return;
@@ -127,7 +145,7 @@ namespace LearnEnglish
 				if (!this)
 					return;
 
-			bool skillCheckpointUnavailable = skillRepository.CheckpointUnavailable;
+				bool skillCheckpointUnavailable = skillRepository.CheckpointUnavailable;
 			SessionCheckpoint skillCheckpoint = skillCheckpointUnavailable ? null : skillProfile.sessionCheckpoint;
 			bool checkpointConflict = false;
 			try
@@ -194,6 +212,7 @@ namespace LearnEnglish
 					_strings,
 					new SettingsSession(settingsRepository, settings),
 					new SystemClock(),
+					new PersonalVocabularySession(personalVocabularyRepository, personalVocabulary, new SystemClock()),
 					checkpoint,
 					saveState.checkpointUnavailable,
 					skillRepository,
@@ -203,7 +222,9 @@ namespace LearnEnglish
 					skillCheckpointUnavailable,
 					checkpointInSkillProfile,
 					checkpointConflict,
-					missionSessionFactory
+					missionSessionFactory,
+					personalVocabularyTransferService,
+					new StoryProgressSession(stories, storyProgressRepository, storyProgress, new SystemClock())
 				);
 				view.ConfigureListeningPlayback(_playback);
 				view.ConfigureWordSpeech(_playback);

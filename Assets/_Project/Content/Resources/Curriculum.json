@@ -58334,6 +58334,324 @@
           "stage": "use"
         }
       ]
+    },
+    {
+      "id": "b1.share-experience",
+      "level": "B1",
+      "cluster": "Projects and workplace",
+      "title": "Рассказать об опыте",
+      "goal": "Рассказать об общем опыте и назвать конкретную завершённую задачу.",
+      "rule": "Для общего опыта без конкретного завершённого времени используйте Present Perfect: have/has + past participle. I've worked with... сообщает об опыте к настоящему моменту; это не обязательно означает, что вы продолжаете это делать. Для отдельной законченной задачи с указанным завершённым временем используйте Past Simple: I worked on... last year. Work with обычно употребляется с инструментом или людьми; work on — с задачей или проектом.\n\nI've worked with Figma on several projects. — Я работал с Figma над несколькими проектами (опыт без точной даты).\nI worked on the booking update last year. — В прошлом году я работал над обновлением бронирования (конкретный завершённый период).",
+      "canDo": [
+        "Я могу рассказать об общем рабочем опыте и назвать отдельную завершённую задачу с временем."
+      ],
+      "modelPhrase": "I've worked with Figma on several projects.",
+      "theme": "work",
+      "status": "draft",
+      "exercises": [
+        {
+          "id": "b1.share-experience.recognise-experience",
+          "prompt": "Выберите фразу о профессиональном опыте без конкретной даты завершённого проекта.",
+          "context": "На собеседовании спрашивают: “What tools have you used?” Вы хотите сказать, что работали с Figma в нескольких проектах; даты отдельного проекта не нужны.",
+          "answers": ["I've worked with Figma on several projects."],
+          "options": ["I've worked with Figma on several projects.", "I worked with Figma on one project in 2024.", "I've worked on Figma on several projects.", "I have work with Figma on several projects."],
+          "hint": "Покажите накопленный опыт без завершённой даты: have + worked.",
+          "explanation": "I've worked with Figma on several projects. сообщает об опыте без указанного завершённого периода; with употребляется с инструментом.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.share-experience.recognise-dated-project",
+          "prompt": "Выберите ответ о конкретном проекте, завершённом в указанном году.",
+          "context": "На собеседовании спрашивают, над каким проектом вы работали в 2024 году; этот период закончился.",
+          "answers": ["I worked on the booking update in 2024."],
+          "options": ["I worked on the booking update in 2024.", "I've worked on the booking update in 2024.", "I've worked with the booking update in 2024.", "I work on the booking update in 2024."],
+          "hint": "Для законченного периода в 2024 используйте Past Simple без have.",
+          "explanation": "I worked on the booking update in 2024. называет завершённую задачу и конкретный прошлый период; on употребляется с задачей.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.share-experience.build-experience",
+          "prompt": "Соберите фразу об опыте работы с Figma в нескольких проектах.",
+          "context": "На собеседовании вас спрашивают об инструментах, с которыми вы работали; конкретная дата не важна.",
+          "answers": ["I've worked with Figma on several projects."],
+          "options": [],
+          "tokens": ["I've", "worked", "with", "Figma", "on", "several", "projects."],
+          "hint": "Для общего опыта начните с I've worked with...",
+          "explanation": "Have + worked обозначает опыт к настоящему моменту, а with подходит для инструмента.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.share-experience.build-dated-project",
+          "prompt": "Соберите фразу о задаче, завершённой в 2024 году.",
+          "context": "Вы рассказываете о конкретном обновлении системы бронирования, над которым работали в 2024 году.",
+          "answers": ["I worked on the booking update in 2024."],
+          "options": [],
+          "tokens": ["I", "worked", "on", "the", "booking", "update", "in", "2024."],
+          "hint": "Назовите задачу после worked on и добавьте завершённое время.",
+          "explanation": "Past Simple подходит для конкретной задачи в завершённом периоде; on употребляется с проектом или задачей.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.share-experience.recall-interview",
+          "prompt": "Расскажите на английском об опыте работы с командами поддержки в нескольких проектах.",
+          "context": "На собеседовании спрашивают, с какими командами вы работали. Назовите общий опыт без точных дат.",
+          "answers": ["I've worked with support teams on several projects.", "I've worked on several projects with support teams."],
+          "options": [],
+          "hint": "Для общего опыта используйте I've worked; люди идут после with.",
+          "explanation": "Оба ответа описывают накопленный опыт без указания завершённой даты. Work with относится к командам, work on — к проектам.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.share-experience.recall-dated-project",
+          "prompt": "Назовите по-английски задачу, над которой вы работали в 2024 году.",
+          "context": "Вас спрашивают о завершённой задаче в предыдущей должности: вы занимались обновлением функции онлайн-бронирования в 2024 году.",
+          "answers": ["I worked on the online booking feature in 2024."],
+          "options": [],
+          "hint": "После I worked on назовите задачу, затем завершённый год.",
+          "explanation": "Past Simple используется для отдельной завершённой задачи в указанном прошлом периоде.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.share-experience.use-interview",
+          "prompt": "Ответьте на два вопроса интервью: расскажите об инструментах, с которыми работали, и назовите задачу, завершённую в 2024 году.",
+          "context": "Интервьюер спрашивает, с чем вы работали в нескольких проектах, а затем просит назвать конкретную задачу из 2024 года.",
+          "answers": ["I've worked with Figma on several projects. I worked on the booking update in 2024."],
+          "options": [],
+          "hint": "Для общего опыта используйте I've worked with; для задачи в 2024 — I worked on.",
+          "explanation": "Первое предложение сообщает об опыте без завершённой даты, второе — о конкретной задаче в завершённом году.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.share-experience.use-community-event",
+          "prompt": "Представьтесь участникам волонтёрской группы: расскажите об опыте мероприятий и назовите завершённую задачу прошлого года.",
+          "context": "На встрече местной группы по организации мероприятий вы рассказываете, что участвовали в нескольких событиях и составляли расписание для весенней ярмарки в прошлом году.",
+          "answers": ["I've worked with local volunteers on several events. I worked on the spring fair schedule last year.", "I've worked with volunteers on several community events. I worked on the schedule for last year's spring fair."],
+          "options": [],
+          "hint": "Общий опыт: I've worked with...; завершённая задача: I worked on... last year.",
+          "explanation": "Этот самостоятельный ответ переносит те же временные различия из интервью в волонтёрский контекст. Содержание остаётся точным: опыт с людьми и отдельная задача в завершённый период.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
+    },
+    {
+      "id": "b1.disagree-politely",
+      "level": "B1",
+      "cluster": "Projects and workplace",
+      "title": "Вежливо не согласиться",
+      "goal": "Вежливо выразить несогласие и кратко объяснить свою позицию.",
+      "rule": "Смягчите несогласие, сначала признав мысль собеседника: I see your point, but... — Я понимаю вашу точку зрения, но... Затем назовите свою позицию и причину. I'm not sure (that)... — Я не уверен, что... — звучит мягче, чем прямое You're wrong. Выберите выражение, которое подходит к смыслу и регистру ситуации.\n\nI see your point, but keeping the tests will help us find regressions. — Я понимаю вашу точку зрения, но тесты помогут нам находить регрессии.\nI'm not sure that's the best approach. — Не уверен, что это лучший подход.",
+      "canDo": [
+        "Я могу вежливо не согласиться и кратко объяснить свою позицию в рабочей и повседневной ситуации."
+      ],
+      "modelPhrase": "I see your point, but I'm not sure that's the best approach.",
+      "theme": "work",
+      "status": "draft",
+      "exercises": [
+        {
+          "id": "b1.disagree-politely.recognise-polite-disagreement",
+          "prompt": "Выберите вежливый ответ, который признаёт мысль собеседника, но не соглашается с его предложением.",
+          "context": "На code review коллега предлагает удалить автоматические проверки ради экономии времени. Вы считаете, что тесты помогут находить регрессии.",
+          "answers": ["I see your point, but keeping the tests will help us find regressions."],
+          "options": ["I see your point, but keeping the tests will help us find regressions.", "You're wrong, and this suggestion makes no sense.", "I agree; let's remove all the tests.", "I see your point, so I will remove the tests."],
+          "hint": "Ищите ответ, который признаёт мнение коллеги и затем ясно объясняет другую позицию.",
+          "explanation": "I see your point, but... признаёт точку зрения собеседника и вводит мягкое несогласие. You're wrong звучит резко, а I agree выражает согласие.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.disagree-politely.recognise-softened-doubt",
+          "prompt": "Выберите фразу, которая мягко выражает другое мнение о выборе транспорта.",
+          "context": "Друг предлагает ехать на машине, а вы считаете, что автобус быстрее.",
+          "answers": ["I'm not sure the car is the best option; the bus is quicker."],
+          "options": ["I'm not sure the car is the best option; the bus is quicker.", "I don't know where the bus stop is.", "The car is definitely the best option.", "You should have taken the bus yesterday."],
+          "hint": "I'm not sure + предложение может смягчить несогласие; проверьте, что фраза выражает именно другую точку зрения.",
+          "explanation": "I'm not sure the car is the best option мягко выражает сомнение в предложении; продолжение объясняет предпочтение автобуса.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.disagree-politely.build-acknowledge-and-disagree",
+          "prompt": "Соберите фразу: «Я понимаю вашу точку зрения, но тесты находят регрессии».",
+          "context": "Обсуждение изменения в коде.",
+          "answers": ["I see your point, but tests catch regressions."],
+          "options": [],
+          "tokens": ["I", "see", "your", "point,", "but", "tests", "catch", "regressions."],
+          "hint": "После признания чужой точки зрения используйте but, чтобы обозначить контраст.",
+          "explanation": "I see your point признаёт мнение коллеги; but вводит вашу отличающуюся позицию и причину.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.disagree-politely.build-softened-doubt",
+          "prompt": "Соберите фразу: «Не уверен, что это лучший план».",
+          "context": "Вы выбираете план на вечер с другом.",
+          "answers": ["I'm not sure that's the best plan."],
+          "options": [],
+          "tokens": ["I'm", "not", "sure", "that's", "the", "best", "plan."],
+          "hint": "После I'm not sure добавьте предложение, которое сообщает вашу оценку варианта.",
+          "explanation": "I'm not sure that... смягчает несогласие; that часто опускается перед придаточным.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.disagree-politely.recall-code-review",
+          "prompt": "Вежливо не согласитесь с идеей убрать тесты и кратко объясните почему.",
+          "context": "На code review коллега предлагает удалить проверки, чтобы быстрее закончить работу; вы хотите сохранить тесты для поиска регрессий.",
+          "answers": ["I see your point, but we need these tests to catch regressions.", "I understand why you want to remove them, but they help us catch regressions."],
+          "options": [],
+          "hint": "Сначала признайте понятную причину коллеги, затем назовите пользу тестов.",
+          "explanation": "Оба ответа вежливо признают причину предложения и объясняют несогласие. Второй — уместный парафраз, поэтому он принимается как отдельный authored answer.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.disagree-politely.recall-transport-choice",
+          "prompt": "Вежливо объясните, почему вы предпочитаете автобус предложенной машине.",
+          "context": "Друг предлагает ехать на машине, но сейчас автобус быстрее.",
+          "answers": ["I'm not sure the car is the best option; the bus is quicker.", "I see your point, but the bus will get us there faster."],
+          "options": [],
+          "hint": "Можно выразить сомнение в предложении или признать точку зрения и назвать причину предпочтения автобуса.",
+          "explanation": "Оба ответа вежливо выражают несогласие и сохраняют причину выбора; они используют разные, но подходящие формулировки.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.disagree-politely.use-work-review",
+          "prompt": "Ответьте на code review: не соглашайтесь с удалением проверок, сохраняя доброжелательный тон и предлагая разумный компромисс.",
+          "context": "Команда торопится выпустить обновление, и коллега предлагает удалить все проверки входа. Вы хотите сохранить важные проверки и при необходимости убрать только дублирующие.",
+          "answers": ["I see your point about the deadline, but we should keep the tests for the sign-in flow and remove only the duplicates.", "I understand the time concern, but removing those checks could let a sign-in bug through; we can trim the redundant tests instead."],
+          "options": [],
+          "hint": "Признайте ограничение по времени, затем спокойно объясните риск и предложите компромисс.",
+          "explanation": "Оба ответа показывают уважение к коллеге, ясно не соглашаются с полным удалением тестов и предлагают сохранить важные проверки.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.disagree-politely.use-everyday-choice",
+          "prompt": "Вежливо возразите соседу, который предлагает купить новый стол: вы считаете, что старый можно починить.",
+          "context": "Вы вместе обустраиваете квартиру; сосед хочет заменить стол, а вы предлагаете сначала попробовать небольшой ремонт.",
+          "answers": ["I see your point, but repairing the desk should cost less.", "I'm not sure we need a new desk; a small repair may be enough."],
+          "options": [],
+          "hint": "Признайте точку зрения соседа или мягко выразите сомнение, затем назовите причину.",
+          "explanation": "Оба ответа остаются вежливыми, передают несогласие и объясняют более экономичную альтернативу.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
+    },
+    {
+      "id": "b1.meeting-summary",
+      "level": "B1",
+      "cluster": "Projects and workplace",
+      "title": "Подвести итог обсуждения",
+      "goal": "Кратко обозначить согласованный следующий шаг и пообещать сообщить о результате.",
+      "rule": "Чтобы подвести итог, назовите конкретное действие: So, the next step is... — Итак, следующий шаг — ... Затем обозначьте, когда сообщите о результате: I'll let you know... — Я сообщу вам... Уточните срок или условие, если это важно. Не заменяйте итог расплывчатым Sounds good.\n\nSo, the next step is to send the draft by Thursday. I'll let you know when it's ready. — Итак, следующий шаг — отправить черновик к четвергу. Я сообщу вам, когда он будет готов.",
+      "canDo": [
+        "Я могу кратко подвести итог обсуждения, назвав следующий шаг и обещая сообщить о результате."
+      ],
+      "modelPhrase": "So, the next step is to send the draft; I'll let you know by Friday.",
+      "theme": "work",
+      "status": "draft",
+      "exercises": [
+        {
+          "id": "b1.meeting-summary.recognise-next-step",
+          "prompt": "Выберите итог, который ясно называет согласованное действие и срок.",
+          "context": "В конце встречи команда договорилась отправить обновлённое руководство для новых сотрудников к четвергу.",
+          "answers": ["So, the next step is to send the revised guide by Thursday."],
+          "options": ["So, the next step is to send the revised guide by Thursday.", "The team sent the guide last week.", "Could you explain what onboarding means?", "Let me know if you finish the guide."],
+          "hint": "Ищите формулировку, которая называет и действие, и его срок.",
+          "explanation": "So, the next step is... подводит итог договорённости; by Thursday задаёт срок следующего действия.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.meeting-summary.recognise-follow-up",
+          "prompt": "Выберите обещание сообщить коллеге результат после проверки.",
+          "context": "Коллега спрашивает, когда узнает, что показала повторная проверка обновления.",
+          "answers": ["I'll let you know once I've checked the results."],
+          "options": ["I'll let you know once I've checked the results.", "Do you know the results already?", "You let me know about the results yesterday.", "Can you check the results for me?"],
+          "hint": "Нужна реплика, в которой говорящий обещает сам вернуться с новостями.",
+          "explanation": "I'll let you know обещает сообщить информацию позже; once I've checked the results задаёт условие для обновления.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.meeting-summary.build-next-step",
+          "prompt": "Соберите фразу: «Итак, следующий шаг — тестирование».",
+          "context": "Вы подводите итог короткого планирования запуска.",
+          "answers": ["So, the next step is testing."],
+          "options": [],
+          "tokens": ["So,", "the", "next", "step", "is", "testing."],
+          "hint": "Начните с So, the next step is... и добавьте действие.",
+          "explanation": "So вводит итог, а the next step is называет действие, которое команда согласовала выполнить дальше.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.meeting-summary.build-promise",
+          "prompt": "Соберите фразу: «Я сообщу вам завтра».",
+          "context": "Вы обещаете коллеге вернуться с обновлением на следующий день.",
+          "answers": ["I'll let you know tomorrow."],
+          "options": [],
+          "tokens": ["I'll", "let", "you", "know", "tomorrow."],
+          "hint": "Используйте I'll let you know и добавьте срок.",
+          "explanation": "I'll let you know — обещание сообщить информацию; tomorrow указывает, когда вы вернётесь с обновлением.",
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.meeting-summary.recall-work-summary",
+          "prompt": "Подведите итог рабочего обсуждения: назовите согласованное действие и срок, затем пообещайте сообщить, когда всё будет готово.",
+          "context": "Команда договорилась, что вы отправите черновик руководства для новых сотрудников к четвергу; коллега ждёт сообщения, когда файл будет готов.",
+          "answers": ["So, the next step is for me to send the revised onboarding draft by Thursday. I'll let you know when it's ready.", "I'll send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready."],
+          "options": [],
+          "hint": "Назовите действие и срок, затем добавьте обещание сообщить о готовности.",
+          "explanation": "Оба ответа называют следующий шаг и содержат обещание вернуться с обновлением после подготовки черновика.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.meeting-summary.recall-update-promise",
+          "prompt": "Пообещайте коллеге сообщить результат повторной проверки.",
+          "context": "Вы договорились повторно проверить обновление завтра, а коллега просит сообщить, если проблема останется.",
+          "answers": ["I'll let you know once I've rerun the checks tomorrow.", "I'll update you when the checks are finished tomorrow."],
+          "options": [],
+          "hint": "Пообещайте сообщить результат и уточните, после какого действия или когда это сделаете.",
+          "explanation": "Обе фразы обещают обновление после проверки и сохраняют срок tomorrow.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.meeting-summary.use-community-event",
+          "prompt": "Подведите итог планирования книжного обмена: назовите следующий шаг и пообещайте сообщить организатору о результате.",
+          "context": "Вы помогаете организовать местный обмен книгами. Команда договорилась, что вы напечатаете указатели к пятнице, а организатор просит сообщить, когда они будут готовы.",
+          "answers": ["So, the next step is to print the signs by Friday. I'll let you know when they're ready.", "I'll print the signs by Friday and update you as soon as they're ready."],
+          "options": [],
+          "hint": "Перенесите структуру итога в новый контекст: действие со сроком и отдельное обещание.",
+          "explanation": "Ответы переносят целевую функцию из рабочего созвона в планирование общественного мероприятия и сохраняют оба обязательных элемента.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.meeting-summary.use-home-repair",
+          "prompt": "Кратко подведите итог разговора с соседкой: назовите следующий шаг и пообещайте сообщить стоимость ремонта.",
+          "context": "Вы с соседкой обсуждаете ремонт общего стола. Вы договорились сегодня запросить смету и сообщить ей стоимость завтра.",
+          "answers": ["The next step is to get a repair estimate today; I'll let you know the cost tomorrow.", "I'll ask for a repair estimate today and tell you the cost tomorrow."],
+          "options": [],
+          "hint": "Сначала сообщите, что сделаете сегодня, затем пообещайте передать результат завтра.",
+          "explanation": "Оба ответа связывают конкретный следующий шаг со сроком и обещают сообщить полученную стоимость.",
+          "lesson": 1,
+          "stage": "use"
+        }
+      ]
     }
   ],
   "placement": [
@@ -58672,6 +58990,36 @@
         "It will continue for years"
       ],
       "answer": "It is temporary and caused by road works"
+    }
+  ],
+  "placementProbes": [
+    {
+      "id": "placement.writing.a1",
+      "level": "A1",
+      "skill": "writing",
+      "prompt": "Напишите 1–2 предложения на английском: представьтесь новому коллеге и назовите свою работу.",
+      "samples": ["Hi, I'm Alex. I work in a café.", "Hello, my name is Alex. I work in a café."]
+    },
+    {
+      "id": "placement.writing.a2",
+      "level": "A2",
+      "skill": "writing",
+      "prompt": "Напишите короткое сообщение коллеге: вы опоздаете на 15 минут из-за задержки автобуса.",
+      "samples": ["I will be 15 minutes late because the bus is delayed.", "The bus is delayed, so I'll be 15 minutes late."]
+    },
+    {
+      "id": "placement.writing.b1",
+      "level": "B1",
+      "skill": "writing",
+      "prompt": "Вежливо предложите перенести встречу на вторую половину дня и объясните причину.",
+      "samples": ["Could we move the meeting to this afternoon? I have another call in the morning.", "Would this afternoon work for the meeting? I have a call in the morning."]
+    },
+    {
+      "id": "placement.writing.b2",
+      "level": "B2",
+      "skill": "writing",
+      "prompt": "Напишите короткое обновление: объясните задержку проекта и назовите следующий шаг.",
+      "samples": ["The project is running behind because testing uncovered two issues. I'll share an updated timeline tomorrow.", "Testing revealed two issues, so the project is delayed. I'll send a revised timeline tomorrow."]
     }
   ]
 }

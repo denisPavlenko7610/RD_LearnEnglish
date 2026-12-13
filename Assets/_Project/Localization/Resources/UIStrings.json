@@ -142,19 +142,19 @@
     },
     {
       "key": "welcomeFind",
-      "text": "Найти мой уровень"
+      "text": "Подобрать ориентир"
     },
     {
       "key": "welcomeFindNote",
-      "text": "Около десяти минут, без подсказок. «Не знаю» — нормальный ответ. Результат — рекомендация, а не оценка."
+      "text": "Короткие задания по чтению и грамматике подскажут, с чего начать. Это рекомендация, не сертификат CEFR."
     },
     {
       "key": "placementButton",
-      "text": "Проверка уровня"
+      "text": "Ориентир по чтению и грамматике"
     },
     {
       "key": "placementTitle",
-      "text": "Проверка уровня"
+      "text": "Ориентир по чтению и грамматике"
     },
     {
       "key": "placementNote",
@@ -178,31 +178,135 @@
     },
     {
       "key": "placementReasonStart",
-      "text": "На уровне A1 верных ответов {0} из {1}. Лучше начать с уровня «Старт» и спокойно дойти до A1."
+      "text": "В заданиях уровня A1 верных ответов {0} из {1}. Лучше начать с уровня «Старт» и спокойно дойти до A1."
     },
     {
       "key": "placementReason",
-      "text": "На уровне {0} верных ответов {1} из {2}, на уровне {3} — {4} из {5}."
+      "text": "В заданиях уровня {0} верных ответов {1} из {2}, уровня {3} — {4} из {5}."
     },
     {
       "key": "placementReasonTop",
-      "text": "На всех уровнях до B2 верных ответов достаточно (на B2 — {0} из {1}). Проверка не охватывает слушание и письмо, поэтому дальше ориентируйтесь на ответы «слишком легко» и «слишком сложно» после уроков."
+      "text": "В заданиях до B2 верных ответов достаточно (в B2 — {0} из {1}). Это не сертификат CEFR; ориентир не включает аудирование и письмо, а дополнительные пробы не меняют результат. После уроков можно менять сложность."
     },
     {
       "key": "placementResultNote",
-      "text": "Это рекомендация, а не оценка знаний. Темы и уровни можно менять в любой момент."
+      "text": "Это ориентир по чтению и грамматике, а не сертификат CEFR. Занятие начнётся с доступных материалов; если их уровень отличается от рекомендации, можно выбрать уровень вручную."
     },
     {
       "key": "placementStart",
-      "text": "Начать с уровня «{0}»"
+      "text": "Начать доступное занятие"
     },
     {
       "key": "placementManual",
-      "text": "Выбрать самому"
+      "text": "Выбрать уровень вручную"
     },
     {
       "key": "placementAgain",
       "text": "Пройти ещё раз"
+    },
+    {
+      "key": "placementDiagnosticsButton",
+      "text": "Дополнительные пробы навыков"
+    },
+    {
+      "key": "placementProbeTitle",
+      "text": "Необязательная диагностика"
+    },
+    {
+      "key": "placementProbeNote",
+      "text": "Можно пропустить. Ответы не сохраняются и не меняют уровень или прогресс; говорение — только самооценка."
+    },
+    {
+      "key": "placementWritingTitle",
+      "text": "Письмо — ответьте самостоятельно"
+    },
+    {
+      "key": "placementWritingCheck",
+      "text": "Сверить с примерами"
+    },
+    {
+      "key": "placementWritingStatus",
+      "text": "Сверка с примерами не подтверждает уровень владения языком."
+    },
+    {
+      "key": "placementWritingSamples",
+      "text": "Возможные примеры"
+    },
+    {
+      "key": "placementWritingEmpty",
+      "text": "Сначала напишите ответ или пропустите пробу."
+    },
+    {
+      "key": "placementWritingMatches",
+      "text": "Ответ совпал с примером. Это не оценка уровня владения языком."
+    },
+    {
+      "key": "placementWritingCompare",
+      "text": "Другие формулировки не оцениваются; сравните ответ с примерами без отметки об ошибке."
+    },
+    {
+      "key": "placementListeningTitle",
+      "text": "Аудирование"
+    },
+    {
+      "key": "placementListeningPlay",
+      "text": "Прослушать"
+    },
+    {
+      "key": "placementListeningStatus",
+      "text": "Запустите запись, если она доступна для этого уровня."
+    },
+    {
+      "key": "placementListeningUnavailable",
+      "text": "Для этой пробы нет доступной записи; аудирование можно пропустить."
+    },
+    {
+      "key": "placementListeningStarted",
+      "text": "Запись запущена. Теперь можно выбрать ответ."
+    },
+    {
+      "key": "placementListeningMatches",
+      "text": "Ответ совпал с вариантом. Он не сохраняется как учебный результат."
+    },
+    {
+      "key": "placementListeningCompare",
+      "text": "Ответ не совпал с примером; это не меняет рекомендацию или прогресс."
+    },
+    {
+      "key": "placementSpeakingTitle",
+      "text": "Говорение — только самооценка"
+    },
+    {
+      "key": "placementSpeakingPrompt",
+      "text": "Как вам кажется, насколько комфортно вам говорить на знакомые темы? Запись и оценка речи не выполняются."
+    },
+    {
+      "key": "placementSpeakingNeedSupport",
+      "text": "Пока нужна опора"
+    },
+    {
+      "key": "placementSpeakingFamiliar",
+      "text": "Могу говорить о знакомом"
+    },
+    {
+      "key": "placementSpeakingDetailed",
+      "text": "Могу объяснить подробнее"
+    },
+    {
+      "key": "placementSpeakingStatus",
+      "text": "Самооценка не сохраняется и не подтверждает навык говорения."
+    },
+    {
+      "key": "placementSpeakingNotSaved",
+      "text": "Самооценка действует только до закрытия этой пробы и не подтверждает навык."
+    },
+    {
+      "key": "placementProbeSkip",
+      "text": "Пропустить пробы"
+    },
+    {
+      "key": "placementProbeManual",
+      "text": "Выбрать уровень вручную"
     },
     {
       "key": "timeTitle",
@@ -951,6 +1055,338 @@
     {
       "key": "phrasebookButton",
       "text": "Мой разговорник"
+    },
+    {
+      "key": "personalVocabularyButton",
+      "text": "Мои слова"
+    },
+    {
+      "key": "personalVocabularyBack",
+      "text": "К темам"
+    },
+    {
+      "key": "personalVocabularyTitle",
+      "text": "Мои слова"
+    },
+    {
+      "key": "personalVocabularyPractice",
+      "text": "Повторить"
+    },
+    {
+      "key": "personalVocabularyReturn",
+      "text": "К моим словам"
+    },
+    {
+      "key": "personalVocabularyIntroduction",
+      "text": "Вспомните слово по значению или значение по слову. Пример и заметка — ваши подсказки."
+    },
+    {
+      "key": "personalVocabularyPracticeDone",
+      "text": "Повтор завершён: {0}"
+    },
+    {
+      "key": "personalVocabularyPracticeDoneNote",
+      "text": "Попытки личных слов участвуют в повторении, но не подтверждают освоение навыков курса."
+    },
+    {
+      "key": "personalVocabularyCheckpointUnavailable",
+      "text": "Личные слова изменились. Чтобы продолжить старый план, сначала вернитесь к темам и удалите его сохранённую копию."
+    },
+    {
+      "key": "personalVocabularySearch",
+      "text": "Поиск по слову, значению или заметке"
+    },
+    {
+      "key": "personalVocabularyAdd",
+      "text": "Добавить запись"
+    },
+    {
+      "key": "personalVocabularyAddFromExercise",
+      "text": "Добавить в мои слова"
+    },
+    {
+      "key": "personalVocabularyEmpty",
+      "text": "Пока нет личных записей. Добавьте фразу вручную или сохраните её из словаря."
+    },
+    {
+      "key": "personalVocabularyNoMatches",
+      "text": "Совпадений нет. Измените запрос поиска."
+    },
+    {
+      "key": "personalVocabularyReadOnly",
+      "text": "Файл личного словаря повреждён или создан другой версией. Оригинал сохранён; доступны только поиск и просмотр."
+    },
+    {
+      "key": "personalVocabularyExport",
+      "text": "Экспорт JSON"
+    },
+    {
+      "key": "personalVocabularyImport",
+      "text": "Импорт JSON"
+    },
+    {
+      "key": "personalVocabularyTransferTitle",
+      "text": "Перенос личных записей"
+    },
+    {
+      "key": "personalVocabularyTransferExportTitle",
+      "text": "Экспорт личных записей"
+    },
+    {
+      "key": "personalVocabularyTransferImportTitle",
+      "text": "Импорт личных записей"
+    },
+    {
+      "key": "personalVocabularyTransferExportNote",
+      "text": "Скопируйте JSON и сохраните его в безопасном месте. Данные не отправляются в сеть."
+    },
+    {
+      "key": "personalVocabularyTransferImportNote",
+      "text": "Вставьте экспортированный JSON. Сначала проверьте preview; перед сохранением приложение создаст резервную копию."
+    },
+    {
+      "key": "personalVocabularyTransferExportJson",
+      "text": "Версионированный JSON — скопируйте его целиком"
+    },
+    {
+      "key": "personalVocabularyTransferImportJson",
+      "text": "Вставьте JSON личного словаря"
+    },
+    {
+      "key": "personalVocabularyTransferCopy",
+      "text": "Скопировать JSON"
+    },
+    {
+      "key": "personalVocabularyTransferPreviewButton",
+      "text": "Показать изменения"
+    },
+    {
+      "key": "personalVocabularyTransferMerge",
+      "text": "Объединить: {0} записей"
+    },
+    {
+      "key": "personalVocabularyTransferReplace",
+      "text": "Заменить на {0} записей"
+    },
+    {
+      "key": "personalVocabularyTransferClose",
+      "text": "Назад к списку"
+    },
+    {
+      "key": "personalVocabularyTransferPreviewSummary",
+      "text": "Сейчас: {0}; в JSON: {1}. Объединение: итог {2} (+{3}); совпадений по смыслу: {4}, разные контексты сохраняются отдельно: {5}, переназначений ID: {6}. Замена: останется {7}, будет удалено {8}, переназначений ID: {9}. Перед изменением будет создана проверенная копия."
+    },
+    {
+      "key": "personalVocabularyTransferExportReady",
+      "text": "Экспорт готов. Скопируйте JSON целиком и сохраните резервную копию отдельно."
+    },
+    {
+      "key": "personalVocabularyTransferCopied",
+      "text": "JSON скопирован в буфер обмена."
+    },
+    {
+      "key": "personalVocabularyTransferPreviewError",
+      "text": "Формат не поддерживается или данные повреждены. Словарь не изменён."
+    },
+    {
+      "key": "personalVocabularyTransferApplyError",
+      "text": "Импорт не завершился. Проверьте резервную копию перед повторной попыткой."
+    },
+    {
+      "key": "personalVocabularyTransferUnavailable",
+      "text": "Перенос недоступен: текущий файл словаря нельзя безопасно перезаписать."
+    },
+    {
+      "key": "personalVocabularyTransferMergeDone",
+      "text": "Записи объединены. Проверенная копия прежнего словаря сохранена."
+    },
+    {
+      "key": "personalVocabularyTransferReplaceDone",
+      "text": "Словарь заменён. Проверенная копия прежнего словаря сохранена."
+    },
+    {
+      "key": "storiesButton",
+      "text": "Истории"
+    },
+    {
+      "key": "storyLibraryBack",
+      "text": "К практике"
+    },
+    {
+      "key": "storyReaderBack",
+      "text": "К историям"
+    },
+    {
+      "key": "storyLibraryNote",
+      "text": "Читайте в своём темпе. Выборы не оцениваются, и следующий эпизод всегда доступен."
+    },
+    {
+      "key": "storyLibraryEmpty",
+      "text": "Опубликованных историй пока нет. Они появятся после подготовки и проверки контента."
+    },
+    {
+      "key": "storyLibraryPrevious",
+      "text": "Предыдущие"
+    },
+    {
+      "key": "storyLibraryNext",
+      "text": "Следующие"
+    },
+    {
+      "key": "storyLibraryPage",
+      "text": "{0} из {1}"
+    },
+    {
+      "key": "storyIntendedLevel",
+      "text": "Уровень текста: {0}"
+    },
+    {
+      "key": "storyOpen",
+      "text": "Читать"
+    },
+    {
+      "key": "storyContinue",
+      "text": "Продолжить"
+    },
+    {
+      "key": "storyContinueAtEpisode",
+      "text": "Продолжить с эпизода {0}"
+    },
+    {
+      "key": "storyNotStarted",
+      "text": "Ещё не начата"
+    },
+    {
+      "key": "storyCompleted",
+      "text": "Прочитана — можно перечитать"
+    },
+    {
+      "key": "storyReadAgain",
+      "text": "Перечитать"
+    },
+    {
+      "key": "storyEpisodeCounter",
+      "text": "Эпизод {0} из {1}"
+    },
+    {
+      "key": "storyGlossaryTitle",
+      "text": "Слова и значения"
+    },
+    {
+      "key": "storyChoicePrompt",
+      "text": "Как бы вы поступили? Выбор необязательный, правильного ответа нет."
+    },
+    {
+      "key": "storyPrevious",
+      "text": "Назад"
+    },
+    {
+      "key": "storyNextEpisode",
+      "text": "Следующий эпизод"
+    },
+    {
+      "key": "storyFinish",
+      "text": "Завершить чтение"
+    },
+    {
+      "key": "storyCompleteStatus",
+      "text": "История завершена. Её можно перечитать в любое время."
+    },
+    {
+      "key": "storyProgressReadOnly",
+      "text": "Позицию чтения нельзя сохранить, но читать и переходить дальше можно."
+    },
+    {
+      "key": "storyProgressSaveFailed",
+      "text": "Не удалось сохранить позицию. Повторите сохранение, чтобы продолжить."
+    },
+    {
+      "key": "storyRetry",
+      "text": "Повторить сохранение"
+    },
+    {
+      "key": "storyAudio",
+      "text": "Послушать"
+    },
+    {
+      "key": "storyAudioUnavailable",
+      "text": "Аудио сейчас недоступно; чтение не блокируется."
+    },
+    {
+      "key": "storyOpenError",
+      "text": "Эта история сейчас недоступна. Вернитесь в библиотеку и попробуйте другую."
+    },
+    {
+      "key": "personalVocabularyRetry",
+      "text": "Повторить сохранение"
+    },
+    {
+      "key": "personalVocabularySave",
+      "text": "Сохранить"
+    },
+    {
+      "key": "personalVocabularyCancel",
+      "text": "Отмена"
+    },
+    {
+      "key": "personalVocabularyDelete",
+      "text": "Удалить"
+    },
+    {
+      "key": "personalVocabularyDeletePrompt",
+      "text": "Удалить запись «{0}» из личного словаря?"
+    },
+    {
+      "key": "personalVocabularyEdit",
+      "text": "Изменить"
+    },
+    {
+      "key": "personalVocabularyFavorite",
+      "text": "В избранное"
+    },
+    {
+      "key": "personalVocabularyUnfavorite",
+      "text": "Убрать из избранного"
+    },
+    {
+      "key": "personalVocabularyNewEntry",
+      "text": "Новая запись"
+    },
+    {
+      "key": "personalVocabularyEditEntry",
+      "text": "Изменить запись"
+    },
+    {
+      "key": "personalVocabularySaveError",
+      "text": "Не удалось сохранить изменение. Оно не применено; повторите только запись."
+    },
+    {
+      "key": "personalVocabularyInvalidEntry",
+      "text": "Укажите английское слово или выражение и его значение."
+    },
+    {
+      "key": "personalEntryTermLabel",
+      "text": "Слово или выражение"
+    },
+    {
+      "key": "personalEntryMeaningLabel",
+      "text": "Значение"
+    },
+    {
+      "key": "personalEntryExampleLabel",
+      "text": "Пример (необязательно)"
+    },
+    {
+      "key": "personalEntrySourceNoteLabel",
+      "text": "Заметка (необязательно)"
+    },
+    {
+      "key": "personalVocabularyExample",
+      "text": "Пример: {0}"
+    },
+    {
+      "key": "personalVocabularySourceNote",
+      "text": "Заметка: {0}"
     },
     {
       "key": "vocabularyTheme",

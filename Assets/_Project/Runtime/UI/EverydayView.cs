@@ -193,6 +193,35 @@ namespace LearnEnglish
 			placementStart,
 			placementManual,
 			placementAgain,
+			placementDiagnosticsButton,
+			placementDiagnostics,
+			placementProbeTitle,
+			placementProbeNote,
+			placementWritingTitle,
+			placementWritingPrompt,
+			placementWritingInput,
+			placementWritingCheck,
+			placementWritingStatus,
+			placementWritingSamples,
+			placementListeningPanel,
+			placementListeningTitle,
+			placementListeningPlay,
+			placementListeningPrompt,
+			placementListeningStatus,
+			placementListeningChoices,
+			placementListeningOption0,
+			placementListeningOption1,
+			placementListeningOption2,
+			placementListeningOption3,
+			placementListeningUnavailable,
+			placementSpeakingTitle,
+			placementSpeakingPrompt,
+			placementSpeakingNeedSupport,
+			placementSpeakingFamiliar,
+			placementSpeakingDetailed,
+			placementSpeakingStatus,
+			placementProbeSkip,
+			placementProbeManual,
 			placementButton,
 			welcomeFind,
 			welcomeFindNote,
@@ -230,7 +259,10 @@ namespace LearnEnglish
 			topicMeter,
 			previewRule,
 			vocabularyButton,
+			personalVocabularyButton,
 			vocabularyScreen,
+			personalVocabularyScreen,
+			personalVocabularyList,
 			vocabularyBack,
 			vocabularyTitle,
 			vocabularySearch,
@@ -245,6 +277,31 @@ namespace LearnEnglish
 			vocabularyPage,
 			vocabularySources,
 			vocabularySpeechStatus,
+			personalVocabularyBack,
+			personalVocabularyTitle,
+			personalVocabularySearch,
+			personalVocabularyAdd,
+			personalVocabularyEmpty,
+			personalVocabularyNotice,
+			personalVocabularyStatus,
+			personalVocabularyRetry,
+			personalVocabularyPrevious,
+			personalVocabularyNext,
+			personalVocabularyPage,
+			personalVocabularySpeechStatus,
+			personalEntryForm,
+			personalEntryFormTitle,
+			personalEntryTerm,
+			personalEntryMeaning,
+			personalEntryExample,
+			personalEntrySourceNote,
+			personalEntrySave,
+			personalEntryCancel,
+			personalDeleteConfirmation,
+			personalDeletePrompt,
+			personalDeleteConfirm,
+			personalDeleteCancel,
+			addExerciseToPersonalVocabulary,
 			speakAnswer,
 			speechAnswerStatus,
 			modelPractice,
@@ -271,6 +328,7 @@ namespace LearnEnglish
 			LocalizationService strings,
 			SettingsSession settings,
 			IClock clock,
+			PersonalVocabularySession personalVocabulary,
 			SessionCheckpoint checkpoint = null,
 			bool checkpointUnavailable = false,
 			ISkillProfileRepository skillRepository = null,
@@ -280,7 +338,9 @@ namespace LearnEnglish
 			bool skillCheckpointUnavailable = false,
 			bool checkpointInSkillProfile = false,
 			bool checkpointConflict = false,
-			MissionSessionFactory missionSessionFactory = null
+			MissionSessionFactory missionSessionFactory = null,
+			PersonalVocabularyTransferService personalVocabularyTransfer = null,
+			StoryProgressSession storyProgress = null
 		)
 		{
 			if (_session != null)
@@ -293,6 +353,8 @@ namespace LearnEnglish
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
 			_missionSessionFactory = missionSessionFactory;
+			_personalVocabulary = personalVocabulary ?? throw new ArgumentNullException(nameof(personalVocabulary));
+			_personalVocabularyTransfer = personalVocabularyTransfer;
 			_budget = new SessionBudget(_clock);
 			_budget.Choose(10);
 			_session = new LessonSession(
@@ -433,23 +495,28 @@ namespace LearnEnglish
 			BindPairs();
 			BindPlacement();
 			BindMissionUi();
+			_storyProgress = storyProgress;
+			BindStoryUi();
 			ShowHome();
 		}
 
 		private VisualElement E(Ui id) => _root.Q(id.ToString());
+		private VisualElement E(string name) => _root.Q(name);
 		private Label L(Ui id) => _root.Q<Label>(id.ToString());
 		private Label L(string name) => _root.Q<Label>(name);
 		private Button B(Ui id) => _root.Q<Button>(id.ToString());
+		private Button B(string name) => _root.Q<Button>(name);
 		private TextField Input => _root.Q<TextField>(Ui.answerInput.ToString());
 		private string T(string key, params object[] arguments) => _strings.Get(key, arguments);
 		private void Show(Ui id, bool visible) => E(id).EnableInClassList(Hidden, !visible);
+		private void Show(string name, bool visible) => E(name).EnableInClassList(Hidden, !visible);
 
 		private void OnGeometry(GeometryChangedEvent evt) =>
 			_root.EnableInClassList("compact", evt.newRect.width < CompactWidth);
 
 		private void ShowHome()
 		{
-			if (_busy || _session.HasPendingSave)
+			if (_busy || _session.HasPendingSave || _personalVocabulary.HasPendingSave || _storyProgress?.HasPendingSave == true)
 				return;
 
 			_lesson = false;
@@ -460,10 +527,14 @@ namespace LearnEnglish
 			StopWordSpeech();
 			_settingsOpen = false;
 			_vocabularyOpen = false;
+			_personalVocabularyOpen = false;
+			_returnToPersonalVocabulary = false;
 			_returnToVocabulary = false;
 			_placementOpen = false;
 			Show(Ui.placementScreen, false);
 			Show(Ui.vocabularyScreen, false);
+			Show(Ui.personalVocabularyScreen, false);
+			Show("storyScreen", false);
 			Show(Ui.homeScreen, true);
 			Show(Ui.lessonScreen, false);
 			Show(Ui.settingsScreen, false);
@@ -499,6 +570,7 @@ namespace LearnEnglish
 			B(Ui.placementButton).SetEnabled(!unavailable);
 			B(Ui.vocabularyButton).SetEnabled(!unavailable);
 			B(Ui.phrasebookButton).SetEnabled(!unavailable);
+			B("storiesButton").SetEnabled(!unavailable && _storyProgress != null);
 			B(Ui.checkpointDiscard).SetEnabled(unavailable && !_busy);
 		}
 
@@ -556,6 +628,7 @@ namespace LearnEnglish
 			Show(Ui.lessonScreen, false);
 			Show(Ui.settingsScreen, true);
 			Show(Ui.vocabularyScreen, false);
+			Show(Ui.personalVocabularyScreen, false);
 			B(Ui.settingsButton).EnableInClassList(Selected, true);
 			L(Ui.settingsStatus).text = string.Empty;
 			_root.Q<ScrollView>(nameof(Ui.settingsScreen)).scrollOffset = Vector2.zero;
@@ -565,9 +638,10 @@ namespace LearnEnglish
 		{
 			_settingsOpen = false;
 			Show(Ui.settingsScreen, false);
-			Show(Ui.homeScreen, !_lesson && !_vocabularyOpen);
+			Show(Ui.homeScreen, !_lesson && !_vocabularyOpen && !_personalVocabularyOpen);
 			Show(Ui.lessonScreen, _lesson);
 			Show(Ui.vocabularyScreen, _vocabularyOpen);
+			Show(Ui.personalVocabularyScreen, _personalVocabularyOpen);
 			B(Ui.settingsButton).EnableInClassList(Selected, false);
 		}
 
@@ -1044,8 +1118,10 @@ namespace LearnEnglish
 			_intro = true;
 			L(Ui.introTitle).text = T("ruleTitle");
 			var unit = _curriculum.UnitFor(_session.Current.id);
-			L(Ui.introRule).text = unit.rule;
-			bool hasModel = !string.IsNullOrEmpty(unit.modelPhrase);
+			L(Ui.introRule).text = _session.CurrentIsPersonalVocabulary
+				? T("personalVocabularyIntroduction")
+				: unit.rule;
+			bool hasModel = !_session.CurrentIsPersonalVocabulary && !string.IsNullOrEmpty(unit.modelPhrase);
 			Show(Ui.modelPractice, hasModel);
 			Show(Ui.speakModel, hasModel && _wordSpeech?.IsAvailable == true);
 			L(Ui.modelPhrase).text = unit.modelPhrase;
@@ -1080,6 +1156,7 @@ namespace LearnEnglish
 			var exercise = _session.Current;
 			B(Ui.homeButton).text = T(
 				_returnToVocabulary ? "vocabularyReturn" :
+				_returnToPersonalVocabulary ? "personalVocabularyReturn" :
 				_session.Source == SessionPlanner.ManualPracticeSource ? "skipTopicButton" : "homeButton"
 			);
 			UpdateHintButton();
@@ -1118,7 +1195,10 @@ namespace LearnEnglish
 				(exercise.options.Length > 0 && !_session.UsesChoices) || (exercise.HasPairs && !_session.UsesPairs)
 					? T("recallPrompt") : exercise.prompt;
 			L(Ui.context).text = _session.AlternateContext?.context ?? exercise.context;
-			Show(Ui.context, !_session.UsesPairs);
+			Show(Ui.context, !_session.UsesPairs && !string.IsNullOrEmpty(_session.AlternateContext?.context ?? exercise.context));
+			Show(Ui.addExerciseToPersonalVocabulary,
+				!string.IsNullOrWhiteSpace(exercise.vocabularyTerm) && _personalVocabulary.CanWrite &&
+				!_session.HasPersonalVocabularySteps);
 			L(Ui.dialogueText).text = exercise.dialogue ?? string.Empty;
 			Show(Ui.dialogueText, exercise.IsDialogue);
 			Show(Ui.reference, false);
@@ -1608,22 +1688,27 @@ namespace LearnEnglish
 			Show(Ui.coldRecallNote, false);
 			Show(Ui.coldRecallButton, false);
 			bool last = lesson == unit.LessonCount;
-			L(Ui.doneTitle).text = _closing
+			bool personalPractice = _session.CurrentIsPersonalVocabulary;
+			L(Ui.doneTitle).text = personalPractice
+				? T("personalVocabularyPracticeDone", unit.title)
+				: _closing
 				? T("closingTitle")
 				: last ? T("lessonDoneLast", unit.title) : T("lessonDoneTitle", lesson, unit.LessonCount);
-			L(Ui.doneNote).text = _closing
+			L(Ui.doneNote).text = personalPractice
+				? T("personalVocabularyPracticeDoneNote")
+				: _closing
 				? T("closingSaved") + " " + ReviewSummary()
 				: last ? T("lessonDoneLastNote") : T("lessonDoneNote", unit.LessonSize(lesson));
 			B(Ui.doneContinue).text = T(_closing ? "closingContinue" : "doneContinue");
-			B(Ui.doneHome).text = T(_closing ? "closingHome" : "doneHome");
-			Show(Ui.doneContinue, true);
+			B(Ui.doneHome).text = T(personalPractice ? "personalVocabularyReturn" : _closing ? "closingHome" : "doneHome");
+			Show(Ui.doneContinue, !personalPractice);
 			Show(Ui.doneHome, true);
-			B(Ui.doneContinue).EnableInClassList("primary", !_closing);
-			B(Ui.doneContinue).EnableInClassList("ghost", _closing);
-			B(Ui.doneContinue).EnableInClassList("grow", !_closing);
-			B(Ui.doneHome).EnableInClassList("primary", _closing);
-			B(Ui.doneHome).EnableInClassList("ghost", !_closing);
-			B(Ui.doneHome).EnableInClassList("grow", _closing);
+			B(Ui.doneContinue).EnableInClassList("primary", !_closing && !personalPractice);
+			B(Ui.doneContinue).EnableInClassList("ghost", _closing || personalPractice);
+			B(Ui.doneContinue).EnableInClassList("grow", !_closing && !personalPractice);
+			B(Ui.doneHome).EnableInClassList("primary", _closing || personalPractice);
+			B(Ui.doneHome).EnableInClassList("ghost", !_closing && !personalPractice);
+			B(Ui.doneHome).EnableInClassList("grow", _closing || personalPractice);
 			Show(Ui.lessonDone, true);
 			Show(Ui.exerciseBody, false);
 		}
@@ -2012,6 +2097,20 @@ namespace LearnEnglish
 			if (_vocabularyOpen && evt.keyCode == KeyCode.Escape)
 			{
 				ShowHome();
+				return;
+			}
+			if (_personalVocabularyOpen)
+			{
+				if (evt.keyCode == KeyCode.Escape)
+					BackFromPersonalVocabulary();
+
+				return;
+			}
+			if (!E("storyScreen").ClassListContains(Hidden))
+			{
+				if (evt.keyCode == KeyCode.Escape)
+					BackFromStoryScreen();
+
 				return;
 			}
 			if (_placementOpen)

@@ -258,18 +258,44 @@ strings = {
     'rateTitle': 'Как этот урок? Можно не отвечать.',
     'rateEasy': 'Слишком легко', 'rateRight': 'В самый раз', 'rateHard': 'Слишком сложно',
     'rateThanks': 'Учтено',
-    'welcomeFind': 'Найти мой уровень',
-    'welcomeFindNote': 'Около десяти минут, без подсказок. «Не знаю» — нормальный ответ. Результат — рекомендация, а не оценка.',
-    'placementButton': 'Проверка уровня', 'placementTitle': 'Проверка уровня',
+    'welcomeFind': 'Подобрать ориентир',
+    'welcomeFindNote': 'Короткие задания по чтению и грамматике подскажут, с чего начать. Это рекомендация, не сертификат CEFR.',
+    'placementButton': 'Ориентир по чтению и грамматике', 'placementTitle': 'Ориентир по чтению и грамматике',
     'placementNote': 'Выберите ответ или нажмите «Не знаю». Подсказок здесь нет, чтобы результат показал, что вы умеете сами. Это не экзамен, и в прогресс ничего не записывается.',
     'placementStep': 'Вопрос {0}', 'placeUnknown': 'Не знаю', 'placeLeave': 'Выйти без результата',
     'placementResultTitle': 'Рекомендуем начать с уровня «{0}»',
-    'placementReasonStart': 'На уровне A1 верных ответов {0} из {1}. Лучше начать с уровня «Старт» и спокойно дойти до A1.',
-    'placementReason': 'На уровне {0} верных ответов {1} из {2}, на уровне {3} — {4} из {5}.',
-    'placementReasonTop': 'На всех уровнях до B2 верных ответов достаточно (на B2 — {0} из {1}). Проверка не охватывает слушание и письмо, поэтому дальше ориентируйтесь на ответы «слишком легко» и «слишком сложно» после уроков.',
-    'placementResultNote': 'Это рекомендация, а не оценка знаний. Темы и уровни можно менять в любой момент.',
-    'placementStart': 'Начать с уровня «{0}»', 'placementManual': 'Выбрать самому',
+    'placementReasonStart': 'В заданиях уровня A1 верных ответов {0} из {1}. Лучше начать с уровня «Старт» и спокойно дойти до A1.',
+    'placementReason': 'В заданиях уровня {0} верных ответов {1} из {2}, уровня {3} — {4} из {5}.',
+    'placementReasonTop': 'В заданиях до B2 верных ответов достаточно (в B2 — {0} из {1}). Это не сертификат CEFR; ориентир не включает аудирование и письмо, а дополнительные пробы не меняют результат. После уроков можно менять сложность.',
+    'placementResultNote': 'Это ориентир по чтению и грамматике, а не сертификат CEFR. Занятие начнётся с доступных материалов; если их уровень отличается от рекомендации, можно выбрать уровень вручную.',
+    'placementStart': 'Начать доступное занятие', 'placementManual': 'Выбрать уровень вручную',
     'placementAgain': 'Пройти ещё раз',
+    'placementDiagnosticsButton': 'Дополнительные пробы навыков',
+    'placementProbeTitle': 'Необязательная диагностика',
+    'placementProbeNote': 'Можно пропустить. Ответы не сохраняются и не меняют уровень или прогресс; говорение — только самооценка.',
+    'placementWritingTitle': 'Письмо — ответьте самостоятельно',
+    'placementWritingCheck': 'Сверить с примерами',
+    'placementWritingStatus': 'Сверка с примерами не подтверждает уровень владения языком.',
+    'placementWritingSamples': 'Возможные примеры',
+    'placementWritingEmpty': 'Сначала напишите ответ или пропустите пробу.',
+    'placementWritingMatches': 'Ответ совпал с примером. Это не оценка уровня владения языком.',
+    'placementWritingCompare': 'Другие формулировки не оцениваются; сравните ответ с примерами без отметки об ошибке.',
+    'placementListeningTitle': 'Аудирование',
+    'placementListeningPlay': 'Прослушать',
+    'placementListeningStatus': 'Запустите запись, если она доступна для этого уровня.',
+    'placementListeningUnavailable': 'Для этой пробы нет доступной записи; аудирование можно пропустить.',
+    'placementListeningStarted': 'Запись запущена. Теперь можно выбрать ответ.',
+    'placementListeningMatches': 'Ответ совпал с вариантом. Он не сохраняется как учебный результат.',
+    'placementListeningCompare': 'Ответ не совпал с примером; это не меняет рекомендацию или прогресс.',
+    'placementSpeakingTitle': 'Говорение — только самооценка',
+    'placementSpeakingPrompt': 'Как вам кажется, насколько комфортно вам говорить на знакомые темы? Запись и оценка речи не выполняются.',
+    'placementSpeakingNeedSupport': 'Пока нужна опора',
+    'placementSpeakingFamiliar': 'Могу говорить о знакомом',
+    'placementSpeakingDetailed': 'Могу объяснить подробнее',
+    'placementSpeakingStatus': 'Самооценка не сохраняется и не подтверждает навык говорения.',
+    'placementSpeakingNotSaved': 'Самооценка действует только до закрытия этой пробы и не подтверждает навык.',
+    'placementProbeSkip': 'Пропустить пробы',
+    'placementProbeManual': 'Выбрать уровень вручную',
     'timeTitle': 'Сколько у вас времени?', 'timeOption': '{0} мин', 'timeFree': 'Просто продолжить',
     'timeNote': 'Когда это время пройдёт, после ближайшего урока приложение предложит остановиться. Остановиться можно и раньше.',
     'closingTitle': 'Здесь можно остановиться', 'closingContinue': 'Продолжить занятие',
@@ -533,7 +559,7 @@ from ContentA1Choices import add_lexical_choices
 from ContentA1ReadingChoices import add_comprehension_choices
 from ContentA1Tiles import add_tile_distractors
 from ContentA1Pairs import add_match_pairs
-from ContentPlacement import build_placement
+from ContentPlacement import build_placement, build_placement_probes
 from ContentStartCanDo import CAN_DO
 from ContentClusters import CLUSTER_BY_UNIT
 from ContentThemes import THEMES, THEME_BY_UNIT
@@ -566,7 +592,8 @@ for topic in units:
 
 if __name__ == '__main__':
     targets = {
-        ROOT / 'Assets/_Project/Content/Resources/Curriculum.json': dict(units=units, placement=build_placement()),
+        ROOT / 'Assets/_Project/Content/Resources/Curriculum.json': dict(
+            units=units, placement=build_placement(), placementProbes=build_placement_probes()),
         ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json': dict(
             entries=[dict(key=k, text=v) for k, v in strings.items()]),
     }

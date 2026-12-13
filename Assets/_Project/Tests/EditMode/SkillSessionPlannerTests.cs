@@ -39,6 +39,50 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void PlannerSelectsCommunityExperienceAfterInterviewContextHasBeenRecorded()
+		{
+			const string unitId = "b1.share-experience";
+			const string skillId = "chunk:describe-work-experience";
+			const string interviewExerciseId = "b1.share-experience.recall-interview";
+			const string transferExerciseId = "b1.share-experience.use-community-event";
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			curriculum.units.Single(unit => unit.id == unitId).status = UnitStatus.Validated;
+			var lessons = LegacyCurriculumAdapter.Adapt(curriculum);
+			var skillCatalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var skillMapping = JsonUtility.FromJson<LegacyProfileMappingManifest>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource).text
+			);
+			var index = SkillCatalogIndex.Build(skillCatalog, lessons, skillMapping.exerciseSkills);
+			var interviewContext = index.FindContextIdForExercise(interviewExerciseId);
+			var transferContext = index.FindContextIdForExercise(transferExerciseId);
+			var profile = ProfileWith(ProgressWithWriting(
+				skillId,
+				Now.AddDays(-2),
+				interviewContext,
+				interviewExerciseId
+			));
+
+			var plan = SkillSessionPlanner.Build(
+				Request(5, 23),
+				index,
+				new[] { lessons.Single(lesson => lesson.unitId == unitId) },
+				profile,
+				Now
+			);
+
+			Assert.That(transferContext, Is.Not.EqualTo(interviewContext));
+			Assert.That(plan.steps, Has.Length.EqualTo(1));
+			Assert.That(plan.steps[0].skillId, Is.EqualTo(skillId));
+			Assert.That(plan.steps[0].variantId, Is.EqualTo(transferExerciseId));
+			Assert.That(plan.steps[0].contextId, Is.EqualTo(transferContext));
+			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.TypedRecall));
+		}
+
+		[Test]
 		public void NewSkillWithoutProgressCanBePlannedTodayButNotAsReview()
 		{
 			const string skillId = "sense:home.storage";

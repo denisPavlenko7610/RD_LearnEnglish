@@ -110,7 +110,7 @@ namespace LearnEnglish
 				{
 					var titles = plan.steps.Select(step => step.unitId)
 						.Distinct(StringComparer.Ordinal)
-						.Select(unitId => _curriculum.units.Single(unit => unit.id == unitId).title);
+						.Select(unitId => _curriculum.UnitById(unitId).title);
 					MissionLabel("missionPlanSummary").text = T(
 						"sessionPlanPractice",
 						plan.steps.Length,

@@ -27,6 +27,7 @@ namespace LearnEnglish.Core
 		public int seed;
 		public SessionStep[] steps = Array.Empty<SessionStep>();
 		public MissionSessionPlan mission;
+		public string personalVocabularyVersion;
 		public int maxRepairs;
 		public string plannedUtc;
 		public string contentVersion;
@@ -34,7 +35,8 @@ namespace LearnEnglish.Core
 			(mission?.EstimatedSeconds ?? 0);
 		public bool IsEmpty => string.IsNullOrEmpty(id) && string.IsNullOrEmpty(source) &&
 			string.IsNullOrEmpty(resumeUnitId) && budget == 0 && seed == 0 && (steps == null || steps.Length == 0) &&
-			(mission == null || mission.IsEmpty) && maxRepairs == 0 && string.IsNullOrEmpty(plannedUtc) &&
+			(mission == null || mission.IsEmpty) && string.IsNullOrEmpty(personalVocabularyVersion) &&
+			maxRepairs == 0 && string.IsNullOrEmpty(plannedUtc) &&
 			string.IsNullOrEmpty(contentVersion);
 
 		public void Normalize()
@@ -54,6 +56,8 @@ namespace LearnEnglish.Core
 			{
 				unitId = step.unitId,
 				exerciseId = step.exerciseId,
+				source = step.source,
+				personalEntryId = step.personalEntryId,
 				estimatedSeconds = step.estimatedSeconds,
 				isRepair = step.isRepair,
 				isSkillStep = step.isSkillStep,
@@ -66,6 +70,7 @@ namespace LearnEnglish.Core
 				needsIndependentRecall = step.needsIndependentRecall
 			}).ToArray() ?? Array.Empty<SessionStep>(),
 			mission = mission?.Copy(),
+			personalVocabularyVersion = personalVocabularyVersion,
 			maxRepairs = maxRepairs,
 			plannedUtc = plannedUtc,
 			contentVersion = contentVersion
@@ -77,6 +82,8 @@ namespace LearnEnglish.Core
 	{
 		public string unitId;
 		public string exerciseId;
+		public string source;
+		public string personalEntryId;
 		public int estimatedSeconds;
 		public bool isRepair;
 		public bool isSkillStep;
@@ -122,6 +129,10 @@ namespace LearnEnglish.Core
 			if (plan.contentVersion != SessionPlanner.ContentVersion &&
 				plan.contentVersion != SessionPlanner.SkillContentVersion)
 				throw new ArgumentException($"Session checkpoint plan content version '{plan.contentVersion}' is unsupported.");
+			bool hasPersonalStep = plan.steps.Any(step => step?.source == SessionPlanner.PersonalVocabularySource);
+			if (hasPersonalStep != !string.IsNullOrEmpty(plan.personalVocabularyVersion) ||
+				(hasPersonalStep && plan.personalVocabularyVersion != curriculum.PersonalVocabularyVersion))
+				throw new ArgumentException("Session checkpoint personal vocabulary version is unavailable or changed.");
 			if (contentVersion != plan.contentVersion)
 				throw new ArgumentException($"Session checkpoint content version '{contentVersion}' does not match its plan.");
 			if (string.IsNullOrWhiteSpace(plan.id))
@@ -168,16 +179,25 @@ namespace LearnEnglish.Core
 						(!string.IsNullOrEmpty(step.lessonStage) && !LessonStage.IsKnown(step.lessonStage)) ||
 						step.reviewStage < 0 || step.reviewStage > ReviewPolicy.ReviewStageCount)
 						throw new ArgumentException("Session checkpoint contains invalid skill-step metadata.");
+					if (!string.IsNullOrEmpty(step.source) || !string.IsNullOrEmpty(step.personalEntryId))
+						throw new ArgumentException("Skill session step cannot use personal vocabulary metadata.");
 				}
 				else if (!string.IsNullOrEmpty(step.skillId) || !string.IsNullOrEmpty(step.contextId) ||
 					!string.IsNullOrEmpty(step.mode) || !string.IsNullOrEmpty(step.lessonStage) ||
 					step.reviewStage != 0 || step.isDueReview || step.needsIndependentRecall)
 					throw new ArgumentException("Legacy session step contains skill metadata.");
+				if ((step.source == SessionPlanner.PersonalVocabularySource) != !string.IsNullOrEmpty(step.personalEntryId) ||
+					(!string.IsNullOrEmpty(step.source) && step.source != SessionPlanner.PersonalVocabularySource))
+					throw new ArgumentException("Session checkpoint contains invalid personal vocabulary source metadata.");
 
-				var unit = curriculum.units.SingleOrDefault(x => x.id == step.unitId);
+				var unit = curriculum.UnitById(step.unitId);
 				var exercise = unit?.exercises?.SingleOrDefault(x => x.id == step.exerciseId);
 				if (unit == null || exercise == null)
 					throw new ArgumentException("Session checkpoint contains unsupported step " + step.exerciseId + ".");
+				bool isPersonalUnit = !string.IsNullOrEmpty(unit.personalEntryId);
+				if (isPersonalUnit != (step.source == SessionPlanner.PersonalVocabularySource) ||
+					(isPersonalUnit && unit.personalEntryId != step.personalEntryId))
+					throw new ArgumentException("Session checkpoint personal source does not match its entry.");
 				if (requiresPublishedContent && !UnitStatus.IsEligibleForToday(unit.status))
 					throw new ArgumentException("Session checkpoint contains draft step " + step.exerciseId + ".");
 				if (!step.isRepair && !stepIds.Add(step.exerciseId))
@@ -211,7 +231,8 @@ namespace LearnEnglish.Core
 						outcome.correct != (answerOutcome == AnswerOutcome.Correct) ||
 						outcome.skipped != (answerOutcome == AnswerOutcome.Skipped) ||
 						(answerOutcome == AnswerOutcome.NeedsSelfCheck && outcome.canDoConfirmed) ||
-						(step.isSkillStep && outcome.canDoConfirmed))
+						(step.isSkillStep && outcome.canDoConfirmed) ||
+						(step.source == SessionPlanner.PersonalVocabularySource && outcome.canDoConfirmed))
 						throw new ArgumentException("Session checkpoint contains an invalid answer outcome.");
 				}
 
@@ -274,6 +295,8 @@ namespace LearnEnglish.Core
 				{
 					unitId = step.unitId,
 					exerciseId = step.exerciseId,
+					source = step.source,
+					personalEntryId = step.personalEntryId,
 					estimatedSeconds = step.estimatedSeconds,
 					isRepair = step.isRepair,
 					isSkillStep = step.isSkillStep,
@@ -286,6 +309,7 @@ namespace LearnEnglish.Core
 					needsIndependentRecall = step.needsIndependentRecall
 				}).ToArray(),
 			mission = source.mission?.Copy(),
+			personalVocabularyVersion = source.personalVocabularyVersion,
 			maxRepairs = source.maxRepairs,
 			plannedUtc = source.plannedUtc,
 			contentVersion = source.contentVersion

@@ -17,7 +17,7 @@ Date: 10 December 2026. The working product name is English Everyday; the projec
 11. LE-003 real-save recovery remains blocked until the missing settings source is available; synthetic fixtures are under `LE-003/fixtures/`.
 12. `LE-004_CONTENT_INVENTORY.md` — dated static content inventory and its limitations.
 
-Product and design documents describe intended behavior; `TASKS.md` is the task entry point, while implementation status belongs in `07_ROADMAP.md` and `09_FULL_BACKLOG.md`. The 8 December 2026 static inventory records 103 units and 2,828 exercises, all `draft` at that time. The current validator reports 112 units and 2,895 exercises, including 106 draft and 6 structurally `validated` units; structural checks do not establish content quality, audible playback, native-speaker review or license compliance. Actual checks and unrun validation are recorded in `VALIDATION.md`.
+Product and design documents describe intended behavior; `TASKS.md` is the task entry point, while implementation status belongs in `07_ROADMAP.md` and `09_FULL_BACKLOG.md`. The 8 December 2026 static inventory records 103 units and 2,828 exercises, all `draft` at that time. The current validator reports 115 units and 2,919 exercises, including 109 draft and 6 structurally `validated` units; structural checks do not establish content quality, audible playback, native-speaker review or license compliance. Actual checks and unrun validation are recorded in `VALIDATION.md`.
 
 ## Product direction
 

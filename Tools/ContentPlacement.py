@@ -70,6 +70,23 @@ ITEMS = [
      ['It shows the exhibitions are poor', 'It is not real', 'It will continue for years']),
 ]
 
+PROBES = [
+    ('placement.writing.a1', 'A1',
+     'Напишите 1–2 предложения на английском: представьтесь новому коллеге и назовите свою работу.',
+     ["Hi, I'm Alex. I work in a café.", 'Hello, my name is Alex. I work in a café.']),
+    ('placement.writing.a2', 'A2',
+     'Напишите короткое сообщение коллеге: вы опоздаете на 15 минут из-за задержки автобуса.',
+     ['I will be 15 minutes late because the bus is delayed.', "The bus is delayed, so I'll be 15 minutes late."]),
+    ('placement.writing.b1', 'B1',
+     'Вежливо предложите перенести встречу на вторую половину дня и объясните причину.',
+     ['Could we move the meeting to this afternoon? I have another call in the morning.',
+      'Would this afternoon work for the meeting? I have a call in the morning.']),
+    ('placement.writing.b2', 'B2',
+     'Напишите короткое обновление: объясните задержку проекта и назовите следующий шаг.',
+     ["The project is running behind because testing uncovered two issues. I'll share an updated timeline tomorrow.",
+      "Testing revealed two issues, so the project is delayed. I'll send a revised timeline tomorrow."]),
+]
+
 
 def build_placement():
     counters = {}
@@ -82,3 +99,8 @@ def build_placement():
         items.append(dict(id=item_id, level=level, skill=skill, prompt=PROMPTS[skill], text=text,
                           options=options, answer=answer))
     return items
+
+
+def build_placement_probes():
+    return [dict(id=probe_id, level=level, skill='writing', prompt=prompt, samples=list(samples))
+            for probe_id, level, prompt, samples in PROBES]

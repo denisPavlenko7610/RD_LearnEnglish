@@ -6,7 +6,7 @@ namespace LearnEnglish.Core
 	[Serializable]
 	public sealed class ContentPackManifest
 	{
-		public const int CurrentSchemaVersion = 1;
+		public const int CurrentSchemaVersion = 2;
 
 		public int schemaVersion;
 		public string packId;
@@ -16,6 +16,7 @@ namespace LearnEnglish.Core
 		public string skillsResource;
 		public string[] variantResources = Array.Empty<string>();
 		public string missionsResource;
+		public string storiesResource;
 		public string audioResource;
 		public string skillMappingResource;
 		public string vocabularyResource;
@@ -32,6 +33,7 @@ namespace LearnEnglish.Core
 			ValidateResource(unitsResource);
 			ValidateResource(skillsResource);
 			ValidateResource(missionsResource);
+			ValidateResource(storiesResource);
 			ValidateResource(audioResource);
 			ValidateResource(skillMappingResource);
 			ValidateResource(vocabularyResource);
@@ -49,6 +51,10 @@ namespace LearnEnglish.Core
 			if (!uniqueResources.Contains(unitsResource) || !uniqueResources.Contains(missionsResource))
 				throw new ArgumentException("Content pack " + packId +
 					" must list the unit and mission resources that contain authored variants.");
+			if (uniqueResources.Contains(storiesResource) || storiesResource == unitsResource ||
+				storiesResource == skillsResource || storiesResource == missionsResource || storiesResource == audioResource ||
+				storiesResource == skillMappingResource || storiesResource == vocabularyResource)
+				throw new ArgumentException("Content pack " + packId + " has a duplicate or variant story resource.");
 		}
 
 		private void ValidateResource(string resource)

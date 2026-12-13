@@ -1032,6 +1032,121 @@ Button:disabled {
     white-space: normal;
 }
 
+.vocabulary-row {
+    flex-wrap: wrap;
+}
+
+.personal-vocabulary-content {
+    padding-bottom: 24px;
+}
+
+.personal-vocabulary-toolbar {
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+}
+
+.personal-vocabulary-toolbar TextField {
+    min-width: 240px;
+    flex-grow: 1;
+}
+
+.personal-vocabulary-row {
+    background-color: var(--surface-2);
+    border-radius: 10px;
+    margin-bottom: 6px;
+    padding: 7px 12px;
+    flex-wrap: wrap;
+}
+
+.personal-vocabulary-entry {
+    flex-grow: 1;
+    flex-basis: 240px;
+    flex-shrink: 1;
+}
+
+.personal-vocabulary-term {
+    font-size: 18px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.personal-vocabulary-detail {
+    color: var(--text-3);
+    white-space: normal;
+}
+
+.personal-vocabulary-exercise-action {
+    margin-bottom: 8px;
+}
+
+.personal-vocabulary-content .unity-base-field__input {
+    white-space: normal;
+}
+
+#personalEntrySourceNote .unity-base-field__input {
+    min-height: 92px;
+}
+
+#personalVocabularyTransferJson .unity-base-field__input {
+    min-height: 220px;
+    white-space: normal;
+}
+
+.story-card {
+    background-color: var(--surface-2);
+    border-radius: 10px;
+    margin-top: 8px;
+    padding: 12px;
+}
+
+.story-card-content {
+    flex-grow: 1;
+}
+
+.story-reader-heading {
+    margin-bottom: 12px;
+}
+
+.story-episode-text {
+    background-color: var(--surface-2);
+    border-radius: 12px;
+    font-size: 19px;
+    line-height: 1.45;
+    margin: 12px 0;
+    padding: 18px;
+    white-space: normal;
+}
+
+.story-gloss-row {
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+.story-gloss-term {
+    color: var(--text-1);
+    font-weight: 700;
+    margin-right: 16px;
+}
+
+.story-gloss-meaning {
+    color: var(--text-2);
+    flex-grow: 1;
+    white-space: normal;
+}
+
+.story-choice-section {
+    margin: 12px 0;
+}
+
+.story-choice {
+    margin-top: 8px;
+    white-space: normal;
+}
+
+.story-reader-actions {
+    margin-top: 12px;
+}
+
 .lesson-bar {
     margin-bottom: 10px;
     flex-wrap: nowrap;

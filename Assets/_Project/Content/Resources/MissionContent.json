@@ -500,6 +500,234 @@
       },
       "transferVariantId": "variant.task-planning-weekend-transfer",
       "status": "draft"
+    },
+    {
+      "mission": {
+        "id": "mission.b1.work-interview",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Кратко расскажите о релевантном опыте, объясните выбор подхода и ответьте на уточнение.",
+        "role": "Robin · интервьюер",
+        "introduction": "Robin is interviewing you for a software role and asks about improving a testing workflow. Describe relevant experience, explain why you chose the approach, and answer one brief follow-up.",
+        "contextId": "work.software-interview",
+        "startNodeId": "share-experience",
+        "finalNodeId": "interview-finished",
+        "primarySkillIds": [
+          "intent:describe-work-experience",
+          "intent:explain-work-choice"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "share-experience",
+            "npcLine": "Could you tell me about your experience with improving a testing workflow?",
+            "learnerPrompt": "Кратко расскажите о релевантном опыте: можно назвать общий опыт или один завершённый проект.",
+            "hint": "Для общего опыта используйте I've worked with...; для завершённого проекта с датой — I worked on... last year.",
+            "fallbackNodeId": "experience-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:describe-work-experience",
+                "nextNodeId": "reason-for-choice",
+                "responseAlternatives": [
+                  "I've worked with automated testing on several projects.",
+                  "I worked on the test process for a mobile app last year."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experience-clarify",
+            "npcLine": "Was that work across several projects, or on one specific project?",
+            "learnerPrompt": "Уточните общий опыт или один пример, не добавляя фактов, которых не было.",
+            "hint": "Можно обобщить опыт или назвать завершённый проект и время.",
+            "fallbackNodeId": "reason-for-choice",
+            "transitions": [
+              {
+                "intentId": "intent:describe-work-experience",
+                "nextNodeId": "reason-for-choice",
+                "responseAlternatives": [
+                  "I've worked with automated tests on a few projects.",
+                  "I worked on the test process for a mobile app last year."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "reason-for-choice",
+            "npcLine": "What made you choose that approach?",
+            "learnerPrompt": "Объясните одну практическую причину, по которой выбрали этот подход.",
+            "hint": "Свяжите выбор с причиной или результатом через because или so.",
+            "fallbackNodeId": "choice-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:explain-work-choice",
+                "nextNodeId": "short-follow-up",
+                "responseAlternatives": [
+                  "I chose automated checks because they catch regressions early.",
+                  "I focused on regression tests, so we could check fixes after each change."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "choice-clarify",
+            "npcLine": "What was the main reason for choosing it?",
+            "learnerPrompt": "Коротко уточните главную причину выбора.",
+            "hint": "Назовите потребность команды или практический результат.",
+            "fallbackNodeId": "short-follow-up",
+            "transitions": [
+              {
+                "intentId": "intent:explain-work-choice",
+                "nextNodeId": "short-follow-up",
+                "responseAlternatives": [
+                  "I chose it because the team needed repeatable checks.",
+                  "It helped us check each update reliably, so I chose that approach."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "short-follow-up",
+            "npcLine": "Could you give me one brief example of what you did or what changed?",
+            "learnerPrompt": "Коротко назовите конкретное действие или результат.",
+            "hint": "Например, скажите, что добавили, или какую проблему удалось обнаружить.",
+            "fallbackNodeId": "interview-finished",
+            "transitions": [
+              {
+                "intentId": "intent:describe-work-experience",
+                "nextNodeId": "interview-finished",
+                "responseAlternatives": [
+                  "I added automated checks to the sign-in flow on a project last year.",
+                  "I worked on the release checks last year and added an automated sign-in test."
+                ]
+              },
+              {
+                "intentId": "intent:share-project-outcome",
+                "nextNodeId": "interview-finished",
+                "responseAlternatives": [
+                  "In one release, the tests caught a sign-in issue before launch.",
+                  "We found a sign-in bug before release, so the team fixed it in time."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "interview-finished",
+            "npcLine": "Thanks. That gives me a clear example of your experience and reasoning."
+          }
+        ]
+      },
+      "transferVariantId": "variant.interview-community-project-transfer",
+      "status": "draft"
+    },
+    {
+      "mission": {
+        "id": "mission.b1.code-review-agreement",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Вежливо предложите другой вариант, договоритесь о решении и подведите итог следующего шага.",
+        "role": "Alex · коллега-разработчик",
+        "introduction": "Alex suggests skipping the final smoke checks to meet a review deadline. Explain your concern politely, agree on a practical plan, and summarize the next step.",
+        "contextId": "work.code-review.release-checks",
+        "startNodeId": "review-proposal",
+        "finalNodeId": "agreement-finished",
+        "primarySkillIds": [
+          "intent:disagree-politely",
+          "intent:commit-next-step"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "review-proposal",
+            "npcLine": "We're short on time. Let's skip the smoke tests and merge the change now.",
+            "learnerPrompt": "Вежливо не согласитесь и кратко объясните почему.",
+            "hint": "Признайте мнение собеседника и добавьте but или because.",
+            "fallbackNodeId": "disagreement-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:disagree-politely",
+                "nextNodeId": "suggest-compromise",
+                "responseAlternatives": [
+                  "I see your point, but we should run the smoke tests before we merge; they caught a problem last time.",
+                  "I'm not sure we should skip them because the last smoke test found an issue."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "disagreement-clarify",
+            "npcLine": "What could go wrong if we merge without those checks?",
+            "learnerPrompt": "Ещё раз вежливо обозначьте риск и причину.",
+            "hint": "Назовите, какую проблему могут обнаружить проверки.",
+            "fallbackNodeId": "suggest-compromise",
+            "transitions": [
+              {
+                "intentId": "intent:disagree-politely",
+                "nextNodeId": "suggest-compromise",
+                "responseAlternatives": [
+                  "I see your point, but the smoke tests could catch a regression before release.",
+                  "I'm not sure that's safe because we haven't checked the latest change."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "suggest-compromise",
+            "npcLine": "That's fair. What do you suggest we do instead?",
+            "learnerPrompt": "Предложите конкретный компромисс и пообещайте сообщить результат.",
+            "hint": "Назовите, какие проверки выполнить и когда вернётесь с результатом.",
+            "fallbackNodeId": "decision-summary",
+            "transitions": [
+              {
+                "intentId": "intent:commit-next-step",
+                "nextNodeId": "decision-summary",
+                "responseAlternatives": [
+                  "Let's run the smoke tests now and move the full suite to tomorrow; I'll let you know the results before we merge.",
+                  "We could keep the smoke tests and run them today; I'll send you the results before the merge."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "decision-summary",
+            "npcLine": "Agreed. We'll run the smoke tests now and leave the full suite until tomorrow. Could you summarize that and tell me when you'll update me?",
+            "learnerPrompt": "Подведите итог согласованного решения и пообещайте сообщить результат.",
+            "hint": "Используйте So, the next step is... и I'll let you know...",
+            "fallbackNodeId": "summary-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:commit-next-step",
+                "nextNodeId": "agreement-finished",
+                "responseAlternatives": [
+                  "So, the next step is to run the smoke tests now and leave the full suite until tomorrow. I'll let you know the results before we merge.",
+                  "So, we'll run the smoke tests today and the full suite tomorrow. I'll update you when the checks are complete."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "summary-clarify",
+            "npcLine": "Which checks come first, and when will you update me?",
+            "learnerPrompt": "Уточните порядок действий и срок, когда сообщите результат.",
+            "hint": "Сначала назовите smoke tests, затем срок обновления.",
+            "fallbackNodeId": "agreement-finished",
+            "transitions": [
+              {
+                "intentId": "intent:commit-next-step",
+                "nextNodeId": "agreement-finished",
+                "responseAlternatives": [
+                  "The smoke tests come first; I'll tell you the results before we merge.",
+                  "So, we'll run the smoke tests now and the full suite tomorrow. I'll send you an update when they're complete."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "agreement-finished",
+            "npcLine": "Great. I'll review the results before we merge."
+          }
+        ]
+      },
+      "transferVariantId": "variant.code-review-community-event-transfer",
+      "status": "draft"
     }
   ],
   "transferLessons": [
@@ -762,8 +990,112 @@
               "legacySenseId": "",
               "legacyTransferIntent": false,
               "isLegacy": false
-            }
-          ]
+                    }
+                  ]
+                },
+    {
+      "id": "lesson.interview-community-project-transfer",
+      "title": "Рассказать о завершённом проекте",
+      "goal": "Коротко расскажите о проекте и укажите, когда вы в нём участвовали.",
+      "introduction": "A friend asks about a community garden project you joined last summer.",
+      "modelPhrase": "I worked on a community garden project last summer.",
+      "skillIds": ["intent:describe-work-experience"],
+      "level": "B1",
+      "theme": "leisure",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.interview-community-project-transfer",
+          "primarySkillId": "intent:describe-work-experience",
+          "exposureSkillIds": [],
+          "contextId": "leisure.community-garden-project",
+          "lessonId": "lesson.interview-community-project-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 45,
+          "answers": [
+            "I worked on a community garden project last summer.",
+            "I helped with a community garden project last summer."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Расскажите о завершённом проекте и укажите, когда вы в нём участвовали.",
+          "context": "Друг спрашивает о проекте общественного сада, в котором вы участвовали прошлым летом.",
+          "hint": "Для конкретного завершённого опыта с указанным временем используйте Past Simple.",
+          "explanation": "Past Simple подходит для завершённого проекта с конкретным временем; это новый досуговый контекст, отдельный от рабочего собеседования.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "draft",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.code-review-community-event-transfer",
+      "title": "Итог подготовки книжного обмена",
+      "goal": "Коротко назовите следующий шаг и обещайте сообщить о результате.",
+      "introduction": "The volunteers have agreed to put up signs for a community book swap this weekend. The organizer asks what happens next.",
+      "modelPhrase": "So, the next step is to put up the signs on Saturday. I'll let you know when they're ready.",
+      "skillIds": ["intent:commit-next-step"],
+      "level": "B1",
+      "theme": "leisure",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.code-review-community-event-transfer",
+          "primarySkillId": "intent:commit-next-step",
+          "exposureSkillIds": [],
+          "contextId": "community.book-swap.organizing",
+          "lessonId": "lesson.code-review-community-event-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 55,
+          "answers": [
+            "So, the next step is to put up the signs on Saturday. I'll let you know when they're ready.",
+            "I'll put up the signs on Saturday and update you when they're ready."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Подведите итог подготовки обмена книгами: назовите действие и пообещайте сообщить о готовности.",
+          "context": "Команда договорилась повесить указатели к субботе; организатор просит сообщить, когда они будут готовы.",
+          "hint": "Назовите следующий шаг и срок, затем добавьте I'll let you know...",
+          "explanation": "Ответ должен назвать согласованное действие и отдельное обещание сообщить о результате в новом общественном контексте.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "draft",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
         }
       ]
     }
+  ]
+}

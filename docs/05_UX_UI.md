@@ -16,6 +16,20 @@
 | Прогресс | Посмотреть освоенные навыки | Сравнить с предыдущей неделей, слабые места |
 | Настройки | Сохранить предпочтения | Язык интерфейса, тема, аудио, приватность, экспорт |
 
+## Story Reader
+
+Stories live in Practice as a browsable library. Only `reviewed`, `native` or `trialled` stories are listed; `validated` means structural checks passed, not editorial approval. Each card shows its title, intended level and reading status; the reader restores an unfinished story at its saved episode, while a completed story opens from the beginning for rereading. Show episode text in a scrollable region, optional Russian glosses and an audio control only when audio is authored and available. Optional decision choices are never graded, and the primary Continue action remains available without selecting one; the learner can move back, continue, leave for the library and reread at any time. Save episode position and completion locally, separately from learning progress; never show mastery, a score or a mandatory quiz.
+
+## Personal Vocabulary
+
+My Words supports search across the English phrase, meaning, example, and note; add, edit, and favorite actions. Adding from the catalog or current exercise prefills only the known term and meaning, which the learner can edit; entries with the same term but different meanings remain separate. Examples and notes are optional, and pronunciation appears only when a provider is available. Each entry has a manual “Review” action in the shared exercise UI; it does not start a separate trainer and returns to the list when finished.
+
+Deletion requires explicit confirmation and removes the entry by stable ID without changing the bundled catalog, skills, or learning progress. An unknown or damaged save remains untouched and makes the section read-only; a failed write can be retried without reapplying the mutation.
+
+Personal entries may appear in a finite Today/ReviewOnly plan as identified personal-vocabulary steps. Recall uses only the learner-entered term/meaning and any available example/note; an unlisted answer goes to neutral self-check and does not create an attempt. A personal response does not confirm can-do or Transfer, and editing/deleting an entry never changes bundled content.
+
+The My Words screen offers export to a read-only, versioned JSON field with an explicit copy action, and import from pasted JSON. Import first shows a preview of the merge and replace outcomes, including duplicate senses, retained context variants, ID remapping and entries removed by replacement. Merge and replace are separate confirmation actions; both create and verify a local backup before saving. The screen states that transfer stays on-device, does not include learning progress, and is not cloud sync. Invalid data, a stale preview or a blocked dictionary keeps the active entries unchanged and explains that no import was applied.
+
 ## Wireframes (логические, не проверенные скриншоты)
 
 ```text
@@ -48,6 +62,8 @@
 │                                      [Дальше]     │
 └───────────────────────────────────────────────────┘
 ```
+
+After the placement guide, the learner can open optional diagnostics: a separate independent-writing field with an example-comparison button, a speaking self-report, and a listening control only when a designated recording exists. Unavailable audio shows a clear skip state, never blocks continuation, and never credits listening. The result states that the default Today plan may begin below the suggested band when higher-level units are draft; “Choose a level manually” returns to the home screen and scrolls to the authored level tabs, where the learner can select any level. “Skip probes” returns to the result. Diagnostics do not save typed responses or present speaking as an assessed skill.
 
 ## Визуальная система
 

@@ -45,7 +45,7 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void EachA2UnitHasTwoPlayableListeningResources()
+		public void A2UnitsHaveExpectedListeningResourceCoverage()
 		{
 			var resource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
 			var curriculum = JsonUtility.FromJson<Curriculum>(resource.text);
@@ -55,10 +55,25 @@ namespace LearnEnglish.Tests
 			);
 			var audioIndex = AudioManifestIndex.Build(audioManifest);
 			var a2 = curriculum.units.Where(unit => unit.level == "A2").ToArray();
-			Assert.That(a2.Length, Is.EqualTo(28));
+			Assert.That(a2.Length, Is.EqualTo(33));
+			string[] unitsWithoutRecordings =
+			{
+				"a2.ask-to-repeat",
+				"a2.agree-on-time",
+				"a2.reschedule-meeting",
+				"a2.tell-what-happened",
+				"a2.explain-problem"
+			};
+			Assert.That(a2.Count(unit => !unitsWithoutRecordings.Contains(unit.id)), Is.EqualTo(28));
 			foreach (var unit in a2)
 			{
 				var recordings = unit.exercises.Where(card => card.HasRecording).ToArray();
+				if (unitsWithoutRecordings.Contains(unit.id))
+				{
+					Assert.That(recordings, Is.Empty, unit.id);
+					continue;
+				}
+
 				Assert.That(recordings.Length, Is.EqualTo(2), unit.id);
 				foreach (var card in recordings)
 				{

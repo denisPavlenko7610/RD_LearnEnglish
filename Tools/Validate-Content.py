@@ -141,7 +141,7 @@ def validate_audio_id_references(units, by_audio_id):
 
 
 def validate_content_pack(manifest, available_resources):
-    assert type(manifest.get('schemaVersion')) is int and manifest['schemaVersion'] == 1, \
+    assert type(manifest.get('schemaVersion')) is int and manifest['schemaVersion'] == 2, \
         'Unsupported content pack manifest schemaVersion'
     pack_id = manifest.get('packId', '')
     assert isinstance(pack_id, str) and re.fullmatch(r'[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?', pack_id), \
@@ -155,6 +155,7 @@ def validate_content_pack(manifest, available_resources):
         manifest.get('unitsResource', ''),
         manifest.get('skillsResource', ''),
         manifest.get('missionsResource', ''),
+        manifest.get('storiesResource', ''),
         manifest.get('audioResource', ''),
         manifest.get('skillMappingResource', ''),
         manifest.get('vocabularyResource', '')
@@ -164,6 +165,7 @@ def validate_content_pack(manifest, available_resources):
         isinstance(resource, str) for resource in variant_resources
     ), f'Missing or invalid variant resources: {pack_id}'
     assert len(set(variant_resources)) == len(variant_resources), f'Duplicate variant resource: {pack_id}'
+    assert manifest['storiesResource'] not in variant_resources, f'Story resource cannot be a variant source: {pack_id}'
     assert manifest['unitsResource'] in variant_resources and manifest['missionsResource'] in variant_resources, \
         f'Variant sources do not cover units and mission transfers: {pack_id}'
     resource_names.extend(variant_resources)
@@ -284,6 +286,75 @@ def check_placement(data, units):
         for option in item['options']:
             assert option == option.strip() and option, item['id']
 
+    probes = data.get('placementProbes', [])
+    audio_records = {}
+    if any(probe.get('skill') == 'listening' for probe in probes):
+        audio_manifest = read_json(ROOT / 'Assets/_Project/Content/Resources/AudioManifest.json')
+        audio_records = {record['audioId']: record for record in audio_manifest['records']}
+    occupied_ids = exercise_ids | {item['id'] for item in items}
+    validate_placement_probes(probes, occupied_ids, audio_records)
+
+
+def validate_placement_probes(probes, occupied_ids, audio_records):
+    assert isinstance(probes, list), 'Placement probes must be an array'
+    seen = set(occupied_ids)
+    writing_counts = Counter()
+    listening_counts = Counter()
+    levels = ('A1', 'A2', 'B1', 'B2')
+
+    for probe in probes:
+        assert isinstance(probe, dict), 'Invalid placement probe'
+        probe_id = probe.get('id', '')
+        level = probe.get('level', '')
+        skill = probe.get('skill', '')
+        prompt = probe.get('prompt', '')
+        assert isinstance(probe_id, str) and re.fullmatch(r'[a-z0-9][a-z0-9._-]*', probe_id), \
+            'Invalid placement probe ID'
+        assert probe_id not in seen, f'Duplicate placement probe ID: {probe_id}'
+        seen.add(probe_id)
+        assert level in levels, f'Invalid placement probe level: {probe_id}'
+        assert isinstance(prompt, str) and prompt.strip() == prompt and prompt, \
+            f'Missing placement probe prompt: {probe_id}'
+
+        if skill == 'writing':
+            samples = probe.get('samples')
+            assert isinstance(samples, list) and samples and all(
+                isinstance(sample, str) and sample.strip() == sample and sample for sample in samples
+            ), f'Writing probe needs authored samples: {probe_id}'
+            assert len({normalize(sample) for sample in samples}) == len(samples), \
+                f'Duplicate writing probe sample: {probe_id}'
+            assert not probe.get('audioId') and not probe.get('options') and not probe.get('answer'), \
+                f'Writing probe has listening fields: {probe_id}'
+            writing_counts[level] += 1
+            continue
+
+        assert skill == 'listening', f'Unknown placement probe skill: {probe_id}'
+        audio_id = probe.get('audioId', '')
+        options = probe.get('options')
+        answer = probe.get('answer', '')
+        assert isinstance(audio_id, str) and audio_id.strip() == audio_id and audio_id, \
+            f'Listening probe needs an audioId: {probe_id}'
+        record = audio_records.get(audio_id)
+        assert record is not None, f'Unknown placement probe audioId: {probe_id}/{audio_id}'
+        source = record.get('source')
+        license = record.get('license')
+        assert isinstance(source, str) and source.strip() and \
+            source.strip().lower() not in ('unverified', 'unknown', 'pending', 'tbd') and \
+            isinstance(license, str) and license.strip() and \
+            license.strip().lower() not in ('unverified', 'unknown', 'pending', 'tbd'), \
+            f'Unverified listening probe audio: {probe_id}/{audio_id}'
+        assert isinstance(options, list) and len(options) == 4 and \
+            all(isinstance(option, str) and option.strip() == option and option for option in options), \
+            f'Listening probe needs four options: {probe_id}'
+        assert len({normalize(option) for option in options}) == 4 and options.count(answer) == 1, \
+            f'Invalid listening probe answer/options: {probe_id}'
+        assert not probe.get('samples'), f'Listening probe has writing samples: {probe_id}'
+        listening_counts[level] += 1
+
+    for level in levels:
+        assert writing_counts[level] == 1, f'{level} needs one writing probe'
+        assert listening_counts[level] <= 1, f'{level} has multiple listening probes'
+
 
 def check_mission_content(project_root=ROOT):
     resources = project_root / 'Assets/_Project/Content/Resources'
@@ -291,6 +362,82 @@ def check_mission_content(project_root=ROOT):
     skills = read_json(resources / 'SkillCatalog.json')['skills']
     validate_mission_content(missions, skills)
     return missions
+
+
+def validate_story_content(content, audio_records):
+    assert isinstance(content, dict) and isinstance(content.get('stories'), list), 'Story content requires a stories array'
+    stories = content['stories']
+    story_ids = set()
+    for story in stories:
+        assert isinstance(story, dict), 'Story definition must be an object'
+        story_id = story.get('id', '')
+        assert isinstance(story_id, str) and re.fullmatch(r'[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?', story_id), \
+            f'Invalid story ID: {story_id}'
+        assert story_id not in story_ids, f'Duplicate story ID: {story_id}'
+        story_ids.add(story_id)
+        assert story.get('contentVersion') == 'story-v1', f'Unsupported story version: {story_id}'
+        assert isinstance(story.get('title'), str) and story['title'].strip() == story['title'] and story['title'], story_id
+        assert story.get('level') in {'A1', 'A2', 'B1', 'B2', 'C1'}, f'Invalid story level: {story_id}'
+        assert story.get('status') in STATUSES, f'Invalid story status: {story_id}'
+        episodes = story.get('episodes')
+        assert isinstance(episodes, list) and 4 <= len(episodes) <= 6, f'Story must have 4–6 episodes: {story_id}'
+        episode_ids = set()
+        for episode in episodes:
+            assert isinstance(episode, dict), f'Story episode must be an object: {story_id}'
+            assert not {'answerKey', 'correctChoiceId', 'correctOptionId'}.intersection(episode), \
+                f'Story episode must not be graded: {story_id}'
+            episode_id = episode.get('id', '')
+            assert isinstance(episode_id, str) and re.fullmatch(r'[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?', episode_id), \
+                f'Invalid story episode ID: {story_id}/{episode_id}'
+            assert episode_id not in episode_ids, f'Duplicate story episode ID: {story_id}/{episode_id}'
+            episode_ids.add(episode_id)
+            assert isinstance(episode.get('text'), str) and episode['text'].strip() == episode['text'] and episode['text'], \
+                f'Missing or malformed story text: {story_id}/{episode_id}'
+            audio_id = episode.get('audioId', '')
+            assert isinstance(audio_id, str) and (not audio_id or audio_id.strip() == audio_id), \
+                f'Invalid story audio ID: {story_id}/{episode_id}'
+            if audio_id:
+                record = audio_records.get(audio_id)
+                assert record is not None, f'Unknown story audio ID: {story_id}/{episode_id}/{audio_id}'
+                assert record.get('source', '').strip().lower() not in ('', 'unverified', 'unknown', 'pending', 'tbd') and \
+                    record.get('license', '').strip().lower() not in ('', 'unverified', 'unknown', 'pending', 'tbd'), \
+                    f'Unverified story audio: {story_id}/{episode_id}/{audio_id}'
+
+            glosses = episode.get('glosses', [])
+            assert isinstance(glosses, list) and len(glosses) <= 8, f'Invalid story glossary: {story_id}/{episode_id}'
+            terms = set()
+            for gloss in glosses:
+                assert isinstance(gloss, dict), f'Invalid story gloss: {story_id}/{episode_id}'
+                term, meaning = gloss.get('term'), gloss.get('meaning')
+                assert isinstance(term, str) and term.strip() == term and term and \
+                    isinstance(meaning, str) and meaning.strip() == meaning and meaning, \
+                    f'Invalid story gloss: {story_id}/{episode_id}'
+                assert term.casefold() not in terms, f'Duplicate story gloss: {story_id}/{episode_id}/{term}'
+                terms.add(term.casefold())
+
+            choices = episode.get('choices', [])
+            assert isinstance(choices, list) and len(choices) <= 3, f'Invalid story choices: {story_id}/{episode_id}'
+            choice_ids = set()
+            for choice in choices:
+                assert isinstance(choice, dict), f'Invalid story choice: {story_id}/{episode_id}'
+                choice_id, text = choice.get('id'), choice.get('text')
+                assert isinstance(choice_id, str) and re.fullmatch(r'[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?', choice_id), \
+                    f'Invalid story choice ID: {story_id}/{episode_id}'
+                assert choice_id not in choice_ids and isinstance(text, str) and text.strip() == text and text, \
+                    f'Invalid or duplicate story choice: {story_id}/{episode_id}/{choice_id}'
+                assert not {'answer', 'answerKey', 'correct', 'isCorrect', 'score'}.intersection(choice), \
+                    f'Story choice must not be graded: {story_id}/{episode_id}/{choice_id}'
+                choice_ids.add(choice_id)
+
+
+def check_story_content(project_root=ROOT):
+    resources = project_root / 'Assets/_Project/Content/Resources'
+    pack = read_json(resources / 'ContentPackManifest.json')
+    content = read_json(resources / (pack['storiesResource'] + '.json'))
+    audio = read_json(resources / (pack['audioResource'] + '.json'))
+    audio_records = {record['audioId']: record for record in audio.get('records', [])}
+    validate_story_content(content, audio_records)
+    return len(content['stories'])
 
 
 def validate_mission_content(missions, skills):
@@ -439,6 +586,7 @@ def validate():
     check_placement(data, units)
     audio_record_count = check_a2_recordings(units)
     missions = check_mission_content()
+    story_count = check_story_content()
     for unit_id in TEMPLATE_UNITS:
         problems = template_problems(next(u for u in units if u['id'] == unit_id))
         assert not problems, f'Unit template problems in {unit_id}: {problems}'
@@ -562,9 +710,10 @@ def validate():
     mission_statuses = Counter(entry['status'] for entry in missions['entries'])
     transfer_variants = [variant for lesson in missions['transferLessons'] for variant in lesson['variants']]
     transfer_statuses = Counter(variant['status'] for variant in transfer_variants)
-    print('PASS: JSON, pack resources, unique IDs, references, stages, alternatives, contexts, mission graphs, audio, locale/status, localization, UXML, project metadata and build scenes.')
+    print('PASS: JSON, pack resources, unique IDs, references, stages, alternatives, contexts, mission graphs, stories, audio, locale/status, localization, UXML, project metadata and build scenes.')
     print(f'REPORT: pack={pack["packId"]}@{pack["packVersion"]} locale={pack["locale"]}; units={len(units)} exercises={len(cards)} unitStatuses={dict(unit_statuses)}')
     print(f'REPORT: missions={len(missions["entries"])} missionStatuses={dict(mission_statuses)} transfers={len(transfer_variants)} transferStatuses={dict(transfer_statuses)} audioRecords={audio_record_count}; levels={dict(Counter(u["level"] for u in units))}')
+    print(f'REPORT: stories={story_count}')
 
 
 if __name__ == '__main__':

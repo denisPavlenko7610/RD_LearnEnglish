@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using LearnEnglish.Core;
 using NUnit.Framework;
+using UnityEngine;
 
 namespace LearnEnglish.Tests
 {
@@ -242,6 +243,111 @@ namespace LearnEnglish.Tests
 			Assert.That(plan.steps[0].exerciseId, Is.EqualTo("test.greetings.03"));
 			Assert.That(plan.steps[0].isSkillStep, Is.False);
 			Assert.That(plan.steps.Any(step => step.isSkillStep), Is.True);
+		}
+
+		[Test]
+		public void PersonalVocabularyStepSurvivesCombinedSkillPlanCopyAndInvalidatesWhenEdited()
+		{
+			var curriculum = CreateCurriculum();
+			var entry = new PersonalEntry
+			{
+				id = "personal-entry-1",
+				term = "issue",
+				meaning = "a problem",
+				example = "There is an issue with the schedule.",
+				createdUtc = Now.ToString("O")
+			};
+			curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			var personalUnit = curriculum.PersonalUnitForEntry(entry.id);
+			var lessons = LegacyCurriculumAdapter.Adapt(curriculum);
+			const string skillId = "sense:work.reschedule";
+			var index = SkillCatalogIndex.Build(
+				CreateCatalog(skillId),
+				lessons,
+				new[]
+				{
+					new LegacyExerciseSkillMapping
+					{
+						exerciseId = "test.greetings.01",
+						skillId = skillId,
+						contextId = "work.meeting-reschedule"
+					},
+					new LegacyExerciseSkillMapping
+					{
+						exerciseId = "test.greetings.02",
+						skillId = skillId,
+						contextId = "work.meeting-reschedule"
+					}
+				}
+			);
+			var profile = LearningPolicy.Record(
+				new Profile { lastUnit = "test.greetings" },
+				personalUnit.id,
+				personalUnit.exercises[0],
+				true,
+				false,
+				Now.AddDays(-3),
+				updateResumeUnit: false
+			);
+			profile.items.Single(item => item.id == personalUnit.exercises[0].id).dueTicks = Now.AddDays(-1).Ticks;
+			var plan = SkillTodayPlanBuilder.Build(
+				new SessionRequest
+				{
+					source = SessionPlanner.TodaySource,
+					budget = 5,
+					seed = 19,
+					resumeUnitId = "test.greetings",
+					maxRepairs = 2
+				},
+				curriculum,
+				profile,
+				new SkillProfile(),
+				index,
+				lessons,
+				Now
+			);
+
+			var personalStep = plan.steps.Single(step => step.source == SessionPlanner.PersonalVocabularySource);
+			Assert.That(plan.steps.Any(step => step.isSkillStep), Is.True);
+			Assert.That(personalStep.personalEntryId, Is.EqualTo(entry.id));
+			Assert.That(plan.personalVocabularyVersion, Is.EqualTo(curriculum.PersonalVocabularyVersion));
+
+			var copiedPlan = plan.Copy();
+			var checkpoint = new SessionCheckpoint
+			{
+				plan = copiedPlan,
+				cursor = 1,
+				outcomes = new[]
+				{
+					new SessionStepOutcome
+					{
+						stepIndex = 0,
+						exerciseId = copiedPlan.steps[0].exerciseId,
+						attemptId = "combined-personal-attempt",
+						answerOutcome = AnswerOutcome.NeedsSelfCheck.ToString(),
+						isMainPractice = true,
+						isRepair = copiedPlan.steps[0].isRepair
+					}
+				},
+				contentVersion = copiedPlan.contentVersion,
+				attemptId = "combined-personal-attempt"
+			};
+			checkpoint.Validate(curriculum);
+			Assert.That(checkpoint.plan.steps.Single(step => step.source == SessionPlanner.PersonalVocabularySource)
+				.personalEntryId, Is.EqualTo(entry.id));
+			var restoredDocument = JsonUtility.FromJson<ProfileDocument>(
+				JsonUtility.ToJson(new ProfileDocument { checkpoint = checkpoint })
+			);
+			var restoredCheckpoint = restoredDocument.CheckpointOrNull;
+			Assert.That(restoredCheckpoint, Is.Not.Null);
+			Assert.That(restoredCheckpoint.plan.personalVocabularyVersion, Is.EqualTo(curriculum.PersonalVocabularyVersion));
+			Assert.That(restoredCheckpoint.plan.steps.Single(step => step.source == SessionPlanner.PersonalVocabularySource)
+				.personalEntryId, Is.EqualTo(entry.id));
+			restoredCheckpoint.Validate(curriculum);
+
+			entry.example = "The meeting starts at nine.";
+			curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			Assert.Throws<ArgumentException>(() => restoredCheckpoint.Validate(curriculum));
 		}
 
 		private static Curriculum CreateCurriculum()

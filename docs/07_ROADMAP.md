@@ -21,9 +21,9 @@
 
 ## Full A1–B2 course gate
 
-Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the 8 December static inventory records 103 units, all `draft` at that time, with `canDo` statements on 7 units and descriptor links on 62 (`LE-004_CONTENT_INVENTORY.md`); the current validator reports 112 units / 2,895 exercises, including 106 draft and 6 structurally `validated` units. Neither the dated inventory nor structural validation establishes listening-quality review or learner trial; neither is recorded. The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
+Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release readiness. The current gate is **not met**: the 8 December static inventory records 103 units, all `draft` at that time, with `canDo` statements on 7 units and descriptor links on 62 (`LE-004_CONTENT_INVENTORY.md`); the current validator reports 115 units / 2,919 exercises, including 109 draft and 6 structurally `validated` units. Neither the dated inventory nor structural validation establishes listening-quality review or learner trial; neither is recorded. The inventory's lack of native-speaker review is noted, but native review is not a gate unless explicitly claimed.
 
-The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 53 remaining tasks, including blocked LE-003 and LE-055, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
+The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition. The backlog has no approved A1–B2 outcome coverage matrix or complete gap-derived task breakdown. Its 42 remaining tasks, including blocked LE-003 and LE-055, describe the current MVP/V1/V2 queue, not the number of tasks remaining to complete the full course. Establish that count only after approving the outcome matrix and converting its gaps into backlog tasks; C1 and optional V2 work remain outside the core-course gate.
 
 ## Active roadmap
 
@@ -40,11 +40,10 @@ LE-003 remains blocked until its real settings source is available; LE-055 remai
 | T18 | Пилот L01–L06 + M01–M03 | T13–T17 | Ручная проверка каждого ответа, аудио, 3 законченные сессии |
 | T19 | L07–L12 + M04–M06 | T18 | Полный пилот, 60–90 targets ориентир, у каждой миссии перенос |
 | T20 | Progress UI, honest can-do | T11–T13 | Не выдаёт choice за speech, не выдаёт historical recall за transfer |
-| T21 | Placement update | T13 | Reading/grammar estimate, optional skill probes, ручной выбор |
 | T22 | Release/Offline test + UX | T18–T21 | Прогон без сети, сохранение, отсутствие dead end, keyboard + scaling |
 | T23 | Trial diary | T22 | 10 личных сессий, список раздражителей и ложных ошибок, исправления |
-| T24 | Personal vocabulary | T10–T13 | Add/edit/delete, duplicate sense handling, планирование, export |
-| T25 | Stories | T14,T17 | 2 серии по 4–6 эпизодов, свободное чтение, аудио по возможности |
+| T24 | Personal vocabulary | T10–T13 | LE-093 model, LE-094 local CRUD/search UI, LE-095 SRS planning, and LE-096 versioned export/import with preview and verified backup implemented |
+| T25 | Stories | T14,T17 | LE-097 model, validated-content-gated reader and separate local progress implemented; LE-098+ story authoring remains open |
 | T26 | Speaking/self-check | T14,T16 | Микрофон opt-in, модель, запись/удаление, no fake pronunciation score |
 | T27 | B1/B2 content packs | T23–T26 | Блоки по 6 уроков, покрытие бытовых и рабочих задач |
 | T28 | Optional AI conversation feasibility | T23 | Стоимость, приватность, качество, offline fallback; отдельный ADR, не обязательная зависимость |

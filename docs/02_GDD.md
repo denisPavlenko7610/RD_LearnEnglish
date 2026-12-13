@@ -34,11 +34,13 @@ Today and ReviewOnly execute the generated finite plan in its exact ordered step
 
 Home presents Today as the single primary Start/Continue action. Before starting, it shows the route goal, selected duration and a concise preview of the generated plan's step, review and new-goal counts; the default is 10 minutes, and 5 minutes is explicitly presented as a light day. Choosing a duration refreshes the preview without starting or changing progress. The full topic catalog and its manual-practice actions remain available below the Today panel.
 
-Источники занятий разделены явно: Today продолжает и обновляет основной маршрут; ReviewOnly содержит только ограниченный список готовых повторов и сохраняет маршрут; ManualPractice в выбранной теме берёт следующий авторский микроурок с ещё не пройденными карточками, а если таких нет — первый микроурок, и сохраняет маршрут; Vocabulary содержит одну выбранную словарную карточку и возвращает к списку. Все четыре источника имеют конечный объём. Неизвестный source не должен молча превращаться в Today.
+Session sources are explicit: Today continues and updates the main route; ReviewOnly contains a bounded list of due reviews and preserves the route; ManualPractice in a selected topic takes the next authored micro-lesson with unattempted cards, or the first micro-lesson when none remain, and preserves the route; Vocabulary contains one selected bundled dictionary card and returns to the list. A personal entry may be a manual-practice goal or a Today/ReviewOnly step; it remains part of the same finite plan and shared exercise UI, not a separate trainer. Every source is bounded. An unknown source never silently becomes Today.
 
 Home предлагает отдельное действие «Повторить» только при наличии готовых повторов; оно запускает конечный ReviewOnly-план в том же интерфейсе упражнений и не меняет основной маршрут.
 
-Словарь запускает одну выбранную карточку за раз. После ответа или выхода пользователь возвращается к тому же списку с сохранёнными фильтрами; словарная практика не продвигает маршрут курса, не меняет его курсор или `lastUnit` и не подтверждает цель урока.
+The Dictionary launches one selected bundled card at a time. After answering or exiting, the learner returns to the same list with filters preserved; dictionary practice does not advance the course route, change its cursor or `lastUnit`, or confirm a lesson goal.
+
+My Words lets a learner practise a selected entry in the shared exercise UI. Without a generative service, `term` and `meaning` produce two controlled typed-recall directions; `example` and `sourceNote` provide only learner-authored context. An unlisted free response is offered for self-check without automatic acceptance or a learning attempt. Today/ReviewOnly personal steps use stable `personalEntryId` values and a `personal-vocabulary` source, follow the existing review schedule, and save attempts with the profile checkpoint. Deleted or edited entries cannot silently resume against stale content or be mixed with bundled content. Personal entries do not confirm authored can-do, catalog skill mastery, or Transfer; a learner-provided example alone is not a validated new context.
 
 ## Механики
 
@@ -72,6 +74,10 @@ Hints are unlimited, optional and penalty-free. Reveal them in this order: the a
 
 After a manual micro-lesson, the learner may rate it as too easy, about right or too hard. This rating is a preference only and does not mutate learning progress or mastery. “Too easy” offers an optional cold-recall attempt for the last completed exercise with choices and tiles removed; only a later correct, unassisted typed answer may add recall evidence. “Too hard” may suggest the adjacent simpler authored level, but never changes the route unless the learner accepts. “Skip topic” exits manual practice to the topic catalog without recording an attempt for the current exercise. Today and ReviewOnly retain their existing finite-plan skip and checkpoint rules.
 
+### Optional placement diagnostics
+
+The initial placement check is a short reading, grammar and vocabulary guide, not a CEFR assessment. Accepting its suggestion starts the available Today plan, which can begin below the suggested band when higher-level units are still draft; never schedule draft units to make the recommendation appear exact, and state this availability limit in the result. The learner can instead choose a level manually. After the guide, the learner may try a separate independent-writing prompt and compare the response with authored examples; an unlisted answer is not marked wrong, and the response is neither saved nor counted as recall or mastery. Listening is offered only when a designated recording is available and playback starts successfully; otherwise the probe is unavailable and can be skipped. Speaking is self-report only: it does not record speech or establish speaking evidence. All probes are optional, do not change the suggested route or profile, and the learner can choose a route manually. Subsequent content difficulty continues to adapt independently per skill from eligible learning evidence; placement responses do not override those recommendations.
+
 ### Доступность аудио
 
 Локальные записи доступны без сети; интерфейс различает отсутствие записи, успешный запуск воспроизведения и сбой сетевой озвучки. Debug-only TTS не является условием обычного занятия или релиза. В приложении одновременно звучит не более одного воспроизводимого учебного аудио: запуск другой записи или озвучки останавливает предыдущую. Выход из экрана, закрытие сессии, пауза приложения и уничтожение владельца аудио останавливают воспроизведение и отменяют незавершённый запрос речи; поздний результат отменённого запроса не меняет интерфейс. В упражнении на аудирование ответ не принимается как Listening, пока воспроизведение не запущено успешно; при недоступном аудио пользователь может открыть расшифровку или пропустить шаг. Раскрытая до ответа расшифровка переводит evidence в Reading и делает ответ assisted; пропуск не создаёт учебную попытку. Текстовый ответ без аудио или расшифровки не сохраняется.
@@ -99,6 +105,8 @@ MissionRunner показывает только authored intent-переходы
 ### Мир и интерес
 
 Не нужен 3D-мир. Небольшой набор повторяющихся героев, чат, иллюстрация по желанию, 4–6 эпизодов на историю. Например: Alex (коллега), Maya (друг), Sam (сосед), Robin (собеседник на интервью). Персонажи не привязаны к изучению новых слов, не блокируются прогрессом. Сюжетный набор: странный звонок, потерянная посылка, загадочный файл, поездка, неожиданный баг, интервью, знакомство с новым соседом. Отдельный режим свободного чтения/прослушивания без обязательных вопросов.
+
+Each story is a short 4–6 episode free-reading experience; the B1 pilot target is 100–200 words for the complete story. English episode text is primary, with optional Russian glosses and optional audio only when its recording is available and validated. Optional choices are personal narrative decisions, never right/wrong answers; the learner can always continue to the next ordered episode without choosing or getting an answer correct. Reading, choices and story completion do not create exercise attempts, skill mastery, can-do or listening evidence. Save the current reading position and completion separately from learning profiles; completed stories remain available to reread, and progress never expires. Only `reviewed`, `native` or `trialled` stories appear in the reader; structural `validated` status alone is not editorial approval, and no content is represented as reviewed without evidence.
 
 ## Прогресс и возвращение
 
@@ -139,6 +147,14 @@ Assess each skill independently from its latest ten eligible attempts: unassiste
 ### Перенос профиля
 
 Пользователь может экспортировать профиль навыков в версионированный JSON и импортировать такой файл на своё устройство. Импорт заменяет профиль целиком только после проверки формата и содержимого, preview добавленных, заменяемых и удаляемых записей и явного подтверждения; объединение конфликтующих прогрессов не выполняется. До замены приложение создаёт и проверяет отдельную резервную копию текущего профиля. Некорректный JSON, неизвестная версия или ошибка создания backup не изменяют текущие данные. Это локальный перенос, не синхронизация и не облачный аккаунт; v1-профиль и его checkpoint остаются отдельными.
+
+### Personal vocabulary transfer
+
+Learners may export their personal entries to a versioned JSON document, copy it for local safekeeping, and import it on another device. This transfers entry fields only; learning profiles, review history and session checkpoints are excluded. It is local data portability, not cloud sync, an account or a network upload.
+
+Before applying an import, validate the full document and show a preview with separate merge and replace outcomes. Merge deduplicates only entries with the same normalized term and meaning and identical example, note and skill link; it keeps distinct meanings and differing contexts as separate entries. If an imported stable ID belongs to a different sense, assign a new ID so existing review history is not silently attributed to another meaning. Replace is a separate explicit choice and retains every imported sense and context, except for such ID remapping.
+
+Before either mutation, reload the current dictionary, reject a stale preview, and create and verify a detached backup of the existing entries. Invalid or unsupported exports, stale previews and backup failures do not change the active dictionary. A changed personal-vocabulary snapshot makes any checkpoint that references its old content unavailable until the learner explicitly discards that checkpoint; it does not discard the learning profile or the backup. Unsupported or damaged existing vocabulary data stays preserved and read-only.
 
 ## Scope
 

@@ -80,6 +80,8 @@
                         <ui:Button name="placementButton" class="ghost"/>
                         <ui:Button name="phrasebookButton" class="ghost"/>
                         <ui:Button name="vocabularyButton" class="ghost"/>
+                        <ui:Button name="storiesButton" class="ghost"/>
+                        <ui:Button name="personalVocabularyButton" class="ghost"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="topic-filters row">
                         <ui:Button name="filterAll"/>
@@ -426,6 +428,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow1" class="row vocabulary-row">
@@ -434,6 +437,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow2" class="row vocabulary-row">
@@ -442,6 +446,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow3" class="row vocabulary-row">
@@ -450,6 +455,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow4" class="row vocabulary-row">
@@ -458,6 +464,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow5" class="row vocabulary-row">
@@ -466,6 +473,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow6" class="row vocabulary-row">
@@ -474,6 +482,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow7" class="row vocabulary-row">
@@ -482,6 +491,7 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement class="pager">
@@ -490,6 +500,280 @@
                     <ui:Button name="vocabularyNext" class="ghost"/>
                 </ui:VisualElement>
                 <ui:Label name="vocabularySources" class="footer vocabulary-sources"/>
+            </ui:VisualElement>
+        </ui:ScrollView>
+        <ui:ScrollView name="personalVocabularyScreen" class="hidden" mode="Vertical">
+            <ui:VisualElement class="lesson-content personal-vocabulary-content">
+                <ui:VisualElement class="row lesson-bar">
+                    <ui:Button name="personalVocabularyBack" class="ghost"/>
+                    <ui:VisualElement class="grow"/>
+                    <ui:Label name="personalVocabularyTitle" class="topic-title"/>
+                </ui:VisualElement>
+                <ui:Label name="personalVocabularyNotice" class="status hidden"/>
+                <ui:Label name="personalVocabularyStatus" class="status"/>
+                <ui:Button name="personalVocabularyRetry" class="ghost hidden"/>
+                <ui:VisualElement name="personalVocabularyList">
+                    <ui:VisualElement class="row personal-vocabulary-toolbar">
+                        <ui:Button name="personalVocabularyAdd" class="primary"/>
+                        <ui:Button name="personalVocabularyExport" class="ghost"/>
+                        <ui:Button name="personalVocabularyImport" class="ghost"/>
+                        <ui:TextField name="personalVocabularySearch" class="grow"/>
+                    </ui:VisualElement>
+                    <ui:Label name="personalVocabularyEmpty" class="small hidden"/>
+                    <ui:Label name="personalVocabularySpeechStatus" class="small"/>
+                    <ui:VisualElement name="personalVocabularyRow0" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow1" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow2" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow3" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow4" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow5" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow6" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyRow7" class="row personal-vocabulary-row">
+                        <ui:VisualElement class="personal-vocabulary-entry">
+                            <ui:Label class="personal-vocabulary-term"/>
+                            <ui:Label class="personal-vocabulary-detail"/>
+                        </ui:VisualElement>
+                        <ui:Button class="ghost personal-vocabulary-favorite"/>
+                        <ui:Button class="ghost personal-vocabulary-edit"/>
+                        <ui:Button class="ghost personal-vocabulary-speak hidden"/>
+                        <ui:Button class="ghost personal-vocabulary-practice"/>
+                        <ui:Button class="ghost personal-vocabulary-delete"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="pager">
+                        <ui:Button name="personalVocabularyPrevious" class="ghost"/>
+                        <ui:Label name="personalVocabularyPage" class="small"/>
+                        <ui:Button name="personalVocabularyNext" class="ghost"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="personalVocabularyTransferPanel" class="reference hidden">
+                    <ui:Label name="personalVocabularyTransferTitle" class="feedback-title"/>
+                    <ui:Label name="personalVocabularyTransferNote" class="small"/>
+                    <ui:TextField name="personalVocabularyTransferJson" multiline="true"/>
+                    <ui:Label name="personalVocabularyTransferStatus" class="rule"/>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="personalVocabularyTransferCopy" class="ghost"/>
+                        <ui:Button name="personalVocabularyTransferPreview" class="ghost"/>
+                        <ui:VisualElement class="grow"/>
+                        <ui:Button name="personalVocabularyTransferClose" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="personalVocabularyTransferActions" class="row hidden">
+                        <ui:Button name="personalVocabularyTransferMerge" class="primary grow"/>
+                        <ui:Button name="personalVocabularyTransferReplace" class="ghost"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="personalEntryForm" class="reference hidden">
+                    <ui:Label name="personalEntryFormTitle" class="feedback-title"/>
+                    <ui:TextField name="personalEntryTerm"/>
+                    <ui:TextField name="personalEntryMeaning"/>
+                    <ui:TextField name="personalEntryExample"/>
+                    <ui:TextField name="personalEntrySourceNote" multiline="true"/>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="personalEntryCancel" class="ghost"/>
+                        <ui:Button name="personalEntrySave" class="primary grow"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="personalDeleteConfirmation" class="reference hidden">
+                    <ui:Label name="personalDeletePrompt" class="rule"/>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="personalDeleteCancel" class="ghost"/>
+                        <ui:Button name="personalDeleteConfirm" class="primary grow"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+        <ui:ScrollView name="storyScreen" class="hidden" mode="Vertical">
+            <ui:VisualElement class="lesson-content story-content">
+                <ui:VisualElement class="row lesson-bar">
+                    <ui:Button name="storyLibraryBack" class="ghost"/>
+                    <ui:VisualElement class="grow"/>
+                    <ui:Label name="storyScreenTitle" class="topic-title"/>
+                </ui:VisualElement>
+                <ui:Label name="storyProgressWarning" class="status hidden"/>
+                <ui:VisualElement name="storyLibrary">
+                    <ui:Label name="storyLibraryNote" class="small"/>
+                    <ui:Label name="storyLibraryEmpty" class="small hidden"/>
+                    <ui:VisualElement name="storyCard0" class="row story-card">
+                        <ui:VisualElement class="story-card-content">
+                            <ui:Label name="storyCardTitle0" class="card-title"/>
+                            <ui:Label name="storyCardLevel0" class="small"/>
+                            <ui:Label name="storyCardProgress0" class="small"/>
+                        </ui:VisualElement>
+                        <ui:Button name="storyCardOpen0" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyCard1" class="row story-card">
+                        <ui:VisualElement class="story-card-content">
+                            <ui:Label name="storyCardTitle1" class="card-title"/>
+                            <ui:Label name="storyCardLevel1" class="small"/>
+                            <ui:Label name="storyCardProgress1" class="small"/>
+                        </ui:VisualElement>
+                        <ui:Button name="storyCardOpen1" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyCard2" class="row story-card">
+                        <ui:VisualElement class="story-card-content">
+                            <ui:Label name="storyCardTitle2" class="card-title"/>
+                            <ui:Label name="storyCardLevel2" class="small"/>
+                            <ui:Label name="storyCardProgress2" class="small"/>
+                        </ui:VisualElement>
+                        <ui:Button name="storyCardOpen2" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyCard3" class="row story-card">
+                        <ui:VisualElement class="story-card-content">
+                            <ui:Label name="storyCardTitle3" class="card-title"/>
+                            <ui:Label name="storyCardLevel3" class="small"/>
+                            <ui:Label name="storyCardProgress3" class="small"/>
+                        </ui:VisualElement>
+                        <ui:Button name="storyCardOpen3" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyCard4" class="row story-card">
+                        <ui:VisualElement class="story-card-content">
+                            <ui:Label name="storyCardTitle4" class="card-title"/>
+                            <ui:Label name="storyCardLevel4" class="small"/>
+                            <ui:Label name="storyCardProgress4" class="small"/>
+                        </ui:VisualElement>
+                        <ui:Button name="storyCardOpen4" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyCard5" class="row story-card">
+                        <ui:VisualElement class="story-card-content">
+                            <ui:Label name="storyCardTitle5" class="card-title"/>
+                            <ui:Label name="storyCardLevel5" class="small"/>
+                            <ui:Label name="storyCardProgress5" class="small"/>
+                        </ui:VisualElement>
+                        <ui:Button name="storyCardOpen5" class="ghost"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyLibraryPager" class="pager">
+                        <ui:Button name="storyLibraryPrevious" class="ghost"/>
+                        <ui:Label name="storyLibraryPage" class="small"/>
+                        <ui:Button name="storyLibraryNext" class="ghost"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="storyReader" class="hidden">
+                    <ui:VisualElement class="row story-reader-heading">
+                        <ui:Label name="storyReaderTitle" class="card-title grow"/>
+                        <ui:Label name="storyReaderLevel" class="pill"/>
+                        <ui:Label name="storyEpisodeCounter" class="small"/>
+                    </ui:VisualElement>
+                    <ui:Label name="storyReaderStatus" class="status"/>
+                    <ui:Label name="storyEpisodeText" class="story-episode-text"/>
+                    <ui:VisualElement name="storyGlossary" class="reference story-glossary">
+                        <ui:Label name="storyGlossaryTitle" class="card-title"/>
+                        <ui:VisualElement name="storyGlossRow0" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm0" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning0" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow1" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm1" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning1" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow2" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm2" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning2" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow3" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm3" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning3" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow4" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm4" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning4" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow5" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm5" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning5" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow6" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm6" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning6" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="storyGlossRow7" class="row story-gloss-row">
+                            <ui:Label name="storyGlossTerm7" class="story-gloss-term"/>
+                            <ui:Label name="storyGlossMeaning7" class="story-gloss-meaning"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="storyChoiceSection" class="reference story-choice-section">
+                        <ui:Label name="storyChoicePrompt" class="small"/>
+                        <ui:Button name="storyChoice0" class="ghost story-choice hidden"/>
+                        <ui:Button name="storyChoice1" class="ghost story-choice hidden"/>
+                        <ui:Button name="storyChoice2" class="ghost story-choice hidden"/>
+                    </ui:VisualElement>
+                    <ui:Label name="storyAudioNote" class="small hidden"/>
+                    <ui:VisualElement class="row story-reader-actions">
+                        <ui:Button name="storyPrevious" class="ghost"/>
+                        <ui:Button name="storyAudio" class="ghost hidden"/>
+                        <ui:VisualElement class="grow"/>
+                        <ui:Button name="storyRetry" class="ghost hidden"/>
+                        <ui:Button name="storyAdvance" class="primary"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
         <ui:ScrollView name="placementScreen" class="hidden" mode="Vertical">
@@ -516,9 +800,48 @@
                     <ui:Label name="placementResultTitle" class="feedback-title"/>
                     <ui:Label name="placementReason" class="rule"/>
                     <ui:Label name="placementResultNote" class="small"/>
+                    <ui:Button name="placementDiagnosticsButton" class="ghost"/>
                     <ui:Button name="placementStart" class="primary"/>
                     <ui:Button name="placementManual" class="ghost"/>
                     <ui:Button name="placementAgain" class="ghost"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="placementDiagnostics" class="reference hidden">
+                    <ui:Label name="placementProbeTitle" class="feedback-title"/>
+                    <ui:Label name="placementProbeNote" class="small"/>
+                    <ui:Label name="placementWritingTitle" class="prompt"/>
+                    <ui:Label name="placementWritingPrompt" class="rule"/>
+                    <ui:TextField name="placementWritingInput" multiline="true"/>
+                    <ui:Button name="placementWritingCheck" class="ghost"/>
+                    <ui:Label name="placementWritingStatus" class="small"/>
+                    <ui:Label name="placementWritingSamples" class="rule hidden"/>
+                    <ui:VisualElement name="placementListeningPanel" class="hidden">
+                        <ui:Label name="placementListeningTitle" class="prompt"/>
+                        <ui:Label name="placementListeningPrompt" class="rule"/>
+                        <ui:Button name="placementListeningPlay" class="ghost"/>
+                        <ui:Label name="placementListeningStatus" class="small"/>
+                        <ui:VisualElement name="placementListeningChoices" class="choices hidden">
+                            <ui:Button name="placementListeningOption0"/>
+                            <ui:Button name="placementListeningOption1"/>
+                            <ui:Button name="placementListeningOption2"/>
+                            <ui:Button name="placementListeningOption3"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Label name="placementListeningUnavailable" class="small"/>
+                    <ui:VisualElement class="reference">
+                        <ui:Label name="placementSpeakingTitle" class="prompt"/>
+                        <ui:Label name="placementSpeakingPrompt" class="small"/>
+                        <ui:VisualElement class="row">
+                            <ui:Button name="placementSpeakingNeedSupport" class="ghost"/>
+                            <ui:Button name="placementSpeakingFamiliar" class="ghost"/>
+                            <ui:Button name="placementSpeakingDetailed" class="ghost"/>
+                        </ui:VisualElement>
+                        <ui:Label name="placementSpeakingStatus" class="small"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="placementProbeSkip" class="ghost"/>
+                        <ui:VisualElement class="grow"/>
+                        <ui:Button name="placementProbeManual" class="primary"/>
+                    </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
@@ -658,6 +981,9 @@
                     <ui:Label name="prompt" class="prompt"/>
                     <ui:Label name="dialogueText" class="dialogue-text hidden"/>
                     <ui:Label name="context" class="context"/>
+                    <ui:VisualElement class="row personal-vocabulary-exercise-action">
+                        <ui:Button name="addExerciseToPersonalVocabulary" class="ghost hidden"/>
+                    </ui:VisualElement>
                     <ui:VisualElement name="sourcePractice" class="hidden">
                         <ui:VisualElement class="row">
                             <ui:Button name="speakSource" class="primary hidden"/>

@@ -103,7 +103,9 @@ namespace LearnEnglish.Core
 
 		public static Exercise SelectReview(Curriculum curriculum, Profile profile, DateTime utcNow)
 		{
-			var pending = profile.items.Where(x => NeedsReview(x, utcNow)).ToArray();
+			var availableExerciseIds = new HashSet<string>(curriculum.Exercises.Select(exercise => exercise.id),
+				StringComparer.Ordinal);
+			var pending = profile.items.Where(x => availableExerciseIds.Contains(x.id) && NeedsReview(x, utcNow)).ToArray();
 			var eligible = pending.Where(x => !x.failed || profile.attempts - x.lastAttempt >= MistakeSpacing)
 				.OrderByDescending(x => x.failed).ThenBy(x => x.dueTicks).ThenBy(x => x.lastAttempt).FirstOrDefault();
 			if (eligible == null)

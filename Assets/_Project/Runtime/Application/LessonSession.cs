@@ -60,6 +60,7 @@ namespace LearnEnglish
 		public Profile Profile { get; private set; }
 		public Unit Unit { get; private set; }
 		public Unit CurrentExerciseUnit { get; private set; }
+		public bool CurrentIsPersonalVocabulary => !string.IsNullOrEmpty(CurrentExerciseUnit?.personalEntryId);
 		public Exercise Current { get; private set; }
 		public ReviewContext AlternateContext { get; private set; }
 		public LessonSessionState State { get; private set; }
@@ -68,6 +69,10 @@ namespace LearnEnglish
 		public bool CheckpointInSkillProfile => _checkpointInSkillProfile;
 		public bool CheckpointUnavailable => _checkpointUnavailable;
 		public bool IsPlanSession => _plan != null;
+		public bool HasPersonalVocabularySteps =>
+			_planSteps?.Any(step => step.source == SessionPlanner.PersonalVocabularySource) == true;
+		public bool HasPersonalVocabularyCheckpoint =>
+			_lastCheckpoint?.plan?.steps?.Any(step => step?.source == SessionPlanner.PersonalVocabularySource) == true;
 		public bool PlanCompleted => _planCompleted;
 		public int PlanStepNumber => _planSteps == null || _planSteps.Count == 0 ? 0 : _planIndex + 1;
 		public int PlanStepCount => _planSteps?.Count ?? 0;
@@ -75,7 +80,7 @@ namespace LearnEnglish
 			? Array.Empty<string>()
 			: _planSteps.Select(step => step.unitId)
 				.Distinct(StringComparer.Ordinal)
-				.Select(unitId => _curriculum.units.Single(unit => unit.id == unitId).title)
+				.Select(unitId => _curriculum.UnitById(unitId).title)
 				.ToArray();
 		public bool Assisted { get; private set; }
 		public bool Answered { get; private set; }
@@ -138,12 +143,31 @@ namespace LearnEnglish
 		}
 		private bool ListeningPlaybackUnavailable => Current != null && Current.HasListeningPrompt &&
 			!IsColdRecall && !_listeningPlaybackStarted && !_listeningTranscriptRevealed;
-		public int PendingCount(DateTime utcNow) =>
-			Profile.items.Count(x => !_mappedExerciseIds.Contains(x.id) && LearningPolicy.NeedsReview(x, utcNow)) +
-			(_skillProfile?.skills?.Count(progress => ReviewPolicy.NeedsReview(progress, utcNow)) ?? 0);
+		public int PendingCount(DateTime utcNow)
+		{
+			var availableExerciseIds = new HashSet<string>(_curriculum.Exercises.Select(exercise => exercise.id), StringComparer.Ordinal);
+			return Profile.items.Count(item => availableExerciseIds.Contains(item.id) &&
+				!_mappedExerciseIds.Contains(item.id) && LearningPolicy.NeedsReview(item, utcNow)) +
+				(_skillProfile?.skills?.Count(progress => ReviewPolicy.NeedsReview(progress, utcNow)) ?? 0);
+		}
 
 		public bool IsMappedExercise(string exerciseId) =>
 			!string.IsNullOrEmpty(exerciseId) && _mappedExerciseIds.Contains(exerciseId);
+
+		public void UpdatePersonalVocabularyEntries(PersonalEntry[] entries)
+		{
+			string previousVersion = _curriculum.PersonalVocabularyVersion;
+			_curriculum.SetPersonalVocabularyEntries(entries);
+			if (previousVersion == _curriculum.PersonalVocabularyVersion || !HasPersonalVocabularyCheckpoint)
+				return;
+
+			_checkpointUnavailable = true;
+			if (_checkpointInSkillProfile)
+				_skillCheckpointUnavailable = true;
+			else
+				_v1CheckpointUnavailable = true;
+			_lastCheckpoint = null;
+		}
 
 		public SkillProgress SkillProgressForExercise(string exerciseId)
 		{
@@ -288,7 +312,7 @@ namespace LearnEnglish
 		private void ValidateStart(Unit unit, string unknownUnitMessage)
 		{
 			ValidateStartState();
-			if (!_curriculum.units.Contains(unit))
+			if (!_curriculum.PlanningUnits.Contains(unit))
 				throw new ArgumentException(unknownUnitMessage);
 		}
 
@@ -323,7 +347,7 @@ namespace LearnEnglish
 			_manualExercises = Array.Empty<Exercise>();
 			Unit = string.IsNullOrEmpty(plan.resumeUnitId)
 				? steps.Count > 0 ? _curriculum.UnitFor(steps[0].exerciseId) : null
-				: _curriculum.units.Single(x => x.id == plan.resumeUnitId);
+				: _curriculum.UnitById(plan.resumeUnitId);
 			Current = null;
 			CurrentExerciseUnit = null;
 			_currentIsReview = false;
@@ -365,7 +389,7 @@ namespace LearnEnglish
 			_manualExercises = Array.Empty<Exercise>();
 			Unit = string.IsNullOrEmpty(_plan.resumeUnitId)
 				? _curriculum.UnitFor(_planSteps[Math.Min(_planIndex, _planSteps.Count - 1)].exerciseId)
-				: _curriculum.units.Single(x => x.id == _plan.resumeUnitId);
+				: _curriculum.UnitById(_plan.resumeUnitId);
 			Current = null;
 			CurrentExerciseUnit = null;
 			_currentIsReview = false;
@@ -425,6 +449,10 @@ namespace LearnEnglish
 				throw new ArgumentException("Session plan repair limit is invalid.", nameof(plan));
 			if (plan.steps == null)
 				throw new ArgumentException("Session plan steps are required.", nameof(plan));
+			bool hasPersonalStep = plan.steps.Any(step => step?.source == SessionPlanner.PersonalVocabularySource);
+			if (hasPersonalStep != !string.IsNullOrEmpty(plan.personalVocabularyVersion) ||
+				(hasPersonalStep && plan.personalVocabularyVersion != _curriculum.PersonalVocabularyVersion))
+				throw new ArgumentException("Session plan personal vocabulary version is unavailable or changed.", nameof(plan));
 			plan.mission?.Validate();
 			if (plan.mission != null && plan.EstimatedSeconds > plan.budget * 60)
 				throw new ArgumentException("Session plan exceeds its estimated time budget.", nameof(plan));
@@ -438,10 +466,19 @@ namespace LearnEnglish
 			{
 				if (step == null || string.IsNullOrWhiteSpace(step.unitId) || string.IsNullOrWhiteSpace(step.exerciseId))
 					throw new ArgumentException("Session plan contains an incomplete step.", nameof(plan));
-				var unit = _curriculum.units.SingleOrDefault(x => x.id == step.unitId);
+				if ((step.source == SessionPlanner.PersonalVocabularySource) != !string.IsNullOrEmpty(step.personalEntryId) ||
+					(!string.IsNullOrEmpty(step.source) && step.source != SessionPlanner.PersonalVocabularySource) ||
+					(step.isSkillStep && (!string.IsNullOrEmpty(step.source) || !string.IsNullOrEmpty(step.personalEntryId))))
+					throw new ArgumentException("Session plan contains invalid personal vocabulary source metadata.", nameof(plan));
+
+				var unit = _curriculum.UnitById(step.unitId);
 				var exercise = unit?.exercises?.SingleOrDefault(x => x.id == step.exerciseId);
 				if (unit == null || exercise == null)
 					throw new ArgumentException("Session plan step is not in the curriculum.", nameof(plan));
+				bool isPersonalUnit = !string.IsNullOrEmpty(unit.personalEntryId);
+				if (isPersonalUnit != (step.source == SessionPlanner.PersonalVocabularySource) ||
+					(isPersonalUnit && unit.personalEntryId != step.personalEntryId))
+					throw new ArgumentException("Session plan personal source does not match its entry.", nameof(plan));
 				if (!exerciseIds.Add(step.exerciseId))
 					throw new ArgumentException("Session plan contains a duplicate exercise.", nameof(plan));
 				if (step.isSkillStep)
@@ -545,7 +582,7 @@ namespace LearnEnglish
 					_listeningPlaybackStarted,
 					_listeningTranscriptRevealed
 				);
-			else if (typedRecall && Current.IsDialogue)
+			else if (typedRecall && (Current.IsDialogue || CurrentIsPersonalVocabulary))
 				evaluation = AnswerEvaluator.EvaluateOpenResponse(answer, Current.answers, CurrentEvidenceKind);
 			else if (typedRecall && CurrentEvidenceKind == EvidenceChannel.Writing)
 				evaluation = AnswerEvaluator.EvaluateTypedRecall(answer, Current.answers, CurrentEvidenceKind);
@@ -621,10 +658,11 @@ namespace LearnEnglish
 			}
 			else
 			{
-				bool completesAuthoredLesson = CompletesLesson();
+				bool completesAuthoredLesson = !CurrentIsPersonalVocabulary && CompletesLesson();
 				LessonFinished = !_isVocabularyPractice &&
 					(completesAuthoredLesson || (_isManualPractice && _manualIndex == _manualExercises.Length - 1));
-				CanDoConfirmed = !_isVocabularyPractice && completesAuthoredLesson && Correct && !Assisted && typedRecall;
+				CanDoConfirmed = !_isVocabularyPractice && !CurrentIsPersonalVocabulary &&
+					completesAuthoredLesson && Correct && !Assisted && typedRecall;
 				_pending = LearningPolicy.Record(
 					Profile,
 					CurrentExerciseUnit.id,
@@ -916,6 +954,10 @@ namespace LearnEnglish
 				{
 					unitId = repairUnit.id,
 					exerciseId = repair.id,
+					source = string.IsNullOrEmpty(repairUnit.personalEntryId)
+						? string.Empty
+						: SessionPlanner.PersonalVocabularySource,
+					personalEntryId = repairUnit.personalEntryId ?? string.Empty,
 					isRepair = true
 				});
 			}
@@ -1032,7 +1074,7 @@ namespace LearnEnglish
 		private void SetPlanExercise(DateTime utcNow, bool isRepair)
 		{
 			var step = _planSteps[_planIndex];
-			CurrentExerciseUnit = _curriculum.units.Single(x => x.id == step.unitId);
+			CurrentExerciseUnit = _curriculum.UnitById(step.unitId);
 			Current = CurrentExerciseUnit.exercises.Single(x => x.id == step.exerciseId);
 			var evidence = Profile.items.SingleOrDefault(x => x.id == Current.id);
 			_currentIsRepair = isRepair || step.isRepair;
@@ -1056,7 +1098,15 @@ namespace LearnEnglish
 				_sessionRepairs++;
 				var repairUnit = _curriculum.UnitFor(repair.id);
 				_planSteps.Insert(nextIndex, new SessionStep
-					{ unitId = repairUnit.id, exerciseId = repair.id, isRepair = true });
+				{
+					unitId = repairUnit.id,
+					exerciseId = repair.id,
+					source = string.IsNullOrEmpty(repairUnit.personalEntryId)
+						? string.Empty
+						: SessionPlanner.PersonalVocabularySource,
+					personalEntryId = repairUnit.personalEntryId ?? string.Empty,
+					isRepair = true
+				});
 				_plan.steps = _planSteps.Select(CopyStep).ToArray();
 			}
 
@@ -1220,6 +1270,8 @@ namespace LearnEnglish
 		{
 			unitId = step.unitId,
 			exerciseId = step.exerciseId,
+			source = step.source,
+			personalEntryId = step.personalEntryId,
 			estimatedSeconds = step.estimatedSeconds,
 			isRepair = step.isRepair,
 			isSkillStep = step.isSkillStep,
@@ -1241,6 +1293,7 @@ namespace LearnEnglish
 			seed = plan.seed,
 			steps = plan.steps?.Select(CopyStep).ToArray(),
 			mission = plan.mission?.Copy(),
+			personalVocabularyVersion = plan.personalVocabularyVersion,
 			maxRepairs = plan.maxRepairs,
 			plannedUtc = plan.plannedUtc,
 			contentVersion = plan.contentVersion

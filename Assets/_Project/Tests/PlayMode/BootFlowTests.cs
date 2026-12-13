@@ -34,6 +34,47 @@ namespace LearnEnglish.PlayTests
 			public void Stop() => Stops++;
 		}
 
+		private sealed class FailOncePersonalVocabularyRepository : IPersonalVocabularyRepository
+		{
+			public PersonalVocabulary Stored = new();
+			public bool WritesBlocked => false;
+			public int SaveCalls { get; private set; }
+
+			public async Awaitable<PersonalVocabulary> LoadAsync()
+			{
+				await Awaitable.MainThreadAsync();
+				return Stored.Copy();
+			}
+
+			public async Awaitable SaveAsync(PersonalVocabulary snapshot)
+			{
+				SaveCalls++;
+				await Awaitable.MainThreadAsync();
+				if (SaveCalls == 1)
+					throw new IOException("Simulated personal vocabulary save failure.");
+
+				Stored = snapshot.Copy();
+			}
+		}
+
+		private sealed class MemoryStoryProgressRepository : IStoryProgressRepository
+		{
+			public StoryProgressDocument Stored = new();
+			public bool WritesBlocked => false;
+
+			public async Awaitable<StoryProgressDocument> LoadAsync()
+			{
+				await Awaitable.MainThreadAsync();
+				return Stored.Copy();
+			}
+
+			public async Awaitable SaveAsync(StoryProgressDocument snapshot)
+			{
+				await Awaitable.MainThreadAsync();
+				Stored = snapshot.Copy();
+			}
+		}
+
 		private string _directory;
 		private VisualElement Root => UnityEngine.Object.FindAnyObjectByType<EverydayView>()
 			?.GetComponent<UIDocument>().rootVisualElement;
@@ -191,12 +232,12 @@ namespace LearnEnglish.PlayTests
 			yield return DestroyOwners();
 		}
 
-		private static IEnumerator WaitFor(Func<bool> condition)
+		private static IEnumerator WaitFor(Func<bool> condition, string operation = "Boot/UI operation")
 		{
 			float deadline = Time.realtimeSinceStartup + 25;
 			while (!condition())
 			{
-				Assert.That(Time.realtimeSinceStartup, Is.LessThan(deadline), "Boot/UI operation timed out.");
+				Assert.That(Time.realtimeSinceStartup, Is.LessThan(deadline), operation + " timed out.");
 				yield return null;
 			}
 		}
@@ -327,6 +368,15 @@ namespace LearnEnglish.PlayTests
 			button.SendEvent(submit);
 		}
 
+		private static void Press(Button button)
+		{
+			Assert.That(button, Is.Not.Null);
+			Assert.That(button.enabledInHierarchy, Is.True);
+			using var submit = NavigationSubmitEvent.GetPooled();
+			submit.target = button;
+			button.SendEvent(submit);
+		}
+
 		private static void SetPrivateField(object instance, string name, object value)
 		{
 			var field = instance.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic);
@@ -344,7 +394,11 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("welcomeCard"), Is.True);
 			Press("welcomeZero");
 			Assert.That(Shown("lessonScreen"), Is.True);
-			Assert.That(Root.Q<Label>("lessonLevel").text, Is.EqualTo("Старт"));
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			var session = (LessonSession)typeof(EverydayView)
+				.GetField("_session", BindingFlags.Instance | BindingFlags.NonPublic)
+				.GetValue(view);
+			Assert.That(UnitStatus.IsEligibleForToday(session.CurrentExerciseUnit.status), Is.True);
 			yield return WaitFor(() => File.Exists(Path.Combine(_directory, "settings-v1.json")));
 			yield return DestroyOwners();
 
@@ -442,7 +496,7 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator PlacementRecommendsALevelStartsThereAndWritesNoProgress()
+		public IEnumerator PlacementRecommendsALevelStartsEligibleContentAndWritesNoProgress()
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
@@ -462,9 +516,79 @@ namespace LearnEnglish.PlayTests
 			}
 			Assert.That(Shown("placementResult"), Is.True);
 			Assert.That(Shown("placementQuestion"), Is.False);
+			StringAssert.Contains("B2", Root.Q<Label>("placementResultTitle").text);
+			Assert.That(Root.Q<Button>("placementStart").text, Is.EqualTo("Начать доступное занятие"));
 			Press("placementStart");
 			Assert.That(Shown("lessonScreen"), Is.True);
-			Assert.That(Root.Q<Label>("lessonLevel").text, Is.EqualTo("B2"));
+			string startedLevel = Root.Q<Label>("lessonLevel").text;
+			Assert.That(
+				curriculum.units.Any(unit => unit.level == startedLevel && UnitStatus.IsEligibleForToday(unit.status)),
+				Is.True
+			);
+			Assert.That(
+				curriculum.units.Any(unit => unit.level == "B2" && UnitStatus.IsEligibleForToday(unit.status)),
+				Is.False
+			);
+		}
+
+		[UnityTest]
+		public IEnumerator PlacementManualChoiceShowsLevelTabsAndAllowsAnotherLevel()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("welcomeFind");
+			foreach (var item in curriculum.placement)
+				Press(Enumerable.Range(0, 4).Select(x => "place" + x)
+					.First(x => Root.Q<Button>(x).text == item.answer));
+
+			Press("placementManual");
+			Assert.That(Shown("homeScreen"), Is.True);
+			Assert.That(Shown("levelTabs"), Is.True);
+			Assert.That(Root.Q<Button>("levelB2").ClassListContains("selected"), Is.True);
+			Press("levelA1");
+			Assert.That(Root.Q<Button>("levelA1").ClassListContains("selected"), Is.True);
+			Assert.That(Root.Q<Label>("topicTitle").text,
+				Is.EqualTo(curriculum.units.First(unit => unit.level == "A1").title));
+		}
+
+		[UnityTest]
+		public IEnumerator PlacementDiagnosticsShowWritingAndSafeAudioFallbackWithoutProgress()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var writing = curriculum.placementProbes.Single(probe =>
+				probe.skill == PlacementSkills.Writing && probe.level == "A1");
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("welcomeFind");
+			Press("placeUnknown");
+			Press("placeUnknown");
+			Press("placeUnknown");
+			Assert.That(Shown("placementResult"), Is.True);
+			Press("placementDiagnosticsButton");
+			Assert.That(Shown("placementDiagnostics"), Is.True);
+			Assert.That(Root.Q<Label>("placementWritingPrompt").text, Is.EqualTo(writing.prompt));
+			Assert.That(Root.Q<TextField>("placementWritingInput"), Is.Not.Null);
+			Assert.That(Shown("placementListeningPanel"), Is.False);
+			Assert.That(Shown("placementListeningUnavailable"), Is.True);
+
+			Root.Q<TextField>("placementWritingInput").value = writing.samples[0];
+			Press("placementWritingCheck");
+			Assert.That(Shown("placementWritingSamples"), Is.True);
+			StringAssert.Contains("Ответ совпал", Root.Q<Label>("placementWritingStatus").text);
+			Press("placementSpeakingFamiliar");
+			StringAssert.Contains("не подтверждает навык", Root.Q<Label>("placementSpeakingStatus").text);
+			Press("placementProbeSkip");
+			Assert.That(Shown("placementResult"), Is.True);
+			Press("placementManual");
+			Assert.That(Shown("homeScreen"), Is.True);
+			Assert.That(Root.Q<Label>("statSeen").text, Is.EqualTo("0"));
+			Assert.That(Root.Q<Label>("statRecall").text, Is.EqualTo("0"));
+			Assert.That(Root.Q<Label>("statDelayed").text, Is.EqualTo("0"));
 		}
 
 		[UnityTest]
@@ -475,6 +599,7 @@ namespace LearnEnglish.PlayTests
 			);
 
 			Press("welcomeFind");
+			Press("placeUnknown");
 			Press("placeUnknown");
 			Press("placeUnknown");
 			Assert.That(Shown("placementResult"), Is.True);
@@ -2014,6 +2139,319 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("vocabularyEmpty"), Is.True);
 		}
 
+		[UnityTest]
+		public IEnumerator PersonalVocabularySearchFavoriteEditAndDeleteRequireConfirmation()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("personalVocabularyButton");
+			Assert.That(Shown("personalVocabularyScreen"), Is.True);
+			Assert.That(Shown("personalVocabularyEmpty"), Is.True);
+			Press("personalVocabularyAdd");
+			Press("personalEntrySave");
+			yield return WaitFor(() => Root.Q<Label>("personalVocabularyStatus").text.Contains("Укажите английское слово"));
+			Assert.That(Shown("personalVocabularyStatus"), Is.True);
+			Assert.That(Shown("personalEntryForm"), Is.True);
+			Root.Q<TextField>("personalEntryTerm").value = "issue";
+			Root.Q<TextField>("personalEntryMeaning").value = "a problem";
+			Root.Q<TextField>("personalEntryExample").value = "I have an issue.";
+			Root.Q<TextField>("personalEntrySourceNote").value = "Работа";
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("personalVocabularyRow0"));
+
+			string path = Path.Combine(_directory, PersonalVocabularyRepository.Slot + ".json");
+			var saved = JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path));
+			Assert.That(saved.entries, Has.Count.EqualTo(1));
+			Assert.That(saved.entries[0].term, Is.EqualTo("issue"));
+			Assert.That(saved.entries[0].meaning, Is.EqualTo("a problem"));
+
+			Root.Q<TextField>("personalVocabularySearch").value = "Работа";
+			Assert.That(Shown("personalVocabularyRow0"), Is.True);
+			var row = Root.Q("personalVocabularyRow0");
+			Press(row.Q<Button>(className: "personal-vocabulary-favorite"));
+			yield return WaitFor(() => row.Q<Button>(className: "personal-vocabulary-favorite").text == "Убрать из избранного");
+			Assert.That(JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries[0].favorite, Is.True);
+
+			Press(row.Q<Button>(className: "personal-vocabulary-edit"));
+			Root.Q<TextField>("personalEntryMeaning").value = "a concern";
+			Press("personalEntrySave");
+			yield return WaitFor(() => row.Q<Label>(className: "personal-vocabulary-detail").text.Contains("a concern"));
+			Assert.That(JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries[0].meaning, Is.EqualTo("a concern"));
+
+			Press(row.Q<Button>(className: "personal-vocabulary-delete"));
+			Assert.That(Shown("personalDeleteConfirmation"), Is.True);
+			Assert.That(JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries, Has.Count.EqualTo(1));
+			Press("personalDeleteCancel");
+			Assert.That(Shown("personalVocabularyRow0"), Is.True);
+			Press(row.Q<Button>(className: "personal-vocabulary-delete"));
+			Press("personalDeleteConfirm");
+			yield return WaitFor(() => JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries.Count == 0 &&
+				Shown("personalVocabularyEmpty"));
+			Assert.That(Shown("personalVocabularyEmpty"), Is.True);
+			Assert.That(File.Exists(Path.Combine(_directory, ProfileRepository.Slot + ".json")), Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator PersonalVocabularyPracticeUsesTheSharedRecallFlowAndReturnsToTheList()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(
+				() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text),
+				"Personal vocabulary practice boot"
+			);
+
+			Press("personalVocabularyButton");
+			Press("personalVocabularyAdd");
+			Root.Q<TextField>("personalEntryTerm").value = "issue";
+			Root.Q<TextField>("personalEntryMeaning").value = "a problem";
+			Root.Q<TextField>("personalEntryExample").value = "There is an issue with the schedule.";
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("personalVocabularyRow0"), "Personal vocabulary practice entry save");
+
+			var practice = Root.Q("personalVocabularyRow0").Q<Button>(className: "personal-vocabulary-practice");
+			Assert.That(practice.text, Is.EqualTo("Повторить"));
+			Press(practice);
+			yield return WaitFor(() => Shown("lessonScreen") && Shown("lessonIntro"), "Personal vocabulary practice intro");
+			Assert.That(Root.Q<Label>("introRule").text, Does.Contain("Вспомните слово"));
+			Press("beginButton");
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo("a problem"));
+			Root.Q<TextField>("answerInput").value = "issue";
+			Press("checkButton");
+			yield return WaitFor(
+				() => Shown("feedback") && Shown("advanceButton"),
+				"Personal vocabulary first recall feedback"
+			);
+			Press("advanceButton");
+			yield return WaitFor(
+				() => Root.Q<Label>("prompt").text == "issue" && !Shown("feedback"),
+				"Personal vocabulary second recall prompt"
+			);
+			Root.Q<TextField>("answerInput").value = "a problem";
+			Press("checkButton");
+			yield return WaitFor(
+				() => Shown("feedback") && Shown("advanceButton"),
+				"Personal vocabulary final recall feedback"
+			);
+			Press("advanceButton");
+			yield return WaitFor(() => Shown("lessonDone"), "Personal vocabulary practice completion");
+			Assert.That(Shown("doneCanDoTitle"), Is.False);
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			var session = (LessonSession)typeof(EverydayView)
+				.GetField("_session", BindingFlags.Instance | BindingFlags.NonPublic)
+				.GetValue(view);
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Completed));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That((bool)typeof(EverydayView)
+				.GetField("_busy", BindingFlags.Instance | BindingFlags.NonPublic)
+				.GetValue(view), Is.False);
+			Assert.That((bool)typeof(EverydayView)
+				.GetField("_returnToPersonalVocabulary", BindingFlags.Instance | BindingFlags.NonPublic)
+				.GetValue(view), Is.True);
+			Press("doneHome");
+			Assert.That(session.State, Is.EqualTo(LessonSessionState.Ready), "The done-home handler did not exit the session.");
+			yield return null;
+			Assert.That(Shown("personalVocabularyScreen"), Is.True, "The done-home handler did not open the personal vocabulary screen.");
+			Assert.That(Shown("lessonScreen"), Is.False);
+			Assert.That(Shown("personalVocabularyRow0"), Is.True, "Personal vocabulary entry was not restored in the list.");
+		}
+
+		[UnityTest]
+		public IEnumerator PersonalVocabularyExportPreviewAndMergeUsesVerifiedBackup()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("personalVocabularyButton");
+			Press("personalVocabularyAdd");
+			Root.Q<TextField>("personalEntryTerm").value = "issue";
+			Root.Q<TextField>("personalEntryMeaning").value = "a problem";
+			Root.Q<TextField>("personalEntryExample").value = "I have an issue.";
+			Root.Q<TextField>("personalEntrySourceNote").value = "Work";
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("personalVocabularyRow0"), "Personal vocabulary export fixture");
+
+			Press("personalVocabularyExport");
+			yield return WaitFor(() => Shown("personalVocabularyTransferPanel"), "Personal vocabulary export panel");
+			string exportedJson = Root.Q<TextField>("personalVocabularyTransferJson").value;
+			var exported = new PersonalVocabularyTransferCodec().Deserialize(exportedJson);
+			Assert.That(exported.entries, Has.Length.EqualTo(1));
+			Press("personalVocabularyTransferCopy");
+			Assert.That(GUIUtility.systemCopyBuffer, Is.EqualTo(exportedJson));
+			Press("personalVocabularyTransferClose");
+
+			var incoming = new PersonalVocabularyExportDocument
+			{
+				entries = new[]
+				{
+					new PersonalEntry
+					{
+						id = "copied-issue",
+						term = "issue",
+						meaning = "a problem",
+						example = "I have an issue.",
+						sourceNote = "Work",
+						createdUtc = "2026-12-11T09:00:00.0000000Z"
+					},
+					new PersonalEntry
+					{
+						id = "issue-topic",
+						term = "issue",
+						meaning = "a subject being discussed",
+						createdUtc = "2026-12-11T09:00:00.0000000Z"
+					}
+				}
+			};
+			string importJson = new PersonalVocabularyTransferCodec().Serialize(incoming);
+			Press("personalVocabularyImport");
+			Root.Q<TextField>("personalVocabularyTransferJson").value = importJson;
+			Press("personalVocabularyTransferPreview");
+			yield return WaitFor(() => Shown("personalVocabularyTransferActions"), "Personal vocabulary import preview");
+			Assert.That(Root.Q<Label>("personalVocabularyTransferStatus").text, Does.Contain("совпадений по смыслу: 1"));
+			Assert.That(Root.Q<Button>("personalVocabularyTransferMerge").text, Does.Contain("2"));
+
+			Press("personalVocabularyTransferMerge");
+			string path = Path.Combine(_directory, PersonalVocabularyRepository.Slot + ".json");
+			yield return WaitFor(() =>
+				!Shown("personalVocabularyTransferPanel") && JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries.Count == 2,
+				"Personal vocabulary import commit"
+			);
+			var saved = JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path));
+			Assert.That(saved.entries.Any(entry => entry.meaning == "a subject being discussed"), Is.True);
+			var backupFiles = Directory.GetFiles(_directory,
+				PersonalVocabularyImportBackupRepository.BackupSlotPrefix + "*.json");
+			Assert.That(backupFiles, Has.Length.EqualTo(1));
+			var backup = JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(backupFiles[0]));
+			Assert.That(backup.entries, Has.Count.EqualTo(1));
+			Assert.That(backup.entries[0].meaning, Is.EqualTo("a problem"));
+			Assert.That(Root.Q<Label>("personalVocabularyStatus").text, Does.Contain("объединены"));
+		}
+
+		[UnityTest]
+		public IEnumerator StoryReaderContinuesWithoutChoicePersistsPositionAndAllowsRereading()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var repository = new MemoryStoryProgressRepository();
+			var progress = new StoryProgressSession(ReaderStoryCatalog(), repository, new StoryProgressDocument(), new SystemClock());
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			typeof(EverydayView).GetField("_storyProgress", BindingFlags.Instance | BindingFlags.NonPublic)
+				.SetValue(view, progress);
+
+			Press("storiesButton");
+			Assert.That(Shown("storyScreen"), Is.True);
+			Assert.That(Shown("storyCard0"), Is.True);
+			Assert.That(Root.Q<Label>("storyCardTitle0").text, Is.EqualTo("A delivery update"));
+			Press("storyCardOpen0");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 1 из 4", "Story first episode");
+			Assert.That(Shown("storyChoice0"), Is.True);
+
+			Press("storyAdvance");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 2 из 4", "Continue without a choice");
+			Assert.That(progress.SelectedChoiceId, Is.Empty);
+			Assert.That(progress.ProgressFor("story.sample.delivery").resumeEpisodeId,
+				Is.EqualTo("story.sample.delivery.episode.2"));
+
+			Press("storyLibraryBack");
+			Press("storyCardOpen0");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 2 из 4", "Resume story episode");
+			Press("storyPrevious");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 1 из 4", "Previous story episode");
+			Press("storyChoice0");
+			Assert.That(progress.SelectedChoiceId, Is.EqualTo("choice.contact-service"));
+			Press("storyAdvance");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 2 из 4", "Continue after optional choice");
+
+			Press("storyAdvance");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 3 из 4", "Story episode three");
+			Press("storyAdvance");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 4 из 4", "Story final episode");
+			Press("storyAdvance");
+			yield return WaitFor(() => Root.Q<Label>("storyReaderStatus").text.Contains("История завершена"), "Story completion");
+			Assert.That(progress.ProgressFor("story.sample.delivery").completed, Is.True);
+
+			Assert.That(repository.Stored.stories.Single().completed, Is.True);
+
+			Press("storyAdvance");
+			yield return WaitFor(() => Root.Q<Label>("storyEpisodeCounter").text == "Эпизод 1 из 4", "Reread completed story");
+			Assert.That(progress.ProgressFor("story.sample.delivery").completed, Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator PersonalVocabularyAddsFromCatalogAndExerciseAndSurvivesRestart()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("vocabularyButton");
+			Root.Q<TextField>("vocabularySearch").value = "phase out";
+			Assert.That(Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-term").text, Does.StartWith("phase out"));
+			Press(Root.Q("vocabularyRow0").Q<Button>(className: "vocabulary-save"));
+			Assert.That(Shown("personalEntryForm"), Is.True);
+			Assert.That(Root.Q<TextField>("personalEntryTerm").value, Is.EqualTo("phase out"));
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("vocabularyScreen"));
+
+			PressVocabularyExercise();
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			Assert.That(Shown("addExerciseToPersonalVocabulary"), Is.True);
+			Press("addExerciseToPersonalVocabulary");
+			Assert.That(Shown("personalEntryForm"), Is.True);
+			Assert.That(Root.Q<TextField>("personalEntryTerm").value, Is.EqualTo("phase out"));
+			Root.Q<TextField>("personalEntryMeaning").value = "to stop using something gradually";
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("lessonScreen") && Shown("addExerciseToPersonalVocabulary"));
+
+			string path = Path.Combine(_directory, PersonalVocabularyRepository.Slot + ".json");
+			Assert.That(JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries, Has.Count.EqualTo(2));
+			Press("homeButton");
+			Assert.That(Shown("vocabularyScreen"), Is.True);
+			Press("vocabularyBack");
+			yield return DestroyOwners();
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Press("personalVocabularyButton");
+			Root.Q<TextField>("personalVocabularySearch").value = "phase out";
+			Assert.That(Shown("personalVocabularyRow0"), Is.True);
+			Assert.That(Shown("personalVocabularyRow1"), Is.True);
+			string[] details = Enumerable.Range(0, 2)
+				.Select(index => Root.Q("personalVocabularyRow" + index)
+					.Q<Label>(className: "personal-vocabulary-detail").text)
+				.ToArray();
+			Assert.That(details.Any(detail => detail.Contains("to stop using something gradually")), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator PersonalVocabularySaveFailureLeavesRetryVisibleAndAppliesOnce()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var repository = new FailOncePersonalVocabularyRepository();
+			var vocabulary = new PersonalVocabularySession(repository, new PersonalVocabulary(), new SystemClock());
+			SetPrivateField(UnityEngine.Object.FindAnyObjectByType<EverydayView>(), "_personalVocabulary", vocabulary);
+			Press("personalVocabularyButton");
+			Press("personalVocabularyAdd");
+			Root.Q<TextField>("personalEntryTerm").value = "coffee";
+			Root.Q<TextField>("personalEntryMeaning").value = "a drink";
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("personalVocabularyRetry"));
+
+			Assert.That(Shown("personalEntryForm"), Is.True);
+			Assert.That(Root.Q<Label>("personalVocabularyStatus").text, Does.Contain("Не удалось сохранить"));
+			Assert.That(vocabulary.Entries, Is.Empty);
+			Press("personalVocabularyRetry");
+			yield return WaitFor(() => Shown("personalVocabularyRow0") && !Shown("personalEntryForm"));
+
+			Assert.That(repository.SaveCalls, Is.EqualTo(2));
+			Assert.That(repository.Stored.entries, Has.Count.EqualTo(1));
+			Assert.That(vocabulary.Entries, Has.Length.EqualTo(1));
+		}
+
 		private void PressVocabularyExercise()
 		{
 			var button = Root.Q("vocabularyRow0").Q<Button>();
@@ -2058,6 +2496,52 @@ namespace LearnEnglish.PlayTests
 
 			public void Stop() { }
 		}
+
+		private static StoryContentCatalog ReaderStoryCatalog()
+		{
+			var catalog = new StoryContentCatalog
+			{
+				stories = new[]
+				{
+					new StoryDefinition
+					{
+						contentVersion = StoryDefinition.CurrentContentVersion,
+						id = "story.sample.delivery",
+						title = "A delivery update",
+						level = "B1",
+						status = UnitStatus.Reviewed,
+						episodes = new[]
+						{
+							new StoryEpisodeDefinition
+							{
+								id = "story.sample.delivery.episode.1",
+								text = "Maya checks the delivery details.",
+								glosses = new[] { new StoryGlossDefinition { term = "details", meaning = "сведения" } },
+								choices = new[]
+								{
+									new StoryChoiceDefinition
+									{
+										id = "choice.contact-service",
+										text = "Contact the delivery service."
+									}
+								}
+							},
+							ReaderStoryEpisode(2),
+							ReaderStoryEpisode(3),
+							ReaderStoryEpisode(4)
+						}
+					}
+				}
+			};
+			catalog.Validate();
+			return catalog;
+		}
+
+		private static StoryEpisodeDefinition ReaderStoryEpisode(int index) => new()
+		{
+			id = "story.sample.delivery.episode." + index,
+			text = "The delivery service confirms the next step."
+		};
 
 		[Serializable]
 		private sealed class SaveOverride

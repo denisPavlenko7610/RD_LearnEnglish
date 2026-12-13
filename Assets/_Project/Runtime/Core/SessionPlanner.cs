@@ -12,6 +12,7 @@ namespace LearnEnglish.Core
 		public const string ReviewOnlySource = "review-only";
 		public const string ManualPracticeSource = "manual-practice";
 		public const string VocabularySource = "vocabulary";
+		public const string PersonalVocabularySource = "personal-vocabulary";
 		public const string SkillContentVersion = "legacy-curriculum-v1+skill-catalog-v2";
 		private const int StepsPerMinute = 1;
 		private const int MaxTodayReviews = 3;
@@ -148,9 +149,9 @@ namespace LearnEnglish.Core
 			while (reviewIndex < selectedReviews.Count || unseenIndex < selectedNew.Count)
 			{
 				if (reviewIndex < selectedReviews.Count)
-					steps.Add(ToStep(selectedReviews[reviewIndex++]));
+					steps.Add(ToStep(selectedReviews[reviewIndex++], curriculum));
 				if (unseenIndex < selectedNew.Count)
-					steps.Add(ToStep(selectedNew[unseenIndex++]));
+					steps.Add(ToStep(selectedNew[unseenIndex++], curriculum));
 			}
 
 			var availableUnitIds = new HashSet<string>(available.Select(x => x.UnitId), StringComparer.Ordinal);
@@ -166,17 +167,26 @@ namespace LearnEnglish.Core
 				budget = request.budget,
 				seed = request.seed,
 				steps = steps.ToArray(),
+				personalVocabularyVersion = steps.Any(step => step.source == PersonalVocabularySource)
+					? curriculum.PersonalVocabularyVersion
+					: string.Empty,
 				maxRepairs = request.maxRepairs,
 				plannedUtc = utcNow.ToString("O", CultureInfo.InvariantCulture),
 				contentVersion = ContentVersion
 			};
 		}
 
-		private static SessionStep ToStep(Candidate candidate) => new()
+		private static SessionStep ToStep(Candidate candidate, Curriculum curriculum)
 		{
-			unitId = candidate.UnitId,
-			exerciseId = candidate.ExerciseId
-		};
+			string personalEntryId = curriculum.PersonalEntryIdForExercise(candidate.ExerciseId);
+			return new SessionStep
+			{
+				unitId = candidate.UnitId,
+				exerciseId = candidate.ExerciseId,
+				source = string.IsNullOrEmpty(personalEntryId) ? string.Empty : PersonalVocabularySource,
+				personalEntryId = personalEntryId
+			};
+		}
 
 		private static List<Candidate> ManualPracticeCandidates(
 			string unitId,
@@ -187,7 +197,7 @@ namespace LearnEnglish.Core
 			if (string.IsNullOrWhiteSpace(unitId))
 				throw new ArgumentException("Manual practice requires a unit ID.", nameof(unitId));
 
-			var unit = curriculum?.units?.SingleOrDefault(x => x != null && x.id == unitId);
+			var unit = curriculum?.UnitById(unitId);
 			if (unit == null)
 				throw new ArgumentException("Manual practice unit is not in the curriculum.", nameof(unitId));
 			if (unit.exercises == null || unit.exercises.Length == 0)
@@ -211,7 +221,7 @@ namespace LearnEnglish.Core
 			if (string.IsNullOrWhiteSpace(exerciseId))
 				throw new ArgumentException("Vocabulary practice requires an exercise ID.", nameof(exerciseId));
 
-			var unit = curriculum?.units?.FirstOrDefault(x =>
+			var unit = curriculum?.PlanningUnits?.FirstOrDefault(x =>
 				x != null && x.exercises != null && x.exercises.Any(exercise => exercise?.id == exerciseId));
 			var exercise = unit?.exercises?.SingleOrDefault(x => x?.id == exerciseId);
 			if (exercise == null || string.IsNullOrWhiteSpace(exercise.vocabularyTerm))
@@ -259,7 +269,7 @@ namespace LearnEnglish.Core
 
 			var unitIds = new HashSet<string>(StringComparer.Ordinal);
 			var exerciseIds = new HashSet<string>(StringComparer.Ordinal);
-			foreach (var unit in curriculum.units
+			foreach (var unit in curriculum.PlanningUnits
 				.Where(x => x != null && !string.IsNullOrWhiteSpace(x.id))
 				.OrderBy(x => x.id, StringComparer.Ordinal))
 			{

@@ -326,6 +326,221 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ExperienceLessonContrastsGeneralExperienceWithDatedWorkAndMapsASeparateTransferContext()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.share-experience");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var presentPerfect = exercises.Single(x => x.id == "b1.share-experience.recognise-experience");
+			var pastSimple = exercises.Single(x => x.id == "b1.share-experience.recognise-dated-project");
+			var interview = exercises.Single(x => x.id == "b1.share-experience.recall-interview");
+			var transfer = exercises.Single(x => x.id == "b1.share-experience.use-community-event");
+			var authoredCurriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var authoredUnit = authoredCurriculum.units.Single(x => x.id == unit.id);
+			var skillCatalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var skillMapping = JsonUtility.FromJson<LegacyProfileMappingManifest>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource).text
+			);
+			var skillLessons = LegacyCurriculumAdapter.Adapt(authoredCurriculum);
+			var skillIndex = SkillCatalogIndex.Build(skillCatalog, skillLessons, skillMapping.exerciseSkills);
+
+			Assert.That(authoredUnit.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(unit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises, Has.Length.EqualTo(8));
+			Assert.That(unit.rule, Does.Contain("Present Perfect"));
+			Assert.That(unit.rule, Does.Contain("Past Simple"));
+			Assert.That(unit.rule, Does.Contain("Work with"));
+			Assert.That(unit.rule, Does.Contain("work on"));
+			Assert.That(presentPerfect.options.Count(option => option == presentPerfect.answers.Single()), Is.EqualTo(1));
+			Assert.That(pastSimple.options.Count(option => option == pastSimple.answers.Single()), Is.EqualTo(1));
+			Assert.That(interview.stage, Is.EqualTo(LessonStage.Recall));
+			Assert.That(transfer.stage, Is.EqualTo(LessonStage.Use));
+			Assert.That(transfer.options, Is.Empty);
+			Assert.That(transfer.answers, Has.Length.EqualTo(2));
+
+			foreach (string answer in interview.answers)
+			{
+				Assert.That(
+					AnswerEvaluator.EvaluateTypedRecall(answer, interview.answers, EvidenceChannel.Writing).Outcome,
+					Is.EqualTo(AnswerOutcome.Correct)
+				);
+			}
+			foreach (string answer in transfer.answers)
+			{
+				Assert.That(
+					AnswerEvaluator.EvaluateTypedRecall(answer, transfer.answers, EvidenceChannel.Writing).Outcome,
+					Is.EqualTo(AnswerOutcome.Correct)
+				);
+			}
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall(
+					"I've worked with local volunteers on several events. I have worked on the spring fair schedule last year.",
+					transfer.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+
+			const string skillId = "chunk:describe-work-experience";
+			Assert.That(skillIndex.FindSkillForExercise(interview.id).id, Is.EqualTo(skillId));
+			Assert.That(skillIndex.FindSkillForExercise(transfer.id).id, Is.EqualTo(skillId));
+			Assert.That(skillIndex.FindVariant(interview.id).mode, Is.EqualTo(ExerciseMode.TypedRecall));
+			Assert.That(skillIndex.FindVariant(transfer.id).mode, Is.EqualTo(ExerciseMode.TypedRecall));
+			Assert.That(
+				skillIndex.FindContextIdForExercise(interview.id),
+				Is.Not.EqualTo(skillIndex.FindContextIdForExercise(transfer.id))
+			);
+		}
+
+		[Test]
+		public void MeetingSummaryLessonChecksNextStepAndPromiseAcrossIndependentContexts()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.meeting-summary");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recognition = exercises.Single(x => x.id == "b1.meeting-summary.recognise-next-step");
+			var workSummary = exercises.Single(x => x.id == "b1.meeting-summary.recall-work-summary");
+			var communityTransfer = exercises.Single(x => x.id == "b1.meeting-summary.use-community-event");
+			var homeTransfer = exercises.Single(x => x.id == "b1.meeting-summary.use-home-repair");
+			var authoredCurriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var authoredUnit = authoredCurriculum.units.Single(x => x.id == unit.id);
+			var skillCatalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var skillMapping = JsonUtility.FromJson<LegacyProfileMappingManifest>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource).text
+			);
+			var lessons = LegacyCurriculumAdapter.Adapt(authoredCurriculum);
+			var skillIndex = SkillCatalogIndex.Build(skillCatalog, lessons, skillMapping.exerciseSkills);
+
+			Assert.That(authoredUnit.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(unit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises, Has.Length.EqualTo(8));
+			Assert.That(unit.rule, Does.Contain("So, the next step is"));
+			Assert.That(unit.rule, Does.Contain("I'll let you know"));
+			Assert.That(recognition.options.Count(option => option == recognition.answers.Single()), Is.EqualTo(1));
+			Assert.That(workSummary.stage, Is.EqualTo(LessonStage.Recall));
+			Assert.That(communityTransfer.stage, Is.EqualTo(LessonStage.Use));
+			Assert.That(homeTransfer.stage, Is.EqualTo(LessonStage.Use));
+			Assert.That(workSummary.answers, Has.Length.EqualTo(2));
+			Assert.That(communityTransfer.answers, Has.Length.EqualTo(2));
+
+			foreach (var exercise in new[] { workSummary, communityTransfer, homeTransfer })
+			{
+				foreach (string answer in exercise.answers)
+				{
+					Assert.That(
+						AnswerEvaluator.EvaluateTypedRecall(answer, exercise.answers, EvidenceChannel.Writing).Outcome,
+						Is.EqualTo(AnswerOutcome.Correct)
+					);
+				}
+			}
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall(
+					"So, the next step is to send the draft by Thursday.",
+					workSummary.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall(
+					"We can skip the signs, and I'll let you know when they're ready.",
+					communityTransfer.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+
+			const string skillId = "chunk:summarize-next-step";
+			Assert.That(skillIndex.FindSkillForExercise(workSummary.id).id, Is.EqualTo(skillId));
+			Assert.That(skillIndex.FindSkillForExercise(communityTransfer.id).id, Is.EqualTo(skillId));
+			Assert.That(skillIndex.FindSkillForExercise(homeTransfer.id).id, Is.EqualTo(skillId));
+			Assert.That(
+				skillIndex.FindContextIdForExercise(workSummary.id),
+				Is.Not.EqualTo(skillIndex.FindContextIdForExercise(communityTransfer.id))
+			);
+			Assert.That(
+				skillIndex.FindContextIdForExercise(communityTransfer.id),
+				Is.Not.EqualTo(skillIndex.FindContextIdForExercise(homeTransfer.id))
+			);
+		}
+
+		[Test]
+		public void PoliteDisagreementLessonAcceptsAuthoredParaphrasesAcrossWorkAndEverydayContexts()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.disagree-politely");
+			var exercises = unit.exercises.Where(x => x.lesson == 1).ToArray();
+			var recognition = exercises.Single(x => x.id == "b1.disagree-politely.recognise-polite-disagreement");
+			var workRecall = exercises.Single(x => x.id == "b1.disagree-politely.recall-code-review");
+			var everydayUse = exercises.Single(x => x.id == "b1.disagree-politely.use-everyday-choice");
+			var authoredCurriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var authoredUnit = authoredCurriculum.units.Single(x => x.id == unit.id);
+			var skillCatalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var skillMapping = JsonUtility.FromJson<LegacyProfileMappingManifest>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource).text
+			);
+			var lessons = LegacyCurriculumAdapter.Adapt(authoredCurriculum);
+			var skillIndex = SkillCatalogIndex.Build(skillCatalog, lessons, skillMapping.exerciseSkills);
+
+			Assert.That(authoredUnit.status, Is.EqualTo(UnitStatus.Draft));
+			Assert.That(unit.canDo, Has.Length.EqualTo(1));
+			Assert.That(exercises, Has.Length.EqualTo(8));
+			Assert.That(unit.modelPhrase, Does.Contain("I see your point"));
+			Assert.That(unit.modelPhrase, Does.Contain("I'm not sure"));
+			Assert.That(unit.rule, Does.Contain("I see your point, but"));
+			Assert.That(unit.rule, Does.Contain("I'm not sure"));
+			Assert.That(recognition.options.Count(option => option == recognition.answers.Single()), Is.EqualTo(1));
+			Assert.That(workRecall.stage, Is.EqualTo(LessonStage.Recall));
+			Assert.That(everydayUse.stage, Is.EqualTo(LessonStage.Use));
+			Assert.That(workRecall.answers, Has.Length.EqualTo(2));
+			Assert.That(everydayUse.answers, Has.Length.EqualTo(2));
+
+			foreach (var exercise in new[] { workRecall, everydayUse })
+			{
+				foreach (string answer in exercise.answers)
+				{
+					Assert.That(
+						AnswerEvaluator.EvaluateTypedRecall(answer, exercise.answers, EvidenceChannel.Writing).Outcome,
+						Is.EqualTo(AnswerOutcome.Correct)
+					);
+				}
+			}
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall(
+					"You're wrong. We should keep these tests.",
+					workRecall.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+			Assert.That(
+				AnswerEvaluator.EvaluateTypedRecall(
+					"I agree with you; let's take the car.",
+					everydayUse.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+
+			const string skillId = "chunk:disagree-politely";
+			Assert.That(skillIndex.FindSkillForExercise(workRecall.id).id, Is.EqualTo(skillId));
+			Assert.That(skillIndex.FindSkillForExercise(everydayUse.id).id, Is.EqualTo(skillId));
+			Assert.That(
+				skillIndex.FindContextIdForExercise(workRecall.id),
+				Is.Not.EqualTo(skillIndex.FindContextIdForExercise(everydayUse.id))
+			);
+		}
+
+		[Test]
 		public void EveryVocabularyExerciseHasAUniqueSenseIdAndNoOtherExerciseDoes()
 		{
 			var lexical = _curriculum.Exercises.Where(x => !string.IsNullOrEmpty(x.vocabularyTerm)).ToArray();
@@ -699,6 +914,89 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void PlacementWritingProbesAreHeldOutAndOnlyCompareAuthoredExamples()
+		{
+			_curriculum.Validate();
+			var writingProbes = _curriculum.placementProbes
+				.Where(probe => probe.skill == PlacementSkills.Writing).ToArray();
+			Assert.That(writingProbes, Has.Length.EqualTo(PlacementCheck.Levels.Length));
+			Assert.That(writingProbes.Select(probe => probe.level).OrderBy(level => level),
+				Is.EqualTo(PlacementCheck.Levels.OrderBy(level => level)));
+
+			var exerciseIds = _curriculum.Exercises.Select(exercise => exercise.id).ToHashSet();
+			Assert.That(writingProbes.Any(probe => exerciseIds.Contains(probe.id)), Is.False);
+			Assert.That(writingProbes.Any(probe => _curriculum.placement.Any(item => item.id == probe.id)), Is.False);
+
+			var probe = writingProbes.Single(item => item.level == "A1");
+			var diagnostic = new PlacementDiagnostic(probe, null);
+			diagnostic.AnswerWriting(probe.samples[0]);
+			Assert.That(diagnostic.WritingAnswered, Is.True);
+			Assert.That(diagnostic.WritingMatchesSample, Is.True);
+			diagnostic.AnswerWriting("Hi Alex, I work in a café.");
+			Assert.That(diagnostic.WritingAnswered, Is.True);
+			Assert.That(diagnostic.WritingMatchesSample, Is.False);
+		}
+
+		[Test]
+		public void PlacementWritingProbeRejectsUntrimmedAuthoredSample()
+		{
+			var probe = _curriculum.placementProbes.Single(item =>
+				item.skill == PlacementSkills.Writing && item.level == "A1");
+			probe.samples[0] = " " + probe.samples[0];
+
+			Assert.Throws<ArgumentException>(() => probe.Validate());
+		}
+
+		[Test]
+		public void PlacementListeningProbeRequiresStartedPlaybackAndSpeakingRemainsSelfReported()
+		{
+			var writing = _curriculum.placementProbes.Single(probe =>
+				probe.skill == PlacementSkills.Writing && probe.level == "A2");
+			var listening = new PlacementProbeItem
+			{
+				id = "placement.listening.a2",
+				level = "A2",
+				skill = PlacementSkills.Listening,
+				prompt = "What does the speaker need to do next?",
+				audioId = "placement-audio-a2",
+				options = new[] { "Check the names", "Cancel the meeting", "Send the report", "Call the manager" },
+				answer = "Check the names"
+			};
+			var diagnostic = new PlacementDiagnostic(writing, listening);
+
+			Assert.That(diagnostic.AnswerListening(listening.answer), Is.False);
+			Assert.That(diagnostic.ReportListeningPlaybackStarted(false), Is.False);
+			Assert.That(diagnostic.AnswerListening(listening.answer), Is.False);
+			Assert.That(diagnostic.ReportListeningPlaybackStarted(true), Is.True);
+			Assert.That(diagnostic.AnswerListening(listening.answer), Is.True);
+			Assert.That(diagnostic.ListeningMatchesAnswer, Is.True);
+			Assert.That(diagnostic.ReportListeningPlaybackStarted(false), Is.False);
+			Assert.That(diagnostic.ListeningAnswered, Is.False);
+			Assert.That(diagnostic.ListeningMatchesAnswer, Is.False);
+			diagnostic.ReportSpeakingSelfAssessment(PlacementSpeakingSelfReport.NeedSupport);
+			Assert.That(diagnostic.SpeakingSelfReport, Is.EqualTo(PlacementSpeakingSelfReport.NeedSupport));
+
+			var noAudio = new PlacementDiagnostic(writing, null);
+			Assert.That(noAudio.ReportListeningPlaybackStarted(true), Is.False);
+			Assert.That(noAudio.AnswerListening("anything"), Is.False);
+		}
+
+		[Test]
+		public void PlacementDiagnosticsCanBeSkippedWithoutAcceptingLaterResponses()
+		{
+			var writing = _curriculum.placementProbes.Single(probe =>
+				probe.skill == PlacementSkills.Writing && probe.level == "B1");
+			var diagnostic = new PlacementDiagnostic(writing, null);
+
+			diagnostic.Skip();
+
+			Assert.That(diagnostic.Skipped, Is.True);
+			Assert.Throws<InvalidOperationException>(() => diagnostic.AnswerWriting(writing.samples[0]));
+			Assert.Throws<InvalidOperationException>(() =>
+				diagnostic.ReportSpeakingSelfAssessment(PlacementSpeakingSelfReport.CanManageFamiliarTopics));
+		}
+
+		[Test]
 		public void PlacementClimbsToTheTopWhenEveryLevelIsPassed()
 		{
 			var check = NewPlacement();
@@ -715,10 +1013,12 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void PlacementStopsAfterTwoMissesInARowAndCountsDontKnowAsAMiss()
+		public void PlacementStopsWhenPassMarkIsNoLongerReachableAndCountsDontKnowAsAMiss()
 		{
 			var check = NewPlacement();
 			AnswerBand(check, "A1", true, true, true, true, true, true);
+			check.Answer(null);
+			Assert.That(check.Finished, Is.False);
 			check.Answer(null);
 			Assert.That(check.Finished, Is.False);
 			check.Answer(null);
@@ -727,9 +1027,23 @@ namespace LearnEnglish.Tests
 			Assert.That(result.Level, Is.EqualTo("A1"));
 			Assert.That(result.ReachedTop, Is.False);
 			Assert.That(result.Bands.Count, Is.EqualTo(2));
-			Assert.That(result.Bands[1].Asked, Is.EqualTo(2));
+			Assert.That(result.Bands[1].Asked, Is.EqualTo(3));
 			Assert.That(result.Bands[1].Correct, Is.Zero);
 			Assert.That(result.Bands[1].Passed, Is.False);
+		}
+
+		[Test]
+		public void PlacementContinuesAfterTwoMissesWhenPassMarkRemainsReachable()
+		{
+			var check = NewPlacement();
+			AnswerBand(check, "A1", false, false);
+			Assert.That(check.Finished, Is.False);
+			Assert.That(check.Current.level, Is.EqualTo("A1"));
+
+			AnswerBand(check, "A1", true, true, true, true);
+			Assert.That(check.Finished, Is.False);
+			Assert.That(check.Current.level, Is.EqualTo("A2"));
+			Assert.That(check.Answered, Is.EqualTo(6));
 		}
 
 		[Test]
@@ -1934,6 +2248,121 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void PersonalVocabularyBuildsStableRecallStepsForTodayAndReviewOnly()
+		{
+			var entry = CreatePersonalEntry("personal-issue", "issue", "a problem");
+			entry.example = "There is an issue with the schedule.";
+			_curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			var unit = _curriculum.PersonalUnitForEntry(entry.id);
+
+			Assert.That(unit.exercises, Has.Length.EqualTo(2));
+			Assert.That(unit.exercises.Select(exercise => exercise.id).Distinct().Count(), Is.EqualTo(2));
+			Assert.That(unit.exercises.All(exercise => !exercise.IsDialogue && !exercise.transfer), Is.True);
+			Assert.That(PersonalVocabularyCurriculumBuilder.Build(new[] { entry })[0].exercises.Select(exercise => exercise.id),
+				Is.EqualTo(unit.exercises.Select(exercise => exercise.id)));
+
+			var profile = LearningPolicy.Record(
+				new Profile { lastUnit = First.id }, unit.id, unit.exercises[0], true, false,
+				_now.AddDays(-3), updateResumeUnit: false
+			);
+			profile.items.Single(item => item.id == unit.exercises[0].id).dueTicks = _now.AddDays(-1).Ticks;
+			var reviewPlan = SessionPlanner.Build(
+				new SessionRequest { source = SessionPlanner.ReviewOnlySource, budget = 5, seed = 4 },
+				_curriculum,
+				profile,
+				_now
+			);
+			var todayPlan = SessionPlanner.Build(
+				new SessionRequest { source = SessionPlanner.TodaySource, budget = 5, seed = 4 },
+				_curriculum,
+				profile,
+				_now
+			);
+
+			Assert.That(reviewPlan.steps, Has.Length.EqualTo(1));
+			Assert.That(reviewPlan.steps[0].source, Is.EqualTo(SessionPlanner.PersonalVocabularySource));
+			Assert.That(reviewPlan.steps[0].personalEntryId, Is.EqualTo(entry.id));
+			Assert.That(reviewPlan.personalVocabularyVersion, Is.EqualTo(_curriculum.PersonalVocabularyVersion));
+			Assert.That(todayPlan.steps.Any(step => step.source == SessionPlanner.PersonalVocabularySource), Is.True);
+
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			Assert.That(session.PendingCount(_now), Is.EqualTo(1));
+			session.UpdatePersonalVocabularyEntries(Array.Empty<PersonalEntry>());
+			Assert.That(session.PendingCount(_now), Is.Zero);
+			Assert.That(LearningPolicy.SelectReview(_curriculum, profile, _now), Is.Null);
+		}
+
+		[UnityTest]
+		public IEnumerator PersonalVocabularyManualRecallSelfChecksUnknownAnswersWithoutClaimingMastery()
+		{
+			var entry = CreatePersonalEntry("personal-coffee", "coffee", "a drink");
+			_curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
+			session.StartManualPractice(_curriculum.PersonalUnitForEntry(entry.id), _now);
+
+			Assert.That(session.CurrentIsPersonalVocabulary, Is.True);
+			Assert.That(session.Submit("a different unlisted response", _now), Is.True);
+			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(session.CanDoConfirmed, Is.False);
+			var selfCheckSave = session.PersistAsync().GetAwaiter();
+			while (!selfCheckSave.IsCompleted)
+				yield return null;
+			selfCheckSave.GetResult();
+			Assert.That(session.Profile.attempts, Is.Zero);
+			Assert.That(session.Profile.items, Is.Empty);
+
+			session.Next(_now);
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			Assert.That(session.Correct, Is.True);
+			Assert.That(session.CanDoConfirmed, Is.False);
+			var recallSave = session.PersistAsync().GetAwaiter();
+			while (!recallSave.IsCompleted)
+				yield return null;
+			recallSave.GetResult();
+
+			Assert.That(session.Profile.attempts, Is.EqualTo(1));
+			Assert.That(session.Profile.items.Single().recalls, Is.EqualTo(1));
+			Assert.That(session.Profile.lastUnit, Is.Empty);
+			Assert.That(session.SkillProfile.skills, Is.Empty);
+		}
+
+		[UnityTest]
+		public IEnumerator PersonalVocabularyCheckpointBecomesUnavailableWhenItsContentChanges()
+		{
+			var entry = CreatePersonalEntry("personal-meeting", "meeting", "an arranged discussion");
+			_curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			var unit = _curriculum.PersonalUnitForEntry(entry.id);
+			var profile = LearningPolicy.Record(
+				new Profile { lastUnit = First.id }, unit.id, unit.exercises[0], true, false,
+				_now.AddDays(-3), updateResumeUnit: false
+			);
+			profile.items.Single(item => item.id == unit.exercises[0].id).dueTicks = _now.AddDays(-1).Ticks;
+			var repository = new MemoryRepository();
+			var session = new LessonSession(_curriculum, repository, profile);
+			var plan = SessionPlanner.Build(
+				new SessionRequest { source = SessionPlanner.ReviewOnlySource, budget = 5, seed = 9 },
+				_curriculum,
+				profile,
+				_now
+			);
+			session.StartPlan(plan, _now);
+			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+			save.GetResult();
+			var staleCheckpoint = session.LastCheckpoint;
+			Assert.That(session.HasPersonalVocabularyCheckpoint, Is.True);
+
+			entry.example = "The meeting starts at nine.";
+			session.UpdatePersonalVocabularyEntries(new[] { entry });
+
+			Assert.That(session.CheckpointUnavailable, Is.True);
+			Assert.That(session.LastCheckpoint, Is.Null);
+			Assert.Throws<ArgumentException>(() => staleCheckpoint.Validate(_curriculum));
+		}
+
+		[Test]
 		public void ManualPracticeCanFinishAfterSkippingItsLastCard()
 		{
 			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
@@ -2296,6 +2725,14 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Current, Is.SameAs(card));
 			return (session, card);
 		}
+
+		private static PersonalEntry CreatePersonalEntry(string id, string term, string meaning) => new()
+		{
+			id = id,
+			term = term,
+			meaning = meaning,
+			createdUtc = "2026-11-18T12:00:00.0000000Z"
+		};
 
 		private static Curriculum CreateRepairCurriculum() => new()
 		{
