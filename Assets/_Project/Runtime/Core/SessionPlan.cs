@@ -10,6 +10,7 @@ namespace LearnEnglish.Core
 		public string source;
 		public int budget;
 		public int seed;
+		public string focus;
 		public string resumeUnitId;
 		public string unitId;
 		public string exerciseId;

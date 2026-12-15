@@ -1,3 +1,105 @@
 {
-  "stories": []
+  "stories": [
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s01.missing-parcel",
+      "title": "The missing parcel",
+      "level": "B1",
+      "status": "reviewed",
+      "episodes": [
+        {
+          "id": "story.s01.missing-parcel.episode.01",
+          "text": "Maya was expecting a parcel on Tuesday. The app showed “Delivered”, but nothing was at her door. She opened the photo: a blue door, number 18. Her door was green, number 16.",
+          "glosses": [
+            { "term": "parcel", "meaning": "посылка" },
+            { "term": "delivered", "meaning": "доставлено" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s01.missing-parcel.episode.02",
+          "text": "She messaged her neighbour Sam at number 18. “It looks like my parcel went to the wrong address. Could you check by your door?” Sam said he would check.",
+          "glosses": [
+            { "term": "wrong address", "meaning": "неверный адрес" }
+          ],
+          "choices": [
+            { "id": "story.s01.missing-parcel.choice.ask-neighbour", "text": "Ask Sam to check by his door." },
+            { "id": "story.s01.missing-parcel.choice.contact-courier", "text": "Contact the courier about the photo." }
+          ]
+        },
+        {
+          "id": "story.s01.missing-parcel.episode.03",
+          "text": "Sam found a parcel with Maya’s name, but the label showed number 18. Maya checked her order; the address was correct. The courier had read the house number incorrectly. Sam moved the parcel inside, away from the rain.",
+          "glosses": [
+            { "term": "label", "meaning": "наклейка с адресом" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s01.missing-parcel.episode.04",
+          "text": "Maya messaged the courier through the app. She explained the wrong number and added a note: “Green door, number 16.” The courier apologized and confirmed the mistake. Sam agreed to bring the parcel after work.",
+          "glosses": [],
+          "choices": []
+        },
+        {
+          "id": "story.s01.missing-parcel.episode.05",
+          "text": "That evening, Sam brought it over. Maya checked the label and found her book safe and dry. She thanked him and saved the delivery note for next time.",
+          "glosses": [],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s02.shared-folder-file",
+      "title": "The file in the shared folder",
+      "level": "B1",
+      "status": "reviewed",
+      "episodes": [
+        {
+          "id": "story.s02.shared-folder-file.episode.01",
+          "text": "Maya and Sam were preparing a neighbourhood book swap. On Monday, Maya noticed “final_schedule.docx” in their shared folder. She did not remember creating it; the preview was blank. She messaged Sam before opening it.",
+          "glosses": [
+            { "term": "shared folder", "meaning": "общая папка" },
+            { "term": "preview", "meaning": "предварительный просмотр" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s02.shared-folder-file.episode.02",
+          "text": "Sam replied, “I uploaded the volunteer list yesterday, but not that file.” Together, they checked the folder activity. The file had appeared at 8:12 under Maya’s account. Sam suggested looking at its version history before changing anything.",
+          "glosses": [
+            { "term": "version history", "meaning": "история версий" }
+          ],
+          "choices": [
+            { "id": "story.s02.shared-folder-file.choice.check-history", "text": "Check when the file appeared." },
+            { "id": "story.s02.shared-folder-file.choice.rename-now", "text": "Rename it without checking." }
+          ]
+        },
+        {
+          "id": "story.s02.shared-folder-file.episode.03",
+          "text": "The history showed Maya had moved an old folder the night before. The file’s original name was “Book-swap rota — May”, last spring’s volunteer schedule. Her laptop had synced it from an old folder, not from a stranger.",
+          "glosses": [
+            { "term": "rota", "meaning": "график дежурств" },
+            { "term": "sync", "meaning": "синхронизировать" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s02.shared-folder-file.episode.04",
+          "text": "Maya compared the rota with this year’s list. Its dates and names were outdated, so they did not use it. She renamed it “Old rota — May” and moved it to the archive. Sam confirmed this year’s schedule was still in the main folder.",
+          "glosses": [
+            { "term": "archive", "meaning": "архив" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s02.shared-folder-file.episode.05",
+          "text": "Before the event, they added the date to the new schedule and noted who updated it. Sam said clear labels would save time next year. The mystery had a simple answer: an old folder had synced again.",
+          "glosses": [],
+          "choices": []
+        }
+      ]
+    }
+  ]
 }

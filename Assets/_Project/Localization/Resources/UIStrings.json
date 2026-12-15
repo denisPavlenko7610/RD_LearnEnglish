@@ -2,7 +2,7 @@
   "entries": [
     {
       "key": "brand",
-      "text": "АНГЛИЙСКИЙ / ПРАКТИКА"
+      "text": "Fox English"
     },
     {
       "key": "tagline",
@@ -331,6 +331,10 @@
     {
       "key": "timeLightNote",
       "text": "Лёгкий день: до 5 шагов. Это небольшой план, без требования заниматься каждый день."
+    },
+    {
+      "key": "returnLightNote",
+      "text": "После перерыва предлагаем начать с 5 минут. Можно выбрать другой план или начать без лимита."
     },
     {
       "key": "timeFreeNote",
@@ -665,8 +669,24 @@
       "text": "Ваш ответ"
     },
     {
+      "key": "missionPracticeInstruction",
+      "text": "Повторите реплику вслух. При доступном озвучивании выберите темп; иначе используйте текст и свою временную запись. Её можно слушать обычно или медленно только для самопроверки; баллов за произношение нет. Пример ответа можно открыть отдельно."
+    },
+    {
+      "key": "missionModelReveal",
+      "text": "Показать пример ответа"
+    },
+    {
+      "key": "missionModelHide",
+      "text": "Скрыть пример ответа"
+    },
+    {
       "key": "missionSpeak",
-      "text": "Прослушать реплику"
+      "text": "Обычный темп"
+    },
+    {
+      "key": "missionSpeakSlow",
+      "text": "Медленно"
     },
     {
       "key": "missionHint",
@@ -922,27 +942,51 @@
     },
     {
       "key": "settingsButton",
-      "text": "Оформление"
+      "text": "Настройки"
     },
     {
       "key": "settingsTitle",
-      "text": "Оформление"
+      "text": "Настройки"
     },
     {
       "key": "settingsSubtitle",
-      "text": "Выберите цветовую тему. Она меняет только внешний вид и сохраняется на этом устройстве."
+      "text": "Выберите фокус практики и цветовую тему. Настройки применяются к новым планам и сохраняются на этом устройстве."
+    },
+    {
+      "key": "focusTitle",
+      "text": "Фокус практики"
+    },
+    {
+      "key": "focusNote",
+      "text": "Недельный ориентир — 70% повседневных и 30% рабочих тем, без строгой квоты. Фокус мягко меняет порядок новых шагов; due-повторы сохраняются. Диалоги не считаются подтверждением speaking."
+    },
+    {
+      "key": "focusGeneral",
+      "text": "Повседневное"
+    },
+    {
+      "key": "focusWork",
+      "text": "Работа и технологии"
+    },
+    {
+      "key": "focusListening",
+      "text": "Понимание речи"
+    },
+    {
+      "key": "focusSpeaking",
+      "text": "Разговоры"
     },
     {
       "key": "settingsDone",
       "text": "Готово"
     },
     {
-      "key": "themeSaved",
-      "text": "Тема сохранена"
+      "key": "settingsSaved",
+      "text": "Настройки сохранены"
     },
     {
-      "key": "themeSaveError",
-      "text": "Тема применена, но не сохранилась на диск. Нажмите на неё ещё раз, чтобы повторить сохранение."
+      "key": "settingsSaveError",
+      "text": "Настройка применена, но не сохранилась на диск. Выберите её ещё раз, чтобы повторить сохранение."
     },
     {
       "key": "themeSelected",
@@ -1489,6 +1533,10 @@
       "text": "Послушать себя"
     },
     {
+      "key": "playRecordingSlow",
+      "text": "Слушать медленно"
+    },
+    {
       "key": "clearRecording",
       "text": "Удалить запись"
     },
@@ -1651,6 +1699,126 @@
     {
       "key": "subject_ideas",
       "text": "Мнения и аргументы"
+    },
+    {
+      "key": "progressButton",
+      "text": "Подробнее"
+    },
+    {
+      "key": "progressBackButton",
+      "text": "Назад к обучению"
+    },
+    {
+      "key": "progressScreenTitle",
+      "text": "Навыки и практика"
+    },
+    {
+      "key": "progressScreenNote",
+      "text": "Это история учебных свидетельств, а не оценка уровня или сертификат."
+    },
+    {
+      "key": "progressSkillCountLabel",
+      "text": "навыков в каталоге"
+    },
+    {
+      "key": "progressIndependentCountLabel",
+      "text": "самостоятельно воспроизводились"
+    },
+    {
+      "key": "progressAppliedCountLabel",
+      "text": "применены в новом контексте"
+    },
+    {
+      "key": "progressNeedsRefreshCountLabel",
+      "text": "пора повторить"
+    },
+    {
+      "key": "progressChannelsNote",
+      "text": "Счётчики показывают записанные попытки, а не уровень владения. Выбор, сборка, чтение и подсказки не подтверждают самостоятельное воспроизведение; самооценка не оценивает говорение."
+    },
+    {
+      "key": "progressSkillListEmpty",
+      "text": "В каталоге пока нет навыков."
+    },
+    {
+      "key": "progressSkillIntendedLevel",
+      "text": "Материал · {0}"
+    },
+    {
+      "key": "progressStatusNew",
+      "text": "Новое"
+    },
+    {
+      "key": "progressStatusFamiliar",
+      "text": "Узнавание"
+    },
+    {
+      "key": "progressStatusRecalled",
+      "text": "Воспроизводилось самостоятельно"
+    },
+    {
+      "key": "progressStatusRetained",
+      "text": "Воспроизводилось с интервалом"
+    },
+    {
+      "key": "progressStatusApplied",
+      "text": "Применено в новом контексте"
+    },
+    {
+      "key": "progressDelayedConfirmed",
+      "text": "Отложенное воспроизведение: подтверждено"
+    },
+    {
+      "key": "progressDelayedMissing",
+      "text": "Отложенное воспроизведение: пока не подтверждено"
+    },
+    {
+      "key": "progressTransferConfirmed",
+      "text": "Разных авторских контекстов: {0}"
+    },
+    {
+      "key": "progressTransferMissing",
+      "text": "Перенос в новый авторский контекст: пока не подтверждён"
+    },
+    {
+      "key": "progressRefreshDue",
+      "text": "Нужно освежить · повтор уже доступен"
+    },
+    {
+      "key": "progressNoChannels",
+      "text": "Записанных попыток пока нет"
+    },
+    {
+      "key": "progressChannelViewing",
+      "text": "знакомство: {0}"
+    },
+    {
+      "key": "progressChannelChoice",
+      "text": "выбор: {0}"
+    },
+    {
+      "key": "progressChannelMatching",
+      "text": "сопоставление: {0}"
+    },
+    {
+      "key": "progressChannelAssembly",
+      "text": "сборка: {0}"
+    },
+    {
+      "key": "progressChannelWriting",
+      "text": "письмо: {0}"
+    },
+    {
+      "key": "progressChannelReading",
+      "text": "чтение: {0}"
+    },
+    {
+      "key": "progressChannelListening",
+      "text": "аудирование: {0}"
+    },
+    {
+      "key": "progressChannelSelfReported",
+      "text": "самооценка: {0}"
     }
   ]
 }

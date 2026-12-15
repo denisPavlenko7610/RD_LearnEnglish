@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 using LearnEnglish.Core;
 using UnityEngine;
 
@@ -12,6 +13,7 @@ namespace LearnEnglish
 		private bool _saving;
 
 		public string Theme => _settings.theme;
+		public string Focus => StudyFocus.IsKnown(_settings.focus) ? _settings.focus : StudyFocus.General;
 		public bool Welcomed => _settings.welcomed;
 		public bool HasPendingSave => _dirty || _saving;
 
@@ -38,7 +40,53 @@ namespace LearnEnglish
 			return true;
 		}
 
+		public bool SelectFocus(string focus)
+		{
+			if (!StudyFocus.IsKnown(focus))
+				throw new ArgumentException("Unknown study focus.", nameof(focus));
+
+			if (Focus == focus)
+				return false;
+
+			_settings.focus = focus;
+			_dirty = true;
+			return true;
+		}
+
+		public bool ShouldOfferLightReturn(DateTime utcNow)
+		{
+			if (utcNow.Kind != DateTimeKind.Utc)
+				throw new ArgumentException("Learning activity time must be UTC.", nameof(utcNow));
+
+			return TryGetLastLearningUtc(out var lastLearningUtc) && utcNow - lastLearningUtc >= TimeSpan.FromDays(14);
+		}
+
+		public bool RecordLearningActivity(DateTime utcNow)
+		{
+			if (utcNow.Kind != DateTimeKind.Utc)
+				throw new ArgumentException("Learning activity time must be UTC.", nameof(utcNow));
+
+			if (TryGetLastLearningUtc(out var lastLearningUtc) && utcNow <= lastLearningUtc)
+				return false;
+
+			_settings.lastLearningUtc = utcNow.ToString("O", CultureInfo.InvariantCulture);
+			_dirty = true;
+			return true;
+		}
+
 		public int Advice(string theme, string level) => DifficultyAdvice.For(_settings.difficulty, theme, level);
+
+		private bool TryGetLastLearningUtc(out DateTime timestamp)
+		{
+			timestamp = default;
+			return !string.IsNullOrEmpty(_settings.lastLearningUtc) &&
+				DateTime.TryParse(
+					_settings.lastLearningUtc,
+					CultureInfo.InvariantCulture,
+					DateTimeStyles.RoundtripKind,
+					out timestamp
+				) && timestamp.Kind == DateTimeKind.Utc;
+		}
 
 		public void RecordDifficulty(string theme, string level, int answer)
 		{

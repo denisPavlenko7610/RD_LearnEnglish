@@ -89,6 +89,8 @@ namespace LearnEnglish.Core
 		public SkillItem FindSkill(string skillId) =>
 			!string.IsNullOrEmpty(skillId) && _skillsById.TryGetValue(skillId, out var skill) ? skill : null;
 
+		public IReadOnlyCollection<SkillItem> Skills => _skillsById.Values;
+
 		public LessonDefinition FindLesson(string lessonId) =>
 			!string.IsNullOrEmpty(lessonId) && _lessonsById.TryGetValue(lessonId, out var lesson) ? lesson : null;
 

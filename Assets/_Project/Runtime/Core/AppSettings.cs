@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 
 namespace LearnEnglish.Core
@@ -67,12 +68,48 @@ namespace LearnEnglish.Core
 		}
 	}
 
+	public static class StudyFocus
+	{
+		public const string General = "general";
+		public const string Work = "work";
+		public const string Listening = "listening";
+		public const string Speaking = "speaking";
+		public static string[] All => new[] { General, Work, Listening, Speaking };
+
+		public static bool IsKnown(string id) => id != null && Array.IndexOf(All, id) >= 0;
+
+		public static int Priority(
+			string focus,
+			string theme,
+			string mode,
+			bool hasListeningPrompt,
+			bool hasConversation
+		)
+		{
+			if (!IsKnown(focus))
+				return 0;
+
+			bool isWorkTheme = theme is "work" or "tech";
+			bool matches = focus switch
+			{
+				General => !isWorkTheme,
+				Work => isWorkTheme,
+				Listening => mode == ExerciseMode.Listening || hasListeningPrompt,
+				Speaking => hasConversation,
+				_ => true
+			};
+			return matches ? 0 : 1;
+		}
+	}
+
 	[Serializable]
 	public sealed class AppSettings
 	{
 		public const int CurrentVersion = 1;
 		public int version = CurrentVersion;
 		public string theme = AppThemes.Default;
+		public string focus = StudyFocus.General;
+		public string lastLearningUtc = string.Empty;
 		public const int MaxDifficultyAnswers = 60;
 		public bool welcomed;
 		public List<DifficultyAnswer> difficulty = new();
@@ -81,6 +118,16 @@ namespace LearnEnglish.Core
 		{
 			if (version != CurrentVersion || !AppThemes.IsKnown(theme))
 				throw new ArgumentException("Unsupported or invalid settings.");
+
+			if ((focus != null && !StudyFocus.IsKnown(focus)) ||
+				(!string.IsNullOrEmpty(lastLearningUtc) &&
+					(!DateTime.TryParse(
+						lastLearningUtc,
+						CultureInfo.InvariantCulture,
+						DateTimeStyles.RoundtripKind,
+						out var learningUtc
+					) || learningUtc.Kind != DateTimeKind.Utc)))
+				throw new ArgumentException("Invalid study focus or learning timestamp.");
 
 			if (difficulty == null)
 				return;

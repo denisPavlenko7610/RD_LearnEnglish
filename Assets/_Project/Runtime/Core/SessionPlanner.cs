@@ -41,6 +41,8 @@ namespace LearnEnglish.Core
 			if (source != TodaySource && source != ReviewOnlySource &&
 				source != ManualPracticeSource && source != VocabularySource)
 				throw new ArgumentException("Unknown session source.", nameof(request.source));
+			if (!string.IsNullOrEmpty(request.focus) && !StudyFocus.IsKnown(request.focus))
+				throw new ArgumentException("Unknown study focus.", nameof(request.focus));
 
 			var excludedExerciseIds = new HashSet<string>(StringComparer.Ordinal);
 			if (request.excludedExerciseIds != null)
@@ -92,6 +94,13 @@ namespace LearnEnglish.Core
 					unseen.RemoveAll(candidate => routeExerciseIds.Contains(candidate.ExerciseId));
 					unseen.InsertRange(0, routeExercises);
 				}
+			}
+			if (source == TodaySource && !string.IsNullOrEmpty(request.focus))
+			{
+				unseen = unseen
+					.OrderBy(candidate => candidate.UnitId == request.resumeUnitId ? 0 : 1)
+					.ThenBy(candidate => FocusPriority(request.focus, curriculum, candidate))
+					.ToList();
 			}
 
 			reviews = reviews
@@ -186,6 +195,19 @@ namespace LearnEnglish.Core
 				source = string.IsNullOrEmpty(personalEntryId) ? string.Empty : PersonalVocabularySource,
 				personalEntryId = personalEntryId
 			};
+		}
+
+		private static int FocusPriority(string focus, Curriculum curriculum, Candidate candidate)
+		{
+			var unit = curriculum.UnitById(candidate.UnitId);
+			var exercise = unit?.exercises?.SingleOrDefault(item => item.id == candidate.ExerciseId);
+			return StudyFocus.Priority(
+				focus,
+				unit?.theme,
+				null,
+				exercise?.HasListeningPrompt == true && exercise.HasBundledAudio,
+				exercise?.IsDialogue == true
+			);
 		}
 
 		private static List<Candidate> ManualPracticeCandidates(

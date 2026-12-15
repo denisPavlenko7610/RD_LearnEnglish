@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace LearnEnglish
 {
-	public sealed class AudioPlaybackCoordinator : IListeningPlayback, IWordSpeech, IDisposable
+	public sealed class AudioPlaybackCoordinator : IListeningPlayback, ISlowWordSpeech, IDisposable
 	{
 		private readonly IListeningPlayback _listening;
 		private readonly IWordSpeech _speech;
@@ -19,6 +19,7 @@ namespace LearnEnglish
 
 		bool IListeningPlayback.IsAvailable => !_disposed && _listening.IsAvailable;
 		bool IWordSpeech.IsAvailable => !_disposed && _speech != null && _speech.IsAvailable;
+		public bool SupportsSlowPlayback => !_disposed && (_speech as ISlowWordSpeech)?.SupportsSlowPlayback == true;
 
 		public AudioPlaybackResult Play(string audioId)
 		{
@@ -28,20 +29,35 @@ namespace LearnEnglish
 				: AudioPlaybackResult.Unavailable;
 		}
 
-		public async Awaitable<AudioPlaybackResult> SpeakAsync(
+		public Awaitable<AudioPlaybackResult> SpeakAsync(
 			string term,
 			CancellationToken cancellationToken = default
+		) => SpeakWithSpeedAsync(term, false, cancellationToken);
+
+		public Awaitable<AudioPlaybackResult> SpeakSlowAsync(
+			string term,
+			CancellationToken cancellationToken = default
+		) => SpeakWithSpeedAsync(term, true, cancellationToken);
+
+		private async Awaitable<AudioPlaybackResult> SpeakWithSpeedAsync(
+			string term,
+			bool slow,
+			CancellationToken cancellationToken
 		)
 		{
 			Stop();
-			if (_disposed || _speech == null || !_speech.IsAvailable || cancellationToken.IsCancellationRequested)
+			var slowSpeech = _speech as ISlowWordSpeech;
+			if (_disposed || _speech == null || !_speech.IsAvailable || cancellationToken.IsCancellationRequested ||
+				(slow && (slowSpeech == null || !slowSpeech.SupportsSlowPlayback)))
 				return AudioPlaybackResult.Unavailable;
 
 			var speechCancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
 			_speechCancellation = speechCancellation;
 			try
 			{
-				AudioPlaybackResult result = await _speech.SpeakAsync(term, speechCancellation.Token);
+				AudioPlaybackResult result = slow
+					? await slowSpeech.SpeakSlowAsync(term, speechCancellation.Token)
+					: await _speech.SpeakAsync(term, speechCancellation.Token);
 				return speechCancellation.IsCancellationRequested ? AudioPlaybackResult.Unavailable : result;
 			}
 			finally

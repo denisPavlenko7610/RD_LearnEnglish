@@ -5,9 +5,10 @@ using UnityEngine.Networking;
 
 namespace LearnEnglish
 {
-	public sealed class WebWordSpeech : IWordSpeech, IDisposable
+	public sealed class WebWordSpeech : ISlowWordSpeech, IDisposable
 	{
 		private const string Endpoint = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=";
+		private const float SlowPlaybackPitch = 0.8f;
 		private readonly AudioSource _player;
 		private readonly string _endpoint;
 		private UnityWebRequest _request;
@@ -34,14 +35,25 @@ namespace LearnEnglish
 		}
 
 		public bool IsAvailable => !_disposed && _player && _player.isActiveAndEnabled && _player.gameObject.activeInHierarchy;
+		public bool SupportsSlowPlayback => IsAvailable;
 
-		public async Awaitable<AudioPlaybackResult> SpeakAsync(string term, CancellationToken cancellationToken = default)
+		public Awaitable<AudioPlaybackResult> SpeakAsync(string term, CancellationToken cancellationToken = default) =>
+			SpeakAtPitchAsync(term, 1f, cancellationToken);
+
+		public Awaitable<AudioPlaybackResult> SpeakSlowAsync(string term, CancellationToken cancellationToken = default) =>
+			SpeakAtPitchAsync(term, SlowPlaybackPitch, cancellationToken);
+
+		private async Awaitable<AudioPlaybackResult> SpeakAtPitchAsync(
+			string term,
+			float pitch,
+			CancellationToken cancellationToken
+		)
 		{
 			Stop();
 			if (!IsAvailable || cancellationToken.IsCancellationRequested || string.IsNullOrWhiteSpace(term) || term.Length > 80)
 				return AudioPlaybackResult.Unavailable;
 			if (_clip && term == _term)
-				return Play(_clip);
+				return Play(_clip, pitch);
 
 			using var request = UnityWebRequestMultimedia.GetAudioClip(_endpoint + Uri.EscapeDataString(term), AudioType.MPEG);
 			_request = request;
@@ -81,7 +93,7 @@ namespace LearnEnglish
 				}
 				_clip = clip;
 				_term = term;
-				return Play(clip);
+				return Play(clip, pitch);
 			}
 			catch (Exception error)
 			{
@@ -97,11 +109,12 @@ namespace LearnEnglish
 			}
 		}
 
-		private AudioPlaybackResult Play(AudioClip clip)
+		private AudioPlaybackResult Play(AudioClip clip, float pitch)
 		{
 			if (!_player || !clip || !_player.isActiveAndEnabled || clip.length <= 0f)
 				return AudioPlaybackResult.PlaybackFailed;
 
+			_player.pitch = pitch;
 			_player.PlayOneShot(clip);
 			return AudioPlaybackResult.Started;
 		}
@@ -114,6 +127,7 @@ namespace LearnEnglish
 			if (_player)
 			{
 				_player.Stop();
+				_player.pitch = 1f;
 			}
 		}
 

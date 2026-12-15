@@ -111,6 +111,48 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ListeningFocusRanksListeningNewSkillVariantsBeforeOtherFormats()
+		{
+			var variants = Enumerable.Range(0, 6)
+				.Select(index => Variant(
+					"focus.variant." + index,
+					"sense:focus." + index,
+					"focus.context." + index,
+					index < 3 ? ExerciseMode.Listening : ExerciseMode.TypedRecall,
+					LessonStage.Recall
+				))
+				.ToArray();
+			var fixtures = CatalogWith(variants);
+			var profile = new SkillProfile();
+			var request = Request(5, 33);
+			request.focus = StudyFocus.Listening;
+
+			var plan = SkillSessionPlanner.Build(request, fixtures.Index, fixtures.Lessons, profile, Now);
+
+			Assert.That(plan.steps, Has.Length.EqualTo(5));
+			Assert.That(plan.steps.Take(3).All(step => step.format == ExerciseMode.Listening), Is.True);
+			Assert.That(profile.skills, Is.Empty);
+		}
+
+		[Test]
+		public void ListeningFocusSelectsAListeningVariantWithinThePreferredSkill()
+		{
+			const string skillId = "sense:focus.listening";
+			var fixtures = CatalogWith(
+				Variant("focus.typed", skillId, "focus.context", ExerciseMode.TypedRecall, LessonStage.Recall),
+				Variant("focus.listening", skillId, "focus.context", ExerciseMode.Listening, LessonStage.Recall)
+			);
+			var request = Request(5, 37);
+			request.focus = StudyFocus.Listening;
+
+			var plan = SkillSessionPlanner.Build(request, fixtures.Index, fixtures.Lessons, new SkillProfile(), Now);
+
+			Assert.That(plan.steps, Has.Length.EqualTo(1));
+			Assert.That(plan.steps[0].variantId, Is.EqualTo("focus.listening"));
+			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Listening));
+		}
+
+		[Test]
 		public void PlannerAvoidsTheLastVariantAndVariesFormatWhenNoOtherContextExists()
 		{
 			const string skillId = "sense:work.status";

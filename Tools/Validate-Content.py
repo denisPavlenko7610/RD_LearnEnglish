@@ -20,7 +20,10 @@ A2_UNITS_WITHOUT_RECORDINGS = {
     'a2.agree-on-time',
     'a2.reschedule-meeting',
     'a2.tell-what-happened',
-    'a2.explain-problem'
+    'a2.explain-problem',
+    'a2.shop-for-items',
+    'a2.ask-directions',
+    'a2.phone-calls'
 }
 
 

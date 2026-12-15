@@ -31597,7 +31597,7 @@
         {
           "id": "a2.reschedule-meeting.recall-call-request",
           "prompt": "Попросите перенести встречу по-английски.",
-          "context": "Во время звонка коллега говорит, что не сможет прийти на встречу в четверг после обеда. Попросите перенести её на пятницу утром.",
+          "context": "Представитель поставщика звонит насчёт демонстрации продукта, назначенной на среду. Он не сможет прийти; предложите перенести встречу на пятницу утром.",
           "answers": [
             "Could we move our meeting to Friday morning?",
             "Could we move the meeting to Friday morning?",
@@ -31967,7 +31967,7 @@
         {
           "id": "a2.explain-problem.recall-coffee-machine",
           "prompt": "Объясните сотруднику кафе, когда возникает проблема.",
-          "context": "Кофемашина в кафе не запускается, когда вы нажимаете кнопку Start.",
+          "context": "The café worker asks when the coffee machine fails; it does not start when you press the Start button.",
           "answers": [
             "The coffee machine doesn't start when I press the Start button.",
             "It doesn't start when I press the Start button."
@@ -51072,6 +51072,440 @@
       "status": "draft"
     },
     {
+      "id": "a2.shop-for-items",
+      "level": "A2",
+      "title": "Выбрать подходящую вещь",
+      "goal": "Уточнить наличие, размер, цвет и цену товара перед покупкой.",
+      "rule": "Для товара используйте Do you have…? или Is it available…? Чтобы уточнить примерку, спросите Could I try this on?\n\nDo you have this in a smaller size? — У вас есть это в меньшем размере?",
+      "exercises": [
+        {
+          "id": "a2.shop-for-items.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A shopper wants to check whether a backpack comes in a smaller size. What should they ask?",
+          "answers": [
+            "Do you have this in a smaller size?"
+          ],
+          "options": [
+            "Do you have this in a smaller size?",
+            "Is this smaller size?",
+            "Have you got smaller?",
+            "Do you has a smaller size?"
+          ],
+          "hint": "Используйте Do you have…? и назовите нужный размер.",
+          "explanation": "Do you have this in a smaller size? — естественный вопрос о наличии другого размера.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.shop-for-items.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I like this bag, but I need ___ colour. (другой)",
+          "answers": [
+            "another"
+          ],
+          "options": [],
+          "hint": "Перед существительным в единственном числе используйте another.",
+          "explanation": "Another colour — другой цвет.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.shop-for-items.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Попросите примерить вещь: «Могу я это примерить?»",
+          "answers": [
+            "Could I try this on?"
+          ],
+          "options": [],
+          "hint": "Начните с Could I…",
+          "explanation": "Try this on — примерить эту вещь.",
+          "tokens": [
+            "Could",
+            "I",
+            "try",
+            "this",
+            "on?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.shop-for-items.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Shop notice: Small backpacks cost £18. Medium backpacks cost £22. A rain cover costs £4 extra.\n\nHow much is a medium backpack? Write the number only.",
+          "answers": [
+            "22",
+            "twenty-two",
+            "twenty two"
+          ],
+          "options": [],
+          "hint": "Найдите цену medium backpacks.",
+          "explanation": "Средний рюкзак стоит £22; чехол оплачивается отдельно.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.shop-for-items.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за сотрудника магазина: сообщите, что синего цвета нет, но есть зелёный.",
+          "answers": [
+            "We don't have it in blue, but we have it in green.",
+            "It is not available in blue, but we have a green one."
+          ],
+          "options": [],
+          "hint": "Сначала отрицательно ответьте про синий цвет, затем предложите зелёный.",
+          "explanation": "Ответ сохраняет обе части информации: нужного цвета нет, другой вариант есть.",
+          "dialogue": "Customer: I’m looking for a small backpack for a day trip.\n\nAssistant: This one is light, and it has two side pockets.\n\nCustomer: Do you have it in blue?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.shop-for-items.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы выбираете рюкзак в магазине. Спросите, есть ли эта модель в среднем размере.",
+          "answers": [
+            "Do you have this backpack in a medium?",
+            "Is this backpack available in a medium?"
+          ],
+          "options": [],
+          "hint": "Можно начать с Do you have…?",
+          "explanation": "Вежливый вопрос уточняет наличие конкретной модели и размера.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.shop-for-items.07",
+          "prompt": "Переведите на английский",
+          "context": "Эта сумка стоит дешевле?",
+          "answers": [
+            "Is this bag cheaper?",
+            "Does this bag cost less?"
+          ],
+          "options": [],
+          "hint": "Сравните цену с другим вариантом.",
+          "explanation": "Is this bag cheaper? и Does this bag cost less? передают один вопрос о цене.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.shop-for-items.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы выбираете дождевик для прогулки. Спросите, есть ли эта модель в среднем размере.",
+          "answers": [
+            "Do you have this jacket in a medium?",
+            "Is this jacket available in a medium?"
+          ],
+          "options": [],
+          "hint": "Используйте тот же вопрос о наличии, назвав другую вещь.",
+          "explanation": "В новом контексте уточняется размер дождевика, а не рюкзака.",
+          "reviewContext": {
+            "context": "Вы покупаете рабочую сумку. Спросите, есть ли эта модель в чёрном цвете: ___",
+            "hint": "Используйте тот же вопрос о наличии, назвав другую вещь.",
+            "explanation": "Сохраните в вопросе модель вещи и нужный цвет."
+          },
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "Do you have this backpack in a medium?",
+      "theme": "food",
+      "canDo": [
+        "уточнить наличие, размер, цвет и цену товара перед покупкой."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "a2.ask-directions",
+      "level": "A2",
+      "title": "Спросить дорогу в городе",
+      "goal": "Вежливо спросить маршрут, понять ориентиры и уточнить непонятное название.",
+      "rule": "Вежливый вопрос можно начать с Could you tell me…? Для маршрута полезны go straight, turn left/right и go past.\n\nCould you tell me how to get to the library? — Не подскажете, как пройти к библиотеке?",
+      "exercises": [
+        {
+          "id": "a2.ask-directions.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A visitor needs directions to the library. Which question is clear and polite?",
+          "answers": [
+            "Could you tell me how to get to the library?"
+          ],
+          "options": [
+            "Could you tell me how to get to the library?",
+            "Could you say me where library?",
+            "How I get library to?",
+            "Tell me the library."
+          ],
+          "hint": "Начните с Could you tell me…?",
+          "explanation": "Could you tell me how to get to…? — вежливый вопрос о маршруте.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.ask-directions.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "The post office is ___ the bank and the café.",
+          "answers": [
+            "between"
+          ],
+          "options": [],
+          "hint": "Нужен предлог для места между двумя объектами.",
+          "explanation": "Between the bank and the café — между банком и кафе.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.ask-directions.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Спросите, как пройти к музею: «Как мне дойти до музея?»",
+          "answers": [
+            "How do I get to the museum?"
+          ],
+          "options": [],
+          "hint": "Начните с How do I get…?",
+          "explanation": "How do I get to…? — простой вопрос о маршруте.",
+          "tokens": [
+            "How",
+            "do",
+            "I",
+            "get",
+            "to",
+            "the",
+            "museum?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.ask-directions.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "From the station, walk straight to the bridge. Cross it and turn left. The library is beside the post office.\n\nWhere should you turn? Answer with one word.",
+          "answers": [
+            "left"
+          ],
+          "options": [],
+          "hint": "Найдите действие после Cross it.",
+          "explanation": "После моста нужно повернуть налево; библиотека находится у почты.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.ask-directions.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за местного жителя: подтвердите, что центр находится рядом с парком.",
+          "answers": [
+            "Yes, it is next to the park.",
+            "Yes, the centre is beside the park."
+          ],
+          "options": [],
+          "hint": "Подтвердите место с помощью Yes, it is…",
+          "explanation": "Next to и beside обозначают, что объекты находятся рядом.",
+          "dialogue": "Visitor: Excuse me, how do I get to the community centre?\n\nLocal resident: Go straight ahead and turn right at the bridge.\n\nVisitor: Is it next to the park?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.ask-directions.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы не расслышали название улицы. Попросите собеседника повторить его.",
+          "answers": [
+            "Could you say the street name again, please?",
+            "Could you repeat the name of the street, please?"
+          ],
+          "options": [],
+          "hint": "Начните с Could you…? и попросите повторить.",
+          "explanation": "Вежливое уточнение помогает продолжить маршрут, если название не расслышали.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.ask-directions.07",
+          "prompt": "Переведите на английский",
+          "context": "Пройдите мимо банка и поверните направо.",
+          "answers": [
+            "Go past the bank and turn right.",
+            "Walk past the bank and turn right."
+          ],
+          "options": [],
+          "hint": "Сначала назовите ориентир, затем направление поворота.",
+          "explanation": "Go past the bank — пройдите мимо банка; turn right — поверните направо.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.ask-directions.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы стоите у автобусной станции и ищете городской музей. Спросите у прохожего, как туда пройти.",
+          "answers": [
+            "Could you tell me how to get to the city museum?",
+            "How do I get to the city museum, please?"
+          ],
+          "options": [],
+          "hint": "Используйте вежливый вопрос о маршруте.",
+          "explanation": "Новый маршрут начинается от автобусной станции и ведёт в городской музей.",
+          "reviewContext": {
+            "context": "Вы у входа в парк и ищете остановку. Спросите, как до неё дойти: ___",
+            "hint": "Используйте вежливый вопрос о маршруте.",
+            "explanation": "Назовите нужное место и попросите объяснить маршрут."
+          },
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "Could you tell me how to get to the library?",
+      "theme": "city",
+      "canDo": [
+        "вежливо спросить маршрут, понять ориентиры и уточнить непонятное название."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "a2.phone-calls",
+      "level": "A2",
+      "title": "Позвонить и уточнить информацию",
+      "goal": "Начать короткий звонок, назвать его цель и переспросить важную деталь.",
+      "rule": "В начале звонка назовите его цель: I’m calling to ask about… Если информацию не расслышали, вежливо попросите повторить.\n\nI’m calling to ask about the Saturday class. — Я звоню узнать о субботнем занятии.",
+      "exercises": [
+        {
+          "id": "a2.phone-calls.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "You are calling a class organiser. What is a clear way to state your purpose?",
+          "answers": [
+            "I’m calling to ask about the Saturday class."
+          ],
+          "options": [
+            "I’m calling to ask about the Saturday class.",
+            "I call for asking class Saturday.",
+            "I am call about Saturday class.",
+            "I calling to class."
+          ],
+          "hint": "Используйте I’m calling to… и назовите тему звонка.",
+          "explanation": "I’m calling to ask about… ясно объясняет причину звонка.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.phone-calls.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "Could you ___ the start time, please? I did not hear it.",
+          "answers": [
+            "repeat"
+          ],
+          "options": [],
+          "hint": "Нужно попросить собеседника сказать время ещё раз.",
+          "explanation": "Could you repeat…? — вежливая просьба повторить информацию.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.phone-calls.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Спросите: «Можно поговорить с организатором занятия?»",
+          "answers": [
+            "Could I speak to the class organiser?"
+          ],
+          "options": [],
+          "hint": "Начните с Could I speak…?",
+          "explanation": "Could I speak to…? — вежливая просьба соединить с человеком.",
+          "tokens": [
+            "Could",
+            "I",
+            "speak",
+            "to",
+            "the",
+            "class",
+            "organiser?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.phone-calls.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Message from the community centre: The Saturday class now starts at 6:30 p.m. Please call if you cannot attend.\n\nWhat time does the class start now? Write the time in digits.",
+          "answers": [
+            "6:30",
+            "6.30",
+            "18:30"
+          ],
+          "options": [],
+          "hint": "Найдите время после starts at.",
+          "explanation": "Занятие начинается в 6:30 вечера; раньше время было другим.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.phone-calls.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Спросите, осталось ли место в субботней группе.",
+          "answers": [
+            "Is there still a place in the Saturday group?",
+            "Do you still have a place in the Saturday class?"
+          ],
+          "options": [],
+          "hint": "Спросите о наличии свободного места в группе.",
+          "explanation": "Is there still a place…? подходит для уточнения свободных мест.",
+          "dialogue": "Organiser: Good afternoon, community centre.\n\nCaller: Hello. I’m calling to ask about the Saturday class.\n\nOrganiser: Of course. What would you like to know?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.phone-calls.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы звоните в общественный центр узнать о занятии в субботу. Кратко объясните причину звонка.",
+          "answers": [
+            "I’m calling to ask about the Saturday class.",
+            "I am calling to ask about the class on Saturday."
+          ],
+          "options": [],
+          "hint": "Начните с I’m calling to ask about…",
+          "explanation": "В первой фразе звонка кратко назовите его цель.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.phone-calls.07",
+          "prompt": "Переведите на английский",
+          "context": "Не могли бы вы перезвонить после пяти?",
+          "answers": [
+            "Could you call me back after five?",
+            "Could you call me back after 5?"
+          ],
+          "options": [],
+          "hint": "Для просьбы используйте Could you…?",
+          "explanation": "Call me back — перезвонить мне.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.phone-calls.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы звоните в библиотеку узнать время закрытия сегодня. Попросите назвать время.",
+          "answers": [
+            "Could you tell me what time the library closes today?",
+            "What time does the library close today, please?"
+          ],
+          "options": [],
+          "hint": "Задайте вежливый вопрос с Could you tell me…?",
+          "explanation": "По телефону уточняется время работы библиотеки, а не расписание занятия.",
+          "reviewContext": {
+            "context": "Вы звоните в мастерскую узнать, открыта ли она в субботу. Спросите об этом: ___",
+            "hint": "Задайте вежливый вопрос с Could you tell me…?",
+            "explanation": "Кратко назовите день и задайте вопрос о часах работы."
+          },
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "I’m calling to ask about the Saturday class.",
+      "theme": "people",
+      "canDo": [
+        "начать короткий звонок, назвать его цель и переспросить важную деталь."
+      ],
+      "status": "reviewed"
+    },
+    {
       "id": "b1.duration",
       "level": "B1",
       "title": "Опыт работы и длительность",
@@ -53138,13 +53572,15 @@
         {
           "id": "b1.troubleshooting.13",
           "prompt": "Исправьте английскую фразу целиком.",
-          "context": "The technician has checked the connection yesterday. Исправьте фразу.",
+          "context": "Вчерашняя проверка уже закончена. Исправьте фразу: The technician has checked the connection yesterday.",
           "answers": [
-            "The technician checked the connection yesterday"
+            "The technician checked the connection yesterday",
+            "Yesterday, the technician checked the connection",
+            "Yesterday the technician checked the connection"
           ],
           "options": [],
-          "hint": "Yesterday указывает на завершённый момент в прошлом.",
-          "explanation": "Используйте Past Simple checked, а не Present Perfect.",
+          "hint": "Yesterday указывает на завершённое время. Исправьте только форму времени.",
+          "explanation": "Для завершённого времени yesterday используйте Past Simple. Без такого указания Present Perfect может описывать актуальный результат: The technician has checked the connection.",
           "lesson": 3,
           "stage": "recall"
         },
@@ -53295,7 +53731,7 @@
           "hint": "Передайте выполненные действия и условие будущего восстановления.",
           "explanation": "Сообщение отличает завершённые проверки от следующего условного действия.",
           "transfer": true,
-          "lesson": 4,
+          "lesson": 5,
           "stage": "use"
         },
         {
@@ -53309,7 +53745,22 @@
           "hint": "Сопоставьте timeout с сетью в последнем предложении.",
           "explanation": "Превышение времени ожидания соединения было в гостевой сети.",
           "transfer": true,
-          "lesson": 4,
+          "lesson": 5,
+          "stage": "use"
+        },
+        {
+          "id": "b1.troubleshooting.25",
+          "prompt": "Напишите короткое обновление по тикету на английском.",
+          "context": "Тикет: после перезапуска приложения ошибка синхронизации появилась снова. Проверка соединения прошла успешно, но причина пока неизвестна. Intent rubric: сообщите текущий статус, назовите уже выполненную проверку и попросите предложить следующий диагностический шаг.",
+          "answers": [
+            "The sync error returned after I restarted the app. The connection test passed, but I haven't found the cause. Could you suggest the next check?",
+            "I restarted the app, and the sync error is still there. The connection test passed. What should I check next?"
+          ],
+          "options": [],
+          "hint": "Проверьте, что ответ сообщает статус, выполненную проверку и следующий шаг.",
+          "explanation": "Сравните смысл ответа с тремя пунктами rubric. Модель — пример, а свободная формулировка не оценивается автоматически по грамматике.",
+          "openResponse": true,
+          "lesson": 5,
           "stage": "use"
         }
       ],
@@ -54595,6 +55046,993 @@
       "track": "phrasal",
       "theme": "work",
       "status": "draft"
+    },
+    {
+      "id": "b1.meet-new-people",
+      "level": "B1",
+      "title": "Познакомиться в новой группе",
+      "goal": "Кратко представиться на встрече клуба и задать собеседнику вопрос по теме.",
+      "rule": "Для знакомства назовите один факт о себе и интерес. Затем задайте простой открытый вопрос.\n\nI'm new to the group. — Я впервые в этой группе.\nI'm interested in local history. — Я интересуюсь местной историей.",
+      "exercises": [
+        {
+          "id": "b1.meet-new-people.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "At a community group: “I work in design, and I am ___ in local history.”",
+          "answers": [
+            "interested"
+          ],
+          "options": [
+            "interested",
+            "interesting",
+            "interest",
+            "interests"
+          ],
+          "hint": "После be здесь нужно прилагательное.",
+          "explanation": "Interested in описывает интерес человека; interesting — то, что вызывает интерес.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.meet-new-people.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I am new to the group, and I am ___ in learning about local history.",
+          "answers": [
+            "interested"
+          ],
+          "options": [],
+          "hint": "После interested используйте in.",
+          "explanation": "Interested in learning — заинтересован в том, чтобы узнать больше.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.meet-new-people.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Познакомьтесь с участниками группы: «Я здесь впервые».",
+          "answers": [
+            "I'm new to the group."
+          ],
+          "options": [],
+          "hint": "Начните с I'm new…",
+          "explanation": "I'm new to the group. — Я впервые в этой группе.",
+          "tokens": [
+            "I'm",
+            "new",
+            "to",
+            "the",
+            "group."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.meet-new-people.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "At a weekend history walk, Nina works in design. She joined because she wants to learn about old buildings.\n\nWhat is Nina’s job? Answer with two words.",
+          "answers": [
+            "works in design"
+          ],
+          "options": [],
+          "hint": "Найдите предложение с Nina works…",
+          "explanation": "Nina works in design. Причина участия — интерес к старым зданиям.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.meet-new-people.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Вы впервые на встрече клуба. Скажите, что вы здесь впервые, и спросите, чем группа занимается по выходным.",
+          "answers": [
+            "I'm new here. What does the group do at weekends?",
+            "Yes, it's my first time. What do you do at weekends?"
+          ],
+          "options": [],
+          "hint": "Сначала скажите, что вы здесь впервые; затем задайте вопрос о занятиях группы.",
+          "explanation": "Краткое представление и вопрос по теме помогают начать знакомство.",
+          "dialogue": "Maya: Hi, I’m Maya. Is this your first time here?\n\nAlex: Yes, it is. I work in design.\n\nMaya: We talk about local history and visit old buildings.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.meet-new-people.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Карточка участника: вы работаете в дизайне и интересуетесь местной историей. Кратко представьтесь новому участнику.",
+          "answers": [
+            "I'm new to the group. I work in design, and I'm interested in local history.",
+            "I work in design and I'm interested in local history."
+          ],
+          "options": [],
+          "hint": "Соедините занятие и интерес с помощью I work… и I’m interested in…",
+          "explanation": "Представление сообщает два факта, которые собеседнику удобно поддержать вопросом.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.meet-new-people.07",
+          "prompt": "Переведите на английский",
+          "context": "Я работаю в дизайне и интересуюсь местной историей.",
+          "answers": [
+            "I work in design, and I'm interested in local history.",
+            "I work in design, and I am interested in local history"
+          ],
+          "options": [],
+          "hint": "Для интереса используйте be interested in.",
+          "explanation": "I work in design. I’m interested in local history.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.meet-new-people.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы впервые пришли в группу выходных прогулок. Вы работаете в IT и любите пешие маршруты. Представьтесь и спросите о любимом маршруте собеседника.",
+          "answers": [
+            "I'm new to the group. I work in IT, and I enjoy walking. What is your favourite route?",
+            "I work in IT and enjoy walking. What is your favorite route?"
+          ],
+          "options": [],
+          "hint": "Назовите знакомство, занятие и интерес; задайте один вопрос.",
+          "explanation": "Здесь та же схема представления используется в новом контексте — группе прогулок.",
+          "reviewContext": {
+            "context": "На встрече книжного клуба вы работаете в дизайне и любите историю. Представьтесь и спросите, какие книги нравятся собеседнику: ___",
+            "hint": "Назовите знакомство, занятие и интерес; задайте один вопрос.",
+            "explanation": "Можно назвать работу и интерес, затем задать простой открытый вопрос."
+          },
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "I'm new to the group. I'm interested in local history.",
+      "theme": "people",
+      "canDo": [
+        "познакомиться на встрече клуба, кратко рассказать о себе и задать вопрос по теме."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b1.return-refund",
+      "level": "B1",
+      "title": "Попросить обмен или возврат денег",
+      "goal": "Объяснить причину возврата покупки и вежливо попросить о подходящем решении.",
+      "rule": "Сначала назовите проверяемую проблему и факт покупки, затем попросите обмен или возврат.\n\nCould I return it for a refund? — Можно вернуть это и получить деньги обратно?",
+      "exercises": [
+        {
+          "id": "b1.return-refund.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A jacket has a broken zip. Which is a polite way to ask for help?",
+          "answers": [
+            "Could I return it for a refund, please?"
+          ],
+          "options": [
+            "Could I return it for a refund, please?",
+            "Give me the money now.",
+            "I want money because broken.",
+            "You must pay me."
+          ],
+          "hint": "Назовите действие с вещью и вежливую просьбу.",
+          "explanation": "Could I return it for a refund, please? — вежливая просьба о возврате денег.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.return-refund.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I still have the ___. I bought the jacket last week.",
+          "answers": [
+            "receipt"
+          ],
+          "options": [],
+          "hint": "Нужен документ, подтверждающий покупку.",
+          "explanation": "A receipt — чек.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.return-refund.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Попросите вернуть деньги: «Можно мне оформить возврат, пожалуйста?»",
+          "answers": [
+            "Could I get a refund, please?"
+          ],
+          "options": [],
+          "hint": "Начните с Could I…",
+          "explanation": "Could I get a refund, please? — вежливая просьба о возврате денег.",
+          "tokens": [
+            "Could",
+            "I",
+            "get",
+            "a",
+            "refund,",
+            "please?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.return-refund.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Return policy: Bring the item and receipt within 14 days. Refunds go to the original payment method.\n\nWhere does the refund go? Use three words.",
+          "answers": [
+            "the original payment method"
+          ],
+          "options": [],
+          "hint": "Найдите предложение со словом Refunds.",
+          "explanation": "По правилам деньги возвращают на первоначальный способ оплаты.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.return-refund.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за сотрудника: подтвердите, что чек подходит, и попросите показать его.",
+          "answers": [
+            "Yes, that is fine. Could I see the receipt, please?",
+            "Yes, the receipt is fine. May I see it, please?"
+          ],
+          "options": [],
+          "hint": "Подтвердите возможность возврата, затем попросите показать чек.",
+          "explanation": "Короткая вежливая просьба помогает перейти к проверке покупки.",
+          "dialogue": "Customer: I bought this kettle on Monday, but it does not switch on.\n\nAssistant: I’m sorry about that. Do you have the receipt?\n\nCustomer: Yes, I do. Could I return it for a refund?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.return-refund.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Роль: куртка куплена на прошлой неделе, молния сломана, чек у вас. Попросите вернуть вещь и получить refund.",
+          "answers": [
+            "The jacket has a broken zip. Could I return it for a refund?",
+            "I bought this jacket last week, but the zip is broken. Could I get a refund?"
+          ],
+          "options": [],
+          "hint": "Кратко назовите проблему и задайте вежливый вопрос с Could I…?",
+          "explanation": "Сообщите наблюдаемую проблему и отдельно попросите о возврате денег.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.return-refund.07",
+          "prompt": "Переведите на английский",
+          "context": "Я купил это на прошлой неделе, но молния сломана.",
+          "answers": [
+            "I bought it last week, but the zip is broken.",
+            "I bought it last week, but the zipper is broken."
+          ],
+          "options": [],
+          "hint": "Для покупки укажите завершённое время: last week.",
+          "explanation": "Past Simple сообщает, когда вы купили вещь; zip/zipper называет поломку.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.return-refund.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Онлайн-заказ: кружка приехала треснутой. Напишите продавцу, что случилось, и попросите возврат денег.",
+          "answers": [
+            "The mug arrived cracked. Could I get a refund, please?",
+            "My mug arrived with a crack. Could you refund the cost, please?"
+          ],
+          "options": [],
+          "hint": "Опишите состояние при получении и задайте вежливый вопрос о возврате.",
+          "explanation": "Тот же навык применяется к повреждённой посылке, а не к покупке в магазине.",
+          "reviewContext": {
+            "context": "Вы получили повреждённую настольную лампу по почте. Кратко опишите проблему и попросите вернуть деньги: ___",
+            "hint": "Опишите состояние при получении и задайте вежливый вопрос о возврате.",
+            "explanation": "Укажите, что повреждение было при получении, затем вежливо попросите refund."
+          },
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "Could I return this jacket for a refund? The zip is broken.",
+      "theme": "food",
+      "canDo": [
+        "объяснить причину возврата покупки и вежливо попросить о подходящем решении."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b1.household-repair",
+      "level": "B1",
+      "title": "Описать бытовую неисправность",
+      "goal": "Сообщить наблюдаемые признаки домашней проблемы и договориться о проверке.",
+      "rule": "Отделяйте наблюдение от предположения о причине: укажите, что происходит и когда. Затем попросите осмотр или назовите удобное время визита.\n\nThe tap has been leaking since this morning. — Кран подтекает с утра.",
+      "exercises": [
+        {
+          "id": "b1.household-repair.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The tap leaks only when it is running. Which report states an observation, not an unconfirmed cause?",
+          "answers": [
+            "Water appears under the sink when the tap is running."
+          ],
+          "options": [
+            "Water appears under the sink when the tap is running.",
+            "The pipe is definitely broken inside the wall.",
+            "The whole kitchen needs new plumbing.",
+            "The building has a serious fault."
+          ],
+          "hint": "Опишите то, что вы действительно наблюдаете.",
+          "explanation": "Нейтральное описание отделяет наблюдаемый факт от предположения о причине.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.household-repair.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "The kitchen tap has been ___ since this morning.",
+          "answers": [
+            "leaking"
+          ],
+          "options": [],
+          "hint": "Нужно слово для небольшого постоянного вытекания воды.",
+          "explanation": "Leaking описывает, что вода постепенно вытекает.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.household-repair.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Попросите осмотреть неисправность на этой неделе.",
+          "answers": [
+            "Could someone look at it this week?"
+          ],
+          "options": [],
+          "hint": "Начните с Could someone…?",
+          "explanation": "Look at it — осмотреть проблему; this week задаёт удобный срок.",
+          "tokens": [
+            "Could",
+            "someone",
+            "look",
+            "at",
+            "it",
+            "this",
+            "week?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.household-repair.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Building notice: Please report water leaks to the caretaker. For a visit, give a time when someone can open the door.\n\nWhat should residents give the caretaker? Use two words.",
+          "answers": [
+            "a time",
+            "time available"
+          ],
+          "options": [],
+          "hint": "Найдите, какую информацию просят назвать для визита.",
+          "explanation": "Для визита нужно сообщить удобное время, когда кто-то сможет открыть дверь.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.household-repair.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за жильца: в пятницу вы будете дома после четырёх.",
+          "answers": [
+            "Someone will be home on Friday after four.",
+            "I will be home after four on Friday."
+          ],
+          "options": [],
+          "hint": "Назовите день и время, когда сможете открыть дверь.",
+          "explanation": "Ответ сообщает только доступное время и не утверждает, что ремонт уже выполнен.",
+          "dialogue": "Caretaker: Oak Street Repairs. How can I help?\n\nResident: The kitchen tap has been leaking since this morning.\n\nCaretaker: I can arrange a visit. When will someone be home?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.household-repair.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Сообщение управляющему: кухонный кран подтекает с утра. Опишите наблюдение и попросите осмотр на этой неделе.",
+          "answers": [
+            "The kitchen tap has been leaking since this morning. Could someone look at it this week?",
+            "There has been a leak from the kitchen tap since this morning. Could someone check it this week?"
+          ],
+          "options": [],
+          "hint": "Сначала сообщите, что именно происходит и когда это началось; затем попросите осмотр.",
+          "explanation": "Сообщите факт без догадки о причине и назовите подходящий следующий шаг.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.household-repair.07",
+          "prompt": "Переведите на английский",
+          "context": "Вода появляется под раковиной, когда работает стиральная машина.",
+          "answers": [
+            "Water appears under the sink when the washing machine is running.",
+            "There is water under the sink when the washing machine is running."
+          ],
+          "options": [],
+          "hint": "Опишите наблюдение и условие, при котором оно происходит.",
+          "explanation": "When the washing machine is running задаёт условие наблюдения.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.household-repair.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Стиральная машина останавливается во время полоскания. Напишите мастеру, что происходит, и попросите проверить её на этой неделе.",
+          "answers": [
+            "The washing machine stops during the rinse cycle. Could someone check it this week?",
+            "My washing machine stops during the rinse cycle. Could you look at it this week?"
+          ],
+          "options": [],
+          "hint": "Назовите момент остановки и попросите проверить машину.",
+          "explanation": "Перенесите описание проблемы с крана на другой бытовой прибор.",
+          "reviewContext": {
+            "context": "Радиатор в гостиной не нагревается после включения отопления. Опишите это и попросите о визите мастера: ___",
+            "hint": "Назовите момент остановки и попросите проверить машину.",
+            "explanation": "Укажите наблюдаемую проблему и попросите о конкретном следующем шаге."
+          },
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "The tap has been leaking since this morning.",
+      "theme": "home",
+      "canDo": [
+        "сообщить наблюдаемые признаки домашней проблемы и договориться о проверке."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b1.cv-profile",
+      "level": "B1",
+      "title": "Составить краткий профиль CV",
+      "goal": "Кратко описать проверяемые навыки и релевантные обязанности в профиле CV.",
+      "rule": "В кратком профиле назовите релевантную обязанность и навык, которыми можете подтвердить опыт. Не добавляйте вымышленные квалификации.\n\nI have experience preparing weekly reports. — У меня есть опыт подготовки еженедельных отчётов.",
+      "exercises": [
+        {
+          "id": "b1.cv-profile.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "Which CV profile gives a specific, supportable fact?",
+          "answers": [
+            "I have experience preparing weekly reports for a small team."
+          ],
+          "options": [
+            "I have experience preparing weekly reports for a small team.",
+            "I am the best person in every team.",
+            "I can do any job perfectly.",
+            "I have every qualification."
+          ],
+          "hint": "Prefer a concrete responsibility over an absolute claim.",
+          "explanation": "A useful profile gives a relevant fact that the applicant can explain.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.cv-profile.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I was responsible ___ preparing the weekly report.",
+          "answers": [
+            "for"
+          ],
+          "options": [],
+          "hint": "После responsible используйте устойчивый предлог.",
+          "explanation": "Responsible for — отвечать за что-либо.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.cv-profile.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «У меня есть опыт подготовки еженедельных отчётов».",
+          "answers": [
+            "I have experience preparing weekly reports."
+          ],
+          "options": [],
+          "hint": "Начните с I have experience…",
+          "explanation": "Experience preparing — опыт подготовки чего-либо.",
+          "tokens": [
+            "I",
+            "have",
+            "experience",
+            "preparing",
+            "weekly",
+            "reports."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.cv-profile.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.\n\nWhich tool has Jordan used? Answer with three words.",
+          "answers": [
+            "the team issue tracker"
+          ],
+          "options": [],
+          "hint": "Найдите последнюю фразу профиля.",
+          "explanation": "В профиле прямо назван the team issue tracker.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.cv-profile.05",
+          "prompt": "Послушайте и ответьте по-английски",
+          "context": "Какую задачу выполняет человек перед отправкой отчётов?",
+          "answers": [
+            "check the totals"
+          ],
+          "options": [],
+          "hint": "Прослушайте действие перед sharing them.",
+          "explanation": "Перед отправкой человек проверяет суммы: check the totals.",
+          "speechText": "I prepare weekly reports and check the totals before sharing them.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.cv-profile.06",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Что Jordan проверяет перед отправкой отчёта? Ответьте коротко.",
+          "answers": [
+            "the totals",
+            "spreadsheet totals"
+          ],
+          "options": [],
+          "hint": "Найдите, что Jordan проверяет в CV profile.",
+          "explanation": "Jordan checks spreadsheet totals before sharing the reports.",
+          "dialogue": "Recruiter: Which part of the role have you done before?\n\nJordan: I have prepared weekly reports for a small team.\n\nRecruiter: What do you check before sending them?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.cv-profile.07",
+          "prompt": "Переведите на английский",
+          "context": "Я отвечал за еженедельные отчёты.",
+          "answers": [
+            "I was responsible for weekly reports.",
+            "I was responsible for the weekly reports."
+          ],
+          "options": [],
+          "hint": "Используйте конструкцию was responsible for.",
+          "explanation": "I was responsible for weekly reports. — Я отвечал за еженедельные отчёты.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.cv-profile.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вымышленный пример для CV: вы два года готовили недельные отчёты и проверяли таблицы. Напишите две короткие строки профиля. Рубрика: назовите одну обязанность и один инструмент; не добавляйте неуказанные квалификации.",
+          "answers": [
+            "I have two years of experience preparing weekly reports. I use spreadsheets to check the totals."
+          ],
+          "options": [],
+          "hint": "Назовите длительность опыта, конкретную обязанность и инструмент.",
+          "explanation": "Это модель для сравнения, а не утверждение о вашем личном опыте.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "I have experience preparing weekly reports.",
+      "theme": "work",
+      "canDo": [
+        "кратко описать проверяемые навыки и релевантные обязанности в профиле CV."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b1.work-experience",
+      "level": "B1",
+      "title": "Рассказать об опыте работы",
+      "goal": "Различить общий профессиональный опыт и один завершённый проект с датой.",
+      "rule": "Для опыта, который продолжается сейчас, используйте Present Perfect с since/for. Для завершённой задачи с конкретным временем используйте Past Simple.\n\nI have supported the service since 2023. I worked on an update last spring.",
+      "exercises": [
+        {
+          "id": "b1.work-experience.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "You are describing your career generally, with no finished date. Choose the natural form.",
+          "answers": [
+            "I have worked with the support team since 2022."
+          ],
+          "options": [
+            "I have worked with the support team since 2022.",
+            "I worked with the support team since 2022.",
+            "I have work with the support team since 2022.",
+            "I working with the support team since 2022."
+          ],
+          "hint": "Since 2022 connects the experience to the present.",
+          "explanation": "Present Perfect is natural for experience that continues from a past starting point.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.work-experience.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I worked on the booking project ___ year.",
+          "answers": [
+            "last"
+          ],
+          "options": [],
+          "hint": "Назовите завершённый период в прошлом.",
+          "explanation": "Last year обозначает завершённое время и сочетается с Past Simple.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.work-experience.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Я работал над проектом бронирования в прошлом году».",
+          "answers": [
+            "I worked on a booking project last year."
+          ],
+          "options": [],
+          "hint": "Используйте Past Simple и укажите завершённое время.",
+          "explanation": "I worked on… last year описывает законченный проект в конкретный период.",
+          "tokens": [
+            "I",
+            "worked",
+            "on",
+            "a",
+            "booking",
+            "project",
+            "last",
+            "year."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.work-experience.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Project history\nSam has supported the booking service since 2023. Last spring, Sam worked on a payment update. The update reduced the number of manual checks.\n\nWhich project did Sam finish last spring? Answer with three words.",
+          "answers": [
+            "a payment update"
+          ],
+          "options": [],
+          "hint": "Найдите предложение с Last spring.",
+          "explanation": "В прошлом весеннем проекте Sam работал над a payment update.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-experience.05",
+          "prompt": "Послушайте и ответьте по-английски",
+          "context": "Что человек продолжал делать после завершения обновления?",
+          "answers": [
+            "supported it"
+          ],
+          "options": [],
+          "hint": "Прослушайте часть после and.",
+          "explanation": "После обновления человек продолжал поддерживать сервис.",
+          "speechText": "I worked on the booking update last year and have supported it since then.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-experience.06",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Какой проект Sam завершил прошлой весной? Ответьте коротко.",
+          "answers": [
+            "a payment update",
+            "the payment update"
+          ],
+          "options": [],
+          "hint": "Найдите в проектной истории период Last spring.",
+          "explanation": "Sam worked on a payment update last spring.",
+          "dialogue": "Interviewer: Have you worked with payment systems?\n\nSam: I have supported a booking service since 2023.\n\nInterviewer: Did you work on a particular update?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-experience.07",
+          "prompt": "Переведите на английский",
+          "context": "Я работаю с командой поддержки с 2022 года.",
+          "answers": [
+            "I have worked with the support team since 2022.",
+            "I've worked with the support team since 2022."
+          ],
+          "options": [],
+          "hint": "Для опыта, продолжающегося до настоящего времени, используйте have worked.",
+          "explanation": "Since 2022 указывает, когда начался продолжающийся опыт.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.work-experience.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Сценарий: вы поддерживаете сервис бронирования с 2023 года и завершили обновление платежей прошлой весной. Напишите две фразы: общий опыт и один датированный проект. Рубрика: различите продолжающийся опыт и законченную задачу; не добавляйте неподтверждённые результаты.",
+          "answers": [
+            "I have supported the booking service since 2023. I worked on a payment update last spring."
+          ],
+          "options": [],
+          "hint": "Свяжите продолжающийся опыт с since, а датированный проект — с Past Simple.",
+          "explanation": "Have supported since описывает продолжающийся опыт; worked last spring — завершённый проект.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "I have supported the service since 2023.",
+      "theme": "work",
+      "canDo": [
+        "различить общий профессиональный опыт и один завершённый проект с датой."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b1.work-requirements",
+      "level": "B1",
+      "title": "Уточнить требования к результату",
+      "goal": "Уточнить обязательный результат и критерии приёмки рабочей задачи.",
+      "rule": "Отделяйте обязательные требования от необязательных деталей. В косвенном вопросе сохраняйте прямой порядок слов: Could you clarify whether the chart is required? Acceptance criteria — проверяемые условия готового результата.\n\nCould you clarify whether the report needs a chart?",
+      "exercises": [
+        {
+          "id": "b1.work-requirements.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A request says “include weekly totals”, but does not say whether a chart is needed. Which question checks the missing requirement?",
+          "answers": [
+            "Could you clarify whether the report needs a chart?"
+          ],
+          "options": [
+            "Could you clarify whether the report needs a chart?",
+            "Could you clarify whether does the report need a chart?",
+            "Why you need a chart?",
+            "The report has a chart already."
+          ],
+          "hint": "In an indirect question, keep statement word order after whether.",
+          "explanation": "Could you clarify whether the report needs…? asks about one specific missing requirement.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.work-requirements.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "The brief lists three acceptance ___.",
+          "answers": [
+            "criteria"
+          ],
+          "options": [],
+          "hint": "Нужен термин для условий, по которым принимают результат.",
+          "explanation": "Acceptance criteria — критерии приёмки.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.work-requirements.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Уточните, что именно должен включать отчёт.",
+          "answers": [
+            "Could you confirm what the report must include?"
+          ],
+          "options": [],
+          "hint": "Начните с Could you confirm what…",
+          "explanation": "В косвенном вопросе после what сохраняется прямой порядок слов.",
+          "tokens": [
+            "Could",
+            "you",
+            "confirm",
+            "what",
+            "the",
+            "report",
+            "must",
+            "include?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.work-requirements.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.\n\nWhich output format is required? Answer with one word.",
+          "answers": [
+            "PDF"
+          ],
+          "options": [],
+          "hint": "Найдите фразу Save it as…",
+          "explanation": "В запросе сказано сохранить файл как PDF; график необязателен.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-requirements.05",
+          "prompt": "Послушайте и ответьте по-английски",
+          "context": "Какой второй показатель нужно включить?",
+          "answers": [
+            "the number of unresolved items"
+          ],
+          "options": [],
+          "hint": "Прослушайте часть после and.",
+          "explanation": "Кроме недельных итогов, в сводке нужно указать число нерешённых пунктов.",
+          "speechText": "The summary must show weekly totals and the number of unresolved items.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-requirements.06",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Какие две категории нужно указать в сводке? Ответьте коротко.",
+          "answers": [
+            "total requests and unresolved items",
+            "the total requests and unresolved items"
+          ],
+          "options": [],
+          "hint": "Найдите ответ аналитика в последней реплике.",
+          "explanation": "В ответе перечислены total requests и unresolved items.",
+          "dialogue": "Analyst: The brief says to prepare a weekly summary.\n\nColleague: Should it include every request or only unresolved ones?\n\nAnalyst: Include the total requests and the unresolved items.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-requirements.07",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вежливо спросите, должен ли отчёт включать диаграмму.",
+          "answers": [
+            "Could you clarify whether the report needs a chart?",
+            "Could you confirm whether the report needs a chart?"
+          ],
+          "options": [],
+          "hint": "Начните с Could you clarify whether…",
+          "explanation": "После whether используйте прямой порядок слов: the report needs.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.work-requirements.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Задача: нужно подготовить еженедельную сводку, но неясно, входят ли мобильные заявки. Спросите коллегу. Рубрика: назовите отчёт, укажите, что граница объёма неясна, и задайте один прямой уточняющий вопрос.",
+          "answers": [
+            "Could you clarify whether the weekly summary should include mobile requests?"
+          ],
+          "options": [],
+          "hint": "Используйте Could you clarify whether… и оставьте прямой порядок слов.",
+          "explanation": "Уточнение проверяет объём задачи, а не предполагает ответ за коллегу.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "Could you clarify whether the report needs a chart?",
+      "theme": "work",
+      "canDo": [
+        "уточнить обязательный результат и критерии приёмки рабочей задачи."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b1.negotiate-deadline",
+      "level": "B1",
+      "title": "Договориться о реалистичном сроке",
+      "goal": "Объяснить ограничение по времени и предложить реалистичный новый срок.",
+      "rule": "Для изменения срока назовите причину, предложите конкретную дату и договоритесь о промежуточном обновлении.\n\nCould we move the deadline to Wednesday? — Можем перенести срок на среду?",
+      "exercises": [
+        {
+          "id": "b1.negotiate-deadline.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The requested delivery date leaves no time for testing. Which reply is polite and gives a practical alternative?",
+          "answers": [
+            "Could we move the deadline to Wednesday? I need Tuesday to test the draft."
+          ],
+          "options": [
+            "Could we move the deadline to Wednesday? I need Tuesday to test the draft.",
+            "That date is impossible. Pick another one.",
+            "I will send it whenever I can.",
+            "You gave us the wrong deadline."
+          ],
+          "hint": "State the constraint and suggest a specific date.",
+          "explanation": "A clear alternative and reason make the request actionable without blaming anyone.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.negotiate-deadline.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I can send the tested version ___ Wednesday afternoon.",
+          "answers": [
+            "by"
+          ],
+          "options": [],
+          "hint": "Нужен предлог для срока «не позднее среды».",
+          "explanation": "By Wednesday afternoon задаёт крайний срок.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.negotiate-deadline.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Предложите перенести срок на среду.",
+          "answers": [
+            "Could we move the deadline to Wednesday?"
+          ],
+          "options": [],
+          "hint": "Начните с Could we move…",
+          "explanation": "Could we move the deadline…? — вежливая просьба изменить срок.",
+          "tokens": [
+            "Could",
+            "we",
+            "move",
+            "the",
+            "deadline",
+            "to",
+            "Wednesday?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.negotiate-deadline.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Delivery plan\nMonday: finish the first draft. Tuesday: run the checks. Wednesday morning: share the tested version. If a serious issue appears, tell the team before noon.\n\nWhen is the tested version planned to be shared? Answer with two words.",
+          "answers": [
+            "Wednesday morning"
+          ],
+          "options": [],
+          "hint": "Найдите строку с tested version.",
+          "explanation": "План предусматривает отправку tested version в среду утром.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.negotiate-deadline.05",
+          "prompt": "Послушайте и ответьте по-английски",
+          "context": "На какой день предлагают перенести review?",
+          "answers": [
+            "Wednesday"
+          ],
+          "options": [],
+          "hint": "Прослушайте дату после move the review to.",
+          "explanation": "Собеседник предлагает Wednesday — среду.",
+          "speechText": "Could we move the review to Wednesday? Tuesday is needed for testing.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.negotiate-deadline.06",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Что Mina должна отправить сначала? Ответьте коротко.",
+          "answers": [
+            "the short summary",
+            "a short summary"
+          ],
+          "options": [],
+          "hint": "Найдите условие после Yes, if…",
+          "explanation": "Сначала Mina отправит краткую сводку, затем полный черновик.",
+          "dialogue": "Manager: Can you share the tested draft by Tuesday?\n\nMina: Tuesday is needed for the final checks. Could we share it on Wednesday morning?\n\nManager: Yes, if you send me the short summary first.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.negotiate-deadline.07",
+          "prompt": "Переведите на английский",
+          "context": "Нам нужен ещё один день на проверку.",
+          "answers": [
+            "We need one more day to test it.",
+            "We need another day to check it."
+          ],
+          "options": [],
+          "hint": "Назовите дополнительный срок и цель.",
+          "explanation": "One more day to test it — ещё один день на проверку.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.negotiate-deadline.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Сценарий: отчёт почти готов, но его ещё нужно проверить; текущий срок — вторник. Напишите коллеге. Рубрика: назовите проверку, предложите среду как новый срок и пообещайте короткий статус до конца дня.",
+          "answers": [
+            "The report is nearly ready, but I need Tuesday to test it. Could we move the deadline to Wednesday? I will send you a status update today."
+          ],
+          "options": [],
+          "hint": "Сначала сообщите ограничение, затем предложите дату и следующий шаг.",
+          "explanation": "Ответ не обещает готовность до завершения проверки и предлагает конкретную договорённость.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "Could we move the deadline to Wednesday?",
+      "theme": "work",
+      "canDo": [
+        "объяснить ограничение по времени и предложить реалистичный новый срок."
+      ],
+      "status": "reviewed"
     },
     {
       "id": "b2.hypotheses",
@@ -57650,6 +59088,283 @@
       "track": "phrasal",
       "theme": "work",
       "status": "draft"
+    },
+    {
+      "id": "b2.bug-report",
+      "level": "B2",
+      "title": "Составить воспроизводимый bug report",
+      "goal": "Описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки.",
+      "rule": "Для полезного bug report укажите среду, шаги, ожидаемый результат и фактическое поведение. Не выдавайте предположение о причине за факт.\n\nExpected: the file is saved. Actual: no file appears.",
+      "exercises": [
+        {
+          "id": "b2.bug-report.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "Which issue report is easiest to reproduce?",
+          "answers": [
+            "On desktop, open Reports, select Export and choose CSV. The file is not saved, although the progress bar reaches 100%."
+          ],
+          "options": [
+            "On desktop, open Reports, select Export and choose CSV. The file is not saved, although the progress bar reaches 100%.",
+            "Export is terrible and everything is broken.",
+            "The app sometimes has problems.",
+            "The developer should rewrite the whole system."
+          ],
+          "hint": "Include the environment, action and observed result.",
+          "explanation": "A reproducible report separates observable facts from a guess about the cause.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b2.bug-report.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "The issue occurs ___ I select Export.",
+          "answers": [
+            "when"
+          ],
+          "options": [],
+          "hint": "Свяжите наблюдение с условием его появления.",
+          "explanation": "When I select Export указывает, при каком действии возникает проблема.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b2.bug-report.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Сообщите: «Ошибка появляется после загрузки файла».",
+          "answers": [
+            "The error appears after file upload."
+          ],
+          "options": [],
+          "hint": "Начните с The error appears…",
+          "explanation": "Фраза описывает наблюдаемое поведение без догадки о причине.",
+          "tokens": [
+            "The",
+            "error",
+            "appears",
+            "after",
+            "file",
+            "upload."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b2.bug-report.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Issue 248\nEnvironment: desktop, version 3.2. Steps: open Reports; select Export; choose CSV. Expected: a CSV file is saved. Actual: progress reaches 100%, then the dashboard opens and no file appears.\n\nWhat should happen after export? Answer with five words.",
+          "answers": [
+            "a CSV file is saved"
+          ],
+          "options": [],
+          "hint": "Найдите строку Expected.",
+          "explanation": "Expected поведение: a CSV file is saved.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.bug-report.05",
+          "prompt": "Послушайте и ответьте по-английски",
+          "context": "При каком условии не удаётся экспорт?",
+          "answers": [
+            "a file with more than five hundred rows"
+          ],
+          "options": [],
+          "hint": "Прослушайте часть после after I upload.",
+          "explanation": "Сбой происходит с файлом больше пятисот строк.",
+          "speechText": "The export fails after I upload a file with more than five hundred rows.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.bug-report.06",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "При каком размере отчёта воспроизводится ошибка? Ответьте кратко.",
+          "answers": [
+            "larger than five hundred rows",
+            "reports larger than five hundred rows"
+          ],
+          "options": [],
+          "hint": "Найдите условие в последней реплике.",
+          "explanation": "Ошибка воспроизводится на отчётах больше пятисот строк.",
+          "dialogue": "Tester: The CSV export reaches 100%, but no file appears.\n\nEngineer: Does it happen with every report?\n\nTester: It happens with reports larger than five hundred rows.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.bug-report.07",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Опишите наблюдение: экспорт завершается на 100%, но CSV-файл не появляется.",
+          "answers": [
+            "The export reaches 100%, but the CSV file does not appear.",
+            "The progress reaches 100%, but no CSV file appears."
+          ],
+          "options": [],
+          "hint": "Отделите завершение индикатора от фактического результата.",
+          "explanation": "Сообщите ожидаемое отличие без предположения о технической причине.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.bug-report.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Сценарий: на desktop версии 3.2 откройте Reports, выберите Export и CSV; индикатор доходит до 100%, но файл не появляется. Напишите bug report. Рубрика: укажите среду, шаги воспроизведения, ожидаемое и фактическое поведение; не выдумывайте причину.",
+          "answers": [
+            "Desktop 3.2: open Reports, select Export and choose CSV. Expected: the CSV file is saved. Actual: progress reaches 100%, but no file appears."
+          ],
+          "options": [],
+          "hint": "Разделите сообщение на среду/шаги, Expected и Actual.",
+          "explanation": "В отчёте зафиксированы воспроизводимые шаги и наблюдаемое расхождение, без диагноза причины.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "The export reaches 100%, but the CSV file does not appear.",
+      "theme": "tech",
+      "canDo": [
+        "описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки."
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "b2.architecture-options",
+      "level": "B2",
+      "title": "Обсудить архитектурные варианты",
+      "goal": "Сравнить технические подходы по ограничениям и предложить проверяемый выбор.",
+      "rule": "Сравнивайте варианты по конкретным ограничениям и последствиям. Разделяйте наблюдаемые преимущества, риски и гипотезы; при неопределённости предложите ограниченный пилот.\n\nA shared queue is simpler to monitor, while separate queues isolate failures.",
+      "exercises": [
+        {
+          "id": "b2.architecture-options.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A shared queue is easier to monitor, while separate queues isolate failures but need more setup. Which summary is accurate?",
+          "answers": [
+            "The shared queue is simpler to monitor; separate queues reduce the impact of a failure."
+          ],
+          "options": [
+            "The shared queue is simpler to monitor; separate queues reduce the impact of a failure.",
+            "Separate queues need no setup.",
+            "The shared queue guarantees there will be no failures.",
+            "Both options have exactly the same operational cost."
+          ],
+          "hint": "Keep both the benefit and the limitation of each option.",
+          "explanation": "A balanced comparison describes trade-offs without claiming a guarantee.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b2.architecture-options.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "A shared service is simpler to monitor; ___, one failure could affect every team.",
+          "answers": [
+            "however"
+          ],
+          "options": [],
+          "hint": "Свяжите преимущество с ограничением.",
+          "explanation": "However вводит ограничение, противопоставленное первому преимуществу.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b2.architecture-options.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Предложите сравнить оба варианта на небольшом пилоте.",
+          "answers": [
+            "A small pilot can compare both options."
+          ],
+          "options": [],
+          "hint": "Назовите небольшой pilot и действие.",
+          "explanation": "A small pilot can compare both options — небольшой пилот позволит сравнить варианты.",
+          "tokens": [
+            "A",
+            "small",
+            "pilot",
+            "can",
+            "compare",
+            "both",
+            "options."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b2.architecture-options.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Architecture note\nOption A uses one shared queue. It needs less setup and is easy to monitor, but a queue failure could interrupt all services. Option B uses separate queues. It requires more setup, but failures are isolated. The team expects to add three services next quarter.\n\nWhat is the main risk of Option A? Answer with five words.",
+          "answers": [
+            "a queue failure could interrupt all services"
+          ],
+          "options": [],
+          "hint": "Найдите ограничение после but.",
+          "explanation": "Сбой общей очереди может прервать работу всех сервисов.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.architecture-options.05",
+          "prompt": "Послушайте и ответьте по-английски",
+          "context": "Какой дополнительный недостаток есть у отдельных очередей?",
+          "answers": [
+            "they need more setup"
+          ],
+          "options": [],
+          "hint": "Прослушайте часть после but.",
+          "explanation": "Отдельные очереди изолируют сбои, но требуют больше настройки.",
+          "speechText": "Separate queues isolate failures, but they need more setup.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.architecture-options.06",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Какой риск может затронуть все сервисы? Ответьте кратко.",
+          "answers": [
+            "a failure in the shared queue",
+            "a shared-queue failure"
+          ],
+          "options": [],
+          "hint": "Сравните последствие общей и отдельных очередей.",
+          "explanation": "Общая очередь удобнее, но её сбой может затронуть все сервисы.",
+          "dialogue": "Ava: One shared queue would be easier to monitor.\n\nOmar: Separate queues could isolate a failure to one service.\n\nAva: Which risk matters more for the next release?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.architecture-options.07",
+          "prompt": "Переведите на английский",
+          "context": "Перед выбором стоит сравнить стоимость поддержки.",
+          "answers": [
+            "We should compare the support cost before choosing.",
+            "We should compare support costs before we choose."
+          ],
+          "options": [],
+          "hint": "Сначала назовите действие, которое нужно сделать до выбора.",
+          "explanation": "Compare the support cost before choosing — сравнить затраты на поддержку до выбора.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b2.architecture-options.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Обсуждение архитектуры: команда выбирает одну общую очередь или отдельные очереди для сервисов; на запуске будет три сервиса, позже их станет больше. Напишите рекомендацию. Рубрика: назовите ограничение масштаба, по одному trade-off вариантов, выберите шаг проверки; не объявляйте риск невозможным.",
+          "answers": [
+            "Separate queues need more setup, but they limit the impact of a failure as the number of services grows. I would test them with one service before the wider rollout."
+          ],
+          "options": [],
+          "hint": "Сопоставьте цену настройки с изоляцией сбоев и предложите ограниченный тест.",
+          "explanation": "Модель связывает ограничение роста, компромисс и обратимый способ проверить решение.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "A small pilot can compare both options.",
+      "theme": "work",
+      "canDo": [
+        "сравнить технические подходы по ограничениям и предложить проверяемый выбор."
+      ],
+      "status": "reviewed"
     },
     {
       "id": "c1.precision",

@@ -596,6 +596,10 @@ Button:disabled {
     color: var(--text-2);
 }
 
+.focus-tabs Button {
+    min-width: 140px;
+}
+
 .tabs Button:hover {
     background-color: var(--surface-3);
     color: var(--text);
@@ -1528,4 +1532,81 @@ TextField:focus .unity-text-field__input {
 
 .unity-scroller__low-button, .unity-scroller__high-button {
     display: none;
+}
+
+#progressScreen {
+    flex-grow: 1;
+}
+
+.progress-content {
+    width: 100%;
+    max-width: 1120px;
+    align-self: center;
+    padding: 22px 28px 36px;
+}
+
+.progress-summary {
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+
+.progress-summary .stat {
+    min-width: 190px;
+}
+
+.progress-skills-card {
+    margin-top: 18px;
+}
+
+.progress-skill-list {
+    height: 520px;
+    min-height: 360px;
+    margin-top: 12px;
+}
+
+.progress-skill-card {
+    padding: 16px 18px;
+    margin-bottom: 10px;
+    border-width: 1px;
+    border-color: var(--line);
+    border-radius: 16px;
+    background-color: var(--surface-2);
+}
+
+.progress-skill-heading, .progress-skill-facts {
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.progress-skill-level, .progress-skill-status {
+    margin-left: 6px;
+}
+
+.progress-skill-title {
+    margin-top: 8px;
+}
+
+.progress-skill-channels {
+    margin-top: 8px;
+}
+
+.progress-skill-facts {
+    margin-top: 8px;
+}
+
+.progress-skill-fact {
+    min-width: 240px;
+    margin-right: 12px;
+}
+
+.progress-skill-refresh {
+    color: var(--warn);
+}
+
+.compact .progress-content {
+    padding: 14px 10px 24px;
+}
+
+.compact .progress-summary .stat {
+    min-width: 140px;
 }

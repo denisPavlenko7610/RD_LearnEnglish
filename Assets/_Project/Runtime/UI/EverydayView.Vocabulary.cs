@@ -271,12 +271,15 @@ namespace LearnEnglish
 			string term,
 			Ui status,
 			string unavailableKey = "wordSpeechUnavailable",
-			Action<AudioPlaybackResult> playbackResult = null
+			Action<AudioPlaybackResult> playbackResult = null,
+			bool slow = false
 		)
 		{
 			StopWordSpeech();
 			int revision = ++_speechRevision;
-			if (_wordSpeech == null || !_wordSpeech.IsAvailable)
+			var slowSpeech = _wordSpeech as ISlowWordSpeech;
+			if (_wordSpeech == null || !_wordSpeech.IsAvailable ||
+				(slow && (slowSpeech == null || !slowSpeech.SupportsSlowPlayback)))
 			{
 				L(status).text = T(unavailableKey);
 				playbackResult?.Invoke(AudioPlaybackResult.Unavailable);
@@ -289,7 +292,9 @@ namespace LearnEnglish
 			_speechCancellation = cancellation;
 			try
 			{
-				result = await _wordSpeech.SpeakAsync(term, cancellation.Token);
+				result = slow
+					? await slowSpeech.SpeakSlowAsync(term, cancellation.Token)
+					: await _wordSpeech.SpeakAsync(term, cancellation.Token);
 			}
 			catch (Exception error)
 			{
@@ -335,6 +340,7 @@ namespace LearnEnglish
 			L(Ui.vocabularySpeechStatus).text = string.Empty;
 			L(Ui.speechAnswerStatus).text = string.Empty;
 			L(Ui.modelStatus).text = string.Empty;
+			L(Ui.missionModelStatus).text = string.Empty;
 			L(Ui.sourceStatus).text = string.Empty;
 			L(Ui.personalVocabularySpeechStatus).text = string.Empty;
 		}

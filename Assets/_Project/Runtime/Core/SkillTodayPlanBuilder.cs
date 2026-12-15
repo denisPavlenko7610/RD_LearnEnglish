@@ -110,6 +110,7 @@ namespace LearnEnglish.Core
 			source = request.source,
 			budget = request.budget,
 			seed = request.seed,
+			focus = request.focus,
 			resumeUnitId = request.resumeUnitId,
 			unitId = request.unitId,
 			exerciseId = request.exerciseId,

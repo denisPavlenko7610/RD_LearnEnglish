@@ -1,6 +1,8 @@
 using System;
+using System.Linq;
 using LearnEnglish.Core;
 using NUnit.Framework;
+using UnityEngine;
 
 namespace LearnEnglish.Tests
 {
@@ -10,6 +12,58 @@ namespace LearnEnglish.Tests
 		public void EmptyCatalogIsValidBeforeTheFirstStoryIsAuthored()
 		{
 			Assert.DoesNotThrow(() => new StoryContentCatalog().Validate());
+		}
+
+		[Test]
+		public void BuiltInMissingParcelStoryMeetsTheAuthoredReaderContract()
+		{
+			var resource = Resources.Load<TextAsset>("StoryContent");
+			Assert.That(resource, Is.Not.Null);
+
+			var catalog = JsonUtility.FromJson<StoryContentCatalog>(resource.text);
+			catalog.Validate();
+
+			var story = catalog.FindStory("story.s01.missing-parcel");
+			Assert.That(story, Is.Not.Null);
+			Assert.That(story.status, Is.EqualTo(UnitStatus.Reviewed));
+			Assert.That(story.level, Is.EqualTo("B1"));
+			Assert.That(story.episodes, Has.Length.EqualTo(5));
+			Assert.That(story.episodes.Any(episode => episode.choices.Length > 0), Is.True);
+			Assert.That(story.episodes.All(episode => string.IsNullOrEmpty(episode.audioId)), Is.True);
+
+			int wordCount = story.episodes.Sum(episode =>
+				episode.text.Split((char[])null, StringSplitOptions.RemoveEmptyEntries).Length);
+			Assert.That(wordCount, Is.InRange(100, 200));
+		}
+
+		[Test]
+		public void BuiltInSharedFolderStoryMeetsTheAuthoredReaderContract()
+		{
+			var resource = Resources.Load<TextAsset>("StoryContent");
+			Assert.That(resource, Is.Not.Null);
+
+			var catalog = JsonUtility.FromJson<StoryContentCatalog>(resource.text);
+			catalog.Validate();
+
+			var story = catalog.FindStory("story.s02.shared-folder-file");
+			Assert.That(story, Is.Not.Null);
+			Assert.That(story.status, Is.EqualTo(UnitStatus.Reviewed));
+			Assert.That(story.level, Is.EqualTo("B1"));
+			Assert.That(story.episodes, Has.Length.EqualTo(5));
+			Assert.That(story.episodes.Any(episode => episode.choices.Length > 0), Is.True);
+			Assert.That(story.episodes.All(episode => string.IsNullOrEmpty(episode.audioId)), Is.True);
+
+			string storyText = string.Join(" ", story.episodes.Select(episode => episode.text));
+			var firstStory = catalog.FindStory("story.s01.missing-parcel");
+			Assert.That(firstStory, Is.Not.Null);
+			string firstStoryText = string.Join(" ", firstStory.episodes.Select(episode => episode.text));
+			Assert.That(storyText, Does.Contain("Maya"));
+			Assert.That(storyText, Does.Contain("Sam"));
+			Assert.That(firstStoryText, Does.Contain("Sam"));
+
+			int wordCount = story.episodes.Sum(episode =>
+				episode.text.Split((char[])null, StringSplitOptions.RemoveEmptyEntries).Length);
+			Assert.That(wordCount, Is.InRange(100, 200));
 		}
 
 		[Test]

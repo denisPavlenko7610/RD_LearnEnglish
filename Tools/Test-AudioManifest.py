@@ -34,7 +34,10 @@ class AudioManifestValidationTests(unittest.TestCase):
                 'a2.agree-on-time',
                 'a2.reschedule-meeting',
                 'a2.tell-what-happened',
-                'a2.explain-problem'
+                'a2.explain-problem',
+                'a2.shop-for-items',
+                'a2.ask-directions',
+                'a2.phone-calls'
             }
         )
         self.assertEqual(VALIDATOR.check_a2_recordings(self.units), 56)

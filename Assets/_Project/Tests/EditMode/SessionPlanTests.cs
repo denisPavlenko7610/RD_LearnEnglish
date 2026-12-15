@@ -17,6 +17,7 @@ namespace LearnEnglish.Tests
 				source = "today",
 				budget = 10,
 				seed = 42,
+				focus = StudyFocus.Work,
 				resumeUnitId = "a1.introductions",
 				unitId = "a1.services",
 				exerciseId = "a1.greeting.01",
@@ -27,6 +28,7 @@ namespace LearnEnglish.Tests
 			Assert.That(restoredRequest.source, Is.EqualTo(request.source));
 			Assert.That(restoredRequest.budget, Is.EqualTo(request.budget));
 			Assert.That(restoredRequest.seed, Is.EqualTo(request.seed));
+			Assert.That(restoredRequest.focus, Is.EqualTo(request.focus));
 			Assert.That(restoredRequest.resumeUnitId, Is.EqualTo(request.resumeUnitId));
 			Assert.That(restoredRequest.unitId, Is.EqualTo(request.unitId));
 			Assert.That(restoredRequest.exerciseId, Is.EqualTo(request.exerciseId));
@@ -82,6 +84,53 @@ namespace LearnEnglish.Tests
 
 			Assert.Throws<ArgumentException>(() =>
 				SessionPlanner.Build(request, CurriculumWith(Exercise("candidate")), new Profile(), Now));
+		}
+
+		[Test]
+		public void StudyFocusPrioritizesNewContentWithoutChangingSavedRouteOrProfile()
+		{
+			var units = Enumerable.Range(0, 3)
+				.Select(index => new Unit
+				{
+					id = "general.unit." + index,
+					theme = "people",
+					exercises = new[] { Exercise("general.exercise." + index) }
+				})
+				.Concat(Enumerable.Range(0, 3).Select(index => new Unit
+				{
+					id = "work.unit." + index,
+					theme = "work",
+					exercises = new[] { Exercise("work.exercise." + index) }
+				}))
+				.ToArray();
+			var curriculum = CurriculumWithUnits(units);
+			var profile = new Profile { lastUnit = "general.unit.0" };
+			string originalProfile = JsonUtility.ToJson(profile);
+			var generalRequest = Request(5, 43);
+			generalRequest.focus = StudyFocus.General;
+			var workRequest = Request(5, 43);
+			workRequest.focus = StudyFocus.Work;
+
+			var generalPlan = SessionPlanner.Build(generalRequest, curriculum, profile, Now);
+			var workPlan = SessionPlanner.Build(workRequest, curriculum, profile, Now);
+
+			Assert.That(generalPlan.steps, Has.Length.EqualTo(3));
+			Assert.That(generalPlan.steps.All(step => step.unitId.StartsWith("general.", StringComparison.Ordinal)), Is.True);
+			Assert.That(workPlan.steps, Has.Length.EqualTo(3));
+			Assert.That(workPlan.steps.All(step => step.unitId.StartsWith("work.", StringComparison.Ordinal)), Is.True);
+			Assert.That(generalPlan.resumeUnitId, Is.EqualTo(profile.lastUnit));
+			Assert.That(workPlan.resumeUnitId, Is.EqualTo(profile.lastUnit));
+			Assert.That(JsonUtility.ToJson(profile), Is.EqualTo(originalProfile));
+
+			var workOnly = CurriculumWithUnits(units.Where(unit => unit.theme == "work").ToArray());
+			var fallback = SessionPlanner.Build(generalRequest, workOnly, new Profile(), Now);
+			Assert.That(fallback.steps, Is.Not.Empty);
+			Assert.That(fallback.steps.All(step => step.unitId.StartsWith("work.", StringComparison.Ordinal)), Is.True);
+
+			var listeningRequest = Request(5, 43);
+			listeningRequest.focus = StudyFocus.Listening;
+			var unavailableListening = SessionPlanner.Build(listeningRequest, workOnly, new Profile(), Now);
+			Assert.That(unavailableListening.steps, Is.Not.Empty);
 		}
 
 		[Test]

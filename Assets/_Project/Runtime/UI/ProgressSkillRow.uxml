@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="progressSkillItem" class="progress-skill-card">
+        <ui:VisualElement class="row progress-skill-heading">
+            <ui:Label name="progressSkillTheme" class="eyebrow"/>
+            <ui:Label name="progressSkillLevel" class="pill"/>
+            <ui:Label name="progressSkillStatus" class="pill"/>
+        </ui:VisualElement>
+        <ui:Label name="progressSkillTitle" class="card-title"/>
+        <ui:Label name="progressSkillChannels" class="small progress-skill-channels"/>
+        <ui:VisualElement class="row progress-skill-facts">
+            <ui:Label name="progressSkillDelayed" class="small progress-skill-fact"/>
+            <ui:Label name="progressSkillTransfer" class="small progress-skill-fact"/>
+        </ui:VisualElement>
+        <ui:Label name="progressSkillRefresh" class="status progress-skill-refresh hidden"/>
+    </ui:VisualElement>
+</ui:UXML>

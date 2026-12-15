@@ -728,6 +728,547 @@
       },
       "transferVariantId": "variant.code-review-community-event-transfer",
       "status": "draft"
+    },
+    {
+      "mission": {
+        "id": "mission.community-garden-introduction",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Познакомьтесь с новой группой, расскажите о своём интересе и спросите о занятиях.",
+        "role": "A new member at a community garden",
+        "introduction": "At your first community garden meeting, introduce yourself, say why you joined, and ask what the group does at weekends.",
+        "contextId": "community.garden.first-meeting",
+        "startNodeId": "first-meeting",
+        "finalNodeId": "conversation-finished",
+        "primarySkillIds": [
+          "intent:introduce-yourself",
+          "intent:ask-about-group-activities"
+        ],
+        "estimatedSeconds": 120,
+        "nodes": [
+          {
+            "id": "first-meeting",
+            "npcLine": "Hi, I'm Maya. Have you been to the garden before?",
+            "learnerPrompt": "Скажите, что вы здесь впервые, и назовите свой интерес к саду.",
+            "hint": "Начните с I'm new to the group и добавьте, чему хотите научиться.",
+            "fallbackNodeId": "why-joined",
+            "transitions": [
+              {
+                "intentId": "intent:introduce-yourself",
+                "nextNodeId": "weekend-activities",
+                "responseAlternatives": [
+                  "I'm new to the group. I enjoy growing herbs at home.",
+                  "This is my first time here. I'd like to learn more about growing vegetables."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "why-joined",
+            "npcLine": "Welcome! What made you decide to join us?",
+            "learnerPrompt": "Ещё раз коротко представьтесь и скажите, чему хотите научиться.",
+            "hint": "Назовите интерес, связанный с растениями или садом.",
+            "fallbackNodeId": "weekend-activities",
+            "transitions": [
+              {
+                "intentId": "intent:introduce-yourself",
+                "nextNodeId": "weekend-activities",
+                "responseAlternatives": [
+                  "I'm interested in learning to grow vegetables.",
+                  "I want to learn more about growing herbs."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weekend-activities",
+            "npcLine": "We meet on Saturdays to care for the garden beds.",
+            "learnerPrompt": "Спросите, чем обычно занимаются новые участники.",
+            "hint": "Начните с What do new members…?",
+            "fallbackNodeId": "activity-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:ask-about-group-activities",
+                "nextNodeId": "conversation-finished",
+                "responseAlternatives": [
+                  "What do new members usually do here?",
+                  "What tasks can new members help with?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "activity-clarify",
+            "npcLine": "Would you like to know what we grow or when we meet?",
+            "learnerPrompt": "Уточните, чем могут помочь новые участники.",
+            "hint": "Спросите о доступных задачах для новых участников.",
+            "fallbackNodeId": "conversation-finished",
+            "transitions": [
+              {
+                "intentId": "intent:ask-about-group-activities",
+                "nextNodeId": "conversation-finished",
+                "responseAlternatives": [
+                  "What can new members help with?",
+                  "What jobs can a new member do?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "conversation-finished",
+            "npcLine": "We start with watering and planting herbs. Welcome to the group!"
+          }
+        ]
+      },
+      "transferVariantId": "variant.community-garden-walking-group-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.store-item-return",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Объясните проблему с покупкой и вежливо попросите вернуть деньги.",
+        "role": "A customer at a local shop",
+        "introduction": "A kettle you bought on Monday will not switch on. Explain the problem and ask for a refund to your original payment method.",
+        "contextId": "local-shop.return-desk",
+        "startNodeId": "item-problem",
+        "finalNodeId": "return-finished",
+        "primarySkillIds": [
+          "intent:explain-item-return",
+          "intent:request-refund"
+        ],
+        "estimatedSeconds": 120,
+        "nodes": [
+          {
+            "id": "item-problem",
+            "npcLine": "Hello. What can I help you with?",
+            "learnerPrompt": "Скажите, когда вы купили чайник, что с ним не так и что у вас есть чек.",
+            "hint": "Назовите покупку, проблему и чек.",
+            "fallbackNodeId": "item-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:explain-item-return",
+                "nextNodeId": "refund-choice",
+                "responseAlternatives": [
+                  "I bought this kettle on Monday, but it doesn't switch on. I have the receipt.",
+                  "This kettle stopped working after I bought it on Monday, and I still have the receipt."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "item-clarify",
+            "npcLine": "I'm sorry to hear that. What is wrong with the kettle?",
+            "learnerPrompt": "Уточните неисправность и повторите, что чек у вас.",
+            "hint": "Скажите, что чайник не включается, и упомяните чек.",
+            "fallbackNodeId": "refund-choice",
+            "transitions": [
+              {
+                "intentId": "intent:explain-item-return",
+                "nextNodeId": "refund-choice",
+                "responseAlternatives": [
+                  "It doesn't switch on, and I have the receipt.",
+                  "The kettle won't turn on. I still have the receipt."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "refund-choice",
+            "npcLine": "Would you prefer an exchange or a refund?",
+            "learnerPrompt": "Попросите вернуть деньги на карту, которой вы платили.",
+            "hint": "Начните с Could I get a refund…?",
+            "fallbackNodeId": "return-finished",
+            "transitions": [
+              {
+                "intentId": "intent:request-refund",
+                "nextNodeId": "return-finished",
+                "responseAlternatives": [
+                  "Could I get a refund to the card I used, please?",
+                  "I'd prefer a refund to the original payment method, please."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "return-finished",
+            "npcLine": "Of course. I can refund it to your original card."
+          }
+        ]
+      },
+      "transferVariantId": "variant.store-refund-online-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.household-repair-call",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Сообщите о бытовой неисправности и согласуйте удобное время визита.",
+        "role": "A resident calling a maintenance service",
+        "introduction": "Call Oak Street Repairs about a kitchen tap that has been leaking since this morning. Describe when water appears and arrange a visit.",
+        "contextId": "home.maintenance.phone-call",
+        "startNodeId": "report-problem",
+        "finalNodeId": "visit-finished",
+        "primarySkillIds": [
+          "intent:report-household-problem",
+          "intent:arrange-repair-visit"
+        ],
+        "estimatedSeconds": 130,
+        "nodes": [
+          {
+            "id": "report-problem",
+            "npcLine": "Oak Street Repairs. How can I help?",
+            "learnerPrompt": "Опишите, что кухонный кран подтекает с утра.",
+            "hint": "Скажите The kitchen tap has been leaking…",
+            "fallbackNodeId": "problem-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:report-household-problem",
+                "nextNodeId": "arrange-visit",
+                "responseAlternatives": [
+                  "The kitchen tap has been leaking since this morning.",
+                  "There has been a leak from the kitchen tap since this morning."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "problem-clarify",
+            "npcLine": "Does it leak all the time or only when the tap is running?",
+            "learnerPrompt": "Уточните, что вода появляется только при включённом кране.",
+            "hint": "Назовите условие, при котором вы видите воду.",
+            "fallbackNodeId": "arrange-visit",
+            "transitions": [
+              {
+                "intentId": "intent:report-household-problem",
+                "nextNodeId": "arrange-visit",
+                "responseAlternatives": [
+                  "Water appears under the sink only when the tap is running.",
+                  "It only leaks when I turn the tap on."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "arrange-visit",
+            "npcLine": "We can send someone Thursday morning or Friday after four. Which works for you?",
+            "learnerPrompt": "Выберите пятницу после четырёх и скажите, что будете дома.",
+            "hint": "Назовите день, время и доступность дома.",
+            "fallbackNodeId": "visit-time-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:arrange-repair-visit",
+                "nextNodeId": "visit-finished",
+                "responseAlternatives": [
+                  "Friday after four works for me. I'll be home.",
+                  "Could you come on Friday after 4 p.m.? I'll be at home."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "visit-time-clarify",
+            "npcLine": "Would Friday at 4:30 p.m. work?",
+            "learnerPrompt": "Подтвердите предложенное время визита.",
+            "hint": "Скажите, что сможете быть дома в пятницу в 4:30.",
+            "fallbackNodeId": "visit-finished",
+            "transitions": [
+              {
+                "intentId": "intent:arrange-repair-visit",
+                "nextNodeId": "visit-finished",
+                "responseAlternatives": [
+                  "Yes, Friday at 4:30 works for me.",
+                  "Yes, I'll be home at 4:30 on Friday."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "visit-finished",
+            "npcLine": "Great. The repair worker will call when they are on the way."
+          }
+        ]
+      },
+      "transferVariantId": "variant.household-repair-laundry-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.work-cv-screening",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Кратко расскажите о релевантном опыте и приведите проверяемый пример вклада.",
+        "role": "Robin · специалист по подбору",
+        "introduction": "Robin is speaking with you about an operations role. Give a brief, factual summary of relevant experience and one concrete example. Do not invent qualifications or results.",
+        "contextId": "work.cv-screening",
+        "startNodeId": "cv-background",
+        "finalNodeId": "cv-finished",
+        "primarySkillIds": [
+          "intent:describe-work-experience",
+          "intent:share-project-outcome"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "cv-background",
+            "npcLine": "Could you briefly describe the experience that is most relevant to this role?",
+            "learnerPrompt": "Кратко назовите релевантный общий опыт или один законченный проект.",
+            "hint": "Для общего опыта подойдёт I've worked with…; для законченного проекта назовите период.",
+            "fallbackNodeId": "cv-background-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:describe-work-experience",
+                "nextNodeId": "cv-project-example",
+                "responseAlternatives": [
+                  "I've worked with weekly reporting for a small operations team.",
+                  "I worked on the reporting process for a service team last year."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cv-background-clarify",
+            "npcLine": "Could you focus on one or two responsibilities you can describe clearly?",
+            "learnerPrompt": "Уточните один или два факта об обязанностях, не добавляя личных данных.",
+            "hint": "Назовите задачу и инструмент или тип команды.",
+            "fallbackNodeId": "cv-project-example",
+            "transitions": [
+              {
+                "intentId": "intent:describe-work-experience",
+                "nextNodeId": "cv-project-example",
+                "responseAlternatives": [
+                  "I prepare weekly reports and check the totals in spreadsheets.",
+                  "I have supported a small service team with reporting tasks."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cv-project-example",
+            "npcLine": "What did you contribute to one of those projects?",
+            "learnerPrompt": "Назовите конкретное действие и результат, если он известен.",
+            "hint": "Используйте I worked on… или I helped… и назовите только подтверждаемый факт.",
+            "fallbackNodeId": "cv-project-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:share-project-outcome",
+                "nextNodeId": "cv-finished",
+                "responseAlternatives": [
+                  "I updated the reporting checklist, so the team could review each step consistently.",
+                  "I helped organise the weekly report, which made the handover clearer."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cv-project-clarify",
+            "npcLine": "What changed after that contribution? A brief example is enough.",
+            "learnerPrompt": "Уточните наблюдаемый результат или скажите, что именно сделали.",
+            "hint": "Не придумывайте числовой эффект; назовите конкретное изменение процесса.",
+            "fallbackNodeId": "cv-finished",
+            "transitions": [
+              {
+                "intentId": "intent:share-project-outcome",
+                "nextNodeId": "cv-finished",
+                "responseAlternatives": [
+                  "I added a checklist that helped the team follow the same reporting steps.",
+                  "I organised the report handover so the next person could find the latest figures."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cv-finished",
+            "npcLine": "Thank you. That gives me a clear picture of your relevant experience."
+          }
+        ]
+      },
+      "transferVariantId": "variant.work-cv-community-experience-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.work-scope-and-deadline",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Уточните границу задачи и договоритесь о реалистичном сроке.",
+        "role": "Alex · коллега по проекту",
+        "introduction": "A report is planned for Friday, but its scope and testing time are not clear. Confirm one requirement, explain the time constraint and propose a workable date.",
+        "contextId": "work.report-scope-planning",
+        "startNodeId": "scope-requirement",
+        "finalNodeId": "scope-plan-finished",
+        "primarySkillIds": [
+          "intent:clarify-task-requirement",
+          "intent:negotiate-work-deadline"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "scope-requirement",
+            "npcLine": "The weekly report is due Friday. Should it include the mobile requests too?",
+            "learnerPrompt": "Уточните, входят ли мобильные заявки в обязательный объём отчёта.",
+            "hint": "Начните с Could you clarify whether… и сохраните прямой порядок слов.",
+            "fallbackNodeId": "scope-requirement-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-task-requirement",
+                "nextNodeId": "deadline-proposal",
+                "responseAlternatives": [
+                  "Could you clarify whether the mobile requests are in scope?",
+                  "Could you confirm if the report should include mobile requests?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "scope-requirement-clarify",
+            "npcLine": "The current brief does not say. What would you like me to confirm?",
+            "learnerPrompt": "Повторно спросите, нужно ли включать мобильные заявки.",
+            "hint": "Назовите мобильные заявки и уточните, обязательны ли они.",
+            "fallbackNodeId": "deadline-proposal",
+            "transitions": [
+              {
+                "intentId": "intent:clarify-task-requirement",
+                "nextNodeId": "deadline-proposal",
+                "responseAlternatives": [
+                  "Please confirm whether mobile requests are required in this report.",
+                  "Could you check if mobile requests are part of the agreed scope?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "deadline-proposal",
+            "npcLine": "Friday is the requested date. How much time do you need for the checks?",
+            "learnerPrompt": "Скажите, что проверка займёт два рабочих дня, и предложите понедельник.",
+            "hint": "Назовите время на проверку и предложите перенести срок.",
+            "fallbackNodeId": "deadline-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:negotiate-work-deadline",
+                "nextNodeId": "scope-plan-finished",
+                "responseAlternatives": [
+                  "I need two working days for testing. Could we move delivery to Monday?",
+                  "Could we agree on Monday instead? I need time to complete the checks."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "deadline-clarify",
+            "npcLine": "Which date would give you enough time to finish the checks?",
+            "learnerPrompt": "Предложите понедельник как новый срок и кратко назовите причину.",
+            "hint": "Укажите конкретный день и время на проверку.",
+            "fallbackNodeId": "scope-plan-finished",
+            "transitions": [
+              {
+                "intentId": "intent:negotiate-work-deadline",
+                "nextNodeId": "scope-plan-finished",
+                "responseAlternatives": [
+                  "Monday would work. I need two days to test the report.",
+                  "Could we use Monday? That gives me time to finish the checks."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "scope-plan-finished",
+            "npcLine": "Monday works. I will confirm the report scope today."
+          }
+        ]
+      },
+      "transferVariantId": "variant.work-deadline-community-event-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.work-bug-and-architecture-review",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Опишите воспроизводимый дефект и сопоставьте два технических подхода.",
+        "role": "Ava · технический руководитель",
+        "introduction": "A large CSV export fails in one environment. Report the repeatable behaviour, then compare two queue designs against the expected growth in services.",
+        "contextId": "work.platform-architecture-review",
+        "startNodeId": "bug-reproduction",
+        "finalNodeId": "review-finished",
+        "primarySkillIds": [
+          "intent:report-reproducible-bug",
+          "intent:compare-architecture-options"
+        ],
+        "estimatedSeconds": 180,
+        "nodes": [
+          {
+            "id": "bug-reproduction",
+            "npcLine": "Could you report what happens when you export a large CSV?",
+            "learnerPrompt": "Назовите шаг и наблюдаемое поведение, не предполагая причину.",
+            "hint": "Укажите действие, условие и результат, который вы наблюдаете.",
+            "fallbackNodeId": "bug-reproduction-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:report-reproducible-bug",
+                "nextNodeId": "architecture-options",
+                "responseAlternatives": [
+                  "On desktop, the export reaches 100% after I select CSV, but no file appears.",
+                  "The CSV export fails with files over five hundred rows; the dashboard opens instead."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bug-reproduction-clarify",
+            "npcLine": "Which action triggers it, and what do you see afterwards?",
+            "learnerPrompt": "Повторите шаг воспроизведения и фактический результат.",
+            "hint": "Скажите, что выбираете CSV и что файл не появляется.",
+            "fallbackNodeId": "architecture-options",
+            "transitions": [
+              {
+                "intentId": "intent:report-reproducible-bug",
+                "nextNodeId": "architecture-options",
+                "responseAlternatives": [
+                  "After I select CSV, the progress reaches 100%, but no file is saved.",
+                  "The issue happens with large files: the dashboard opens and the export is missing."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "architecture-options",
+            "npcLine": "One shared queue is simpler to monitor. Separate queues isolate failures but need more setup. Which trade-off matters for our growth to twelve services?",
+            "learnerPrompt": "Сравните настройку и изоляцию сбоев; предложите ограниченную проверку.",
+            "hint": "Назовите оба trade-off и предложите испытать выбранный вариант на одном сервисе.",
+            "fallbackNodeId": "architecture-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:compare-architecture-options",
+                "nextNodeId": "review-finished",
+                "responseAlternatives": [
+                  "Separate queues need more setup, but they limit the impact of a failure as we add services. I would test one first.",
+                  "A shared queue is easier to monitor, while separate queues isolate failures. We could trial one separate queue before expanding."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "architecture-clarify",
+            "npcLine": "What would you test first, and what risk would the test help us compare?",
+            "learnerPrompt": "Назовите небольшой проверочный шаг и сравниваемый риск.",
+            "hint": "Предложите ограниченный тест и упомяните сбой или настройку.",
+            "fallbackNodeId": "review-finished",
+            "transitions": [
+              {
+                "intentId": "intent:compare-architecture-options",
+                "nextNodeId": "review-finished",
+                "responseAlternatives": [
+                  "I would test one separate queue and compare setup time with the impact of a failure.",
+                  "Let's trial the shared queue with one service and check whether a failure affects the others."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-finished",
+            "npcLine": "Good. We can review the test results before choosing a wider design."
+          }
+        ]
+      },
+      "transferVariantId": "variant.work-architecture-report-export-transfer",
+      "status": "reviewed"
     }
   ],
   "transferLessons": [
@@ -1091,6 +1632,318 @@
           "vocabularyMeaning": "",
           "vocabularyKind": "",
           "status": "draft",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.community-garden-walking-transfer",
+      "title": "Познакомиться в группе прогулок",
+      "goal": "Представьтесь участникам группы и расскажите об интересе к прогулкам.",
+      "introduction": "You are meeting a local walking group for the first time. Introduce yourself and mention that you enjoy weekend walks.",
+      "modelPhrase": "I'm new to the group, and I enjoy walking at weekends.",
+      "skillIds": ["intent:introduce-yourself"],
+      "level": "B1",
+      "theme": "people",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.community-garden-walking-group-transfer",
+          "primarySkillId": "intent:introduce-yourself",
+          "exposureSkillIds": [],
+          "contextId": "community.walking-group.first-meeting",
+          "lessonId": "lesson.community-garden-walking-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 45,
+          "answers": [
+            "I'm new to the group, and I enjoy walking at weekends.",
+            "This is my first time here. I like going for walks at weekends."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Представьтесь участникам группы прогулок и скажите, что любите гулять по выходным.",
+          "context": "Вы впервые пришли на встречу местной группы прогулок.",
+          "hint": "Скажите, что вы здесь впервые, и назовите интерес.",
+          "explanation": "Это новый контекст для краткого знакомства и рассказа о личном интересе.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.online-order-refund-transfer",
+      "title": "Попросить возврат за повреждённый заказ",
+      "goal": "Описать повреждение товара при доставке и попросить вернуть деньги.",
+      "introduction": "An online order arrived with a cracked mug. Write a short message to the seller and ask for a refund.",
+      "modelPhrase": "The mug arrived cracked. Could I get a refund, please?",
+      "skillIds": ["intent:request-refund"],
+      "level": "B1",
+      "theme": "food",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.store-refund-online-transfer",
+          "primarySkillId": "intent:request-refund",
+          "exposureSkillIds": [],
+          "contextId": "shopping.online-order.damaged-mug",
+          "lessonId": "lesson.online-order-refund-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 50,
+          "answers": [
+            "The mug arrived cracked. Could I get a refund, please?",
+            "My mug arrived damaged. Could you refund the cost, please?"
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Напишите продавцу, что кружка приехала повреждённой, и попросите вернуть деньги.",
+          "context": "Вы получили повреждённую кружку в онлайн-заказе.",
+          "hint": "Опишите состояние при получении и задайте вежливый вопрос о возврате.",
+          "explanation": "Перенесите просьбу о возврате из магазина в переписку о доставке.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.laundry-repair-transfer",
+      "title": "Сообщить о неисправности стиральной машины",
+      "goal": "Описать неисправность бытового прибора без догадки о её причине.",
+      "introduction": "The washing machine stops during the rinse cycle. Tell the maintenance team what happens and ask them to check it.",
+      "modelPhrase": "The washing machine stops during the rinse cycle. Could someone check it this week?",
+      "skillIds": ["intent:report-household-problem"],
+      "level": "B1",
+      "theme": "home",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.household-repair-laundry-transfer",
+          "primarySkillId": "intent:report-household-problem",
+          "exposureSkillIds": [],
+          "contextId": "home.laundry-room.washer",
+          "lessonId": "lesson.laundry-repair-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 50,
+          "answers": [
+            "The washing machine stops during the rinse cycle. Could someone check it this week?",
+            "My washing machine stops during the rinse cycle. Could you look at it this week?"
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Сообщите, что стиральная машина останавливается во время полоскания, и попросите проверить её.",
+          "context": "Вы пишете управляющему о стиральной машине в прачечной вашего дома.",
+          "hint": "Назовите момент остановки и попросите проверить машину.",
+          "explanation": "Новый бытовой контекст проверяет описание наблюдаемой проблемы без предположений о причине.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.community-project-background-transfer",
+      "title": "Кратко описать опыт общественного проекта",
+      "goal": "Сообщить релевантный опыт в контексте местной группы.",
+      "introduction": "A local walking group is looking for a volunteer to help coordinate weekend routes. Describe relevant experience briefly.",
+      "modelPhrase": "I've helped coordinate routes for a local group.",
+      "skillIds": ["intent:describe-work-experience"],
+      "level": "B1",
+      "theme": "people",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.work-cv-community-experience-transfer",
+          "primarySkillId": "intent:describe-work-experience",
+          "exposureSkillIds": [],
+          "contextId": "community.walking-group.volunteer-coordination",
+          "lessonId": "lesson.community-project-background-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 55,
+          "answers": [
+            "I've helped coordinate routes for a local group.",
+            "I worked with a community group to plan walking routes."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Кратко опишите опыт, который поможет координировать маршруты местной группы.",
+          "context": "Вы откликаетесь на добровольную роль в местной группе прогулок.",
+          "hint": "Назовите связанную с координацией задачу, которую действительно выполняли.",
+          "explanation": "Это новый контекст для краткого описания релевантного опыта; принимаются только авторские модели.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.community-event-deadline-transfer",
+      "title": "Согласовать срок афиши мероприятия",
+      "goal": "Объяснить ограничение и предложить новый срок в контексте общественного мероприятия.",
+      "introduction": "You are helping organise a neighbourhood repair day. The venue details need to be confirmed before the event poster is ready.",
+      "modelPhrase": "Could we send the poster on Wednesday? I need Tuesday to confirm the venue.",
+      "skillIds": ["intent:negotiate-work-deadline"],
+      "level": "B1",
+      "theme": "people",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.work-deadline-community-event-transfer",
+          "primarySkillId": "intent:negotiate-work-deadline",
+          "exposureSkillIds": [],
+          "contextId": "community.repair-day.poster-deadline",
+          "lessonId": "lesson.community-event-deadline-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 55,
+          "answers": [
+            "Could we send the poster on Wednesday? I need Tuesday to confirm the venue.",
+            "Would Wednesday work for the poster? I need Tuesday to check the venue details."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Попросите перенести отправку афиши на среду и объясните, что во вторник уточняете место.",
+          "context": "Вы помогаете организовать районный день ремонта и готовите афишу.",
+          "hint": "Назовите новый день и конкретную проверку, которую нужно закончить.",
+          "explanation": "В новом контексте просьба о сроке связывает ограничение по времени с выполнимой альтернативой.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.monthly-export-architecture-transfer",
+      "title": "Сравнить варианты подготовки месячного отчёта",
+      "goal": "Сопоставить варианты реализации экспорта в отдельном рабочем контексте.",
+      "introduction": "A team is choosing how to prepare monthly reports for several departments. A shared export worker is simpler to manage; separate workers may reduce delays between departments.",
+      "modelPhrase": "Separate workers reduce delays between departments, but they need more setup. I would test one first.",
+      "skillIds": ["intent:compare-architecture-options"],
+      "level": "B2",
+      "theme": "work",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.work-architecture-report-export-transfer",
+          "primarySkillId": "intent:compare-architecture-options",
+          "exposureSkillIds": [],
+          "contextId": "work.monthly-report.export-options",
+          "lessonId": "lesson.monthly-export-architecture-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "Separate workers reduce delays between departments, but they need more setup. I would test one first.",
+            "A shared worker is simpler to manage, while separate workers may reduce delays. I would compare them with one report first."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Сопоставьте общий и отдельные workers для месячных отчётов и предложите небольшой тест.",
+          "context": "Рабочая группа выбирает, как готовить месячные отчёты для нескольких отделов.",
+          "hint": "Назовите по одному trade-off и ограниченный способ сравнения.",
+          "explanation": "Это отдельный контекст применения того же навыка сравнения архитектурных вариантов.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
           "legacySenseId": "",
           "legacyTransferIntent": false,
           "isLegacy": false

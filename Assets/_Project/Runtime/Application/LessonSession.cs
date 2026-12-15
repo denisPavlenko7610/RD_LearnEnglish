@@ -582,7 +582,7 @@ namespace LearnEnglish
 					_listeningPlaybackStarted,
 					_listeningTranscriptRevealed
 				);
-			else if (typedRecall && (Current.IsDialogue || CurrentIsPersonalVocabulary))
+			else if (typedRecall && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))
 				evaluation = AnswerEvaluator.EvaluateOpenResponse(answer, Current.answers, CurrentEvidenceKind);
 			else if (typedRecall && CurrentEvidenceKind == EvidenceChannel.Writing)
 				evaluation = AnswerEvaluator.EvaluateTypedRecall(answer, Current.answers, CurrentEvidenceKind);

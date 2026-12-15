@@ -54,6 +54,31 @@
       "exerciseId": "b1.meeting-summary.use-home-repair",
       "skillId": "chunk:summarize-next-step",
       "contextId": "home.shared-flat.desk-repair"
+    },
+    {
+      "exerciseId": "a2.reschedule-meeting.recall-call-request",
+      "skillId": "intent:request-meeting-reschedule",
+      "contextId": "work.vendor-demo.reschedule-call"
+    },
+    {
+      "exerciseId": "a2.explain-problem.recall-coffee-machine",
+      "skillId": "intent:clarify-incident-details",
+      "contextId": "everyday.cafe.coffee-machine-start"
+    },
+    {
+      "exerciseId": "b1.clarify-requirements.recall-check",
+      "skillId": "intent:clarify-task-requirement",
+      "contextId": "work.team-report.access-scope"
+    },
+    {
+      "exerciseId": "b1.explain-reasons.use-changed-decision",
+      "skillId": "intent:explain-work-choice",
+      "contextId": "work.report.final-check-decision"
+    },
+    {
+      "exerciseId": "b1.disagree-politely.recall-transport-choice",
+      "skillId": "intent:disagree-politely",
+      "contextId": "travel.bus-vs-car-choice"
     }
   ],
   "unitAliases": []

@@ -33,6 +33,8 @@ namespace LearnEnglish.Core
 				throw new ArgumentOutOfRangeException(nameof(request.maxRepairs));
 			if (request.source != SessionPlanner.TodaySource && request.source != SessionPlanner.ReviewOnlySource)
 				throw new ArgumentException("Skill session source must be Today or ReviewOnly.", nameof(request.source));
+			if (!string.IsNullOrEmpty(request.focus) && !StudyFocus.IsKnown(request.focus))
+				throw new ArgumentException("Unknown study focus.", nameof(request.focus));
 			if (utcNow.Kind != DateTimeKind.Utc)
 				throw new ArgumentException("Planning time must be UTC.", nameof(utcNow));
 
@@ -100,6 +102,8 @@ namespace LearnEnglish.Core
 					preferredStage,
 					needsIndependentRecall,
 					adaptation,
+					request.source == SessionPlanner.TodaySource ? request.focus : null,
+					catalog,
 					request.seed
 				);
 				int priority = Priority(progress, due, repairDue);
@@ -120,6 +124,9 @@ namespace LearnEnglish.Core
 			candidates = candidates
 				.OrderBy(candidate => candidate.Priority)
 				.ThenBy(candidate => candidate.DueAt)
+				.ThenBy(candidate => request.source == SessionPlanner.TodaySource
+					? FocusPriority(request.focus, catalog, candidate)
+					: 0)
 				.ThenBy(candidate => candidate.TieKey)
 				.ThenBy(candidate => candidate.SkillId, StringComparer.Ordinal)
 				.ToList();
@@ -177,6 +184,8 @@ namespace LearnEnglish.Core
 			string preferredStage,
 			bool needsIndependentRecall,
 			SkillDifficultyRecommendation adaptation,
+			string focus,
+			SkillCatalogIndex catalog,
 			int seed
 		) => variants
 			.OrderBy(variant => IsKnownContext(variant.ContextId, knownContexts) ? 1 : 0)
@@ -185,9 +194,27 @@ namespace LearnEnglish.Core
 			.ThenBy(variant => needsIndependentRecall && !CanEstablishIndependentRecall(variant.Variant.mode) ? 1 : 0)
 			.ThenBy(variant => variant.Variant.stage == preferredStage ? 0 : 1)
 			.ThenBy(variant => lastAttempt != null && lastAttempt.mode == variant.Variant.mode ? 1 : 0)
+			.ThenBy(variant => FocusPriority(focus, catalog, variant.Variant))
 			.ThenBy(variant => StableKey(seed, variant.Variant.id))
 			.ThenBy(variant => variant.Variant.id, StringComparer.Ordinal)
 			.First();
+
+		private static int FocusPriority(string focus, SkillCatalogIndex catalog, SkillCandidate candidate)
+			=> FocusPriority(focus, catalog, candidate.Variant.Variant);
+
+		private static int FocusPriority(string focus, SkillCatalogIndex catalog, ExerciseVariant variant)
+		{
+			var lesson = catalog.FindLesson(variant.lessonId);
+			bool hasConversation = !string.IsNullOrEmpty(variant.dialogue) ||
+				variant.intentAlternatives is { Length: > 0 } || !string.IsNullOrEmpty(lesson?.missionId);
+			return StudyFocus.Priority(
+				focus,
+				lesson?.theme,
+				variant.mode,
+				variant.mode == ExerciseMode.Listening,
+				hasConversation
+			);
+		}
 
 		private static int AdaptationPriority(string mode, SkillDifficultyRecommendation recommendation)
 		{

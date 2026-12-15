@@ -14,10 +14,12 @@ namespace LearnEnglish.PlayTests
 #endif
 	public sealed class BundledListeningPlaybackTests
 	{
-		private sealed class PendingWordSpeech : IWordSpeech
+		private sealed class PendingWordSpeech : ISlowWordSpeech
 		{
 			public bool IsAvailable => true;
+			public bool SupportsSlowPlayback => true;
 			public bool Started { get; private set; }
+			public bool SlowStarted { get; private set; }
 			public bool IsPlaying { get; private set; }
 			public bool WasCancelled { get; private set; }
 
@@ -34,6 +36,15 @@ namespace LearnEnglish.PlayTests
 				WasCancelled = true;
 				IsPlaying = false;
 				return AudioPlaybackResult.Unavailable;
+			}
+
+			public async Awaitable<AudioPlaybackResult> SpeakSlowAsync(
+				string term,
+				CancellationToken cancellationToken = default
+			)
+			{
+				SlowStarted = true;
+				return await SpeakAsync(term, cancellationToken);
 			}
 
 			public void Stop() => IsPlaying = false;
@@ -171,6 +182,44 @@ namespace LearnEnglish.PlayTests
 				Assert.That(((IListeningPlayback)playback).IsAvailable, Is.False);
 				Assert.That(((IWordSpeech)playback).IsAvailable, Is.False);
 				Assert.That(playback.Play("a2.past.18"), Is.EqualTo(AudioPlaybackResult.Unavailable));
+			}
+			finally
+			{
+				playback?.Dispose();
+				Object.Destroy(owner);
+			}
+			yield return null;
+		}
+
+		[UnityTest]
+		public IEnumerator CoordinatorForwardsSlowSpeechAndCancelsItOnStop()
+		{
+			var owner = new GameObject(nameof(CoordinatorForwardsSlowSpeechAndCancelsItOnStop));
+			AudioPlaybackCoordinator playback = null;
+			var speech = new PendingWordSpeech();
+			try
+			{
+				var manifest = JsonUtility.FromJson<AudioManifest>(
+					Resources.Load<TextAsset>(EnglishBootstrap.AudioManifestResource).text
+				);
+				playback = new AudioPlaybackCoordinator(
+					new BundledListeningPlayback(owner.transform, AudioManifestIndex.Build(manifest)),
+					speech
+				);
+
+				Assert.That(playback.SupportsSlowPlayback, Is.True);
+				var request = playback.SpeakSlowAsync("slow sample").GetAwaiter();
+				yield return null;
+				Assert.That(speech.SlowStarted, Is.True);
+				Assert.That(speech.IsPlaying, Is.True);
+
+				playback.Stop();
+				for (int frame = 0; frame < 5 && !request.IsCompleted; frame++)
+					yield return null;
+
+				Assert.That(request.IsCompleted, Is.True);
+				Assert.That(request.GetResult(), Is.EqualTo(AudioPlaybackResult.Unavailable));
+				Assert.That(speech.WasCancelled, Is.True);
 			}
 			finally
 			{

@@ -26,7 +26,7 @@ namespace LearnEnglish
 		private const string SubjectRangeClass = "subject-range";
 		private const string SubjectEvidenceClass = "subject-evidence";
 		private const string LadderRowPrefix = "ladderRow";
-		private const int LadderRowCount = 32;
+		private const int LadderRowCount = 36;
 		private const string LadderLevelClass = "ladder-level";
 		private const string LadderTitleClass = "ladder-title";
 		private const string LadderTagClass = "ladder-tag";
@@ -41,6 +41,7 @@ namespace LearnEnglish
 		private IClock _clock;
 		private IListeningPlayback _listeningPlayback;
 		private bool _settingsOpen;
+		private bool _lightReturnSuggested;
 		private VisualElement _root;
 		private int _selected;
 		private bool _lesson;
@@ -115,6 +116,7 @@ namespace LearnEnglish
 			lessonEvidence,
 			lessonStep,
 			missionAudioStatus,
+			missionModelStatus,
 			lessonDone,
 			doneTitle,
 			doneNote,
@@ -352,11 +354,12 @@ namespace LearnEnglish
 			_strings = strings;
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
+			_lightReturnSuggested = _settings.ShouldOfferLightReturn(_clock.UtcNow);
 			_missionSessionFactory = missionSessionFactory;
 			_personalVocabulary = personalVocabulary ?? throw new ArgumentNullException(nameof(personalVocabulary));
 			_personalVocabularyTransfer = personalVocabularyTransfer;
 			_budget = new SessionBudget(_clock);
-			_budget.Choose(10);
+			_budget.Choose(_lightReturnSuggested ? 5 : 10);
 			_session = new LessonSession(
 				curriculum,
 				repository,
@@ -393,6 +396,15 @@ namespace LearnEnglish
 				B(id).text = T(id.ToString());
 			B(Ui.settingsButton).clicked += ToggleSettings;
 			B(Ui.settingsDone).clicked += CloseSettings;
+			L("focusTitle").text = T("focusTitle");
+			L("focusNote").text = T("focusNote");
+			foreach (string focus in StudyFocus.All)
+			{
+				string captured = focus;
+				var button = B("focus" + char.ToUpperInvariant(focus[0]) + focus.Substring(1));
+				button.text = T(button.name);
+				button.clicked += () => SelectFocus(captured);
+			}
 			foreach (string theme in AppThemes.All)
 			{
 				string captured = theme;
@@ -403,6 +415,7 @@ namespace LearnEnglish
 				_root.Q<Button>(card).clicked += () => SelectTheme(captured);
 			}
 			ApplyTheme();
+			RenderFocus();
 			Input.label = T("answerLabel");
 			B(Ui.beginButton).text = T("beginButton");
 			B(Ui.beginButton).clicked += BeginPractice;
@@ -497,6 +510,7 @@ namespace LearnEnglish
 			BindMissionUi();
 			_storyProgress = storyProgress;
 			BindStoryUi();
+			BindProgressUi();
 			ShowHome();
 		}
 
@@ -531,10 +545,12 @@ namespace LearnEnglish
 			_returnToPersonalVocabulary = false;
 			_returnToVocabulary = false;
 			_placementOpen = false;
+			_progressOpen = false;
 			Show(Ui.placementScreen, false);
 			Show(Ui.vocabularyScreen, false);
 			Show(Ui.personalVocabularyScreen, false);
 			Show("storyScreen", false);
+			Show("progressScreen", false);
 			Show(Ui.homeScreen, true);
 			Show(Ui.lessonScreen, false);
 			Show(Ui.settingsScreen, false);
@@ -629,8 +645,10 @@ namespace LearnEnglish
 			Show(Ui.settingsScreen, true);
 			Show(Ui.vocabularyScreen, false);
 			Show(Ui.personalVocabularyScreen, false);
+			Show("progressScreen", false);
 			B(Ui.settingsButton).EnableInClassList(Selected, true);
 			L(Ui.settingsStatus).text = string.Empty;
+			RenderFocus();
 			_root.Q<ScrollView>(nameof(Ui.settingsScreen)).scrollOffset = Vector2.zero;
 		}
 
@@ -638,10 +656,11 @@ namespace LearnEnglish
 		{
 			_settingsOpen = false;
 			Show(Ui.settingsScreen, false);
-			Show(Ui.homeScreen, !_lesson && !_vocabularyOpen && !_personalVocabularyOpen);
+			Show(Ui.homeScreen, !_lesson && !_vocabularyOpen && !_personalVocabularyOpen && !_progressOpen);
 			Show(Ui.lessonScreen, _lesson);
 			Show(Ui.vocabularyScreen, _vocabularyOpen);
 			Show(Ui.personalVocabularyScreen, _personalVocabularyOpen);
+			Show("progressScreen", _progressOpen);
 			B(Ui.settingsButton).EnableInClassList(Selected, false);
 		}
 
@@ -651,6 +670,23 @@ namespace LearnEnglish
 				ApplyTheme();
 
 			SaveSettings();
+		}
+
+		private void SelectFocus(string focus)
+		{
+			if (_settings.SelectFocus(focus))
+				RenderFocus();
+
+			SaveSettings();
+		}
+
+		private void RenderFocus()
+		{
+			foreach (string focus in StudyFocus.All)
+			{
+				string name = "focus" + char.ToUpperInvariant(focus[0]) + focus.Substring(1);
+				B(name).EnableInClassList(Selected, focus == _settings.Focus);
+			}
 		}
 
 		private void ApplyTheme()
@@ -673,7 +709,7 @@ namespace LearnEnglish
 				if (!this || _settings.HasPendingSave || !announce)
 					return;
 
-				L(Ui.settingsStatus).text = T("themeSaved");
+				L(Ui.settingsStatus).text = T("settingsSaved");
 			}
 			catch (Exception error)
 			{
@@ -681,8 +717,17 @@ namespace LearnEnglish
 				if (!this || !announce)
 					return;
 
-				L(Ui.settingsStatus).text = T("themeSaveError");
+				L(Ui.settingsStatus).text = T("settingsSaveError");
 			}
+		}
+
+		private void RecordLearningActivity()
+		{
+			if (!_settings.RecordLearningActivity(_clock.UtcNow))
+				return;
+
+			_lightReturnSuggested = false;
+			SaveSettings(false);
 		}
 
 		private void RenderTopic()
@@ -1069,6 +1114,7 @@ namespace LearnEnglish
 					source = source,
 					budget = _budget.Minutes == 0 ? 10 : _budget.Minutes,
 					seed = _session.Profile.attempts,
+					focus = source == SessionPlanner.TodaySource ? _settings.Focus : null,
 					resumeUnitId = source == SessionPlanner.TodaySource
 						? _curriculum.units[_selected].id
 						: _session.Profile.lastUnit,
@@ -1563,6 +1609,12 @@ namespace LearnEnglish
 				if (!this)
 					return;
 
+				var outcome = _session.Evaluation?.Outcome;
+				if (!_session.Skipped &&
+					(outcome is AnswerOutcome.Correct or AnswerOutcome.Incorrect or AnswerOutcome.MinorTypo) &&
+					!_session.HasPendingSave)
+					RecordLearningActivity();
+
 				string saveStatusKey = _session.Skipped
 					? "skipNoProgress"
 					: _session.SelfReportSaved
@@ -1915,7 +1967,9 @@ namespace LearnEnglish
 
 			B(Ui.timeFree).EnableInClassList(Selected, !_budget.IsSet);
 			L(Ui.timeNote).text = T(
-				_budget.Minutes == 5 ? "timeLightNote" : _budget.IsSet ? "timeNote" : "timeFreeNote"
+				_budget.Minutes == 5
+					? _lightReturnSuggested ? "returnLightNote" : "timeLightNote"
+					: _budget.IsSet ? "timeNote" : "timeFreeNote"
 			);
 		}
 
@@ -1930,6 +1984,7 @@ namespace LearnEnglish
 				source = SessionPlanner.TodaySource,
 				budget = _budget.Minutes == 0 ? 10 : _budget.Minutes,
 				seed = profile.attempts,
+				focus = _settings.Focus,
 				resumeUnitId = routeUnit.id,
 				maxRepairs = 2
 			});

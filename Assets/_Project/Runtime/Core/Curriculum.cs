@@ -114,6 +114,14 @@ namespace LearnEnglish.Core
 					{
 						throw new ArgumentException("Invalid listening recording for " + exercise.id);
 					}
+					if (exercise.openResponse &&
+						(exercise.options.Length > 0 ||
+							exercise.HasTokens ||
+							exercise.HasPairs ||
+							exercise.HasListeningPrompt ||
+							exercise.HasRecording ||
+							!string.IsNullOrEmpty(exercise.vocabularyTerm)))
+						throw new ArgumentException("Open-response exercises must use the shared typed-answer flow: " + exercise.id);
 
 					bool hasVocabulary = !string.IsNullOrEmpty(exercise.vocabularyTerm) ||
 						!string.IsNullOrEmpty(exercise.vocabularyKind) ||
@@ -350,6 +358,7 @@ namespace LearnEnglish.Core
 		public bool HasDistractors => distractors is { Length: > 0 };
 		public MatchPair[] pairs;
 		public bool HasPairs => pairs is { Length: > 0 };
+		public bool openResponse;
 		public string dialogue;
 		public string speechText;
 		public string audioId;
@@ -370,6 +379,7 @@ namespace LearnEnglish.Core
 		public string stage;
 		public ReviewContext AlternateReview => reviewContext is { HasContent: true } ? reviewContext : null;
 		public bool IsDialogue => !string.IsNullOrWhiteSpace(dialogue);
+		public bool IsOpenResponse => openResponse || IsDialogue;
 	}
 
 	[Serializable]

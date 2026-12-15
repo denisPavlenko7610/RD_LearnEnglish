@@ -56,6 +56,7 @@
                             <ui:Label name="progressTitle" class="card-title"/>
                             <ui:VisualElement class="grow"/>
                             <ui:Label name="reviewCount" class="pill"/>
+                            <ui:Button name="progressButton" class="ghost"/>
                         </ui:VisualElement>
                         <ui:VisualElement class="stats">
                             <ui:VisualElement class="stat">
@@ -402,6 +403,30 @@
                             <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
                             <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
                         </ui:Button>
+                        <ui:Button name="ladderRow32" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow33" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow34" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow35" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
                     </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>
@@ -648,6 +673,39 @@
                         <ui:Button name="personalDeleteCancel" class="ghost"/>
                         <ui:Button name="personalDeleteConfirm" class="primary grow"/>
                     </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+        <ui:ScrollView name="progressScreen" class="hidden" mode="Vertical">
+            <ui:VisualElement class="progress-content">
+                <ui:VisualElement class="row lesson-bar">
+                    <ui:Button name="progressBackButton" class="ghost"/>
+                    <ui:VisualElement class="grow"/>
+                    <ui:Label name="progressScreenTitle" class="topic-title"/>
+                </ui:VisualElement>
+                <ui:Label name="progressScreenNote" class="small"/>
+                <ui:VisualElement class="stats progress-summary">
+                    <ui:VisualElement class="stat">
+                        <ui:Label name="progressSkillCount" class="stat-value"/>
+                        <ui:Label name="progressSkillCountLabel" class="stat-label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat stat-recall">
+                        <ui:Label name="progressIndependentCount" class="stat-value"/>
+                        <ui:Label name="progressIndependentCountLabel" class="stat-label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat stat-delayed">
+                        <ui:Label name="progressAppliedCount" class="stat-value"/>
+                        <ui:Label name="progressAppliedCountLabel" class="stat-label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat">
+                        <ui:Label name="progressNeedsRefreshCount" class="stat-value"/>
+                        <ui:Label name="progressNeedsRefreshCountLabel" class="stat-label"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="progress-card progress-skills-card">
+                    <ui:Label name="progressChannelsNote" class="small"/>
+                    <ui:Label name="progressSkillListEmpty" class="small hidden"/>
+                    <ui:ListView name="progressSkillList" item-template="ProgressSkillRow.uxml" virtualization-method="DynamicHeight" selection-type="None" class="progress-skill-list"/>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
@@ -910,7 +968,24 @@
                         <ui:Label name="missionPrompt" class="prompt"/>
                         <ui:VisualElement class="row">
                             <ui:Button name="missionSpeak" class="ghost"/>
+                            <ui:Button name="missionSpeakSlow" class="ghost"/>
                             <ui:Label name="missionAudioStatus" class="small"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="reference">
+                            <ui:Label name="missionPracticeInstruction" class="small"/>
+                            <ui:Button name="missionModelReveal" class="ghost"/>
+                            <ui:Label name="missionModelPhrase" class="dialogue-text hidden"/>
+                            <ui:VisualElement class="row">
+                                <ui:Button name="missionModelSpeak" class="ghost hidden"/>
+                                <ui:Label name="missionModelStatus" class="small"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="row">
+                                <ui:Button name="missionRecord" class="ghost"/>
+                                <ui:Button name="missionPlayRecording" class="ghost"/>
+                                <ui:Button name="missionPlayRecordingSlow" class="ghost"/>
+                                <ui:Button name="missionClearRecording" class="ghost"/>
+                            </ui:VisualElement>
+                            <ui:Label name="missionRecordingStatus" class="small"/>
                         </ui:VisualElement>
                         <ui:TextField name="missionAnswer" multiline="true"/>
                         <ui:VisualElement class="row help-row">
@@ -1065,6 +1140,14 @@
             <ui:VisualElement class="settings-content">
                 <ui:Label name="settingsTitle" class="topic-title"/>
                 <ui:Label name="settingsSubtitle" class="topic-goal"/>
+                <ui:Label name="focusTitle" class="card-title"/>
+                <ui:Label name="focusNote" class="small"/>
+                <ui:VisualElement class="tabs focus-tabs">
+                    <ui:Button name="focusGeneral"/>
+                    <ui:Button name="focusWork"/>
+                    <ui:Button name="focusListening"/>
+                    <ui:Button name="focusSpeaking"/>
+                </ui:VisualElement>
                 <ui:VisualElement class="theme-grid">
                     <ui:Button name="themeMidnight" class="theme-card theme-midnight">
                         <ui:VisualElement class="theme-preview" picking-mode="Ignore">

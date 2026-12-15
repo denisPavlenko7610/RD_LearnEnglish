@@ -98,10 +98,12 @@ def build_troubleshooting(units):
             'В главной части условного предложения используйте повелительную форму record.',
             review=('If the upload pauses again, ___ the error code before restarting.',
                     'Сначала сохраните код ошибки: record.'))
-    k.fix('The technician has checked the connection yesterday. Исправьте фразу.',
-          ['The technician checked the connection yesterday'],
-          'Yesterday указывает на завершённый момент в прошлом.',
-          'Используйте Past Simple checked, а не Present Perfect.')
+    k.fix('Вчерашняя проверка уже закончена. Исправьте фразу: The technician has checked the connection yesterday.',
+          ['The technician checked the connection yesterday',
+           'Yesterday, the technician checked the connection',
+           'Yesterday the technician checked the connection'],
+          'Yesterday указывает на завершённое время. Исправьте только форму времени.',
+          'Для завершённого времени yesterday используйте Past Simple. Без такого указания Present Perfect может описывать актуальный результат: The technician has checked the connection.')
     k.read('Recovery note: Make a separate copy before changing the shared file. Check version history and choose the '
            'latest complete version. If the sync status is paused, contact the team before editing again.',
            'What should you do before changing the shared file?', ['Make a separate copy', 'Save a separate copy'],
@@ -154,6 +156,17 @@ def build_troubleshooting(units):
            'On which network did the timeout occur? Answer with two words.', ['guest network'],
            'Сопоставьте timeout с сетью в последнем предложении.',
            'Превышение времени ожидания соединения было в гостевой сети.', transfer=True)
+    k.open_response('Напишите короткое обновление по тикету на английском.',
+                    'Тикет: после перезапуска приложения ошибка синхронизации появилась снова. Проверка соединения '
+                    'прошла успешно, но причина пока неизвестна. Intent rubric: сообщите текущий статус, назовите '
+                    'уже выполненную проверку и попросите предложить следующий диагностический шаг.',
+                    ['The sync error returned after I restarted the app. The connection test passed, but I haven\'t '
+                     'found the cause. Could you suggest the next check?',
+                     'I restarted the app, and the sync error is still there. The connection test passed. What '
+                     'should I check next?'],
+                    'Проверьте, что ответ сообщает статус, выполненную проверку и следующий шаг.',
+                    'Сравните смысл ответа с тремя пунктами rubric. Модель — пример, а свободная формулировка '
+                    'не оценивается автоматически по грамматике.')
     k.create(units, 'B1', 'Рабочая техническая неполадка',
              'Описать знакомый технический сбой, перечислить уже выполненные проверки и запросить следующий шаг.',
              'При описании неполадки отделяйте наблюдаемые факты от предположений: укажите, когда возникла ошибка, '

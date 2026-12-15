@@ -44,6 +44,28 @@ namespace LearnEnglish.Tests
 			var legacy = JsonUtility.FromJson<AppSettings>("{\"version\":1,\"theme\":\"ocean\"}");
 			Assert.That(legacy.welcomed, Is.False);
 			Assert.DoesNotThrow(() => legacy.Validate());
+			Assert.That(new SettingsSession(new MemorySettings(), legacy).Focus, Is.EqualTo(StudyFocus.General));
+		}
+
+		[Test]
+		public void StudyFocusAndLightReturnRemainOptionalAndUseFourteenFullDays()
+		{
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			var lastAttempt = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc);
+
+			Assert.That(session.Focus, Is.EqualTo(StudyFocus.General));
+			Assert.That(session.ShouldOfferLightReturn(lastAttempt), Is.False);
+			Assert.That(session.SelectFocus(StudyFocus.Work), Is.True);
+			Assert.That(session.Focus, Is.EqualTo(StudyFocus.Work));
+			Assert.That(session.SelectFocus(StudyFocus.Work), Is.False);
+			Assert.Throws<ArgumentException>(() => session.SelectFocus("unknown"));
+			Assert.That(session.RecordLearningActivity(lastAttempt), Is.True);
+			Assert.That(session.ShouldOfferLightReturn(lastAttempt.AddDays(14).AddTicks(-1)), Is.False);
+			Assert.That(session.ShouldOfferLightReturn(lastAttempt.AddDays(14)), Is.True);
+			Assert.That(session.RecordLearningActivity(lastAttempt.AddDays(-1)), Is.False);
+			Assert.That(session.ShouldOfferLightReturn(lastAttempt.AddDays(14)), Is.True);
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.Throws<ArgumentException>(() => session.ShouldOfferLightReturn(DateTime.Now));
 		}
 
 		private static DifficultyAnswer Answer(string theme, string level, int answer) =>
@@ -89,10 +111,14 @@ namespace LearnEnglish.Tests
 		}
 
 		[UnityTest]
-		public IEnumerator DifficultyAnswersRoundTripThroughTheSettingsFile()
+		public IEnumerator SettingsRoundTripThroughTheSettingsFile()
 		{
 			var repository = new SettingsRepository(new SaveStore(NewDirectory()));
-			var settings = new AppSettings();
+			var settings = new AppSettings
+			{
+				focus = StudyFocus.Listening,
+				lastLearningUtc = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc).ToString("O")
+			};
 			settings.difficulty.Add(Answer("work", "B1", -1));
 			var save = repository.SaveAsync(settings).GetAwaiter();
 			while (!save.IsCompleted)
@@ -104,6 +130,8 @@ namespace LearnEnglish.Tests
 				yield return null;
 
 			var loaded = load.GetResult();
+			Assert.That(loaded.focus, Is.EqualTo(StudyFocus.Listening));
+			Assert.That(loaded.lastLearningUtc, Is.EqualTo(settings.lastLearningUtc));
 			Assert.That(loaded.difficulty, Has.Count.EqualTo(1));
 			Assert.That(loaded.difficulty[0].theme, Is.EqualTo("work"));
 			Assert.That(loaded.difficulty[0].answer, Is.EqualTo(-1));

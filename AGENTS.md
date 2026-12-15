@@ -1,5 +1,9 @@
 # RD Learn English project rules
 
+## Task sequencing
+
+- If the next queued task is blocked by unmet documented dependencies or unavailable human/external input, leave it open and continue with the earliest open task whose documented dependencies are satisfied. Do not waive acceptance criteria or gates; return to blocked tasks when their blockers are cleared.
+
 Think in English and respond in Russian. Code, documentation, tooling and commit titles use English.
 
 ## Product and documentation

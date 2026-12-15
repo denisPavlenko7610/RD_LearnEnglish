@@ -126,6 +126,197 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void B1CorrectionExerciseAcceptsAuthoredVariantsWithContextualFeedback()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.troubleshooting");
+			var correction = unit.exercises.Single(x => x.id == "b1.troubleshooting.13");
+
+			Assert.That(correction.prompt, Is.EqualTo("Исправьте английскую фразу целиком."));
+			Assert.That(correction.context, Does.Contain("yesterday"));
+			Assert.That(correction.answers, Is.EquivalentTo(new[]
+			{
+				"The technician checked the connection yesterday",
+				"Yesterday, the technician checked the connection",
+				"Yesterday the technician checked the connection"
+			}));
+			Assert.That(correction.hint, Does.Contain("завершён"));
+			Assert.That(correction.explanation, Does.Contain("Без такого указания"));
+			Assert.That(correction.explanation, Does.Contain("Present Perfect"));
+
+			foreach (string answer in correction.answers)
+			{
+				Assert.That(
+					AnswerEvaluator.Evaluate(answer, correction.answers, EvidenceChannel.Writing).Outcome,
+					Is.EqualTo(AnswerOutcome.Correct)
+				);
+			}
+
+			Assert.That(
+				AnswerEvaluator.Evaluate(
+					"The technician has checked the connection yesterday",
+					correction.answers,
+					EvidenceChannel.Writing
+				).Outcome,
+				Is.EqualTo(AnswerOutcome.Incorrect)
+			);
+
+			var currentResult = unit.exercises.Single(x => x.id == "b1.troubleshooting.03");
+			Assert.That(currentResult.context, Does.Contain("the error message remains"));
+			Assert.That(AnswerMatcher.Matches("restarted", currentResult.answers), Is.True);
+		}
+
+		[Test]
+		public void B1RealTaskAllowsAuthoredModelsAndNeutralSelfCheckForFreeWording()
+		{
+			var unit = _curriculum.units.Single(x => x.id == "b1.troubleshooting");
+			var task = unit.exercises.Single(x => x.id == "b1.troubleshooting.25");
+
+			Assert.That(task.openResponse, Is.True);
+			Assert.That(task.IsOpenResponse, Is.True);
+			Assert.That(task.context, Does.Contain("Intent rubric"));
+			Assert.That(task.context, Does.Contain("следующий диагностический шаг"));
+			Assert.That(task.answers, Has.Length.EqualTo(2));
+			Assert.That(task.explanation, Does.Contain("не оценивается автоматически по грамматике"));
+
+			var curriculum = TestCurriculum.Create();
+			var exercise = curriculum.units[0].exercises[0];
+			exercise.openResponse = true;
+			exercise.answers = task.answers;
+			var session = new LessonSession(curriculum, new MemoryRepository(), new Profile());
+			session.Start(curriculum.units[0], _now);
+
+			Assert.That(
+				session.Submit("The sync error is still there. I checked the connection. What should I try next?", _now),
+				Is.True
+			);
+			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
+			Assert.That(session.Profile.items, Is.Empty);
+			Assert.That(session.Profile.attempts, Is.Zero);
+
+			foreach (string model in task.answers)
+			{
+				var modelSession = new LessonSession(curriculum, new MemoryRepository(), new Profile());
+				modelSession.Start(curriculum.units[0], _now);
+				Assert.That(modelSession.Submit(model, _now), Is.True);
+				Assert.That(modelSession.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			}
+		}
+
+		[Test]
+		public void V1AEverydayUnitsAreReviewedTextOnlyAndUseExactAuthoredModels()
+		{
+			var authoredCurriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var unitIds = new[]
+			{
+				"a2.shop-for-items",
+				"a2.ask-directions",
+				"a2.phone-calls",
+				"b1.meet-new-people",
+				"b1.return-refund",
+				"b1.household-repair"
+			};
+			var units = authoredCurriculum.units.Where(unit => unitIds.Contains(unit.id)).ToArray();
+
+			Assert.That(units.Select(unit => unit.id), Is.EquivalentTo(unitIds));
+			foreach (var unit in units)
+			{
+				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed));
+				Assert.That(unit.exercises, Has.Length.EqualTo(8));
+				Assert.That(unit.canDo, Has.Length.EqualTo(1));
+				Assert.That(unit.exercises.Any(exercise => exercise.HasListeningPrompt || exercise.HasRecording), Is.False);
+			}
+
+			foreach (string exerciseId in unitIds.Select(id => id + ".06"))
+			{
+				var exercise = units.SelectMany(unit => unit.exercises).Single(card => card.id == exerciseId);
+				foreach (string answer in exercise.answers)
+				{
+					Assert.That(
+						AnswerEvaluator.EvaluateTypedRecall(answer, exercise.answers, EvidenceChannel.Writing).Outcome,
+						Is.EqualTo(AnswerOutcome.Correct),
+						exerciseId
+					);
+				}
+			}
+		}
+
+		[Test]
+		public void V1BWorkUnitsCoverFourPracticeDirectionsAndCompleteTheTwentyFourUnitRoute()
+		{
+			var authoredCurriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var routeUnitIds = new[]
+			{
+				"a2.ask-to-repeat",
+				"a2.agree-on-time",
+				"a2.reschedule-meeting",
+				"a2.tell-what-happened",
+				"a2.explain-problem",
+				"b1.learning-progress",
+				"b1.clarify-requirements",
+				"b1.propose-solutions",
+				"b1.explain-reasons",
+				"b1.share-experience",
+				"b1.disagree-politely",
+				"b1.meeting-summary",
+				"a2.shop-for-items",
+				"a2.ask-directions",
+				"a2.phone-calls",
+				"b1.meet-new-people",
+				"b1.return-refund",
+				"b1.household-repair",
+				"b1.cv-profile",
+				"b1.work-experience",
+				"b1.work-requirements",
+				"b1.negotiate-deadline",
+				"b2.bug-report",
+				"b2.architecture-options"
+			};
+			var routeUnits = routeUnitIds
+				.Select(id => authoredCurriculum.units.Single(unit => unit.id == id))
+				.ToArray();
+
+			Assert.That(routeUnits, Has.Length.EqualTo(24));
+			Assert.That(routeUnits.Any(unit => unit.theme != "work" && unit.theme != "tech"), Is.True);
+			Assert.That(routeUnits.Any(unit => unit.theme == "work"), Is.True);
+
+			var workUnitIds = new[]
+			{
+				"b1.cv-profile",
+				"b1.work-experience",
+				"b1.work-requirements",
+				"b1.negotiate-deadline",
+				"b2.bug-report",
+				"b2.architecture-options"
+			};
+			var workUnits = authoredCurriculum.units.Where(unit => workUnitIds.Contains(unit.id)).ToArray();
+			Assert.That(workUnits.Select(unit => unit.id), Is.EquivalentTo(workUnitIds));
+
+			foreach (var unit in workUnits)
+			{
+				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed), unit.id);
+				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
+				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
+				Assert.That(unit.exercises.Any(exercise => exercise.prompt.StartsWith("Прочитайте", StringComparison.Ordinal)), Is.True, unit.id);
+				Assert.That(unit.exercises.Any(exercise => exercise.HasListeningPrompt), Is.True, unit.id);
+				Assert.That(unit.exercises.Any(exercise => exercise.IsDialogue), Is.True, unit.id);
+
+				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
+				foreach (string answer in writtenTask.answers)
+				{
+					Assert.That(
+						AnswerEvaluator.EvaluateTypedRecall(answer, writtenTask.answers, EvidenceChannel.Writing).Outcome,
+						Is.EqualTo(AnswerOutcome.Correct),
+						writtenTask.id
+					);
+				}
+			}
+		}
+
+		[Test]
 		public void AskToRepeatLessonHasTypedRecallInAddressAndColleagueContexts()
 		{
 			var unit = _curriculum.units.Single(x => x.id == "a2.ask-to-repeat");
@@ -698,13 +889,13 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void NearestUnitFollowsLevelDistanceAndPrefersTheEasierLevel()
+		public void NearestUnitFollowsLevelDistanceAndSelectsTheClosestAvailableLevel()
 		{
 			Assert.That(_curriculum.units[_curriculum.NearestUnit("A0", null)].level, Is.EqualTo("A0"));
 			Assert.That(_curriculum.units[_curriculum.NearestUnit("A1", "tech")].level, Is.EqualTo("A2"));
 			var people = _curriculum.units[_curriculum.NearestUnit("B2", "people")];
 			Assert.That(people.theme, Is.EqualTo("people"));
-			Assert.That(people.level, Is.EqualTo("A2"));
+			Assert.That(people.level, Is.EqualTo("B1"));
 			Assert.That(_curriculum.NearestUnit("A1", "unknown"), Is.EqualTo(-1));
 		}
 
@@ -753,7 +944,7 @@ namespace LearnEnglish.Tests
 			Assert.That(_curriculum.units[_curriculum.AdjacentUnit("people", "A1", -1)].level, Is.EqualTo("A0"));
 			Assert.That(_curriculum.units[_curriculum.AdjacentUnit("people", "A1", 1)].level, Is.EqualTo("A2"));
 			Assert.That(_curriculum.AdjacentUnit("tech", "A2", -1), Is.EqualTo(-1));
-			Assert.That(_curriculum.AdjacentUnit("people", "A2", 1), Is.EqualTo(-1));
+			Assert.That(_curriculum.units[_curriculum.AdjacentUnit("people", "A2", 1)].level, Is.EqualTo("B1"));
 		}
 
 		[Test]

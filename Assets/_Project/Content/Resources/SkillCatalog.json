@@ -197,6 +197,105 @@
       "tags": ["meetings", "next-step", "follow-up"],
       "prerequisites": [],
       "exposureSkillIds": []
+    },
+    {
+      "id": "intent:introduce-yourself",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "people",
+      "title": "Introduce yourself in a group",
+      "meaning": "Share a brief personal detail and an interest when joining a new group.",
+      "tags": ["introductions", "community"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:ask-about-group-activities",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "people",
+      "title": "Ask about group activities",
+      "meaning": "Ask what members do or how a new member can take part.",
+      "tags": ["introductions", "community"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:explain-item-return",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "food",
+      "title": "Explain why you are returning an item",
+      "meaning": "State what is wrong with a purchase and provide relevant purchase details.",
+      "tags": ["shopping", "returns"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:request-refund",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "food",
+      "title": "Request a refund politely",
+      "meaning": "Make a polite, specific request for money back after a purchase problem.",
+      "tags": ["shopping", "returns"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:report-household-problem",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "home",
+      "title": "Report a household problem",
+      "meaning": "Describe observable signs of a household problem without guessing at its cause.",
+      "tags": ["home", "maintenance"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:arrange-repair-visit",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "home",
+      "title": "Arrange a repair visit",
+      "meaning": "Agree on a practical time for someone to inspect or repair a household problem.",
+      "tags": ["home", "maintenance"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:negotiate-work-deadline",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "work",
+      "title": "Negotiate a workable deadline",
+      "meaning": "Explain a time constraint and propose a realistic alternative date.",
+      "tags": ["deadlines", "planning"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:report-reproducible-bug",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "tech",
+      "title": "Report a reproducible software issue",
+      "meaning": "Describe the environment, repeatable steps, expected result and observed result without guessing at a cause.",
+      "tags": ["software", "bug-report", "testing"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:compare-architecture-options",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "work",
+      "title": "Compare architecture options",
+      "meaning": "Compare technical approaches against stated constraints and propose a proportionate way to evaluate a choice.",
+      "tags": ["architecture", "trade-offs", "decisions"],
+      "prerequisites": [],
+      "exposureSkillIds": []
     }
   ]
 }

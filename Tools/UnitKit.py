@@ -59,6 +59,9 @@ class Kit:
     def write(self, context, answers, hint, explanation, review=None, transfer=False):
         self.card(WRITE, context, answers, hint, explanation, review=review, **self._flag(transfer))
 
+    def open_response(self, prompt, context, answers, hint, explanation):
+        self.card(prompt, context, answers, hint, explanation, openResponse=True)
+
     def relay(self, context, answers, hint, explanation):
         self.card(RELAY, context, answers, hint, explanation)
 

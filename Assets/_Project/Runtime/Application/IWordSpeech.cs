@@ -9,4 +9,10 @@ namespace LearnEnglish
 		Awaitable<AudioPlaybackResult> SpeakAsync(string term, CancellationToken cancellationToken = default);
 		void Stop();
 	}
+
+	public interface ISlowWordSpeech : IWordSpeech
+	{
+		bool SupportsSlowPlayback { get; }
+		Awaitable<AudioPlaybackResult> SpeakSlowAsync(string term, CancellationToken cancellationToken = default);
+	}
 }
