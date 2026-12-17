@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using LearnEnglish.Core;
 using UnityEngine;
@@ -20,6 +21,9 @@ namespace LearnEnglish
 			EvidenceChannel.Listening,
 			EvidenceChannel.SelfReported
 		};
+		private bool _weeklyReviewSaving;
+		private bool _weeklyReviewSaveFailed;
+		private bool _weeklyGoalSaveFailed;
 
 		private ListView _progressSkillList;
 		private List<ProgressSkillRow> _progressRows = new();
@@ -69,6 +73,17 @@ namespace LearnEnglish
 			L("progressNeedsRefreshCountLabel").text = T("progressNeedsRefreshCountLabel");
 			L("progressChannelsNote").text = T("progressChannelsNote");
 			L("progressSkillListEmpty").text = T("progressSkillListEmpty");
+			L("weeklyReviewTitle").text = T("weeklyReviewTitle");
+			L("weeklyReviewActivityNote").text = T("weeklyReviewActivityNote");
+			L("weeklyReviewGoalLabel").text = T("weeklyReviewGoalLabel");
+			L("weeklyReviewGoalNote").text = T("weeklyReviewGoalNote");
+			B("weeklyReviewRetry").text = T("weeklyReviewRetry");
+			B("weeklyGoalRetry").text = T("weeklyGoalRetry");
+			B("weeklyReviewRetry").clicked += RetryWeeklyReviewSave;
+			B("weeklyGoalRetry").clicked += RetryWeeklyGoalSave;
+			var weeklyGoalChoice = _root.Q<DropdownField>("weeklyGoalChoice");
+			weeklyGoalChoice.choices = AppSettings.WeeklyGoalOptions.Select(WeeklyGoalChoiceLabel).ToList();
+			weeklyGoalChoice.RegisterValueChangedCallback(evt => SelectWeeklyGoal(evt.newValue));
 			_progressSkillList = _root.Q<ListView>("progressSkillList");
 			if (_progressSkillList == null || _progressSkillList.itemTemplate == null)
 				throw new InvalidOperationException("Progress screen requires its authored ListView item template.");
@@ -79,8 +94,13 @@ namespace LearnEnglish
 
 		private void OpenProgress()
 		{
+			bool fromHome = !E(Ui.homeScreen).ClassListContains(Hidden);
+			bool fromPersonalVocabulary = _personalVocabularyOpen &&
+				!E(Ui.personalVocabularyList).ClassListContains(Hidden) &&
+				E(Ui.personalEntryForm).ClassListContains(Hidden) &&
+				E(Ui.personalDeleteConfirmation).ClassListContains(Hidden);
 			if (_busy || _session.HasPendingSave || _personalVocabulary.HasPendingSave ||
-				_storyProgress?.HasPendingSave == true || E(Ui.homeScreen).ClassListContains(Hidden))
+				_storyProgress?.HasPendingSave == true || (!fromHome && !fromPersonalVocabulary))
 				return;
 
 			ClearRehearsal();
@@ -102,6 +122,7 @@ namespace LearnEnglish
 			B(Ui.settingsButton).EnableInClassList(Selected, false);
 			_root.Q<ScrollView>("progressScreen").scrollOffset = Vector2.zero;
 			RenderProgress();
+			SetMainNavigationSelection(MainNavProgress);
 		}
 
 		private void CloseProgress()
@@ -117,6 +138,7 @@ namespace LearnEnglish
 
 		private void RenderProgress()
 		{
+			RenderWeeklyReview();
 			var profile = _session.SkillProfile;
 			var progressById = profile.skills.ToDictionary(progress => progress.skillId, StringComparer.Ordinal);
 			IEnumerable<SkillItem> skills = _skillCatalog == null ? Array.Empty<SkillItem>() : _skillCatalog.Skills;
@@ -150,6 +172,159 @@ namespace LearnEnglish
 			_progressSkillList.EnableInClassList(Hidden, _progressRows.Count == 0);
 			Show("progressSkillListEmpty", _progressRows.Count == 0);
 			_progressSkillList.Rebuild();
+		}
+
+		private void RenderWeeklyReview()
+		{
+			Show("weeklyReviewCard", _weeklyReview != null);
+			if (_weeklyReview == null)
+				return;
+
+			var week = _weeklyReview.CurrentWeek;
+			int minutes = (int)Math.Floor(week.TotalSeconds / 60d);
+			int goal = _settings.WeeklyGoalMinutes;
+			L("weeklyReviewTime").text = T(
+				goal == 0 ? "weeklyReviewTimeNoGoal" : "weeklyReviewTimeWithGoal",
+				goal == 0 ? new object[] { minutes } : new object[] { minutes, goal }
+			);
+			var goalChoice = _root.Q<DropdownField>("weeklyGoalChoice");
+			goalChoice.SetValueWithoutNotify(WeeklyGoalChoiceLabel(goal));
+			int completedStories = 0;
+			int storiesCompletedThisWeek = 0;
+			DateTime weekStart = WeeklyReviewDocument.WeekStartUtc(_clock.UtcNow);
+			if (_storyProgress != null)
+			{
+				foreach (var story in _storyProgress.Stories)
+				{
+					var progress = _storyProgress.ProgressFor(story.id);
+					if (progress?.completed != true)
+						continue;
+
+					completedStories++;
+					if (DateTime.TryParse(
+						progress.completedUtc,
+						CultureInfo.InvariantCulture,
+						DateTimeStyles.RoundtripKind,
+						out var completedUtc
+					) && completedUtc >= weekStart && completedUtc < weekStart.AddDays(7))
+						storiesCompletedThisWeek++;
+				}
+			}
+
+			L("weeklyReviewStories").text = T("weeklyReviewStories", completedStories, storiesCompletedThisWeek);
+			double totalSeconds = Math.Max(1d, week.TotalSeconds);
+			RenderWeeklyStrand(PracticeStrand.Input, "weeklyReviewInput", "weeklyReviewInputMeter", "weeklyReviewStrandInput", week, totalSeconds);
+			RenderWeeklyStrand(PracticeStrand.Output, "weeklyReviewOutput", "weeklyReviewOutputMeter", "weeklyReviewStrandOutput", week, totalSeconds);
+			RenderWeeklyStrand(PracticeStrand.LanguageFocus, "weeklyReviewLanguage", "weeklyReviewLanguageMeter", "weeklyReviewStrandLanguage", week, totalSeconds);
+			RenderWeeklyStrand(PracticeStrand.Fluency, "weeklyReviewFluency", "weeklyReviewFluencyMeter", "weeklyReviewStrandFluency", week, totalSeconds);
+			string status = _weeklyReview.WritesBlocked
+				? T("weeklyReviewSaveBlocked")
+				: _weeklyReviewSaveFailed ? T("weeklyReviewSaveFailed") : string.Empty;
+			L("weeklyReviewStatus").text = status;
+			Show("weeklyReviewStatus", !string.IsNullOrEmpty(status));
+			Show("weeklyReviewRetry", _weeklyReviewSaveFailed && !_weeklyReview.WritesBlocked);
+			if (!_weeklyGoalSaveFailed && !_settings.HasPendingSave)
+				L("weeklyGoalStatus").text = string.Empty;
+			Show("weeklyGoalRetry", _weeklyGoalSaveFailed);
+		}
+
+		private void RenderWeeklyStrand(
+			string strand,
+			string labelName,
+			string meterName,
+			string labelKey,
+			WeeklyPracticeWeek week,
+			double totalSeconds
+		)
+		{
+			double seconds = week.SecondsFor(strand);
+			L(labelName).text = T(labelKey, (int)Math.Floor(seconds / 60d));
+			var meter = _root.Q<ProgressBar>(meterName);
+			meter.lowValue = 0f;
+			meter.highValue = (float)totalSeconds;
+			meter.value = (float)seconds;
+		}
+
+		private string WeeklyGoalChoiceLabel(int minutes) => minutes == 0
+			? T("weeklyReviewGoalOff")
+			: T("weeklyReviewGoalMinutes", minutes);
+
+		private void SelectWeeklyGoal(string value)
+		{
+			int minutes = -1;
+			foreach (int option in AppSettings.WeeklyGoalOptions)
+			{
+				if (WeeklyGoalChoiceLabel(option) == value)
+				{
+					minutes = option;
+					break;
+				}
+			}
+
+			if (minutes < 0 || !_settings.SelectWeeklyGoalMinutes(minutes))
+				return;
+
+			_weeklyGoalSaveFailed = false;
+			L("weeklyGoalStatus").text = string.Empty;
+			Show("weeklyGoalRetry", false);
+			RenderWeeklyReview();
+			SaveSettings(false);
+		}
+
+		private void RetryWeeklyGoalSave()
+		{
+			_weeklyGoalSaveFailed = false;
+			SaveSettings(false);
+		}
+
+		private void RetryWeeklyReviewSave()
+		{
+			_weeklyReviewSaveFailed = false;
+			PersistWeeklyReview();
+		}
+
+		private async void PersistWeeklyReview()
+		{
+			if (_weeklyReview == null || _weeklyReview.WritesBlocked || !_weeklyReview.HasPendingSave || _weeklyReviewSaving)
+				return;
+
+			_weeklyReviewSaving = true;
+			try
+			{
+				await _weeklyReview.PersistAsync();
+				_weeklyReviewSaveFailed = false;
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("Weekly review save failed: " + error.Message);
+				_weeklyReviewSaveFailed = true;
+			}
+			finally
+			{
+				_weeklyReviewSaving = false;
+				if (this && _progressOpen)
+					RenderWeeklyReview();
+			}
+		}
+
+		private string CurrentPracticeStrand()
+		{
+			if (_root == null || _settingsOpen || _progressOpen || _vocabularyOpen || _personalVocabularyOpen ||
+				_placementOpen || _lessonExitOpen)
+				return null;
+
+			if (_storyProgress?.CurrentStory != null && !E("storyReader").ClassListContains(Hidden))
+				return PracticeStrand.Input;
+			if (!_lesson || _done)
+				return null;
+			if (IsFluencyPracticeActive)
+				return PracticeStrand.Fluency;
+			if (_missionSession?.State == MissionSessionState.Running)
+				return PracticeStrand.Output;
+			if (_intro)
+				return PracticeStrand.LanguageFocus;
+
+			return PracticeStrand.ForExercise(_session.Current);
 		}
 
 		private void BindProgressSkillRow(VisualElement element, int index)

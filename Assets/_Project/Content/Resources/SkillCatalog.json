@@ -296,6 +296,96 @@
       "tags": ["architecture", "trade-offs", "decisions"],
       "prerequisites": [],
       "exposureSkillIds": []
+    },
+    {
+      "id": "intent:share-opinion-with-reason",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "ideas",
+      "title": "Share an opinion with a reason",
+      "meaning": "State a clear preference and support it with one relevant practical reason.",
+      "tags": [
+        "opinions",
+        "reasons",
+        "communication"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:negotiate-work-compromise",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "work",
+      "title": "Negotiate a workable compromise",
+      "meaning": "Balance practical constraints by proposing a staged action and an explicit condition.",
+      "tags": [
+        "negotiation",
+        "conditions",
+        "planning"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:summarize-agreed-actions",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "work",
+      "title": "Summarize agreed actions",
+      "meaning": "Summarize a confirmed decision, owners and deadlines without adding commitments.",
+      "tags": [
+        "meetings",
+        "summaries",
+        "follow-up"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:compare-practical-options",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "work",
+      "title": "Compare practical options",
+      "meaning": "Weigh options against the needs and constraints of a specific situation.",
+      "tags": [
+        "trade-offs",
+        "recommendations",
+        "constraints"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:respond-to-review-feedback",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "tech",
+      "title": "Respond to review feedback",
+      "meaning": "Clarify a review concern, propose a bounded change and name a relevant check.",
+      "tags": [
+        "code-review",
+        "feedback",
+        "testing"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "intent:disagree-with-evidence",
+      "kind": "intent",
+      "level": "B2",
+      "theme": "work",
+      "title": "Disagree constructively with evidence",
+      "meaning": "State a qualified concern, identify the evidence limit and suggest a proportionate next step.",
+      "tags": [
+        "disagreement",
+        "evidence",
+        "next-steps"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
     }
   ]
 }

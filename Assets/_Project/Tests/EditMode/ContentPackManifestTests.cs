@@ -1,4 +1,5 @@
 using System;
+using System.Reflection;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using UnityEngine;
@@ -35,6 +36,62 @@ namespace LearnEnglish.Tests
 				Assert.That(Resources.Load<TextAsset>(resourceName), Is.Not.Null, resourceName);
 			foreach (string resourceName in manifest.variantResources)
 				Assert.That(Resources.Load<TextAsset>(resourceName), Is.Not.Null, resourceName);
+			Assert.That(Resources.Load<TextAsset>(EnglishBootstrap.StringsResource), Is.Not.Null);
+		}
+
+		[Test]
+		public void BuiltInLocalizationResourceHasValidEntries()
+		{
+			var resource = Resources.Load<TextAsset>(EnglishBootstrap.StringsResource);
+			var table = JsonUtility.FromJson<LocalizedTable>(resource.text);
+
+			Assert.DoesNotThrow(() => new JsonLocalizationProvider(table));
+			Assert.That(Array.Find(table.entries, entry => entry.key == "bootLoading"), Is.Not.Null);
+			Assert.That(Array.Find(table.entries, entry => entry.key == "bootRetry"), Is.Not.Null);
+			Assert.That(Array.Find(table.entries, entry => entry.key == "bootError"), Is.Not.Null);
+		}
+
+		[Test]
+		public void LocalizationProviderRejectsNullEntries()
+		{
+			var exception = Assert.Throws<ArgumentException>(() => new JsonLocalizationProvider(new LocalizedTable
+			{
+				entries = new LocalizedEntry[] { null }
+			}));
+
+			StringAssert.Contains("Invalid localization table", exception.Message);
+		}
+
+		[Test]
+		public void MissingRequiredResourceNamesPackAndResource()
+		{
+			var method = typeof(EnglishBootstrap).GetMethod("LoadRequiredResource", BindingFlags.NonPublic | BindingFlags.Static)
+				.MakeGenericMethod(typeof(LocalizedTable));
+			var exception = Assert.Throws<TargetInvocationException>(() => method.Invoke(null, new object[]
+			{
+				"missing-resource-for-test",
+				"test.pack"
+			}));
+
+			Assert.That(exception.InnerException, Is.TypeOf<InvalidOperationException>());
+			StringAssert.Contains("test.pack", exception.InnerException.Message);
+			StringAssert.Contains("missing-resource-for-test", exception.InnerException.Message);
+		}
+
+		[Test]
+		public void BootErrorFallbackIsReadableWithoutLocalization()
+		{
+			var method = typeof(EnglishBootstrap).GetMethod("FormatBootError", BindingFlags.NonPublic | BindingFlags.Static);
+			Assert.That(method, Is.Not.Null);
+
+			string message = (string)method.Invoke(null, new object[]
+			{
+				"bootError",
+				"Content pack 'test.pack' is missing resource 'Curriculum'."
+			});
+
+			StringAssert.Contains("Не удалось запустить приложение", message);
+			StringAssert.Contains("Curriculum", message);
 		}
 
 		[Test]

@@ -10,9 +10,15 @@
             <ui:Label name="tagline" class="tagline"/>
             <ui:Button name="settingsButton" class="header-button"/>
         </ui:VisualElement>
+        <ui:VisualElement name="mainNavigation" class="main-navigation">
+            <ui:Button name="mainNavToday" class="navigation-tab"/>
+            <ui:Button name="mainNavPractice" class="navigation-tab"/>
+            <ui:Button name="mainNavWords" class="navigation-tab"/>
+            <ui:Button name="mainNavProgress" class="navigation-tab"/>
+        </ui:VisualElement>
         <ui:ScrollView name="homeScreen" mode="Vertical">
             <ui:VisualElement class="home-layout">
-                <ui:VisualElement class="dashboard">
+                <ui:VisualElement name="todaySection" class="dashboard">
                     <ui:VisualElement name="welcomeCard" class="progress-card welcome-card hidden">
                         <ui:Label name="welcomeTitle" class="card-title"/>
                         <ui:Label name="welcomeNote" class="small"/>
@@ -27,13 +33,13 @@
                         <ui:Label name="eyebrow" class="eyebrow"/>
                         <ui:Label name="headline" class="headline"/>
                         <ui:Label name="subtitle" class="subtitle"/>
-                        <ui:VisualElement class="today-focus">
-                            <ui:Label name="todayGoal" class="today-goal"/>
-                            <ui:Label name="todayComposition" class="today-composition"/>
-                        </ui:VisualElement>
                         <ui:VisualElement class="row">
                             <ui:Button name="continueButton" class="accent grow"/>
                             <ui:Button name="reviewButton" class="ghost hidden"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="today-focus">
+                            <ui:Label name="todayGoal" class="today-goal"/>
+                            <ui:Label name="todayComposition" class="today-composition"/>
                         </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement name="checkpointRecovery" class="progress-card hidden">
@@ -74,7 +80,7 @@
                         </ui:VisualElement>
                     </ui:VisualElement>
                 </ui:VisualElement>
-                <ui:VisualElement class="course">
+                <ui:VisualElement name="practiceSection" class="course">
                     <ui:VisualElement class="row">
                         <ui:Label name="courseLabel" class="eyebrow"/>
                         <ui:VisualElement class="grow"/>
@@ -427,6 +433,54 @@
                             <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
                             <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
                         </ui:Button>
+                        <ui:Button name="ladderRow36" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow37" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow38" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow39" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow40" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow41" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow42" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="ladderRow43" class="ladder-row">
+                            <ui:Label class="ladder-level" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-title" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-tag hidden" picking-mode="Ignore"/>
+                            <ui:Label class="ladder-evidence" picking-mode="Ignore"/>
+                        </ui:Button>
                     </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>
@@ -702,6 +756,37 @@
                         <ui:Label name="progressNeedsRefreshCountLabel" class="stat-label"/>
                     </ui:VisualElement>
                 </ui:VisualElement>
+                <ui:VisualElement name="weeklyReviewCard" class="progress-card weekly-review">
+                    <ui:Label name="weeklyReviewTitle" class="card-title"/>
+                    <ui:Label name="weeklyReviewTime" class="stat-value weekly-review-time"/>
+                    <ui:Label name="weeklyReviewActivityNote" class="small"/>
+                    <ui:VisualElement class="row weekly-review-goal">
+                        <ui:Label name="weeklyReviewGoalLabel" class="small"/>
+                        <ui:DropdownField name="weeklyGoalChoice" class="weekly-goal-choice"/>
+                        <ui:Button name="weeklyGoalRetry" class="ghost hidden"/>
+                    </ui:VisualElement>
+                    <ui:Label name="weeklyGoalStatus" class="small"/>
+                    <ui:Label name="weeklyReviewGoalNote" class="small"/>
+                    <ui:Label name="weeklyReviewStories" class="rule"/>
+                    <ui:VisualElement class="weekly-review-strand">
+                        <ui:Label name="weeklyReviewInput" class="small"/>
+                        <ui:ProgressBar name="weeklyReviewInputMeter" class="topic-meter weekly-strand-meter"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="weekly-review-strand">
+                        <ui:Label name="weeklyReviewOutput" class="small"/>
+                        <ui:ProgressBar name="weeklyReviewOutputMeter" class="topic-meter weekly-strand-meter"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="weekly-review-strand">
+                        <ui:Label name="weeklyReviewLanguage" class="small"/>
+                        <ui:ProgressBar name="weeklyReviewLanguageMeter" class="topic-meter weekly-strand-meter"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="weekly-review-strand">
+                        <ui:Label name="weeklyReviewFluency" class="small"/>
+                        <ui:ProgressBar name="weeklyReviewFluencyMeter" class="topic-meter weekly-strand-meter"/>
+                    </ui:VisualElement>
+                    <ui:Label name="weeklyReviewStatus" class="status hidden"/>
+                    <ui:Button name="weeklyReviewRetry" class="ghost hidden"/>
+                </ui:VisualElement>
                 <ui:VisualElement class="progress-card progress-skills-card">
                     <ui:Label name="progressChannelsNote" class="small"/>
                     <ui:Label name="progressSkillListEmpty" class="small hidden"/>
@@ -913,6 +998,14 @@
                 <ui:Label name="lessonTopic" class="topic-title"/>
                 <ui:Label name="lessonEvidence" class="evidence-note"/>
                 <ui:Label name="lessonStep" class="small hidden"/>
+                <ui:VisualElement name="lessonExitConfirmation" class="reference lesson-exit-confirmation hidden">
+                    <ui:Label name="lessonExitTitle" class="feedback-title"/>
+                    <ui:Label name="lessonExitNote" class="rule"/>
+                    <ui:VisualElement class="row">
+                        <ui:Button name="lessonExitStay" class="primary grow"/>
+                        <ui:Button name="lessonExitConfirm" class="ghost"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
                 <ui:VisualElement name="missionPanel" class="reference mission-panel hidden">
                     <ui:Label name="missionGoal" class="prompt"/>
                     <ui:Label name="missionRole" class="small"/>

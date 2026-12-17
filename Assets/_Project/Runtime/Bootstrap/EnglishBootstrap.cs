@@ -23,6 +23,8 @@ namespace LearnEnglish
 		public const string AudioManifestResource = "AudioManifest";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
+		private const string FallbackBootError = "Не удалось запустить приложение. Проверьте комплект ресурсов и повторите попытку.";
+		private const string FallbackBootRetry = "Повторить запуск";
 		[SerializeField] private SceneCatalog _scenes;
 		[SerializeField] private string _saveDirectoryOverride;
 		private AudioPlaybackCoordinator _playback;
@@ -50,6 +52,14 @@ namespace LearnEnglish
 			_retry.SetEnabled(false);
 			try
 			{
+				DisposeServices();
+				_strings = null;
+				var table = LoadRequiredResource<LocalizedTable>(StringsResource, "<localization>");
+				_strings = new LocalizationService(new JsonLocalizationProvider(table));
+				await _strings.SetLocaleAsync("ru");
+				if (!this)
+					return;
+
 				var pack = LoadRequiredResource<ContentPackManifest>(ContentPackManifestResource, "<manifest>");
 				ValidateResource(pack.packId, ContentPackManifestResource, pack.Validate);
 				foreach (string variantResource in pack.variantResources)
@@ -88,9 +98,6 @@ namespace LearnEnglish
 					pack.skillMappingResource,
 					() => LegacyProfileMappingIndex.Build(skillCatalog, indexedLessons, skillMapping)
 				);
-				var table = LoadRequiredResource<LocalizedTable>(StringsResource, pack.packId);
-				DisposeServices();
-				_strings = new LocalizationService(new JsonLocalizationProvider(table));
 				string directory = string.IsNullOrWhiteSpace(_saveDirectoryOverride)
 					? Path.Combine(UnityEngine.Application.persistentDataPath, SaveFolder)
 					: _saveDirectoryOverride;
@@ -107,6 +114,7 @@ namespace LearnEnglish
 				);
 				var personalVocabularyRepository = new PersonalVocabularyRepository(store, skillCatalog);
 				var storyProgressRepository = new StoryProgressRepository(store);
+				var weeklyReviewRepository = new WeeklyReviewRepository(store);
 				var personalVocabularyTransferService = new PersonalVocabularyTransferService(
 					personalVocabularyRepository,
 					new PersonalVocabularyTransferCodec(skillCatalog),
@@ -119,10 +127,6 @@ namespace LearnEnglish
 					new BundledListeningPlayback(transform, audioManifestIndex),
 					Debug.isDebugBuild ? new WebWordSpeech(transform) : null
 				);
-				await _strings.SetLocaleAsync("ru");
-				if (!this)
-					return;
-
 				var settings = await settingsRepository.LoadAsync();
 				if (!this)
 					return;
@@ -135,6 +139,9 @@ namespace LearnEnglish
 				var storyProgress = await storyProgressRepository.LoadAsync();
 				if (!this)
 					return;
+				var weeklyReview = await weeklyReviewRepository.LoadAsync();
+				if (!this)
+					return;
 
 				curriculum.SetPersonalVocabularyEntries(personalVocabulary.entries.ToArray());
 				var saveState = await repository.LoadStateAsync();
@@ -144,6 +151,7 @@ namespace LearnEnglish
 				var skillProfile = await skillRepository.LoadAsync();
 				if (!this)
 					return;
+				LocalProfileDiagnostics.LogLearningActivity(skillProfile);
 
 				bool skillCheckpointUnavailable = skillRepository.CheckpointUnavailable;
 			SessionCheckpoint skillCheckpoint = skillCheckpointUnavailable ? null : skillProfile.sessionCheckpoint;
@@ -224,7 +232,8 @@ namespace LearnEnglish
 					checkpointConflict,
 					missionSessionFactory,
 					personalVocabularyTransferService,
-					new StoryProgressSession(stories, storyProgressRepository, storyProgress, new SystemClock())
+					new StoryProgressSession(stories, storyProgressRepository, storyProgress, new SystemClock()),
+					new WeeklyReviewSession(weeklyReviewRepository, weeklyReview, new SystemClock())
 				);
 				view.ConfigureListeningPlayback(_playback);
 				view.ConfigureWordSpeech(_playback);
@@ -238,10 +247,12 @@ namespace LearnEnglish
 
 				var root = _document.rootVisualElement;
 				var failure = root.Q<Label>("bootError");
-				string bootError = _strings?.Get("bootError");
-				failure.text = string.IsNullOrWhiteSpace(bootError) ? error.Message : bootError + "\n" + error.Message;
+				failure.text = FormatBootError(_strings?.Get("bootError"), error.Message);
 				failure.RemoveFromClassList("hidden");
-				_retry.text = _strings?.Get("bootRetry") ?? "Retry";
+				string retryText = _strings?.Get("bootRetry");
+				_retry.text = string.IsNullOrWhiteSpace(retryText) || retryText == "bootRetry"
+					? FallbackBootRetry
+					: retryText;
 				_retry.RemoveFromClassList("hidden");
 				_retry.SetEnabled(true);
 			}
@@ -249,6 +260,14 @@ namespace LearnEnglish
 			{
 				_initializing = false;
 			}
+		}
+
+		private static string FormatBootError(string localizedMessage, string diagnosticMessage)
+		{
+			string summary = string.IsNullOrWhiteSpace(localizedMessage) || localizedMessage == "bootError"
+				? FallbackBootError
+				: localizedMessage;
+			return string.IsNullOrWhiteSpace(diagnosticMessage) ? summary : summary + "\n" + diagnosticMessage;
 		}
 
 		private static T LoadRequiredResource<T>(string resourceName, string packId) where T : class

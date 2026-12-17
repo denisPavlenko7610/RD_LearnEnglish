@@ -26,6 +26,7 @@ namespace LearnEnglish.Core
 		public string resumeUnitId;
 		public int budget;
 		public int seed;
+		public string focus;
 		public SessionStep[] steps = Array.Empty<SessionStep>();
 		public MissionSessionPlan mission;
 		public string personalVocabularyVersion;
@@ -50,6 +51,7 @@ namespace LearnEnglish.Core
 		{
 			id = id,
 			source = source,
+			focus = focus,
 			resumeUnitId = resumeUnitId,
 			budget = budget,
 			seed = seed,
@@ -289,6 +291,7 @@ namespace LearnEnglish.Core
 		{
 			id = source.id,
 			source = source.source,
+			focus = source.focus,
 			resumeUnitId = source.resumeUnitId,
 			budget = source.budget,
 			seed = source.seed,

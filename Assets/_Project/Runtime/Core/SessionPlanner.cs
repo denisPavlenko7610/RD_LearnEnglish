@@ -172,6 +172,7 @@ namespace LearnEnglish.Core
 			{
 				id = PlanId(source, request, utcNow, resumeUnitId, steps),
 				source = source,
+				focus = source == TodaySource ? request.focus : null,
 				resumeUnitId = resumeUnitId,
 				budget = request.budget,
 				seed = request.seed,

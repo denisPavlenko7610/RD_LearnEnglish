@@ -15,6 +15,8 @@ namespace LearnEnglish
 		private bool _recording;
 		private int _recordedSamples;
 		private float _recordingDeadline;
+		private bool IsFluencyPracticeActive => _recording ||
+			(_rehearsalPlayer != null && _rehearsalPlayer.isPlaying);
 
 		private void BindRehearsal()
 		{
@@ -223,9 +225,20 @@ namespace LearnEnglish
 
 			if (paused && _root != null)
 			{
+				_weeklyReview?.TrackActivity(null);
+				PersistWeeklyReview();
 				ClearRehearsal();
 				StopWordSpeech();
 			}
+		}
+
+		private void OnApplicationFocus(bool hasFocus)
+		{
+			if (hasFocus || _weeklyReview == null)
+				return;
+
+			_weeklyReview.TrackActivity(null);
+			PersistWeeklyReview();
 		}
 	}
 }

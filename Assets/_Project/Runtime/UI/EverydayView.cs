@@ -13,8 +13,13 @@ namespace LearnEnglish
 	{
 		private const string Hidden = "hidden";
 		private const string Selected = "selected";
+		private const string MainNavigation = "mainNavigation";
+		private const string MainNavToday = "mainNavToday";
+		private const string MainNavPractice = "mainNavPractice";
+		private const string MainNavWords = "mainNavWords";
+		private const string MainNavProgress = "mainNavProgress";
 		private const string CafeUnit = "a1.services";
-		private const float CompactWidth = 900;
+		private const float CompactWidth = 1100;
 		private const string TokenPrefix = "token";
 		private const string WordTheme = "topic-words";
 		private const string PhrasalTheme = "topic-phrasal";
@@ -26,7 +31,7 @@ namespace LearnEnglish
 		private const string SubjectRangeClass = "subject-range";
 		private const string SubjectEvidenceClass = "subject-evidence";
 		private const string LadderRowPrefix = "ladderRow";
-		private const int LadderRowCount = 36;
+		private const int LadderRowCount = 44;
 		private const string LadderLevelClass = "ladder-level";
 		private const string LadderTitleClass = "ladder-title";
 		private const string LadderTagClass = "ladder-tag";
@@ -38,13 +43,17 @@ namespace LearnEnglish
 		private LocalizationService _strings;
 		private LessonSession _session;
 		private SettingsSession _settings;
+		private WeeklyReviewSession _weeklyReview;
 		private IClock _clock;
 		private IListeningPlayback _listeningPlayback;
 		private bool _settingsOpen;
+		private string _homeNavigationTarget = MainNavToday;
+		private string _selectedNavigationTarget = MainNavToday;
 		private bool _lightReturnSuggested;
 		private VisualElement _root;
 		private int _selected;
 		private bool _lesson;
+		private bool _lessonExitOpen;
 		private bool _busy;
 		private bool _intro;
 		private bool _done;
@@ -342,7 +351,8 @@ namespace LearnEnglish
 			bool checkpointConflict = false,
 			MissionSessionFactory missionSessionFactory = null,
 			PersonalVocabularyTransferService personalVocabularyTransfer = null,
-			StoryProgressSession storyProgress = null
+			StoryProgressSession storyProgress = null,
+			WeeklyReviewSession weeklyReview = null
 		)
 		{
 			if (_session != null)
@@ -353,6 +363,7 @@ namespace LearnEnglish
 			_skillLessons = skillLessons ?? Array.Empty<LessonDefinition>();
 			_strings = strings;
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
+			_weeklyReview = weeklyReview;
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
 			_lightReturnSuggested = _settings.ShouldOfferLightReturn(_clock.UtcNow);
 			_missionSessionFactory = missionSessionFactory;
@@ -396,6 +407,7 @@ namespace LearnEnglish
 				B(id).text = T(id.ToString());
 			B(Ui.settingsButton).clicked += ToggleSettings;
 			B(Ui.settingsDone).clicked += CloseSettings;
+			BindMainNavigation();
 			L("focusTitle").text = T("focusTitle");
 			L("focusNote").text = T("focusNote");
 			foreach (string focus in StudyFocus.All)
@@ -433,6 +445,8 @@ namespace LearnEnglish
 			B(Ui.previousUnit).clicked += () => MoveTopic(-1);
 			B(Ui.nextUnit).clicked += () => MoveTopic(1);
 			B(Ui.homeButton).clicked += BackFromLesson;
+			B("lessonExitStay").clicked += CancelLessonExit;
+			B("lessonExitConfirm").clicked += ConfirmLessonExit;
 			B(Ui.welcomeZero).clicked += StartFromZero;
 			B(Ui.welcomeChoose).clicked += ChooseMyself;
 			B(Ui.rateEasy).clicked += () => RateLesson(DifficultyAnswer.TooEasy);
@@ -522,8 +536,165 @@ namespace LearnEnglish
 		private Button B(string name) => _root.Q<Button>(name);
 		private TextField Input => _root.Q<TextField>(Ui.answerInput.ToString());
 		private string T(string key, params object[] arguments) => _strings.Get(key, arguments);
-		private void Show(Ui id, bool visible) => E(id).EnableInClassList(Hidden, !visible);
-		private void Show(string name, bool visible) => E(name).EnableInClassList(Hidden, !visible);
+		private void Show(Ui id, bool visible)
+		{
+			E(id).EnableInClassList(Hidden, !visible);
+			UpdateMainNavigation();
+		}
+
+		private void Show(string name, bool visible)
+		{
+			E(name).EnableInClassList(Hidden, !visible);
+			UpdateMainNavigation();
+		}
+
+		private void FocusAndReveal(VisualElement element)
+		{
+			var scroll = _root.Q<ScrollView>(Ui.lessonScreen.ToString());
+			if (!CanFocus(element))
+				return;
+
+			EventCallback<GeometryChangedEvent> focusAfterLayout = null;
+			focusAfterLayout = _ =>
+			{
+				element.UnregisterCallback(focusAfterLayout);
+				RevealAndFocus(scroll, element);
+			};
+			element.RegisterCallback(focusAfterLayout);
+			RevealAndFocus(scroll, element);
+		}
+
+		private bool CanFocus(VisualElement element)
+		{
+			if (!this || element == null || element.panel == null || !element.enabledInHierarchy)
+				return false;
+
+			for (var ancestor = element; ancestor != null; ancestor = ancestor.parent)
+				if (ancestor.ClassListContains(Hidden))
+					return false;
+
+			return true;
+		}
+
+		private void RevealAndFocus(ScrollView scroll, VisualElement element)
+		{
+			if (!CanFocus(element))
+				return;
+
+			scroll.ScrollTo(element);
+			element.Focus();
+		}
+
+		private void FocusCurrentResponse()
+		{
+			if (_session == null)
+				return;
+
+			VisualElement target = Input;
+			if (_session.UsesChoices)
+				target = B(Ui.option0);
+			else if (_session.UsesAssembly)
+				target = _tokenButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
+			else if (_session.UsesPairs)
+				target = _pairLeftButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
+
+			if (target != null)
+				FocusAndReveal(target);
+		}
+
+		private void BindMainNavigation()
+		{
+			string[] targets = { MainNavToday, MainNavPractice, MainNavWords, MainNavProgress };
+			foreach (string target in targets)
+			{
+				B(target).text = T(target);
+				string captured = target;
+				B(target).clicked += () => NavigateMainNavigation(captured);
+			}
+
+			SetMainNavigationSelection(_selectedNavigationTarget);
+			UpdateMainNavigation();
+		}
+
+		private void NavigateMainNavigation(string target)
+		{
+			if (!CanNavigateMainNavigation())
+				return;
+
+			if (_settingsOpen)
+				CloseSettings();
+
+			switch (target)
+			{
+				case MainNavToday:
+			case MainNavPractice:
+				_homeNavigationTarget = target;
+				if (E(Ui.homeScreen).ClassListContains(Hidden))
+					ShowHome();
+
+				SetMainNavigationSelection(target);
+				var home = _root.Q<ScrollView>(nameof(Ui.homeScreen));
+				string anchorName = target == MainNavToday ? "todaySection" : "practiceSection";
+				home.schedule.Execute(() => home.ScrollTo(E(anchorName)));
+				break;
+				case MainNavWords:
+				if (_personalVocabularyOpen)
+				{
+					SetMainNavigationSelection(target);
+					return;
+				}
+
+				OpenPersonalVocabulary();
+				break;
+				case MainNavProgress:
+				if (_progressOpen)
+				{
+					SetMainNavigationSelection(target);
+					return;
+				}
+
+				OpenProgress();
+				break;
+			}
+		}
+
+		private bool CanNavigateMainNavigation()
+		{
+			if (_busy || _lesson || _placementOpen || _vocabularyOpen ||
+				_session?.HasPendingSave == true || _personalVocabulary?.HasPendingSave == true ||
+				_settings?.HasPendingSave == true || _storyProgress?.HasPendingSave == true)
+				return false;
+
+			return E(Ui.personalEntryForm).ClassListContains(Hidden);
+		}
+
+		private void UpdateMainNavigation()
+		{
+			if (_root == null)
+				return;
+
+			var navigation = _root.Q<VisualElement>(MainNavigation);
+			if (navigation == null)
+				return;
+
+			bool mainSurfaceVisible = !E(Ui.homeScreen).ClassListContains(Hidden) ||
+				!E(Ui.settingsScreen).ClassListContains(Hidden) ||
+				!E(Ui.personalVocabularyScreen).ClassListContains(Hidden) ||
+				!E("progressScreen").ClassListContains(Hidden);
+			bool navigationVisible = mainSurfaceVisible && !_lesson && !_placementOpen && !_vocabularyOpen &&
+				E(Ui.personalEntryForm).ClassListContains(Hidden) && E("storyScreen").ClassListContains(Hidden);
+			navigation.EnableInClassList(Hidden, !navigationVisible);
+			bool canNavigate = navigationVisible && CanNavigateMainNavigation();
+			foreach (string target in new[] { MainNavToday, MainNavPractice, MainNavWords, MainNavProgress })
+				B(target).SetEnabled(canNavigate);
+		}
+
+		private void SetMainNavigationSelection(string target)
+		{
+			_selectedNavigationTarget = target;
+			foreach (string name in new[] { MainNavToday, MainNavPractice, MainNavWords, MainNavProgress })
+				B(name).EnableInClassList(Selected, name == target);
+		}
 
 		private void OnGeometry(GeometryChangedEvent evt) =>
 			_root.EnableInClassList("compact", evt.newRect.width < CompactWidth);
@@ -572,6 +743,7 @@ namespace LearnEnglish
 			RenderCheckpointRecovery();
 			RenderTime();
 			RenderTopic();
+			SetMainNavigationSelection(_homeNavigationTarget);
 		}
 
 		private void RenderCheckpointRecovery()
@@ -703,10 +875,16 @@ namespace LearnEnglish
 
 		private async void SaveSettings(bool announce = true)
 		{
+			UpdateMainNavigation();
 			try
 			{
 				await _settings.PersistAsync();
-				if (!this || _settings.HasPendingSave || !announce)
+				if (!this || _settings.HasPendingSave)
+					return;
+				_weeklyGoalSaveFailed = false;
+				if (_progressOpen && !_weeklyGoalSaveFailed)
+					L("weeklyGoalStatus").text = T("weeklyGoalSaved");
+				if (!announce)
 					return;
 
 				L(Ui.settingsStatus).text = T("settingsSaved");
@@ -714,10 +892,23 @@ namespace LearnEnglish
 			catch (Exception error)
 			{
 				Debug.LogWarning("English settings save failed: " + error.Message);
-				if (!this || !announce)
+				if (!this)
+					return;
+				if (_progressOpen)
+				{
+					_weeklyGoalSaveFailed = true;
+					L("weeklyGoalStatus").text = T("weeklyGoalSaveFailed");
+					Show("weeklyGoalRetry", true);
+				}
+				if (!announce)
 					return;
 
 				L(Ui.settingsStatus).text = T("settingsSaveError");
+			}
+			finally
+			{
+				if (this)
+					UpdateMainNavigation();
 			}
 		}
 
@@ -1173,6 +1364,7 @@ namespace LearnEnglish
 			L(Ui.modelPhrase).text = unit.modelPhrase;
 			Show(Ui.lessonIntro, true);
 			Show(Ui.exerciseBody, false);
+			FocusAndReveal(B(Ui.beginButton));
 		}
 
 		private void BeginPractice()
@@ -1191,6 +1383,65 @@ namespace LearnEnglish
 				? _listeningPlayback?.IsAvailable == true
 				: _wordSpeech?.IsAvailable == true;
 			L(Ui.sourceStatus).text = hasSource && !canPlaySource ? T("sourceSpeechUnavailable") : string.Empty;
+			FocusCurrentResponse();
+		}
+
+		private bool HasPendingLessonSave => _session?.HasPendingSave == true || _missionSession?.HasPendingSave == true;
+
+		private void OpenLessonExitConfirmation()
+		{
+			if (_busy || _lessonExitOpen)
+				return;
+
+			bool missionOpen = !E("missionPanel").ClassListContains(Hidden);
+			bool pendingSave = HasPendingLessonSave;
+			_lessonExitOpen = true;
+			L("lessonExitTitle").text = T(missionOpen ? "missionExitTitle" : "lessonExitTitle");
+			L("lessonExitNote").text = T(pendingSave
+				? "lessonExitPendingSave"
+				: missionOpen ? "missionExitNote" : "lessonExitNote");
+			B("lessonExitStay").text = T("lessonExitStay");
+			B("lessonExitConfirm").text = T(missionOpen ? "missionExit" : "lessonExitConfirm");
+			B("lessonExitConfirm").SetEnabled(!pendingSave);
+			B(Ui.homeButton).SetEnabled(false);
+			Show("lessonExitConfirmation", true);
+			FocusAndReveal(B("lessonExitStay"));
+		}
+
+		private void CancelLessonExit()
+		{
+			if (!_lessonExitOpen)
+				return;
+
+			_lessonExitOpen = false;
+			Show("lessonExitConfirmation", false);
+			B(Ui.homeButton).SetEnabled(!_busy && !HasPendingLessonSave);
+			if (_session?.HasPendingSave == true)
+				FocusAndReveal(B(Ui.retryButton));
+			else if (_missionSession?.HasPendingSave == true)
+				FocusAndReveal(MissionButton("missionRetry"));
+			else if (!E("missionPanel").ClassListContains(Hidden))
+				FocusAndReveal(_missionSession?.State == MissionSessionState.Running
+					? _missionAnswerField
+					: MissionButton("missionContinue"));
+			else if (_session?.Answered == true)
+				FocusAndReveal(B(Ui.advanceButton));
+			else if (_done)
+				FocusAndReveal(E(Ui.doneContinue).ClassListContains(Hidden) ? B(Ui.doneHome) : B(Ui.doneContinue));
+			else if (_intro)
+				FocusAndReveal(B(Ui.beginButton));
+			else
+				FocusCurrentResponse();
+		}
+
+		private void ConfirmLessonExit()
+		{
+			if (!_lessonExitOpen || _busy || HasPendingLessonSave)
+				return;
+
+			_lessonExitOpen = false;
+			Show("lessonExitConfirmation", false);
+			BackFromLesson();
 		}
 
 		private void RenderExercise()
@@ -1574,7 +1825,10 @@ namespace LearnEnglish
 			if (_session.IsPlanSession)
 				Save();
 			else
+			{
 				L(Ui.saveStatus).text = T("skipNoProgress");
+				FocusAndReveal(B(Ui.advanceButton));
+			}
 		}
 
 		private void MarkChoices(string picked)
@@ -1630,8 +1884,7 @@ namespace LearnEnglish
 				if (_session.SelfReportSaved)
 					L(Ui.selfReportStatus).text = T("selfReportSaved");
 				Show(Ui.advanceButton, true);
-				var scroll = _root.Q<ScrollView>(Ui.lessonScreen.ToString());
-				scroll.schedule.Execute(() => scroll.ScrollTo(E(Ui.feedback)));
+				FocusAndReveal(B(Ui.advanceButton));
 			}
 			catch (Exception error)
 			{
@@ -1641,6 +1894,7 @@ namespace LearnEnglish
 
 				L(Ui.saveStatus).text = T("saveError");
 				Show(Ui.retryButton, true);
+				FocusAndReveal(B(Ui.retryButton));
 			}
 			finally
 			{
@@ -1763,6 +2017,7 @@ namespace LearnEnglish
 			B(Ui.doneHome).EnableInClassList("grow", _closing || personalPractice);
 			Show(Ui.lessonDone, true);
 			Show(Ui.exerciseBody, false);
+			FocusAndReveal(B(personalPractice ? Ui.doneHome : Ui.doneContinue));
 		}
 
 		private void ShowBudgetReached(Unit unit)
@@ -1797,6 +2052,7 @@ namespace LearnEnglish
 			Show(Ui.lessonIntro, false);
 			Show(Ui.lessonDone, true);
 			Show(Ui.exerciseBody, false);
+			FocusAndReveal(B(Ui.doneContinue));
 		}
 
 		private void ShowPlanDone(Unit unit)
@@ -1849,6 +2105,7 @@ namespace LearnEnglish
 			Show(Ui.lessonIntro, false);
 			Show(Ui.lessonDone, true);
 			Show(Ui.exerciseBody, false);
+			FocusAndReveal(B(Ui.doneContinue));
 		}
 
 		private void ShowEmptySession()
@@ -1876,6 +2133,7 @@ namespace LearnEnglish
 			L(Ui.doneTitle).text = T("sessionEmptyTitle");
 			L(Ui.doneNote).text = T("sessionEmptyNote");
 			B(Ui.doneHome).text = T("doneHome");
+			FocusAndReveal(B(Ui.doneHome));
 		}
 
 		private void RateLesson(int answer)
@@ -2142,6 +2400,18 @@ namespace LearnEnglish
 
 		private void OnKey(KeyDownEvent evt)
 		{
+			if (_lessonExitOpen)
+			{
+				if (evt.keyCode == KeyCode.Escape)
+				{
+					evt.StopImmediatePropagation();
+					evt.PreventDefault();
+					CancelLessonExit();
+				}
+
+				return;
+			}
+
 			if (_settingsOpen)
 			{
 				if (evt.keyCode == KeyCode.Escape)
@@ -2179,7 +2449,12 @@ namespace LearnEnglish
 				return;
 
 			if (evt.keyCode == KeyCode.Escape)
-				BackFromLesson();
+			{
+				evt.StopImmediatePropagation();
+				evt.PreventDefault();
+				OpenLessonExitConfirmation();
+				return;
+			}
 			if (evt.keyCode != KeyCode.Return && evt.keyCode != KeyCode.KeypadEnter)
 				return;
 			if (_missionSession != null)
@@ -2187,6 +2462,7 @@ namespace LearnEnglish
 				if (evt.target is not Button && _missionSession.State == MissionSessionState.Running)
 				{
 					evt.StopImmediatePropagation();
+					evt.PreventDefault();
 					SubmitMissionResponse();
 				}
 
@@ -2198,6 +2474,7 @@ namespace LearnEnglish
 				return;
 			}
 			evt.StopImmediatePropagation();
+			evt.PreventDefault();
 			if (_done)
 			{
 				ContinueLesson();
@@ -2212,6 +2489,24 @@ namespace LearnEnglish
 				Advance();
 			else if (!_session.UsesChoices && !_session.UsesPairs)
 				Check();
+		}
+
+		private void Update()
+		{
+			if (_weeklyReview == null)
+				return;
+
+			try
+			{
+				_weeklyReview.TrackActivity(CurrentPracticeStrand());
+				if (_weeklyReview.HasPendingSave && !_weeklyReviewSaveFailed && !_weeklyReview.WritesBlocked)
+					PersistWeeklyReview();
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("Weekly review tracking failed: " + error.Message);
+				_weeklyReviewSaveFailed = true;
+			}
 		}
 
 		private void OnDestroy()

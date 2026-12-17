@@ -493,7 +493,7 @@ namespace LearnEnglish.Tests
 			);
 			content.Validate(catalog);
 
-			Assert.That(content.entries, Has.Length.EqualTo(13));
+			Assert.That(content.entries, Has.Length.EqualTo(16));
 			var missionIds = new[]
 			{
 				"mission.work-cv-screening",
@@ -534,6 +534,140 @@ namespace LearnEnglish.Tests
 					"v1b-fallback-" + index
 				);
 				CompleteMissionWithAuthoredResponses(fallback, entry.mission, "v1b-retry-" + index);
+			}
+		}
+
+		[Test]
+		public void V1CCommunicationMissionsAreReviewedPlayableAndHaveIndependentTransfers()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+
+			Assert.That(content.entries, Has.Length.EqualTo(16));
+			Assert.That(content.transferLessons, Has.Length.EqualTo(16));
+			Assert.That(
+				content.entries.Count(entry => entry.mission.id != "mission.clinic.reschedule"),
+				Is.EqualTo(15)
+			);
+			var missionIds = new[]
+			{
+				"mission.b1.share-opinion-community-event",
+				"mission.b2.release-update-compromise",
+				"mission.b2.service-review-action-recap"
+			};
+			var skillIds = new[]
+			{
+				"intent:share-opinion-with-reason",
+				"intent:negotiate-work-compromise",
+				"intent:summarize-agreed-actions"
+			};
+			var lessonIds = new[]
+			{
+				"lesson.community-garden-tool-choice-transfer",
+				"lesson.support-desk-coverage-transfer",
+				"lesson.office-move-action-recap-transfer"
+			};
+			var contextIds = new[]
+			{
+				"community.garden.shared-tools",
+				"work.support-desk.coverage-plan",
+				"work.office-move.action-list"
+			};
+
+			for (var index = 0; index < missionIds.Length; index++)
+			{
+				var entry = content.FindEntry(missionIds[index]);
+				Assert.That(entry, Is.Not.Null, missionIds[index]);
+				Assert.That(entry.status, Is.EqualTo(UnitStatus.Reviewed), missionIds[index]);
+				Assert.That(entry.mission.primarySkillIds, Is.EquivalentTo(new[] { skillIds[index] }));
+				Assert.That(entry.mission.nodes, Has.Length.EqualTo(5), missionIds[index]);
+				AssertReviewedTransfer(content, entry, lessonIds[index], contextIds[index]);
+
+				var direct = new MissionRunner(entry.mission, catalog);
+				CompleteMissionWithAuthoredResponses(direct, entry.mission, "v1c-direct-" + index);
+
+				var startNode = entry.mission.nodes.Single(node => node.id == entry.mission.startNodeId);
+				var fallback = new MissionRunner(entry.mission, catalog);
+				SubmitUnclearResponse(
+					fallback,
+					entry.mission,
+					startNode.id,
+					startNode.fallbackNodeId,
+					"v1c-fallback-" + index
+				);
+				CompleteMissionWithAuthoredResponses(fallback, entry.mission, "v1c-retry-" + index);
+			}
+		}
+
+		[Test]
+		public void V1DAppliedB2MissionsAreReviewedPlayableAndHaveIndependentTransfers()
+		{
+			var catalog = JsonUtility.FromJson<SkillCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource).text
+			);
+			var content = JsonUtility.FromJson<MissionContentCatalog>(
+				Resources.Load<TextAsset>(EnglishBootstrap.MissionContentResource).text
+			);
+			content.Validate(catalog);
+
+			Assert.That(content.entries, Has.Length.EqualTo(19));
+			Assert.That(content.transferLessons, Has.Length.EqualTo(19));
+			Assert.That(
+				content.entries.Count(entry => entry.mission.id != "mission.clinic.reschedule"),
+				Is.EqualTo(18)
+			);
+			var missionIds = new[]
+			{
+				"mission.b2.shared-report-options",
+				"mission.b2.empty-filter-code-review",
+				"mission.b2.setup-guide-release-review"
+			};
+			var skillIds = new[]
+			{
+				"intent:compare-practical-options",
+				"intent:respond-to-review-feedback",
+				"intent:disagree-with-evidence"
+			};
+			var lessonIds = new[]
+			{
+				"lesson.community-centre-notice-options-transfer",
+				"lesson.event-signup-guide-review-transfer",
+				"lesson.community-signup-trial-transfer"
+			};
+			var contextIds = new[]
+			{
+				"community.centre.notice-formats",
+				"community.event-guide.review",
+				"community.centre.signup-trial"
+			};
+
+			for (var index = 0; index < missionIds.Length; index++)
+			{
+				var entry = content.FindEntry(missionIds[index]);
+				Assert.That(entry, Is.Not.Null, missionIds[index]);
+				Assert.That(entry.status, Is.EqualTo(UnitStatus.Reviewed), missionIds[index]);
+				Assert.That(entry.mission.primarySkillIds, Is.EquivalentTo(new[] { skillIds[index] }));
+				Assert.That(entry.mission.nodes, Has.Length.EqualTo(5), missionIds[index]);
+				AssertReviewedTransfer(content, entry, lessonIds[index], contextIds[index]);
+
+				var direct = new MissionRunner(entry.mission, catalog);
+				CompleteMissionWithAuthoredResponses(direct, entry.mission, "v1d-direct-" + index);
+
+				var startNode = entry.mission.nodes.Single(node => node.id == entry.mission.startNodeId);
+				var fallback = new MissionRunner(entry.mission, catalog);
+				SubmitUnclearResponse(
+					fallback,
+					entry.mission,
+					startNode.id,
+					startNode.fallbackNodeId,
+					"v1d-fallback-" + index
+				);
+				CompleteMissionWithAuthoredResponses(fallback, entry.mission, "v1d-retry-" + index);
 			}
 		}
 

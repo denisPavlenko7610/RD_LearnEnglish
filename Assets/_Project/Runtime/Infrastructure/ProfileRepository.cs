@@ -1,9 +1,12 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
+using System.Text;
 using LearnEnglish.Core;
 using RD.Save;
 using UnityEngine;
+using Stopwatch = System.Diagnostics.Stopwatch;
 
 namespace LearnEnglish
 {
@@ -101,14 +104,16 @@ namespace LearnEnglish
 			snapshot.Validate(_curriculum);
 			checkpoint?.Validate(_curriculum);
 			var detached = snapshot.Copy();
-			await _store.SaveAsync(
+			var document = new ProfileDocument
+			{
+				version = detached.version, attempts = detached.attempts, lastUnit = detached.lastUnit,
+				items = detached.items, recentReviews = detached.recentReviews,
+				checkpoint = checkpoint?.Copy()
+			};
+			await LocalProfileDiagnostics.SaveAsync(
+				_store,
 				Slot,
-				new ProfileDocument
-				{
-					version = detached.version, attempts = detached.attempts, lastUnit = detached.lastUnit,
-					items = detached.items, recentReviews = detached.recentReviews,
-					checkpoint = checkpoint?.Copy()
-				}
+				document
 			);
 		}
 	}
@@ -140,5 +145,58 @@ namespace LearnEnglish
 		{
 			profile = ToProfile(), checkpoint = CheckpointOrNull?.Copy()
 		};
+	}
+
+	public readonly struct ProfileSaveMetrics
+	{
+		public int JsonUtf8Bytes { get; }
+		public double ElapsedMilliseconds { get; }
+		public bool IsMeasured { get; }
+
+		public ProfileSaveMetrics(int jsonUtf8Bytes, double elapsedMilliseconds, bool isMeasured)
+		{
+			JsonUtf8Bytes = jsonUtf8Bytes;
+			ElapsedMilliseconds = elapsedMilliseconds;
+			IsMeasured = isMeasured;
+		}
+	}
+
+	public static class LocalProfileDiagnostics
+	{
+		public static int GetJsonUtf8ByteCount<T>(T snapshot)
+		{
+			if (ReferenceEquals(snapshot, null))
+				throw new ArgumentNullException(nameof(snapshot));
+
+			return Encoding.UTF8.GetByteCount(JsonUtility.ToJson(snapshot));
+		}
+
+		public static async Awaitable<ProfileSaveMetrics> SaveAsync<T>(SaveStore store, string slot, T snapshot)
+		{
+			if (store == null)
+				throw new ArgumentNullException(nameof(store));
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+			int jsonUtf8Bytes = GetJsonUtf8ByteCount(snapshot);
+			long startTimestamp = Stopwatch.GetTimestamp();
+			await store.SaveAsync(slot, snapshot);
+			double elapsedMilliseconds = (Stopwatch.GetTimestamp() - startTimestamp) * 1000d / Stopwatch.Frequency;
+			Debug.Log("Local profile save: slot=" + slot + "; jsonUtf8Bytes=" + jsonUtf8Bytes + "; elapsedMs=" +
+				elapsedMilliseconds.ToString("F3", CultureInfo.InvariantCulture));
+			return new ProfileSaveMetrics(jsonUtf8Bytes, elapsedMilliseconds, true);
+#else
+			await store.SaveAsync(slot, snapshot);
+			return new ProfileSaveMetrics(0, 0d, false);
+#endif
+		}
+
+		public static void LogLearningActivity(SkillProfile profile)
+		{
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+			string aggregate = LearningDiagnostics.Format(profile);
+			if (aggregate != "none")
+				Debug.Log("Local learning aggregates (mode/outcome/count/seconds): " + aggregate);
+#endif
+		}
 	}
 }

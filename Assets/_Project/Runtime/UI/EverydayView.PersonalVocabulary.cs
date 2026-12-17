@@ -92,10 +92,16 @@ namespace LearnEnglish
 			_lesson = false;
 			_personalEditorReturnToLesson = false;
 			_personalEditorReturnToVocabulary = false;
+			_progressOpen = false;
+			_settingsOpen = false;
 			Show(Ui.homeScreen, false);
 			Show(Ui.lessonScreen, false);
 			Show(Ui.vocabularyScreen, false);
+			Show(Ui.settingsScreen, false);
 			Show(Ui.personalVocabularyScreen, true);
+			Show(Ui.placementScreen, false);
+			Show("progressScreen", false);
+			Show("storyScreen", false);
 			ShowPersonalVocabularyTransferPanel(false);
 			_root.Q<TextField>(nameof(Ui.personalVocabularySearch)).value = string.Empty;
 			Show(Ui.personalVocabularyList, true);
@@ -103,6 +109,7 @@ namespace LearnEnglish
 			Show(Ui.personalDeleteConfirmation, false);
 			L(Ui.personalVocabularyStatus).text = string.Empty;
 			RenderPersonalVocabulary();
+			SetMainNavigationSelection(MainNavWords);
 		}
 
 		private void OpenPersonalEntryFromVocabulary(VocabularyRow row) =>
@@ -568,6 +575,7 @@ namespace LearnEnglish
 					.SetEnabled(_personalVocabulary.CanWrite && !_busy);
 			B(Ui.addExerciseToPersonalVocabulary).SetEnabled(_personalVocabulary.CanWrite && !_busy);
 			UpdatePersonalVocabularyTransferControls();
+			UpdateMainNavigation();
 		}
 	}
 }

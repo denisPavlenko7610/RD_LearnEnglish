@@ -109,7 +109,7 @@ namespace LearnEnglish
 			ValidateCheckpoint(snapshot.sessionCheckpoint);
 			var detached = snapshot.Copy();
 			detached.Normalize();
-			await _store.SaveAsync(Slot, detached);
+			await LocalProfileDiagnostics.SaveAsync(_store, Slot, detached);
 		}
 
 		public async Awaitable DiscardUnavailableCheckpointAsync(SkillProfile snapshot)
@@ -124,7 +124,7 @@ namespace LearnEnglish
 			var detached = snapshot.Copy();
 			detached.sessionCheckpoint = null;
 			detached.Validate();
-			await _store.SaveAsync(Slot, detached);
+			await LocalProfileDiagnostics.SaveAsync(_store, Slot, detached);
 			_checkpointUnavailable = false;
 		}
 

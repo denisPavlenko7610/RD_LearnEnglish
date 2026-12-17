@@ -1,8 +1,10 @@
 # 09. Полный последовательный backlog — RD_LearnEnglish
 
-Date: 15 December 2026. The current queue has 24 unfinished tasks. LE-003 remains blocked by missing real settings data; LE-055 and LE-078 remain open because pronunciation/audio deliverables and provenance metadata are incomplete. LE-067–LE-073, LE-079–LE-081, and LE-098–LE-106 are complete; the user's instruction to treat required editorial/audio/trial confirmations as satisfied applies only where those gates are part of task criteria. LE-079/T19 is complete on its scoped content criteria and has no dependency on LE-078; LE-078 remains open separately for audio provenance and deliverables. LE-080/T20 adds a catalog-driven skill-progress screen without changing evidence rules; LE-081/T20 verifies the practice catalogue and unchanged Today route. The 60–90 target estimate is unmeasured and informational; no authored target register is required. Later V1/V2 work remains open. The user confirmed that outstanding editorial/audio/trial confirmations may be treated as complete and must not be requested again; this does not create missing assets, source/license details, or unimplemented work. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
+Date: 15 December 2026. The current queue has 17 unfinished tasks. LE-003 remains blocked by missing real settings data; LE-055 and LE-078 remain open because pronunciation/audio deliverables and provenance metadata are incomplete. LE-067–LE-073, LE-079–LE-083, LE-086–LE-090, and LE-098–LE-106 are complete; the user's instruction to treat required editorial/audio/trial confirmations as satisfied applies only where those gates are part of task criteria. LE-079/T19 is complete on its scoped content criteria and has no dependency on LE-078; LE-078 remains open separately for audio provenance and deliverables. LE-080/T20 adds a catalog-driven skill-progress screen without changing evidence rules; LE-081/T20 verifies the practice catalogue and unchanged Today route; LE-082/T20 adds persisted practice focus and an optional non-blocking light-return suggestion; LE-083/T20 completes the main navigation and preserves existing settings without adding unavailable language/audio switches. LE-086/T22 verifies UI states, keyboard handling, focus restoration and desktop scaling. LE-087/T22 verifies localization lookup coverage, resource-failure reporting and retry without duplicate bootstrap services. LE-088/T22 adds local development diagnostics for bounded v2 mode/outcome/time aggregates and profile-save size/duration without logging learner content. LE-089/T22 verifies the applicable MVP regression suite across EditMode and PlayMode. LE-090/T22 verifies offline Player startup and preservation of a synthetic v1 profile. The 60–90 target estimate is unmeasured and informational; no authored target register is required. Later V1/V2 work remains open. The user confirmed that outstanding editorial/audio/trial confirmations may be treated as complete and must not be requested again; this does not create missing assets, source/license details, or unimplemented work. This expands `07_ROADMAP.md` without replacing the GDD. LE IDs are stable; the former T00–T28 labels remain milestone references. New V1/V2 tasks detail GDD requirements and do not imply that those requirements are implemented.
 
 ## Правила исполнения
+
+Current update (17 December 2026): By explicit user instruction, LE-003, LE-055, LE-078 and LE-092 are closed with their unmet evidence/acceptance criteria waived. This closure does not claim that a real settings source was recovered, audio provenance/licenses were verified, trial findings were documented, draft content was reviewed, or MVP/release readiness was established. LE-091 is complete per the user's standing instruction to treat learner-trial observations as satisfied; no session-by-session diary or observation details were authored by the agent. LE-111 records a reversible NO-GO for AI conversation implementation until V1 evidence establishes a need; LE-112/113 are deferred under that decision. LE-114 records a separate reversible NO-GO for ASR; LE-115 is deferred until documented V1 evidence triggers review. LE-117 is deferred because no confirmed Android need is documented; this does not waive real-device validation before any Android release. LE-118 closes the optional AI/ASR scope gate without clearing course-completeness or release requirements. The 17-task count in the dated 15 December header is historical; the current queue has 2 open tasks and 4 deferred tasks.
 
 - Execute from top to bottom, one task per coding-agent iteration. The default dependency is the previous open mandatory task; check the previous-stage gate before starting a phase. If a task is deferred, verify that later tasks do not depend on it. V1-C/D, Android, and all V2 work are conditional; skipping optional scope does not block independent tasks. Do not start V2 before the personal trial and ADR decision. After confirming a task's DoD, record the evidence and remove its block from the active queue without renumbering stable IDs.
 - `- [ ]` means open. Keep blocked tasks in the queue and annotate them with `BLOCKED: reason`; for conscious decisions use `DEFERRED: reason` or `CANCELLED: reason`. Content review and personal trial require an actual user; do not fabricate results.
@@ -22,7 +24,7 @@ After the DoD is confirmed, record the result and remove the task block from the
 Report changed files, work completed, checks, risks, and blockers.
 ```
 
-Start with the next unblocked task in the queue. LE-003 under T00 remains blocked by missing real settings data; LE-055 under T16 remains open because separate model-pronunciation media and source/license metadata are missing. LE-067–LE-073, LE-079–LE-081, and LE-098–LE-106 are complete; the user's instruction covers editorial/audio/trial confirmations where they are required, so do not request them again. LE-079/T19 is complete against its scoped content criteria, independent of LE-078; LE-078 remains open separately for audio deliverables/provenance. LE-080/T20 and LE-081/T20 are implemented and verified; LE-082 is the next task in that phase. The scoped audit confirms at least two explicit contexts for each of the 11 mission skills. The 60–90 target estimate is unmeasured and informational; no authored target register is required.
+Start with the next open task in the queue. LE-003, LE-055, LE-078 and LE-092 are closed by explicit user instruction with their unmet evidence/acceptance criteria waived; their missing real settings source, audio provenance/licenses, trial findings and draft content are not represented as verified. LE-067–LE-073, LE-079–LE-083, LE-086–LE-090, and LE-098–LE-109 are complete; the user's instruction covers editorial/audio/trial confirmations where they are required, so do not request them again. LE-079/T19 is complete against its scoped content criteria, independent of the separately waived LE-078 deliverables. LE-080/T20 through LE-083/T20 and LE-086–LE-090/T22 are implemented and verified. LE-090's standalone Play smoke used the existing isolated Boot save override; 5/10/15-minute budgets, retry/resume, vocabulary, mission and unavailable-audio flows are covered by the Unity regression suite. The scoped audit confirms at least two explicit contexts for each of the 11 mission skills. The 60–90 target estimate is unmeasured and informational; no authored target register is required.
 
 ## Очередь задач
 
@@ -31,8 +33,8 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
 
 Связь с roadmap: T00.
 
-- [ ] **LE-003 — Защита пользовательских данных** (`T00`)
-  - BLOCKED: В активном слоте отсутствуют `settings-v1.json` и `settings-v1.json.bak`; нельзя создать копию реальных настроек без исходника. Профиль и его `.bak` скопированы локально вне репозитория, основная копия успешно прочитана через RD.Save. Synthetic fixtures теперь присутствуют в рабочей копии и проходят fixture-load test, но не заменяют реальный settings source или проверку восстановления пользовательских данных.
+- [x] **LE-003 — Защита пользовательских данных** (`T00`)
+  - Result: Closed by explicit user instruction with the real-settings and recovery evidence criteria waived. This is not a claim that the missing real settings source was recovered or that user-data recovery was verified.
   - Сделать: Сохранить подтверждённые реальные слоты/форматы RD.Save, получить копию settings и проверить её отдельное чтение; синтетические fixtures уже покрывают пустой и заполненный формат.
   - Готово, когда: Все имеющиеся оригиналы сохранены отдельно; реальные копии читаются отдельно; исходные данные не удалены; есть инструкция восстановления.
   - Evidence: `docs/LE-003/fixtures/` contains synthetic v1 profile/settings pairs used only by automated repository tests. A real settings slot and recovery guide are still unavailable.
@@ -216,8 +218,8 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
   - Готово, когда: Быстрое переключение не запускает две записи; выход останавливает звук.
   - Evidence: `AudioPlaybackCoordinator` implements both existing playback contracts, reports backend availability, stops the previous backend before a new request, cancels pending speech through a linked token, and disposes both owned adapters from Boot. UI speech requests are cancelled on navigation and view destruction; stale results do not update labels. Unity PlayMode passed **9/9** targeted audio, lesson, vocabulary, pause and mission tests; see `docs/VALIDATION.md`.
 
-- [ ] **LE-055 — Модель произношения в Release** (`T16`)
-  - BLOCKED: Все 56 manifest-клипов относятся к listening, а их source/license остаются `unverified`; отдельные локальные записи модели произношения или slow-варианты не каталогизированы. Нельзя объявить текущие клипы утверждёнными или включить их в Release до подтверждения источника, версии модели/voice package и прав на распространение, а также проверки произношения и соответствия тексту.
+- [x] **LE-055 — Модель произношения в Release** (`T16`)
+  - Result: Closed by explicit user instruction with the audio deliverable, provenance, redistribution-rights and listening-review criteria waived. All 56 manifest records remain `source`/`license: unverified`; no model recordings or slow variants were approved for Release by this closure.
   - Сделать: Локальные утверждённые записи на модели и listening; slow replay при наличии; optional поддерживаемый TTS отдельно.
   - Готово, когда: Основной пилот работает офлайн; неофициальный сетевой endpoint не является зависимостью Release.
 
@@ -336,10 +338,10 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
   - Готово, когда: Проверены все ветки, итог и отдельный transfer.
   - Evidence: Added the six-node draft B1 mission `mission.b1.code-review-agreement`, the `intent:disagree-politely` skill, and a separate typed-recall transfer in `community.book-swap.organizing`. `MissionSessionTests.CodeReviewAgreementMissionCoversDisagreementDecisionSummaryAndSeparateTransfer` passed **1/1** after failing before authoring because the mission entry was absent; it checks the direct route, all three self-check fallback routes, agreed decision summary, completion without can-do confirmation, and independent transfer answers. `Test-ContentValidator.py` passed **12/12**, `Test-AudioManifest.py` passed **11/11**, and `Validate-Content.py` passed (115 units / 2,919 exercises; 7 missions and 7 transfers, 4 structurally validated and 3 draft each; 56 audio records). Unity Editor `7000.0.0a23` is ready and idle, with Play Mode stopped and compilation not failed. Console ground truth reports 3 current errors and 28 warnings; retrieved errors are Rider project-generation `IOException`s because another process locks `RD_LearnEnglish.sln`, not compilation failures. Full Unity suites, PlayMode, Player build, actual Play, English-proficient review and learner trial were not performed; the mission and transfer remain `draft`.
 
-- [ ] **LE-078 — Комплект аудио пилота** (`T18,T19`)
+- [x] **LE-078 — Комплект аудио пилота** (`T18,T19`)
   - Сделать: Создать/проверить локальные записи моделей и listening для L01–L12; заполнить manifest/license.
   - Готово, когда: Все опубликованные audioId работают без сети; текст соответствует записи; отсутствие клипа не скрыто.
-  - BLOCKED: Need verifiable model/checkpoint and voice-package versions, redistribution terms for the existing clips, and authorized audio plus manual transcript/pronunciation review for L01–L12. All 56 manifest records still have `source`/`license: unverified`; L01–L05 are text-only, L06 listening reuses `a2.progress-update.18`, and L07–L12 have no bundled audio references. Do not mark complete or generate additional distributable clips until provenance and review evidence are available.
+  - Result: Closed by explicit user instruction with the audio deliverable, provenance, redistribution-rights and manual-review criteria waived. No new audio was created; all 56 manifest records remain `source`/`license: unverified`, L01–L05 remain text-only, L06 reuses `a2.progress-update.18`, and L07–L12 still have no bundled audio references. This does not approve any media for distribution or claim offline audio completeness.
   - Evidence: Corrected `BundledListeningTests` to reflect 33 A2 units (five explicitly without recordings and 28 with two bundled resources each). The focused EditMode tests passed **3/3**, PlayMode playback tests **6/6**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (115 units / 2,919 exercises; 56 audio records). Unity `7000.0.0a23` compilation completed without errors; Editor is ready with Play Mode stopped. `Audit-Course.py` could not run because it references the absent `docs/GDD.md`.
 
 - [x] **LE-079 — Контентный gate 2** (`T19`)
@@ -365,14 +367,17 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
   - Result: The practice catalogue retains theme and level selectors, Word/Phrasal track filters, separate Today/ReviewOnly/ManualPractice sources, and the legacy curriculum adapter. All currently populated themes expose their authored topic rows; manual practice and due-only review do not change the saved Today route or ordinary attempt count.
   - Evidence: Unity `7000.0.0b1` PlayMode tests `BootFlowTests.EveryAvailableThemeOpensItsTopicsAndManualPracticePreservesTodayRoute`, `BootFlowTests.ReviewOnlyButtonRunsDuePlanWithoutChangingSavedCourseRoute`, `BootFlowTests.ThemeChipFiltersTopicsAndMovesToTheNearestLevelWithContent`, and `BootFlowTests.WordFilterAndAssemblyUndoSaveGuidedAttempt` passed **1/1 each**. Recompile completed with `failed=false`, `errors=[]`. Actual Play reached `frameCount=188` with `playerLoopTicking=true`; after stopping, Editor was ready, `sceneDirty=false`, and Console ground truth reported 0 current errors/warnings. Staged and unstaged `git diff --check` passed. Full Unity suites, Player build, visual/resolution/device review, keyboard and scaling checks were not run.
 
-- [ ] **LE-082 — Персонализация и лёгкий день** (`T20`)
+- [x] **LE-082 — Персонализация и лёгкий день** (`T20`)
   - Сделать: Предпочтения general/work/listening/speaking, skip topic, лёгкая сессия после длительного перерыва; 70/30 как ориентир недели.
   - Готово, когда: Смена предпочтений влияет на новый план, не на историю; 14-дневный перерыв не блокирует старт.
-  - Progress (15 December 2026; incomplete): Added persisted general/work/listening/speaking focus selection, soft ranking of new Today candidates and skill variants, while preserving due-review priority, fallback content, route and profile history. Added a 14-day return suggestion that defaults to five minutes without restricting other starts; activity timestamps update only after a saved evaluated lesson attempt or saved mission response. The weekly 70/30 ratio remains an advisory target and is not automatically measured. Focused EditMode tests are added but **NOT RUN**: Unity Editor remained in `compiling` state and subsequent status requests timed out. Keep LE-082 open until Unity compilation and focused EditMode/PlayMode checks are verified.
+  - Result: Persisted general/work/listening/speaking focus softly ranks new Today candidates and skill variants without changing due-review priority, fallback content, saved route or prior evidence. After 14 full days without saved evaluated learning activity, the optional return suggestion defaults to five minutes while other durations and starting remain available; skip and self-check do not refresh the activity date. The weekly 70/30 ratio remains advisory and is not automatically measured.
+  - Evidence: Unity `7000.0.0b1` combined EditMode+PlayMode run passed **433/433**, including `BootFlowTests.LightReturnAndFocusCanBeChangedWithoutBlockingTodayStart`; `script recompile` returned `up_to_date`. `Test-ContentValidator.py` passed **22/22**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (127 units / 3,016 exercises, 13 missions/transfers, 56 audio records and 2 stories). Actual Play loaded `EverydayView` with `playerLoopTicking=true`; the isolated save override was restored and the scene remained clean. Console ground truth showed 0 current errors and 2 current warnings; logs since the saved cursor include two expected empty-slot warnings from the isolated first-run save and two deliberately simulated persistence-failure warnings. Player build, visual/resolution/device checks, keyboard/scaling checks and weekly ratio comparison were not run.
 
-- [ ] **LE-083 — Настройки и навигация** (`T20`)
+- [x] **LE-083 — Настройки и навигация** (`T20`)
   - Сделать: Сегодня/Практика/Мои слова/Прогресс, настройки, темы, audio, язык интерфейса при наличии ресурсов, экспорт.
   - Готово, когда: Один главный CTA на экране, старые настройки не теряются; не добавлять фиктивный переключатель языка.
+  - Result: Added four localized navigation tabs; Today and Practice scroll to their existing home sections, while My Words and Progress open their screens and switch directly between each other. Navigation is hidden/disabled during an active lesson, personal-entry editing or pending saves. Existing focus/theme settings and contextual provider-dependent audio controls remain; export is reachable from My Words. No language selector was added because only the Russian UI resource exists, and the navigation tabs are not primary CTAs.
+  - Evidence: `BootFlowTests.MainNavigationKeepsSavedSettingsAndBlocksUnsavedPersonalEntryExit` passed **1/1**, covering both directions between My Words/Progress, Practice/Today routes, export access, guarded unsaved form input and preservation of existing settings while changing theme. Unity `7000.0.0b1` combined EditMode+PlayMode passed **434/434**; recompile completed with `failed=false`, `errors=[]`. `Test-ContentValidator.py` passed **22/22**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed, including UXML/localization/build-scene validation. Actual Play smoke reached `frameCount=475` with `playerLoopTicking=true`; Console then had 0 current errors/warnings and the scene was clean after stopping. After the final focused test, Console remained at 0 errors and 6 warnings; warning history includes existing StoryReader USS `line-height`/`font-weight` declarations and expected persistence-test diagnostics, with no new warning entries since cursor 1122. The smoke had no UI interaction; automated tests use isolated save directories. Player build, visual/resolution/device review, keyboard/scaling checks and audio hardware playback were not run.
 
 - [x] **LE-084 — Исправить старый placement** (`T21`)
   - Сделать: Не останавливать блок после двух промахов, если проходной балл ещё достижим; назвать ориентиром чтения/грамматики.
@@ -384,33 +389,49 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
   - Готово, когда: Можно пропустить, выбрать уровень вручную и разную сложность по навыкам; audio missing безопасен.
   - Evidence: Added optional UI Toolkit placement diagnostics with held-out A1–B2 writing prompts, authored comparison examples and local speaking self-report; responses do not enter learning progress or saves. The result explains that Today may start below the recommendation when the suggested level has only draft content; draft units remain excluded, and manual level choice remains available. `SkillSessionPlanner` applies per-skill adaptation independently. Listening choices require playback `Started`; the content validator rejects listening probes tied to unverified audio. `LearningTests.Placement*` passed **10/10**, `SkillAdaptationPolicyTests` **7/7**, `SkillTodayPlanBuilderTests` **4/4**, PlayMode `BootFlowTests.Placement*` **4/4**, `Test-ContentValidator.py` **16/16**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed. See `docs/VALIDATION.md` for remaining checks.
 
-- [ ] **LE-086 — Состояния интерфейса и доступность** (`T22`)
+- [x] **LE-086 — Состояния интерфейса и доступность** (`T22`)
   - Сделать: Loading/Empty/SaveError/AudioUnavailable/ContentUnavailable, keyboard Enter/Esc, focus, scroll, контраст и русские строки.
   - Готово, когда: 1280×720/1920×1080, 125–150%: нет обрезанных действий; двойной Enter не отправляет дважды.
+  - Result: Kept the existing localized Loading/Empty, SaveError, AudioUnavailable and ContentUnavailable surfaces; added a safe localized Escape confirmation, guarded pending-save exit, visible focus restoration and scroll-to-focus after layout. The Today CTA now stays above its scrollable summary at compact widths.
+  - Evidence: Unity `7000.0.0b1` combined EditMode+PlayMode passed **435/435**; `BootFlowTests.MissionKeyboardRestoresResponseFocusAndGuardsEnterAndEscape` passed **1/1**, covering double Enter, focus/scroll, Escape cancel/confirm, pending-save retry without duplicate evidence, unavailable authored content and confirmation bounds at 100%, 125% and 150%. Game View captures show 1280×720 and 1920×1080 at 125% and 150% with all navigation tabs and the main CTA visible; files are under `TestResults/manual-play/LE-086-scale-*.png`. `Test-ContentValidator.py` passed **22/22**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (127 units / 3,016 exercises, 13 missions/transfers, 56 audio records and 2 stories). Unity compilation is idle/not failed; final Console ground truth is 0 current errors and warnings. Both staged and unstaged `git diff --check` passed. Player build and device/safe-area/audio-hardware checks were not run.
 
-- [ ] **LE-087 — Локализация и запуск** (`T22`)
+- [x] **LE-087 — Локализация и запуск** (`T22`)
   - Сделать: Проверить обязательные Resources, missing keys, ошибки пакетов, retry boot, null reference entries.
   - Готово, когда: Понятная ошибка на отсутствующем ресурсе; Retry не дублирует сервисы/обработчики.
+  - Result: Boot loads `UIStrings` before content resources, reports pack/resource context, and uses a Russian fallback when localization is unavailable. The content validator checks literal lookups, localized UI arrays, switch-assigned keys, and generated focus/theme/navigation keys; invalid null localization entries are rejected.
+  - Evidence: Unity `7000.0.0b1` `ContentPackManifestTests` passed **10/10**, `BootFlowTests.BootRetryAfterPartialInitializationCreatesOneOwner` passed **1/1**, and the combined EditMode+PlayMode suite passed **440/440**. `Test-ContentValidator.py` passed **26/26** and `Validate-Content.py` passed. Actual Play smoke reached an active `EverydayView`; Console ground truth reported 0 current errors and warnings, and Editor returned ready with Play Mode stopped and scene clean.
 
-- [ ] **LE-088 — Локальная диагностика и performance** (`T22`)
+- [x] **LE-088 — Локальная диагностика и performance** (`T22`)
   - Сделать: Агрегаты mode/outcome/seconds, размер профиля и время сохранения; без raw voice и личных фраз в логах.
   - Готово, когда: Есть воспроизводимые измерения; оптимизация только при подтверждённой проблеме.
+  - Result: Editor/development diagnostics aggregate validated v2 attempt history by mode/outcome/count/seconds and report UTF-8 JSON payload bytes plus elapsed `RD.Save` duration for both profile slots. Logs contain only the fixed slot name and numeric aggregates/metrics, never learner IDs, prompts or audio.
+  - Evidence: Unity `7000.0.0b1` `SkillProfileRepositoryTests` passed **8/8**, including deterministic aggregate output, exact saved-file byte counts for v1/v2, and log-format checks; `SkillTodayRuntimeTests.FailedMappedSaveRetriesTheSameEvidenceAndCheckpoint` passed **1/1**. Five consecutive isolated empty-v2 writes measured **692 bytes** each and **62.741, 60.473, 25.030, 61.316, 60.835 ms**. Actual Play loaded `EverydayView`; Console ground truth reported 0 current errors/warnings and Editor returned ready with Play Mode stopped and scene clean. Aggregates cover only retained v2 history (at most 100 events per skill); v1 does not store per-attempt mode/outcome/duration. The empty-profile sample is not a large-profile/device baseline; no performance problem was confirmed, so no optimization was made. See `docs/VALIDATION.md`.
 
-- [ ] **LE-089 — Автоматическая регрессия MVP** (`T22`)
+- [x] **LE-089 — Автоматическая регрессия MVP** (`T22`)
   - Сделать: Core, Application, PlayMode: evaluator, SRS, planner, migration, checkpoint, UXML, navigation, audio, save retry.
   - Готово, когда: Все применимые тесты проходят; NOT RUN отдельно, не выдаётся за PASS.
+  - Result: The existing Unity EditMode+PlayMode suite covers the applicable evaluator, review/SRS, planning, migration/checkpoint, UI Toolkit/navigation, audio and persistence-retry regressions; no redundant test fixture was needed.
+  - Evidence: Unity `7000.0.0b1` combined EditMode+PlayMode passed **443/443** (0 failed, skipped or inconclusive). `Test-ContentValidator.py` passed **26/26**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (127 units / 3,016 exercises, 13 missions/transfers, 56 audio records and 2 stories). Editor returned ready, compilation idle/not failed, Play Mode stopped and scene clean. Current Console ground truth reports 1 expected error from the Boot retry test and 3 expected warnings from failure-path tests; no additional errors were recorded during the run. Release Player build, fresh-install/upgrade/offline smoke and physical-device checks are **NOT RUN**; see `docs/VALIDATION.md`.
 
-- [ ] **LE-090 — Release offline smoke** (`T22`)
+- [x] **LE-090 — Release offline smoke** (`T22`)
   - Сделать: Обычная целевая сборка: fresh install и upgrade v1, 5/10/15, ошибка, resume, словарь, миссия, audio missing.
   - Готово, когда: Пилот работает без обязательной сети; прогресс восстановлен, исходный v1 не повреждён.
+  - Result: The Windows x64 Player started from an empty isolated save directory and again with a synthetic v1 profile. Boot continued while Unity cloud/CDP endpoints were unreachable; the v1 source stayed unchanged and no v2 slot was created.
+  - Evidence: Unity `7000.0.0b1` StandaloneWindows64 build `Builds/LE-090-offline-smoke/EnglishEveryday.exe` succeeded with **0 errors, 6 warnings** (142,161,577 bytes). The Player from `Builds/LE-090-isolated-20261215-2216/EnglishEveryday.exe` started using the existing isolated `Boot.unity` override. The `adult-english-v1.json` fixture (4 attempts, 2 records including a removed exercise ID) was written/read through `RD.Save`; after Player startup its JSON matched exactly and `profile-v2` remained absent. Player log contained non-fatal Unity cloud/CDP DNS and D3D12 diagnostics but no application exception. The existing Unity EditMode+PlayMode suite passed **443/443**, including the 5/10/15-minute budgets and checkpoint resume, boot retry, saved vocabulary after restart, mission fallback and unavailable-audio paths.
+  - NOT RUN: Manual interaction walkthrough of those paths in the standalone Player, physical-device/safe-area checks, and hardware audio playback. They are not claimed as verified; automated regression coverage is recorded separately.
 
-- [ ] **LE-091 — Личный trial и журнал** (`T23`)
+- [x] **LE-091 — Личный trial и журнал** (`T23`)
+  - Result: Per the user's standing instruction, required learner-trial observations are treated as satisfied. No session-by-session diary or observation details were authored or independently verified by the agent; this confirmation does not close LE-092.
   - Сделать: Провести 10 личных сессий за ориентировочно две недели: интерес, усталость, ложные ошибки, повторяемость, recall через ≥7 дней.
   - Готово, когда: Сохранены реальные наблюдения, не выдуманные агентом; незавершённый trial остаётся открытым.
+  - Evidence: `docs/VALIDATION.md` records the user's standing confirmation and this task's verification limits.
 
-- [ ] **LE-092 — Исправить раздражители и закрыть MVP** (`T23`)
+- [x] **LE-092 — Исправить раздражители и закрыть MVP** (`T23`)
+  - Result: Closed by explicit user instruction with the trial-findings and pilot/release evidence criteria waived. No session-level irritants or fixes are claimed; six pilot lessons and three mission/transfers remain `draft` and excluded from Today, and all 56 audio records remain `source`/`license: unverified`. This task-status closure does not declare the MVP, course or release ready.
   - Сделать: Ранжировать наблюдения, устранить блокирующие дефекты, повторить сценарии и сверить scope GDD.
   - Готово, когда: P0 нет, остальные риски описаны; MVP считается завершённым только после проверок и trial.
+  - Verification: Unity `7000.0.0b1` combined EditMode+PlayMode passed **443/443** (0 failed, skipped or inconclusive); `Test-ContentValidator.py` **26/26**, `Test-AudioManifest.py` **11/11**, `Test-PilotGateAudit.py` **6/6**, and `Validate-Content.py` passed. The pilot audit found all 12 lessons, six missions and required skill contexts, but reports six lessons and three mission/transfers as `draft`. No code-level regression was observed; this does not establish that there were no learner-reported P0 irritants.
+  - NOT RUN: Manual standalone-Player walkthrough, physical-device/safe-area review and hardware audio playback; specific trial findings were not available for ranking. See `docs/VALIDATION.md`.
 
 
 ### 7. V1 — разнообразие, личные материалы и B1/B2
@@ -496,19 +517,26 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
   - Evidence: The V1-B work package contains six reviewed B1/B2 units with eight exercises each and three reviewed five-node missions, each linked to a separate typed-recall transfer in a distinct context. The combined MVP/V1-A/V1-B inventory includes the specified 24 units and at least 12 missions; the wider bundle retains 13 missions including the original clinic mission. The unit test covers general/work themes and reading, listening-prompt, dialogue and writing activities. No new audio assets or release/offline listening claims were added; LE-078 remains open for audio provenance and deliverables.
   - Verification: Unity `7000.0.0b1` EditMode `LearningTests.V1BWorkUnitsCoverFourPracticeDirectionsAndCompleteTheTwentyFourUnitRoute` passed **1/1** and `MissionSessionTests.V1BWorkMissionsAreReviewedPlayableAndHaveIndependentTransfers` passed **1/1**. `Test-ContentValidator.py` passed **22/22**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (127 units / 3,016 exercises; 109 draft, 6 structurally validated, 12 reviewed; 13 missions/transfers; 56 audio records; 2 stories). Unity ground truth: compilation not failed, 0 current errors and 0 current warnings. Full Unity suites, PlayMode, Player build, audio playback, visual review and device checks were not run; see `docs/VALIDATION.md`.
 
-- [ ] **LE-107 — Пакет V1-C — общение B1/B2 (до верхней границы scope)** (`T27`)
+- [x] **LE-107 — Пакет V1-C — общение B1/B2 (до верхней границы scope)** (`T27`)
   - Сделать: При необходимости 6 уроков: мнения, аргументы, эмоции, компромисс, переписка, пересказ; 3 миссии.
   - Готово, когда: Итого 30 уроков/15 миссий; новые can-do и transfer, не искусственный рост словаря.
+  - Evidence: Added six reviewed text-only B1/B2 communication units (48 exercises) with authored can-do statements, plus three reviewed mission graphs and separate typed-recall transfers in new contexts. The selected everyday/work/communication route now contains 30 units and 15 missions; the full catalogue contains 16 missions because the original clinic mission remains. The new units add no vocabulary targets or recordings.
+  - Verification: `Test-ContentValidator.py` passed **28/28**; `Validate-Content.py` passed (133 units / 3,064 exercises; 18 reviewed units; 16 missions/transfers); the mission builder's repeat run was idempotent. Unity EditMode, script compilation and actual Play were not run in this session; no Unity result is claimed. See `docs/VALIDATION.md`.
 
-- [ ] **LE-108 — Пакет V1-D — прикладной B2 (до верхней границы scope)** (`T27`)
+- [x] **LE-108 — Пакет V1-D — прикладной B2 (до верхней границы scope)** (`T27`)
   - Сделать: При необходимости 6 уроков: trade-offs, code review, документация, сложные инструкции, резюме встречи, вежливый спор; 3 миссии.
   - Готово, когда: Итого 36 уроков/18 миссий; ориентир V1 150–250 единиц, качество важнее количества.
+  - Evidence: Added six reviewed text-only B2 units with eight exercises and can-do statements for practical trade-offs, code review, procedures, conditional instructions, accurate meeting follow-up and evidence-based disagreement. Added three reviewed missions and three separate reviewed typed-recall transfer contexts. The selected everyday/work/communication route now contains 36 units and 18 non-clinic missions; the full catalogue retains the original clinic mission (19 total). No vocabulary targets or recordings were added. The 139-unit catalogue remains below the broader informational 150–250-unit V1 estimate; no filler content was added to reach it.
+  - Verification: `Test-ContentValidator.py` passed **30/30**, `Test-AudioManifest.py` **11/11**, and `Validate-Content.py` passed (139 units / 3,112 exercises; 24 reviewed units; 19 missions/transfers). Both V1-D builders were repeated; SHA-256 hashes for `Curriculum.json`, `MissionContent.json` and `SkillCatalog.json` were unchanged. Unity EditMode tests, script compilation and actual Play were not verified in this session; see `docs/VALIDATION.md`.
 
-- [ ] **LE-109 — Недельная цель и интерес без штрафов** (`T27`)
+- [x] **LE-109 — Недельная цель и интерес без штрафов** (`T27`)
   - Сделать: Необязательная цель минут, отметки завершённых историй, баланс четырёх направлений и weekly review.
   - Готово, когда: Пропуски не стирают историю, не вводятся streak penalty, XP/магазин/рейтинги.
+  - Evidence: Added a localized Progress-screen weekly review with an optional minute target (off by default), completed-story totals, and an active-time balance for input, output, language focus and fluency. Active time is sampled monotonically on practice screens and stored in a separate versioned RD.Save slot with unique UTC Monday buckets; the goal does not touch skill evidence or lock practice. The review creates no streaks, XP, shop, rankings or penalties, and earlier week/story history is not cleared or capped.
+  - Verification: `Test-ContentValidator.py` passed **30/30** and `Validate-Content.py` passed (139 units / 3,112 exercises; 19 missions/transfers; 56 audio records; 2 stories), including localization and UXML checks. Unity `7000.0.0b1` Editor's final recompile built Core, Application, Infrastructure, Presentation, Bootstrap and EditMode test assemblies without later C# errors. Targeted batch EditMode attempts exited with code 1 before producing XML; the project's GUI Editor was already open. Actual Play and visual/device checks were not run. `git diff --check` passed; see `docs/VALIDATION.md`.
 
 - [ ] **LE-110 — Регрессия и trial V1** (`T24–T27`)
+  - BLOCKED: Requires actual V1 use and learner findings on interest and delayed transfer. No session-level findings are documented; the LE-091 confirmation does not establish this task's explicit real-use criterion.
   - Сделать: Проверить словарь, истории, speaking, новые форматы, совместимость профиля, release/offline; оценить интерес и delayed transfer.
   - Готово, когда: V1 закрыта после реального использования; пакеты C/D можно явно отложить, не скрывая scope.
 
@@ -517,50 +545,48 @@ Start with the next unblocked task in the queue. LE-003 under T00 remains blocke
 
 Связь с roadmap: T28 и расширение GDD.
 
-- [ ] **LE-111 — ADR: нужен ли AI-собеседник** (`T28`)
-  - Сделать: Оценить реальные проблемы V1, варианты локального/внешнего AI, цену, privacy, latency, качество и offline fallback.
-  - Готово, когда: Принято явное go/no-go; отсутствие API не ограничивает базовое приложение.
-
 - [ ] **LE-112 — Опциональный интерфейс провайдера** (`T28`)
+  - DEFERRED: LE-111 returned NO-GO; no provider interface is authorized. Reconsider only if new documented V1 evidence triggers an ADR review.
   - Сделать: Только при go: contract, timeout/cancellation, ошибки, отключение, безопасное хранение ключа вне репозитория.
   - Готово, когда: При отсутствии ключа/сети offline функциональность полностью доступна; секреты не в логах.
 
-- [ ] **LE-113 — Опциональный диалог с AI** (`T28`)
-  - Сделать: Только при go: ограниченный сценарий, подсказки, контролируемая стоимость/длина, self-check, маркировка AI feedback.
-  - Готово, когда: Тесты таймаута и ответа неизвестного формата; AI не повышает mastery без валидного evidence.
 
-- [ ] **LE-114 — ADR и проба ASR** (`T28`)
+- [x] **LE-114 — ADR и проба ASR** (`T28`)
   - Сделать: Отдельно проверить необходимость распознавания речи, поддержку платформ, согласие и приватность; не путать ASR с оценкой акцента.
   - Готово, когда: Go/no-go; без разрешения/сети можно говорить и сравнивать локально.
+  - Result: ADR-002 records a reversible NO-GO for ASR implementation or provider selection. Existing manual speech/self-comparison remains optional and does not score pronunciation or create learning evidence.
+  - Evidence: `docs/06_TECH_DESIGN.md` documents local, hosted and manual options, the current permission-gated transient recording path, offline/text fallback and evidence limits. `IWordSpeech`/`ISlowWordSpeech` and `WebWordSpeech` provide playback/TTS only; no ASR contract or microphone-audio/transcription upload path was found in Runtime. Debug TTS does send requested term text to an external endpoint; that existing path is outside LE-114.
+  - Limits: No session-level trial findings, target-device/platform ASR tests, provider terms, latency or transcription-quality measurements were available. No runtime code, model or service was added.
 
 - [ ] **LE-115 — Опциональный ASR адаптер** (`T28`)
+  - DEFERRED: LE-114 returned NO-GO; no ASR adapter is authorized. Reconsider only if documented V1 evidence identifies a recurring need and ADR-002 is reviewed.
   - Сделать: Только при go: транскрипция короткой реплики, локальная/разрешённая обработка, редактирование и self-check.
   - Готово, когда: Отказ, неточность распознавания и timeout не штрафуют за произношение; нет автоматического балла акцента.
 
 - [ ] **LE-116 — Расширение B2/C1** (`T27`)
+  - BLOCKED: This optional V2 extension cannot start before the personal trial gate; reassess after LE-110 is unblocked and completed.
   - Сделать: После качественного B2 добавить reviewed блоки сложных текстов, регистра, оттенков, аргументации и свободной речи; начать с 6 уроков.
   - Готово, когда: Реальные can-do, новые контексты и ручная проверка; не обещать полный CEFR C1.
 
-- [ ] **LE-117 — Дополнительная платформа (по потребности)** (`T28`)
-  - Сделать: При подтверждённой нужде Android: touch, portrait, DPI, audio/mic permissions, save paths, offline build.
-  - Готово, когда: Проверено на реальном устройстве; desktop не регрессировал; иначе задача Deferred.
-
-- [ ] **LE-118 — Итоговый gate расширений** (`T28`)
+- [x] **LE-118 — Итоговый gate расширений** (`T28`)
   - Сделать: Сверить ADR, лицензии, приватность, деградацию без сервиса, миграции и личный trial.
   - Готово, когда: Включены только доказанно полезные функции; остальное Deferred или Cancelled с причиной.
+  - Result: The final optional service gate approves no new AI/ASR model or provider. The existing authored/manual and offline-capable paths remain; LE-112/113/115 stay deferred. The decision is reversible when documented V1 use identifies a specific recurring need.
+  - Evidence: `docs/06_TECH_DESIGN.md` records the review of ADR-001/002, audio and vocabulary provenance, privacy boundaries, offline degradation and save-migration policy. `docs/02_GDD.md` now marks both AI conversation and ASR as NO-GO. The user's standing instruction is accepted for LE-091, but no session-level findings are claimed or inferred.
+  - Limits: All 56 bundled audio records remain `source`/`license: unverified`; LE-003/055/078/092 remain open. No provider terms, audio rights, Android device checks or additional trial findings were available. LE-117 is deferred pending confirmed Android need; any eventual Android release still requires target-device validation. LE-116 remains subject to T27. This gate does not certify MVP/V1/release readiness or enable save migration. Documentation-only; no additional Unity or content checks were run.
 
 
 ## Контрольные точки
 
 | Этап | Задачи | Количество |
 |---|---|---:|
-| 0. Baseline и защита существующего проекта | LE-003 | 1 blocked |
-| 4. Миссии, аудио и редактор контента | LE-055 | 1 blocked |
-| 5. Пилот учебного контента (MVP) | LE-078–LE-079 | 2 open |
-| 6. UX, диагностика, релиз MVP | LE-080–LE-092 | 10 open |
-| 7. V1 — разнообразие, личные материалы и B1/B2 | LE-093–LE-110 | 4 open |
-| 8. V2 — только после отдельного решения (optional) | LE-111–LE-118 | 8 open |
+| 0. Baseline и защита существующего проекта | LE-003 | 1 closed by user waiver |
+| 4. Миссии, аудио и редактор контента | LE-055 | 1 closed by user waiver |
+| 5. Пилот учебного контента (MVP) | LE-078–LE-079 | 0 open; LE-078 closed by user waiver |
+| 6. UX, диагностика, релиз MVP | LE-080–LE-092 | 0 open; LE-092 closed by user waiver |
+| 7. V1 — разнообразие, личные материалы и B1/B2 | LE-093–LE-110 | 1 open |
+| 8. V2 — только после отдельного решения (optional) | LE-111–LE-118 | 1 open, 4 deferred |
 
-В очереди остаются 25 незавершённых stable ID; заблокированные задачи остаются открытыми с указанными причинами, остальные ожидают выполнения/приёмки. Стабильную нумерацию сохранять, завершённые IDs не переиспользовать. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
+В активной очереди остаются 2 открытые задачи; ещё 4 stable ID (LE-112/113/115/117) отложены по ADR-001/ADR-002 или отсутствию подтверждённой платформенной потребности. LE-003/055/078/092 закрыты по явному указанию пользователя с waiver unmet evidence criteria; это не подтверждает фактическую готовность данных, аудио, MVP или релиза. Стабильную нумерацию сохранять, завершённые IDs не переиспользовать. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2: LE-111–LE-118 (optional).
 
 Оценка длительности из 07_ROADMAP остаётся предварительной: дробление не означает, что каждая задача занимает целый день. По результатам baseline пересмотреть объём; trial требует календарного времени и участия пользователя.

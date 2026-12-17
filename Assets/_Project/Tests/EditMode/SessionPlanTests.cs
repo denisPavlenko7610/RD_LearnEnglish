@@ -41,6 +41,7 @@ namespace LearnEnglish.Tests
 				resumeUnitId = request.resumeUnitId,
 				budget = request.budget,
 				seed = request.seed,
+				focus = request.focus,
 				steps = new[]
 				{
 					new SessionStep { unitId = "a1.introductions", exerciseId = "a1.greeting.01" },
@@ -57,6 +58,7 @@ namespace LearnEnglish.Tests
 			Assert.That(restoredPlan.resumeUnitId, Is.EqualTo(plan.resumeUnitId));
 			Assert.That(restoredPlan.budget, Is.EqualTo(plan.budget));
 			Assert.That(restoredPlan.seed, Is.EqualTo(plan.seed));
+			Assert.That(restoredPlan.focus, Is.EqualTo(plan.focus));
 			Assert.That(restoredPlan.steps, Has.Length.EqualTo(2));
 			Assert.That(restoredPlan.steps[0].exerciseId, Is.EqualTo("a1.greeting.01"));
 			Assert.That(restoredPlan.steps[1].exerciseId, Is.EqualTo("a1.greeting.02"));
@@ -121,6 +123,12 @@ namespace LearnEnglish.Tests
 			Assert.That(generalPlan.resumeUnitId, Is.EqualTo(profile.lastUnit));
 			Assert.That(workPlan.resumeUnitId, Is.EqualTo(profile.lastUnit));
 			Assert.That(JsonUtility.ToJson(profile), Is.EqualTo(originalProfile));
+			Assert.That(generalPlan.focus, Is.EqualTo(StudyFocus.General));
+			Assert.That(generalPlan.Copy().focus, Is.EqualTo(StudyFocus.General));
+			Assert.That(
+				new SessionCheckpoint { plan = generalPlan }.Copy().plan.focus,
+				Is.EqualTo(StudyFocus.General)
+			);
 
 			var workOnly = CurriculumWithUnits(units.Where(unit => unit.theme == "work").ToArray());
 			var fallback = SessionPlanner.Build(generalRequest, workOnly, new Profile(), Now);

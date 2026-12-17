@@ -68,6 +68,21 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => session.ShouldOfferLightReturn(DateTime.Now));
 		}
 
+		[Test]
+		public void WeeklyGoalIsOptionalAndDoesNotChangeWhenItsTargetIsMissed()
+		{
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			Assert.That(session.WeeklyGoalMinutes, Is.Zero);
+			Assert.That(session.SelectWeeklyGoalMinutes(30), Is.True);
+			Assert.That(session.WeeklyGoalMinutes, Is.EqualTo(30));
+			Assert.That(session.SelectWeeklyGoalMinutes(30), Is.False);
+			Assert.Throws<ArgumentOutOfRangeException>(() => session.SelectWeeklyGoalMinutes(45));
+			Assert.That(session.WeeklyGoalMinutes, Is.EqualTo(30));
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.DoesNotThrow(() => new AppSettings { weeklyGoalMinutes = 0 }.Validate());
+			Assert.Throws<ArgumentException>(() => new AppSettings { weeklyGoalMinutes = 45 }.Validate());
+		}
+
 		private static DifficultyAnswer Answer(string theme, string level, int answer) =>
 			new() { theme = theme, level = level, answer = answer };
 
@@ -117,6 +132,7 @@ namespace LearnEnglish.Tests
 			var settings = new AppSettings
 			{
 				focus = StudyFocus.Listening,
+				weeklyGoalMinutes = 60,
 				lastLearningUtc = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc).ToString("O")
 			};
 			settings.difficulty.Add(Answer("work", "B1", -1));
@@ -131,6 +147,7 @@ namespace LearnEnglish.Tests
 
 			var loaded = load.GetResult();
 			Assert.That(loaded.focus, Is.EqualTo(StudyFocus.Listening));
+			Assert.That(loaded.weeklyGoalMinutes, Is.EqualTo(60));
 			Assert.That(loaded.lastLearningUtc, Is.EqualTo(settings.lastLearningUtc));
 			Assert.That(loaded.difficulty, Has.Count.EqualTo(1));
 			Assert.That(loaded.difficulty[0].theme, Is.EqualTo("work"));

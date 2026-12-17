@@ -1269,6 +1269,558 @@
       },
       "transferVariantId": "variant.work-architecture-report-export-transfer",
       "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.b1.share-opinion-community-event",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Выразите мнение о районном мероприятии и обоснуйте практический выбор.",
+        "role": "Maya · координатор библиотеки",
+        "introduction": "The library can host a short book exchange or an outdoor reading hour. Recommend a practical first event and explain why it suits the volunteers and visitors.",
+        "contextId": "community.library.weekend-activity",
+        "startNodeId": "event-choice",
+        "finalNodeId": "event-finished",
+        "primarySkillIds": [
+          "intent:share-opinion-with-reason"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "event-choice",
+            "npcLine": "We can start with a short book exchange or an outdoor reading hour. Which would you recommend?",
+            "learnerPrompt": "Выберите подходящее мероприятие и объясните выбор одной практической причиной.",
+            "hint": "Начните с I think или In my view и свяжите выбор с причиной через because.",
+            "fallbackNodeId": "event-choice-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:share-opinion-with-reason",
+                "nextNodeId": "event-volunteers",
+                "responseAlternatives": [
+                  "I think a short book exchange would be easier because the library room is already available.",
+                  "In my view, the book exchange is a good first event because visitors can drop in for an hour."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "event-choice-clarify",
+            "npcLine": "What makes your choice practical for visitors?",
+            "learnerPrompt": "Повторите предпочтение и объясните, чем этот вариант удобен посетителям.",
+            "hint": "Назовите один практический плюс, не объявляя другие варианты неправильными.",
+            "fallbackNodeId": "event-volunteers",
+            "transitions": [
+              {
+                "intentId": "intent:share-opinion-with-reason",
+                "nextNodeId": "event-volunteers",
+                "responseAlternatives": [
+                  "I think people can visit at different times, so it is easier to fit into a busy day.",
+                  "In my view, a short event is practical because visitors do not need to stay long."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "event-volunteers",
+            "npcLine": "Most volunteers are free on Saturday morning. Does that support your choice?",
+            "learnerPrompt": "Скажите, поддерживает ли расписание волонтёров ваш выбор, и объясните почему.",
+            "hint": "Свяжите субботнее утро с выбранным мероприятием через because.",
+            "fallbackNodeId": "event-trial",
+            "transitions": [
+              {
+                "intentId": "intent:share-opinion-with-reason",
+                "nextNodeId": "event-trial",
+                "responseAlternatives": [
+                  "Yes, I think it fits because the book exchange can run in the available room.",
+                  "It does; in my view, a morning session would work because the volunteers are free then."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "event-trial",
+            "npcLine": "Would you recommend trying the activity once before planning a regular schedule?",
+            "learnerPrompt": "Скажите, стоит ли провести одну пробную встречу, и назовите причину.",
+            "hint": "Выразите мнение о пробном мероприятии и объясните, что оно позволит проверить.",
+            "fallbackNodeId": "event-finished",
+            "transitions": [
+              {
+                "intentId": "intent:share-opinion-with-reason",
+                "nextNodeId": "event-finished",
+                "responseAlternatives": [
+                  "I think a one-day trial is sensible because it lets us check interest before setting more dates.",
+                  "In my view, we should try it once because the volunteers can see how the event works."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "event-finished",
+            "npcLine": "Thanks. I will suggest a short Saturday trial to the volunteer group."
+          }
+        ]
+      },
+      "transferVariantId": "variant.v1c-community-garden-opinion-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.b2.release-update-compromise",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Согласуйте промежуточное обновление и условие отправки проверенного результата.",
+        "role": "Nadia · руководитель проекта",
+        "introduction": "The client needs an update on Thursday, while the final package needs checks through Friday. Propose a plan that communicates progress without presenting an untested result as complete.",
+        "contextId": "work.release.status-and-testing",
+        "startNodeId": "release-update",
+        "finalNodeId": "release-finished",
+        "primarySkillIds": [
+          "intent:negotiate-work-compromise"
+        ],
+        "estimatedSeconds": 165,
+        "nodes": [
+          {
+            "id": "release-update",
+            "npcLine": "The client needs an update on Thursday, but testing will finish on Friday. What could we send on Thursday?",
+            "learnerPrompt": "Предложите промежуточный статус, сохранив время для завершения проверки.",
+            "hint": "Разделите краткое обновление и проверенную версию на два шага.",
+            "fallbackNodeId": "release-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:negotiate-work-compromise",
+                "nextNodeId": "release-checks",
+                "responseAlternatives": [
+                  "We could send a brief progress note on Thursday and deliver the tested package on Friday.",
+                  "I suggest a short status update on Thursday, provided that we keep Friday for the completed checks."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-clarify",
+            "npcLine": "The project lead needs a date for the final file. How could we preserve both the update and the checks?",
+            "learnerPrompt": "Уточните компромисс так, чтобы клиент получил новость, а проверка осталась в плане.",
+            "hint": "Назовите промежуточное действие и конкретный срок для финального файла.",
+            "fallbackNodeId": "release-checks",
+            "transitions": [
+              {
+                "intentId": "intent:negotiate-work-compromise",
+                "nextNodeId": "release-checks",
+                "responseAlternatives": [
+                  "We could share what is ready on Thursday, as long as the final file goes out after Friday’s checks.",
+                  "A brief update on Thursday would work if we keep the full test before sending the final file."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-checks",
+            "npcLine": "What condition should be met before the final package goes out?",
+            "learnerPrompt": "Назовите условие отправки финального пакета.",
+            "hint": "Используйте as long as или provided that и назовите завершённую проверку.",
+            "fallbackNodeId": "release-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:negotiate-work-compromise",
+                "nextNodeId": "release-confirm",
+                "responseAlternatives": [
+                  "We can send the final package on Friday, provided that the checks are complete.",
+                  "The Friday delivery is workable as long as the test results are clear."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-confirm",
+            "npcLine": "Would it help to tell the client what is complete now and reserve the rest for Friday?",
+            "learnerPrompt": "Подтвердите компромисс и повторите условие для окончательной отправки.",
+            "hint": "Согласуйте раннее обновление и проверенный итог без преждевременного обещания.",
+            "fallbackNodeId": "release-finished",
+            "transitions": [
+              {
+                "intentId": "intent:negotiate-work-compromise",
+                "nextNodeId": "release-finished",
+                "responseAlternatives": [
+                  "Yes, we can send the status Thursday and the final package Friday if testing is complete.",
+                  "That works, provided that we describe Thursday’s message as a progress update."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-finished",
+            "npcLine": "That plan gives the client an update while keeping the agreed time for checks."
+          }
+        ]
+      },
+      "transferVariantId": "variant.v1c-support-desk-compromise-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.b2.service-review-action-recap",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Подведите итог обсуждения, указав решение, ответственных и сроки.",
+        "role": "Sam · координатор команды",
+        "introduction": "A team has agreed to keep a fortnightly service review. Lee will check the revised booking flow by Friday, and Nora will send updated notes on Monday. Summarize only the agreed actions.",
+        "contextId": "work.service-review.follow-up",
+        "startNodeId": "review-recap",
+        "finalNodeId": "review-finished",
+        "primarySkillIds": [
+          "intent:summarize-agreed-actions"
+        ],
+        "estimatedSeconds": 165,
+        "nodes": [
+          {
+            "id": "review-recap",
+            "npcLine": "We will keep the fortnightly service review. Lee will check the revised booking flow by Friday, and Nora will send the updated notes on Monday. Could you recap the plan?",
+            "learnerPrompt": "Кратко повторите решение, ответственных и сроки.",
+            "hint": "Включите принятое решение, задачу Lee до пятницы и задачу Nora до понедельника.",
+            "fallbackNodeId": "review-owners",
+            "transitions": [
+              {
+                "intentId": "intent:summarize-agreed-actions",
+                "nextNodeId": "review-next-step",
+                "responseAlternatives": [
+                  "We agreed to keep the fortnightly review. Lee will check the booking flow by Friday, and Nora will send the notes on Monday.",
+                  "The review stays fortnightly; Lee checks the revised flow by Friday, and Nora shares the updated notes on Monday."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-owners",
+            "npcLine": "Could you include both owners and their deadlines?",
+            "learnerPrompt": "Уточните, кто выполняет каждую задачу и к какому сроку.",
+            "hint": "Свяжите Lee с проверкой до пятницы, а Nora — с заметками до понедельника.",
+            "fallbackNodeId": "review-next-step",
+            "transitions": [
+              {
+                "intentId": "intent:summarize-agreed-actions",
+                "nextNodeId": "review-next-step",
+                "responseAlternatives": [
+                  "Lee owns the booking-flow check by Friday; Nora will send the notes by Monday.",
+                  "Lee will finish the flow check on Friday, and Nora is responsible for Monday’s notes."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-next-step",
+            "npcLine": "What should happen after Lee completes the check?",
+            "learnerPrompt": "Объясните, как проверка связана со следующим действием.",
+            "hint": "Скажите, что Nora отправит обновлённые заметки после или к понедельнику.",
+            "fallbackNodeId": "review-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:summarize-agreed-actions",
+                "nextNodeId": "review-confirm",
+                "responseAlternatives": [
+                  "After Lee checks the flow, Nora will send the updated notes by Monday.",
+                  "Lee’s check is due Friday, and Nora will share the revised notes on Monday."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-confirm",
+            "npcLine": "Please give me the short version I can post to the team.",
+            "learnerPrompt": "Составьте итог для команды, не добавляя новых задач.",
+            "hint": "Повторите решение, владельцев действий и сроки из обсуждения.",
+            "fallbackNodeId": "review-finished",
+            "transitions": [
+              {
+                "intentId": "intent:summarize-agreed-actions",
+                "nextNodeId": "review-finished",
+                "responseAlternatives": [
+                  "We will keep the fortnightly review. Lee checks the booking flow by Friday, and Nora sends the notes by Monday.",
+                  "The review remains fortnightly; Lee completes the check Friday, and Nora posts the update Monday."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-finished",
+            "npcLine": "Thanks. I will share that recap with the team."
+          }
+        ]
+      },
+      "transferVariantId": "variant.v1c-office-move-action-recap-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.b2.shared-report-options",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Сопоставьте разные требования к рабочему отчёту и предложите проверяемый вариант.",
+        "role": "Maya · координатор отчётности",
+        "introduction": "Managers want a short summary, while operations needs to filter monthly totals. The reporting tool can create a PDF and CSV from the same saved data. Recommend an approach and a small trial.",
+        "contextId": "work.monthly-report-formats",
+        "startNodeId": "report-needs",
+        "finalNodeId": "report-finished",
+        "primarySkillIds": [
+          "intent:compare-practical-options"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "report-needs",
+            "npcLine": "Managers want a short summary, while operations needs to filter the monthly totals. What would you recommend?",
+            "learnerPrompt": "Сопоставьте краткий обзор и фильтрацию данных, учитывая задачи обеих групп.",
+            "hint": "Предложите краткий PDF и CSV для разных задач, сохранив один источник данных.",
+            "fallbackNodeId": "report-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "report-maintenance",
+                "responseAlternatives": [
+                  "We could provide a short PDF summary for managers and a CSV for operations to filter the totals.",
+                  "A PDF is easy to scan, whereas a CSV lets the operations team filter the monthly figures."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "report-clarify",
+            "npcLine": "Would that mean maintaining the figures in two separate places?",
+            "learnerPrompt": "Уточните, как использовать два формата без дублирования источника данных.",
+            "hint": "Скажите, что оба формата создаются из сохранённых данных.",
+            "fallbackNodeId": "report-maintenance",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "report-maintenance",
+                "responseAlternatives": [
+                  "No. The reporting tool can create both formats from the same saved data.",
+                  "We can use one saved data source to produce both the summary and the CSV."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "report-maintenance",
+            "npcLine": "How could we check that this approach works before changing the regular report?",
+            "learnerPrompt": "Предложите ограниченную проверку на одном отчётном периоде.",
+            "hint": "Используйте прошлый месяц и проверьте обе задачи до постоянного изменения.",
+            "fallbackNodeId": "report-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "report-confirm",
+                "responseAlternatives": [
+                  "We could try it with last month’s figures and check that both groups can use their format.",
+                  "Let’s test one month first and ask managers and operations to review their respective outputs."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "report-confirm",
+            "npcLine": "What should operations check during the trial?",
+            "learnerPrompt": "Назовите полезную проверку для команды, которой нужны фильтруемые цифры.",
+            "hint": "Укажите фильтрацию итогов по месяцу или команде.",
+            "fallbackNodeId": "report-finished",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "report-finished",
+                "responseAlternatives": [
+                  "They should check whether the CSV makes it easy to filter totals by month and team.",
+                  "Operations can test filtering the monthly figures by team before we settle on the format."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "report-finished",
+            "npcLine": "Good. We can compare both outputs before changing the regular process."
+          }
+        ]
+      },
+      "transferVariantId": "variant.v1d-shared-report-options-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.b2.empty-filter-code-review",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Обсудите комментарий code review и согласуйте ограниченную правку с проверкой.",
+        "role": "Sam · инженер-ревьюер",
+        "introduction": "A report page displays a blank screen when the date filter is empty. The review asks for a clear explanation, while a search with no matching records already has a separate message. Clarify the change and its test.",
+        "contextId": "tech.report-filter-review",
+        "startNodeId": "review-comment",
+        "finalNodeId": "review-finished",
+        "primarySkillIds": [
+          "intent:respond-to-review-feedback"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "review-comment",
+            "npcLine": "The review notes that an empty date filter shows a blank page. How would you address it?",
+            "learnerPrompt": "Ответьте на замечание: назовите конкретное состояние и ограниченную правку.",
+            "hint": "Предложите понятное сообщение для пустого поля и отдельную проверку.",
+            "fallbackNodeId": "review-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:respond-to-review-feedback",
+                "nextNodeId": "review-scope",
+                "responseAlternatives": [
+                  "I would add a clear message for an empty date filter and test that case separately.",
+                  "Could we explain the empty filter and add a focused test before merging?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-clarify",
+            "npcLine": "Should an empty filter be treated like a search with no matching records?",
+            "learnerPrompt": "Уточните, что это два разных состояния с отдельными сообщениями.",
+            "hint": "Не смешивайте отсутствие значения с отсутствием результатов поиска.",
+            "fallbackNodeId": "review-scope",
+            "transitions": [
+              {
+                "intentId": "intent:respond-to-review-feedback",
+                "nextNodeId": "review-scope",
+                "responseAlternatives": [
+                  "No. The empty filter needs its own prompt; a completed search with no matches should keep its no-results message.",
+                  "They are different cases, so I would keep a separate message for an empty filter and for no matches."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-scope",
+            "npcLine": "Do you plan to change the whole report screen as part of this fix?",
+            "learnerPrompt": "Ограничьте ответ замечанием о пустом фильтре.",
+            "hint": "Скажите, что правка касается только пустого значения и его отображения.",
+            "fallbackNodeId": "review-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:respond-to-review-feedback",
+                "nextNodeId": "review-confirm",
+                "responseAlternatives": [
+                  "No. I would keep this change to the empty-filter state and leave the rest of the report unchanged.",
+                  "I will limit the change to explaining an empty date filter, rather than refactoring the whole screen."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-confirm",
+            "npcLine": "What check would show that the change works?",
+            "learnerPrompt": "Назовите отдельный тест для пустого фильтра и запроса без совпадений.",
+            "hint": "Проверьте оба состояния отдельно.",
+            "fallbackNodeId": "review-finished",
+            "transitions": [
+              {
+                "intentId": "intent:respond-to-review-feedback",
+                "nextNodeId": "review-finished",
+                "responseAlternatives": [
+                  "I will test the empty filter and a search with no matching records as two separate cases.",
+                  "The test should confirm that the empty-filter prompt differs from the no-results message."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "review-finished",
+            "npcLine": "That keeps the fix focused and makes the expected behavior clear."
+          }
+        ]
+      },
+      "transferVariantId": "variant.v1d-event-guide-review-transfer",
+      "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.b2.setup-guide-release-review",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Вежливо обозначьте ограничение данных и предложите проверку до публикации.",
+        "role": "Alex · координатор документации",
+        "introduction": "An internal account completed the new setup guide, but no first-time user has tried it. A colleague proposes publishing today. State the evidence limit and suggest a proportionate next step.",
+        "contextId": "work.setup-guide.release-check",
+        "startNodeId": "release-proposal",
+        "finalNodeId": "release-finished",
+        "primarySkillIds": [
+          "intent:disagree-with-evidence"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "release-proposal",
+            "npcLine": "The new setup guide worked on our internal account. I think we should publish it today. What do you think?",
+            "learnerPrompt": "Признайте понятную цель и обозначьте, что пока проверен только внутренний аккаунт.",
+            "hint": "Сошлитесь на границу проверки и не объявляйте руководство ошибочным.",
+            "fallbackNodeId": "release-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:disagree-with-evidence",
+                "nextNodeId": "release-evidence",
+                "responseAlternatives": [
+                  "I see why we want to publish today, but we have only tested the guide internally so far.",
+                  "The internal test is encouraging, although it does not show how a first-time user will manage the access step."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-clarify",
+            "npcLine": "Are you saying the guide is wrong?",
+            "learnerPrompt": "Уточните, что данных недостаточно для такого вывода.",
+            "hint": "Различите отсутствие внешней проверки и доказанную ошибку.",
+            "fallbackNodeId": "release-evidence",
+            "transitions": [
+              {
+                "intentId": "intent:disagree-with-evidence",
+                "nextNodeId": "release-evidence",
+                "responseAlternatives": [
+                  "Not necessarily. We have not tested it with a first-time user, so I cannot confirm that step yet.",
+                  "I am not saying it is wrong; the first-time-user check has not been done."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-evidence",
+            "npcLine": "What would be a practical next step?",
+            "learnerPrompt": "Предложите небольшую проверку перед публикацией.",
+            "hint": "Попросите одного нового пользователя выполнить шаг доступа.",
+            "fallbackNodeId": "release-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:disagree-with-evidence",
+                "nextNodeId": "release-confirm",
+                "responseAlternatives": [
+                  "Could we ask one first-time user to try the access steps before we publish?",
+                  "I suggest one short first-time-user check so we can see whether the access step is clear."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-confirm",
+            "npcLine": "When can we review that check?",
+            "learnerPrompt": "Назовите срок и объясните, что решение о публикации примут после проверки.",
+            "hint": "Сначала проведите проверку завтра, затем вместе посмотрите результат.",
+            "fallbackNodeId": "release-finished",
+            "transitions": [
+              {
+                "intentId": "intent:disagree-with-evidence",
+                "nextNodeId": "release-finished",
+                "responseAlternatives": [
+                  "We can review the result tomorrow and decide whether the guide is ready to publish.",
+                  "Let’s check it with a first-time user tomorrow, then make the publication decision together."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "release-finished",
+            "npcLine": "That sounds reasonable. We will review the result before making the final decision."
+          }
+        ]
+      },
+      "transferVariantId": "variant.v1d-community-trial-feedback-transfer",
+      "status": "reviewed"
     }
   ],
   "transferLessons": [
@@ -1930,6 +2482,330 @@
           "context": "Рабочая группа выбирает, как готовить месячные отчёты для нескольких отделов.",
           "hint": "Назовите по одному trade-off и ограниченный способ сравнения.",
           "explanation": "Это отдельный контекст применения того же навыка сравнения архитектурных вариантов.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.community-garden-tool-choice-transfer",
+      "title": "Выбрать полезное улучшение для общественного сада",
+      "goal": "Объяснить практическое предпочтение в новом общественном контексте.",
+      "introduction": "The community garden can add a shared tool shelf or a watering chart. Recommend one small improvement and explain its practical value.",
+      "modelPhrase": "I think a shared tool shelf would help because everyone can return tools to one place.",
+      "skillIds": [
+        "intent:share-opinion-with-reason"
+      ],
+      "level": "B1",
+      "theme": "ideas",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.v1c-community-garden-opinion-transfer",
+          "primarySkillId": "intent:share-opinion-with-reason",
+          "exposureSkillIds": [],
+          "contextId": "community.garden.shared-tools",
+          "lessonId": "lesson.community-garden-tool-choice-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "I think a shared tool shelf would help because everyone can return tools to one place.",
+            "In my view, a watering chart is useful because members can see when the plants were last watered."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Выберите одно улучшение для сада и объясните выбор одной практической причиной.",
+          "context": "Участники общественного сада выбирают способ организовать общие инструменты.",
+          "hint": "Используйте I think или In my view и назовите причину через because.",
+          "explanation": "Это новая ситуация для применения мнения с практической причиной; засчитываются только авторские модели.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.support-desk-coverage-transfer",
+      "title": "Согласовать план дежурств службы поддержки",
+      "goal": "Предложить поэтапный план покрытия смен с явным условием.",
+      "introduction": "The support desk needs to publish Monday coverage today, but the full rota depends on two availability checks. Suggest a workable staged plan.",
+      "modelPhrase": "We could publish Monday’s confirmed cover today and share the full rota once everyone has confirmed availability.",
+      "skillIds": [
+        "intent:negotiate-work-compromise"
+      ],
+      "level": "B2",
+      "theme": "work",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.v1c-support-desk-compromise-transfer",
+          "primarySkillId": "intent:negotiate-work-compromise",
+          "exposureSkillIds": [],
+          "contextId": "work.support-desk.coverage-plan",
+          "lessonId": "lesson.support-desk-coverage-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "We could publish Monday’s confirmed cover today and share the full rota once everyone has confirmed availability.",
+            "How about posting the fixed morning shift now and adding the remaining slots after the team checks coverage?"
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Предложите, как опубликовать подтверждённую часть расписания сейчас, а остальное после проверки доступности.",
+          "context": "Команда поддержки согласует расписание дежурств на ближайшую неделю.",
+          "hint": "Разделите подтверждённую смену и полный график; укажите условие для второго шага.",
+          "explanation": "Новый контекст сохраняет принцип компромисса, но меняет задачу и проверяемые условия.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.office-move-action-recap-transfer",
+      "title": "Подвести итог плана переезда офиса",
+      "goal": "Кратко зафиксировать решение, ответственных и сроки в новом рабочем контексте.",
+      "introduction": "The office team has agreed to keep the current desk layout. Elena will check delivery access by Monday, and Sam will send the updated floor plan by Wednesday. Write a short recap.",
+      "modelPhrase": "We agreed to keep the current layout. Elena will check delivery access by Monday, and Sam will send the floor plan by Wednesday.",
+      "skillIds": [
+        "intent:summarize-agreed-actions"
+      ],
+      "level": "B2",
+      "theme": "work",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.v1c-office-move-action-recap-transfer",
+          "primarySkillId": "intent:summarize-agreed-actions",
+          "exposureSkillIds": [],
+          "contextId": "work.office-move.action-list",
+          "lessonId": "lesson.office-move-action-recap-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "We agreed to keep the current layout. Elena will check delivery access by Monday, and Sam will send the floor plan by Wednesday.",
+            "The layout stays the same; Elena checks delivery access Monday, and Sam shares the revised plan by Wednesday."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Подведите итог плана переезда: повторите решение, действия Elena и Sam и сроки.",
+          "context": "Команда готовит переезд офиса и фиксирует задачи по плану помещения.",
+          "hint": "Не добавляйте новые обещания: укажите согласованное решение, владельцев и их сроки.",
+          "explanation": "Перенесите навык резюме договорённостей в отдельный сценарий с другими участниками и действиями.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.community-centre-notice-options-transfer",
+      "title": "Сопоставить форматы расписания общественного центра",
+      "goal": "Учесть удобство посетителей и организаторов при выборе двух форматов.",
+      "introduction": "A community centre needs a notice visitors can read on site and a schedule organisers can update. The shared schedule is already the single source for changes. Recommend a practical combination.",
+      "modelPhrase": "A short printed notice would be easy to read on site, while the shared schedule would let organisers check updates without keeping two versions.",
+      "skillIds": [
+        "intent:compare-practical-options"
+      ],
+      "level": "B2",
+      "theme": "work",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.v1d-shared-report-options-transfer",
+          "primarySkillId": "intent:compare-practical-options",
+          "exposureSkillIds": [],
+          "contextId": "community.centre.notice-formats",
+          "lessonId": "lesson.community-centre-notice-options-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "A short printed notice would be easy to read on site, while the shared schedule would let organisers check updates without keeping two versions.",
+            "We could display a concise notice for visitors and keep the shared schedule as the single place for updates."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Предложите сочетание форматов для посетителей и организаторов, не создавая два источника обновлений.",
+          "context": "Общественный центр размещает расписание занятий и сообщает об изменениях.",
+          "hint": "Сопоставьте краткое объявление с общим расписанием, которое организаторы могут обновлять.",
+          "explanation": "Это новая ситуация для сопоставления требований к разным форматам.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.event-signup-guide-review-transfer",
+      "title": "Ответить на замечание к инструкции записи",
+      "goal": "Уточнить ограниченную правку инструкции и её отдельную проверку.",
+      "introduction": "A reviewer says that the event sign-up guide does not explain what to do when a session is full. The guide already has a separate message for cancelled sessions. Reply with a focused change and check.",
+      "modelPhrase": "Thanks for pointing this out. I will add a clear step for a full session and test it separately from the cancellation message.",
+      "skillIds": [
+        "intent:respond-to-review-feedback"
+      ],
+      "level": "B2",
+      "theme": "work",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.v1d-event-guide-review-transfer",
+          "primarySkillId": "intent:respond-to-review-feedback",
+          "exposureSkillIds": [],
+          "contextId": "community.event-guide.review",
+          "lessonId": "lesson.event-signup-guide-review-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "Thanks for pointing this out. I will add a clear step for a full session and test it separately from the cancellation message.",
+            "Good point. I will explain what to do when a class is full and check it separately from a cancelled session."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Ответьте на замечание: уточните шаг для полной группы и назовите отдельную проверку.",
+          "context": "Волонтёры проверяют инструкцию по записи на занятие общественного центра.",
+          "hint": "Отделите полную группу от отменённого занятия и предложите проверить оба состояния.",
+          "explanation": "Новый контекст сохраняет ответ на конкретное замечание, но переносит его в инструкцию записи.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "speechText": "",
+          "recordingVoice": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.community-signup-trial-transfer",
+      "title": "Обсудить пробный запуск записи в общественном центре",
+      "goal": "Вежливо обозначить ограничение пробного результата и предложить проверку.",
+      "introduction": "One volunteer has used a new sign-up sheet, but first-time participants have not tried it. A coordinator wants to replace the current sheet today. Respond with a qualified concern and a small check.",
+      "modelPhrase": "I see why we want to simplify the process, but one volunteer test does not show how first-time participants will use the sheet. Could we check it with one new participant first?",
+      "skillIds": [
+        "intent:disagree-with-evidence"
+      ],
+      "level": "B2",
+      "theme": "work",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.v1d-community-trial-feedback-transfer",
+          "primarySkillId": "intent:disagree-with-evidence",
+          "exposureSkillIds": [],
+          "contextId": "community.centre.signup-trial",
+          "lessonId": "lesson.community-signup-trial-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "I see why we want to simplify the process, but one volunteer test does not show how first-time participants will use the sheet. Could we check it with one new participant first?",
+            "The volunteer test is useful, but we have not checked the form with a new participant yet. I suggest one short trial before replacing the current sheet."
+          ],
+          "intentAlternatives": [],
+          "audioId": "",
+          "prompt": "Ответьте на предложение заменить форму: укажите, чего не доказывает один тест, и предложите небольшую проверку.",
+          "context": "Организаторы общественного центра выбирают, когда заменить форму записи на занятия.",
+          "hint": "Сошлитесь на то, что форму пробовал только волонтёр, и предложите проверить её с новым участником.",
+          "explanation": "Новый контекст переносит аргументированное несогласие из выпуска инструкции в запись на занятия.",
           "alternateContext": "",
           "alternateHint": "",
           "alternateExplanation": "",

@@ -3,6 +3,9 @@ import importlib.util
 import unittest
 from pathlib import Path
 
+from ContentV1CCommunication import build_v1c_communication
+from ContentV1DAppliedB2 import build_v1d_applied_b2
+
 ROOT = Path(__file__).resolve().parents[1]
 VALIDATOR_PATH = ROOT / 'Tools/Validate-Content.py'
 SPEC = importlib.util.spec_from_file_location('validate_content', VALIDATOR_PATH)
@@ -46,6 +49,51 @@ class ContentValidatorFixtureTests(unittest.TestCase):
 
         with self.assertRaisesRegex(AssertionError, 'Missing resource'):
             VALIDATOR.validate_content_pack(manifest, self.available_resources)
+
+    def test_localization_rejects_missing_runtime_key(self):
+        with self.assertRaisesRegex(AssertionError, 'missing.runtime.key'):
+            VALIDATOR.validate_localization_keys(
+                {'known.key': 'Known'},
+                {'Example.cs': 'T("known.key"); T("missing.runtime.key");'}
+            )
+
+    def test_localization_checks_ui_enum_keys_and_ignores_dynamic_prefixes(self):
+        VALIDATOR.validate_localization_keys(
+            {'known.key': 'Known', 'buttonLabel': 'Button', 'buttonArray': 'Array'},
+            {
+                'Example.cs': (
+                    'T("known.key"); T("vocabularyPos_" + pos); '
+                    'foreach (Ui id in new[] { Ui.buttonLabel })\n'
+                    '    label.text = T(id.ToString());\n'
+                    'foreach (string buttonName in new[] { "buttonArray" })\n'
+                    '    button.text = T(buttonName);'
+                )
+            }
+        )
+
+    def test_localization_rejects_missing_key_from_string_array(self):
+        with self.assertRaisesRegex(AssertionError, 'missing.button.key'):
+            VALIDATOR.validate_localization_keys(
+                {},
+                {
+                    'Example.cs': (
+                        'foreach (string buttonName in new[] { "missing.button.key" })\n'
+                        '    button.text = T(buttonName);'
+                    )
+                }
+            )
+
+    def test_localization_rejects_missing_key_assigned_from_switch(self):
+        with self.assertRaisesRegex(AssertionError, 'missing.switch.key'):
+            VALIDATOR.validate_localization_keys(
+                {},
+                {
+                    'Example.cs': (
+                        'string key = state ? "known.key" : "missing.switch.key";\n'
+                        '    label.text = T(key);'
+                    )
+                }
+            )
 
     def test_story_catalog_accepts_no_authored_stories_yet(self):
         VALIDATOR.validate_story_content({'stories': []}, {})
@@ -201,6 +249,133 @@ class ContentValidatorFixtureTests(unittest.TestCase):
 
         with self.assertRaisesRegex(AssertionError, 'Unknown mission status'):
             VALIDATOR.validate_mission_content(missions, copy.deepcopy(self.skills))
+
+    def test_v1c_builder_adds_six_eight_card_lessons_without_vocab_targets(self):
+        units = []
+        build_v1c_communication(units)
+
+        self.assertEqual(
+            {unit['id'] for unit in units},
+            {
+                'b1.share-opinion',
+                'b1.support-a-point',
+                'b1.express-concerns',
+                'b2.negotiate-compromise',
+                'b2.write-clear-email',
+                'b2.summarize-discussion',
+            }
+        )
+        for unit in units:
+            self.assertEqual(len(unit['exercises']), 8, unit['id'])
+            self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in unit['exercises']), unit['id'])
+            self.assertTrue(all(exercise['answers'] for exercise in unit['exercises']), unit['id'])
+
+    def test_v1d_builder_adds_six_eight_card_applied_b2_lessons(self):
+        units = []
+        build_v1d_applied_b2(units)
+
+        self.assertEqual(
+            {unit['id'] for unit in units},
+            {
+                'b2.weigh-trade-offs',
+                'b2.code-review-feedback',
+                'b2.write-procedure',
+                'b2.follow-complex-instructions',
+                'b2.meeting-follow-up',
+                'b2.disagree-with-evidence',
+            }
+        )
+        for unit in units:
+            self.assertEqual(unit['level'], 'B2', unit['id'])
+            self.assertEqual(len(unit['exercises']), 8, unit['id'])
+            self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in unit['exercises']), unit['id'])
+            self.assertTrue(all(exercise['answers'] for exercise in unit['exercises']), unit['id'])
+
+    def test_v1d_missions_are_reviewed_and_have_distinct_transfer_contexts(self):
+        entries = [
+            entry for entry in self.missions['entries']
+            if entry['mission']['id'].startswith('mission.b2.')
+            and entry['mission']['id'] in {
+                'mission.b2.shared-report-options',
+                'mission.b2.empty-filter-code-review',
+                'mission.b2.setup-guide-release-review',
+            }
+        ]
+        self.assertEqual(len(entries), 3)
+        transfers = {
+            variant['id']: (lesson, variant)
+            for lesson in self.missions['transferLessons']
+            for variant in lesson['variants']
+        }
+        for entry in entries:
+            mission = entry['mission']
+            self.assertEqual(entry['status'], 'reviewed', mission['id'])
+            self.assertEqual(len(mission['nodes']), 5, mission['id'])
+            transfer_lesson, transfer = transfers[entry['transferVariantId']]
+            self.assertEqual(transfer['status'], 'reviewed', mission['id'])
+            self.assertNotEqual(transfer['contextId'], mission['contextId'], mission['id'])
+            self.assertEqual(transfer_lesson['skillIds'], mission['primarySkillIds'], mission['id'])
+
+    def test_v1_route_has_thirty_six_units_and_eighteen_missions_plus_clinic(self):
+        route_unit_ids = {
+            'a2.ask-to-repeat',
+            'a2.agree-on-time',
+            'a2.reschedule-meeting',
+            'a2.tell-what-happened',
+            'a2.explain-problem',
+            'b1.learning-progress',
+            'b1.clarify-requirements',
+            'b1.propose-solutions',
+            'b1.explain-reasons',
+            'b1.share-experience',
+            'b1.disagree-politely',
+            'b1.meeting-summary',
+            'a2.shop-for-items',
+            'a2.ask-directions',
+            'a2.phone-calls',
+            'b1.meet-new-people',
+            'b1.return-refund',
+            'b1.household-repair',
+            'b1.cv-profile',
+            'b1.work-experience',
+            'b1.work-requirements',
+            'b1.negotiate-deadline',
+            'b2.bug-report',
+            'b2.architecture-options',
+            'b1.share-opinion',
+            'b1.support-a-point',
+            'b1.express-concerns',
+            'b2.negotiate-compromise',
+            'b2.write-clear-email',
+            'b2.summarize-discussion',
+            'b2.weigh-trade-offs',
+            'b2.code-review-feedback',
+            'b2.write-procedure',
+            'b2.follow-complex-instructions',
+            'b2.meeting-follow-up',
+            'b2.disagree-with-evidence',
+        }
+        selected_units = [unit for unit in self.units if unit['id'] in route_unit_ids]
+        mission_ids = [entry['mission']['id'] for entry in self.missions['entries']]
+
+        self.assertEqual(len(route_unit_ids), 36)
+        self.assertEqual({unit['id'] for unit in selected_units}, route_unit_ids)
+        self.assertEqual(len(mission_ids), 19)
+        self.assertEqual(sum(mission_id != 'mission.clinic.reschedule' for mission_id in mission_ids), 18)
+        self.assertEqual(len(self.missions['transferLessons']), 19)
+
+        theme_counts = {}
+        for unit in self.units:
+            theme_counts[unit['theme']] = theme_counts.get(unit['theme'], 0) + 1
+        uxml_path = ROOT / 'Assets/_Project/Runtime/UI/Everyday.uxml'
+        uxml = uxml_path.read_text(encoding='utf-8')
+        row_count = uxml.count('class="ladder-row"')
+        view_source = (ROOT / 'Assets/_Project/Runtime/UI/EverydayView.cs').read_text(encoding='utf-8')
+
+        self.assertGreaterEqual(row_count, max(theme_counts.values()))
+        self.assertIn(f'private const int LadderRowCount = {row_count};', view_source)
+        for row_index in range(row_count):
+            self.assertIn(f'name="ladderRow{row_index:02d}"', uxml)
 
     @staticmethod
     def story_fixture():

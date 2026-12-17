@@ -106,10 +106,12 @@ namespace LearnEnglish.Core
 	public sealed class AppSettings
 	{
 		public const int CurrentVersion = 1;
+		public static int[] WeeklyGoalOptions => new[] { 0, 15, 30, 60, 90, 120 };
 		public int version = CurrentVersion;
 		public string theme = AppThemes.Default;
 		public string focus = StudyFocus.General;
 		public string lastLearningUtc = string.Empty;
+		public int weeklyGoalMinutes;
 		public const int MaxDifficultyAnswers = 60;
 		public bool welcomed;
 		public List<DifficultyAnswer> difficulty = new();
@@ -119,7 +121,8 @@ namespace LearnEnglish.Core
 			if (version != CurrentVersion || !AppThemes.IsKnown(theme))
 				throw new ArgumentException("Unsupported or invalid settings.");
 
-			if ((focus != null && !StudyFocus.IsKnown(focus)) ||
+			if (Array.IndexOf(WeeklyGoalOptions, weeklyGoalMinutes) < 0 ||
+				(focus != null && !StudyFocus.IsKnown(focus)) ||
 				(!string.IsNullOrEmpty(lastLearningUtc) &&
 					(!DateTime.TryParse(
 						lastLearningUtc,
@@ -127,7 +130,7 @@ namespace LearnEnglish.Core
 						DateTimeStyles.RoundtripKind,
 						out var learningUtc
 					) || learningUtc.Kind != DateTimeKind.Utc)))
-				throw new ArgumentException("Invalid study focus or learning timestamp.");
+				throw new ArgumentException("Invalid study settings.");
 
 			if (difficulty == null)
 				return;

@@ -55,14 +55,17 @@ namespace LearnEnglish.Tests
 			);
 			var audioIndex = AudioManifestIndex.Build(audioManifest);
 			var a2 = curriculum.units.Where(unit => unit.level == "A2").ToArray();
-			Assert.That(a2.Length, Is.EqualTo(33));
+			Assert.That(a2.Length, Is.EqualTo(36));
 			string[] unitsWithoutRecordings =
 			{
 				"a2.ask-to-repeat",
 				"a2.agree-on-time",
 				"a2.reschedule-meeting",
 				"a2.tell-what-happened",
-				"a2.explain-problem"
+				"a2.explain-problem",
+				"a2.shop-for-items",
+				"a2.ask-directions",
+				"a2.phone-calls"
 			};
 			Assert.That(a2.Count(unit => !unitsWithoutRecordings.Contains(unit.id)), Is.EqualTo(28));
 			foreach (var unit in a2)

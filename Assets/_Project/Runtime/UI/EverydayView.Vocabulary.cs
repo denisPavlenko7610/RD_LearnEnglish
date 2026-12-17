@@ -24,6 +24,7 @@ namespace LearnEnglish
 		public void ConfigureWordSpeech(IWordSpeech speech)
 		{
 			_wordSpeech = speech ?? throw new ArgumentNullException(nameof(speech));
+			UpdateRecordingControls();
 		}
 
 		private sealed class VocabularyRow

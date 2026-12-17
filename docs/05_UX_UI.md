@@ -2,7 +2,7 @@
 
 ## Навигация
 
-Четыре основных раздела: Сегодня, Практика, Мои слова, Прогресс. Настройки — отдельная иконка. Каталог тем, уровни, лестницы и специальные треки находятся в Практике. На текущей главной поверхности карточка Today расположена над доступным каталогом тем и ручными занятиями; у Today одна главная кнопка. Не создавать новую сцену для каждой карточки; сохранить UI Toolkit и текущий App scene.
+Четыре основных раздела: Сегодня, Практика, Мои слова, Прогресс. Верхняя панель показывает четыре явные навигационные вкладки: Сегодня и Практика переводят к соответствующим блокам текущей прокручиваемой главной поверхности, Мои слова и Прогресс открывают свои экраны. Настройки — отдельная иконка; навигация не должна прерывать активный ответ или несохранённый ввод. В интерфейсе настроек доступны focus и цветовая тема; аудио-кнопки остаются рядом с упражнением и появляются при доступном провайдере. Переключателя языка нет, пока существует только русский UI-ресурс. Каталог тем, уровни, лестницы и специальные треки находятся в Практике. На главной поверхности карточка Today расположена над доступным каталогом тем и ручными занятиями; у Today одна главная кнопка. Не создавать новую сцену для каждой карточки; сохранить UI Toolkit и текущий App scene.
 
 | Экран | Основное действие | Дополнительное |
 |---|---|---|
@@ -13,7 +13,7 @@
 | Результат | Завершить | Темы и шаги, только подтверждённые can-do, один совет; новый конечный план ещё на 5 минут |
 | Практика | Открыть выбранный маршрут | Повторить, уроки, истории, speaking, work |
 | Мои слова | Найти / добавить фразу | Произношение, контекст, любимое, повторить |
-| Прогресс | Посмотреть статус навыков и записи практики | Отложенное воспроизведение, перенос и необходимость повтора показаны отдельно |
+| Прогресс | Посмотреть статус навыков и недельный обзор | Отложенное воспроизведение, перенос и необходимость повтора показаны отдельно; цель минут необязательна |
 | Настройки | Выбрать фокус практики | General/work/listening/speaking; цветовая тема. Фокус мягко меняет порядок новых элементов Today, без строгой недельной квоты и без изменения сохранённого маршрута |
 
 ## Progress
@@ -21,6 +21,8 @@
 The Progress screen lists skills from the authored skill catalog dynamically, with each skill's theme, intended level, and title. Show its derived knowledge status and recorded practice channels separately; present delayed recall, successful use in a distinct authored context, and `NeedsRefresh` as independent facts. A due flag never removes or downgrades an earned status.
 
 Channel counts describe recorded practice, not proficiency: Choice, Matching, Assembly, Reading, assistance, and self-report do not establish independent recall or transfer. Label self-report as a learner reflection, never as assessed speaking. Only the evidence policy may produce `Applied`; historical recall alone and choice must not imply it. Keep the list scrollable and data-driven, without XP, rankings, or fixed ladder rows. With no skill evidence, catalog skills remain visible as `New`.
+
+Add a weekly review card above the skill list with active practice minutes, an optional goal selector (off by default), completion marks for stories, and a neutral four-strand activity balance: input, output, language focus and fluency. Use the UTC Monday-start week; changing or missing a goal never blocks practice, clears history, creates a streak, or presents a penalty. Strand time describes the visible activity format only; do not label typed dialogue or self-report as assessed speaking or mastery. Preserve completed-story marks independently from skill evidence.
 
 ## Story Reader
 
@@ -40,7 +42,7 @@ The My Words screen offers export to a read-only, versioned JSON field with an e
 
 ```text
 ┌───────────────────────────────────────────────────┐
-│ English Everyday       Сегодня  Практика  Слова ⚙ │
+│ English Everyday  Сегодня Практика Мои слова Прогресс ⚙ │
 │                                                   │
 │ Добро пожаловать                                 │
 │ Сегодня: рассказать о ходе работы                 │
@@ -81,7 +83,7 @@ After the placement guide, the learner can open optional diagnostics: a separate
 
 ## Правила взаимодействия
 
-- Не требовать подтверждения каждого правильного ответа, но давать время прочитать feedback; Enter проверяет, следующий Enter продолжает, не отправляет дважды. Esc открывает безопасный выход, pending сохраняется/может быть повторён.
+- Не требовать подтверждения каждого правильного ответа, но давать время прочитать feedback; Enter проверяет, следующий Enter продолжает, не отправляет дважды. Esc в активном занятии открывает подтверждение выхода с действиями «Остаться» и «Выйти»; Escape закрывает подтверждение, а выход недоступен при pending-save. Фокус должен переходить к активному ответу или следующему доступному действию и оставаться в видимой области прокручиваемого экрана.
 - Одна основная кнопка на экране. Не показывать все статистики и фильтры одновременно. Для ввода фразы поддержать вставку, удаление, обычный апостроф, клавиатуру.
 - Аудио: Play/Pause или Stop, повтор, естественная и медленная модель при наличии. Транскрипт открывается по кнопке и помечается как канал чтения; его просмотр до ответа считается assisted и не подтверждает аудирование. Если звук отсутствует, пользователь может прочитать текст или пропустить аудио и завершить занятие.
 - Подсказка появляется ступенчато: смысл → первое слово → банк слов → точная модель ответа. Подсказки безлимитны и без штрафа; текущий ответ заранее помечается assisted, даже если пользователь закрыл подсказку.
@@ -101,4 +103,4 @@ Loading, Ready, Empty, Answered, Saving, SaveError, Paused, Completed, AudioUnav
 
 ## Проверка интерфейса
 
-Проверить реальный desktop 1280×720 / 1920×1080 и масштаб 125–150%; если нужен телефон — портрет и touch. Все реплики вмещаются либо прокручиваются без потери главной кнопки. Упражнения доступны клавиатурой, focus возвращается в поле. Длинная русская локализация не ломает layout. Не создавать кастомные контролы без конкретной необходимости.
+Проверить реальный desktop 1280×720 / 1920×1080 и масштаб 125–150%; если нужен телефон — портрет и touch. Все реплики вмещаются либо прокручиваются без потери главной кнопки; действия подтверждения выхода переносятся на следующую строку при узкой ширине. Упражнения доступны клавиатурой, focus возвращается в поле или к следующему доступному действию, и focused control прокручивается в видимую область. Проверить контраст и длинные русские строки без обрезанных действий. Не создавать кастомные контролы без конкретной необходимости.

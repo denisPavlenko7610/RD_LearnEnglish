@@ -151,6 +151,37 @@
     margin-bottom: 26px;
 }
 
+.main-navigation {
+    flex-direction: row;
+    align-self: center;
+    width: 100%;
+    max-width: 1240px;
+    flex-shrink: 0;
+    margin-bottom: 16px;
+}
+
+.navigation-tab {
+    flex-grow: 1;
+    min-width: 120px;
+    min-height: 42px;
+    margin: 0 4px 0 0;
+    padding: 7px 12px;
+    border-radius: 12px;
+    background-color: transparent;
+    color: var(--text-2);
+    font-size: 15px;
+}
+
+.navigation-tab.selected, .navigation-tab.selected:hover {
+    background-color: var(--accent-soft);
+    border-color: var(--accent-line);
+    color: var(--accent-text);
+}
+
+.navigation-tab:disabled {
+    opacity: 0.45;
+}
+
 .brand-mark {
     width: 28px;
     height: 28px;
@@ -1267,6 +1298,19 @@ TextField:focus .unity-text-field__input {
     border-left-color: var(--warn);
 }
 
+.lesson-exit-confirmation {
+    margin-bottom: 14px;
+}
+
+.lesson-exit-confirmation .row {
+    flex-wrap: wrap;
+}
+
+.lesson-exit-confirmation .row > Button {
+    flex-grow: 1;
+    min-width: 120px;
+}
+
 .feedback-title {
     font-size: 19px;
     -unity-font-style: bold;
@@ -1552,6 +1596,37 @@ TextField:focus .unity-text-field__input {
 
 .progress-summary .stat {
     min-width: 190px;
+}
+
+.weekly-review {
+    margin-top: 18px;
+}
+
+.weekly-review-time {
+    margin-top: 10px;
+}
+
+.weekly-review-goal {
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.weekly-goal-choice {
+    width: 240px;
+    margin-left: 10px;
+}
+
+.weekly-review-strand {
+    margin-top: 6px;
+}
+
+.weekly-strand-meter {
+    margin-top: 4px;
+}
+
+.weekly-review .status {
+    margin-top: 10px;
 }
 
 .progress-skills-card {

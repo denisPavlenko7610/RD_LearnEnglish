@@ -14,6 +14,7 @@ namespace LearnEnglish
 
 		public string Theme => _settings.theme;
 		public string Focus => StudyFocus.IsKnown(_settings.focus) ? _settings.focus : StudyFocus.General;
+		public int WeeklyGoalMinutes => _settings.weeklyGoalMinutes;
 		public bool Welcomed => _settings.welcomed;
 		public bool HasPendingSave => _dirty || _saving;
 
@@ -49,6 +50,19 @@ namespace LearnEnglish
 				return false;
 
 			_settings.focus = focus;
+			_dirty = true;
+			return true;
+		}
+
+		public bool SelectWeeklyGoalMinutes(int minutes)
+		{
+			if (Array.IndexOf(AppSettings.WeeklyGoalOptions, minutes) < 0)
+				throw new ArgumentOutOfRangeException(nameof(minutes));
+
+			if (_settings.weeklyGoalMinutes == minutes)
+				return false;
+
+			_settings.weeklyGoalMinutes = minutes;
 			_dirty = true;
 			return true;
 		}

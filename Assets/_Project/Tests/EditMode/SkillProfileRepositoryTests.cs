@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.IO;
+using System.Text.RegularExpressions;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using RD.Save;
@@ -27,6 +28,75 @@ namespace LearnEnglish.Tests
 			Assert.That(restored.skills, Is.Empty);
 			Assert.That(restored.legacyArchive, Is.Null);
 			Assert.That(restored.sessionCheckpoint, Is.Null);
+		}
+
+		[Test]
+		public void LearningActivityAggregationGroupsModeOutcomeAndSecondsWithoutIdentifiers()
+		{
+			const string privatePhrase = "private learner phrase must not appear";
+			var progress = new SkillProgress
+			{
+				skillId = privatePhrase,
+				history =
+				{
+					CreateEvidence(privatePhrase, privatePhrase + " attempt one", ExerciseMode.Recognition, AttemptOutcome.Correct, 4),
+					CreateEvidence(privatePhrase, privatePhrase + " attempt two", ExerciseMode.TypedRecall, AttemptOutcome.Incorrect, 5),
+					CreateEvidence(privatePhrase, privatePhrase + " attempt three", ExerciseMode.Recognition, AttemptOutcome.Correct, 7)
+				},
+				lastOutcome = AttemptOutcome.Correct
+			};
+			var profile = new SkillProfile { skills = { progress } };
+
+			string report = LearningDiagnostics.Format(profile);
+
+			Assert.That(report, Is.EqualTo(
+				"Recognition/Correct:count=2,seconds=11; TypedRecall/Incorrect:count=1,seconds=5"));
+			Assert.That(report, Does.Not.Contain(privatePhrase));
+			Assert.That(LearningDiagnostics.Format(new SkillProfile()), Is.EqualTo("none"));
+		}
+
+		[UnityTest]
+		public IEnumerator SkillProfileSaveReportsJsonSizeAndElapsedTimeWithoutPayload()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var profile = new SkillProfile();
+			int expectedBytes = LocalProfileDiagnostics.GetJsonUtf8ByteCount(profile);
+			LogAssert.Expect(LogType.Log, new Regex(
+				"^Local profile save: slot=profile-v2; jsonUtf8Bytes=" + expectedBytes + "; elapsedMs=[0-9]+\\.[0-9]{3}$"));
+
+			var save = new SkillProfileRepository(new SaveStore(directory)).SaveAsync(profile).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+			save.GetResult();
+
+			Assert.That(new FileInfo(Path.Combine(directory, SkillProfileRepository.Slot + ".json")).Length,
+				Is.EqualTo(expectedBytes));
+		}
+
+		[UnityTest]
+		public IEnumerator LegacyProfileSaveReportsJsonSizeAndElapsedTimeWithoutPayload()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var profile = new Profile();
+			var document = new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews
+			};
+			int expectedBytes = LocalProfileDiagnostics.GetJsonUtf8ByteCount(document);
+			LogAssert.Expect(LogType.Log, new Regex(
+				"^Local profile save: slot=adult-english-v1; jsonUtf8Bytes=" + expectedBytes + "; elapsedMs=[0-9]+\\.[0-9]{3}$"));
+
+			var save = new ProfileRepository(new SaveStore(directory), TestCurriculum.Create()).SaveAsync(profile).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+			save.GetResult();
+
+			Assert.That(new FileInfo(Path.Combine(directory, ProfileRepository.Slot + ".json")).Length,
+				Is.EqualTo(expectedBytes));
 		}
 
 		[UnityTest]
@@ -147,6 +217,29 @@ namespace LearnEnglish.Tests
 				activeSeconds = 3d,
 				contentVersion = plan.contentVersion,
 				attemptId = attemptId
+			};
+		}
+
+		private static AttemptEvidence CreateEvidence(
+			string privatePhrase,
+			string attemptId,
+			string mode,
+			string outcome,
+			int durationSeconds
+		)
+		{
+			return new AttemptEvidence
+			{
+				attemptId = attemptId,
+				sessionId = privatePhrase,
+				variantId = privatePhrase,
+				skillId = privatePhrase,
+				contextId = privatePhrase,
+				mode = mode,
+				channel = mode == ExerciseMode.Recognition ? EvidenceChannel.Choice : EvidenceChannel.Writing,
+				result = outcome,
+				utc = DateTime.UtcNow.ToString("O"),
+				durationSeconds = durationSeconds
 			};
 		}
 

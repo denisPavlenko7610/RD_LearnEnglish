@@ -87,6 +87,7 @@ namespace LearnEnglish.Core
 			{
 				id = CombinedPlanId(skillPlan.id, legacyPlan.id),
 				source = request.source,
+				focus = request.focus,
 				resumeUnitId = string.IsNullOrEmpty(legacyPlan.resumeUnitId)
 					? request.resumeUnitId ?? steps[0].unitId
 					: legacyPlan.resumeUnitId,

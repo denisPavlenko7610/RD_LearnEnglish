@@ -150,6 +150,7 @@ namespace LearnEnglish
 				MissionElement("missionContinue").EnableInClassList(Hidden, false);
 				MissionButton("missionContinue").text = T("missionContinue");
 				MissionButton("missionContinue").SetEnabled(!_busy);
+				FocusAndReveal(MissionButton("missionContinue"));
 				return;
 			}
 
@@ -198,6 +199,20 @@ namespace LearnEnglish
 			var history = MissionElement("missionHistory") as ScrollView;
 			var lastMessage = _root.Q<VisualElement>("missionMessage" + (MissionMessageCount(evidence) - 1));
 			history.schedule.Execute(() => history.ScrollTo(lastMessage));
+			FocusMissionResponse();
+		}
+
+		private void FocusMissionResponse()
+		{
+			if (_missionSession == null || _missionDefinition == null)
+				return;
+
+			VisualElement target = _missionSession.HasPendingSave
+				? MissionButton("missionRetry")
+				: _missionSession.State == MissionSessionState.Running
+					? _missionAnswerField
+					: MissionButton("missionContinue");
+			FocusAndReveal(target);
 		}
 
 		private int MissionMessageCount(MissionNodeEvidence[] evidence) => Math.Min(MissionHistoryMessageCount, evidence.Length * 2 + 1);
@@ -252,7 +267,7 @@ namespace LearnEnglish
 			if (evidence.Length == 0)
 			{
 				feedback.EnableInClassList(Hidden, true);
-				MissionLabel("missionSaveStatus").text = string.Empty;
+				MissionLabel("missionSaveStatus").text = _missionSession.HasPendingSave ? T("saveError") : string.Empty;
 				return;
 			}
 
@@ -265,14 +280,18 @@ namespace LearnEnglish
 					.Select(alternative => "– " + alternative));
 				MissionLabel("missionFeedback").text = T("missionSelfCheck", examples);
 				feedback.EnableInClassList(Hidden, false);
-				MissionLabel("missionSaveStatus").text = T("missionSelfCheckSaved");
+				MissionLabel("missionSaveStatus").text = _missionSession.HasPendingSave
+					? T("saveError")
+					: T("missionSelfCheckSaved");
 			}
 			else
 			{
 				feedback.EnableInClassList(Hidden, true);
-				MissionLabel("missionSaveStatus").text = last.Outcome == AnswerOutcome.Skipped
-					? T("missionSkipSaved")
-					: T("missionResponseSaved");
+				MissionLabel("missionSaveStatus").text = _missionSession.HasPendingSave
+					? T("saveError")
+					: last.Outcome == AnswerOutcome.Skipped
+						? T("missionSkipSaved")
+						: T("missionResponseSaved");
 			}
 		}
 
@@ -433,6 +452,7 @@ namespace LearnEnglish
 				{
 					_busy = false;
 					SetMissionControlsEnabled(true);
+					FocusMissionResponse();
 				}
 			}
 		}
@@ -471,6 +491,7 @@ namespace LearnEnglish
 				{
 					_busy = false;
 					SetMissionControlsEnabled(true);
+					FocusMissionResponse();
 				}
 			}
 		}

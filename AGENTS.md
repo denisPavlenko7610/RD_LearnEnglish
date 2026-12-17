@@ -73,3 +73,17 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## Asset selection
 
 - First search the project for existing assets and use suitable ones. Only if none fits should you download free assets that match the project's learning needs and visual direction; verify from the authoritative source that the license permits commercial use, and record provenance and license details in `docs/ASSETS.md`.
+
+## Check UnityTemplates first
+
+- Before writing reusable code (parsing, saves, settings, audio, input, navigation, UI helpers, timers, localization, startup, state machines, stats, wallet, inventory, quests, cameras and so on), look in the sibling `../UnityTemplates` for an existing module or kit. Scan `../UnityTemplates/Assets/UnityTemplates/Documentation/ModulesCatalog.md` (every package in one line with its dependencies), then read the module `README.md`.
+- Reuse or adapt a fitting module. Write own code only when nothing fits, and say why in the task report. Never copy or fork module sources into this project.
+- Link a module by adding its unit to `UnityTemplates.txt` and running `../UnityTemplates/Tools/Link-UnityTemplates.ps1` with Unity closed.
+
+## Tasks come from Tasks.md
+
+- Always take the next task from `docs/TASKS.md` first. It is the single task list: keep new tasks there, not in other docs, and mark a task done there only after its acceptance criterion holds.
+
+## Task reports
+
+- Report task results in the chat reply only. Never create report, summary or status files for a task (for example `*_Report.md`, `*_SUMMARY.md`, `TASK_RESULT.md`).

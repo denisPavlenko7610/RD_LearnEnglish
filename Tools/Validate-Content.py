@@ -196,6 +196,119 @@ def check_content_pack(project_root=ROOT):
     return manifest
 
 
+def validate_localization_keys(strings, source_texts, generated_keys=()):
+    references = {}
+    lookup_pattern = re.compile(
+        r'\bT\s*\(\s*"([^"]+)"(?=\s*(?:,|\)))|'
+        r'\b_strings\??\.Get\s*\(\s*"([^"]+)"(?=\s*(?:,|\)))'
+    )
+    array_pattern = re.compile(
+        r'foreach\s*\(\s*[A-Za-z_]\w*\s+(?P<name>[A-Za-z_]\w*)\s+in\s+new\[\]\s*\{(?P<items>[^}]*)\}',
+        re.S
+    )
+    assignment_pattern = re.compile(r'\b(?:string\s+)?(?P<name>[A-Za-z_]\w*)\s*=\s*(?P<value>[^;]+);', re.S)
+
+    def add_reference(key, source):
+        references.setdefault(key, set()).add(source)
+
+    for source_name, source_text in source_texts.items():
+        for match in lookup_pattern.finditer(source_text):
+            add_reference(match.group(1) or match.group(2), source_name)
+
+        for match in array_pattern.finditer(source_text):
+            name = re.escape(match.group('name'))
+            tail = source_text[match.end():match.end() + 256]
+            if not re.search(
+                r'\bT\s*\(\s*' + name + r'(?:\.ToString\s*\(\s*\))?\s*\)',
+                tail
+            ):
+                continue
+
+            for key in re.findall(r'"([^"]+)"', match.group('items')):
+                add_reference(key, source_name)
+            for key in re.findall(r'\bUi\.([A-Za-z_]\w*)', match.group('items')):
+                add_reference(key, source_name)
+
+        for match in assignment_pattern.finditer(source_text):
+            name = re.escape(match.group('name'))
+            if not re.search(r'\bT\s*\(\s*' + name + r'\s*\)', source_text):
+                continue
+
+            for key in re.findall(r'"([^"]+)"', match.group('value')):
+                add_reference(key, source_name)
+
+    for key in generated_keys:
+        add_reference(key, '<generated localization key>')
+
+    missing = {
+        key: sorted(sources)
+        for key, sources in references.items()
+        if key not in strings
+    }
+    assert not missing, f'Missing localization keys: {missing}'
+
+
+def check_localization(project_root=ROOT):
+    localization_path = project_root / 'Assets/_Project/Localization/Resources/UIStrings.json'
+    document = read_json(localization_path)
+    entries = document.get('entries') if isinstance(document, dict) else None
+    assert isinstance(entries, list) and entries, 'Localization resource requires an entries array'
+    assert all(
+        isinstance(entry, dict) and isinstance(entry.get('key'), str) and entry['key'].strip() == entry['key'] and
+        entry['key'] and isinstance(entry.get('text'), str) and entry['text'].strip()
+        for entry in entries
+    ), 'Localization resource contains a null or invalid entry'
+
+    strings = {entry['key']: entry['text'] for entry in entries}
+    assert len(strings) == len(entries), 'Duplicate localization key'
+    runtime_root = project_root / 'Assets/_Project/Runtime'
+    sources = {
+        path.relative_to(project_root).as_posix(): path.read_text(encoding='utf-8')
+        for path in runtime_root.rglob('*.cs')
+    }
+    generated_keys = {'subject_' + theme for theme in THEME_BY_UNIT.values()}
+    settings_source = sources.get('Assets/_Project/Runtime/Core/AppSettings.cs', '')
+    for class_name in ('StudyFocus', 'AppThemes'):
+        class_match = re.search(
+            r'public static class ' + class_name + r'\s*\{(?P<body>.*?)\n\t\}',
+            settings_source,
+            re.S
+        )
+        if class_match is None:
+            continue
+
+        body = class_match.group('body')
+        constants = dict(re.findall(r'public const string\s+(\w+)\s*=\s*"([^"]+)"', body))
+        array_match = re.search(r'public static string\[\]\s+All\s*=>\s*new\[\]\s*\{([^}]+)\}', body, re.S)
+        if array_match is None:
+            continue
+
+        values = [constants[name.strip()] for name in array_match.group(1).split(',') if name.strip() in constants]
+        if class_name == 'StudyFocus':
+            generated_keys.update('focus' + value[0].upper() + value[1:] for value in values)
+        else:
+            view_source = sources.get('Assets/_Project/Runtime/UI/EverydayView.cs', '')
+            prefix_match = re.search(r'private const string ThemeCardPrefix\s*=\s*"([^"]+)"', view_source)
+            if prefix_match is not None:
+                generated_keys.update(
+                    prefix_match.group(1) + value[0].upper() + value[1:] + suffix
+                    for value in values
+                    for suffix in ('Name', 'Note')
+                )
+
+    view_source = sources.get('Assets/_Project/Runtime/UI/EverydayView.cs', '')
+    navigation_match = re.search(r'string\[\]\s+targets\s*=\s*\{([^}]+)\}', view_source)
+    navigation_constants = dict(re.findall(r'private const string\s+(\w+)\s*=\s*"([^"]+)"', view_source))
+    if navigation_match is not None:
+        generated_keys.update(
+            navigation_constants[name]
+            for name in re.findall(r'\b[A-Za-z_]\w*\b', navigation_match.group(1))
+            if name in navigation_constants
+        )
+    validate_localization_keys(strings, sources, generated_keys)
+    return strings
+
+
 def check_a2_recordings(units):
     manifest_path = ROOT / 'Assets/_Project/Content/Resources/AudioManifest.json'
     manifest = read_json(manifest_path)
@@ -682,10 +795,7 @@ def validate():
                 assert review['context'] != c['context'] and review['context'].count('___') == 1
             assert all(c.get(k, '').strip() for k in ('id', 'prompt', 'context', 'hint', 'explanation'))
     validate_answer_alternatives(cards)
-    table = read_json(ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json')['entries']
-    strings = {e['key']: e['text'] for e in table}
-    assert len(strings) == len(table), 'Duplicate localization key'
-    assert all(v.strip() for v in strings.values())
+    strings = check_localization()
     assert all('vocabularyPos_' + r['pos'] in strings for r in reference)
     for path in (ROOT / 'Assets/_Project/Runtime/UI').glob('*.uxml'):
         tree = ET.parse(path)

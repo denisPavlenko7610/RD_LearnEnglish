@@ -243,4 +243,64 @@ namespace LearnEnglish.Core
 				timestamp.Kind == DateTimeKind.Utc;
 		}
 	}
+
+	public sealed class LearningActivityAggregate
+	{
+		public string Mode { get; }
+		public string Outcome { get; }
+		public int Count { get; }
+		public long TotalSeconds { get; }
+
+		internal LearningActivityAggregate(string mode, string outcome, int count, long totalSeconds)
+		{
+			Mode = mode;
+			Outcome = outcome;
+			Count = count;
+			TotalSeconds = totalSeconds;
+		}
+	}
+
+	public static class LearningDiagnostics
+	{
+		public static LearningActivityAggregate[] Aggregate(SkillProfile profile)
+		{
+			if (profile == null)
+				throw new ArgumentNullException(nameof(profile));
+
+			profile.Validate();
+			var totals = new Dictionary<(string mode, string outcome), (int count, long seconds)>();
+			foreach (var progress in profile.skills)
+			{
+				foreach (var evidence in progress.history)
+				{
+					var key = (mode: evidence.mode, outcome: evidence.result);
+					if (totals.TryGetValue(key, out var total))
+						totals[key] = (total.count + 1, total.seconds + evidence.durationSeconds);
+					else
+						totals.Add(key, (1, evidence.durationSeconds));
+				}
+			}
+
+			return totals
+				.Select(item => new LearningActivityAggregate(
+					item.Key.mode,
+					item.Key.outcome,
+					item.Value.count,
+					item.Value.seconds
+				))
+				.OrderBy(item => item.Mode, StringComparer.Ordinal)
+				.ThenBy(item => item.Outcome, StringComparer.Ordinal)
+				.ToArray();
+		}
+
+		public static string Format(SkillProfile profile)
+		{
+			var aggregates = Aggregate(profile);
+			if (aggregates.Length == 0)
+				return "none";
+
+			return string.Join("; ", aggregates.Select(item =>
+				$"{item.Mode}/{item.Outcome}:count={item.Count},seconds={item.TotalSeconds}"));
+		}
+	}
 }
