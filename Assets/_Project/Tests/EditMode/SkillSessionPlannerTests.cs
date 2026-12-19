@@ -32,7 +32,7 @@ namespace LearnEnglish.Tests
 			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Reading));
 			Assert.That(plan.steps[0].lessonStage, Is.EqualTo(LessonStage.Recall));
 			Assert.That(plan.steps[0].reviewStage, Is.Zero);
-			Assert.That(plan.steps[0].needsIndependentRecall, Is.False);
+			Assert.That(plan.steps[0].needsIndependentRecall, Is.True);
 			Assert.That(plan.steps[0].isDueReview, Is.True);
 			Assert.That(profile.skills[0].contextIds, Is.EquivalentTo(new[] { "work.office" }));
 			Assert.That(profile.skills[0].independentCount, Is.EqualTo(1));
@@ -142,14 +142,27 @@ namespace LearnEnglish.Tests
 				Variant("focus.typed", skillId, "focus.context", ExerciseMode.TypedRecall, LessonStage.Recall),
 				Variant("focus.reading", skillId, "focus.context", ExerciseMode.Reading, LessonStage.Recall)
 			);
+			var progress = ReviewPolicy.Apply(
+				null,
+				Attempt("focus-first-recall", skillId, "focus.typed", AttemptOutcome.Correct,
+					EvidenceChannel.Writing, ExerciseMode.TypedRecall, "focus.context", Now.AddDays(-9))
+			);
+			progress = ReviewPolicy.Apply(
+				progress,
+				Attempt("focus-delayed-recall", skillId, "focus.typed", AttemptOutcome.Correct,
+					EvidenceChannel.Writing, ExerciseMode.TypedRecall, "focus.context", Now.AddDays(-2))
+			);
+			progress.dueUtc = Now.AddMinutes(-1).ToString("O", CultureInfo.InvariantCulture);
 			var request = Request(5, 37);
 			request.focus = StudyFocus.Reading;
 
-			var plan = SkillSessionPlanner.Build(request, fixtures.Index, fixtures.Lessons, new SkillProfile(), Now);
+			var plan = SkillSessionPlanner.Build(request, fixtures.Index, fixtures.Lessons, ProfileWith(progress), Now);
 
 			Assert.That(plan.steps, Has.Length.EqualTo(1));
 			Assert.That(plan.steps[0].variantId, Is.EqualTo("focus.reading"));
 			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Reading));
+			Assert.That(plan.steps[0].needsIndependentRecall, Is.False);
+			Assert.That(plan.steps[0].isDueReview, Is.True);
 		}
 
 		[Test]
@@ -172,7 +185,7 @@ namespace LearnEnglish.Tests
 
 			Assert.That(plan.steps[0].variantId, Is.EqualTo("work.office.reading"));
 			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Reading));
-			Assert.That(plan.steps[0].needsIndependentRecall, Is.False);
+			Assert.That(plan.steps[0].needsIndependentRecall, Is.True);
 		}
 
 		[Test]

@@ -1,5 +1,148 @@
 # Validation record
 
+19 December 2026 · LE-134 A1 route publication. Marked the first five A1 draft units in route order as `validated` in
+`Assets/_Project/Content/Resources/Curriculum.json` and registered the same stable IDs in `Tools/Build-Content.py`:
+`a1.introductions`, `a1.numbers-money`, `a1.question-words`, `a1.routines` and `a1.services`. Exercise IDs and authored
+answer sets were unchanged. `python Tools\Validate-Content.py` passed with 145 units / 3,170 exercises (106 `draft`,
+15 `validated`, 24 `reviewed`); `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py`
+passed with A1 at 23 `draft`, 6 `validated`, and 0 `reviewed` units. The 24 matrix outcomes remain 12 `Gap` and 12
+`Partial`; the inventory does not imply course completion or proficiency.
+Unity Editor `7000.0.0b2` reported script recompile `up_to_date`; focused EditMode
+`ContentPackDraftEligibilityTests` passed **5/5**. A direct Editor resource query confirmed that the first six
+non-draft A1 entries are `a1.introductions`, `a1.numbers-money`, `a1.question-words`, `a1.routines`, `a1.services`, and
+the previously validated `a1.rainy-walk`. Editor Play smoke loaded `Boot.unity` → `App.unity`, then returned to clean
+`Boot.unity`; Console ground truth after smoke was 0 current errors and 0 current warnings. The isolated override pointed
+to the new LE-134 path, which remained absent; the original save override was restored, and the existing LE-090 test
+save was unchanged. No Player build or device check was performed.
+
+19 December 2026 · LE-124 Windows Player smoke. Unity Editor `7000.0.0b2` built
+`StandaloneWindows64` to `Builds\LE-124-PC-20261219\EnglishEveryday.exe`: `Succeeded`, 154,015,898 bytes,
+99,889 ms, 0 build errors and 6 warnings. The build contained `Boot.unity` and `App.unity`; its `Boot.unity`
+save override was temporarily set to the previously absent `TestResults\LE-124-PC-20261219`. The original
+override (`TestResults\manual-play\LE-090-isolated-20261215-2216`) was restored, and the scene is clean.
+The standalone was launched windowed at 1280×720 and wrote only `settings-v1.json` and `weekly-review-v1.json`
+to the synthetic folder; no course profile file was created. Its log shows Unity 7, Windows D3D12 and Input System
+initialization with no application exception. Unity telemetry/service DNS requests failed with Curl error 6 for
+`cdp.cloud.unity3d.com` and `config.uca.cloud.unity3d.com`; startup continued. The background session exposed no
+activatable Player window, so direct Player keyboard/focus/scaling and profile edit/restart round-trip were not
+verified. The log also contains a D3D12 info-queue query failure and two 4 KB unreleased-resource warnings at
+shutdown. The full PlayMode suite passed **54/54** (0 failed, skipped or inconclusive) on isolated test saves; coverage
+includes first launch, Boot retry, restart/resume, settings/profile persistence, mission keyboard focus and UI scale
+1.0/1.25/1.5. Build warnings were four obsolete `EventBase.PreventDefault()` warnings in `EverydayView.cs` and two
+`DEVELOPMENT_BUILD` symbol warnings in `ProfileRepository.cs`. After PlayMode, Editor Console ground truth showed 2
+current errors and 4 warnings: one expected `NullReferenceException` from
+`BootRetryAfterPartialInitializationCreatesOneOwner` (`LogAssert.Expect`) and a Unity `AppStatusBar` viewport
+diagnostic; warnings came from intentional failure fixtures and PlayMode teardown. Compilation remained successful.
+This is local PC QA evidence only; no real save, release readiness, device or proficiency claim follows.
+
+19 December 2026 · LE-133 Unity regression closeout: Unity Editor `7000.0.0b2` (`60b2a45256de`).
+`unity recompile '.' --timeout 1200` succeeded without compile errors. The full EditMode assembly command
+`unity command test run --mode editor --async-tests true --filter-type Assembly --filter LearnEnglish.EditModeTests --timeout 1200`
+completed **394/394** in 20.26 seconds; the full PlayMode command
+`unity command test run --mode playmode --async-tests true --timeout 1200` completed **54/54** in 96.24 seconds.
+Neither suite had failures, skips or inconclusive tests. PlayMode tests used isolated test save storage. Regression
+expectations were updated for current authored Reading content, the 21-entry mission/transfers catalog, retained
+independent recall, Boot retry services and the text-only diagnostics UI. No tests were disabled or assertions weakened.
+A brief Editor Play smoke via
+`unity --non-interactive command editor.playmode start --run-in-background false --timeout 120` loaded
+`Boot.unity` → `App.unity` and displayed `Практика английского`; the EditorBuildSettings scene list contains both
+`Assets/_Project/Scenes/Boot.unity` and `Assets/_Project/Scenes/App.unity`. Play stopped back at clean `Boot.unity`.
+The `_saveDirectoryOverride` was set in memory to `TestResults\LE-133-PlaySmoke-20261219`; that directory was not
+created, and the scene was not saved; exiting Play restored the prior in-memory override. Console ground truth after
+smoke was 0 current errors and 0 current warnings. After the EditMode rerun it was 0 errors and 3 warnings: the new
+warning entries concerned missing primary/backup copies for personal-vocabulary, settings and weekly-review slots; no
+new UI import warning or error was recorded. Retained history contains older SVG `currentColor` import errors and
+earlier test/save logs. No Player build, real personal save, Android/device validation or course/learner outcome evidence
+was produced. `git diff --check` passed.
+
+19 December 2026 · Project and task-backlog audit: `python Tools\Audit-Course.py` passed with 24 A1–B2 outcomes (12
+`Gap`, 12 `Partial`) and two mapped exercises in two contexts for each Reading, Written Production and Written
+Interaction outcome. `python Tools\Validate-Content.py` passed: 145 units / 3,170 exercises (111 `draft`, 10
+`validated`, 24 `reviewed`), 21 missions/transfers (5 `draft`, 4 `validated`, 12 `reviewed`), 152 transcripts, 4 stories
+and 1,000 daily-word entries. `python Tools\Test-ContentValidator.py` passed **31/31**. The audit found the A1 route
+has 1 non-draft unit out of 29 and A2 has 10 out of 38; all twelve Reading/Writing outcomes remain `Partial`, and all
+twelve Listening/Spoken outcomes remain `Gap`. These inventories are not course-completion or proficiency evidence.
+Updated `TASKS.md`, `09_FULL_BACKLOG.md`, `07_ROADMAP.md` and `00_README.md`: LE-120/127/128 external evidence gates
+were closed for current scope with criteria waived; LE-124 is independent and uses isolated synthetic save data; four
+agent-executable tasks LE-133–LE-136 were added. There are no active `BLOCKED` tasks. No real save, physical device,
+participant session, course completion or release readiness was verified. Unity compilation, EditMode/PlayMode,
+Player build and actual Play were not run in this audit. The 18 December historical Unity run recorded 382/391 EditMode
+and 50/54 PlayMode passes; at the time of this audit its failures had not been rechecked. The LE-133 closeout above
+supersedes that open status.
+Documentation checks: `git diff --check` passed with the existing LF-to-CRLF notice for `COURSE_OUTCOME_MATRIX.md`;
+`git diff --cached --check` passed. Existing staged changes were preserved.
+
+19 December 2026 · LE-126 scope waiver: By explicit user instruction, rights/manual recording checks, transcript and
+intelligibility review, a lesson-specific completion-aware playback path, and mapped spoken activities are not required
+for current task or release scope. LE-126 is closed administratively with those criteria waived, not satisfied; no
+lesson audio, adapter or new activity was added. All twelve A1–B2 Listening/Spoken Production/Spoken Interaction rows
+remain `Gap`. `python Tools\Audit-Course.py` passed: 24 matrix outcomes, 12 `Gap` and 12 `Partial`; this is an
+inventory/status check, not course evidence. `git diff --check` passed with a Git LF-to-CRLF notice for
+`COURSE_OUTCOME_MATRIX.md`; `git diff --cached --check` passed. No learning, full-course or release-readiness claim
+follows from this decision. Documentation-only; no content/Unity tests or media checks were run.
+
+19 December 2026 · LE-126 mission spoken-response cue: Updated `Assets/_Project/Localization/Resources/UIStrings.json`
+to invite an optional spoken response to the NPC before the required text response used to continue the existing
+mission. The copy states that spoken rehearsal needs no microphone; optional recording remains temporary self-check,
+is not saved and is not assessed. Mission evaluation and evidence behavior are unchanged; no spoken evidence or mapped
+outcome coverage was added, and all 12 Listening/Spoken Production/Spoken Interaction outcomes remain `Gap`.
+`python -m json.tool Assets\_Project\Localization\Resources\UIStrings.json` passed;
+`python Tools\Validate-Content.py` passed (145 units / 3,170 exercises, 152 transcripts, 1,000 daily-word entries);
+Unity `7000.0.0b2` EditMode `ContentPackManifestTests.BuiltInLocalizationResourceHasValidEntries` passed **1/1**.
+Console reported compilation idle/not failed, 0 current errors and 58 warnings. `git diff --check` and
+`git diff --cached --check` passed. Actual Play, microphone/device checks, audio playback, manual audio review and
+participant trials were not run; no learner outcome or course-completion claim is made.
+
+19 December 2026 · LE-126 playback-contract check: Source review of `IWordSpeech`, `WindowsWordSpeech` and
+`AndroidWordSpeech` found that `TrySpeak` reports request acceptance without exposing completion; Windows invokes
+asynchronous speech and Android exposes only a Boolean bridge result. This port cannot gate lesson Listening evidence
+on completed playback and remains a word-pronunciation feature. No code, media or matrix status changed; all 12
+Listening/Spoken Production/Spoken Interaction outcomes remain `Gap`. This was a source/documentation check; no audio
+was played and no tests were run.
+
+19 December 2026 · LE-126 audio-service check: `UnityTemplates.txt` already includes `Modules/Core/Audio`, and
+`LearnEnglish.Infrastructure.asmdef` references `RD.Audio`. Source review of `AudioService` and its notifications
+confirmed separate `VoiceCompleted` and `VoiceStopped` events; natural completion is emitted only after the
+`AudioSource` is neither playing nor loading. This can underpin a lesson-specific adapter, but no such adapter,
+authored lesson cue/media or playback-gated exercise exists. No code, media or outcome status changed; all 12
+Listening/Spoken Production/Spoken Interaction outcomes remain `Gap`. Documentation/source review only; Unity tests
+and audio playback were not run.
+
+19 December 2026 · LE-126 source/evidence audit: Repository inventory found no lesson audio files, `AudioManifest.json`
+or curriculum audio IDs. Source review confirms transcript exercises use Reading, `ExerciseVariant.Validate` rejects
+Listening exercises, `IWordSpeech` is the separate word-pronunciation port, and mission recording is transient
+self-check; typed mission replies do not create spoken evidence. ADR-002 remains NO-GO for ASR, and no accent score or
+speaking assessment is claimed. This audit originally left LE-126 open and listed media checks, a playback-gated
+Listening path and mapped spoken activities as closure criteria. The later user scope decision waived those criteria
+for current task/release work; it did not change the matrix, where all 12 A1–B2 Listening, Spoken Production and Spoken
+Interaction rows remain `Gap`. No external media or listening/speaking evidence was added. No content/Unity tests, audio
+playback, participant trials, course-completion or release checks were run for this documentation-only audit.
+
+19 December 2026 · LE-126 spoken-practice UI disclosure: Updated `Assets/_Project/Localization/Resources/UIStrings.json`
+so the lesson-intro copy identifies speech as optional, states that the temporary self-recording is not saved or assessed,
+and offers speaking without a microphone. This is a disclosure-only update to the existing manual self-check; it adds no
+mapped spoken activity or learning evidence, and all 12 Listening/Spoken Production/Spoken Interaction outcomes remain
+`Gap`. `python -m json.tool Assets\_Project\Localization\Resources\UIStrings.json` passed;
+`python Tools\Validate-Content.py` passed (145 units / 3,170 exercises, 152 transcripts, 1,000 daily-word entries);
+Unity `7000.0.0b2` EditMode `ContentPackManifestTests.BuiltInLocalizationResourceHasValidEntries` passed **1/1**.
+Console reported compilation idle/not failed, 0 current errors and 58 warnings. Actual Play, microphone/device checks,
+audio playback and manual audio review were not run.
+
+19 December 2026 · LE-126 media-source check: Mozilla's official [Common Voice datasets listing](https://commonvoice.mozilla.org/datasets)
+labels Corpus 22 CC-0, but the general corpus is not level-mapped or lesson-ready. Tatoeba's official [audio FAQ](https://tatoeba.org/en/faq)
+states that audio licenses vary by recording and advises checking each license and crediting the contributor. No clip
+was selected, downloaded or manually auditioned; source-level licensing therefore does not clear a lesson recording or
+validate its transcript/intelligibility. No project media, code, or outcome status changed. This was source research;
+Unity/content tests and audio playback were not run.
+
+19 December 2026 · LE-125 content-task closeout: Current-tree checks passed: `python Tools\Validate-Content.py` (145 units / 3,170 exercises, 152 transcripts, 1,000 daily-word entries), `python Tools\Test-ContentValidator.py` (**31/31**), and `python Tools\Audit-Course.py` (24 outcomes: 12 `Gap`, 12 `Partial`; two mapped exercises in two distinct contexts for every A1–B2 Reading, Written Production and Written Interaction outcome). Updated `docs/09_FULL_BACKLOG.md`, `docs/07_ROADMAP.md` and `docs/TASKS.md` to close LE-125 against its content-task criteria and move the next priority to LE-126. The 12 Reading/Writing outcomes remain `Partial`; the 12 Listening/Speaking gaps remain with LE-126. Actual learner delayed recall/transfer are unverified and will not be confirmed by the user; no learning, course-completion or release-readiness claim is made. Unity compilation/tests, Player build, actual Play, full-course walkthrough, participant trials and device checks were not run for this closeout.
+
+19 December 2026 · LE-125 delayed-recall/transfer scope decision: The user will not provide confirmation of actual learner delayed recall or transfer, and none will be requested or inferred. Updated `02_GDD.md`, `09_FULL_BACKLOG.md`, `COURSE_OUTCOME_MATRIX.md` and `07_ROADMAP.md` to remove that external confirmation as a blocker for LE-125 content-task closeout while keeping the outcomes unverified; this does not establish mastery or satisfy the separate course-completion gate. `Audit-Course.py` passed: 24 matrix outcomes (12 `Gap`, 12 `Partial`) and two mapped exercises in two distinct contexts for each A1–B2 Reading, Written Production and Written Interaction outcome. `git diff --check` passed with an LF-to-CRLF notice for `COURSE_OUTCOME_MATRIX.md`; `git diff --cached --check` passed. Documentation-only; content validation, Unity compilation/tests, Player build, actual Play, participant trials and device checks were not run.
+
+19 December 2026 · LE-125 A2 Reading depth: Refined the two existing mapped A2 Reading prompts in `ContentV1AEveryday.py` to ask for two directly stated practical details (backpack price and extra rain-cover cost; route turn and destination landmark), preserving their exercise IDs, contexts, and Reading channel. Rebuilt with `Build-V1A-Everyday.py` (6 units / 48 exercises); no units, exercises, mappings, or publication statuses were added. `Validate-Content.py` passed (145 units / 3,170 exercises, 152 transcripts, 1,000 daily-word entries); `Test-ContentValidator.py` passed **31/31**; `Audit-Course.py` passed with 24 outcomes, 12 gaps / 12 partial outcomes, and two mapped contexts per Reading, Written Production, and Written Interaction outcome. A2-R remains `Partial`: this focused practice does not establish broad reading outcomes, transfer, or delayed recall. Unity compilation/tests, Player build, full-course walkthrough, and device checks were not run for this content-only continuation.
+
+19 December 2026 · LE-125 B1/B2 Reading depth: Refined four existing mapped Reading exercises in `ContentV1BWork.py` and `ContentV1DAppliedB2.py`: B1 now practises a profile's main point and required-versus-optional details; B2 synthesizes two audiences' needs and draws an evidence-bounded readiness conclusion. Rebuilt the existing bundles with `Build-V1B-Work.py` and `Build-V1D-AppliedB2.py` (6 units / 48 exercises each); no units, exercises, mappings or publication statuses were added. `Validate-Content.py` passed (145 units / 3,170 exercises, 152 transcripts); `Test-ContentValidator.py` passed **31/31**; `Audit-Course.py` passed with 24 matrix rows, 12 gaps / 12 partial outcomes, and two mapped contexts per Reading, Written Production and Written Interaction outcome. Generated resources keep each reading passage in `transcript` and its question in `context`. These prompts deepen targeted practice but do not establish broad reading outcomes, transfer or delayed recall; all 12 mapped rows remain `Partial`, and 12 listening/speaking gaps remain assigned to LE-126. Unity compilation/tests, Player build, full-course walkthrough and device checks were not run for this content-only continuation.
+
 19 December 2026 · LE-125 Reading evidence continuation: Added an opt-in `as_reading_source` path to `UnitKit.read` and used it for the eight A1–B2 mapped reading exercises in `ContentGeneralLife.py`, `ContentV1AEveryday.py`, `ContentV1BWork.py` and `ContentV1DAppliedB2.py`. Each resource now keeps its passage in `transcript` and the independent question in `context`, so the exercise resolves as `Reading` evidence instead of typed Writing evidence. Rebuilt with `Build-GeneralLife.py`, `Build-V1A-Everyday.py`, `Build-V1B-Work.py` and `Build-V1D-AppliedB2.py`. `Validate-Content.py` passed (145 units / 3,170 exercises, 152 transcripts); `Test-ContentValidator.py` passed **31/31**; `Audit-Course.py` passed with 12 gaps / 12 partial outcomes and two mapped contexts for each A1–B2 Reading, Written Production and Written Interaction row. Unity `7000.0.0b2` recompile completed; `SkillCatalogIndexTests.BuiltInReadingPracticeUsesTwoDistinctMappedContextsPerLevel` and `AnswerEvaluationTests.TranscriptAnswerUsesReadingEvidenceWithoutPlaybackOrReveal` passed **1/1 each**. The second test now awaits the normal persistence step before checking saved progress. Source inspection confirms `EverydayView.RenderExercise` binds the passage and question separately. Console after the checks reports compilation idle/not failed, 0 current errors and 58 current warnings. Unstaged `git diff --check` passed with line-ending notices; `git diff --cached --check` still reports the untouched staged whitespace at `SkillSessionPlannerTests.cs:342`. All 12 Reading/Writing outcomes remain `Partial`; broad assessment, transfer and delayed recall are unverified, and 12 listening/speaking gaps remain assigned to LE-126. No full course, player build or device validation is claimed.
 
 19 December 2026 · LE-125 continuation: Rebuilt the general-life authoring sources with two new A1 and two new A2 standalone typed-writing tasks; mapped two distinct contexts for each A1–B2 Reading, Written Production and Written Interaction outcome. `python Tools\Build-GeneralLife.py` built 6 units / 58 exercises. `python Tools\Validate-Content.py` passed (145 units / 3,170 exercises: 111 draft, 10 structurally validated, 24 reviewed; 21 missions/transfers; 144 transcripts; 4 stories; 1,000 daily-word entries); `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py` passed and reports 24 matrix rows, 12 gaps / 12 partial outcomes, and 2 mapped exercises / 2 distinct contexts for every R/WP/WI outcome. Unity `7000.0.0b2` compilation completed with no errors (58 warnings); after final content regeneration `unity recompile` returned `up_to_date`. The focused `BuiltIn` EditMode filter passed **7/7**, including Reading, Written Production and Written Interaction mapping tests. Actual Play smoke reached `frameCount=172` with `playerLoopTicking=true`; after stopping, Editor was ready, scene clean and Console reported 0 current errors. This verifies app startup and structural mappings only: all 12 content-addressable outcomes remain `Partial` because authored exact answers do not establish broad comprehension/writing, and transfer/delayed recall remain unverified. Twelve listening/speaking gaps remain assigned to LE-126. No participant trials/findings, full-course walkthrough, Player build or device checks are claimed.

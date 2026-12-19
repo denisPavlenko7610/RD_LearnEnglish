@@ -6,12 +6,12 @@ This is the single entry point for implementation, product and learning design, 
 
 | Work area | Task scope | Detailed queue |
 |---|---|---|
-| Existing app and data safety | Save recovery and offline speech/audio release readiness (`LE-003`, `LE-055`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
-| Learning-content pilot | Lessons, missions, authored alternatives, audio, and automated content validation (`LE-067`–`LE-079`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
-| UX/UI and MVP release | Progress and practice screens, optional diagnosis, accessibility, localization, regression, offline smoke, and user trial (`LE-080`–`LE-092`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
+| Existing app and data safety | Synthetic-fixture persistence and offline fallbacks; real-save evidence criteria are waived (`LE-003`, `LE-055`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
+| Learning-content pilot | Lessons, missions, authored alternatives, and automated content validation; lesson audio is outside current scope (`LE-067`–`LE-079`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
+| UX/UI and MVP release | Progress and practice screens, optional diagnosis, accessibility, localization, regression and offline smoke; user trials are excluded (`LE-080`–`LE-092`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | V1 | Personal vocabulary, stories, speaking, and B1/B2 content (`LE-093`–`LE-110`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | Optional V2 | AI/ASR feasibility, optional integrations, course extension, and platform decisions (`LE-111`–`LE-118`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
-| Production improvement plan | A1–B2 outcome gaps, media evidence, release verification and final gates (`LE-119`–`LE-129`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
+| Production improvement plan | A1–B2 content, local PC verification and Unity regression work (`LE-119`–`LE-136`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | Words in pictures | Offline illustrated cards, My Words integration and artwork licensing (LE-131). | [09_FULL_BACKLOG.md](09_FULL_BACKLOG.md) |
 | Android daily vocabulary | Optional local-noon word and phrasal-verb notifications with level-tagged offline content (`LE-130`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | Offline vocabulary speech | System pronunciation in the Dictionary and My Words on Windows and Android (`LE-132`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
@@ -41,9 +41,7 @@ The complete queue, including earlier implementation and skill-model tasks, is i
 
 ## Next priorities
 
-1. **LE-125**: close remaining content-addressable A1–B2 gaps; listening/speaking outcomes remain with LE-126.
-2. **LE-126**: address separate listening/speaking outcomes after content-gap work.
-3. **LE-120 → LE-124**: obtain the real settings source, then run PC release verification; LE-120 is externally blocked.
-4. **LE-127 → LE-128**: verify Android on a named device when available, then make separate course/release decisions.
+1. **LE-135**: Expand the A2 non-draft route from 10 to at least 16 units.
+2. **LE-136**: Add mapped Reading/Writing practice contexts without claiming outcome mastery.
 
-LE-123 is closed by explicit decision not to conduct learner trials; no sessions or findings exist, and no user-validation claim is made. LE-110 and LE-116 are deferred on that basis. LE-120 remains blocked by the missing real settings source; LE-124 depends on it, and LE-127 requires a real Android device. LE-129 remains deferred. LE-121 is closed for current content scope by removing unverified lesson audio; this does not verify the former assets' rights or listening outcomes.
+There are no active `BLOCKED` tasks. LE-120 (real personal-save source), LE-127 (physical Android device) and LE-128 (formal course/release gate) are closed for current scope with unmet evidence waived, not satisfied. LE-124 is independent and uses synthetic isolated save data. LE-123 remains closed because learner trials will not be conducted; no sessions or findings exist. LE-126 is closed by scope waiver: lesson audio checks and mapped oral activities are not required for current task/release work; all twelve Listening/Spoken Production/Spoken Interaction outcomes remain `Gap`. LE-110/116 and LE-112/115/129 are closed or cancelled under the no-trial and NO-GO decisions. LE-121 removed unverified lesson audio without determining former asset rights. Android, course-completion, proficiency and release-readiness evidence remain unverified and are not represented as achieved.

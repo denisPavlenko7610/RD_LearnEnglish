@@ -3659,7 +3659,7 @@
       "modelPhrase": "Hello, I am Anna. Nice to meet you.",
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.numbers-money",
@@ -4439,7 +4439,7 @@
       "modelPhrase": "How much is it? Three pounds fifty.",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.question-words",
@@ -5210,7 +5210,7 @@
       "modelPhrase": "Where do you live? I live in London.",
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.routines",
@@ -6057,7 +6057,7 @@
       "modelPhrase": "I start work at nine and finish at five.",
       "cluster": "Routines and time",
       "theme": "time",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.services",
@@ -6882,7 +6882,7 @@
       "modelPhrase": "Can I have a coffee and a sandwich, please?",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.bus-stop",
@@ -51393,15 +51393,14 @@
         {
           "id": "a2.shop-for-items.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "How much is a medium backpack? Write the number only.",
+          "context": "How much is a medium backpack, and is the rain cover included?",
           "answers": [
-            "22",
-            "twenty-two",
-            "twenty two"
+            "A medium backpack costs £22, and the rain cover costs an extra £4.",
+            "It is £22; the rain cover is extra."
           ],
           "options": [],
-          "hint": "Найдите цену medium backpacks.",
-          "explanation": "Средний рюкзак стоит £22; чехол оплачивается отдельно.",
+          "hint": "Сопоставьте цену medium backpacks с отдельной строкой о rain cover.",
+          "explanation": "Средний рюкзак стоит £22, а дождевой чехол оплачивается дополнительно.",
           "transcript": "Shop notice: Small backpacks cost £18. Medium backpacks cost £22. A rain cover costs £4 extra.",
           "lesson": 1,
           "stage": "use"
@@ -51540,13 +51539,14 @@
         {
           "id": "a2.ask-directions.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Where should you turn? Answer with one word.",
+          "context": "Which way should you turn at the bridge, and where is the library?",
           "answers": [
-            "left"
+            "Turn left at the bridge; the library is beside the post office.",
+            "At the bridge, turn left. The library is next to the post office."
           ],
           "options": [],
-          "hint": "Найдите действие после Cross it.",
-          "explanation": "После моста нужно повернуть налево; библиотека находится у почты.",
+          "hint": "Найдите действие после Cross it и ориентир в предложении о библиотеке.",
+          "explanation": "После моста нужно повернуть налево; библиотека находится рядом с почтой.",
           "transcript": "From the station, walk straight to the bridge. Cross it and turn left. The library is beside the post office.",
           "lesson": 1,
           "stage": "use"
@@ -56120,13 +56120,14 @@
         {
           "id": "b1.cv-profile.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Which tool has Jordan used? Answer with three words.",
+          "context": "What is the main point of Jordan’s profile? Answer in one sentence.",
           "answers": [
-            "the team issue tracker"
+            "Jordan supports an operations team by preparing reports and checking spreadsheet totals.",
+            "Jordan has practical experience supporting a team with reports, spreadsheet checks and an issue tracker."
           ],
           "options": [],
-          "hint": "Найдите последнюю фразу профиля.",
-          "explanation": "В профиле прямо назван the team issue tracker.",
+          "hint": "Сведите роль и регулярные обязанности в общий вывод, а не только найдите название инструмента.",
+          "explanation": "Профиль показывает практическую поддержку команды: подготовку отчётов и проверку таблиц; инструмент дополняет этот опыт.",
           "transcript": "CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.",
           "lesson": 1,
           "stage": "use"
@@ -56401,13 +56402,14 @@
         {
           "id": "b1.work-requirements.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Which output format is required? Answer with one word.",
+          "context": "Which details are required, and which detail is optional?",
           "answers": [
-            "PDF"
+            "The one-page PDF must include total requests and unresolved items; a chart is optional.",
+            "The summary must be one page in PDF and show total requests and unresolved items; the chart is not required."
           ],
           "options": [],
-          "hint": "Найдите фразу Save it as…",
-          "explanation": "В запросе сказано сохранить файл как PDF; график необязателен.",
+          "hint": "Сопоставьте обязательные требования с отдельной пометкой A chart is optional.",
+          "explanation": "Запрос требует одностраничный PDF с двумя показателями; диаграмма не обязательна.",
           "transcript": "Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.",
           "lesson": 1,
           "stage": "use"
@@ -61137,14 +61139,14 @@
         {
           "id": "b2.weigh-trade-offs.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Why might the operations team need the CSV? Answer with the activity.",
+          "context": "How do the two formats address different reader needs, and what practical advantage does the tool provide?",
           "answers": [
-            "filter figures by month or team",
-            "filter the figures by month or team"
+            "It can create a scannable PDF and a CSV that filters figures by month or team from the same saved data.",
+            "A short PDF supports meeting review, while the CSV lets operations filter figures; both use the same saved data."
           ],
           "options": [],
-          "hint": "Найдите действие, доступное только в описании CSV.",
-          "explanation": "CSV позволяет фильтровать показатели по месяцу или команде.",
+          "hint": "Свяжите потребность в кратком обзоре с фильтрацией данных и общим источником.",
+          "explanation": "PDF помогает быстро просмотреть итоги, CSV — фильтровать показатели, а оба формата создаются из одних данных.",
           "transcript": "Monthly report options\nPDF summary: easy to scan in a meeting; figures cannot be filtered.\nCSV export: figures can be filtered by month or team; readers need a spreadsheet.\nThe reporting tool can create both from the same saved data.",
           "lesson": 1,
           "stage": "use"
@@ -61837,13 +61839,14 @@
         {
           "id": "b2.disagree-with-evidence.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "What can the current evidence support?",
+          "context": "What conclusion about first-time-user readiness is supported by the evidence?",
           "answers": [
-            "an internal account completed setup, but a first-time user has not tested the guide"
+            "The guide’s first-time-user readiness is not established: an internal account succeeded, but no first-time user has tested the access step.",
+            "Only internal setup is confirmed; first-time-user readiness remains untested."
           ],
           "options": [],
-          "hint": "Отделите завершённую внутреннюю проверку от проверки новичком.",
-          "explanation": "Данные подтверждают только успешный внутренний тест, не проверку первого входа.",
+          "hint": "Используйте успешную внутреннюю проверку и отсутствие теста новичком; не объявляйте инструкцию заведомо небезопасной.",
+          "explanation": "Успешная внутренняя настройка не подтверждает понятность первого входа: проверка с новичком не проводилась.",
           "transcript": "Readiness check\nInternal test account: completed setup successfully.\nFirst-time user test: not run.\nKnown issue: the access step may be unclear to people without a saved login.\nA colleague proposes publishing the guide today.",
           "lesson": 1,
           "stage": "use"

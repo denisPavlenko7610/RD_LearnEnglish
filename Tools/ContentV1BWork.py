@@ -25,9 +25,12 @@ def build_cv_profile(units):
                'Начните с I have experience…',
                'Experience preparing — опыт подготовки чего-либо.')
     k.read('CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.',
-           'Which tool has Jordan used? Answer with three words.', ['the team issue tracker'],
-           'Найдите последнюю фразу профиля.',
-           'В профиле прямо назван the team issue tracker.', as_reading_source=True)
+           'What is the main point of Jordan’s profile? Answer in one sentence.',
+           ['Jordan supports an operations team by preparing reports and checking spreadsheet totals.',
+            'Jordan has practical experience supporting a team with reports, spreadsheet checks and an issue tracker.'],
+           'Сведите роль и регулярные обязанности в общий вывод, а не только найдите название инструмента.',
+           'Профиль показывает практическую поддержку команды: подготовку отчётов и проверку таблиц; инструмент дополняет этот опыт.',
+           as_reading_source=True)
     k.listen('I prepare weekly reports and check the totals before sharing them.',
              'Какую задачу выполняет человек перед отправкой отчётов?', ['check the totals'],
              'Прослушайте действие перед sharing them.',
@@ -118,9 +121,11 @@ def build_work_requirements(units):
                'Начните с Could you confirm what…',
                'В косвенном вопросе после what сохраняется прямой порядок слов.')
     k.read('Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.',
-           'Which output format is required? Answer with one word.', ['PDF'],
-           'Найдите фразу Save it as…',
-           'В запросе сказано сохранить файл как PDF; график необязателен.',
+           'Which details are required, and which detail is optional?',
+           ['The one-page PDF must include total requests and unresolved items; a chart is optional.',
+            'The summary must be one page in PDF and show total requests and unresolved items; the chart is not required.'],
+           'Сопоставьте обязательные требования с отдельной пометкой A chart is optional.',
+           'Запрос требует одностраничный PDF с двумя показателями; диаграмма не обязательна.',
            as_reading_source=True)
     k.listen('The summary must show weekly totals and the number of unresolved items.',
              'Какой второй показатель нужно включить?', ['the number of unresolved items'],

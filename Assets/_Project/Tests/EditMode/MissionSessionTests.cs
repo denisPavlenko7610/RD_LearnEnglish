@@ -493,7 +493,7 @@ namespace LearnEnglish.Tests
 			);
 			content.Validate(catalog);
 
-			Assert.That(content.entries, Has.Length.EqualTo(16));
+			Assert.That(content.entries, Has.Length.EqualTo(21));
 			var missionIds = new[]
 			{
 				"mission.work-cv-screening",
@@ -548,11 +548,11 @@ namespace LearnEnglish.Tests
 			);
 			content.Validate(catalog);
 
-			Assert.That(content.entries, Has.Length.EqualTo(16));
-			Assert.That(content.transferLessons, Has.Length.EqualTo(16));
+			Assert.That(content.entries, Has.Length.EqualTo(21));
+			Assert.That(content.transferLessons, Has.Length.EqualTo(21));
 			Assert.That(
 				content.entries.Count(entry => entry.mission.id != "mission.clinic.reschedule"),
-				Is.EqualTo(15)
+				Is.EqualTo(20)
 			);
 			var missionIds = new[]
 			{
@@ -615,11 +615,11 @@ namespace LearnEnglish.Tests
 			);
 			content.Validate(catalog);
 
-			Assert.That(content.entries, Has.Length.EqualTo(19));
-			Assert.That(content.transferLessons, Has.Length.EqualTo(19));
+			Assert.That(content.entries, Has.Length.EqualTo(21));
+			Assert.That(content.transferLessons, Has.Length.EqualTo(21));
 			Assert.That(
 				content.entries.Count(entry => entry.mission.id != "mission.clinic.reschedule"),
-				Is.EqualTo(18)
+				Is.EqualTo(20)
 			);
 			var missionIds = new[]
 			{

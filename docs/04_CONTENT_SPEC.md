@@ -180,7 +180,7 @@ C1 groundwork, переформулировка: `That came out wrong. What I me
 
 `Curriculum.json` keeps optional skill probes in `placementProbes`, separate from the scored reading/grammar/vocabulary placement items. The current pilot has exactly one `writing` probe for each tested level A1–B2; each has a stable ID, Russian prompt and authored English `samples`. The learner's text is transient and compared only with those complete samples using the project's exact normalization; an unmatched response is not marked wrong and neither response changes the suggested level, skill progress or mastery.
 
-A `listening` probe may be authored only with a manifest `audioId` whose source and redistribution license are verified, plus a prompt, four unique options and one exact answer. The UI accepts a response only after playback reports `Started`; a missing or failed recording hides the choices and leaves the probe skippable. Speaking is a local self-report only: do not record, save or treat it as evidence. The current pilot contains no listening probe because existing audio provenance and licenses remain unverified.
+A `listening` probe is outside the current task/release scope; no recording, playback gate or manual audio check is required, and its absence is not a blocker. The current pilot contains no listening probe and its listening outcomes remain `Gap`. Speaking is a local self-report only: do not record, save or treat it as evidence. If a separate future scope adds third-party media, document its source and redistribution permission in `ASSETS.md` before inclusion.
 
 ## Skill-variant schema sketch (not a copyable current asset)
 
@@ -224,7 +224,7 @@ Use the copyable schemas and validation guidance in `CONTENT_AUTHORING_TEMPLATES
 
 1. Define one observable goal and 1–3 language targets. Write the model and contexts before exercises.
 2. Author clear English, accurate Russian meaning, unambiguous prompts, explicit accepted alternatives, level-appropriate material, neutral adult context, useful feedback and no answer leakage. AI is a drafting aid, not a guarantee of content accuracy.
-3. Create audio only from authored text. Check pronunciation, prosody, intelligibility and transcript alignment; record source, voice/version, license and redistribution permission.
+3. Lesson-audio creation and manual pronunciation, intelligibility or transcript checks are outside the current scope and are not task or release gates. Do not treat absent recordings or unperformed audio checks as blockers. If third-party media is separately added later, record its source and redistribution permission in `ASSETS.md` before inclusion.
 4. Run automated validation for JSON, IDs, references, stages, alternatives, contexts, mission reachability/cycles, audio links, localization and project assets.
 5. Set `validated` only after automated validation passes. `reviewed`, `native` and `trialled` are optional factual labels and may be used only when their evidence exists; they are not required next steps. Keep unresolved material at `draft` and do not put drafts in Today/ReviewOnly.
 

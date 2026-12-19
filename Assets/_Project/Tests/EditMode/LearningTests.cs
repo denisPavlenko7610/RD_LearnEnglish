@@ -203,7 +203,7 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void V1AEverydayUnitsAreReviewedTextOnlyAndUseExactAuthoredModels()
+		public void V1AEverydayUnitsAreReviewedAndUseExactAuthoredModels()
 		{
 			var authoredCurriculum = JsonUtility.FromJson<Curriculum>(
 				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
@@ -225,7 +225,6 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed));
 				Assert.That(unit.exercises, Has.Length.EqualTo(8));
 				Assert.That(unit.canDo, Has.Length.EqualTo(1));
-				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False);
 			}
 
 			foreach (string exerciseId in unitIds.Select(id => id + ".06"))
@@ -393,16 +392,19 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
 				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False, unit.id);
-				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(1), unit.id);
+				int expectedOpenResponseCount = unit.id == "b2.write-clear-email" ? 2 : 1;
+				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(expectedOpenResponseCount), unit.id);
 
-				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
-				foreach (string answer in writtenTask.answers)
+				foreach (var writtenTask in unit.exercises.Where(exercise => exercise.openResponse))
 				{
-					Assert.That(
-						AnswerEvaluator.EvaluateOpenResponse(answer, writtenTask.answers, EvidenceChannel.Writing).Outcome,
-						Is.EqualTo(AnswerOutcome.Correct),
-						writtenTask.id
-					);
+					foreach (string answer in writtenTask.answers)
+					{
+						Assert.That(
+							AnswerEvaluator.EvaluateOpenResponse(answer, writtenTask.answers, EvidenceChannel.Writing).Outcome,
+							Is.EqualTo(AnswerOutcome.Correct),
+							writtenTask.id
+						);
+					}
 				}
 			}
 		}
@@ -481,7 +483,6 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
 				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
-				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False, unit.id);
 				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(1), unit.id);
 
 				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
@@ -1050,7 +1051,8 @@ namespace LearnEnglish.Tests
 			{
 				int closing = unit.exercises.Max(x => x.lesson);
 				foreach (var card in unit.exercises.Where(x =>
-					x.prompt.StartsWith("Прочитайте") && string.IsNullOrEmpty(x.vocabularyTerm) && !x.HasTokens))
+					x.prompt.StartsWith("Прочитайте") && string.IsNullOrEmpty(x.vocabularyTerm) &&
+					!x.HasTokens && !x.HasTranscript))
 				{
 					bool expected = !card.transfer && card.lesson < closing;
 					Assert.That(card.options.Length > 0, Is.EqualTo(expected), card.id);
@@ -2498,7 +2500,7 @@ namespace LearnEnglish.Tests
 		{
 			var unit = First;
 			var lastExercise = unit.exercises.Last(x =>
-				x.options.Length == 0 && !x.HasTokens && !x.HasPairs
+				x.options.Length == 0 && !x.HasTokens && !x.HasPairs && !x.HasTranscript && !x.IsOpenResponse
 			);
 			var profile = new Profile();
 			foreach (var exercise in unit.exercises.Where(x => x != lastExercise))

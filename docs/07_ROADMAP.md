@@ -28,17 +28,19 @@
 ## Full A1–B2 course gate
 
 Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release
-readiness. The current gate is **not met**: the latest validator reports 145 units / 3,170 exercises, including 111
-draft, 10 structurally `validated`, and 24 `reviewed` units. The text-only package contains no lesson-audio assets and
-provides no listening evidence. Structural inventory does not establish full A1–B2 course completeness; editorial or
-native-speaker review is not a completion requirement. By explicit user decision, real-participant learner trials will
-not be conducted; this is a documented limitation, not learner-validation evidence or a remaining course gate.
+readiness. The full-course gate is **not met**: the latest validator reports 145 units / 3,170 exercises, including 106
+draft, 15 structurally `validated`, and 24 `reviewed` units, and the outcome matrix still contains gaps. The text-only
+package has no lesson-audio assets and provides no listening evidence; under the user's LE-126 scope waiver, audio
+checks and listening/speaking implementation are not current task or release blockers. Structural inventory does not
+establish full A1–B2 course completeness; editorial or native-speaker review is not a completion requirement. By
+explicit user decision, real-participant learner trials will not be conducted; this is a documented limitation, not
+learner-validation evidence or a remaining course gate.
 
 The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition.
 `COURSE_OUTCOME_MATRIX.md` is approved as an internal planning baseline, not course-completion evidence. LE-110 is
-deferred because user trials and feedback sessions will not be conducted; LE-123 is closed with evidence waived, not
-produced. The LE-119+ production plan describes remaining course and release work; optional AI/ASR/platform tasks remain
-deferred.
+closed for current scope because user trials and feedback sessions will not be conducted; LE-123 is closed with evidence
+waived, not produced. The LE-119+ plan describes local content and technical work; optional AI/ASR and device-validation
+requirements are not active tasks.
 LE-121 is closed for current scope by removing the former 56 unverified clips, not by verifying their rights or
 establishing listening ability. LE-003/055/078/092 were closed by explicit user instruction with unmet evidence criteria
 waived; this does not establish real-save recovery, trial observations, MVP completion or release readiness.
@@ -47,35 +49,105 @@ and their task breakdown still need completion; C1 and optional V2 work remain o
 
 ## Next priorities
 
-| Order | Task           | Output / status                                                         |
-|-------|----------------|-------------------------------------------------------------------------|
-| Now   | LE-125         | Close remaining content-addressable gaps; 12 listening/speaking gaps remain |
-| Next  | LE-126         | Address separate listening/speaking outcomes after content-gap work    |
-| Blocked | LE-120 → LE-124 | Real settings source, then PC release verification; LE-120 is external |
-| After | LE-127         | Android validation on a named physical device after LE-124              |
-| Final | LE-128         | Separate course-complete and release-ready decisions                    |
+| Order | Task  | Output / status |
+|---|---|---|
+| 1 | LE-135 | Expand A2 non-draft route content from 10 to at least 16 units. |
+| 2 | LE-136 | Add mapped Reading/Writing practice contexts; no mastery claim. |
 
-LE-123 is closed by the user's decision not to conduct learner trials; no sessions or findings exist. LE-110 and LE-116
-are deferred on that basis. LE-120 remains blocked by the missing real settings source, which the project cannot recover
-without an external copy; LE-124 depends on it. Android need is confirmed by the daily-word feature request, so LE-127
-remains open after LE-124 and requires real-device evidence. LE-129 remains deferred for AI/ASR until a separate scope
-decision and its evidence gate are satisfied.
+Current scope audit (19 December 2026): There are no active `BLOCKED` tasks or user-dependent prerequisites. LE-120
+(real personal-save source), LE-127 (physical Android device) and LE-128 (formal course/release gate) are closed for
+current scope with unmet evidence waived, not satisfied. LE-124 is now independent and uses isolated synthetic save
+data. LE-110/116 and LE-112/115/129 are closed or cancelled under the no-trial and NO-GO decisions. LE-123 is closed by
+the user's decision not to conduct learner trials; no sessions or findings exist. LE-126 is closed by scope waiver, not
+implementation or learning evidence; the twelve listening/speaking rows remain `Gap` and full-course completion is not
+claimed. Android compatibility, learner outcomes, course completion and release readiness remain unverified; they are
+limitations, not current user actions.
 
 ## Active status
 
+19 December 2026 · LE-134 A1 starter publication: the five first draft units in route order are now `validated` in both
+`Curriculum.json` and the `Build-Content.py` authoring source. Content validation passed at 145 units / 3,170 exercises
+(106 draft, 15 validated, 24 reviewed), the validator tests passed **31/31**, and the A1 course audit reports 6/29
+non-draft. Unity `7000.0.0b2` confirmed the six eligible A1 units in route order; focused eligibility tests passed
+**5/5**. Editor Play smoke reached `App.unity` and returned to clean `Boot.unity` without creating save data. This is
+structural route availability only; no course-completion, proficiency, device or release-readiness evidence is claimed.
+LE-135 is now the next priority.
+
+19 December 2026 · LE-124 local PC QA closeout: Unity `7000.0.0b2` built `StandaloneWindows64` successfully
+(154,015,898 bytes, 0 errors, 6 warnings). The first isolated Player launch wrote synthetic settings and weekly-review
+slots; the full PlayMode suite passed **54/54** for the relevant UI and persistence paths. The original Boot save
+override was restored. The Player window was not accessible from the background session, so direct Player interaction
+and release/device readiness are not claimed; see `VALIDATION.md`. LE-134 is now the next priority.
+
+19 December 2026 · LE-133 Unity regression closeout: Unity `7000.0.0b2` recompile succeeded; the full EditMode suite
+passed **394/394** and all 54 PlayMode tests passed. A brief Editor Play smoke reached `App.unity` from
+`Boot.unity`, displayed the home headline and returned to a clean Boot scene without creating a save directory. LE-124
+is now the next priority. No Player build, real personal save or device verification was performed; see
+`VALIDATION.md` for limits.
+
 19 December 2026 · LE-123 is closed by explicit decision not to conduct real-participant trials. No participant sessions,
-findings or user-validation claims exist; LE-110 and LE-116 are deferred. The outdated `Audit-Course.py` dependency on
+findings or user-validation claims exist; LE-110 and LE-116 were later cancelled for current scope. The outdated `Audit-Course.py` dependency on
 `docs/GDD.md` and obsolete volume/audio budget was replaced with a current matrix inventory; its current report is not a
 course-completion verdict.
 
-19 December 2026 · LE-125 maps two distinct contexts for each A1–B2 Reading, Written Production and Written Interaction
-outcome. Mapped reading tasks keep the source passage separate from the question and use Reading evidence; all 12 rows
-remain `Partial` because exact-answer/authored-model tasks do not establish broad comprehension or writing, transfer or
-delayed recall. Twelve listening/speaking gaps remain assigned to LE-126. LE-125 stays open while these outcomes and
-transfer/delayed-recall evidence remain.
+19 December 2026 · LE-125 content-task scope is closed: each A1–B2 Reading, Written Production and Written Interaction
+outcome has two mapped exercises in two distinct contexts and the content validator/course audit pass. Mapped reading
+tasks keep the source passage separate from the question and use Reading evidence. A2 prompts combine two practical
+details (price plus extra charge; route turn plus landmark); B1 prompts include main-point synthesis and
+required-versus-optional details; B2 prompts synthesize two audiences' needs and draw a conclusion bounded by the stated
+evidence. All 12 Reading/Writing matrix rows remain `Partial`; broad outcomes, actual learner transfer and delayed recall
+remain unverified. The user will not confirm actual learner delayed recall or transfer; no confirmation was requested
+or inferred, and this does not establish learning evidence or course completion. Twelve listening/speaking gaps remain
+in the matrix; LE-126 is now closed by scope waiver and is no longer their active task.
+
+19 December 2026 · LE-126 scope decision: By explicit user instruction, lesson recordings, manual audio checks, a
+lesson-specific completion gate and mapped spoken activities are waived as current task/release requirements. LE-126
+is closed administratively, with no implementation or evidence added; all twelve Listening/Spoken Production/Spoken
+Interaction outcomes remain `Gap`. This is not a course-completion or skill claim.
+
+19 December 2026 · Backlog audit and scope cleanup: LE-120, LE-127 and LE-128 are closed with external evidence criteria
+waived; no real profile, Android device, course-completion or release-readiness evidence is claimed. LE-124 has no
+dependency on real settings data and uses isolated synthetic fixtures. Four agent-executable tasks were added: LE-133
+re-baselines historical Unity regressions, LE-134/135 improve the structurally validated A1/A2 route inventory, and
+LE-136 expands mapped Reading/Writing contexts. All 12 Listening/Spoken outcomes remain `Gap`, all 12 Reading/Writing
+outcomes remain `Partial`, and the A1–B2 course gate remains unmet. No active task is blocked.
+
+19 December 2026 · LE-126 source and evidence audit (historical snapshot before the scope decision): No lesson recordings, `AudioManifest.json` or curriculum audio IDs
+are present; transcript exercises remain Reading, and the Listening exercise mode is rejected by current schema
+validation. Dictionary word pronunciation is not lesson listening. Mission speech recording is transient self-check,
+while typed mission responses provide no spoken production or interaction evidence; no ASR or accent scoring is
+authorized. All 12 Listening/Spoken Production/Spoken Interaction outcomes remain `Gap`. These were factual findings,
+not criteria that must now be satisfied; the later user scope decision closes LE-126 without requiring those checks.
+No learner trials, learner outcomes or course completion are claimed.
+
+19 December 2026 · LE-126 media-source check (historical; not a current-scope requirement): Mozilla's official dataset listing labels Common Voice Corpus 22 CC-0,
+but it is a general corpus rather than level-mapped lesson media. Tatoeba's official FAQ specifies per-record audio
+licenses and contributor attribution. No clip was selected or auditioned, so neither source resolves transcript,
+intelligibility or playback validation; no media or Listening outcomes were added.
+
+19 December 2026 · LE-126 spoken-practice disclosure: The lesson-intro UI now explains that optional speaking and
+temporary self-recording are not assessed or saved, with speaking without a microphone as the fallback. This improves
+transparency for the existing manual self-check; it does not add level-mapped oral activities or close any outcome gap.
+
+19 December 2026 · LE-126 mission rehearsal cue: The mission UI now invites an optional spoken response to the NPC
+before the required text response that continues the dialogue. Speaking needs no microphone; optional recording stays
+temporary self-check, not assessment. This aligns the copy with the existing mission design but adds no spoken evidence
+or mapped outcome coverage; all 12 Listening/Spoken Production/Spoken Interaction outcomes remain `Gap`.
+
+19 December 2026 · LE-126 playback-contract check: `IWordSpeech.TrySpeak` reports request acceptance but has no
+completion signal; the Windows adapter is asynchronous and the Android adapter exposes only a Boolean result. The
+existing word-pronunciation path therefore cannot gate lesson Listening evidence on completed playback. No lesson
+playback, media or outcome status changed; all 12 outcomes remain `Gap`.
+
+19 December 2026 · LE-126 audio-service check: UnityTemplates Core Audio is already linked and referenced by the
+infrastructure assembly. `AudioService` distinguishes natural `VoiceCompleted` from `VoiceStopped` and checks that
+the `AudioSource` is no longer playing or loading, so it can underpin a lesson-specific playback adapter. The project
+still has no lesson adapter, authored lesson cues/media or playback-gated Listening exercise; no media or outcome
+status changed.
 
 18 December 2026 · LE-132 adds optional offline pronunciation in the Dictionary and My Words on Windows and Android. The
-controls use installed English system voices. Real-device Android verification is tracked in the backlog.
+controls use installed English system voices. At the time, Android device verification was tracked in the backlog; the
+later LE-127 scope waiver removed it as a current task without verifying device behavior.
 
 18 December 2026 · LE-121 closes the current media risk by removing the 56 unverified lesson clips, their manifest and
 curriculum audio references. The removed assets' source/license status remains unknown; the current text-only package
@@ -83,7 +155,8 @@ has no lesson-listening evidence, and no listening proficiency or audio rights a
 `Test-ContentValidator.py` pass for the 145-unit, 3,164-exercise content set; Unity and device checks were not run for
 this documentation update.
 
-Implementation update (17 December 2026; media status superseded by LE-121): LE-067–LE-073, LE-098–LE-109 are complete
+Historical implementation/status snapshot (17 December 2026; later scope decisions supersede its open/blocked labels):
+LE-067–LE-073, LE-098–LE-109 are complete
 under their recorded scope and closure decisions; those statuses do not assert that additional editorial or
 learner-trial evidence was produced. LE-098 and LE-099 add five-episode S01 and S02 stories to `StoryContent.json`.
 LE-100 adds optional model-response and temporary recording practice to the mission with a text fallback and no
@@ -97,20 +170,14 @@ scope by removing lesson audio, without verifying the removed assets' rights. Th
 prior task policy and is superseded: editorial review is not required for publication or course completion, and its
 participant-trial requirements are superseded by the user's 19 December decision not to conduct learner trials.
 
-LE-003 was later closed by user waiver; its real settings source remains missing and recovery is unverified. LE-120
-tracks that external input. LE-052–LE-054 and LE-056–LE-066 are implemented. LE-067 is partially implemented but blocked on human
-language/audio review. LE-068 has passed structural checks and four focused automated session scenarios, but remains
-blocked on actual-user review and trial evidence. LE-069 has a structurally checked B1 L07 draft and a focused EditMode
-test, but remains open pending English-proficient review of naturalness. LE-070 has a structurally checked B1 L08 draft
-with separate intent recognition, both suggestion forms and a focused EditMode test; it remains open pending
-English-proficient review of naturalness and appropriateness. LE-071's structural DoD is complete: the six-node M04
-graph, fallback routes and separate leisure transfer are covered by a focused test; the mission and transfer remain
-draft pending English-proficient review. T16 remains partial. T17 now includes the versioned content-pack manifest,
-draft exclusion, Editor validator and current-schema content-authoring templates; authored production coverage remains
-planned under T18–T19. T12 remains partial until the broader authored catalog and production coverage are validated. T04
-remains open pending non-development Player/offline and device validation, and T10 remains open for its complete
-authored-context acceptance criteria. T14 remains partial pending broader authored production scenarios and validation;
-mission planning, checkpoint/resume and the limited UI pilot are implemented. T18 remains partial: LE-059 supplies one
+At that historical point, LE-003's real settings source was missing and LE-120 tracked the external input; LE-120 is
+now closed by scope waiver, not by recovery. LE-067–LE-071 were then described as waiting for human/editorial/trial
+checks; editorial review and participant trials are no longer current requirements, and their active statuses are
+maintained in `09_FULL_BACKLOG.md`. T16/T17/T12/T14 and T18 were then partial pending broader authored scope. T04 was
+then open pending Player/offline/device checks; current local PC smoke remains LE-124, while physical-device and audio
+checks are waived. T10's broader authored-context criteria are now represented by the outcome/content tasks. T14 remains
+partial pending broader authored production scenarios and validation; mission planning, checkpoint/resume and the limited
+UI pilot are implemented. T18 remains partial: LE-059 supplies one
 structurally validated L06/M03 slice, LE-060 one structurally validated L01, LE-061 one structurally validated L02,
 LE-062 one structurally validated L03, LE-063 one structurally validated M01 mission/transfer, LE-064 one structurally
 validated L04, LE-065 one structurally validated L05, and LE-066 one structurally validated M02 mission/transfer. The
@@ -134,8 +201,8 @@ claims were introduced, and unresolved media evidence is tracked by LE-121.
 LE-106 adds six reviewed B1/B2 work units (CV, experience, requirements, deadline negotiation, bug reporting and
 architecture options) and three reviewed five-node missions with distinct typed-recall transfer contexts. The authored
 inventory reaches 24 units and at least 12 missions across MVP, V1-A and V1-B, with reading, listening prompts, dialogue
-and writing activities in the work pack. No new recordings or offline listening claims were added; LE-078 remains open
-for audio provenance and deliverables.
+and writing activities in the work pack. No new recordings or offline listening claims were added; LE-078 was later
+closed by scope waiver/removal, without verifying rights or creating listening evidence.
 
 LE-107 adds six reviewed text-only B1/B2 communication units (opinion and reasons, supporting a point, concerns,
 compromise, clear email and discussion recap) with six can-do statements, plus three reviewed five-node missions and
@@ -215,50 +282,52 @@ checks remain **NOT RUN**; see `docs/VALIDATION.md`.
 T23 trial confirmation and LE-092 review (16 December 2026; trial status superseded 19 December): An earlier user
 instruction administratively marked LE-091 satisfied, but no participant sessions, diary or findings were conducted or
 verified. On 19 December the user explicitly decided learner trials will not be conducted; LE-123 is waived-closed and
-LE-110/116 are deferred. The historical Unity EditMode+PlayMode suite passed **443/443**, and content/audio validation
+LE-110/116 were then deferred and are now closed for current scope. The historical Unity EditMode+PlayMode suite passed **443/443**, and content/audio validation
 passed. LE-092 was later closed by user waiver; six of 12 pilot lessons and three of six pilot missions/transfers remain
 `draft`, and the former audio provenance/license is unverified. These waivers do not establish MVP/release readiness or
 learner findings. Manual standalone-Player interaction, device/safe-area and hardware audio checks remain **NOT RUN**;
 see `docs/VALIDATION.md`.
 
 T28 AI conversation decision (16 December 2026): LE-111 is complete with a reversible **NO-GO** for implementation or
-provider selection until completed V1 use identifies a specific recurring need. LE-112 and LE-113 are deferred under
-this decision. Existing authored missions and self-check remain the supported option; no learner demand or absence of
+provider selection until completed V1 use identifies a specific recurring need. LE-112 and LE-113 were deferred under
+this decision; LE-112 is now closed for current scope. Existing authored missions and self-check remain the supported option; no learner demand or absence of
 irritants is inferred from the missing session-level records. Local-model packaging/performance and hosted-provider
 cost/terms/latency/quality have not been measured; any future proposal must preserve the offline core and meet the ADR
 criteria in `06_TECH_DESIGN.md`.
 
 T28 ASR decision (16 December 2026): LE-114 is complete with a reversible **NO-GO** for ASR implementation or provider
-selection; LE-115 is deferred. Optional speaking remains manual: learners can speak and compare against visible authored
+selection; LE-115 was deferred and is now closed for current scope. Optional speaking remains manual: learners can speak and compare against visible authored
 text without ASR or network, while recording remains permission-gated and transient. No target-device ASR compatibility,
 transcription quality/latency or provider privacy terms were measured; see ADR-002 in `06_TECH_DESIGN.md`.
 
-T28 extension gate (16 December 2026): LE-118 closes the optional AI/ASR scope decision: no new model or service is
+T28 extension gate (16 December 2026): LE-118 records the optional AI/ASR **NO-GO**: no new model or service was
 approved without documented recurring V1 evidence and review of privacy, licensing, quality and offline fallback.
-LE-112/113/115 remain deferred. This does not close LE-003/055/078/092, approve unverified media, enable save migration,
-or claim release readiness; LE-117 is separately deferred because no Android-specific need is documented, while any
-Android release still requires real-device validation. LE-116 is deferred by the 19 December decision not to conduct
-learner trials.
+LE-112/113/115 were then deferred; LE-112/115 are now closed for current scope and LE-113 remains outside the active
+queue. LE-117 remains outside current platform scope. Physical-device checks are waived for current work; this does not
+claim Android compatibility or release readiness. LE-116 is closed for current scope because learner trials will not
+be conducted. These decisions do not enable save migration or claim course completion.
 
-T28 platform scope update (16 December 2026; superseded by the 17 December 2026 daily-word request): LE-117 was deferred
-because no confirmed Android need was documented at that time. The daily-word request now confirms Android feature
-scope; LE-127 is open for touch, layout/safe area, software keyboard, notification permissions, save paths and offline
-behavior on a named real device. This does not claim Android compatibility or release readiness.
+T28 platform scope update (16–17 December 2026; historical, superseded by the 19 December scope decision): LE-117 was
+deferred because no confirmed Android need was documented at that time, then the daily-word request established feature
+scope. LE-127's physical-device checks were later waived for current work; this does not claim Android compatibility or
+release readiness.
 
 LE-130 is complete for its software and catalog criteria: the 1,000-entry offline catalog has 175 words and 25 phrasal
 verbs per A1–C1 level, and the reminder is opt-in, route-derived and scheduled for local noon. The focused content
 validator passed, and the previously recorded focused `DailyWordTests` passed 8/8. IPA accuracy and the exact CMUdict
-source revision remain unverified as documented limitations, not review gates; Android build, permission prompt,
-delivery and real-device behavior remain under LE-127. This feature is separate from the broader optional platform
-decision LE-117 and does not establish Android release readiness.
+source revision remain unverified limitations, not review gates; Android build, permission prompt, delivery and
+real-device behavior remain unverified under the LE-127 scope waiver. This does not establish Android release readiness.
+
+LE-132's software acceptance criteria are complete. Windows/Android audible output and physical-device behavior were
+not verified; those checks are waived for current scope, not passed.
 
 LE-131 is complete for the current Words in Pictures scope. The current offline catalog contains 868 illustrated words
 and phrases with Russian glosses across 11 topics and a route into My Words. It uses 787 Tabler Outline SVG assets and
 includes the author credit and full MIT license in Settings. The former Twemoji catalog and Flaticon artwork remain
 outside Unity; legacy Flaticon attribution and redistribution evidence is unresolved.
 
-Current task-closure update (16 December 2026): LE-003, LE-055, LE-078 and LE-092 are marked complete by explicit user
-instruction, with their unmet real-settings, audio-provenance/license, trial-finding and pilot/release evidence criteria
+Historical task-closure update (16 December 2026; current statuses are in the backlog audit above): LE-003, LE-055,
+LE-078 and LE-092 were marked complete by explicit user instruction, with their unmet real-settings, audio-provenance/license, trial-finding and pilot/release evidence criteria
 waived. This administrative closure does not change `AudioManifest.json` provenance, promote draft lessons/missions,
 confirm user-data recovery, or certify MVP, course or release readiness. The associated checks were not rerun for this
 documentation-only decision.
@@ -279,7 +348,7 @@ documentation-only decision.
 | T25 | Stories                                     | T14,T17     | LE-097 model/reader/progress and reviewed five-episode S01 (LE-098) and S02 (LE-099) implemented; later story authoring remains open                                                                              |
 | T26 | Speaking/self-check                         | T14,T16     | LE-100–LE-102 mission practice is implemented with provider-conditional model playback, permission-gated transient recording, optional slow replay, text fallback and no pronunciation score or learning evidence |
 | T27 | B1/B2 content packs                         | T23–T26     | Блоки по 6 уроков, покрытие бытовых и рабочих задач                                                                                                                                                               |
-| T28 | Optional AI/ASR feasibility                 | T23         | LE-111/114 ADRs and LE-118 scope gate: reversible NO-GO; LE-112/113/115 deferred until V1 evidence establishes need; LE-117 deferred pending confirmed Android need                                               |
+| T28 | Optional AI/ASR feasibility                 | T23         | LE-111/114/118 NO-GO decisions; LE-112/115 closed for current scope, LE-113 and LE-117 outside the active queue                                                                                                    |
 
 ## Definition of Done
 

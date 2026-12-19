@@ -455,8 +455,7 @@ namespace LearnEnglish.PlayTests
 			string errorMessage = BootRoot.Q<Label>("bootError").text;
 			Assert.That(errorMessage, Does.Contain("Не удалось загрузить данные"));
 			Assert.That(errorMessage, Does.Contain("Object reference"));
-			var previousPlayback = GetPrivateField<object>(bootstrap, "_playback");
-			Assert.That(previousPlayback, Is.Not.Null);
+			Assert.That(GetPrivateField<object>(bootstrap, "_wordSpeech"), Is.Null);
 
 			_removedBootLoadingParent.Insert(1, _removedBootLoading);
 			Press(BootRoot.Q<Button>("bootRetry"));
@@ -468,7 +467,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(UnityEngine.Object.FindObjectsByType<EnglishBootstrap>(), Has.Length.EqualTo(1));
 			Assert.That(UnityEngine.Object.FindObjectsByType<EverydayView>(), Has.Length.EqualTo(1));
 			Assert.That(UnityEngine.Object.FindAnyObjectByType<EnglishBootstrap>(), Is.SameAs(bootstrap));
-			Assert.That(GetPrivateField<object>(bootstrap, "_playback"), Is.Not.SameAs(previousPlayback));
+			Assert.That(GetPrivateField<object>(bootstrap, "_wordSpeech"), Is.Not.Null);
 			Assert.That(GetPrivateField<bool>(bootstrap, "_initializing"), Is.False);
 		}
 
@@ -776,7 +775,7 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator PlacementDiagnosticsShowWritingAndSafeAudioFallbackWithoutProgress()
+		public IEnumerator PlacementDiagnosticsUseWritingAndSpeakingSelfReportWithoutProgress()
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
@@ -794,8 +793,8 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("placementDiagnostics"), Is.True);
 			Assert.That(Root.Q<Label>("placementWritingPrompt").text, Is.EqualTo(writing.prompt));
 			Assert.That(Root.Q<TextField>("placementWritingInput"), Is.Not.Null);
-			Assert.That(Shown("placementListeningPanel"), Is.False);
-			Assert.That(Shown("placementListeningUnavailable"), Is.True);
+			Assert.That(Root.Q("placementListeningPanel"), Is.Null);
+			Assert.That(Root.Q("placementListeningUnavailable"), Is.Null);
 
 			Root.Q<TextField>("placementWritingInput").value = writing.samples[0];
 			Press("placementWritingCheck");
@@ -1116,7 +1115,8 @@ namespace LearnEnglish.PlayTests
 			SetPrivateField(view, "_wordSpeech", null);
 			view.GetType().GetMethod("RenderMission", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(view, null);
 			var storedCheckpoint = JsonUtility.ToJson(ReadStoredCheckpoint());
-			Assert.That(Root.Q<Label>("missionAudioStatus").text, Is.EqualTo("Озвучивание недоступно; прочитайте реплику."));
+			Assert.That(Root.Q<Label>("missionAudioStatus"), Is.Null);
+			Assert.That(Root.Q<Button>("missionSpeak"), Is.Null);
 			Assert.That(Shown("missionModelPhrase"), Is.False);
 			Assert.That(Root.Q<TextField>("missionAnswer").enabledSelf, Is.True);
 			Assert.That(Root.Q<Button>("missionSubmit").enabledSelf, Is.True);
@@ -2166,7 +2166,12 @@ namespace LearnEnglish.PlayTests
 			string path = Path.Combine(_directory, "adult-english-v1.json");
 			var saved = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
 			Assert.That(saved.items.Count(x => x.successes == 1), Is.EqualTo(8));
-			Assert.That(saved.items.Count(x => x.recalls == 1), Is.EqualTo(4));
+			var expectedRecallIds = unit.exercises.Take(exerciseIndex)
+				.Where(exercise => exercise.options.Length == 0 && !exercise.HasTokens && !exercise.HasPairs &&
+					!exercise.HasTranscript)
+				.Select(exercise => exercise.id);
+			Assert.That(saved.items.Where(item => item.recalls == 1).Select(item => item.id),
+				Is.EquivalentTo(expectedRecallIds));
 			Assert.That(saved.items.Single(x => x.id == "a1.bus-stop.06").recalls, Is.EqualTo(1));
 			Assert.That(Shown("choices"), Is.False);
 			Assert.That(Shown("assembly"), Is.False);
@@ -2224,12 +2229,14 @@ namespace LearnEnglish.PlayTests
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
-			var candidate = curriculum.units
-				.Where(unit => unit.canDo != null && UnitStatus.IsEligibleForToday(unit.status))
-				.SelectMany(unit => unit.exercises
-					.Where(card => card.lesson > 0 && card.options.Length == 0 && !card.HasTokens && !card.HasPairs &&
-						unit.exercises.Any(sibling => sibling.id != card.id && sibling.lesson == card.lesson))
-					.Select(card => new { Unit = unit, Card = card }))
+			var candidateUnit = curriculum.units.Single(unit => unit.id == "a2.ask-to-repeat");
+			Assert.That(candidateUnit.status, Is.EqualTo(UnitStatus.Validated));
+			var candidate = candidateUnit.exercises
+				.Where(card => card.lesson > 0 && card.stage == LessonStage.Recall && card.options.Length == 0 &&
+					!card.HasTokens && !card.HasPairs && !card.HasTranscript && !card.IsOpenResponse &&
+					candidateUnit.exercises.Any(sibling => sibling.id != card.id && sibling.lesson == card.lesson &&
+						Array.IndexOf(candidateUnit.exercises, sibling) > Array.IndexOf(candidateUnit.exercises, card)))
+				.Select(card => new { Unit = candidateUnit, Card = card })
 				.FirstOrDefault();
 			Assert.That(candidate, Is.Not.Null);
 			int targetIndex = Array.IndexOf(candidate.Unit.exercises, candidate.Card);
@@ -2636,14 +2643,17 @@ namespace LearnEnglish.PlayTests
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
-			var candidate = curriculum.units
-				.Where(unit => UnitStatus.IsEligibleForToday(unit.status))
-				.SelectMany(unit => unit.exercises
-					.Where(card => card.lesson > 0 && card.options.Length == 0 && !card.HasTokens && !card.HasPairs &&
-						unit.exercises.Any(sibling => sibling.id != card.id && sibling.lesson == card.lesson &&
-							Array.IndexOf(unit.exercises, sibling) > Array.IndexOf(unit.exercises, card)))
-					.Select(card => new { Unit = unit, Card = card, Index = Array.IndexOf(unit.exercises, card) }))
-				.FirstOrDefault();
+			var candidateUnit = curriculum.units.Single(unit => unit.id == "a2.ask-to-repeat");
+			Assert.That(candidateUnit.status, Is.EqualTo(UnitStatus.Validated));
+			var candidate = candidateUnit.exercises
+				.Select((card, index) => new { Unit = candidateUnit, Card = card, Index = index })
+				.FirstOrDefault(candidate => candidate.Card.lesson > 0 &&
+					candidate.Card.stage == LessonStage.Recall && candidate.Card.options.Length == 0 &&
+					!candidate.Card.HasTokens && !candidate.Card.HasPairs && !candidate.Card.HasTranscript &&
+					!candidate.Card.IsOpenResponse &&
+					candidateUnit.exercises.Any(sibling => sibling.id != candidate.Card.id &&
+						sibling.lesson == candidate.Card.lesson &&
+						Array.IndexOf(candidateUnit.exercises, sibling) > candidate.Index));
 			Assert.That(candidate, Is.Not.Null);
 
 			var now = DateTime.UtcNow;

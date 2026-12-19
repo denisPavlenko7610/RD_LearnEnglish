@@ -28,10 +28,12 @@ def build_weigh_trade_offs(units):
                'Сопоставьте удобство обзора PDF и фильтрации данных в CSV.',
                'PDF подходит для краткого обзора, а CSV позволяет фильтровать показатели.')
     k.read('Monthly report options\nPDF summary: easy to scan in a meeting; figures cannot be filtered.\nCSV export: figures can be filtered by month or team; readers need a spreadsheet.\nThe reporting tool can create both from the same saved data.',
-           'Why might the operations team need the CSV? Answer with the activity.',
-           ['filter figures by month or team', 'filter the figures by month or team'],
-           'Найдите действие, доступное только в описании CSV.',
-           'CSV позволяет фильтровать показатели по месяцу или команде.', as_reading_source=True)
+           'How do the two formats address different reader needs, and what practical advantage does the tool provide?',
+           ['It can create a scannable PDF and a CSV that filters figures by month or team from the same saved data.',
+            'A short PDF supports meeting review, while the CSV lets operations filter figures; both use the same saved data.'],
+           'Свяжите потребность в кратком обзоре с фильтрацией данных и общим источником.',
+           'PDF помогает быстро просмотреть итоги, CSV — фильтровать показатели, а оба формата создаются из одних данных.',
+           as_reading_source=True)
     k.dialogue(['Maya: The managers want something they can scan before the meeting.',
                 'Alex: Operations still needs to compare monthly totals.',
                 'Maya: Can one format meet both needs?'],
@@ -280,10 +282,11 @@ def build_disagree_with_evidence(units):
                'Используйте Could we и назовите проверку до публикации.',
                'Вопрос с Could we предлагает следующий шаг без категоричного запрета.')
     k.read('Readiness check\nInternal test account: completed setup successfully.\nFirst-time user test: not run.\nKnown issue: the access step may be unclear to people without a saved login.\nA colleague proposes publishing the guide today.',
-           'What can the current evidence support?',
-           ['an internal account completed setup, but a first-time user has not tested the guide'],
-           'Отделите завершённую внутреннюю проверку от проверки новичком.',
-           'Данные подтверждают только успешный внутренний тест, не проверку первого входа.',
+           'What conclusion about first-time-user readiness is supported by the evidence?',
+           ['The guide’s first-time-user readiness is not established: an internal account succeeded, but no first-time user has tested the access step.',
+            'Only internal setup is confirmed; first-time-user readiness remains untested.'],
+           'Используйте успешную внутреннюю проверку и отсутствие теста новичком; не объявляйте инструкцию заведомо небезопасной.',
+           'Успешная внутренняя настройка не подтверждает понятность первого входа: проверка с новичком не проводилась.',
            as_reading_source=True)
     k.dialogue(['Alex: We should publish the guide today; the internal account completed setup.',
                 'Maya: I understand the timing, but the access step may confuse new users.',

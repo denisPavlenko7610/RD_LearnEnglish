@@ -4,6 +4,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 units = []
+A1_STARTER_UNIT_IDS = {
+    'a1.introductions',
+    'a1.numbers-money',
+    'a1.question-words',
+    'a1.routines',
+    'a1.services',
+}
 
 
 def unit(uid, level, title, goal, rule, cards):
@@ -570,7 +577,7 @@ for topic in units:
     if topic['id'] in CLUSTER_BY_UNIT:
         topic['cluster'] = CLUSTER_BY_UNIT[topic['id']]
     topic['theme'] = THEME_BY_UNIT[topic['id']]
-    topic['status'] = 'draft'
+    topic['status'] = 'validated' if topic['id'] in A1_STARTER_UNIT_IDS else 'draft'
     assign_lessons(topic)
     if topic['id'] in CAN_DO:
         topic['canDo'] = CAN_DO[topic['id']]
