@@ -151,6 +151,12 @@ THEME_BY_UNIT = {
     'c1.everyday-words': 'ideas',
     'c1.everyday-expressions': 'ideas',
     'c1.everyday-phrasal': 'ideas',
+    'a1.rainy-walk': 'leisure',
+    'a2.missing-keys': 'home',
+    'a2.neighbourhood-picnic': 'leisure',
+    'b1.neighbour-surprise-day': 'people',
+    'b1.neighbour-project': 'ideas',
+    'b2.lunch-space': 'ideas',
 }
 
 

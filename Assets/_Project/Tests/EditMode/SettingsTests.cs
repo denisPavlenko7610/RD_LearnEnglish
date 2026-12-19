@@ -43,8 +43,28 @@ namespace LearnEnglish.Tests
 			Assert.That(session.MarkWelcomed(), Is.False);
 			var legacy = JsonUtility.FromJson<AppSettings>("{\"version\":1,\"theme\":\"ocean\"}");
 			Assert.That(legacy.welcomed, Is.False);
+			Assert.That(legacy.dailyWordReminderEnabled, Is.False);
 			Assert.DoesNotThrow(() => legacy.Validate());
 			Assert.That(new SettingsSession(new MemorySettings(), legacy).Focus, Is.EqualTo(StudyFocus.General));
+		}
+
+		[UnityTest]
+		public IEnumerator DailyWordReminderIsOptInAndPersistsAcrossSettingsReload()
+		{
+			var repository = new MemorySettings();
+			var session = new SettingsSession(repository, new AppSettings());
+			Assert.That(session.DailyWordReminderEnabled, Is.False);
+			Assert.That(session.SelectDailyWordReminder(true), Is.True);
+			Assert.That(session.DailyWordReminderEnabled, Is.True);
+			Assert.That(session.SelectDailyWordReminder(true), Is.False);
+
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			Assert.That(repository.Snapshot.dailyWordReminderEnabled, Is.True);
+			Assert.That(new SettingsSession(repository, repository.Snapshot).DailyWordReminderEnabled, Is.True);
 		}
 
 		[Test]
@@ -131,7 +151,7 @@ namespace LearnEnglish.Tests
 			var repository = new SettingsRepository(new SaveStore(NewDirectory()));
 			var settings = new AppSettings
 			{
-				focus = StudyFocus.Listening,
+				focus = StudyFocus.LegacyListening,
 				weeklyGoalMinutes = 60,
 				lastLearningUtc = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc).ToString("O")
 			};
@@ -146,7 +166,7 @@ namespace LearnEnglish.Tests
 				yield return null;
 
 			var loaded = load.GetResult();
-			Assert.That(loaded.focus, Is.EqualTo(StudyFocus.Listening));
+			Assert.That(loaded.focus, Is.EqualTo(StudyFocus.LegacyListening));
 			Assert.That(loaded.weeklyGoalMinutes, Is.EqualTo(60));
 			Assert.That(loaded.lastLearningUtc, Is.EqualTo(settings.lastLearningUtc));
 			Assert.That(loaded.difficulty, Has.Count.EqualTo(1));
@@ -164,6 +184,18 @@ namespace LearnEnglish.Tests
 			Assert.That(session.SelectTheme(AppThemes.Forest), Is.False);
 			Assert.Throws<ArgumentException>(() => session.SelectTheme("neon"));
 			Assert.That(session.Theme, Is.EqualTo(AppThemes.Forest));
+		}
+
+		[Test]
+		public void SettingsSessionMapsLegacyListeningFocusToReading()
+		{
+			var session = new SettingsSession(
+				new MemorySettings(),
+				new AppSettings { focus = StudyFocus.LegacyListening }
+			);
+
+			Assert.That(session.Focus, Is.EqualTo(StudyFocus.Reading));
+			Assert.That(session.HasPendingSave, Is.True);
 		}
 
 		[UnityTest]

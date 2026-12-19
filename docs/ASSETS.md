@@ -2,33 +2,144 @@
 
 ## Project assets
 
-- HelpReader is a sibling project used as an architectural reference; no child curriculum, characters, audio, or artwork were copied.
-- Curriculum prompts, explanations, and UI Toolkit layouts are maintained in this repository under `Assets/_Project/Content` and `Tools/Content*.py`; no external lesson-corpus source is recorded. Do not treat generated volume as editorial approval.
-- `SkillCatalog.json` and `LegacyProfileMappingManifest.json` are project-authored pilot data. Their four exercise-to-skill and context links are explicit; they are not generated from legacy `senseId`, exercise IDs, or prompt text.
-- `MissionContent.json` is a limited project-authored clinic appointment dialogue and separate transfer variant, created for the LE-052 runtime pilot. Its text has no external source or audio asset; automated structural validation is not native-speaker/pedagogical review, and redistribution/release readiness is not claimed.
-- `CafeConversation.png` is documented as generated for this project on 18 November 2026; `EveningFox.png` and `LibraryOwl.png` are documented as generated for this project on 19 November 2026. The prior provenance record states that no reference images or third-party branding were used. All three are present and referenced by UI Toolkit styles.
+- HelpReader is a sibling project used as an architectural reference; no child curriculum, characters, audio, or artwork
+  were copied.
+- Curriculum prompts, explanations, and UI Toolkit layouts are maintained in this repository under
+  `Assets/_Project/Content` and `Tools/Content*.py`; no external lesson-corpus source is recorded. Generated volume does
+  not establish accuracy or provenance.
+- `SkillCatalog.json` and `LegacyProfileMappingManifest.json` are project-authored pilot data. Their four
+  exercise-to-skill and context links are explicit; they are not generated from legacy `senseId`, exercise IDs, or
+  prompt text.
+- `MissionContent.json` is a limited project-authored clinic appointment dialogue and separate transfer variant, created
+  for the LE-052 runtime pilot. Its text has no external source or audio asset; automated structural validation does not
+  certify linguistic accuracy or learning outcomes, and redistribution/release readiness is not claimed.
+- `CafeConversation.png` is documented as generated for this project on 18 November 2026; `EveningFox.png` and
+  `LibraryOwl.png` are documented as generated for this project on 19 November 2026. The prior provenance record states
+  that no reference images or third-party branding were used. All three are present and referenced by UI Toolkit styles.
 - Unity's runtime font is used by the UI.
-- Shared Runtime/Editor sources from `UnityTemplates` are linked, not copied. Keep the upstream notices and licenses; source units are listed in `UnityTemplates.txt`.
-- CEFR materials are used as a design reference, not redistributed as a course or used to certify proficiency: https://www.coe.int/en/web/common-european-framework-of-reference-for-languages-learning-teaching-assessment-cefr-
+- Shared Runtime/Editor sources from `UnityTemplates` are linked, not copied. Keep the upstream notices and licenses;
+  source units are listed in `UnityTemplates.txt`.
+- CEFR materials are used as a design reference, not redistributed as a course or used to certify
+  proficiency: https://www.coe.int/en/web/common-european-framework-of-reference-for-languages-learning-teaching-assessment-cefr-
+
+## Words in Pictures
+
+The current offline catalog contains 868 cards across 11 topics, using 787 distinct
+[Tabler Icons Outline SVGs, version 3.60.0](https://github.com/tabler/tabler-icons/tree/v3.60.0/icons/outline), by
+Pawel Kuna and contributors. The [MIT license](https://github.com/tabler/tabler-icons/blob/v3.60.0/LICENSE) is bundled
+in full and shown in Settings with the source and creator credit. The SVG geometry and 2px strokes come from the
+published package. The imported copies set the theme-tinted stroke and fill to white for UI Toolkit and omit redundant
+markup. Every card records its stable ID, the source URL and its shared image key.
+
+The current selection adds 581 terms and preserves 287 cards from the former Twemoji catalog; 459 former Twemoji cards
+remain only in the external backup. The catalog assigns 277 cards a bundled NGSL frequency rank using the term itself
+or, for a phrase, a selected headword.
+Headword ranks do not measure the frequency of the entire phrase. Illustrations are shared by terms and phrases that use
+the same artwork. The 746-card Twemoji catalog, art and license remain in the external backup.
+
+The 787 SVG files total 301,343 bytes. The SVGs, catalog and license total 536,895 bytes, or 275,079 bytes in a test ZIP.
+These figures measure source files before Unity import; the ZIP is a size check, not a Player build measurement. The app
+bundles selected and adapted artwork from the published `@tabler/icons` archive.
+
+### Legacy Flaticon assets
+
+The user identified Flaticon as the source of the 820 legacy PNGs in English_by_picrures_unity-master and recalled
+removing the ic_ filename prefix. The local filenames and Inkscape export metadata do not include Flaticon asset IDs,
+contributors or license certificates. The original project and a copy of the previously imported PNGs, list and Unity
+metadata are outside this Unity project.
+
+For a Flaticon Free asset, open its original listing, confirm the contributor and license, and keep the asset or pack
+certificate. Use the listing's attribution text next to the illustration when feasible, or in Settings / Credits. A
+typical line is “Designed by {Author's Name} from Flaticon”, with a link to that author's icon or pack. The store
+listing can carry the same credits. Group credits by documented author and keep an asset-to-source
+mapping. [Flaticon Free License Certificate](https://www.flaticon.com/license/license.pdf) · [Flaticon Terms, section 8](https://www.flaticon.com/legal).
+
+Flaticon restricts standalone redistribution of its assets and some uses in products for resale. Keep Flaticon PNGs out
+of public source distribution unless the applicable license explicitly permits it.
 
 ## Vocabulary reference data
 
-`Assets/_Project/Content/Resources/VocabularyReference.json` is an adapted offline index. `Tools/Import-Vocabulary.py` selects headwords and parts of speech at A1–C1, keeps the earliest level for repeated headword/POS pairs, joins available NGSL ranks, and imports up to three Russian glosses matched by part of speech. Some common function-word explanations are project-authored. The current index has 8,693 entries; its source glosses remain third-party reference material.
+`Assets/_Project/Content/Resources/VocabularyReference.json` is an adapted offline index. `Tools/Import-Vocabulary.py`
+selects headwords and parts of speech at A1–C1, keeps the earliest level for repeated headword/POS pairs, joins
+available NGSL ranks, and imports up to three Russian glosses matched by part of speech. Some common function-word
+explanations are project-authored. The current index has 8,693 entries; its source glosses remain third-party reference
+material.
 
-The previously tracked provenance record documented these inputs as retrieved on 19 November 2026. Source files are not included in the repository; the checksums below are preserved from that record and were not independently recomputed during LE-004.
+The previously tracked provenance record documented these inputs as retrieved on 19 November 2026. Source files are not
+included in the repository; the checksums below are preserved from that record and were not independently recomputed
+during LE-004.
 
-| Input | Documented source and terms | Recorded SHA-256 |
-|---|---|---|
-| `cefrj.csv` | [CEFR-J Wordlist 1.5](https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/cefrj-vocabulary-profile-1.5.csv), compiled by Yukio Tono, Tono Laboratory at Tokyo University of Foreign Studies; reuse with attribution. | `b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498` |
-| `octanove.csv` | [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/octanove-vocabulary-profile-c1c2-1.0.csv) by Octanove Labs; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The index selects C1 entries. | `18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380` |
-| `ngsl.csv` | [New General Service List 1.2 statistics](https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv) by Charles Browne, Brent Culligan, and Joseph Phillips; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | `2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44` |
-| `wikdict.tei` | [English–Russian FreeDict+WikDict TEI 2025.11.23](https://download.wikdict.com/dictionaries/tei/no-infl/eng-rus.tei), maintained by Karl Bartel from [Wiktionary contributors](https://en.wiktionary.org/) via [DBnary](https://kaiko.getalp.org/about-dbnary/); the TEI declares [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/). | `7c48ef3981903361ea90f8ef9a64e58cc7899341d0fb873c2f61198198cba7af` |
+| Input          | Documented source and terms                                                                                                                                                                                                                                                                                                                                 | Recorded SHA-256                                                   |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| `cefrj.csv`    | [CEFR-J Wordlist 1.5](https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/cefrj-vocabulary-profile-1.5.csv), compiled by Yukio Tono, Tono Laboratory at Tokyo University of Foreign Studies; reuse with attribution.                                                                                                                           | `b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498` |
+| `octanove.csv` | [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/octanove-vocabulary-profile-c1c2-1.0.csv) by Octanove Labs; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The index selects C1 entries.                                                                                         | `18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380` |
+| `ngsl.csv`     | [New General Service List 1.2 statistics](https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv) by Charles Browne, Brent Culligan, and Joseph Phillips; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).                                                                                                                               | `2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44` |
+| `wikdict.tei`  | [English–Russian FreeDict+WikDict TEI 2025.11.23](https://download.wikdict.com/dictionaries/tei/no-infl/eng-rus.tei), maintained by Karl Bartel from [Wiktionary contributors](https://en.wiktionary.org/) via [DBnary](https://kaiko.getalp.org/about-dbnary/); the TEI declares [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/). | `7c48ef3981903361ea90f8ef9a64e58cc7899341d0fb873c2f61198198cba7af` |
 
-Retain the corresponding attribution and share-alike terms for third-party fields in the derived index. Re-check the upstream source terms before redistribution.
+Retain the corresponding attribution and share-alike terms for third-party fields in the derived index. Re-check the
+upstream source terms before redistribution.
+
+`Assets/_Project/Content/Resources/DailyWordCatalog.json` contains 185 earlier project entries and 815 compact
+additions: 750 headwords (150 per A1–C1) and 65 phrasal verbs (13 per level), for 1,000 expanded runtime entries total.
+Single-word levels, parts of speech and default first Russian glosses are resolved from the existing
+`VocabularyReference.json`; selected entries have explicit project-authored gloss overrides. An internal editorial pass
+on 18 December 2026 corrected confirmed gloss/POS issues and replaced a small number of duplicate or unsuitable terms;
+this is not independent or native-speaker review. The phrasal-verb glosses are project-authored. The reference index has
+third-party CEFR and Russian gloss provenance described above, so its attribution/share-alike requirements also apply to
+these derived fields; this catalog is not an independent project-authored lexicon.
+
+Pronunciations were derived from the CMU Pronouncing Dictionary (`cmudict.dict`)
+at [cmusphinx/cmudict](https://github.com/cmusphinx/cmudict), fetched from the unpinned `master` branch on 17
+December 2026. ARPAbet phones and stress were converted to broad General American IPA; a small set of ambiguous
+pronunciations was explicitly overridden. The 18 December internal audit corrected clear transcription issues in four
+entries, but did not independently verify every pronunciation. No CMUdict source file or audio is bundled. The official
+README says CMU does not guarantee dictionary accuracy and requests acknowledgement when used or redistributed; the
+official LICENSE is reproduced below. The upstream commit and source-file checksum were not recorded. The meanings,
+parts of speech, level assignments and 1,000 IPA values have not had independent verification; this is a documented
+accuracy limitation, not a required editorial-review gate. These entries do not certify CEFR proficiency or course
+completeness. Re-check source terms and license obligations before redistribution.
+
+CMUdict license notice:
+
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the
+following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following
+   disclaimer. The contents of this file are deemed to be source code.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following
+   disclaimer in the documentation and/or other materials provided with the distribution.
+
+This work was supported in part by funding from the Defense Advanced Research Projects Agency, the Office of Naval
+Research and the National Science Foundation of the United States of America, and by member companies of the Carnegie
+Mellon Sphinx Speech Consortium. We acknowledge the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO
+EVENT SHALL CARNEGIE MELLON UNIVERSITY NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF
+USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
+IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+This repository copy does not ensure the notice is included in a Unity Player build. Before any binary distribution
+containing these derived pronunciations, reproduce the required notice, conditions and disclaimer in the shipped
+documentation or other materials; no Player license bundle has been added.
 
 ## Audio and speech
 
-- `AudioManifest.json` maps all 56 bundled A2 `.ogg` clips to their `AudioCue` resources and legacy exercise IDs; transcript and voice values resolve to `speechText` and `recordingVoice` in `Curriculum.json`. Its `source` and `license` fields are explicitly `unverified`: `Tools/Build-A2-Audio.py` contains a `kokoro_onnx.Kokoro` renderer and `Tools/ContentA2Listening.py` names voice identifiers (`af_heart`, `am_michael`, `bf_emma`, and `bm_george`), but the repository does not link the current clips to a specific model/checkpoint, voice package version, or applicable licenses. These clips are catalogued for listening only; no separate model-pronunciation recordings or slow variants are catalogued. Do not claim rights to redistribute the clips until those exact inputs and terms are verified and recorded.
-- LE-059's B1 `b1.daily-standup.listening` explicitly reuses existing audio ID `a2.progress-update.18`; it adds no media file and does not change the clip's `unverified` provenance/license status. The content validator checks its transcript against the existing manifest record; that is not an audio-quality or rights review.
-- Other authored `speechText` lines use `WebWordSpeech` and the Google Translate web TTS endpoint at runtime. The downloaded response is temporary and not bundled. This endpoint is unofficial, requires network access, and its provider terms and supported-use status have not been verified; it is not an approved offline or redistributable voice source.
-- Listening transcripts and prompt text are authored in the curriculum. Recording quality, pronunciation, transcript alignment, and native-speaker review require separate validation; file presence alone does not establish them.
+- The previous content set bundled 56 A2 `.ogg` lesson clips and an `AudioManifest.json`; all 56 clips, the manifest and
+  curriculum audio fields have now been removed from the current project. The former manifest marked every `source` and
+  `license` as `unverified`. The model/checkpoint, voice-package version, transcript alignment and redistribution terms
+  were not verified before removal; this is a distribution-risk mitigation, not a rights determination.
+- The current curriculum/resources contain no lesson audio IDs, speech text or recording-voice fields, so no current
+  lesson activity can create new Listening evidence. The Runtime retains a generic `Listening` evidence channel for
+  profile data, but the current `LessonSession` maps transcript prompts to Reading and emits no Listening result. No
+  lesson listening proficiency or audio quality is claimed; listening outcomes remain unvalidated, and any future
+  listening activity must use rights-cleared recordings and pass its own playback, transcript and evidence validation
+  before it can claim Listening evidence.
+- LE-132's optional Dictionary/My Words pronunciation uses installed system voices (Windows SAPI and Android embedded
+  synthesis). It is word pronunciation, not recorded lesson audio or listening assessment, and is not required by lesson
+  content. Physical-device compatibility and audible output remain unverified.

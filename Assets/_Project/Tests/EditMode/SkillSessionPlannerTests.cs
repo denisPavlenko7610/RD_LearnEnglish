@@ -19,7 +19,7 @@ namespace LearnEnglish.Tests
 			var fixtures = CatalogWith(
 				Variant("work.office.recall", skillId, "work.office", ExerciseMode.TypedRecall, LessonStage.Recall),
 				Variant("work.travel.choice", skillId, "travel.booking", ExerciseMode.Recognition, LessonStage.Use),
-				Variant("work.travel.listening", skillId, "travel.booking", ExerciseMode.Listening, LessonStage.Recall)
+				Variant("work.travel.reading", skillId, "travel.booking", ExerciseMode.Reading, LessonStage.Recall)
 			);
 			var profile = ProfileWith(ProgressWithWriting(skillId, Now.AddDays(-2), "work.office", "work.office.recall"));
 
@@ -27,12 +27,12 @@ namespace LearnEnglish.Tests
 
 			Assert.That(plan.steps, Has.Length.EqualTo(1));
 			Assert.That(plan.steps[0].skillId, Is.EqualTo(skillId));
-			Assert.That(plan.steps[0].variantId, Is.EqualTo("work.travel.listening"));
+			Assert.That(plan.steps[0].variantId, Is.EqualTo("work.travel.reading"));
 			Assert.That(plan.steps[0].contextId, Is.EqualTo("travel.booking"));
-			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Listening));
+			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Reading));
 			Assert.That(plan.steps[0].lessonStage, Is.EqualTo(LessonStage.Recall));
 			Assert.That(plan.steps[0].reviewStage, Is.Zero);
-			Assert.That(plan.steps[0].needsIndependentRecall, Is.True);
+			Assert.That(plan.steps[0].needsIndependentRecall, Is.False);
 			Assert.That(plan.steps[0].isDueReview, Is.True);
 			Assert.That(profile.skills[0].contextIds, Is.EquivalentTo(new[] { "work.office" }));
 			Assert.That(profile.skills[0].independentCount, Is.EqualTo(1));
@@ -111,45 +111,45 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void ListeningFocusRanksListeningNewSkillVariantsBeforeOtherFormats()
+		public void ReadingFocusRanksReadingNewSkillVariantsBeforeOtherFormats()
 		{
 			var variants = Enumerable.Range(0, 6)
 				.Select(index => Variant(
 					"focus.variant." + index,
 					"sense:focus." + index,
 					"focus.context." + index,
-					index < 3 ? ExerciseMode.Listening : ExerciseMode.TypedRecall,
+					index < 3 ? ExerciseMode.Reading : ExerciseMode.TypedRecall,
 					LessonStage.Recall
 				))
 				.ToArray();
 			var fixtures = CatalogWith(variants);
 			var profile = new SkillProfile();
 			var request = Request(5, 33);
-			request.focus = StudyFocus.Listening;
+			request.focus = StudyFocus.Reading;
 
 			var plan = SkillSessionPlanner.Build(request, fixtures.Index, fixtures.Lessons, profile, Now);
 
 			Assert.That(plan.steps, Has.Length.EqualTo(5));
-			Assert.That(plan.steps.Take(3).All(step => step.format == ExerciseMode.Listening), Is.True);
+			Assert.That(plan.steps.Take(3).All(step => step.format == ExerciseMode.Reading), Is.True);
 			Assert.That(profile.skills, Is.Empty);
 		}
 
 		[Test]
-		public void ListeningFocusSelectsAListeningVariantWithinThePreferredSkill()
+		public void ReadingFocusSelectsAReadingVariantWithinThePreferredSkill()
 		{
-			const string skillId = "sense:focus.listening";
+			const string skillId = "sense:focus.reading";
 			var fixtures = CatalogWith(
 				Variant("focus.typed", skillId, "focus.context", ExerciseMode.TypedRecall, LessonStage.Recall),
-				Variant("focus.listening", skillId, "focus.context", ExerciseMode.Listening, LessonStage.Recall)
+				Variant("focus.reading", skillId, "focus.context", ExerciseMode.Reading, LessonStage.Recall)
 			);
 			var request = Request(5, 37);
-			request.focus = StudyFocus.Listening;
+			request.focus = StudyFocus.Reading;
 
 			var plan = SkillSessionPlanner.Build(request, fixtures.Index, fixtures.Lessons, new SkillProfile(), Now);
 
 			Assert.That(plan.steps, Has.Length.EqualTo(1));
-			Assert.That(plan.steps[0].variantId, Is.EqualTo("focus.listening"));
-			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Listening));
+			Assert.That(plan.steps[0].variantId, Is.EqualTo("focus.reading"));
+			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Reading));
 		}
 
 		[Test]
@@ -158,7 +158,7 @@ namespace LearnEnglish.Tests
 			const string skillId = "sense:work.status";
 			var fixtures = CatalogWith(
 				Variant("work.office.recall", skillId, "work.office", ExerciseMode.TypedRecall, LessonStage.Recall),
-				Variant("work.office.listening", skillId, "work.office", ExerciseMode.Listening, LessonStage.Recall)
+				Variant("work.office.reading", skillId, "work.office", ExerciseMode.Reading, LessonStage.Recall)
 			);
 			var progress = ProgressWithWriting(skillId, Now.AddDays(-2), "work.office", "work.office.recall");
 			progress = ReviewPolicy.Apply(
@@ -170,9 +170,9 @@ namespace LearnEnglish.Tests
 
 			var plan = SkillSessionPlanner.Build(Request(5, 2), fixtures.Index, fixtures.Lessons, profile, Now);
 
-			Assert.That(plan.steps[0].variantId, Is.EqualTo("work.office.listening"));
-			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Listening));
-			Assert.That(plan.steps[0].needsIndependentRecall, Is.True);
+			Assert.That(plan.steps[0].variantId, Is.EqualTo("work.office.reading"));
+			Assert.That(plan.steps[0].format, Is.EqualTo(ExerciseMode.Reading));
+			Assert.That(plan.steps[0].needsIndependentRecall, Is.False);
 		}
 
 		[Test]
@@ -339,7 +339,7 @@ namespace LearnEnglish.Tests
 			difficulty = 2,
 			stage = stage,
 			estimatedSeconds = 20,
-			audioId = format == ExerciseMode.Listening ? "audio.test" : null,
+ 		transcript = format == ExerciseMode.Reading ? "A short source text." : null,
 			answers = new[] { "an answer" },
 			prompt = "Choose an answer",
 			context = "At work",

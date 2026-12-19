@@ -135,10 +135,10 @@ namespace LearnEnglish.Tests
 			Assert.That(fallback.steps, Is.Not.Empty);
 			Assert.That(fallback.steps.All(step => step.unitId.StartsWith("work.", StringComparison.Ordinal)), Is.True);
 
-			var listeningRequest = Request(5, 43);
-			listeningRequest.focus = StudyFocus.Listening;
-			var unavailableListening = SessionPlanner.Build(listeningRequest, workOnly, new Profile(), Now);
-			Assert.That(unavailableListening.steps, Is.Not.Empty);
+			var legacyReadingRequest = Request(5, 43);
+			legacyReadingRequest.focus = StudyFocus.LegacyListening;
+			var legacyReadingPlan = SessionPlanner.Build(legacyReadingRequest, workOnly, new Profile(), Now);
+			Assert.That(legacyReadingPlan.steps, Is.Not.Empty);
 		}
 
 		[Test]

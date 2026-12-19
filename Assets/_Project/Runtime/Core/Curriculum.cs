@@ -82,9 +82,6 @@ namespace LearnEnglish.Core
 						!exerciseIds.Add(exercise.id) ||
 						string.IsNullOrWhiteSpace(exercise.prompt) ||
 						string.IsNullOrWhiteSpace(exercise.context) ||
-						(!string.IsNullOrEmpty(exercise.audioId) &&
-							(exercise.audioId != exercise.audioId.Trim() ||
-								!exercise.HasListeningPrompt)) ||
 						string.IsNullOrWhiteSpace(exercise.hint) ||
 						string.IsNullOrWhiteSpace(exercise.explanation) ||
 						exercise.answers == null ||
@@ -104,22 +101,10 @@ namespace LearnEnglish.Core
 					{
 						throw new ArgumentException("Invalid alternate review context for " + exercise.id);
 					}
-					if (exercise.HasRecording &&
-						(string.IsNullOrWhiteSpace(exercise.recordingVoice) ||
-							string.IsNullOrWhiteSpace(exercise.speechText) ||
-							exercise.AlternateReview != null ||
-							exercise.IsDialogue ||
-							exercise.HasTokens ||
-							!string.IsNullOrEmpty(exercise.vocabularyTerm)))
-					{
-						throw new ArgumentException("Invalid listening recording for " + exercise.id);
-					}
 					if (exercise.openResponse &&
 						(exercise.options.Length > 0 ||
 							exercise.HasTokens ||
 							exercise.HasPairs ||
-							exercise.HasListeningPrompt ||
-							exercise.HasRecording ||
 							!string.IsNullOrEmpty(exercise.vocabularyTerm)))
 						throw new ArgumentException("Open-response exercises must use the shared typed-answer flow: " + exercise.id);
 
@@ -168,7 +153,6 @@ namespace LearnEnglish.Core
 							exercise.options.Length > 0 ||
 							exercise.HasTokens ||
 							exercise.IsDialogue ||
-							exercise.HasRecording ||
 							!string.IsNullOrEmpty(exercise.vocabularyTerm) ||
 							!AnswerMatcher.Matches(exercise.pairs[0].left, exercise.answers)))
 					{
@@ -360,13 +344,8 @@ namespace LearnEnglish.Core
 		public bool HasPairs => pairs is { Length: > 0 };
 		public bool openResponse;
 		public string dialogue;
-		public string speechText;
-		public string audioId;
-		public bool HasListeningPrompt => !string.IsNullOrWhiteSpace(speechText);
-		public string recordingVoice;
-		public bool HasRecording => !string.IsNullOrEmpty(recordingVoice);
-		public bool HasBundledAudio => HasRecording || !string.IsNullOrWhiteSpace(audioId);
-		public string AudioPlaybackId => string.IsNullOrEmpty(audioId) ? id : audioId;
+		public string transcript;
+		public bool HasTranscript => !string.IsNullOrWhiteSpace(transcript);
 		public ReviewContext reviewContext;
 		public string hint;
 		public string explanation;

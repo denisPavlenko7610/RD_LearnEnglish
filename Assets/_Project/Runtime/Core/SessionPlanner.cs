@@ -206,7 +206,7 @@ namespace LearnEnglish.Core
 				focus,
 				unit?.theme,
 				null,
-				exercise?.HasListeningPrompt == true && exercise.HasBundledAudio,
+				exercise?.HasTranscript == true,
 				exercise?.IsDialogue == true
 			);
 		}

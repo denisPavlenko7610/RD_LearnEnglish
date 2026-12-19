@@ -28,8 +28,6 @@ namespace LearnEnglish
 			B("storyAdvance").clicked += ContinueStory;
 			B("storyRetry").text = T("storyRetry");
 			B("storyRetry").clicked += RetryStoryProgressSave;
-			B("storyAudio").text = T("storyAudio");
-			B("storyAudio").clicked += PlayStoryAudio;
 			L("storyScreenTitle").text = T("storiesButton");
 			L("storyLibraryNote").text = T("storyLibraryNote");
 			L("storyLibraryEmpty").text = T("storyLibraryEmpty");
@@ -60,8 +58,6 @@ namespace LearnEnglish
 			if (_busy || _storyProgress == null || _session.CheckpointUnavailable || _storyProgress.HasPendingSave)
 				return;
 
-			StopWordSpeech();
-			_listeningPlayback?.Stop();
 			_settingsOpen = false;
 			_vocabularyOpen = false;
 			_personalVocabularyOpen = false;
@@ -84,8 +80,6 @@ namespace LearnEnglish
 			if (_busy || _storyProgress == null || _storyProgress.HasPendingSave)
 				return;
 
-			StopWordSpeech();
-			_listeningPlayback?.Stop();
 			if (_storyProgress.CurrentStory != null)
 			{
 				_storyProgress.CloseStory();
@@ -170,7 +164,6 @@ namespace LearnEnglish
 			try
 			{
 				_storyProgress.OpenStory(stories[storyIndex].id);
-				_listeningPlayback?.Stop();
 				Show("storyLibrary", false);
 				Show("storyReader", true);
 				RenderStoryReader();
@@ -228,12 +221,6 @@ namespace LearnEnglish
 				choiceButton.EnableInClassList(Selected, choice.id == _storyProgress.SelectedChoiceId);
 			}
 
-			bool hasAudio = !string.IsNullOrEmpty(episode.audioId);
-			bool audioAvailable = _listeningPlayback?.IsAvailable == true;
-			Show("storyAudio", hasAudio);
-			Show("storyAudioNote", hasAudio && !audioAvailable);
-			L("storyAudioNote").text = T("storyAudioUnavailable");
-			B("storyAudio").SetEnabled(hasAudio && audioAvailable && !_busy);
 			B("storyPrevious").SetEnabled(_storyProgress.CanGoPrevious && !_busy);
 			B("storyAdvance").text = T(_storyProgress.AtCompletion
 				? "storyReadAgain"
@@ -343,18 +330,6 @@ namespace LearnEnglish
 			}
 		}
 
-		private void PlayStoryAudio()
-		{
-			string audioId = _storyProgress?.CurrentEpisode?.audioId;
-			if (string.IsNullOrEmpty(audioId) || _listeningPlayback == null)
-				return;
-
-			if (_listeningPlayback.Play(audioId) != AudioPlaybackResult.Started)
-			{
-				Show("storyAudioNote", true);
-				L("storyAudioNote").text = T("storyAudioUnavailable");
-			}
-		}
 
 		private static string StoryCardName(int index) => "storyCard" + index;
 		private static string StoryCardTitleName(int index) => "storyCardTitle" + index;

@@ -27,7 +27,7 @@ namespace LearnEnglish.Tests
 			Assert.That(lessons[1].variants[0].alternateExplanation, Is.EqualTo("This is a greeting."));
 			Assert.That(lessons[1].variants[0].primarySkillId, Is.Null);
 			Assert.That(lessons[1].variants[0].contextId, Is.Null);
-			Assert.That(lessons[1].variants[0].audioId, Is.Null);
+			Assert.That(lessons[1].variants[0].transcript, Is.Null);
 			Assert.That(lessons[1].variants[1].mode, Is.EqualTo(ExerciseMode.Assembly));
 			Assert.That(lessons[1].variants[1].legacyTransferIntent, Is.True);
 			Assert.That(lessons[1].variants[1].IsNewContext(Array.Empty<string>()), Is.False);
@@ -124,14 +124,14 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void AuthoredListeningVariantRequiresStableSkillContextAndAudio()
+		public void AuthoredReadingVariantRequiresTranscriptAndStableSkillContext()
 		{
 			var variant = CreateAuthoredLesson().variants[0];
-			variant.mode = ExerciseMode.Listening;
+			variant.mode = ExerciseMode.Reading;
 
 			Assert.Throws<ArgumentException>(() => variant.Validate());
 
-			variant.audioId = "model.work.daily_status";
+			variant.transcript = "The team has completed the first test.";
 			variant.contextId = string.Empty;
 			Assert.Throws<ArgumentException>(() => variant.Validate());
 		}

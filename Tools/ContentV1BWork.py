@@ -27,7 +27,7 @@ def build_cv_profile(units):
     k.read('CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.',
            'Which tool has Jordan used? Answer with three words.', ['the team issue tracker'],
            'Найдите последнюю фразу профиля.',
-           'В профиле прямо назван the team issue tracker.')
+           'В профиле прямо назван the team issue tracker.', as_reading_source=True)
     k.listen('I prepare weekly reports and check the totals before sharing them.',
              'Какую задачу выполняет человек перед отправкой отчётов?', ['check the totals'],
              'Прослушайте действие перед sharing them.',
@@ -120,7 +120,8 @@ def build_work_requirements(units):
     k.read('Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.',
            'Which output format is required? Answer with one word.', ['PDF'],
            'Найдите фразу Save it as…',
-           'В запросе сказано сохранить файл как PDF; график необязателен.')
+           'В запросе сказано сохранить файл как PDF; график необязателен.',
+           as_reading_source=True)
     k.listen('The summary must show weekly totals and the number of unresolved items.',
              'Какой второй показатель нужно включить?', ['the number of unresolved items'],
              'Прослушайте часть после and.',

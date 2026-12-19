@@ -4,9 +4,9 @@ from UnitKit import CHOICE, Kit
 LEVEL = 'A0'
 
 
-def pick(k, context, answers, wrong, hint, explanation, speech=None):
+def pick(k, context, answers, wrong, hint, explanation, transcript=None):
     answers = answers if isinstance(answers, list) else [answers]
-    extra = dict(speechText=speech) if speech else {}
+    extra = dict(transcript=transcript) if transcript else {}
     k.card(CHOICE, context, answers, hint, explanation, options=[answers[0]] + list(wrong), **extra)
 
 

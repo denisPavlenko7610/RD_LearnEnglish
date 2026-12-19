@@ -31,7 +31,7 @@ def build_weigh_trade_offs(units):
            'Why might the operations team need the CSV? Answer with the activity.',
            ['filter figures by month or team', 'filter the figures by month or team'],
            'Найдите действие, доступное только в описании CSV.',
-           'CSV позволяет фильтровать показатели по месяцу или команде.')
+           'CSV позволяет фильтровать показатели по месяцу или команде.', as_reading_source=True)
     k.dialogue(['Maya: The managers want something they can scan before the meeting.',
                 'Alex: Operations still needs to compare monthly totals.',
                 'Maya: Can one format meet both needs?'],
@@ -283,7 +283,8 @@ def build_disagree_with_evidence(units):
            'What can the current evidence support?',
            ['an internal account completed setup, but a first-time user has not tested the guide'],
            'Отделите завершённую внутреннюю проверку от проверки новичком.',
-           'Данные подтверждают только успешный внутренний тест, не проверку первого входа.')
+           'Данные подтверждают только успешный внутренний тест, не проверку первого входа.',
+           as_reading_source=True)
     k.dialogue(['Alex: We should publish the guide today; the internal account completed setup.',
                 'Maya: I understand the timing, but the access step may confuse new users.',
                 'Alex: What would you suggest instead?'],

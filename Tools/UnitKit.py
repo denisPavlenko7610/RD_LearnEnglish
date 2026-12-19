@@ -8,7 +8,6 @@ ASSEMBLE = 'Соберите английскую фразу из слов.'
 FIX = 'Исправьте английскую фразу целиком.'
 WRITE = 'Напишите короткое сообщение по-английски'
 RELAY = 'Передайте информацию по-английски'
-LISTEN = 'Послушайте и ответьте по-английски'
 
 
 class Kit:
@@ -50,8 +49,12 @@ class Kit:
     def translate(self, context, answers, hint, explanation):
         self.card(TRANSLATE, context, answers, hint, explanation)
 
-    def read(self, text, question, answers, hint, explanation, transfer=False):
-        self.card(READ, f'{text}\n\n{question}', answers, hint, explanation, **self._flag(transfer))
+    def read(self, text, question, answers, hint, explanation, transfer=False, as_reading_source=False):
+        extra = self._flag(transfer)
+        if as_reading_source:
+            extra['transcript'] = text
+        context = question if as_reading_source else f'{text}\n\n{question}'
+        self.card(READ, context, answers, hint, explanation, **extra)
 
     def dialogue(self, lines, context, answers, hint, explanation, transfer=False):
         self.card(DIALOGUE, context, answers, hint, explanation, dialogue='\n\n'.join(lines), **self._flag(transfer))
@@ -66,7 +69,7 @@ class Kit:
         self.card(RELAY, context, answers, hint, explanation)
 
     def listen(self, speech, context, answers, hint, explanation, transfer=False):
-        self.card(LISTEN, context, answers, hint, explanation, speechText=speech, **self._flag(transfer))
+        self.card(READ, context, answers, hint, explanation, transcript=speech, **self._flag(transfer))
 
     @staticmethod
     def _flag(transfer):

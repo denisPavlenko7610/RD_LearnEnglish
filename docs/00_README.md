@@ -6,7 +6,7 @@ Date: 10 December 2026. The working product name is English Everyday; the projec
 
 1. `02_GDD.md` — product, curriculum and learning rules.
 2. `03_LEARNING_DESIGN.md` — learning method, evidence and review scheduling.
-3. `04_CONTENT_SPEC.md` — content format and editorial workflow; `CONTENT_AUTHORING_TEMPLATES.md` contains current-schema templates and review gates.
+3. `04_CONTENT_SPEC.md` — content format and validation workflow; `CONTENT_AUTHORING_TEMPLATES.md` contains current-schema templates and publication rules.
 4. `05_UX_UI.md` — screens, navigation, states and feedback.
 5. `06_TECH_DESIGN.md` — architecture, data, persistence, audio and testing.
 6. `07_ROADMAP.md` — milestones and implemented-versus-planned scope.
@@ -15,9 +15,8 @@ Date: 10 December 2026. The working product name is English Everyday; the projec
 9. `VALIDATION.md` — checks actually run, results and limitations.
 10. `ASSETS.md` — provenance, attribution and licensing.
 11. LE-003 real-save recovery remains blocked until the missing settings source is available; synthetic fixtures are under `LE-003/fixtures/`.
-12. `LE-004_CONTENT_INVENTORY.md` — dated static content inventory and its limitations.
 
-Product and design documents describe intended behavior; `TASKS.md` is the task entry point, while implementation status belongs in `07_ROADMAP.md` and `09_FULL_BACKLOG.md`. The 8 December 2026 static inventory records 103 units and 2,828 exercises, all `draft` at that time. The current validator reports 115 units and 2,919 exercises, including 109 draft and 6 structurally `validated` units; structural checks do not establish content quality, audible playback, native-speaker review or license compliance. Actual checks and unrun validation are recorded in `VALIDATION.md`.
+Product and design documents describe intended behavior; `TASKS.md` is the task entry point, while implementation status belongs in `07_ROADMAP.md` and `09_FULL_BACKLOG.md`. The latest recorded validator reports 145 units and 3,170 exercises, including 111 draft, 10 structurally validated and 24 reviewed units. Editorial review is not required for publication or course completion. Structural checks do not establish content accuracy, audible playback or license compliance. Actual checks and unrun validation are recorded in `VALIDATION.md`.
 
 ## Product direction
 

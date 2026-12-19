@@ -72,17 +72,20 @@ namespace LearnEnglish.Core
 	{
 		public const string General = "general";
 		public const string Work = "work";
-		public const string Listening = "listening";
+		public const string Reading = "reading";
+		public const string LegacyListening = "listening";
 		public const string Speaking = "speaking";
-		public static string[] All => new[] { General, Work, Listening, Speaking };
+		public static string[] All => new[] { General, Work, Reading, Speaking };
 
-		public static bool IsKnown(string id) => id != null && Array.IndexOf(All, id) >= 0;
+		public static bool IsKnown(string id) => id != null && (Array.IndexOf(All, id) >= 0 || id == LegacyListening);
+
+		public static string Normalize(string id) => id == LegacyListening ? Reading : id;
 
 		public static int Priority(
 			string focus,
 			string theme,
 			string mode,
-			bool hasListeningPrompt,
+			bool hasTranscript,
 			bool hasConversation
 		)
 		{
@@ -94,7 +97,7 @@ namespace LearnEnglish.Core
 			{
 				General => !isWorkTheme,
 				Work => isWorkTheme,
-				Listening => mode == ExerciseMode.Listening || hasListeningPrompt,
+				Reading or LegacyListening => mode == ExerciseMode.Reading || hasTranscript,
 				Speaking => hasConversation,
 				_ => true
 			};
@@ -114,6 +117,7 @@ namespace LearnEnglish.Core
 		public int weeklyGoalMinutes;
 		public const int MaxDifficultyAnswers = 60;
 		public bool welcomed;
+		public bool dailyWordReminderEnabled;
 		public List<DifficultyAnswer> difficulty = new();
 
 		public void Validate()

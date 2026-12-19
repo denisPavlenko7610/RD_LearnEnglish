@@ -92,7 +92,7 @@ namespace LearnEnglish.Tests
 		[Test]
 		public void ExerciseFormatsMapToDescriptiveStrandsWithoutMasteryClaims()
 		{
-			Assert.That(PracticeStrand.ForExercise(new Exercise { speechText = "Listen." }), Is.EqualTo(PracticeStrand.Input));
+			Assert.That(PracticeStrand.ForExercise(new Exercise { transcript = "Read." }), Is.EqualTo(PracticeStrand.Input));
 			Assert.That(PracticeStrand.ForExercise(new Exercise { options = new[] { "A" } }), Is.EqualTo(PracticeStrand.Input));
 			Assert.That(PracticeStrand.ForExercise(new Exercise { tokens = new[] { "word" } }), Is.EqualTo(PracticeStrand.LanguageFocus));
 			Assert.That(PracticeStrand.ForExercise(new Exercise { dialogue = "Hello." }), Is.EqualTo(PracticeStrand.Output));

@@ -24,7 +24,7 @@ Transfer is separate evidence: a correct independent answer counts as transfer o
 |---|---|---|
 | 5 минут | Ориентировочно 40–50% повторов, до 3 новых целей; модель, 2 коротких действия, необязательный мини-диалог | Даже в плохой день есть смысл открыть |
 | 10 минут (по умолчанию) | Ориентировочно 40–50% повторов, до 3 новых целей; 2–3 действия, миссия из 3–4 реплик | Основной цикл |
-| 15 минут | Ориентировочно 40–50% повторов, до 3 новых целей; понимание истории/записи, миссия и перенос | Больше полноценной речи |
+| 15 минут | Ориентировочно 40–50% повторов, до 3 новых целей; чтение истории, миссия и перенос | Больше полноценной практики |
 | Повторить | 5–8 приоритетных целей, новые не добавлять | Самостоятельное обслуживание памяти |
 | Свободный | Любой урок/тема/слово, явно конечная порция | Выбор без вмешательства курса |
 
@@ -38,7 +38,9 @@ Session sources are explicit: Today continues and updates the main route; Review
 
 Home предлагает отдельное действие «Повторить» только при наличии готовых повторов; оно запускает конечный ReviewOnly-план в том же интерфейсе упражнений и не меняет основной маршрут.
 
-The Dictionary launches one selected bundled card at a time. After answering or exiting, the learner returns to the same list with filters preserved; dictionary practice does not advance the course route, change its cursor or `lastUnit`, or confirm a lesson goal.
+The Dictionary launches one selected bundled exercise at a time. After answering or exiting, the learner returns to the same list with filters preserved. Dictionary practice preserves the course route, cursor and lastUnit.
+
+The practice area also opens Words in Pictures, an offline Dictionary view that shows one illustration, English term and authored Russian gloss at a time. Learners can browse, search in either language, filter by topic, including Nature in the picture view, and add cards to My Words for practice in the shared exercise flow. Browsing records no learning evidence and does not schedule new Today goals. The picture catalog lists entries with known headword frequency first, then sorts entries of equal priority alphabetically. Its illustrations use one documented art style and an in-app license notice. Unverified legacy artwork is stored outside the Unity project.
 
 My Words lets a learner practise a selected entry in the shared exercise UI. Without a generative service, `term` and `meaning` produce two controlled typed-recall directions; `example` and `sourceNote` provide only learner-authored context. An unlisted free response is offered for self-check without automatic acceptance or a learning attempt. Today/ReviewOnly personal steps use stable `personalEntryId` values and a `personal-vocabulary` source, follow the existing review schedule, and save attempts with the profile checkpoint. Deleted or edited entries cannot silently resume against stale content or be mixed with bundled content. Personal entries do not confirm authored can-do, catalog skill mastery, or Transfer; a learner-provided example alone is not a validated new context.
 
@@ -46,18 +48,17 @@ My Words lets a learner practise a selected entry in the shared exercise UI. Wit
 
 | Механика | Что делает пользователь | Награда / учебная ценность | Этап |
 |---|---|---|---|
-| Контекстная карточка | Слышит/читает короткую реплику, понимает значение | Первое знакомство, не тест | MVP |
+| Контекстный текст | Читает короткую реплику и понимает значение | Первое знакомство, не тест | MVP |
 | Выбор смысла | Сопоставляет фразу с намерением, выбирает реакцию | Понимание | MVP |
 | Конструктор | Собирает выражение, исправляет один порядок слов | Опора перед самостоятельным вводом | MVP (переиспользовать) |
 | Активное воспроизведение | Пишет нужную реплику без вариантов | Вспоминание формы и смысла | MVP |
 | Исправь фразу | Выбирает и правит одну ошибку | Осознаёт причину | v1 |
 | Миссия | Достигает цели в сценарном разговоре из нескольких реплик | Английский как средство действия | MVP |
-| Голосовое | Слушает, определяет главное и выполняет действие | Понимание речи | MVP |
-| Скажи по-своему | Говорит, пишет или записывает; сверяется с образцом | Производство речи без ложной оценки произношения | v1 |
-| Истории | Читает/слушает 100–200 слов на B1, принимает решение | Интерес и понятный вход | v1 |
+| Текстовый пример | Читает транскрипцию/реплику, затем отвечает по содержанию | Практика чтения; не listening evidence | MVP |
+| Скажи по-своему | Может произнести фразу самостоятельно вне приложения или написать ответ и сравнить с текстовым образцом | Без записи, оценки произношения или speaking evidence | v1, optional |
+| Истории | Читает 100–200 слов на B1, принимает решение | Интерес и понятный вход | v1 |
 | Личный словарь | Добавляет фразу из своей жизни и контекст | Персональная значимость | v1 |
 | Реальная задача | Пишет рабочее сообщение, резюмирует тикет, готовит ответ | Перенос | v1 |
-| Shadowing | Повторяет короткую реплику миссии сколько хочет; доступный образец и собственную временную запись можно слушать в обычном/медленном темпе | Ритм и беглость, добровольная самопроверка | v1 |
 | ASR | Не используется; пользователь может говорить и сравнивать ответ с видимым образцом вручную | Не оценивается произношение и не создаётся speaking evidence | v2 optional, NO-GO (ADR-002) |
 | AI собеседник | Не используется; сохраняются авторские миссии и self-check | Нет сетевой зависимости или автоматической оценки | v2 optional, NO-GO (ADR-001) |
 
@@ -77,11 +78,13 @@ After a manual micro-lesson, the learner may rate it as too easy, about right or
 
 ### Optional placement diagnostics
 
-The initial placement check is a short reading, grammar and vocabulary guide, not a CEFR assessment. Accepting its suggestion starts the available Today plan, which can begin below the suggested band when higher-level units are still draft; never schedule draft units to make the recommendation appear exact, and state this availability limit in the result. The learner can instead choose a level manually. After the guide, the learner may try a separate independent-writing prompt and compare the response with authored examples; an unlisted answer is not marked wrong, and the response is neither saved nor counted as recall or mastery. Listening is offered only when a designated recording is available and playback starts successfully; otherwise the probe is unavailable and can be skipped. Speaking is self-report only: it does not record speech or establish speaking evidence. All probes are optional, do not change the suggested route or profile, and the learner can choose a route manually. Subsequent content difficulty continues to adapt independently per skill from eligible learning evidence; placement responses do not override those recommendations.
+The initial placement check is a short reading, grammar and vocabulary guide, not a CEFR assessment. Accepting its suggestion starts the available Today plan, which can begin below the suggested band when higher-level units are still draft; never schedule draft units to make the recommendation appear exact, and state this availability limit in the result. The learner can instead choose a level manually. After the guide, the learner may try a separate independent-writing prompt and compare the response with authored examples; an unlisted answer is not marked wrong, and the response is neither saved nor counted as recall or mastery. No listening probe is provided; reading a transcript is not listening evidence. Speaking is self-report only: it does not record speech or establish speaking evidence. All probes are optional, do not change the suggested route or profile, and the learner can choose a route manually. Subsequent content difficulty continues to adapt independently per skill from eligible learning evidence; placement responses do not override those recommendations.
 
-### Доступность аудио
+### Текстовые учебные материалы
 
-Локальные записи доступны без сети; интерфейс различает отсутствие записи, успешный запуск воспроизведения и сбой сетевой озвучки. Debug-only TTS не является условием обычного занятия или релиза. В приложении одновременно звучит не более одного воспроизводимого учебного аудио: запуск другой записи или озвучки останавливает предыдущую. Выход из экрана, закрытие сессии, пауза приложения и уничтожение владельца аудио останавливают воспроизведение и отменяют незавершённый запрос речи; поздний результат отменённого запроса не меняет интерфейс. В упражнении на аудирование ответ не принимается как Listening, пока воспроизведение не запущено успешно; при недоступном аудио пользователь может открыть расшифровку или пропустить шаг. Раскрытая до ответа расшифровка переводит evidence в Reading и делает ответ assisted; пропуск не создаёт учебную попытку. Текстовый ответ без аудио или расшифровки не сохраняется.
+The Dictionary and My Words offer optional pronunciation of the displayed English term through an installed offline system voice on Windows and Android. Playback requires no account, network connection, or usage quota and creates no learning evidence. Lessons and missions use authored text transcripts. The app ships no reference recordings.
+
+Пользователь по желанию может временно записать и прослушать только собственный голос: клип хранится в памяти текущего экрана, не отправляется, не сохраняется и не считается учебным evidence. Чтение транскрипции относится только к Reading и никогда не считается аудированием, произношением или speaking evidence. Listening и speaking остаются отдельными целями курса с незакрытыми gaps: их нельзя объявлять освоенными или заменять чтением текста.
 
 ### Проверка введённого ответа
 
@@ -111,7 +114,9 @@ MissionRunner показывает только authored intent-переходы
 
 Не нужен 3D-мир. Небольшой набор повторяющихся героев, чат, иллюстрация по желанию, 4–6 эпизодов на историю. Например: Alex (коллега), Maya (друг), Sam (сосед), Robin (собеседник на интервью). Персонажи не привязаны к изучению новых слов, не блокируются прогрессом. Сюжетный набор: странный звонок, потерянная посылка, загадочный файл, поездка, неожиданный баг, интервью, знакомство с новым соседом. Отдельный режим свободного чтения/прослушивания без обязательных вопросов.
 
-Each story is a short 4–6 episode free-reading experience; the B1 pilot target is 100–200 words for the complete story. English episode text is primary, with optional Russian glosses and optional audio only when its recording is available and validated. Optional choices are personal narrative decisions, never right/wrong answers; the learner can always continue to the next ordered episode without choosing or getting an answer correct. Reading, choices and story completion do not create exercise attempts, skill mastery, can-do or listening evidence. Save the current reading position and completion separately from learning profiles; completed stories remain available to reread, and progress never expires. Only `reviewed`, `native` or `trialled` stories appear in the reader; structural `validated` status alone is not editorial approval, and no content is represented as reviewed without evidence.
+Each story is a short 4–6 episode free-reading experience; the B1 pilot target is 100–200 words for the complete story. English episode text is primary, with optional Russian glosses and optional audio only when its recording is available and validated. Optional choices are personal narrative decisions, never right/wrong answers; the learner can always continue to the next ordered episode without choosing or getting an answer correct. Reading, choices and story completion do not create exercise attempts, skill mastery, can-do or listening evidence. Save the current reading position and completion separately from learning profiles; completed stories remain available to reread, and progress never expires. Structurally validated stories are available to read unless they remain `draft`. `reviewed`, `native` and `trialled` are optional factual labels, not publication or course-completion requirements; never claim an activity that did not occur.
+
+Content breadth is a learning feature, not a second game economy. The route alternates practical everyday domains — home, family, friends, food, shopping, health, travel, neighbourhood, nature, hobbies, media, culture and general work — instead of concentrating only on development or office scenarios. A repeated character can carry an ordinary problem, a misunderstanding or a gentle, situational joke. Humour must come from the situation, timing or harmless misunderstanding, never from ridicule of a person, group, accent or learner. Drafts are not published to Today until content validation passes and their status is changed to `validated`; editorial or native-speaker review is not required.
 
 ## Прогресс и возвращение
 
@@ -155,6 +160,12 @@ Assess each skill independently from its latest ten eligible attempts: unassiste
 
 «Не хочу эту тему» в ручной практике возвращает в каталог без учебной попытки; пропуск шага Today/ReviewOnly остаётся только исходом конечного плана и не меняет учебный профиль. Никаких длинных настроек до первого занятия.
 
+### Daily word reminders
+
+On Android, the learner may explicitly enable an optional local notification for 12:00 in the device's current local time. The notification presents one bundled item with its English term, IPA transcription and Russian meaning; phrasal verbs are included alongside single words. Android permission is requested only after the learner enables the setting. Disabling it cancels this feature's pending notifications; denial or revocation of OS permission leaves learning available and creates no warning debt, streak or penalty. Other platforms do not show this setting.
+
+Choose the content band from the level of the last saved course unit (`Profile.lastUnit`), not from skill mastery, placement answers or a proficiency claim. A new profile starts with the first available route unit; A0 maps to the A1 notification list because A0 is internal preparatory material, not a CEFR level. A1–B2 are the core path and C1 is optional. The catalog supplies a distinct ordered sequence per band and cycles only after that band's entries are exhausted. The daily reminder is a reading prompt only: opening it or viewing its contents does not create an attempt, recall, mastery, can-do or route progress. Rebuild future local schedules when the app next opens so the current saved route is used; Android may delay delivery under system power policies.
+
 ### Перенос профиля
 
 Пользователь может экспортировать профиль навыков в версионированный JSON и импортировать такой файл на своё устройство. Импорт заменяет профиль целиком только после проверки формата и содержимого, preview добавленных, заменяемых и удаляемых записей и явного подтверждения; объединение конфликтующих прогрессов не выполняется. До замены приложение создаёт и проверяет отдельную резервную копию текущего профиля. Некорректный JSON, неизвестная версия или ошибка создания backup не изменяют текущие данные. Это локальный перенос, не синхронизация и не облачный аккаунт; v1-профиль и его checkpoint остаются отдельными.
@@ -173,19 +184,25 @@ MVP: один маршрут A2/B1, 12 микроуроков, 6 миссий, 6
 
 ## Full A1–B2 course completion gate
 
-The full course means the complete, reviewed core route for the project's stated adult everyday and work communication scope across A1, A2, B1 and B2. It does not mean coverage of every CEFR descriptor, official CEFR certification, A0 preparation, or optional C1. A lesson/exercise count is not a completion criterion; set production quantities only after the outcome map and gap analysis are approved.
+The full course means the complete, validated core route for the project's stated adult everyday and work communication scope across A1, A2, B1 and B2. It does not mean coverage of every CEFR descriptor, official CEFR certification, A0 preparation, or optional C1. A lesson/exercise count is not a completion criterion; set production quantities only after the outcome map and gap analysis are approved.
 
-Mark the course content-complete only when every gate below has recorded evidence:
+The intended A1–B2 outcomes, CEFR descriptor anchors, prerequisites, required practice/evidence channels, transfer contexts, exclusions and current gaps are maintained in `docs/COURSE_OUTCOME_MATRIX.md`. This planning matrix is not a proficiency certification and does not claim that current content already meets every outcome.
+
+Mark the course content-complete only when gates 1–5 have recorded evidence. Learner-trial research is excluded from the
+current project scope by explicit user decision; this does not create user-validation evidence.
 
 1. **Outcome map:** An approved coverage matrix lists the intended can-do outcomes for each of A1, A2, B1 and B2, links each outcome to relevant CEFR descriptors, and records its sequence, prerequisites, practical context and required skill channels. Every in-scope outcome is taught and assessed; excluded descriptor areas are named rather than implied to be covered.
 2. **Balanced skill coverage:** The matrix and authored content provide level-appropriate reading, listening, writing, spoken production and interaction where relevant to the outcome. Listening and speaking have their own content and validation. Reading a transcript is not listening evidence; recognition choices are not independent production or speaking evidence. Do not claim a skill for which the course has no validated activity.
 3. **Practice and transfer:** Every core outcome has authored practice that can produce independent evidence in its appropriate channel and a later opportunity to use it in a different context. Delayed recall and transfer are tracked separately from recognition and assisted answers; mastery claims follow the evidence rules in `03_LEARNING_DESIGN.md`.
-4. **Editorial approval:** Every learner-facing unit and exercise has a traceable review by an English-proficient reviewer (identity and date recorded) for natural English, level fit, accurate Russian explanation, unambiguous prompts, valid alternative answers, appropriate neutral adult context and meaningful feedback. All released content is `reviewed` or `trialled`; no `draft` content is available in the course route. Native-speaker review is not assumed and may be claimed only when evidenced. Content validation passes.
+4. **Authored content and validation:** Every learner-facing unit and exercise has clear English, an accurate Russian explanation, an unambiguous prompt, explicitly authored valid alternatives, an appropriate neutral adult context and meaningful feedback. Automated content validation passes; released content is `validated` or carries an optional, truthful evidence status, and no `draft` content is available in the course route. Editorial and native-speaker review are not required for publication or course completion and are never claimed without evidence.
 5. **Media and provenance:** Every required listening item has a matching, manually checked recording and transcript, with source, voice and redistribution terms recorded in `ASSETS.md`. Missing optional audio has an honest fallback; an unavailable recording never counts as completed listening practice. Required course content does not depend on an unverified network speech endpoint.
-6. **Learner trial:** A real-user pilot has exercised representative material and complete sessions at each of the four levels, including the applicable skill channels. Findings, corrections and unresolved limitations are recorded; no known critical content or learning-flow issue remains. Do not invent trial or reviewer evidence.
+6. **Learner-trial limitation (not a gate):** The project will not conduct real-participant learner trials or collect session-level trial findings under the current scope. Do not claim user-tested usability, interest, fatigue, critical-issue absence or delayed transfer from learner feedback. Automated checks and product-owner use are not substitutes for participant evidence.
 
-This is a course-content gate, not a release gate. Release readiness additionally requires the applicable Unity build, save/persistence, offline, UI and platform checks recorded in `07_ROADMAP.md` and `VALIDATION.md`. Unit and exercise totals may be reported as inventory, but cannot substitute for any gate above.
+This is a course-content gate, not a release gate. Release readiness additionally requires the applicable Unity build, save/persistence, offline, UI and platform checks recorded in `07_ROADMAP.md` and `VALIDATION.md`. Unit and exercise totals may be reported as inventory, but cannot substitute for gates 1–5. Course completion does not imply learner validation.
 
 ## Успех продукта
 
-Через 2–4 недели реального использования проверить: хочется ли открыть приложение без напоминаний; сколько сессий закончены без усталости; удаётся ли вспомнить выражение в новом контексте через 7+ дней; сколько ошибок проверки оказалось ложными; сколько раз мешала недоступная озвучка. Цель — улучшать навык, не максимизировать время в приложении.
+Learner trials and collection of participant-session findings are explicitly out of current scope. Interest, fatigue,
+repeated false rejections and skill transfer based on actual user data remain unverified; do not infer these results from
+automated checks, content inventory or developer use. If the user changes the research scope, document its evidence
+separately.

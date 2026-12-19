@@ -301,7 +301,7 @@ namespace LearnEnglish
 				transferVariant.contextId != plan.mission.transfer.contextId ||
 				transferVariant.estimatedSeconds != plan.mission.transfer.estimatedSeconds ||
 				!Array.Exists(definition.primarySkillIds, skillId => skillId == transferVariant.primarySkillId) ||
-				(transferVariant.mode != ExerciseMode.TypedRecall && transferVariant.mode != ExerciseMode.Listening) ||
+				transferVariant.mode != ExerciseMode.TypedRecall ||
 				plan.EstimatedSeconds > plan.budget * 60)
 				throw new ArgumentException("Mission transfer plan no longer matches an authored independent variant.", nameof(plan));
 

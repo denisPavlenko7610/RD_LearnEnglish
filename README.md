@@ -2,7 +2,7 @@
 
 Personal English learning for adults. The interface and explanations are in Russian; learning content is in English. The core path is A1–B2, with C1 as an optional extension. Lessons integrate vocabulary, grammar, conversation, phrasal verbs, idioms and spaced review.
 
-The dated static inventory records 103 curriculum units and 2,828 exercises across A0–C1. All 103 units are still marked `draft`; these counts do not represent a reviewed or complete course. The offline vocabulary reference contains 8,693 entries, and the curriculum has 1,164 vocabulary-target exercises. See the [content inventory](docs/LE-004_CONTENT_INVENTORY.md) for counts, gaps and limitations.
+The current validator reports 139 curriculum units and 3,112 exercises. 24 units are structurally reviewed and 109 remain draft; structural validation does not represent a complete or editorially approved course. The offline vocabulary reference contains 8,693 entries. Actual checks and known limits are recorded in [Validation](docs/VALIDATION.md).
 
 ## Project documents
 
@@ -15,7 +15,7 @@ The dated static inventory records 103 curriculum units and 2,828 exercises acro
 
 ## Open and run
 
-Requires Unity `7000.0.0a23` and the sibling UnityTemplates checkout. For a fresh clone, run the link script from the project root:
+Requires Unity `7000.0.x` and the sibling UnityTemplates checkout. For a fresh clone, run the link script from the project root:
 
 ```powershell
 ..\UnityTemplates\Tools\Link-UnityTemplates.ps1

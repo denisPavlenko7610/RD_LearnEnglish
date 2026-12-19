@@ -1821,6 +1821,190 @@
       },
       "transferVariantId": "variant.v1d-community-trial-feedback-transfer",
       "status": "reviewed"
+    },
+    {
+      "mission": {
+        "id": "mission.city.lost-headphones",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Сообщите о потерянных наушниках и опишите их так, чтобы их смогли найти.",
+        "role": "Sam · на станции",
+        "introduction": "You are at a station information desk. Your headphones are missing. They are black, with a small blue sticker on the case. Ask whether anyone has handed them in and give enough detail.",
+        "contextId": "city.station.lost-property",
+        "startNodeId": "lost-headphones",
+        "finalNodeId": "lost-finished",
+        "primarySkillIds": [
+          "intent:report-lost-item"
+        ],
+        "estimatedSeconds": 150,
+        "nodes": [
+          {
+            "id": "lost-headphones",
+            "npcLine": "Good morning. What can I help you with?",
+            "learnerPrompt": "Сообщите, что потеряли наушники, и спросите, не сдавали ли их.",
+            "hint": "Начните с I think I've lost... или My headphones are missing. Could you check...?",
+            "fallbackNodeId": "lost-details",
+            "transitions": [
+              {
+                "intentId": "intent:report-lost-item",
+                "nextNodeId": "lost-description",
+                "responseAlternatives": [
+                  "I think I've lost my headphones at the station. Could you check if anyone has handed them in?",
+                  "My headphones are missing. Have they been handed in today?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lost-details",
+            "npcLine": "Can you tell me a little more? We have a few items behind the desk.",
+            "learnerPrompt": "Дайте короткое описание и попросите проверить.",
+            "hint": "Назовите цвет и наклейку на чехле.",
+            "fallbackNodeId": "lost-description",
+            "transitions": [
+              {
+                "intentId": "intent:report-lost-item",
+                "nextNodeId": "lost-description",
+                "responseAlternatives": [
+                  "They're black, and the case has a small blue sticker. Could you check, please?",
+                  "They are black with a blue sticker on the case. I left them near the platform."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lost-description",
+            "npcLine": "We have one pair with a blue sticker. Was there anything else that would identify them?",
+            "learnerPrompt": "Назовите ещё одну деталь и уточните, что это ваши наушники.",
+            "hint": "Скажите, что на правом наушнике есть маленькая царапина.",
+            "fallbackNodeId": "lost-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:report-lost-item",
+                "nextNodeId": "lost-confirm",
+                "responseAlternatives": [
+                  "Yes, there is a small scratch on the right earbud. That pair is mine.",
+                  "Mine have a scratch on the right earbud, and the case sticker is blue."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lost-confirm",
+            "npcLine": "That matches the pair we have. Where did you last see them?",
+            "learnerPrompt": "Назовите место и поблагодарите сотрудника.",
+            "hint": "Скажите, где вы их видели последний раз, и добавьте Thank you.",
+            "fallbackNodeId": "lost-finished",
+            "transitions": [
+              {
+                "intentId": "intent:report-lost-item",
+                "nextNodeId": "lost-finished",
+                "responseAlternatives": [
+                  "I last saw them by platform three. Thank you for checking.",
+                  "They were on the train, I think. Thank you — the blue sticker matches."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lost-finished",
+            "npcLine": "Here they are. Please keep the sticker on the case; it made them easy to find."
+          }
+        ]
+      },
+      "transferVariantId": "variant.lost-item-community-transfer",
+      "status": "draft"
+    },
+    {
+      "mission": {
+        "id": "mission.leisure.weekend-plan-compromise",
+        "contentVersion": "mission-graph-v1",
+        "goal": "Сравните два плана выходных и предложите вариант, который устраивает обоих.",
+        "role": "Maya · друг",
+        "introduction": "One friend wants a long walk in the afternoon; the other wants a quiet day at home. The forecast says rain after 16:00. Compare the options and suggest a short walk with a backup plan.",
+        "contextId": "leisure.weekend.plan",
+        "startNodeId": "weekend-options",
+        "finalNodeId": "weekend-finished",
+        "primarySkillIds": [
+          "intent:compare-practical-options"
+        ],
+        "estimatedSeconds": 165,
+        "nodes": [
+          {
+            "id": "weekend-options",
+            "npcLine": "I want a long walk, but Alex would rather stay in. The rain starts at four. What do you suggest?",
+            "learnerPrompt": "Сопоставьте прогулку и дом, предложив короткий вариант до дождя.",
+            "hint": "Используйте while или whereas и предложите короткую прогулку утром.",
+            "fallbackNodeId": "weekend-clarify",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "weekend-clarify",
+                "responseAlternatives": [
+                  "A short walk before lunch would give us fresh air, while staying in later would keep the afternoon dry.",
+                  "We could walk for forty minutes in the morning, whereas a long afternoon walk would probably get rained on."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weekend-clarify",
+            "npcLine": "Alex also wants time to finish a book. Would that still work?",
+            "learnerPrompt": "Уточните, что короткая прогулка оставляет время дома.",
+            "hint": "Назовите время возвращения и преимущество каждого варианта.",
+            "fallbackNodeId": "weekend-backup",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "weekend-backup",
+                "responseAlternatives": [
+                  "If we walk from ten to ten forty, Alex still has the afternoon for the book, and we both get outside.",
+                  "A forty-minute walk leaves the rest of the day free for reading, while a long walk would take that time away."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weekend-backup",
+            "npcLine": "The forecast could be wrong. What is the backup if it rains early?",
+            "learnerPrompt": "Предложите запасной план, не отменяя прогулку полностью.",
+            "hint": "Назовите короткий вариант в помещении вместо прогулки.",
+            "fallbackNodeId": "weekend-confirm",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "weekend-confirm",
+                "responseAlternatives": [
+                  "If it rains early, we could take a short café break instead and walk another day.",
+                  "We could keep the plan flexible: a walk if it stays dry, or a quick coffee and the book at home if it rains."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weekend-confirm",
+            "npcLine": "So we are agreed on a short morning walk and a dry backup?",
+            "learnerPrompt": "Подтвердите решение и причину.",
+            "hint": "Скажите, что план сохраняет и прогулку, и время дома.",
+            "fallbackNodeId": "weekend-finished",
+            "transitions": [
+              {
+                "intentId": "intent:compare-practical-options",
+                "nextNodeId": "weekend-finished",
+                "responseAlternatives": [
+                  "Yes. A short walk keeps the best part of the plan, and the book stays in the afternoon.",
+                  "Agreed. The morning walk suits both of us, and the café is there if the rain arrives early."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weekend-finished",
+            "npcLine": "Good. We will walk at ten and keep the book for later. That is a small plan, but it survives the weather."
+          }
+        ]
+      },
+      "transferVariantId": "variant.family-visit-travel-options-transfer",
+      "status": "draft"
     }
   ],
   "transferLessons": [
@@ -1851,7 +2035,6 @@
             "Can I reschedule my follow-up appointment for later in the day?"
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Попросите перенести контрольный приём на вторую половину дня.",
           "context": "Вы звоните в клинику насчёт контрольного приёма.",
           "hint": "Начните с Could we move my follow-up appointment…",
@@ -1864,8 +2047,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -1904,7 +2086,6 @@
             "I've done the laundry, but I haven't taken out the trash yet."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Сообщите, что вы уже постирали, но ещё не вынесли мусор.",
           "context": "Вы обсуждаете домашние дела на выходных.",
           "hint": "Для выполненного дела используйте I've done; для второго — haven't ... yet.",
@@ -1917,8 +2098,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -1957,7 +2137,6 @@
             "That works for me."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Подтвердите соседу, что пятница в 18:00 вам подходит для визита.",
           "context": "Сосед предлагает зайти к вам в пятницу в 18:00.",
           "hint": "Назовите время и добавьте works for me.",
@@ -1970,8 +2149,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2009,7 +2187,6 @@
             "The confirmation email didn't arrive yesterday."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Сообщите службе поддержки, что подтверждение бронирования не пришло вчера.",
           "context": "Вы уточняете у отеля статус письма после онлайн-бронирования.",
           "hint": "После didn't используйте receive; yesterday указывает на завершённое прошлое.",
@@ -2022,8 +2199,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2061,7 +2237,6 @@
                 "What if we met at the museum café instead? I can reserve a table."
               ],
               "intentAlternatives": [],
-              "audioId": "",
               "prompt": "Предложите другу вариант на случай дождя и подтвердите договорённость.",
               "context": "Вы договорились о пикнике, но прогноз обещает дождь. Друг готов рассмотреть другой план.",
               "hint": "Предложите встречу в кафе вместо пикника и назовите следующий шаг.",
@@ -2074,8 +2249,7 @@
               "distractors": [],
               "pairs": [],
               "dialogue": "",
-              "speechText": "",
-              "recordingVoice": "",
+              "transcript": "",
               "vocabularyTerm": "",
               "vocabularyMeaning": "",
               "vocabularyKind": "",
@@ -2113,7 +2287,6 @@
             "I helped with a community garden project last summer."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Расскажите о завершённом проекте и укажите, когда вы в нём участвовали.",
           "context": "Друг спрашивает о проекте общественного сада, в котором вы участвовали прошлым летом.",
           "hint": "Для конкретного завершённого опыта с указанным временем используйте Past Simple.",
@@ -2126,8 +2299,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2165,7 +2337,6 @@
             "I'll put up the signs on Saturday and update you when they're ready."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Подведите итог подготовки обмена книгами: назовите действие и пообещайте сообщить о готовности.",
           "context": "Команда договорилась повесить указатели к субботе; организатор просит сообщить, когда они будут готовы.",
           "hint": "Назовите следующий шаг и срок, затем добавьте I'll let you know...",
@@ -2178,8 +2349,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2217,7 +2387,6 @@
             "This is my first time here. I like going for walks at weekends."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Представьтесь участникам группы прогулок и скажите, что любите гулять по выходным.",
           "context": "Вы впервые пришли на встречу местной группы прогулок.",
           "hint": "Скажите, что вы здесь впервые, и назовите интерес.",
@@ -2230,8 +2399,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2269,7 +2437,6 @@
             "My mug arrived damaged. Could you refund the cost, please?"
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Напишите продавцу, что кружка приехала повреждённой, и попросите вернуть деньги.",
           "context": "Вы получили повреждённую кружку в онлайн-заказе.",
           "hint": "Опишите состояние при получении и задайте вежливый вопрос о возврате.",
@@ -2282,8 +2449,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2321,7 +2487,6 @@
             "My washing machine stops during the rinse cycle. Could you look at it this week?"
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Сообщите, что стиральная машина останавливается во время полоскания, и попросите проверить её.",
           "context": "Вы пишете управляющему о стиральной машине в прачечной вашего дома.",
           "hint": "Назовите момент остановки и попросите проверить машину.",
@@ -2334,8 +2499,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2373,7 +2537,6 @@
             "I worked with a community group to plan walking routes."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Кратко опишите опыт, который поможет координировать маршруты местной группы.",
           "context": "Вы откликаетесь на добровольную роль в местной группе прогулок.",
           "hint": "Назовите связанную с координацией задачу, которую действительно выполняли.",
@@ -2386,8 +2549,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2425,7 +2587,6 @@
             "Would Wednesday work for the poster? I need Tuesday to check the venue details."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Попросите перенести отправку афиши на среду и объясните, что во вторник уточняете место.",
           "context": "Вы помогаете организовать районный день ремонта и готовите афишу.",
           "hint": "Назовите новый день и конкретную проверку, которую нужно закончить.",
@@ -2438,8 +2599,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2477,7 +2637,6 @@
             "A shared worker is simpler to manage, while separate workers may reduce delays. I would compare them with one report first."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Сопоставьте общий и отдельные workers для месячных отчётов и предложите небольшой тест.",
           "context": "Рабочая группа выбирает, как готовить месячные отчёты для нескольких отделов.",
           "hint": "Назовите по одному trade-off и ограниченный способ сравнения.",
@@ -2490,8 +2649,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2531,7 +2689,6 @@
             "In my view, a watering chart is useful because members can see when the plants were last watered."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Выберите одно улучшение для сада и объясните выбор одной практической причиной.",
           "context": "Участники общественного сада выбирают способ организовать общие инструменты.",
           "hint": "Используйте I think или In my view и назовите причину через because.",
@@ -2544,8 +2701,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2585,7 +2741,6 @@
             "How about posting the fixed morning shift now and adding the remaining slots after the team checks coverage?"
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Предложите, как опубликовать подтверждённую часть расписания сейчас, а остальное после проверки доступности.",
           "context": "Команда поддержки согласует расписание дежурств на ближайшую неделю.",
           "hint": "Разделите подтверждённую смену и полный график; укажите условие для второго шага.",
@@ -2598,8 +2753,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2639,7 +2793,6 @@
             "The layout stays the same; Elena checks delivery access Monday, and Sam shares the revised plan by Wednesday."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Подведите итог плана переезда: повторите решение, действия Elena и Sam и сроки.",
           "context": "Команда готовит переезд офиса и фиксирует задачи по плану помещения.",
           "hint": "Не добавляйте новые обещания: укажите согласованное решение, владельцев и их сроки.",
@@ -2652,8 +2805,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2693,7 +2845,6 @@
             "We could display a concise notice for visitors and keep the shared schedule as the single place for updates."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Предложите сочетание форматов для посетителей и организаторов, не создавая два источника обновлений.",
           "context": "Общественный центр размещает расписание занятий и сообщает об изменениях.",
           "hint": "Сопоставьте краткое объявление с общим расписанием, которое организаторы могут обновлять.",
@@ -2706,8 +2857,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2747,7 +2897,6 @@
             "Good point. I will explain what to do when a class is full and check it separately from a cancelled session."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Ответьте на замечание: уточните шаг для полной группы и назовите отдельную проверку.",
           "context": "Волонтёры проверяют инструкцию по записи на занятие общественного центра.",
           "hint": "Отделите полную группу от отменённого занятия и предложите проверить оба состояния.",
@@ -2760,8 +2909,7 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
@@ -2801,7 +2949,6 @@
             "The volunteer test is useful, but we have not checked the form with a new participant yet. I suggest one short trial before replacing the current sheet."
           ],
           "intentAlternatives": [],
-          "audioId": "",
           "prompt": "Ответьте на предложение заменить форму: укажите, чего не доказывает один тест, и предложите небольшую проверку.",
           "context": "Организаторы общественного центра выбирают, когда заменить форму записи на занятия.",
           "hint": "Сошлитесь на то, что форму пробовал только волонтёр, и предложите проверить её с новым участником.",
@@ -2814,12 +2961,115 @@
           "distractors": [],
           "pairs": [],
           "dialogue": "",
-          "speechText": "",
-          "recordingVoice": "",
+          "transcript": "",
           "vocabularyTerm": "",
           "vocabularyMeaning": "",
           "vocabularyKind": "",
           "status": "reviewed",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.lost-item-community-transfer",
+      "title": "Потерянная бутылка в общественном центре",
+      "goal": "Сообщите о потерянной бутылке и опишите её так, чтобы её смогли найти.",
+      "introduction": "You left a green water bottle at the community centre. It has a white cap and a small name tag on the strap. Ask the desk if anyone has found it.",
+      "modelPhrase": "I think I left a green water bottle here. It has a white cap and a small name tag on the strap.",
+      "skillIds": [
+        "intent:report-lost-item"
+      ],
+      "level": "B1",
+      "theme": "city",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.lost-item-community-transfer",
+          "primarySkillId": "intent:report-lost-item",
+          "exposureSkillIds": [],
+          "contextId": "community.centre.lost-water-bottle",
+          "lessonId": "lesson.lost-item-community-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "I think I left a green water bottle here. It has a white cap and a small name tag on the strap.",
+            "My green water bottle is missing. It has a white cap and a small name tag on the strap."
+          ],
+          "intentAlternatives": [],
+          "prompt": "Сообщите, что потеряли зелёную бутылку, и опишите колпачок и бирку.",
+          "context": "Вы вернулись в общественный центр, где могли оставить бутылку с водой.",
+          "hint": "Назовите цвет, белый колпачок и маленькую бирку на ремешке.",
+          "explanation": "Это новая ситуация для сообщения о потерянной вещи; описание помогает её опознать.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "transcript": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "draft",
+          "legacySenseId": "",
+          "legacyTransferIntent": false,
+          "isLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "lesson.family-visit-travel-options-transfer",
+      "title": "Сравнить варианты поездки к родственникам",
+      "goal": "Сопоставьте прямой поезд и автобус с пересадкой по времени и цене.",
+      "introduction": "You are visiting family tomorrow. The direct train is faster but costs more. The bus is cheaper and has one change. Recommend an option and say what matters.",
+      "modelPhrase": "The direct train costs more, while the bus with one change is cheaper but takes longer.",
+      "skillIds": [
+        "intent:compare-practical-options"
+      ],
+      "level": "B2",
+      "theme": "time",
+      "legacyLessonNumber": 0,
+      "isLegacy": false,
+      "variants": [
+        {
+          "id": "variant.family-visit-travel-options-transfer",
+          "primarySkillId": "intent:compare-practical-options",
+          "exposureSkillIds": [],
+          "contextId": "travel.family-visit-options",
+          "lessonId": "lesson.family-visit-travel-options-transfer",
+          "mode": "TypedRecall",
+          "difficulty": 2,
+          "stage": "use",
+          "estimatedSeconds": 60,
+          "answers": [
+            "The direct train costs more, while the bus with one change is cheaper but takes longer.",
+            "A direct train would be simpler, whereas the bus would save money but need one change."
+          ],
+          "intentAlternatives": [],
+          "prompt": "Сравните прямой поезд и автобус с пересадкой по времени и цене.",
+          "context": "Вы едете в гости к родственникам и выбираете между поездом и автобусом.",
+          "hint": "Сопоставьте стоимость, время и одну пересадку.",
+          "explanation": "Новый контекст переносит сопоставление практических вариантов из выходных в поездку.",
+          "alternateContext": "",
+          "alternateHint": "",
+          "alternateExplanation": "",
+          "options": [],
+          "tokens": [],
+          "distractors": [],
+          "pairs": [],
+          "dialogue": "",
+          "transcript": "",
+          "vocabularyTerm": "",
+          "vocabularyMeaning": "",
+          "vocabularyKind": "",
+          "status": "draft",
           "legacySenseId": "",
           "legacyTransferIntent": false,
           "isLegacy": false

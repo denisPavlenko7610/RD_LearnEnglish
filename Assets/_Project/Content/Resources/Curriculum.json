@@ -29,7 +29,7 @@
         {
           "id": "a0.hello.02",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Goodbye"
           ],
@@ -41,7 +41,7 @@
           ],
           "hint": "Это слово говорят, когда уходят.",
           "explanation": "Goodbye — «до свидания». Короткий вариант — Bye.",
-          "speechText": "Goodbye!",
+          "transcript": "Goodbye!",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -85,7 +85,7 @@
         {
           "id": "a0.hello.05",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Good morning"
           ],
@@ -97,7 +97,7 @@
           ],
           "hint": "Первое слово — good, «хороший».",
           "explanation": "Good morning — «доброе утро». Так здороваются утром, примерно до полудня.",
-          "speechText": "Good morning!",
+          "transcript": "Good morning!",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -161,7 +161,7 @@
         {
           "id": "a0.hello.09",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Thank you"
           ],
@@ -173,7 +173,7 @@
           ],
           "hint": "Это слово говорят в ответ на помощь.",
           "explanation": "Thank you — «спасибо». Читается [сэнк ю].",
-          "speechText": "Thank you!",
+          "transcript": "Thank you!",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -346,7 +346,7 @@
         {
           "id": "a0.hello.18",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Hello"
           ],
@@ -358,7 +358,7 @@
           ],
           "hint": "Это слово говорят при встрече.",
           "explanation": "Hello — «здравствуйте». Читается [хэлоу].",
-          "speechText": "Hello!",
+          "transcript": "Hello!",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -440,7 +440,7 @@
         {
           "id": "a0.my-name.02",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "What's your name?"
           ],
@@ -452,7 +452,7 @@
           ],
           "hint": "Вопрос про имя.",
           "explanation": "What's your name? — «Как вас зовут?»",
-          "speechText": "What's your name?",
+          "transcript": "What's your name?",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -496,7 +496,7 @@
         {
           "id": "a0.my-name.05",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "I'm from Ukraine."
           ],
@@ -508,7 +508,7 @@
           ],
           "hint": "Слушайте название страны.",
           "explanation": "I'm from Ukraine. — «Я из Украины». From — «из».",
-          "speechText": "I'm from Ukraine.",
+          "transcript": "I'm from Ukraine.",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -651,7 +651,7 @@
         {
           "id": "a0.my-name.13",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "My name is Maya."
           ],
@@ -663,7 +663,7 @@
           ],
           "hint": "Слушайте имя в конце.",
           "explanation": "My name is Maya. — «Меня зовут Майя».",
-          "speechText": "My name is Maya.",
+          "transcript": "My name is Maya.",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -780,7 +780,7 @@
         {
           "id": "a0.my-name.19",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Nice to meet you, Tom."
           ],
@@ -792,7 +792,7 @@
           ],
           "hint": "Слушайте имя в конце.",
           "explanation": "Nice to meet you, Tom. — «Приятно познакомиться, Том».",
-          "speechText": "Nice to meet you, Tom.",
+          "transcript": "Nice to meet you, Tom.",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -855,7 +855,7 @@
         {
           "id": "a0.coffee.02",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Tea, please."
           ],
@@ -867,7 +867,7 @@
           ],
           "hint": "Первое слово — напиток.",
           "explanation": "Tea, please. — «Чай, пожалуйста».",
-          "speechText": "Tea, please.",
+          "transcript": "Tea, please.",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -910,7 +910,7 @@
         {
           "id": "a0.coffee.05",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Water, please."
           ],
@@ -922,7 +922,7 @@
           ],
           "hint": "Первое слово — напиток.",
           "explanation": "Water, please. — «Воды, пожалуйста».",
-          "speechText": "Water, please.",
+          "transcript": "Water, please.",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -984,7 +984,7 @@
         {
           "id": "a0.coffee.09",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Here you are."
           ],
@@ -996,7 +996,7 @@
           ],
           "hint": "Это говорит официант, когда подаёт напиток.",
           "explanation": "Here you are. — «Вот, пожалуйста».",
-          "speechText": "Here you are.",
+          "transcript": "Here you are.",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -1078,7 +1078,7 @@
         {
           "id": "a0.coffee.14",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Can I have water, please?"
           ],
@@ -1090,7 +1090,7 @@
           ],
           "hint": "Слушайте напиток.",
           "explanation": "Can I have water, please? — «Можно мне воду, пожалуйста?»",
-          "speechText": "Can I have water, please?",
+          "transcript": "Can I have water, please?",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -1188,7 +1188,7 @@
         {
           "id": "a0.coffee.19",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Good morning! Coffee, please."
           ],
@@ -1200,7 +1200,7 @@
           ],
           "hint": "Слушайте и приветствие, и напиток.",
           "explanation": "Good morning! Coffee, please. — «Доброе утро! Кофе, пожалуйста».",
-          "speechText": "Good morning! Coffee, please.",
+          "transcript": "Good morning! Coffee, please.",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -1280,7 +1280,7 @@
         {
           "id": "a0.numbers.03",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "three"
           ],
@@ -1292,7 +1292,7 @@
           ],
           "hint": "Слушайте начало слова.",
           "explanation": "Three — «три». Читается [сри].",
-          "speechText": "three",
+          "transcript": "three",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -1335,7 +1335,7 @@
         {
           "id": "a0.numbers.06",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "five"
           ],
@@ -1347,7 +1347,7 @@
           ],
           "hint": "Слушайте конец слова.",
           "explanation": "Five — «пять». Читается [файв].",
-          "speechText": "five",
+          "transcript": "five",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -1426,7 +1426,7 @@
         {
           "id": "a0.numbers.11",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "nine"
           ],
@@ -1438,7 +1438,7 @@
           ],
           "hint": "Читается [найн].",
           "explanation": "Nine — «девять».",
-          "speechText": "nine",
+          "transcript": "nine",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -1554,7 +1554,7 @@
         {
           "id": "a0.numbers.17",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Two teas, please."
           ],
@@ -1566,7 +1566,7 @@
           ],
           "hint": "Слушайте число и напиток.",
           "explanation": "Two teas, please. — «Два чая, пожалуйста».",
-          "speechText": "Two teas, please.",
+          "transcript": "Two teas, please.",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -1683,7 +1683,7 @@
         {
           "id": "a0.family.03",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "My sister."
           ],
@@ -1695,7 +1695,7 @@
           ],
           "hint": "Слушайте второе слово.",
           "explanation": "My sister. — «Моя сестра».",
-          "speechText": "My sister.",
+          "transcript": "My sister.",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -1794,7 +1794,7 @@
         {
           "id": "a0.family.09",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "This is my brother."
           ],
@@ -1806,7 +1806,7 @@
           ],
           "hint": "Слушайте последнее слово.",
           "explanation": "This is my brother. — «Это мой брат».",
-          "speechText": "This is my brother.",
+          "transcript": "This is my brother.",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -1959,7 +1959,7 @@
         {
           "id": "a0.family.17",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "This is my father."
           ],
@@ -1971,7 +1971,7 @@
           ],
           "hint": "Слушайте последнее слово.",
           "explanation": "This is my father. — «Это мой папа».",
-          "speechText": "This is my father.",
+          "transcript": "This is my father.",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -2088,7 +2088,7 @@
         {
           "id": "a0.days.03",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Wednesday"
           ],
@@ -2100,7 +2100,7 @@
           ],
           "hint": "Это середина недели.",
           "explanation": "Wednesday — «среда». Читается [уэнзди].",
-          "speechText": "Wednesday",
+          "transcript": "Wednesday",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -2216,7 +2216,7 @@
         {
           "id": "a0.days.10",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Today is Friday."
           ],
@@ -2228,7 +2228,7 @@
           ],
           "hint": "Слушайте последнее слово.",
           "explanation": "Today is Friday. — «Сегодня пятница».",
-          "speechText": "Today is Friday.",
+          "transcript": "Today is Friday.",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -2361,7 +2361,7 @@
         {
           "id": "a0.days.17",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Saturday"
           ],
@@ -2373,7 +2373,7 @@
           ],
           "hint": "Слушайте начало слова.",
           "explanation": "Saturday — «суббота». Читается [сэтэдэй].",
-          "speechText": "Saturday",
+          "transcript": "Saturday",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -2489,7 +2489,7 @@
         {
           "id": "a0.where-things.03",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Phone"
           ],
@@ -2501,7 +2501,7 @@
           ],
           "hint": "Слушайте начало слова.",
           "explanation": "Phone — «телефон». Читается [фоун].",
-          "speechText": "Phone",
+          "transcript": "Phone",
           "lesson": 1,
           "stage": "recognise"
         },
@@ -2598,7 +2598,7 @@
         {
           "id": "a0.where-things.09",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Where is my bag?"
           ],
@@ -2610,7 +2610,7 @@
           ],
           "hint": "Слушайте последнее слово.",
           "explanation": "Where is my bag? — «Где моя сумка?»",
-          "speechText": "Where is my bag?",
+          "transcript": "Where is my bag?",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -2635,7 +2635,7 @@
         {
           "id": "a0.where-things.11",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "On the table."
           ],
@@ -2647,7 +2647,7 @@
           ],
           "hint": "Слушайте первое слово.",
           "explanation": "On the table. — «На столе». On — «на».",
-          "speechText": "On the table.",
+          "transcript": "On the table.",
           "lesson": 2,
           "stage": "recognise"
         },
@@ -2731,7 +2731,7 @@
         {
           "id": "a0.where-things.16",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "It's in the bag."
           ],
@@ -2743,7 +2743,7 @@
           ],
           "hint": "Слушайте предлог и последнее слово.",
           "explanation": "It's in the bag. — «Он в сумке».",
-          "speechText": "It's in the bag.",
+          "transcript": "It's in the bag.",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -2805,7 +2805,7 @@
         {
           "id": "a0.where-things.19",
           "prompt": "Выберите подходящий вариант",
-          "context": "Послушайте и выберите, что вы услышали.",
+          "context": "Прочитайте текст и выберите подходящее выражение.",
           "answers": [
             "Where is my book?"
           ],
@@ -2817,7 +2817,7 @@
           ],
           "hint": "Слушайте последнее слово.",
           "explanation": "Where is my book? — «Где моя книга?»",
-          "speechText": "Where is my book?",
+          "transcript": "Where is my book?",
           "lesson": 3,
           "stage": "recognise"
         },
@@ -3445,7 +3445,7 @@
         },
         {
           "id": "a1.introductions.13",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Мария представляется. Из какой она страны? Напишите страну.",
           "answers": [
             "Poland"
@@ -3453,7 +3453,7 @@
           "options": [],
           "hint": "Страна названа после слов I am from.",
           "explanation": "Мария говорит: I am from Poland. Страна — Poland.",
-          "speechText": "My name is Maria. I am from Poland. I am a nurse.",
+          "transcript": "My name is Maria. I am from Poland. I am a nurse.",
           "lesson": 4,
           "stage": "use"
         },
@@ -3633,7 +3633,7 @@
         },
         {
           "id": "a1.introductions.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Питер представляется. Кем он работает? Напишите одно слово.",
           "answers": [
             "teacher",
@@ -3642,7 +3642,7 @@
           "options": [],
           "hint": "Профессия названа после слов I am a.",
           "explanation": "Питер говорит: I am a teacher. Профессия — teacher.",
-          "speechText": "Hello, I am Peter. I am a teacher from Canada.",
+          "transcript": "Hello, I am Peter. I am a teacher from Canada.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -4321,7 +4321,7 @@
         },
         {
           "id": "a1.numbers-money.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Кассир называет сумму. Сколько фунтов? Напишите цифрами.",
           "answers": [
             "30",
@@ -4330,7 +4330,7 @@
           "options": [],
           "hint": "Число названо перед словом pounds.",
           "explanation": "Кассир говорит: thirty pounds. Нужно заплатить 30 фунтов.",
-          "speechText": "That is thirty pounds, please.",
+          "transcript": "That is thirty pounds, please.",
           "lesson": 5,
           "stage": "use"
         },
@@ -4368,7 +4368,7 @@
         },
         {
           "id": "a1.numbers-money.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Кассир называет сумму. Сколько фунтов? Напишите цифрами.",
           "answers": [
             "19",
@@ -4377,7 +4377,7 @@
           "options": [],
           "hint": "Число названо перед словом pounds.",
           "explanation": "Кассир говорит: nineteen pounds. Это 19 фунтов.",
-          "speechText": "It is nineteen pounds, please.",
+          "transcript": "It is nineteen pounds, please.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -5095,7 +5095,7 @@
         },
         {
           "id": "a1.question-words.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Прохожий отвечает на вопрос «Где вокзал?». Что рядом с вокзалом? Напишите одно слово.",
           "answers": [
             "bank",
@@ -5104,7 +5104,7 @@
           "options": [],
           "hint": "Место названо после слов next to.",
           "explanation": "Прохожий говорит: next to the bank. Рядом банк.",
-          "speechText": "Where is the station? It is next to the bank.",
+          "transcript": "Where is the station? It is next to the bank.",
           "lesson": 5,
           "stage": "use"
         },
@@ -5138,7 +5138,7 @@
         },
         {
           "id": "a1.question-words.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Вопрос и ответ о занятии. Когда урок? Напишите день.",
           "answers": [
             "Friday",
@@ -5147,7 +5147,7 @@
           "options": [],
           "hint": "День назван после слова on.",
           "explanation": "Говорящий: on Friday at six. Урок в пятницу.",
-          "speechText": "When is the lesson? It is on Friday at six.",
+          "transcript": "When is the lesson? It is on Friday at six.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -5840,7 +5840,7 @@
         },
         {
           "id": "a1.routines.15",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о рабочем дне. Во сколько он заканчивает работу? Напишите цифрой.",
           "answers": [
             "5",
@@ -5849,7 +5849,7 @@
           "options": [],
           "hint": "Окончание работы названо после слова finish.",
           "explanation": "Говорящий: I finish at five. Он заканчивает в пять.",
-          "speechText": "I start work at nine. I have lunch at one. I finish at five.",
+          "transcript": "I start work at nine. I have lunch at one. I finish at five.",
           "lesson": 4,
           "stage": "use"
         },
@@ -5986,7 +5986,7 @@
         },
         {
           "id": "a1.routines.24",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Анна рассказывает о своём утре. Во сколько она начинает работу? Напишите цифрой.",
           "answers": [
             "7",
@@ -5995,7 +5995,7 @@
           "options": [],
           "hint": "Начало работы названо после слова starts.",
           "explanation": "Анна говорит: She starts work at seven. Работа начинается в семь.",
-          "speechText": "Anna gets up at six. She starts work at seven.",
+          "transcript": "Anna gets up at six. She starts work at seven.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -6705,7 +6705,7 @@
         },
         {
           "id": "a1.services.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Гость заказывает кофе. Сколько фунтов нужно заплатить? Напишите цифрой.",
           "answers": [
             "6",
@@ -6715,7 +6715,7 @@
           "options": [],
           "hint": "Цена названа после слов That is.",
           "explanation": "Говорящий: That is six pounds. Нужно заплатить 6 фунтов.",
-          "speechText": "Two coffees, please. That is six pounds.",
+          "transcript": "Two coffees, please. That is six pounds.",
           "lesson": 4,
           "stage": "use"
         },
@@ -6812,7 +6812,7 @@
         },
         {
           "id": "a1.services.23",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Гость заказывает еду. Что он берёт к сэндвичу? Напишите одно слово.",
           "answers": [
             "water"
@@ -6820,7 +6820,7 @@
           "options": [],
           "hint": "Напиток назван перед словом and.",
           "explanation": "Говорящий: Some water and a sandwich. К сэндвичу гость берёт воду.",
-          "speechText": "Some water and a sandwich, please. That is five pounds.",
+          "transcript": "Some water and a sandwich, please. That is five pounds.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -7020,7 +7020,7 @@
           "options": [],
           "hint": "Номер назван сразу после слова bus.",
           "explanation": "Водитель говорит Bus eight goes to the market: до рынка идёт автобус №8.",
-          "speechText": "Bus eight goes to the market. Get off at the next stop.",
+          "transcript": "Bus eight goes to the market. Get off at the next stop.",
           "lesson": 1,
           "stage": "use"
         },
@@ -7632,7 +7632,7 @@
           "options": [],
           "hint": "Номер назван после слова number.",
           "explanation": "Диктор говорит: The next bus to the station is number nine. Нужная цифра — 9.",
-          "speechText": "The next bus to the station is number nine. It leaves at ten past two.",
+          "transcript": "The next bus to the station is number nine. It leaves at ten past two.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -7647,7 +7647,7 @@
           "options": [],
           "hint": "Ищите название сразу после get off at.",
           "explanation": "Get off at River Road означает «выйдите на остановке River Road».",
-          "speechText": "For the museum, get off at River Road. It is the second stop.",
+          "transcript": "For the museum, get off at River Road. It is the second stop.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -9463,7 +9463,7 @@
         },
         {
           "id": "a1.shop-size.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Продавец говорит о рубашке. Сколько она стоит? Напишите цифрой.",
           "answers": [
             "20",
@@ -9473,7 +9473,7 @@
           "options": [],
           "hint": "Цена названа после слов It is.",
           "explanation": "Продавец говорит: It is twenty pounds. Рубашка стоит 20 фунтов.",
-          "speechText": "The blue shirt is size medium. It is twenty pounds.",
+          "transcript": "The blue shirt is size medium. It is twenty pounds.",
           "lesson": 4,
           "stage": "use"
         },
@@ -9595,7 +9595,7 @@
         },
         {
           "id": "a1.shop-size.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Продавец описывает джинсы. Какого они размера? Напишите цифрой.",
           "answers": [
             "30",
@@ -9604,7 +9604,7 @@
           "options": [],
           "hint": "Размер назван после слова size.",
           "explanation": "Продавец говорит: size thirty. Размер — 30.",
-          "speechText": "The black jeans are size thirty. They are on sale.",
+          "transcript": "The black jeans are size thirty. They are on sale.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -10351,7 +10351,7 @@
         },
         {
           "id": "a1.opening-hours.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Администратор называет часы работы. Во сколько библиотека закрывается? Напишите цифрой.",
           "answers": [
             "6",
@@ -10360,7 +10360,7 @@
           "options": [],
           "hint": "Закрытие названо после слова closes.",
           "explanation": "Говорящий: closes at six. Библиотека закрывается в шесть.",
-          "speechText": "The library opens at nine and closes at six.",
+          "transcript": "The library opens at nine and closes at six.",
           "lesson": 4,
           "stage": "use"
         },
@@ -10482,7 +10482,7 @@
         },
         {
           "id": "a1.opening-hours.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Администратор называет часы бассейна. Во сколько он открывается? Напишите цифрой.",
           "answers": [
             "7",
@@ -10491,7 +10491,7 @@
           "options": [],
           "hint": "Открытие названо после слова opens.",
           "explanation": "Говорящий: opens at seven. Бассейн открывается в семь.",
-          "speechText": "The pool opens at seven and closes at ten.",
+          "transcript": "The pool opens at seven and closes at ten.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -11209,7 +11209,7 @@
         },
         {
           "id": "a1.dates-and-days.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Учитель называет день занятия. Какой это день? Напишите день.",
           "answers": [
             "Thursday",
@@ -11218,7 +11218,7 @@
           "options": [],
           "hint": "День назван после слова on.",
           "explanation": "Говорящий: on Thursday. Занятие в четверг.",
-          "speechText": "The lesson is on Thursday at six.",
+          "transcript": "The lesson is on Thursday at six.",
           "lesson": 5,
           "stage": "use"
         },
@@ -11253,7 +11253,7 @@
         },
         {
           "id": "a1.dates-and-days.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий называет дату дня рождения. В каком месяце? Напишите одно слово.",
           "answers": [
             "April"
@@ -11261,7 +11261,7 @@
           "options": [],
           "hint": "Месяц назван после слов the second of.",
           "explanation": "Говорящий: the second of April. День рождения в апреле.",
-          "speechText": "My birthday is on the second of April.",
+          "transcript": "My birthday is on the second of April.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -12000,7 +12000,7 @@
         },
         {
           "id": "a1.room-viewing.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Агент описывает квартиру. Сколько в ней спален? Напишите цифрой.",
           "answers": [
             "2",
@@ -12009,7 +12009,7 @@
           "options": [],
           "hint": "Число названо перед словом bedrooms.",
           "explanation": "Агент говорит: two bedrooms. В квартире две спальни.",
-          "speechText": "The flat has two bedrooms and a small balcony.",
+          "transcript": "The flat has two bedrooms and a small balcony.",
           "lesson": 4,
           "stage": "use"
         },
@@ -12124,7 +12124,7 @@
         },
         {
           "id": "a1.room-viewing.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Агент описывает другую квартиру. Какая комната маленькая? Напишите одно слово.",
           "answers": [
             "bathroom",
@@ -12133,7 +12133,7 @@
           "options": [],
           "hint": "Слово small стоит перед названием комнаты.",
           "explanation": "Агент говорит: a small bathroom. Маленькая комната — ванная.",
-          "speechText": "There is a big kitchen and a small bathroom.",
+          "transcript": "There is a big kitchen and a small bathroom.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -12875,7 +12875,7 @@
         },
         {
           "id": "a1.contact-details.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Звонившая оставляет сообщение. Когда ей перезвонить? Напишите день.",
           "answers": [
             "Friday",
@@ -12884,7 +12884,7 @@
           "options": [],
           "hint": "День назван в конце сообщения.",
           "explanation": "Говорящая: call me on Friday. Перезвонить нужно в пятницу.",
-          "speechText": "My name is Rita Brown. Please call me on Friday.",
+          "transcript": "My name is Rita Brown. Please call me on Friday.",
           "lesson": 4,
           "stage": "use"
         },
@@ -13006,7 +13006,7 @@
         },
         {
           "id": "a1.contact-details.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Том оставляет сообщение. После какого времени ему можно перезвонить? Напишите цифрой.",
           "answers": [
             "5",
@@ -13015,7 +13015,7 @@
           "options": [],
           "hint": "Время названо после слова after.",
           "explanation": "Говорящий: call me back after five. Перезвонить можно после пяти.",
-          "speechText": "Hello, this is Tom Green. Please call me back after five.",
+          "transcript": "Hello, this is Tom Green. Please call me back after five.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -13736,7 +13736,7 @@
         },
         {
           "id": "a1.health-basics.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Фармацевт объясняет, как принимать лекарство. Сколько раз в день? Напишите цифрой.",
           "answers": [
             "2",
@@ -13746,7 +13746,7 @@
           "options": [],
           "hint": "Слово twice означает «два раза».",
           "explanation": "Говорящий: twice a day. Лекарство принимают два раза в день.",
-          "speechText": "Take this medicine twice a day.",
+          "transcript": "Take this medicine twice a day.",
           "lesson": 5,
           "stage": "use"
         },
@@ -13781,7 +13781,7 @@
         },
         {
           "id": "a1.health-basics.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Человек говорит, что болен. Где он сегодня? Напишите одно слово.",
           "answers": [
             "home",
@@ -13790,7 +13790,7 @@
           "options": [],
           "hint": "Место названо после слов I am at.",
           "explanation": "Говорящий: I am at home. Он сегодня дома.",
-          "speechText": "I have a headache, so I am at home today.",
+          "transcript": "I have a headache, so I am at home today.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -14525,7 +14525,7 @@
         },
         {
           "id": "a1.meet-up.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Друг предлагает встретиться. Во сколько? Напишите время цифрами с двоеточием.",
           "answers": [
             "7:30",
@@ -14535,7 +14535,7 @@
           "options": [],
           "hint": "Слова half past означают тридцать минут.",
           "explanation": "Говорящий: half past seven. Встреча в 7:30.",
-          "speechText": "Let’s meet at the cinema at half past seven.",
+          "transcript": "Let’s meet at the cinema at half past seven.",
           "lesson": 4,
           "stage": "use"
         },
@@ -14652,7 +14652,7 @@
         },
         {
           "id": "a1.meet-up.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Прохожий объясняет, где кафе. Что находится рядом с кафе? Напишите одно слово.",
           "answers": [
             "bank",
@@ -14661,7 +14661,7 @@
           "options": [],
           "hint": "Соседнее место названо после слов next to.",
           "explanation": "Говорящий: next to the bank. Рядом с кафе банк.",
-          "speechText": "The café is on the corner, next to the bank.",
+          "transcript": "The café is on the corner, next to the bank.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -15398,7 +15398,7 @@
         },
         {
           "id": "a1.weekend-hobbies.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о себе. Что он умеет делать? Напишите три слова.",
           "answers": [
             "play the guitar"
@@ -15406,7 +15406,7 @@
           "options": [],
           "hint": "Умение называют после слова can.",
           "explanation": "Говорящий: I can play the guitar. Он умеет играть на гитаре.",
-          "speechText": "I like cooking and I can play the guitar.",
+          "transcript": "I like cooking and I can play the guitar.",
           "lesson": 4,
           "stage": "use"
         },
@@ -15525,7 +15525,7 @@
         },
         {
           "id": "a1.weekend-hobbies.25",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о воскресенье. С кем он ходит плавать? Напишите два слова.",
           "answers": [
             "my sister"
@@ -15533,7 +15533,7 @@
           "options": [],
           "hint": "Кто рядом, называют после слова with.",
           "explanation": "Говорящий: with my sister. Он ходит плавать с сестрой.",
-          "speechText": "On Sundays I go swimming with my sister.",
+          "transcript": "On Sundays I go swimming with my sister.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -16252,7 +16252,7 @@
         },
         {
           "id": "a1.weather-clothes.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Диктор описывает погоду. Какая погода? Напишите три слова.",
           "answers": [
             "sunny and warm",
@@ -16261,7 +16261,7 @@
           "options": [],
           "hint": "Две характеристики соединены словом and.",
           "explanation": "Диктор говорит: sunny and warm. Солнечно и тепло.",
-          "speechText": "It is sunny and warm today.",
+          "transcript": "It is sunny and warm today.",
           "lesson": 5,
           "stage": "use"
         },
@@ -16298,7 +16298,7 @@
         },
         {
           "id": "a1.weather-clothes.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Диктор описывает погоду вечером. Какая она? Напишите три слова с and.",
           "answers": [
             "rainy and windy",
@@ -16307,7 +16307,7 @@
           "options": [],
           "hint": "Две характеристики соединены словом and.",
           "explanation": "Диктор говорит: rainy and windy. Дождливо и ветрено.",
-          "speechText": "It is rainy and windy in the evening.",
+          "transcript": "It is rainy and windy in the evening.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -17584,7 +17584,7 @@
         },
         {
           "id": "a1.family-people.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о семье. Сколько у него детей? Напишите цифрой.",
           "answers": [
             "2",
@@ -17593,7 +17593,7 @@
           "options": [],
           "hint": "Число названо перед словом children.",
           "explanation": "Говорящий: two children. У него двое детей.",
-          "speechText": "I have two children, a son and a daughter.",
+          "transcript": "I have two children, a son and a daughter.",
           "lesson": 5,
           "stage": "use"
         },
@@ -17630,7 +17630,7 @@
         },
         {
           "id": "a1.family-people.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий называет возраст матери. Сколько ей лет? Напишите цифрами.",
           "answers": [
             "58",
@@ -17640,7 +17640,7 @@
           "options": [],
           "hint": "Возраст матери назван после слов my mother is.",
           "explanation": "Говорящий: my mother is fifty-eight. Матери 58 лет.",
-          "speechText": "My father is sixty and my mother is fifty-eight.",
+          "transcript": "My father is sixty and my mother is fifty-eight.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -20581,7 +20581,7 @@
         },
         {
           "id": "a1.food-shopping.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Покупатель называет заказ. Сколько килограммов помидоров? Напишите цифрой.",
           "answers": [
             "2",
@@ -20590,7 +20590,7 @@
           "options": [],
           "hint": "Число названо перед словом kilos.",
           "explanation": "Говорящий: Two kilos of tomatoes. Помидоров два килограмма.",
-          "speechText": "Two kilos of tomatoes and a bottle of milk, please.",
+          "transcript": "Two kilos of tomatoes and a bottle of milk, please.",
           "lesson": 5,
           "stage": "use"
         },
@@ -20625,7 +20625,7 @@
         },
         {
           "id": "a1.food-shopping.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Покупатель называет заказ. Чего он берёт килограмм? Напишите одно слово.",
           "answers": [
             "potatoes"
@@ -20633,7 +20633,7 @@
           "options": [],
           "hint": "Название стоит после слов a kilo of.",
           "explanation": "Говорящий: A kilo of potatoes. Килограмм картофеля.",
-          "speechText": "A kilo of potatoes and some eggs, please.",
+          "transcript": "A kilo of potatoes and some eggs, please.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -21906,7 +21906,7 @@
         },
         {
           "id": "a1.workplace.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Коллега напоминает о встрече. Во сколько встреча? Напишите цифрой.",
           "answers": [
             "10",
@@ -21915,7 +21915,7 @@
           "options": [],
           "hint": "Время названо после слова at.",
           "explanation": "Говорящий: The meeting is at ten. Встреча в десять.",
-          "speechText": "The meeting is at ten in the meeting room.",
+          "transcript": "The meeting is at ten in the meeting room.",
           "lesson": 5,
           "stage": "use"
         },
@@ -21950,7 +21950,7 @@
         },
         {
           "id": "a1.workplace.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Коллега просит прислать файл. Кому нужно его отправить? Напишите имя.",
           "answers": [
             "Anna"
@@ -21958,7 +21958,7 @@
           "options": [],
           "hint": "Имя названо после слова to.",
           "explanation": "Говорящий: send the file to Anna. Файл нужно отправить Анне.",
-          "speechText": "Please send the file to Anna by Friday.",
+          "transcript": "Please send the file to Anna by Friday.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -22685,7 +22685,7 @@
         },
         {
           "id": "a1.work-messages.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Коллега обещает прислать отчёт. К какому дню? Напишите день.",
           "answers": [
             "Friday",
@@ -22694,7 +22694,7 @@
           "options": [],
           "hint": "Срок назван после слова by.",
           "explanation": "Говорящий: by Friday. Отчёт будет к пятнице.",
-          "speechText": "I will send you the report by Friday.",
+          "transcript": "I will send you the report by Friday.",
           "lesson": 5,
           "stage": "use"
         },
@@ -22728,7 +22728,7 @@
         },
         {
           "id": "a1.work-messages.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Автоответчик сообщает, что человека нет. До какого дня его не будет? Напишите день.",
           "answers": [
             "Monday",
@@ -22737,7 +22737,7 @@
           "options": [],
           "hint": "День назван после слова until.",
           "explanation": "Говорящий: until Monday. Человека не будет до понедельника.",
-          "speechText": "I am out of the office until Monday.",
+          "transcript": "I am out of the office until Monday.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -23459,7 +23459,7 @@
         },
         {
           "id": "a1.classroom.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Учитель просит открыть книгу. На какой странице? Напишите цифрами.",
           "answers": [
             "12",
@@ -23468,7 +23468,7 @@
           "options": [],
           "hint": "Номер назван после слова page.",
           "explanation": "Учитель говорит: page twelve. Нужна страница 12.",
-          "speechText": "Open your book at page twelve, please.",
+          "transcript": "Open your book at page twelve, please.",
           "lesson": 5,
           "stage": "use"
         },
@@ -23502,7 +23502,7 @@
         },
         {
           "id": "a1.classroom.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Учитель задаёт домашнее задание. Сколько предложений нужно написать? Напишите цифрой.",
           "answers": [
             "5",
@@ -23511,7 +23511,7 @@
           "options": [],
           "hint": "Число названо перед словом sentences.",
           "explanation": "Говорящий: five sentences. Нужно написать пять предложений.",
-          "speechText": "Please write five sentences for homework.",
+          "transcript": "Please write five sentences for homework.",
           "transfer": true,
           "lesson": 5,
           "stage": "use"
@@ -23575,6 +23575,323 @@
       "cluster": "Work and study",
       "theme": "work",
       "status": "draft"
+    },
+    {
+      "id": "a1.rainy-walk",
+      "level": "A1",
+      "title": "Зонт для дождливой прогулки",
+      "goal": "Взять подходящую вещь в дождливый день и сообщить о готовности.",
+      "rule": "Present Simple описывает привычку или инструкцию, а Present Continuous — происходящее сейчас или план на сегодня. Because связывает предмет с причиной.\n\nI am taking an umbrella because it is raining.",
+      "exercises": [
+        {
+          "id": "a1.rainy-walk.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The sky is grey and the path is wet. What should Maya take with her?",
+          "answers": [
+            "She should take an umbrella."
+          ],
+          "options": [
+            "She should take an umbrella.",
+            "She should take a suitcase.",
+            "She should take the car keys to swim.",
+            "She should take breakfast to the moon."
+          ],
+          "hint": "Выберите предмет, который подходит к дождю.",
+          "explanation": "An umbrella protects a person from rain.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a1.rainy-walk.light-bag-vocab",
+          "prompt": "Выберите подходящий вариант",
+          "context": "Maya takes a ___ as well as an umbrella.",
+          "answers": [
+            "light bag"
+          ],
+          "options": [
+            "light bag",
+            "suitcase",
+            "ticket",
+            "sandwich"
+          ],
+          "hint": "Небольшая сумка, которую удобно нести.",
+          "explanation": "Light bag — лёгкая сумка.",
+          "vocabularyTerm": "light bag",
+          "vocabularyMeaning": "лёгкая сумка",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "She carries a ___ on the walk.",
+            "hint": "Небольшая сумка.",
+            "explanation": "Light bag — лёгкая сумка, которую удобно брать на прогулку."
+          },
+          "senseId": "expressions.light-bag-rainy-walk",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a1.rainy-walk.raincoat-vocab",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A ___ covers your coat and keeps it dry.",
+          "answers": [
+            "raincoat"
+          ],
+          "options": [
+            "raincoat",
+            "suitcase",
+            "sandwich",
+            "ticket"
+          ],
+          "hint": "Одежда, которую надевают поверх пальто.",
+          "explanation": "Raincoat — дождевик, одежда для дождя.",
+          "vocabularyTerm": "raincoat",
+          "vocabularyMeaning": "дождевик",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Sam does not need a ___ because his umbrella is enough.",
+            "hint": "Одежда для дождя.",
+            "explanation": "Raincoat — дождевик; зонт уже защищает от дождя."
+          },
+          "senseId": "words.raincoat-rainy-walk",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a1.rainy-walk.wet-path-vocab",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The rain has made the ___ slippery.",
+          "answers": [
+            "wet path"
+          ],
+          "options": [
+            "wet path",
+            "bag",
+            "table",
+            "ticket"
+          ],
+          "hint": "Дорожка после дождя.",
+          "explanation": "Wet path — мокрая тропинка.",
+          "vocabularyTerm": "wet path",
+          "vocabularyMeaning": "мокрая тропинка",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Maya walks carefully on the ___.",
+            "hint": "Тропинка после дождя.",
+            "explanation": "Wet path — мокрая тропинка, по которой нужно идти осторожно."
+          },
+          "senseId": "expressions.wet-path-rainy-walk",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a1.rainy-walk.pairs",
+          "prompt": "Соедините слово и значение",
+          "context": "Подберите пары для дождливой прогулки.",
+          "answers": [
+            "light bag"
+          ],
+          "options": [],
+          "hint": "Начните с предмета, который защищает от дождя.",
+          "explanation": "Light bag — лёгкая сумка, raincoat — дождевик, wet path — мокрая тропинка.",
+          "pairs": [
+            {
+              "left": "light bag",
+              "right": "лёгкая сумка"
+            },
+            {
+              "left": "raincoat",
+              "right": "дождевик"
+            },
+            {
+              "left": "wet path",
+              "right": "мокрая тропинка"
+            }
+          ],
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a1.rainy-walk.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "It is raining, so we need an ___.",
+          "answers": [
+            "umbrella"
+          ],
+          "options": [],
+          "hint": "Введите предмет для защиты от дождя.",
+          "explanation": "Umbrella начинается с гласного звука в этом значении.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a1.rainy-walk.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Я беру зонт и закрываю дверь».",
+          "answers": [
+            "I take an umbrella and lock the door."
+          ],
+          "options": [],
+          "hint": "Назовите предмет и действие с дверью.",
+          "explanation": "Present Simple подходит для обычного действия или инструкции.",
+          "tokens": [
+            "I",
+            "take",
+            "an",
+            "umbrella",
+            "and",
+            "lock",
+            "the",
+            "door."
+          ],
+          "distractors": [
+            "window",
+            "coffee"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a1.rainy-walk.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Sam writes: “Can we meet at the park at ten on Saturday?” Напишите короткий ответ: поблагодарите его и подтвердите время.",
+          "answers": [
+            "Thanks, Sam. Saturday at ten works for me. See you at the park.",
+            "Hi Sam. Yes, ten on Saturday is good for me. Thank you."
+          ],
+          "options": [],
+          "hint": "Поблагодарите Sam и подтвердите день и время.",
+          "explanation": "Оба варианта подтверждают одну и ту же договорённость.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.07",
+          "prompt": "Переведите на английский",
+          "context": "Я беру зонт, потому что идёт дождь.",
+          "answers": [
+            "I am taking an umbrella because it is raining.",
+            "I take an umbrella because it is raining."
+          ],
+          "options": [],
+          "hint": "Используйте Present Continuous или Present Simple в зависимости от ситуации.",
+          "explanation": "Оба ответа описывают настоящее решение или обычное действие.",
+          "lesson": 2,
+          "stage": "recall"
+        },
+        {
+          "id": "a1.rainy-walk.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Maya writes: “Can you join our walk at eleven on Sunday? Let’s meet at the main gate.” Напишите короткий ответ: подтвердите, что сможете прийти, и место встречи.",
+          "answers": [
+            "Thanks, Maya. Yes, I can come at eleven on Sunday. See you at the main gate.",
+            "Hi Maya. Sunday at eleven works for me. I will meet you at the main gate."
+          ],
+          "options": [],
+          "hint": "Подтвердите день, время и место встречи.",
+          "explanation": "Это другая договорённость: короткий ответ подтверждает время и место.",
+          "openResponse": true,
+          "lesson": 2,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.09",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Where is the meeting point?",
+          "answers": [
+            "the North Gate",
+            "North Gate"
+          ],
+          "options": [],
+          "hint": "Найдите место после Meet at.",
+          "explanation": "В объявлении местом встречи назван North Gate.",
+          "transcript": "Park walk notice\nMeet at the North Gate at 10:00 on Saturday. The café opens at nine.",
+          "lesson": 2,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.10",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "What should Maya bring?",
+          "answers": [
+            "a light raincoat",
+            "a raincoat",
+            "raincoat"
+          ],
+          "options": [],
+          "hint": "Найдите предмет после Please bring.",
+          "explanation": "Sam просит Maya взять дождевик.",
+          "transcript": "Message to Maya: The park walk starts at 11:00 on Sunday. Please bring a light raincoat. Sam",
+          "lesson": 2,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.11",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Опишите одним предложением, что вы обычно надеваете на прохладную прогулку.",
+          "answers": [
+            "I wear a warm coat on a cool walk.",
+            "I wear a coat when the weather is cool."
+          ],
+          "options": [],
+          "hint": "Назовите одежду и подходящую погоду.",
+          "explanation": "Оба варианта описывают подходящую одежду для прохладной прогулки.",
+          "openResponse": true,
+          "lesson": 2,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.12",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Опишите одним предложением, как вы идёте по мокрой тропинке.",
+          "answers": [
+            "I walk carefully on the wet path.",
+            "I walk slowly on the wet path."
+          ],
+          "options": [],
+          "hint": "Назовите место и осторожное действие.",
+          "explanation": "Оба варианта описывают безопасное действие на мокрой тропинке.",
+          "openResponse": true,
+          "lesson": 2,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за Maya: зонт есть, а дождевика не нужно.",
+          "answers": [
+            "No, my umbrella is enough.",
+            "I have an umbrella, so I do not need a raincoat."
+          ],
+          "options": [],
+          "hint": "Ответьте коротко и назовите причину.",
+          "explanation": "A short reason is enough for this familiar situation.",
+          "dialogue": "Sam: It is starting to rain.\n\nMaya: I have an umbrella.\n\nSam: Good. Do you need a raincoat too?",
+          "lesson": 2,
+          "stage": "use"
+        },
+        {
+          "id": "a1.rainy-walk.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Maya looks at the sky. She takes a small umbrella, a hat and a light bag.\n\nWhat does she take to protect herself from rain?\n\nAnswer with two words.",
+          "answers": [
+            "an umbrella",
+            "umbrella"
+          ],
+          "options": [],
+          "hint": "Найдите предмет именно для дождя.",
+          "explanation": "The umbrella is the item for rain.",
+          "lesson": 2,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "I have an umbrella, so I am ready for the rain.",
+      "theme": "leisure",
+      "canDo": [
+        "подготовить прогулку в дождь и коротким сообщением подтвердить время встречи.",
+        "прочитать заметку о прогулке и написать простую фразу о погодной одежде или пути."
+      ],
+      "status": "validated"
     },
     {
       "id": "a2.past",
@@ -24126,7 +24443,7 @@
         },
         {
           "id": "a2.past.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о поездке. Что он сделал, когда опоздал на автобус? Напишите три слова.",
           "answers": [
             "took a taxi",
@@ -24135,8 +24452,7 @@
           "options": [],
           "hint": "Действие названо после слова so.",
           "explanation": "Говорящий: I took a taxi. Он поехал на такси.",
-          "speechText": "I missed the bus, so I took a taxi. It was raining when I left the house, and I did not want to wait in the rain. I got to the office just before the meeting started, so I had time to make a coffee.",
-          "recordingVoice": "af_heart",
+          "transcript": "I missed the bus, so I took a taxi. It was raining when I left the house, and I did not want to wait in the rain. I got to the office just before the meeting started, so I had time to make a coffee.",
           "lesson": 4,
           "stage": "use"
         },
@@ -24171,7 +24487,7 @@
         },
         {
           "id": "a2.past.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о приезде. Сколько часов назад они приехали? Напишите цифрой.",
           "answers": [
             "2",
@@ -24180,9 +24496,8 @@
           "options": [],
           "hint": "Число стоит перед словом hours.",
           "explanation": "Говорящий: two hours ago. Они приехали два часа назад.",
-          "speechText": "We arrived at the hotel two hours ago. The room was ready when we got here. We left our coats upstairs and went out for a walk. Now we are back in the room, and we are going to have dinner soon.",
+          "transcript": "We arrived at the hotel two hours ago. The room was ready when we got here. We left our coats upstairs and went out for a walk. Now we are back in the room, and we are going to have dinner soon.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -25082,7 +25397,7 @@
         },
         {
           "id": "a2.last-weekend.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о дне. Что они сделали после музея? Напишите два слова.",
           "answers": [
             "had lunch",
@@ -25091,8 +25406,7 @@
           "options": [],
           "hint": "Действие названо после слова then.",
           "explanation": "Говорящий: then we had lunch. После музея они пообедали.",
-          "speechText": "We visited the museum and then we had lunch. The museum had a room full of old trains. We stayed there longer than we planned. In the afternoon we walked by the river and bought a postcard before we went home.",
-          "recordingVoice": "bf_emma",
+          "transcript": "We visited the museum and then we had lunch. The museum had a room full of old trains. We stayed there longer than we planned. In the afternoon we walked by the river and bought a postcard before we went home.",
           "lesson": 4,
           "stage": "use"
         },
@@ -25126,7 +25440,7 @@
         },
         {
           "id": "a2.last-weekend.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о пляже. Чего они сделали много? Напишите одно слово.",
           "answers": [
             "photos"
@@ -25134,9 +25448,8 @@
           "options": [],
           "hint": "Объект назван после слов a lot of.",
           "explanation": "Говорящий: a lot of photos. Они сделали много фотографий.",
-          "speechText": "We took a lot of photos on the beach. It was too cold to swim that morning, but the sky was clear. Later we found a café near the water and sat outside. We met our friends there before going home.",
+          "transcript": "We took a lot of photos on the beach. It was too cold to swim that morning, but the sky was clear. Later we found a café near the water and sat outside. We met our friends there before going home.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -26034,7 +26347,7 @@
         },
         {
           "id": "a2.past-continuous.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает, что случилось. Что делал он, когда зазвонил телефон? Напишите одно слово.",
           "answers": [
             "sleeping",
@@ -26043,8 +26356,7 @@
           "options": [],
           "hint": "Процесс назван после слов I was.",
           "explanation": "Говорящий: I was sleeping. Он спал.",
-          "speechText": "I was sleeping when the phone rang. My sister was calling from the station. She wanted to know where to meet me. I went to the window, checked the weather, and told her I would be there in ten minutes.",
-          "recordingVoice": "af_heart",
+          "transcript": "I was sleeping when the phone rang. My sister was calling from the station. She wanted to know where to meet me. I went to the window, checked the weather, and told her I would be there in ten minutes.",
           "lesson": 4,
           "stage": "use"
         },
@@ -26079,7 +26391,7 @@
         },
         {
           "id": "a2.past-continuous.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о прогулке. Что началось? Напишите одно слово.",
           "answers": [
             "rain",
@@ -26088,9 +26400,8 @@
           "options": [],
           "hint": "Событие названо после слова when.",
           "explanation": "Говорящий: it started to rain. Начался дождь.",
-          "speechText": "We were walking when it started to rain. We were still a long way from the car. My friend had an umbrella, so we shared it. We stopped under a tree to check the map and found a shorter way back.",
+          "transcript": "We were walking when it started to rain. We were still a long way from the car. My friend had an umbrella, so we shared it. We stopped under a tree to check the map and found a shorter way back.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -27017,7 +27328,7 @@
         },
         {
           "id": "a2.plans.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает о планах. Куда он поедет? Напишите одно слово.",
           "answers": [
             "Spain"
@@ -27025,8 +27336,7 @@
           "options": [],
           "hint": "Страна названа после слов travel to.",
           "explanation": "Говорящий: travel to Spain. Он поедет в Испанию.",
-          "speechText": "I am going to travel to Spain next month. I have already booked a room near the coast. I want to spend a few days by the sea and take the train to a small town nearby. My cousin might come with me.",
-          "recordingVoice": "bf_emma",
+          "transcript": "I am going to travel to Spain next month. I have already booked a room near the coast. I want to spend a few days by the sea and take the train to a small town nearby. My cousin might come with me.",
           "lesson": 5,
           "stage": "use"
         },
@@ -27047,7 +27357,7 @@
         },
         {
           "id": "a2.plans.20",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Друг сообщает о встрече. Где они встречаются? Напишите два слова.",
           "answers": [
             "the station",
@@ -27056,9 +27366,8 @@
           "options": [],
           "hint": "Место названо после слов meeting at.",
           "explanation": "Говорящий: meeting at the station. Встреча на вокзале.",
-          "speechText": "We are meeting at the station at eight. I will wait beside the main doors so you can find me easily. The café there opens early. If you get there before me, buy your ticket and I will see you outside.",
+          "transcript": "We are meeting at the station at eight. I will wait beside the main doors so you can find me easily. The café there opens early. If you get there before me, buy your ticket and I will see you outside.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -27976,7 +28285,7 @@
         },
         {
           "id": "a2.invitations.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Вас приглашают. На какой день? Напишите день.",
           "answers": [
             "Sunday",
@@ -27985,8 +28294,7 @@
           "options": [],
           "hint": "День назван в конце.",
           "explanation": "Говорящий: lunch on Sunday. Приглашение на воскресенье.",
-          "speechText": "Would you like to join us for lunch on Sunday? We are meeting in the park near my flat. You do not need to bring food, but please bring something to drink. If the weather is bad, we can have lunch at my place.",
-          "recordingVoice": "af_heart",
+          "transcript": "Would you like to join us for lunch on Sunday? We are meeting in the park near my flat. You do not need to bring food, but please bring something to drink. If the weather is bad, we can have lunch at my place.",
           "lesson": 4,
           "stage": "use"
         },
@@ -28022,7 +28330,7 @@
         },
         {
           "id": "a2.invitations.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Приглашение. Что планируют? Напишите одно слово.",
           "answers": [
             "party",
@@ -28031,9 +28339,8 @@
           "options": [],
           "hint": "Событие названо после слов having.",
           "explanation": "Говорящий: having a party. Планируют вечеринку.",
-          "speechText": "We are having a party on Friday. Please come along! It will be a small group, mostly people from our class. We will start at seven, but you can come later if you are working. I can send you the address this afternoon.",
+          "transcript": "We are having a party on Friday. Please come along! It will be a small group, mostly people from our class. We will start at seven, but you can come later if you are working. I can send you the address this afternoon.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -28937,7 +29244,7 @@
         },
         {
           "id": "a2.experience.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий сообщает, что он только что сделал. Что он закончил? Напишите одно слово.",
           "answers": [
             "work",
@@ -28946,8 +29253,7 @@
           "options": [],
           "hint": "Объект назван после слова finished.",
           "explanation": "Говорящий: I have just finished my work. Он закончил работу.",
-          "speechText": "I have just finished my work. I started early this morning and took a break at noon. It took longer than I thought. I am free now, so I am going to meet a friend for a walk in the park.",
-          "recordingVoice": "bf_emma",
+          "transcript": "I have just finished my work. I started early this morning and took a break at noon. It took longer than I thought. I am free now, so I am going to meet a friend for a walk in the park.",
           "lesson": 4,
           "stage": "use"
         },
@@ -28983,7 +29289,7 @@
         },
         {
           "id": "a2.experience.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий сообщает о приезде. Куда приехала она? Напишите два слова.",
           "answers": [
             "the hotel",
@@ -28992,9 +29298,8 @@
           "options": [],
           "hint": "Место названо после слов arrived at.",
           "explanation": "Говорящий: arrived at the hotel. Она приехала в отель.",
-          "speechText": "She has just arrived at the hotel. Her train was a little late. She took a taxi from the station and left her bag in her room. She is going to call us before she goes out for dinner.",
+          "transcript": "She has just arrived at the hotel. Her train was a little late. She took a taxi from the station and left her bag in her room. She is going to call us before she goes out for dinner.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -30130,7 +30435,7 @@
         },
         {
           "id": "a2.word-use.14",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "What should volunteers do during the talk? Use two words.",
           "answers": [
             "take notes"
@@ -30138,14 +30443,13 @@
           "options": [],
           "hint": "Ищите действие после Please.",
           "explanation": "Во время инструктажа нужно делать записи. Ограничение на фотографии относится к прогулке.",
-          "speechText": "Notice for volunteers: Please take notes during the safety talk. During the walk, do not take photos of other groups. You will meet your group by the front gate afterwards. Bring a bottle of water and something warm to wear. If you have a question, ask the guide before the group leaves.",
-          "recordingVoice": "af_heart",
+          "transcript": "Notice for volunteers: Please take notes during the safety talk. During the walk, do not take photos of other groups. You will meet your group by the front gate afterwards. Bring a bottle of water and something warm to wear. If you have a question, ask the guide before the group leaves.",
           "lesson": 6,
           "stage": "use"
         },
         {
           "id": "a2.word-use.15",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Who lent the ladder? Write the name.",
           "answers": [
             "Rob"
@@ -30153,8 +30457,7 @@
           "options": [],
           "hint": "From показывает, у кого взяли лестницу.",
           "explanation": "Nina borrowed the ladder from Rob. Значит, её дал Rob.",
-          "speechText": "Nina borrowed a ladder from Rob. She used it on Monday and will give it back on Tuesday. She needed it to reach a high shelf at home. There was a little room near her front door, so she left it there until it was time to carry it back.",
-          "recordingVoice": "am_michael",
+          "transcript": "Nina borrowed a ladder from Rob. She used it on Monday and will give it back on Tuesday. She needed it to reach a high shelf at home. There was a little room near her front door, so she left it there until it was time to carry it back.",
           "lesson": 6,
           "stage": "use"
         },
@@ -30870,7 +31173,7 @@
         },
         {
           "id": "a2.conversation.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Какой день правильный? Напишите день.",
           "answers": [
             "Tuesday",
@@ -30879,8 +31182,7 @@
           "options": [],
           "hint": "Правильный день назван первым.",
           "explanation": "Говорящий: on Tuesday, not Thursday. Встреча во вторник.",
-          "speechText": "The meeting is on Tuesday, not Thursday. I heard the wrong day when we spoke on the phone. I have checked the message now. The room and the time are the same as before. Please tell the rest of the group.",
-          "recordingVoice": "af_heart",
+          "transcript": "The meeting is on Tuesday, not Thursday. I heard the wrong day when we spoke on the phone. I have checked the message now. The room and the time are the same as before. Please tell the rest of the group.",
           "lesson": 5,
           "stage": "use"
         },
@@ -30900,7 +31202,7 @@
         },
         {
           "id": "a2.conversation.20",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Объявление уточняет платформу. Какая платформа? Напишите цифрой.",
           "answers": [
             "6",
@@ -30909,9 +31211,8 @@
           "options": [],
           "hint": "Правильный номер назван первым.",
           "explanation": "Говорящий: Platform six, not sixteen. Платформа 6.",
-          "speechText": "Platform six, not sixteen. The train leaves at nine. The number on the old notice is wrong. Follow the signs down the stairs and turn left. Please have your ticket ready before you get on. The doors will close shortly before departure.",
+          "transcript": "Platform six, not sixteen. The train leaves at nine. The number on the old notice is wrong. Follow the signs down the stairs and turn left. Please have your ticket ready before you get on. The doors will close shortly before departure.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -32548,7 +32849,7 @@
         },
         {
           "id": "a2.progress-update.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Коллега докладывает. Что ещё не сделано? Напишите два слова.",
           "answers": [
             "sent it",
@@ -32557,8 +32858,7 @@
           "options": [],
           "hint": "Невыполненное названо после слова but.",
           "explanation": "Говорящий: I have not sent it yet. Он ещё не отправил черновик.",
-          "speechText": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
-          "recordingVoice": "bf_emma",
+          "transcript": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
           "lesson": 4,
           "stage": "use"
         },
@@ -32594,7 +32894,7 @@
         },
         {
           "id": "a2.progress-update.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Отчёт о работе. Какая часть готова наполовину? Напишите одно слово.",
           "answers": [
             "second",
@@ -32603,9 +32903,8 @@
           "options": [],
           "hint": "Вторая часть названа во втором предложении.",
           "explanation": "Говорящий: The second part is half done. Наполовину готова вторая часть.",
-          "speechText": "The first part is done. The second part is half done. We have all the information for the report. I am checking the figures this morning. We should have time to finish the last few pages before lunch and look at the whole report together.",
+          "transcript": "The first part is done. The second part is half done. We have all the information for the report. I am checking the figures this morning. We should have time to finish the last few pages before lunch and look at the whole report together.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -33763,7 +34062,7 @@
         },
         {
           "id": "a2.word-choice.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "How should customers in the garden pay? Use two words.",
           "answers": [
             "in cash"
@@ -33771,14 +34070,13 @@
           "options": [],
           "hint": "Правило для сада стоит во втором предложении.",
           "explanation": "In cash — наличными. На кассе можно платить картой.",
-          "speechText": "Café note: You can pay by card at the counter. At the garden table, please pay in cash. The tables by the window are free all afternoon. If you want to sit outside, ask at the door first. We will bring the menu to you when you are ready to order.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Café note: You can pay by card at the counter. At the garden table, please pay in cash. The tables by the window are free all afternoon. If you want to sit outside, ask at the door first. We will bring the menu to you when you are ready to order.",
           "lesson": 6,
           "stage": "use"
         },
         {
           "id": "a2.word-choice.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Which option is cheaper for three visits? Write three words.",
           "answers": [
             "a weekly pass",
@@ -33787,8 +34085,7 @@
           "options": [],
           "hint": "Сравните 10 фунтов с тремя отдельными билетами.",
           "explanation": "Три разовых билета стоят 18 фунтов. Недельный абонемент стоит 10.",
-          "speechText": "Park pass: One visit costs £6. A weekly pass costs £10 and covers as many visits as you want. You can buy your ticket at the main entrance. Keep it with you when you leave, because staff may ask to see it when you come back another day.",
-          "recordingVoice": "bm_george",
+          "transcript": "Park pass: One visit costs £6. A weekly pass costs £10 and covers as many visits as you want. You can buy your ticket at the main entrance. Keep it with you when you leave, because staff may ask to see it when you come back another day.",
           "lesson": 6,
           "stage": "use"
         },
@@ -34455,7 +34752,7 @@
         },
         {
           "id": "a2.choosing-flat.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Агент сравнивает. Какая квартира дешевле? Напишите одно слово: this или that.",
           "answers": [
             "that"
@@ -34463,8 +34760,7 @@
           "options": [],
           "hint": "Дешевле названа после слова but.",
           "explanation": "Агент: that one is cheaper. Дешевле та квартира.",
-          "speechText": "This flat is bigger, but that one is cheaper. The bigger place has room for a large table, and the smaller one has a nice view. Both places are near a bus stop. We can visit them again if you want to compare.",
-          "recordingVoice": "af_heart",
+          "transcript": "This flat is bigger, but that one is cheaper. The bigger place has room for a large table, and the smaller one has a nice view. Both places are near a bus stop. We can visit them again if you want to compare.",
           "lesson": 4,
           "stage": "use"
         },
@@ -34498,7 +34794,7 @@
         },
         {
           "id": "a2.choosing-flat.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Агент сравнивает. Какая квартира самая тихая? Напишите одно слово.",
           "answers": [
             "second",
@@ -34507,9 +34803,8 @@
           "options": [],
           "hint": "Номер назван после слова flat.",
           "explanation": "Агент: The second flat is the quietest. Самая тихая вторая.",
-          "speechText": "The second flat is the quietest of all. It looks away from the main road and has thick windows. The first place has a better kitchen, but you can hear the traffic there. The third place is next to a busy café.",
+          "transcript": "The second flat is the quietest of all. It looks away from the main road and has thick windows. The first place has a better kitchen, but you can hear the traffic there. The third place is next to a busy café.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -35663,7 +35958,7 @@
         },
         {
           "id": "a2.phrasal-morning.15",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Where do I drop Kim off? Use two words.",
           "answers": [
             "the library"
@@ -35671,14 +35966,13 @@
           "options": [],
           "hint": "Drop off — подвезти и высадить.",
           "explanation": "Утром Ким высаживают у библиотеки, а в шесть забирают.",
-          "speechText": "Lift share note: I drop Kim off at the library before I drive to work. I pick her up at six. We both live near the station, so it is easy to share a lift in the morning. On Friday we will leave a little earlier because there is work on the road.",
-          "recordingVoice": "af_heart",
+          "transcript": "Lift share note: I drop Kim off at the library before I drive to work. I pick her up at six. We both live near the station, so it is easy to share a lift in the morning. On Friday we will leave a little earlier because there is work on the road.",
           "lesson": 6,
           "stage": "use"
         },
         {
           "id": "a2.phrasal-morning.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "What did Mark pack? Use two words.",
           "answers": [
             "his bag"
@@ -35686,8 +35980,7 @@
           "options": [],
           "hint": "Ищите packed.",
           "explanation": "He packed his bag — он собрал сумку. Позавтракать он не успел.",
-          "speechText": "Mark planned to grab a bite before leaving. He packed his bag first, then noticed it was already eight. He left without breakfast. On his way to the bus stop, he called his friend to say he might be late. He had time to buy a sandwich when he reached the station.",
-          "recordingVoice": "am_michael",
+          "transcript": "Mark planned to grab a bite before leaving. He packed his bag first, then noticed it was already eight. He left without breakfast. On his way to the bus stop, he called his friend to say he might be late. He had time to buy a sandwich when he reached the station.",
           "lesson": 6,
           "stage": "use"
         },
@@ -36379,7 +36672,7 @@
         },
         {
           "id": "a2.delivery-update.19",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Сообщение о доставке. Когда доставят? Напишите одно слово.",
           "answers": [
             "today"
@@ -36387,8 +36680,7 @@
           "options": [],
           "hint": "Время названо в конце.",
           "explanation": "Сообщение: out for delivery today. Доставят сегодня.",
-          "speechText": "Your parcel is out for delivery today. The driver left our office this morning and will be in your area after lunch. If nobody answers the door, we will leave a note. You can use the number on the note to contact us.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Your parcel is out for delivery today. The driver left our office this morning and will be in your area after lunch. If nobody answers the door, we will leave a note. You can use the number on the note to contact us.",
           "lesson": 5,
           "stage": "use"
         },
@@ -36408,7 +36700,7 @@
         },
         {
           "id": "a2.delivery-update.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Курьер сообщает. Во сколько он приезжал? Напишите цифрами.",
           "answers": [
             "10",
@@ -36417,9 +36709,8 @@
           "options": [],
           "hint": "Время названо после слов deliver at.",
           "explanation": "Курьер говорит: at ten. Он приезжал в десять.",
-          "speechText": "The courier tried to deliver at ten, but nobody was home. The driver waited for a few minutes and then left a card near the door. Please use the number on the card to arrange a new time. We can come back when someone is there.",
+          "transcript": "The courier tried to deliver at ten, but nobody was home. The driver waited for a few minutes and then left a card near the door. Please use the number on the card to arrange a new time. We can come back when someone is there.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -37350,7 +37641,7 @@
         },
         {
           "id": "a2.change-booking.19",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Коллега предлагает перенос. На какой день? Напишите день.",
           "answers": [
             "Friday",
@@ -37359,8 +37650,7 @@
           "options": [],
           "hint": "День назван после слов move our meeting to.",
           "explanation": "Говорящий: to Friday at two. Перенос на пятницу.",
-          "speechText": "Can we move our meeting to Friday at two? The room is not free at our old time, and I need to finish a call first. If the new time works for you, I will reserve the room and tell the rest of the team.",
-          "recordingVoice": "af_heart",
+          "transcript": "Can we move our meeting to Friday at two? The room is not free at our old time, and I need to finish a call first. If the new time works for you, I will reserve the room and tell the rest of the team.",
           "lesson": 5,
           "stage": "use"
         },
@@ -37381,7 +37671,7 @@
         },
         {
           "id": "a2.change-booking.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Человек просит о переносе. На какой день он предлагает? Напишите день.",
           "answers": [
             "Monday",
@@ -37390,9 +37680,8 @@
           "options": [],
           "hint": "Новый день назван во втором предложении.",
           "explanation": "Говорящий: meet on Monday. Он предлагает понедельник.",
-          "speechText": "I am afraid I cannot come on Friday. Could we meet on Monday? I have to take my car to the garage at the old time. I am free in the morning or after lunch on the new day. Please let me know which time is better for you.",
+          "transcript": "I am afraid I cannot come on Friday. Could we meet on Monday? I have to take my car to the garage at the old time. I am free in the morning or after lunch on the new day. Please let me know which time is better for you.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -38324,7 +38613,7 @@
         },
         {
           "id": "a2.return-item.19",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Покупатель говорит. Что он хочет вернуть? Напишите одно слово.",
           "answers": [
             "jacket",
@@ -38333,8 +38622,7 @@
           "options": [],
           "hint": "Предмет назван после слова return.",
           "explanation": "Покупатель говорит: return this jacket. Он хочет вернуть куртку.",
-          "speechText": "I would like to return this jacket, please. I bought it last week, but the sleeves are too short. I have the receipt here, and I have not worn it outside. Could you tell me whether I need to take it to another desk?",
-          "recordingVoice": "bf_emma",
+          "transcript": "I would like to return this jacket, please. I bought it last week, but the sleeves are too short. I have the receipt here, and I have not worn it outside. Could you tell me whether I need to take it to another desk?",
           "lesson": 5,
           "stage": "use"
         },
@@ -38355,7 +38643,7 @@
         },
         {
           "id": "a2.return-item.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Магазин объясняет правило. В течение скольких дней можно вернуть деньги? Напишите цифрами.",
           "answers": [
             "14",
@@ -38364,9 +38652,8 @@
           "options": [],
           "hint": "Срок назван после слова within.",
           "explanation": "Говорящий: within fourteen days. Срок 14 дней.",
-          "speechText": "You can have a full refund within fourteen days. Please bring the receipt with you. You can show it on your phone if you do not have a paper copy. The service desk can check your order and explain how the money will be paid back.",
+          "transcript": "You can have a full refund within fourteen days. Please bring the receipt with you. You can show it on your phone if you do not have a paper copy. The service desk can check your order and explain how the money will be paid back.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -39288,7 +39575,7 @@
         },
         {
           "id": "a2.during-outage.19",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает. Что он делал, когда оборвался звонок? Напишите одно слово.",
           "answers": [
             "driving"
@@ -39296,8 +39583,7 @@
           "options": [],
           "hint": "Процесс назван после слов I was.",
           "explanation": "Говорящий: I was driving. Он вёл машину.",
-          "speechText": "The call dropped when I was driving. I was on my way home and could not stop right away. I stopped at the next petrol station and tried again. The second call worked, so we were able to finish talking there.",
-          "recordingVoice": "af_heart",
+          "transcript": "The call dropped when I was driving. I was on my way home and could not stop right away. I stopped at the next petrol station and tried again. The second call worked, so we were able to finish talking there.",
           "lesson": 5,
           "stage": "use"
         },
@@ -39317,7 +39603,7 @@
         },
         {
           "id": "a2.during-outage.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий рассказывает. Что произошло с экраном? Напишите одно слово.",
           "answers": [
             "froze",
@@ -39326,9 +39612,8 @@
           "options": [],
           "hint": "Событие названо после слова suddenly.",
           "explanation": "Говорящий: the screen suddenly froze. Экран завис.",
-          "speechText": "We were talking when the screen suddenly froze. I could still hear my colleague, but the picture did not move. I waited a minute and then closed the app. When I joined the meeting again, both the sound and the picture were clear.",
+          "transcript": "We were talking when the screen suddenly froze. I could still hear my colleague, but the picture did not move. I waited a minute and then closed the app. When I joined the meeting again, both the sound and the picture were clear.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -40250,7 +40535,7 @@
         },
         {
           "id": "a2.packing.19",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий жалуется. Чего не хватает? Напишите одно слово.",
           "answers": [
             "space",
@@ -40259,8 +40544,7 @@
           "options": [],
           "hint": "Нехватку называют после слов not enough.",
           "explanation": "Говорящий: not enough space. Не хватает места.",
-          "speechText": "We have too many bags and not enough space. The back of the car is already full. We can put the coats and shoes together in one bag. That should make it easier to carry everything from the car to the room when we arrive.",
-          "recordingVoice": "bf_emma",
+          "transcript": "We have too many bags and not enough space. The back of the car is already full. We can put the coats and shoes together in one bag. That should make it easier to carry everything from the car to the room when we arrive.",
           "lesson": 5,
           "stage": "use"
         },
@@ -40281,7 +40565,7 @@
         },
         {
           "id": "a2.packing.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Напоминание о вещах. Какой документ нужно взять? Напишите одно слово.",
           "answers": [
             "passport",
@@ -40290,9 +40574,8 @@
           "options": [],
           "hint": "Документ назван первым.",
           "explanation": "Говорящий: your passport. Нужен паспорт.",
-          "speechText": "Do not forget your passport and your charger. Put them in your small bag so you can reach them easily. We are leaving early, and the shops near the station may still be closed. I will check that the tickets are on my phone.",
+          "transcript": "Do not forget your passport and your charger. Put them in your small bag so you can reach them easily. We are leaving early, and the shops near the station may still be closed. I will check that the tickets are on my phone.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -41194,7 +41477,7 @@
         },
         {
           "id": "a2.delays-luggage.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Объявление. На сколько задержан рейс? Напишите цифрой.",
           "answers": [
             "1",
@@ -41203,8 +41486,7 @@
           "options": [],
           "hint": "Срок назван после слов delayed by.",
           "explanation": "Диктор: delayed by one hour. Задержка на час.",
-          "speechText": "Flight 204 to Rome is delayed by one hour. The departure board will show the new time when it is ready. Please stay in this part of the terminal. You can buy food nearby, but make sure you can still hear the announcements.",
-          "recordingVoice": "af_heart",
+          "transcript": "Flight 204 to Rome is delayed by one hour. The departure board will show the new time when it is ready. Please stay in this part of the terminal. You can buy food nearby, but make sure you can still hear the announcements.",
           "lesson": 4,
           "stage": "use"
         },
@@ -41239,7 +41521,7 @@
         },
         {
           "id": "a2.delays-luggage.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Объявление. К какому выходу? Напишите цифрой.",
           "answers": [
             "5",
@@ -41248,9 +41530,8 @@
           "options": [],
           "hint": "Номер назван в конце.",
           "explanation": "Диктор: gate five. Нужно идти к выходу 5.",
-          "speechText": "Passengers for Paris, please go to gate five. Boarding will begin in a few minutes. Please have your documents ready and wait until your group is called. If you need help getting to the plane, speak to a member of staff by the doors.",
+          "transcript": "Passengers for Paris, please go to gate five. Boarding will begin in a few minutes. Please have your documents ready and wait until your group is called. If you need help getting to the plane, speak to a member of staff by the doors.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -42174,7 +42455,7 @@
         },
         {
           "id": "a2.technical-help.19",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Инструкция. Что нужно сделать снова? Напишите два слова.",
           "answers": [
             "log in",
@@ -42183,8 +42464,7 @@
           "options": [],
           "hint": "Действие названо после слова please.",
           "explanation": "Говорящий: log in again. Нужно войти снова.",
-          "speechText": "Please log in again with your new password. Before you try, close the page you used earlier. Open a new page and enter your usual email address. If the problem continues, send a short message to the help desk and say what you see.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Please log in again with your new password. Before you try, close the page you used earlier. Open a new page and enter your usual email address. If the problem continues, send a short message to the help desk and say what you see.",
           "lesson": 5,
           "stage": "use"
         },
@@ -42204,7 +42484,7 @@
         },
         {
           "id": "a2.technical-help.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Инструкция. Что открыть сначала? Напишите одно слово.",
           "answers": [
             "settings"
@@ -42212,9 +42492,8 @@
           "options": [],
           "hint": "Первое действие названо после слова open.",
           "explanation": "Говорящий: Open settings. Сначала нужно открыть настройки.",
-          "speechText": "Open settings and click update. A small window will ask if you want to continue. Choose yes and wait for the app to finish. Do not close it during the update. Once it is ready, you can open your files again.",
+          "transcript": "Open settings and click update. A small window will ask if you want to continue. Choose yes and wait for the app to finish. Do not close it during the update. Once it is ready, you can open your files again.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -43115,7 +43394,7 @@
         },
         {
           "id": "a2.video-calls.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Говорящий извиняется. Что с его микрофоном было? Напишите одно слово.",
           "answers": [
             "mute",
@@ -43125,8 +43404,7 @@
           "options": [],
           "hint": "Причина названа после слов I was.",
           "explanation": "Говорящий: I was on mute. Микрофон был выключен.",
-          "speechText": "Sorry, I was on mute. Can you hear me now? I could hear the question, but I was using the wrong button. Let me answer it now. I can show the group a picture after that if it helps explain what I mean.",
-          "recordingVoice": "af_heart",
+          "transcript": "Sorry, I was on mute. Can you hear me now? I could hear the question, but I was using the wrong button. Let me answer it now. I can show the group a picture after that if it helps explain what I mean.",
           "lesson": 4,
           "stage": "use"
         },
@@ -43161,7 +43439,7 @@
         },
         {
           "id": "a2.video-calls.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Инструкция. Что нужно включить? Напишите два слова.",
           "answers": [
             "your camera",
@@ -43171,9 +43449,8 @@
           "options": [],
           "hint": "Включить нужно первое названное.",
           "explanation": "Инструкция: turn on your camera. Нужно включить камеру.",
-          "speechText": "Please turn on your camera and mute your microphone. We will take a quick picture of the whole group before the session starts. There will be time to ask questions at the end. You can also type a question in the chat at any time.",
+          "transcript": "Please turn on your camera and mute your microphone. We will take a quick picture of the whole group before the session starts. There will be time to ask questions at the end. You can also type a question in the chat at any time.",
           "transfer": true,
-          "recordingVoice": "am_michael",
           "lesson": 5,
           "stage": "use"
         },
@@ -44311,7 +44588,7 @@
         },
         {
           "id": "a2.everyday-words.14",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "What did the shop receive on Tuesday? Use one word.",
           "answers": [
             "clock"
@@ -44319,8 +44596,7 @@
           "options": [],
           "hint": "Ищите дополнение к received.",
           "explanation": "В мастерскую принесли часы. Деталь ожидают в пятницу.",
-          "speechText": "Repair shop: We received your clock on Tuesday. We expect the new part on Friday. Please wait for our message before you come. The shop is open until six every day this week. If you need to speak to someone about another repair, you can call the number on your ticket.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Repair shop: We received your clock on Tuesday. We expect the new part on Friday. Please wait for our message before you come. The shop is open until six every day this week. If you need to speak to someone about another repair, you can call the number on your ticket.",
           "lesson": 6,
           "stage": "use"
         },
@@ -44353,7 +44629,7 @@
         },
         {
           "id": "a2.everyday-words.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "When will classes continue? Use two words.",
           "answers": [
             "next Thursday"
@@ -44361,8 +44637,7 @@
           "options": [],
           "hint": "Ищите will continue.",
           "explanation": "Next Thursday — в следующий четверг. На этой неделе занятия не будет.",
-          "speechText": "Club message: We usually have a class on Thursday. It will not take place this week, but the classes will continue next Thursday. Please keep your notes from the last class. We will use them when we look at the new topic. Let the teacher know if you need another copy.",
-          "recordingVoice": "bm_george",
+          "transcript": "Club message: We usually have a class on Thursday. It will not take place this week, but the classes will continue next Thursday. Please keep your notes from the last class. We will use them when we look at the new topic. Let the teacher know if you need another copy.",
           "lesson": 6,
           "stage": "use"
         },
@@ -45251,7 +45526,7 @@
         },
         {
           "id": "a2.everyday-expressions.14",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "How will the writer travel? Use two words.",
           "answers": [
             "by train"
@@ -45259,8 +45534,7 @@
           "options": [],
           "hint": "On second thoughts показывает, что решение изменилось.",
           "explanation": "Сначала автор собирался ехать на машине, а потом выбрал поезд.",
-          "speechText": "I was going to drive, but on second thoughts I will take the train. The station is a short walk from the hotel. It looks easy to find on the map. I have not been to this part of town before, so I will keep the map open on my phone until I get there.",
-          "recordingVoice": "af_heart",
+          "transcript": "I was going to drive, but on second thoughts I will take the train. The station is a short walk from the hotel. It looks easy to find on the map. I have not been to this part of town before, so I will keep the map open on my phone until I get there.",
           "lesson": 6,
           "stage": "use"
         },
@@ -45280,7 +45554,7 @@
         },
         {
           "id": "a2.everyday-expressions.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Which door should visitors use today? Use three words.",
           "answers": [
             "the side door"
@@ -45288,8 +45562,7 @@
           "options": [],
           "hint": "For now — временно.",
           "explanation": "Сейчас посетители пользуются боковой дверью.",
-          "speechText": "Visitors: The back door is closed for now. Please use the side door until the repairs are complete. There are signs in the hall to help you. If you are meeting a friend, it is best to wait outside. Please leave enough room for people to pass.",
-          "recordingVoice": "am_michael",
+          "transcript": "Visitors: The back door is closed for now. Please use the side door until the repairs are complete. There are signs in the hall to help you. If you are meeting a friend, it is best to wait outside. Please leave enough room for people to pass.",
           "lesson": 6,
           "stage": "use"
         },
@@ -46192,7 +46465,7 @@
         },
         {
           "id": "a2.everyday-phrasal.14",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Where should you leave the last two maps? Use three words.",
           "answers": [
             "on the desk"
@@ -46200,8 +46473,7 @@
           "options": [],
           "hint": "Keep указывает, где оставить запас.",
           "explanation": "Последние две карты остаются на столе, остальные раздают.",
-          "speechText": "Class note: Hand out one map to each visitor. Keep the last two maps on the desk for late arrivals. If more people arrive than we expect, let the guide know. The guide can explain the route before the group sets off. It takes about twenty minutes to walk around.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Class note: Hand out one map to each visitor. Keep the last two maps on the desk for late arrivals. If more people arrive than we expect, let the guide know. The guide can explain the route before the group sets off. It takes about twenty minutes to walk around.",
           "lesson": 6,
           "stage": "use"
         },
@@ -46221,7 +46493,7 @@
         },
         {
           "id": "a2.everyday-phrasal.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Did Ollie stop trying? Write yes or no.",
           "answers": [
             "no"
@@ -46229,8 +46501,7 @@
           "options": [],
           "hint": "Did not give up — не сдался.",
           "explanation": "Он продолжил работу после обеда.",
-          "speechText": "Ollie did not give up when the first shelf fell. He asked for help and worked on it again after lunch. This time he used a different piece of wood. When it was ready, his friend helped him carry it upstairs. They decided to paint it the following day.",
-          "recordingVoice": "bm_george",
+          "transcript": "Ollie did not give up when the first shelf fell. He asked for help and worked on it again after lunch. This time he used a different piece of wood. When it was ready, his friend helped him carry it upstairs. They decided to paint it the following day.",
           "lesson": 6,
           "stage": "use"
         },
@@ -47133,7 +47404,7 @@
         },
         {
           "id": "a2.health-visit.14",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "What time should you arrive? Write the time in digits.",
           "answers": [
             "8:30",
@@ -47142,8 +47413,7 @@
           "options": [],
           "hint": "Вычтите десять минут из времени приёма.",
           "explanation": "Приём начинается в 8:40. Прийти нужно в 8:30.",
-          "speechText": "Clinic text: Your visit is on Tuesday at 8:40. Please arrive ten minutes early with your ID. Go directly to reception. The desk is just inside the main door. If you cannot make it that morning, call our office when you get this message and we will look for another time.",
-          "recordingVoice": "af_heart",
+          "transcript": "Clinic text: Your visit is on Tuesday at 8:40. Please arrive ten minutes early with your ID. Go directly to reception. The desk is just inside the main door. If you cannot make it that morning, call our office when you get this message and we will look for another time.",
           "lesson": 6,
           "stage": "use"
         },
@@ -47162,7 +47432,7 @@
         },
         {
           "id": "a2.health-visit.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Which day should you call? Use one word.",
           "answers": [
             "Friday"
@@ -47170,8 +47440,7 @@
           "options": [],
           "hint": "That day отсылает к дню готовности результатов.",
           "explanation": "Звонить нужно в пятницу после полудня.",
-          "speechText": "The nurse took a sample on Wednesday. Your test results will be ready on Friday. Call after noon that day. Have your reference number ready when you call. It is at the top of the letter we gave you. You can speak to the nurse if you have any questions.",
-          "recordingVoice": "am_michael",
+          "transcript": "The nurse took a sample on Wednesday. Your test results will be ready on Friday. Call after noon that day. Have your reference number ready when you call. It is at the top of the letter we gave you. You can speak to the nurse if you have any questions.",
           "lesson": 6,
           "stage": "use"
         },
@@ -47845,7 +48114,7 @@
         },
         {
           "id": "a2.health-advice.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Врач даёт совет. Что нужно пить? Напишите одно слово.",
           "answers": [
             "water"
@@ -47853,8 +48122,7 @@
           "options": [],
           "hint": "Напиток назван в конце.",
           "explanation": "Врач: drink plenty of water. Нужно пить воду.",
-          "speechText": "You should rest and drink plenty of water. It may help to have a quiet evening at home. Write down how you feel during the day. If you are worried about anything before your next visit, call the clinic and ask to speak to a nurse.",
-          "recordingVoice": "bf_emma",
+          "transcript": "You should rest and drink plenty of water. It may help to have a quiet evening at home. Write down how you feel during the day. If you are worried about anything before your next visit, call the clinic and ask to speak to a nurse.",
           "lesson": 4,
           "stage": "use"
         },
@@ -47889,7 +48157,7 @@
         },
         {
           "id": "a2.health-advice.21",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Совет. Что нельзя делать сегодня вечером? Напишите одно слово.",
           "answers": [
             "work"
@@ -47897,9 +48165,8 @@
           "options": [],
           "hint": "Запрещённое действие названо после слов should not.",
           "explanation": "Говорящий: should not work. Работать нельзя.",
-          "speechText": "You should not work tonight. Get some rest. Call your manager if you need someone to cover your evening shift. You can check how you feel in the morning before making any plans. The clinic can give you a note if you need one.",
+          "transcript": "You should not work tonight. Get some rest. Call your manager if you need someone to cover your evening shift. You can check how you feel in the morning before making any plans. The clinic can give you a note if you need one.",
           "transfer": true,
-          "recordingVoice": "bm_george",
           "lesson": 5,
           "stage": "use"
         },
@@ -49025,7 +49292,7 @@
         },
         {
           "id": "a2.service-desk.14",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "How should you request a refund? Use two words.",
           "answers": [
             "by email"
@@ -49033,8 +49300,7 @@
           "options": [],
           "hint": "Найдите инструкцию после For a refund.",
           "explanation": "Запрос на возврат денег отправляют по электронной почте.",
-          "speechText": "Customer service: Call for delivery questions. For a refund, send an email with your receipt. The phone line cannot process refunds. Include the date of your order and your contact number. We will send you a message when we receive it. If something is missing, we will ask you for it.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Customer service: Call for delivery questions. For a refund, send an email with your receipt. The phone line cannot process refunds. Include the date of your order and your contact number. We will send you a message when we receive it. If something is missing, we will ask you for it.",
           "lesson": 6,
           "stage": "use"
         },
@@ -49053,7 +49319,7 @@
         },
         {
           "id": "a2.service-desk.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Which extension handles lost cards? Write the number.",
           "answers": [
             "12"
@@ -49061,8 +49327,7 @@
           "options": [],
           "hint": "Lost cards — потерянные карты.",
           "explanation": "Добавочный номер 12 предназначен для этой ситуации.",
-          "speechText": "Self-service desk: For lost cards, call extension 12. For a new card, use extension 18. For a PIN, speak to any member of staff. If you are calling from outside the building, dial the main number first. You will hear a short message. Then you can enter the extension and wait for someone to answer.",
-          "recordingVoice": "bm_george",
+          "transcript": "Self-service desk: For lost cards, call extension 12. For a new card, use extension 18. For a PIN, speak to any member of staff. If you are calling from outside the building, dial the main number first. You will hear a short message. Then you can enter the extension and wait for someone to answer.",
           "lesson": 6,
           "stage": "use"
         },
@@ -49983,7 +50248,7 @@
         },
         {
           "id": "a2.forms-and-changes.15",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Where should you sign? Use three words.",
           "answers": [
             "at the bottom"
@@ -49991,14 +50256,13 @@
           "options": [],
           "hint": "Не перепутайте print и sign.",
           "explanation": "Имя печатными буквами пишут вверху, подпись ставят внизу.",
-          "speechText": "Please print your name in the top field. Sign at the bottom. If you make a mistake, cross it out and write the correct details beside it. Use a black pen so we can read the form clearly. Make sure you give us your current address. Hand the completed form to the person at reception before you go.",
-          "recordingVoice": "af_heart",
+          "transcript": "Please print your name in the top field. Sign at the bottom. If you make a mistake, cross it out and write the correct details beside it. Use a black pen so we can read the form clearly. Make sure you give us your current address. Hand the completed form to the person at reception before you go.",
           "lesson": 6,
           "stage": "use"
         },
         {
           "id": "a2.forms-and-changes.16",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Who left the message? Write the name.",
           "answers": [
             "Helen"
@@ -50006,8 +50270,7 @@
           "options": [],
           "hint": "Имя стоит в начале голосового сообщения.",
           "explanation": "Фраза This is Helen называет того, кто звонит.",
-          "speechText": "Voicemail: This is Helen from the library. Call me back after three. I will be in a meeting from one until three. I have found the book you asked about, and I can keep it at the desk for you. If you come in tomorrow, bring your library card with you.",
-          "recordingVoice": "am_michael",
+          "transcript": "Voicemail: This is Helen from the library. Call me back after three. I will be in a meeting from one until three. I have found the book you asked about, and I can keep it at the desk for you. If you come in tomorrow, bring your library card with you.",
           "lesson": 6,
           "stage": "use"
         },
@@ -50919,7 +51182,7 @@
         },
         {
           "id": "a2.travel-changes.15",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "At which station should you change to a bus? Write the name.",
           "answers": [
             "Bath"
@@ -50927,8 +51190,7 @@
           "options": [],
           "hint": "Ищите конечную остановку поезда.",
           "explanation": "Поезд заканчивает маршрут в Бате. Там нужно пересесть на автобус.",
-          "speechText": "Engineering work: The train from Bristol ends at Bath. Passengers for Chippenham should take the bus outside Bath station. Please allow extra time to walk from the platform to the bus stop. Staff will be near the doors to point the way. You can use your train ticket on the bus.",
-          "recordingVoice": "bf_emma",
+          "transcript": "Engineering work: The train from Bristol ends at Bath. Passengers for Chippenham should take the bus outside Bath station. Please allow extra time to walk from the platform to the bus stop. Staff will be near the doors to point the way. You can use your train ticket on the bus.",
           "lesson": 6,
           "stage": "use"
         },
@@ -50947,7 +51209,7 @@
         },
         {
           "id": "a2.travel-changes.17",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Can you use it at 8:45 on Saturday? Write yes or no.",
           "answers": [
             "yes"
@@ -50955,8 +51217,7 @@
           "options": [],
           "hint": "Saturday — выходной.",
           "explanation": "Ограничение по времени действует только в будние дни.",
-          "speechText": "Your off-peak ticket is valid after 9:30 on weekdays. At weekends, you can use it at any time. Keep the ticket until the end of your journey. There may be a ticket check before you leave the station. Ask a member of staff if you are unsure which train to take.",
-          "recordingVoice": "bm_george",
+          "transcript": "Your off-peak ticket is valid after 9:30 on weekdays. At weekends, you can use it at any time. Keep the ticket until the end of your journey. There may be a ticket check before you leave the station. Ask a member of staff if you are unsure which train to take.",
           "lesson": 6,
           "stage": "use"
         },
@@ -51132,7 +51393,7 @@
         {
           "id": "a2.shop-for-items.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Shop notice: Small backpacks cost £18. Medium backpacks cost £22. A rain cover costs £4 extra.\n\nHow much is a medium backpack? Write the number only.",
+          "context": "How much is a medium backpack? Write the number only.",
           "answers": [
             "22",
             "twenty-two",
@@ -51141,6 +51402,7 @@
           "options": [],
           "hint": "Найдите цену medium backpacks.",
           "explanation": "Средний рюкзак стоит £22; чехол оплачивается отдельно.",
+          "transcript": "Shop notice: Small backpacks cost £18. Medium backpacks cost £22. A rain cover costs £4 extra.",
           "lesson": 1,
           "stage": "use"
         },
@@ -51278,13 +51540,14 @@
         {
           "id": "a2.ask-directions.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "From the station, walk straight to the bridge. Cross it and turn left. The library is beside the post office.\n\nWhere should you turn? Answer with one word.",
+          "context": "Where should you turn? Answer with one word.",
           "answers": [
             "left"
           ],
           "options": [],
           "hint": "Найдите действие после Cross it.",
           "explanation": "После моста нужно повернуть налево; библиотека находится у почты.",
+          "transcript": "From the station, walk straight to the bridge. Cross it and turn left. The library is beside the post office.",
           "lesson": 1,
           "stage": "use"
         },
@@ -51504,6 +51767,325 @@
         "начать короткий звонок, назвать его цель и переспросить важную деталь."
       ],
       "status": "reviewed"
+    },
+    {
+      "id": "a2.missing-keys",
+      "level": "A2",
+      "title": "Ключи пропали",
+      "goal": "Поискать потерянную вещь и аккуратно сообщить о возможных местах.",
+      "rule": "Past Simple подходит для завершённого действия при поиске. Might, could и may показывают предположение, а не подтверждённый факт. Если место неизвестно, назовите следующий практический шаг.\n\nThe keys might be under the bag.",
+      "exercises": [
+        {
+          "id": "a2.missing-keys.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "Maya cannot find her keys. Where is the practical first place to check?",
+          "answers": [
+            "She should check the bag and the table."
+          ],
+          "options": [
+            "She should check the bag and the table.",
+            "She should call tomorrow.",
+            "She should repair the road.",
+            "She should make a cake in the car."
+          ],
+          "hint": "Выберите близкое место и обычный порядок действий.",
+          "explanation": "A bag and a table are plausible places to check immediately.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.missing-keys.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "Maya looked for the keys, but they were ___.",
+          "answers": [
+            "missing",
+            "nowhere to be found"
+          ],
+          "options": [],
+          "hint": "Введите слово или выражение, которое означает «не найти».",
+          "explanation": "Missing and nowhere to be found describe that the object cannot be located.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.missing-keys.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Он положил ключи на кухонный стол».",
+          "answers": [
+            "He put the keys on the kitchen table."
+          ],
+          "options": [],
+          "hint": "Используйте Past Simple и место действия.",
+          "explanation": "Put is irregular; its present and past forms are the same.",
+          "tokens": [
+            "He",
+            "put",
+            "the",
+            "keys",
+            "on",
+            "the",
+            "kitchen",
+            "table."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.missing-keys.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Maya checked the bag, the coat and the kitchen table. Leo found the keys under the cat bed.\n\nWhere were the keys?\n\nAnswer with five words.",
+          "answers": [
+            "under the cat bed",
+            "under the cat bed."
+          ],
+          "options": [],
+          "hint": "Найдите точное место в конце текста.",
+          "explanation": "Leo found the keys under the cat bed.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.missing-keys.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за Maya: предположите место ключей без уверенности.",
+          "answers": [
+            "They might be under the cat bed.",
+            "They could be under the bag."
+          ],
+          "options": [],
+          "hint": "Use might or could для осторожной гипотезы.",
+          "explanation": "Might/could expresses possibility, not certainty.",
+          "dialogue": "Leo: Have you checked the kitchen table?\n\nMaya: Yes, I have.\n\nLeo: They might be under the bag.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.missing-keys.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Напишите Лео, что вы проверили сумку и ищете ключи в прихожей.",
+          "answers": [
+            "I have checked the bag and I am looking in the hallway.",
+            "I checked the bag; now I am checking the hallway."
+          ],
+          "options": [],
+          "hint": "Назовите уже проверенное место и текущее действие.",
+          "explanation": "Present Perfect or Past Simple may show completed checking; Present Continuous shows the current search.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.missing-keys.07",
+          "prompt": "Переведите на английский",
+          "context": "Ключи могли остаться на кухне.",
+          "answers": [
+            "The keys might be in the kitchen.",
+            "The keys could be in the kitchen.",
+            "We may have left the keys in the kitchen.",
+            "We might have left the keys in the kitchen."
+          ],
+          "options": [],
+          "hint": "Выберите might/could или may для возможного места.",
+          "explanation": "A possibility is not presented as a confirmed fact.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.missing-keys.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Друг пишет: “I have lost my keys. Where should I look?” Ответьте коротким сообщением: предложите два места для проверки и попросите сообщить, если ключи найдутся.",
+          "answers": [
+            "Please check your coat pocket and the kitchen table. Let me know if you find the keys.",
+            "Try the hallway bag and the table. Please message me when you find them."
+          ],
+          "options": [],
+          "hint": "Предложите два места и попросите ответить о результате.",
+          "explanation": "Оба варианта дают конкретный совет и поддерживают обмен сообщениями.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.missing-keys.09",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Для своей заметки о поиске ключей напишите два коротких предложения: что уже проверили и где поищете дальше.",
+          "answers": [
+            "I checked my coat and the kitchen table. Next, I will look in my bag.",
+            "I checked the hallway bag. I will check my coat next."
+          ],
+          "options": [],
+          "hint": "Назовите одну проверенную вещь и следующий конкретный шаг.",
+          "explanation": "Первое предложение сообщает, что проверено; второе — следующий шаг.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "The keys might be under the cat bed.",
+      "theme": "home",
+      "canDo": [
+        "ответить на короткое сообщение о потерянной вещи и предложить понятные шаги поиска."
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "a2.neighbourhood-picnic",
+      "level": "A2",
+      "title": "План пикника с запасным вариантом",
+      "goal": "Договориться о пикнике и понятном плане на случай дождя.",
+      "rule": "First Conditional описывает реальное условие в будущем: if + Present Simple, will + base verb. Хороший план называет основное место, погодное условие и запасной вариант.\n\nIf it rains, we will use the community room.",
+      "exercises": [
+        {
+          "id": "a2.neighbourhood-picnic.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The picnic is at 13:00. Which sentence gives the plan and a weather condition clearly?",
+          "answers": [
+            "If it is sunny, we will meet in the park at 13:00."
+          ],
+          "options": [
+            "If it is sunny, we will meet in the park at 13:00.",
+            "We meet maybe park 13 sunny.",
+            "The picnic is perhaps tomorrow forever.",
+            "Everyone must choose the biggest umbrella."
+          ],
+          "hint": "Найдите условие и конкретное время.",
+          "explanation": "First conditional uses if + Present Simple, will + base verb.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "If it rains, we ___ meet in the community room.",
+          "answers": [
+            "will"
+          ],
+          "options": [],
+          "hint": "Введите вспомогательный глагол для второго действия.",
+          "explanation": "The result of a first conditional uses will.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Предложите принести бутерброды, если будет солнечно.",
+          "answers": [
+            "If it is sunny, I will bring sandwiches."
+          ],
+          "options": [],
+          "hint": "Сначала назовите условие, затем практическое действие.",
+          "explanation": "If + Present Simple, will + base verb.",
+          "tokens": [
+            "If",
+            "it",
+            "is",
+            "sunny,",
+            "I",
+            "will",
+            "bring",
+            "sandwiches."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "The neighbours will have a picnic at 13:00. If it rains, they will use the community room. Maya will bring lemonade; Sam will bring sandwiches.\n\nWhere will the picnic happen if it rains?\n\nAnswer with four words.",
+          "answers": [
+            "in the community room",
+            "at the community room"
+          ],
+          "options": [],
+          "hint": "Найдите предложение после If it rains.",
+          "explanation": "The community room is the rain plan.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за Sam: попросите каждый предложить по одной вещи.",
+          "answers": [
+            "Could everyone bring one useful item?",
+            "Can we decide who brings food and drinks?"
+          ],
+          "options": [],
+          "hint": "Задайте практический вопрос о распределении вещей.",
+          "explanation": "A clear division of items makes the plan workable.",
+          "dialogue": "Maya: If it is sunny, we can meet outside.\n\nSam: And if it rains?\n\nMaya: We can use the room. I will bring lemonade.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Напишите план пикника для соседей: время, место в хорошую погоду и запасной вариант.",
+          "answers": [
+            "We will meet in the park at 13:00 if it is sunny. If it rains, we will use the community room.",
+            "If the weather is good, we will meet in the park at 13:00. If it rains, the community room is the backup plan."
+          ],
+          "options": [],
+          "hint": "Сначала назовите основное место, затем запасной вариант.",
+          "explanation": "A real plan has a trigger, a main action and a fallback.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.07",
+          "prompt": "Переведите на английский",
+          "context": "Если пойдёт дождь, мы встретимся в комнате.",
+          "answers": [
+            "If it rains, we will meet in the room.",
+            "We will meet in the room if it rains.",
+            "If it rains, we will use the community room.",
+            "We will use the community room if it rains."
+          ],
+          "options": [],
+          "hint": "Условие if может стоять до или после основного предложения.",
+          "explanation": "Keep will in the result, not in the if-clause.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Maya пишет: “The forecast says rain later. Should we still meet in the park at one?” Ответьте коротким сообщением: подтвердите условный план и запасное место, затем попросите всех принести одну вещь.",
+          "answers": [
+            "Let’s meet in the park at one if the weather stays fine. If it rains, we can use the community room. Could everyone bring one snack or drink?",
+            "The park is good for one if it is sunny. If it rains, we should move to the community room. Please bring a snack or drink."
+          ],
+          "options": [],
+          "hint": "Назовите время, решение при дожде и одну просьбу.",
+          "explanation": "Оба ответа подтверждают план, содержат запасной вариант и отвечают на вопрос Maya.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "a2.neighbourhood-picnic.09",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Составьте две фразы для личного плана пикника: назовите основное место и запасной вариант на случай дождя.",
+          "answers": [
+            "We will meet in the park at one. If it rains, we can use the community room.",
+            "The picnic will be in the park if the weather is good. If it rains, we can meet in the community room."
+          ],
+          "options": [],
+          "hint": "Сначала назовите основное место, затем запасной вариант.",
+          "explanation": "Оба варианта связывают место встречи с понятным планом на случай дождя.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "We will meet in the park if the weather is good.",
+      "theme": "leisure",
+      "canDo": [
+        "ответить на сообщение о встрече, подтвердить план и запасной вариант на случай дождя."
+      ],
+      "status": "validated"
     },
     {
       "id": "b1.duration",
@@ -52890,7 +53472,7 @@
         },
         {
           "id": "b1.video-support.09",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Что не следует публиковать в открытом чате? Ответьте двумя словами.",
           "answers": [
             "the link"
@@ -52898,7 +53480,7 @@
           "options": [],
           "hint": "Прослушайте второе предложение.",
           "explanation": "Говорящий просит не публиковать the link — ссылку.",
-          "speechText": "The passcode is on the invitation. Do not post the link publicly.",
+          "transcript": "The passcode is on the invitation. Do not post the link publicly.",
           "lesson": 3,
           "stage": "use"
         },
@@ -53032,7 +53614,7 @@
         },
         {
           "id": "b1.video-support.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Что следует сделать перед открытием неожиданной ссылки?",
           "answers": [
             "Ask the meeting host",
@@ -53041,7 +53623,7 @@
           "options": [],
           "hint": "Прослушайте условие с If.",
           "explanation": "Сначала нужно спросить meeting host — ведущего встречи.",
-          "speechText": "For an unexpected link, ask the host before opening it.",
+          "transcript": "For an unexpected link, ask the host before opening it.",
           "lesson": 4,
           "stage": "use"
         },
@@ -53497,7 +54079,7 @@
         },
         {
           "id": "b1.troubleshooting.09",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Во сколько остановилась загрузка? Ответьте временем.",
           "answers": [
             "10:15",
@@ -53506,7 +54088,7 @@
           "options": [],
           "hint": "Прослушайте первое предложение.",
           "explanation": "Загрузка остановилась at ten fifteen — в 10:15.",
-          "speechText": "The upload stopped at ten fifteen. I checked the connection and restarted.",
+          "transcript": "The upload stopped at ten fifteen. I checked the connection and restarted.",
           "lesson": 3,
           "stage": "use"
         },
@@ -53644,7 +54226,7 @@
         },
         {
           "id": "b1.troubleshooting.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Что говорящий пока не делал? Ответьте коротко.",
           "answers": [
             "changed the file",
@@ -53653,7 +54235,7 @@
           "options": [],
           "hint": "Прослушайте второе предложение.",
           "explanation": "Говорящий ещё не менял файл.",
-          "speechText": "The fault appears when two copies are open. I have not changed the file.",
+          "transcript": "The fault appears when two copies are open. I have not changed the file.",
           "lesson": 4,
           "stage": "use"
         },
@@ -54042,12 +54624,11 @@
         },
         {
           "id": "b1.daily-standup.listening",
-          "prompt": "Послушайте и ответьте по-английски: что говорящий пока не сделал?",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Коллега сообщает о состоянии черновика перед завтрашней встречей.",
           "answers": ["sent it", "sent the draft"],
           "options": [],
-          "audioId": "a2.progress-update.18",
-          "speechText": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
+          "transcript": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
           "hint": "Вспомните, какое действие названо после but.",
           "explanation": "Говорящий закончил черновик, но пока не отправил его. Ответ требует успешно запущенного локального аудио; текст можно открыть как отдельную опору для чтения.",
           "lesson": 1,
@@ -54425,7 +55006,7 @@
         },
         {
           "id": "b1.learning-progress.09",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Когда встречается учебная группа? Ответьте днём и временем.",
           "answers": [
             "Thursday at six",
@@ -54434,7 +55015,7 @@
           "options": [],
           "hint": "Прослушайте первое предложение.",
           "explanation": "Группа встречается at six on Thursday.",
-          "speechText": "The study group meets at six on Thursday. Bring your notes from unit four.",
+          "transcript": "The study group meets at six on Thursday. Bring your notes from unit four.",
           "lesson": 3,
           "stage": "use"
         },
@@ -54568,7 +55149,7 @@
         },
         {
           "id": "b1.learning-progress.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Во сколько начинается онлайн-занятие? Ответьте временем.",
           "answers": [
             "7:30",
@@ -54577,7 +55158,7 @@
           "options": [],
           "hint": "Прослушайте первое предложение.",
           "explanation": "Занятие начинается at half past seven.",
-          "speechText": "The lesson starts at half past seven. The worksheet is optional today.",
+          "transcript": "The lesson starts at half past seven. The worksheet is optional today.",
           "lesson": 4,
           "stage": "use"
         },
@@ -55539,19 +56120,20 @@
         {
           "id": "b1.cv-profile.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.\n\nWhich tool has Jordan used? Answer with three words.",
+          "context": "Which tool has Jordan used? Answer with three words.",
           "answers": [
             "the team issue tracker"
           ],
           "options": [],
           "hint": "Найдите последнюю фразу профиля.",
           "explanation": "В профиле прямо назван the team issue tracker.",
+          "transcript": "CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.",
           "lesson": 1,
           "stage": "use"
         },
         {
           "id": "b1.cv-profile.05",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Какую задачу выполняет человек перед отправкой отчётов?",
           "answers": [
             "check the totals"
@@ -55559,7 +56141,7 @@
           "options": [],
           "hint": "Прослушайте действие перед sharing them.",
           "explanation": "Перед отправкой человек проверяет суммы: check the totals.",
-          "speechText": "I prepare weekly reports and check the totals before sharing them.",
+          "transcript": "I prepare weekly reports and check the totals before sharing them.",
           "lesson": 1,
           "stage": "use"
         },
@@ -55691,7 +56273,7 @@
         },
         {
           "id": "b1.work-experience.05",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Что человек продолжал делать после завершения обновления?",
           "answers": [
             "supported it"
@@ -55699,7 +56281,7 @@
           "options": [],
           "hint": "Прослушайте часть после and.",
           "explanation": "После обновления человек продолжал поддерживать сервис.",
-          "speechText": "I worked on the booking update last year and have supported it since then.",
+          "transcript": "I worked on the booking update last year and have supported it since then.",
           "lesson": 1,
           "stage": "use"
         },
@@ -55819,19 +56401,20 @@
         {
           "id": "b1.work-requirements.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.\n\nWhich output format is required? Answer with one word.",
+          "context": "Which output format is required? Answer with one word.",
           "answers": [
             "PDF"
           ],
           "options": [],
           "hint": "Найдите фразу Save it as…",
           "explanation": "В запросе сказано сохранить файл как PDF; график необязателен.",
+          "transcript": "Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.",
           "lesson": 1,
           "stage": "use"
         },
         {
           "id": "b1.work-requirements.05",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Какой второй показатель нужно включить?",
           "answers": [
             "the number of unresolved items"
@@ -55839,7 +56422,7 @@
           "options": [],
           "hint": "Прослушайте часть после and.",
           "explanation": "Кроме недельных итогов, в сводке нужно указать число нерешённых пунктов.",
-          "speechText": "The summary must show weekly totals and the number of unresolved items.",
+          "transcript": "The summary must show weekly totals and the number of unresolved items.",
           "lesson": 1,
           "stage": "use"
         },
@@ -55970,7 +56553,7 @@
         },
         {
           "id": "b1.negotiate-deadline.05",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "На какой день предлагают перенести review?",
           "answers": [
             "Wednesday"
@@ -55978,7 +56561,7 @@
           "options": [],
           "hint": "Прослушайте дату после move the review to.",
           "explanation": "Собеседник предлагает Wednesday — среду.",
-          "speechText": "Could we move the review to Wednesday? Tuesday is needed for testing.",
+          "transcript": "Could we move the review to Wednesday? Tuesday is needed for testing.",
           "lesson": 1,
           "stage": "use"
         },
@@ -56451,6 +57034,290 @@
         "тактично назвать возможный риск и предложить проверить факт до решения."
       ],
       "status": "reviewed"
+    },
+    {
+      "id": "b1.neighbour-surprise-day",
+      "level": "B1",
+      "title": "Небольшой сюрприз для соседа",
+      "goal": "Спланировать тихое спокойное мероприятие с понятными ограничениями.",
+      "rule": "Could и would помогают предлагать варианты. Past Simple сообщает о завершённой подготовке; при изменении плана укажите причину. Учитывайте предпочтения человека и не предполагайте, что ему понравится любой сюрприз.\n\nWe could keep the event small and meet in the garden.",
+      "exercises": [
+        {
+          "id": "b1.neighbour-surprise-day.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "Maya wants to organise a quiet surprise for Sam. Which answer is considerate and practical?",
+          "answers": [
+            "We could meet in the garden and keep the plan small."
+          ],
+          "options": [
+            "We could meet in the garden and keep the plan small.",
+            "We should make him guess every detail all day.",
+            "The surprise will be better if nobody tells him what he likes.",
+            "People should not be invited if they prefer quiet plans."
+          ],
+          "hint": "Выберите небольшой план и учтите предпочтения человека.",
+          "explanation": "Could suggests a practical option without pretending to know Sam’s preference.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "We ___ get Sam to help with the decorations; it should be a surprise.",
+          "answers": [
+            "should not",
+            "shouldn’t"
+          ],
+          "options": [],
+          "hint": "Выберите форму, обозначающую нежелательное действие.",
+          "explanation": "Should not expresses advice in a practical plan.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Предложите встретиться в саду перед обедом.",
+          "answers": [
+            "We could meet in the garden before lunch."
+          ],
+          "options": [],
+          "hint": "Используйте Could и конкретное время.",
+          "explanation": "Could предлагает вариант и makes the plan easy to discuss.",
+          "tokens": [
+            "We",
+            "could",
+            "meet",
+            "in",
+            "the",
+            "garden",
+            "before",
+            "lunch."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "The neighbours agreed on a simple plan. Sam believed they were meeting for tea. Maya prepared sandwiches, and Leo brought two folding chairs. Everyone hid the chairs behind the garden shed until Sam arrived.\n\nWhy were the chairs hidden?\n\nAnswer with four words.",
+          "answers": [
+            "to keep the surprise"
+          ],
+          "options": [],
+          "hint": "Найдите цель действия с chairs.",
+          "explanation": "The chairs were hidden to keep Sam from seeing the plan.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Предложите небольшой вариант сюрприза для спокойного человека.",
+          "answers": [
+            "We could organise a quiet lunch with a few neighbours.",
+            "A small lunch in the garden would fit his preference."
+          ],
+          "options": [],
+          "hint": "Назовите размер и место встречи.",
+          "explanation": "The answer links the plan to Sam’s preference without insulting anyone.",
+          "dialogue": "Maya: Sam likes small gatherings.\n\nLeo: A big surprise may be too much.\n\nMaya: I agree. What could we organise instead?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Напишите Maya план праздника: место, количество гостей и один способ сохранить сюрприз.",
+          "answers": [
+            "We could keep the party small and meet in the garden. Please keep the plan quiet until Saturday.",
+            "A small lunch in the garden would fit Sam’s preference. Let us not tell him the details before Saturday."
+          ],
+          "options": [],
+          "hint": "Укажите место, размер группы и ограничение для сюрприза.",
+          "explanation": "A calm plan describes the number of people and the information that should stay private.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.07",
+          "prompt": "Переведите на английский",
+          "context": "Давайте сохраним мероприятие небольшим и встретимся в саду.",
+          "answers": [
+            "Let’s keep the event small and meet in the garden.",
+            "We could keep the event small and meet in the garden.",
+            "Let us keep the event small and meet in the garden."
+          ],
+          "options": [],
+          "hint": "Let’s или could оба подходят для предложения.",
+          "explanation": "Small and specific plans are easier to arrange.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.neighbour-surprise-day.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы организуете тихое собрание для соседки. Напишите короткий план: место, примерное число участников и один способ сообщить приглашение без испорченного сюрприза.",
+          "answers": [
+            "We could meet in the garden with five or six neighbours. Let us send the invitations privately and tell everyone not to mention the plan."
+          ],
+          "options": [],
+          "hint": "Используйте Could для предложения и назовите практическую меру конфиденциальности.",
+          "explanation": "Модель учитывает предпочтение человека и не превращает сюрприз в наказание.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "A small lunch in the garden would fit Sam’s preference.",
+      "theme": "people",
+      "canDo": [
+        "спланировать небольшое спокойное мероприятие с учётом предпочтений участника."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "b1.neighbour-project",
+      "level": "B1",
+      "title": "План общего сада",
+      "goal": "Обозначить ограничение и предложить проверку для общего проекта.",
+      "rule": "I am concerned that мягко обозначает опасение. May, might и could говорят о возможной, а не подтверждённой проблеме. Практичный план включает проверку, запасной вариант и время начала.\n\nI am concerned that we may not have enough tools. Could we check the shed first?",
+      "exercises": [
+        {
+          "id": "b1.neighbour-project.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The group wants to improve the community garden. Which answer states a concern and a practical next step?",
+          "answers": [
+            "I am a little concerned that we may not have enough tools. Could we check the shed first?"
+          ],
+          "options": [
+            "I am a little concerned that we may not have enough tools. Could we check the shed first?",
+            "Nobody knows how to garden.",
+            "The project is a bad idea.",
+            "We should start without checking anything."
+          ],
+          "hint": "Назовите конкретное опасение и предложите проверку.",
+          "explanation": "I am concerned that expresses caution without blaming people.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.neighbour-project.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "I am concerned ___ the shed may not contain enough tools.",
+          "answers": [
+            "that"
+          ],
+          "options": [],
+          "hint": "Введите союз перед целым предложением.",
+          "explanation": "That introduces the reason for concern.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.neighbour-project.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Предложите сначала проверить сарай на наличие инструментов.",
+          "answers": [
+            "Could we check the shed for tools first?"
+          ],
+          "options": [],
+          "hint": "Используйте Could we и конкретное место.",
+          "explanation": "Could we check… is a polite practical question.",
+          "tokens": [
+            "Could",
+            "we",
+            "check",
+            "the",
+            "shed",
+            "for",
+            "tools",
+            "first?"
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b1.neighbour-project.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Community garden plan\n1. Check the shed at 09:00.\n2. Count the gloves and watering cans.\n3. If more tools are needed, ask the library about a small loan.\n4. Start at 10:00.\n\nWhich step comes after checking the shed? Answer with a noun phrase.",
+          "answers": [
+            "count the gloves and watering cans"
+          ],
+          "options": [],
+          "hint": "Найдите пункт сразу после 09:00.",
+          "explanation": "After the shed check, the team counts the gloves and watering cans.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.neighbour-project.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Ответьте за Sam: обозначьте риск и предложите две проверки.",
+          "answers": [
+            "I am concerned that we may not have enough gloves. Could we count the tools first?",
+            "Could we check the shed because we may not have enough watering cans?"
+          ],
+          "options": [],
+          "hint": "Свяжите сомнение с конкретной проверкой.",
+          "explanation": "This kind of answer separates a possibility from a confirmed fact.",
+          "dialogue": "Maya: We could start planting at nine.\n\nSam: I am concerned that the tools are still in the library.\n\nMaya: Could we check the shed and call the library first?",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.neighbour-project.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "В чате сада Maya пишет: “We should start planting before ten so we can finish early.” Ответьте в двух-трёх предложениях: признайте пользу раннего старта, объясните возможный риск с инструментами и предложите следующий шаг.",
+          "answers": [
+            "Starting early would help us finish on time, but I am concerned that we may not have enough tools. Could we count them in the shed at nine and ask the library for more if needed?",
+            "I see why you want to start early. Let’s check the tools in the shed first, then contact the library if anything is missing."
+          ],
+          "options": [],
+          "hint": "Укажите пользу предложения, возможное ограничение и конкретный следующий шаг.",
+          "explanation": "Модель отвечает на чужое предложение и связывает опасение с практическим действием.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.neighbour-project.07",
+          "prompt": "Переведите на английский",
+          "context": "Я беспокоюсь, что инструментов может не хватить. Можем сначала проверить сарай?",
+          "answers": [
+            "I am concerned that we may not have enough tools. Could we check the shed first?",
+            "I’m a little concerned that we may not have enough tools. Could we check the shed first?"
+          ],
+          "options": [],
+          "hint": "May передаёт возможность, Could we задаёт проверку.",
+          "explanation": "The concern is cautious, not a claim that no tools exist.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.neighbour-project.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "В переписке о книжном обмене Robin пишет: “The small room is easier to manage.” Ответьте в двух-трёх предложениях: признайте преимущество, укажите, что места может не хватить, и предложите проверить вместимость.",
+          "answers": [
+            "The smaller room would be easier to manage, but it may not have enough space. Could we check its capacity before we confirm the room?",
+            "I understand. We should also check how many people the room can hold before we make the booking."
+          ],
+          "options": [],
+          "hint": "Отреагируйте на мнение и предложите проверку до окончательного решения.",
+          "explanation": "Варианты сохраняют чужую точку зрения и добавляют проверяемый следующий шаг.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "We can count the tools at nine and start at ten.",
+      "theme": "ideas",
+      "canDo": [
+        "ответить на чужое предложение сообщением, обозначить риск и предложить практический следующий шаг."
+      ],
+      "status": "validated"
     },
     {
       "id": "b2.hypotheses",
@@ -57656,7 +58523,7 @@
         },
         {
           "id": "b2.meeting-actions.09",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Какой вариант снижает общую стоимость? Назовите вариант.",
           "answers": [
             "Option B",
@@ -57665,7 +58532,7 @@
           "options": [],
           "hint": "Прослушайте часть после Whereas.",
           "explanation": "Option B would reduce the total cost by ten percent.",
-          "speechText": "Option A saves time, whereas Option B cuts the cost by ten percent.",
+          "transcript": "Option A saves time, whereas Option B cuts the cost by ten percent.",
           "lesson": 3,
           "stage": "use"
         },
@@ -57800,7 +58667,7 @@
         },
         {
           "id": "b2.meeting-actions.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Что ещё требует утверждения? Ответьте одним словом.",
           "answers": [
             "the budget",
@@ -57809,7 +58676,7 @@
           "options": [],
           "hint": "Прослушайте часть после but.",
           "explanation": "The budget still needs approval — бюджет ещё нужно утвердить.",
-          "speechText": "We have reached consensus on the timing, but the budget still needs approval.",
+          "transcript": "We have reached consensus on the timing, but the budget still needs approval.",
           "lesson": 4,
           "stage": "use"
         },
@@ -58269,7 +59136,7 @@
         },
         {
           "id": "b2.professional-correspondence.09",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Что пока не подтверждено? Ответьте коротко.",
           "answers": [
             "the delivery date",
@@ -58278,7 +59145,7 @@
           "options": [],
           "hint": "Прослушайте часть после but.",
           "explanation": "Пока остаётся предварительной дата поставки в пятницу.",
-          "speechText": "The estimate is ready, but Friday’s delivery date is still tentative.",
+          "transcript": "The estimate is ready, but Friday’s delivery date is still tentative.",
           "lesson": 3,
           "stage": "use"
         },
@@ -58413,7 +59280,7 @@
         },
         {
           "id": "b2.professional-correspondence.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "До какого срока нужно отправить подтверждение?",
           "answers": [
             "Wednesday noon",
@@ -58422,7 +59289,7 @@
           "options": [],
           "hint": "Прослушайте последнее предложение.",
           "explanation": "Подтверждение нужно отправить до среды, полудня.",
-          "speechText": "The later slot is open until Wednesday noon. Please confirm before then.",
+          "transcript": "The later slot is open until Wednesday noon. Please confirm before then.",
           "lesson": 4,
           "stage": "use"
         },
@@ -58881,7 +59748,7 @@
         },
         {
           "id": "b2.presentation-brief.09",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Чьих отзывов нет в опросе? Ответьте двумя словами.",
           "answers": [
             "new users"
@@ -58889,7 +59756,7 @@
           "options": [],
           "hint": "Прослушайте часть после but.",
           "explanation": "Опрос не включает отзывы новых пользователей.",
-          "speechText": "The survey supports the proposal, but it excludes feedback from new users.",
+          "transcript": "The survey supports the proposal, but it excludes feedback from new users.",
           "lesson": 3,
           "stage": "use"
         },
@@ -59027,7 +59894,7 @@
         },
         {
           "id": "b2.presentation-brief.18",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Какой вариант можно внедрить раньше? Ответьте вариантом.",
           "answers": [
             "the second option",
@@ -59036,7 +59903,7 @@
           "options": [],
           "hint": "Прослушайте часть после whereas.",
           "explanation": "Второй вариант можно внедрить раньше.",
-          "speechText": "The first option costs less, whereas the second can be introduced sooner.",
+          "transcript": "The first option costs less, whereas the second can be introduced sooner.",
           "lesson": 4,
           "stage": "use"
         },
@@ -59581,7 +60448,7 @@
         },
         {
           "id": "b2.bug-report.05",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "При каком условии не удаётся экспорт?",
           "answers": [
             "a file with more than five hundred rows"
@@ -59589,7 +60456,7 @@
           "options": [],
           "hint": "Прослушайте часть после after I upload.",
           "explanation": "Сбой происходит с файлом больше пятисот строк.",
-          "speechText": "The export fails after I upload a file with more than five hundred rows.",
+          "transcript": "The export fails after I upload a file with more than five hundred rows.",
           "lesson": 1,
           "stage": "use"
         },
@@ -59720,7 +60587,7 @@
         },
         {
           "id": "b2.architecture-options.05",
-          "prompt": "Послушайте и ответьте по-английски",
+          "prompt": "Прочитайте и ответьте по-английски",
           "context": "Какой дополнительный недостаток есть у отдельных очередей?",
           "answers": [
             "they need more setup"
@@ -59728,7 +60595,7 @@
           "options": [],
           "hint": "Прослушайте часть после but.",
           "explanation": "Отдельные очереди изолируют сбои, но требуют больше настройки.",
-          "speechText": "Separate queues isolate failures, but they need more setup.",
+          "transcript": "Separate queues isolate failures, but they need more setup.",
           "lesson": 1,
           "stage": "use"
         },
@@ -60016,14 +60883,15 @@
         {
           "id": "b2.write-clear-email.06",
           "prompt": "Напишите короткое сообщение по-английски",
-          "context": "Попросите коллегу прислать список участников до пятницы, чтобы организатор успел подготовить материалы.",
+          "context": "Lee пишет в рабочем чате: “I can send the attendee list on Friday.” Ответьте: поблагодарите за обновление, объясните, что организатору нужно время на подготовку, и попросите прислать список к полудню четверга.",
           "answers": [
-            "Could you send the attendee list by Friday so the organiser can prepare the materials?",
-            "Please send the attendee list by Friday so we can prepare the materials."
+            "Thanks for the update, Lee. The organiser needs time to prepare the materials. Could you send the attendee list by noon on Thursday instead?",
+            "Thanks, Lee. To give the organiser time to prepare, could you share the attendee list by Thursday at noon?"
           ],
           "options": [],
-          "hint": "Объедините конкретное действие, срок и его цель.",
-          "explanation": "By Friday задаёт срок, а so связывает просьбу с практической целью.",
+          "hint": "Подтвердите обновление, укажите причину и предложите новый срок.",
+          "explanation": "Ответ учитывает исходное обещание и предлагает конкретное изменение без обвинения.",
+          "openResponse": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -60045,7 +60913,8 @@
           "prompt": "Напишите короткое сообщение по-английски",
           "context": "Команда готовит короткое письмо поставщику: вы получили обновлённый план, но не знаете, включена ли установка. Напишите ответ. Рубрика: подтвердите получение, задайте один прямой уточняющий вопрос и попросите ответить до вторника; не предполагайте, что услуга включена.",
           "answers": [
-            "Thank you for the updated plan. Could you confirm whether installation is included? Please let me know by Tuesday."
+            "Thank you for the updated plan. Could you confirm whether installation is included? Please let me know by Tuesday.",
+            "Thank you for the updated plan. Is installation part of the service? Could you confirm by Tuesday?"
           ],
           "options": [],
           "hint": "Кратко подтвердите получение, затем уточните одну неизвестную деталь и срок.",
@@ -60061,7 +60930,7 @@
       "modelPhrase": "Could you confirm whether installation is included? Please reply by Tuesday.",
       "theme": "work",
       "canDo": [
-        "написать краткое рабочее письмо с контекстом, конкретной просьбой и сроком."
+        "ответить на рабочее сообщение, обозначить причину и предложить согласуемый следующий шаг."
       ],
       "status": "reviewed"
     },
@@ -60268,7 +61137,7 @@
         {
           "id": "b2.weigh-trade-offs.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Monthly report options\nPDF summary: easy to scan in a meeting; figures cannot be filtered.\nCSV export: figures can be filtered by month or team; readers need a spreadsheet.\nThe reporting tool can create both from the same saved data.\n\nWhy might the operations team need the CSV? Answer with the activity.",
+          "context": "Why might the operations team need the CSV? Answer with the activity.",
           "answers": [
             "filter figures by month or team",
             "filter the figures by month or team"
@@ -60276,6 +61145,7 @@
           "options": [],
           "hint": "Найдите действие, доступное только в описании CSV.",
           "explanation": "CSV позволяет фильтровать показатели по месяцу или команде.",
+          "transcript": "Monthly report options\nPDF summary: easy to scan in a meeting; figures cannot be filtered.\nCSV export: figures can be filtered by month or team; readers need a spreadsheet.\nThe reporting tool can create both from the same saved data.",
           "lesson": 1,
           "stage": "use"
         },
@@ -60967,13 +61837,14 @@
         {
           "id": "b2.disagree-with-evidence.04",
           "prompt": "Прочитайте и ответьте по-английски",
-          "context": "Readiness check\nInternal test account: completed setup successfully.\nFirst-time user test: not run.\nKnown issue: the access step may be unclear to people without a saved login.\nA colleague proposes publishing the guide today.\n\nWhat can the current evidence support?",
+          "context": "What can the current evidence support?",
           "answers": [
             "an internal account completed setup, but a first-time user has not tested the guide"
           ],
           "options": [],
           "hint": "Отделите завершённую внутреннюю проверку от проверки новичком.",
           "explanation": "Данные подтверждают только успешный внутренний тест, не проверку первого входа.",
+          "transcript": "Readiness check\nInternal test account: completed setup successfully.\nFirst-time user test: not run.\nKnown issue: the access step may be unclear to people without a saved login.\nA colleague proposes publishing the guide today.",
           "lesson": 1,
           "stage": "use"
         },
@@ -61043,6 +61914,148 @@
         "вежливо выразить несогласие, сославшись на ограниченные данные и предложив проверяемый следующий шаг."
       ],
       "status": "reviewed"
+    },
+    {
+      "id": "b2.lunch-space",
+      "level": "B2",
+      "title": "Обед в двух залах",
+      "goal": "Сопоставить тишину, вместимость и доступность и предложить проверяемое решение.",
+      "rule": "Whereas и while помогают сопоставить варианты, may и might отмечают неопределённость. Рекомендация B2 называет критерии, признаёт ограничение и предлагает проверку вместо уверенного универсального решения.\n\nThe back room is quieter, but it may not hold the whole group.",
+      "exercises": [
+        {
+          "id": "b2.lunch-space.01",
+          "prompt": "Выберите подходящий вариант",
+          "context": "A community lunch needs a quiet corner and enough seats. Which recommendation balances both needs?",
+          "answers": [
+            "We could use the back room for quiet conversation and keep the first five seats in the main hall."
+          ],
+          "options": [
+            "We could use the back room for quiet conversation and keep the first five seats in the main hall.",
+            "The quietest room is always the correct room for everyone.",
+            "There is no reason to think that seating matters.",
+            "We should remove every chair and continue."
+          ],
+          "hint": "Найдите решение, которое учитывает оба требования.",
+          "explanation": "A split arrangement can balance a quiet area and sufficient seating.",
+          "lesson": 1,
+          "stage": "recognise"
+        },
+        {
+          "id": "b2.lunch-space.02",
+          "prompt": "Введите пропущенное слово или выражение",
+          "context": "The back room would be quieter, ___ it may not hold the whole group.",
+          "answers": [
+            "but",
+            "whereas"
+          ],
+          "options": [],
+          "hint": "Введите союз сопоставления преимуществ и ограничения.",
+          "explanation": "Whereas or but can contrast quietness with capacity.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b2.lunch-space.03",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Кратко сопоставьте тишину комнаты и её вместимость.",
+          "answers": [
+            "The back room is quiet but small."
+          ],
+          "options": [],
+          "hint": "Назовите преимущество и ограничение комнаты.",
+          "explanation": "But contrasts a quiet benefit with the room’s limited capacity.",
+          "tokens": [
+            "The",
+            "back",
+            "room",
+            "is",
+            "quiet",
+            "but",
+            "small."
+          ],
+          "lesson": 1,
+          "stage": "build"
+        },
+        {
+          "id": "b2.lunch-space.04",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Lunch layout\nThe back room is quiet and holds 12 people. The main hall holds 30 and is close to the kitchen. The organiser can reserve both, but the back room needs to remain accessible.\n\nWhy might the group divide the lunch between both rooms?\n\nAnswer in three words.",
+          "answers": [
+            "noise and capacity",
+            "capacity and noise"
+          ],
+          "options": [],
+          "hint": "Сопоставьте основное ограничение и преимущество комнаты.",
+          "explanation": "The rooms differ in noise level and capacity.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.lunch-space.05",
+          "prompt": "Прочитайте диалог и ответьте по-английски.",
+          "context": "Предложите два способа разместить гостей без универсального решения.",
+          "answers": [
+            "We could keep small conversations in the back room and use the hall for the rest.",
+            "A mixed layout could give quiet space to a few people while keeping the larger group in the hall."
+          ],
+          "options": [],
+          "hint": "Разделите группы по их непосредственной потребности.",
+          "explanation": "A mixed layout addresses both quietness and capacity.",
+          "dialogue": "Maya: The back room is quiet.\n\nSam: It may be too small for all 30 people.\n\nMaya: We could use a mixed layout.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.lunch-space.06",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Напишите рекомендацию по размещению обеда: тихая зона на 12 человек и общий зал для остальных.",
+          "answers": [
+            "We could reserve the back room for twelve quiet seats and use the main hall for the rest. This would balance noise and capacity.",
+            "The back room could provide a quiet area, while the main hall could accommodate the larger group."
+          ],
+          "options": [],
+          "hint": "Сравните преимущества и назовите число человек.",
+          "explanation": "A recommendation should explain which need each space serves.",
+          "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b2.lunch-space.07",
+          "prompt": "Переведите на английский",
+          "context": "Закрытая комната тихая, однако она может не вместить всех гостей.",
+          "answers": [
+            "The back room is quiet, but it may not hold all the guests.",
+            "The back room is quiet; however, it may not hold all the guests.",
+            "The back room is quiet, whereas it may not hold all the guests."
+          ],
+          "options": [],
+          "hint": "Сохраните преимущество и осторожное ограничение.",
+          "explanation": "May or may not marks uncertainty instead of a claim of fact.",
+          "lesson": 1,
+          "stage": "recall"
+        },
+        {
+          "id": "b2.lunch-space.08",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Организатор обеда выбирает между тихой комнатой на 12 мест и общим залом на 30 мест. Напишите рекомендацию в четырёх предложениях: учтите тишину, вместимость, доступ к кухне и предложите проверяемое решение.",
+          "answers": [
+            "We could reserve the back room for quiet conversation and use the main hall for the larger group. The back room would be quieter, but it may not hold everyone; the hall is larger and closer to the kitchen. We can ask twelve people who prefer a quiet space to use the smaller room and confirm the layout before lunch."
+          ],
+          "options": [],
+          "hint": "Сопоставьте преимущества двух зон и назовите конкретную проверку.",
+          "explanation": "Модель treats space as a constrained choice and invites confirmation rather than assumption.",
+          "openResponse": true,
+          "lesson": 1,
+          "stage": "use"
+        }
+      ],
+      "descriptors": [],
+      "modelPhrase": "A mixed layout could balance quiet space and capacity.",
+      "theme": "ideas",
+      "canDo": [
+        "сопоставить вместимость, тишину и удобство и предложить проверяемое размещение группы."
+      ],
+      "status": "draft"
     },
     {
       "id": "c1.precision",

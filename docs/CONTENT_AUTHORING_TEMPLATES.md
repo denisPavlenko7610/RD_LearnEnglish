@@ -1,10 +1,10 @@
 # Content authoring templates
 
-This guide provides copyable starting points for the current content assets. Replace every placeholder, keep new material at `draft`, and run the content validator before requesting human review. These examples describe data shape; they are not reviewed learner-facing content.
+This guide provides copyable starting points for the current content assets. Replace every placeholder, keep new material at `draft` until the content validator passes, and publish validated content without waiting for human review. These examples describe data shape; they are not complete learner-facing content.
 
 ## Adding a lesson without changing Core
 
-For a lesson that uses the existing exercise UI, add a `Unit` record to the `units` array in `Assets/_Project/Content/Resources/Curriculum.json`. Core already deserializes and validates this shape. Keep stable IDs, use a known level and theme, and leave the unit at `draft` until its evidence gates are met. Do not add a new runtime type for a content-only lesson.
+For a lesson that uses the existing exercise UI, add a `Unit` record to the `units` array in `Assets/_Project/Content/Resources/Curriculum.json`. Core already deserializes and validates this shape. Keep stable IDs, use a known level and theme, and leave the unit at `draft` until automated content validation passes. Do not add a new runtime type for a content-only lesson.
 
 The Python validator also maintains pilot-specific content metadata and inventory assumptions. A new unit ID must be registered in `Tools/ContentThemes.py`; if it changes the pilot baseline, descriptor/template coverage, or the established A2 recording inventory, update the corresponding validation data/checks in the same change without weakening existing checks. This is content-validation tooling, not a Core change. Keep the content-pack resource references unchanged when extending an existing JSON resource.
 
@@ -240,9 +240,9 @@ Add a record under `records` in `Assets/_Project/Content/Resources/AudioManifest
 }
 ```
 
-This template uses inline transcript and voice values for an authored variant that references `audioId`. For a legacy `Curriculum.json` exercise, use its legacy exercise ID and the corresponding transcript/voice exercise-reference fields; the current validation inventory only expects its established A2 legacy recordings, so extending that legacy set also requires updating and reviewing those checks. Never ship placeholder or `unverified` provenance as approved. For recordings, confirm the source, voice/model version, license and redistribution rights; record attribution and evidence in `docs/ASSETS.md`. Check that the clip is present, its Unity metadata and `AudioCue` reference match, its transcript matches the spoken content, and playback is intelligible at normal speed. The validator checks file/reference structure, not audible quality or legal rights.
+This template uses inline transcript and voice values for an authored variant that references `audioId`. For a legacy `Curriculum.json` exercise, use its legacy exercise ID and the corresponding transcript/voice exercise-reference fields; the current validation inventory only expects its established A2 legacy recordings, so extending that legacy set also requires updating and rerunning those checks. Never ship placeholder or `unverified` provenance as approved. For recordings, confirm the source, voice/model version, license and redistribution rights; record attribution and evidence in `docs/ASSETS.md`. Check that the clip is present, its Unity metadata and `AudioCue` reference match, its transcript matches the spoken content, and playback is intelligible at normal speed. The validator checks file/reference structure, not audible quality or legal rights.
 
-## Authoring and review checklist
+## Authoring checklist
 
 ### Learning and language
 
@@ -272,26 +272,26 @@ This template uses inline transcript and voice values for an authored variant th
 - [ ] Unity clip metadata, AudioCue reference, manifest ID/path, transcript/voice links and project resource paths resolve.
 - [ ] Do not change audio provenance to verified or expose an item as production-ready while rights or quality remain uncertain.
 
-### Status gates and evidence
+### Publication status and optional evidence labels
 
-| Status | Minimum evidence before setting it |
+| Status | Meaning |
 |---|---|
-| `draft` | Default for new or unresolved material. It remains unpublished to Today/ReviewOnly. |
-| `validated` | Automated schema, ID, reference, answer, locale and graph checks pass. This does not claim editorial or native review. |
-| `reviewed` | A real English-proficient reviewer has checked naturalness, level fit, Russian meaning, ambiguity, alternatives, context and feedback; record reviewer identity, date, scope and outcome. |
-| `native` | Set only when an actual native-speaker review occurred and its reviewer, date, scope and result are recorded. Never infer this from fluency, AI output or automated validation. |
-| `trialled` | Set only after real learners tried the material; record the trial date, participant basis, tasks, observed issues and disposition. Never invent trial evidence. |
+| `draft` | New or unresolved material. It remains unpublished to Today/ReviewOnly. |
+| `validated` | Automated schema, ID, reference, answer, locale and graph checks pass; the content is eligible for publication. |
+| `reviewed` | Optional historical/evidence label; use only when an actual review occurred and its scope, date and outcome are known. Not required for publication or course completion. |
+| `native` | Optional evidence label; use only when a native-speaker review actually occurred. Never infer it from fluency, AI output or automated validation. |
+| `trialled` | Optional evidence label; use only after real learners tried the material. Never invent trial evidence. |
 
-`validated` describes the structural validator result only. `native` and `trialled` are evidence claims, not automatic next steps and not values to use as placeholders. Track evidence per content ID and revision; retain `draft` when a gate has not happened. Where a release/content-completion claim is made, follow the stricter review gates in `docs/02_GDD.md`.
+`validated` describes automated content checks and is sufficient for publication; it does not certify proficiency or course completion. `reviewed`, `native` and `trialled` are optional evidence claims, not automatic next steps or placeholders. Record actual evidence only when such an activity occurred; retain `draft` until automated validation passes.
 
-| Content ID and revision | Status claim | Reviewer/trial basis | Date | Scope and outcome / evidence reference |
+| Content ID and revision | Status claim | Optional review/trial basis | Date | Scope and outcome / evidence reference |
 |---|---|---|---|---|
-| `<stable-content-id>` | `<draft / validated / reviewed / native / trialled>` | `<actual person or real learner-trial basis>` | `<YYYY-MM-DD>` | `<checks performed, outcome, unresolved issues>` |
+| `<stable-content-id>` | `<draft / validated / reviewed / native / trialled>` | `<actual basis, if an optional review or trial label is used>` | `<YYYY-MM-DD>` | `<checks performed, outcome, unresolved issues>` |
 
 ## Adding content safely
 
-1. Copy the relevant template and replace every placeholder; keep new records at `draft`.
+1. Copy the relevant template and replace every placeholder; keep new records at `draft` until validation passes.
 2. Add/update the content resource and only the required content-validation metadata. Do not change Core for a data-only lesson that fits the existing schema.
-3. Run the content validator and review its complete report. Resolve schema and link failures before editorial review.
-4. Record actual human/audio/trial evidence before setting the corresponding status. Keep unsupported claims and unresolved rights at `draft`.
+3. Run the content validator and inspect its complete report. Resolve schema and link failures before setting `validated`.
+4. Record optional review/trial labels only when that activity actually occurred. Keep unsupported claims and unresolved rights at `draft`.
 5. Update `docs/VALIDATION.md` with checks actually run and `docs/ASSETS.md` only when asset provenance or licensing records actually change.

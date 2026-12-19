@@ -19,7 +19,6 @@ namespace LearnEnglish.Core
 		public int estimatedSeconds;
 		public string[] answers;
 		public string[] intentAlternatives;
-		public string audioId;
 		public string prompt;
 		public string context;
 		public string hint;
@@ -32,8 +31,7 @@ namespace LearnEnglish.Core
 		public string[] distractors;
 		public MatchPair[] pairs;
 		public string dialogue;
-		public string speechText;
-		public string recordingVoice;
+		public string transcript;
 		public string vocabularyTerm;
 		public string vocabularyMeaning;
 		public string vocabularyKind;
@@ -68,7 +66,8 @@ namespace LearnEnglish.Core
 					difficulty > 5 ||
 					estimatedSeconds <= 0 ||
 					!UnitStatus.IsKnown(status) ||
-					(mode == ExerciseMode.Listening && string.IsNullOrWhiteSpace(audioId))))
+					(mode == ExerciseMode.Listening ||
+						(mode == ExerciseMode.Reading && string.IsNullOrWhiteSpace(transcript)))))
 				throw new ArgumentException("Invalid authored exercise variant metadata.");
 		}
 
@@ -235,12 +234,13 @@ namespace LearnEnglish.Core
 		public const string Recognition = "Recognition";
 		public const string Assembly = "Assembly";
 		public const string Matching = "Matching";
+		public const string Reading = "Reading";
 		public const string Listening = "Listening";
 		public const string TypedRecall = "TypedRecall";
 		public const string SelfCheck = "SelfCheck";
 
 		public static bool IsKnown(string mode) =>
-			mode is Recognition or Assembly or Matching or Listening or TypedRecall or SelfCheck;
+			mode is Recognition or Assembly or Matching or Reading or Listening or TypedRecall or SelfCheck;
 	}
 
 	public static class LegacyCurriculumAdapter
@@ -310,9 +310,7 @@ namespace LearnEnglish.Core
 				distractors = Copy(exercise.distractors),
 				pairs = Copy(exercise.pairs),
 				dialogue = exercise.dialogue,
-				speechText = exercise.speechText,
-				audioId = exercise.audioId,
-				recordingVoice = exercise.recordingVoice,
+				transcript = exercise.transcript,
 				vocabularyTerm = exercise.vocabularyTerm,
 				vocabularyMeaning = exercise.vocabularyMeaning,
 				vocabularyKind = exercise.vocabularyKind,
@@ -338,8 +336,8 @@ namespace LearnEnglish.Core
 				return ExerciseMode.Matching;
 			if (exercise.HasTokens)
 				return ExerciseMode.Assembly;
-			if (exercise.HasListeningPrompt)
-				return ExerciseMode.Listening;
+			if (exercise.HasTranscript)
+				return ExerciseMode.Reading;
 			if (exercise.options.Length > 0)
 				return ExerciseMode.Recognition;
 

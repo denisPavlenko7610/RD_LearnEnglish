@@ -47,7 +47,7 @@ namespace LearnEnglish.Core
 				if (!variantsById.TryGetValue(entry.transferVariantId, out var transfer) || transfer.isLegacy ||
 					!entry.mission.primarySkillIds.Contains(transfer.primarySkillId, StringComparer.Ordinal) ||
 					transfer.contextId == entry.mission.contextId ||
-					(transfer.mode != ExerciseMode.TypedRecall && transfer.mode != ExerciseMode.Listening))
+					transfer.mode != ExerciseMode.TypedRecall)
 					throw new ArgumentException("Mission transfer must be an authored independent variant for a primary skill in a new context.");
 			}
 		}

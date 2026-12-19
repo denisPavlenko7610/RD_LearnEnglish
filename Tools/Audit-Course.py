@@ -1,17 +1,31 @@
 import json
 import re
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
-from CoursePlan import ANATOMY, BUDGET, CLUSTERS, LEVELS, LEXICAL_LESSONS, NOT_MODELLED
-from ContentThemes import THEMES, THEME_BY_UNIT, theme_problems
-from LessonPlan import NEW_TARGET_CAP, STAGES, lesson_problems
-from UnitTemplate import anatomy, is_lexical, lexical_counts, lexical_template_problems
-
-ALL_LEVELS = ('A0',) + LEVELS
 ROOT = Path(__file__).resolve().parents[1]
-A2_RECORDINGS = ROOT / 'Assets/_Project/Content/Audio/A2'
+LEVELS = ('A1', 'A2', 'B1', 'B2')
+OUTCOME_AREAS = ('R', 'L', 'SP', 'SI', 'WP', 'WI')
+OUTCOME_PATTERN = re.compile(r'^\|\s*((?:A1|A2|B1|B2)-(?:R|L|SP|SI|WP|WI))\s*\|', re.M)
+WRITTEN_OUTCOME_SKILLS = {
+    'A1-WI': ('chunk:write-a1-short-message', ('a1.rainy-walk.06', 'a1.rainy-walk.08')),
+    'A2-WI': ('chunk:write-a2-practical-message', ('a2.missing-keys.08', 'a2.neighbourhood-picnic.08')),
+    'B1-WI': ('chunk:write-b1-message-reply', ('b1.neighbour-project.06', 'b1.neighbour-project.08')),
+    'B2-WI': ('chunk:write-b2-exchange-reply', ('b2.write-clear-email.06', 'b2.write-clear-email.08')),
+}
+READING_OUTCOME_SKILLS = {
+    'A1-R': ('chunk:read-a1-simple-notices', ('a1.rainy-walk.09', 'a1.rainy-walk.10')),
+    'A2-R': ('chunk:read-a2-practical-texts', ('a2.shop-for-items.04', 'a2.ask-directions.04')),
+    'B1-R': ('chunk:read-b1-factual-work-texts', ('b1.cv-profile.04', 'b1.work-requirements.04')),
+    'B2-R': ('chunk:read-b2-detailed-work-texts', ('b2.weigh-trade-offs.04', 'b2.disagree-with-evidence.04')),
+}
+WRITTEN_PRODUCTION_OUTCOME_SKILLS = {
+    'A1-WP': ('chunk:write-a1-simple-description', ('a1.rainy-walk.11', 'a1.rainy-walk.12')),
+    'A2-WP': ('chunk:write-a2-familiar-account', ('a2.missing-keys.09', 'a2.neighbourhood-picnic.09')),
+    'B1-WP': ('chunk:write-b1-connected-text', ('b1.cv-profile.08', 'b1.work-experience.08')),
+    'B2-WP': ('chunk:write-b2-practical-recommendation', ('b2.weigh-trade-offs.06', 'b2.weigh-trade-offs.08')),
+}
 
 
 def load_units():
@@ -19,150 +33,233 @@ def load_units():
     return json.loads(path.read_text(encoding='utf-8'))['units']
 
 
-def check_gdd_budget():
-    text = (ROOT / 'docs/GDD.md').read_text(encoding='utf-8')
-    section = text[text.index('### 13.3 Volume budget'):text.index('### 13.4')]
+def check_course_sources():
+    gdd_path = ROOT / 'docs/02_GDD.md'
+    matrix_path = ROOT / 'docs/COURSE_OUTCOME_MATRIX.md'
     problems = []
-    for level in LEVELS:
-        row = re.search(rf'^\| {level} +\|([^\n]+)$', section, re.M)
-        if not row:
-            problems.append(f'{level}: row missing in GDD 13.3')
-            continue
-        cells = [c.strip().replace(',', '') for c in row.group(1).split('|')]
-        budget = BUDGET[level]
-        expected = [str(budget['units']), str(budget['lexical']), str(budget['skill_grammar']),
-                    str(budget['lexical'] + budget['skill_grammar']), str(budget['recordings'])]
-        if cells[:5] != expected:
-            problems.append(f'{level}: GDD {cells[:5]} != plan {expected}')
+    if not gdd_path.is_file():
+        return [f'Missing product and course source: {gdd_path.relative_to(ROOT)}']
+    if not matrix_path.is_file():
+        return [f'Missing course outcome matrix: {matrix_path.relative_to(ROOT)}']
+
+    gdd = gdd_path.read_text(encoding='utf-8')
+    matrix = matrix_path.read_text(encoding='utf-8')
+    if '## Full A1–B2 course completion gate' not in gdd:
+        problems.append('Full A1–B2 course completion gate is missing from docs/02_GDD.md')
+
+    expected = {f'{level}-{area}' for level in LEVELS for area in OUTCOME_AREAS}
+    actual = set(OUTCOME_PATTERN.findall(matrix))
+    for outcome_id in sorted(expected - actual):
+        problems.append(f'{outcome_id}: outcome row missing from docs/COURSE_OUTCOME_MATRIX.md')
+    for outcome_id in sorted(actual - expected):
+        problems.append(f'{outcome_id}: unexpected course outcome row')
+    problems.extend(check_written_outcome_mappings(matrix))
+    problems.extend(check_reading_outcome_mappings(matrix))
+    problems.extend(check_written_production_outcome_mappings(matrix))
     return problems
 
 
-def percent(have, plan):
-    return f'{have / plan:.0%}'
+def check_written_outcome_mappings(matrix):
+    resources = ROOT / 'Assets/_Project/Content/Resources'
+    skills = json.loads((resources / 'SkillCatalog.json').read_text(encoding='utf-8'))['skills']
+    mappings = json.loads((resources / 'LegacyProfileMappingManifest.json').read_text(encoding='utf-8'))['exerciseSkills']
+    units = load_units()
+    skills_by_id = {skill.get('id'): skill for skill in skills}
+    exercises = {
+        exercise.get('id'): (unit, exercise)
+        for unit in units
+        for exercise in unit.get('exercises', [])
+    }
+    problems = []
+
+    for outcome_id, (skill_id, expected_exercise_ids) in WRITTEN_OUTCOME_SKILLS.items():
+        outcome_row = next((line for line in matrix.splitlines() if line.startswith(f'| {outcome_id} |')), None)
+        if outcome_row is None or '**Partial:**' not in outcome_row:
+            problems.append(f'{outcome_id}: written practice must remain labelled Partial in the outcome matrix')
+
+        skill = skills_by_id.get(skill_id)
+        if skill is None:
+            problems.append(f'{outcome_id}: missing skill {skill_id}')
+        elif skill.get('level') != outcome_id.split('-')[0]:
+            problems.append(f'{outcome_id}: {skill_id} has level {skill.get("level")}, expected {outcome_id.split("-")[0]}')
+
+        skill_mappings = [mapping for mapping in mappings if mapping.get('skillId') == skill_id]
+        actual_exercise_ids = {mapping.get('exerciseId') for mapping in skill_mappings}
+        if actual_exercise_ids != set(expected_exercise_ids):
+            problems.append(f'{outcome_id}: mapped exercises {sorted(actual_exercise_ids)} != {sorted(expected_exercise_ids)}')
+
+        context_ids = [mapping.get('contextId') for mapping in skill_mappings]
+        if len(context_ids) != 2 or len(set(context_ids)) != 2 or any(not context_id for context_id in context_ids):
+            problems.append(f'{outcome_id}: expected two distinct stable context IDs, got {context_ids}')
+
+        for mapping in skill_mappings:
+            exercise_id = mapping.get('exerciseId')
+            content = exercises.get(exercise_id)
+            if content is None:
+                problems.append(f'{outcome_id}: mapped exercise {exercise_id} is missing from Curriculum.json')
+                continue
+            unit, exercise = content
+            if unit.get('status') not in ('validated', 'reviewed'):
+                problems.append(f'{outcome_id}: {unit["id"]} is not structurally publishable')
+            if not exercise.get('openResponse') or len(exercise.get('answers', [])) < 2:
+                problems.append(f'{outcome_id}: {exercise_id} needs an open-response task and at least two authored models')
+
+    return problems
+
+
+def check_reading_outcome_mappings(matrix):
+    resources = ROOT / 'Assets/_Project/Content/Resources'
+    skills = json.loads((resources / 'SkillCatalog.json').read_text(encoding='utf-8'))['skills']
+    mappings = json.loads((resources / 'LegacyProfileMappingManifest.json').read_text(encoding='utf-8'))['exerciseSkills']
+    units = load_units()
+    skills_by_id = {skill.get('id'): skill for skill in skills}
+    exercises = {
+        exercise.get('id'): (unit, exercise)
+        for unit in units
+        for exercise in unit.get('exercises', [])
+    }
+    problems = []
+
+    for outcome_id, (skill_id, expected_exercise_ids) in READING_OUTCOME_SKILLS.items():
+        outcome_row = next((line for line in matrix.splitlines() if line.startswith(f'| {outcome_id} |')), None)
+        if outcome_row is None or '**Partial:**' not in outcome_row:
+            problems.append(f'{outcome_id}: mapped reading practice must remain labelled Partial')
+
+        skill = skills_by_id.get(skill_id)
+        if skill is None:
+            problems.append(f'{outcome_id}: missing skill {skill_id}')
+        elif skill.get('level') != outcome_id.split('-')[0]:
+            problems.append(f'{outcome_id}: {skill_id} has level {skill.get("level")}, expected {outcome_id.split("-")[0]}')
+
+        skill_mappings = [mapping for mapping in mappings if mapping.get('skillId') == skill_id]
+        actual_exercise_ids = {mapping.get('exerciseId') for mapping in skill_mappings}
+        if actual_exercise_ids != set(expected_exercise_ids):
+            problems.append(f'{outcome_id}: mapped exercises {sorted(actual_exercise_ids)} != {sorted(expected_exercise_ids)}')
+
+        context_ids = [mapping.get('contextId') for mapping in skill_mappings]
+        if len(context_ids) != 2 or len(set(context_ids)) != 2 or any(not context_id for context_id in context_ids):
+            problems.append(f'{outcome_id}: expected two distinct stable context IDs, got {context_ids}')
+
+        for mapping in skill_mappings:
+            exercise_id = mapping.get('exerciseId')
+            content = exercises.get(exercise_id)
+            if content is None:
+                problems.append(f'{outcome_id}: mapped exercise {exercise_id} is missing from Curriculum.json')
+                continue
+            unit, exercise = content
+            if unit.get('status') not in ('validated', 'reviewed'):
+                problems.append(f'{outcome_id}: {unit["id"]} is not structurally publishable')
+            source = exercise.get('transcript', '')
+            question = exercise.get('context', '')
+            if (exercise.get('prompt') != 'Прочитайте и ответьте по-английски' or
+                    exercise.get('options') or exercise.get('dialogue') or not source.strip() or
+                    not question.strip() or source in question or '\n\n' in question or
+                    not exercise.get('answers')):
+                problems.append(f'{outcome_id}: {exercise_id} must independently answer a question from a text')
+
+    return problems
+
+
+def check_written_production_outcome_mappings(matrix):
+    resources = ROOT / 'Assets/_Project/Content/Resources'
+    skills = json.loads((resources / 'SkillCatalog.json').read_text(encoding='utf-8'))['skills']
+    mappings = json.loads((resources / 'LegacyProfileMappingManifest.json').read_text(encoding='utf-8'))['exerciseSkills']
+    units = load_units()
+    skills_by_id = {skill.get('id'): skill for skill in skills}
+    exercises = {
+        exercise.get('id'): (unit, exercise)
+        for unit in units
+        for exercise in unit.get('exercises', [])
+    }
+    problems = []
+
+    for outcome_id, (skill_id, expected_exercise_ids) in WRITTEN_PRODUCTION_OUTCOME_SKILLS.items():
+        outcome_row = next((line for line in matrix.splitlines() if line.startswith(f'| {outcome_id} |')), None)
+        if outcome_row is None or '**Partial:**' not in outcome_row:
+            problems.append(f'{outcome_id}: mapped written-production practice must remain labelled Partial')
+
+        skill = skills_by_id.get(skill_id)
+        if skill is None:
+            problems.append(f'{outcome_id}: missing skill {skill_id}')
+        elif skill.get('level') != outcome_id.split('-')[0]:
+            problems.append(f'{outcome_id}: {skill_id} has level {skill.get("level")}, expected {outcome_id.split("-")[0]}')
+
+        skill_mappings = [mapping for mapping in mappings if mapping.get('skillId') == skill_id]
+        actual_exercise_ids = {mapping.get('exerciseId') for mapping in skill_mappings}
+        if actual_exercise_ids != set(expected_exercise_ids):
+            problems.append(f'{outcome_id}: mapped exercises {sorted(actual_exercise_ids)} != {sorted(expected_exercise_ids)}')
+
+        context_ids = [mapping.get('contextId') for mapping in skill_mappings]
+        if len(context_ids) != 2 or len(set(context_ids)) != 2 or any(not context_id for context_id in context_ids):
+            problems.append(f'{outcome_id}: expected two distinct stable context IDs, got {context_ids}')
+
+        for mapping in skill_mappings:
+            exercise_id = mapping.get('exerciseId')
+            content = exercises.get(exercise_id)
+            if content is None:
+                problems.append(f'{outcome_id}: mapped exercise {exercise_id} is missing from Curriculum.json')
+                continue
+            unit, exercise = content
+            if unit.get('status') not in ('validated', 'reviewed'):
+                problems.append(f'{outcome_id}: {unit["id"]} is not structurally publishable')
+            if (exercise.get('prompt') != 'Напишите короткое сообщение по-английски' or
+                    exercise.get('options') or exercise.get('dialogue') or exercise.get('transcript') or
+                    exercise.get('tokens') or exercise.get('pairs') or not exercise.get('answers')):
+                problems.append(f'{outcome_id}: {exercise_id} must be a typed writing task without choice/assembly')
+
+    return problems
 
 
 def report():
     units = load_units()
-    by_level = defaultdict(list)
-    for unit in units:
-        by_level[unit['level']].append(unit)
-    print('## Volume against the GDD section 13.3 budget\n')
-    print(
-        '| Level | Units | Lexical | Skill and grammar | Total | Online-voice items | Bundled draft clips | Reviewed recordings |')
-    print(
-        '|-------|-------|---------|-------------------|-------|-------------------:|--------------------:|--------------------:|')
-    totals = Counter()
+    statuses = ('draft', 'validated', 'reviewed')
+    print('## A1-B2 course-gap inventory\n')
+    print('Inventory only: this report does not establish outcome coverage or course completion.\n')
+    print('| Level | Units | Exercises | Draft | Validated | Reviewed |')
+    print('|-------|------:|----------:|------:|----------:|---------:|')
     for level in LEVELS:
-        cards = [c for u in by_level[level] for c in u['exercises']]
-        have = dict(units=len(by_level[level]), lexical=sum(map(is_lexical, cards)),
-                    skill_grammar=sum(not is_lexical(c) for c in cards))
-        listening = sum(bool(c.get('speechText')) and not c.get('recordingVoice') for c in cards)
-        bundled = sum(bool(c.get('recordingVoice')) and (A2_RECORDINGS / f'{c["id"]}.ogg').is_file() for c in cards)
-        plan = BUDGET[level]
-        totals.update(have)
-        totals['listening'] += listening
-        totals['bundled'] += bundled
-        print(f'| {level} | {have["units"]}/{plan["units"]} ({percent(have["units"], plan["units"])}) '
-              f'| {have["lexical"]}/{plan["lexical"]} ({percent(have["lexical"], plan["lexical"])}) '
-              f'| {have["skill_grammar"]}/{plan["skill_grammar"]} '
-              f'({percent(have["skill_grammar"], plan["skill_grammar"])}) '
-              f'| {have["lexical"] + have["skill_grammar"]}/{plan["lexical"] + plan["skill_grammar"]} '
-              f'| {listening} | {bundled}/{plan["recordings"]} | 0/{plan["recordings"]} |')
-    plan_units = sum(b['units'] for b in BUDGET.values())
-    plan_lexical = sum(b['lexical'] for b in BUDGET.values())
-    plan_skill = sum(b['skill_grammar'] for b in BUDGET.values())
-    plan_recordings = sum(b['recordings'] for b in BUDGET.values())
-    total_have = totals['lexical'] + totals['skill_grammar']
-    print(f'| **Total** | {totals["units"]}/{plan_units} ({percent(totals["units"], plan_units)}) '
-          f'| {totals["lexical"]}/{plan_lexical} ({percent(totals["lexical"], plan_lexical)}) '
-          f'| {totals["skill_grammar"]}/{plan_skill} ({percent(totals["skill_grammar"], plan_skill)}) '
-          f'| {total_have}/{plan_lexical + plan_skill} ({percent(total_have, plan_lexical + plan_skill)}) '
-          f'| {totals["listening"]} | {totals["bundled"]}/{plan_recordings} | 0/{plan_recordings} |')
+        level_units = [unit for unit in units if unit.get('level') == level]
+        counts = Counter(unit.get('status') or 'unlabelled' for unit in level_units)
+        exercises = sum(len(unit.get('exercises', [])) for unit in level_units)
+        print(f'| {level} | {len(level_units)} | {exercises} | '
+              f'{counts[statuses[0]]} | {counts[statuses[1]]} | {counts[statuses[2]]} |')
 
-    print('\n## Unit anatomy (GDD section 13.2), measurable parts only\n')
-    keys = [key for key, _ in ANATOMY]
-    print('| Level | Units | ' + ' | '.join(label for _, label in ANATOMY) + ' | All measurable parts |')
-    print('|-------|------:|' + '|'.join('---:' for _ in ANATOMY) + '|---:|')
-    complete = Counter()
-    for level in LEVELS:
-        rows = [anatomy(u) for u in by_level[level]]
-        counts = [sum(r[k] for r in rows) for k in keys]
-        full = sum(all(r.values()) for r in rows)
-        complete[level] = full
-        print(f'| {level} | {len(rows)} | ' + ' | '.join(map(str, counts)) + f' | {full} |')
-    print(f'\nUnits with every measurable part: {sum(complete.values())} of {len(units)}.')
-    full_units = [u['id'] for u in units if all(anatomy(u).values())]
-    print('Complete by this measure:', ', '.join(full_units) if full_units else 'none')
-
-    print('\n## Lexical lessons (GDD section 13.2)\n')
-    by_id = {u['id']: u for u in units}
-    ready = 0
-    for lesson_id in LEXICAL_LESSONS:
-        problems = lexical_template_problems(by_id[lesson_id])
-        ready += not problems
-        have = lexical_counts(by_id[lesson_id])
-        status = 'meets the lexical template' if not problems else '; '.join(problems)
-        print(f'- {lesson_id}: {have["lexical"]} lexical, {have["skill_grammar"]} other, {status}')
-    print(f'\nLexical lessons meeting the template: {ready} of {len(LEXICAL_LESSONS)}.')
-
-    print('\n## Situation clusters (GDD section 13.5)\n')
-    print('| Level | Cluster | Units | Plan |')
-    print('|-------|---------|------:|-----:|')
-    for level in LEVELS:
-        assigned = Counter(u.get('cluster') for u in by_level[level])
-        for name, planned in CLUSTERS[level]:
-            print(f'| {level} | {name} | {assigned[name]} | {planned} |')
-        unassigned = sum(1 for u in by_level[level] if not u.get('cluster'))
-        if unassigned:
-            print(f'| {level} | unassigned | {unassigned} | - |')
-
-    print('\n## Data model coverage\n')
-    cards = [c for u in units for c in u['exercises']]
-    lexical = [c for c in cards if is_lexical(c)]
-    statuses = Counter(u.get('status') or 'none' for u in units)
-    print(f'- Units with a cluster: {sum(bool(u.get("cluster")) for u in units)} of {len(units)}')
-    print(f'- Units with a theme: {sum(u["id"] in THEME_BY_UNIT for u in units)} of {len(units)}')
-    print(f'- Units with lessons and stages: {sum(not lesson_problems(u) for u in units)} of {len(units)}')
-    print(f'- Units with descriptor links: {sum(bool(u.get("descriptors")) for u in units)} of {len(units)}')
-    print('- Unit status: ' + ', '.join(f'{name} {count}' for name, count in sorted(statuses.items())))
-    print(f'- Lexical exercises with a sense ID: {sum(bool(c.get("senseId")) for c in lexical)} of {len(lexical)}')
-    print(f'- Transfer tasks: {sum(bool(c.get("transfer")) for c in cards)} (one or more per unit planned)')
-    print('\n## Theme by level\n')
-    print('| Theme | ' + ' | '.join(ALL_LEVELS) + ' |')
-    print('|---|' + '--:|' * len(ALL_LEVELS))
-    for theme_id, _ in THEMES:
-        counts = [sum(THEME_BY_UNIT.get(u['id']) == theme_id and u['level'] == level for u in units)
-                  for level in ALL_LEVELS]
-        print(f'| {theme_id} | ' + ' | '.join(str(n) if n else '-' for n in counts) + ' |')
-    print('\n## Card stages by level\n')
-    print('| Level | ' + ' | '.join(STAGES) + ' | Largest lesson targets (cap) |')
-    print('|---|' + '--:|' * (len(STAGES) + 1))
-    for level in ALL_LEVELS:
-        level_cards = [c for u in units if u['level'] == level for c in u['exercises']]
-        shares = [f'{100 * sum(c.get("stage") == s for c in level_cards) // max(len(level_cards), 1)}%'
-                  for s in STAGES]
-        peak = max((sum(is_lexical(c) for c in u['exercises'] if c.get('lesson') == n)
-                    for u in units if u['level'] == level for n in {c.get('lesson') for c in u['exercises']}),
-                   default=0)
-        print(f'| {level} | ' + ' | '.join(shares) + f' | {peak} ({NEW_TARGET_CAP[level]}) |')
-    print()
-    for item in NOT_MODELLED:
-        print(f'- Not modelled: {item}')
-
-    remaining_lexical = plan_lexical - totals['lexical']
-    remaining_skill = plan_skill - totals['skill_grammar']
-    print(f'\nRemaining to author: {plan_units - totals["units"]} units, {remaining_lexical} lexical and '
-          f'{remaining_skill} skill and grammar exercises. Reviewed recordings remaining: {plan_recordings}.')
+    matrix = (ROOT / 'docs/COURSE_OUTCOME_MATRIX.md').read_text(encoding='utf-8')
+    outcome_rows = [line for line in matrix.splitlines() if OUTCOME_PATTERN.match(line)]
+    gaps = Counter()
+    for row in outcome_rows:
+        if '**Gap:**' in row:
+            gaps['Gap'] += 1
+        elif '**Partial:**' in row:
+            gaps['Partial'] += 1
+        else:
+            gaps['No status marker'] += 1
+    print(f'\nMatrix outcomes: {len(outcome_rows)}; current row labels: ' +
+          ', '.join(f'{name.lower()} {gaps[name]}' for name in ('Gap', 'Partial', 'No status marker')) + '.')
+    print('\nMapped written-interaction practice (limited exact-model evidence, not outcome completion):')
+    mappings = json.loads((ROOT / 'Assets/_Project/Content/Resources/LegacyProfileMappingManifest.json')
+                          .read_text(encoding='utf-8'))['exerciseSkills']
+    for outcome_id, (skill_id, _) in WRITTEN_OUTCOME_SKILLS.items():
+        contexts = [mapping['contextId'] for mapping in mappings if mapping.get('skillId') == skill_id]
+        print(f'- {outcome_id}: {len(contexts)} mapped exercises / {len(set(contexts))} distinct contexts.')
+    print('\nMapped reading comprehension practice (Reading evidence, not outcome completion):')
+    for outcome_id, (skill_id, _) in READING_OUTCOME_SKILLS.items():
+        contexts = [mapping['contextId'] for mapping in mappings if mapping.get('skillId') == skill_id]
+        print(f'- {outcome_id}: {len(contexts)} mapped exercises / {len(set(contexts))} distinct contexts.')
+    print('\nMapped written-production practice (typed writing, not outcome completion):')
+    for outcome_id, (skill_id, _) in WRITTEN_PRODUCTION_OUTCOME_SKILLS.items():
+        contexts = [mapping['contextId'] for mapping in mappings if mapping.get('skillId') == skill_id]
+        print(f'- {outcome_id}: {len(contexts)} mapped exercises / {len(set(contexts))} distinct contexts.')
 
 
 def main():
-    problems = check_gdd_budget()
-    problems += theme_problems(load_units())
-    problems += [p for u in load_units() for p in lesson_problems(u)]
+    problems = check_course_sources()
     for problem in problems:
-        print('MISMATCH:', problem, file=sys.stderr)
+        print(f'MISMATCH: {problem}', file=sys.stderr)
+    if problems:
+        return 1
     report()
-    return 1 if problems else 0
+    return 0
 
 
 if __name__ == '__main__':

@@ -29,7 +29,6 @@ namespace LearnEnglish.Tests
 			Assert.That(story.level, Is.EqualTo("B1"));
 			Assert.That(story.episodes, Has.Length.EqualTo(5));
 			Assert.That(story.episodes.Any(episode => episode.choices.Length > 0), Is.True);
-			Assert.That(story.episodes.All(episode => string.IsNullOrEmpty(episode.audioId)), Is.True);
 
 			int wordCount = story.episodes.Sum(episode =>
 				episode.text.Split((char[])null, StringSplitOptions.RemoveEmptyEntries).Length);
@@ -51,7 +50,6 @@ namespace LearnEnglish.Tests
 			Assert.That(story.level, Is.EqualTo("B1"));
 			Assert.That(story.episodes, Has.Length.EqualTo(5));
 			Assert.That(story.episodes.Any(episode => episode.choices.Length > 0), Is.True);
-			Assert.That(story.episodes.All(episode => string.IsNullOrEmpty(episode.audioId)), Is.True);
 
 			string storyText = string.Join(" ", story.episodes.Select(episode => episode.text));
 			var firstStory = catalog.FindStory("story.s01.missing-parcel");
@@ -67,23 +65,19 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void DraftStoryIsValidatedButHiddenFromTheReader()
+		public void DraftStoryIsHiddenButValidatedStoryIsAvailableWithoutEditorialReview()
 		{
 			var draft = StoryFixture();
 			draft.status = UnitStatus.Draft;
 			var validated = StoryFixture();
 			validated.id = "story.sample.delivery.validated";
-			var reviewed = StoryFixture();
-			reviewed.id = "story.sample.delivery.reviewed";
-			reviewed.status = UnitStatus.Reviewed;
-			var catalog = new StoryContentCatalog { stories = new[] { draft, validated, reviewed } };
+			var catalog = new StoryContentCatalog { stories = new[] { draft, validated } };
 			catalog.Validate();
 
 			Assert.That(catalog.AvailableStories, Has.Length.EqualTo(1));
-			Assert.That(catalog.AvailableStories[0].id, Is.EqualTo(reviewed.id));
+			Assert.That(catalog.AvailableStories[0].id, Is.EqualTo(validated.id));
 			Assert.That(catalog.FindStory(draft.id), Is.Null);
-			Assert.That(catalog.FindStory(validated.id), Is.Null);
-			Assert.That(catalog.FindStory(reviewed.id).id, Is.EqualTo(reviewed.id));
+			Assert.That(catalog.FindStory(validated.id).id, Is.EqualTo(validated.id));
 		}
 
 		[Test]
@@ -113,15 +107,6 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => duplicate.Validate());
 		}
 
-		[Test]
-		public void OptionalStoryAudioRequiresAnExactVerifiedManifestRecord()
-		{
-			var story = StoryFixture();
-			story.episodes[0].audioId = "story.audio";
-			Assert.Throws<ArgumentException>(() => story.Validate());
-			Assert.DoesNotThrow(() => story.Validate(AudioIndex("Commercial use granted")));
-			Assert.Throws<ArgumentException>(() => story.Validate(AudioIndex("unverified")));
-		}
 
 		[Test]
 		public void ChoicesAndGlossesRequireUniqueIdsAndTerms()
@@ -171,22 +156,5 @@ namespace LearnEnglish.Tests
 			text = "The delivery service confirms the next step."
 		};
 
-		private static AudioManifestIndex AudioIndex(string license) => AudioManifestIndex.Build(new AudioManifest
-		{
-			schemaVersion = AudioManifest.CurrentSchemaVersion,
-			records = new[]
-			{
-				new AudioManifestRecord
-				{
-					audioId = "story.audio",
-					clipPath = "Assets/Audio/story.wav",
-					cueResourcePath = "Audio/story",
-					transcriptExerciseId = "story.sample.delivery.episode.1",
-					voiceExerciseId = "story.sample.delivery.episode.1",
-					source = "verified-source",
-					license = license
-				}
-			}
-		});
 	}
 }

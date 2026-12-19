@@ -27,7 +27,6 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         cls.missions = VALIDATOR.read_json(resources / 'MissionContent.json')
         cls.skills = VALIDATOR.read_json(resources / 'SkillCatalog.json')['skills']
         cls.manifest = VALIDATOR.read_json(resources / 'ContentPackManifest.json')
-        cls.audio_manifest = VALIDATOR.read_json(resources / 'AudioManifest.json')
         cls.available_resources = {
             path.relative_to(resources).with_suffix('').as_posix() for path in resources.rglob('*.json')
         }
@@ -48,6 +47,13 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         manifest['skillsResource'] = 'MissingSkills'
 
         with self.assertRaisesRegex(AssertionError, 'Missing resource'):
+            VALIDATOR.validate_content_pack(manifest, self.available_resources)
+
+    def test_content_pack_rejects_audio_resource(self):
+        manifest = copy.deepcopy(self.manifest)
+        manifest['audioResource'] = 'AudioManifest'
+
+        with self.assertRaisesRegex(AssertionError, 'must not reference bundled audio'):
             VALIDATOR.validate_content_pack(manifest, self.available_resources)
 
     def test_localization_rejects_missing_runtime_key(self):
@@ -96,45 +102,42 @@ class ContentValidatorFixtureTests(unittest.TestCase):
             )
 
     def test_story_catalog_accepts_no_authored_stories_yet(self):
-        VALIDATOR.validate_story_content({'stories': []}, {})
+        VALIDATOR.validate_story_content({'stories': []})
 
     def test_story_rejects_episode_count_outside_four_to_six(self):
         story = self.story_fixture()
         story['episodes'].pop()
 
         with self.assertRaisesRegex(AssertionError, '4–6 episodes'):
-            VALIDATOR.validate_story_content({'stories': [story]}, {})
+            VALIDATOR.validate_story_content({'stories': [story]})
 
     def test_story_rejects_unknown_publication_status(self):
         story = self.story_fixture()
         story['status'] = 'published'
 
         with self.assertRaisesRegex(AssertionError, 'Invalid story status'):
-            VALIDATOR.validate_story_content({'stories': [story]}, {})
+            VALIDATOR.validate_story_content({'stories': [story]})
 
     def test_story_choices_cannot_be_graded(self):
         story = self.story_fixture()
         story['episodes'][0]['choices'][0]['answer'] = True
 
         with self.assertRaisesRegex(AssertionError, 'must not be graded'):
-            VALIDATOR.validate_story_content({'stories': [story]}, {})
+            VALIDATOR.validate_story_content({'stories': [story]})
 
     def test_story_episode_cannot_declare_a_correct_choice(self):
         story = self.story_fixture()
         story['episodes'][0]['correctChoiceId'] = 'story.sample.choice.1'
 
         with self.assertRaisesRegex(AssertionError, 'episode must not be graded'):
-            VALIDATOR.validate_story_content({'stories': [story]}, {})
+            VALIDATOR.validate_story_content({'stories': [story]})
 
-    def test_story_audio_requires_verified_source_and_license(self):
+    def test_story_rejects_audio_metadata(self):
         story = self.story_fixture()
         story['episodes'][0]['audioId'] = 'story-audio'
-        audio_records = {
-            'story-audio': {'source': 'verified-source', 'license': 'unverified'}
-        }
 
-        with self.assertRaisesRegex(AssertionError, 'Unverified story audio'):
-            VALIDATOR.validate_story_content({'stories': [story]}, audio_records)
+        with self.assertRaisesRegex(AssertionError, 'audio metadata'):
+            VALIDATOR.validate_story_content({'stories': [story]})
 
     def test_curriculum_rejects_duplicate_exercise_id(self):
         units = copy.deepcopy(self.units)
@@ -157,7 +160,7 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         occupied_ids.update(item['id'] for item in self.placement)
 
         with self.assertRaisesRegex(AssertionError, 'A1 needs one writing probe'):
-            VALIDATOR.validate_placement_probes(probes, occupied_ids, {})
+            VALIDATOR.validate_placement_probes(probes, occupied_ids)
 
     def test_placement_probe_resource_matches_authoring_source(self):
         self.assertEqual(self.curriculum['placementProbes'], PLACEMENT.build_placement_probes())
@@ -169,9 +172,9 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         probes[0]['id'] = self.placement[0]['id']
 
         with self.assertRaisesRegex(AssertionError, 'Duplicate placement probe ID'):
-            VALIDATOR.validate_placement_probes(probes, occupied_ids, {})
+            VALIDATOR.validate_placement_probes(probes, occupied_ids)
 
-    def test_listening_placement_probe_rejects_unverified_audio(self):
+    def test_listening_placement_probe_is_not_supported(self):
         probes = copy.deepcopy(self.curriculum['placementProbes'])
         probes.append({
             'id': 'placement.listening.a1',
@@ -185,12 +188,8 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         occupied_ids = {exercise['id'] for unit in self.units for exercise in unit['exercises']}
         occupied_ids.update(item['id'] for item in self.placement)
 
-        with self.assertRaisesRegex(AssertionError, 'Unverified listening probe audio'):
-            VALIDATOR.validate_placement_probes(
-                probes,
-                occupied_ids,
-                {'placement-audio-a1': {'source': 'unverified', 'license': 'unverified'}}
-            )
+        with self.assertRaisesRegex(AssertionError, 'Unknown placement probe skill'):
+            VALIDATOR.validate_placement_probes(probes, occupied_ids)
 
     def test_curriculum_rejects_unknown_status(self):
         units = copy.deepcopy(self.units)
@@ -316,7 +315,7 @@ class ContentValidatorFixtureTests(unittest.TestCase):
             self.assertNotEqual(transfer['contextId'], mission['contextId'], mission['id'])
             self.assertEqual(transfer_lesson['skillIds'], mission['primarySkillIds'], mission['id'])
 
-    def test_v1_route_has_thirty_six_units_and_eighteen_missions_plus_clinic(self):
+    def test_v1_route_has_thirty_six_units_and_full_catalogue_has_twenty_one_missions(self):
         route_unit_ids = {
             'a2.ask-to-repeat',
             'a2.agree-on-time',
@@ -360,9 +359,9 @@ class ContentValidatorFixtureTests(unittest.TestCase):
 
         self.assertEqual(len(route_unit_ids), 36)
         self.assertEqual({unit['id'] for unit in selected_units}, route_unit_ids)
-        self.assertEqual(len(mission_ids), 19)
-        self.assertEqual(sum(mission_id != 'mission.clinic.reschedule' for mission_id in mission_ids), 18)
-        self.assertEqual(len(self.missions['transferLessons']), 19)
+        self.assertEqual(len(mission_ids), 21)
+        self.assertEqual(sum(mission_id != 'mission.clinic.reschedule' for mission_id in mission_ids), 20)
+        self.assertEqual(len(self.missions['transferLessons']), 21)
 
         theme_counts = {}
         for unit in self.units:
@@ -389,7 +388,6 @@ class ContentValidatorFixtureTests(unittest.TestCase):
                 {
                     'id': f'story.sample.episode.{index}',
                     'text': f'Maya made a practical decision during episode {index}.',
-                    'audioId': '',
                     'glosses': [{'term': 'practical', 'meaning': 'практичный'}],
                     'choices': [{'id': f'story.sample.choice.{index}', 'text': 'Ask for more information.'}]
                 }

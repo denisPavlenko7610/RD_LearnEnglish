@@ -11,20 +11,9 @@ from LessonPlan import lesson_problems
 from CoursePlan import CLUSTERS, LEXICAL_LESSONS, TEMPLATE_UNITS
 from CourseDescriptors import DESCRIPTORS
 from UnitTemplate import lexical_template_problems, template_problems
-from ContentA2Listening import VOICES
-
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = ('draft', 'validated', 'reviewed', 'native', 'trialled')
-A2_UNITS_WITHOUT_RECORDINGS = {
-    'a2.ask-to-repeat',
-    'a2.agree-on-time',
-    'a2.reschedule-meeting',
-    'a2.tell-what-happened',
-    'a2.explain-problem',
-    'a2.shop-for-items',
-    'a2.ask-directions',
-    'a2.phone-calls'
-}
+AUDIO_FIELDS = {'audioId', 'audioResource', 'speechText', 'recordingVoice'}
 
 
 def parse_json(text, source):
@@ -40,112 +29,20 @@ def read_json(path):
     return parse_json(path.read_text(encoding='utf-8'), path)
 
 
-def validate_audio_manifest(manifest, units, project_root):
-    assert manifest.get('schemaVersion') == 1, 'Unsupported audio manifest schemaVersion'
-    records = manifest.get('records')
-    assert records, 'Audio manifest has no records'
-    cards = {card['id']: card for unit in units for card in unit['exercises']}
-    by_audio_id = {}
-    by_legacy_id = {}
-    clip_paths = set()
-    cue_paths = set()
-    for record in records:
-        audio_id = record.get('audioId', '')
-        clip_path_text = record.get('clipPath', '')
-        cue_path_text = record.get('cueResourcePath', '')
-        assert audio_id and audio_id == audio_id.strip(), 'Audio record has an invalid audioId'
-        assert audio_id not in by_audio_id, f'Duplicate audioId: {audio_id}'
-        assert record.get('source', '').strip() and record.get('license', '').strip(), \
-            f'Missing audio provenance or license status: {audio_id}'
-
-        clip_path = Path(clip_path_text)
-        assert clip_path_text and not clip_path.is_absolute() and '\\' not in clip_path_text and \
-            clip_path.parts[0] == 'Assets' and '.' not in clip_path.parts and '..' not in clip_path.parts, \
-            f'Invalid audio clip path: {audio_id}'
-        assert clip_path_text not in clip_paths, f'Duplicate audio clip path: {clip_path_text}'
-        clip_paths.add(clip_path_text)
-        clip = project_root.joinpath(*clip_path.parts)
-        assert clip.is_file(), f'Missing audio file for {audio_id}: {clip_path_text}'
-        if clip.suffix.lower() == '.ogg':
-            with clip.open('rb') as stream:
-                assert stream.read(4) == b'OggS', f'Invalid Ogg file: {clip_path_text}'
-
-        cue_path = Path(cue_path_text)
-        assert cue_path_text and not cue_path.is_absolute() and '\\' not in cue_path_text and \
-            '.' not in cue_path.parts and '..' not in cue_path.parts, \
-            f'Invalid AudioCue resource path: {audio_id}'
-        assert cue_path_text not in cue_paths, f'Duplicate AudioCue resource path: {cue_path_text}'
-        cue_paths.add(cue_path_text)
-        cue = project_root / 'Assets/_Project/Content/Resources' / (cue_path_text + '.asset')
-        assert cue.is_file(), f'Missing AudioCue for {audio_id}: {cue_path_text}'
-        assert cue.with_name(cue.name + '.meta').is_file(), f'Missing AudioCue meta: {cue}'
-        clip_meta = Path(str(clip) + '.meta')
-        assert clip_meta.is_file(), f'Missing audio clip meta: {clip_meta}'
-        guid_match = re.search(r'^guid: ([0-9a-f]{32})$', clip_meta.read_text(encoding='utf-8'), re.M)
-        assert guid_match, f'Missing audio clip GUID: {clip_meta}'
-        cue_reference = re.search(
-            r'_clip:\s*\{fileID:\s*8300000,\s*guid:\s*([0-9a-f]{32}),\s*type:\s*3\}',
-            cue.read_text(encoding='utf-8')
-        )
-        assert cue_reference and cue_reference.group(1) == guid_match.group(1), \
-            f'AudioCue does not reference manifest clip: {audio_id}'
-
-        transcript_id = record.get('transcriptExerciseId', '')
-        transcript = record.get('transcript', '')
-        assert bool(transcript.strip()) != bool(transcript_id.strip()), \
-            f'Audio record needs one transcript or transcriptExerciseId: {audio_id}'
-        if transcript_id:
-            assert transcript_id in cards and cards[transcript_id].get('speechText', '').strip(), \
-                f'Unknown transcript exercise for {audio_id}: {transcript_id}'
-            transcript = cards[transcript_id]['speechText']
-
-        voice_id = record.get('voiceExerciseId', '')
-        voice = record.get('voice', '')
-        assert bool(voice.strip()) != bool(voice_id.strip()), \
-            f'Audio record needs one voice or voiceExerciseId: {audio_id}'
-        if voice_id:
-            assert voice_id in cards and cards[voice_id].get('recordingVoice', '').strip(), \
-                f'Unknown voice exercise for {audio_id}: {voice_id}'
-            voice = cards[voice_id]['recordingVoice']
-
-        legacy_id = record.get('legacyExerciseId', '')
-        resolved_record = dict(record)
-        resolved_record['_resolvedTranscript'] = transcript
-        resolved_record['_resolvedVoice'] = voice
-        if legacy_id:
-            assert legacy_id in cards, f'Unknown legacy exercise for {audio_id}: {legacy_id}'
-            assert legacy_id not in by_legacy_id, f'Duplicate legacy audio exercise ID: {legacy_id}'
-            by_legacy_id[legacy_id] = resolved_record
-
-        by_audio_id[audio_id] = resolved_record
-
-    for legacy_id, record in by_legacy_id.items():
-        audio_id_record = by_audio_id.get(legacy_id)
-        assert audio_id_record is None or audio_id_record['audioId'] == record['audioId'], \
-            f'Legacy audio ID conflicts with audio ID: {legacy_id}'
-
-    return by_audio_id, by_legacy_id
-
-
-def validate_audio_id_references(units, by_audio_id):
-    for unit in units:
-        for card in unit['exercises']:
-            audio_id = card.get('audioId', '')
-            if not audio_id:
-                continue
-
-            assert isinstance(audio_id, str) and audio_id.strip() == audio_id, \
-                f'Invalid audioId reference: {card["id"]}'
-            record = by_audio_id.get(audio_id)
-            assert record is not None, f'Unknown audioId reference: {card["id"]}/{audio_id}'
-            assert card.get('speechText', '').strip() and \
-                card['speechText'] == record['_resolvedTranscript'], \
-                f'Audio transcript does not match explicit audioId: {card["id"]}/{audio_id}'
+def assert_text_only(value, source):
+    if isinstance(value, dict):
+        assert not AUDIO_FIELDS.intersection(value), f'{source} contains audio metadata'
+        for item in value.values():
+            assert_text_only(item, source)
+    elif isinstance(value, list):
+        for item in value:
+            assert_text_only(item, source)
 
 
 def validate_content_pack(manifest, available_resources):
-    assert type(manifest.get('schemaVersion')) is int and manifest['schemaVersion'] == 2, \
+    assert type(manifest.get('schemaVersion')) is int and manifest['schemaVersion'] == 3, \
         'Unsupported content pack manifest schemaVersion'
+    assert 'audioResource' not in manifest, 'Content pack must not reference bundled audio.'
     pack_id = manifest.get('packId', '')
     assert isinstance(pack_id, str) and re.fullmatch(r'[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?', pack_id), \
         'Invalid content pack ID'
@@ -159,7 +56,6 @@ def validate_content_pack(manifest, available_resources):
         manifest.get('skillsResource', ''),
         manifest.get('missionsResource', ''),
         manifest.get('storiesResource', ''),
-        manifest.get('audioResource', ''),
         manifest.get('skillMappingResource', ''),
         manifest.get('vocabularyResource', '')
     ]
@@ -309,34 +205,6 @@ def check_localization(project_root=ROOT):
     return strings
 
 
-def check_a2_recordings(units):
-    manifest_path = ROOT / 'Assets/_Project/Content/Resources/AudioManifest.json'
-    manifest = read_json(manifest_path)
-    by_audio_id, by_legacy_id = validate_audio_manifest(manifest, units, ROOT)
-    transcripts = set()
-    expected_legacy_ids = set()
-    for unit in units:
-        recordings = [card for card in unit['exercises'] if 'recordingVoice' in card]
-        expected_count = 0 if unit['id'] in A2_UNITS_WITHOUT_RECORDINGS else (2 if unit['level'] == 'A2' else 0)
-        assert len(recordings) == expected_count, f'Invalid recording count: {unit["id"]}'
-        for card in recordings:
-            card_id = card['id']
-            record = by_legacy_id.get(card_id)
-            assert record is not None, f'Missing audio manifest mapping for legacy exercise: {card_id}'
-            assert record['transcriptExerciseId'] == card_id and record['_resolvedTranscript'] == card['speechText'], \
-                f'Audio transcript does not match curriculum: {card_id}'
-            assert record['voiceExerciseId'] == card_id and record['_resolvedVoice'] == card['recordingVoice'], \
-                f'Audio voice does not match curriculum: {card_id}'
-            assert card['recordingVoice'] in VOICES
-            assert card['speechText'].strip() and card['speechText'] not in transcripts
-            transcripts.add(card['speechText'])
-            assert not {'tokens', 'dialogue', 'vocabularyTerm', 'reviewContext'} & card.keys()
-            assert card['speechText'] not in card['context'], f'Visible listening transcript: {card_id}'
-            expected_legacy_ids.add(card_id)
-
-    validate_audio_id_references(units, by_audio_id)
-    assert set(by_legacy_id) == expected_legacy_ids, 'Audio manifest contains missing or stale legacy exercise mappings'
-    return len(by_legacy_id)
 
 
 INSTRUCTION_TAIL = re.compile(r'(Write|Напишите|Запишите|Выпишите)[^.]*\.$')
@@ -403,19 +271,14 @@ def check_placement(data, units):
             assert option == option.strip() and option, item['id']
 
     probes = data.get('placementProbes', [])
-    audio_records = {}
-    if any(probe.get('skill') == 'listening' for probe in probes):
-        audio_manifest = read_json(ROOT / 'Assets/_Project/Content/Resources/AudioManifest.json')
-        audio_records = {record['audioId']: record for record in audio_manifest['records']}
     occupied_ids = exercise_ids | {item['id'] for item in items}
-    validate_placement_probes(probes, occupied_ids, audio_records)
+    validate_placement_probes(probes, occupied_ids)
 
 
-def validate_placement_probes(probes, occupied_ids, audio_records):
+def validate_placement_probes(probes, occupied_ids):
     assert isinstance(probes, list), 'Placement probes must be an array'
     seen = set(occupied_ids)
     writing_counts = Counter()
-    listening_counts = Counter()
     levels = ('A1', 'A2', 'B1', 'B2')
 
     for probe in probes:
@@ -432,44 +295,19 @@ def validate_placement_probes(probes, occupied_ids, audio_records):
         assert isinstance(prompt, str) and prompt.strip() == prompt and prompt, \
             f'Missing placement probe prompt: {probe_id}'
 
-        if skill == 'writing':
-            samples = probe.get('samples')
-            assert isinstance(samples, list) and samples and all(
-                isinstance(sample, str) and sample.strip() == sample and sample for sample in samples
-            ), f'Writing probe needs authored samples: {probe_id}'
-            assert len({normalize(sample) for sample in samples}) == len(samples), \
-                f'Duplicate writing probe sample: {probe_id}'
-            assert not probe.get('audioId') and not probe.get('options') and not probe.get('answer'), \
-                f'Writing probe has listening fields: {probe_id}'
-            writing_counts[level] += 1
-            continue
-
-        assert skill == 'listening', f'Unknown placement probe skill: {probe_id}'
-        audio_id = probe.get('audioId', '')
-        options = probe.get('options')
-        answer = probe.get('answer', '')
-        assert isinstance(audio_id, str) and audio_id.strip() == audio_id and audio_id, \
-            f'Listening probe needs an audioId: {probe_id}'
-        record = audio_records.get(audio_id)
-        assert record is not None, f'Unknown placement probe audioId: {probe_id}/{audio_id}'
-        source = record.get('source')
-        license = record.get('license')
-        assert isinstance(source, str) and source.strip() and \
-            source.strip().lower() not in ('unverified', 'unknown', 'pending', 'tbd') and \
-            isinstance(license, str) and license.strip() and \
-            license.strip().lower() not in ('unverified', 'unknown', 'pending', 'tbd'), \
-            f'Unverified listening probe audio: {probe_id}/{audio_id}'
-        assert isinstance(options, list) and len(options) == 4 and \
-            all(isinstance(option, str) and option.strip() == option and option for option in options), \
-            f'Listening probe needs four options: {probe_id}'
-        assert len({normalize(option) for option in options}) == 4 and options.count(answer) == 1, \
-            f'Invalid listening probe answer/options: {probe_id}'
-        assert not probe.get('samples'), f'Listening probe has writing samples: {probe_id}'
-        listening_counts[level] += 1
+        assert skill == 'writing', f'Unknown placement probe skill: {probe_id}'
+        samples = probe.get('samples')
+        assert isinstance(samples, list) and samples and all(
+            isinstance(sample, str) and sample.strip() == sample and sample for sample in samples
+        ), f'Writing probe needs authored samples: {probe_id}'
+        assert len({normalize(sample) for sample in samples}) == len(samples), \
+            f'Duplicate writing probe sample: {probe_id}'
+        assert not {'audioId', 'options', 'answer'}.intersection(probe), \
+            f'Writing probe has non-writing fields: {probe_id}'
+        writing_counts[level] += 1
 
     for level in levels:
         assert writing_counts[level] == 1, f'{level} needs one writing probe'
-        assert listening_counts[level] <= 1, f'{level} has multiple listening probes'
 
 
 def check_mission_content(project_root=ROOT):
@@ -480,7 +318,8 @@ def check_mission_content(project_root=ROOT):
     return missions
 
 
-def validate_story_content(content, audio_records):
+def validate_story_content(content):
+    assert_text_only(content, 'Story content')
     assert isinstance(content, dict) and isinstance(content.get('stories'), list), 'Story content requires a stories array'
     stories = content['stories']
     story_ids = set()
@@ -509,15 +348,6 @@ def validate_story_content(content, audio_records):
             episode_ids.add(episode_id)
             assert isinstance(episode.get('text'), str) and episode['text'].strip() == episode['text'] and episode['text'], \
                 f'Missing or malformed story text: {story_id}/{episode_id}'
-            audio_id = episode.get('audioId', '')
-            assert isinstance(audio_id, str) and (not audio_id or audio_id.strip() == audio_id), \
-                f'Invalid story audio ID: {story_id}/{episode_id}'
-            if audio_id:
-                record = audio_records.get(audio_id)
-                assert record is not None, f'Unknown story audio ID: {story_id}/{episode_id}/{audio_id}'
-                assert record.get('source', '').strip().lower() not in ('', 'unverified', 'unknown', 'pending', 'tbd') and \
-                    record.get('license', '').strip().lower() not in ('', 'unverified', 'unknown', 'pending', 'tbd'), \
-                    f'Unverified story audio: {story_id}/{episode_id}/{audio_id}'
 
             glosses = episode.get('glosses', [])
             assert isinstance(glosses, list) and len(glosses) <= 8, f'Invalid story glossary: {story_id}/{episode_id}'
@@ -550,13 +380,12 @@ def check_story_content(project_root=ROOT):
     resources = project_root / 'Assets/_Project/Content/Resources'
     pack = read_json(resources / 'ContentPackManifest.json')
     content = read_json(resources / (pack['storiesResource'] + '.json'))
-    audio = read_json(resources / (pack['audioResource'] + '.json'))
-    audio_records = {record['audioId']: record for record in audio.get('records', [])}
-    validate_story_content(content, audio_records)
+    validate_story_content(content)
     return len(content['stories'])
 
 
 def validate_mission_content(missions, skills):
+    assert_text_only(missions, 'Mission content')
     skills_by_id = {skill['id']: skill for skill in skills}
     assert len(skills_by_id) == len(skills), 'Duplicate skill ID'
     entries = missions['entries']
@@ -662,7 +491,7 @@ def validate_mission_content(missions, skills):
         assert variant['primarySkillId'] in mission['primarySkillIds'] and variant['primarySkillId'] in lesson['skillIds']
         assert variant['primarySkillId'] in skills_by_id
         assert variant['contextId'] != mission['contextId'] and re.fullmatch(r'[a-z0-9][a-z0-9._-]*', variant['contextId'])
-        assert variant['mode'] in ('TypedRecall', 'Listening')
+        assert variant['mode'] in ('TypedRecall', 'Reading')
         assert variant['estimatedSeconds'] > 0
         assert variant['answers'] and all(normalize(answer) for answer in variant['answers'])
         assert len({normalize(answer) for answer in variant['answers']}) == len(variant['answers'])
@@ -670,6 +499,7 @@ def validate_mission_content(missions, skills):
 
 
 def validate_curriculum_structure(units):
+    assert_text_only(units, 'Curriculum')
     assert len({unit['id'] for unit in units}) == len(units), 'Duplicate unit ID'
     cards = [card for unit in units for card in unit['exercises']]
     assert len({card['id'] for card in cards}) == len(cards), 'Duplicate exercise ID'
@@ -693,14 +523,132 @@ def validate_answer_alternatives(cards):
                 card['id']
 
 
+def validate_daily_word_catalog():
+    catalog = read_json(ROOT / 'Assets/_Project/Content/Resources/DailyWordCatalog.json')
+    assert isinstance(catalog, dict), 'Daily word catalog must be an object'
+    entries = catalog.get('entries')
+    levels = ('A1', 'A2', 'B1', 'B2', 'C1')
+    assert isinstance(entries, list) and entries, 'Daily word catalog has no entries'
+    additions = catalog.get('additions', [])
+    assert isinstance(additions, list), 'Daily word additions must be an array'
+    reference = read_json(ROOT / 'Assets/_Project/Content/Resources/VocabularyReference.json').get('entries', [])
+    for index, addition in enumerate(additions):
+        assert isinstance(addition, str), f'Invalid compact daily word entry at index {index}'
+        fields = addition.split('|')
+        assert 4 <= len(fields) <= 5, f'Invalid compact daily word entry at index {index}'
+        level = fields[0]
+        if fields[1] == 'p':
+            assert len(fields) == 5, f'Invalid compact daily phrasal entry at index {index}'
+            kind = 'phrasal'
+            term, transcription, meaning = fields[2:]
+        else:
+            part_of_speech = {
+                'n': 'noun', 'v': 'verb', 'adj': 'adjective', 'adv': 'adverb', 'mod': 'modal auxiliary'
+            }.get(fields[1])
+            assert part_of_speech is not None, f'Unknown compact daily word part of speech at index {index}'
+            assert len(fields) in (4, 5), f'Invalid compact daily word entry at index {index}'
+            kind = 'word'
+            term, transcription = fields[2:4]
+            meaning = fields[4] if len(fields) == 5 else ''
+        if kind == 'word':
+            source = next((entry for entry in reference
+                           if entry.get('level') == level and entry.get('pos') == part_of_speech and
+                           entry.get('term', '').casefold() == term.casefold() and entry.get('meaning', '').strip()), None)
+            assert source is not None, f'Missing vocabulary reference gloss for {level} {part_of_speech} {term}'
+            if not meaning.strip():
+                meaning = source['meaning'].split(',')[0].strip().replace('[[', '').replace(']]', '')
+        entry_id = f'dailyword.{level.lower()}.{term.lower().replace(" ", "-")}'
+        entries.append(dict(
+            id=entry_id,
+            level=level,
+            kind=kind,
+            term=term,
+            transcription=transcription,
+            meaning=meaning
+        ))
+
+    ids = set()
+    terms = set()
+    counts = {level: Counter() for level in levels}
+    for entry in entries:
+        assert isinstance(entry, dict), 'Invalid daily word entry'
+        entry_id = entry.get('id', '')
+        level = entry.get('level', '')
+        kind = entry.get('kind', '')
+        term = entry.get('term', '')
+        transcription = entry.get('transcription', '')
+        meaning = entry.get('meaning', '')
+        assert isinstance(entry_id, str) and re.fullmatch(
+            r'dailyword\.(?:a1|a2|b1|b2|c1)\.[a-z0-9]+(?:[.-][a-z0-9]+)*', entry_id
+        ), \
+            f'Invalid daily word ID: {entry_id}'
+        assert entry_id not in ids, f'Duplicate daily word ID: {entry_id}'
+        assert level in levels, f'Unknown daily word level: {level}'
+        assert entry_id.startswith('dailyword.' + level.lower() + '.'), f'Daily word ID level mismatch: {entry_id}'
+        assert kind in ('word', 'phrasal'), f'Unknown daily word kind: {kind}'
+        assert isinstance(term, str) and term.strip() == term and term, f'Invalid daily word term: {entry_id}'
+        assert isinstance(transcription, str) and len(transcription) > 2 and \
+            transcription.startswith('/') and transcription.endswith('/'), \
+            f'Invalid daily word transcription: {entry_id}'
+        assert isinstance(meaning, str) and meaning.strip() == meaning and meaning, \
+            f'Invalid daily word meaning: {entry_id}'
+        term_key = (level, term.casefold())
+        assert term_key not in terms, f'Duplicate daily word term: {level} {term}'
+        ids.add(entry_id)
+        terms.add(term_key)
+        counts[level][kind] += 1
+
+    assert {entry['level'] for entry in entries} == set(levels), 'Daily word catalog levels are incomplete'
+    assert len(entries) >= 1000, 'Daily word catalog must contain at least 1000 entries'
+    for level in levels:
+        assert counts[level]['word'] >= 175, f'Too few daily words for {level}'
+        assert counts[level]['phrasal'] >= 25, f'Too few daily phrasal verbs for {level}'
+    return len(entries), counts
+
+
+def validate_daily_word_localization():
+    document = read_json(ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json')
+    entries = document.get('entries') if isinstance(document, dict) else None
+    assert isinstance(entries, list), 'Localization resource requires an entries array'
+    strings = {
+        entry['key']: entry['text']
+        for entry in entries
+        if isinstance(entry, dict) and isinstance(entry.get('key'), str) and isinstance(entry.get('text'), str)
+    }
+    required_keys = (
+        'dailyWordReminderTitle',
+        'dailyWordReminderLabel',
+        'dailyWordReminderNote',
+        'dailyWordSchedulingError',
+        'dailyWordNotificationTitle',
+        'dailyWordNotificationBody',
+        'dailyWordChannelName',
+        'dailyWordChannelDescription'
+    )
+    missing = [key for key in required_keys if not strings.get(key, '').strip()]
+    assert not missing, f'Missing daily word localization keys: {missing}'
+    assert strings['dailyWordNotificationTitle'].count('{0}') == 1, 'Invalid daily word title format'
+    assert all('{%s}' % index in strings['dailyWordNotificationBody'] for index in range(3)), \
+        'Invalid daily word notification body format'
+
+
+def report_daily_word_catalog():
+    entry_count, counts = validate_daily_word_catalog()
+    levels = dict((level, dict(level_counts)) for level, level_counts in counts.items())
+    print(f'PASS: daily word catalog ({entry_count} entries; counts={levels}).')
+    validate_daily_word_localization()
+    print('PASS: daily word notification localization (8 keys).')
+    return entry_count, counts
+
+
 def validate():
     pack = check_content_pack()
+    daily_word_entry_count, daily_word_counts = report_daily_word_catalog()
     data = read_json(ROOT / 'Assets/_Project/Content/Resources/Curriculum.json')
     units = data['units']
     cards = validate_curriculum_structure(units)
     check_pilot_baseline(units)
     check_placement(data, units)
-    audio_record_count = check_a2_recordings(units)
     missions = check_mission_content()
     story_count = check_story_content()
     for unit_id in TEMPLATE_UNITS:
@@ -739,12 +687,15 @@ def validate():
     for u in units:
         if 'modelPhrase' in u:
             assert 0 < len(u['modelPhrase'].strip()) <= 80
+    transcript_count = 0
     for c in cards:
-        if 'speechText' in c:
-            assert c['speechText'].strip()
-            if 'recordingVoice' not in c and 'audioId' not in c:
-                assert len(c['speechText'].strip()) <= 80
+        assert not {'audioId', 'speechText', 'recordingVoice'}.intersection(c), \
+            f'Audio metadata remains on exercise: {c["id"]}'
+        if 'transcript' in c:
+            assert isinstance(c['transcript'], str) and c['transcript'].strip(), \
+                f'Empty transcript: {c["id"]}'
             assert 'reviewContext' not in c
+            transcript_count += 1
     assert len({(level, c['vocabularyTerm']) for level, c in vocabulary}) == len(vocabulary)
     for level, card in vocabulary:
         assert card['answers'][0] == card['vocabularyTerm']
@@ -774,9 +725,13 @@ def validate():
         for c in u['exercises']:
             if c.get('vocabularyTerm') or c.get('tokens') or not c['prompt'].startswith('Прочитайте'):
                 continue
-            expected = not c.get('transfer') and c['lesson'] < closing
-            assert bool(c['options']) == expected, f'A1 comprehension choices only before the closing lesson: {c["id"]}'
-            if expected:
+            if c.get('transcript'):
+                assert c['prompt'].startswith('Прочитайте'), f'Transcript must be framed as reading: {c["id"]}'
+            else:
+                expected = not c.get('transfer') and c['lesson'] < closing
+                assert bool(c['options']) == expected, \
+                    f'A1 comprehension choices only before the closing lesson: {c["id"]}'
+            if c['options']:
                 assert not INSTRUCTION_TAIL.search(c['context']), f'Choice wording must suit typed recall too: {c["id"]}'
     reference = read_json(ROOT / 'Assets/_Project/Content/Resources/VocabularyReference.json')['entries']
     assert len(reference) == 8693
@@ -823,15 +778,22 @@ def validate():
     mission_statuses = Counter(entry['status'] for entry in missions['entries'])
     transfer_variants = [variant for lesson in missions['transferLessons'] for variant in lesson['variants']]
     transfer_statuses = Counter(variant['status'] for variant in transfer_variants)
-    print('PASS: JSON, pack resources, unique IDs, references, stages, alternatives, contexts, mission graphs, stories, audio, locale/status, localization, UXML, project metadata and build scenes.')
+    assert 'audioResource' not in pack, 'Content pack must not reference bundled audio.'
+    print('PASS: JSON, text-only pack resources, daily words, unique IDs, references, stages, alternatives, contexts, mission graphs, stories, locale/status, localization, UXML, project metadata and build scenes.')
+    print(f'REPORT: dailyWordEntries={daily_word_entry_count}; levels={dict((level, dict(counts)) for level, counts in daily_word_counts.items())}')
     print(f'REPORT: pack={pack["packId"]}@{pack["packVersion"]} locale={pack["locale"]}; units={len(units)} exercises={len(cards)} unitStatuses={dict(unit_statuses)}')
-    print(f'REPORT: missions={len(missions["entries"])} missionStatuses={dict(mission_statuses)} transfers={len(transfer_variants)} transferStatuses={dict(transfer_statuses)} audioRecords={audio_record_count}; levels={dict(Counter(u["level"] for u in units))}')
+    print(f'REPORT: missions={len(missions["entries"])} missionStatuses={dict(mission_statuses)} transfers={len(transfer_variants)} transferStatuses={dict(transfer_statuses)} transcripts={transcript_count}; levels={dict(Counter(u["level"] for u in units))}')
     print(f'REPORT: stories={story_count}')
 
 
 if __name__ == '__main__':
     try:
-        validate()
+        if sys.argv[1:] == ['--daily-word-catalog-only']:
+            report_daily_word_catalog()
+        elif sys.argv[1:]:
+            raise ValueError('Unknown validation option: ' + ' '.join(sys.argv[1:]))
+        else:
+            validate()
     except Exception as exception:
         print(f'FAIL: {exception}', file=sys.stderr)
         raise SystemExit(1)

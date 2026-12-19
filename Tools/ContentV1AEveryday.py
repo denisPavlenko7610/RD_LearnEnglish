@@ -72,7 +72,8 @@ def build_shopping(units):
                'Начните с Could I…', 'Try this on — примерить эту вещь.')
     k.read('Shop notice: Small backpacks cost £18. Medium backpacks cost £22. A rain cover costs £4 extra.',
            'How much is a medium backpack? Write the number only.', ['22', 'twenty-two', 'twenty two'],
-           'Найдите цену medium backpacks.', 'Средний рюкзак стоит £22; чехол оплачивается отдельно.')
+           'Найдите цену medium backpacks.', 'Средний рюкзак стоит £22; чехол оплачивается отдельно.',
+           as_reading_source=True)
     k.dialogue(['Customer: I’m looking for a small backpack for a day trip.',
                 'Assistant: This one is light, and it has two side pockets.',
                 'Customer: Do you have it in blue?'],
@@ -167,7 +168,8 @@ def build_directions(units):
     k.read('From the station, walk straight to the bridge. Cross it and turn left. The library is beside the post office.',
            'Where should you turn? Answer with one word.', ['left'],
            'Найдите действие после Cross it.',
-           'После моста нужно повернуть налево; библиотека находится у почты.')
+           'После моста нужно повернуть налево; библиотека находится у почты.',
+           as_reading_source=True)
     k.dialogue(['Visitor: Excuse me, how do I get to the community centre?',
                 'Local resident: Go straight ahead and turn right at the bridge.',
                 'Visitor: Is it next to the park?'],

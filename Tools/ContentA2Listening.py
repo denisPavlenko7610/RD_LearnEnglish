@@ -1,20 +1,15 @@
-from UnitKit import LISTEN
+from UnitKit import READ
 
-VOICES = ('af_heart', 'am_michael', 'bf_emma', 'bm_george')
-
-
-def add_a2_recordings(units):
+def add_a2_transcripts(units):
     by_id = {card['id']: card for unit in units if unit['level'] == 'A2' for card in unit['exercises']}
-    for index, row in enumerate(CONTEXTS.strip().splitlines()):
+    for row in CONTEXTS.strip().splitlines():
         suffix, extra = row.split(' | ', 1)
         card = by_id[f'a2.{suffix}']
-        if 'speechText' in card:
-            transcript = card['speechText']
-        else:
+        transcript = card.get('transcript', '')
+        if not transcript:
             transcript, card['context'] = card['context'].split('\n\n', 1)
-            card['prompt'] = LISTEN
-        card['speechText'] = f'{transcript} {extra}'
-        card['recordingVoice'] = VOICES[index % len(VOICES)]
+        card['transcript'] = f'{transcript} {extra}'
+        card['prompt'] = READ
 
 
 CONTEXTS = '''

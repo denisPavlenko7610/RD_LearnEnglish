@@ -237,48 +237,49 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Profile.attempts, Is.Zero);
 		}
 
-		[Test]
-		public void ListeningAnswerWithoutPlayedAudioIsUnavailableAndDoesNotMutateProfile()
+		[UnityTest]
+		public IEnumerator TranscriptAnswerUsesReadingEvidenceWithoutPlaybackOrReveal()
 		{
 			var curriculum = TestCurriculum.Create();
 			var exercise = curriculum.units[0].exercises[0];
-			exercise.speechText = "Hello";
+			exercise.transcript = "Hello";
 			var session = new LessonSession(curriculum, new MemoryRepository(), new Profile());
 			var now = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc);
 			session.Start(curriculum.units[0], now);
 
-			Assert.That(session.Submit("hello", now), Is.False);
-			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Unavailable));
-			Assert.That(session.Profile.attempts, Is.Zero);
-
-			session.RevealTranscript();
 			Assert.That(session.Submit("hello", now), Is.True);
 			Assert.That(session.Evaluation.EvidenceKind, Is.EqualTo(EvidenceChannel.Reading));
-			Assert.That(session.Assisted, Is.True);
+			Assert.That(session.Assisted, Is.False);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			Assert.That(session.Profile.items.Single().successes, Is.EqualTo(1));
+			Assert.That(session.Profile.items.Single().recalls, Is.Zero);
 		}
 
 		[Test]
-		public void StartedListeningPlaybackUsesListeningEvidenceInsteadOfWriting()
+		public void TranscriptDoesNotRequireListeningPlayback()
 		{
 			var curriculum = TestCurriculum.Create();
 			var exercise = curriculum.units[0].exercises[0];
-			exercise.speechText = "Hello";
+			exercise.transcript = "Hello";
 			var session = new LessonSession(curriculum, new MemoryRepository(), new Profile());
 			var now = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc);
 			session.Start(curriculum.units[0], now);
-			session.ReportListeningPlayback(exercise.id, AudioPlaybackResult.Started);
 
 			Assert.That(session.Submit("hello", now), Is.True);
-			Assert.That(session.Evaluation.EvidenceKind, Is.EqualTo(EvidenceChannel.Listening));
+			Assert.That(session.Evaluation.EvidenceKind, Is.EqualTo(EvidenceChannel.Reading));
 			Assert.That(session.Assisted, Is.False);
 		}
 
 		[Test]
-		public void MatchingPromptWithoutPlaybackCannotRecordPairResult()
+		public void TranscriptMatchingUsesReadingEvidenceWithoutPlayback()
 		{
 			var curriculum = TestCurriculum.Create();
 			var exercise = curriculum.units[0].exercises[0];
-			exercise.speechText = "Hello";
+			exercise.transcript = "Hello";
 			exercise.pairs = new[]
 			{
 				new MatchPair { left = "hello", right = "привет" },
@@ -290,19 +291,18 @@ namespace LearnEnglish.Tests
 			session.Start(curriculum.units[0], now);
 
 			Assert.That(session.UsesPairs, Is.True);
-			Assert.That(session.SubmitPairs(true, now), Is.False);
-			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Unavailable));
-			Assert.That(session.Profile.attempts, Is.Zero);
+			Assert.That(session.SubmitPairs(true, now), Is.True);
+			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(session.Evaluation.EvidenceKind, Is.EqualTo(EvidenceChannel.Reading));
 		}
 
 		[Test]
-		public void ColdRecallUsesTypedWritingEvidenceForARecordedListeningExercise()
+		public void ColdRecallUsesTypedWritingEvidenceForATranscriptExercise()
 		{
 			var curriculum = TestCurriculum.Create();
 			var unit = curriculum.units[0];
 			var exercise = unit.exercises[0];
-			exercise.recordingVoice = "en-test";
-			exercise.speechText = "Hello";
+			exercise.transcript = "Hello";
 			var now = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc);
 			var profile = LearningPolicy.Record(new Profile(), unit.id, exercise, true, false, now.AddDays(-1));
 			var session = new LessonSession(curriculum, new MemoryRepository(), profile);

@@ -474,7 +474,7 @@ def extend_scenarios(unit, choice, gap, read, dialogue_prompt):
                 'После will нужна форма get. At the next stop указывает, где вы выйдете.',
             ))
             cards.append((
-                'Поймите реплику водителя',
+                read,
                 'Водитель объясняет, как доехать до рынка. Какой автобус туда едет? Укажите номер цифрой.',
                 ['8', 'eight'], [],
                 'Номер назван сразу после слова bus.',
@@ -495,7 +495,7 @@ def extend_scenarios(unit, choice, gap, read, dialogue_prompt):
         topic['exercises'][3]['dialogue'] = '\n\n'.join((line_a, line_b, line_c))
         if key == 'a1.bus-stop':
             topic['modelPhrase'] = 'Does this bus go to the train station?'
-            topic['exercises'][6]['speechText'] = 'Bus eight goes to the market. Get off at the next stop.'
+            topic['exercises'][6]['transcript'] = 'Bus eight goes to the market. Get off at the next stop.'
             topic['exercises'][5]['reviewContext'] = dict(
                 context='Вы договорились встретиться у библиотеки. Она у следующей остановки. '
                         'Коллега спрашивает: “Where will you get off?”\n\n'

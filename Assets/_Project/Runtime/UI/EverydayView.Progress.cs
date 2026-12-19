@@ -104,8 +104,6 @@ namespace LearnEnglish
 				return;
 
 			ClearRehearsal();
-			StopWordSpeech();
-			_listeningPlayback?.Stop();
 			_progressOpen = true;
 			_settingsOpen = false;
 			_vocabularyOpen = false;

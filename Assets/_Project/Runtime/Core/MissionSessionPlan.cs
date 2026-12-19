@@ -104,7 +104,7 @@ namespace LearnEnglish.Core
 
 			var transferVariant = skillCatalog.FindVariant(transferVariantId);
 			if (transferVariant == null || transferVariant.isLegacy ||
-				(transferVariant.mode != ExerciseMode.TypedRecall && transferVariant.mode != ExerciseMode.Listening) ||
+				transferVariant.mode != ExerciseMode.TypedRecall ||
 				!mission.primarySkillIds.Contains(transferVariant.primarySkillId, StringComparer.Ordinal) ||
 				transferVariant.contextId == mission.contextId)
 				throw new ArgumentException("Mission transfer must use an authored independent variant for a primary skill in a new context.", nameof(transferVariantId));

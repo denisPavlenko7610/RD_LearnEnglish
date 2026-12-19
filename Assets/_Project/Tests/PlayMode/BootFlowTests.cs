@@ -4,7 +4,6 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Text.RegularExpressions;
-using System.Threading;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using UnityEngine;
@@ -26,14 +25,6 @@ namespace LearnEnglish.PlayTests
 			public double MonotonicSeconds { get; set; }
 		}
 
-		private sealed class ListeningPlaybackProbe : IListeningPlayback
-		{
-			public int Stops;
-			public bool IsAvailable => true;
-
-			public AudioPlaybackResult Play(string exerciseId) => AudioPlaybackResult.Started;
-			public void Stop() => Stops++;
-		}
 
 		private sealed class FailOncePersonalVocabularyRepository : IPersonalVocabularyRepository
 		{
@@ -268,20 +259,15 @@ namespace LearnEnglish.PlayTests
 			}
 		}
 
-		private IEnumerator PlayListeningSource(Exercise exercise, StartedWordSpeech speaker)
+		private void AssertTranscriptVisible(Exercise exercise)
 		{
-			if (!exercise.HasListeningPrompt)
-				yield break;
-
-			if (exercise.HasRecording)
+			Assert.That(Shown("sourcePractice"), Is.EqualTo(exercise.HasTranscript));
+			Assert.That(Root.Q<Button>("speakSource"), Is.Null);
+			if (exercise.HasTranscript)
 			{
-				Press("playRecording");
-				yield break;
+				Assert.That(Shown("sourceTranscript"), Is.True);
+				Assert.That(Root.Q<Label>("sourceTranscript").text, Is.EqualTo(exercise.transcript));
 			}
-
-			Press("speakSource");
-			yield return WaitFor(() => speaker.Term == exercise.speechText &&
-				Root.Q<Label>("sourceStatus").text == string.Empty);
 		}
 
 		private static IEnumerator DestroyOwners()
@@ -1196,44 +1182,6 @@ namespace LearnEnglish.PlayTests
 			Assert.That(JsonUtility.ToJson(ReadStoredCheckpoint()), Is.EqualTo(checkpointBefore));
 		}
 
-		[UnityTest]
-		public IEnumerator MissionShadowingOffersRepeatSpeedsWithoutRecordingLearningEvidence()
-		{
-			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
-
-			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			Press("time5");
-			StartToday(view);
-			yield return AdvanceToMission();
-
-			string checkpointBefore = JsonUtility.ToJson(ReadStoredCheckpoint());
-			var speech = new StartedWordSpeech();
-			view.ConfigureWordSpeech(speech);
-			view.SendMessage("RenderMission");
-			string missionLine = Root.Q<Label>("missionText0").text;
-			Assert.That(Root.Q<Button>("missionSpeak").enabledSelf, Is.True);
-			Assert.That(Root.Q<Button>("missionSpeakSlow").enabledSelf, Is.True);
-
-			Press("missionSpeak");
-			Press("missionSpeakSlow");
-			Assert.That(speech.Term, Is.EqualTo(missionLine));
-			Assert.That(speech.NormalPlayCount, Is.EqualTo(1));
-			Assert.That(speech.SlowPlayCount, Is.EqualTo(1));
-
-			SetPrivateField(view, "_wordSpeech", null);
-			view.SendMessage("RenderMission");
-			Assert.That(Shown("missionSpeakSlow"), Is.False);
-			SetPrivateField(view, "_rehearsalClip", AudioClip.Create("mission-self-check", 8, 1, 8000, false));
-			SetPrivateField(view, "_recordedSamples", 8);
-			view.SendMessage("UpdateRecordingControls");
-			Assert.That(Root.Q<Button>("missionPlayRecordingSlow").enabledSelf, Is.True);
-			Press("missionPlayRecordingSlow");
-			Assert.That(GetPrivateField<AudioSource>(view, "_rehearsalPlayer").pitch, Is.EqualTo(0.8f));
-			Assert.That(JsonUtility.ToJson(ReadStoredCheckpoint()), Is.EqualTo(checkpointBefore));
-			Assert.That(Root.Q<TextField>("missionAnswer").value, Is.Empty);
-			view.SendMessage("ClearRehearsal");
-		}
 
 		[UnityTest]
 		public IEnumerator MissionChatKeepsOnlyAuthoredSelfCheckAndRetriesExitCheckpointSafely()
@@ -1248,11 +1196,8 @@ namespace LearnEnglish.PlayTests
 			StartToday(view);
 			yield return AdvanceToMission();
 
-			SetPrivateField(view, "_wordSpeech", null);
-			view.GetType().GetMethod("RenderMission", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(view, null);
-			Assert.That(Shown("missionSpeak"), Is.False);
-			Assert.That(Shown("missionSpeakSlow"), Is.False);
-			StringAssert.Contains("Озвучивание недоступно", Root.Q<Label>("missionAudioStatus").text);
+			Assert.That(Root.Q<Button>("missionSpeak"), Is.Null);
+			Assert.That(Root.Q<Label>("missionAudioStatus"), Is.Null);
 			Assert.That(Root.Q<Label>("missionRole").text, Is.EqualTo("Сэм · администратор клиники"));
 			StringAssert.Contains("Попросите перенести", Root.Q<Label>("missionGoal").text);
 			Assert.That(Root.Q<Label>("missionSpeaker0").text, Is.EqualTo("Сэм · администратор клиники"));
@@ -1963,19 +1908,6 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Label>("lessonStep").text, Does.StartWith("Шаг 1 из"));
 		}
 
-		[UnityTest]
-		public IEnumerator ApplicationPauseStopsListeningPlayback()
-		{
-			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen"));
-
-			var playback = new ListeningPlaybackProbe();
-			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			view.ConfigureListeningPlayback(playback);
-			view.SendMessage("OnApplicationPause", true);
-
-			Assert.That(playback.Stops, Is.EqualTo(1));
-		}
 
 		[UnityTest]
 		public IEnumerator DialogueIsReadableBeforeAnswerAndSavesAGuidedChoice()
@@ -2178,21 +2110,14 @@ namespace LearnEnglish.PlayTests
 			for (int i = 0; i < topicIndex; i++)
 				Press("nextUnit");
 			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(unit.title));
-			var speaker = new StartedWordSpeech();
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			view.ConfigureWordSpeech(speaker);
-			view.ConfigureListeningPlayback(new ListeningPlaybackProbe());
 			Press("startButton");
-			view.ConfigureWordSpeech(speaker);
 			view.SendMessage("ShowIntroduction");
 			Assert.That(Root.Q<Label>("introRule").text, Does.Contain("Get off"));
 			Assert.That(Shown("modelPractice"), Is.True);
 			Assert.That(Root.Q<Button>("playRecording").enabledSelf, Is.False);
-			Assert.That(Shown("speakModel"), Is.True);
-			Press("speakModel");
-			Assert.That(speaker.Term, Is.EqualTo(unit.modelPhrase));
 			Press("beginButton");
-			yield return PlayListeningSource(unit.exercises[0], speaker);
+			AssertTranscriptVisible(unit.exercises[0]);
 
 			Assert.That(Shown("choices"), Is.True);
 			var option = Enumerable.Range(0, 4).Select(i => Root.Q<Button>("option" + i)).Single(x => x.text == "go");
@@ -2203,7 +2128,7 @@ namespace LearnEnglish.PlayTests
 
 			Assert.That(Shown("assembly"), Is.True);
 			var assembly = unit.exercises.First(x => x.HasTokens);
-			yield return PlayListeningSource(assembly, speaker);
+			AssertTranscriptVisible(assembly);
 			Assert.That(assembly.HasDistractors, Is.True);
 			Button[] buttons = Enumerable.Range(0, assembly.tokens.Length + assembly.distractors.Length)
 				.Select(i => Root.Q<Button>("token" + i)).ToArray();
@@ -2221,19 +2146,11 @@ namespace LearnEnglish.PlayTests
 				{ "off", "next", "6", "I will get off at the next stop.", "8", "I'll take bus 7" })
 			{
 				Exercise currentExercise = unit.exercises[exerciseIndex++];
-				yield return PlayListeningSource(currentExercise, speaker);
+				AssertTranscriptVisible(currentExercise);
 				bool choice = answer is "next" or "6";
 				Assert.That(Shown("choices"), Is.EqualTo(choice));
 				Assert.That(Shown("answerInput"), Is.EqualTo(!choice));
 				Assert.That(Shown("dialogueText"), Is.EqualTo(answer == "next"));
-				if (answer == "8")
-				{
-					Assert.That(Shown("sourceTranscript"), Is.False);
-					Assert.That(Root.Q<Button>("speakSource").text, Is.EqualTo("Послушать онлайн"));
-					Assert.That(speaker.Term, Is.EqualTo(unit.exercises[6].speechText));
-					Assert.That(Root.Q<Button>("speakSource").enabledSelf, Is.True);
-					Assert.That(Shown("sourceTranscript"), Is.False);
-				}
 				if (choice)
 					Press(Enumerable.Range(0, 4).Select(i => Root.Q<Button>("option" + i)).Single(x => x.text == answer).name);
 				else
@@ -2257,14 +2174,14 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator OfflineListeningWithoutPlaybackRequiresTranscriptAndDoesNotAwardRecall()
+		public IEnumerator TranscriptCardIsVisibleWithoutPlaybackAndDoesNotAwardRecall()
 		{
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
 			const string exerciseId = "a1.bus-stop.25";
 			var unit = curriculum.UnitFor(exerciseId);
 			var exercise = unit.exercises.Single(card => card.id == exerciseId);
-			Assert.That(exercise.HasRecording, Is.False);
+			Assert.That(exercise.HasTranscript, Is.True);
 			var profile = new Profile();
 			DateTime now = DateTime.UtcNow;
 			foreach (var card in unit.exercises.Where(card => card.id != exerciseId))
@@ -2278,131 +2195,28 @@ namespace LearnEnglish.PlayTests
 			);
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			typeof(EverydayView).GetField(
-				"_wordSpeech",
-				System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic
-			).SetValue(view, null);
 			SetPrivateField(view, "_selected", Array.IndexOf(curriculum.units, unit));
 			view.SendMessage("RenderTopic");
 			Press("startButton");
 			Press("beginButton");
 
-			Assert.That(Shown("sourcePractice"), Is.True);
-			Assert.That(Shown("speakSource"), Is.False);
-			Assert.That(Shown("showSource"), Is.True);
-			Assert.That(Shown("sourceTranscript"), Is.False);
-			Assert.That(Root.Q<Label>("sourceStatus").text, Does.Contain("недоступна"));
+			AssertTranscriptVisible(exercise);
 			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
-			int previousAttempts = profile.attempts;
 
 			Root.Q<TextField>("answerInput").value = "River Road";
-			Press("checkButton");
-			Assert.That(Shown("advanceButton"), Is.False);
-			Assert.That(Root.Q<Label>("saveStatus").text, Does.Contain("послушайте"));
-			Assert.That(JsonUtility.FromJson<Profile>(File.ReadAllText(path)).attempts, Is.EqualTo(previousAttempts));
-
-			Press("showSource");
-			Assert.That(Shown("sourceChannelStatus"), Is.True);
-			Assert.That(Root.Q<Label>("sourceChannelStatus").text, Does.Contain("Канал чтения"));
 			Press("checkButton");
 			yield return WaitFor(() => Shown("advanceButton"));
 
 			var saved = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
 			var progress = saved.items.Single(item => item.id == exerciseId);
-			Assert.That(saved.attempts, Is.EqualTo(previousAttempts + 1));
-			Assert.That(progress.successes, Is.Zero);
+			Assert.That(saved.attempts, Is.EqualTo(profile.attempts + 1));
+			Assert.That(progress.successes, Is.EqualTo(1));
 			Assert.That(progress.recalls, Is.Zero);
+			Assert.That(GetPrivateField<LessonSession>(view, "_session").Evaluation.EvidenceKind,
+				Is.EqualTo(EvidenceChannel.Reading));
+			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
 			Press("advanceButton");
 			Assert.That(Shown("lessonDone"), Is.True);
-		}
-
-		[UnityTest]
-		public IEnumerator BusDriverTranscriptIsAssistedAndListeningRecallRequiresStartedPlayback()
-		{
-			var curriculum =
-				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
-			const string exerciseId = "a1.bus-stop.25";
-			var unit = curriculum.UnitFor(exerciseId);
-			var exercise = unit.exercises.Single(card => card.id == exerciseId);
-			var profile = new Profile();
-			var now = DateTime.UtcNow;
-			foreach (var card in unit.exercises.Where(card => card.id != exerciseId))
-			{
-				profile = LearningPolicy.Record(profile, unit.id, card, true, false, now);
-			}
-			Directory.CreateDirectory(_directory);
-			string path = Path.Combine(_directory, "adult-english-v1.json");
-			File.WriteAllText(path, JsonUtility.ToJson(profile));
-
-			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
-			);
-
-			var speaker = new UnavailableWordSpeech();
-			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			SetPrivateField(view, "_selected", Array.IndexOf(curriculum.units, unit));
-			view.SendMessage("RenderTopic");
-			GetPrivateField<Curriculum>(view, "_curriculum").UnitById(unit.id).status = UnitStatus.Reviewed;
-			view.ConfigureWordSpeech(speaker);
-			Press("startButton");
-			Press("beginButton");
-			Assert.That(Root.Q<Label>("context").text, Is.EqualTo(exercise.context));
-			Assert.That(Shown("sourceTranscript"), Is.False);
-			Assert.That(Shown("sourceChannelStatus"), Is.False);
-			Press("speakSource");
-			Assert.That(speaker.Term, Is.EqualTo(exercise.speechText));
-			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
-			Press("showSource");
-			Assert.That(Shown("sourceTranscript"), Is.True);
-			Assert.That(Shown("sourceChannelStatus"), Is.True);
-			Assert.That(Root.Q<Label>("sourceChannelStatus").text, Does.Contain("Канал чтения"));
-			Press("showSource");
-			Assert.That(Shown("sourceTranscript"), Is.False);
-			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Not.Empty);
-			Root.Q<TextField>("answerInput").value = "River Road";
-			Press("checkButton");
-			yield return WaitFor(() => Shown("advanceButton"));
-
-			var assistedProfile = JsonUtility.FromJson<Profile>(File.ReadAllText(path));
-			var assisted = assistedProfile.items.Single(x => x.id == exerciseId);
-			Assert.That(assisted.failed, Is.False);
-			Assert.That(assisted.successes, Is.Zero);
-			Assert.That(assisted.recalls, Is.Zero);
-			Press("advanceButton");
-			Assert.That(Shown("lessonDone"), Is.True);
-			Assert.That(Shown("doneCanDoTitle"), Is.False);
-			Press("doneHome");
-
-			assistedProfile.items.Single(x => x.id == exerciseId).repairTicks = 0;
-			assistedProfile.items.Single(x => x.id == exerciseId).dueTicks = DateTime.UtcNow.AddMinutes(-1).Ticks;
-			File.WriteAllText(path, JsonUtility.ToJson(assistedProfile));
-			yield return DestroyOwners();
-			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
-			Assert.That(Shown("reviewButton"), Is.True);
-			view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			GetPrivateField<Curriculum>(view, "_curriculum").UnitById(unit.id).status = UnitStatus.Reviewed;
-			Press("reviewButton");
-			Press("beginButton");
-			Assert.That(Root.Q<Label>("context").text, Is.EqualTo(exercise.context));
-			Assert.That(Shown("sourceTranscript"), Is.False);
-			Assert.That(Shown("sourceChannelStatus"), Is.False);
-			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
-			var startedSpeaker = new StartedWordSpeech();
-			UnityEngine.Object.FindAnyObjectByType<EverydayView>().ConfigureWordSpeech(startedSpeaker);
-			Press("speakSource");
-			yield return WaitFor(() => startedSpeaker.Term == exercise.speechText &&
-				Root.Q<Label>("sourceStatus").text == string.Empty);
-			Root.Q<TextField>("answerInput").value = "River Road";
-			Press("checkButton");
-			yield return WaitFor(() => Shown("advanceButton"));
-
-			Assert.That(Shown("sourceTranscript"), Is.True);
-			Assert.That(Root.Q<Label>("assistedStatus").text, Is.Empty);
-			var independent = JsonUtility.FromJson<Profile>(File.ReadAllText(path)).items
-				.Single(x => x.id == exerciseId);
-			Assert.That(independent.successes, Is.EqualTo(1));
-			Assert.That(independent.recalls, Is.EqualTo(1));
 		}
 
 		[UnityTest]
@@ -2580,8 +2394,6 @@ namespace LearnEnglish.PlayTests
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
 
-			var speaker = new UnavailableWordSpeech();
-			UnityEngine.Object.FindAnyObjectByType<EverydayView>().ConfigureWordSpeech(speaker);
 			Press("vocabularyButton");
 			Assert.That(Shown("vocabularyScreen"), Is.True);
 			Root.Q<DropdownField>("vocabularyScope").index = 1;
@@ -2589,16 +2401,7 @@ namespace LearnEnglish.PlayTests
 			search.value = "oak";
 			Assert.That(Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-term").text, Does.StartWith("oak"));
 			Assert.That(Root.Q("vocabularyRow0").Q<Button>().ClassListContains("hidden"), Is.True);
-			var pronunciation = Root.Q("vocabularyRow0").Q<Button>(className: "vocabulary-speak");
-			Assert.That(pronunciation.ClassListContains("hidden"), Is.False);
-			using (var submit = NavigationSubmitEvent.GetPooled())
-			{
-				submit.target = pronunciation;
-				pronunciation.SendEvent(submit);
-			}
-			yield return WaitFor(() => Root.Q<Label>("vocabularySpeechStatus").text.Contains("недоступна"));
-
-			Assert.That(speaker.Term, Is.EqualTo("oak"));
+			Assert.That(Root.Q<Label>("vocabularySpeechStatus").ClassListContains("hidden"), Is.True);
 
 			Root.Q<DropdownField>("vocabularyScope").index = 0;
 			Root.Q<DropdownField>("vocabularyLevel").value = "C1";
@@ -2674,6 +2477,120 @@ namespace LearnEnglish.PlayTests
 			Assert.That(JsonUtility.FromJson<Profile>(File.ReadAllText(profilePath)).lastUnit, Is.Empty);
 			Press("vocabularyBack");
 			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(courseTopic));
+		}
+
+		private sealed class TestWordSpeech : IWordSpeech
+		{
+			public bool IsAvailable { get; set; }
+			public string CurrentTerm { get; private set; }
+
+			public bool TrySpeak(string term)
+			{
+				CurrentTerm = term;
+				return true;
+			}
+
+			public void Stop() => CurrentTerm = null;
+		}
+
+		[UnityTest]
+		public IEnumerator VocabularySpeechReadsCurrentTermAndStopsOnNavigation()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var speech = new TestWordSpeech();
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateField(view, "_wordSpeech", speech);
+
+			Press("vocabularyButton");
+			var dictionaryRow = Root.Q("vocabularyRow0");
+			var dictionarySpeak = dictionaryRow.Q<Button>(className: "vocabulary-speak");
+			Assert.That(dictionarySpeak.ClassListContains("hidden"), Is.True);
+			speech.IsAvailable = true;
+			yield return WaitFor(() => !dictionarySpeak.ClassListContains("hidden"));
+
+			Press(dictionarySpeak);
+			Assert.That(speech.CurrentTerm, Is.Not.Null.And.Not.Empty);
+			Assert.That(
+				dictionaryRow.Q<Label>(className: "vocabulary-term").text,
+				Does.StartWith(speech.CurrentTerm + " · ")
+			);
+
+			Press("vocabularyBack");
+			Assert.That(speech.CurrentTerm, Is.Null);
+			Press("pictureVocabularyButton");
+			Root.Q<TextField>("vocabularySearch").value = "apple";
+			Press("pictureVocabularySpeak");
+			Assert.That(speech.CurrentTerm, Is.EqualTo("apple"));
+
+			Press("pictureVocabularySave");
+			Assert.That(speech.CurrentTerm, Is.Null);
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("vocabularyScreen") && !Shown("personalVocabularyScreen"));
+
+			Press("vocabularyBack");
+			Press("personalVocabularyButton");
+			var personalSpeak = Root.Q("personalVocabularyRow0").Q<Button>(className: "personal-vocabulary-speak");
+			Assert.That(personalSpeak.ClassListContains("hidden"), Is.False);
+			Press(personalSpeak);
+			Assert.That(speech.CurrentTerm, Is.EqualTo("apple"));
+			Press("personalVocabularyBack");
+			Assert.That(speech.CurrentTerm, Is.Null);
+		}
+
+		[UnityTest]
+		public IEnumerator PictureVocabularyBrowsesTranslatedCardsAndSavesThroughMyWords()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			Press("pictureVocabularyButton");
+			Assert.That(Shown("pictureVocabularyCard"), Is.True);
+			Assert.That(Shown("vocabularyRow0"), Is.False);
+			string firstTerm = Root.Q<Label>("pictureVocabularyTerm").text;
+			Press("vocabularyNext");
+			Assert.That(Root.Q<Label>("pictureVocabularyTerm").text, Is.Not.EqualTo(firstTerm));
+			Press("vocabularyPrevious");
+			Assert.That(Root.Q<Label>("pictureVocabularyTerm").text, Is.EqualTo(firstTerm));
+
+			var search = Root.Q<TextField>("vocabularySearch");
+			var themes = Root.Q<DropdownField>("vocabularyTheme");
+			themes.value = "Природа";
+			search.value = "собака";
+			Assert.That(Root.Q<Label>("pictureVocabularyTerm").text, Is.EqualTo("dog"));
+			var image = Root.Q<UnityEngine.UIElements.Image>("pictureVocabularyImage");
+			Assert.That(image.vectorImage, Is.Not.Null);
+			Assert.That(image.vectorImage.name, Is.EqualTo("dog"));
+			themes.index = 0;
+			search.value = "насекомое";
+			Assert.That(Root.Q<Label>("pictureVocabularyTerm").text, Is.EqualTo("insect"));
+			Assert.That(image.vectorImage.name, Is.EqualTo("bug"));
+			search.value = "яблоко";
+			Assert.That(Root.Q<Label>("pictureVocabularyTerm").text, Is.EqualTo("apple"));
+			Assert.That(image.vectorImage.name, Is.EqualTo("apple"));
+			Root.Q<DropdownField>("vocabularyTheme").index = Array.IndexOf(Themes.Ids, "tech") + 1;
+			Assert.That(Shown("vocabularyEmpty"), Is.True);
+			Assert.That(Shown("pictureVocabularyCard"), Is.False);
+			Root.Q<DropdownField>("vocabularyTheme").index = Array.IndexOf(Themes.Ids, "food") + 1;
+			Assert.That(Shown("pictureVocabularyCard"), Is.True);
+			Assert.That(File.Exists(Path.Combine(_directory, PersonalVocabularyRepository.Slot + ".json")), Is.False);
+
+			Press("pictureVocabularySave");
+			Assert.That(Root.Q<TextField>("personalEntryTerm").value, Is.EqualTo("apple"));
+			Assert.That(Root.Q<TextField>("personalEntryMeaning").value, Is.EqualTo("яблоко"));
+			Press("personalEntrySave");
+			yield return WaitFor(() => Shown("pictureVocabularyCard"));
+			Assert.That(Root.Q<TextField>("vocabularySearch").value, Is.EqualTo("яблоко"));
+			Assert.That(Root.Q<DropdownField>("vocabularyTheme").index, Is.EqualTo(Array.IndexOf(Themes.Ids, "food") + 1));
+
+			string path = Path.Combine(_directory, PersonalVocabularyRepository.Slot + ".json");
+			Assert.That(JsonUtility.FromJson<PersonalVocabulary>(File.ReadAllText(path)).entries[0].term, Is.EqualTo("apple"));
+			Press("vocabularyBack");
+			Press("settingsButton");
+			Assert.That(Root.Q<Label>("pictureAttributionNote").text, Does.Contain("Tabler Icons Outline"));
+			Assert.That(Root.Q<Foldout>("pictureAttributionLicense").text, Does.Contain("MIT"));
+			Assert.That(Root.Q<Label>("pictureAttributionText").text, Does.Contain("MIT License"));
 		}
 
 		[UnityTest]
@@ -3163,56 +3080,6 @@ namespace LearnEnglish.PlayTests
 			button.SendEvent(submit);
 		}
 
-		private sealed class UnavailableWordSpeech : IWordSpeech
-		{
-			public string Term { get; private set; }
-			public bool IsAvailable => true;
-
-			public async Awaitable<AudioPlaybackResult> SpeakAsync(
-				string term,
-				CancellationToken cancellationToken = default
-			)
-			{
-				Term = term;
-				await Awaitable.MainThreadAsync();
-				return AudioPlaybackResult.NetworkError;
-			}
-
-			public void Stop() { }
-		}
-
-		private sealed class StartedWordSpeech : ISlowWordSpeech
-		{
-			public string Term { get; private set; }
-			public bool IsAvailable => true;
-			public bool SupportsSlowPlayback => true;
-			public int NormalPlayCount { get; private set; }
-			public int SlowPlayCount { get; private set; }
-
-			public async Awaitable<AudioPlaybackResult> SpeakAsync(
-				string term,
-				CancellationToken cancellationToken = default
-			)
-			{
-				Term = term;
-				NormalPlayCount++;
-				await Awaitable.MainThreadAsync();
-				return AudioPlaybackResult.Started;
-			}
-
-			public async Awaitable<AudioPlaybackResult> SpeakSlowAsync(
-				string term,
-				CancellationToken cancellationToken = default
-			)
-			{
-				Term = term;
-				SlowPlayCount++;
-				await Awaitable.MainThreadAsync();
-				return AudioPlaybackResult.Started;
-			}
-
-			public void Stop() { }
-		}
 
 		private static StoryContentCatalog ReaderStoryCatalog()
 		{

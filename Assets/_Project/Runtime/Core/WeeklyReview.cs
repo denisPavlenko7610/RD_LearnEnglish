@@ -22,7 +22,7 @@ namespace LearnEnglish.Core
 			if (exercise == null)
 				return null;
 
-			if (exercise.HasListeningPrompt)
+			if (exercise.HasTranscript)
 				return Input;
 			if (exercise.IsOpenResponse)
 				return Output;

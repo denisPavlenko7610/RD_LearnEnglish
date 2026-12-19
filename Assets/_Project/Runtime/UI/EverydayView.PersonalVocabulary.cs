@@ -69,8 +69,8 @@ namespace LearnEnglish
 				row.Q<Button>(className: "personal-vocabulary-favorite").clicked += () => TogglePersonalFavorite(index);
 				row.Q<Button>(className: "personal-vocabulary-edit").text = T("personalVocabularyEdit");
 				row.Q<Button>(className: "personal-vocabulary-edit").clicked += () => EditPersonalEntry(index);
-				row.Q<Button>(className: "personal-vocabulary-speak").text = T("wordSpeech");
-				row.Q<Button>(className: "personal-vocabulary-speak").clicked += () => SpeakPersonalEntry(index);
+				BindWordSpeech(row.Q<Button>(className: "personal-vocabulary-speak"),
+					() => TryGetPersonalEntry(index, out var entry) ? entry.term : null, Ui.personalVocabularySpeechStatus);
 				row.Q<Button>(className: "personal-vocabulary-practice").text = T("personalVocabularyPractice");
 				row.Q<Button>(className: "personal-vocabulary-practice").clicked += () => PracticePersonalEntry(index);
 				row.Q<Button>(className: "personal-vocabulary-delete").text = T("personalVocabularyDelete");
@@ -85,7 +85,6 @@ namespace LearnEnglish
 				return;
 
 			ClearRehearsal();
-			StopWordSpeech();
 			_personalVocabularyOpen = true;
 			_returnToPersonalVocabulary = false;
 			_vocabularyOpen = false;
@@ -135,7 +134,6 @@ namespace LearnEnglish
 			if (_busy || !_personalVocabulary.CanWrite)
 				return;
 
-			StopWordSpeech();
 			_editingPersonalEntryId = entry?.id;
 			_personalEditorReturnToLesson = returnToLesson;
 			_personalEditorReturnToVocabulary = returnToVocabulary;
@@ -293,6 +291,7 @@ namespace LearnEnglish
 		private void RenderPersonalVocabulary()
 		{
 			StopWordSpeech();
+			RefreshWordSpeechAvailability();
 			string query = _root.Q<TextField>(nameof(Ui.personalVocabularySearch)).value?.Trim() ?? string.Empty;
 			var allEntries = _personalVocabulary.Entries;
 			_visiblePersonalEntries = allEntries
@@ -339,8 +338,6 @@ namespace LearnEnglish
 				row.Q<Label>(className: "personal-vocabulary-detail").text = string.Join("\n", details);
 				row.Q<Button>(className: "personal-vocabulary-favorite").text =
 					T(entry.favorite ? "personalVocabularyUnfavorite" : "personalVocabularyFavorite");
-				row.Q<Button>(className: "personal-vocabulary-speak")
-					.EnableInClassList(Hidden, _wordSpeech?.IsAvailable != true);
 				row.Q<Button>(className: "personal-vocabulary-practice")
 					.SetEnabled(!_busy && !_session.CheckpointUnavailable && !_personalVocabulary.HasPendingSave);
 			}
@@ -391,11 +388,6 @@ namespace LearnEnglish
 			OpenPersonalEntryEditor(entry.term, entry.meaning, entry);
 		}
 
-		private void SpeakPersonalEntry(int rowIndex)
-		{
-			if (TryGetPersonalEntry(rowIndex, out var entry))
-				SpeakWord(entry.term, Ui.personalVocabularySpeechStatus);
-		}
 
 		private void PracticePersonalEntry(int rowIndex)
 		{

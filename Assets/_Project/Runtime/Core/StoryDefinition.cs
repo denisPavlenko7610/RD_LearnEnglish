@@ -11,7 +11,7 @@ namespace LearnEnglish.Core
 		public StoryDefinition[] AvailableStories => stories?.Where(story =>
 			story != null && story.IsAvailableToRead).ToArray() ?? Array.Empty<StoryDefinition>();
 
-		public void Validate(AudioManifestIndex audioManifest = null)
+		public void Validate()
 		{
 			if (stories == null)
 				throw new ArgumentException("Story content catalog has no stories array.");
@@ -22,7 +22,7 @@ namespace LearnEnglish.Core
 				if (story == null || !ids.Add(story.id))
 					throw new ArgumentException("Story content catalog contains a null story or duplicate story ID.");
 
-				story.Validate(audioManifest);
+				story.Validate();
 			}
 		}
 
@@ -46,10 +46,9 @@ namespace LearnEnglish.Core
 		public string level;
 		public string status = UnitStatus.Draft;
 		public StoryEpisodeDefinition[] episodes = Array.Empty<StoryEpisodeDefinition>();
-		public bool IsAvailableToRead => status == UnitStatus.Reviewed || status == UnitStatus.Native ||
-			status == UnitStatus.Trialled;
+		public bool IsAvailableToRead => UnitStatus.IsEligibleForToday(status);
 
-		public void Validate(AudioManifestIndex audioManifest = null)
+		public void Validate()
 		{
 			if (contentVersion != CurrentContentVersion || !IsStableId(id) ||
 				string.IsNullOrWhiteSpace(title) || title != title.Trim() ||
@@ -64,7 +63,7 @@ namespace LearnEnglish.Core
 				if (episode == null || !episodeIds.Add(episode.id))
 					throw new ArgumentException("Story " + id + " contains a null episode or duplicate episode ID.");
 
-				episode.Validate(audioManifest);
+				episode.Validate();
 			}
 		}
 
@@ -100,17 +99,12 @@ namespace LearnEnglish.Core
 	{
 		public string id;
 		public string text;
-		public string audioId;
 		public StoryGlossDefinition[] glosses = Array.Empty<StoryGlossDefinition>();
 		public StoryChoiceDefinition[] choices = Array.Empty<StoryChoiceDefinition>();
 
-		public void Validate(AudioManifestIndex audioManifest = null)
+		public void Validate()
 		{
-			var audioRecord = string.IsNullOrEmpty(audioId) ? null : audioManifest?.FindByAudioId(audioId);
 			if (!StoryDefinition.IsStableId(id) || string.IsNullOrWhiteSpace(text) || text != text.Trim() ||
-				(!string.IsNullOrEmpty(audioId) &&
-					(audioId != audioId.Trim() || audioRecord == null || !IsVerified(audioRecord.source) ||
-						!IsVerified(audioRecord.license))) ||
 				glosses == null || glosses.Length > StoryDefinition.MaximumGlossCount ||
 				choices == null || choices.Length > StoryDefinition.MaximumChoiceCount)
 				throw new ArgumentException("Invalid story episode " + (id ?? "<missing>") + ".");
@@ -137,14 +131,9 @@ namespace LearnEnglish.Core
 		{
 			id = id,
 			text = text,
-			audioId = audioId,
 			glosses = glosses?.Select(gloss => gloss?.Copy()).ToArray(),
 			choices = choices?.Select(choice => choice?.Copy()).ToArray()
 		};
-
-		private static bool IsVerified(string value) =>
-			!string.IsNullOrWhiteSpace(value) &&
-			!new[] { "unverified", "unknown", "pending", "tbd" }.Contains(value.Trim(), StringComparer.OrdinalIgnoreCase);
 	}
 
 	[Serializable]

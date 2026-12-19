@@ -56,6 +56,8 @@ LE-040 adds a separate Core v2 `SkillSessionPlanner` over validated `SkillCatalo
 
 ## Маршрут тем
 
+The intended A1–B2 outcomes, CEFR anchors, prerequisites, required channels, transfer contexts and current gaps are listed in [`COURSE_OUTCOME_MATRIX.md`](COURSE_OUTCOME_MATRIX.md). These are planning targets, not CEFR proficiency claims or proof of current coverage.
+
 | Уровень | Цели и конструкции | Реальная задача |
 |---|---|---|
 | A0/Pre-A1 | базовые формулы, числа, I/you, простые просьбы | представиться, понять цену |

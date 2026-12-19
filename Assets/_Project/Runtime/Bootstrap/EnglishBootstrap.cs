@@ -20,18 +20,19 @@ namespace LearnEnglish
 		public const string SkillCatalogResource = "SkillCatalog";
 		public const string SkillMappingResource = "LegacyProfileMappingManifest";
 		public const string MissionContentResource = "MissionContent";
-		public const string AudioManifestResource = "AudioManifest";
+		public const string DailyWordCatalogResource = "DailyWordCatalog";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
 		private const string FallbackBootError = "Не удалось запустить приложение. Проверьте комплект ресурсов и повторите попытку.";
 		private const string FallbackBootRetry = "Повторить запуск";
 		[SerializeField] private SceneCatalog _scenes;
 		[SerializeField] private string _saveDirectoryOverride;
-		private AudioPlaybackCoordinator _playback;
 		private LocalizationService _strings;
 		private bool _initializing;
 		private UIDocument _document;
 		private Button _retry;
+
+		private IWordSpeech _wordSpeech;
 
 		private void Awake()
 		{
@@ -52,7 +53,6 @@ namespace LearnEnglish
 			_retry.SetEnabled(false);
 			try
 			{
-				DisposeServices();
 				_strings = null;
 				var table = LoadRequiredResource<LocalizedTable>(StringsResource, "<localization>");
 				_strings = new LocalizationService(new JsonLocalizationProvider(table));
@@ -68,17 +68,17 @@ namespace LearnEnglish
 				var curriculum = LoadRequiredResource<Curriculum>(pack.unitsResource, pack.packId);
 				curriculum.vocabularyReference = LoadRequiredResource<VocabularyReference>(pack.vocabularyResource, pack.packId);
 				ValidateResource(pack.packId, pack.unitsResource, curriculum.Validate);
-				var audioManifest = LoadRequiredResource<AudioManifest>(pack.audioResource, pack.packId);
-				var audioManifestIndex = ValidateResource(
-					pack.packId,
-					pack.audioResource,
-					() => AudioManifestIndex.Build(audioManifest)
-				);
 				var stories = LoadRequiredResource<StoryContentCatalog>(pack.storiesResource, pack.packId);
-				ValidateResource(pack.packId, pack.storiesResource, () => stories.Validate(audioManifestIndex));
+				ValidateResource(pack.packId, pack.storiesResource, stories.Validate);
 				var skillCatalog = LoadRequiredResource<SkillCatalog>(pack.skillsResource, pack.packId);
 				var missionContent = LoadRequiredResource<MissionContentCatalog>(pack.missionsResource, pack.packId);
 				ValidateResource(pack.packId, pack.missionsResource, () => missionContent.Validate(skillCatalog));
+				var dailyWordCatalog = LoadRequiredResource<DailyWordCatalog>(DailyWordCatalogResource, pack.packId);
+				ValidateResource(
+					pack.packId,
+					DailyWordCatalogResource,
+					() => dailyWordCatalog.Validate(curriculum.vocabularyReference)
+				);
 				var skillMapping = LoadRequiredResource<LegacyProfileMappingManifest>(pack.skillMappingResource, pack.packId);
 				var skillLessons = ValidateResource(
 					pack.packId,
@@ -123,10 +123,6 @@ namespace LearnEnglish
 				);
 				var settingsRepository = new SettingsRepository(store);
 				var sceneFlow = new RD.SceneFlow.SceneFlow(_scenes);
-				_playback = new AudioPlaybackCoordinator(
-					new BundledListeningPlayback(transform, audioManifestIndex),
-					Debug.isDebugBuild ? new WebWordSpeech(transform) : null
-				);
 				var settings = await settingsRepository.LoadAsync();
 				if (!this)
 					return;
@@ -213,6 +209,7 @@ namespace LearnEnglish
 				var scene = SceneManager.GetSceneByPath(_scenes.GetPath(AppSceneId));
 				var view = scene.GetRootGameObjects().SelectMany(x => x.GetComponentsInChildren<EverydayView>(true))
 					.Single();
+				_wordSpeech ??= SystemWordSpeech.Create();
 				view.Construct(
 					curriculum,
 					repository,
@@ -233,10 +230,16 @@ namespace LearnEnglish
 					missionSessionFactory,
 					personalVocabularyTransferService,
 					new StoryProgressSession(stories, storyProgressRepository, storyProgress, new SystemClock()),
-					new WeeklyReviewSession(weeklyReviewRepository, weeklyReview, new SystemClock())
+					new WeeklyReviewSession(weeklyReviewRepository, weeklyReview, new SystemClock()),
+					new DailyWordReminderSession(
+						dailyWordCatalog,
+						new AndroidDailyWordNotificationScheduler(
+							_strings.Get("dailyWordChannelName"),
+							_strings.Get("dailyWordChannelDescription")
+						)
+					),
+					_wordSpeech
 				);
-				view.ConfigureListeningPlayback(_playback);
-				view.ConfigureWordSpeech(_playback);
 				_document.enabled = false;
 			}
 			catch (Exception error)
@@ -352,15 +355,9 @@ namespace LearnEnglish
 
 		private void OnDestroy()
 		{
+			(_wordSpeech as IDisposable)?.Dispose();
 			if (_retry != null)
 				_retry.clicked -= Initialize;
-			DisposeServices();
-		}
-
-		private void DisposeServices()
-		{
-			_playback?.Dispose();
-			_playback = null;
 		}
 	}
 }

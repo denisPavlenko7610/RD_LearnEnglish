@@ -57,7 +57,6 @@ namespace LearnEnglish
 			}
 			#endif
 			ClearRehearsal();
-			StopWordSpeech();
 			if (Microphone.devices.Length == 0)
 			{
 				status.text = T("microphoneUnavailable");
@@ -99,25 +98,6 @@ namespace LearnEnglish
 			UpdateRecordingControls();
 		}
 
-		private void PlayRehearsalModel()
-		{
-			PlayRehearsal(L(Ui.modelPhrase).text, Ui.modelStatus);
-		}
-
-		private void PlayMissionModel()
-		{
-			PlayRehearsal(_missionModelPhrase, Ui.missionModelStatus);
-		}
-
-		private void PlayRehearsal(string phrase, Ui status)
-		{
-			if (_rehearsalPlayer)
-			{
-				_rehearsalPlayer.Stop();
-			}
-			SpeakWord(phrase, status);
-		}
-
 		private void PlayRecording() => PlayRecording(false);
 
 		private void PlayRecordingSlow() => PlayRecording(true);
@@ -128,7 +108,6 @@ namespace LearnEnglish
 			{
 				return;
 			}
-			StopWordSpeech();
 			if (!_rehearsalPlayer)
 			{
 				_rehearsalPlayer = gameObject.AddComponent<AudioSource>();
@@ -180,7 +159,6 @@ namespace LearnEnglish
 		private void UpdateRecordingControls()
 		{
 			B(Ui.recordModel).text = T(_recording ? "stopRecording" : "recordModel");
-			B(Ui.speakModel).SetEnabled(!_recording && _wordSpeech?.IsAvailable == true);
 			B(Ui.playRecording).SetEnabled(!_recording && _recordedSamples > 0);
 			B(Ui.clearRecording).SetEnabled(_rehearsalClip != null);
 
@@ -195,13 +173,6 @@ namespace LearnEnglish
 			MissionButton("missionModelReveal").SetEnabled(
 				canAnswerMission && !string.IsNullOrWhiteSpace(_missionModelPhrase)
 			);
-			MissionButton("missionModelSpeak").SetEnabled(
-				canAnswerMission && _missionModelRevealed && _wordSpeech?.IsAvailable == true
-			);
-			MissionButton("missionSpeak").SetEnabled(
-				canAnswerMission && _wordSpeech?.IsAvailable == true
-			);
-			MissionButton("missionSpeakSlow").SetEnabled(canAnswerMission && MissionSlowSpeechAvailable);
 			MissionButton("missionPlayRecording").SetEnabled(
 				canAnswerMission && _recordedSamples > 0
 			);
@@ -215,6 +186,7 @@ namespace LearnEnglish
 
 		private void OnApplicationPause(bool paused)
 		{
+			RefreshDailyWordReminder();
 			if (_clock != null)
 			{
 				if (paused)
@@ -225,10 +197,10 @@ namespace LearnEnglish
 
 			if (paused && _root != null)
 			{
+				StopWordSpeech();
 				_weeklyReview?.TrackActivity(null);
 				PersistWeeklyReview();
 				ClearRehearsal();
-				StopWordSpeech();
 			}
 		}
 

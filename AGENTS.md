@@ -1,9 +1,5 @@
 # RD Learn English project rules
 
-## Task sequencing
-
-- If the next queued task is blocked by unmet documented dependencies or unavailable human/external input, leave it open and continue with the earliest open task whose documented dependencies are satisfied. Do not waive acceptance criteria or gates; return to blocked tasks when their blockers are cleared.
-
 Think in English and respond in Russian. Code, documentation, tooling and commit titles use English.
 
 ## Product and documentation
@@ -80,9 +76,9 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - Reuse or adapt a fitting module. Write own code only when nothing fits, and say why in the task report. Never copy or fork module sources into this project.
 - Link a module by adding its unit to `UnityTemplates.txt` and running `../UnityTemplates/Tools/Link-UnityTemplates.ps1` with Unity closed.
 
-## Tasks come from Tasks.md
+## Task records
 
-- Always take the next task from `docs/TASKS.md` first. It is the single task list: keep new tasks there, not in other docs, and mark a task done there only after its acceptance criterion holds.
+- Use `docs/TASKS.md` as the task entry point and keep backlog status and acceptance evidence in `docs/09_FULL_BACKLOG.md`.
 
 ## Task reports
 

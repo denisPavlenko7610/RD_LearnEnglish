@@ -1,6 +1,7 @@
 using System;
 using LearnEnglish.Core;
 using NUnit.Framework;
+using UnityEngine;
 
 namespace LearnEnglish.Tests
 {
@@ -21,6 +22,105 @@ namespace LearnEnglish.Tests
 			Assert.That(index.FindLesson("lesson.missing"), Is.Null);
 			Assert.That(index.FindVariant("exercise.missing"), Is.Null);
 			Assert.That(index.FindSkillForExercise("exercise.missing"), Is.Null);
+		}
+
+		[Test]
+		public void BuiltInWrittenInteractionPracticeUsesTwoDistinctMappedContexts()
+		{
+			var curriculumResource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
+			var skillResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource);
+			var mappingResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource);
+			Assert.That(curriculumResource, Is.Not.Null);
+			Assert.That(skillResource, Is.Not.Null);
+			Assert.That(mappingResource, Is.Not.Null);
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(curriculumResource.text);
+			var skills = JsonUtility.FromJson<SkillCatalog>(skillResource.text);
+			var mappings = JsonUtility.FromJson<LegacyProfileMappingManifest>(mappingResource.text);
+			var index = SkillCatalogIndex.Build(skills, LegacyCurriculumAdapter.Adapt(curriculum), mappings.exerciseSkills);
+
+			AssertMappedContext(index, "a1.rainy-walk.06", "chunk:write-a1-short-message",
+				"leisure.park-meetup.saturday-confirmation");
+			AssertMappedContext(index, "a1.rainy-walk.08", "chunk:write-a1-short-message",
+				"leisure.rainy-walk.sunday-arrangement");
+			AssertMappedContext(index, "a2.missing-keys.08", "chunk:write-a2-practical-message",
+				"home.lost-keys.help-reply");
+			AssertMappedContext(index, "a2.neighbourhood-picnic.08", "chunk:write-a2-practical-message",
+				"leisure.picnic.weather-plan-reply");
+			AssertMappedContext(index, "b1.neighbour-project.06", "chunk:write-b1-message-reply",
+				"community.garden-project.tool-check-reply");
+			AssertMappedContext(index, "b1.neighbour-project.08", "chunk:write-b1-message-reply",
+				"community.book-swap.room-capacity-reply");
+			AssertMappedContext(index, "b2.write-clear-email.06", "chunk:write-b2-exchange-reply",
+				"work.event-thread.attendee-deadline-reply");
+			AssertMappedContext(index, "b2.write-clear-email.08", "chunk:write-b2-exchange-reply",
+				"work.vendor-plan.installation-question");
+		}
+
+		[Test]
+		public void BuiltInReadingPracticeUsesTwoDistinctMappedContextsPerLevel()
+		{
+			var curriculumResource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
+			var skillResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource);
+			var mappingResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource);
+			Assert.That(curriculumResource, Is.Not.Null);
+			Assert.That(skillResource, Is.Not.Null);
+			Assert.That(mappingResource, Is.Not.Null);
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(curriculumResource.text);
+			var skills = JsonUtility.FromJson<SkillCatalog>(skillResource.text);
+			var mappings = JsonUtility.FromJson<LegacyProfileMappingManifest>(mappingResource.text);
+			var index = SkillCatalogIndex.Build(skills, LegacyCurriculumAdapter.Adapt(curriculum), mappings.exerciseSkills);
+
+			AssertMappedContext(index, "a1.rainy-walk.09", "chunk:read-a1-simple-notices",
+				"leisure.park-walk.notice-meeting-point", ExerciseMode.Reading);
+			AssertMappedContext(index, "a1.rainy-walk.10", "chunk:read-a1-simple-notices",
+				"leisure.park-walk.message-item", ExerciseMode.Reading);
+			AssertMappedContext(index, "a2.shop-for-items.04", "chunk:read-a2-practical-texts",
+				"shopping.shop.notice-backpack-price", ExerciseMode.Reading);
+			AssertMappedContext(index, "a2.ask-directions.04", "chunk:read-a2-practical-texts",
+				"city.library-route.bridge-turn", ExerciseMode.Reading);
+			AssertMappedContext(index, "b1.cv-profile.04", "chunk:read-b1-factual-work-texts",
+				"work.cv-profile.tool-detail", ExerciseMode.Reading);
+			AssertMappedContext(index, "b1.work-requirements.04", "chunk:read-b1-factual-work-texts",
+				"work.project-brief.required-format", ExerciseMode.Reading);
+			AssertMappedContext(index, "b2.weigh-trade-offs.04", "chunk:read-b2-detailed-work-texts",
+				"work.reporting-options.csv-purpose", ExerciseMode.Reading);
+			AssertMappedContext(index, "b2.disagree-with-evidence.04", "chunk:read-b2-detailed-work-texts",
+				"work.readiness-check.evidence-limit", ExerciseMode.Reading);
+		}
+
+		[Test]
+		public void BuiltInWrittenProductionPracticeUsesTwoDistinctMappedContextsPerLevel()
+		{
+			var curriculumResource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
+			var skillResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource);
+			var mappingResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillMappingResource);
+			Assert.That(curriculumResource, Is.Not.Null);
+			Assert.That(skillResource, Is.Not.Null);
+			Assert.That(mappingResource, Is.Not.Null);
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(curriculumResource.text);
+			var skills = JsonUtility.FromJson<SkillCatalog>(skillResource.text);
+			var mappings = JsonUtility.FromJson<LegacyProfileMappingManifest>(mappingResource.text);
+			var index = SkillCatalogIndex.Build(skills, LegacyCurriculumAdapter.Adapt(curriculum), mappings.exerciseSkills);
+
+			AssertMappedContext(index, "a1.rainy-walk.11", "chunk:write-a1-simple-description",
+				"leisure.rainy-walk.cool-weather-clothing");
+			AssertMappedContext(index, "a1.rainy-walk.12", "chunk:write-a1-simple-description",
+				"leisure.rainy-walk.wet-path-safety");
+			AssertMappedContext(index, "a2.missing-keys.09", "chunk:write-a2-familiar-account",
+				"home.key-search.search-plan-note");
+			AssertMappedContext(index, "a2.neighbourhood-picnic.09", "chunk:write-a2-familiar-account",
+				"leisure.picnic.weather-fallback-note");
+			AssertMappedContext(index, "b1.cv-profile.08", "chunk:write-b1-connected-text",
+				"work.cv.weekly-reports-profile");
+			AssertMappedContext(index, "b1.work-experience.08", "chunk:write-b1-connected-text",
+				"work.experience.booking-service-project");
+			AssertMappedContext(index, "b2.weigh-trade-offs.06", "chunk:write-b2-practical-recommendation",
+				"work.reporting.printed-schedule-recommendation");
+			AssertMappedContext(index, "b2.weigh-trade-offs.08", "chunk:write-b2-practical-recommendation",
+				"work.reporting.pdf-csv-recommendation");
 		}
 
 		[Test]
@@ -266,6 +366,25 @@ namespace LearnEnglish.Tests
 				new MatchPair { left = "schedule", right = "расписание", skillId = "sense:work.schedule" }
 			};
 			return lesson;
+		}
+
+		private static void AssertMappedContext(
+			SkillCatalogIndex index,
+			string exerciseId,
+			string skillId,
+			string contextId,
+			string mode = ExerciseMode.TypedRecall
+		)
+		{
+			Assert.That(index.FindSkillForExercise(exerciseId)?.id, Is.EqualTo(skillId));
+			Assert.That(index.FindContextIdForExercise(exerciseId), Is.EqualTo(contextId));
+			var variant = index.FindVariant(exerciseId);
+			Assert.That(variant?.mode, Is.EqualTo(mode));
+			if (mode == ExerciseMode.Reading)
+			{
+				Assert.That(variant?.transcript, Is.Not.Empty);
+				Assert.That(variant?.transcript, Does.Not.Contain(variant?.context));
+			}
 		}
 
 		private static LessonDefinition CreateAuthoredLesson(string lessonId = "lesson.daily", string exerciseId = "exercise.recall")

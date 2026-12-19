@@ -11,7 +11,7 @@ namespace LearnEnglish.Tests
 	public sealed class DailyStandupVerticalSliceTests
 	{
 		[UnityTest]
-		public IEnumerator DailyStandupSessionSavesAnErrorAndListeningEvidenceAndResumesAtRecall()
+		public IEnumerator DailyStandupSessionSavesReadingEvidenceAndResumesAtRecall()
 		{
 			var curriculum = JsonUtility.FromJson<Curriculum>(
 				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
@@ -40,16 +40,12 @@ namespace LearnEnglish.Tests
 			yield return Persist(session);
 			session.Next(now);
 
-			var listening = session.Current;
-			Assert.That(listening.id, Is.EqualTo("b1.daily-standup.listening"));
-			Assert.That(session.Submit("sent it", now), Is.False);
-			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Unavailable));
-			Assert.That(session.Profile.attempts, Is.EqualTo(3));
-
-			session.ReportListeningPlayback(listening.id, AudioPlaybackResult.Started);
+			var reading = session.Current;
+			Assert.That(reading.id, Is.EqualTo("b1.daily-standup.listening"));
+			Assert.That(reading.HasTranscript, Is.True);
 			Assert.That(session.Submit("sent it", now), Is.True);
 			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
-			Assert.That(session.Evaluation.EvidenceKind, Is.EqualTo(EvidenceChannel.Listening));
+			Assert.That(session.Evaluation.EvidenceKind, Is.EqualTo(EvidenceChannel.Reading));
 			yield return Persist(session);
 			session.Next(now);
 

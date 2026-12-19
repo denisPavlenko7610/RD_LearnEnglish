@@ -41,8 +41,6 @@ namespace LearnEnglish
 		private bool _skillCheckpointUnavailable;
 		private bool _checkpointInSkillProfile;
 		private bool _saving;
-		private bool _listeningPlaybackStarted;
-		private bool _listeningTranscriptRevealed;
 		private bool _currentIsReview;
 		private bool _currentIsRepair;
 		private bool _isMainPractice;
@@ -129,20 +127,16 @@ namespace LearnEnglish
 		{
 			get
 			{
-				if (_listeningTranscriptRevealed)
+				if (Current != null && Current.HasTranscript && !IsColdRecall)
 					return EvidenceChannel.Reading;
 
 				return UsesChoices || UsesPairs
 					? EvidenceChannel.Choice
 					: UsesAssembly
 						? EvidenceChannel.Assembly
-						: Current != null && Current.HasListeningPrompt && !IsColdRecall
-							? EvidenceChannel.Listening
-							: EvidenceChannel.Writing;
+						: EvidenceChannel.Writing;
 			}
 		}
-		private bool ListeningPlaybackUnavailable => Current != null && Current.HasListeningPrompt &&
-			!IsColdRecall && !_listeningPlaybackStarted && !_listeningTranscriptRevealed;
 		public int PendingCount(DateTime utcNow)
 		{
 			var availableExerciseIds = new HashSet<string>(_curriculum.Exercises.Select(exercise => exercise.id), StringComparer.Ordinal);
@@ -509,24 +503,6 @@ namespace LearnEnglish
 				Assisted = true;
 		}
 
-		public void ReportListeningPlayback(string exerciseId, AudioPlaybackResult result)
-		{
-			if (State == LessonSessionState.Presenting && Current != null &&
-				string.Equals(Current.id, exerciseId, StringComparison.Ordinal) && Current.HasListeningPrompt &&
-				!IsColdRecall && result == AudioPlaybackResult.Started)
-				_listeningPlaybackStarted = true;
-		}
-
-		public void RevealTranscript()
-		{
-			if (State != LessonSessionState.Presenting || Current == null)
-				return;
-
-			Assisted = true;
-			Evaluation = null;
-			if (Current.HasListeningPrompt && !IsColdRecall)
-				_listeningTranscriptRevealed = true;
-		}
 
 		public int RevealNextHint()
 		{
@@ -570,19 +546,10 @@ namespace LearnEnglish
 			if (State != LessonSessionState.Presenting || Current == null || string.IsNullOrWhiteSpace(answer))
 				return false;
 
-			if (RejectUnavailableListening())
-				return false;
-
-			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs;
+			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs &&
+				CurrentEvidenceKind == EvidenceChannel.Writing;
 			AnswerEvaluation evaluation;
-			if (typedRecall && CurrentEvidenceKind == EvidenceChannel.Listening)
-				evaluation = ListeningEvaluator.Evaluate(
-					answer,
-					Current.answers,
-					_listeningPlaybackStarted,
-					_listeningTranscriptRevealed
-				);
-			else if (typedRecall && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))
+			if (typedRecall && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))
 				evaluation = AnswerEvaluator.EvaluateOpenResponse(answer, Current.answers, CurrentEvidenceKind);
 			else if (typedRecall && CurrentEvidenceKind == EvidenceChannel.Writing)
 				evaluation = AnswerEvaluator.EvaluateTypedRecall(answer, Current.answers, CurrentEvidenceKind);
@@ -603,9 +570,6 @@ namespace LearnEnglish
 		{
 			if (State != LessonSessionState.Presenting || Current == null || !UsesPairs)
 				return false;
-			if (RejectUnavailableListening())
-				return false;
-
 			return Record(
 				new AnswerEvaluation(
 					withoutMistakes ? AnswerOutcome.Correct : AnswerOutcome.Incorrect,
@@ -642,7 +606,8 @@ namespace LearnEnglish
 			_currentAttemptId = Guid.NewGuid().ToString("N");
 			Evaluation = evaluation;
 			Correct = evaluation.Outcome == AnswerOutcome.Correct;
-			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs;
+			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs &&
+				CurrentEvidenceKind == EvidenceChannel.Writing;
 			if (IsCurrentSkillStep)
 			{
 				_pendingSkillProfile = ApplySkillEvidence(
@@ -701,19 +666,6 @@ namespace LearnEnglish
 			_ => throw new ArgumentOutOfRangeException(nameof(outcome))
 		};
 
-		private bool RejectUnavailableListening()
-		{
-			if (!ListeningPlaybackUnavailable)
-				return false;
-
-			Evaluation = ListeningEvaluator.Evaluate(
-				string.Empty,
-				Current.answers,
-				_listeningPlaybackStarted,
-				_listeningTranscriptRevealed
-			);
-			return true;
-		}
 
 		private bool RecordSelfCheck(AnswerEvaluation evaluation)
 		{
@@ -1223,8 +1175,6 @@ namespace LearnEnglish
 		private void ResetAnswer()
 		{
 			_currentAttemptId = null;
-			_listeningPlaybackStarted = false;
-			_listeningTranscriptRevealed = false;
 			Assisted = false;
 			Answered = false;
 			Skipped = false;

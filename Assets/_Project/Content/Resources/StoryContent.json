@@ -100,6 +100,113 @@
           "choices": []
         }
       ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s03.the-long-way-home",
+      "title": "The long way home",
+      "level": "B1",
+      "status": "draft",
+      "episodes": [
+        {
+          "id": "story.s03.the-long-way-home.episode.01",
+          "text": "Maya wanted to walk home through the park. It was a short route on the map, but the park gate was closed for maintenance. A sign pointed to a side entrance across the road.",
+          "glosses": [
+            { "term": "maintenance", "meaning": "ремонтные работы" },
+            { "term": "side entrance", "meaning": "боковой вход" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s03.the-long-way-home.episode.02",
+          "text": "She crossed the road and met Sam, who was carrying an extremely large umbrella. “The forecast said rain,” he explained. Maya looked at the clear sky. Then a small cloud arrived exactly over Sam.",
+          "glosses": [
+            { "term": "forecast", "meaning": "прогноз погоды" }
+          ],
+          "choices": [
+            { "id": "story.s03.the-long-way-home.choice.share-umbrella", "text": "Walk under the large umbrella." },
+            { "id": "story.s03.the-long-way-home.choice.find-map-route", "text": "Check the map for another route." }
+          ]
+        },
+        {
+          "id": "story.s03.the-long-way-home.episode.03",
+          "text": "They chose the map route and reached a playground. Maya had to move around a toddler riding a bright green toy car. The car stopped. The toddler pointed to a puddle. Maya moved it to the side.",
+          "glosses": [
+            { "term": "puddle", "meaning": "лужа" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s03.the-long-way-home.episode.04",
+          "text": "Sam and Maya finally reached Maya’s street. She was tired, but she had found a new route and Sam had found a use for his enormous umbrella. It began to rain. They both reached the door dry.",
+          "glosses": [],
+          "choices": []
+        },
+        {
+          "id": "story.s03.the-long-way-home.episode.05",
+          "text": "At home, Maya checked the route for tomorrow. The park gate would open at noon, but the new route worked even when the gate was closed. “It took longer,” Sam said, “but at least we were prepared for rain.”",
+          "glosses": [
+            { "term": "prepared", "meaning": "готовый заранее" }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s04.quick-dinner",
+      "title": "A quick dinner",
+      "level": "B1",
+      "status": "draft",
+      "episodes": [
+        {
+          "id": "story.s04.quick-dinner.episode.01",
+          "text": "Sam promised Maya a quick dinner. The recipe said “five minutes”, but step one was “find the small pan”. Their kitchen had three pans, and none of them was small.",
+          "glosses": [
+            { "term": "recipe", "meaning": "рецепт" },
+            { "term": "pan", "meaning": "сковорода" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s04.quick-dinner.episode.02",
+          "text": "Maya set a timer for five minutes. Sam read step two: “Chop the onion finely.” The timer rang while he was still looking for a knife. The onion waited patiently.",
+          "glosses": [
+            { "term": "timer", "meaning": "таймер" },
+            { "term": "finely", "meaning": "мелко, тонко" }
+          ],
+          "choices": [
+            { "id": "story.s04.quick-dinner.choice.keep-recipe", "text": "Keep following the recipe." },
+            { "id": "story.s04.quick-dinner.choice.check-fridge", "text": "Check what is already in the fridge." }
+          ]
+        },
+        {
+          "id": "story.s04.quick-dinner.episode.03",
+          "text": "They opened the fridge. There were an onion, two tomatoes and a jar of sauce with no label. Maya suggested a simpler dinner. Sam said the recipe had twelve steps and an “optional confidence” step.",
+          "glosses": [
+            { "term": "label", "meaning": "этикетка" },
+            { "term": "optional", "meaning": "необязательный" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s04.quick-dinner.episode.04",
+          "text": "Step six asked them to “fold the herbs gently”. There were no herbs. Maya found parsley in a pot by the window and used kitchen scissors. The result looked like a small green snowstorm.",
+          "glosses": [
+            { "term": "parsley", "meaning": "петрушка" },
+            { "term": "gently", "meaning": "аккуратно" }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s04.quick-dinner.episode.05",
+          "text": "At the table, Sam admitted that “quick” in the title was optimistic. Maya wrote on the recipe: “Step one: do not believe the word ‘quick’.” They ate, laughed, and agreed to keep the pan they had finally found.",
+          "glosses": [
+            { "term": "optimistic", "meaning": "слишком оптимистичный" }
+          ],
+          "choices": []
+        }
+      ]
     }
   ]
 }

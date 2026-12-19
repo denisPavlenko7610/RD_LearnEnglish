@@ -18,8 +18,6 @@ namespace LearnEnglish
 		private bool _missionModelRevealed;
 		private bool _missionAssisted;
 		private bool _missionActivityPending;
-		private bool MissionSlowSpeechAvailable => _wordSpeech?.IsAvailable == true &&
-			_wordSpeech is ISlowWordSpeech slowSpeech && slowSpeech.SupportsSlowPlayback;
 
 		private void BindMissionUi()
 		{
@@ -27,17 +25,13 @@ namespace LearnEnglish
 			_missionAnswerField.label = T("missionAnswerLabel");
 			foreach (string buttonName in new[]
 				{
-					"missionSpeak", "missionSpeakSlow", "missionHint", "missionSkip", "missionSubmit", "missionRetry", "missionContinue",
+					"missionHint", "missionSkip", "missionSubmit", "missionRetry", "missionContinue",
 					"missionFinish", "missionModelReveal"
 				})
 				_root.Q<Button>(buttonName).text = T(buttonName);
-			MissionButton("missionModelSpeak").text = T("speakModel");
 			MissionLabel("missionPracticeInstruction").text = T("missionPracticeInstruction");
 
-			_root.Q<Button>("missionSpeak").clicked += PlayMissionNpc;
-			_root.Q<Button>("missionSpeakSlow").clicked += PlayMissionNpcSlow;
 			MissionButton("missionModelReveal").clicked += ToggleMissionModel;
-			MissionButton("missionModelSpeak").clicked += PlayMissionModel;
 			BindMissionRehearsal();
 			_root.Q<Button>("missionHint").clicked += RevealMissionHint;
 			_root.Q<Button>("missionSkip").clicked += SkipMission;
@@ -54,7 +48,6 @@ namespace LearnEnglish
 				return;
 
 			ClearRehearsal();
-			StopWordSpeech();
 			_missionDefinition = _missionSessionFactory.FindDefinition(plan.mission.missionId);
 			if (_missionDefinition == null)
 				throw new InvalidOperationException("Planned mission content is unavailable.");
@@ -113,7 +106,6 @@ namespace LearnEnglish
 			if (terminal)
 			{
 				ClearRehearsal();
-				StopWordSpeech();
 				MissionLabel("missionResultTitle").text = T(
 					state == MissionRunState.Completed ? "missionCompletedTitle" : "missionExitedTitle"
 				);
@@ -163,7 +155,6 @@ namespace LearnEnglish
 			if (_missionDisplayedNodeId != node.id)
 			{
 				ClearRehearsal();
-				StopWordSpeech();
 				_missionDisplayedNodeId = node.id;
 				_missionModelPhrase = node.transitions?.SelectMany(
 					transition => transition.responseAlternatives ?? Array.Empty<string>()
@@ -180,13 +171,6 @@ namespace LearnEnglish
 			MissionLabel("missionPrompt").text = node.learnerPrompt;
 			MissionLabel("missionHintText").text = node.hint;
 			RenderMissionModel();
-			MissionButton("missionSpeak").SetEnabled(_wordSpeech?.IsAvailable == true && !_busy && !_recording);
-			MissionButton("missionSpeak").EnableInClassList(Hidden, _wordSpeech?.IsAvailable != true);
-			MissionButton("missionSpeakSlow").SetEnabled(MissionSlowSpeechAvailable && !_busy && !_recording);
-			MissionButton("missionSpeakSlow").EnableInClassList(Hidden, !MissionSlowSpeechAvailable);
-			MissionLabel("missionAudioStatus").text = _wordSpeech?.IsAvailable != true
-				? T("missionAudioUnavailable")
-				: string.Empty;
 			MissionButton("missionHint").SetEnabled(!_busy && !_recording && !_missionSession.HasPendingSave);
 			MissionButton("missionSkip").SetEnabled(!_busy && !_recording && !_missionSession.HasPendingSave);
 			MissionButton("missionSubmit").SetEnabled(!_busy && !_recording && !_missionSession.HasPendingSave);
@@ -306,21 +290,6 @@ namespace LearnEnglish
 			MissionLabel("missionSaveStatus").text = T("missionHintDisplayed");
 		}
 
-		private void PlayMissionNpc()
-		{
-			if (_recording || _missionSession?.State != MissionSessionState.Running)
-				return;
-
-			SpeakWord(_missionSession.CurrentNpcLine, Ui.missionAudioStatus, "missionAudioUnavailable");
-		}
-
-		private void PlayMissionNpcSlow()
-		{
-			if (_recording || _missionSession?.State != MissionSessionState.Running)
-				return;
-
-			SpeakWord(_missionSession.CurrentNpcLine, Ui.missionAudioStatus, "missionAudioUnavailable", slow: true);
-		}
 
 		private void ToggleMissionModel()
 		{
@@ -330,9 +299,6 @@ namespace LearnEnglish
 			_missionModelRevealed = !_missionModelRevealed;
 			if (_missionModelRevealed)
 				_missionAssisted = true;
-			else
-				StopWordSpeech();
-
 			RenderMissionModel();
 		}
 
@@ -340,16 +306,10 @@ namespace LearnEnglish
 		{
 			bool canShow = !_busy && !_recording && _missionSession?.State == MissionSessionState.Running &&
 				!string.IsNullOrWhiteSpace(_missionModelPhrase);
-			bool speechAvailable = _wordSpeech?.IsAvailable == true;
 			MissionButton("missionModelReveal").text = T(_missionModelRevealed ? "missionModelHide" : "missionModelReveal");
 			MissionButton("missionModelReveal").SetEnabled(canShow);
 			MissionLabel("missionModelPhrase").text = _missionModelPhrase ?? string.Empty;
 			MissionElement("missionModelPhrase").EnableInClassList(Hidden, !_missionModelRevealed);
-			MissionButton("missionModelSpeak").EnableInClassList(Hidden, !_missionModelRevealed || !speechAvailable);
-			MissionButton("missionModelSpeak").SetEnabled(canShow && speechAvailable);
-			MissionLabel("missionModelStatus").text = _missionModelRevealed && !speechAvailable
-				? T("missionAudioUnavailable")
-				: string.Empty;
 		}
 
 		private async void SubmitMissionResponse()
@@ -406,7 +366,6 @@ namespace LearnEnglish
 				return;
 
 			ClearRehearsal();
-			StopWordSpeech();
 			await PersistMissionActionAsync(() => _missionSession.ExitAsync(_budget.ActiveSeconds));
 		}
 
@@ -523,7 +482,6 @@ namespace LearnEnglish
 				if (!_session.TryExit())
 					return;
 
-			ClearRehearsal();
 			_missionSession = null;
 			_missionDefinition = null;
 			_missionDisplayedNodeId = null;
@@ -563,17 +521,13 @@ namespace LearnEnglish
 		private void SetMissionControlsEnabled(bool enabled)
 		{
 			bool canEdit = enabled && _missionSession?.State == MissionSessionState.Running && !_missionSession.HasPendingSave;
-			foreach (string buttonName in new[] { "missionSpeak", "missionSpeakSlow", "missionHint", "missionSkip", "missionSubmit" })
+			foreach (string buttonName in new[] { "missionHint", "missionSkip", "missionSubmit" })
 				MissionButton(buttonName).SetEnabled(
-					canEdit && !_recording &&
-					(buttonName != "missionSpeak" || _wordSpeech?.IsAvailable == true) &&
-					(buttonName != "missionSpeakSlow" || MissionSlowSpeechAvailable)
+					canEdit && !_recording
 				);
 			_missionAnswerField.SetEnabled(canEdit && !_recording);
 			MissionButton("missionModelReveal").SetEnabled(canEdit && !_recording &&
 				!string.IsNullOrWhiteSpace(_missionModelPhrase));
-			MissionButton("missionModelSpeak").SetEnabled(canEdit && !_recording &&
-				_wordSpeech?.IsAvailable == true && _missionModelRevealed);
 			MissionButton("missionRecord").SetEnabled(canEdit);
 			MissionButton("missionPlayRecording").SetEnabled(canEdit && !_recording && _recordedSamples > 0);
 			MissionButton("missionPlayRecordingSlow").SetEnabled(canEdit && !_recording && _recordedSamples > 0);

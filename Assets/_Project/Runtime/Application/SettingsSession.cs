@@ -13,9 +13,12 @@ namespace LearnEnglish
 		private bool _saving;
 
 		public string Theme => _settings.theme;
-		public string Focus => StudyFocus.IsKnown(_settings.focus) ? _settings.focus : StudyFocus.General;
+		public string Focus => StudyFocus.IsKnown(_settings.focus)
+			? StudyFocus.Normalize(_settings.focus)
+			: StudyFocus.General;
 		public int WeeklyGoalMinutes => _settings.weeklyGoalMinutes;
 		public bool Welcomed => _settings.welcomed;
+		public bool DailyWordReminderEnabled => _settings.dailyWordReminderEnabled;
 		public bool HasPendingSave => _dirty || _saving;
 
 		public SettingsSession(ISettingsRepository repository, AppSettings settings)
@@ -26,6 +29,11 @@ namespace LearnEnglish
 			settings.Validate();
 			_repository = repository ?? throw new ArgumentNullException(nameof(repository));
 			_settings = settings.Copy();
+			if (_settings.focus == StudyFocus.LegacyListening)
+			{
+				_settings.focus = StudyFocus.Reading;
+				_dirty = true;
+			}
 		}
 
 		public bool SelectTheme(string theme)
@@ -63,6 +71,16 @@ namespace LearnEnglish
 				return false;
 
 			_settings.weeklyGoalMinutes = minutes;
+			_dirty = true;
+			return true;
+		}
+
+		public bool SelectDailyWordReminder(bool enabled)
+		{
+			if (_settings.dailyWordReminderEnabled == enabled)
+				return false;
+
+			_settings.dailyWordReminderEnabled = enabled;
 			_dirty = true;
 			return true;
 		}

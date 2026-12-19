@@ -211,7 +211,7 @@ namespace LearnEnglish.Core
 				focus,
 				lesson?.theme,
 				variant.mode,
-				variant.mode == ExerciseMode.Listening,
+				variant.mode == ExerciseMode.Reading,
 				hasConversation
 			);
 		}
@@ -222,7 +222,7 @@ namespace LearnEnglish.Core
 			{
 				ExerciseMode.Recognition or ExerciseMode.Matching => 0,
 				ExerciseMode.Assembly => 1,
-				ExerciseMode.Listening or ExerciseMode.TypedRecall or ExerciseMode.SelfCheck => 2,
+				ExerciseMode.Reading or ExerciseMode.TypedRecall or ExerciseMode.SelfCheck => 2,
 				_ => 0
 			};
 
@@ -257,7 +257,7 @@ namespace LearnEnglish.Core
 			!ExerciseVariant.IsStableContextId(contextId) || knownContexts.Contains(contextId);
 
 		private static bool CanEstablishIndependentRecall(string mode) =>
-			mode is ExerciseMode.TypedRecall or ExerciseMode.Listening;
+			mode == ExerciseMode.TypedRecall;
 
 		private static bool IsIndependentSuccess(AttemptEvidence evidence) =>
 			evidence.result == AttemptOutcome.Correct &&

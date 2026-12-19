@@ -225,7 +225,7 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed));
 				Assert.That(unit.exercises, Has.Length.EqualTo(8));
 				Assert.That(unit.canDo, Has.Length.EqualTo(1));
-				Assert.That(unit.exercises.Any(exercise => exercise.HasListeningPrompt || exercise.HasRecording), Is.False);
+				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False);
 			}
 
 			foreach (string exerciseId in unitIds.Select(id => id + ".06"))
@@ -301,7 +301,7 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
 				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => exercise.prompt.StartsWith("Прочитайте", StringComparison.Ordinal)), Is.True, unit.id);
-				Assert.That(unit.exercises.Any(exercise => exercise.HasListeningPrompt), Is.True, unit.id);
+				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.True, unit.id);
 				Assert.That(unit.exercises.Any(exercise => exercise.IsDialogue), Is.True, unit.id);
 
 				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
@@ -392,7 +392,7 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
 				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
-				Assert.That(unit.exercises.Any(exercise => exercise.HasListeningPrompt || exercise.HasRecording), Is.False, unit.id);
+				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False, unit.id);
 				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(1), unit.id);
 
 				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
@@ -481,7 +481,7 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
 				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
-				Assert.That(unit.exercises.Any(exercise => exercise.HasListeningPrompt || exercise.HasRecording), Is.False, unit.id);
+				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False, unit.id);
 				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(1), unit.id);
 
 				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
@@ -1299,7 +1299,7 @@ namespace LearnEnglish.Tests
 			Assert.That(writingProbes.Any(probe => _curriculum.placement.Any(item => item.id == probe.id)), Is.False);
 
 			var probe = writingProbes.Single(item => item.level == "A1");
-			var diagnostic = new PlacementDiagnostic(probe, null);
+			var diagnostic = new PlacementDiagnostic(probe);
 			diagnostic.AnswerWriting(probe.samples[0]);
 			Assert.That(diagnostic.WritingAnswered, Is.True);
 			Assert.That(diagnostic.WritingMatchesSample, Is.True);
@@ -1319,37 +1319,14 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void PlacementListeningProbeRequiresStartedPlaybackAndSpeakingRemainsSelfReported()
+		public void PlacementDiagnosticKeepsSpeakingAsSelfReported()
 		{
 			var writing = _curriculum.placementProbes.Single(probe =>
 				probe.skill == PlacementSkills.Writing && probe.level == "A2");
-			var listening = new PlacementProbeItem
-			{
-				id = "placement.listening.a2",
-				level = "A2",
-				skill = PlacementSkills.Listening,
-				prompt = "What does the speaker need to do next?",
-				audioId = "placement-audio-a2",
-				options = new[] { "Check the names", "Cancel the meeting", "Send the report", "Call the manager" },
-				answer = "Check the names"
-			};
-			var diagnostic = new PlacementDiagnostic(writing, listening);
+			var diagnostic = new PlacementDiagnostic(writing);
 
-			Assert.That(diagnostic.AnswerListening(listening.answer), Is.False);
-			Assert.That(diagnostic.ReportListeningPlaybackStarted(false), Is.False);
-			Assert.That(diagnostic.AnswerListening(listening.answer), Is.False);
-			Assert.That(diagnostic.ReportListeningPlaybackStarted(true), Is.True);
-			Assert.That(diagnostic.AnswerListening(listening.answer), Is.True);
-			Assert.That(diagnostic.ListeningMatchesAnswer, Is.True);
-			Assert.That(diagnostic.ReportListeningPlaybackStarted(false), Is.False);
-			Assert.That(diagnostic.ListeningAnswered, Is.False);
-			Assert.That(diagnostic.ListeningMatchesAnswer, Is.False);
 			diagnostic.ReportSpeakingSelfAssessment(PlacementSpeakingSelfReport.NeedSupport);
 			Assert.That(diagnostic.SpeakingSelfReport, Is.EqualTo(PlacementSpeakingSelfReport.NeedSupport));
-
-			var noAudio = new PlacementDiagnostic(writing, null);
-			Assert.That(noAudio.ReportListeningPlaybackStarted(true), Is.False);
-			Assert.That(noAudio.AnswerListening("anything"), Is.False);
 		}
 
 		[Test]
@@ -1357,7 +1334,7 @@ namespace LearnEnglish.Tests
 		{
 			var writing = _curriculum.placementProbes.Single(probe =>
 				probe.skill == PlacementSkills.Writing && probe.level == "B1");
-			var diagnostic = new PlacementDiagnostic(writing, null);
+			var diagnostic = new PlacementDiagnostic(writing);
 
 			diagnostic.Skip();
 
@@ -1490,7 +1467,7 @@ namespace LearnEnglish.Tests
 			var cards = unit.exercises;
 			Assert.That(unit.descriptors, Is.Not.Empty);
 			Assert.That(unit.modelPhrase, Is.Not.Empty);
-			Assert.That(cards.Count(x => !string.IsNullOrEmpty(x.speechText)), Is.GreaterThanOrEqualTo(2));
+			Assert.That(cards.Count(x => !string.IsNullOrEmpty(x.transcript)), Is.GreaterThanOrEqualTo(2));
 			Assert.That(cards.Count(x => x.transfer), Is.GreaterThanOrEqualTo(4));
 			Assert.That(cards.Count(x => x.IsDialogue), Is.GreaterThanOrEqualTo(3));
 			Assert.That(cards.Count(x => x.HasTokens), Is.GreaterThanOrEqualTo(2));
@@ -1907,8 +1884,6 @@ namespace LearnEnglish.Tests
 			{
 				Assert.That(session.Current, Is.Not.Null);
 				Assert.That(session.PlanStepNumber, Is.EqualTo(completedSteps + 1));
-				if (session.Current.HasListeningPrompt)
-					session.ReportListeningPlayback(session.Current.id, AudioPlaybackResult.Started);
 				Assert.That(session.Submit("not an authored answer", _now), Is.True);
 				Assert.That(session.CanDoConfirmed, Is.False);
 				var save = session.PersistAsync().GetAwaiter();
@@ -2533,8 +2508,6 @@ namespace LearnEnglish.Tests
 			var session = new LessonSession(_curriculum, repository, profile);
 			session.Start(unit, _now);
 			Assert.That(session.Current, Is.SameAs(lastExercise));
-			if (session.Current.HasListeningPrompt)
-				session.ReportListeningPlayback(session.Current.id, AudioPlaybackResult.Started);
 			Assert.That(session.Submit(lastExercise.answers[0], _now), Is.True);
 			var save = session.PersistAsync().GetAwaiter();
 			while (!save.IsCompleted)

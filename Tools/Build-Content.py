@@ -280,13 +280,6 @@ strings = {
     'placementWritingEmpty': 'Сначала напишите ответ или пропустите пробу.',
     'placementWritingMatches': 'Ответ совпал с примером. Это не оценка уровня владения языком.',
     'placementWritingCompare': 'Другие формулировки не оцениваются; сравните ответ с примерами без отметки об ошибке.',
-    'placementListeningTitle': 'Аудирование',
-    'placementListeningPlay': 'Прослушать',
-    'placementListeningStatus': 'Запустите запись, если она доступна для этого уровня.',
-    'placementListeningUnavailable': 'Для этой пробы нет доступной записи; аудирование можно пропустить.',
-    'placementListeningStarted': 'Запись запущена. Теперь можно выбрать ответ.',
-    'placementListeningMatches': 'Ответ совпал с вариантом. Он не сохраняется как учебный результат.',
-    'placementListeningCompare': 'Ответ не совпал с примером; это не меняет рекомендацию или прогресс.',
     'placementSpeakingTitle': 'Говорение — только самооценка',
     'placementSpeakingPrompt': 'Как вам кажется, насколько комфортно вам говорить на знакомые темы? Запись и оценка речи не выполняются.',
     'placementSpeakingNeedSupport': 'Пока нужна опора',
@@ -373,11 +366,6 @@ strings = {
     'vocabularyEmpty': 'В этом разделе ничего не найдено. Измените поиск или фильтры.',
     'vocabularyPrevious': 'Назад', 'vocabularyNext': 'Далее', 'vocabularyPage': '{0} / {1} · записей: {2}',
     'vocabularyPractice': 'Проверить себя', 'vocabularyReturn': 'К словарю',
-    'wordSpeech': 'Озвучить', 'wordSpeechLoading': 'Загружаем озвучку…',
-    'wordSpeechUnavailable': 'Озвучка недоступна. Можно продолжить с текстом.',
-    'speakModel': 'Послушать пример', 'speakSource': 'Послушать онлайн',
-    'sourceSpeechUnavailable': 'Озвучка недоступна. Попробуйте ещё раз или откройте расшифровку.',
-    'showSource': 'Показать расшифровку', 'hideSource': 'Скрыть расшифровку',
     'modelPractice': 'Скажите фразу вслух:',
     'recordModel': 'Записать себя', 'stopRecording': 'Остановить запись',
     'playRecording': 'Послушать себя', 'clearRecording': 'Удалить запись',
@@ -400,7 +388,7 @@ strings = {
 }
 
 from ContentA1Introductions import extend_introductions
-from ContentA2Listening import add_a2_recordings
+from ContentA2Listening import add_a2_transcripts
 from ContentA2NewOne import build_choosing_flat, build_delays_luggage, build_invitations
 from ContentA2NewTwo import build_health_advice, build_progress_update, build_video_calls
 from ContentA2SkillsExpansion import extend_a2_skill_practice
@@ -523,7 +511,7 @@ extend_a2_everyday_phrasal(units)
 extend_a2_forms_and_changes(units)
 extend_a2_lexical_targets(units)
 extend_a2_skill_practice(units)
-add_a2_recordings(units)
+add_a2_transcripts(units)
 build_start_band(units)
 units.sort(key=lambda x: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'].index(x['level']))
 bus_index = next(index for index, topic in enumerate(units) if topic['id'] == 'a1.bus-stop')

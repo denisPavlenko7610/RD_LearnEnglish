@@ -130,14 +130,7 @@ namespace LearnEnglish
 			if (_busy)
 				return;
 			if (!_session.SubmitPairs(_pairMistakes == 0, _clock.UtcNow))
-			{
-				if (_session.Evaluation?.Outcome == AnswerOutcome.Unavailable)
-				{
-					L(Ui.saveStatus).text = T("listeningRequired");
-					ConfigurePairs(_session.Current);
-				}
 				return;
-			}
 
 			ShowAnswerFeedback(null);
 		}

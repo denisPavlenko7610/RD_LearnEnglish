@@ -1,4 +1,4 @@
-MINIMUM = dict(skill_grammar=24, lexical=10, recordings=2, transfer=4, dialogues=2, assembly=2)
+MINIMUM = dict(skill_grammar=24, lexical=10, transfer=4, dialogues=2, assembly=2)
 
 
 def is_lexical(card):
@@ -15,7 +15,7 @@ def is_typed_recall(card):
 
 
 def is_input(card):
-    return (bool(card.get('dialogue')) or bool(card.get('speechText'))
+    return (bool(card.get('dialogue')) or bool(card.get('transcript'))
             or card['prompt'].startswith('Прочитайте'))
 
 
@@ -40,7 +40,6 @@ def counts(unit):
     return dict(
         skill_grammar=sum(not is_lexical(c) for c in cards),
         lexical=sum(is_lexical(c) for c in cards),
-        recordings=sum(bool(c.get('speechText')) for c in cards),
         transfer=sum(bool(c.get('transfer')) for c in cards),
         dialogues=sum(bool(c.get('dialogue')) for c in cards),
         assembly=sum(bool(c.get('tokens')) for c in cards),

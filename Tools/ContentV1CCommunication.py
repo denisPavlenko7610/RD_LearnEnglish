@@ -227,18 +227,20 @@ def build_write_clear_email(units):
                 'Could you let me know by Wednesday whether a projector will be available?'],
                'Используйте косвенный вопрос с прямым порядком слов и задайте срок ответа.',
                'В письме ясно указаны нужные сведения и срок ответа.')
-    k.write('Попросите коллегу прислать список участников до пятницы, чтобы организатор успел подготовить материалы.',
-            ['Could you send the attendee list by Friday so the organiser can prepare the materials?',
-             'Please send the attendee list by Friday so we can prepare the materials.'],
-            'Объедините конкретное действие, срок и его цель.',
-            'By Friday задаёт срок, а so связывает просьбу с практической целью.')
+    k.open_response(WRITE,
+                    'Lee пишет в рабочем чате: “I can send the attendee list on Friday.” Ответьте: поблагодарите за обновление, объясните, что организатору нужно время на подготовку, и попросите прислать список к полудню четверга.',
+                    ['Thanks for the update, Lee. The organiser needs time to prepare the materials. Could you send the attendee list by noon on Thursday instead?',
+                     'Thanks, Lee. To give the organiser time to prepare, could you share the attendee list by Thursday at noon?'],
+                    'Подтвердите обновление, укажите причину и предложите новый срок.',
+                    'Ответ учитывает исходное обещание и предлагает конкретное изменение без обвинения.')
     k.translate('Подтвердите получение плана и пришлите окончательный вариант до полудня в четверг.',
                 ['Please confirm that you have received the plan and send the final version by noon on Thursday.'],
                 'Сформулируйте два связанных действия и конкретный срок.',
                 'Письмо отделяет подтверждение получения от отправки финальной версии.')
     k.open_response(WRITE,
                     'Команда готовит короткое письмо поставщику: вы получили обновлённый план, но не знаете, включена ли установка. Напишите ответ. Рубрика: подтвердите получение, задайте один прямой уточняющий вопрос и попросите ответить до вторника; не предполагайте, что услуга включена.',
-                    ['Thank you for the updated plan. Could you confirm whether installation is included? Please let me know by Tuesday.'],
+                    ['Thank you for the updated plan. Could you confirm whether installation is included? Please let me know by Tuesday.',
+                     'Thank you for the updated plan. Is installation part of the service? Could you confirm by Tuesday?'],
                     'Кратко подтвердите получение, затем уточните одну неизвестную деталь и срок.',
                     'Сообщение отделяет известный факт от вопроса и не выдаёт предположение за договорённость.')
     k.create(units, 'B2', 'Написать ясное рабочее письмо',

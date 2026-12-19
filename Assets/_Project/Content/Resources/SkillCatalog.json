@@ -386,6 +386,153 @@
       ],
       "prerequisites": [],
       "exposureSkillIds": []
+    },
+    {
+      "id": "intent:report-lost-item",
+      "kind": "intent",
+      "level": "B1",
+      "theme": "city",
+      "title": "Report a lost item",
+      "meaning": "Say what is missing, give identifying details and ask whether it has been found.",
+      "tags": [
+        "lost-property",
+        "city",
+        "descriptions"
+      ],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-a1-short-message",
+      "kind": "chunk",
+      "level": "A1",
+      "theme": "leisure",
+      "title": "Write a short everyday message",
+      "meaning": "Send a brief message to thank someone or confirm a simple plan with the necessary day, time or place.",
+      "tags": ["written-interaction", "messages", "arrangements"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-a2-practical-message",
+      "kind": "chunk",
+      "level": "A2",
+      "theme": "leisure",
+      "title": "Reply to a practical message",
+      "meaning": "Write a short reply that gives practical information, confirms a simple plan or suggests a next step.",
+      "tags": ["written-interaction", "messages", "everyday-needs"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-b1-message-reply",
+      "kind": "chunk",
+      "level": "B1",
+      "theme": "ideas",
+      "title": "Reply to a practical message",
+      "meaning": "Reply to another person's practical suggestion in a short written exchange, acknowledge a view, clarify a constraint and suggest a next step.",
+      "tags": ["written-interaction", "messages", "next-steps"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-b2-exchange-reply",
+      "kind": "chunk",
+      "level": "B2",
+      "theme": "work",
+      "title": "Reply in an ongoing work exchange",
+      "meaning": "Acknowledge another person's update, address the relevant constraint and agree a clear next step or deadline in writing.",
+      "tags": ["written-interaction", "work-messages", "next-steps"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:read-a1-simple-notices",
+      "kind": "chunk",
+      "level": "A1",
+      "theme": "leisure",
+      "title": "Read a short everyday notice",
+      "meaning": "Find a simple place, time or item in a short familiar notice or message.",
+      "tags": ["reading-comprehension", "notices", "everyday-information"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:read-a2-practical-texts",
+      "kind": "chunk",
+      "level": "A2",
+      "theme": "city",
+      "title": "Read practical everyday texts",
+      "meaning": "Locate predictable details in short notices, directions and service messages.",
+      "tags": ["reading-comprehension", "notices", "service-information"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:read-b1-factual-work-texts",
+      "kind": "chunk",
+      "level": "B1",
+      "theme": "work",
+      "title": "Read factual work texts",
+      "meaning": "Identify relevant details in straightforward profiles, requests and work updates.",
+      "tags": ["reading-comprehension", "work-texts", "relevant-details"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:read-b2-detailed-work-texts",
+      "kind": "chunk",
+      "level": "B2",
+      "theme": "work",
+      "title": "Read detailed work texts",
+      "meaning": "Trace the evidence and constraints that support a conclusion in detailed practical texts.",
+      "tags": ["reading-comprehension", "work-texts", "evidence"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-a1-simple-description",
+      "kind": "chunk",
+      "level": "A1",
+      "theme": "leisure",
+      "title": "Write a simple personal description",
+      "meaning": "Write a simple sentence about familiar personal details, preferences or surroundings.",
+      "tags": ["written-production", "personal-description", "simple-sentences"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-a2-familiar-account",
+      "kind": "chunk",
+      "level": "A2",
+      "theme": "leisure",
+      "title": "Write a short familiar account",
+      "meaning": "Write a short account of a familiar event or situation using simple connected details.",
+      "tags": ["written-production", "familiar-events", "simple-connectors"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-b1-connected-text",
+      "kind": "chunk",
+      "level": "B1",
+      "theme": "work",
+      "title": "Write a connected practical text",
+      "meaning": "Write a connected short text describing an experience or relevant work information with required facts.",
+      "tags": ["written-production", "connected-text", "work-experience"],
+      "prerequisites": [],
+      "exposureSkillIds": []
+    },
+    {
+      "id": "chunk:write-b2-practical-recommendation",
+      "kind": "chunk",
+      "level": "B2",
+      "theme": "work",
+      "title": "Write a practical recommendation",
+      "meaning": "Write a clear practical recommendation that compares relevant criteria and explains a reasoned arrangement.",
+      "tags": ["written-production", "recommendations", "reasoned-viewpoint"],
+      "prerequisites": [],
+      "exposureSkillIds": []
     }
   ]
 }

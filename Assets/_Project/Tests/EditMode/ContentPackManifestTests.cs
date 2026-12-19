@@ -28,7 +28,6 @@ namespace LearnEnglish.Tests
 				manifest.skillsResource,
 				manifest.missionsResource,
 				manifest.storiesResource,
-				manifest.audioResource,
 				manifest.skillMappingResource,
 				manifest.vocabularyResource
 			};
@@ -196,8 +195,7 @@ namespace LearnEnglish.Tests
 				variantResources = new[] { "Curriculum", "MissionContent" },
 				missionsResource = "MissionContent",
 				storiesResource = "StoryContent",
-				audioResource = "AudioManifest",
-			skillMappingResource = "LegacyProfileMappingManifest",
+				skillMappingResource = "LegacyProfileMappingManifest",
 			vocabularyResource = "VocabularyReference"
 		};
 	}

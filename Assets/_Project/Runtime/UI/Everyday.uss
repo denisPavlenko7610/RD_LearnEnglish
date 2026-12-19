@@ -1050,6 +1050,31 @@ Button:disabled {
     padding: 7px 12px;
 }
 
+.picture-vocabulary-card {
+    align-items: center;
+    padding: 12px;
+}
+
+.picture-vocabulary-image {
+    --unity-image-tint-color: var(--text);
+    width: 160px;
+    max-width: 100%;
+    height: 160px;
+    flex-shrink: 0;
+}
+
+.picture-vocabulary-term {
+    margin-top: 8px;
+    font-size: 26px;
+    -unity-text-align: middle-center;
+}
+
+.picture-vocabulary-meaning {
+    margin-bottom: 8px;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+}
+
 .vocabulary-entry {
     flex-grow: 1;
     flex-basis: 220px;
@@ -1627,6 +1652,16 @@ TextField:focus .unity-text-field__input {
 
 .weekly-review .status {
     margin-top: 10px;
+}
+
+.daily-word-reminder {
+    margin-top: 18px;
+}
+
+#dailyWordReminderToggle {
+    min-height: 44px;
+    margin-top: 8px;
+    margin-bottom: 4px;
 }
 
 .progress-skills-card {

@@ -43,9 +43,9 @@ namespace LearnEnglish
 		private LocalizationService _strings;
 		private LessonSession _session;
 		private SettingsSession _settings;
+		private DailyWordReminderSession _dailyWordReminder;
 		private WeeklyReviewSession _weeklyReview;
 		private IClock _clock;
-		private IListeningPlayback _listeningPlayback;
 		private bool _settingsOpen;
 		private string _homeNavigationTarget = MainNavToday;
 		private string _selectedNavigationTarget = MainNavToday;
@@ -112,6 +112,9 @@ namespace LearnEnglish
 			settingsScreen,
 			settingsTitle,
 			settingsSubtitle,
+			pictureAttributionNote,
+			pictureAttributionLicense,
+			pictureAttributionText,
 			settingsDone,
 			settingsStatus,
 			reviewCount,
@@ -124,8 +127,6 @@ namespace LearnEnglish
 			lessonTopic,
 			lessonEvidence,
 			lessonStep,
-			missionAudioStatus,
-			missionModelStatus,
 			lessonDone,
 			doneTitle,
 			doneNote,
@@ -214,17 +215,6 @@ namespace LearnEnglish
 			placementWritingCheck,
 			placementWritingStatus,
 			placementWritingSamples,
-			placementListeningPanel,
-			placementListeningTitle,
-			placementListeningPlay,
-			placementListeningPrompt,
-			placementListeningStatus,
-			placementListeningChoices,
-			placementListeningOption0,
-			placementListeningOption1,
-			placementListeningOption2,
-			placementListeningOption3,
-			placementListeningUnavailable,
 			placementSpeakingTitle,
 			placementSpeakingPrompt,
 			placementSpeakingNeedSupport,
@@ -270,6 +260,15 @@ namespace LearnEnglish
 			topicMeter,
 			previewRule,
 			vocabularyButton,
+			pictureVocabularyButton,
+			pictureVocabularyCard,
+			pictureVocabularyImage,
+			pictureVocabularyTerm,
+			pictureVocabularyMeaning,
+			pictureVocabularySave,
+			pictureVocabularySpeak,
+			vocabularySpeechStatus,
+			personalVocabularySpeechStatus,
 			personalVocabularyButton,
 			vocabularyScreen,
 			personalVocabularyScreen,
@@ -287,7 +286,6 @@ namespace LearnEnglish
 			vocabularyNext,
 			vocabularyPage,
 			vocabularySources,
-			vocabularySpeechStatus,
 			personalVocabularyBack,
 			personalVocabularyTitle,
 			personalVocabularySearch,
@@ -299,7 +297,6 @@ namespace LearnEnglish
 			personalVocabularyPrevious,
 			personalVocabularyNext,
 			personalVocabularyPage,
-			personalVocabularySpeechStatus,
 			personalEntryForm,
 			personalEntryFormTitle,
 			personalEntryTerm,
@@ -313,18 +310,10 @@ namespace LearnEnglish
 			personalDeleteConfirm,
 			personalDeleteCancel,
 			addExerciseToPersonalVocabulary,
-			speakAnswer,
-			speechAnswerStatus,
 			modelPractice,
 			modelInstruction,
 			modelPhrase,
-			speakModel,
-			modelStatus,
 			sourcePractice,
-			speakSource,
-			showSource,
-			sourceStatus,
-			sourceChannelStatus,
 			sourceTranscript,
 			recordModel,
 			playRecording,
@@ -352,7 +341,9 @@ namespace LearnEnglish
 			MissionSessionFactory missionSessionFactory = null,
 			PersonalVocabularyTransferService personalVocabularyTransfer = null,
 			StoryProgressSession storyProgress = null,
-			WeeklyReviewSession weeklyReview = null
+			WeeklyReviewSession weeklyReview = null,
+			DailyWordReminderSession dailyWordReminder = null,
+			IWordSpeech wordSpeech = null
 		)
 		{
 			if (_session != null)
@@ -363,6 +354,8 @@ namespace LearnEnglish
 			_skillLessons = skillLessons ?? Array.Empty<LessonDefinition>();
 			_strings = strings;
 			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
+			_dailyWordReminder = dailyWordReminder;
+			_wordSpeech = wordSpeech;
 			_weeklyReview = weeklyReview;
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
 			_lightReturnSuggested = _settings.ShouldOfferLightReturn(_clock.UtcNow);
@@ -389,7 +382,8 @@ namespace LearnEnglish
 				{
 					Ui.brand, Ui.tagline, Ui.eyebrow, Ui.headline, Ui.subtitle, Ui.courseLabel, Ui.pilotNotice,
 					Ui.progressTitle, Ui.topicDialogue, Ui.statSeenLabel, Ui.statRecallLabel, Ui.statDelayedLabel,
-					Ui.settingsTitle, Ui.settingsSubtitle, Ui.welcomeTitle, Ui.welcomeNote, Ui.welcomeZeroNote,
+					Ui.settingsTitle, Ui.settingsSubtitle, Ui.pictureAttributionNote,
+					Ui.welcomeTitle, Ui.welcomeNote, Ui.welcomeZeroNote,
 					Ui.welcomeChooseNote, Ui.checkpointRecoveryTitle, Ui.checkpointRecoveryNote,
 					Ui.doneCanDoTitle, Ui.doneCanDoNote, Ui.rateTitle, Ui.rateThanks, Ui.coldRecallNote,
 					Ui.timeTitle, Ui.timeNote
@@ -410,6 +404,13 @@ namespace LearnEnglish
 			BindMainNavigation();
 			L("focusTitle").text = T("focusTitle");
 			L("focusNote").text = T("focusNote");
+			L("dailyWordReminderTitle").text = T("dailyWordReminderTitle");
+			L("dailyWordReminderNote").text = T("dailyWordReminderNote");
+			var dailyWordReminderToggle = _root.Q<Toggle>("dailyWordReminderToggle");
+			dailyWordReminderToggle.label = T("dailyWordReminderLabel");
+			dailyWordReminderToggle.SetValueWithoutNotify(_settings.DailyWordReminderEnabled);
+			ShowDailyWordReminder(_dailyWordReminder?.IsSupported == true);
+			dailyWordReminderToggle.RegisterValueChangedCallback(evt => SetDailyWordReminder(evt.newValue));
 			foreach (string focus in StudyFocus.All)
 			{
 				string captured = focus;
@@ -432,12 +433,7 @@ namespace LearnEnglish
 			B(Ui.beginButton).text = T("beginButton");
 			B(Ui.beginButton).clicked += BeginPractice;
 			L(Ui.modelInstruction).text = T("modelPractice");
-			B(Ui.speakModel).text = T("speakModel");
-			B(Ui.speakModel).clicked += PlayRehearsalModel;
 			BindRehearsal();
-			B(Ui.speakSource).text = T("speakSource");
-			B(Ui.speakSource).clicked += PlaySource;
-			B(Ui.showSource).clicked += ToggleSourceTranscript;
 			B(Ui.continueButton).clicked += Continue;
 			B(Ui.checkpointDiscard).clicked += DiscardUnavailableCheckpoint;
 			B(Ui.reviewButton).clicked += StartReviewOnly;
@@ -538,7 +534,11 @@ namespace LearnEnglish
 		private string T(string key, params object[] arguments) => _strings.Get(key, arguments);
 		private void Show(Ui id, bool visible)
 		{
-			E(id).EnableInClassList(Hidden, !visible);
+			var element = E(id);
+			if (!visible && (id == Ui.vocabularyScreen || id == Ui.personalVocabularyScreen || id == Ui.personalVocabularyList)
+				&& !element.ClassListContains(Hidden))
+				StopWordSpeech();
+			element.EnableInClassList(Hidden, !visible);
 			UpdateMainNavigation();
 		}
 
@@ -709,7 +709,6 @@ namespace LearnEnglish
 			_doneUnit = null;
 			_doneExercise = null;
 			ClearRehearsal();
-			StopWordSpeech();
 			_settingsOpen = false;
 			_vocabularyOpen = false;
 			_personalVocabularyOpen = false;
@@ -743,6 +742,7 @@ namespace LearnEnglish
 			RenderCheckpointRecovery();
 			RenderTime();
 			RenderTopic();
+			RefreshDailyWordReminder();
 			SetMainNavigationSelection(_homeNavigationTarget);
 		}
 
@@ -757,6 +757,7 @@ namespace LearnEnglish
 			B(Ui.welcomeFind).SetEnabled(!unavailable);
 			B(Ui.placementButton).SetEnabled(!unavailable);
 			B(Ui.vocabularyButton).SetEnabled(!unavailable);
+			B(Ui.pictureVocabularyButton).SetEnabled(!unavailable);
 			B(Ui.phrasebookButton).SetEnabled(!unavailable);
 			B("storiesButton").SetEnabled(!unavailable && _storyProgress != null);
 			B(Ui.checkpointDiscard).SetEnabled(unavailable && !_busy);
@@ -808,7 +809,6 @@ namespace LearnEnglish
 		private void OpenSettings()
 		{
 			ClearRehearsal();
-			StopWordSpeech();
 			_settingsOpen = true;
 			_placementOpen = false;
 			Show(Ui.placementScreen, false);
@@ -850,6 +850,84 @@ namespace LearnEnglish
 				RenderFocus();
 
 			SaveSettings();
+		}
+
+		private void ShowDailyWordReminder(bool visible)
+		{
+			E("dailyWordReminderSetting").EnableInClassList(Hidden, !visible);
+		}
+
+		private async void SetDailyWordReminder(bool enabled)
+		{
+			bool changed = _settings.SelectDailyWordReminder(enabled);
+			Exception schedulingError = null;
+			try
+			{
+				if (changed)
+				{
+					string level = DailyWordLevel.FromProgress(_session.Profile, _curriculum);
+					if (enabled)
+						_dailyWordReminder.Enable(level, DateTime.Now, DailyWordNotificationTitle, DailyWordNotificationBody);
+					else
+						_dailyWordReminder.Disable();
+				}
+			}
+			catch (Exception error)
+			{
+				schedulingError = error;
+				Debug.LogWarning("Daily word reminder scheduling failed: " + error.Message);
+			}
+
+			try
+			{
+				await _settings.PersistAsync();
+				if (!this)
+					return;
+				if (_settings.HasPendingSave)
+				{
+					L(Ui.settingsStatus).text = T("settingsSaveError");
+					return;
+				}
+				if (schedulingError != null)
+				{
+					L(Ui.settingsStatus).text = T("dailyWordSchedulingError");
+					return;
+				}
+
+				L(Ui.settingsStatus).text = T("settingsSaved");
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("Daily word reminder settings persistence failed: " + error.Message);
+				if (this)
+					L(Ui.settingsStatus).text = T("settingsSaveError");
+			}
+		}
+
+		private string DailyWordNotificationTitle(string level) => T("dailyWordNotificationTitle", level);
+
+		private string DailyWordNotificationBody(DailyWordEntry entry) =>
+			T("dailyWordNotificationBody", entry.term, entry.transcription, entry.meaning);
+
+		private void RefreshDailyWordReminder()
+		{
+			if (_dailyWordReminder == null || _session == null || !_dailyWordReminder.IsSupported)
+				return;
+
+			try
+			{
+				_dailyWordReminder.Refresh(
+					_settings.DailyWordReminderEnabled,
+					DailyWordLevel.FromProgress(_session.Profile, _curriculum),
+					DateTime.Now,
+					DailyWordNotificationTitle,
+					DailyWordNotificationBody
+				);
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("Daily word reminder scheduling failed: " + error.Message);
+			}
 		}
 
 		private void RenderFocus()
@@ -1360,7 +1438,6 @@ namespace LearnEnglish
 				: unit.rule;
 			bool hasModel = !_session.CurrentIsPersonalVocabulary && !string.IsNullOrEmpty(unit.modelPhrase);
 			Show(Ui.modelPractice, hasModel);
-			Show(Ui.speakModel, hasModel && _wordSpeech?.IsAvailable == true);
 			L(Ui.modelPhrase).text = unit.modelPhrase;
 			Show(Ui.lessonIntro, true);
 			Show(Ui.exerciseBody, false);
@@ -1372,17 +1449,11 @@ namespace LearnEnglish
 			if (_intro)
 			{
 				ClearRehearsal();
-				StopWordSpeech();
 			}
 			_intro = false;
 			Show(Ui.lessonIntro, false);
 			Show(Ui.exerciseBody, true);
 			var exercise = _session.Current;
-			bool hasSource = !string.IsNullOrEmpty(exercise.speechText);
-			bool canPlaySource = exercise.HasBundledAudio
-				? _listeningPlayback?.IsAvailable == true
-				: _wordSpeech?.IsAvailable == true;
-			L(Ui.sourceStatus).text = hasSource && !canPlaySource ? T("sourceSpeechUnavailable") : string.Empty;
 			FocusCurrentResponse();
 		}
 
@@ -1447,8 +1518,6 @@ namespace LearnEnglish
 		private void RenderExercise()
 		{
 			HideMissionPanel();
-			StopWordSpeech();
-			Show(Ui.speakAnswer, false);
 			BeginPractice();
 			var exercise = _session.Current;
 			B(Ui.homeButton).text = T(
@@ -1457,18 +1526,11 @@ namespace LearnEnglish
 				_session.Source == SessionPlanner.ManualPracticeSource ? "skipTopicButton" : "homeButton"
 			);
 			UpdateHintButton();
-			bool hasSource = !string.IsNullOrEmpty(exercise.speechText);
-			bool canPlaySource = exercise.HasBundledAudio
-				? _listeningPlayback?.IsAvailable == true
-				: _wordSpeech?.IsAvailable == true;
+			bool hasSource = exercise.HasTranscript;
 			Show(Ui.sourcePractice, hasSource);
-			Show(Ui.speakSource, hasSource && canPlaySource);
-			Show(Ui.showSource, hasSource);
-			L(Ui.sourceTranscript).text = exercise.speechText;
+			L(Ui.sourceTranscript).text = exercise.transcript;
 			L(Ui.assistedStatus).text = string.Empty;
-			L(Ui.sourceChannelStatus).text = string.Empty;
-			Show(Ui.sourceChannelStatus, false);
-			SetSourceTranscript(false);
+			Show(Ui.sourceTranscript, hasSource);
 			var unit = _curriculum.UnitFor(exercise.id);
 			L(Ui.lessonLevel).text = unit.level == "C1" ? T("levelPreview") : LevelLabel(unit.level);
 			L(Ui.lessonTopic).text = unit.title;
@@ -1631,54 +1693,6 @@ namespace LearnEnglish
 			B(Ui.hintButton).text = T(key);
 		}
 
-		public void ConfigureListeningPlayback(IListeningPlayback playback)
-		{
-			_listeningPlayback = playback ?? throw new ArgumentNullException(nameof(playback));
-		}
-
-		private void PlaySource()
-		{
-			var exercise = _session.Current;
-			if (!exercise.HasBundledAudio)
-			{
-				SpeakWord(
-					exercise.speechText,
-					Ui.sourceStatus,
-					"sourceSpeechUnavailable",
-					result => _session.ReportListeningPlayback(exercise.id, result)
-				);
-				return;
-			}
-
-			StopWordSpeech();
-			AudioPlaybackResult result;
-			try
-			{
-				result = _listeningPlayback?.Play(exercise.AudioPlaybackId) ?? AudioPlaybackResult.Unavailable;
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("Listening playback failed: " + error.Message);
-				result = AudioPlaybackResult.PlaybackFailed;
-			}
-			_session.ReportListeningPlayback(exercise.id, result);
-			L(Ui.sourceStatus).text = SpeechStatusText(result, "sourceSpeechUnavailable");
-		}
-
-		private void ToggleSourceTranscript() => SetSourceTranscript(E(Ui.sourceTranscript).ClassListContains(Hidden));
-
-		private void SetSourceTranscript(bool visible)
-		{
-			if (visible && !_session.Answered)
-			{
-				_session.RevealTranscript();
-				L(Ui.assistedStatus).text = T("assisted");
-				L(Ui.sourceChannelStatus).text = T("sourceReadingChannel");
-				Show(Ui.sourceChannelStatus, true);
-			}
-			Show(Ui.sourceTranscript, visible);
-			B(Ui.showSource).text = T(visible ? "hideSource" : "showSource");
-		}
 
 		private void ConfigureAssembly(Exercise exercise)
 		{
@@ -1756,10 +1770,7 @@ namespace LearnEnglish
 
 			if (!_session.Submit(answer, _clock.UtcNow))
 			{
-				string statusKey = _session.Evaluation?.Outcome == AnswerOutcome.Unavailable
-					? "listeningRequired"
-					: "emptyAnswer";
-				L(Ui.saveStatus).text = T(statusKey);
+				L(Ui.saveStatus).text = T("emptyAnswer");
 				return;
 			}
 			ShowAnswerFeedback(answer);
@@ -1787,12 +1798,6 @@ namespace LearnEnglish
 				? T("selfCheckExamples", string.Join("\n", _session.Current.answers))
 				: T("expected", _session.Current.answers[0]);
 			Show(Ui.expectedAnswer, !_session.UsesPairs);
-			if (!string.IsNullOrEmpty(_session.Current.speechText))
-			{
-				SetSourceTranscript(true);
-			}
-			Show(Ui.speakAnswer, _wordSpeech?.IsAvailable == true &&
-				!string.IsNullOrEmpty(_session.Current.vocabularyTerm));
 			L(Ui.explanation).text = _session.AlternateContext?.explanation ?? _session.Current.explanation;
 			Show(Ui.selfReportButton, _session.CanSelfReport);
 			Show(Ui.selfReportStatus, _session.SelfReportSaved);
@@ -1817,8 +1822,6 @@ namespace LearnEnglish
 			L(Ui.feedbackTitle).text = T("skipped");
 			L(Ui.expectedAnswer).text = T("expected", _session.Current.answers[0]);
 			Show(Ui.expectedAnswer, !_session.UsesPairs);
-			Show(Ui.speakAnswer, _wordSpeech?.IsAvailable == true &&
-				!string.IsNullOrEmpty(_session.Current.vocabularyTerm));
 			L(Ui.explanation).text = _session.AlternateContext?.explanation ?? _session.Current.explanation;
 			Show(Ui.retryButton, false);
 			Show(Ui.advanceButton, !_session.IsPlanSession);
@@ -1963,7 +1966,6 @@ namespace LearnEnglish
 
 		private void ShowLessonDone(Unit unit, Exercise exercise, bool canDoConfirmed)
 		{
-			StopWordSpeech();
 			_done = true;
 			_doneUnit = unit;
 			_doneExercise = exercise;
@@ -2022,7 +2024,6 @@ namespace LearnEnglish
 
 		private void ShowBudgetReached(Unit unit)
 		{
-			StopWordSpeech();
 			_done = true;
 			_doneUnit = unit;
 			_closing = true;
@@ -2064,7 +2065,6 @@ namespace LearnEnglish
 				return;
 			}
 
-			StopWordSpeech();
 			_done = true;
 			_doneUnit = unit;
 			_closing = false;
@@ -2110,7 +2110,6 @@ namespace LearnEnglish
 
 		private void ShowEmptySession()
 		{
-			StopWordSpeech();
 			_done = true;
 			_doneUnit = null;
 			_closing = false;
@@ -2493,6 +2492,8 @@ namespace LearnEnglish
 
 		private void Update()
 		{
+			if (_vocabularyOpen || _personalVocabularyOpen)
+				RefreshWordSpeechAvailability();
 			if (_weeklyReview == null)
 				return;
 
@@ -2511,14 +2512,8 @@ namespace LearnEnglish
 
 		private void OnDestroy()
 		{
+			StopWordSpeech();
 			ReleaseRecording();
-			var cancellation = _speechCancellation;
-			_speechCancellation = null;
-			cancellation?.Cancel();
-			cancellation?.Dispose();
-			_wordSpeech?.Stop();
-			if (!ReferenceEquals(_wordSpeech, _listeningPlayback))
-				_listeningPlayback?.Stop();
 			_root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
 			_root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
 		}

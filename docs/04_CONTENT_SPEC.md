@@ -53,7 +53,7 @@
 
 ## Story content and progress
 
-`StoryContent.json` contains a `stories` array of `StoryDefinition` records. A story has a stable ID, `story-v1` content version, title, intended level (A1–B2, with optional C1 extension), publication status, and four to six ordered episodes. Status is one of `draft`, `validated`, `reviewed`, `native`, or `trialled`; only `reviewed`, `native` and `trialled` stories appear in the reader, while `validated` records structural checks only. Each episode has a stable ID, English narrative text, optional validated `audioId`, zero or more Russian term/meaning glosses, and zero to three optional choices with stable IDs and display text. A choice is not an answer key or a branch gate; the next ordered episode is always available. The B1 pilot target is 100–200 words across the complete story, not per episode.
+`StoryContent.json` contains a `stories` array of `StoryDefinition` records. A story has a stable ID, `story-v1` content version, title, intended level (A1–B2, with optional C1 extension), publication status, and four to six ordered episodes. Status is one of `draft`, `validated`, `reviewed`, `native`, or `trialled`; all structurally validated non-draft stories appear in the reader. `reviewed`, `native` and `trialled` are optional factual labels and are not publication requirements. Each episode has a stable ID, English narrative text, optional validated `audioId`, zero or more Russian term/meaning glosses, and zero to three optional choices with stable IDs and display text. A choice is not an answer key or a branch gate; the next ordered episode is always available. The B1 pilot target is 100–200 words across the complete story, not per episode.
 
 Reader progress is stored separately from authored content and learning profiles in the version-1 `story-progress-v1` save slot. It records the current/resume episode, completion state and UTC timestamps only; it does not store a quiz result, mastery evidence or selected choices. Completed stories reopen from the beginning and can be reread without clearing their completion record. Missing optional audio never blocks reading or progression.
 
@@ -62,6 +62,119 @@ Reader progress is stored separately from authored content and learning profiles
 Эпизод 1: `Maya was expecting a parcel on Tuesday. The delivery app said it had arrived, but there was nothing at her door. She checked the photo. The door in the picture was blue. Hers was green. She sent a message to her neighbour.`
 
 Вопрос смысла: почему Maya написала соседу? (Посылку могли доставить не туда.) Полезные chunks: `I was expecting...`, `It looks like...`, `Could you check...?` Дальше выбрать вежливое сообщение соседу; следующий эпизод открывается без обязательного правильного ответа. Эпизоды: фотография → сосед → ошибочный номер → сообщение курьеру → найденная посылка. Для A2 упростить `said it had arrived` до `showed "Delivered"`. Для B1 оставить естественный вариант и при необходимости объяснить.
+
+## Шаблон интересного и неоднотипного курса
+
+Каждая 5–10 минутная сессия должна смешивать не более одной новой синхронной трудности с понятным входом. Базовая форма одной темы:
+
+1. **Situation** — 2–4 предложения о реальной бытовой или рабочей задаче.
+2. **Model** — 1–3 естественные реплики с одной видимой целью.
+3. **Meaning** — короткое русское объяснение и 1–2 примера употребления.
+4. **Guided practice** — choice, assembly или matching без наказания за ошибку.
+5. **Independent recall** — typed/cloze/correct model in a different stable context.
+6. **Transfer** — другое место или человек, без повторения той же реплики.
+
+Не делать весь маршрут «под разработчиками». Карта тем должна расти по доменам и постепенно усложняться:
+
+| Уровень | Новые темы и социальные ситуации | Языковая опора | Примерный итог |
+|---|---|---|---|
+| A1 | семья, дом, еда, парк, погода, проезд, магазин, знакомство | be, Present Simple, can, basic questions, quantities | попросить, назвать, объяснить простой факт |
+| A2 | потерянная вещь, ремонт, пикник, сосед, запись, возврат, поездка, волонтёрство | Past Simple, going to, Present Perfect, can/could/may | договориться, описать проблему, сообщить ход и следующий шаг |
+| B1 | общий проект, хобби-группа, история похода, спорные планы, здоровье, культура, работа | Present Perfect, past narrative, conditionals, politeness, collocations | участвовать в коротком разговоре и написать связное сообщение |
+| B2 | аргумент, компромисс, культурные различия в общении, сложные инструкции, отчёт, программа, советы | nuance, hedging, emphasis, passive, relative clauses, reported speech | сопоставить варианты, обосновать позицию, резюмировать и договориться |
+| C1 | тон, регистр, имплицитный смысл, источники, академическое/профессиональное сравнение | precision, concessions, discourse markers, reformulation | читать сложно структурированный текст и выражать почти точный смысл |
+
+Для интереса использовать повторяющихся героев и реальные микроситуации: забытые ключи, громоздкий зонт, закрытый парк, неработающий самокат, соседский пикник, книга на полке с неверной наклейкой, тёплая неудачная встреча в кафе. Юмор должен быть мягким и без агрессии:
+
+- **A1:** Maya берёт маленький зонтик в день, когда Sam приносит зонт больше неё.
+- **A2:** Leo пять минут ищет ключи, а они лежат под кошачьей кроваткой.
+- **B1:** соседская группа готовит сюрприз, но одна табличка случайно оказывается на виду.
+- **B2:** организация обеда выбирает тихую комнату и выясняет, что в ней вдвое меньше стульев.
+
+Жанровый набор на один месяц или блок:
+
+| Жанр | Коммуникативная цель | Формат |
+|---|---|---|
+| короткая история | понять людей и проблему | 4–6 эпизодов, optional audio |
+| разговорная карта | действовать в диалоге | mission 3–6 узлов |
+| микродокумент | получить факт из текста | notice, message, schedule, instructions |
+| бытовая инструкция | выполнить последовательность | number, before/after, conditions |
+| мнения | защитить практический выбор | reason + example + limitation |
+| письмо/сообщение | достигнуть точного intent | exact model + neutral self-check |
+
+Не превращать это в коллекционную механику и не вводить streak punishment. Интерес создают смена контекста, узнаваемые герои, конкретная человеческая проблема и ограниченная цель сессии.
+
+## Практическая программа расширения: A1–B2 с заделом на C1
+
+Программа растёт по спирали: один новый элемент трудности, знакомый формат, новая жизненная ситуация и отдельный перенос в другой контекст. CEFR-метки описывают intended difficulty контента, а не сертификат уровня. Один урок даёт фразу, которую можно применить уже сегодня; один блок повторяет навык в другой теме, а не тем же текстом.
+
+| Этап | Ведущая цель | Типовой блок | Примерный итог |
+|---|---|---|---|
+| A1 | быстрые победы в сразу понятных ситуациях | заказ, ключи, погода, дорога, цена, простое знакомство | попросить, назвать, подтвердить, объяснить простой факт |
+| A2 | рутинные задачи и маленькие неожиданности | потерянная вещь, возврат, перенос времени, поездка, поломка, сосед | описать проблему, уточнить, договориться, сообщить следующий шаг |
+| B1 | связная everyday-коммуникация | хобби-группа, поход, кафе, здоровье без медсоветов, сообщение, мнение | рассказать историю, объяснить причину, вежливо не согласиться |
+| B2 | уверенный выбор и аргумент | компромисс, отзыв, инструкция, отчёт, сравнение вариантов, совет | сопоставить варианты, обосновать позицию, резюмировать договорённость |
+| C1 groundwork | точность и оттенки, без отдельного полного курса | переформулировка, смягчение, уступка, регистр, имплицитный смысл | сказать почти точную мысль и объяснить ограничение без жёсткой оценки |
+
+В каждом блоке чередовать домены: быт и еда, поездки и город, покупки и сервисы, здоровье как языковой сценарий, хобби и досуг, общение и сообщество, работа и технология, идеи и мнения. Не делать блок только про разработку. Текст считается годным, если у него есть полезная цель, одна живая деталь, понятный выход и перенос навыка в новую ситуацию.
+
+Юмор — только ситуационный: нелепый таймер, зонт больше человека, ключи под кошачьей кроваткой, табличка, случайно оставленная на виду. Нельзя смеяться над человеком, акцентом, внешностью, возрастом, происхождением или уровнем языка. Тёплая неловкость лучше грубой шутки.
+
+### Переписанный микроурок L06 — статус без разработки
+
+**Цель:** сказать, что уже сделано и что всё ещё не сделано.
+**Целевые модели:** `I've packed...`, `I haven't ... yet`.
+**Ситуация:** “You are leaving for a short trip in 20 minutes. Your friend texts: `Are you ready?`”
+**Модель:** `I've packed my bag, but I haven't found my passport yet.`
+
+| Этап | Задание | Пример / критерий |
+|---|---|---|
+| Meet | короткая ситуация и телефонное сообщение | без длинного вступления |
+| Recognise | что уже сделано? | bag packed; passport not found |
+| Build | собрать фразу | `I / haven't / charged / my / phone / yet` |
+| Recall | русский стимул: «Окно закрыл, но свет ещё не выключил» | `I've closed the window, but I haven't turned off the light yet.` |
+| Listening | `I've updated the plan, but I haven't checked the platform yet.` | понять, что именно не проверено |
+| Use | друг спрашивает, можно ли уже выходить | ответить статусом и следующим шагом |
+| Transfer | «Резюме отправлено, ответ ещё не пришёл» | `I've sent my CV, but I haven't received a reply yet.` |
+
+Ошибка `I have found it yesterday`: с finished time `yesterday` используется `I found it yesterday`. Present Perfect здесь нужен для результата, важного сейчас, а не для законченного времени в прошлом.
+
+### Переписанная миссия M03 — живой статус и следующий шаг
+
+Тот же навык `status + next step`, но вместо автомобильного баг-репорта — обычная человеческая заминка.
+
+- Goal: Сообщить статус и следующий шаг спокойно и ясно.
+- Role: Member of a small group.
+- Intro: “You promised to send the event photos today. The photos are ready, but the message is still in drafts because your cat sat on the keyboard.”
+- Alex: `Morning! How's it going with the photos?` -> `I've prepared the photos.` / `The photos are ready.`
+- Alex: `Great. Have you sent them to the group yet?` -> `Not yet. I'll send them this morning.` / `I haven't sent them yet. I'll send them after this call.`
+- Alex: `Thanks. People are asking for them.` -> `Sure, I'll let you know when they're sent.` / `No problem. I'll message you as soon as I send them.`
+
+Лёгкий юмор не меняет communicative goal: статус остаётся точным, а следующий шаг — конкретным.
+
+### Готовые текстовые заготовки
+
+A1, кафе: `Hi! A coffee, please.` / `And a bottle of water, please.` Перенос: `One ticket, please.`
+
+A2, опоздание: `Sorry, I'm running late. I'll be there in ten minutes.` Микро-деталь: `My keys were in my hand. I checked my bag twice.` Перенос: сообщение курьеру, другу или коллеге.
+
+B1, миссия `mission.city.lost-headphones`: потерянные наушники на станции; нужно сказать, что утеряно, описать чехол и подтвердить деталь.
+
+B1, история `story.s04.quick-dinner`: герой обещает «быстрый ужин», рецепт из пяти минут оказывается на двенадцать шагов, а самый полезный совет звучит как `Step one: do not believe the word "quick".`
+
+B2, миссия `mission.leisure.weekend-plan-compromise`: один хочет долгую прогулку, другой — спокойный день; нужно признать чужое желание, предложить короткий вариант и зафиксировать запасной план. Новые тексты остаются в черновиках до прохождения content validation.
+
+C1 groundwork, переформулировка: `That came out wrong. What I mean is that the plan is good, but the timing is risky.` Полезные chunks: `To be fair...`, `I'm not against it; I'm just worried about...`, `Maybe a better way to put it is...`
+
+### Банк живых выражений
+
+- A1: `Excuse me.`, `Can you help me?`, `How much is it?`, `I'm looking for...`, `That's fine.`
+- A2: `I'm running late.`, `Could we change the time?`, `I didn't catch that.`, `It doesn't work.`, `Let me check.`
+- B1: `That makes sense.`, `I ended up...`, `It turned out...`, `Just in case...`, `I'll get back to you.`
+- B2: `I see your point, but...`, `It depends.`, `The main issue is...`, `To be honest,...`, `We might need a backup plan.`
+- C1 groundwork: `What I mean is...`, `I'd put it differently.`, `It's not ideal, but it'll do.`, `There's a slight difference between...`
+
+Идиомы и пословицы вводить редко, только когда смысл прозрачен и нужен в сценарии: `better late than never` (B1), `a bit of a mess` (B1), `get the hang of it` (B2).
 
 ## Placement probes
 
@@ -99,21 +212,21 @@ Unit, Skill, Exercise, Mission and Story content use separate purpose-specific p
 
 Mission content uses `MissionDefinition` with an ID, goal, role, introduction, explicit start/final node IDs, one or two primary skill IDs, stable context ID, estimated duration, and three to six nodes. Each interactive node has an NPC line, learner prompt, hint, fallback node ID, and one to three intent transitions. Each transition maps a catalogued `intent` skill ID to a node ID and contains one to six unique, complete authored English response alternatives; exact normalized matches alone select that intent. The final node contains only the NPC finale line. The fallback target's NPC line supplies the clarification, so fallback does not add an extra unbounded dialogue turn. All nodes must be reachable from the start and lead to the single finale; every reference must resolve and the combined intent/fallback graph must be acyclic.
 
-`Assets/_Project/Content/Resources/MissionContent.json` is the current limited authored pilot bundle. Each entry pairs a mission definition with a separate typed-recall/listening transfer variant in a different stable context. The bundle is validated at Boot and by `Tools/Validate-Content.py`; `validated` status here records structural/content checks only, not native-speaker or pedagogical review. No raw learner response is part of authored mission content or checkpoint history.
+`Assets/_Project/Content/Resources/MissionContent.json` is the current limited authored pilot bundle. Each entry pairs a mission definition with a separate typed-recall/listening transfer variant in a different stable context. The bundle is validated at Boot and by `Tools/Validate-Content.py`; `validated` status records structural/content checks and does not certify proficiency or learning outcomes. No raw learner response is part of authored mission content or checkpoint history.
 
-`ContentPackManifest.json` versions the resource bundle and maps units, skills, variant sources, missions and audio separately. For compatibility, legacy unit exercises remain inside `Curriculum.json`, and mission transfer variants remain alongside missions in `MissionContent.json`. Draft units, variants, missions and mission transfers are excluded from Today/ReviewOnly; `validated` records structural checks only and does not imply editorial approval. ManualPractice remains a separate authored-unit flow and is not changed by the Today publication gate.
+`ContentPackManifest.json` versions the resource bundle and maps units, skills, variant sources, missions and audio separately. For compatibility, legacy unit exercises remain inside `Curriculum.json`, and mission transfer variants remain alongside missions in `MissionContent.json`. Draft units, variants, missions and mission transfers are excluded from Today/ReviewOnly; non-draft content must pass automated validation before publication. Editorial or native-speaker review is not required. ManualPractice remains a separate authored-unit flow and is not changed by the Today publication gate.
 
-The current runtime pilot uses a separate `LegacyProfileMappingManifest.json` with four explicit `exerciseId` → `skillId`/`contextId` links for two appointment skills. These mappings are authored independently from legacy `senseId`, IDs and prompt text; mapped exercise IDs are excluded from the legacy Today candidate pool. The pilot is limited and is not a reviewed or complete course catalog.
+The current runtime pilot uses a separate `LegacyProfileMappingManifest.json` with four explicit `exerciseId` → `skillId`/`contextId` links for two appointment skills. These mappings are authored independently from legacy `senseId`, IDs and prompt text; mapped exercise IDs are excluded from the legacy Today candidate pool. The pilot is limited and is not a complete course catalog.
 
-## Editorial process
+## Content authoring and validation
 
-Use the copyable schemas and gates in `CONTENT_AUTHORING_TEMPLATES.md`.
+Use the copyable schemas and validation guidance in `CONTENT_AUTHORING_TEMPLATES.md`. Editorial and native-speaker review are not required for publication or course completion.
 
 1. Define one observable goal and 1–3 language targets. Write the model and contexts before exercises.
-2. Review English naturalness, Russian meaning, ambiguity, explicit accepted alternatives, level fit, neutral adult context, useful feedback, and answer leakage. AI is a drafting aid, not a language-review guarantee.
-3. Create audio only from approved text. Manually check pronunciation, prosody, intelligibility and transcript alignment; record source, voice/version, license and redistribution permission.
+2. Author clear English, accurate Russian meaning, unambiguous prompts, explicit accepted alternatives, level-appropriate material, neutral adult context, useful feedback and no answer leakage. AI is a drafting aid, not a guarantee of content accuracy.
+3. Create audio only from authored text. Check pronunciation, prosody, intelligibility and transcript alignment; record source, voice/version, license and redistribution permission.
 4. Run automated validation for JSON, IDs, references, stages, alternatives, contexts, mission reachability/cycles, audio links, localization and project assets.
-5. Record real review and trial evidence before setting `reviewed`, `native`, or `trialled`. `validated` means structural checks only; `native` requires actual native-speaker review, and `trialled` requires real learners. Keep unsupported content at `draft` and do not put drafts in Today/ReviewOnly.
+5. Set `validated` only after automated validation passes. `reviewed`, `native` and `trialled` are optional factual labels and may be used only when their evidence exists; they are not required next steps. Keep unresolved material at `draft` and do not put drafts in Today/ReviewOnly.
 
 ## Контент после MVP
 

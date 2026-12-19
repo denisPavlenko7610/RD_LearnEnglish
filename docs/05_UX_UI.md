@@ -14,7 +14,11 @@
 | Практика | Открыть выбранный маршрут | Повторить, уроки, истории, speaking, work |
 | Мои слова | Найти / добавить фразу | Произношение, контекст, любимое, повторить |
 | Прогресс | Посмотреть статус навыков и недельный обзор | Отложенное воспроизведение, перенос и необходимость повтора показаны отдельно; цель минут необязательна |
-| Настройки | Выбрать фокус практики | General/work/listening/speaking; цветовая тема. Фокус мягко меняет порядок новых элементов Today, без строгой недельной квоты и без изменения сохранённого маршрута |
+| Настройки | Выбрать фокус практики | General/work/listening/speaking; цветовая тема; optional Android-only daily-word toggle. Фокус мягко меняет порядок новых элементов Today, без строгой недельной квоты и без изменения сохранённого маршрута |
+
+On Android, Settings offers an off-by-default “слово дня” toggle and explains that it schedules a local notification for 12:00 device-local time. Enabling it is the only point that requests Android notification permission; permission denial keeps the toggle manageable and learning usable, and the UI directs the learner to system settings if notifications are blocked. Disabling the toggle cancels this feature's pending notifications. Each notification contains one English headword or phrasal verb, its IPA transcription and Russian meaning; the level is the last saved route unit (A0 uses the A1 list), not an overall proficiency estimate. The setting is absent on other platforms.
+
+Settings displays the picture catalog's source and a collapsible section with the full graphics license and copyright notice.
 
 ## Progress
 
@@ -26,11 +30,15 @@ Add a weekly review card above the skill list with active practice minutes, an o
 
 ## Story Reader
 
-Stories live in Practice as a browsable library. Only `reviewed`, `native` or `trialled` stories are listed; `validated` means structural checks passed, not editorial approval. Each card shows its title, intended level and reading status; the reader restores an unfinished story at its saved episode, while a completed story opens from the beginning for rereading. Show episode text in a scrollable region, optional Russian glosses and an audio control only when audio is authored and available. Optional decision choices are never graded, and the primary Continue action remains available without selecting one; the learner can move back, continue, leave for the library and reread at any time. Save episode position and completion locally, separately from learning progress; never show mastery, a score or a mandatory quiz.
+Stories live in Practice as a browsable library. All structurally validated non-draft stories are listed; editorial or native-speaker review is not required for publication. Optional `reviewed`, `native` and `trialled` labels report evidence only when it exists. Each card shows its title, intended level and reading status; the reader restores an unfinished story at its saved episode, while a completed story opens from the beginning for rereading. Show episode text in a scrollable region, optional Russian glosses and an audio control only when audio is authored and available. Optional decision choices are never graded, and the primary Continue action remains available without selecting one; the learner can move back, continue, leave for the library and reread at any time. Save episode position and completion locally, separately from learning progress; never show mastery, a score or a mandatory quiz.
+
+## Dictionary
+
+Practice opens Words in Pictures in the Dictionary. The picture view shows a single card with an illustration, English term and Russian gloss, with Previous and Next actions, a bilingual search and the existing topic filter. Add opens the My Words form with the term and gloss filled in. Returning from the form restores the visible card and filters. Browsing changes no learning progress.
 
 ## Personal Vocabulary
 
-My Words supports search across the English phrase, meaning, example, and note; add, edit, and favorite actions. Adding from the catalog or current exercise prefills only the known term and meaning, which the learner can edit; entries with the same term but different meanings remain separate. Examples and notes are optional, and pronunciation appears only when a provider is available. Each entry has a manual “Review” action in the shared exercise UI; it does not start a separate trainer and returns to the list when finished.
+My Words supports search across the English phrase, meaning, example, and note; add, edit, and favorite actions. Adding from the catalog or current exercise prefills only the known term and meaning, which the learner can edit; entries with the same term but different meanings remain separate. Examples and notes are optional. The Listen button appears next to English terms in the Dictionary and My Words when an installed offline English voice is available. A new request interrupts the current pronunciation. Leaving the list or pausing the app stops playback. Each entry has a manual “Review” action in the shared exercise UI; it does not start a separate trainer and returns to the list when finished.
 
 Deletion requires explicit confirmation and removes the entry by stable ID without changing the bundled catalog, skills, or learning progress. An unknown or damaged save remains untouched and makes the section read-only; a failed write can be retried without reapplying the mutation.
 

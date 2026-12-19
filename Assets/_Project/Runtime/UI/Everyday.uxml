@@ -87,6 +87,7 @@
                         <ui:Button name="placementButton" class="ghost"/>
                         <ui:Button name="phrasebookButton" class="ghost"/>
                         <ui:Button name="vocabularyButton" class="ghost"/>
+                        <ui:Button name="pictureVocabularyButton" class="ghost"/>
                         <ui:Button name="storiesButton" class="ghost"/>
                         <ui:Button name="personalVocabularyButton" class="ghost"/>
                     </ui:VisualElement>
@@ -499,16 +500,23 @@
                     <ui:DropdownField name="vocabularyScope"/>
                     <ui:DropdownField name="vocabularyTheme"/>
                 </ui:VisualElement>
+                <ui:Label name="vocabularySpeechStatus" class="small hidden"/>
                 <ui:Label name="vocabularyEmpty" class="small hidden"/>
-                <ui:Label name="vocabularySpeechStatus" class="small"/>
+                <ui:VisualElement name="pictureVocabularyCard" class="vocabulary-row picture-vocabulary-card hidden">
+                    <ui:Image name="pictureVocabularyImage" class="picture-vocabulary-image" picking-mode="Ignore"/>
+                    <ui:Label name="pictureVocabularyTerm" class="vocabulary-term picture-vocabulary-term"/>
+                    <ui:Label name="pictureVocabularyMeaning" class="vocabulary-meaning picture-vocabulary-meaning"/>
+                    <ui:Button name="pictureVocabularySpeak" class="ghost vocabulary-speak hidden"/>
+                    <ui:Button name="pictureVocabularySave" class="ghost"/>
+                </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow0" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
                         <ui:Label class="vocabulary-term"/>
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow1" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -516,8 +524,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow2" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -525,8 +533,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow3" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -534,8 +542,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow4" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -543,8 +551,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow5" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -552,8 +560,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow6" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -561,8 +569,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow7" class="row vocabulary-row">
                     <ui:VisualElement class="vocabulary-entry">
@@ -570,8 +578,8 @@
                         <ui:Label class="vocabulary-meaning"/>
                     </ui:VisualElement>
                     <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                     <ui:Button class="ghost vocabulary-speak hidden"/>
+                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement class="pager">
                     <ui:Button name="vocabularyPrevious" class="ghost"/>
@@ -599,7 +607,7 @@
                         <ui:TextField name="personalVocabularySearch" class="grow"/>
                     </ui:VisualElement>
                     <ui:Label name="personalVocabularyEmpty" class="small hidden"/>
-                    <ui:Label name="personalVocabularySpeechStatus" class="small"/>
+                    <ui:Label name="personalVocabularySpeechStatus" class="small hidden"/>
                     <ui:VisualElement name="personalVocabularyRow0" class="row personal-vocabulary-row">
                         <ui:VisualElement class="personal-vocabulary-entry">
                             <ui:Label class="personal-vocabulary-term"/>
@@ -908,10 +916,8 @@
                         <ui:Button name="storyChoice1" class="ghost story-choice hidden"/>
                         <ui:Button name="storyChoice2" class="ghost story-choice hidden"/>
                     </ui:VisualElement>
-                    <ui:Label name="storyAudioNote" class="small hidden"/>
                     <ui:VisualElement class="row story-reader-actions">
                         <ui:Button name="storyPrevious" class="ghost"/>
-                        <ui:Button name="storyAudio" class="ghost hidden"/>
                         <ui:VisualElement class="grow"/>
                         <ui:Button name="storyRetry" class="ghost hidden"/>
                         <ui:Button name="storyAdvance" class="primary"/>
@@ -957,19 +963,6 @@
                     <ui:Button name="placementWritingCheck" class="ghost"/>
                     <ui:Label name="placementWritingStatus" class="small"/>
                     <ui:Label name="placementWritingSamples" class="rule hidden"/>
-                    <ui:VisualElement name="placementListeningPanel" class="hidden">
-                        <ui:Label name="placementListeningTitle" class="prompt"/>
-                        <ui:Label name="placementListeningPrompt" class="rule"/>
-                        <ui:Button name="placementListeningPlay" class="ghost"/>
-                        <ui:Label name="placementListeningStatus" class="small"/>
-                        <ui:VisualElement name="placementListeningChoices" class="choices hidden">
-                            <ui:Button name="placementListeningOption0"/>
-                            <ui:Button name="placementListeningOption1"/>
-                            <ui:Button name="placementListeningOption2"/>
-                            <ui:Button name="placementListeningOption3"/>
-                        </ui:VisualElement>
-                    </ui:VisualElement>
-                    <ui:Label name="placementListeningUnavailable" class="small"/>
                     <ui:VisualElement class="reference">
                         <ui:Label name="placementSpeakingTitle" class="prompt"/>
                         <ui:Label name="placementSpeakingPrompt" class="small"/>
@@ -1059,19 +1052,10 @@
                     <ui:VisualElement name="missionActive">
                         <ui:Label name="missionProgress" class="small"/>
                         <ui:Label name="missionPrompt" class="prompt"/>
-                        <ui:VisualElement class="row">
-                            <ui:Button name="missionSpeak" class="ghost"/>
-                            <ui:Button name="missionSpeakSlow" class="ghost"/>
-                            <ui:Label name="missionAudioStatus" class="small"/>
-                        </ui:VisualElement>
                         <ui:VisualElement class="reference">
                             <ui:Label name="missionPracticeInstruction" class="small"/>
                             <ui:Button name="missionModelReveal" class="ghost"/>
                             <ui:Label name="missionModelPhrase" class="dialogue-text hidden"/>
-                            <ui:VisualElement class="row">
-                                <ui:Button name="missionModelSpeak" class="ghost hidden"/>
-                                <ui:Label name="missionModelStatus" class="small"/>
-                            </ui:VisualElement>
                             <ui:VisualElement class="row">
                                 <ui:Button name="missionRecord" class="ghost"/>
                                 <ui:Button name="missionPlayRecording" class="ghost"/>
@@ -1111,10 +1095,6 @@
                         <ui:Label name="modelInstruction" class="small"/>
                         <ui:Label name="modelPhrase" class="dialogue-text"/>
                         <ui:VisualElement class="row">
-                            <ui:Button name="speakModel" class="ghost hidden"/>
-                            <ui:Label name="modelStatus" class="small"/>
-                        </ui:VisualElement>
-                        <ui:VisualElement class="row">
                             <ui:Button name="recordModel" class="ghost"/>
                             <ui:Button name="playRecording" class="ghost"/>
                             <ui:Button name="clearRecording" class="ghost"/>
@@ -1153,13 +1133,7 @@
                         <ui:Button name="addExerciseToPersonalVocabulary" class="ghost hidden"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="sourcePractice" class="hidden">
-                        <ui:VisualElement class="row">
-                            <ui:Button name="speakSource" class="primary hidden"/>
-                            <ui:Button name="showSource" class="ghost hidden"/>
-                        </ui:VisualElement>
-                        <ui:Label name="sourceStatus" class="small"/>
-                        <ui:Label name="sourceChannelStatus" class="small hidden"/>
-                        <ui:Label name="sourceTranscript" class="dialogue-text hidden"/>
+                        <ui:Label name="sourceTranscript" class="dialogue-text"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="answerControls">
                         <ui:VisualElement name="choices" class="choices">
@@ -1217,10 +1191,6 @@
                         <ui:Label name="expectedAnswer" class="feedback-body"/>
                         <ui:Button name="selfReportButton" class="ghost hidden"/>
                         <ui:Label name="selfReportStatus" class="small hidden"/>
-                        <ui:VisualElement class="row">
-                            <ui:Button name="speakAnswer" class="ghost hidden"/>
-                            <ui:Label name="speechAnswerStatus" class="small"/>
-                        </ui:VisualElement>
                         <ui:Label name="explanation" class="feedback-body"/>
                     </ui:VisualElement>
                     <ui:Label name="saveStatus" class="status"/>
@@ -1238,8 +1208,13 @@
                 <ui:VisualElement class="tabs focus-tabs">
                     <ui:Button name="focusGeneral"/>
                     <ui:Button name="focusWork"/>
-                    <ui:Button name="focusListening"/>
+                    <ui:Button name="focusReading"/>
                     <ui:Button name="focusSpeaking"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="dailyWordReminderSetting" class="progress-card daily-word-reminder">
+                    <ui:Label name="dailyWordReminderTitle" class="card-title"/>
+                    <ui:Toggle name="dailyWordReminderToggle"/>
+                    <ui:Label name="dailyWordReminderNote" class="small"/>
                 </ui:VisualElement>
                 <ui:VisualElement class="theme-grid">
                     <ui:Button name="themeMidnight" class="theme-card theme-midnight">
@@ -1313,6 +1288,10 @@
                         <ui:Label name="themeDaylightNote" class="theme-note" picking-mode="Ignore"/>
                     </ui:Button>
                 </ui:VisualElement>
+                <ui:Label name="pictureAttributionNote" class="small vocabulary-sources"/>
+                <ui:Foldout name="pictureAttributionLicense" value="false">
+                    <ui:Label name="pictureAttributionText" class="small vocabulary-sources"/>
+                </ui:Foldout>
                 <ui:Label name="settingsStatus" class="status"/>
                 <ui:Button name="settingsDone" class="primary"/>
             </ui:VisualElement>
