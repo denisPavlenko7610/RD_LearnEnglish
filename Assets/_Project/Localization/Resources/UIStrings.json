@@ -61,6 +61,14 @@
       "text": "План: {0} шагов · повторений: {1} · новых целей: {2}"
     },
     {
+      "key": "todayDetailsOpen",
+      "text": "План и прогресс"
+    },
+    {
+      "key": "todayDetailsClose",
+      "text": "Скрыть подробности"
+    },
+    {
       "key": "todayMissionIncluded",
       "text": "сценарный диалог"
     },
@@ -1939,6 +1947,86 @@
     {
       "key": "progressChannelSelfReported",
       "text": "самооценка: {0}"
+    },
+    {
+      "key": "homeRouteProgress",
+      "text": "Сейчас: {0} · «{1}» — по памяти {2} из {3} карточек"
+    },
+    {
+      "key": "homeRouteProgressNone",
+      "text": "Маршрут ещё не начат: первое занятие предложит «Сегодня»."
+    },
+    {
+      "key": "homeCourseProgress",
+      "text": "Весь курс: по памяти {0} из {1} карточек · встречалось {2}"
+    },
+    {
+      "key": "courseProgressTitle",
+      "text": "Весь курс"
+    },
+    {
+      "key": "courseProgressSummary",
+      "text": "По памяти: {0} из {3} карточек · через время: {1} · встречалось: {2}"
+    },
+    {
+      "key": "courseLegendDelayed",
+      "text": "Через время — вспомнили сами на плановом повторении"
+    },
+    {
+      "key": "courseLegendRecalled",
+      "text": "По памяти — написали сами, без подсказки и вариантов"
+    },
+    {
+      "key": "courseLegendPractised",
+      "text": "Встречалось — отвечали с выбором, сборкой, подсказкой или с ошибкой"
+    },
+    {
+      "key": "courseLegendNotStarted",
+      "text": "Ещё не начато"
+    },
+    {
+      "key": "courseProgressTopics",
+      "text": "Тем начато: {0} из {2} · темы, где все карточки вспоминали сами: {1}"
+    },
+    {
+      "key": "courseProgressNote",
+      "text": "Отметки не сгорают от ошибок и перерывов. Это охват материала курса, а не уровень владения или сертификат."
+    },
+    {
+      "key": "levelProgressTitle",
+      "text": "По уровням материала"
+    },
+    {
+      "key": "levelProgressNote",
+      "text": "Уровень описывает задуманную сложность материала, а не ваш результат."
+    },
+    {
+      "key": "progressBreakdownRow",
+      "text": "{0} · по памяти {1} из {4} · через время {2} · встречалось {3}"
+    },
+    {
+      "key": "themeProgressTitle",
+      "text": "По темам"
+    },
+    {
+      "key": "progressSkillsTitle",
+      "text": "Навыки-ситуации"
+    },
+    {
+      "key": "lessonTopicProgress",
+      "text": "Тема: по памяти {0} из {1} карточек"
+    },
+    {
+      "key": "doneProgressGain",
+      "text": "За это занятие: новых карточек — {0}, впервые по памяти — {1}, через время — {2}."
+    },
+    {
+      "key": "doneProgressNone",
+      "text": "Новых отметок прогресса за это занятие нет."
+    },
+    {
+      "key": "doneProgressTopic",
+      "text": "Тема «{0}»: по памяти {1} из {2}."
     }
   ]
 }

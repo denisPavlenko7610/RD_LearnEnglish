@@ -1,0 +1,551 @@
+{
+  "id": "a1.home-essentials",
+  "level": "A1",
+  "title": "Дом и нужные вещи",
+  "goal": "Найти вещи дома и понять простые указания.",
+  "rule": "Названия вещей в доме обычно можно посчитать: a table, two tables. Перед одной вещью нужен артикль a или an: a chair, an armchair. Где стоит вещь, показывают предлоги: on the table, in the cupboard, next to the sofa. Для русскоязычных: артикль нужен и в простом предложении — This is a table, а не «This is table».\n\nThe key is on the table. — Ключ лежит на столе.\nThere is a plate in the cupboard. — В шкафу стоит тарелка.",
+  "exercises": [
+    {
+      "id": "a1.home-essentials.key",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need the ___ to open the door. (Ключ. На k.)",
+      "answers": [
+        "key"
+      ],
+      "options": [
+        "key",
+        "fridge",
+        "cupboard",
+        "table"
+      ],
+      "hint": "Начало ответа: ke…",
+      "explanation": "A key opens a lock. Leave the key on the table — оставьте ключ на столе.",
+      "vocabularyTerm": "key",
+      "vocabularyMeaning": "ключ",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Leave the ___ on the table after you lock the door. (Ключ. На k.)",
+        "hint": "Начало ответа: ke…",
+        "explanation": "A key opens a lock. Leave the key on the table — оставьте ключ на столе."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.key"
+    },
+    {
+      "id": "a1.home-essentials.shelf",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The books are on the top ___. (На верхней полке. На sh.)",
+      "answers": [
+        "shelf"
+      ],
+      "options": [
+        "shelf",
+        "door",
+        "plate",
+        "light"
+      ],
+      "hint": "Начало ответа: sh…",
+      "explanation": "On the shelf — на полке. Для поверхности используем on.",
+      "vocabularyTerm": "shelf",
+      "vocabularyMeaning": "полка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Put the cups on this ___. (На эту полку. На sh.)",
+        "hint": "Начало ответа: sh…",
+        "explanation": "On the shelf — на полке. Для поверхности используем on."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.shelf"
+    },
+    {
+      "id": "a1.home-essentials.towel",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a clean ___ in the bathroom. (Чистое полотенце. На t.)",
+      "answers": [
+        "towel"
+      ],
+      "options": [
+        "towel",
+        "light",
+        "plate",
+        "window"
+      ],
+      "hint": "Начало ответа: to…",
+      "explanation": "A towel — полотенце после душа или плавания.",
+      "vocabularyTerm": "towel",
+      "vocabularyMeaning": "полотенце",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Take a ___ to the pool. (Возьмите полотенце в бассейн. На t.)",
+        "hint": "Начало ответа: to…",
+        "explanation": "A towel — полотенце после душа или плавания."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.towel"
+    },
+    {
+      "id": "a1.home-essentials.fridge",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Put the milk in the ___. (В холодильник. Короткое слово на f.)",
+      "answers": [
+        "fridge"
+      ],
+      "options": [
+        "fridge",
+        "door",
+        "towel",
+        "shelf"
+      ],
+      "hint": "Начало ответа: fri…",
+      "explanation": "Fridge — разговорное сокращение от refrigerator.",
+      "vocabularyTerm": "fridge",
+      "vocabularyMeaning": "холодильник",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there any juice in the ___? (В холодильнике. Короткое слово на f.)",
+        "hint": "Начало ответа: fri…",
+        "explanation": "Fridge — разговорное сокращение от refrigerator."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.fridge"
+    },
+    {
+      "id": "a1.home-essentials.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «ключ»?",
+      "answers": [
+        "key"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ke…",
+      "explanation": "Пары: key — ключ; shelf — полка; towel — полотенце; fridge — холодильник.",
+      "pairs": [
+        {
+          "left": "key",
+          "right": "ключ"
+        },
+        {
+          "left": "shelf",
+          "right": "полка"
+        },
+        {
+          "left": "towel",
+          "right": "полотенце"
+        },
+        {
+          "left": "fridge",
+          "right": "холодильник"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.home-essentials.light",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Turn on the ___, please. (Включите свет. На l.)",
+      "answers": [
+        "light"
+      ],
+      "options": [
+        "light",
+        "table",
+        "key",
+        "door"
+      ],
+      "hint": "Начало ответа: li…",
+      "explanation": "Turn on the light — включить свет. Light switch — выключатель.",
+      "vocabularyTerm": "light",
+      "vocabularyMeaning": "свет, лампа",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The room is dark. Where is the ___ switch? (Выключатель света. На l.)",
+        "hint": "Начало ответа: li…",
+        "explanation": "Turn on the light — включить свет. Light switch — выключатель."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.light"
+    },
+    {
+      "id": "a1.home-essentials.table",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The keys are on the ___. (Ключи лежат на столе. Начните с t.)",
+      "answers": [
+        "table"
+      ],
+      "options": [
+        "table",
+        "window",
+        "door",
+        "bed"
+      ],
+      "hint": "Начало ответа: ta…",
+      "explanation": "Table — стол. On the table — на столе, at the table — за столом.",
+      "vocabularyTerm": "table",
+      "vocabularyMeaning": "стол",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We eat at the ___. (Мы едим за столом. Начните с t.)",
+        "hint": "Начало ответа: ta…",
+        "explanation": "Table — стол. On the table — на столе, at the table — за столом."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.table"
+    },
+    {
+      "id": "a1.home-essentials.chair",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please sit on this ___. (Пожалуйста, садитесь на этот стул. Начните с c.)",
+      "answers": [
+        "chair"
+      ],
+      "options": [
+        "chair",
+        "cupboard",
+        "fridge",
+        "shelf"
+      ],
+      "hint": "Начало ответа: ch…",
+      "explanation": "Chair — стул. Armchair — кресло.",
+      "vocabularyTerm": "chair",
+      "vocabularyMeaning": "стул",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She puts her bag on the ___. (Она кладёт сумку на стул. Начните с c.)",
+        "hint": "Начало ответа: ch…",
+        "explanation": "Chair — стул. Armchair — кресло."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.chair"
+    },
+    {
+      "id": "a1.home-essentials.bed",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I go to ___ at eleven. (Я ложусь спать в одиннадцать. Начните с b.)",
+      "answers": [
+        "bed"
+      ],
+      "options": [
+        "bed",
+        "plate",
+        "cupboard",
+        "light"
+      ],
+      "hint": "Начало ответа: be…",
+      "explanation": "Bed — кровать. Go to bed — ложиться спать, без артикля.",
+      "vocabularyTerm": "bed",
+      "vocabularyMeaning": "кровать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is next to the window. (Кровать стоит у окна. Начните с b.)",
+        "hint": "Начало ответа: be…",
+        "explanation": "Bed — кровать. Go to bed — ложиться спать, без артикля."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.bed"
+    },
+    {
+      "id": "a1.home-essentials.window",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please open the ___. It is hot. (Откройте окно, пожалуйста. Жарко. Начните с w.)",
+      "answers": [
+        "window"
+      ],
+      "options": [
+        "window",
+        "soap",
+        "table",
+        "sofa"
+      ],
+      "hint": "Начало ответа: win…",
+      "explanation": "Window — окно.",
+      "vocabularyTerm": "window",
+      "vocabularyMeaning": "окно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a big ___ in the living room. (В гостиной большое окно. Начните с w.)",
+        "hint": "Начало ответа: win…",
+        "explanation": "Window — окно."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.window"
+    },
+    {
+      "id": "a1.home-essentials.door",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please close the ___. (Пожалуйста, закройте дверь. Начните с d.)",
+      "answers": [
+        "door"
+      ],
+      "options": [
+        "door",
+        "plate",
+        "light",
+        "towel"
+      ],
+      "hint": "Начало ответа: do…",
+      "explanation": "Door — дверь. Next door — по соседству, дверь в дверь.",
+      "vocabularyTerm": "door",
+      "vocabularyMeaning": "дверь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Someone is at the ___. (Кто-то у двери. Начните с d.)",
+        "hint": "Начало ответа: do…",
+        "explanation": "Door — дверь. Next door — по соседству, дверь в дверь."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.door"
+    },
+    {
+      "id": "a1.home-essentials.sofa",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We watch TV on the ___. (Мы смотрим телевизор на диване. Начните с s.)",
+      "answers": [
+        "sofa",
+        "couch"
+      ],
+      "options": [
+        "sofa",
+        "table",
+        "door",
+        "fridge"
+      ],
+      "hint": "Начало ответа: so…",
+      "explanation": "Sofa — диван. Также говорят couch.",
+      "vocabularyTerm": "sofa",
+      "vocabularyMeaning": "диван",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is in the living room. (Диван стоит в гостиной. Начните с s.)",
+        "hint": "Начало ответа: so…",
+        "explanation": "Sofa — диван. Также говорят couch."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.sofa"
+    },
+    {
+      "id": "a1.home-essentials.cupboard",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The cups are in the ___. (Чашки стоят в шкафу. Начните с c.)",
+      "answers": [
+        "cupboard"
+      ],
+      "options": [
+        "cupboard",
+        "fridge",
+        "soap",
+        "sofa"
+      ],
+      "hint": "Начало ответа: cupb…",
+      "explanation": "Cupboard — шкаф для посуды и еды. Шкаф для одежды называется wardrobe.",
+      "vocabularyTerm": "cupboard",
+      "vocabularyMeaning": "шкаф для посуды",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Put the plates in the ___. (Поставьте тарелки в шкаф. Начните с c.)",
+        "hint": "Начало ответа: cupb…",
+        "explanation": "Cupboard — шкаф для посуды и еды. Шкаф для одежды называется wardrobe."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.cupboard"
+    },
+    {
+      "id": "a1.home-essentials.plate",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have a clean ___, please? (Можно чистую тарелку? Начните с p.)",
+      "answers": [
+        "plate"
+      ],
+      "options": [
+        "plate",
+        "key",
+        "bed",
+        "door"
+      ],
+      "hint": "Начало ответа: pl…",
+      "explanation": "Plate — тарелка.",
+      "vocabularyTerm": "plate",
+      "vocabularyMeaning": "тарелка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is on the table. (Тарелка на столе. Начните с p.)",
+        "hint": "Начало ответа: pl…",
+        "explanation": "Plate — тарелка."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.plate"
+    },
+    {
+      "id": "a1.home-essentials.soap",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is no ___ in the bathroom. (В ванной нет мыла. Начните с s.)",
+      "answers": [
+        "soap"
+      ],
+      "options": [
+        "soap",
+        "door",
+        "table",
+        "cupboard"
+      ],
+      "hint": "Начало ответа: so…",
+      "explanation": "Soap — мыло. Слово несчитаемое: some soap.",
+      "vocabularyTerm": "soap",
+      "vocabularyMeaning": "мыло",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Wash your hands with ___. (Мойте руки с мылом. Начните с s.)",
+        "hint": "Начало ответа: so…",
+        "explanation": "Soap — мыло. Слово несчитаемое: some soap."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.soap"
+    },
+    {
+      "id": "a1.home-essentials.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The books are ___ the shelf.",
+      "answers": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "hint": "Книги лежат на поверхности полки.",
+      "explanation": "On the shelf — на полке. Для предмета на поверхности используется on.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.home-essentials.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Put the milk ___ the fridge.",
+      "answers": [
+        "in"
+      ],
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "hint": "Молоко кладут внутрь.",
+      "explanation": "In the fridge — в холодильник. Для предмета внутри используется in.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.home-essentials.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "This is table. Исправьте фразу.",
+      "answers": [
+        "This is a table"
+      ],
+      "options": [],
+      "hint": "Перед одной вещью нужен артикль.",
+      "explanation": "This is a table. В английском перед одной вещью нужен артикль a или an.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.home-essentials.04",
+      "prompt": "Переведите на английский",
+      "context": "Ключ на столе. Начните с The key.",
+      "answers": [
+        "The key is on the table"
+      ],
+      "options": [],
+      "hint": "Нужны be и on.",
+      "explanation": "The key is on the table. Is связывает ключ и место.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.home-essentials.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Где мыло?»",
+      "answers": [
+        "Where is the soap?"
+      ],
+      "options": [],
+      "hint": "Начните с Where.",
+      "explanation": "Where is the soap? В вопросе с be глагол стоит перед подлежащим.",
+      "tokens": [
+        "Where",
+        "is",
+        "the",
+        "soap?"
+      ],
+      "distractors": [
+        "are",
+        "soaps"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.home-essentials.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Тарелки в шкафу.»",
+      "answers": [
+        "The plates are in the cupboard."
+      ],
+      "options": [],
+      "hint": "Начните с The plates.",
+      "explanation": "The plates are in the cupboard. Plates — несколько предметов, поэтому are.",
+      "tokens": [
+        "The",
+        "plates",
+        "are",
+        "in",
+        "the",
+        "cupboard."
+      ],
+      "distractors": [
+        "is",
+        "at"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.home-essentials.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The sofa is in the living room. The table is next to the window. There is a plate on the table.\n\nWhat is on the table? Write one word.",
+      "answers": [
+        "plate",
+        "a plate"
+      ],
+      "options": [],
+      "hint": "Найдите слова on the table.",
+      "explanation": "There is a plate on the table — на столе стоит тарелка.",
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a1.vocabulary.range",
+    "a1.reading.orientation"
+  ],
+  "cluster": "Home and family",
+  "theme": "home",
+  "status": "validated"
+}

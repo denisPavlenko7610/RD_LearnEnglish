@@ -1,0 +1,143 @@
+{
+  "id": "b2.disagree-with-evidence",
+  "level": "B2",
+  "title": "Вежливо не согласиться с опорой на данные",
+  "goal": "Вежливо выразить несогласие, сославшись на ограниченные данные и предложив проверяемый следующий шаг.",
+  "rule": "В сложном рабочем обсуждении признайте, что в предложении понятно или полезно. Затем точно назовите ограничение данных: отсутствие проверки — не доказательство ошибки. Предложите небольшой тест, который поможет принять решение.\n\nI understand the deadline; however, we have only completed an internal test.",
+  "exercises": [
+    {
+      "id": "b2.disagree-with-evidence.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A colleague wants to publish a new setup guide today. One internal test worked, but no first-time user has tried it. Which reply is careful and constructive?",
+      "answers": [
+        "I see why we want to publish today, but we have only tested it internally. Could we try it with a first-time user tomorrow?"
+      ],
+      "options": [
+        "I see why we want to publish today, but we have only tested it internally. Could we try it with a first-time user tomorrow?",
+        "That plan is careless and must be cancelled.",
+        "The guide is definitely unsafe for everyone.",
+        "We should publish now because one internal test proves it works."
+      ],
+      "hint": "Признайте понятную цель, укажите ограничение данных и предложите следующую проверку.",
+      "explanation": "Ответ выражает сомнение без обвинений и не делает более сильный вывод, чем позволяют данные.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.disagree-with-evidence.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I understand the deadline; ___, the guide has only been checked internally so far.",
+      "answers": [
+        "however"
+      ],
+      "options": [],
+      "hint": "Введите нейтральный связующий элемент для оговорки.",
+      "explanation": "However вводит ограничение, важное для предложенного срока.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.disagree-with-evidence.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Вежливо предложите проверить инструкцию на новом пользователе.",
+      "answers": [
+        "Could we test it with a new user?"
+      ],
+      "options": [],
+      "hint": "Используйте Could we и назовите проверку до публикации.",
+      "explanation": "Вопрос с Could we предлагает следующий шаг без категоричного запрета.",
+      "tokens": [
+        "Could",
+        "we",
+        "test",
+        "it",
+        "with",
+        "a",
+        "new",
+        "user?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.disagree-with-evidence.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What conclusion about first-time-user readiness is supported by the evidence?",
+      "answers": [
+        "The guide’s first-time-user readiness is not established: an internal account succeeded, but no first-time user has tested the access step.",
+        "Only internal setup is confirmed; first-time-user readiness remains untested."
+      ],
+      "options": [],
+      "hint": "Используйте успешную внутреннюю проверку и отсутствие теста новичком; не объявляйте инструкцию заведомо небезопасной.",
+      "explanation": "Успешная внутренняя настройка не подтверждает понятность первого входа: проверка с новичком не проводилась.",
+      "transcript": "Readiness check\nInternal test account: completed setup successfully.\nFirst-time user test: not run.\nKnown issue: the access step may be unclear to people without a saved login.\nA colleague proposes publishing the guide today.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.disagree-with-evidence.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Maya: выразите ограниченное несогласие и предложите конкретную проверку.",
+      "answers": [
+        "Could we ask one first-time user to try the access step before we publish?",
+        "I would wait until we test the access step with a first-time user."
+      ],
+      "options": [],
+      "hint": "Сошлитесь на возможную путаницу и предложите проверить шаг доступа.",
+      "explanation": "Предложение опирается на конкретный риск и остаётся ограниченным до проверки.",
+      "dialogue": "Alex: We should publish the guide today; the internal account completed setup.\n\nMaya: I understand the timing, but the access step may confuse new users.\n\nAlex: What would you suggest instead?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.disagree-with-evidence.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ответьте на предложение выпустить отчёт сегодня. Данные подтверждают корректность внутренних цифр, но внешний формат ещё не проверяли. Вежливо назовите ограничение и предложите проверить отображение на одном устройстве.",
+      "answers": [
+        "I see why we want to send it today, but we have only checked the internal figures. Could we review the layout on one device before sending it?",
+        "The figures look correct internally. However, we have not checked the external layout yet, so I suggest testing it on one device first."
+      ],
+      "options": [],
+      "hint": "Разделите подтверждённый факт и непроверенную часть, затем предложите ограниченный тест.",
+      "explanation": "Оговорка не опровергает проверенные цифры, а точно обозначает то, что ещё неизвестно.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.disagree-with-evidence.07",
+      "prompt": "Переведите на английский",
+      "context": "Понимаю, почему этот вариант кажется проще, но тесты пока не подтверждают его.",
+      "answers": [
+        "I understand why this option seems simpler, but the tests do not support it yet.",
+        "I can see why this option looks simpler, but the tests have not confirmed it yet."
+      ],
+      "options": [],
+      "hint": "Сохраните признание причины и ограничение по результатам тестов.",
+      "explanation": "Yet подчёркивает, что подтверждения пока нет; это не доказывает, что вариант неверен.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.disagree-with-evidence.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "На встрече коллега предлагает выпустить новую инструкцию сразу после одного внутреннего теста. Напишите ответ. Рубрика: признайте понятную цель, укажите, что новичок ещё не пробовал инструкцию, и предложите небольшую проверку; не называйте план небрежным и не делайте выводов за пределами данных.",
+      "answers": [
+        "I understand why we want to publish today, but the guide has only been tested internally. Could we ask one first-time user to check the access steps tomorrow?",
+        "I see the value of publishing soon. However, we have not tested the guide with a new user yet, so I suggest one short first-time-user check before release."
+      ],
+      "options": [],
+      "hint": "Сначала признайте цель, затем ограничьте вывод имеющимися данными и предложите проверку.",
+      "explanation": "Модель выражает несогласие уважительно и предлагает следующий шаг, соразмерный имеющимся данным.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I understand the deadline; we have only tested it internally.",
+  "theme": "work",
+  "canDo": [
+    "вежливо выразить несогласие, сославшись на ограниченные данные и предложив проверяемый следующий шаг."
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,172 @@
+{
+  "id": "b2.write-clear-email",
+  "level": "B2",
+  "title": "Написать ясное рабочее письмо",
+  "goal": "Передать контекст, сформулировать одну конкретную просьбу и обозначить срок ответа.",
+  "rule": "Краткое рабочее письмо сообщает только нужный контекст, задаёт конкретный вопрос или действие и указывает срок. В косвенном вопросе сохраняйте прямой порядок слов: Could you confirm whether installation is included? Не представляйте неизвестное как факт.\n\nThank you for the updated plan. Could you confirm whether installation is included by Tuesday?",
+  "exercises": [
+    {
+      "id": "b2.write-clear-email.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A colleague needs to send a short project update. Which opening makes the purpose clear without adding unnecessary background?",
+      "answers": [
+        "The room booking is confirmed. Could you send the final attendee count by Tuesday?"
+      ],
+      "options": [
+        "The room booking is confirmed. Could you send the final attendee count by Tuesday?",
+        "I am writing to discuss many things about the event.",
+        "You have not sent the numbers.",
+        "Please deal with this immediately."
+      ],
+      "hint": "Назовите актуальный факт и одну конкретную просьбу со сроком.",
+      "explanation": "Короткое сообщение сразу показывает контекст и ожидаемое действие.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.write-clear-email.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could you send the final attendee count ___ Tuesday?",
+      "answers": [
+        "by"
+      ],
+      "options": [],
+      "hint": "Выберите предлог для срока «не позднее вторника».",
+      "explanation": "By Tuesday задаёт крайний срок получения информации.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-clear-email.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите прислать проверенную версию к четвергу.",
+      "answers": [
+        "Please send the checked version by Thursday."
+      ],
+      "options": [],
+      "hint": "Начните с Please и назовите действие со сроком.",
+      "explanation": "Краткая просьба содержит действие и понятный срок.",
+      "tokens": [
+        "Please",
+        "send",
+        "the",
+        "checked",
+        "version",
+        "by",
+        "Thursday."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.write-clear-email.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Subject: Thursday workshop\nThe room is booked for 18:00. Please confirm the equipment list by Tuesday so the organiser can prepare the tables.\n\nWhat should the recipient confirm? Answer with three words.",
+      "answers": [
+        "the equipment list"
+      ],
+      "options": [],
+      "hint": "Найдите действие после Please.",
+      "explanation": "В письме просят подтвердить список оборудования.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Напишите одну вежливую просьбу площадке: уточните, будет ли доступен проектор, и попросите ответить до среды.",
+      "answers": [
+        "Could you confirm whether a projector will be available by Wednesday?",
+        "Could you let me know by Wednesday whether a projector will be available?"
+      ],
+      "options": [],
+      "hint": "Используйте косвенный вопрос с прямым порядком слов и задайте срок ответа.",
+      "explanation": "В письме ясно указаны нужные сведения и срок ответа.",
+      "dialogue": "Mina: I need to ask the venue about projector access.\n\nAlex: What should the email include?\n\nMina: A clear question and a reply date.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Lee пишет в рабочем чате: “I can send the attendee list on Friday.” Ответьте: поблагодарите за обновление, объясните, что организатору нужно время на подготовку, и попросите прислать список к полудню четверга.",
+      "answers": [
+        "Thanks for the update, Lee. The organiser needs time to prepare the materials. Could you send the attendee list by noon on Thursday instead?",
+        "Thanks, Lee. To give the organiser time to prepare, could you share the attendee list by Thursday at noon?"
+      ],
+      "options": [],
+      "hint": "Подтвердите обновление, укажите причину и предложите новый срок.",
+      "explanation": "Ответ учитывает исходное обещание и предлагает конкретное изменение без обвинения.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.07",
+      "prompt": "Переведите на английский",
+      "context": "Подтвердите получение плана и пришлите окончательный вариант до полудня в четверг.",
+      "answers": [
+        "Please confirm that you have received the plan and send the final version by noon on Thursday."
+      ],
+      "options": [],
+      "hint": "Сформулируйте два связанных действия и конкретный срок.",
+      "explanation": "Письмо отделяет подтверждение получения от отправки финальной версии.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-clear-email.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Команда готовит короткое письмо поставщику: вы получили обновлённый план, но не знаете, включена ли установка. Напишите ответ. Рубрика: подтвердите получение, задайте один прямой уточняющий вопрос и попросите ответить до вторника; не предполагайте, что услуга включена.",
+      "answers": [
+        "Thank you for the updated plan. Could you confirm whether installation is included? Please let me know by Tuesday.",
+        "Thank you for the updated plan. Is installation part of the service? Could you confirm by Tuesday?"
+      ],
+      "options": [],
+      "hint": "Кратко подтвердите получение, затем уточните одну неизвестную деталь и срок.",
+      "explanation": "Сообщение отделяет известный факт от вопроса и не выдаёт предположение за договорённость.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.09",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "A venue contact writes: “The room is available from 18:00. Chairs are included. Please tell me your setup time by Wednesday.” Reply: confirm the details, say your team will arrive at 18:00, ask whether you can place a small sign at the entrance, and request confirmation by Wednesday.",
+      "answers": [
+        "Thanks for confirming the room and chairs. Our team will arrive at 18:00. Could we put a small sign by the entrance? Please let me know by Wednesday.",
+        "Thank you for the details. We will arrive at six. Would it be possible to place one sign at the entrance? Could you confirm by Wednesday?"
+      ],
+      "options": [],
+      "hint": "Подтвердите детали, укажите время прибытия и задайте вопрос со сроком.",
+      "explanation": "Оба ответа подтверждают полученные сведения и уточняют разрешение на знак.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.10",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "A colleague writes: “We can send the figures today.” The totals will not be checked until tomorrow. Reply: acknowledge the suggestion, offer a brief status today and the checked figures tomorrow, and ask whether that plan works.",
+      "answers": [
+        "Thanks for the suggestion. We can send a short status today and share the figures tomorrow after the totals are checked. Would that work for you?",
+        "I see why you want to send an update today. Let us share the status now and send the verified figures tomorrow. Does that plan work?"
+      ],
+      "options": [],
+      "hint": "Сохраните сегодняшнее обновление, проверку и срок отправки итогов.",
+      "explanation": "Оба ответа не выдают непроверенные цифры за окончательные.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b2.writing.professional-correspondence"
+  ],
+  "modelPhrase": "Could you confirm whether installation is included? Please reply by Tuesday.",
+  "theme": "work",
+  "canDo": [
+    "ответить на рабочее сообщение, обозначить причину и предложить согласуемый следующий шаг."
+  ],
+  "status": "reviewed"
+}

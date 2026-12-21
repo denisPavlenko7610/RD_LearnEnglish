@@ -1,0 +1,139 @@
+{
+  "id": "b2.summarize-discussion",
+  "level": "B2",
+  "title": "Подвести итог обсуждения",
+  "goal": "Кратко зафиксировать решение, ответственных и сроки после рабочего обсуждения.",
+  "rule": "В резюме отделяйте принятое решение от последующих действий. Для каждой задачи укажите ответственного и срок; не добавляйте обещания, которых не было в обсуждении.\n\nWe agreed to keep the current format. Lee will check the room, and Mina will confirm the attendee count by Thursday.",
+  "exercises": [
+    {
+      "id": "b2.summarize-discussion.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A meeting ends with a decision, an owner and a deadline. Which recap captures all three?",
+      "answers": [
+        "We agreed that Nora will check the venue and send the final details by Monday."
+      ],
+      "options": [
+        "We agreed that Nora will check the venue and send the final details by Monday.",
+        "The meeting was useful and everyone had ideas.",
+        "Someone should check the venue soon.",
+        "Nora mentioned a venue."
+      ],
+      "hint": "Проверьте, указаны ли решение, ответственный и срок.",
+      "explanation": "Хорошее резюме фиксирует согласованное действие, владельца задачи и срок.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.summarize-discussion.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We agreed ___ the venue team will send the updated plan by Tuesday.",
+      "answers": [
+        "that"
+      ],
+      "options": [],
+      "hint": "Введите союз, связывающий agreed с содержанием решения.",
+      "explanation": "We agreed that вводит содержание общей договорённости.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.summarize-discussion.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Подведите итог: «Mina отправит обновление до пятницы».",
+      "answers": [
+        "Mina will send the update by Friday."
+      ],
+      "options": [],
+      "hint": "Назовите ответственного и срок действия.",
+      "explanation": "Краткий итог показывает, кто что сделает и когда.",
+      "tokens": [
+        "Mina",
+        "will",
+        "send",
+        "the",
+        "update",
+        "by",
+        "Friday."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.summarize-discussion.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Meeting notes\nDecision: keep the current workshop format. Owner: Lee will check the room capacity. Deadline: send the confirmed number by 14 June. Follow-up: review registrations next week.\n\nWho will check the room capacity? Answer with one name.",
+      "answers": [
+        "Lee"
+      ],
+      "options": [],
+      "hint": "Сопоставьте пункт Owner с действием.",
+      "explanation": "В заметках за room capacity отвечает Lee.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.summarize-discussion.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Напишите короткий итог для участников: укажите решение, ответственного и срок.",
+      "answers": [
+        "We will keep the current workshop format. Rina will confirm the room capacity by Tuesday.",
+        "The format stays the same, and Rina will send the confirmed room capacity by Tuesday."
+      ],
+      "options": [],
+      "hint": "Сначала назовите решение, затем действие Rina и срок.",
+      "explanation": "Итог фиксирует agreed action и не добавляет неизвестных обещаний.",
+      "dialogue": "Sam: We will keep the current workshop format.\n\nRina: I can check the room capacity by Tuesday.\n\nSam: Please send the confirmed number to the organiser.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.summarize-discussion.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "После обсуждения команда решила оставить текущую форму регистрации. Lee проверит текст и отправит финальную версию до пятницы. Подведите итог в двух предложениях.",
+      "answers": [
+        "We agreed to keep the current registration form. Lee will check the wording and send the final version by Friday."
+      ],
+      "options": [],
+      "hint": "Отделите принятое решение от действия ответственного.",
+      "explanation": "Первое предложение фиксирует решение, второе — владельца задачи и срок.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.summarize-discussion.07",
+      "prompt": "Переведите на английский",
+      "context": "Мы договорились оставить дату встречи. Omar пришлёт обновлённый список до среды.",
+      "answers": [
+        "We agreed to keep the meeting date. Omar will send the updated list by Wednesday."
+      ],
+      "options": [],
+      "hint": "Назовите решение, ответственного и срок.",
+      "explanation": "Keep the meeting date передаёт решение, а Omar и by Wednesday — действие и срок.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.summarize-discussion.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Встреча закончилась следующими договорённостями: формат остаётся прежним; Lee проверит доступность комнаты; Mina сообщит число участников до четверга. Напишите итог для команды. Рубрика: сохраните решение, укажите обоих ответственных и сроки; не добавляйте новые задачи.",
+      "answers": [
+        "We agreed to keep the current format. Lee will check the room availability, and Mina will confirm the attendee count by Thursday."
+      ],
+      "options": [],
+      "hint": "Сохраните принятое решение и перечислите владельцев с их действиями и сроком.",
+      "explanation": "Резюме связывает каждое действие с ответственным и не меняет содержание договорённости.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b2.interaction.meetings"
+  ],
+  "modelPhrase": "We agreed to keep the format. Lee will check the room by Thursday.",
+  "theme": "work",
+  "canDo": [
+    "подвести итог обсуждения, указав решение, ответственных и сроки."
+  ],
+  "status": "reviewed"
+}

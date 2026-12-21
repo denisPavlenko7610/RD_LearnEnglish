@@ -1,0 +1,146 @@
+{
+  "id": "a2.ask-directions",
+  "level": "A2",
+  "title": "Спросить дорогу в городе",
+  "goal": "Вежливо спросить маршрут, понять ориентиры и уточнить непонятное название.",
+  "rule": "Вежливый вопрос можно начать с Could you tell me…? Для маршрута полезны go straight, turn left/right и go past.\n\nCould you tell me how to get to the library? — Не подскажете, как пройти к библиотеке?",
+  "exercises": [
+    {
+      "id": "a2.ask-directions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A visitor needs directions to the library. Which question is clear and polite?",
+      "answers": [
+        "Could you tell me how to get to the library?"
+      ],
+      "options": [
+        "Could you tell me how to get to the library?",
+        "Could you say me where library?",
+        "How I get library to?",
+        "Tell me the library."
+      ],
+      "hint": "Начните с Could you tell me…?",
+      "explanation": "Could you tell me how to get to…? — вежливый вопрос о маршруте.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.ask-directions.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The post office is ___ the bank and the café.",
+      "answers": [
+        "between"
+      ],
+      "options": [],
+      "hint": "Нужен предлог для места между двумя объектами.",
+      "explanation": "Between the bank and the café — между банком и кафе.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.ask-directions.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите, как пройти к музею: «Как мне дойти до музея?»",
+      "answers": [
+        "How do I get to the museum?"
+      ],
+      "options": [],
+      "hint": "Начните с How do I get…?",
+      "explanation": "How do I get to…? — простой вопрос о маршруте.",
+      "tokens": [
+        "How",
+        "do",
+        "I",
+        "get",
+        "to",
+        "the",
+        "museum?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.ask-directions.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which way should you turn at the bridge, and where is the library?",
+      "answers": [
+        "Turn left at the bridge; the library is beside the post office.",
+        "At the bridge, turn left. The library is next to the post office."
+      ],
+      "options": [],
+      "hint": "Найдите действие после Cross it и ориентир в предложении о библиотеке.",
+      "explanation": "После моста нужно повернуть налево; библиотека находится рядом с почтой.",
+      "transcript": "From the station, walk straight to the bridge. Cross it and turn left. The library is beside the post office.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.ask-directions.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за местного жителя: подтвердите, что центр находится рядом с парком.",
+      "answers": [
+        "Yes, it is next to the park.",
+        "Yes, the centre is beside the park."
+      ],
+      "options": [],
+      "hint": "Подтвердите место с помощью Yes, it is…",
+      "explanation": "Next to и beside обозначают, что объекты находятся рядом.",
+      "dialogue": "Visitor: Excuse me, how do I get to the community centre?\n\nLocal resident: Go straight ahead and turn right at the bridge.\n\nVisitor: Is it next to the park?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.ask-directions.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы не расслышали название улицы. Попросите собеседника повторить его.",
+      "answers": [
+        "Could you say the street name again, please?",
+        "Could you repeat the name of the street, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you…? и попросите повторить.",
+      "explanation": "Вежливое уточнение помогает продолжить маршрут, если название не расслышали.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.ask-directions.07",
+      "prompt": "Переведите на английский",
+      "context": "Пройдите мимо банка и поверните направо.",
+      "answers": [
+        "Go past the bank and turn right.",
+        "Walk past the bank and turn right."
+      ],
+      "options": [],
+      "hint": "Сначала назовите ориентир, затем направление поворота.",
+      "explanation": "Go past the bank — пройдите мимо банка; turn right — поверните направо.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.ask-directions.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы стоите у автобусной станции и ищете городской музей. Спросите у прохожего, как туда пройти.",
+      "answers": [
+        "Could you tell me how to get to the city museum?",
+        "How do I get to the city museum, please?"
+      ],
+      "options": [],
+      "hint": "Используйте вежливый вопрос о маршруте.",
+      "explanation": "Новый маршрут начинается от автобусной станции и ведёт в городской музей.",
+      "reviewContext": {
+        "context": "Вы у входа в парк и ищете остановку. Спросите, как до неё дойти: ___",
+        "hint": "Используйте вежливый вопрос о маршруте.",
+        "explanation": "Назовите нужное место и попросите объяснить маршрут."
+      },
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Could you tell me how to get to the library?",
+  "theme": "city",
+  "canDo": [
+    "вежливо спросить маршрут, понять ориентиры и уточнить непонятное название."
+  ],
+  "status": "reviewed"
+}

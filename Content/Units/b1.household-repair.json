@@ -1,0 +1,145 @@
+{
+  "id": "b1.household-repair",
+  "level": "B1",
+  "title": "Описать бытовую неисправность",
+  "goal": "Сообщить наблюдаемые признаки домашней проблемы и договориться о проверке.",
+  "rule": "Отделяйте наблюдение от предположения о причине: укажите, что происходит и когда. Затем попросите осмотр или назовите удобное время визита.\n\nThe tap has been leaking since this morning. — Кран подтекает с утра.",
+  "exercises": [
+    {
+      "id": "b1.household-repair.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The tap leaks only when it is running. Which report states an observation, not an unconfirmed cause?",
+      "answers": [
+        "Water appears under the sink when the tap is running."
+      ],
+      "options": [
+        "Water appears under the sink when the tap is running.",
+        "The pipe is definitely broken inside the wall.",
+        "The whole kitchen needs new plumbing.",
+        "The building has a serious fault."
+      ],
+      "hint": "Опишите то, что вы действительно наблюдаете.",
+      "explanation": "Нейтральное описание отделяет наблюдаемый факт от предположения о причине.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.household-repair.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The kitchen tap has been ___ since this morning.",
+      "answers": [
+        "leaking"
+      ],
+      "options": [],
+      "hint": "Нужно слово для небольшого постоянного вытекания воды.",
+      "explanation": "Leaking описывает, что вода постепенно вытекает.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.household-repair.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите осмотреть неисправность на этой неделе.",
+      "answers": [
+        "Could someone look at it this week?"
+      ],
+      "options": [],
+      "hint": "Начните с Could someone…?",
+      "explanation": "Look at it — осмотреть проблему; this week задаёт удобный срок.",
+      "tokens": [
+        "Could",
+        "someone",
+        "look",
+        "at",
+        "it",
+        "this",
+        "week?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.household-repair.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Building notice: Please report water leaks to the caretaker. For a visit, give a time when someone can open the door.\n\nWhat should residents give the caretaker? Use two words.",
+      "answers": [
+        "a time",
+        "time available"
+      ],
+      "options": [],
+      "hint": "Найдите, какую информацию просят назвать для визита.",
+      "explanation": "Для визита нужно сообщить удобное время, когда кто-то сможет открыть дверь.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.household-repair.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за жильца: в пятницу вы будете дома после четырёх.",
+      "answers": [
+        "Someone will be home on Friday after four.",
+        "I will be home after four on Friday."
+      ],
+      "options": [],
+      "hint": "Назовите день и время, когда сможете открыть дверь.",
+      "explanation": "Ответ сообщает только доступное время и не утверждает, что ремонт уже выполнен.",
+      "dialogue": "Caretaker: Oak Street Repairs. How can I help?\n\nResident: The kitchen tap has been leaking since this morning.\n\nCaretaker: I can arrange a visit. When will someone be home?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.household-repair.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сообщение управляющему: кухонный кран подтекает с утра. Опишите наблюдение и попросите осмотр на этой неделе.",
+      "answers": [
+        "The kitchen tap has been leaking since this morning. Could someone look at it this week?",
+        "There has been a leak from the kitchen tap since this morning. Could someone check it this week?"
+      ],
+      "options": [],
+      "hint": "Сначала сообщите, что именно происходит и когда это началось; затем попросите осмотр.",
+      "explanation": "Сообщите факт без догадки о причине и назовите подходящий следующий шаг.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.household-repair.07",
+      "prompt": "Переведите на английский",
+      "context": "Вода появляется под раковиной, когда работает стиральная машина.",
+      "answers": [
+        "Water appears under the sink when the washing machine is running.",
+        "There is water under the sink when the washing machine is running."
+      ],
+      "options": [],
+      "hint": "Опишите наблюдение и условие, при котором оно происходит.",
+      "explanation": "When the washing machine is running задаёт условие наблюдения.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.household-repair.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Стиральная машина останавливается во время полоскания. Напишите мастеру, что происходит, и попросите проверить её на этой неделе.",
+      "answers": [
+        "The washing machine stops during the rinse cycle. Could someone check it this week?",
+        "My washing machine stops during the rinse cycle. Could you look at it this week?"
+      ],
+      "options": [],
+      "hint": "Назовите момент остановки и попросите проверить машину.",
+      "explanation": "Перенесите описание проблемы с крана на другой бытовой прибор.",
+      "reviewContext": {
+        "context": "Радиатор в гостиной не нагревается после включения отопления. Опишите это и попросите о визите мастера: ___",
+        "hint": "Назовите момент остановки и попросите проверить машину.",
+        "explanation": "Укажите наблюдаемую проблему и попросите о конкретном следующем шаге."
+      },
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "The tap has been leaking since this morning.",
+  "theme": "home",
+  "canDo": [
+    "сообщить наблюдаемые признаки домашней проблемы и договориться о проверке."
+  ],
+  "status": "reviewed"
+}

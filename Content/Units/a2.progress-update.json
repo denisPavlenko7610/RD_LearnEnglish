@@ -1,0 +1,957 @@
+{
+  "id": "a2.progress-update",
+  "level": "A2",
+  "title": "Что уже сделано",
+  "goal": "Рассказать о прогрессе работы: что сделано, что ещё нет и каков следующий шаг.",
+  "rule": "Прогресс описывают Present Perfect: I have finished the draft — «я закончил черновик»; I haven’t started the report yet — «я ещё не начал отчёт». Для частичного результата: half done, on schedule, behind schedule. Следующий шаг: I will send it tomorrow. Для русскоязычных: результат к сегодняшнему дню — Present Perfect, а точное время — Past Simple: I finished it yesterday.\n\nI have finished the first draft. — Я закончил первый черновик.\nI haven’t started the report yet. — Я ещё не начал отчёт.",
+  "exercises": [
+    {
+      "id": "a2.progress-update.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ already finished the draft.",
+      "answers": [
+        "have"
+      ],
+      "options": [
+        "have",
+        "has",
+        "did",
+        "am"
+      ],
+      "hint": "Подлежащее I.",
+      "explanation": "I have already finished the draft. С I используется have.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.progress-update.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ not started the test yet.",
+      "answers": [
+        "have"
+      ],
+      "options": [
+        "have",
+        "has",
+        "did",
+        "are"
+      ],
+      "hint": "Подлежащее we.",
+      "explanation": "We have not started the test yet. С we используется have.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.progress-update.draft",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have written the first ___. (Я написал первый черновик. Начните с d.)",
+      "answers": [
+        "draft"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dr…",
+      "explanation": "Draft — черновик.",
+      "vocabularyTerm": "draft",
+      "vocabularyMeaning": "черновик",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please read the ___ and tell me. (Пожалуйста, прочитайте черновик и скажите мне. Начните с d.)",
+        "hint": "Начало ответа: dr…",
+        "explanation": "Draft — черновик."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.draft"
+    },
+    {
+      "id": "a2.progress-update.progress",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How is the ___? (Как продвигается работа? Начните с p.)",
+      "answers": [
+        "progress"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prog…",
+      "explanation": "Progress — прогресс, продвижение. Слово несчитаемое: make progress.",
+      "vocabularyTerm": "progress",
+      "vocabularyMeaning": "прогресс, продвижение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We are making good ___. (Мы хорошо продвигаемся. Начните с p.)",
+        "hint": "Начало ответа: prog…",
+        "explanation": "Progress — прогресс, продвижение. Слово несчитаемое: make progress."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.progress"
+    },
+    {
+      "id": "a2.progress-update.task",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This ___ is easy. (Эта задача лёгкая. Начните с t.)",
+      "answers": [
+        "task"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ta…",
+      "explanation": "Task — задача, рабочее задание.",
+      "vocabularyTerm": "task",
+      "vocabularyMeaning": "задача",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The next ___ is testing. (Следующая задача — тестирование. Начните с t.)",
+        "hint": "Начало ответа: ta…",
+        "explanation": "Task — задача, рабочее задание."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.task"
+    },
+    {
+      "id": "a2.progress-update.complete",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the task today. (Я завершу задачу сегодня. Начните с c.)",
+      "answers": [
+        "complete"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Complete — завершать, дописывать до конца.",
+      "vocabularyTerm": "complete",
+      "vocabularyMeaning": "завершать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need to ___ the form. (Нам нужно заполнить форму до конца. Начните с c.)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Complete — завершать, дописывать до конца."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.complete"
+    },
+    {
+      "id": "a2.progress-update.review",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ my draft? (Можете проверить мой черновик? Начните с r.)",
+      "answers": [
+        "review"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rev…",
+      "explanation": "Review — просматривать, проверять.",
+      "vocabularyTerm": "review",
+      "vocabularyMeaning": "просматривать, проверять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ it tomorrow. (Я проверю это завтра. Начните с r.)",
+        "hint": "Начало ответа: rev…",
+        "explanation": "Review — просматривать, проверять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.review"
+    },
+    {
+      "id": "a2.progress-update.feedback",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank you for your ___. (Спасибо за ваши отзывы. Начните с f.)",
+      "answers": [
+        "feedback"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feed…",
+      "explanation": "Feedback — обратная связь; слово несчитаемое.",
+      "vocabularyTerm": "feedback",
+      "vocabularyMeaning": "обратная связь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need some ___ on my draft. (Мне нужна обратная связь по черновику. Начните с f.)",
+        "hint": "Начало ответа: feed…",
+        "explanation": "Feedback — обратная связь; слово несчитаемое."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.feedback"
+    },
+    {
+      "id": "a2.progress-update.approve",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The manager must ___ the plan. (Руководитель должен утвердить план. Начните с a.)",
+      "answers": [
+        "approve"
+      ],
+      "options": [],
+      "hint": "Начало ответа: app…",
+      "explanation": "Approve — одобрять, утверждать.",
+      "vocabularyTerm": "approve",
+      "vocabularyMeaning": "одобрять, утверждать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I hope they will ___ my idea. (Надеюсь, они одобрят мою идею. Начните с a.)",
+        "hint": "Начало ответа: app…",
+        "explanation": "Approve — одобрять, утверждать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.approve"
+    },
+    {
+      "id": "a2.progress-update.on-schedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are ___. (Мы идём по графику. Два слова. Начните с o.)",
+      "answers": [
+        "on schedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on sc…",
+      "explanation": "On schedule — по графику.",
+      "vocabularyTerm": "on schedule",
+      "vocabularyMeaning": "по графику",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The project is ___. (Проект идёт по графику. Два слова. Начните с o.)",
+        "hint": "Начало ответа: on sc…",
+        "explanation": "On schedule — по графику."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.on-schedule"
+    },
+    {
+      "id": "a2.progress-update.behind-schedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are ___ because of the delay. (Мы отстаём от графика из-за задержки. Два слова. Начните с b.)",
+      "answers": [
+        "behind schedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: behind…",
+      "explanation": "Behind schedule — с отставанием от графика.",
+      "vocabularyTerm": "behind schedule",
+      "vocabularyMeaning": "с отставанием от графика",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The report is ___. (Отчёт отстаёт от графика. Два слова. Начните с b.)",
+        "hint": "Начало ответа: behind…",
+        "explanation": "Behind schedule — с отставанием от графика."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.behind-schedule"
+    },
+    {
+      "id": "a2.progress-update.half-done",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The report is ___. (Отчёт готов наполовину. Два слова. Начните с h.)",
+      "answers": [
+        "half done"
+      ],
+      "options": [],
+      "hint": "Начало ответа: half…",
+      "explanation": "Half done — сделано наполовину.",
+      "vocabularyTerm": "half done",
+      "vocabularyMeaning": "сделано наполовину",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My work is only ___. (Моя работа сделана только наполовину. Два слова. Начните с h.)",
+        "hint": "Начало ответа: half…",
+        "explanation": "Half done — сделано наполовину."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.half-done"
+    },
+    {
+      "id": "a2.progress-update.next-step",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Какой следующий шаг? Два слова. Начните с n.)",
+      "answers": [
+        "next step"
+      ],
+      "options": [],
+      "hint": "Начало ответа: next…",
+      "explanation": "Next step — следующий шаг.",
+      "vocabularyTerm": "next step",
+      "vocabularyMeaning": "следующий шаг",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is to test it. (Следующий шаг — протестировать. Два слова. Начните с n.)",
+        "hint": "Начало ответа: next…",
+        "explanation": "Next step — следующий шаг."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.next-step"
+    },
+    {
+      "id": "a2.progress-update.test",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ the app. (Нам нужно протестировать приложение. Начните с t.)",
+      "answers": [
+        "test"
+      ],
+      "options": [],
+      "hint": "Начало ответа: te…",
+      "explanation": "Test — тестировать и тест.",
+      "vocabularyTerm": "test",
+      "vocabularyMeaning": "тестировать, тест",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ went well. (Тест прошёл хорошо. Начните с t.)",
+        "hint": "Начало ответа: te…",
+        "explanation": "Test — тестировать и тест."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.test"
+    },
+    {
+      "id": "a2.progress-update.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I have not sent the report ___. (Я ещё не отправил отчёт.)",
+      "answers": [
+        "yet"
+      ],
+      "options": [],
+      "hint": "Слово стоит в конце отрицания.",
+      "explanation": "I have not sent the report yet. Yet — «ещё» в отрицании.",
+      "reviewContext": {
+        "context": "Have you read the draft ___? (Вы уже прочитали черновик?)",
+        "hint": "Слово стоит в конце отрицания.",
+        "explanation": "Have you read the draft yet? Yet — «уже» в вопросе."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.progress-update.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "She has ___ finished the first part. (Она уже закончила первую часть.)",
+      "answers": [
+        "already"
+      ],
+      "options": [],
+      "hint": "Слово стоит после has.",
+      "explanation": "She has already finished the first part. Already — «уже» в утверждении.",
+      "reviewContext": {
+        "context": "We have ___ sent the invitations. (Мы уже отправили приглашения.)",
+        "hint": "Слово стоит после has.",
+        "explanation": "We have already sent the invitations. Already — «уже» в утверждении."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.progress-update.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я ещё не начал отчёт.»",
+      "answers": [
+        "I haven't started the report yet.",
+        "I have not started the report yet."
+      ],
+      "options": [],
+      "hint": "Начните с I haven’t.",
+      "explanation": "I haven't started the report yet. Yet стоит в конце отрицания.",
+      "tokens": [
+        "I",
+        "haven't",
+        "started",
+        "the",
+        "report",
+        "yet."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.progress-update.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вы уже проверили черновик?»",
+      "answers": [
+        "Have you reviewed the draft yet?"
+      ],
+      "options": [],
+      "hint": "Начните с Have you.",
+      "explanation": "Have you reviewed the draft yet? Present Perfect с yet.",
+      "tokens": [
+        "Have",
+        "you",
+        "reviewed",
+        "the",
+        "draft",
+        "yet?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.progress-update.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы идём по графику.»",
+      "answers": [
+        "We are on schedule."
+      ],
+      "options": [],
+      "hint": "Начните с We are.",
+      "explanation": "We are on schedule. On schedule — по графику.",
+      "tokens": [
+        "We",
+        "are",
+        "on",
+        "schedule."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.progress-update.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have finished it yesterday. Исправьте фразу.",
+      "answers": [
+        "I finished it yesterday"
+      ],
+      "options": [],
+      "hint": "Со словом yesterday нужен Past Simple.",
+      "explanation": "I finished it yesterday. Точное время в прошлом требует Past Simple.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.progress-update.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She has not start the test yet. Исправьте глагол.",
+      "answers": [
+        "She has not started the test yet",
+        "She hasn't started the test yet"
+      ],
+      "options": [],
+      "hint": "После has нужно причастие.",
+      "explanation": "She has not started the test yet. После has глагол в форме причастия.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.progress-update.10",
+      "prompt": "Переведите на английский",
+      "context": "Мы уже закончили первую часть. Начните с We have.",
+      "answers": [
+        "We have already finished the first part",
+        "We've already finished the first part"
+      ],
+      "options": [],
+      "hint": "Already стоит после have.",
+      "explanation": "We have already finished the first part. Present Perfect с already.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.progress-update.11",
+      "prompt": "Переведите на английский",
+      "context": "Мы отстаём от графика. Начните с We are.",
+      "answers": [
+        "We are behind schedule",
+        "We are behind the schedule"
+      ],
+      "options": [],
+      "hint": "Нужно выражение behind schedule.",
+      "explanation": "We are behind schedule. Behind schedule — с отставанием.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.progress-update.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Менеджер спрашивает: “How is the report going?” Ответьте: «Он готов наполовину.» Начните с It is.",
+      "answers": [
+        "It is half done",
+        "It is half finished"
+      ],
+      "options": [],
+      "hint": "Нужно выражение half done.",
+      "explanation": "It is half done. Half done — сделано наполовину.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “What is the progress?” Ответьте: «Он готов наполовину.» Напишите: ___",
+        "hint": "Нужно выражение half done.",
+        "explanation": "It is half done. Half done — сделано наполовину."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сообщите о следующем шаге: «Завтра я отправлю его.» Начните с Tomorrow.",
+      "answers": [
+        "Tomorrow I will send it",
+        "Tomorrow I'll send it"
+      ],
+      "options": [],
+      "hint": "Нужно will.",
+      "explanation": "Tomorrow I will send it. Will — обещание или решение.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит таблицу. В таблице: Task 1 — done, Task 2 — half done, Task 3 — not started\n\nСкажите ему по-английски, что сделано. Начните с Task 1 is.",
+      "answers": [
+        "Task 1 is done",
+        "Task 1 is finished",
+        "Task 1 is complete"
+      ],
+      "options": [],
+      "hint": "Возьмите статус из таблицы.",
+      "explanation": "Task 1 is done. Done — сделано.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Project update: The design is finished. The first draft is half done. We have not tested the app yet. We are slightly behind schedule because of the holidays.\n\nWhy is the project behind schedule? Write two words.",
+      "answers": [
+        "the holidays",
+        "holidays",
+        "because of the holidays"
+      ],
+      "options": [],
+      "hint": "Найдите слова because of.",
+      "explanation": "Because of the holidays — отставание из-за праздников.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Hi Tom, I have reviewed your draft. It is very good, but I have a few comments. Please check them by Friday. Anna\n\nBy when should Tom check the comments? Write the day.",
+      "answers": [
+        "Friday",
+        "by Friday"
+      ],
+      "options": [],
+      "hint": "Найдите слова check them by.",
+      "explanation": "Check them by Friday — проверить нужно к пятнице.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Checklist\nWrite draft — done\nSend for review — done\nFix comments — not yet\nSubmit — not yet\n\nHow many tasks are done? Write the number in digits.",
+      "answers": [
+        "2"
+      ],
+      "options": [],
+      "hint": "Сосчитайте строки со словом done.",
+      "explanation": "Две задачи имеют статус done: черновик и отправка на проверку.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Коллега докладывает. Что ещё не сделано? Напишите два слова.",
+      "answers": [
+        "sent it",
+        "sent the draft"
+      ],
+      "options": [],
+      "hint": "Невыполненное названо после слова but.",
+      "explanation": "Говорящий: I have not sent it yet. Он ещё не отправил черновик.",
+      "transcript": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда начнётся тестирование? Напишите день.",
+      "answers": [
+        "Monday",
+        "on Monday"
+      ],
+      "options": [],
+      "hint": "День назван в последней реплике.",
+      "explanation": "Вы говорите: We will start on Monday. Тестирование начнётся в понедельник.",
+      "dialogue": "Boss: How is the project going?\n\nYou: We are on schedule. The design is finished.\n\nBoss: Have you started testing?\n\nYou: Not yet. We will start on Monday.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько приглашений отправлено? Напишите одно слово.",
+      "answers": [
+        "half",
+        "half of them"
+      ],
+      "options": [],
+      "hint": "Ответ героя во второй реплике.",
+      "explanation": "Вы говорите: I have sent half of them. Отправлена половина.",
+      "dialogue": "Kate: Have you sent the invitations yet?\n\nYou: I have sent half of them.\n\nKate: OK. Please send the rest today.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Отчёт о работе. Какая часть готова наполовину? Напишите одно слово.",
+      "answers": [
+        "second",
+        "the second"
+      ],
+      "options": [],
+      "hint": "Вторая часть названа во втором предложении.",
+      "explanation": "Говорящий: The second part is half done. Наполовину готова вторая часть.",
+      "transcript": "The first part is done. The second part is half done. We have all the information for the report. I am checking the figures this morning. We should have time to finish the last few pages before lunch and look at the whole report together.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I have finished my part of the report, but I am waiting for your feedback. I cannot send it until you reply. Sam\n\nWhat is Sam waiting for? Write two words.",
+      "answers": [
+        "your feedback",
+        "feedback"
+      ],
+      "options": [],
+      "hint": "Найдите слова waiting for.",
+      "explanation": "I am waiting for your feedback — Сэм ждёт ответа с замечаниями.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Начальник спрашивает: “Have you finished the test?” Ответьте: «Нет, ещё не закончил.» Начните с No.",
+      "answers": [
+        "No, I haven't finished it yet",
+        "No, I have not finished it yet",
+        "No, not yet"
+      ],
+      "options": [],
+      "hint": "Нужны have not и yet.",
+      "explanation": "No, I haven’t finished it yet. Yet стоит в конце отрицания.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда руководитель проверит план? Напишите одно слово.",
+      "answers": [
+        "tomorrow"
+      ],
+      "options": [],
+      "hint": "Время названо во второй реплике.",
+      "explanation": "Коллега говорит: going to review it tomorrow. Проверит завтра.",
+      "dialogue": "You: Has the manager approved the plan?\n\nColleague: Not yet. He is going to review it tomorrow.\n\nYou: OK, thanks.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.progress-update.checklist",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Tick each item on the ___ when it is done. (контрольный список)",
+      "answers": [
+        "checklist"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chec…",
+      "explanation": "Checklist — контрольный список. Tick each item on the checklist when it is done.",
+      "vocabularyTerm": "checklist",
+      "vocabularyMeaning": "контрольный список",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Use the ___ to make sure everything is ready. (контрольный список)",
+        "hint": "Начало ответа: chec…",
+        "explanation": "Checklist — контрольный список. Use the checklist to make sure everything is ready."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.checklist"
+    },
+    {
+      "id": "a2.progress-update.workload",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is heavier this week. (объём работы, нагрузка)",
+      "answers": [
+        "workload"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Workload — объём работы, нагрузка. My workload is heavier this week.",
+      "vocabularyTerm": "workload",
+      "vocabularyMeaning": "объём работы, нагрузка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We agreed to share the ___ more evenly. (объём работы, нагрузка)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Workload — объём работы, нагрузка. We agreed to share the workload more evenly."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.workload"
+    },
+    {
+      "id": "a2.progress-update.remaining",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have two ___ tasks. (оставшийся)",
+      "answers": [
+        "remaining"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rema…",
+      "explanation": "Remaining — оставшийся. We have two remaining tasks.",
+      "vocabularyTerm": "remaining",
+      "vocabularyMeaning": "оставшийся",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please check the ___ pages before Friday. (оставшийся)",
+        "hint": "Начало ответа: rema…",
+        "explanation": "Remaining — оставшийся. Please check the remaining pages before Friday."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.remaining"
+    },
+    {
+      "id": "a2.progress-update.pending",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The request is still ___ with the manager. (ожидающий решения или выполнения)",
+      "answers": [
+        "pending"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pen…",
+      "explanation": "Pending — ожидающий решения или выполнения. The request is still pending with the manager.",
+      "vocabularyTerm": "pending",
+      "vocabularyMeaning": "ожидающий решения или выполнения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I closed the old tickets, but two are still ___. (ожидающий решения или выполнения)",
+        "hint": "Начало ответа: pen…",
+        "explanation": "Pending — ожидающий решения или выполнения. I closed the old tickets, but two are still pending."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.pending"
+    },
+    {
+      "id": "a2.progress-update.finished",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is the report ___ yet? (законченный, готовый)",
+      "answers": [
+        "finished"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fini…",
+      "explanation": "Finished — законченный, готовый. Is the report finished yet?",
+      "vocabularyTerm": "finished",
+      "vocabularyMeaning": "законченный, готовый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Send me the ___ version, please. (законченный, готовый)",
+        "hint": "Начало ответа: fini…",
+        "explanation": "Finished — законченный, готовый. Send me the finished version, please."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.finished"
+    },
+    {
+      "id": "a2.progress-update.due-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ for this task is Monday. (дата сдачи)",
+      "answers": [
+        "due date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: due…",
+      "explanation": "Due date — дата сдачи. The due date for this task is Monday.",
+      "vocabularyTerm": "due date",
+      "vocabularyMeaning": "дата сдачи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We moved the ___ to the end of the month. (дата сдачи)",
+        "hint": "Начало ответа: due…",
+        "explanation": "Due date — дата сдачи. We moved the due date to the end of the month."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.due-date"
+    },
+    {
+      "id": "a2.progress-update.progress-report",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I sent a short ___ to my manager. (отчёт о ходе работы)",
+      "answers": [
+        "progress report"
+      ],
+      "options": [],
+      "hint": "Начало ответа: progres…",
+      "explanation": "Progress report — отчёт о ходе работы. I sent a short progress report to my manager.",
+      "vocabularyTerm": "progress report",
+      "vocabularyMeaning": "отчёт о ходе работы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ says the first stage is complete. (отчёт о ходе работы)",
+        "hint": "Начало ответа: progres…",
+        "explanation": "Progress report — отчёт о ходе работы. The progress report says the first stage is complete."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.progress-report"
+    },
+    {
+      "id": "a2.progress-update.status-update",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please give me a ___ before lunch. (сообщение о текущем состоянии)",
+      "answers": [
+        "status update"
+      ],
+      "options": [],
+      "hint": "Начало ответа: status…",
+      "explanation": "Status update — сообщение о текущем состоянии. Please give me a status update before lunch.",
+      "vocabularyTerm": "status update",
+      "vocabularyMeaning": "сообщение о текущем состоянии",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I posted a ___ in the team chat. (сообщение о текущем состоянии)",
+        "hint": "Начало ответа: status…",
+        "explanation": "Status update — сообщение о текущем состоянии. I posted a status update in the team chat."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.status-update"
+    },
+    {
+      "id": "a2.progress-update.ahead-of-schedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We completed the checks two days ___. (с опережением графика)",
+      "answers": [
+        "ahead of schedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ahead of…",
+      "explanation": "Ahead of schedule — с опережением графика. We completed the checks two days ahead of schedule.",
+      "vocabularyTerm": "ahead of schedule",
+      "vocabularyMeaning": "с опережением графика",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If we keep this speed, we will finish ___. (с опережением графика)",
+        "hint": "Начало ответа: ahead of…",
+        "explanation": "Ahead of schedule — с опережением графика. If we keep this speed, we will finish ahead of schedule."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.ahead-of-schedule"
+    },
+    {
+      "id": "a2.progress-update.make-progress",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ once we get the files. (продвигаться в работе)",
+      "answers": [
+        "make progress"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make p…",
+      "explanation": "Make progress — продвигаться в работе. We can make progress once we get the files.",
+      "vocabularyTerm": "make progress",
+      "vocabularyMeaning": "продвигаться в работе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___ on the draft yesterday? (продвигаться в работе)",
+        "hint": "Начало ответа: make p…",
+        "explanation": "Make progress — продвигаться в работе. Did you make progress on the draft yesterday?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.make-progress"
+    },
+    {
+      "id": "a2.progress-update.send-for-approval",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I marked the draft “___” for my colleague. (отправить на утверждение, пометка о шаге)",
+      "answers": [
+        "send for approval"
+      ],
+      "options": [],
+      "hint": "Начало ответа: send for…",
+      "explanation": "Send for approval — отправить на утверждение, пометка о шаге. I marked the draft “send for approval” for my colleague.",
+      "vocabularyTerm": "send for approval",
+      "vocabularyMeaning": "отправить на утверждение, пометка о шаге",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The last step on the checklist says “___”. (отправить на утверждение, пометка о шаге)",
+        "hint": "Начало ответа: send for…",
+        "explanation": "Send for approval — отправить на утверждение, пометка о шаге. The last step on the checklist says “send for approval”."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.send-for-approval"
+    },
+    {
+      "id": "a2.progress-update.ready-for-review",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The new draft is ___. (готовый к проверке)",
+      "answers": [
+        "ready for review"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ready fo…",
+      "explanation": "Ready for review — готовый к проверке. The new draft is ready for review.",
+      "vocabularyTerm": "ready for review",
+      "vocabularyMeaning": "готовый к проверке",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let me know when the figures are ___. (готовый к проверке)",
+        "hint": "Начало ответа: ready fo…",
+        "explanation": "Ready for review — готовый к проверке. Let me know when the figures are ready for review."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.ready-for-review"
+    },
+    {
+      "id": "a2.progress-update.keep-me-posted",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ if the plan changes. (держите меня в курсе)",
+      "answers": [
+        "keep me posted"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep me…",
+      "explanation": "Keep me posted — держите меня в курсе. Please keep me posted if the plan changes.",
+      "vocabularyTerm": "keep me posted",
+      "vocabularyMeaning": "держите меня в курсе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Could you ___ while I am away? (держите меня в курсе)",
+        "hint": "Начало ответа: keep me…",
+        "explanation": "Keep me posted — держите меня в курсе. Could you keep me posted while I am away?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-me-posted"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "I have finished the draft, but I have not sent it yet.",
+  "cluster": "Work updates and messages",
+  "theme": "work",
+  "status": "validated"
+}

@@ -1,0 +1,949 @@
+{
+  "id": "a2.health-advice",
+  "level": "A2",
+  "title": "Советы и здоровье",
+  "goal": "Попросить совета, дать совет и объяснить его причину.",
+  "rule": "Совет дают с should и shouldn’t: You should rest — «Вам стоит отдохнуть», You shouldn’t work tonight — «Не стоит работать». Вопрос: What should I do? Количество: too much с несчитаемыми, too many с исчисляемыми, plenty of — «много». Для русскоязычных: после should глагол без to — You should see a doctor, а не «You should to see».\n\nYou should drink more water. — Вам стоит пить больше воды.\nYou shouldn’t sit all day. — Не стоит сидеть весь день.",
+  "exercises": [
+    {
+      "id": "a2.health-advice.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You ___ see a doctor.",
+      "answers": [
+        "should"
+      ],
+      "options": [
+        "should",
+        "should to",
+        "are should",
+        "shoulds"
+      ],
+      "hint": "После should глагол без to.",
+      "explanation": "You should see a doctor. После should глагол стоит в начальной форме.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.health-advice.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You ___ work tonight. You are very tired.",
+      "answers": [
+        "shouldn't"
+      ],
+      "options": [
+        "shouldn't",
+        "should",
+        "must",
+        "can"
+      ],
+      "hint": "Нужен совет не делать.",
+      "explanation": "You shouldn't work tonight. Shouldn't — «не стоит».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.health-advice.healthy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Fruit and vegetables are ___. (Фрукты и овощи полезны. Начните с h.)",
+      "answers": [
+        "healthy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hea…",
+      "explanation": "Healthy — здоровый, полезный.",
+      "vocabularyTerm": "healthy",
+      "vocabularyMeaning": "здоровый, полезный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to be more ___. (Я хочу быть здоровее. Начните с h.)",
+        "hint": "Начало ответа: hea…",
+        "explanation": "Healthy — здоровый, полезный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.healthy"
+    },
+    {
+      "id": "a2.health-advice.sleep",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need more ___. (Мне нужно больше сна. Начните с s.)",
+      "answers": [
+        "sleep"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sl…",
+      "explanation": "Sleep — спать и сон.",
+      "vocabularyTerm": "sleep",
+      "vocabularyMeaning": "спать, сон",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Try to ___ eight hours. (Постарайтесь спать восемь часов. Начните с s.)",
+        "hint": "Начало ответа: sl…",
+        "explanation": "Sleep — спать и сон."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.sleep"
+    },
+    {
+      "id": "a2.health-advice.diet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A good ___ includes fruit. (Хорошее питание включает фрукты. Начните с d.)",
+      "answers": [
+        "diet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: di…",
+      "explanation": "Diet — питание, диета.",
+      "vocabularyTerm": "diet",
+      "vocabularyMeaning": "питание, диета",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am on a ___. (Я на диете. Начните с d.)",
+        "hint": "Начало ответа: di…",
+        "explanation": "Diet — питание, диета."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.diet"
+    },
+    {
+      "id": "a2.health-advice.stress",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Too much ___ is bad for you. (Слишком много стресса вредно. Начните с s.)",
+      "answers": [
+        "stress"
+      ],
+      "options": [],
+      "hint": "Начало ответа: str…",
+      "explanation": "Stress — стресс; слово несчитаемое.",
+      "vocabularyTerm": "stress",
+      "vocabularyMeaning": "стресс",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Walking helps with ___. (Прогулки помогают от стресса. Начните с s.)",
+        "hint": "Начало ответа: str…",
+        "explanation": "Stress — стресс; слово несчитаемое."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.stress"
+    },
+    {
+      "id": "a2.health-advice.advice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ask for your ___? (Можно попросить у вас совета? Начните с a.)",
+      "answers": [
+        "advice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: adv…",
+      "explanation": "Advice — совет. Слово несчитаемое: some advice, а не an advice.",
+      "vocabularyTerm": "advice",
+      "vocabularyMeaning": "совет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That is good ___. (Это хороший совет. Начните с a.)",
+        "hint": "Начало ответа: adv…",
+        "explanation": "Advice — совет. Слово несчитаемое: some advice, а не an advice."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.advice"
+    },
+    {
+      "id": "a2.health-advice.flu",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have the ___. (У меня грипп. Начните с f.)",
+      "answers": [
+        "flu"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fl…",
+      "explanation": "Flu — грипп.",
+      "vocabularyTerm": "flu",
+      "vocabularyMeaning": "грипп",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Stay at home if you have the ___. (Оставайтесь дома, если у вас грипп. Начните с f.)",
+        "hint": "Начало ответа: fl…",
+        "explanation": "Flu — грипп."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.flu"
+    },
+    {
+      "id": "a2.health-advice.recover",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It takes a week to ___. (Нужна неделя, чтобы выздороветь. Начните с r.)",
+      "answers": [
+        "recover"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rec…",
+      "explanation": "Recover — поправляться, восстанавливаться.",
+      "vocabularyTerm": "recover",
+      "vocabularyMeaning": "поправляться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I hope you ___ soon. (Надеюсь, вы скоро поправитесь. Начните с r.)",
+        "hint": "Начало ответа: rec…",
+        "explanation": "Recover — поправляться, восстанавливаться."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.recover"
+    },
+    {
+      "id": "a2.health-advice.stay-in-bed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You should ___ today. (Сегодня вам стоит остаться в постели. Три слова. Начните с s.)",
+      "answers": [
+        "stay in bed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stay…",
+      "explanation": "Stay in bed — оставаться в постели.",
+      "vocabularyTerm": "stay in bed",
+      "vocabularyMeaning": "лежать в постели",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The doctor says I must ___. (Врач говорит, что мне нужно лежать. Три слова. Начните с s.)",
+        "hint": "Начало ответа: stay…",
+        "explanation": "Stay in bed — оставаться в постели."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.stay-in-bed"
+    },
+    {
+      "id": "a2.health-advice.take-care",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Goodbye, and ___! (До свидания, берегите себя! Два слова. Начните с t.)",
+      "answers": [
+        "take care"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take care — беречь себя, позаботиться.",
+      "vocabularyTerm": "take care",
+      "vocabularyMeaning": "беречь себя",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ of your back. (Берегите спину. Два слова. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take care — беречь себя, позаботиться."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.take-care"
+    },
+    {
+      "id": "a2.health-advice.plenty-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Drink ___ water. (Пейте много воды. Два слова. Начните с p.)",
+      "answers": [
+        "plenty of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: plen…",
+      "explanation": "Plenty of — много, в достатке.",
+      "vocabularyTerm": "plenty of",
+      "vocabularyMeaning": "много, в достатке",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You need ___ rest. (Вам нужно много отдыха. Два слова. Начните с p.)",
+        "hint": "Начало ответа: plen…",
+        "explanation": "Plenty of — много, в достатке."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.plenty-of"
+    },
+    {
+      "id": "a2.health-advice.get-some-rest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You should ___ tonight. (Вам стоит отдохнуть сегодня вечером. Три слова. Начните с g.)",
+      "answers": [
+        "get some rest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get so…",
+      "explanation": "Get some rest — отдохнуть.",
+      "vocabularyTerm": "get some rest",
+      "vocabularyMeaning": "отдохнуть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I need to ___ before the trip. (Мне нужно отдохнуть перед поездкой. Три слова. Начните с g.)",
+        "hint": "Начало ответа: get so…",
+        "explanation": "Get some rest — отдохнуть."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.get-some-rest"
+    },
+    {
+      "id": "a2.health-advice.a-good-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___ to see a doctor. (Хорошая идея сходить к врачу. Три слова. Начните с a.)",
+      "answers": [
+        "a good idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a goo…",
+      "explanation": "A good idea — хорошая идея.",
+      "vocabularyTerm": "a good idea",
+      "vocabularyMeaning": "хорошая идея",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That is ___. (Это хорошая идея. Три слова. Начните с a.)",
+        "hint": "Начало ответа: a goo…",
+        "explanation": "A good idea — хорошая идея."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.a-good-idea"
+    },
+    {
+      "id": "a2.health-advice.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "What ___ I do? I have a headache. (Что мне делать?)",
+      "answers": [
+        "should"
+      ],
+      "options": [],
+      "hint": "Просьба о совете.",
+      "explanation": "What should I do? Should — совет.",
+      "reviewContext": {
+        "context": "What ___ we do? It is very late. (Что нам делать?)",
+        "hint": "Просьба о совете.",
+        "explanation": "What should we do? Should — совет."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-advice.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "You should not eat ___ sugar. (Не стоит есть слишком много сахара.)",
+      "answers": [
+        "too much"
+      ],
+      "options": [],
+      "hint": "Sugar несчитаемое.",
+      "explanation": "You should not eat too much sugar. С несчитаемыми используется too much.",
+      "reviewContext": {
+        "context": "You should not drink ___ coffee. (Не стоит пить слишком много кофе.)",
+        "hint": "Sugar несчитаемое.",
+        "explanation": "You should not drink too much coffee. С несчитаемыми используется too much."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-advice.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Посоветуйте: «Вам стоит отдохнуть.»",
+      "answers": [
+        "You should get some rest."
+      ],
+      "options": [],
+      "hint": "Начните с You should.",
+      "explanation": "You should get some rest. Get some rest — отдохнуть.",
+      "tokens": [
+        "You",
+        "should",
+        "get",
+        "some",
+        "rest."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.health-advice.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что мне делать?»",
+      "answers": [
+        "What should I do?"
+      ],
+      "options": [],
+      "hint": "Начните с What should.",
+      "explanation": "What should I do? Should — совет.",
+      "tokens": [
+        "What",
+        "should",
+        "I",
+        "do?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.health-advice.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Вам не стоит так много работать.»",
+      "answers": [
+        "You shouldn't work so much.",
+        "You should not work so much."
+      ],
+      "options": [],
+      "hint": "Начните с You shouldn’t.",
+      "explanation": "You shouldn't work so much. Shouldn't — «не стоит».",
+      "tokens": [
+        "You",
+        "shouldn't",
+        "work",
+        "so",
+        "much."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.health-advice.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "You should to drink more water. Исправьте фразу.",
+      "answers": [
+        "You should drink more water"
+      ],
+      "options": [],
+      "hint": "После should нет to.",
+      "explanation": "You should drink more water. После should глагол стоит без to.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-advice.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She should goes to bed early. Исправьте фразу.",
+      "answers": [
+        "She should go to bed early"
+      ],
+      "options": [],
+      "hint": "После should глагол без -s.",
+      "explanation": "She should go to bed early. После should глагол не меняется.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-advice.10",
+      "prompt": "Переведите на английский",
+      "context": "Вам стоит сходить к врачу. Начните с You should.",
+      "answers": [
+        "You should see a doctor",
+        "You should go to the doctor",
+        "You should see the doctor"
+      ],
+      "options": [],
+      "hint": "После should глагол без to.",
+      "explanation": "You should see a doctor. See a doctor — сходить к врачу.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-advice.11",
+      "prompt": "Переведите на английский",
+      "context": "Не стоит пить много кофе. Начните с You shouldn’t.",
+      "answers": [
+        "You shouldn't drink too much coffee",
+        "You should not drink too much coffee",
+        "You shouldn't drink much coffee",
+        "You should not drink much coffee"
+      ],
+      "options": [],
+      "hint": "После shouldn’t глагол без to.",
+      "explanation": "You shouldn't drink too much coffee. Shouldn't — «не стоит».",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-advice.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг говорит: “I have a sore throat.” Посоветуйте: «Вам стоит пить больше чая.» Начните с You should.",
+      "answers": [
+        "You should drink more tea"
+      ],
+      "options": [],
+      "hint": "После should глагол без to.",
+      "explanation": "You should drink more tea. После should глагол в начальной форме.",
+      "reviewContext": {
+        "context": "Коллега жалуется: “My throat hurts.” Посоветуйте: «Вам стоит пить больше чая.» Напишите: ___",
+        "hint": "После should глагол без to.",
+        "explanation": "You should drink more tea. После should глагол в начальной форме."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Объясните совет: «Вам стоит остаться в постели, потому что у вас грипп.» Начните с You should.",
+      "answers": [
+        "You should stay in bed because you have the flu",
+        "You should stay in bed because you have flu"
+      ],
+      "options": [],
+      "hint": "Причину вводит слово because.",
+      "explanation": "You should stay in bed because you have the flu. Because вводит причину.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Пациент не видит записку. В записке: Rest for three days. Drink plenty of water.\n\nСкажите ему по-английски, сколько дней отдыхать. Начните с You should rest.",
+      "answers": [
+        "You should rest for three days",
+        "You should rest for 3 days"
+      ],
+      "options": [],
+      "hint": "Возьмите срок из записки.",
+      "explanation": "You should rest for three days. For — на какой срок.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Doctor’s advice: You have the flu. You should stay in bed for three days. Drink plenty of water and take one tablet in the evening. Do not go to work.\n\nHow many days should the patient stay in bed? Write the number in digits.",
+      "answers": [
+        "3"
+      ],
+      "options": [],
+      "hint": "Найдите слова stay in bed.",
+      "explanation": "Stay in bed for three days — лежать три дня.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I feel much better, thank you for the advice. I am going to sleep eight hours every night and eat more fruit. Mia\n\nWhat will Mia eat more of? Write one word.",
+      "answers": [
+        "fruit"
+      ],
+      "options": [],
+      "hint": "Найдите слова eat more.",
+      "explanation": "Eat more fruit — Миа будет есть больше фруктов.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Health tips\n1. Sleep seven to eight hours.\n2. Walk for thirty minutes a day.\n3. Do not eat too much sugar.\n\nHow long should you walk every day? Write the number in digits.",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "options": [],
+      "hint": "Найдите слово Walk.",
+      "explanation": "Walk for thirty minutes — гулять нужно тридцать минут.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Врач даёт совет. Что нужно пить? Напишите одно слово.",
+      "answers": [
+        "water"
+      ],
+      "options": [],
+      "hint": "Напиток назван в конце.",
+      "explanation": "Врач: drink plenty of water. Нужно пить воду.",
+      "transcript": "You should rest and drink plenty of water. It may help to have a quiet evening at home. Write down how you feel during the day. If you are worried about anything before your next visit, call the clinic and ask to speak to a nurse.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько часов спит герой? Напишите цифрой.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Число названо в последней реплике.",
+      "explanation": "Вы говорите: only five hours. Вы спите пять часов.",
+      "dialogue": "Doctor: What is the matter?\n\nYou: I feel tired all the time.\n\nDoctor: Do you sleep enough?\n\nYou: No, only five hours.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что советует Том сначала? Напишите три слова.",
+      "answers": [
+        "drink more water"
+      ],
+      "options": [],
+      "hint": "Первый совет в реплике Тома.",
+      "explanation": "Том говорит: drink more water. Сначала нужно пить больше воды.",
+      "dialogue": "Anna: I have a headache again.\n\nTom: You should drink more water and take a break.\n\nAnna: Good idea.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Совет. Что нельзя делать сегодня вечером? Напишите одно слово.",
+      "answers": [
+        "work"
+      ],
+      "options": [],
+      "hint": "Запрещённое действие названо после слов should not.",
+      "explanation": "Говорящий: should not work. Работать нельзя.",
+      "transcript": "You should not work tonight. Get some rest. Call your manager if you need someone to cover your evening shift. You can check how you feel in the morning before making any plans. The clinic can give you a note if you need one.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: Take care! You have a cold, so you should stay at home and rest. Call me if you need anything. Max\n\nWhere should the reader stay? Write two words.",
+      "answers": [
+        "at home"
+      ],
+      "options": [],
+      "hint": "Найдите слова stay at.",
+      "explanation": "Stay at home — оставаться дома.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “What should I do?” Посоветуйте: «Вам стоит отдохнуть.» Начните с You should.",
+      "answers": [
+        "You should rest",
+        "You should get some rest",
+        "You should have a rest"
+      ],
+      "options": [],
+      "hint": "После should глагол без to.",
+      "explanation": "You should rest. Should — совет.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Куда должен пойти герой? Напишите одно слово.",
+      "answers": [
+        "home"
+      ],
+      "options": [],
+      "hint": "Место названо во второй реплике.",
+      "explanation": "Коллега говорит: go home. Нужно идти домой.",
+      "dialogue": "You: I do not feel well.\n\nColleague: You should go home and sleep.\n\nYou: Yes, I will go now.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-advice.energy-level",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is lowest after lunch. (уровень энергии, бодрости)",
+      "answers": [
+        "energy level"
+      ],
+      "options": [],
+      "hint": "Начало ответа: energy…",
+      "explanation": "Energy level — уровень энергии, бодрости. My energy level is lowest after lunch.",
+      "vocabularyTerm": "energy level",
+      "vocabularyMeaning": "уровень энергии, бодрости",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I kept a note of my ___ at different times of day. (уровень энергии, бодрости)",
+        "hint": "Начало ответа: energy…",
+        "explanation": "Energy level — уровень энергии, бодрости. I kept a note of my energy level at different times of day."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.energy-level"
+    },
+    {
+      "id": "a2.health-advice.tiredness",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I wrote down when the ___ started. (усталость)",
+      "answers": [
+        "tiredness"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tire…",
+      "explanation": "Tiredness — усталость. I wrote down when the tiredness started.",
+      "vocabularyTerm": "tiredness",
+      "vocabularyMeaning": "усталость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I mentioned the ___ to the doctor. (усталость)",
+        "hint": "Начало ответа: tire…",
+        "explanation": "Tiredness — усталость. I mentioned the tiredness to the doctor."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.tiredness"
+    },
+    {
+      "id": "a2.health-advice.sugary-drinks",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I usually choose water rather than ___. (напитки с большим количеством сахара)",
+      "answers": [
+        "sugary drinks"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sugary…",
+      "explanation": "Sugary drinks — напитки с большим количеством сахара. I usually choose water rather than sugary drinks.",
+      "vocabularyTerm": "sugary drinks",
+      "vocabularyMeaning": "напитки с большим количеством сахара",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The café has unsweetened tea as well as ___. (напитки с большим количеством сахара)",
+        "hint": "Начало ответа: sugary…",
+        "explanation": "Sugary drinks — напитки с большим количеством сахара. The café has unsweetened tea as well as sugary drinks."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.sugary-drinks"
+    },
+    {
+      "id": "a2.health-advice.balanced-diet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our class discussed what a ___ looks like. (сбалансированное питание)",
+      "answers": [
+        "balanced diet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: balanc…",
+      "explanation": "Balanced diet — сбалансированное питание. Our class discussed what a balanced diet looks like.",
+      "vocabularyTerm": "balanced diet",
+      "vocabularyMeaning": "сбалансированное питание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The article gives examples of meals for a ___. (сбалансированное питание)",
+        "hint": "Начало ответа: balanc…",
+        "explanation": "Balanced diet — сбалансированное питание. The article gives examples of meals for a balanced diet."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.balanced-diet"
+    },
+    {
+      "id": "a2.health-advice.sleep-routine",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am trying to get back to my usual ___. (привычный режим сна)",
+      "answers": [
+        "sleep routine"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sleep…",
+      "explanation": "Sleep routine — привычный режим сна. I am trying to get back to my usual sleep routine.",
+      "vocabularyTerm": "sleep routine",
+      "vocabularyMeaning": "привычный режим сна",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ often changes when I travel. (привычный режим сна)",
+        "hint": "Начало ответа: sleep…",
+        "explanation": "Sleep routine — привычный режим сна. My sleep routine often changes when I travel."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.sleep-routine"
+    },
+    {
+      "id": "a2.health-advice.portion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The menu includes a small ___ of fruit. (порция еды)",
+      "answers": [
+        "portion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: por…",
+      "explanation": "Portion — порция еды. The menu includes a small portion of fruit.",
+      "vocabularyTerm": "portion",
+      "vocabularyMeaning": "порция еды",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I put one ___ of rice on each plate. (порция еды)",
+        "hint": "Начало ответа: por…",
+        "explanation": "Portion — порция еды. I put one portion of rice on each plate."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.portion"
+    },
+    {
+      "id": "a2.health-advice.stretch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I like to ___ after sitting for a long time. (потянуться, размять мышцы)",
+      "answers": [
+        "stretch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: str…",
+      "explanation": "Stretch — потянуться, размять мышцы. I like to stretch after sitting for a long time.",
+      "vocabularyTerm": "stretch",
+      "vocabularyMeaning": "потянуться, размять мышцы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Take a moment to ___ before you stand up. (потянуться, размять мышцы)",
+        "hint": "Начало ответа: str…",
+        "explanation": "Stretch — потянуться, размять мышцы. Take a moment to stretch before you stand up."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.stretch"
+    },
+    {
+      "id": "a2.health-advice.a-little-at-a-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am getting back to exercise ___. (понемногу, небольшими порциями)",
+      "answers": [
+        "a little at a time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a little…",
+      "explanation": "A little at a time — понемногу, небольшими порциями. I am getting back to exercise a little at a time.",
+      "vocabularyTerm": "a little at a time",
+      "vocabularyMeaning": "понемногу, небольшими порциями",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add more walking to your routine ___. (понемногу, небольшими порциями)",
+        "hint": "Начало ответа: a little…",
+        "explanation": "A little at a time — понемногу, небольшими порциями. Add more walking to your routine a little at a time."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-little-at-a-time"
+    },
+    {
+      "id": "a2.health-advice.take-it-easy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "After the long trip, I want to ___ for a day. (поберечь себя, снизить нагрузку)",
+      "answers": [
+        "take it easy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take i…",
+      "explanation": "Take it easy — поберечь себя, снизить нагрузку. After the long trip, I want to take it easy for a day.",
+      "vocabularyTerm": "take it easy",
+      "vocabularyMeaning": "поберечь себя, снизить нагрузку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You look tired. Why not ___ this evening? (поберечь себя, снизить нагрузку)",
+        "hint": "Начало ответа: take i…",
+        "explanation": "Take it easy — поберечь себя, снизить нагрузку. You look tired. Why not take it easy this evening?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.take-it-easy"
+    },
+    {
+      "id": "a2.health-advice.get-enough-sleep",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is hard to ___ when the street is noisy. (достаточно спать)",
+      "answers": [
+        "get enough sleep"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get enou…",
+      "explanation": "Get enough sleep — достаточно спать. It is hard to get enough sleep when the street is noisy.",
+      "vocabularyTerm": "get enough sleep",
+      "vocabularyMeaning": "достаточно спать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I try to ___ before a long day at work. (достаточно спать)",
+        "hint": "Начало ответа: get enou…",
+        "explanation": "Get enough sleep — достаточно спать. I try to get enough sleep before a long day at work."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.get-enough-sleep"
+    },
+    {
+      "id": "a2.health-advice.go-for-a-swim",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Would you like to ___ after work? (сходить поплавать)",
+      "answers": [
+        "go for a swim"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go for…",
+      "explanation": "Go for a swim — сходить поплавать. Would you like to go for a swim after work?",
+      "vocabularyTerm": "go for a swim",
+      "vocabularyMeaning": "сходить поплавать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I usually ___ on Saturday mornings. (сходить поплавать)",
+        "hint": "Начало ответа: go for…",
+        "explanation": "Go for a swim — сходить поплавать. I usually go for a swim on Saturday mornings."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.go-for-a-swim"
+    },
+    {
+      "id": "a2.health-advice.eat-regularly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "When I travel, it is hard to ___. (питаться регулярно)",
+      "answers": [
+        "eat regularly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: eat re…",
+      "explanation": "Eat regularly — питаться регулярно. When I travel, it is hard to eat regularly.",
+      "vocabularyTerm": "eat regularly",
+      "vocabularyMeaning": "питаться регулярно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A lunch break helps me ___. (питаться регулярно)",
+        "hint": "Начало ответа: eat re…",
+        "explanation": "Eat regularly — питаться регулярно. A lunch break helps me eat regularly."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.eat-regularly"
+    },
+    {
+      "id": "a2.health-advice.cut-down-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ coffee in the evenings. (сократить количество потребляемого)",
+      "answers": [
+        "cut down on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cut d…",
+      "explanation": "Cut down on — сократить количество потребляемого. I want to cut down on coffee in the evenings.",
+      "vocabularyTerm": "cut down on",
+      "vocabularyMeaning": "сократить количество потребляемого",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We are trying to ___ sugary drinks. (сократить количество потребляемого)",
+        "hint": "Начало ответа: cut d…",
+        "explanation": "Cut down on — сократить количество потребляемого. We are trying to cut down on sugary drinks."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.cut-down-on"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "You should rest and drink more water.",
+  "cluster": "Health",
+  "theme": "health",
+  "status": "validated"
+}

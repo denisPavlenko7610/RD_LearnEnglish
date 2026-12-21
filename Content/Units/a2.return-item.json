@@ -1,0 +1,968 @@
+{
+  "id": "a2.return-item",
+  "level": "A2",
+  "title": "Обмен и возврат",
+  "goal": "Объяснить проблему с покупкой и попросить обмен.",
+  "rule": "Exchange X for Y — обменять X на Y. Refund — возврат денег, replacement — замена, receipt — чек. Проблему описывают так: It doesn’t work, It’s too small, There is a hole in it. Для русскоязычных: после exchange нужен for — exchange it for a larger one.\n\nCould I exchange this for a smaller one? — Можно обменять это на размер меньше?\nI’d like a refund, please. — Я хотел бы вернуть деньги.",
+  "exercises": [
+    {
+      "id": "a2.return-item.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You want your money back. Ask for a ___.",
+      "answers": [
+        "refund"
+      ],
+      "options": [
+        "refund",
+        "receipt",
+        "replacement",
+        "discount"
+      ],
+      "hint": "Exchange X for Y — обменять X на Y. Refund — возврат денег. Receipt — чек, который подтверждает покупку.",
+      "explanation": "Refund — возврат денег за покупку.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.return-item.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите «Можно это обменять?». Начните с Could I.",
+      "answers": [
+        "Could I exchange this?"
+      ],
+      "options": [],
+      "hint": "Используйте exchange после I.",
+      "explanation": "Exchange this — обменять эту вещь.",
+      "tokens": [
+        "Could",
+        "I",
+        "exchange",
+        "this?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.return-item.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Can I exchange this ___ a larger one?",
+      "answers": [
+        "for"
+      ],
+      "options": [],
+      "hint": "Exchange X for Y — обменять X на Y. Refund — возврат денег. Receipt — чек, который подтверждает покупку.",
+      "explanation": "Exchange this for a larger one — обменять на размер больше.",
+      "reviewContext": {
+        "context": "Could I exchange these boots ___ a different pair?",
+        "hint": "Exchange X for Y — обменять X на Y. Refund — возврат денег. Receipt — чек, который подтверждает покупку.",
+        "explanation": "После exchange предлог for вводит то, что хотите получить взамен."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.return-item.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните просьбу. I’d like a ___, please.",
+      "answers": [
+        "refund"
+      ],
+      "options": [],
+      "hint": "Exchange X for Y — обменять X на Y. Refund — возврат денег. Receipt — чек, который подтверждает покупку.",
+      "explanation": "Refund подходит, когда нужны деньги обратно.",
+      "dialogue": "You: These headphones don’t work.\n\nAssistant: Would you like a replacement or your money back?\n\nYou: My money back, please.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Keep your receipt. Returns are accepted within 14 days. Exchanges are accepted within 30 days.\n\nСколько дней даётся на обмен? Ответьте цифрами.",
+      "answers": [
+        "30"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Для обмена указан срок 30 дней, для возврата — 14.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.exchange",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ this for a larger size? (Можно обменять это на размер побольше? Начните с e.)",
+      "answers": [
+        "exchange"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exch…",
+      "explanation": "Exchange — обменять. Exchange X for Y.",
+      "vocabularyTerm": "exchange",
+      "vocabularyMeaning": "обменять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I would like to ___ these shoes. (Я хотел бы обменять эти туфли. Начните с e.)",
+        "hint": "Начало ответа: exch…",
+        "explanation": "Exchange — обменять. Exchange X for Y."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.exchange"
+    },
+    {
+      "id": "a2.return-item.refund",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would like a ___, please. (Я хотел бы вернуть деньги. Начните с r.)",
+      "answers": [
+        "refund"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ref…",
+      "explanation": "Refund — возврат денег.",
+      "vocabularyTerm": "refund",
+      "vocabularyMeaning": "возврат денег",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shop gave me a full ___. (Магазин вернул мне все деньги. Начните с r.)",
+        "hint": "Начало ответа: ref…",
+        "explanation": "Refund — возврат денег."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.refund"
+    },
+    {
+      "id": "a2.return-item.replacement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Would you like a ___ or your money back? (Вы хотите замену или деньги обратно? Начните с r.)",
+      "answers": [
+        "replacement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: repla…",
+      "explanation": "Replacement — замена.",
+      "vocabularyTerm": "replacement",
+      "vocabularyMeaning": "замена",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need a ___ for this phone. (Мне нужна замена для этого телефона. Начните с r.)",
+        "hint": "Начало ответа: repla…",
+        "explanation": "Replacement — замена."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.replacement"
+    },
+    {
+      "id": "a2.return-item.faulty",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The headphones are ___. (Наушники неисправны. Начните с f.)",
+      "answers": [
+        "faulty"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fau…",
+      "explanation": "Faulty — неисправный, бракованный.",
+      "vocabularyTerm": "faulty",
+      "vocabularyMeaning": "неисправный, бракованный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This is a ___ product. (Это бракованный товар. Начните с f.)",
+        "hint": "Начало ответа: fau…",
+        "explanation": "Faulty — неисправный, бракованный."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.faulty"
+    },
+    {
+      "id": "a2.return-item.damaged",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The box was ___ when it arrived. (Коробка пришла повреждённой. Начните с d.)",
+      "answers": [
+        "damaged"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dam…",
+      "explanation": "Damaged — повреждённый.",
+      "vocabularyTerm": "damaged",
+      "vocabularyMeaning": "повреждённый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not want a ___ coat. (Я не хочу повреждённое пальто. Начните с d.)",
+        "hint": "Начало ответа: dam…",
+        "explanation": "Damaged — повреждённый."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.damaged"
+    },
+    {
+      "id": "a2.return-item.warranty",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The phone has a two-year ___. (На телефон дана двухлетняя гарантия. Начните с w.)",
+      "answers": [
+        "warranty"
+      ],
+      "options": [],
+      "hint": "Начало ответа: warr…",
+      "explanation": "Warranty — гарантия.",
+      "vocabularyTerm": "warranty",
+      "vocabularyMeaning": "гарантия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is it still under ___? (Он ещё на гарантии? Начните с w.)",
+        "hint": "Начало ответа: warr…",
+        "explanation": "Warranty — гарантия."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.warranty"
+    },
+    {
+      "id": "a2.return-item.hole",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ in my sock. (В моём носке дырка. Начните с h.)",
+      "answers": [
+        "hole"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ho…",
+      "explanation": "Hole — дырка.",
+      "vocabularyTerm": "hole",
+      "vocabularyMeaning": "дырка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I found a small ___ in the bag. (Я нашёл в сумке маленькую дырку. Начните с h.)",
+        "hint": "Начало ответа: ho…",
+        "explanation": "Hole — дырка."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.hole"
+    },
+    {
+      "id": "a2.return-item.stain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ on the shirt. (На рубашке пятно. Начните с s.)",
+      "answers": [
+        "stain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: st…",
+      "explanation": "Stain — пятно.",
+      "vocabularyTerm": "stain",
+      "vocabularyMeaning": "пятно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I cannot remove this ___. (Я не могу отстирать это пятно. Начните с s.)",
+        "hint": "Начало ответа: st…",
+        "explanation": "Stain — пятно."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.stain"
+    },
+    {
+      "id": "a2.return-item.fit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "These trousers do not ___. (Эти брюки мне не подходят по размеру. Начните с f.)",
+      "answers": [
+        "fit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fi…",
+      "explanation": "Fit — подходить по размеру.",
+      "vocabularyTerm": "fit",
+      "vocabularyMeaning": "подходить по размеру",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Does the jacket ___ you? (Куртка вам подходит по размеру? Начните с f.)",
+        "hint": "Начало ответа: fi…",
+        "explanation": "Fit — подходить по размеру."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.fit"
+    },
+    {
+      "id": "a2.return-item.wrong",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I think this is the ___ size. (Я думаю, это не тот размер. Начните с w.)",
+      "answers": [
+        "wrong"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wr…",
+      "explanation": "Wrong — неправильный, не тот.",
+      "vocabularyTerm": "wrong",
+      "vocabularyMeaning": "неправильный, не тот",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You gave me the ___ colour. (Вы дали мне не тот цвет. Начните с w.)",
+        "hint": "Начало ответа: wr…",
+        "explanation": "Wrong — неправильный, не тот."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.wrong"
+    },
+    {
+      "id": "a2.return-item.within-14-days",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can return it ___. (Вы можете вернуть это в течение 14 дней. Три слова. Начните с w.)",
+      "answers": [
+        "within 14 days",
+        "within fourteen days"
+      ],
+      "options": [],
+      "hint": "Начало ответа: within…",
+      "explanation": "Within 14 days — в течение 14 дней.",
+      "vocabularyTerm": "within 14 days",
+      "vocabularyMeaning": "в течение 14 дней",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The refund arrives ___. (Деньги вернутся в течение 14 дней. Три слова. Начните с w.)",
+        "hint": "Начало ответа: within…",
+        "explanation": "Within 14 days — в течение 14 дней."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.within-14-days"
+    },
+    {
+      "id": "a2.return-item.money-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want my ___, please. (Я хочу получить свои деньги обратно. Два слова. Начните с m.)",
+      "answers": [
+        "money back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: money…",
+      "explanation": "Money back — деньги обратно.",
+      "vocabularyTerm": "money back",
+      "vocabularyMeaning": "деньги обратно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can have your ___ in cash. (Вы можете получить деньги обратно наличными. Два слова. Начните с m.)",
+        "hint": "Начало ответа: money…",
+        "explanation": "Money back — деньги обратно."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.money-back"
+    },
+    {
+      "id": "a2.return-item.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I exchange this ___ a larger one?",
+      "answers": [
+        "for"
+      ],
+      "options": [
+        "for",
+        "to",
+        "with",
+        "at"
+      ],
+      "hint": "Exchange X for Y.",
+      "explanation": "Exchange this for a larger one — обменять это на размер больше.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.return-item.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The headphones ___ not work. (Наушники не работают.)",
+      "answers": [
+        "do"
+      ],
+      "options": [],
+      "hint": "Headphones — множественное число.",
+      "explanation": "The headphones do not work. Headphones — множественное число, нужен do.",
+      "reviewContext": {
+        "context": "The shoes ___ not fit. (Туфли не подходят.)",
+        "hint": "Headphones — множественное число.",
+        "explanation": "The shoes do not fit. Shoes — множественное число, нужен do."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.return-item.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I ___ the shirt yesterday, and it is damaged. (Я купил рубашку вчера, и она повреждена. Используйте buy.)",
+      "answers": [
+        "bought"
+      ],
+      "options": [],
+      "hint": "Yesterday — Past Simple.",
+      "explanation": "I bought the shirt yesterday. Bought — Past Simple от buy.",
+      "reviewContext": {
+        "context": "She ___ the phone last week, and it is faulty. (Она купила телефон на прошлой неделе, и он неисправен. Используйте buy.)",
+        "hint": "Yesterday — Past Simple.",
+        "explanation": "She bought the phone last week. Bought — Past Simple от buy."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.return-item.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Можно вернуть деньги, пожалуйста?»",
+      "answers": [
+        "Could I have a refund, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Could I.",
+      "explanation": "Could I have a refund, please? — вежливая просьба.",
+      "tokens": [
+        "Could",
+        "I",
+        "have",
+        "a",
+        "refund,",
+        "please?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.return-item.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Эта рубашка мне мала.»",
+      "answers": [
+        "This shirt is too small for me."
+      ],
+      "options": [],
+      "hint": "Начните с This shirt.",
+      "explanation": "This shirt is too small for me. Too small — слишком маленькая.",
+      "tokens": [
+        "This",
+        "shirt",
+        "is",
+        "too",
+        "small",
+        "for",
+        "me."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.return-item.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Он ещё на гарантии?»",
+      "answers": [
+        "Is it still under warranty?"
+      ],
+      "options": [],
+      "hint": "Начните с Is it.",
+      "explanation": "Is it still under warranty? Under warranty — на гарантии.",
+      "tokens": [
+        "Is",
+        "it",
+        "still",
+        "under",
+        "warranty?"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.return-item.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I want to exchange it to a larger one. Исправьте предлог.",
+      "answers": [
+        "I want to exchange it for a larger one"
+      ],
+      "options": [],
+      "hint": "Нужен другой предлог.",
+      "explanation": "I want to exchange it for a larger one. Exchange X for Y.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.return-item.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The headphones does not work. Исправьте глагол.",
+      "answers": [
+        "The headphones do not work",
+        "The headphones don't work"
+      ],
+      "options": [],
+      "hint": "Headphones — множественное число.",
+      "explanation": "The headphones do not work. С множественным числом нужен do.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.return-item.14",
+      "prompt": "Переведите на английский",
+      "context": "У меня есть чек. Начните с I have.",
+      "answers": [
+        "I have the receipt",
+        "I have a receipt",
+        "I have my receipt"
+      ],
+      "options": [],
+      "hint": "Нужен артикль или притяжательное слово.",
+      "explanation": "I have the receipt. Receipt — чек.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.return-item.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Продавец спрашивает: “What is the problem?” Ответьте: «Наушники не работают.» Начните с The headphones.",
+      "answers": [
+        "The headphones don't work",
+        "The headphones do not work"
+      ],
+      "options": [],
+      "hint": "Headphones — множественное число.",
+      "explanation": "The headphones do not work. С множественным числом нужен do.",
+      "reviewContext": {
+        "context": "Сотрудник спрашивает: “What seems to be the problem?” Ответьте: «Наушники не работают.» Напишите: ___",
+        "hint": "Headphones — множественное число.",
+        "explanation": "The headphones do not work. С множественным числом нужен do."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Попросите замену: «Я хотел бы замену, пожалуйста.» Начните с I would like.",
+      "answers": [
+        "I would like a replacement, please",
+        "I would like a replacement please",
+        "I'd like a replacement, please",
+        "I'd like a replacement please"
+      ],
+      "options": [],
+      "hint": "Перед replacement нужен артикль a.",
+      "explanation": "I would like a replacement, please. Would like — вежливое «хотел бы».",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Друг не видит правила. На табличке: Returns within 14 days. Receipt needed.\n\nСкажите ему по-английски, сколько дней на возврат. Начните с You can return.",
+      "answers": [
+        "You can return it within 14 days",
+        "You can return it within fourteen days",
+        "You can return items within 14 days",
+        "You can return items within fourteen days"
+      ],
+      "options": [],
+      "hint": "Возьмите срок с таблички.",
+      "explanation": "You can return it within 14 days. Within 14 days — в течение 14 дней.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Return policy: You can exchange items within 30 days. You can get a refund within 14 days. Please bring your receipt. Sale items cannot be returned.\n\nCan you return sale items? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Найдите слова Sale items.",
+      "explanation": "Sale items cannot be returned — товары по акции вернуть нельзя.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.19",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Покупатель говорит. Что он хочет вернуть? Напишите одно слово.",
+      "answers": [
+        "jacket",
+        "this jacket"
+      ],
+      "options": [],
+      "hint": "Предмет назван после слова return.",
+      "explanation": "Покупатель говорит: return this jacket. Он хочет вернуть куртку.",
+      "transcript": "I would like to return this jacket, please. I bought it last week, but the sleeves are too short. I have the receipt here, and I have not worn it outside. Could you tell me whether I need to take it to another desk?",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что выбирает герой? Напишите одно слово.",
+      "answers": [
+        "replacement",
+        "a replacement"
+      ],
+      "options": [],
+      "hint": "Выбор героя в последней реплике.",
+      "explanation": "Вы говорите: A replacement, please. Вы выбираете замену.",
+      "dialogue": "Assistant: What is the problem?\n\nYou: The zip is broken.\n\nAssistant: Would you like a replacement or a refund?\n\nYou: A replacement, please.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Магазин объясняет правило. В течение скольких дней можно вернуть деньги? Напишите цифрами.",
+      "answers": [
+        "14",
+        "fourteen"
+      ],
+      "options": [],
+      "hint": "Срок назван после слова within.",
+      "explanation": "Говорящий: within fourteen days. Срок 14 дней.",
+      "transcript": "You can have a full refund within fourteen days. Please bring the receipt with you. You can show it on your phone if you do not have a paper copy. The service desk can check your order and explain how the money will be paid back.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Email: Thank you for your message. We are sorry that the lamp was damaged. We will send you a replacement on Monday. Please keep the old one.\n\nWhat will the shop send? Write two words.",
+      "answers": [
+        "a replacement"
+      ],
+      "options": [],
+      "hint": "Найдите слова We will send you.",
+      "explanation": "We will send you a replacement — магазин пришлёт замену.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сотрудник спрашивает: “Do you have the receipt?” Ответьте: «Да, вот он.» Начните с Yes.",
+      "answers": [
+        "Yes, here it is",
+        "Yes here it is"
+      ],
+      "options": [],
+      "hint": "Here it is — «вот он».",
+      "explanation": "Yes, here it is. Here it is — «вот он».",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какой размер нужен? Напишите цифрами.",
+      "answers": [
+        "42",
+        "forty-two"
+      ],
+      "options": [],
+      "hint": "Размер назван в последней реплике.",
+      "explanation": "Вы говорите: size forty-two. Нужен размер 42.",
+      "dialogue": "You: These shoes do not fit. Can I exchange them?\n\nAssistant: Of course. Do you want the same shoes in a larger size?\n\nYou: Yes, size forty-two, please.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.return-item.proof-of-purchase",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Bring a receipt or other ___. (документ, подтверждающий покупку)",
+      "answers": [
+        "proof of purchase"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proof of…",
+      "explanation": "Proof of purchase — документ, подтверждающий покупку. Bring a receipt or other proof of purchase.",
+      "vocabularyTerm": "proof of purchase",
+      "vocabularyMeaning": "документ, подтверждающий покупку",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shop asked me to show ___ for the lamp. (документ, подтверждающий покупку)",
+        "hint": "Начало ответа: proof of…",
+        "explanation": "Proof of purchase — документ, подтверждающий покупку. The shop asked me to show proof of purchase for the lamp."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.proof-of-purchase"
+    },
+    {
+      "id": "a2.return-item.original-packaging",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Put the headphones back in their ___. (оригинальная упаковка)",
+      "answers": [
+        "original packaging"
+      ],
+      "options": [],
+      "hint": "Начало ответа: original…",
+      "explanation": "Original packaging — оригинальная упаковка. Put the headphones back in their original packaging.",
+      "vocabularyTerm": "original packaging",
+      "vocabularyMeaning": "оригинальная упаковка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shop asked for the ___ as well as the receipt. (оригинальная упаковка)",
+        "hint": "Начало ответа: original…",
+        "explanation": "Original packaging — оригинальная упаковка. The shop asked for the original packaging as well as the receipt."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.original-packaging"
+    },
+    {
+      "id": "a2.return-item.label",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The washing instructions are on the ___. (ярлык или этикетка)",
+      "answers": [
+        "label"
+      ],
+      "options": [],
+      "hint": "Начало ответа: la…",
+      "explanation": "Label — ярлык или этикетка. The washing instructions are on the label.",
+      "vocabularyTerm": "label",
+      "vocabularyMeaning": "ярлык или этикетка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I checked the ___ for the size. (ярлык или этикетка)",
+        "hint": "Начало ответа: la…",
+        "explanation": "Label — ярлык или этикетка. I checked the label for the size."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.label"
+    },
+    {
+      "id": "a2.return-item.loose",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "These trousers are too ___ around the waist. (свободный, неплотно сидящий)",
+      "answers": [
+        "loose"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lo…",
+      "explanation": "Loose — свободный, неплотно сидящий. These trousers are too loose around the waist.",
+      "vocabularyTerm": "loose",
+      "vocabularyMeaning": "свободный, неплотно сидящий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shoes feel ___ even with thick socks. (свободный, неплотно сидящий)",
+        "hint": "Начало ответа: lo…",
+        "explanation": "Loose — свободный, неплотно сидящий. The shoes feel loose even with thick socks."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.loose"
+    },
+    {
+      "id": "a2.return-item.tight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The sleeves are too ___ for me. (тесный, плотно сидящий)",
+      "answers": [
+        "tight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ti…",
+      "explanation": "Tight — тесный, плотно сидящий. The sleeves are too tight for me.",
+      "vocabularyTerm": "tight",
+      "vocabularyMeaning": "тесный, плотно сидящий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "These boots feel ___ at the toes. (тесный, плотно сидящий)",
+        "hint": "Начало ответа: ti…",
+        "explanation": "Tight — тесный, плотно сидящий. These boots feel tight at the toes."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.tight"
+    },
+    {
+      "id": "a2.return-item.scratch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a deep ___ on the screen. (царапина)",
+      "answers": [
+        "scratch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scr…",
+      "explanation": "Scratch — царапина. There is a deep scratch on the screen.",
+      "vocabularyTerm": "scratch",
+      "vocabularyMeaning": "царапина",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I found a ___ on the table when I opened the box. (царапина)",
+        "hint": "Начало ответа: scr…",
+        "explanation": "Scratch — царапина. I found a scratch on the table when I opened the box."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.scratch"
+    },
+    {
+      "id": "a2.return-item.defect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The shop replaced the lamp because of a ___. (дефект, производственный недостаток)",
+      "answers": [
+        "defect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: def…",
+      "explanation": "Defect — дефект, производственный недостаток. The shop replaced the lamp because of a defect.",
+      "vocabularyTerm": "defect",
+      "vocabularyMeaning": "дефект, производственный недостаток",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ stops the lid from closing. (дефект, производственный недостаток)",
+        "hint": "Начало ответа: def…",
+        "explanation": "Defect — дефект, производственный недостаток. The defect stops the lid from closing."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.defect"
+    },
+    {
+      "id": "a2.return-item.store-credit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They offered ___ instead of cash. (сумма на покупки в том же магазине)",
+      "answers": [
+        "store credit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: store…",
+      "explanation": "Store credit — сумма на покупки в том же магазине. They offered store credit instead of cash.",
+      "vocabularyTerm": "store credit",
+      "vocabularyMeaning": "сумма на покупки в том же магазине",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can use the ___ on your next order with us. (сумма на покупки в том же магазине)",
+        "hint": "Начало ответа: store…",
+        "explanation": "Store credit — сумма на покупки в том же магазине. You can use the store credit on your next order with us."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.store-credit"
+    },
+    {
+      "id": "a2.return-item.refund-policy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___ before sending the item back. (правила возврата денег)",
+      "answers": [
+        "refund policy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: refund…",
+      "explanation": "Refund policy — правила возврата денег. Check the refund policy before sending the item back.",
+      "vocabularyTerm": "refund policy",
+      "vocabularyMeaning": "правила возврата денег",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ says you have thirty days. (правила возврата денег)",
+        "hint": "Начало ответа: refund…",
+        "explanation": "Refund policy — правила возврата денег. The refund policy says you have thirty days."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.refund-policy"
+    },
+    {
+      "id": "a2.return-item.return-by-post",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does the shop allow customers to ___? (вернуть покупку по почте)",
+      "answers": [
+        "return by post"
+      ],
+      "options": [],
+      "hint": "Начало ответа: return…",
+      "explanation": "Return by post — вернуть покупку по почте. Does the shop allow customers to return by post?",
+      "vocabularyTerm": "return by post",
+      "vocabularyMeaning": "вернуть покупку по почте",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Choose “___” if you cannot get to a shop. (вернуть покупку по почте)",
+        "hint": "Начало ответа: return…",
+        "explanation": "Return by post — вернуть покупку по почте. Choose “return by post” if you cannot get to a shop."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.return-by-post"
+    },
+    {
+      "id": "a2.return-item.ask-for-a-refund",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If the lamp is broken, I will ___. (попросить вернуть деньги)",
+      "answers": [
+        "ask for a refund"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ask for…",
+      "explanation": "Ask for a refund — попросить вернуть деньги. If the lamp is broken, I will ask for a refund.",
+      "vocabularyTerm": "ask for a refund",
+      "vocabularyMeaning": "попросить вернуть деньги",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can ___ at the customer service desk. (попросить вернуть деньги)",
+        "hint": "Начало ответа: ask for…",
+        "explanation": "Ask for a refund — попросить вернуть деньги. You can ask for a refund at the customer service desk."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.ask-for-a-refund"
+    },
+    {
+      "id": "a2.return-item.stop-working",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did the heater ___ as soon as you plugged it in? (перестать работать)",
+      "answers": [
+        "stop working"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stop w…",
+      "explanation": "Stop working — перестать работать. Did the heater stop working as soon as you plugged it in?",
+      "vocabularyTerm": "stop working",
+      "vocabularyMeaning": "перестать работать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The screen may ___ if the cable is loose. (перестать работать)",
+        "hint": "Начало ответа: stop w…",
+        "explanation": "Stop working — перестать работать. The screen may stop working if the cable is loose."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.stop-working"
+    },
+    {
+      "id": "a2.return-item.in-good-condition",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The box is torn, but the lamp is ___. (в хорошем состоянии)",
+      "answers": [
+        "in good condition"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in good…",
+      "explanation": "In good condition — в хорошем состоянии. The box is torn, but the lamp is in good condition.",
+      "vocabularyTerm": "in good condition",
+      "vocabularyMeaning": "в хорошем состоянии",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We only accept returns that are ___. (в хорошем состоянии)",
+        "hint": "Начало ответа: in good…",
+        "explanation": "In good condition — в хорошем состоянии. We only accept returns that are in good condition."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-good-condition"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.services",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Could I exchange this for a larger one?",
+  "cluster": "Appointments and services",
+  "theme": "food",
+  "status": "validated"
+}

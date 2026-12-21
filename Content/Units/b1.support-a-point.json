@@ -1,0 +1,139 @@
+{
+  "id": "b1.support-a-point",
+  "level": "B1",
+  "title": "Поддержать мнение доводом и примером",
+  "goal": "Объяснить практический выбор через одну причину и подходящий пример.",
+  "rule": "Сначала назовите позицию, затем добавьте релевантную причину. For example вводит пример, который помогает проверить, как предложение сработает в заданной ситуации.\n\nOne reason to choose Saturday is that the shared room is available then. For example, all four volunteers can help.",
+  "exercises": [
+    {
+      "id": "b1.support-a-point.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A group is deciding when to open a shared workshop. Which response supports a preference with a relevant example?",
+      "answers": [
+        "An earlier start could help people who take the first bus; for example, they could collect the tools before work."
+      ],
+      "options": [
+        "An earlier start could help people who take the first bus; for example, they could collect the tools before work.",
+        "An earlier start is always better for everyone.",
+        "The other time is a bad idea.",
+        "I like mornings. That is all."
+      ],
+      "hint": "Сначала назовите позицию, затем свяжите её с примером.",
+      "explanation": "Пример раскрывает причину предпочтения, не превращая её в универсальное правило.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.support-a-point.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "For ___, the community room is already open at nine.",
+      "answers": [
+        "example"
+      ],
+      "options": [],
+      "hint": "Введите слово, которым обычно вводят конкретный пример.",
+      "explanation": "For example показывает один конкретный факт в поддержку мысли.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.support-a-point.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Суббота подходит, потому что общая комната свободна».",
+      "answers": [
+        "Saturday works because the room is available."
+      ],
+      "options": [],
+      "hint": "Назовите предпочтение и факт, который его поддерживает.",
+      "explanation": "Because связывает выбранное время с доступностью комнаты.",
+      "tokens": [
+        "Saturday",
+        "works",
+        "because",
+        "the",
+        "room",
+        "is",
+        "available."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.support-a-point.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Community workshop options\nTuesday evening: the room is available, but two volunteers finish work at 19:00. Saturday morning: the room and all four volunteers are available. Either time is possible.\n\nWhat fact supports choosing Saturday morning? Answer in five words.",
+      "answers": [
+        "all four volunteers are available"
+      ],
+      "options": [],
+      "hint": "Сравните доступность волонтёров в двух вариантах.",
+      "explanation": "В субботу утром доступны все четыре волонтёра.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.support-a-point.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Sam: попросите привести ещё один проверяемый факт, который поддерживает выбор.",
+      "answers": [
+        "Could you give one more example?",
+        "What is another practical reason for Saturday morning?"
+      ],
+      "options": [],
+      "hint": "Задайте нейтральный вопрос о дополнительном примере или причине.",
+      "explanation": "Уточняющий вопрос помогает проверить аргумент, не отвергая чужое мнение.",
+      "dialogue": "Rina: I would choose Saturday morning for the workshop.\n\nSam: What supports that choice?\n\nRina: All four volunteers can help then.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.support-a-point.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы предлагаете библиотеке оставить стол для обмена книгами на весь день. Назовите один довод и конкретный пример.",
+      "answers": [
+        "Keeping the table open all day would give people more choice; for example, visitors could bring a book after work.",
+        "One reason to keep the table open all day is that people can visit at different times. For example, someone could bring a book after work."
+      ],
+      "options": [],
+      "hint": "Соедините позицию с причиной или примером через for example.",
+      "explanation": "Конкретный пример показывает, как предложенный вариант поможет посетителям.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.support-a-point.07",
+      "prompt": "Переведите на английский",
+      "context": "Например, короткая пробная встреча покажет, сколько людей сможет прийти.",
+      "answers": [
+        "For example, a short trial session will show how many people can attend.",
+        "A short trial session, for example, will show how many people can attend."
+      ],
+      "options": [],
+      "hint": "Сохраните идею примера и цель пробной встречи.",
+      "explanation": "Пример должен подтверждать мысль, а не добавлять неподтверждённую статистику.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.support-a-point.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Взрослая учебная группа решает, проводить ли еженедельные занятия утром или вечером. Напишите две короткие фразы. Рубрика: выберите время, приведите один аргумент и подкрепите его примером из расписания; не утверждайте, что оно подходит всем.",
+      "answers": [
+        "I would choose an evening session because several members finish work at six. For example, a 7 p.m. start gives them time to travel."
+      ],
+      "options": [],
+      "hint": "Сначала назовите время и причину, затем добавьте конкретный пример.",
+      "explanation": "Причина и пример показывают ход мысли без преувеличения её универсальности.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I would choose an evening session because several members finish work at six.",
+  "theme": "ideas",
+  "canDo": [
+    "поддержать практическое мнение одной причиной и подходящим примером."
+  ],
+  "status": "reviewed"
+}

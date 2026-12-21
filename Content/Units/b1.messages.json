@@ -1,0 +1,493 @@
+{
+  "id": "b1.messages",
+  "level": "B1",
+  "title": "Рабочие сообщения",
+  "goal": "Понять просьбу и описать действие в пассиве.",
+  "rule": "Passive: be + past participle. Он полезен, когда важен результат, а исполнитель второстепенен. Could you ...? смягчает просьбу.\n\nThe file was deleted.\nCould you send the report?",
+  "exercises": [
+    {
+      "id": "b1.messages.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The file ___ yesterday.",
+      "answers": [
+        "was deleted"
+      ],
+      "options": [
+        "was deleted",
+        "has delete",
+        "is deleting",
+        "delete"
+      ],
+      "hint": "Файл не выполняет действие сам; время — вчера.",
+      "explanation": "Past Simple Passive: was deleted.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.messages.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could you ___ me the report? Use send.",
+      "answers": [
+        "send"
+      ],
+      "options": [],
+      "hint": "После could нужен глагол без to.",
+      "explanation": "Could you send me the report?",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.messages.03",
+      "prompt": "Переведите на английский",
+      "context": "Отчёт был отправлен вчера.",
+      "answers": [
+        "The report was sent yesterday"
+      ],
+      "options": [],
+      "hint": "Нужен пассив в прошлом; send — sent — sent.",
+      "explanation": "The report was sent yesterday.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.messages.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Please send the draft by Friday. The final version is due next Tuesday.\n\nWhat is due on Friday? Write draft or final version.",
+      "answers": [
+        "draft",
+        "the draft"
+      ],
+      "options": [],
+      "hint": "У черновика и финальной версии разные сроки.",
+      "explanation": "By Friday относится к draft.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.messages.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The files ___ deleted by mistake last night.",
+      "answers": [
+        "were"
+      ],
+      "options": [
+        "was",
+        "are being",
+        "have",
+        "were"
+      ],
+      "hint": "Files — множественное число, действие в прошлом.",
+      "explanation": "The files were deleted — пассив в Past Simple.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.messages.spam-folder",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your invitation went to my ___. (Ваше приглашение попало в папку «Спам». Начните с s.)",
+      "answers": [
+        "spam folder"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spam…",
+      "explanation": "Spam folder — папка «Спам». Your invitation went to my spam folder.",
+      "vocabularyTerm": "spam folder",
+      "vocabularyMeaning": "папка «Спам»",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check the ___ if the email does not arrive. (Если письмо не пришло, проверьте папку «Спам». Начните с s.)",
+        "hint": "Начало ответа: spam…",
+        "explanation": "Spam folder — папка «Спам». Check the spam folder if the email does not arrive."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.spam-folder"
+    },
+    {
+      "id": "b1.messages.forward",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the email to Maria? (Не могли бы вы переслать письмо Марии?. Начните с f.)",
+      "answers": [
+        "forward"
+      ],
+      "options": [],
+      "hint": "Начало ответа: forw…",
+      "explanation": "Forward — переслать. Could you forward the email to Maria?",
+      "vocabularyTerm": "forward",
+      "vocabularyMeaning": "переслать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ this message to the whole team. (Перешлите, пожалуйста, это сообщение всей команде. Начните с f.)",
+        "hint": "Начало ответа: forw…",
+        "explanation": "Forward — переслать. Please forward this message to the whole team."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.forward"
+    },
+    {
+      "id": "b1.messages.reply-to-all",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please do not ___ unless everyone needs the answer. (Не отвечайте всем, если ответ нужен не всем. Начните с r.)",
+      "answers": [
+        "reply to all"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reply…",
+      "explanation": "Reply to all — ответить всем. Please do not reply to all unless everyone needs the answer.",
+      "vocabularyTerm": "reply to all",
+      "vocabularyMeaning": "ответить всем",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I clicked ___ by mistake. (Я по ошибке нажал «ответить всем». Начните с r.)",
+        "hint": "Начало ответа: reply…",
+        "explanation": "Reply to all — ответить всем. I clicked reply to all by mistake."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.reply-to-all"
+    },
+    {
+      "id": "b1.messages.mailing-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please add me to the ___. (Добавьте меня, пожалуйста, в список рассылки. Начните с m.)",
+      "answers": [
+        "mailing list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mailing…",
+      "explanation": "Mailing list — список рассылки. Please add me to the mailing list.",
+      "vocabularyTerm": "mailing list",
+      "vocabularyMeaning": "список рассылки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The news is sent to everyone on the ___. (Новости отправляют всем из списка рассылки. Начните с m.)",
+        "hint": "Начало ответа: mailing…",
+        "explanation": "Mailing list — список рассылки. The news is sent to everyone on the mailing list."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.mailing-list"
+    },
+    {
+      "id": "b1.messages.reminder",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will send a ___ the day before the meeting. (Я отправлю напоминание накануне встречи. Начните с r.)",
+      "answers": [
+        "reminder"
+      ],
+      "options": [],
+      "hint": "Начало ответа: remi…",
+      "explanation": "Reminder — напоминание. I will send a reminder the day before the meeting.",
+      "vocabularyTerm": "reminder",
+      "vocabularyMeaning": "напоминание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Thanks for the ___ about the invoice. (Спасибо за напоминание о счёте. Начните с r.)",
+        "hint": "Начало ответа: remi…",
+        "explanation": "Reminder — напоминание. Thanks for the reminder about the invoice."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.reminder"
+    },
+    {
+      "id": "b1.messages.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Отчёт уже отправлен».",
+      "answers": [
+        "The report has already been sent."
+      ],
+      "options": [],
+      "hint": "Начните с The report has.",
+      "explanation": "Present Perfect Passive: has been + sent.",
+      "tokens": [
+        "The",
+        "report",
+        "has",
+        "already",
+        "been",
+        "sent."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.messages.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The meeting notes ___ shared after every call.",
+      "answers": [
+        "are"
+      ],
+      "options": [
+        "is",
+        "be",
+        "being",
+        "are"
+      ],
+      "hint": "Notes — множественное число, регулярное действие.",
+      "explanation": "The notes are shared — пассив в Present Simple.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.messages.respond",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ by the end of the week. (Пожалуйста, ответьте до конца недели. Начните с r.)",
+      "answers": [
+        "respond"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resp…",
+      "explanation": "Respond — ответить, отреагировать. Please respond by the end of the week.",
+      "vocabularyTerm": "respond",
+      "vocabularyMeaning": "ответить, отреагировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How quickly do you ___ to customers? (Как быстро вы отвечаете клиентам?. Начните с r.)",
+        "hint": "Начало ответа: resp…",
+        "explanation": "Respond — ответить, отреагировать. How quickly do you respond to customers?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.respond"
+    },
+    {
+      "id": "b1.messages.as-agreed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I am sending you the updated plan. (Как договаривались, отправляю вам обновлённый план. Начните с a.)",
+      "answers": [
+        "as agreed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as ag…",
+      "explanation": "As agreed — как договаривались. as agreed, I am sending you the updated plan.",
+      "vocabularyTerm": "as agreed",
+      "vocabularyMeaning": "как договаривались",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will call you on Monday ___. (Я позвоню вам в понедельник, как договаривались. Начните с a.)",
+        "hint": "Начало ответа: as ag…",
+        "explanation": "As agreed — как договаривались. I will call you on Monday as agreed."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.as-agreed"
+    },
+    {
+      "id": "b1.messages.urgent",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this request ___, or can it wait? (Это срочный запрос или он может подождать?. Начните с u.)",
+      "answers": [
+        "urgent"
+      ],
+      "options": [],
+      "hint": "Начало ответа: urg…",
+      "explanation": "Urgent — срочный. Is this request urgent, or can it wait?",
+      "vocabularyTerm": "urgent",
+      "vocabularyMeaning": "срочный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Mark the message as ___ only when necessary. (Отмечайте сообщение как срочное только при необходимости. Начните с u.)",
+        "hint": "Начало ответа: urg…",
+        "explanation": "Urgent — срочный. Mark the message as urgent only when necessary."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.urgent"
+    },
+    {
+      "id": "b1.messages.automatic-reply",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Her ___ says she is back on Monday. (В её автоответе сказано, что она вернётся в понедельник. Начните с a.)",
+      "answers": [
+        "automatic reply"
+      ],
+      "options": [],
+      "hint": "Начало ответа: automatic…",
+      "explanation": "Automatic reply — автоответ. Her automatic reply says she is back on Monday.",
+      "vocabularyTerm": "automatic reply",
+      "vocabularyMeaning": "автоответ",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Set up an ___ before your holiday. (Настройте автоответ перед отпуском. Начните с a.)",
+        "hint": "Начало ответа: automatic…",
+        "explanation": "Automatic reply — автоответ. Set up an automatic reply before your holiday."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.automatic-reply"
+    },
+    {
+      "id": "b1.messages.inbox",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have forty emails in my ___. (У меня во входящих сорок писем. Начните с i.)",
+      "answers": [
+        "inbox"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inb…",
+      "explanation": "Inbox — входящие (папка писем). I have forty emails in my inbox.",
+      "vocabularyTerm": "inbox",
+      "vocabularyMeaning": "входящие (папка писем)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check your ___ for the invitation. (Проверьте входящие, там приглашение. Начните с i.)",
+        "hint": "Начало ответа: inb…",
+        "explanation": "Inbox — входящие (папка писем). Check your inbox for the invitation."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.inbox"
+    },
+    {
+      "id": "b1.messages.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The invoice was send yesterday. Исправьте фразу.",
+      "answers": [
+        "The invoice was sent yesterday"
+      ],
+      "options": [],
+      "hint": "В пассиве нужна третья форма глагола.",
+      "explanation": "Пассив: was + past participle — was sent.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.messages.09",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы переслать мне это письмо?",
+      "answers": [
+        "Could you forward me this email",
+        "Could you forward this email to me",
+        "Could you forward me this message",
+        "Could you forward this message to me"
+      ],
+      "options": [],
+      "hint": "Вежливая просьба начинается с Could you.",
+      "explanation": "Could you forward this email to me? — вежливая просьба.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.messages.proofread",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ my email before I send it? (Можете вычитать моё письмо перед отправкой?. Начните с p.)",
+      "answers": [
+        "proofread"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proo…",
+      "explanation": "Proofread — вычитать (текст). Could you proofread my email before I send it?",
+      "vocabularyTerm": "proofread",
+      "vocabularyMeaning": "вычитать (текст)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Always ___ important messages. (Всегда вычитывайте важные сообщения. Начните с p.)",
+        "hint": "Начало ответа: proo…",
+        "explanation": "Proofread — вычитать (текст). Always proofread important messages."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.proofread"
+    },
+    {
+      "id": "b1.messages.regarding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am writing ___ your order. (Пишу по поводу вашего заказа. Начните с r.)",
+      "answers": [
+        "regarding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rega…",
+      "explanation": "Regarding — относительно, по поводу. I am writing regarding your order.",
+      "vocabularyTerm": "regarding",
+      "vocabularyMeaning": "относительно, по поводу",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you have any questions ___ the invoice? (У вас есть вопросы по счёту?. Начните с r.)",
+        "hint": "Начало ответа: rega…",
+        "explanation": "Regarding — относительно, по поводу. Do you have any questions regarding the invoice?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.regarding"
+    },
+    {
+      "id": "b1.messages.bounce-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Emails to that old address ___. (Письма на старый адрес возвращаются. Начните с b.)",
+      "answers": [
+        "bounce back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bounce…",
+      "explanation": "Bounce back — вернуться (о недоставленном письме). Emails to that old address bounce back.",
+      "vocabularyTerm": "bounce back",
+      "vocabularyMeaning": "вернуться (о недоставленном письме)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Will my message ___ if the inbox is full? (Вернётся ли моё письмо, если ящик переполнен?. Начните с b.)",
+        "hint": "Начало ответа: bounce…",
+        "explanation": "Bounce back — вернуться (о недоставленном письме). Will my message bounce back if the inbox is full?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.bounce-back"
+    },
+    {
+      "id": "b1.messages.notify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ us if your address changes. (Пожалуйста, сообщите нам, если ваш адрес изменится. Начните с n.)",
+      "answers": [
+        "notify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Notify — уведомить. Please notify us if your address changes.",
+      "vocabularyTerm": "notify",
+      "vocabularyMeaning": "уведомить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We will ___ you when the parcel arrives. (Мы уведомим вас, когда придёт посылка. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Notify — уведомить. We will notify you when the parcel arrives."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.notify"
+    },
+    {
+      "id": "b1.messages.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Hi Tom, the contract was signed this morning. It has been forwarded to the finance team. Could you send the client a short reply to confirm? Thanks, Ana\n\nWho has the contract been forwarded to? Answer with three words.",
+      "answers": [
+        "the finance team"
+      ],
+      "options": [],
+      "hint": "Найдите предложение с forwarded.",
+      "explanation": "It has been forwarded to the finance team.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.messages.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега просит прислать презентацию, но её ещё проверяют. Напишите 2–3 предложения. Рубрика: используйте пассив для статуса (is being checked, will be sent) и назовите срок.",
+      "answers": [
+        "The presentation is being checked by Sam at the moment. It will be sent to you by three o’clock today."
+      ],
+      "options": [],
+      "hint": "Начните с The presentation is being checked…",
+      "explanation": "Пассив подчёркивает статус документа, а не исполнителя; срок указан через by.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Correspondence",
+  "theme": "work",
+  "status": "validated"
+}

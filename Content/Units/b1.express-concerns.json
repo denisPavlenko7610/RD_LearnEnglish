@@ -1,0 +1,143 @@
+{
+  "id": "b1.express-concerns",
+  "level": "B1",
+  "title": "Тактично обозначить опасение",
+  "goal": "Спокойно назвать возможный риск и предложить проверить факт до принятия решения.",
+  "rule": "Чтобы выразить сомнение без обвинения, используйте I’m concerned that… и назовите конкретное возможное последствие. Затем предложите проверку через Could we check whether…? Возможность не следует выдавать за установленный факт.\n\nI’m concerned that there may not be enough seats. Could we check the room capacity?",
+  "exercises": [
+    {
+      "id": "b1.express-concerns.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A schedule change may leave too little time to test a file. Which reply raises the concern without blaming anyone?",
+      "answers": [
+        "I’m a little concerned that we may not have enough time to check the file."
+      ],
+      "options": [
+        "I’m a little concerned that we may not have enough time to check the file.",
+        "You have made the schedule impossible.",
+        "This plan is careless.",
+        "I refuse to discuss the schedule."
+      ],
+      "hint": "Опишите возможный риск, а не обвиняйте собеседника.",
+      "explanation": "I’m concerned that… позволяет спокойно обозначить сомнение по поводу ситуации.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.express-concerns.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I’m concerned ___ the room may be too small for the group.",
+      "answers": [
+        "that"
+      ],
+      "options": [],
+      "hint": "Введите союз перед целым предложением о причине беспокойства.",
+      "explanation": "После I’m concerned that можно назвать конкретную возможную проблему.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.express-concerns.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можем проверить помещение в четверг?»",
+      "answers": [
+        "Could we check the room on Thursday?"
+      ],
+      "options": [],
+      "hint": "Начните с Could we check… и назовите день.",
+      "explanation": "Could we check… задаёт нейтральный вопрос для проверки факта.",
+      "tokens": [
+        "Could",
+        "we",
+        "check",
+        "the",
+        "room",
+        "on",
+        "Thursday?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.express-concerns.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Room booking\nThe workshop has 18 places. Twenty people have registered. The organiser can add chairs, but the fire-safety limit is 20.\n\nWhat should the organiser check before adding chairs? Answer with three words.",
+      "answers": [
+        "the safety limit"
+      ],
+      "options": [],
+      "hint": "Найдите ограничение перед решением добавить стулья.",
+      "explanation": "Нужно проверить fire-safety limit, а не предполагать, что вместимость можно менять.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.express-concerns.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Mina: спокойно назовите, что стоит проверить до подтверждения места.",
+      "answers": [
+        "Could we check the room capacity before we confirm?",
+        "Could we confirm how many people the room can safely hold?"
+      ],
+      "options": [],
+      "hint": "Задайте вопрос о вместимости до подтверждения.",
+      "explanation": "Проверка конкретного факта помогает обсудить риск без обвинений.",
+      "dialogue": "Alex: We could invite everyone to the small room.\n\nMina: I’m concerned that it may be crowded.\n\nAlex: What could we check first?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.express-concerns.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега предлагает отправить общий файл без проверки. Обозначьте сомнение и предложите проверить одну деталь.",
+      "answers": [
+        "I’m a little concerned that the dates may be out of date. Could we check the latest version first?",
+        "I’m concerned that the schedule may have changed. Could we confirm the dates before sending it?",
+        "I am a little concerned that the dates may be out of date. Could we check the latest version first?",
+        "I am concerned that the schedule may have changed. Could we confirm the dates before sending it?"
+      ],
+      "options": [],
+      "hint": "Назовите возможную проблему и задайте конкретный вопрос для проверки.",
+      "explanation": "Ответ отделяет сомнение от утверждения о том, кто допустил ошибку.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.express-concerns.07",
+      "prompt": "Переведите на английский",
+      "context": "Я беспокоюсь, что расписание может измениться. Можем уточнить время до рассылки?",
+      "answers": [
+        "I’m concerned that the schedule may change. Could we confirm the time before we send it?",
+        "I’m a little concerned that the schedule could change. Could we check the time before sending it?",
+        "I am concerned that the schedule may change. Could we confirm the time before we send it?",
+        "I am a little concerned that the schedule could change. Could we check the time before sending it?"
+      ],
+      "options": [],
+      "hint": "Сохраните осторожность: возможное изменение не представлено как факт.",
+      "explanation": "May или could передаёт возможность, а Could we… формулирует следующий шаг.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.express-concerns.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы помогаете организовать встречу в общем помещении. В списке 18 участников, а подтверждённая вместимость — 16 мест. Напишите организатору. Рубрика: обозначьте конкретное опасение, не обвиняйте людей и предложите проверить допустимый вариант до подтверждения.",
+      "answers": [
+        "I’m concerned that there may not be enough seats for everyone. Could we check whether another room is available before we confirm the booking?"
+      ],
+      "options": [],
+      "hint": "Начните с I’m concerned that… и предложите одну проверку.",
+      "explanation": "Сначала сообщите о возможном несоответствии, затем предложите проверить доступный вариант.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I’m concerned that there may not be enough seats for everyone.",
+  "theme": "ideas",
+  "canDo": [
+    "тактично назвать возможный риск и предложить проверить факт до решения."
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "a2.explain-problem",
+  "level": "A2",
+  "title": "Объяснить проблему",
+  "goal": "Объяснить, в чём состоит проблема, и описать, когда она возникает.",
+  "rule": "Чтобы описать неисправность, используйте The problem is (that)... — «Проблема в том, что...». Укажите условие с when: It doesn't work when I open the settings. После he/she/it ставьте doesn't + начальную форму (doesn't open), после I/you/we/they — don't + начальную форму (the buttons don't respond). Не добавляйте -s после doesn't: doesn't opens — неверно.\n\nThe problem is that the app doesn't open when I tap the icon. — Проблема в том, что приложение не открывается, когда я нажимаю значок.",
+  "canDo": [
+    "Я могу описать неисправность и сказать, когда она возникает."
+  ],
+  "modelPhrase": "The problem is that the app doesn't open when I tap the icon.",
+  "theme": "tech",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "a2.explain-problem.recognition-app",
+      "prompt": "Что именно не работает?",
+      "context": "In a support chat, a user says: “The problem is that the app doesn't open when I tap the icon.”",
+      "answers": [
+        "The app stays closed when the icon is tapped."
+      ],
+      "options": [
+        "The app stays closed when the icon is tapped.",
+        "The app opens, but the settings don't save.",
+        "The app closes when the user presses Save.",
+        "The phone cannot find the Wi-Fi network."
+      ],
+      "hint": "Open означает «открыться»; app не запускается после нажатия на значок.",
+      "explanation": "The app doesn't open when I tap the icon. — Приложение не открывается, когда я нажимаю значок.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.explain-problem.assembly-when",
+      "prompt": "Соберите фразу о неисправности.",
+      "context": "Экран настроек работает некорректно каждый раз, когда вы его открываете.",
+      "answers": [
+        "It doesn't work when I open the settings."
+      ],
+      "options": [],
+      "hint": "Начните с It doesn't work when...",
+      "explanation": "После It ставится doesn't, а после него — начальная форма work.",
+      "tokens": [
+        "It",
+        "doesn't",
+        "work",
+        "when",
+        "I",
+        "open",
+        "the",
+        "settings."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.explain-problem.recall-buttons",
+      "prompt": "Сообщите поддержке, что происходит после входа.",
+      "context": "После входа в аккаунт несколько кнопок на странице не реагируют.",
+      "answers": [
+        "The buttons don't respond after I sign in.",
+        "The buttons do not respond after I sign in."
+      ],
+      "options": [],
+      "hint": "Buttons — множественное число: используйте don't, затем начальную форму respond.",
+      "explanation": "С подлежащим во множественном числе: The buttons don't respond. Не говорите The buttons doesn't respond.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.explain-problem.recognition-plural",
+      "prompt": "Выберите грамматически правильное описание нескольких кнопок.",
+      "context": "A QA tester is describing several buttons that do not react.",
+      "answers": [
+        "The buttons don't respond."
+      ],
+      "options": [
+        "The buttons don't respond.",
+        "The buttons doesn't respond.",
+        "The button don't respond.",
+        "The buttons respond normally."
+      ],
+      "hint": "Several buttons — множественное число; выберите форму don't.",
+      "explanation": "Для buttons используйте don't. Doesn't используется с he, she или it.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.explain-problem.assembly-upload",
+      "prompt": "Соберите сообщение для службы поддержки.",
+      "context": "Файл не загружается, когда вы нажимаете Save.",
+      "answers": [
+        "The file doesn't upload when I press Save."
+      ],
+      "options": [],
+      "hint": "File — it, поэтому используйте doesn't + upload.",
+      "explanation": "The file doesn't upload when I press Save. — Файл не загружается, когда я нажимаю Save.",
+      "tokens": [
+        "The",
+        "file",
+        "doesn't",
+        "upload",
+        "when",
+        "I",
+        "press",
+        "Save."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.explain-problem.recall-sign-in",
+      "prompt": "Опишите QA-команде проблему со входом.",
+      "context": "During a test, the sign-in page stays blank after you enter your password.",
+      "answers": [
+        "The problem is that the sign-in page doesn't load when I enter my password.",
+        "The sign-in page doesn't load when I enter my password.",
+        "The login page doesn't load when I enter my password.",
+        "The problem is that the sign-in page does not load when I enter my password.",
+        "The sign-in page does not load when I enter my password.",
+        "The login page does not load when I enter my password."
+      ],
+      "options": [],
+      "hint": "Sign-in page — it; опишите, что происходит после ввода пароля.",
+      "explanation": "The sign-in page doesn't load when I enter my password. — Страница входа не загружается, когда я ввожу пароль.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.explain-problem.recall-coffee-machine",
+      "prompt": "Объясните сотруднику кафе, когда возникает проблема.",
+      "context": "The café worker asks when the coffee machine fails; it does not start when you press the Start button.",
+      "answers": [
+        "The coffee machine doesn't start when I press the Start button.",
+        "It doesn't start when I press the Start button.",
+        "The coffee machine does not start when I press the Start button.",
+        "It does not start when I press the Start button."
+      ],
+      "options": [],
+      "hint": "Назовите прибор или замените его на it; после doesn't используйте start.",
+      "explanation": "The coffee machine doesn't start when I press the Start button. — Кофемашина не запускается, когда я нажимаю кнопку Start.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.explain-problem.use-wifi",
+      "prompt": "Кратко объясните оператору, в чём проблема.",
+      "context": "Your phone can see your home Wi-Fi network but cannot connect to it. Support asks: “What seems to be the problem?”",
+      "answers": [
+        "The problem is that my phone doesn't connect to my home Wi-Fi.",
+        "My phone won't connect to my home Wi-Fi.",
+        "The problem is that my phone does not connect to my home Wi-Fi.",
+        "My phone will not connect to my home Wi-Fi."
+      ],
+      "options": [],
+      "hint": "Опишите, что именно не удаётся сделать телефону.",
+      "explanation": "The problem is that my phone doesn't connect to my home Wi-Fi. — Проблема в том, что телефон не подключается к домашнему Wi-Fi.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ]
+}

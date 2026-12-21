@@ -1,0 +1,409 @@
+{
+  "id": "a1.rainy-walk",
+  "level": "A1",
+  "title": "Зонт для дождливой прогулки",
+  "goal": "Взять подходящую вещь в дождливый день и сообщить о готовности.",
+  "rule": "Present Simple описывает привычку или инструкцию, а Present Continuous — происходящее сейчас или план на сегодня. Because связывает предмет с причиной.\n\nI am taking an umbrella because it is raining.",
+  "exercises": [
+    {
+      "id": "a1.rainy-walk.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The sky is grey and the path is wet. What should Maya take with her?",
+      "answers": [
+        "She should take an umbrella."
+      ],
+      "options": [
+        "She should take an umbrella.",
+        "She should take a suitcase.",
+        "She should take the car keys to swim.",
+        "She should take breakfast to the moon."
+      ],
+      "hint": "Выберите предмет, который подходит к дождю.",
+      "explanation": "An umbrella protects a person from rain.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.rainy-walk.light-bag-vocab",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Maya takes a ___ as well as an umbrella.",
+      "answers": [
+        "light bag"
+      ],
+      "options": [
+        "light bag",
+        "suitcase",
+        "ticket",
+        "sandwich"
+      ],
+      "hint": "Небольшая сумка, которую удобно нести.",
+      "explanation": "Light bag — лёгкая сумка.",
+      "vocabularyTerm": "light bag",
+      "vocabularyMeaning": "лёгкая сумка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She carries a ___ on the walk.",
+        "hint": "Небольшая сумка.",
+        "explanation": "Light bag — лёгкая сумка, которую удобно брать на прогулку."
+      },
+      "senseId": "expressions.light-bag-rainy-walk",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.rainy-walk.raincoat-vocab",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A ___ covers your coat and keeps it dry.",
+      "answers": [
+        "raincoat"
+      ],
+      "options": [
+        "raincoat",
+        "suitcase",
+        "sandwich",
+        "ticket"
+      ],
+      "hint": "Одежда, которую надевают поверх пальто.",
+      "explanation": "Raincoat — дождевик, одежда для дождя.",
+      "vocabularyTerm": "raincoat",
+      "vocabularyMeaning": "дождевик",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Sam does not need a ___ because his umbrella is enough.",
+        "hint": "Одежда для дождя.",
+        "explanation": "Raincoat — дождевик; зонт уже защищает от дождя."
+      },
+      "senseId": "words.raincoat-rainy-walk",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.rainy-walk.wet-path-vocab",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The rain has made the ___ slippery.",
+      "answers": [
+        "wet path"
+      ],
+      "options": [
+        "wet path",
+        "bag",
+        "table",
+        "ticket"
+      ],
+      "hint": "Дорожка после дождя.",
+      "explanation": "Wet path — мокрая тропинка.",
+      "vocabularyTerm": "wet path",
+      "vocabularyMeaning": "мокрая тропинка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Maya walks carefully on the ___.",
+        "hint": "Тропинка после дождя.",
+        "explanation": "Wet path — мокрая тропинка, по которой нужно идти осторожно."
+      },
+      "senseId": "expressions.wet-path-rainy-walk",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.rainy-walk.pairs",
+      "prompt": "Соедините слово и значение",
+      "context": "Подберите пары для дождливой прогулки.",
+      "answers": [
+        "light bag"
+      ],
+      "options": [],
+      "hint": "Начните с предмета, который защищает от дождя.",
+      "explanation": "Light bag — лёгкая сумка, raincoat — дождевик, wet path — мокрая тропинка.",
+      "pairs": [
+        {
+          "left": "light bag",
+          "right": "лёгкая сумка"
+        },
+        {
+          "left": "raincoat",
+          "right": "дождевик"
+        },
+        {
+          "left": "wet path",
+          "right": "мокрая тропинка"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.rainy-walk.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "It is raining, so we need an ___.",
+      "answers": [
+        "umbrella"
+      ],
+      "options": [],
+      "hint": "Введите предмет для защиты от дождя.",
+      "explanation": "Umbrella начинается с гласного звука в этом значении.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.rainy-walk.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я беру зонт и закрываю дверь».",
+      "answers": [
+        "I take an umbrella and lock the door."
+      ],
+      "options": [],
+      "hint": "Назовите предмет и действие с дверью.",
+      "explanation": "Present Simple подходит для обычного действия или инструкции.",
+      "tokens": [
+        "I",
+        "take",
+        "an",
+        "umbrella",
+        "and",
+        "lock",
+        "the",
+        "door."
+      ],
+      "distractors": [
+        "window",
+        "coffee"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a1.rainy-walk.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Sam writes: “Can we meet at the park at ten on Saturday?” Напишите короткий ответ: поблагодарите его и подтвердите время.",
+      "answers": [
+        "Thanks, Sam. Saturday at ten works for me. See you at the park.",
+        "Hi Sam. Yes, ten on Saturday is good for me. Thank you."
+      ],
+      "options": [],
+      "hint": "Поблагодарите Sam и подтвердите день и время.",
+      "explanation": "Оба варианта подтверждают одну и ту же договорённость.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.07",
+      "prompt": "Переведите на английский",
+      "context": "Я беру зонт, потому что идёт дождь.",
+      "answers": [
+        "I am taking an umbrella because it is raining.",
+        "I take an umbrella because it is raining."
+      ],
+      "options": [],
+      "hint": "Используйте Present Continuous или Present Simple в зависимости от ситуации.",
+      "explanation": "Оба ответа описывают настоящее решение или обычное действие.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.rainy-walk.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Maya writes: “Can you join our walk at eleven on Sunday? Let’s meet at the main gate.” Напишите короткий ответ: подтвердите, что сможете прийти, и место встречи.",
+      "answers": [
+        "Thanks, Maya. Yes, I can come at eleven on Sunday. See you at the main gate.",
+        "Hi Maya. Sunday at eleven works for me. I will meet you at the main gate."
+      ],
+      "options": [],
+      "hint": "Подтвердите день, время и место встречи.",
+      "explanation": "Это другая договорённость: короткий ответ подтверждает время и место.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Where is the meeting point?",
+      "answers": [
+        "the North Gate",
+        "North Gate"
+      ],
+      "options": [],
+      "hint": "Найдите место после Meet at.",
+      "explanation": "В объявлении местом встречи назван North Gate.",
+      "transcript": "Park walk notice\nMeet at the North Gate at 10:00 on Saturday. The café opens at nine.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What should Maya bring?",
+      "answers": [
+        "a light raincoat",
+        "a raincoat",
+        "raincoat"
+      ],
+      "options": [],
+      "hint": "Найдите предмет после Please bring.",
+      "explanation": "Sam просит Maya взять дождевик.",
+      "transcript": "Message to Maya: The park walk starts at 11:00 on Sunday. Please bring a light raincoat. Sam",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Опишите одним предложением, что вы обычно надеваете на прохладную прогулку.",
+      "answers": [
+        "I wear a warm coat on a cool walk.",
+        "I wear a coat when the weather is cool."
+      ],
+      "options": [],
+      "hint": "Назовите одежду и подходящую погоду.",
+      "explanation": "Оба варианта описывают подходящую одежду для прохладной прогулки.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Опишите одним предложением, как вы идёте по мокрой тропинке.",
+      "answers": [
+        "I walk carefully on the wet path.",
+        "I walk slowly on the wet path."
+      ],
+      "options": [],
+      "hint": "Назовите место и осторожное действие.",
+      "explanation": "Оба варианта описывают безопасное действие на мокрой тропинке.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.13",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What time does the tool shed open?",
+      "answers": [
+        "9:00",
+        "at 9:00",
+        "nine"
+      ],
+      "options": [],
+      "hint": "Найдите время после opens at.",
+      "explanation": "Сарай открывается в 9:00.",
+      "transcript": "Community garden notice\nThe tool shed opens at 9:00 on Saturday. Return borrowed gloves to the blue box.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Where does the group meet?",
+      "answers": [
+        "Room 2",
+        "in Room 2"
+      ],
+      "options": [],
+      "hint": "Найдите место после meets in.",
+      "explanation": "Группа встречается в Room 2.",
+      "transcript": "Library message\nThe reading group meets in Room 2 on Thursday. Bring one book to share.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Write one sentence about a place you visit after work. Say what you do there.",
+      "answers": [
+        "I go to the library after work to read.",
+        "After work, I visit the library and read."
+      ],
+      "options": [],
+      "hint": "Назовите место и простое действие после работы.",
+      "explanation": "Оба варианта описывают посещение библиотеки после работы.",
+      "openResponse": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Write one sentence about your morning routine and include a time.",
+      "answers": [
+        "I have breakfast at seven in the morning.",
+        "I eat breakfast at seven every morning."
+      ],
+      "options": [],
+      "hint": "Назовите обычное утреннее действие и время.",
+      "explanation": "Оба варианта описывают завтрак в семь утра.",
+      "openResponse": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.17",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "A neighbour writes: “Can you return my library book today?” Write a short reply: say yes, name when you can return it, and thank them.",
+      "answers": [
+        "Yes, I can return it at four. Thanks for asking.",
+        "I can take it back at four today. Thank you."
+      ],
+      "options": [],
+      "hint": "Подтвердите действие, назовите время и поблагодарите.",
+      "explanation": "Оба варианта подтверждают возврат книги сегодня в четыре.",
+      "openResponse": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.18",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "A friend writes: “Would you like to join the reading group on Friday?” Write a short reply: accept and say what time you can meet.",
+      "answers": [
+        "Thanks, I would like to join. I can meet at six on Friday.",
+        "Yes, I can come to the reading group at six. Thank you."
+      ],
+      "options": [],
+      "hint": "Примите приглашение и укажите время встречи.",
+      "explanation": "Оба варианта принимают приглашение на пятницу в шесть.",
+      "openResponse": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Maya: зонт есть, а дождевика не нужно.",
+      "answers": [
+        "No, my umbrella is enough.",
+        "I have an umbrella, so I do not need a raincoat."
+      ],
+      "options": [],
+      "hint": "Ответьте коротко и назовите причину.",
+      "explanation": "A short reason is enough for this familiar situation.",
+      "dialogue": "Sam: It is starting to rain.\n\nMaya: I have an umbrella.\n\nSam: Good. Do you need a raincoat too?",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a1.rainy-walk.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Maya looks at the sky. She takes a small umbrella, a hat and a light bag.\n\nWhat does she take to protect herself from rain?\n\nAnswer with two words.",
+      "answers": [
+        "an umbrella",
+        "umbrella"
+      ],
+      "options": [],
+      "hint": "Найдите предмет именно для дождя.",
+      "explanation": "The umbrella is the item for rain.",
+      "lesson": 3,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I have an umbrella, so I am ready for the rain.",
+  "theme": "leisure",
+  "canDo": [
+    "подготовить прогулку в дождь и коротким сообщением подтвердить время встречи.",
+    "прочитать заметку о прогулке и написать простую фразу о погодной одежде или пути.",
+    "прочитать короткое объявление или сообщение и написать простой ответ о времени, месте или повседневном деле."
+  ],
+  "status": "validated"
+}

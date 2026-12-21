@@ -1,0 +1,522 @@
+{
+  "id": "b1.reported-update",
+  "level": "B1",
+  "title": "Передать сообщение коллеги",
+  "goal": "Сообщить, что уже сказали или спросили.",
+  "rule": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.\n\nMaya said that the file was ready. — Майя сказала, что файл был готов.\nMaya told me the file was ready. — Майя сказала мне, что файл был готов.",
+  "exercises": [
+    {
+      "id": "b1.reported-update.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Leo ___ us that the workshop was full.",
+      "answers": [
+        "told"
+      ],
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+      "explanation": "После told можно сразу поставить получателя us.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.reported-update.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите «Она сказала мне об этом». Используйте told и about it.",
+      "answers": [
+        "She told me about it."
+      ],
+      "options": [],
+      "hint": "После told поставьте me.",
+      "explanation": "Tell someone about something — рассказать кому-то о чём-то.",
+      "tokens": [
+        "She",
+        "told",
+        "me",
+        "about",
+        "it."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.reported-update.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Rita ___ that the office was closed. (Используйте прошедшую форму say.)",
+      "answers": [
+        "said"
+      ],
+      "options": [],
+      "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+      "explanation": "Прошедшая форма say — said.",
+      "reviewContext": {
+        "context": "The notice ___ that the lift was closed. (Используйте прошедшую форму say.)",
+        "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+        "explanation": "The notice said — в объявлении было сказано."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.reported-update.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Передайте слова Роба, избегая прямой цитаты. Rob ___ me the parcel was ready. (Используйте tell.)",
+      "answers": [
+        "told"
+      ],
+      "options": [],
+      "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+      "explanation": "Tell → told. Получатель me стоит сразу после глагола.",
+      "dialogue": "You: Did you hear from Nina?\n\nRob: Yes, she told me the parcel was ready.\n\nYou: Great. I’ll collect it after lunch.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.reported-update.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Omar said the meeting was still at nine. He told Ana that it had moved to Room 4.\n\nЧто изменилось? Напишите time или room.",
+      "answers": [
+        "room"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Время осталось прежним; изменился кабинет.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.reported-update.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Maya ___ me that the file was ready.",
+      "answers": [
+        "told"
+      ],
+      "options": [
+        "spoke",
+        "talked",
+        "told",
+        "said"
+      ],
+      "hint": "После глагола сразу стоит получатель me.",
+      "explanation": "Tell требует получателя: Maya told me…",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.reported-update.mention",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did she ___ the new price? (Она упоминала новую цену?. Начните с m.)",
+      "answers": [
+        "mention"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ment…",
+      "explanation": "Mention — упомянуть. Did she mention the new price?",
+      "vocabularyTerm": "mention",
+      "vocabularyMeaning": "упомянуть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He did not ___ any problems. (Он не упоминал никаких проблем. Начните с m.)",
+        "hint": "Начало ответа: ment…",
+        "explanation": "Mention — упомянуть. He did not mention any problems."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.mention"
+    },
+    {
+      "id": "b1.reported-update.according-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ Maya, the file is ready. (По словам Майи, файл готов. Начните с a.)",
+      "answers": [
+        "according to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: according…",
+      "explanation": "According to — по словам, согласно. according to Maya, the file is ready.",
+      "vocabularyTerm": "according to",
+      "vocabularyMeaning": "по словам, согласно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The train is late ___ the app. (Согласно приложению, поезд опаздывает. Начните с a.)",
+        "hint": "Начало ответа: according…",
+        "explanation": "According to — по словам, согласно. The train is late according to the app."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.according-to"
+    },
+    {
+      "id": "b1.reported-update.pass-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the message to Leo? (Можете передать сообщение Лео?. Начните с p.)",
+      "answers": [
+        "pass on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pass…",
+      "explanation": "Pass on — передать (сообщение). Could you pass on the message to Leo?",
+      "vocabularyTerm": "pass on",
+      "vocabularyMeaning": "передать (сообщение)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ your thanks to the team. (Я передам вашу благодарность команде. Начните с p.)",
+        "hint": "Начало ответа: pass…",
+        "explanation": "Pass on — передать (сообщение). I will pass on your thanks to the team."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.pass-on"
+    },
+    {
+      "id": "b1.reported-update.complain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Several customers ___ about the noise. (Несколько клиентов жалуются на шум. Начните с c.)",
+      "answers": [
+        "complain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Complain — жаловаться. Several customers complain about the noise.",
+      "vocabularyTerm": "complain",
+      "vocabularyMeaning": "жаловаться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did anyone ___ about the delay? (Кто-нибудь жаловался на задержку?. Начните с c.)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Complain — жаловаться. Did anyone complain about the delay?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.complain"
+    },
+    {
+      "id": "b1.reported-update.admit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He had to ___ that he forgot the file. (Ему пришлось признать, что он забыл файл. Начните с a.)",
+      "answers": [
+        "admit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: adm…",
+      "explanation": "Admit — признать. He had to admit that he forgot the file.",
+      "vocabularyTerm": "admit",
+      "vocabularyMeaning": "признать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She was happy to ___ her mistake. (Она охотно признала свою ошибку. Начните с a.)",
+        "hint": "Начало ответа: adm…",
+        "explanation": "Admit — признать. She was happy to admit her mistake."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.admit"
+    },
+    {
+      "id": "b1.reported-update.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Она сказала мне, что занята».",
+      "answers": [
+        "She told me that she was busy.",
+        "She told me she was busy."
+      ],
+      "options": [],
+      "hint": "Начните с She told me.",
+      "explanation": "Told me that…: время сдвигается назад — was busy.",
+      "tokens": [
+        "She",
+        "told",
+        "me",
+        "that",
+        "she",
+        "was",
+        "busy."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.reported-update.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Leo said ___ he would be late.",
+      "answers": [
+        "that"
+      ],
+      "options": [
+        "me",
+        "what",
+        "it",
+        "that"
+      ],
+      "hint": "После said получатель не ставится.",
+      "explanation": "Leo said that he would be late. That можно опустить.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.reported-update.deny",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did the supplier ___ the delay? (Поставщик отрицал задержку?. Начните с d.)",
+      "answers": [
+        "deny"
+      ],
+      "options": [],
+      "hint": "Начало ответа: de…",
+      "explanation": "Deny — отрицать. Did the supplier deny the delay?",
+      "vocabularyTerm": "deny",
+      "vocabularyMeaning": "отрицать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Nobody can ___ that the plan worked. (Никто не может отрицать, что план сработал. Начните с d.)",
+        "hint": "Начало ответа: de…",
+        "explanation": "Deny — отрицать. Nobody can deny that the plan worked."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.deny"
+    },
+    {
+      "id": "b1.reported-update.announce",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The company will ___ the results tomorrow. (Компания объявит результаты завтра. Начните с a.)",
+      "answers": [
+        "announce"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anno…",
+      "explanation": "Announce — объявить. The company will announce the results tomorrow.",
+      "vocabularyTerm": "announce",
+      "vocabularyMeaning": "объявить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who is going to ___ the winner? (Кто объявит победителя?. Начните с a.)",
+        "hint": "Начало ответа: anno…",
+        "explanation": "Announce — объявить. Who is going to announce the winner?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.announce"
+    },
+    {
+      "id": "b1.reported-update.warn",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She tried to ___ us about the traffic. (Она пыталась предупредить нас о пробках. Начните с w.)",
+      "answers": [
+        "warn"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wa…",
+      "explanation": "Warn — предупредить. She tried to warn us about the traffic.",
+      "vocabularyTerm": "warn",
+      "vocabularyMeaning": "предупредить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the team about the change. (Пожалуйста, предупредите команду об изменении. Начните с w.)",
+        "hint": "Начало ответа: wa…",
+        "explanation": "Warn — предупредить. Please warn the team about the change."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.warn"
+    },
+    {
+      "id": "b1.reported-update.reassure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He called to ___ the client. (Он позвонил, чтобы успокоить клиента. Начните с r.)",
+      "answers": [
+        "reassure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reas…",
+      "explanation": "Reassure — успокоить, заверить. He called to reassure the client.",
+      "vocabularyTerm": "reassure",
+      "vocabularyMeaning": "успокоить, заверить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ the new staff that the test is easy? (Можете заверить новых сотрудников, что тест простой?. Начните с r.)",
+        "hint": "Начало ответа: reas…",
+        "explanation": "Reassure — успокоить, заверить. Can you reassure the new staff that the test is easy?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.reassure"
+    },
+    {
+      "id": "b1.reported-update.rumour",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ that the office will move. (Ходит слух, что офис переедет. Начните с r.)",
+      "answers": [
+        "rumour"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rum…",
+      "explanation": "Rumour — слух. There is a rumour that the office will move.",
+      "vocabularyTerm": "rumour",
+      "vocabularyMeaning": "слух",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not believe every ___ you hear. (Не верьте каждому слуху. Начните с r.)",
+        "hint": "Начало ответа: rum…",
+        "explanation": "Rumour — слух. Do not believe every rumour you hear."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.rumour"
+    },
+    {
+      "id": "b1.reported-update.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "He said me that the room was free. Исправьте фразу.",
+      "answers": [
+        "He told me that the room was free",
+        "He told me the room was free",
+        "He said that the room was free",
+        "He said the room was free"
+      ],
+      "options": [],
+      "hint": "Say не используется с получателем без to.",
+      "explanation": "С получателем нужен told me; без получателя — said that.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.reported-update.10",
+      "prompt": "Переведите на английский",
+      "context": "Анна спросила, где лежат ключи.",
+      "answers": [
+        "Anna asked where the keys were",
+        "Anna asked me where the keys were"
+      ],
+      "options": [],
+      "hint": "В косвенном вопросе прямой порядок слов.",
+      "explanation": "Anna asked where the keys were: подлежащее стоит перед глаголом.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.reported-update.word-for-word",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please repeat the message ___. (Пожалуйста, повторите сообщение дословно. Начните с w.)",
+      "answers": [
+        "word for word"
+      ],
+      "options": [],
+      "hint": "Начало ответа: word…",
+      "explanation": "Word for word — дословно. Please repeat the message word for word.",
+      "vocabularyTerm": "word for word",
+      "vocabularyMeaning": "дословно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I cannot remember what she said ___. (Я не помню дословно, что она сказала. Начните с w.)",
+        "hint": "Начало ответа: word…",
+        "explanation": "Word for word — дословно. I cannot remember what she said word for word."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.word-for-word"
+    },
+    {
+      "id": "b1.reported-update.in-short",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the project is on track. (Короче говоря, проект идёт по плану. Начните с i.)",
+      "answers": [
+        "in short"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in sh…",
+      "explanation": "In short — короче говоря. in short, the project is on track.",
+      "vocabularyTerm": "in short",
+      "vocabularyMeaning": "короче говоря",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The meeting was long but, ___, nothing changed. (Встреча была долгой, но, короче говоря, ничего не изменилось. Начните с i.)",
+        "hint": "Начало ответа: in sh…",
+        "explanation": "In short — короче говоря. The meeting was long but, in short, nothing changed."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.in-short"
+    },
+    {
+      "id": "b1.reported-update.get-the-message",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did everyone ___ about the new hours? (Все поняли сообщение о новом графике?. Начните с g.)",
+      "answers": [
+        "get the message"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get the message — понять (сообщение, намёк). Did everyone get the message about the new hours?",
+      "vocabularyTerm": "get the message",
+      "vocabularyMeaning": "понять (сообщение, намёк)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I hope they ___ this time. (Надеюсь, в этот раз они поймут. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get the message — понять (сообщение, намёк). I hope they get the message this time."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.get-the-message"
+    },
+    {
+      "id": "b1.reported-update.spread-the-word",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ about the charity run. (Пожалуйста, расскажите всем о благотворительном забеге. Начните с s.)",
+      "answers": [
+        "spread the word"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spread…",
+      "explanation": "Spread the word — распространить информацию. Please spread the word about the charity run.",
+      "vocabularyTerm": "spread the word",
+      "vocabularyMeaning": "распространить информацию",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you help us ___ about the new class? (Поможете рассказать людям о новом занятии?. Начните с s.)",
+        "hint": "Начало ответа: spread…",
+        "explanation": "Spread the word — распространить информацию. Can you help us spread the word about the new class?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.spread-the-word"
+    },
+    {
+      "id": "b1.reported-update.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message from reception: Mr Lee called at ten. He said that his train was delayed and that he would arrive after lunch. He asked if the meeting could start at two.\n\nAt what time does Mr Lee want the meeting to start? Answer with one word.",
+      "answers": [
+        "two",
+        "at two"
+      ],
+      "options": [],
+      "hint": "Найдите He asked if…",
+      "explanation": "He asked if the meeting could start at two.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.reported-update.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега Сара написала: «Я не успею на встречу, начинайте без меня». Передайте это руководителю в 1–2 предложениях. Рубрика: используйте косвенную речь (said that, told me that) и сдвиг времени.",
+      "answers": [
+        "Sara told me that she would not make it to the meeting. She said that we should start without her."
+      ],
+      "options": [],
+      "hint": "Начните с Sara told me that…",
+      "explanation": "Will сдвигается в would; told me и said that передают сообщение.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Correspondence",
+  "theme": "work",
+  "status": "validated"
+}

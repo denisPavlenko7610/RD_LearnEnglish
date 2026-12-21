@@ -1,0 +1,546 @@
+{
+  "id": "b1.everyday-words",
+  "level": "B1",
+  "title": "Что важно для решения",
+  "goal": "Обсуждать выбор, поддержку и улучшения.",
+  "rule": "Слова для обсуждения решений часто требуют определённой формы после себя. После avoid и suggest действие ставится в форму на -ing, после decide и plan — to + глагол. Likely и unlikely сочетаются с to + глагол.\n\nWe should avoid making the same mistake. — Нам стоит не повторять ту же ошибку.\nThe price is likely to rise. — Цена, вероятно, вырастет.",
+  "exercises": [
+    {
+      "id": "b1.everyday-words.avoid",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Try to ___ travelling during rush hour. (Старайтесь избегать поездок в час пик. Начните с a.)",
+      "answers": [
+        "avoid"
+      ],
+      "options": [],
+      "hint": "Начало ответа: av…",
+      "explanation": "После avoid перед действием нужна форма с -ing.",
+      "vocabularyTerm": "avoid",
+      "vocabularyMeaning": "избегать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We should ___ making the same mistake. (Нужно избежать повторения ошибки. Начните с a.)",
+        "hint": "Начало ответа: av…",
+        "explanation": "После avoid перед действием нужна форма с -ing."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.avoid"
+    },
+    {
+      "id": "b1.everyday-words.suggest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ a better time? (Можете предложить время получше? Начните с s.)",
+      "answers": [
+        "suggest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sug…",
+      "explanation": "Suggest принимает существительное или действие в форме на -ing.",
+      "vocabularyTerm": "suggest",
+      "vocabularyMeaning": "предложить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I ___ leaving before the traffic gets heavy. (Предлагаю выехать пораньше. Начните с s.)",
+        "hint": "Начало ответа: sug…",
+        "explanation": "Suggest принимает существительное или действие в форме на -ing."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.suggest"
+    },
+    {
+      "id": "b1.everyday-words.improve",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We want to ___ the service. (Хотим улучшить сервис. Начните с i.)",
+      "answers": [
+        "improve"
+      ],
+      "options": [],
+      "hint": "Начало ответа: imp…",
+      "explanation": "Improve означает сделать что-то лучше или стать лучше.",
+      "vocabularyTerm": "improve",
+      "vocabularyMeaning": "улучшить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How can we ___ these instructions? (Как улучшить инструкции? Начните с i.)",
+        "hint": "Начало ответа: imp…",
+        "explanation": "Improve означает сделать что-то лучше или стать лучше."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.improve"
+    },
+    {
+      "id": "b1.everyday-words.support",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We’ll ___ you while you learn the new system. (Мы вас поддержим. Начните с s.)",
+      "answers": [
+        "support"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sup…",
+      "explanation": "Support someone — поддержать человека; support a change — поддержать изменение.",
+      "vocabularyTerm": "support",
+      "vocabularyMeaning": "поддержать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can the team ___ this change? (Команда может поддержать изменение? Начните с s.)",
+        "hint": "Начало ответа: sup…",
+        "explanation": "Support someone — поддержать человека; support a change — поддержать изменение."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.support"
+    },
+    {
+      "id": "b1.everyday-words.likely",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A delay is ___ because of the snow. (Задержка вероятна. Начните с l.)",
+      "answers": [
+        "likely"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lik…",
+      "explanation": "Be likely и be likely to выражают вероятность.",
+      "vocabularyTerm": "likely",
+      "vocabularyMeaning": "вероятный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The price is ___ to go up next month. (Цена, вероятно, вырастет. Начните с l.)",
+        "hint": "Начало ответа: lik…",
+        "explanation": "Be likely и be likely to выражают вероятность."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.likely"
+    },
+    {
+      "id": "b1.everyday-words.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We should avoid ___ the same mistake.",
+      "answers": [
+        "making"
+      ],
+      "options": [
+        "make",
+        "to make",
+        "made",
+        "making"
+      ],
+      "hint": "После avoid — форма на -ing.",
+      "explanation": "Avoid making — избегать (делать).",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.everyday-words.require",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The job will ___ some training. (Эта работа потребует обучения. Начните с r.)",
+      "answers": [
+        "require"
+      ],
+      "options": [],
+      "hint": "Начало ответа: requ…",
+      "explanation": "Require — требовать. The job will require some training.",
+      "vocabularyTerm": "require",
+      "vocabularyMeaning": "требовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Does this form ___ a signature? (Для этой формы нужна подпись?. Начните с r.)",
+        "hint": "Начало ответа: requ…",
+        "explanation": "Require — требовать. Does this form require a signature?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.require"
+    },
+    {
+      "id": "b1.everyday-words.reduce",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We want to ___ costs. (Мы хотим сократить расходы. Начните с r.)",
+      "answers": [
+        "reduce"
+      ],
+      "options": [],
+      "hint": "Начало ответа: red…",
+      "explanation": "Reduce — сократить, уменьшить. We want to reduce costs.",
+      "vocabularyTerm": "reduce",
+      "vocabularyMeaning": "сократить, уменьшить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can we ___ the number of steps? (Можем сократить число шагов?. Начните с r.)",
+        "hint": "Начало ответа: red…",
+        "explanation": "Reduce — сократить, уменьшить. Can we reduce the number of steps?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.reduce"
+    },
+    {
+      "id": "b1.everyday-words.measure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How will we ___ success? (Как мы будем оценивать успех?. Начните с m.)",
+      "answers": [
+        "measure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: meas…",
+      "explanation": "Measure — измерить, оценить. How will we measure success?",
+      "vocabularyTerm": "measure",
+      "vocabularyMeaning": "измерить, оценить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the room before buying a table. (Измерьте комнату, прежде чем покупать стол. Начните с m.)",
+        "hint": "Начало ответа: meas…",
+        "explanation": "Measure — измерить, оценить. Please measure the room before buying a table."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.measure"
+    },
+    {
+      "id": "b1.everyday-words.effective",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this method ___? (Этот метод эффективен?. Начните с e.)",
+      "answers": [
+        "effective"
+      ],
+      "options": [],
+      "hint": "Начало ответа: effe…",
+      "explanation": "Effective — эффективный. Is this method effective?",
+      "vocabularyTerm": "effective",
+      "vocabularyMeaning": "эффективный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Short meetings are often more ___. (Короткие встречи часто эффективнее. Начните с e.)",
+        "hint": "Начало ответа: effe…",
+        "explanation": "Effective — эффективный. Short meetings are often more effective."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.effective"
+    },
+    {
+      "id": "b1.everyday-words.essential",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Good sleep is ___ for learning. (Хороший сон необходим для учёбы. Начните с e.)",
+      "answers": [
+        "essential"
+      ],
+      "options": [],
+      "hint": "Начало ответа: esse…",
+      "explanation": "Essential — необходимый, крайне важный. Good sleep is essential for learning.",
+      "vocabularyTerm": "essential",
+      "vocabularyMeaning": "необходимый, крайне важный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is a car ___ in this town? (В этом городе обязательно нужна машина?. Начните с e.)",
+        "hint": "Начало ответа: esse…",
+        "explanation": "Essential — необходимый, крайне важный. Is a car essential in this town?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.essential"
+    },
+    {
+      "id": "b1.everyday-words.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это вряд ли изменится».",
+      "answers": [
+        "It is unlikely to change."
+      ],
+      "options": [],
+      "hint": "Начните с It is.",
+      "explanation": "Be unlikely to + глагол — вряд ли.",
+      "tokens": [
+        "It",
+        "is",
+        "unlikely",
+        "to",
+        "change."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.everyday-words.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The price is likely ___ next month.",
+      "answers": [
+        "to rise"
+      ],
+      "options": [
+        "rise",
+        "rises",
+        "to rise",
+        "rising"
+      ],
+      "hint": "Be likely + to + глагол.",
+      "explanation": "The price is likely to rise — цена, вероятно, вырастет.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.everyday-words.unlikely",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Rain is ___ tomorrow. (Завтра дождь маловероятен. Начните с u.)",
+      "answers": [
+        "unlikely"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unli…",
+      "explanation": "Unlikely — маловероятный. Rain is unlikely tomorrow.",
+      "vocabularyTerm": "unlikely",
+      "vocabularyMeaning": "маловероятный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He is ___ to change his mind. (Вряд ли он передумает. Начните с u.)",
+        "hint": "Начало ответа: unli…",
+        "explanation": "Unlikely — маловероятный. He is unlikely to change his mind."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.unlikely"
+    },
+    {
+      "id": "b1.everyday-words.evaluate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ both offers. (Нам нужно оценить оба предложения. Начните с e.)",
+      "answers": [
+        "evaluate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: eval…",
+      "explanation": "Evaluate — оценить. We need to evaluate both offers.",
+      "vocabularyTerm": "evaluate",
+      "vocabularyMeaning": "оценить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How do you ___ a new supplier? (Как вы оцениваете нового поставщика?. Начните с e.)",
+        "hint": "Начало ответа: eval…",
+        "explanation": "Evaluate — оценить. How do you evaluate a new supplier?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.evaluate"
+    },
+    {
+      "id": "b1.everyday-words.outcome",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are happy with the ___. (Мы довольны результатом. Начните с o.)",
+      "answers": [
+        "outcome"
+      ],
+      "options": [],
+      "hint": "Начало ответа: outc…",
+      "explanation": "Outcome — результат, исход. We are happy with the outcome.",
+      "vocabularyTerm": "outcome",
+      "vocabularyMeaning": "результат, исход",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Nobody knows the ___ yet. (Пока никто не знает, чем всё закончится. Начните с o.)",
+        "hint": "Начало ответа: outc…",
+        "explanation": "Outcome — результат, исход. Nobody knows the outcome yet."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.outcome"
+    },
+    {
+      "id": "b1.everyday-words.limit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there a ___ on the number of guests? (Есть ли ограничение на число гостей?. Начните с l.)",
+      "answers": [
+        "limit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lim…",
+      "explanation": "Limit — ограничение; ограничить. Is there a limit on the number of guests?",
+      "vocabularyTerm": "limit",
+      "vocabularyMeaning": "ограничение; ограничить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We should ___ the meeting to thirty minutes. (Стоит ограничить встречу тридцатью минутами. Начните с l.)",
+        "hint": "Начало ответа: lim…",
+        "explanation": "Limit — ограничение; ограничить. We should limit the meeting to thirty minutes."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.limit"
+    },
+    {
+      "id": "b1.everyday-words.risk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there any ___ in waiting? (Есть ли риск в том, чтобы подождать?. Начните с r.)",
+      "answers": [
+        "risk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ri…",
+      "explanation": "Risk — риск; рисковать. Is there any risk in waiting?",
+      "vocabularyTerm": "risk",
+      "vocabularyMeaning": "риск; рисковать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We cannot ___ losing the client. (Мы не можем рисковать потерей клиента. Начните с r.)",
+        "hint": "Начало ответа: ri…",
+        "explanation": "Risk — риск; рисковать. We cannot risk losing the client."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.risk"
+    },
+    {
+      "id": "b1.everyday-words.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She suggested to take a taxi. Исправьте фразу.",
+      "answers": [
+        "She suggested taking a taxi",
+        "She suggested that we take a taxi",
+        "She suggested that we should take a taxi"
+      ],
+      "options": [],
+      "hint": "После suggest не ставится to + глагол.",
+      "explanation": "Suggest + -ing или suggest that + подлежащее.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.everyday-words.10",
+      "prompt": "Переведите на английский",
+      "context": "Нам нужно сократить расходы.",
+      "answers": [
+        "We need to reduce costs",
+        "We need to reduce our costs",
+        "We need to reduce the costs",
+        "We need to cut costs"
+      ],
+      "options": [],
+      "hint": "Сократить — reduce.",
+      "explanation": "We need to reduce costs.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.everyday-words.purpose",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ of this meeting? (Какова цель этой встречи?. Начните с p.)",
+      "answers": [
+        "purpose"
+      ],
+      "options": [],
+      "hint": "Начало ответа: purp…",
+      "explanation": "Purpose — цель, назначение. What is the purpose of this meeting?",
+      "vocabularyTerm": "purpose",
+      "vocabularyMeaning": "цель, назначение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ of the form is to collect feedback. (Назначение формы — собрать отзывы. Начните с p.)",
+        "hint": "Начало ответа: purp…",
+        "explanation": "Purpose — цель, назначение. The purpose of the form is to collect feedback."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.purpose"
+    },
+    {
+      "id": "b1.everyday-words.obvious",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The answer is not ___. (Ответ не очевиден. Начните с o.)",
+      "answers": [
+        "obvious"
+      ],
+      "options": [],
+      "hint": "Начало ответа: obvi…",
+      "explanation": "Obvious — очевидный. The answer is not obvious.",
+      "vocabularyTerm": "obvious",
+      "vocabularyMeaning": "очевидный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It was ___ that he was tired. (Было очевидно, что он устал. Начните с o.)",
+        "hint": "Начало ответа: obvi…",
+        "explanation": "Obvious — очевидный. It was obvious that he was tired."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.obvious"
+    },
+    {
+      "id": "b1.everyday-words.affect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Will the change ___ our customers? (Повлияет ли изменение на наших клиентов?. Начните с a.)",
+      "answers": [
+        "affect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: aff…",
+      "explanation": "Affect — повлиять на. Will the change affect our customers?",
+      "vocabularyTerm": "affect",
+      "vocabularyMeaning": "повлиять на",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Bad weather can ___ the schedule. (Плохая погода может повлиять на расписание. Начните с a.)",
+        "hint": "Начало ответа: aff…",
+        "explanation": "Affect — повлиять на. Bad weather can affect the schedule."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.affect"
+    },
+    {
+      "id": "b1.everyday-words.justify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the extra cost? (Можете обосновать дополнительные расходы?. Начните с j.)",
+      "answers": [
+        "justify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: just…",
+      "explanation": "Justify — обосновать, оправдать. Can you justify the extra cost?",
+      "vocabularyTerm": "justify",
+      "vocabularyMeaning": "обосновать, оправдать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is hard to ___ such a long delay. (Такую долгую задержку трудно оправдать. Начните с j.)",
+        "hint": "Начало ответа: just…",
+        "explanation": "Justify — обосновать, оправдать. It is hard to justify such a long delay."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.justify"
+    },
+    {
+      "id": "b1.everyday-words.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Team vote: Option A is cheaper but slower. Option B is faster and more effective, but it requires training. Most people chose option B.\n\nWhat does option B require? Answer with one word.",
+      "answers": [
+        "training"
+      ],
+      "options": [],
+      "hint": "Найдите requires.",
+      "explanation": "Option B requires training.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.everyday-words.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг выбирает между двумя квартирами. Напишите 2–3 предложения с советом. Рубрика: используйте минимум два слова урока (avoid, suggest, likely, essential, reduce и др.) и объясните причину.",
+      "answers": [
+        "I suggest choosing the flat near the station. It is likely to save you time, and a short journey is essential for you."
+      ],
+      "options": [],
+      "hint": "Начните с I suggest choosing…",
+      "explanation": "Suggest + -ing и likely to + глагол — формы из урока.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "theme": "ideas",
+  "status": "validated"
+}

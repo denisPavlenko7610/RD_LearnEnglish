@@ -1,0 +1,153 @@
+{
+  "id": "a2.agree-on-time",
+  "level": "A2",
+  "title": "Договориться о времени",
+  "goal": "Предложить время для встречи или визита и уточнить, подходит ли оно собеседнику.",
+  "rule": "Чтобы узнать, свободен ли собеседник, спросите Are you free on Friday afternoon? Перед днём недели обычно ставится on; в разговорной речи его можно опустить. Чтобы уточнить, подходит ли предложенное время, спросите Does 3 p.m. work for you? После does используйте work без окончания -s; в утвердительном ответе: Friday afternoon works for me. или Yes, that works for me.\n\nAre you free on Friday afternoon? — Ты свободен в пятницу днём?\nDoes 3 p.m. work for you? — Тебе подходит 15:00?",
+  "canDo": [
+    "Я могу предложить время встречи и уточнить, подходит ли оно собеседнику."
+  ],
+  "modelPhrase": "Are you free on Friday afternoon?",
+  "theme": "time",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "a2.agree-on-time.recognition.availability",
+      "prompt": "Что вы хотите узнать этим вопросом?",
+      "context": "You plan to meet a friend for a walk. You ask: “Are you free on Friday afternoon?”",
+      "answers": [
+        "Whether the person is available at that time."
+      ],
+      "options": [
+        "Whether the person is available at that time.",
+        "Where the person usually walks.",
+        "Whether the walk has already finished.",
+        "How to get to the meeting place."
+      ],
+      "hint": "Здесь спрашивают о планах собеседника на указанное время.",
+      "explanation": "Are you free on Friday afternoon? спрашивает, свободен ли человек в пятницу днём.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.agree-on-time.assembly.availability",
+      "prompt": "Соберите вопрос из слов.",
+      "context": "Предложите другу встретиться в пятницу вечером. Спросите, свободен ли он.",
+      "answers": [
+        "Are you free on Friday evening?"
+      ],
+      "options": [],
+      "tokens": [
+        "Are",
+        "you",
+        "free",
+        "on",
+        "Friday",
+        "evening?"
+      ],
+      "hint": "Начните с Are you free; перед Friday поставьте on.",
+      "explanation": "Are you free on Friday evening? — вопрос о том, свободен ли собеседник в это время.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.agree-on-time.recall.meeting",
+      "prompt": "Напишите вопрос по-английски.",
+      "context": "Вы планируете встретиться с другом после работы в пятницу вечером. Спросите, свободен ли он.",
+      "answers": [
+        "Are you free on Friday evening?",
+        "Are you free Friday evening?"
+      ],
+      "options": [],
+      "hint": "Начните с Are you free; назовите день и время встречи.",
+      "explanation": "Перед днём недели можно поставить on или опустить его в разговорной речи.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.agree-on-time.recognition-suitability",
+      "prompt": "Что означает этот вопрос?",
+      "context": "You are arranging a visit. You ask: “Does 3 p.m. work for you?”",
+      "answers": [
+        "Is 3 p.m. a convenient time for the person?"
+      ],
+      "options": [
+        "Is 3 p.m. a convenient time for the person?",
+        "Does the person work at 3 p.m.?",
+        "Has the visit already ended?",
+        "Where does the person live?"
+      ],
+      "hint": "Work for you здесь спрашивает, удобно ли человеку это время.",
+      "explanation": "Does 3 p.m. work for you? значит «Тебе подходит 15:00?», а не спрашивает о работе.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.agree-on-time.assembly-suitability",
+      "prompt": "Соберите вопрос из слов.",
+      "context": "Вы хотите зайти в гости к другу в воскресенье после обеда. Уточните, подходит ли ему это время.",
+      "answers": [
+        "Does Sunday afternoon work for you?"
+      ],
+      "options": [],
+      "tokens": [
+        "Does",
+        "Sunday",
+        "afternoon",
+        "work",
+        "for",
+        "you?"
+      ],
+      "hint": "После Does используйте work без окончания -s.",
+      "explanation": "Does Sunday afternoon work for you? проверяет, удобно ли собеседнику это время.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.agree-on-time.recognition-confirmation",
+      "prompt": "Что означает ответ собеседника?",
+      "context": "A friend suggests meeting at 4 p.m. You reply: “Yes, that works for me.”",
+      "answers": [
+        "The suggested time is suitable."
+      ],
+      "options": [
+        "The suggested time is suitable.",
+        "The meeting has to be cancelled.",
+        "The friend should choose a different day.",
+        "The speaker will be late."
+      ],
+      "hint": "That works for me — положительный ответ на предложенное время.",
+      "explanation": "Yes, that works for me. подтверждает, что предложенное время удобно.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.agree-on-time.recall-visit-reply",
+      "prompt": "Подтвердите время по-английски.",
+      "context": "Гость предлагает зайти к вам в субботу в 15:00. Это время подходит. Подтвердите договорённость.",
+      "answers": [
+        "Yes, that works for me.",
+        "Yes, 3 p.m. works for me.",
+        "Saturday at 3 p.m. works for me."
+      ],
+      "options": [],
+      "hint": "Подтвердите предложенное время фразой that works for me.",
+      "explanation": "That works for me и Saturday at 3 p.m. works for me — естественные способы подтвердить удобное время.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.agree-on-time.recall-visit-question",
+      "prompt": "Напишите вопрос по-английски.",
+      "context": "Вы хотите прийти в гости к другу в воскресенье после обеда. Уточните, подходит ли ему это время.",
+      "answers": [
+        "Does Sunday afternoon work for you?"
+      ],
+      "options": [],
+      "hint": "Начните с Does; затем назовите время и спросите work for you?",
+      "explanation": "Does Sunday afternoon work for you? — вежливый вопрос о том, удобно ли время визита.",
+      "lesson": 1,
+      "stage": "recall"
+    }
+  ]
+}

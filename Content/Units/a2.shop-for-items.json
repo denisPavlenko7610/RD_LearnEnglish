@@ -1,0 +1,145 @@
+{
+  "id": "a2.shop-for-items",
+  "level": "A2",
+  "title": "Выбрать подходящую вещь",
+  "goal": "Уточнить наличие, размер, цвет и цену товара перед покупкой.",
+  "rule": "Для товара используйте Do you have…? или Is it available…? Чтобы уточнить примерку, спросите Could I try this on?\n\nDo you have this in a smaller size? — У вас есть это в меньшем размере?",
+  "exercises": [
+    {
+      "id": "a2.shop-for-items.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A shopper wants to check whether a backpack comes in a smaller size. What should they ask?",
+      "answers": [
+        "Do you have this in a smaller size?"
+      ],
+      "options": [
+        "Do you have this in a smaller size?",
+        "Is this smaller size?",
+        "Have you got smaller?",
+        "Do you has a smaller size?"
+      ],
+      "hint": "Используйте Do you have…? и назовите нужный размер.",
+      "explanation": "Do you have this in a smaller size? — естественный вопрос о наличии другого размера.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.shop-for-items.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I like this bag, but I need ___ colour. (другой)",
+      "answers": [
+        "another"
+      ],
+      "options": [],
+      "hint": "Перед существительным в единственном числе используйте another.",
+      "explanation": "Another colour — другой цвет.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.shop-for-items.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите примерить вещь: «Могу я это примерить?»",
+      "answers": [
+        "Could I try this on?"
+      ],
+      "options": [],
+      "hint": "Начните с Could I…",
+      "explanation": "Try this on — примерить эту вещь.",
+      "tokens": [
+        "Could",
+        "I",
+        "try",
+        "this",
+        "on?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.shop-for-items.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "How much is a medium backpack, and is the rain cover included?",
+      "answers": [
+        "A medium backpack costs £22, and the rain cover costs an extra £4.",
+        "It is £22; the rain cover is extra."
+      ],
+      "options": [],
+      "hint": "Сопоставьте цену medium backpacks с отдельной строкой о rain cover.",
+      "explanation": "Средний рюкзак стоит £22, а дождевой чехол оплачивается дополнительно.",
+      "transcript": "Shop notice: Small backpacks cost £18. Medium backpacks cost £22. A rain cover costs £4 extra.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.shop-for-items.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за сотрудника магазина: сообщите, что синего цвета нет, но есть зелёный.",
+      "answers": [
+        "We don't have it in blue, but we have it in green.",
+        "It is not available in blue, but we have a green one.",
+        "We do not have it in blue, but we have it in green."
+      ],
+      "options": [],
+      "hint": "Сначала отрицательно ответьте про синий цвет, затем предложите зелёный.",
+      "explanation": "Ответ сохраняет обе части информации: нужного цвета нет, другой вариант есть.",
+      "dialogue": "Customer: I’m looking for a small backpack for a day trip.\n\nAssistant: This one is light, and it has two side pockets.\n\nCustomer: Do you have it in blue?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.shop-for-items.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы выбираете рюкзак в магазине. Спросите, есть ли эта модель в среднем размере.",
+      "answers": [
+        "Do you have this backpack in a medium?",
+        "Is this backpack available in a medium?"
+      ],
+      "options": [],
+      "hint": "Можно начать с Do you have…?",
+      "explanation": "Вежливый вопрос уточняет наличие конкретной модели и размера.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.shop-for-items.07",
+      "prompt": "Переведите на английский",
+      "context": "Эта сумка стоит дешевле?",
+      "answers": [
+        "Is this bag cheaper?",
+        "Does this bag cost less?"
+      ],
+      "options": [],
+      "hint": "Сравните цену с другим вариантом.",
+      "explanation": "Is this bag cheaper? и Does this bag cost less? передают один вопрос о цене.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.shop-for-items.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы выбираете дождевик для прогулки. Спросите, есть ли эта модель в среднем размере.",
+      "answers": [
+        "Do you have this jacket in a medium?",
+        "Is this jacket available in a medium?"
+      ],
+      "options": [],
+      "hint": "Используйте тот же вопрос о наличии, назвав другую вещь.",
+      "explanation": "В новом контексте уточняется размер дождевика, а не рюкзака.",
+      "reviewContext": {
+        "context": "Вы покупаете рабочую сумку. Спросите, есть ли эта модель в чёрном цвете: ___",
+        "hint": "Используйте тот же вопрос о наличии, назвав другую вещь.",
+        "explanation": "Сохраните в вопросе модель вещи и нужный цвет."
+      },
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Do you have this backpack in a medium?",
+  "theme": "food",
+  "canDo": [
+    "уточнить наличие, размер, цвет и цену товара перед покупкой."
+  ],
+  "status": "reviewed"
+}

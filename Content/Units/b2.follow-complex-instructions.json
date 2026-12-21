@@ -1,0 +1,140 @@
+{
+  "id": "b2.follow-complex-instructions",
+  "level": "B2",
+  "title": "Следовать многошаговой инструкции",
+  "goal": "Пересказать многошаговую инструкцию, сохранив порядок, условия и ограничения.",
+  "rule": "В длинной инструкции отделяйте обязательный порядок действий от условных веток. Связки only after, only if, until и otherwise показывают, когда действие разрешено и что делать при другом результате. Не добавляйте шаги, которых нет в запросе.\n\nReplace the shared file only if validation passes; otherwise, keep the original and report the error.",
+  "exercises": [
+    {
+      "id": "b2.follow-complex-instructions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A request says: “Back up the current file. If validation passes, replace the shared copy. If it fails, keep the original and report the error.” What should you do when validation fails?",
+      "answers": [
+        "Keep the original file and report the error."
+      ],
+      "options": [
+        "Keep the original file and report the error.",
+        "Replace the shared copy anyway.",
+        "Delete the original before checking validation.",
+        "Send the report without mentioning the failure."
+      ],
+      "hint": "Найдите действие, которое относится именно к условию validation fails.",
+      "explanation": "При неудачной проверке инструкция требует сохранить оригинал и сообщить об ошибке.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.follow-complex-instructions.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Only after the backup has been verified should you ___ the shared file.",
+      "answers": [
+        "replace"
+      ],
+      "options": [],
+      "hint": "Назовите действие, которое разрешено только после проверки копии.",
+      "explanation": "Only after задаёт обязательную последовательность действий.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.follow-complex-instructions.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Перескажите условие для неудачной проверки.",
+      "answers": [
+        "If validation fails, keep it; report the error."
+      ],
+      "options": [],
+      "hint": "Начните с If validation fails и сохраните оба действия.",
+      "explanation": "Условная часть указывает, когда нужно сохранить файл и сообщить об ошибке.",
+      "tokens": [
+        "If",
+        "validation",
+        "fails,",
+        "keep",
+        "it;",
+        "report",
+        "the",
+        "error."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.follow-complex-instructions.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Update instructions\n• Back up the current schedule.\n• Check that every shift has an owner.\n• If all shifts have an owner, share the schedule with the team.\n• If any shift is unassigned, keep the draft private and ask the coordinator to assign an owner.\n\nWhat should you do if one shift has no owner?",
+      "answers": [
+        "keep the draft private and ask the coordinator to assign an owner"
+      ],
+      "options": [],
+      "hint": "Найдите ветку для unassigned shift.",
+      "explanation": "Для незакреплённой смены нужно оставить черновик закрытым и уточнить ответственного.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.follow-complex-instructions.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Alex: кратко передайте оба условия и следующие действия.",
+      "answers": [
+        "If every shift has an owner, we can share the schedule; otherwise, we keep it private and ask the coordinator.",
+        "We share it only when every shift has an owner. If one is unassigned, we ask the coordinator first."
+      ],
+      "options": [],
+      "hint": "Сохраните условие публикации и безопасный вариант при пропуске ответственного.",
+      "explanation": "Only when и if связывают действие с проверенным условием.",
+      "dialogue": "Maya: We need to update the schedule, but the instructions have two conditions.\n\nAlex: What happens if every shift has an owner?\n\nMaya: Then we can share it. If one is unassigned, we keep the draft private and ask the coordinator.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.follow-complex-instructions.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает, что произойдёт при ошибке проверки: сначала сохраните резервную копию, заменяйте общий файл только при успешной проверке, иначе оставьте оригинал и сообщите об ошибке.",
+      "answers": [
+        "I will save a backup first. I will replace the shared file only if validation passes; otherwise, I will keep the original and report the error.",
+        "First I will back up the file. If validation is successful, I will replace the shared copy; if not, I will keep the original and report the problem."
+      ],
+      "options": [],
+      "hint": "Используйте only if и otherwise, чтобы не смешать две ветки.",
+      "explanation": "Условные связки сохраняют разные действия для успешной и неуспешной проверки.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.follow-complex-instructions.07",
+      "prompt": "Переведите на английский",
+      "context": "Не отправляйте отчёт, пока владелец не подтвердит цифры.",
+      "answers": [
+        "Do not send the report until the owner has confirmed the figures.",
+        "Do not send the report before the owner confirms the figures."
+      ],
+      "options": [],
+      "hint": "Сохраните запрет до подтверждения владельцем.",
+      "explanation": "Until задаёт границу: отправка возможна только после подтверждения.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.follow-complex-instructions.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Перескажите инструкцию: сделайте копию; если проверка успешна, замените общий файл; иначе оставьте оригинал и сообщите координатору. Рубрика: сохраните порядок и обе ветки, не добавляйте других действий.",
+      "answers": [
+        "First, save a copy. Replace the shared file only if validation passes; otherwise, keep the original and report the error to the coordinator."
+      ],
+      "options": [],
+      "hint": "Назовите резервную копию до проверки и разделите результат через if/otherwise.",
+      "explanation": "Модель отражает все условия, не превращая неудачную проверку в разрешение на замену.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Save a copy first; replace the shared file only if validation passes.",
+  "theme": "work",
+  "canDo": [
+    "пересказать многошаговую инструкцию, сохранив порядок, условия и ограничения."
+  ],
+  "status": "reviewed"
+}

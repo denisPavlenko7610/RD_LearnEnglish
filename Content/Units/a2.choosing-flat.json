@@ -1,0 +1,958 @@
+{
+  "id": "a2.choosing-flat",
+  "level": "A2",
+  "title": "Выбираем жильё: сравнения",
+  "goal": "Сравнить квартиры по цене, размеру и району и объяснить свой выбор.",
+  "rule": "Короткие прилагательные получают -er в сравнительной степени и the -est в превосходной: cheaper, the cheapest. Длинные используют more и the most: more expensive, the most expensive. Than — «чем»: This flat is cheaper than that one. Для русскоязычных: не говорите «more cheap» — для коротких прилагательных нужно cheaper, а после сравнительной степени нужен than.\n\nThis flat is bigger than the old one. — Эта квартира больше старой.\nIt is the cheapest in the area. — Она самая дешёвая в районе.",
+  "exercises": [
+    {
+      "id": "a2.choosing-flat.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This flat is ___ than that one.",
+      "answers": [
+        "cheaper"
+      ],
+      "options": [
+        "cheaper",
+        "more cheap",
+        "cheapest",
+        "the cheaper"
+      ],
+      "hint": "Короткое прилагательное получает -er.",
+      "explanation": "Cheaper than — дешевле, чем. Короткие прилагательные получают -er.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.choosing-flat.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is the ___ flat in the area.",
+      "answers": [
+        "most expensive"
+      ],
+      "options": [
+        "most expensive",
+        "more expensive",
+        "expensiver",
+        "expensivest"
+      ],
+      "hint": "Нужна превосходная степень длинного прилагательного.",
+      "explanation": "The most expensive — самая дорогая. У длинных прилагательных используется the most.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.choosing-flat.area",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is a nice ___ with many shops. (Это приятный район с множеством магазинов. Начните с a.)",
+      "answers": [
+        "area"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ar…",
+      "explanation": "Area — район, местность.",
+      "vocabularyTerm": "area",
+      "vocabularyMeaning": "район, местность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ do you live in? (В каком районе вы живёте? Начните с a.)",
+        "hint": "Начало ответа: ar…",
+        "explanation": "Area — район, местность."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.area"
+    },
+    {
+      "id": "a2.choosing-flat.quiet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The street is very ___ at night. (Ночью улица очень тихая. Начните с q.)",
+      "answers": [
+        "quiet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: qu…",
+      "explanation": "Quiet — тихий.",
+      "vocabularyTerm": "quiet",
+      "vocabularyMeaning": "тихий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need a ___ room to study. (Мне нужна тихая комната, чтобы заниматься. Начните с q.)",
+        "hint": "Начало ответа: qu…",
+        "explanation": "Quiet — тихий."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.quiet"
+    },
+    {
+      "id": "a2.choosing-flat.noisy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The flat is ___ because of the traffic. (Квартира шумная из-за движения. Начните с n.)",
+      "answers": [
+        "noisy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: no…",
+      "explanation": "Noisy — шумный.",
+      "vocabularyTerm": "noisy",
+      "vocabularyMeaning": "шумный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ neighbour can be a problem. (Шумный сосед может быть проблемой. Начните с n.)",
+        "hint": "Начало ответа: no…",
+        "explanation": "Noisy — шумный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.noisy"
+    },
+    {
+      "id": "a2.choosing-flat.spacious",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The living room is very ___. (Гостиная очень просторная. Начните с s.)",
+      "answers": [
+        "spacious"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spac…",
+      "explanation": "Spacious — просторный.",
+      "vocabularyTerm": "spacious",
+      "vocabularyMeaning": "просторный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want a more ___ flat. (Я хочу более просторную квартиру. Начните с s.)",
+        "hint": "Начало ответа: spac…",
+        "explanation": "Spacious — просторный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.spacious"
+    },
+    {
+      "id": "a2.choosing-flat.modern",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The kitchen is ___ and clean. (Кухня современная и чистая. Начните с m.)",
+      "answers": [
+        "modern"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mod…",
+      "explanation": "Modern — современный.",
+      "vocabularyTerm": "modern",
+      "vocabularyMeaning": "современный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I like ___ furniture. (Мне нравится современная мебель. Начните с m.)",
+        "hint": "Начало ответа: mod…",
+        "explanation": "Modern — современный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.modern"
+    },
+    {
+      "id": "a2.choosing-flat.comfortable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The sofa is very ___. (Диван очень удобный. Начните с c.)",
+      "answers": [
+        "comfortable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comfo…",
+      "explanation": "Comfortable — удобный.",
+      "vocabularyTerm": "comfortable",
+      "vocabularyMeaning": "удобный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want a ___ bed. (Я хочу удобную кровать. Начните с c.)",
+        "hint": "Начало ответа: comfo…",
+        "explanation": "Comfortable — удобный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.comfortable"
+    },
+    {
+      "id": "a2.choosing-flat.view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The flat has a nice ___ of the park. (Из квартиры красивый вид на парк. Начните с v.)",
+      "answers": [
+        "view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vi…",
+      "explanation": "View — вид из окна или места.",
+      "vocabularyTerm": "view",
+      "vocabularyMeaning": "вид",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is no ___ from the kitchen. (Из кухни нет вида. Начните с v.)",
+        "hint": "Начало ответа: vi…",
+        "explanation": "View — вид из окна или места."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.view"
+    },
+    {
+      "id": "a2.choosing-flat.landlord",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will call the ___ about the heating. (Я позвоню хозяину квартиры насчёт отопления. Начните с l.)",
+      "answers": [
+        "landlord"
+      ],
+      "options": [],
+      "hint": "Начало ответа: land…",
+      "explanation": "Landlord — владелец, который сдаёт жильё.",
+      "vocabularyTerm": "landlord",
+      "vocabularyMeaning": "хозяин жилья",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ lives in the same building. (Хозяин живёт в этом же доме. Начните с l.)",
+        "hint": "Начало ответа: land…",
+        "explanation": "Landlord — владелец, который сдаёт жильё."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.landlord"
+    },
+    {
+      "id": "a2.choosing-flat.deposit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You must pay a ___ of 500 pounds. (Нужно заплатить залог 500 фунтов. Начните с d.)",
+      "answers": [
+        "deposit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dep…",
+      "explanation": "Deposit — залог, депозит.",
+      "vocabularyTerm": "deposit",
+      "vocabularyMeaning": "залог",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do I get the ___ back? (Мне вернут залог? Начните с d.)",
+        "hint": "Начало ответа: dep…",
+        "explanation": "Deposit — залог, депозит."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.deposit"
+    },
+    {
+      "id": "a2.choosing-flat.bills",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The rent does not include ___. (В аренду не входят коммунальные счета. Начните с b.)",
+      "answers": [
+        "bills"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bi…",
+      "explanation": "Bills — счета за коммунальные услуги; слово обычно во множественном числе.",
+      "vocabularyTerm": "bills",
+      "vocabularyMeaning": "коммунальные счета",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We share the ___. (Мы делим счета. Начните с b.)",
+        "hint": "Начало ответа: bi…",
+        "explanation": "Bills — счета за коммунальные услуги; слово обычно во множественном числе."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.bills"
+    },
+    {
+      "id": "a2.choosing-flat.close-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The flat is ___ the station. (Квартира недалеко от вокзала. Два слова. Начните с c.)",
+      "answers": [
+        "close to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: clos…",
+      "explanation": "Close to — близко к.",
+      "vocabularyTerm": "close to",
+      "vocabularyMeaning": "близко к",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I want to live ___ my work. (Я хочу жить близко к работе. Два слова. Начните с c.)",
+        "hint": "Начало ответа: clos…",
+        "explanation": "Close to — близко к."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.close-to"
+    },
+    {
+      "id": "a2.choosing-flat.viewing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a ___ at three. (У меня осмотр квартиры в три. Начните с v.)",
+      "answers": [
+        "viewing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vie…",
+      "explanation": "Viewing — осмотр жилья.",
+      "vocabularyTerm": "viewing",
+      "vocabularyMeaning": "осмотр жилья",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can we arrange a ___ for Saturday? (Можно назначить осмотр на субботу? Начните с v.)",
+        "hint": "Начало ответа: vie…",
+        "explanation": "Viewing — осмотр жилья."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.viewing"
+    },
+    {
+      "id": "a2.choosing-flat.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The new flat is bigger ___ the old one. (Новая квартира больше старой.)",
+      "answers": [
+        "than"
+      ],
+      "options": [],
+      "hint": "Нужно слово сравнения.",
+      "explanation": "Bigger than — больше, чем. После сравнительной степени используется than.",
+      "reviewContext": {
+        "context": "Tea is cheaper ___ coffee. (Чай дешевле кофе.)",
+        "hint": "Нужно слово сравнения.",
+        "explanation": "Cheaper than — дешевле, чем. После сравнительной степени используется than."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.choosing-flat.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The kitchen is ___ modern than the bathroom. (Кухня современнее ванной.)",
+      "answers": [
+        "more"
+      ],
+      "options": [],
+      "hint": "Длинное прилагательное.",
+      "explanation": "More modern than — современнее, чем. У длинных прилагательных используется more.",
+      "reviewContext": {
+        "context": "This sofa is ___ comfortable than that one. (Этот диван удобнее того.)",
+        "hint": "Длинное прилагательное.",
+        "explanation": "More comfortable than — удобнее, чем. У длинных прилагательных используется more."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.choosing-flat.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Эта квартира дешевле той.»",
+      "answers": [
+        "This flat is cheaper than that one."
+      ],
+      "options": [],
+      "hint": "Начните с This flat.",
+      "explanation": "This flat is cheaper than that one. Cheaper than — дешевле, чем.",
+      "tokens": [
+        "This",
+        "flat",
+        "is",
+        "cheaper",
+        "than",
+        "that",
+        "one."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.choosing-flat.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Какая квартира самая большая?»",
+      "answers": [
+        "Which flat is the biggest?"
+      ],
+      "options": [],
+      "hint": "Начните с Which.",
+      "explanation": "Which flat is the biggest? The biggest — самая большая.",
+      "tokens": [
+        "Which",
+        "flat",
+        "is",
+        "the",
+        "biggest?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.choosing-flat.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Эта комната тише, чем та.»",
+      "answers": [
+        "This room is quieter than that one."
+      ],
+      "options": [],
+      "hint": "Начните с This room.",
+      "explanation": "This room is quieter than that one. Quieter than — тише, чем.",
+      "tokens": [
+        "This",
+        "room",
+        "is",
+        "quieter",
+        "than",
+        "that",
+        "one."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.choosing-flat.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "This flat is more cheap than that one. Исправьте фразу.",
+      "answers": [
+        "This flat is cheaper than that one"
+      ],
+      "options": [],
+      "hint": "У короткого прилагательного нужно -er.",
+      "explanation": "This flat is cheaper than that one. С короткими прилагательными -er, а не more.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.choosing-flat.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The kitchen is more big than the bathroom. Исправьте фразу.",
+      "answers": [
+        "The kitchen is bigger than the bathroom"
+      ],
+      "options": [],
+      "hint": "У короткого прилагательного нужно -er.",
+      "explanation": "The kitchen is bigger than the bathroom. Big — bigger.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.choosing-flat.10",
+      "prompt": "Переведите на английский",
+      "context": "Это самая дешёвая квартира. Начните с This is.",
+      "answers": [
+        "This is the cheapest flat",
+        "This is the cheapest apartment"
+      ],
+      "options": [],
+      "hint": "Нужна превосходная степень.",
+      "explanation": "This is the cheapest flat. The cheapest — самая дешёвая.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.choosing-flat.11",
+      "prompt": "Переведите на английский",
+      "context": "Здесь тише, чем в центре. Начните с It is.",
+      "answers": [
+        "It is quieter here than in the centre",
+        "It is quieter here than in the center"
+      ],
+      "options": [],
+      "hint": "Нужны quieter и than.",
+      "explanation": "It is quieter here than in the centre. Quieter than — тише, чем.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.choosing-flat.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Агент спрашивает: “Which flat do you prefer?” Ответьте: «Первая просторнее второй.» Начните с The first.",
+      "answers": [
+        "The first one is more spacious than the second one",
+        "The first is more spacious than the second",
+        "The first flat is more spacious than the second",
+        "The first one is more spacious than the second"
+      ],
+      "options": [],
+      "hint": "У длинных прилагательных используется more.",
+      "explanation": "The first one is more spacious than the second one.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает, какая квартира дороже. Ответьте: «Эта квартира дороже, чем та.» Напишите: ___",
+      "answers": [
+        "This flat is more expensive than that one"
+      ],
+      "options": [],
+      "hint": "У длинного прилагательного используется more.",
+      "explanation": "This flat is more expensive than that one. More expensive than — дороже, чем.",
+      "reviewContext": {
+        "context": "Сравните цены. Скажите другу: «Эта квартира дороже, чем та.» Напишите: ___",
+        "hint": "У длинного прилагательного используется more.",
+        "explanation": "This flat is more expensive than that one. More expensive than — дороже, чем."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Друг не видит объявление. В объявлении: Flat A: £800 per month. Flat B: £950 per month.\n\nСкажите ему по-английски, какая квартира дешевле. Начните с Flat A is.",
+      "answers": [
+        "Flat A is cheaper than Flat B",
+        "Flat A is cheaper",
+        "Flat A is the cheaper one"
+      ],
+      "options": [],
+      "hint": "Сравните цены из объявления.",
+      "explanation": "Flat A is cheaper than Flat B. £800 меньше, чем £950.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Flat A has two bedrooms and a balcony. It is £900 a month. Flat B has one bedroom and a garden. It is £700 a month. Flat B is closer to the station.\n\nWhich flat is cheaper? Write A or B.",
+      "answers": [
+        "B",
+        "Flat B"
+      ],
+      "options": [],
+      "hint": "Сравните цены.",
+      "explanation": "Flat B is £700, flat A is £900. Дешевле квартира B.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I saw three flats today. The first was the biggest, but it was very noisy. The second was the quietest, and the third was the cheapest. I like the second one. Mia\n\nWhich flat does Mia like? Write the word.",
+      "answers": [
+        "second",
+        "the second",
+        "the second one"
+      ],
+      "options": [],
+      "hint": "Найдите слова I like.",
+      "explanation": "I like the second one — Миа нравится вторая.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Viewing notes: The kitchen is more modern than in my old flat. The bedroom is smaller, but the view is nicer. The landlord says the deposit is one month’s rent.\n\nWhat is the deposit? Write three words.",
+      "answers": [
+        "one month's rent"
+      ],
+      "options": [],
+      "hint": "Найдите слово deposit.",
+      "explanation": "The deposit is one month’s rent — залог равен месячной аренде.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Агент сравнивает. Какая квартира дешевле? Напишите одно слово: this или that.",
+      "answers": [
+        "that"
+      ],
+      "options": [],
+      "hint": "Дешевле названа после слова but.",
+      "explanation": "Агент: that one is cheaper. Дешевле та квартира.",
+      "transcript": "This flat is bigger, but that one is cheaper. The bigger place has room for a large table, and the smaller one has a nice view. Both places are near a bus stop. We can visit them again if you want to compare.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Где находится самая дорогая квартира? Напишите два слова.",
+      "answers": [
+        "Park Road"
+      ],
+      "options": [],
+      "hint": "Улица названа в третьей реплике.",
+      "explanation": "Агент говорит: the one on Park Road. Самая дорогая на Park Road.",
+      "dialogue": "Agent: This is the biggest flat in the area.\n\nYou: Is it the most expensive too?\n\nAgent: No, the one on Park Road is more expensive.\n\nYou: OK, I like this one.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какой район тише? Напишите три слова.",
+      "answers": [
+        "the old town"
+      ],
+      "options": [],
+      "hint": "Район назван во второй реплике.",
+      "explanation": "Том говорит: The old town is quieter. Старый город тише.",
+      "dialogue": "Anna: Which area is quieter?\n\nTom: The old town is quieter than the centre.\n\nAnna: And is it close to the station?\n\nTom: Yes, it is.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Агент сравнивает. Какая квартира самая тихая? Напишите одно слово.",
+      "answers": [
+        "second",
+        "the second"
+      ],
+      "options": [],
+      "hint": "Номер назван после слова flat.",
+      "explanation": "Агент: The second flat is the quietest. Самая тихая вторая.",
+      "transcript": "The second flat is the quietest of all. It looks away from the main road and has thick windows. The first place has a better kitchen, but you can hear the traffic there. The third place is next to a busy café.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I like the flat in the centre because it is closer to my work. It is smaller than the others, but it is more modern. Eva\n\nWhy does Eva like the flat? Write four words.",
+      "answers": [
+        "closer to my work",
+        "it is closer to my work"
+      ],
+      "options": [],
+      "hint": "Найдите слово because.",
+      "explanation": "It is closer to my work — квартира ближе к работе.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Агент спрашивает: “Is it big enough?” Ответьте: «Да, она больше, чем моя старая квартира.» Начните с Yes.",
+      "answers": [
+        "Yes, it is bigger than my old flat",
+        "Yes it is bigger than my old flat",
+        "Yes, it is bigger than my old one"
+      ],
+      "options": [],
+      "hint": "Big — bigger.",
+      "explanation": "Yes, it is bigger than my old flat. Bigger than — больше, чем.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "На сколько фунтов дешевле? Напишите цифрами.",
+      "answers": [
+        "100",
+        "£100"
+      ],
+      "options": [],
+      "hint": "Сумма названа во второй реплике.",
+      "explanation": "Агент говорит: £100 cheaper. Аренда дешевле на 100 фунтов.",
+      "dialogue": "You: Is the rent cheaper than in the old flat?\n\nAgent: Yes, it is £100 cheaper.\n\nYou: Great, I will take it.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.choosing-flat.housing-costs",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ went up after we moved. (расходы на жильё)",
+      "answers": [
+        "housing costs"
+      ],
+      "options": [],
+      "hint": "Начало ответа: housin…",
+      "explanation": "Housing costs — расходы на жильё. Our housing costs went up after we moved.",
+      "vocabularyTerm": "housing costs",
+      "vocabularyMeaning": "расходы на жильё",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Compare the ___ before you choose a flat. (расходы на жильё)",
+        "hint": "Начало ответа: housin…",
+        "explanation": "Housing costs — расходы на жильё. Compare the housing costs before you choose a flat."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.housing-costs"
+    },
+    {
+      "id": "a2.choosing-flat.unfurnished",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ flat is cheaper, but it has no bed. (без мебели)",
+      "answers": [
+        "unfurnished"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unfur…",
+      "explanation": "Unfurnished — без мебели. The unfurnished flat is cheaper, but it has no bed.",
+      "vocabularyTerm": "unfurnished",
+      "vocabularyMeaning": "без мебели",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We chose an ___ room because we have our own furniture. (без мебели)",
+        "hint": "Начало ответа: unfur…",
+        "explanation": "Unfurnished — без мебели. We chose an unfurnished room because we have our own furniture."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.unfurnished"
+    },
+    {
+      "id": "a2.choosing-flat.floor-plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The advert includes a ___ with room sizes. (план этажа или помещения)",
+      "answers": [
+        "floor plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: floor…",
+      "explanation": "Floor plan — план этажа или помещения. The advert includes a floor plan with room sizes.",
+      "vocabularyTerm": "floor plan",
+      "vocabularyMeaning": "план этажа или помещения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ shows a door from the kitchen to the hall. (план этажа или помещения)",
+        "hint": "Начало ответа: floor…",
+        "explanation": "Floor plan — план этажа или помещения. The floor plan shows a door from the kitchen to the hall."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.floor-plan"
+    },
+    {
+      "id": "a2.choosing-flat.rental-agreement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read the ___ before you sign it. (договор аренды)",
+      "answers": [
+        "rental agreement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rental a…",
+      "explanation": "Rental agreement — договор аренды. Read the rental agreement before you sign it.",
+      "vocabularyTerm": "rental agreement",
+      "vocabularyMeaning": "договор аренды",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ says when the rent is due. (договор аренды)",
+        "hint": "Начало ответа: rental a…",
+        "explanation": "Rental agreement — договор аренды. The rental agreement says when the rent is due."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.rental-agreement"
+    },
+    {
+      "id": "a2.choosing-flat.tenant",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ pays the rent on the first of each month. (арендатор, жилец)",
+      "answers": [
+        "tenant"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ten…",
+      "explanation": "Tenant — арендатор, жилец. The tenant pays the rent on the first of each month.",
+      "vocabularyTerm": "tenant",
+      "vocabularyMeaning": "арендатор, жилец",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The owner is looking for a new ___. (арендатор, жилец)",
+        "hint": "Начало ответа: ten…",
+        "explanation": "Tenant — арендатор, жилец. The owner is looking for a new tenant."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.tenant"
+    },
+    {
+      "id": "a2.choosing-flat.top-floor",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ has the best view of the park. (верхний этаж)",
+      "answers": [
+        "top floor"
+      ],
+      "options": [],
+      "hint": "Начало ответа: top…",
+      "explanation": "Top floor — верхний этаж. The top floor has the best view of the park.",
+      "vocabularyTerm": "top floor",
+      "vocabularyMeaning": "верхний этаж",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We looked at a flat on the ___ of a three-storey building. (верхний этаж)",
+        "hint": "Начало ответа: top…",
+        "explanation": "Top floor — верхний этаж. We looked at a flat on the top floor of a three-storey building."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.top-floor"
+    },
+    {
+      "id": "a2.choosing-flat.stairwell",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could hear footsteps in the ___. (лестничная клетка)",
+      "answers": [
+        "stairwell"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stai…",
+      "explanation": "Stairwell — лестничная клетка. We could hear footsteps in the stairwell.",
+      "vocabularyTerm": "stairwell",
+      "vocabularyMeaning": "лестничная клетка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a light above each landing in the ___. (лестничная клетка)",
+        "hint": "Начало ответа: stai…",
+        "explanation": "Stairwell — лестничная клетка. There is a light above each landing in the stairwell."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.stairwell"
+    },
+    {
+      "id": "a2.choosing-flat.neighbourhood",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There are several cafés in this ___. (район, окрестности)",
+      "answers": [
+        "neighbourhood",
+        "neighborhood"
+      ],
+      "options": [],
+      "hint": "Начало ответа: neighb…",
+      "explanation": "Neighbourhood — район, окрестности. There are several cafés in this neighbourhood.",
+      "vocabularyTerm": "neighbourhood",
+      "vocabularyMeaning": "район, окрестности",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We walked around the ___ before choosing a flat. (район, окрестности)",
+        "hint": "Начало ответа: neighb…",
+        "explanation": "Neighbourhood — район, окрестности. We walked around the neighbourhood before choosing a flat."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.neighbourhood"
+    },
+    {
+      "id": "a2.choosing-flat.natural-light",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The large windows give the kitchen plenty of ___. (естественный свет)",
+      "answers": [
+        "natural light"
+      ],
+      "options": [],
+      "hint": "Начало ответа: natura…",
+      "explanation": "Natural light — естественный свет. The large windows give the kitchen plenty of natural light.",
+      "vocabularyTerm": "natural light",
+      "vocabularyMeaning": "естественный свет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want a place with enough ___ to grow plants. (естественный свет)",
+        "hint": "Начало ответа: natura…",
+        "explanation": "Natural light — естественный свет. I want a place with enough natural light to grow plants."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.natural-light"
+    },
+    {
+      "id": "a2.choosing-flat.storage-space",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there enough ___ for two bikes? (место для хранения)",
+      "answers": [
+        "storage space"
+      ],
+      "options": [],
+      "hint": "Начало ответа: storag…",
+      "explanation": "Storage space — место для хранения. Is there enough storage space for two bikes?",
+      "vocabularyTerm": "storage space",
+      "vocabularyMeaning": "место для хранения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bedroom has little ___ for winter clothes. (место для хранения)",
+        "hint": "Начало ответа: storag…",
+        "explanation": "Storage space — место для хранения. The bedroom has little storage space for winter clothes."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.storage-space"
+    },
+    {
+      "id": "a2.choosing-flat.within-walking-distance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The station is ___ of the flat. (в пешей доступности)",
+      "answers": [
+        "within walking distance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: within walk…",
+      "explanation": "Within walking distance — в пешей доступности. The station is within walking distance of the flat.",
+      "vocabularyTerm": "within walking distance",
+      "vocabularyMeaning": "в пешей доступности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We want a place with shops ___. (в пешей доступности)",
+        "hint": "Начало ответа: within walk…",
+        "explanation": "Within walking distance — в пешей доступности. We want a place with shops within walking distance."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.within-walking-distance"
+    },
+    {
+      "id": "a2.choosing-flat.bills-included",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does the advert say “___”? (коммунальные платежи включены)",
+      "answers": [
+        "bills included"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bills i…",
+      "explanation": "Bills included — коммунальные платежи включены. Does the advert say “bills included”?",
+      "vocabularyTerm": "bills included",
+      "vocabularyMeaning": "коммунальные платежи включены",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The flat costs £900 a month, ___. (коммунальные платежи включены)",
+        "hint": "Начало ответа: bills i…",
+        "explanation": "Bills included — коммунальные платежи включены. The flat costs £900 a month, bills included."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.bills-included"
+    },
+    {
+      "id": "a2.choosing-flat.move-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "When can we ___? (въехать в жильё)",
+      "answers": [
+        "move in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mov…",
+      "explanation": "Move in — въехать в жильё. When can we move in?",
+      "vocabularyTerm": "move in",
+      "vocabularyMeaning": "въехать в жильё",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The room is clean and ready. You can ___ on Friday. (въехать в жильё)",
+        "hint": "Начало ответа: mov…",
+        "explanation": "Move in — въехать в жильё. The room is clean and ready. You can move in on Friday."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.move-in"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "This flat is cheaper than that one.",
+  "cluster": "Home and housing",
+  "theme": "home",
+  "status": "validated"
+}

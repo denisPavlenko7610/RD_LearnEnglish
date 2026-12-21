@@ -1,0 +1,497 @@
+{
+  "id": "b1.conditions",
+  "level": "B1",
+  "title": "Реальные и возможные решения",
+  "goal": "Обсудить условие и предположить другой вариант.",
+  "rule": "First conditional: if + Present Simple, will + глагол — реальная возможность. Second conditional: if + Past Simple, would + глагол — гипотеза.\n\nIf it rains, I will stay home.\nIf I had more time, I would study more.",
+  "exercises": [
+    {
+      "id": "b1.conditions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "If the build passes, we ___ it tomorrow.",
+      "answers": [
+        "will release"
+      ],
+      "options": [
+        "released",
+        "will release",
+        "would released",
+        "releasing"
+      ],
+      "hint": "Условие реально и относится к будущему.",
+      "explanation": "First conditional: if + present, will + infinitive.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.conditions.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "If I had more time, I ___ study more.",
+      "answers": [
+        "would"
+      ],
+      "options": [],
+      "hint": "Had здесь вводит гипотетическую ситуацию.",
+      "explanation": "Second conditional использует would в результате.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.conditions.03",
+      "prompt": "Переведите на английский",
+      "context": "Если пойдёт дождь, я останусь дома.",
+      "answers": [
+        "If it rains, I will stay at home",
+        "If it rains, I'll stay at home",
+        "If it rains, I will stay home",
+        "If it rains, I'll stay home"
+      ],
+      "options": [],
+      "hint": "Не ставьте will в части после if.",
+      "explanation": "If it rains, I will stay at home.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.conditions.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "If the delivery arrives before noon, we will install the equipment today. Otherwise, we will install it tomorrow.\n\nIt arrives at 10 a.m. When will installation happen? Write today or tomorrow.",
+      "answers": [
+        "today"
+      ],
+      "options": [],
+      "hint": "10 a.m. — до полудня.",
+      "explanation": "Условие before noon выполнено, значит today.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.conditions.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "If I ___ more free time, I would learn to play the piano.",
+      "answers": [
+        "had"
+      ],
+      "options": [
+        "have",
+        "will have",
+        "would have",
+        "had"
+      ],
+      "hint": "Second conditional: if + Past Simple.",
+      "explanation": "If I had more free time, I would… — гипотеза о настоящем.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.conditions.in-case",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Take an umbrella ___ it rains. (Возьмите зонт на случай дождя. Начните с i.)",
+      "answers": [
+        "in case"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ca…",
+      "explanation": "In case — на случай, если. Take an umbrella in case it rains.",
+      "vocabularyTerm": "in case",
+      "vocabularyMeaning": "на случай, если",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Save a copy ___ the laptop crashes. (Сохраните копию на случай, если ноутбук сломается. Начните с i.)",
+        "hint": "Начало ответа: in ca…",
+        "explanation": "In case — на случай, если. Save a copy in case the laptop crashes."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-case"
+    },
+    {
+      "id": "b1.conditions.as-long-as",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can borrow my bike ___ you bring it back tonight. (Можешь взять мой велосипед, если вернёшь его сегодня вечером. Начните с a.)",
+      "answers": [
+        "as long as"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as lo…",
+      "explanation": "As long as — при условии, что. You can borrow my bike as long as you bring it back tonight.",
+      "vocabularyTerm": "as long as",
+      "vocabularyMeaning": "при условии, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will finish on time ___ nobody gets ill. (Мы закончим вовремя, если никто не заболеет. Начните с a.)",
+        "hint": "Начало ответа: as lo…",
+        "explanation": "As long as — при условии, что. We will finish on time as long as nobody gets ill."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.as-long-as"
+    },
+    {
+      "id": "b1.conditions.otherwise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Leave now; ___, you will miss the bus. (Выходите сейчас, иначе опоздаете на автобус. Начните с o.)",
+      "answers": [
+        "otherwise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: othe…",
+      "explanation": "Otherwise — иначе, в противном случае. Leave now; otherwise, you will miss the bus.",
+      "vocabularyTerm": "otherwise",
+      "vocabularyMeaning": "иначе, в противном случае",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Write it down; ___, you may forget it. (Запишите, иначе можете забыть. Начните с o.)",
+        "hint": "Начало ответа: othe…",
+        "explanation": "Otherwise — иначе, в противном случае. Write it down; otherwise, you may forget it."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.otherwise"
+    },
+    {
+      "id": "b1.conditions.alternative",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If the train is full, is there an ___? (Если поезд заполнен, есть ли другой вариант?. Начните с a.)",
+      "answers": [
+        "alternative"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alte…",
+      "explanation": "Alternative — альтернатива, другой вариант. If the train is full, is there an alternative?",
+      "vocabularyTerm": "alternative",
+      "vocabularyMeaning": "альтернатива, другой вариант",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A cheaper ___ is to take the bus. (Более дешёвый вариант — поехать автобусом. Начните с a.)",
+        "hint": "Начало ответа: alte…",
+        "explanation": "Alternative — альтернатива, другой вариант. A cheaper alternative is to take the bus."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.alternative"
+    },
+    {
+      "id": "b1.conditions.possibility",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there any ___ of a refund? (Есть ли возможность вернуть деньги?. Начните с p.)",
+      "answers": [
+        "possibility"
+      ],
+      "options": [],
+      "hint": "Начало ответа: poss…",
+      "explanation": "Possibility — возможность. Is there any possibility of a refund?",
+      "vocabularyTerm": "possibility",
+      "vocabularyMeaning": "возможность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We should consider every ___. (Нужно рассмотреть каждую возможность. Начните с p.)",
+        "hint": "Начало ответа: poss…",
+        "explanation": "Possibility — возможность. We should consider every possibility."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.possibility"
+    },
+    {
+      "id": "b1.conditions.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Если опоздаю, я позвоню».",
+      "answers": [
+        "If I am late, I will call."
+      ],
+      "options": [],
+      "hint": "Начните с If I am.",
+      "explanation": "First conditional: if + Present Simple, will + глагол.",
+      "tokens": [
+        "If",
+        "I",
+        "am",
+        "late,",
+        "I",
+        "will",
+        "call."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.conditions.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "If it ___ tomorrow, we will cancel the picnic.",
+      "answers": [
+        "rains"
+      ],
+      "options": [
+        "will rain",
+        "rained",
+        "would rain",
+        "rains"
+      ],
+      "hint": "First conditional: после if — Present Simple.",
+      "explanation": "If it rains tomorrow, we will cancel… — реальная возможность.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.conditions.rely-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___ the bus if it snows? (Можно ли рассчитывать на автобус, если пойдёт снег?. Начните с r.)",
+      "answers": [
+        "rely on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rely…",
+      "explanation": "Rely on — полагаться, рассчитывать на. Can we rely on the bus if it snows?",
+      "vocabularyTerm": "rely on",
+      "vocabularyMeaning": "полагаться, рассчитывать на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "You can ___ me to bring the food. (Можете рассчитывать, что еду принесу я. Начните с r.)",
+        "hint": "Начало ответа: rely…",
+        "explanation": "Rely on — полагаться, рассчитывать на. You can rely on me to bring the food."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.rely-on"
+    },
+    {
+      "id": "b1.conditions.make-a-choice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If I had more information, I could ___. (Будь у меня больше информации, я мог бы сделать выбор. Начните с m.)",
+      "answers": [
+        "make a choice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a choice — сделать выбор. If I had more information, I could make a choice.",
+      "vocabularyTerm": "make a choice",
+      "vocabularyMeaning": "сделать выбор",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It was hard to ___ between the two jobs. (Было трудно выбрать между двумя работами. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a choice — сделать выбор. It was hard to make a choice between the two jobs."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.make-a-choice"
+    },
+    {
+      "id": "b1.conditions.take-a-risk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would not ___ with such an important file. (Я бы не стал рисковать таким важным файлом. Начните с t.)",
+      "answers": [
+        "take a risk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take a risk — рискнуть. I would not take a risk with such an important file.",
+      "vocabularyTerm": "take a risk",
+      "vocabularyMeaning": "рискнуть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If you never ___, you may miss good chances. (Если никогда не рисковать, можно упустить хорошие шансы. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take a risk — рискнуть. If you never take a risk, you may miss good chances."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.take-a-risk"
+    },
+    {
+      "id": "b1.conditions.imagine",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ you could live anywhere. Where would you go? (Представьте, что можете жить где угодно. Куда бы вы поехали?. Начните с i.)",
+      "answers": [
+        "imagine"
+      ],
+      "options": [],
+      "hint": "Начало ответа: imag…",
+      "explanation": "Imagine — представить. imagine you could live anywhere. Where would you go?",
+      "vocabularyTerm": "imagine",
+      "vocabularyMeaning": "представить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ working only four days a week? (Можете представить, что работаете только четыре дня в неделю?. Начните с i.)",
+        "hint": "Начало ответа: imag…",
+        "explanation": "Imagine — представить. Can you imagine working only four days a week?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.imagine"
+    },
+    {
+      "id": "b1.conditions.realistic",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this plan ___ if we only have a week? (Реалистичен ли этот план, если у нас всего неделя?. Начните с r.)",
+      "answers": [
+        "realistic"
+      ],
+      "options": [],
+      "hint": "Начало ответа: real…",
+      "explanation": "Realistic — реалистичный. Is this plan realistic if we only have a week?",
+      "vocabularyTerm": "realistic",
+      "vocabularyMeaning": "реалистичный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us set a ___ goal for the month. (Давайте поставим реалистичную цель на месяц. Начните с r.)",
+        "hint": "Начало ответа: real…",
+        "explanation": "Realistic — реалистичный. Let us set a realistic goal for the month."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.realistic"
+    },
+    {
+      "id": "b1.conditions.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "If I will see Anna, I will tell her. Исправьте фразу.",
+      "answers": [
+        "If I see Anna, I will tell her",
+        "If I see Anna, I’ll tell her"
+      ],
+      "options": [],
+      "hint": "После if will не ставится.",
+      "explanation": "В условной части First conditional нужен Present Simple: If I see Anna.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.conditions.09",
+      "prompt": "Переведите на английский",
+      "context": "Если бы у меня была машина, я бы ездил на работу сам.",
+      "answers": [
+        "If I had a car, I would drive to work",
+        "If I had a car, I’d drive to work",
+        "If I had a car, I would drive to work myself",
+        "If I had a car, I’d drive to work myself"
+      ],
+      "options": [],
+      "hint": "Second conditional: had … would.",
+      "explanation": "If I had a car, I would drive to work — воображаемая ситуация.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.conditions.unless",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will start at nine ___ the room is busy. (Начнём в девять, если комната не будет занята. Начните с u.)",
+      "answers": [
+        "unless"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unl…",
+      "explanation": "Unless — если не. We will start at nine unless the room is busy.",
+      "vocabularyTerm": "unless",
+      "vocabularyMeaning": "если не",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will not call ___ there is a problem. (Я не буду звонить, если не возникнет проблем. Начните с u.)",
+        "hint": "Начало ответа: unl…",
+        "explanation": "Unless — если не. I will not call unless there is a problem."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.unless"
+    },
+    {
+      "id": "b1.conditions.consequence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If we ignore the problem, what will the ___ be? (Если проигнорировать проблему, каким будет последствие?. Начните с c.)",
+      "answers": [
+        "consequence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cons…",
+      "explanation": "Consequence — последствие. If we ignore the problem, what will the consequence be?",
+      "vocabularyTerm": "consequence",
+      "vocabularyMeaning": "последствие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Think about every ___ before you decide. (Подумайте о каждом последствии, прежде чем решать. Начните с c.)",
+        "hint": "Начало ответа: cons…",
+        "explanation": "Consequence — последствие. Think about every consequence before you decide."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.consequence"
+    },
+    {
+      "id": "b1.conditions.in-that-case",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The shop is closed? ___, we will go tomorrow. (Магазин закрыт? В таком случае пойдём завтра. Начните с i.)",
+      "answers": [
+        "in that case"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in th…",
+      "explanation": "In that case — в таком случае. The shop is closed? in that case, we will go tomorrow.",
+      "vocabularyTerm": "in that case",
+      "vocabularyMeaning": "в таком случае",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The meeting is cancelled? ___, I will work from home. (Встречу отменили? Тогда я поработаю из дома. Начните с i.)",
+        "hint": "Начало ответа: in th…",
+        "explanation": "In that case — в таком случае. The meeting is cancelled? in that case, I will work from home."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.in-that-case"
+    },
+    {
+      "id": "b1.conditions.come-true",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hope your wish will ___. (Надеюсь, ваше желание сбудется. Начните с c.)",
+      "answers": [
+        "come true"
+      ],
+      "options": [],
+      "hint": "Начало ответа: come…",
+      "explanation": "Come true — сбыться. I hope your wish will come true.",
+      "vocabularyTerm": "come true",
+      "vocabularyMeaning": "сбыться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you think this idea could ___? (Думаете, эта идея может осуществиться?. Начните с c.)",
+        "hint": "Начало ответа: come…",
+        "explanation": "Come true — сбыться. Do you think this idea could come true?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.come-true"
+    },
+    {
+      "id": "b1.conditions.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Team note: If the meeting room is free on Friday, we will hold the workshop there. If it is busy, we will use the library. Ola would prefer the garden, but the weather may be cold.\n\nWhere will they go if the room is busy? Answer with two words.",
+      "answers": [
+        "the library"
+      ],
+      "options": [],
+      "hint": "Найдите предложение со словом busy.",
+      "explanation": "If it is busy, we will use the library.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.conditions.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает, что вы будете делать, если в субботу пойдёт дождь. Ответьте 2–3 предложениями. Рубрика: используйте First conditional для реального плана и предложите запасной вариант.",
+      "answers": [
+        "If it rains on Saturday, we will visit the museum. If it is sunny, we will go for a walk by the river."
+      ],
+      "options": [],
+      "hint": "Начните с If it rains on Saturday, we will…",
+      "explanation": "If + Present Simple и will описывают реальные планы на разные условия.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Opinions and discussion",
+  "theme": "ideas",
+  "status": "validated"
+}

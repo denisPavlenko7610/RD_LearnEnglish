@@ -1,0 +1,139 @@
+{
+  "id": "b1.negotiate-deadline",
+  "level": "B1",
+  "title": "Договориться о реалистичном сроке",
+  "goal": "Объяснить ограничение по времени и предложить реалистичный новый срок.",
+  "rule": "Для изменения срока назовите причину, предложите конкретную дату и договоритесь о промежуточном обновлении.\n\nCould we move the deadline to Wednesday? — Можем перенести срок на среду?",
+  "exercises": [
+    {
+      "id": "b1.negotiate-deadline.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The requested delivery date leaves no time for testing. Which reply is polite and gives a practical alternative?",
+      "answers": [
+        "Could we move the deadline to Wednesday? I need Tuesday to test the draft."
+      ],
+      "options": [
+        "Could we move the deadline to Wednesday? I need Tuesday to test the draft.",
+        "That date is impossible. Pick another one.",
+        "I will send it whenever I can.",
+        "You gave us the wrong deadline."
+      ],
+      "hint": "State the constraint and suggest a specific date.",
+      "explanation": "A clear alternative and reason make the request actionable without blaming anyone.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.negotiate-deadline.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I can send the tested version ___ Wednesday afternoon.",
+      "answers": [
+        "by"
+      ],
+      "options": [],
+      "hint": "Нужен предлог для срока «не позднее среды».",
+      "explanation": "By Wednesday afternoon задаёт крайний срок.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.negotiate-deadline.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите перенести срок на среду.",
+      "answers": [
+        "Could we move the deadline to Wednesday?"
+      ],
+      "options": [],
+      "hint": "Начните с Could we move…",
+      "explanation": "Could we move the deadline…? — вежливая просьба изменить срок.",
+      "tokens": [
+        "Could",
+        "we",
+        "move",
+        "the",
+        "deadline",
+        "to",
+        "Wednesday?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.negotiate-deadline.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Delivery plan\nMonday: finish the first draft. Tuesday: run the checks. Wednesday morning: share the tested version. If a serious issue appears, tell the team before noon.\n\nWhen is the tested version planned to be shared? Answer with two words.",
+      "answers": [
+        "Wednesday morning"
+      ],
+      "options": [],
+      "hint": "Найдите строку с tested version.",
+      "explanation": "План предусматривает отправку tested version в среду утром.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.negotiate-deadline.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "На какой день предлагают перенести review?",
+      "answers": [
+        "Wednesday"
+      ],
+      "options": [],
+      "hint": "Прослушайте дату после move the review to.",
+      "explanation": "Собеседник предлагает Wednesday — среду.",
+      "transcript": "Could we move the review to Wednesday? Tuesday is needed for testing.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.negotiate-deadline.06",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что Mina должна отправить сначала? Ответьте коротко.",
+      "answers": [
+        "the short summary",
+        "a short summary"
+      ],
+      "options": [],
+      "hint": "Найдите условие после Yes, if…",
+      "explanation": "Сначала Mina отправит краткую сводку, затем полный черновик.",
+      "dialogue": "Manager: Can you share the tested draft by Tuesday?\n\nMina: Tuesday is needed for the final checks. Could we share it on Wednesday morning?\n\nManager: Yes, if you send me the short summary first.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.negotiate-deadline.07",
+      "prompt": "Переведите на английский",
+      "context": "Нам нужен ещё один день на проверку.",
+      "answers": [
+        "We need one more day to test it.",
+        "We need another day to check it."
+      ],
+      "options": [],
+      "hint": "Назовите дополнительный срок и цель.",
+      "explanation": "One more day to test it — ещё один день на проверку.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.negotiate-deadline.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сценарий: отчёт почти готов, но его ещё нужно проверить; текущий срок — вторник. Напишите коллеге. Рубрика: назовите проверку, предложите среду как новый срок и пообещайте короткий статус до конца дня.",
+      "answers": [
+        "The report is nearly ready, but I need Tuesday to test it. Could we move the deadline to Wednesday? I will send you a status update today."
+      ],
+      "options": [],
+      "hint": "Сначала сообщите ограничение, затем предложите дату и следующий шаг.",
+      "explanation": "Ответ не обещает готовность до завершения проверки и предлагает конкретную договорённость.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Could we move the deadline to Wednesday?",
+  "theme": "work",
+  "canDo": [
+    "объяснить ограничение по времени и предложить реалистичный новый срок."
+  ],
+  "status": "reviewed"
+}

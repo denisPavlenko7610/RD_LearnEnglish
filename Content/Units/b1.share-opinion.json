@@ -1,0 +1,140 @@
+{
+  "id": "b1.share-opinion",
+  "level": "B1",
+  "title": "Выразить мнение и объяснить выбор",
+  "goal": "Выбрать подходящий вариант для взрослого повседневного сценария и объяснить выбор одной причиной.",
+  "rule": "Для спокойного выражения мнения можно использовать I think… или In my view…. Свяжите выбор с причиной через because; личное мнение не делает другие варианты неправильными.\n\nIn my view, a morning meeting is more convenient because the room is available then.",
+  "exercises": [
+    {
+      "id": "b1.share-opinion.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The library wants to try one weekend activity. Which reply gives a clear preference and a practical reason?",
+      "answers": [
+        "I think a short book exchange would work well because visitors could drop in for an hour."
+      ],
+      "options": [
+        "I think a short book exchange would work well because visitors could drop in for an hour.",
+        "The book exchange is obviously the only good idea.",
+        "I do not know what the library should do.",
+        "People who choose the other activity are wrong."
+      ],
+      "hint": "Начните с I think… и объясните выбор через because.",
+      "explanation": "Мнение связано с конкретной причиной, но не объявляет другие варианты неправильными.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.share-opinion.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "In my ___, an afternoon session would be easier for families.",
+      "answers": [
+        "view"
+      ],
+      "options": [],
+      "hint": "Для нейтрального выражения мнения используйте устойчивое сочетание.",
+      "explanation": "In my view вводит личную точку зрения.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.share-opinion.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я предпочитаю утро, потому что тогда свободно больше соседей».",
+      "answers": [
+        "I prefer mornings because more neighbours are free."
+      ],
+      "options": [],
+      "hint": "Назовите предпочтение и причину через because.",
+      "explanation": "Because связывает выбранный вариант с его практической причиной.",
+      "tokens": [
+        "I",
+        "prefer",
+        "mornings",
+        "because",
+        "more",
+        "neighbours",
+        "are",
+        "free."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.share-opinion.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Weekend programme\nThe library can host a book exchange from 10:00 to 12:00. An outdoor reading hour would need a quiet, dry space. Most volunteers are available before lunch.\n\nWhich activity fits the volunteers’ available time? Answer with three words.",
+      "answers": [
+        "a book exchange"
+      ],
+      "options": [],
+      "hint": "Найдите время доступности волонтёров и сравните его с расписанием.",
+      "explanation": "Обмен книг проходит утром, когда доступны большинство волонтёров.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-opinion.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Alex: выберите утренний обмен книгами и назовите одну практическую причину.",
+      "answers": [
+        "I think the morning book exchange is a better fit because the room is available.",
+        "In my view, the book exchange would be easier because we can use the library room."
+      ],
+      "options": [],
+      "hint": "Выразите предпочтение и свяжите его с доступным помещением.",
+      "explanation": "Ответ подходит к фактам диалога и даёт причину, а не только оценку.",
+      "dialogue": "Maya: We could hold the reading hour outside.\n\nAlex: The weather may change, and the library room is free in the morning.\n\nMaya: Which option do you prefer?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-opinion.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В группе прогулок выбирают короткий маршрут или длинную прогулку. Скажите, какой вариант вам подходит, и назовите одну причину.",
+      "answers": [
+        "I think the short route would suit me because I can join after work.",
+        "In my view, the short route is a good option because more people can finish it before dinner."
+      ],
+      "options": [],
+      "hint": "Используйте I think или In my view, затем назовите практическую причину.",
+      "explanation": "Краткое мнение становится понятнее, когда за ним следует причина.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-opinion.07",
+      "prompt": "Переведите на английский",
+      "context": "На мой взгляд, утренняя встреча удобнее, потому что в это время свободна комната.",
+      "answers": [
+        "In my view, a morning meeting is more convenient because the room is free then.",
+        "I think a morning meeting is more convenient because the room is available then."
+      ],
+      "options": [],
+      "hint": "Назовите точку зрения, сравнительную оценку и причину.",
+      "explanation": "In my view и because связывают мнение с проверяемым обстоятельством.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.share-opinion.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В районном центре выбирают между обменом книгами и коротким мастер-классом по ремонту вещей. Напишите рекомендацию. Рубрика: выберите один вариант, назовите одну практическую причину и не представляйте предпочтение как единственно верное решение.",
+      "answers": [
+        "I think a short repair workshop would be a useful first event because visitors could bring one small item and learn a practical skill."
+      ],
+      "options": [],
+      "hint": "Начните с I think…; укажите одну причину, связанную с форматом мероприятия.",
+      "explanation": "Это модель для сравнения мнения и причины; другие формулировки доступны для самостоятельной проверки.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I think a book exchange would work well because visitors can drop in.",
+  "theme": "ideas",
+  "canDo": [
+    "выбрать подходящий повседневный вариант и объяснить выбор одной причиной."
+  ],
+  "status": "reviewed"
+}

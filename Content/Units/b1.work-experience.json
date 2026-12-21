@@ -1,0 +1,140 @@
+{
+  "id": "b1.work-experience",
+  "level": "B1",
+  "title": "Рассказать об опыте работы",
+  "goal": "Различить общий профессиональный опыт и один завершённый проект с датой.",
+  "rule": "Для опыта, который продолжается сейчас, используйте Present Perfect с since/for. Для завершённой задачи с конкретным временем используйте Past Simple.\n\nI have supported the service since 2023. I worked on an update last spring.",
+  "exercises": [
+    {
+      "id": "b1.work-experience.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You are describing your career generally, with no finished date. Choose the natural form.",
+      "answers": [
+        "I have worked with the support team since 2022."
+      ],
+      "options": [
+        "I have worked with the support team since 2022.",
+        "I worked with the support team since 2022.",
+        "I have work with the support team since 2022.",
+        "I working with the support team since 2022."
+      ],
+      "hint": "Since 2022 connects the experience to the present.",
+      "explanation": "Present Perfect is natural for experience that continues from a past starting point.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.work-experience.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I worked on the booking project ___ year.",
+      "answers": [
+        "last"
+      ],
+      "options": [],
+      "hint": "Назовите завершённый период в прошлом.",
+      "explanation": "Last year обозначает завершённое время и сочетается с Past Simple.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-experience.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я работал над проектом бронирования в прошлом году».",
+      "answers": [
+        "I worked on a booking project last year."
+      ],
+      "options": [],
+      "hint": "Используйте Past Simple и укажите завершённое время.",
+      "explanation": "I worked on… last year описывает законченный проект в конкретный период.",
+      "tokens": [
+        "I",
+        "worked",
+        "on",
+        "a",
+        "booking",
+        "project",
+        "last",
+        "year."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.work-experience.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Project history\nSam has supported the booking service since 2023. Last spring, Sam worked on a payment update. The update reduced the number of manual checks.\n\nWhich project did Sam finish last spring? Answer with three words.",
+      "answers": [
+        "a payment update"
+      ],
+      "options": [],
+      "hint": "Найдите предложение с Last spring.",
+      "explanation": "В прошлом весеннем проекте Sam работал над a payment update.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-experience.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Что человек продолжал делать после завершения обновления?",
+      "answers": [
+        "supported it"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после and.",
+      "explanation": "После обновления человек продолжал поддерживать сервис.",
+      "transcript": "I worked on the booking update last year and have supported it since then.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-experience.06",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какой проект Sam завершил прошлой весной? Ответьте коротко.",
+      "answers": [
+        "a payment update",
+        "the payment update"
+      ],
+      "options": [],
+      "hint": "Найдите в проектной истории период Last spring.",
+      "explanation": "Sam worked on a payment update last spring.",
+      "dialogue": "Interviewer: Have you worked with payment systems?\n\nSam: I have supported a booking service since 2023.\n\nInterviewer: Did you work on a particular update?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-experience.07",
+      "prompt": "Переведите на английский",
+      "context": "Я работаю с командой поддержки с 2022 года.",
+      "answers": [
+        "I have worked with the support team since 2022.",
+        "I've worked with the support team since 2022."
+      ],
+      "options": [],
+      "hint": "Для опыта, продолжающегося до настоящего времени, используйте have worked.",
+      "explanation": "Since 2022 указывает, когда начался продолжающийся опыт.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-experience.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сценарий: вы поддерживаете сервис бронирования с 2023 года и завершили обновление платежей прошлой весной. Напишите две фразы: общий опыт и один датированный проект. Рубрика: различите продолжающийся опыт и законченную задачу; не добавляйте неподтверждённые результаты.",
+      "answers": [
+        "I have supported the booking service since 2023. I worked on a payment update last spring."
+      ],
+      "options": [],
+      "hint": "Свяжите продолжающийся опыт с since, а датированный проект — с Past Simple.",
+      "explanation": "Have supported since описывает продолжающийся опыт; worked last spring — завершённый проект.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I have supported the service since 2023.",
+  "theme": "work",
+  "canDo": [
+    "различить общий профессиональный опыт и один завершённый проект с датой."
+  ],
+  "status": "reviewed"
+}

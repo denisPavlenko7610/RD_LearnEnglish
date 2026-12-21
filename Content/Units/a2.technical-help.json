@@ -1,0 +1,959 @@
+{
+  "id": "a2.technical-help",
+  "level": "A2",
+  "title": "Помощь с приложением",
+  "goal": "Понять и дать короткую инструкцию для приложения.",
+  "rule": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С местоимением частица ставится после него: turn it off. Click, scroll, update — действия в приложении. Для русскоязычных: после log in нужен with или to — log in with your email, а не «log in on».\n\nLog in with your email. — Войдите с помощью электронной почты.\nTurn it off and wait. — Выключите и подождите.",
+  "exercises": [
+    {
+      "id": "a2.technical-help.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ with your work email to open your account.",
+      "answers": [
+        "log in"
+      ],
+      "options": [
+        "log in",
+        "log out",
+        "turn off",
+        "scroll down"
+      ],
+      "hint": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С it говорим turn it off.",
+      "explanation": "Log in — войти в аккаунт.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.technical-help.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите выключить устройство. Используйте turn, it и off.",
+      "answers": [
+        "Turn it off."
+      ],
+      "options": [],
+      "hint": "Начните с Turn.",
+      "explanation": "Местоимение it стоит между turn и off.",
+      "tokens": [
+        "Turn",
+        "it",
+        "off."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.technical-help.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Before leaving a shared computer, log ___. (Выйдите из аккаунта.)",
+      "answers": [
+        "out"
+      ],
+      "options": [],
+      "hint": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С it говорим turn it off.",
+      "explanation": "Log out — завершить сеанс в аккаунте.",
+      "reviewContext": {
+        "context": "To protect your account on a public computer, log ___ when you finish. (Выйдите.)",
+        "hint": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С it говорим turn it off.",
+        "explanation": "Log out — выйти из аккаунта после работы."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.technical-help.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните совет. Log ___ with your work email. (Войдите.)",
+      "answers": [
+        "in"
+      ],
+      "options": [],
+      "hint": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С it говорим turn it off.",
+      "explanation": "Log in with your work email — войдите с рабочей почтой.",
+      "dialogue": "You: I can’t open my account.\n\nSam: Are you using your work email?\n\nYou: No, I’m using my personal one.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The site is down until 3 p.m. You can still use the mobile app.\n\nЧем можно пользоваться сейчас? Выпишите словосочетание mobile …",
+      "answers": [
+        "mobile app"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Оговорка still use показывает, что мобильное приложение доступно.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.password",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I forgot my ___. (Я забыл пароль. Начните с p.)",
+      "answers": [
+        "password"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pass…",
+      "explanation": "Password — пароль.",
+      "vocabularyTerm": "password",
+      "vocabularyMeaning": "пароль",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Choose a strong ___. (Выберите надёжный пароль. Начните с p.)",
+        "hint": "Начало ответа: pass…",
+        "explanation": "Password — пароль."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.password"
+    },
+    {
+      "id": "a2.technical-help.username",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Enter your ___ and password. (Введите имя пользователя и пароль. Начните с u.)",
+      "answers": [
+        "username"
+      ],
+      "options": [],
+      "hint": "Начало ответа: user…",
+      "explanation": "Username — имя пользователя.",
+      "vocabularyTerm": "username",
+      "vocabularyMeaning": "имя пользователя",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is anna92. (Моё имя пользователя anna92. Начните с u.)",
+        "hint": "Начало ответа: user…",
+        "explanation": "Username — имя пользователя."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.username"
+    },
+    {
+      "id": "a2.technical-help.account",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to open an ___. (Мне нужно создать аккаунт. Начните с a.)",
+      "answers": [
+        "account"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acc…",
+      "explanation": "Account — аккаунт, счёт.",
+      "vocabularyTerm": "account",
+      "vocabularyMeaning": "аккаунт, счёт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please log in to your ___. (Пожалуйста, войдите в свой аккаунт. Начните с a.)",
+        "hint": "Начало ответа: acc…",
+        "explanation": "Account — аккаунт, счёт."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.account"
+    },
+    {
+      "id": "a2.technical-help.app",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Download the ___ on your phone. (Скачайте приложение на телефон. Начните с a.)",
+      "answers": [
+        "app"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ap…",
+      "explanation": "App — приложение.",
+      "vocabularyTerm": "app",
+      "vocabularyMeaning": "приложение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ is free. (Это приложение бесплатное. Начните с a.)",
+        "hint": "Начало ответа: ap…",
+        "explanation": "App — приложение."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.app"
+    },
+    {
+      "id": "a2.technical-help.update",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the app. (Пожалуйста, обновите приложение. Начните с u.)",
+      "answers": [
+        "update"
+      ],
+      "options": [],
+      "hint": "Начало ответа: upd…",
+      "explanation": "Update — обновлять и обновление.",
+      "vocabularyTerm": "update",
+      "vocabularyMeaning": "обновлять, обновление",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a new ___ today. (Сегодня вышло новое обновление. Начните с u.)",
+        "hint": "Начало ответа: upd…",
+        "explanation": "Update — обновлять и обновление."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.update"
+    },
+    {
+      "id": "a2.technical-help.download",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ the form here. (Вы можете скачать форму здесь. Начните с d.)",
+      "answers": [
+        "download"
+      ],
+      "options": [],
+      "hint": "Начало ответа: down…",
+      "explanation": "Download — скачивать.",
+      "vocabularyTerm": "download",
+      "vocabularyMeaning": "скачивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is very fast. (Скачивание очень быстрое. Начните с d.)",
+        "hint": "Начало ответа: down…",
+        "explanation": "Download — скачивать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.download"
+    },
+    {
+      "id": "a2.technical-help.click",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ on the blue button. (Нажмите на синюю кнопку. Начните с c.)",
+      "answers": [
+        "click"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cl…",
+      "explanation": "Click — щёлкнуть мышью. На телефоне говорят tap.",
+      "vocabularyTerm": "click",
+      "vocabularyMeaning": "нажимать мышью",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ on strange links. (Не нажимайте на странные ссылки. Начните с c.)",
+        "hint": "Начало ответа: cl…",
+        "explanation": "Click — щёлкнуть мышью. На телефоне говорят tap."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.click"
+    },
+    {
+      "id": "a2.technical-help.scroll",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ down to see more. (Прокрутите вниз, чтобы увидеть больше. Начните с s.)",
+      "answers": [
+        "scroll"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scr…",
+      "explanation": "Scroll — прокручивать.",
+      "vocabularyTerm": "scroll",
+      "vocabularyMeaning": "прокручивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You need to ___ to the end of the page. (Нужно прокрутить до конца страницы. Начните с s.)",
+        "hint": "Начало ответа: scr…",
+        "explanation": "Scroll — прокручивать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.scroll"
+    },
+    {
+      "id": "a2.technical-help.settings",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Open the ___. (Откройте настройки. Начните с s.)",
+      "answers": [
+        "settings"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sett…",
+      "explanation": "Settings — настройки; слово обычно во множественном числе.",
+      "vocabularyTerm": "settings",
+      "vocabularyMeaning": "настройки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can change it in the ___. (Это можно изменить в настройках. Начните с s.)",
+        "hint": "Начало ответа: sett…",
+        "explanation": "Settings — настройки; слово обычно во множественном числе."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.settings"
+    },
+    {
+      "id": "a2.technical-help.error",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app shows an ___. (Приложение показывает ошибку. Начните с e.)",
+      "answers": [
+        "error"
+      ],
+      "options": [],
+      "hint": "Начало ответа: er…",
+      "explanation": "Error — ошибка в системе.",
+      "vocabularyTerm": "error",
+      "vocabularyMeaning": "ошибка (в системе)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I got an ___ message. (Я получил сообщение об ошибке. Начните с e.)",
+        "hint": "Начало ответа: er…",
+        "explanation": "Error — ошибка в системе."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.error"
+    },
+    {
+      "id": "a2.technical-help.log-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ with your work email. (Пожалуйста, войдите с рабочей почтой. Два слова. Начните с l.)",
+      "answers": [
+        "log in",
+        "sign in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: log…",
+      "explanation": "Log in — войти в аккаунт. Log out — выйти.",
+      "vocabularyTerm": "log in",
+      "vocabularyMeaning": "войти в аккаунт",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I cannot ___ to my account. (Я не могу войти в свой аккаунт. Два слова. Начните с l.)",
+        "hint": "Начало ответа: log…",
+        "explanation": "Log in — войти в аккаунт. Log out — выйти."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.log-in"
+    },
+    {
+      "id": "a2.technical-help.sign-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You need to ___ before you can use the app. (Нужно зарегистрироваться, прежде чем пользоваться приложением. Два слова. Начните с s.)",
+      "answers": [
+        "sign up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sig…",
+      "explanation": "Sign up — зарегистрироваться.",
+      "vocabularyTerm": "sign up",
+      "vocabularyMeaning": "зарегистрироваться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do you want to ___ for the newsletter? (Хотите подписаться на рассылку? Два слова. Начните с s.)",
+        "hint": "Начало ответа: sig…",
+        "explanation": "Sign up — зарегистрироваться."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.sign-up"
+    },
+    {
+      "id": "a2.technical-help.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please log ___ with your work email.",
+      "answers": [
+        "in"
+      ],
+      "options": [
+        "in",
+        "on",
+        "at",
+        "up"
+      ],
+      "hint": "Нужно войти в аккаунт.",
+      "explanation": "Log in — войти в аккаунт.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.technical-help.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Turn ___ off and wait a minute. (Выключите его и подождите минуту.)",
+      "answers": [
+        "it"
+      ],
+      "options": [],
+      "hint": "Местоимение стоит между turn и off.",
+      "explanation": "Turn it off. С местоимением частица ставится после него.",
+      "reviewContext": {
+        "context": "Please switch ___ off. (Пожалуйста, выключите это.)",
+        "hint": "Местоимение стоит между turn и off.",
+        "explanation": "Please switch it off. С местоимением частица ставится после него."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.technical-help.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Click ___ the blue button. (Нажмите на синюю кнопку.)",
+      "answers": [
+        "on"
+      ],
+      "options": [],
+      "hint": "Нужен предлог.",
+      "explanation": "Click on the blue button. После click нужен on.",
+      "reviewContext": {
+        "context": "Tap ___ the green icon. (Нажмите на зелёный значок.)",
+        "hint": "Нужен предлог.",
+        "explanation": "Tap on the green icon. После tap нужен on."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.technical-help.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я не могу войти в аккаунт.»",
+      "answers": [
+        "I cannot log in to my account.",
+        "I can't log in to my account."
+      ],
+      "options": [],
+      "hint": "Начните с I cannot.",
+      "explanation": "I cannot log in to my account. Log in to — войти в.",
+      "tokens": [
+        "I",
+        "cannot",
+        "log",
+        "in",
+        "to",
+        "my",
+        "account."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.technical-help.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Пожалуйста, обновите приложение.»",
+      "answers": [
+        "Please update the app."
+      ],
+      "options": [],
+      "hint": "Начните с Please.",
+      "explanation": "Please update the app. Update — обновлять.",
+      "tokens": [
+        "Please",
+        "update",
+        "the",
+        "app."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.technical-help.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Где находятся настройки?»",
+      "answers": [
+        "Where are the settings?"
+      ],
+      "options": [],
+      "hint": "Начните с Where.",
+      "explanation": "Where are the settings? Settings — множественное число, поэтому are.",
+      "tokens": [
+        "Where",
+        "are",
+        "the",
+        "settings?"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.technical-help.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I cannot log on my account. Исправьте фразу.",
+      "answers": [
+        "I cannot log in to my account",
+        "I can't log in to my account"
+      ],
+      "options": [],
+      "hint": "Нужны in и to.",
+      "explanation": "I cannot log in to my account. Log in to — войти в.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.technical-help.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Turn off it, please. Исправьте порядок слов.",
+      "answers": [
+        "Turn it off, please",
+        "Turn it off please"
+      ],
+      "options": [],
+      "hint": "Местоимение стоит между turn и off.",
+      "explanation": "Turn it off, please. С местоимением частица ставится после него.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.technical-help.14",
+      "prompt": "Переведите на английский",
+      "context": "Введите пароль. Начните с Enter.",
+      "answers": [
+        "Enter your password",
+        "Enter the password"
+      ],
+      "options": [],
+      "hint": "Нужно слово password.",
+      "explanation": "Enter your password. Enter — ввести.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.technical-help.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега не может войти. Посоветуйте: «Войдите с рабочей почтой.» Начните с Log in.",
+      "answers": [
+        "Log in with your work email",
+        "Log in with your work email address"
+      ],
+      "options": [],
+      "hint": "Нужен предлог with.",
+      "explanation": "Log in with your work email. Log in with — войти с помощью.",
+      "reviewContext": {
+        "context": "Сотрудник не может открыть аккаунт. Посоветуйте: «Войдите с рабочей почтой.» Напишите: ___",
+        "hint": "Нужен предлог with.",
+        "explanation": "Log in with your work email. Log in with — войти с помощью."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Объясните проблему: «Приложение показывает ошибку.» Начните с The app.",
+      "answers": [
+        "The app shows an error",
+        "The app is showing an error"
+      ],
+      "options": [],
+      "hint": "Перед error нужен an.",
+      "explanation": "The app shows an error. An стоит перед гласным звуком.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит экран. На экране: Error 404 — page not found\n\nСкажите ему по-английски, что страница не найдена. Начните с The page.",
+      "answers": [
+        "The page was not found",
+        "The page is not found",
+        "The page wasn't found"
+      ],
+      "options": [],
+      "hint": "Возьмите сообщение с экрана.",
+      "explanation": "The page was not found. Not found — не найдена.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Step 1: Open the app. Step 2: Click Settings. Step 3: Choose Update. Step 4: Restart the app.\n\nWhat do you do after you click Settings? Write two words.",
+      "answers": [
+        "choose update"
+      ],
+      "options": [],
+      "hint": "Найдите Step 3.",
+      "explanation": "Step 3: Choose Update — после настроек нужно выбрать Update.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.19",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Инструкция. Что нужно сделать снова? Напишите два слова.",
+      "answers": [
+        "log in",
+        "login"
+      ],
+      "options": [],
+      "hint": "Действие названо после слова please.",
+      "explanation": "Говорящий: log in again. Нужно войти снова.",
+      "transcript": "Please log in again with your new password. Before you try, close the page you used earlier. Open a new page and enter your usual email address. If the problem continues, send a short message to the help desk and say what you see.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что нужно нажать? Напишите два слова.",
+      "answers": [
+        "forgot password"
+      ],
+      "options": [],
+      "hint": "Совет Sam в последней реплике.",
+      "explanation": "Sam говорит: Click forgot password. Нужно нажать forgot password.",
+      "dialogue": "Sam: What does the app say?\n\nYou: It says error, wrong password.\n\nSam: Click forgot password and choose a new one.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Инструкция. Что открыть сначала? Напишите одно слово.",
+      "answers": [
+        "settings"
+      ],
+      "options": [],
+      "hint": "Первое действие названо после слова open.",
+      "explanation": "Говорящий: Open settings. Сначала нужно открыть настройки.",
+      "transcript": "Open settings and click update. A small window will ask if you want to continue. Choose yes and wait for the app to finish. Do not close it during the update. Once it is ready, you can open your files again.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: The site is down until three. You can still use the app, but you must update it first. Then log in with your username.\n\nWhat must you do first? Write two words.",
+      "answers": [
+        "update it"
+      ],
+      "options": [],
+      "hint": "Найдите слово first.",
+      "explanation": "You must update it first — сначала нужно обновить приложение.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Помогите коллеге: «Нажмите на синюю кнопку.» Начните с Click.",
+      "answers": [
+        "Click on the blue button",
+        "Click the blue button"
+      ],
+      "options": [],
+      "hint": "Цвет стоит перед существительным.",
+      "explanation": "Click on the blue button. Click on — нажать на.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что нужно сделать после перезапуска приложения? Напишите три слова.",
+      "answers": [
+        "log in again"
+      ],
+      "options": [],
+      "hint": "Последнее действие названо в конце совета.",
+      "explanation": "Support говорит: log in again. После перезапуска нужно войти снова.",
+      "dialogue": "You: I cannot open my account.\n\nSupport: Please log out, restart the app and log in again.\n\nYou: OK, I will try.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.technical-help.browser",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Open the link in your ___. (браузер)",
+      "answers": [
+        "browser"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bro…",
+      "explanation": "Browser — браузер. Open the link in your browser.",
+      "vocabularyTerm": "browser",
+      "vocabularyMeaning": "браузер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ shows a warning when I open that page. (браузер)",
+        "hint": "Начало ответа: bro…",
+        "explanation": "Browser — браузер. My browser shows a warning when I open that page."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.browser"
+    },
+    {
+      "id": "a2.technical-help.tab",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Open the help page in a new ___. (вкладка браузера)",
+      "answers": [
+        "tab"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ta…",
+      "explanation": "Tab — вкладка браузера. Open the help page in a new tab.",
+      "vocabularyTerm": "tab",
+      "vocabularyMeaning": "вкладка браузера",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Close the ___ with the old form. (вкладка браузера)",
+        "hint": "Начало ответа: ta…",
+        "explanation": "Tab — вкладка браузера. Close the tab with the old form."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.tab"
+    },
+    {
+      "id": "a2.technical-help.icon",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Tap the bell ___ to check for messages. (значок)",
+      "answers": [
+        "icon"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ic…",
+      "explanation": "Icon — значок. Tap the bell icon to check for messages.",
+      "vocabularyTerm": "icon",
+      "vocabularyMeaning": "значок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The small lock ___ is beside the address. (значок)",
+        "hint": "Начало ответа: ic…",
+        "explanation": "Icon — значок. The small lock icon is beside the address."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.icon"
+    },
+    {
+      "id": "a2.technical-help.drop-down-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Choose your language from the ___. (раскрывающийся список)",
+      "answers": [
+        "drop-down list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: drop-do…",
+      "explanation": "Drop-down list — раскрывающийся список. Choose your language from the drop-down list.",
+      "vocabularyTerm": "drop-down list",
+      "vocabularyMeaning": "раскрывающийся список",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Click the arrow to open the ___. (раскрывающийся список)",
+        "hint": "Начало ответа: drop-do…",
+        "explanation": "Drop-down list — раскрывающийся список. Click the arrow to open the drop-down list."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.drop-down-list"
+    },
+    {
+      "id": "a2.technical-help.file-name",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Change the ___ before you send the document. (имя файла)",
+      "answers": [
+        "file name"
+      ],
+      "options": [],
+      "hint": "Начало ответа: file…",
+      "explanation": "File name — имя файла. Change the file name before you send the document.",
+      "vocabularyTerm": "file name",
+      "vocabularyMeaning": "имя файла",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Use today's date in the ___. (имя файла)",
+        "hint": "Начало ответа: file…",
+        "explanation": "File name — имя файла. Use today's date in the file name."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.file-name"
+    },
+    {
+      "id": "a2.technical-help.attachment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot open the ___ in your email. (вложение к сообщению)",
+      "answers": [
+        "attachment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: attac…",
+      "explanation": "Attachment — вложение к сообщению. I cannot open the attachment in your email.",
+      "vocabularyTerm": "attachment",
+      "vocabularyMeaning": "вложение к сообщению",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The message has a photo as an ___. (вложение к сообщению)",
+        "hint": "Начало ответа: attac…",
+        "explanation": "Attachment — вложение к сообщению. The message has a photo as an attachment."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.attachment"
+    },
+    {
+      "id": "a2.technical-help.checkbox",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Tick the ___ beside your answer. (флажок для выбора пункта)",
+      "answers": [
+        "checkbox"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chec…",
+      "explanation": "Checkbox — флажок для выбора пункта. Tick the checkbox beside your answer.",
+      "vocabularyTerm": "checkbox",
+      "vocabularyMeaning": "флажок для выбора пункта",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Leave the second ___ empty. (флажок для выбора пункта)",
+        "hint": "Начало ответа: chec…",
+        "explanation": "Checkbox — флажок для выбора пункта. Leave the second checkbox empty."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.checkbox"
+    },
+    {
+      "id": "a2.technical-help.verification-code",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Enter the ___ from the text message. (код подтверждения)",
+      "answers": [
+        "verification code"
+      ],
+      "options": [],
+      "hint": "Начало ответа: verifica…",
+      "explanation": "Verification code — код подтверждения. Enter the verification code from the text message.",
+      "vocabularyTerm": "verification code",
+      "vocabularyMeaning": "код подтверждения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I get my ___ by email instead? (код подтверждения)",
+        "hint": "Начало ответа: verifica…",
+        "explanation": "Verification code — код подтверждения. Can I get my verification code by email instead?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.verification-code"
+    },
+    {
+      "id": "a2.technical-help.reset",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ my password. (сбросить, восстановить исходное состояние)",
+      "answers": [
+        "reset"
+      ],
+      "options": [],
+      "hint": "Начало ответа: re…",
+      "explanation": "Reset — сбросить, восстановить исходное состояние. I need to reset my password.",
+      "vocabularyTerm": "reset",
+      "vocabularyMeaning": "сбросить, восстановить исходное состояние",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Press this button to ___ the settings. (сбросить, восстановить исходное состояние)",
+        "hint": "Начало ответа: re…",
+        "explanation": "Reset — сбросить, восстановить исходное состояние. Press this button to reset the settings."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.reset"
+    },
+    {
+      "id": "a2.technical-help.install",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where can I ___ the app? (установить программу)",
+      "answers": [
+        "install"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ins…",
+      "explanation": "Install — установить программу. Where can I install the app?",
+      "vocabularyTerm": "install",
+      "vocabularyMeaning": "установить программу",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You need to ___ the new version before using it. (установить программу)",
+        "hint": "Начало ответа: ins…",
+        "explanation": "Install — установить программу. You need to install the new version before using it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.install"
+    },
+    {
+      "id": "a2.technical-help.open-a-file",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Click here to ___ from your computer. (открыть файл)",
+      "answers": [
+        "open a file"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open a file — открыть файл. Click here to open a file from your computer.",
+      "vocabularyTerm": "open a file",
+      "vocabularyMeaning": "открыть файл",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Which app should I use to ___ like this? (открыть файл)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open a file — открыть файл. Which app should I use to open a file like this?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.open-a-file"
+    },
+    {
+      "id": "a2.technical-help.attach-a-document",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where can I ___ to this email? (прикрепить документ)",
+      "answers": [
+        "attach a document"
+      ],
+      "options": [],
+      "hint": "Начало ответа: attach a…",
+      "explanation": "Attach a document — прикрепить документ. Where can I attach a document to this email?",
+      "vocabularyTerm": "attach a document",
+      "vocabularyMeaning": "прикрепить документ",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ that shows your address. (прикрепить документ)",
+        "hint": "Начало ответа: attach a…",
+        "explanation": "Attach a document — прикрепить документ. Please attach a document that shows your address."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.attach-a-document"
+    },
+    {
+      "id": "a2.technical-help.log-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Remember to ___ on a shared computer. (выйти из учётной записи)",
+      "answers": [
+        "log out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: log…",
+      "explanation": "Log out — выйти из учётной записи. Remember to log out on a shared computer.",
+      "vocabularyTerm": "log out",
+      "vocabularyMeaning": "выйти из учётной записи",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Where do I click to ___? (выйти из учётной записи)",
+        "hint": "Начало ответа: log…",
+        "explanation": "Log out — выйти из учётной записи. Where do I click to log out?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.log-out"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Could you help me log in to the app?",
+  "cluster": "Technology help",
+  "theme": "tech",
+  "status": "validated"
+}

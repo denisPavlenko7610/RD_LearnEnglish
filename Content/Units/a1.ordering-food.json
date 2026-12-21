@@ -1,0 +1,551 @@
+{
+  "id": "a1.ordering-food",
+  "level": "A1",
+  "title": "Заказ еды и оплата",
+  "goal": "Попросить напиток, счёт или еду с собой.",
+  "rule": "В кафе используют вежливые просьбы Can I have …? и I would like …. Названия блюд — существительные: soup, bread, cheese. Многие продукты нельзя посчитать, поэтому some bread, some cheese, some rice, а не «a bread». Hungry — «голодный», delicious — «очень вкусный». Для русскоязычных: I am hungry, а не «I have hunger».\n\nI would like some soup, please. — Я бы хотел суп, пожалуйста.\nThe bill, please. — Счёт, пожалуйста.",
+  "exercises": [
+    {
+      "id": "a1.ordering-food.can-i-have",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ a glass of water, please? (Можно мне… Начните с Can.)",
+      "answers": [
+        "can i have"
+      ],
+      "options": [
+        "can i have",
+        "i would like",
+        "anything else",
+        "to go"
+      ],
+      "hint": "Начало ответа: can i…",
+      "explanation": "Can I have …, please? — нейтральная вежливая просьба.",
+      "vocabularyTerm": "can i have",
+      "vocabularyMeaning": "можно мне",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ a menu, please? (Можно мне меню? Начните с Can.)",
+        "hint": "Начало ответа: can i…",
+        "explanation": "Can I have …, please? — нейтральная вежливая просьба."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.can-i-have"
+    },
+    {
+      "id": "a1.ordering-food.i-would-like",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ a cup of tea, please. (Я хотел бы. Полная форма с would.)",
+      "answers": [
+        "i would like"
+      ],
+      "options": [
+        "i would like",
+        "can i have",
+        "anything else",
+        "the bill"
+      ],
+      "hint": "Начало ответа: i woul…",
+      "explanation": "I would like звучит вежливее прямого I want при заказе.",
+      "vocabularyTerm": "i would like",
+      "vocabularyMeaning": "я хотел бы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ a cheese sandwich, please. (Я хотел бы. Полная форма с would.)",
+        "hint": "Начало ответа: i woul…",
+        "explanation": "I would like звучит вежливее прямого I want при заказе."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.i-would-like"
+    },
+    {
+      "id": "a1.ordering-food.the-bill",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could we have ___, please? (Счёт. Британский вариант с артиклем.)",
+      "answers": [
+        "the bill"
+      ],
+      "options": [
+        "the bill",
+        "to go",
+        "anything else",
+        "can i have"
+      ],
+      "hint": "Начало ответа: the…",
+      "explanation": "В британском английском счёт — the bill. В американском распространено the check.",
+      "vocabularyTerm": "the bill",
+      "vocabularyMeaning": "счёт в кафе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can I pay ___ by card? (Оплатить счёт. Британский вариант с артиклем.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "В британском английском счёт — the bill. В американском распространено the check."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.the-bill"
+    },
+    {
+      "id": "a1.ordering-food.to-go",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have a coffee ___, please? (Кофе с собой. Два слова с go.)",
+      "answers": [
+        "to go"
+      ],
+      "options": [
+        "to go",
+        "anything else",
+        "the bill",
+        "i would like"
+      ],
+      "hint": "Начало ответа: to…",
+      "explanation": "To go в заказе означает «забрать с собой».",
+      "vocabularyTerm": "to go",
+      "vocabularyMeaning": "с собой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I’d like this sandwich ___. (Бутерброд с собой. Два слова с go.)",
+        "hint": "Начало ответа: to…",
+        "explanation": "To go в заказе означает «забрать с собой»."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.to-go"
+    },
+    {
+      "id": "a1.ordering-food.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «можно мне»?",
+      "answers": [
+        "can i have"
+      ],
+      "options": [],
+      "hint": "Начало ответа: can i…",
+      "explanation": "Пары: can i have — можно мне; i would like — я хотел бы; the bill — счёт в кафе; to go — с собой.",
+      "pairs": [
+        {
+          "left": "can i have",
+          "right": "можно мне"
+        },
+        {
+          "left": "i would like",
+          "right": "я хотел бы"
+        },
+        {
+          "left": "the bill",
+          "right": "счёт в кафе"
+        },
+        {
+          "left": "to go",
+          "right": "с собой"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.ordering-food.anything-else",
+      "prompt": "Выберите подходящий вариант",
+      "context": "‘A coffee, please.’ ‘___?’ (Что-нибудь ещё? Начните с anything.)",
+      "answers": [
+        "anything else"
+      ],
+      "options": [
+        "anything else",
+        "the bill",
+        "to go",
+        "can i have"
+      ],
+      "hint": "Начало ответа: anythi…",
+      "explanation": "Anything else? спрашивает, нужно ли что-то ещё после уже названного заказа.",
+      "vocabularyTerm": "anything else",
+      "vocabularyMeaning": "что-нибудь ещё",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "‘Do you need ___?’ ‘No, thanks.’ (Нужно ещё что-нибудь? Начните с anything.)",
+        "hint": "Начало ответа: anythi…",
+        "explanation": "Anything else? спрашивает, нужно ли что-то ещё после уже названного заказа."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.anything-else"
+    },
+    {
+      "id": "a1.ordering-food.breakfast",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ at seven. (Я завтракаю в семь. Начните с b.)",
+      "answers": [
+        "breakfast"
+      ],
+      "options": [
+        "breakfast",
+        "dinner",
+        "delicious",
+        "hungry"
+      ],
+      "hint": "Начало ответа: brea…",
+      "explanation": "Breakfast — завтрак. Have breakfast — позавтракать, без артикля.",
+      "vocabularyTerm": "breakfast",
+      "vocabularyMeaning": "завтрак",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The café serves ___ until eleven. (Кафе подаёт завтрак до одиннадцати. Начните с b.)",
+        "hint": "Начало ответа: brea…",
+        "explanation": "Breakfast — завтрак. Have breakfast — позавтракать, без артикля."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.breakfast"
+    },
+    {
+      "id": "a1.ordering-food.dinner",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have ___ at eight. (Мы ужинаем в восемь. Начните с d.)",
+      "answers": [
+        "dinner"
+      ],
+      "options": [
+        "dinner",
+        "delicious",
+        "chicken",
+        "soup"
+      ],
+      "hint": "Начало ответа: din…",
+      "explanation": "Dinner — ужин или основной приём пищи вечером.",
+      "vocabularyTerm": "dinner",
+      "vocabularyMeaning": "ужин",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is for ___ tonight? (Что на ужин сегодня вечером? Начните с d.)",
+        "hint": "Начало ответа: din…",
+        "explanation": "Dinner — ужин или основной приём пищи вечером."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.dinner"
+    },
+    {
+      "id": "a1.ordering-food.soup",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like the ___, please. (Мне, пожалуйста, суп. Начните с s.)",
+      "answers": [
+        "soup"
+      ],
+      "options": [
+        "soup",
+        "delicious",
+        "rice",
+        "chicken"
+      ],
+      "hint": "Начало ответа: so…",
+      "explanation": "Soup — суп. Слово несчитаемое: some soup.",
+      "vocabularyTerm": "soup",
+      "vocabularyMeaning": "суп",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is hot. Be careful. (Суп горячий. Осторожно. Начните с s.)",
+        "hint": "Начало ответа: so…",
+        "explanation": "Soup — суп. Слово несчитаемое: some soup."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.soup"
+    },
+    {
+      "id": "a1.ordering-food.bread",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have some ___ with the soup? (Можно хлеба к супу? Начните с b.)",
+      "answers": [
+        "bread"
+      ],
+      "options": [
+        "bread",
+        "delicious",
+        "chicken",
+        "cheese"
+      ],
+      "hint": "Начало ответа: br…",
+      "explanation": "Bread — хлеб. Слово несчитаемое: some bread, a slice of bread.",
+      "vocabularyTerm": "bread",
+      "vocabularyMeaning": "хлеб",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need some ___ for breakfast. (Нам нужен хлеб на завтрак. Начните с b.)",
+        "hint": "Начало ответа: br…",
+        "explanation": "Bread — хлеб. Слово несчитаемое: some bread, a slice of bread."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.bread"
+    },
+    {
+      "id": "a1.ordering-food.cheese",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like a ___ sandwich. (Мне сэндвич с сыром. Начните с c.)",
+      "answers": [
+        "cheese"
+      ],
+      "options": [
+        "cheese",
+        "hungry",
+        "rice",
+        "dinner"
+      ],
+      "hint": "Начало ответа: che…",
+      "explanation": "Cheese — сыр. Слово несчитаемое: some cheese.",
+      "vocabularyTerm": "cheese",
+      "vocabularyMeaning": "сыр",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there any ___ in the fridge? (В холодильнике есть сыр? Начните с c.)",
+        "hint": "Начало ответа: che…",
+        "explanation": "Cheese — сыр. Слово несчитаемое: some cheese."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.cheese"
+    },
+    {
+      "id": "a1.ordering-food.chicken",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ with rice is very good. (Курица с рисом очень вкусная. Начните с c.)",
+      "answers": [
+        "chicken"
+      ],
+      "options": [
+        "chicken",
+        "bread",
+        "delicious",
+        "dinner"
+      ],
+      "hint": "Начало ответа: chi…",
+      "explanation": "Chicken — курица, мясо курицы.",
+      "vocabularyTerm": "chicken",
+      "vocabularyMeaning": "курица",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not eat ___, but I eat fish. (Я не ем курицу, но ем рыбу. Начните с c.)",
+        "hint": "Начало ответа: chi…",
+        "explanation": "Chicken — курица, мясо курицы."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.chicken"
+    },
+    {
+      "id": "a1.ordering-food.rice",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like chicken and ___, please. (Мне курицу с рисом, пожалуйста. Начните с r.)",
+      "answers": [
+        "rice"
+      ],
+      "options": [
+        "rice",
+        "bread",
+        "dinner",
+        "breakfast"
+      ],
+      "hint": "Начало ответа: ri…",
+      "explanation": "Rice — рис. Слово несчитаемое: some rice.",
+      "vocabularyTerm": "rice",
+      "vocabularyMeaning": "рис",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We eat ___ every week. (Мы едим рис каждую неделю. Начните с r.)",
+        "hint": "Начало ответа: ri…",
+        "explanation": "Rice — рис. Слово несчитаемое: some rice."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.rice"
+    },
+    {
+      "id": "a1.ordering-food.hungry",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___. Let’s have lunch. (Я голоден. Давайте пообедаем. Начните с h.)",
+      "answers": [
+        "hungry"
+      ],
+      "options": [
+        "hungry",
+        "cheese",
+        "breakfast",
+        "dinner"
+      ],
+      "hint": "Начало ответа: hun…",
+      "explanation": "Hungry — голодный. I am hungry — я хочу есть, а не «I have hunger».",
+      "vocabularyTerm": "hungry",
+      "vocabularyMeaning": "голодный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Are you ___? There is some soup. (Вы голодны? Есть суп. Начните с h.)",
+        "hint": "Начало ответа: hun…",
+        "explanation": "Hungry — голодный. I am hungry — я хочу есть, а не «I have hunger»."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.hungry"
+    },
+    {
+      "id": "a1.ordering-food.delicious",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This soup is ___! (Этот суп очень вкусный! Начните с d.)",
+      "answers": [
+        "delicious"
+      ],
+      "options": [
+        "delicious",
+        "dinner",
+        "chicken",
+        "rice"
+      ],
+      "hint": "Начало ответа: deli…",
+      "explanation": "Delicious — очень вкусный. Сильнее, чем good.",
+      "vocabularyTerm": "delicious",
+      "vocabularyMeaning": "очень вкусный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The cake looks ___. (Торт выглядит очень вкусным. Начните с d.)",
+        "hint": "Начало ответа: deli…",
+        "explanation": "Delicious — очень вкусный. Сильнее, чем good."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.delicious"
+    },
+    {
+      "id": "a1.ordering-food.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like ___ bread, please.",
+      "answers": [
+        "some"
+      ],
+      "options": [
+        "some",
+        "a",
+        "an",
+        "many"
+      ],
+      "hint": "Bread нельзя посчитать на штуки.",
+      "explanation": "Some bread — немного хлеба. Bread несчитаемое, поэтому a и an не нужны.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.ordering-food.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___. Can I have a sandwich?",
+      "answers": [
+        "hungry"
+      ],
+      "options": [
+        "hungry",
+        "delicious",
+        "busy",
+        "early"
+      ],
+      "hint": "Хочется есть.",
+      "explanation": "Hungry — голодный. Delicious описывает еду, а не человека.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.ordering-food.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have hunger. Исправьте фразу.",
+      "answers": [
+        "I am hungry"
+      ],
+      "options": [],
+      "hint": "Нужны be и прилагательное.",
+      "explanation": "I am hungry. По-английски голод описывают прилагательным hungry после be.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.ordering-food.04",
+      "prompt": "Переведите на английский",
+      "context": "Мне, пожалуйста, суп. Начните с I would like.",
+      "answers": [
+        "I would like some soup, please",
+        "I would like some soup please"
+      ],
+      "options": [],
+      "hint": "Перед soup нужно some.",
+      "explanation": "I would like some soup, please. Soup несчитаемое, поэтому some.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.ordering-food.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Этот суп очень вкусный.»",
+      "answers": [
+        "This soup is delicious."
+      ],
+      "options": [],
+      "hint": "Начните с This soup.",
+      "explanation": "This soup is delicious. Delicious — очень вкусный.",
+      "tokens": [
+        "This",
+        "soup",
+        "is",
+        "delicious."
+      ],
+      "distractors": [
+        "are",
+        "these"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.ordering-food.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Можно хлеба, пожалуйста?»",
+      "answers": [
+        "Can I have some bread, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Can I have.",
+      "explanation": "Can I have some bread, please? Bread несчитаемое, поэтому some.",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "some",
+        "bread,",
+        "please?"
+      ],
+      "distractors": [
+        "a",
+        "has"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.ordering-food.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Menu: Breakfast until 11:00. Soup and bread £5. Chicken and rice £9.\n\nHow much is soup and bread? Write the number in digits.",
+      "answers": [
+        "5",
+        "£5"
+      ],
+      "options": [],
+      "hint": "Найдите слова soup and bread.",
+      "explanation": "Soup and bread — £5.",
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a1.vocabulary.range",
+    "a1.reading.orientation"
+  ],
+  "cluster": "Food and shopping",
+  "theme": "food",
+  "status": "validated"
+}

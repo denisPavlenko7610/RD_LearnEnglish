@@ -1,0 +1,951 @@
+{
+  "id": "a2.last-weekend",
+  "level": "A2",
+  "title": "Прошлые выходные",
+  "goal": "Рассказать о прошедших выходных или поездке по порядку.",
+  "rule": "Рассказ о прошлом строят по порядку: First, … Then, … After that, … Finally, … Правильные глаголы получают -ed (visited, walked), неправильные меняют форму: go — went, see — saw, buy — bought, take — took. Для русскоязычных: в рассказе все глаголы стоят в прошедшем — I visited the museum and bought a ticket, а не «I visit … and buy».\n\nFirst we visited the beach. Then we had lunch. — Сначала мы пошли на пляж. Потом пообедали.\nFinally, we went home by train. — Наконец, мы поехали домой на поезде.",
+  "exercises": [
+    {
+      "id": "a2.last-weekend.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "First we visited the beach. ___ we had lunch.",
+      "answers": [
+        "Then"
+      ],
+      "options": [
+        "Then",
+        "Because",
+        "Before",
+        "Ago"
+      ],
+      "hint": "Нужно слово «потом».",
+      "explanation": "Then — потом. Так связывают события по порядку.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.last-weekend.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Yesterday I ___ a lot of photos.",
+      "answers": [
+        "took"
+      ],
+      "options": [
+        "took",
+        "take",
+        "taken",
+        "taking"
+      ],
+      "hint": "Yesterday — Past Simple.",
+      "explanation": "Took — Past Simple от take. Со словом yesterday нужен Past Simple.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.last-weekend.trip",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How was your ___? (Как прошла ваша поездка? Начните с t.)",
+      "answers": [
+        "trip"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tr…",
+      "explanation": "Trip — поездка. Go on a trip — отправиться в поездку.",
+      "vocabularyTerm": "trip",
+      "vocabularyMeaning": "поездка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We went on a short ___ to the coast. (Мы съездили на короткую поездку на побережье. Начните с t.)",
+        "hint": "Начало ответа: tr…",
+        "explanation": "Trip — поездка. Go on a trip — отправиться в поездку."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.trip"
+    },
+    {
+      "id": "a2.last-weekend.beach",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We walked on the ___. (Мы гуляли по пляжу. Начните с b.)",
+      "answers": [
+        "beach"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be…",
+      "explanation": "Beach — пляж. On the beach — на пляже.",
+      "vocabularyTerm": "beach",
+      "vocabularyMeaning": "пляж",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ was empty in the morning. (Утром на пляже никого не было. Начните с b.)",
+        "hint": "Начало ответа: be…",
+        "explanation": "Beach — пляж. On the beach — на пляже."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.beach"
+    },
+    {
+      "id": "a2.last-weekend.photo",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you take a ___ of us, please? (Можете сфотографировать нас? Начните с p.)",
+      "answers": [
+        "photo"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ph…",
+      "explanation": "Photo — фотография. Take a photo — сфотографировать.",
+      "vocabularyTerm": "photo",
+      "vocabularyMeaning": "фотография",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This is a nice ___ of the castle. (Это красивая фотография замка. Начните с p.)",
+        "hint": "Начало ответа: ph…",
+        "explanation": "Photo — фотография. Take a photo — сфотографировать."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.photo"
+    },
+    {
+      "id": "a2.last-weekend.souvenir",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I bought a small ___ for my mother. (Я купил маме небольшой сувенир. Начните с s.)",
+      "answers": [
+        "souvenir"
+      ],
+      "options": [],
+      "hint": "Начало ответа: souv…",
+      "explanation": "Souvenir — сувенир, памятная вещь из поездки.",
+      "vocabularyTerm": "souvenir",
+      "vocabularyMeaning": "сувенир",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This is a nice ___ from Spain. (Это хороший сувенир из Испании. Начните с s.)",
+        "hint": "Начало ответа: souv…",
+        "explanation": "Souvenir — сувенир, памятная вещь из поездки."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.souvenir"
+    },
+    {
+      "id": "a2.last-weekend.enjoy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did you ___ the trip? (Вам понравилась поездка? Начните с e.)",
+      "answers": [
+        "enjoy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: en…",
+      "explanation": "Enjoy — получать удовольствие. После enjoy глагол получает -ing.",
+      "vocabularyTerm": "enjoy",
+      "vocabularyMeaning": "наслаждаться, получать удовольствие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I really ___ walking on the beach. (Мне очень нравится гулять по пляжу. Начните с e.)",
+        "hint": "Начало ответа: en…",
+        "explanation": "Enjoy — получать удовольствие. После enjoy глагол получает -ing."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.enjoy"
+    },
+    {
+      "id": "a2.last-weekend.wonderful",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The weather was ___. (Погода была замечательной. Начните с w.)",
+      "answers": [
+        "wonderful"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wond…",
+      "explanation": "Wonderful — замечательный, очень хороший.",
+      "vocabularyTerm": "wonderful",
+      "vocabularyMeaning": "замечательный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We had a ___ time. (Мы замечательно провели время. Начните с w.)",
+        "hint": "Начало ответа: wond…",
+        "explanation": "Wonderful — замечательный, очень хороший."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.wonderful"
+    },
+    {
+      "id": "a2.last-weekend.first-of-all",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we visited the old town. (Прежде всего мы посетили старый город. Три слова. Начните с f.)",
+      "answers": [
+        "first of all",
+        "first"
+      ],
+      "options": [],
+      "hint": "Начало ответа: first…",
+      "explanation": "First of all — прежде всего, сначала. В рассказе часто достаточно сказать first.",
+      "vocabularyTerm": "first of all",
+      "vocabularyMeaning": "прежде всего, сначала",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, I had breakfast, and then I went out. (Прежде всего я позавтракал, а потом вышел. Три слова. Начните с f.)",
+        "hint": "Начало ответа: first…",
+        "explanation": "First of all — прежде всего, сначала. В рассказе часто достаточно сказать first."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.first-of-all"
+    },
+    {
+      "id": "a2.last-weekend.then",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "First we had lunch. ___ we went to the beach. (Сначала мы пообедали. Потом пошли на пляж. Начните с t.)",
+      "answers": [
+        "then"
+      ],
+      "options": [],
+      "hint": "Начало ответа: th…",
+      "explanation": "Then — потом, затем.",
+      "vocabularyTerm": "then",
+      "vocabularyMeaning": "потом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I finished work, and ___ I went home. (Я закончил работу, а потом пошёл домой. Начните с t.)",
+        "hint": "Начало ответа: th…",
+        "explanation": "Then — потом, затем."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.then"
+    },
+    {
+      "id": "a2.last-weekend.after-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had lunch. ___ we visited a museum. (Мы пообедали. После этого мы посетили музей. Два слова. Начните с a.)",
+      "answers": [
+        "after that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: after…",
+      "explanation": "After that — после этого.",
+      "vocabularyTerm": "after that",
+      "vocabularyMeaning": "после этого",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "First I called him. ___ I sent an email. (Сначала я позвонил ему. После этого отправил письмо. Два слова. Начните с a.)",
+        "hint": "Начало ответа: after…",
+        "explanation": "After that — после этого."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.after-that"
+    },
+    {
+      "id": "a2.last-weekend.finally",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ we took the train home. (Наконец мы поехали домой на поезде. Начните с f.)",
+      "answers": [
+        "finally"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fin…",
+      "explanation": "Finally — наконец, в конце.",
+      "vocabularyTerm": "finally",
+      "vocabularyMeaning": "наконец",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We waited for an hour, and ___ the bus came. (Мы ждали час, и наконец пришёл автобус. Начните с f.)",
+        "hint": "Начало ответа: fin…",
+        "explanation": "Finally — наконец, в конце."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.finally"
+    },
+    {
+      "id": "a2.last-weekend.on-the-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ home, we bought a souvenir. (По дороге домой мы купили сувенир. Три слова. Начните с o.)",
+      "answers": [
+        "on the way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the way — по дороге. On the way home — по дороге домой.",
+      "vocabularyTerm": "on the way",
+      "vocabularyMeaning": "по дороге",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I met a friend ___ to work. (Я встретил друга по дороге на работу. Три слова. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the way — по дороге. On the way home — по дороге домой."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.on-the-way"
+    },
+    {
+      "id": "a2.last-weekend.go-sightseeing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Tomorrow we are going to ___ in the city. (Завтра мы будем осматривать достопримечательности города. Два слова. Начните с g.)",
+      "answers": [
+        "go sightseeing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go sigh…",
+      "explanation": "Go sightseeing — ходить по достопримечательностям.",
+      "vocabularyTerm": "go sightseeing",
+      "vocabularyMeaning": "осматривать достопримечательности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you want to ___ this afternoon? (Хотите осмотреть достопримечательности сегодня днём? Два слова. Начните с g.)",
+        "hint": "Начало ответа: go sigh…",
+        "explanation": "Go sightseeing — ходить по достопримечательностям."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.go-sightseeing"
+    },
+    {
+      "id": "a2.last-weekend.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We ___ lunch at a small restaurant. (Мы пообедали в маленьком ресторане. Используйте have.)",
+      "answers": [
+        "had"
+      ],
+      "options": [],
+      "hint": "Это неправильная форма от have.",
+      "explanation": "We had lunch. Had — Past Simple от have.",
+      "reviewContext": {
+        "context": "I ___ a great time at the party. (Я отлично провёл время на вечеринке. Используйте have.)",
+        "hint": "Это неправильная форма от have.",
+        "explanation": "I had a great time. Had — Past Simple от have."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.last-weekend.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "On the way home, we ___ a souvenir. (По дороге домой мы купили сувенир. Используйте buy.)",
+      "answers": [
+        "bought"
+      ],
+      "options": [],
+      "hint": "Это неправильная форма от buy.",
+      "explanation": "We bought a souvenir. Bought — Past Simple от buy.",
+      "reviewContext": {
+        "context": "She ___ a new coat last week. (На прошлой неделе она купила новое пальто. Используйте buy.)",
+        "hint": "Это неправильная форма от buy.",
+        "explanation": "She bought a new coat. Bought — Past Simple от buy."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.last-weekend.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Сначала мы пошли на пляж.»",
+      "answers": [
+        "First we went to the beach."
+      ],
+      "options": [],
+      "hint": "Начните с First.",
+      "explanation": "First we went to the beach. Went — Past Simple от go.",
+      "tokens": [
+        "First",
+        "we",
+        "went",
+        "to",
+        "the",
+        "beach."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.last-weekend.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «После этого мы пообедали.»",
+      "answers": [
+        "After that we had lunch."
+      ],
+      "options": [],
+      "hint": "Начните с After that.",
+      "explanation": "After that we had lunch. After that — после этого.",
+      "tokens": [
+        "After",
+        "that",
+        "we",
+        "had",
+        "lunch."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.last-weekend.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вам понравилась поездка?»",
+      "answers": [
+        "Did you enjoy the trip?"
+      ],
+      "options": [],
+      "hint": "Начните с Did you.",
+      "explanation": "Did you enjoy the trip? После did глагол без изменений.",
+      "tokens": [
+        "Did",
+        "you",
+        "enjoy",
+        "the",
+        "trip?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.last-weekend.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We buyed a souvenir. Исправьте глагол.",
+      "answers": [
+        "We bought a souvenir"
+      ],
+      "options": [],
+      "hint": "Buy — неправильный глагол.",
+      "explanation": "We bought a souvenir. Bought — Past Simple от buy.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.last-weekend.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Yesterday we go to the beach. Исправьте глагол.",
+      "answers": [
+        "Yesterday we went to the beach"
+      ],
+      "options": [],
+      "hint": "Со словом yesterday нужен Past Simple.",
+      "explanation": "Yesterday we went to the beach. Went — Past Simple от go.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.last-weekend.10",
+      "prompt": "Переведите на английский",
+      "context": "Мы сделали много фотографий. Начните с We.",
+      "answers": [
+        "We took a lot of photos",
+        "We took many photos",
+        "We took lots of photos"
+      ],
+      "options": [],
+      "hint": "Take — неправильный глагол.",
+      "explanation": "We took a lot of photos. Took — Past Simple от take.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.last-weekend.11",
+      "prompt": "Переведите на английский",
+      "context": "Поездка была замечательной. Начните с The trip.",
+      "answers": [
+        "The trip was wonderful"
+      ],
+      "options": [],
+      "hint": "Нужна форма was.",
+      "explanation": "The trip was wonderful. Was — Past Simple от be.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.last-weekend.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “How was your trip?” Ответьте: «Это было замечательно.» Начните с It was.",
+      "answers": [
+        "It was wonderful"
+      ],
+      "options": [],
+      "hint": "Нужна форма was.",
+      "explanation": "It was wonderful. Was — Past Simple от be.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “What was the weekend like?” Ответьте: «Это было замечательно.» Напишите: ___",
+        "hint": "Нужна форма was.",
+        "explanation": "It was wonderful. Was — Past Simple от be."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Расскажите по порядку: «Сначала мы пообедали, потом пошли на пляж.» Начните с First.",
+      "answers": [
+        "First we had lunch, then we went to the beach",
+        "First we had lunch and then we went to the beach",
+        "First we had lunch. Then we went to the beach"
+      ],
+      "options": [],
+      "hint": "Свяжите события словами first и then.",
+      "explanation": "First we had lunch, then we went to the beach. First и then показывают порядок.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Друг не видит билет. На билете: Museum visit — Sunday, 11:00\n\nСкажите ему по-английски, когда экскурсия. Начните с The visit is on.",
+      "answers": [
+        "The visit is on Sunday at eleven",
+        "The visit is on Sunday at 11",
+        "The visit is on Sunday at 11:00"
+      ],
+      "options": [],
+      "hint": "Возьмите день и время с билета.",
+      "explanation": "The visit is on Sunday at eleven. On — перед днём, at — перед временем.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Last weekend we went to the coast. First we walked on the beach. Then we had fish and chips. After that we bought souvenirs, and finally we took the train home.\n\nWhat did they do after lunch? Write two words.",
+      "answers": [
+        "bought souvenirs"
+      ],
+      "options": [],
+      "hint": "Найдите слова After that.",
+      "explanation": "After that we bought souvenirs — после обеда купили сувениры.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Postcard: Hi Mum, we are having a wonderful time. Yesterday we visited a castle and took lots of photos. Tomorrow we are going sightseeing in the city. Love, Anna\n\nWhat did Anna do yesterday? Write three words.",
+      "answers": [
+        "visited a castle"
+      ],
+      "options": [],
+      "hint": "Найдите слово Yesterday.",
+      "explanation": "Yesterday we visited a castle — вчера Анна посетила замок.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Sorry I did not call. I was on the beach all day and my phone was in my bag. I am back on Friday. Ben\n\nWhere was Ben all day? Write three words.",
+      "answers": [
+        "on the beach"
+      ],
+      "options": [],
+      "hint": "Найдите слова all day.",
+      "explanation": "I was on the beach all day — Бен весь день был на пляже.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о дне. Что они сделали после музея? Напишите два слова.",
+      "answers": [
+        "had lunch",
+        "they had lunch"
+      ],
+      "options": [],
+      "hint": "Действие названо после слова then.",
+      "explanation": "Говорящий: then we had lunch. После музея они пообедали.",
+      "transcript": "We visited the museum and then we had lunch. The museum had a room full of old trains. We stayed there longer than we planned. In the afternoon we walked by the river and bought a postcard before we went home.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Куда они пошли? Напишите три слова.",
+      "answers": [
+        "to the beach"
+      ],
+      "options": [],
+      "hint": "Место названо во второй реплике.",
+      "explanation": "Вы говорите: We went to the beach. Они ходили на пляж.",
+      "dialogue": "Kate: How was your trip?\n\nYou: It was wonderful. We went to the beach.\n\nKate: Did you take any photos?\n\nYou: Yes, a lot.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Был ли сувенир дорогим? Напишите одно слово: expensive или cheap.",
+      "answers": [
+        "cheap"
+      ],
+      "options": [],
+      "hint": "Ответ Анны в последней реплике.",
+      "explanation": "Анна говорит: it was cheap. Сувенир был дешёвым.",
+      "dialogue": "Tom: What did you buy?\n\nAnna: I bought a small souvenir for my mother.\n\nTom: Nice. Was it expensive?\n\nAnna: No, it was cheap.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о пляже. Чего они сделали много? Напишите одно слово.",
+      "answers": [
+        "photos"
+      ],
+      "options": [],
+      "hint": "Объект назван после слов a lot of.",
+      "explanation": "Говорящий: a lot of photos. Они сделали много фотографий.",
+      "transcript": "We took a lot of photos on the beach. It was too cold to swim that morning, but the sky was clear. Later we found a café near the water and sat outside. We met our friends there before going home.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Email: Hi Eva, our trip was great! First we visited the old town. Then we ate in a small restaurant. Finally we took a taxi to the hotel.\n\nHow did they get to the hotel? Write two words.",
+      "answers": [
+        "a taxi",
+        "took a taxi",
+        "by taxi"
+      ],
+      "options": [],
+      "hint": "Найдите слово Finally.",
+      "explanation": "Finally we took a taxi — в отель они поехали на такси.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подруга спрашивает: “What did you do on Sunday?” Ответьте: «В воскресенье я навестил родителей.» Начните с On Sunday.",
+      "answers": [
+        "On Sunday I visited my parents",
+        "On Sunday, I visited my parents"
+      ],
+      "options": [],
+      "hint": "Visit — правильный глагол, нужно -ed.",
+      "explanation": "On Sunday I visited my parents. Visited — Past Simple от visit.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какой была погода? Напишите одно слово.",
+      "answers": [
+        "bad",
+        "rainy"
+      ],
+      "options": [],
+      "hint": "Погода названа во второй реплике.",
+      "explanation": "Друг говорит: the weather was bad. Погода была плохой.",
+      "dialogue": "You: Did you enjoy the trip?\n\nFriend: Yes, but the weather was bad. It rained all day.\n\nYou: What a pity.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.last-weekend.exhibition",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We went to a photo ___ at the library. (выставка)",
+      "answers": [
+        "exhibition"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exhib…",
+      "explanation": "Exhibition — выставка. We went to a photo exhibition at the library.",
+      "vocabularyTerm": "exhibition",
+      "vocabularyMeaning": "выставка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The museum opened a new ___ about trains. (выставка)",
+        "hint": "Начало ответа: exhib…",
+        "explanation": "Exhibition — выставка. The museum opened a new exhibition about trains."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.exhibition"
+    },
+    {
+      "id": "a2.last-weekend.market-stall",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We bought postcards at a small ___. (торговая палатка)",
+      "answers": [
+        "market stall"
+      ],
+      "options": [],
+      "hint": "Начало ответа: market…",
+      "explanation": "Market stall — торговая палатка. We bought postcards at a small market stall.",
+      "vocabularyTerm": "market stall",
+      "vocabularyMeaning": "торговая палатка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bread ___ opens at seven on Sundays. (торговая палатка)",
+        "hint": "Начало ответа: market…",
+        "explanation": "Market stall — торговая палатка. The bread market stall opens at seven on Sundays."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.market-stall"
+    },
+    {
+      "id": "a2.last-weekend.guidebook",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ has a map of the old town. (путеводитель)",
+      "answers": [
+        "guidebook"
+      ],
+      "options": [],
+      "hint": "Начало ответа: guid…",
+      "explanation": "Guidebook — путеводитель. The guidebook has a map of the old town.",
+      "vocabularyTerm": "guidebook",
+      "vocabularyMeaning": "путеводитель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We used a ___ to choose a short walk. (путеводитель)",
+        "hint": "Начало ответа: guid…",
+        "explanation": "Guidebook — путеводитель. We used a guidebook to choose a short walk."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.guidebook"
+    },
+    {
+      "id": "a2.last-weekend.scenery",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We stopped to enjoy the mountain ___. (пейзаж, виды местности)",
+      "answers": [
+        "scenery"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sce…",
+      "explanation": "Scenery — пейзаж, виды местности. We stopped to enjoy the mountain scenery.",
+      "vocabularyTerm": "scenery",
+      "vocabularyMeaning": "пейзаж, виды местности",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The lake ___ looks beautiful at sunset. (пейзаж, виды местности)",
+        "hint": "Начало ответа: sce…",
+        "explanation": "Scenery — пейзаж, виды местности. The lake scenery looks beautiful at sunset."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.scenery"
+    },
+    {
+      "id": "a2.last-weekend.crowded",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The market was too ___ to walk through quickly. (переполненный людьми)",
+      "answers": [
+        "crowded"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cro…",
+      "explanation": "Crowded — переполненный людьми. The market was too crowded to walk through quickly.",
+      "vocabularyTerm": "crowded",
+      "vocabularyMeaning": "переполненный людьми",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The museum was ___ on the free day. (переполненный людьми)",
+        "hint": "Начало ответа: cro…",
+        "explanation": "Crowded — переполненный людьми. The museum was crowded on the free day."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.crowded"
+    },
+    {
+      "id": "a2.last-weekend.peaceful",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The beach was ___ before the first boat arrived. (тихий, спокойный)",
+      "answers": [
+        "peaceful"
+      ],
+      "options": [],
+      "hint": "Начало ответа: peac…",
+      "explanation": "Peaceful — тихий, спокойный. The beach was peaceful before the first boat arrived.",
+      "vocabularyTerm": "peaceful",
+      "vocabularyMeaning": "тихий, спокойный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We found a ___ place by the river. (тихий, спокойный)",
+        "hint": "Начало ответа: peac…",
+        "explanation": "Peaceful — тихий, спокойный. We found a peaceful place by the river."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.peaceful"
+    },
+    {
+      "id": "a2.last-weekend.outdoors",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We spent most of Sunday ___. (на открытом воздухе)",
+      "answers": [
+        "outdoors"
+      ],
+      "options": [],
+      "hint": "Начало ответа: outd…",
+      "explanation": "Outdoors — на открытом воздухе. We spent most of Sunday outdoors.",
+      "vocabularyTerm": "outdoors",
+      "vocabularyMeaning": "на открытом воздухе",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The band played ___ in the park. (на открытом воздухе)",
+        "hint": "Начало ответа: outd…",
+        "explanation": "Outdoors — на открытом воздухе. The band played outdoors in the park."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.outdoors"
+    },
+    {
+      "id": "a2.last-weekend.indoors",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We stayed ___ because it rained. (в помещении)",
+      "answers": [
+        "indoors"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ind…",
+      "explanation": "Indoors — в помещении. We stayed indoors because it rained.",
+      "vocabularyTerm": "indoors",
+      "vocabularyMeaning": "в помещении",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The event moved ___ when the wind got stronger. (в помещении)",
+        "hint": "Начало ответа: ind…",
+        "explanation": "Indoors — в помещении. The event moved indoors when the wind got stronger."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.indoors"
+    },
+    {
+      "id": "a2.last-weekend.take-a-walk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We decided to ___ around the lake. (прогуляться пешком)",
+      "answers": [
+        "take a walk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take a walk — прогуляться пешком. We decided to take a walk around the lake.",
+      "vocabularyTerm": "take a walk",
+      "vocabularyMeaning": "прогуляться пешком",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you want to ___ after lunch? (прогуляться пешком)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take a walk — прогуляться пешком. Do you want to take a walk after lunch?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.take-a-walk"
+    },
+    {
+      "id": "a2.last-weekend.a-day-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We went to the coast for ___. (однодневная прогулка или поездка)",
+      "answers": [
+        "a day out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a da…",
+      "explanation": "A day out — однодневная прогулка или поездка. We went to the coast for a day out.",
+      "vocabularyTerm": "a day out",
+      "vocabularyMeaning": "однодневная прогулка или поездка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The science museum is great for ___. (однодневная прогулка или поездка)",
+        "hint": "Начало ответа: a da…",
+        "explanation": "A day out — однодневная прогулка или поездка. The science museum is great for a day out."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-day-out"
+    },
+    {
+      "id": "a2.last-weekend.have-a-picnic",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We found a place to ___ by the river. (устроить пикник)",
+      "answers": [
+        "have a picnic"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have a…",
+      "explanation": "Have a picnic — устроить пикник. We found a place to have a picnic by the river.",
+      "vocabularyTerm": "have a picnic",
+      "vocabularyMeaning": "устроить пикник",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let's ___ in the park on Saturday. (устроить пикник)",
+        "hint": "Начало ответа: have a…",
+        "explanation": "Have a picnic — устроить пикник. Let's have a picnic in the park on Saturday."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.have-a-picnic"
+    },
+    {
+      "id": "a2.last-weekend.have-a-look-around",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had an hour to ___ the old town. (осмотреть место, погуляв по нему)",
+      "answers": [
+        "have a look around"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have a lo…",
+      "explanation": "Have a look around — осмотреть место, погуляв по нему. We had an hour to have a look around the old town.",
+      "vocabularyTerm": "have a look around",
+      "vocabularyMeaning": "осмотреть место, погуляв по нему",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Would you like to ___ before buying a ticket? (осмотреть место, погуляв по нему)",
+        "hint": "Начало ответа: have a lo…",
+        "explanation": "Have a look around — осмотреть место, погуляв по нему. Would you like to have a look around before buying a ticket?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.have-a-look-around"
+    },
+    {
+      "id": "a2.last-weekend.stay-overnight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was too late to drive, so we decided to ___. (остаться на ночь)",
+      "answers": [
+        "stay overnight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stay ov…",
+      "explanation": "Stay overnight — остаться на ночь. It was too late to drive, so we decided to stay overnight.",
+      "vocabularyTerm": "stay overnight",
+      "vocabularyMeaning": "остаться на ночь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we ___ at the campsite? (остаться на ночь)",
+        "hint": "Начало ответа: stay ov…",
+        "explanation": "Stay overnight — остаться на ночь. Can we stay overnight at the campsite?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.stay-overnight"
+    }
+  ],
+  "descriptors": [
+    "a2.production.experience",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "First we visited the beach, then we had lunch.",
+  "cluster": "Past experiences",
+  "theme": "leisure",
+  "status": "validated"
+}

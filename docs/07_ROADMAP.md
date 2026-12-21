@@ -5,8 +5,8 @@ scope decisions. [Validation](VALIDATION.md) records executed checks and current
 
 ## Implemented scope
 
-- The offline PC app offers Today sessions, review, manual practice, optional placement, missions, stories,
-  personal vocabulary, progress and weekly review.
+- The offline PC app offers Today sessions with optional plan and progress details, a separate Practice catalog, review,
+  manual practice, optional placement, missions, stories, personal vocabulary, progress and weekly review.
 - The dictionary and My Words integrate system pronunciation where available. Android also has opt-in local daily-word
   reminders. Audio output and physical Android device behavior have separate verification limits.
 - The current text course includes an A0 starting route, published and draft A1-B2 units, and a C1 preview.

@@ -1,0 +1,948 @@
+{
+  "id": "a2.past-continuous",
+  "level": "A2",
+  "title": "Что вы делали, когда…",
+  "goal": "Рассказать, что происходило в момент в прошлом и что произошло в это время.",
+  "rule": "Past Continuous (was или were + глагол с -ing) описывает действие, которое шло в момент в прошлом: At eight I was working. Past Simple называет короткое событие, которое произошло в это время: I was cooking when the phone rang. While — «пока», when — «когда». Для русскоязычных: после was и were нужен -ing — I was working, а не «I was work».\n\nI was working when you called. — Я работал, когда вы позвонили.\nWhat were you doing at eight? — Что вы делали в восемь?",
+  "exercises": [
+    {
+      "id": "a2.past-continuous.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "At eight yesterday I ___ dinner.",
+      "answers": [
+        "was cooking"
+      ],
+      "options": [
+        "was cooking",
+        "cooked",
+        "am cooking",
+        "cook"
+      ],
+      "hint": "Действие шло в конкретный момент прошлого.",
+      "explanation": "Was cooking — Past Continuous: готовил в момент в прошлом.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.past-continuous.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I was working ___ the phone rang.",
+      "answers": [
+        "when"
+      ],
+      "options": [
+        "when",
+        "because",
+        "so",
+        "after"
+      ],
+      "hint": "Короткое событие прервало процесс.",
+      "explanation": "When + Past Simple — короткое событие, прервавшее длительное действие.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.past-continuous.while",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I was cooking ___ he was cleaning. (Я готовил, пока он убирал. Начните с w.)",
+      "answers": [
+        "while"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wh…",
+      "explanation": "While — пока, в то время как. После while обычно Past Continuous.",
+      "vocabularyTerm": "while",
+      "vocabularyMeaning": "пока, в то время как",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She called ___ I was driving. (Она позвонила, пока я был за рулём. Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "While — пока, в то время как. После while обычно Past Continuous."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.while"
+    },
+    {
+      "id": "a2.past-continuous.suddenly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the lights went out. (Вдруг погас свет. Начните с s.)",
+      "answers": [
+        "suddenly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sudd…",
+      "explanation": "Suddenly — внезапно, неожиданно.",
+      "vocabularyTerm": "suddenly",
+      "vocabularyMeaning": "вдруг, внезапно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I was walking home when ___ it started to rain. (Я шёл домой, когда вдруг пошёл дождь. Начните с s.)",
+        "hint": "Начало ответа: sudd…",
+        "explanation": "Suddenly — внезапно, неожиданно."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.suddenly"
+    },
+    {
+      "id": "a2.past-continuous.meanwhile",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cooked dinner. ___, Tom cleaned the kitchen. (Я готовил ужин. Тем временем Том убирал кухню. Начните с m.)",
+      "answers": [
+        "meanwhile"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mean…",
+      "explanation": "Meanwhile — тем временем, пока это происходило.",
+      "vocabularyTerm": "meanwhile",
+      "vocabularyMeaning": "тем временем",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The train was late. ___, we waited in a café. (Поезд опаздывал. Тем временем мы ждали в кафе. Начните с m.)",
+        "hint": "Начало ответа: mean…",
+        "explanation": "Meanwhile — тем временем, пока это происходило."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.meanwhile"
+    },
+    {
+      "id": "a2.past-continuous.at-that-moment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the phone rang. (В тот момент зазвонил телефон. Три слова. Начните с a.)",
+      "answers": [
+        "at that moment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at that…",
+      "explanation": "At that moment — в тот момент.",
+      "vocabularyTerm": "at that moment",
+      "vocabularyMeaning": "в тот момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I was reading, and ___ someone knocked. (Я читал, и в тот момент кто-то постучал. Три слова. Начните с a.)",
+        "hint": "Начало ответа: at that…",
+        "explanation": "At that moment — в тот момент."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.at-that-moment"
+    },
+    {
+      "id": "a2.past-continuous.all-day",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was raining ___. (Дождь шёл весь день. Два слова. Начните с a.)",
+      "answers": [
+        "all day"
+      ],
+      "options": [],
+      "hint": "Начало ответа: all…",
+      "explanation": "All day — весь день, предлог не нужен.",
+      "vocabularyTerm": "all day",
+      "vocabularyMeaning": "весь день",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I was working ___ yesterday. (Вчера я работал весь день. Два слова. Начните с a.)",
+        "hint": "Начало ответа: all…",
+        "explanation": "All day — весь день, предлог не нужен."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.all-day"
+    },
+    {
+      "id": "a2.past-continuous.loud",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The music was too ___. (Музыка была слишком громкой. Начните с l.)",
+      "answers": [
+        "loud"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lo…",
+      "explanation": "Loud — громкий.",
+      "vocabularyTerm": "loud",
+      "vocabularyMeaning": "громкий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please do not be ___. The baby is asleep. (Пожалуйста, не шумите. Ребёнок спит. Начните с l.)",
+        "hint": "Начало ответа: lo…",
+        "explanation": "Loud — громкий."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.loud"
+    },
+    {
+      "id": "a2.past-continuous.noise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I heard a strange ___. (Я услышал странный шум. Начните с n.)",
+      "answers": [
+        "noise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: no…",
+      "explanation": "Noise — шум. Слово несчитаемое: a lot of noise.",
+      "vocabularyTerm": "noise",
+      "vocabularyMeaning": "шум",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There was a lot of ___ in the street. (На улице было много шума. Начните с n.)",
+        "hint": "Начало ответа: no…",
+        "explanation": "Noise — шум. Слово несчитаемое: a lot of noise."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.noise"
+    },
+    {
+      "id": "a2.past-continuous.asleep",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The baby was ___. (Ребёнок спал. Начните с a.)",
+      "answers": [
+        "asleep"
+      ],
+      "options": [],
+      "hint": "Начало ответа: asl…",
+      "explanation": "Asleep — спящий. Be asleep — спать, fall asleep — заснуть.",
+      "vocabularyTerm": "asleep",
+      "vocabularyMeaning": "спящий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I fell ___ on the sofa. (Я заснул на диване. Начните с a.)",
+        "hint": "Начало ответа: asl…",
+        "explanation": "Asleep — спящий. Be asleep — спать, fall asleep — заснуть."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.asleep"
+    },
+    {
+      "id": "a2.past-continuous.ring",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The phone began to ___. (Телефон начал звонить. Начните с r.)",
+      "answers": [
+        "ring"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ri…",
+      "explanation": "Ring — звонить о телефоне или звонке. Прошедшее время: rang.",
+      "vocabularyTerm": "ring",
+      "vocabularyMeaning": "звонить (о телефоне)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did the bell ___ at eight? (Звонок прозвенел в восемь? Начните с r.)",
+        "hint": "Начало ответа: ri…",
+        "explanation": "Ring — звонить о телефоне или звонке. Прошедшее время: rang."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.ring"
+    },
+    {
+      "id": "a2.past-continuous.knock",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Someone began to ___ at the door. (Кто-то начал стучать в дверь. Начните с k.)",
+      "answers": [
+        "knock"
+      ],
+      "options": [],
+      "hint": "Начало ответа: kn…",
+      "explanation": "Knock — стучать. Первая буква k не произносится.",
+      "vocabularyTerm": "knock",
+      "vocabularyMeaning": "стучать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ before you come in. (Пожалуйста, постучите, прежде чем войти. Начните с k.)",
+        "hint": "Начало ответа: kn…",
+        "explanation": "Knock — стучать. Первая буква k не произносится."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.knock"
+    },
+    {
+      "id": "a2.past-continuous.fall",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Be careful, you will ___. (Осторожно, вы упадёте. Начните с f.)",
+      "answers": [
+        "fall"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fa…",
+      "explanation": "Fall — падать. Прошедшее время: fell.",
+      "vocabularyTerm": "fall",
+      "vocabularyMeaning": "падать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not want to ___ on the ice. (Я не хочу упасть на льду. Начните с f.)",
+        "hint": "Начало ответа: fa…",
+        "explanation": "Fall — падать. Прошедшее время: fell."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.fall"
+    },
+    {
+      "id": "a2.past-continuous.at-the-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I lived in Spain ___. (В то время я жил в Испании. Три слова. Начните с a.)",
+      "answers": [
+        "at the time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the time — в то время, тогда.",
+      "vocabularyTerm": "at the time",
+      "vocabularyMeaning": "в то время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I was very busy ___. (В то время я был очень занят. Три слова. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the time — в то время, тогда."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.at-the-time"
+    },
+    {
+      "id": "a2.past-continuous.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "What ___ you doing at eight? (Что вы делали в восемь?)",
+      "answers": [
+        "were"
+      ],
+      "options": [],
+      "hint": "Подлежащее you.",
+      "explanation": "What were you doing? С you и they используется were.",
+      "reviewContext": {
+        "context": "What ___ they doing at ten? (Что они делали в десять?)",
+        "hint": "Подлежащее you.",
+        "explanation": "What were they doing? С you и they используется were."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past-continuous.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I was walking home ___ it started to rain. (Я шёл домой, когда начался дождь.)",
+      "answers": [
+        "when"
+      ],
+      "options": [],
+      "hint": "Нужен союз для короткого события.",
+      "explanation": "I was walking when it started to rain. When вводит короткое событие.",
+      "reviewContext": {
+        "context": "She was cooking ___ the lights went out. (Она готовила, когда выключился свет.)",
+        "hint": "Нужен союз для короткого события.",
+        "explanation": "She was cooking when the lights went out. When вводит короткое событие."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past-continuous.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я работал, когда вы позвонили.»",
+      "answers": [
+        "I was working when you called."
+      ],
+      "options": [],
+      "hint": "Начните с I was.",
+      "explanation": "I was working when you called. Был процесс, и его прервал звонок.",
+      "tokens": [
+        "I",
+        "was",
+        "working",
+        "when",
+        "you",
+        "called."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.past-continuous.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что вы делали в восемь?»",
+      "answers": [
+        "What were you doing at eight?"
+      ],
+      "options": [],
+      "hint": "Начните с What were.",
+      "explanation": "What were you doing at eight? Past Continuous для момента в прошлом.",
+      "tokens": [
+        "What",
+        "were",
+        "you",
+        "doing",
+        "at",
+        "eight?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.past-continuous.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Они не спали.»",
+      "answers": [
+        "They were not sleeping.",
+        "They weren't sleeping."
+      ],
+      "options": [],
+      "hint": "Начните с They.",
+      "explanation": "They were not sleeping. Отрицание: were not и глагол с -ing.",
+      "tokens": [
+        "They",
+        "were",
+        "not",
+        "sleeping."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.past-continuous.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I was work when you called. Исправьте глагол.",
+      "answers": [
+        "I was working when you called"
+      ],
+      "options": [],
+      "hint": "После was нужен -ing.",
+      "explanation": "I was working when you called. После was или were глагол получает -ing.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past-continuous.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She was cook when the phone rang. Исправьте фразу.",
+      "answers": [
+        "She was cooking when the phone rang"
+      ],
+      "options": [],
+      "hint": "После was нужен -ing.",
+      "explanation": "She was cooking when the phone rang. После was глагол получает -ing.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past-continuous.10",
+      "prompt": "Переведите на английский",
+      "context": "Мы ужинали, когда он пришёл. Начните с We were.",
+      "answers": [
+        "We were having dinner when he arrived",
+        "We were having dinner when he came"
+      ],
+      "options": [],
+      "hint": "Нужны were и -ing.",
+      "explanation": "We were having dinner when he arrived. Процесс и короткое событие.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past-continuous.11",
+      "prompt": "Переведите на английский",
+      "context": "Что вы делали в семь? Начните с What.",
+      "answers": [
+        "What were you doing at seven"
+      ],
+      "options": [],
+      "hint": "Нужны were и -ing.",
+      "explanation": "What were you doing at seven? Past Continuous для момента в прошлом.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past-continuous.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “What were you doing at eight?” Ответьте: «Я смотрел фильм.» Начните с I was.",
+      "answers": [
+        "I was watching a film",
+        "I was watching a movie"
+      ],
+      "options": [],
+      "hint": "После was нужен -ing.",
+      "explanation": "I was watching a film. После was глагол получает -ing.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “What were you doing last night at eight?” Ответьте: «Я смотрел фильм.» Напишите: ___",
+        "hint": "После was нужен -ing.",
+        "explanation": "I was watching a film. После was глагол получает -ing."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ответьте на вопрос “Why did you not answer?”: «Потому что я спал.» Начните с Because.",
+      "answers": [
+        "Because I was sleeping",
+        "Because I was asleep"
+      ],
+      "options": [],
+      "hint": "Процесс в прошлом — was и -ing.",
+      "explanation": "Because I was sleeping. Past Continuous объясняет, чем вы были заняты.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит запись. В записи: 8:00 — meeting, 9:00 — lunch\n\nСкажите ему по-английски, что Anna делала в восемь. Начните с At eight Anna was.",
+      "answers": [
+        "At eight Anna was in a meeting",
+        "At eight Anna was having a meeting"
+      ],
+      "options": [],
+      "hint": "Возьмите занятие из записи.",
+      "explanation": "At eight Anna was in a meeting. Past Continuous описывает процесс в момент.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Yesterday evening I was cooking when my neighbour knocked at the door. He was holding a small box. He asked me to look after it.\n\nWhat was the neighbour holding? Write three words.",
+      "answers": [
+        "a small box"
+      ],
+      "options": [],
+      "hint": "Найдите слова was holding.",
+      "explanation": "He was holding a small box — сосед держал маленькую коробку.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "At nine the shop was very busy. A man was shouting and children were running around. Then the manager arrived and everything was quiet.\n\nWhat was the man doing? Write one word.",
+      "answers": [
+        "shouting"
+      ],
+      "options": [],
+      "hint": "Найдите слова A man was.",
+      "explanation": "A man was shouting — мужчина кричал.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Sorry I missed your call. I was driving and I could not answer. I am at home now. Call me back. Tom\n\nWhy did Tom miss the call? Write two words.",
+      "answers": [
+        "was driving",
+        "he was driving"
+      ],
+      "options": [],
+      "hint": "Найдите слова I was.",
+      "explanation": "I was driving — Том вёл машину и не мог ответить.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает, что случилось. Что делал он, когда зазвонил телефон? Напишите одно слово.",
+      "answers": [
+        "sleeping",
+        "asleep"
+      ],
+      "options": [],
+      "hint": "Процесс назван после слов I was.",
+      "explanation": "Говорящий: I was sleeping. Он спал.",
+      "transcript": "I was sleeping when the phone rang. My sister was calling from the station. She wanted to know where to meet me. I went to the window, checked the weather, and told her I would be there in ten minutes.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что делал Том? Напишите одно слово.",
+      "answers": [
+        "cooking"
+      ],
+      "options": [],
+      "hint": "Процесс назван после слов I was.",
+      "explanation": "Том говорит: I was cooking. Он готовил.",
+      "dialogue": "Anna: Why did you not answer?\n\nTom: I was cooking and the radio was loud.\n\nAnna: Oh, I see.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Чего ждал герой? Напишите два слова.",
+      "answers": [
+        "the bus",
+        "for the bus"
+      ],
+      "options": [],
+      "hint": "Ответ героя во второй реплике.",
+      "explanation": "Вы говорите: I was waiting for the bus. Вы ждали автобус.",
+      "dialogue": "Kate: What were you doing at ten?\n\nYou: I was waiting for the bus.\n\nKate: For an hour?\n\nYou: No, for ten minutes.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о прогулке. Что началось? Напишите одно слово.",
+      "answers": [
+        "rain",
+        "it started to rain"
+      ],
+      "options": [],
+      "hint": "Событие названо после слова when.",
+      "explanation": "Говорящий: it started to rain. Начался дождь.",
+      "transcript": "We were walking when it started to rain. We were still a long way from the car. My friend had an umbrella, so we shared it. We stopped under a tree to check the map and found a shorter way back.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: While I was shopping, my phone fell out of my bag. A kind man found it and brought it to the shop.\n\nWhat was the writer doing? Write one word.",
+      "answers": [
+        "shopping"
+      ],
+      "options": [],
+      "hint": "Найдите слово While.",
+      "explanation": "While I was shopping — автор делал покупки.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “Why were you late?” Ответьте: «Потому что я ждал автобус.» Начните с Because.",
+      "answers": [
+        "Because I was waiting for the bus"
+      ],
+      "options": [],
+      "hint": "Процесс в прошлом — was и -ing.",
+      "explanation": "Because I was waiting for the bus. Past Continuous объясняет причину.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что он делал? Напишите четыре слова.",
+      "answers": [
+        "talking on the phone"
+      ],
+      "options": [],
+      "hint": "Процесс назван после слов He was.",
+      "explanation": "Коллега говорит: He was talking on the phone. Он говорил по телефону.",
+      "dialogue": "You: What was he doing when you arrived?\n\nColleague: He was talking on the phone.\n\nYou: OK, I will wait.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past-continuous.flash",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A bright ___ lit up the garden. (вспышка света)",
+      "answers": [
+        "flash"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fl…",
+      "explanation": "Flash — вспышка света. A bright flash lit up the garden.",
+      "vocabularyTerm": "flash",
+      "vocabularyMeaning": "вспышка света",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I saw a ___ from a camera by the door. (вспышка света)",
+        "hint": "Начало ответа: fl…",
+        "explanation": "Flash — вспышка света. I saw a flash from a camera by the door."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.flash"
+    },
+    {
+      "id": "a2.past-continuous.footsteps",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I heard ___ on the stairs while I was reading. (шаги, звук шагов)",
+      "answers": [
+        "footsteps"
+      ],
+      "options": [],
+      "hint": "Начало ответа: foot…",
+      "explanation": "Footsteps — шаги, звук шагов. I heard footsteps on the stairs while I was reading.",
+      "vocabularyTerm": "footsteps",
+      "vocabularyMeaning": "шаги, звук шагов",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Heavy ___ were coming down the hall. (шаги, звук шагов)",
+        "hint": "Начало ответа: foot…",
+        "explanation": "Footsteps — шаги, звук шагов. Heavy footsteps were coming down the hall."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.footsteps"
+    },
+    {
+      "id": "a2.past-continuous.shadow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A long ___ was moving across the wall. (тень)",
+      "answers": [
+        "shadow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sha…",
+      "explanation": "Shadow — тень. A long shadow was moving across the wall.",
+      "vocabularyTerm": "shadow",
+      "vocabularyMeaning": "тень",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I saw her ___ on the ground before she turned the corner. (тень)",
+        "hint": "Начало ответа: sha…",
+        "explanation": "Shadow — тень. I saw her shadow on the ground before she turned the corner."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.shadow"
+    },
+    {
+      "id": "a2.past-continuous.alarm-bell",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was ringing when we left the building. (звонок сигнализации)",
+      "answers": [
+        "alarm bell"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alarm…",
+      "explanation": "Alarm bell — звонок сигнализации. The alarm bell was ringing when we left the building.",
+      "vocabularyTerm": "alarm bell",
+      "vocabularyMeaning": "звонок сигнализации",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Workers were testing the ___ when I arrived. (звонок сигнализации)",
+        "hint": "Начало ответа: alarm…",
+        "explanation": "Alarm bell — звонок сигнализации. Workers were testing the alarm bell when I arrived."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.alarm-bell"
+    },
+    {
+      "id": "a2.past-continuous.interrupt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not want to ___ while she was speaking. (перебить, прервать)",
+      "answers": [
+        "interrupt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Interrupt — перебить, прервать. I did not want to interrupt while she was speaking.",
+      "vocabularyTerm": "interrupt",
+      "vocabularyMeaning": "перебить, прервать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A phone call can ___ a meeting. (перебить, прервать)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Interrupt — перебить, прервать. A phone call can interrupt a meeting."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.interrupt"
+    },
+    {
+      "id": "a2.past-continuous.in-the-middle-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The lights went out ___ dinner. (посреди, в разгар)",
+      "answers": [
+        "in the middle of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in the m…",
+      "explanation": "In the middle of — посреди, в разгар. The lights went out in the middle of dinner.",
+      "vocabularyTerm": "in the middle of",
+      "vocabularyMeaning": "посреди, в разгар",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She called ___ my driving lesson. (посреди, в разгар)",
+        "hint": "Начало ответа: in the m…",
+        "explanation": "In the middle of — посреди, в разгар. She called in the middle of my driving lesson."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.in-the-middle-of"
+    },
+    {
+      "id": "a2.past-continuous.all-of-a-sudden",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We were talking when, ___, the door opened. (совершенно внезапно)",
+      "answers": [
+        "all of a sudden"
+      ],
+      "options": [],
+      "hint": "Начало ответа: all of…",
+      "explanation": "All of a sudden — совершенно внезапно. We were talking when, all of a sudden, the door opened.",
+      "vocabularyTerm": "all of a sudden",
+      "vocabularyMeaning": "совершенно внезапно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the music stopped. (совершенно внезапно)",
+        "hint": "Начало ответа: all of…",
+        "explanation": "All of a sudden — совершенно внезапно. All of a sudden, the music stopped."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.all-of-a-sudden"
+    },
+    {
+      "id": "a2.past-continuous.without-warning",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The lift stopped ___. (без предупреждения)",
+      "answers": [
+        "without warning"
+      ],
+      "options": [],
+      "hint": "Начало ответа: without…",
+      "explanation": "Without warning — без предупреждения. The lift stopped without warning.",
+      "vocabularyTerm": "without warning",
+      "vocabularyMeaning": "без предупреждения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The radio went quiet ___. (без предупреждения)",
+        "hint": "Начало ответа: without…",
+        "explanation": "Without warning — без предупреждения. The radio went quiet without warning."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.without-warning"
+    },
+    {
+      "id": "a2.past-continuous.while-you-were-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A parcel arrived ___. (пока вас не было)",
+      "answers": [
+        "while you were out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: while you…",
+      "explanation": "While you were out — пока вас не было. A parcel arrived while you were out.",
+      "vocabularyTerm": "while you were out",
+      "vocabularyMeaning": "пока вас не было",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Nora called ___. (пока вас не было)",
+        "hint": "Начало ответа: while you…",
+        "explanation": "While you were out — пока вас не было. Nora called while you were out."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.while-you-were-out"
+    },
+    {
+      "id": "a2.past-continuous.go-quiet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The room began to ___ as the film started. (затихнуть)",
+      "answers": [
+        "go quiet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go q…",
+      "explanation": "Go quiet — затихнуть. The room began to go quiet as the film started.",
+      "vocabularyTerm": "go quiet",
+      "vocabularyMeaning": "затихнуть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I heard the street ___ after the parade. (затихнуть)",
+        "hint": "Начало ответа: go q…",
+        "explanation": "Go quiet — затихнуть. I heard the street go quiet after the parade."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.go-quiet"
+    },
+    {
+      "id": "a2.past-continuous.go-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did you hear the fire alarm ___? (сработать, зазвонить о сигнале)",
+      "answers": [
+        "go off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go…",
+      "explanation": "Go off — сработать, зазвонить о сигнале. Did you hear the fire alarm go off?",
+      "vocabularyTerm": "go off",
+      "vocabularyMeaning": "сработать, зазвонить о сигнале",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I heard my alarm ___ at six. (сработать, зазвонить о сигнале)",
+        "hint": "Начало ответа: go…",
+        "explanation": "Go off — сработать, зазвонить о сигнале. I heard my alarm go off at six."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.go-off"
+    },
+    {
+      "id": "a2.past-continuous.look-around",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We stopped to ___ when we heard a shout. (осмотреться вокруг)",
+      "answers": [
+        "look around"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look around — осмотреться вокруг. We stopped to look around when we heard a shout.",
+      "vocabularyTerm": "look around",
+      "vocabularyMeaning": "осмотреться вокруг",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "She opened the door and began to ___. (осмотреться вокруг)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look around — осмотреться вокруг. She opened the door and began to look around."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.look-around"
+    },
+    {
+      "id": "a2.past-continuous.die-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We waited for the wind to ___. (постепенно стихнуть о шуме или ветре)",
+      "answers": [
+        "die down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: die…",
+      "explanation": "Die down — постепенно стихнуть о шуме или ветре. We waited for the wind to die down.",
+      "vocabularyTerm": "die down",
+      "vocabularyMeaning": "постепенно стихнуть о шуме или ветре",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The neighbours were waiting for the noise to ___. (постепенно стихнуть о шуме или ветре)",
+        "hint": "Начало ответа: die…",
+        "explanation": "Die down — постепенно стихнуть о шуме или ветре. The neighbours were waiting for the noise to die down."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.die-down"
+    }
+  ],
+  "descriptors": [
+    "a2.production.experience",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "I was working when you called.",
+  "cluster": "Past experiences",
+  "theme": "leisure",
+  "status": "validated"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "b2.word-evidence",
+  "level": "B2",
+  "title": "Данные, доказательства и выводы",
+  "goal": "Различать evidence, proof и conclusion.",
+  "rule": "Evidence — сведения в пользу вывода, слово неисчисляемое. Proof — убедительное подтверждение. A conclusion — сам вывод. Можно сказать a piece of evidence и draw a conclusion.\n\nWe found no evidence of a leak.\nIt’s too early to draw a conclusion.",
+  "exercises": [
+    {
+      "id": "b2.word-evidence.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The report gives some ___ in favour of the theory, but it doesn’t prove it.",
+      "answers": [
+        "evidence"
+      ],
+      "options": [
+        "evidence",
+        "proof",
+        "conclusion",
+        "policy"
+      ],
+      "hint": "Данные поддерживают теорию, но не доказывают её.",
+      "explanation": "Evidence может поддерживать вывод, не будучи окончательным proof.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.word-evidence.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "It is too early to ___ a conclusion. (Use the common verb starting with d.)",
+      "answers": [
+        "draw"
+      ],
+      "options": [],
+      "hint": "Нужно устойчивое сочетание «сделать вывод».",
+      "explanation": "Draw a conclusion — сделать вывод из имеющихся данных.",
+      "reviewContext": {
+        "context": "We shouldn’t ___ a conclusion from one example. (Use the common verb starting with d.)",
+        "hint": "Одного примера мало для вывода.",
+        "explanation": "Draw a conclusion from something — сделать вывод на основании чего-либо."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.word-evidence.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We found an evidence of a leak. Replace an with one piece of.",
+      "answers": [
+        "We found one piece of evidence of a leak"
+      ],
+      "options": [],
+      "hint": "Evidence нельзя считать напрямую.",
+      "explanation": "One piece of evidence — одно свидетельство. An evidence в этом значении неверно.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.word-evidence.04",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Мы не нашли доказательств. Используйте found и no evidence.",
+      "answers": [
+        "We found no evidence"
+      ],
+      "options": [],
+      "hint": "No ставится перед неисчисляемым evidence.",
+      "explanation": "We found no evidence — подтверждающих данных мы не нашли.",
+      "tokens": [
+        "We",
+        "found",
+        "no",
+        "evidence"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    }
+  ],
+  "track": "words",
+  "theme": "ideas",
+  "status": "validated"
+}

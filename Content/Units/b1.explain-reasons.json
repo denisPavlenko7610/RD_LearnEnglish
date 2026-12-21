@@ -1,0 +1,106 @@
+{
+  "id": "b1.explain-reasons",
+  "level": "B1",
+  "cluster": "Projects and workplace",
+  "title": "Объяснить причину решения",
+  "goal": "Объяснить, почему вы изменили план или решение.",
+  "rule": "Because вводит причину и отвечает на вопрос «почему»; после него идёт полноценная часть предложения. So вводит следствие: сначала названа причина, после so — результат. Although вводит контраст: несмотря на факт в его части, произошло другое. Не добавляйте but к той же конструкции с although.\n\nWe moved the review online because two colleagues couldn't travel. — Мы перенесли обзор в онлайн, потому что двое коллег не могли приехать.\nTwo colleagues couldn't travel, so we moved the review online. — Двое коллег не могли приехать, поэтому мы перенесли обзор в онлайн.\nAlthough it was raining, we went for a walk. — Хотя шёл дождь, мы пошли гулять.",
+  "canDo": [
+    "Я могу объяснить, почему изменил решение, используя связки причины, следствия и контраста."
+  ],
+  "modelPhrase": "Although we planned to meet in person, we held the review online.",
+  "theme": "work",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "b1.explain-reasons.recognise-because",
+      "prompt": "Выберите предложение с because, которое объясняет причину решения.",
+      "context": "Двое коллег не могут приехать, поэтому вы перенесли обзор проекта в онлайн. Почему вы так решили?",
+      "answers": ["We moved the review online because two colleagues couldn't travel."],
+      "options": ["We moved the review online because two colleagues couldn't travel.", "Two colleagues couldn't travel, so we moved the review online.", "We moved the review online although the room was free.", "We moved the review online because of two colleagues couldn't travel."],
+      "hint": "После because назовите причину переноса полным предложением.",
+      "explanation": "Because introduces the reason: two colleagues couldn't travel.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.explain-reasons.recognise-so",
+      "prompt": "Выберите предложение, в котором so вводит результат.",
+      "context": "Комната занята, и команда проводит обсуждение онлайн.",
+      "answers": ["The room was busy, so we met online."],
+      "options": ["The room was busy, so we met online.", "We met online because the room was busy.", "Although the room was busy, we met online.", "We met online, so the room was busy."],
+      "hint": "После so назовите, что произошло из-за занятой комнаты.",
+      "explanation": "So вводит результат: комната была занята, поэтому встреча прошла онлайн.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.explain-reasons.recognise-although",
+      "prompt": "Выберите предложение, в котором although показывает контраст.",
+      "context": "Вы планировали встретиться лично, но в итоге провели обзор проекта онлайн.",
+      "answers": ["Although we planned to meet in person, we held the review online."],
+      "options": ["Although we planned to meet in person, we held the review online.", "We held the review online because we planned to meet in person.", "We planned to meet in person, so we held the review online.", "We planned to meet in person, but we held the review online."],
+      "hint": "Although вводит факт, которому противопоставлено то, что произошло.",
+      "explanation": "Although показывает контраст между первоначальным планом встретиться лично и итоговым решением.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.explain-reasons.build-because",
+      "prompt": "Соберите предложение и объясните причину встречи онлайн.",
+      "context": "Комната для обзора занята; команда встретилась онлайн.",
+      "answers": ["We met online because the room was busy."],
+      "options": [],
+      "tokens": ["We", "met", "online", "because", "the", "room", "was", "busy."],
+      "hint": "Because ставьте перед причиной.",
+      "explanation": "Because связывает результат с причиной: мы встретились онлайн, потому что комната была занята.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.explain-reasons.build-so",
+      "prompt": "Соберите предложение и назовите результат.",
+      "context": "Комната для обзора занята; команда встретилась онлайн.",
+      "answers": ["The room was busy, so we met online."],
+      "options": [],
+      "tokens": ["The", "room", "was", "busy,", "so", "we", "met", "online."],
+      "hint": "So ставьте перед результатом.",
+      "explanation": "So вводит следствие: комната была занята, поэтому мы встретились онлайн.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.explain-reasons.recall-because",
+      "prompt": "Объясните по-английски, почему вы изменили план. Используйте because.",
+      "context": "Вы собирались на прогулку в парке, но прогноз обещает дождь. Вы решили встретиться в кафе.",
+      "answers": ["We changed our plan because the forecast says rain.", "Because the forecast says rain, we changed our plan."],
+      "options": [],
+      "hint": "Назовите изменённый план, затем добавьте причину с because.",
+      "explanation": "Because вводит причину изменения плана; порядок главной части и придаточной причины может меняться.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.explain-reasons.recall-although",
+      "prompt": "Скажите по-английски, что вы всё же пошли в кафе пешком, несмотря на дождь.",
+      "context": "Вы с другом собирались на прогулку; несмотря на дождь, решили дойти пешком до кафе.",
+      "answers": ["Although it was raining, we walked to the café.", "We walked to the café although it was raining."],
+      "options": [],
+      "hint": "Начните с Although и закончите тем, что произошло вопреки ожиданию.",
+      "explanation": "Although вводит контраст: шёл дождь, но вы всё равно пошли пешком.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.explain-reasons.use-changed-decision",
+      "prompt": "Объясните по-английски, почему вы изменили решение; назовите причину и результат.",
+      "context": "Вы собирались отправить отчёт сегодня, но заметили, что итоговые цифры нужно ещё раз проверить. Вы решили отложить отправку до проверки.",
+      "answers": ["I changed the plan because the figures need another check.", "The figures need another check, so I changed the plan."],
+      "options": [],
+      "hint": "Используйте because перед причиной или so перед результатом.",
+      "explanation": "Оба ответа связывают причину изменения плана с результатом; because ставит причину после связки, а so — следствие.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ]
+}

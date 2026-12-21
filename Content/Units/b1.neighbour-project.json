@@ -1,0 +1,234 @@
+{
+  "id": "b1.neighbour-project",
+  "level": "B1",
+  "title": "План общего сада",
+  "goal": "Обозначить ограничение и предложить проверку для общего проекта.",
+  "rule": "I am concerned that мягко обозначает опасение. May, might и could говорят о возможной, а не подтверждённой проблеме. Практичный план включает проверку, запасной вариант и время начала.\n\nI am concerned that we may not have enough tools. Could we check the shed first?",
+  "exercises": [
+    {
+      "id": "b1.neighbour-project.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The group wants to improve the community garden. Which answer states a concern and a practical next step?",
+      "answers": [
+        "I am a little concerned that we may not have enough tools. Could we check the shed first?"
+      ],
+      "options": [
+        "I am a little concerned that we may not have enough tools. Could we check the shed first?",
+        "Nobody knows how to garden.",
+        "The project is a bad idea.",
+        "We should start without checking anything."
+      ],
+      "hint": "Назовите конкретное опасение и предложите проверку.",
+      "explanation": "I am concerned that expresses caution without blaming people.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.neighbour-project.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I am concerned ___ the shed may not contain enough tools.",
+      "answers": [
+        "that"
+      ],
+      "options": [],
+      "hint": "Введите союз перед целым предложением.",
+      "explanation": "That introduces the reason for concern.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.neighbour-project.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите сначала проверить сарай на наличие инструментов.",
+      "answers": [
+        "Could we check the shed for tools first?"
+      ],
+      "options": [],
+      "hint": "Используйте Could we и конкретное место.",
+      "explanation": "Could we check… is a polite practical question.",
+      "tokens": [
+        "Could",
+        "we",
+        "check",
+        "the",
+        "shed",
+        "for",
+        "tools",
+        "first?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.neighbour-project.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Community garden plan\n1. Check the shed at 09:00.\n2. Count the gloves and watering cans.\n3. If more tools are needed, ask the library about a small loan.\n4. Start at 10:00.\n\nWhich step comes after checking the shed? Answer with a noun phrase.",
+      "answers": [
+        "count the gloves and watering cans"
+      ],
+      "options": [],
+      "hint": "Найдите пункт сразу после 09:00.",
+      "explanation": "After the shed check, the team counts the gloves and watering cans.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Sam: обозначьте риск и предложите две проверки.",
+      "answers": [
+        "I am concerned that we may not have enough gloves. Could we count the tools first?",
+        "Could we check the shed because we may not have enough watering cans?"
+      ],
+      "options": [],
+      "hint": "Свяжите сомнение с конкретной проверкой.",
+      "explanation": "This kind of answer separates a possibility from a confirmed fact.",
+      "dialogue": "Maya: We could start planting at nine.\n\nSam: I am concerned that the tools are still in the library.\n\nMaya: Could we check the shed and call the library first?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В чате сада Maya пишет: “We should start planting before ten so we can finish early.” Ответьте в двух-трёх предложениях: признайте пользу раннего старта, объясните возможный риск с инструментами и предложите следующий шаг.",
+      "answers": [
+        "Starting early would help us finish on time, but I am concerned that we may not have enough tools. Could we count them in the shed at nine and ask the library for more if needed?",
+        "I see why you want to start early. Let’s check the tools in the shed first, then contact the library if anything is missing."
+      ],
+      "options": [],
+      "hint": "Укажите пользу предложения, возможное ограничение и конкретный следующий шаг.",
+      "explanation": "Модель отвечает на чужое предложение и связывает опасение с практическим действием.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.07",
+      "prompt": "Переведите на английский",
+      "context": "Я беспокоюсь, что инструментов может не хватить. Можем сначала проверить сарай?",
+      "answers": [
+        "I am concerned that we may not have enough tools. Could we check the shed first?",
+        "I’m a little concerned that we may not have enough tools. Could we check the shed first?",
+        "I am a little concerned that we may not have enough tools. Could we check the shed first?"
+      ],
+      "options": [],
+      "hint": "May передаёт возможность, Could we задаёт проверку.",
+      "explanation": "The concern is cautious, not a claim that no tools exist.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.neighbour-project.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В переписке о книжном обмене Robin пишет: “The small room is easier to manage.” Ответьте в двух-трёх предложениях: признайте преимущество, укажите, что места может не хватить, и предложите проверить вместимость.",
+      "answers": [
+        "The smaller room would be easier to manage, but it may not have enough space. Could we check its capacity before we confirm the room?",
+        "I understand. We should also check how many people the room can hold before we make the booking."
+      ],
+      "options": [],
+      "hint": "Отреагируйте на мнение и предложите проверку до окончательного решения.",
+      "explanation": "Варианты сохраняют чужую точку зрения и добавляют проверяемый следующий шаг.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Why will the group meet at the library, and what should volunteers check before bringing?",
+      "answers": [
+        "the community room is being painted; ask the coordinator about larger items",
+        "because the community room is being painted; whether larger items are allowed"
+      ],
+      "options": [],
+      "hint": "Соедините причину смены места с ограничением для больших предметов.",
+      "explanation": "Комнату красят; перед тем как принести крупные предметы, нужно спросить координатора.",
+      "transcript": "Community repair session\nThe group will use the library workshop on Tuesday because the community room is being painted. The library has one worktable for six people. Volunteers should ask the coordinator before bringing larger items.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which part of the plan is still unconfirmed, and what will the coordinator wait for?",
+      "answers": [
+        "the planting day; the water supply check",
+        "when planting will happen; the Friday water supply check"
+      ],
+      "options": [],
+      "hint": "Найдите, что будет подтверждено после проверки в пятницу.",
+      "explanation": "День посадки объявят после проверки водоснабжения.",
+      "transcript": "Garden project update\nThe team cleared the path and labelled the seed boxes on Saturday. The water supply check is scheduled for Friday. The coordinator will confirm the planting day after the check.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Write a connected two- or three-sentence update for garden volunteers. Facts: the compost delivery is delayed until Friday; volunteers can prepare the beds on Thursday; the coordinator will confirm the planting time after delivery.",
+      "answers": [
+        "The compost will arrive on Friday, so we can prepare the beds on Thursday. The coordinator will confirm the planting time after the delivery.",
+        "The compost delivery is delayed until Friday. We can prepare the beds on Thursday, and the coordinator will confirm when planting can start."
+      ],
+      "options": [],
+      "hint": "Сохраните перенос доставки, подготовку грядок и порядок подтверждения времени.",
+      "explanation": "Оба варианта используют только заданные факты и называют следующий шаг.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Write a short connected notice for a community book swap. Facts: the room holds twenty people; register before Thursday; each visitor may bring up to five books. Explain why registration helps.",
+      "answers": [
+        "The room can hold twenty people, so please register by Thursday. Each visitor may bring up to five books, which will help us plan the tables.",
+        "Please register before Thursday because the room has space for twenty people. You can bring up to five books, and registration will help us prepare the tables."
+      ],
+      "options": [],
+      "hint": "Укажите вместимость, срок регистрации, лимит книг и практическую причину.",
+      "explanation": "Оба варианта связывают регистрацию с планированием помещения.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Alex writes in the garden chat: “Could we plant on Thursday morning?” Reply in two or three sentences: acknowledge the idea, explain that the compost arrives Friday, and suggest preparing the beds on Thursday before confirming planting.",
+      "answers": [
+        "That sounds like a good plan. The compost arrives on Friday, so we could prepare the beds on Thursday and confirm the planting time after delivery.",
+        "Thursday morning could work for bed preparation. Since the compost arrives on Friday, let’s confirm the planting time after it gets here."
+      ],
+      "options": [],
+      "hint": "Признайте предложение, сообщите о доставке и предложите последовательный следующий шаг.",
+      "explanation": "Оба ответа реагируют на идею и не назначают посадку до доставки компоста.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.14",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "The community workshop coordinator asks: “Which volunteers can help with Friday setup?” Reply that you can help after six, ask to start setup at 18:30, and thank the coordinator.",
+      "answers": [
+        "I can help after six on Friday. Could we start setting up at 18:30? Thanks for organising this.",
+        "I am free after 18:00 on Friday. Would 18:30 work for setup? Thank you for arranging it."
+      ],
+      "options": [],
+      "hint": "Сообщите доступность, предложите время и поблагодарите.",
+      "explanation": "Оба ответа сообщают о доступности после шести и предлагают начать в 18:30.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "We can count the tools at nine and start at ten.",
+  "theme": "ideas",
+  "canDo": [
+    "ответить на чужое предложение сообщением, обозначить риск и предложить практический следующий шаг.",
+    "прочитать обновления проекта, написать объявление для группы и договориться о следующем действии."
+  ],
+  "status": "validated"
+}

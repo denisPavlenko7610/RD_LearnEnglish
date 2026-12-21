@@ -14,10 +14,14 @@ Application -> Core
 Core -> System
 ```
 
-`EverydayView` owns the document and binds screen interactions. Navigation, settings, practice and exercise
-bindings are grouped with their corresponding screens. `LessonSession` retains the learning state machine.
-`LessonSession.Persistence.cs` owns checkpoint restoration and persistence coordination. `SessionBudget` tracks
-active time. Boot resolves competing saved checkpoints before opening App.
+`EverydayView` owns the document, shared screen state and navigation between screens. Each screen feature is a
+separate presenter type in its own file (lesson exercise, pairs, practice, missions, rehearsal, stories, vocabulary,
+personal vocabulary, vocabulary transfer, placement, progress, settings and main navigation); presenters hold their
+own state and authored element bindings and reach shared state through the view. `EverydayView.RunBusyAsync` runs a
+save that blocks the screen, refreshes the controls and reports failures. Project code has no `partial` types.
+`LessonSession` retains the learning state machine and checkpoint restoration; `LessonCheckpointStore` owns the
+repositories, the stored checkpoint and its availability flags. `SessionBudget` tracks active time. Boot resolves
+competing saved checkpoints before opening App.
 
 ## Модель данных
 
@@ -232,7 +236,7 @@ EditMode Core tests: normalization, apostrophes, contractions, wrong negatives, 
 
 **Status:** Accepted — reversible NO-GO for ASR implementation or provider selection. No ASR model or service is approved.
 
-**Context:** `02_GDD.md` describes V1 speaking as optional speech, writing or recording with comparison to an authored example, without a pronunciation score. `EverydayView.Rehearsal` captures an explicitly requested, short in-memory `AudioClip`; the Android microphone permission is requested only after Record, and the clip is cleared through the existing lifecycle. Reading and speaking aloud against visible authored text do not require microphone access or network; recording and replaying the learner's own audio require microphone access where the platform requires it. `IWordSpeech`/`ISlowWordSpeech` and `WebWordSpeech` provide playback/TTS, not speech recognition. In debug builds, `WebWordSpeech` sends the requested term text to an external TTS endpoint but does not capture or recognize microphone audio; this existing text-handling path is outside this ADR. No ASR contract or microphone-audio/transcription upload path was found in Runtime. The user's standing instruction treats LE-091 observations as satisfied, but no session-level trial findings identify an ASR need. This is not a claim that trial users had no irritants or that no learner wants transcription.
+**Context:** `02_GDD.md` describes V1 speaking as optional speech, writing or recording with comparison to an authored example, without a pronunciation score. `RehearsalPresenter` captures an explicitly requested, short in-memory `AudioClip`; the Android microphone permission is requested only after Record, and the clip is cleared through the existing lifecycle. Reading and speaking aloud against visible authored text do not require microphone access or network; recording and replaying the learner's own audio require microphone access where the platform requires it. `IWordSpeech`/`ISlowWordSpeech` and `WebWordSpeech` provide playback/TTS, not speech recognition. In debug builds, `WebWordSpeech` sends the requested term text to an external TTS endpoint but does not capture or recognize microphone audio; this existing text-handling path is outside this ADR. No ASR contract or microphone-audio/transcription upload path was found in Runtime. The user's standing instruction treats LE-091 observations as satisfied, but no session-level trial findings identify an ASR need. This is not a claim that trial users had no irritants or that no learner wants transcription.
 
 **Options considered:**
 

@@ -1,0 +1,71 @@
+{
+  "id": "c1.synthesis",
+  "level": "C1",
+  "title": "Сопоставление источников",
+  "goal": "Ознакомиться с точным сравнением выводов.",
+  "rule": "Предварительный модуль C1. Whereas подчёркивает различие, both — совпадение, neither — отрицание для двух объектов. При обобщении сохраняйте ограничения источников.\n\nBoth reports identify a delay.\nThe first focuses on cost, whereas the second examines reliability.",
+  "exercises": [
+    {
+      "id": "c1.synthesis.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The first report examines cost, ___ the second focuses on reliability.",
+      "answers": [
+        "whereas"
+      ],
+      "options": [
+        "because of",
+        "whereas",
+        "despite",
+        "in spite"
+      ],
+      "hint": "Нужен союз для противопоставления двух полных частей.",
+      "explanation": "Whereas связывает два различающихся утверждения.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "c1.synthesis.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "___ reports identify a delay. Use the word meaning the two together.",
+      "answers": [
+        "Both"
+      ],
+      "options": [],
+      "hint": "Нужен определитель, включающий два отчёта.",
+      "explanation": "Both reports — оба отчёта.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "c1.synthesis.03",
+      "prompt": "Переведите на английский",
+      "context": "Оба отчёта указывают на задержку.",
+      "answers": [
+        "Both reports indicate a delay",
+        "Both reports identify a delay",
+        "Both reports point to a delay"
+      ],
+      "options": [],
+      "hint": "Не заменяйте совпадающий вывод причинным объяснением.",
+      "explanation": "Both reports indicate a delay.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "c1.synthesis.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Report A attributes the delay to staffing. Report B identifies a delay too, but does not establish its cause.\n\nDo both reports establish staffing as the cause? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Совпадение по факту задержки не означает совпадение по причине.",
+      "explanation": "Только report A связывает задержку со staffing.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Source synthesis",
+  "theme": "ideas",
+  "status": "validated"
+}

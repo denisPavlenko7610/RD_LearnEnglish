@@ -1,0 +1,509 @@
+{
+  "id": "b1.word-deadlines",
+  "level": "B1",
+  "title": "Дедлайны: by, until и within",
+  "goal": "Указывать срок, длительность и окно времени.",
+  "rule": "By Friday — не позднее пятницы. Until Friday — действие продолжается до пятницы. Within two days — в течение двух дней от указанного момента.\n\nSend the file by Friday. — Пришлите до пятницы включительно.\nI’m away until Friday. — Меня не будет до пятницы.",
+  "exercises": [
+    {
+      "id": "b1.word-deadlines.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Finish no later than Friday: Send the draft ___ Friday.",
+      "answers": [
+        "by"
+      ],
+      "options": [
+        "until",
+        "by",
+        "within",
+        "during"
+      ],
+      "hint": "Нужна конечная дата для завершения действия.",
+      "explanation": "By задаёт срок: отправить можно и раньше.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.word-deadlines.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "You’ll receive a reply ___ two business days of your request. (Use one word for the time window.)",
+      "answers": [
+        "within"
+      ],
+      "options": [],
+      "hint": "Счёт идёт от момента получения запроса.",
+      "explanation": "Within two business days — в течение двух рабочих дней.",
+      "reviewContext": {
+        "context": "Please respond ___ forty-eight hours of receiving the email. (Use one word for the time window.)",
+        "hint": "Окно в 48 часов отсчитывается с получения письма.",
+        "explanation": "Within говорит, что ответ должен прийти в пределах этого времени."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.word-deadlines.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Send the invoice until Friday. Replace until to mean no later than Friday.",
+      "answers": [
+        "Send the invoice by Friday"
+      ],
+      "options": [],
+      "hint": "Отправка — однократное действие к сроку.",
+      "explanation": "By Friday означает «не позднее пятницы». Until описывало бы действие, которое длится.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.word-deadlines.04",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Мы будем здесь до полудня. Используйте until noon.",
+      "answers": [
+        "We will be here until noon",
+        "We'll be here until noon"
+      ],
+      "options": [],
+      "hint": "Перед here нужен be. Действие длится до полудня.",
+      "explanation": "Until noon относится к длительности пребывания, поэтому подходит здесь.",
+      "tokens": [
+        "We",
+        "will",
+        "be",
+        "here",
+        "until",
+        "noon"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.word-deadlines.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please send the signed form ___ Friday at the latest.",
+      "answers": [
+        "by"
+      ],
+      "options": [
+        "by",
+        "until",
+        "within",
+        "during"
+      ],
+      "hint": "Нужен крайний срок.",
+      "explanation": "By Friday — не позднее пятницы.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.word-deadlines.close-of-business",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please send the figures before ___ today. (Пришлите цифры до конца рабочего дня. Начните с c.)",
+      "answers": [
+        "close of business"
+      ],
+      "options": [],
+      "hint": "Начало ответа: close…",
+      "explanation": "Close of business — конец рабочего дня. Please send the figures before close of business today.",
+      "vocabularyTerm": "close of business",
+      "vocabularyMeaning": "конец рабочего дня",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The office stops taking orders at ___. (Офис прекращает приём заказов в конце рабочего дня. Начните с c.)",
+        "hint": "Начало ответа: close…",
+        "explanation": "Close of business — конец рабочего дня. The office stops taking orders at close of business."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.close-of-business"
+    },
+    {
+      "id": "b1.word-deadlines.extension",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ask for an ___ until Monday? (Можно попросить продлить срок до понедельника?. Начните с e.)",
+      "answers": [
+        "extension"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exte…",
+      "explanation": "Extension — продление (срока). Can I ask for an extension until Monday?",
+      "vocabularyTerm": "extension",
+      "vocabularyMeaning": "продление (срока)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The client agreed to a one-week ___. (Клиент согласился продлить срок на неделю. Начните с e.)",
+        "hint": "Начало ответа: exte…",
+        "explanation": "Extension — продление (срока). The client agreed to a one-week extension."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.extension"
+    },
+    {
+      "id": "b1.word-deadlines.postpone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had to ___ the launch until May. (Нам пришлось отложить запуск до мая. Начните с p.)",
+      "answers": [
+        "postpone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: post…",
+      "explanation": "Postpone — отложить, перенести на потом. We had to postpone the launch until May.",
+      "vocabularyTerm": "postpone",
+      "vocabularyMeaning": "отложить, перенести на потом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can we ___ the call by an hour? (Можно перенести звонок на час позже?. Начните с p.)",
+        "hint": "Начало ответа: post…",
+        "explanation": "Postpone — отложить, перенести на потом. Can we postpone the call by an hour?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.postpone"
+    },
+    {
+      "id": "b1.word-deadlines.overdue",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This invoice is two weeks ___. (Этот счёт просрочен на две недели. Начните с o.)",
+      "answers": [
+        "overdue"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overdue — просроченный. This invoice is two weeks overdue.",
+      "vocabularyTerm": "overdue",
+      "vocabularyMeaning": "просроченный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please return the ___ books. (Пожалуйста, верните просроченные книги. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overdue — просроченный. Please return the overdue books."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.overdue"
+    },
+    {
+      "id": "b1.word-deadlines.in-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Will the parts arrive ___ for the repair? (Детали успеют прийти к ремонту?. Начните с i.)",
+      "answers": [
+        "in time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ti…",
+      "explanation": "In time — вовремя, заблаговременно. Will the parts arrive in time for the repair?",
+      "vocabularyTerm": "in time",
+      "vocabularyMeaning": "вовремя, заблаговременно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We finished just ___ for the meeting. (Мы закончили как раз к встрече. Начните с i.)",
+        "hint": "Начало ответа: in ti…",
+        "explanation": "In time — вовремя, заблаговременно. We finished just in time for the meeting."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-time"
+    },
+    {
+      "id": "b1.word-deadlines.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Ответьте, пожалуйста, в течение двух дней».",
+      "answers": [
+        "Please reply within two days."
+      ],
+      "options": [],
+      "hint": "Начните с Please reply.",
+      "explanation": "Within two days — в течение двух дней.",
+      "tokens": [
+        "Please",
+        "reply",
+        "within",
+        "two",
+        "days."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.word-deadlines.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The office is closed ___ Monday, so please call next week.",
+      "answers": [
+        "until"
+      ],
+      "options": [
+        "until",
+        "by",
+        "within",
+        "since"
+      ],
+      "hint": "Состояние длится до определённого дня.",
+      "explanation": "Until Monday — до понедельника: офис закрыт всё это время.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.word-deadlines.last-minute",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had a few ___ changes. (У нас было несколько изменений в последний момент. Начните с l.)",
+      "answers": [
+        "last-minute"
+      ],
+      "options": [],
+      "hint": "Начало ответа: last…",
+      "explanation": "Last-minute — в последний момент. We had a few last-minute changes.",
+      "vocabularyTerm": "last-minute",
+      "vocabularyMeaning": "в последний момент",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not like ___ requests. (Я не люблю просьбы в последний момент. Начните с l.)",
+        "hint": "Начало ответа: last…",
+        "explanation": "Last-minute — в последний момент. I do not like last-minute requests."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.last-minute"
+    },
+    {
+      "id": "b1.word-deadlines.time-zone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ is the deadline in? (В каком часовом поясе указан срок?. Начните с t.)",
+      "answers": [
+        "time zone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: time…",
+      "explanation": "Time zone — часовой пояс. Which time zone is the deadline in?",
+      "vocabularyTerm": "time zone",
+      "vocabularyMeaning": "часовой пояс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The client is in a different ___. (Клиент находится в другом часовом поясе. Начните с t.)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Time zone — часовой пояс. The client is in a different time zone."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.time-zone"
+    },
+    {
+      "id": "b1.word-deadlines.milestone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The first ___ is due at the end of March. (Первый ключевой этап нужно пройти к концу марта. Начните с m.)",
+      "answers": [
+        "milestone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mile…",
+      "explanation": "Milestone — ключевой этап. The first milestone is due at the end of March.",
+      "vocabularyTerm": "milestone",
+      "vocabularyMeaning": "ключевой этап",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We reached an important ___ today. (Сегодня мы прошли важный этап. Начните с m.)",
+        "hint": "Начало ответа: mile…",
+        "explanation": "Milestone — ключевой этап. We reached an important milestone today."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.milestone"
+    },
+    {
+      "id": "b1.word-deadlines.turnaround-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the usual ___ for a translation? (Какой обычный срок выполнения перевода?. Начните с t.)",
+      "answers": [
+        "turnaround time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: turnaround…",
+      "explanation": "Turnaround time — срок выполнения (заказа). What is the usual turnaround time for a translation?",
+      "vocabularyTerm": "turnaround time",
+      "vocabularyMeaning": "срок выполнения (заказа)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We promise a ___ of two days. (Мы обещаем выполнить работу за два дня. Начните с t.)",
+        "hint": "Начало ответа: turnaround…",
+        "explanation": "Turnaround time — срок выполнения (заказа). We promise a turnaround time of two days."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.turnaround-time"
+    },
+    {
+      "id": "b1.word-deadlines.rush",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is no ___; Friday is fine. (Спешить некуда, пятница подойдёт. Начните с r.)",
+      "answers": [
+        "rush"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ru…",
+      "explanation": "Rush — спешить; спешка. There is no rush; Friday is fine.",
+      "vocabularyTerm": "rush",
+      "vocabularyMeaning": "спешить; спешка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ the final check. (Не торопитесь с финальной проверкой. Начните с r.)",
+        "hint": "Начало ответа: ru…",
+        "explanation": "Rush — спешить; спешка. Do not rush the final check."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.rush"
+    },
+    {
+      "id": "b1.word-deadlines.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I will be away by Friday. Исправьте фразу.",
+      "answers": [
+        "I will be away until Friday",
+        "I’ll be away until Friday"
+      ],
+      "options": [],
+      "hint": "Длящееся состояние — until.",
+      "explanation": "Отсутствие продолжается до пятницы, поэтому нужно until.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.word-deadlines.09",
+      "prompt": "Переведите на английский",
+      "context": "Пришлите отчёт не позднее четверга.",
+      "answers": [
+        "Send the report by Thursday",
+        "Please send the report by Thursday",
+        "Send me the report by Thursday",
+        "Please send me the report by Thursday"
+      ],
+      "options": [],
+      "hint": "Не позднее — by.",
+      "explanation": "By Thursday — крайний срок.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.word-deadlines.backlog",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have a ___ of orders after the holiday. (После праздников у нас накопились заказы. Начните с b.)",
+      "answers": [
+        "backlog"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Backlog — накопившиеся задачи. We have a backlog of orders after the holiday.",
+      "vocabularyTerm": "backlog",
+      "vocabularyMeaning": "накопившиеся задачи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The team cleared the ___ in two days. (Команда разобрала завал за два дня. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Backlog — накопившиеся задачи. The team cleared the backlog in two days."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.backlog"
+    },
+    {
+      "id": "b1.word-deadlines.at-the-earliest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The parts will arrive on Thursday ___. (Детали придут не раньше четверга. Начните с a.)",
+      "answers": [
+        "at the earliest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the earliest — не раньше, самое раннее. The parts will arrive on Thursday at the earliest.",
+      "vocabularyTerm": "at the earliest",
+      "vocabularyMeaning": "не раньше, самое раннее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can start next month ___. (Мы можем начать не раньше следующего месяца. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the earliest — не раньше, самое раннее. We can start next month at the earliest."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.at-the-earliest"
+    },
+    {
+      "id": "b1.word-deadlines.run-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The meeting may ___ by ten minutes. (Встреча может затянуться на десять минут. Начните с r.)",
+      "answers": [
+        "run over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run…",
+      "explanation": "Run over — затянуться (по времени). The meeting may run over by ten minutes.",
+      "vocabularyTerm": "run over",
+      "vocabularyMeaning": "затянуться (по времени)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please do not let the call ___. (Пожалуйста, не затягивайте звонок. Начните с r.)",
+        "hint": "Начало ответа: run…",
+        "explanation": "Run over — затянуться (по времени). Please do not let the call run over."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.run-over"
+    },
+    {
+      "id": "b1.word-deadlines.beforehand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please read the document ___. (Пожалуйста, прочитайте документ заранее. Начните с b.)",
+      "answers": [
+        "beforehand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: befo…",
+      "explanation": "Beforehand — заранее. Please read the document beforehand.",
+      "vocabularyTerm": "beforehand",
+      "vocabularyMeaning": "заранее",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let me know ___ if you cannot come. (Предупредите заранее, если не сможете прийти. Начните с b.)",
+        "hint": "Начало ответа: befo…",
+        "explanation": "Beforehand — заранее. Let me know beforehand if you cannot come."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.beforehand"
+    },
+    {
+      "id": "b1.word-deadlines.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notice: The new system goes live on 3 June. Please complete the online training by 31 May. The help desk will be open until eight in the evening during the first week.\n\nUntil what time will the help desk be open in the first week? Answer with a short phrase.",
+      "answers": [
+        "eight in the evening",
+        "until eight in the evening",
+        "at eight in the evening"
+      ],
+      "options": [],
+      "hint": "Найдите until.",
+      "explanation": "The help desk will be open until eight in the evening.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.word-deadlines.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Клиент просит прислать исправленный договор, но юрист вернётся только в среду. Напишите 2–3 предложения. Рубрика: используйте until и by, укажите реалистичный срок.",
+      "answers": [
+        "Our lawyer is away until Wednesday. We will send you the updated contract by Thursday afternoon."
+      ],
+      "options": [],
+      "hint": "Начните с Our lawyer is away until…",
+      "explanation": "Until описывает отсутствие, by — крайний срок отправки.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "cluster": "Projects and workplace",
+  "theme": "work",
+  "status": "validated"
+}

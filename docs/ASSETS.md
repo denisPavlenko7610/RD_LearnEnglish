@@ -5,7 +5,7 @@
 - HelpReader is a sibling project used as an architectural reference; no child curriculum, characters, audio, or artwork
   were copied.
 - Curriculum prompts, explanations, and UI Toolkit layouts are maintained in this repository under
-  `Assets/_Project/Content` and `Tools/Content*.py`; no external lesson-corpus source is recorded. Generated volume does
+  `Assets/_Project/Content` and `Content/`; no external lesson-corpus source is recorded. Generated volume does
   not establish accuracy or provenance.
 - `SkillCatalog.json` and `LegacyProfileMappingManifest.json` are project-authored pilot data. Their four
   exercise-to-skill and context links are explicit; they are not generated from legacy `senseId`, exercise IDs, or

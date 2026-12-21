@@ -1,0 +1,205 @@
+{
+  "id": "a2.missing-keys",
+  "level": "A2",
+  "title": "Ключи пропали",
+  "goal": "Поискать потерянную вещь и аккуратно сообщить о возможных местах.",
+  "rule": "Past Simple подходит для завершённого действия при поиске. Might, could и may показывают предположение, а не подтверждённый факт. Если место неизвестно, назовите следующий практический шаг.\n\nThe keys might be under the bag.",
+  "exercises": [
+    {
+      "id": "a2.missing-keys.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Maya cannot find her keys. Where is the practical first place to check?",
+      "answers": [
+        "She should check the bag and the table."
+      ],
+      "options": [
+        "She should check the bag and the table.",
+        "She should call tomorrow.",
+        "She should repair the road.",
+        "She should make a cake in the car."
+      ],
+      "hint": "Выберите близкое место и обычный порядок действий.",
+      "explanation": "A bag and a table are plausible places to check immediately.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.missing-keys.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Maya looked for the keys, but they were ___.",
+      "answers": [
+        "missing",
+        "nowhere to be found"
+      ],
+      "options": [],
+      "hint": "Введите слово или выражение, которое означает «не найти».",
+      "explanation": "Missing and nowhere to be found describe that the object cannot be located.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.missing-keys.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Он положил ключи на кухонный стол».",
+      "answers": [
+        "He put the keys on the kitchen table."
+      ],
+      "options": [],
+      "hint": "Используйте Past Simple и место действия.",
+      "explanation": "Put is irregular; its present and past forms are the same.",
+      "tokens": [
+        "He",
+        "put",
+        "the",
+        "keys",
+        "on",
+        "the",
+        "kitchen",
+        "table."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.missing-keys.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Maya checked the bag, the coat and the kitchen table. Leo found the keys under the cat bed.\n\nWhere were the keys?\n\nAnswer with five words.",
+      "answers": [
+        "under the cat bed"
+      ],
+      "options": [],
+      "hint": "Найдите точное место в конце текста.",
+      "explanation": "Leo found the keys under the cat bed.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Maya: предположите место ключей без уверенности.",
+      "answers": [
+        "They might be under the cat bed.",
+        "They could be under the bag."
+      ],
+      "options": [],
+      "hint": "Use might or could для осторожной гипотезы.",
+      "explanation": "Might/could expresses possibility, not certainty.",
+      "dialogue": "Leo: Have you checked the kitchen table?\n\nMaya: Yes, I have.\n\nLeo: They might be under the bag.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите Лео, что вы проверили сумку и ищете ключи в прихожей.",
+      "answers": [
+        "I have checked the bag and I am looking in the hallway.",
+        "I checked the bag; now I am checking the hallway."
+      ],
+      "options": [],
+      "hint": "Назовите уже проверенное место и текущее действие.",
+      "explanation": "Present Perfect or Past Simple may show completed checking; Present Continuous shows the current search.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.07",
+      "prompt": "Переведите на английский",
+      "context": "Ключи могли остаться на кухне.",
+      "answers": [
+        "The keys might be in the kitchen.",
+        "The keys could be in the kitchen.",
+        "We may have left the keys in the kitchen.",
+        "We might have left the keys in the kitchen."
+      ],
+      "options": [],
+      "hint": "Выберите might/could или may для возможного места.",
+      "explanation": "A possibility is not presented as a confirmed fact.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.missing-keys.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг пишет: “I have lost my keys. Where should I look?” Ответьте коротким сообщением: предложите два места для проверки и попросите сообщить, если ключи найдутся.",
+      "answers": [
+        "Please check your coat pocket and the kitchen table. Let me know if you find the keys.",
+        "Try the hallway bag and the table. Please message me when you find them."
+      ],
+      "options": [],
+      "hint": "Предложите два места и попросите ответить о результате.",
+      "explanation": "Оба варианта дают конкретный совет и поддерживают обмен сообщениями.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.09",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Для своей заметки о поиске ключей напишите два коротких предложения: что уже проверили и где поищете дальше.",
+      "answers": [
+        "I checked my coat and the kitchen table. Next, I will look in my bag.",
+        "I checked the hallway bag. I will check my coat next."
+      ],
+      "options": [],
+      "hint": "Назовите одну проверенную вещь и следующий конкретный шаг.",
+      "explanation": "Первое предложение сообщает, что проверено; второе — следующий шаг.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What should you bring, and when is the desk open?",
+      "answers": [
+        "a receipt; from 14:00 to 17:00 on Tuesday",
+        "your receipt; Tuesday from two to five"
+      ],
+      "options": [],
+      "hint": "Найдите предмет после Bring и часы работы.",
+      "explanation": "Нужно взять чек; стойка открыта во вторник с 14:00 до 17:00.",
+      "transcript": "Apartment repair desk notice\nThe repair desk is open from 14:00 to 17:00 on Tuesday. Bring your receipt; no appointment is needed.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Write a short account about looking for a lost library card. Facts: you checked your coat on Monday, then asked at the front desk.",
+      "answers": [
+        "I could not find my library card on Monday, so I checked my coat. Then I asked at the front desk.",
+        "I lost my library card on Monday. I checked my coat and then asked at the front desk."
+      ],
+      "options": [],
+      "hint": "Свяжите потерю карты с двумя последовательными действиями.",
+      "explanation": "Оба варианта сообщают о проверке пальто и вопросе на стойке.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "A neighbour writes: “I found a key with a blue tag near the front door. Is it yours?” Reply: confirm it is yours, ask them to leave it at the front desk, and thank them.",
+      "answers": [
+        "Yes, that is my key. Could you leave it at the front desk, please? Thanks for finding it.",
+        "I think it is mine; it has a blue tag. Please leave it at reception. Thank you."
+      ],
+      "options": [],
+      "hint": "Подтвердите ключ, назовите место и поблагодарите.",
+      "explanation": "Оба ответа подтверждают ключ с синей меткой и просят оставить его на стойке.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "The keys might be under the cat bed.",
+  "theme": "home",
+  "canDo": [
+    "ответить на короткое сообщение о потерянной вещи и предложить понятные шаги поиска.",
+    "прочитать объявление о сервисе, описать поиск карты и ответить соседу о найденной вещи."
+  ],
+  "status": "validated"
+}

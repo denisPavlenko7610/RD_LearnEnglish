@@ -1,0 +1,869 @@
+{
+  "id": "a1.weekend-hobbies",
+  "level": "A1",
+  "title": "Увлечения на выходных",
+  "goal": "Рассказать, что вам нравится делать в свободное время, сказать, что вы умеете, и спросить об этом собеседника.",
+  "rule": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t. Can и can’t показывают умение: I can swim. После can глагол без to и без -s: She can swim. Для русскоязычных: после like и enjoy нужен -ing (I like reading), а после can — начальная форма.\n\nI like reading in the evening. — Мне нравится читать вечером.\nI enjoy cooking at weekends. — Я люблю готовить по выходным.",
+  "exercises": [
+    {
+      "id": "a1.weekend-hobbies.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I enjoy ___ new recipes at weekends.",
+      "answers": [
+        "trying"
+      ],
+      "options": [
+        "trying",
+        "to trying",
+        "try",
+        "tried"
+      ],
+      "hint": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t.",
+      "explanation": "После enjoy перед действием используйте форму -ing.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите, что вам нравится читать. Используйте like и форму на -ing.",
+      "answers": [
+        "I like reading."
+      ],
+      "options": [],
+      "hint": "От read образуйте форму на -ing.",
+      "explanation": "Reading называет занятие, которое нравится.",
+      "tokens": [
+        "I",
+        "like",
+        "reading."
+      ],
+      "distractors": [
+        "read",
+        "reads"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weekend-hobbies.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I don’t enjoy ___ alone. (Use the -ing form of swim.)",
+      "answers": [
+        "swimming"
+      ],
+      "options": [],
+      "hint": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t.",
+      "explanation": "В форме swimming удваивается m.",
+      "reviewContext": {
+        "context": "Sam enjoys ___ outdoors. (Use the -ing form of swim.)",
+        "hint": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t.",
+        "explanation": "После enjoys используйте swimming с двумя m."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.04",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Дополните реплику формой слова cook. I enjoy ___.",
+      "answers": [
+        "cooking"
+      ],
+      "options": [
+        "cooking",
+        "cook",
+        "cooks",
+        "to cook"
+      ],
+      "hint": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t.",
+      "explanation": "Enjoy cooking — получать удовольствие от готовки.",
+      "dialogue": "Eli: What do you do at weekends?\n\nYou: I enjoy cooking.\n\nEli: Nice! What do you like to cook?",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.05",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Nora reads at home on Saturdays. On Sundays she goes swimming with a friend.\n\nУкажите день недели, когда Нора плавает. Одно слово.",
+      "answers": [
+        "Sunday"
+      ],
+      "options": [
+        "Sunday",
+        "Saturday",
+        "Friday",
+        "Monday"
+      ],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "On Sundays — по воскресеньям.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.hobby",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is photography. (Моё увлечение — фотография. Начните с h.)",
+      "answers": [
+        "hobby"
+      ],
+      "options": [
+        "hobby",
+        "weekend",
+        "cook",
+        "swim"
+      ],
+      "hint": "Начало ответа: ho…",
+      "explanation": "Hobby — занятие для удовольствия в свободное время. Множественное число: hobbies.",
+      "vocabularyTerm": "hobby",
+      "vocabularyMeaning": "увлечение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Cooking is a good ___. (Готовить — хорошее увлечение. Начните с h.)",
+        "hint": "Начало ответа: ho…",
+        "explanation": "Hobby — занятие для удовольствия в свободное время. Множественное число: hobbies."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.hobby"
+    },
+    {
+      "id": "a1.weekend-hobbies.weekend",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What do you do on the ___? (Что вы делаете в выходные? Начните с w.)",
+      "answers": [
+        "weekend"
+      ],
+      "options": [
+        "weekend",
+        "cook",
+        "hobby",
+        "swim"
+      ],
+      "hint": "Начало ответа: wee…",
+      "explanation": "Weekend — выходные, суббота и воскресенье. Слово стоит в единственном числе.",
+      "vocabularyTerm": "weekend",
+      "vocabularyMeaning": "выходные",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Saturday and Sunday are the ___. (Суббота и воскресенье — это выходные. Начните с w.)",
+        "hint": "Начало ответа: wee…",
+        "explanation": "Weekend — выходные, суббота и воскресенье. Слово стоит в единственном числе."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.weekend"
+    },
+    {
+      "id": "a1.weekend-hobbies.free-time",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What do you do in your ___? (Что вы делаете в свободное время? Два слова. Начните с f.)",
+      "answers": [
+        "free time"
+      ],
+      "options": [
+        "free time",
+        "go swimming",
+        "meet friends",
+        "play football"
+      ],
+      "hint": "Начало ответа: free…",
+      "explanation": "Free time — свободное время. Слово time здесь несчитаемое.",
+      "vocabularyTerm": "free time",
+      "vocabularyMeaning": "свободное время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I have little ___ on weekdays. (У меня мало свободного времени в будни. Два слова. Начните с f.)",
+        "hint": "Начало ответа: free…",
+        "explanation": "Free time — свободное время. Слово time здесь несчитаемое."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.free-time"
+    },
+    {
+      "id": "a1.weekend-hobbies.cook",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I like to ___ dinner for my friends. (Я люблю готовить ужин для друзей. Начните с c.)",
+      "answers": [
+        "cook"
+      ],
+      "options": [
+        "cook",
+        "weekend",
+        "swim",
+        "hobby"
+      ],
+      "hint": "Начало ответа: co…",
+      "explanation": "Cook — готовить еду. Cook dinner — готовить ужин.",
+      "vocabularyTerm": "cook",
+      "vocabularyMeaning": "готовить еду",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She will ___ lunch today. (Сегодня она приготовит обед. Начните с c.)",
+        "hint": "Начало ответа: co…",
+        "explanation": "Cook — готовить еду. Cook dinner — готовить ужин."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.cook"
+    },
+    {
+      "id": "a1.weekend-hobbies.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «увлечение»?",
+      "answers": [
+        "hobby"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ho…",
+      "explanation": "Пары: hobby — увлечение; weekend — выходные; free time — свободное время; cook — готовить еду.",
+      "pairs": [
+        {
+          "left": "hobby",
+          "right": "увлечение"
+        },
+        {
+          "left": "weekend",
+          "right": "выходные"
+        },
+        {
+          "left": "free time",
+          "right": "свободное время"
+        },
+        {
+          "left": "cook",
+          "right": "готовить еду"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.swim",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can ___, but I am not fast. (Я умею плавать, но не быстро. Начните с s.)",
+      "answers": [
+        "swim"
+      ],
+      "options": [
+        "swim",
+        "hobby",
+        "weekend",
+        "cook"
+      ],
+      "hint": "Начало ответа: sw…",
+      "explanation": "Swim — плавать. После can глагол стоит без to: I can swim.",
+      "vocabularyTerm": "swim",
+      "vocabularyMeaning": "плавать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___? (Вы умеете плавать? Начните с s.)",
+        "hint": "Начало ответа: sw…",
+        "explanation": "Swim — плавать. После can глагол стоит без to: I can swim."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.swim"
+    },
+    {
+      "id": "a1.weekend-hobbies.go-for-a-walk",
+      "prompt": "Выберите подходящий вариант",
+      "context": "After dinner we ___. (После ужина мы идём гулять. Четыре слова. Начните с g.)",
+      "answers": [
+        "go for a walk"
+      ],
+      "options": [
+        "go for a walk",
+        "listen to music",
+        "play the guitar",
+        "watch a film"
+      ],
+      "hint": "Начало ответа: go for…",
+      "explanation": "Go for a walk — пойти погулять.",
+      "vocabularyTerm": "go for a walk",
+      "vocabularyMeaning": "пойти погулять",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let’s ___ in the park. (Давайте погуляем в парке. Четыре слова. Начните с g.)",
+        "hint": "Начало ответа: go for…",
+        "explanation": "Go for a walk — пойти погулять."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.go-for-a-walk"
+    },
+    {
+      "id": "a1.weekend-hobbies.go-swimming",
+      "prompt": "Выберите подходящий вариант",
+      "context": "On Sundays I ___. (По воскресеньям я хожу плавать. Два слова. Начните с g.)",
+      "answers": [
+        "go swimming"
+      ],
+      "options": [
+        "go swimming",
+        "play football",
+        "free time",
+        "meet friends"
+      ],
+      "hint": "Начало ответа: go sw…",
+      "explanation": "Go swimming — пойти плавать. Так же: go running, go shopping.",
+      "vocabularyTerm": "go swimming",
+      "vocabularyMeaning": "пойти плавать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you want to ___ with us? (Хотите пойти плавать с нами? Два слова. Начните с g.)",
+        "hint": "Начало ответа: go sw…",
+        "explanation": "Go swimming — пойти плавать. Так же: go running, go shopping."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.go-swimming"
+    },
+    {
+      "id": "a1.weekend-hobbies.play-football",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My brother likes to ___ on Saturdays. (Мой брат любит играть в футбол по субботам. Два слова. Начните с p.)",
+      "answers": [
+        "play football",
+        "play soccer"
+      ],
+      "options": [
+        "play football",
+        "go swimming",
+        "meet friends",
+        "free time"
+      ],
+      "hint": "Начало ответа: play f…",
+      "explanation": "Play football — играть в футбол. Со спортивными играми используется play: play football, play tennis.",
+      "vocabularyTerm": "play football",
+      "vocabularyMeaning": "играть в футбол",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ___ every Sunday in the park. (Мы играем в футбол каждое воскресенье в парке. Два слова. Начните с p.)",
+        "hint": "Начало ответа: play f…",
+        "explanation": "Play football — играть в футбол. Со спортивными играми используется play: play football, play tennis."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.play-football"
+    },
+    {
+      "id": "a1.weekend-hobbies.play-the-guitar",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can ___ a little. (Я немного умею играть на гитаре. Три слова. Начните с p.)",
+      "answers": [
+        "play the guitar"
+      ],
+      "options": [
+        "play the guitar",
+        "watch a film",
+        "listen to music",
+        "free time"
+      ],
+      "hint": "Начало ответа: play th…",
+      "explanation": "Play the guitar — играть на гитаре. С музыкальными инструментами используется the.",
+      "vocabularyTerm": "play the guitar",
+      "vocabularyMeaning": "играть на гитаре",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He wants to ___ in a band. (Он хочет играть на гитаре в группе. Три слова. Начните с p.)",
+        "hint": "Начало ответа: play th…",
+        "explanation": "Play the guitar — играть на гитаре. С музыкальными инструментами используется the."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.play-the-guitar"
+    },
+    {
+      "id": "a1.weekend-hobbies.watch-a-film",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ on Friday evenings. (По пятничным вечерам мы смотрим фильм. Три слова. Начните с w.)",
+      "answers": [
+        "watch a film",
+        "watch a movie"
+      ],
+      "options": [
+        "watch a film",
+        "play the guitar",
+        "listen to music",
+        "play football"
+      ],
+      "hint": "Начало ответа: watch…",
+      "explanation": "Watch a film — смотреть фильм (британский вариант); watch a movie — американский.",
+      "vocabularyTerm": "watch a film",
+      "vocabularyMeaning": "смотреть фильм",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you want to ___ tonight? (Хотите посмотреть фильм сегодня вечером? Три слова. Начните с w.)",
+        "hint": "Начало ответа: watch…",
+        "explanation": "Watch a film — смотреть фильм (британский вариант); watch a movie — американский."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.watch-a-film"
+    },
+    {
+      "id": "a1.weekend-hobbies.listen-to-music",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ on the bus. (Я слушаю музыку в автобусе. Три слова. Начните с l.)",
+      "answers": [
+        "listen to music"
+      ],
+      "options": [
+        "listen to music",
+        "play the guitar",
+        "watch a film",
+        "meet friends"
+      ],
+      "hint": "Начало ответа: listen…",
+      "explanation": "Listen to music — слушать музыку. После listen нужен предлог to.",
+      "vocabularyTerm": "listen to music",
+      "vocabularyMeaning": "слушать музыку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She likes to ___ while she cooks. (Она любит слушать музыку, пока готовит. Три слова. Начните с l.)",
+        "hint": "Начало ответа: listen…",
+        "explanation": "Listen to music — слушать музыку. После listen нужен предлог to."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.listen-to-music"
+    },
+    {
+      "id": "a1.weekend-hobbies.meet-friends",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ on Saturday afternoons. (По субботам днём я встречаюсь с друзьями. Два слова. Начните с m.)",
+      "answers": [
+        "meet friends"
+      ],
+      "options": [
+        "meet friends",
+        "free time",
+        "go swimming",
+        "play football"
+      ],
+      "hint": "Начало ответа: meet f…",
+      "explanation": "Meet friends — встречаться с друзьями. Глагол meet не требует предлога with.",
+      "vocabularyTerm": "meet friends",
+      "vocabularyMeaning": "встречаться с друзьями",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___ at the weekend? (Вы встречаетесь с друзьями по выходным? Два слова. Начните с m.)",
+        "hint": "Начало ответа: meet f…",
+        "explanation": "Meet friends — встречаться с друзьями. Глагол meet не требует предлога with."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.meet-friends"
+    },
+    {
+      "id": "a1.weekend-hobbies.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can ___ the guitar.",
+      "answers": [
+        "play"
+      ],
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "to play"
+      ],
+      "hint": "После can глагол без to и без -s.",
+      "explanation": "I can play the guitar. После can глагол стоит в начальной форме.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She likes ___ in the evening.",
+      "answers": [
+        "cooking"
+      ],
+      "options": [
+        "cooking",
+        "cook",
+        "cooks",
+        "cooked"
+      ],
+      "hint": "После likes нужно действие с -ing.",
+      "explanation": "She likes cooking. После like и enjoy глагол получает -ing.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "He ___ swim, but he can run fast. (Он не умеет плавать.)",
+      "answers": [
+        "can't",
+        "cannot"
+      ],
+      "options": [],
+      "hint": "Нужно отрицание от can.",
+      "explanation": "He can't swim. Can't — не умеет, не может.",
+      "reviewContext": {
+        "context": "I ___ play the piano, but I can sing. (Я не умею играть на пианино.)",
+        "hint": "Нужно отрицание от can.",
+        "explanation": "I can't play the piano. Can't — не умею, не могу."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.09",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "My sister enjoys ___ to music. (Моя сестра любит слушать музыку.)",
+      "answers": [
+        "listening"
+      ],
+      "options": [],
+      "hint": "После enjoy нужно действие с -ing.",
+      "explanation": "Enjoys listening — любит слушать. Listen to music — слушать музыку.",
+      "reviewContext": {
+        "context": "Do you enjoy ___ to the radio? (Вам нравится слушать радио?)",
+        "hint": "После enjoy нужно действие с -ing.",
+        "explanation": "Enjoy listening — любить слушать. После enjoy глагол получает -ing."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я умею плавать.»",
+      "answers": [
+        "I can swim."
+      ],
+      "options": [],
+      "hint": "После can глагол без to.",
+      "explanation": "I can swim. Can показывает умение, а swim остаётся без to.",
+      "tokens": [
+        "I",
+        "can",
+        "swim."
+      ],
+      "distractors": [
+        "swims",
+        "to"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weekend-hobbies.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мне нравится смотреть фильмы.»",
+      "answers": [
+        "I like watching films."
+      ],
+      "options": [],
+      "hint": "После like — форма с -ing.",
+      "explanation": "I like watching films. Like + глагол с -ing описывает увлечение.",
+      "tokens": [
+        "I",
+        "like",
+        "watching",
+        "films."
+      ],
+      "distractors": [
+        "watch",
+        "watches"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weekend-hobbies.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что вы делаете в свободное время?»",
+      "answers": [
+        "What do you do in your free time?"
+      ],
+      "options": [],
+      "hint": "Начните с What do you do.",
+      "explanation": "What do you do in your free time? После do глагол без -s.",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "do",
+        "in",
+        "your",
+        "free",
+        "time?"
+      ],
+      "distractors": [
+        "does",
+        "on"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weekend-hobbies.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I like swim at weekends. Исправьте форму глагола.",
+      "answers": [
+        "I like swimming at weekends",
+        "I like to swim at weekends"
+      ],
+      "options": [],
+      "hint": "После like — -ing или to + глагол.",
+      "explanation": "I like swimming at weekends. После like нужно действие с -ing или to + глагол.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.14",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She can plays the guitar. Исправьте форму глагола.",
+      "answers": [
+        "She can play the guitar"
+      ],
+      "options": [],
+      "hint": "После can глагол без -s.",
+      "explanation": "She can play the guitar. После can глагол стоит в начальной форме, даже с she.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Tom likes cooking and listening to music. He plays football on Sundays.\n\nWhat does Tom do on Sundays? Answer with two words.",
+      "answers": [
+        "plays football",
+        "play football"
+      ],
+      "options": [
+        "plays football",
+        "likes cooking",
+        "plays tennis",
+        "watches football"
+      ],
+      "hint": "Найдите слово Sundays.",
+      "explanation": "Tom plays football on Sundays — по воскресеньям он играет в футбол.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Poster: Free film night. Friday at seven. Bring your friends!\n\nWhat day is the film night? Answer with the day.",
+      "answers": [
+        "Friday",
+        "on Friday"
+      ],
+      "options": [
+        "Friday",
+        "Thursday",
+        "Saturday",
+        "Sunday"
+      ],
+      "hint": "День назван после слов film night.",
+      "explanation": "Film night — в пятницу, в семь часов.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о себе. Что он умеет делать? Напишите три слова.",
+      "answers": [
+        "play the guitar"
+      ],
+      "options": [],
+      "hint": "Умение называют после слова can.",
+      "explanation": "Говорящий: I can play the guitar. Он умеет играть на гитаре.",
+      "transcript": "I like cooking and I can play the guitar.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.18",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Что делает Мия в выходные? Ответьте четырьмя словами.",
+      "answers": [
+        "go for a walk"
+      ],
+      "options": [
+        "go for a walk",
+        "play football with friends",
+        "go to the cinema",
+        "swim with my sister"
+      ],
+      "hint": "Ответ Мии — в последней реплике.",
+      "explanation": "Мия говорит: I go for a walk. Она ходит гулять.",
+      "dialogue": "Mia: What do you do at weekends?\n\nBen: I play football with friends.\n\nMia: Nice! I go for a walk.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.19",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Sam, are you free on Saturday? I want to play tennis in the park at ten. Can you come? Dan\n\nWhat does Dan want to do on Saturday? Answer with two words.",
+      "answers": [
+        "play tennis"
+      ],
+      "options": [
+        "play tennis",
+        "play football",
+        "watch tennis",
+        "go swimming"
+      ],
+      "hint": "Желание называют после слов I want to.",
+      "explanation": "Dan пишет: I want to play tennis. Он хочет играть в теннис.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weekend-hobbies.20",
+      "prompt": "Переведите на английский",
+      "context": "Мне нравится готовить. Начните с I like.",
+      "answers": [
+        "I like cooking",
+        "I like to cook"
+      ],
+      "options": [],
+      "hint": "После like — -ing или to + глагол.",
+      "explanation": "I like cooking. Like + действие с -ing описывает увлечение.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.21",
+      "prompt": "Переведите на английский",
+      "context": "Я не люблю играть в футбол. Начните с I don’t like.",
+      "answers": [
+        "I don't like playing football",
+        "I don't like to play football",
+        "I do not like playing football",
+        "I do not like to play football"
+      ],
+      "options": [],
+      "hint": "Отрицание: don’t like.",
+      "explanation": "I don't like playing football. Don't like — не люблю, после неё идёт -ing.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weekend-hobbies.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “Can you swim?” Ответьте: «Да, умею.»",
+      "answers": [
+        "Yes, I can",
+        "Yes I can"
+      ],
+      "options": [],
+      "hint": "Краткий ответ повторяет can.",
+      "explanation": "Yes, I can. В кратком ответе повторяется can.",
+      "reviewContext": {
+        "context": "Тренер спрашивает: “Can you play the guitar?” Ответьте: «Да, умею.» Напишите: ___",
+        "hint": "Краткий ответ повторяет can.",
+        "explanation": "Yes, I can. В кратком ответе повторяется can."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “What do you do at weekends?” Ответьте: «Я хожу плавать.» Начните с I go.",
+      "answers": [
+        "I go swimming",
+        "I go swimming at weekends"
+      ],
+      "options": [],
+      "hint": "Go swimming — хожу плавать.",
+      "explanation": "I go swimming. Go swimming — пойти плавать.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит афишу. На афише: Concert: Saturday, 8 p.m.\n\nСкажите ему по-английски, в какой день концерт. Начните с The concert is on.",
+      "answers": [
+        "The concert is on Saturday"
+      ],
+      "options": [],
+      "hint": "Возьмите день с афиши.",
+      "explanation": "The concert is on Saturday. Перед днём недели используется on.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.25",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о воскресенье. С кем он ходит плавать? Напишите два слова.",
+      "answers": [
+        "my sister"
+      ],
+      "options": [],
+      "hint": "Кто рядом, называют после слова with.",
+      "explanation": "Говорящий: with my sister. Он ходит плавать с сестрой.",
+      "transcript": "On Sundays I go swimming with my sister.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.26",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Club notice: Guitar lesson on Monday. Football on Wednesday. Film night on Friday.\n\nWhat is on Wednesday? Write one word.",
+      "answers": [
+        "football"
+      ],
+      "options": [],
+      "hint": "Найдите слово Wednesday.",
+      "explanation": "Football on Wednesday — в среду футбол.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.27",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Новый знакомый спрашивает: “Do you like cooking?” Ответьте целым предложением: «Да, мне нравится готовить.» Начните с Yes, I like.",
+      "answers": [
+        "Yes, I like cooking",
+        "Yes, I like to cook"
+      ],
+      "options": [],
+      "hint": "После like — -ing или to + глагол.",
+      "explanation": "Yes, I like cooking. Like + действие с -ing описывает увлечение.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weekend-hobbies.28",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Умеет ли Анна плавать? Напишите yes или no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Анна говорит I can’t swim.",
+      "explanation": "I can’t swim — Анна не умеет плавать.",
+      "dialogue": "Anna: Do you play football?\n\nYou: No, I don’t. But I can swim.\n\nAnna: Oh, I can’t swim.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.conversation",
+    "a1.production.self-description",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "modelPhrase": "I like reading and I enjoy cooking at weekends.",
+  "cluster": "Free time",
+  "theme": "leisure",
+  "status": "validated"
+}

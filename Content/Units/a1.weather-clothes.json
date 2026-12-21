@@ -1,0 +1,774 @@
+{
+  "id": "a1.weather-clothes",
+  "level": "A1",
+  "title": "Погода, одежда и цвета",
+  "goal": "Описать погоду, выбрать одежду и назвать цвет.",
+  "rule": "О погоде говорят с it: It is sunny — «Солнечно», It is cold — «Холодно». What is the weather like? — «Какая погода?» Одежду носят: I wear a coat; цвет стоит перед существительным: a red coat. Для русскоязычных: в английском нужно подлежащее it — It is cold, а не «Is cold».\n\nIt is cold today. — Сегодня холодно.\nI wear a warm coat. — Я ношу тёплое пальто.",
+  "exercises": [
+    {
+      "id": "a1.weather-clothes.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ is cold today.",
+      "answers": [
+        "It"
+      ],
+      "options": [
+        "It",
+        "He",
+        "She",
+        "They"
+      ],
+      "hint": "Погоду описывают с it.",
+      "explanation": "It is cold today. Для погоды используется подлежащее it.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weather-clothes.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ a warm coat in winter.",
+      "answers": [
+        "wear"
+      ],
+      "options": [
+        "wear",
+        "wears",
+        "wearing",
+        "to wear"
+      ],
+      "hint": "Подлежащее I.",
+      "explanation": "I wear a warm coat. С I глагол стоит без -s.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weather-clothes.weather",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ like today? (Какая сегодня погода? Начните с w.)",
+      "answers": [
+        "weather"
+      ],
+      "options": [
+        "weather",
+        "white",
+        "coat",
+        "rainy"
+      ],
+      "hint": "Начало ответа: wea…",
+      "explanation": "Weather — погода. What is the weather like? — Какая погода?",
+      "vocabularyTerm": "weather",
+      "vocabularyMeaning": "погода",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is nice at the weekend. (В выходные хорошая погода. Начните с w.)",
+        "hint": "Начало ответа: wea…",
+        "explanation": "Weather — погода. What is the weather like? — Какая погода?"
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.weather"
+    },
+    {
+      "id": "a1.weather-clothes.sunny",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is ___ today. Let’s go to the park. (Сегодня солнечно. Пойдёмте в парк. Начните с s.)",
+      "answers": [
+        "sunny"
+      ],
+      "options": [
+        "sunny",
+        "windy",
+        "weather",
+        "black"
+      ],
+      "hint": "Начало ответа: su…",
+      "explanation": "Sunny — солнечный. It is sunny — солнечно.",
+      "vocabularyTerm": "sunny",
+      "vocabularyMeaning": "солнечный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ day is good for a walk. (Солнечный день хорош для прогулки. Начните с s.)",
+        "hint": "Начало ответа: su…",
+        "explanation": "Sunny — солнечный. It is sunny — солнечно."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.sunny"
+    },
+    {
+      "id": "a1.weather-clothes.rainy",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is ___ today. Take an umbrella. (Сегодня дождливо. Возьмите зонт. Начните с r.)",
+      "answers": [
+        "rainy"
+      ],
+      "options": [
+        "rainy",
+        "coat",
+        "red",
+        "white"
+      ],
+      "hint": "Начало ответа: ra…",
+      "explanation": "Rainy — дождливый. It is rainy — дождливо.",
+      "vocabularyTerm": "rainy",
+      "vocabularyMeaning": "дождливый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ day is good for a film. (Дождливый день хорош для фильма. Начните с r.)",
+        "hint": "Начало ответа: ra…",
+        "explanation": "Rainy — дождливый. It is rainy — дождливо."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.rainy"
+    },
+    {
+      "id": "a1.weather-clothes.windy",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is very ___ today. (Сегодня очень ветрено. Начните с w.)",
+      "answers": [
+        "windy"
+      ],
+      "options": [
+        "windy",
+        "cold",
+        "sunny",
+        "hot"
+      ],
+      "hint": "Начало ответа: wi…",
+      "explanation": "Windy — ветреный. It is windy — ветрено.",
+      "vocabularyTerm": "windy",
+      "vocabularyMeaning": "ветреный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ day is cold. (Ветреный день холодный. Начните с w.)",
+        "hint": "Начало ответа: wi…",
+        "explanation": "Windy — ветреный. It is windy — ветрено."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.windy"
+    },
+    {
+      "id": "a1.weather-clothes.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «погода»?",
+      "answers": [
+        "weather"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wea…",
+      "explanation": "Пары: weather — погода; sunny — солнечный; rainy — дождливый; windy — ветреный.",
+      "pairs": [
+        {
+          "left": "weather",
+          "right": "погода"
+        },
+        {
+          "left": "sunny",
+          "right": "солнечный"
+        },
+        {
+          "left": "rainy",
+          "right": "дождливый"
+        },
+        {
+          "left": "windy",
+          "right": "ветреный"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weather-clothes.cold",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is very ___ in winter. (Зимой очень холодно. Начните с c.)",
+      "answers": [
+        "cold"
+      ],
+      "options": [
+        "cold",
+        "umbrella",
+        "hot",
+        "white"
+      ],
+      "hint": "Начало ответа: co…",
+      "explanation": "Cold — холодный, холодно. Противоположное слово: hot.",
+      "vocabularyTerm": "cold",
+      "vocabularyMeaning": "холодный, холодно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My hands are ___. (У меня холодные руки. Начните с c.)",
+        "hint": "Начало ответа: co…",
+        "explanation": "Cold — холодный, холодно. Противоположное слово: hot."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.cold"
+    },
+    {
+      "id": "a1.weather-clothes.hot",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is ___ in the summer. (Летом жарко. Начните с h.)",
+      "answers": [
+        "hot"
+      ],
+      "options": [
+        "hot",
+        "black",
+        "sunny",
+        "windy"
+      ],
+      "hint": "Начало ответа: ho…",
+      "explanation": "Hot — жаркий, горячий. Противоположное слово: cold.",
+      "vocabularyTerm": "hot",
+      "vocabularyMeaning": "жаркий, горячий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The coffee is too ___. (Кофе слишком горячий. Начните с h.)",
+        "hint": "Начало ответа: ho…",
+        "explanation": "Hot — жаркий, горячий. Противоположное слово: cold."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.hot"
+    },
+    {
+      "id": "a1.weather-clothes.coat",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is cold. Put on your ___. (Холодно. Наденьте пальто. Начните с c.)",
+      "answers": [
+        "coat"
+      ],
+      "options": [
+        "coat",
+        "weather",
+        "hot",
+        "green"
+      ],
+      "hint": "Начало ответа: co…",
+      "explanation": "Coat — пальто, верхняя одежда.",
+      "vocabularyTerm": "coat",
+      "vocabularyMeaning": "пальто",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She has a long black ___. (У неё длинное чёрное пальто. Начните с c.)",
+        "hint": "Начало ответа: co…",
+        "explanation": "Coat — пальто, верхняя одежда."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.coat"
+    },
+    {
+      "id": "a1.weather-clothes.umbrella",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Take an ___, it is rainy. (Возьмите зонт, дождливо. Начните с u.)",
+      "answers": [
+        "umbrella"
+      ],
+      "options": [
+        "umbrella",
+        "hot",
+        "coat",
+        "white"
+      ],
+      "hint": "Начало ответа: umbr…",
+      "explanation": "Umbrella — зонт. Перед гласным звуком нужен an: an umbrella.",
+      "vocabularyTerm": "umbrella",
+      "vocabularyMeaning": "зонт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have my ___ in my bag. (У меня в сумке зонт. Начните с u.)",
+        "hint": "Начало ответа: umbr…",
+        "explanation": "Umbrella — зонт. Перед гласным звуком нужен an: an umbrella."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.umbrella"
+    },
+    {
+      "id": "a1.weather-clothes.red",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bus is ___. (Автобус красный. Начните с r.)",
+      "answers": [
+        "red"
+      ],
+      "options": [
+        "red",
+        "weather",
+        "green",
+        "black"
+      ],
+      "hint": "Начало ответа: re…",
+      "explanation": "Red — красный. Цвет стоит перед существительным: a red coat.",
+      "vocabularyTerm": "red",
+      "vocabularyMeaning": "красный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She has a ___ coat. (У неё красное пальто. Начните с r.)",
+        "hint": "Начало ответа: re…",
+        "explanation": "Red — красный. Цвет стоит перед существительным: a red coat."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.red"
+    },
+    {
+      "id": "a1.weather-clothes.green",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The park is ___ in summer. (Летом парк зелёный. Начните с g.)",
+      "answers": [
+        "green"
+      ],
+      "options": [
+        "green",
+        "red",
+        "white",
+        "cold"
+      ],
+      "hint": "Начало ответа: gr…",
+      "explanation": "Green — зелёный.",
+      "vocabularyTerm": "green",
+      "vocabularyMeaning": "зелёный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I like the ___ jacket. (Мне нравится зелёная куртка. Начните с g.)",
+        "hint": "Начало ответа: gr…",
+        "explanation": "Green — зелёный."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.green"
+    },
+    {
+      "id": "a1.weather-clothes.black",
+      "prompt": "Выберите подходящий вариант",
+      "context": "He has a ___ bag. (У него чёрная сумка. Начните с b.)",
+      "answers": [
+        "black"
+      ],
+      "options": [
+        "black",
+        "white",
+        "rainy",
+        "weather"
+      ],
+      "hint": "Начало ответа: bl…",
+      "explanation": "Black — чёрный.",
+      "vocabularyTerm": "black",
+      "vocabularyMeaning": "чёрный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My shoes are ___. (Мои туфли чёрные. Начните с b.)",
+        "hint": "Начало ответа: bl…",
+        "explanation": "Black — чёрный."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.black"
+    },
+    {
+      "id": "a1.weather-clothes.white",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The wall is ___. (Стена белая. Начните с w.)",
+      "answers": [
+        "white"
+      ],
+      "options": [
+        "white",
+        "rainy",
+        "cold",
+        "umbrella"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "White — белый.",
+      "vocabularyTerm": "white",
+      "vocabularyMeaning": "белый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My new shirt is ___. (Моя новая рубашка белая. Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "White — белый."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.white"
+    },
+    {
+      "id": "a1.weather-clothes.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "What is the weather ___ today? (Какая сегодня погода?)",
+      "answers": [
+        "like"
+      ],
+      "options": [],
+      "hint": "Это вопрос о погоде.",
+      "explanation": "What is the weather like? — Какая погода?",
+      "reviewContext": {
+        "context": "What is the weather ___ in London? (Какая погода в Лондоне?)",
+        "hint": "Это вопрос о погоде.",
+        "explanation": "What is the weather like in London? — Какая погода в Лондоне?"
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weather-clothes.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Is it sunny? — Yes, it ___.",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "Краткий ответ повторяет be.",
+      "explanation": "Yes, it is. В кратком ответе повторяется is.",
+      "reviewContext": {
+        "context": "Is it cold? — Yes, it ___.",
+        "hint": "Краткий ответ повторяет be.",
+        "explanation": "Yes, it is. В кратком ответе повторяется is."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weather-clothes.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Какая сегодня погода?»",
+      "answers": [
+        "What is the weather like today?"
+      ],
+      "options": [],
+      "hint": "Начните с What is.",
+      "explanation": "What is the weather like today? — вопрос о погоде.",
+      "tokens": [
+        "What",
+        "is",
+        "the",
+        "weather",
+        "like",
+        "today?"
+      ],
+      "distractors": [
+        "are",
+        "how"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weather-clothes.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Сегодня холодно.»",
+      "answers": [
+        "It is cold today."
+      ],
+      "options": [],
+      "hint": "Начните с It.",
+      "explanation": "It is cold today. Для погоды нужно подлежащее it.",
+      "tokens": [
+        "It",
+        "is",
+        "cold",
+        "today."
+      ],
+      "distractors": [
+        "are",
+        "in"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weather-clothes.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «У меня красное пальто.»",
+      "answers": [
+        "I have a red coat."
+      ],
+      "options": [],
+      "hint": "Цвет стоит перед существительным.",
+      "explanation": "I have a red coat. Цвет стоит перед существительным.",
+      "tokens": [
+        "I",
+        "have",
+        "a",
+        "red",
+        "coat."
+      ],
+      "distractors": [
+        "has",
+        "an"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.weather-clothes.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Is cold today. Добавьте подлежащее.",
+      "answers": [
+        "It is cold today"
+      ],
+      "options": [],
+      "hint": "Нужно подлежащее it.",
+      "explanation": "It is cold today. По-английски в предложении нужно подлежащее it.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weather-clothes.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have a coat red. Исправьте порядок слов.",
+      "answers": [
+        "I have a red coat"
+      ],
+      "options": [],
+      "hint": "Цвет стоит перед существительным.",
+      "explanation": "I have a red coat. Цвет стоит перед существительным.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weather-clothes.10",
+      "prompt": "Переведите на английский",
+      "context": "Сегодня солнечно. Начните с It.",
+      "answers": [
+        "It is sunny today",
+        "It is sunny"
+      ],
+      "options": [],
+      "hint": "Нужно подлежащее it.",
+      "explanation": "It is sunny today. Для погоды используется it.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weather-clothes.11",
+      "prompt": "Переведите на английский",
+      "context": "Мне нужен зонт. Начните с I need.",
+      "answers": [
+        "I need an umbrella"
+      ],
+      "options": [],
+      "hint": "Перед umbrella нужен an.",
+      "explanation": "I need an umbrella. An стоит перед гласным звуком.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.weather-clothes.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “What is the weather like?” Ответьте: «Холодно и ветрено.» Начните с It is.",
+      "answers": [
+        "It is cold and windy"
+      ],
+      "options": [],
+      "hint": "Две характеристики соединяются словом and.",
+      "explanation": "It is cold and windy. And соединяет две характеристики.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “How is the weather?” Ответьте: «Холодно и ветрено.» Напишите: ___",
+        "hint": "Две характеристики соединяются словом and.",
+        "explanation": "It is cold and windy. And соединяет две характеристики."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Скажите, что вы носите: «Зимой я ношу тёплое пальто.» Начните с In winter.",
+      "answers": [
+        "In winter I wear a warm coat",
+        "In winter, I wear a warm coat"
+      ],
+      "options": [],
+      "hint": "Нужен глагол wear.",
+      "explanation": "In winter I wear a warm coat. Wear — носить.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит прогноз. В прогнозе: Tomorrow — rainy, 12°C\n\nСкажите ему по-английски, какая завтра погода. Начните с Tomorrow it is.",
+      "answers": [
+        "Tomorrow it is rainy"
+      ],
+      "options": [],
+      "hint": "Возьмите погоду из прогноза.",
+      "explanation": "Tomorrow it is rainy. Для погоды используется it.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Weather: Monday — sunny. Tuesday — rainy. Wednesday — windy. Thursday — cold.\n\nWhat is the weather on Tuesday? Answer with one word.",
+      "answers": [
+        "rainy"
+      ],
+      "options": [
+        "rainy",
+        "sunny",
+        "windy",
+        "cold"
+      ],
+      "hint": "Найдите слово Tuesday.",
+      "explanation": "Tuesday — rainy. Во вторник дождливо.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weather-clothes.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Ana, it is hot here, 30 degrees. I wear a hat and a white shirt. Ben\n\nWhat colour is Ben’s shirt? Answer with one word.",
+      "answers": [
+        "white"
+      ],
+      "options": [
+        "white",
+        "black",
+        "blue",
+        "red"
+      ],
+      "hint": "Найдите слово shirt.",
+      "explanation": "I wear a white shirt — рубашка белая.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.weather-clothes.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: It is cold tomorrow. Please wear a warm coat and bring an umbrella.\n\nWhat should you bring? Write one word.",
+      "answers": [
+        "umbrella",
+        "an umbrella"
+      ],
+      "options": [],
+      "hint": "Найдите слово bring.",
+      "explanation": "Bring an umbrella — возьмите зонт.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Диктор описывает погоду. Какая погода? Напишите три слова.",
+      "answers": [
+        "sunny and warm",
+        "warm and sunny"
+      ],
+      "options": [],
+      "hint": "Две характеристики соединены словом and.",
+      "explanation": "Диктор говорит: sunny and warm. Солнечно и тепло.",
+      "transcript": "It is sunny and warm today.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что наденет Анна? Напишите одно слово.",
+      "answers": [
+        "coat",
+        "her coat",
+        "a coat",
+        "my coat"
+      ],
+      "options": [],
+      "hint": "Ответ Анны в последней реплике.",
+      "explanation": "Анна говорит: I will wear my coat. Она наденет пальто.",
+      "dialogue": "Anna: What is the weather like?\n\nTom: It is windy and cold.\n\nAnna: Then I will wear my coat.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какая сегодня погода по ответу героя? Напишите одно слово.",
+      "answers": [
+        "cloudy"
+      ],
+      "options": [],
+      "hint": "Герой отвечает на вопрос Is it sunny? словами No, it is.",
+      "explanation": "Герой говорит: it is cloudy. Сегодня облачно.",
+      "dialogue": "Kate: Is it sunny today?\n\nYou: No, it is cloudy. But it is warm.\n\nKate: Good. I will take my jacket.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Диктор описывает погоду вечером. Какая она? Напишите три слова с and.",
+      "answers": [
+        "rainy and windy",
+        "windy and rainy"
+      ],
+      "options": [],
+      "hint": "Две характеристики соединены словом and.",
+      "explanation": "Диктор говорит: rainy and windy. Дождливо и ветрено.",
+      "transcript": "It is rainy and windy in the evening.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Weekend weather: Saturday — hot and sunny. Sunday — cold and rainy.\n\nWhat is the weather on Sunday? Write three words.",
+      "answers": [
+        "cold and rainy",
+        "rainy and cold"
+      ],
+      "options": [],
+      "hint": "Найдите слово Sunday.",
+      "explanation": "Sunday — cold and rainy. В воскресенье холодно и дождливо.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подруга спрашивает: “What colour is your bag?” Ответьте: «Моя сумка чёрная.» Начните с My bag.",
+      "answers": [
+        "My bag is black"
+      ],
+      "options": [],
+      "hint": "Нужны be и цвет.",
+      "explanation": "My bag is black. Цвет называют после be.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.weather-clothes.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Нужен ли зонт? Напишите yes или no.",
+      "answers": [
+        "yes"
+      ],
+      "options": [],
+      "hint": "Друг отвечает Yes.",
+      "explanation": "Друг говорит: Yes, it is rainy now. Зонт нужен.",
+      "dialogue": "You: Do I need an umbrella?\n\nFriend: Yes, it is rainy now.\n\nYou: OK, I will take my coat too.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "It is cold today, so I wear a warm coat.",
+  "cluster": "Free time",
+  "theme": "leisure",
+  "status": "validated"
+}

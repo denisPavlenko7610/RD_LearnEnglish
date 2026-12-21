@@ -1,0 +1,142 @@
+{
+  "id": "b1.work-requirements",
+  "level": "B1",
+  "title": "Уточнить требования к результату",
+  "goal": "Уточнить обязательный результат и критерии приёмки рабочей задачи.",
+  "rule": "Отделяйте обязательные требования от необязательных деталей. В косвенном вопросе сохраняйте прямой порядок слов: Could you clarify whether the chart is required? Acceptance criteria — проверяемые условия готового результата.\n\nCould you clarify whether the report needs a chart?",
+  "exercises": [
+    {
+      "id": "b1.work-requirements.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A request says “include weekly totals”, but does not say whether a chart is needed. Which question checks the missing requirement?",
+      "answers": [
+        "Could you clarify whether the report needs a chart?"
+      ],
+      "options": [
+        "Could you clarify whether the report needs a chart?",
+        "Could you clarify whether does the report need a chart?",
+        "Why you need a chart?",
+        "The report has a chart already."
+      ],
+      "hint": "In an indirect question, keep statement word order after whether.",
+      "explanation": "Could you clarify whether the report needs…? asks about one specific missing requirement.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.work-requirements.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The brief lists three acceptance ___.",
+      "answers": [
+        "criteria"
+      ],
+      "options": [],
+      "hint": "Нужен термин для условий, по которым принимают результат.",
+      "explanation": "Acceptance criteria — критерии приёмки.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-requirements.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Уточните, что именно должен включать отчёт.",
+      "answers": [
+        "Could you confirm what the report must include?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you confirm what…",
+      "explanation": "В косвенном вопросе после what сохраняется прямой порядок слов.",
+      "tokens": [
+        "Could",
+        "you",
+        "confirm",
+        "what",
+        "the",
+        "report",
+        "must",
+        "include?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.work-requirements.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which details are required, and which detail is optional?",
+      "answers": [
+        "The one-page PDF must include total requests and unresolved items; a chart is optional.",
+        "The summary must be one page in PDF and show total requests and unresolved items; the chart is not required."
+      ],
+      "options": [],
+      "hint": "Сопоставьте обязательные требования с отдельной пометкой A chart is optional.",
+      "explanation": "Запрос требует одностраничный PDF с двумя показателями; диаграмма не обязательна.",
+      "transcript": "Request: Prepare a one-page weekly summary. It must include total requests and unresolved items. Save it as a PDF by 18 May. A chart is optional.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Какой второй показатель нужно включить?",
+      "answers": [
+        "the number of unresolved items"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после and.",
+      "explanation": "Кроме недельных итогов, в сводке нужно указать число нерешённых пунктов.",
+      "transcript": "The summary must show weekly totals and the number of unresolved items.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.06",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какие две категории нужно указать в сводке? Ответьте коротко.",
+      "answers": [
+        "total requests and unresolved items",
+        "the total requests and unresolved items"
+      ],
+      "options": [],
+      "hint": "Найдите ответ аналитика в последней реплике.",
+      "explanation": "В ответе перечислены total requests и unresolved items.",
+      "dialogue": "Analyst: The brief says to prepare a weekly summary.\n\nColleague: Should it include every request or only unresolved ones?\n\nAnalyst: Include the total requests and the unresolved items.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.07",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вежливо спросите, должен ли отчёт включать диаграмму.",
+      "answers": [
+        "Could you clarify whether the report needs a chart?",
+        "Could you confirm whether the report needs a chart?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you clarify whether…",
+      "explanation": "После whether используйте прямой порядок слов: the report needs.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Задача: нужно подготовить еженедельную сводку, но неясно, входят ли мобильные заявки. Спросите коллегу. Рубрика: назовите отчёт, укажите, что граница объёма неясна, и задайте один прямой уточняющий вопрос.",
+      "answers": [
+        "Could you clarify whether the weekly summary should include mobile requests?"
+      ],
+      "options": [],
+      "hint": "Используйте Could you clarify whether… и оставьте прямой порядок слов.",
+      "explanation": "Уточнение проверяет объём задачи, а не предполагает ответ за коллегу.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Could you clarify whether the report needs a chart?",
+  "theme": "work",
+  "canDo": [
+    "уточнить обязательный результат и критерии приёмки рабочей задачи."
+  ],
+  "status": "reviewed"
+}

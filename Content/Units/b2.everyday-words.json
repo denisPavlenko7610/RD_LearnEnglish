@@ -1,0 +1,122 @@
+{
+  "id": "b2.everyday-words",
+  "level": "B2",
+  "title": "Точные слова для обсуждения решений",
+  "goal": "Проверить допущения, оценить эффект и описать ограничения.",
+  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+  "exercises": [
+    {
+      "id": "b2.everyday-words.assume",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can’t ___ that everyone has seen the update. (Нельзя считать это само собой разумеющимся. Начните с a.)",
+      "answers": [
+        "assume"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ass…",
+      "explanation": "Assume — считать что-либо верным без достаточной проверки.",
+      "vocabularyTerm": "assume",
+      "vocabularyMeaning": "предполагать, принимать за данность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let’s not ___ the delay was caused by a bug. (Не будем считать причиной ошибки в коде без проверки. Начните с a.)",
+        "hint": "Начало ответа: ass…",
+        "explanation": "Assume — считать что-либо верным без достаточной проверки."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.assume"
+    },
+    {
+      "id": "b2.everyday-words.assess",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ the risk before launch. (Нужно оценить риск. Начните с ass.)",
+      "answers": [
+        "assess"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ass…",
+      "explanation": "Assess означает оценить на основе фактов или критериев.",
+      "vocabularyTerm": "assess",
+      "vocabularyMeaning": "оценить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How do we ___ whether the new process works? (Как оценить, работает ли процесс? Начните с ass.)",
+        "hint": "Начало ответа: ass…",
+        "explanation": "Assess означает оценить на основе фактов или критериев."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.assess"
+    },
+    {
+      "id": "b2.everyday-words.maintain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How can we ___ the same quality with fewer staff? (Как поддерживать прежнее качество? Начните с m.)",
+      "answers": [
+        "maintain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: main…",
+      "explanation": "Maintain — сохранять уже достигнутое состояние или уровень.",
+      "vocabularyTerm": "maintain",
+      "vocabularyMeaning": "поддерживать на уровне",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The aim is to ___ a steady temperature. (Цель — поддерживать постоянную температуру. Начните с m.)",
+        "hint": "Начало ответа: main…",
+        "explanation": "Maintain — сохранять уже достигнутое состояние или уровень."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.maintain"
+    },
+    {
+      "id": "b2.everyday-words.reliable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___ internet connection. (Нужно надёжное подключение. Начните с r.)",
+      "answers": [
+        "reliable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reli…",
+      "explanation": "Reliable описывает вещь или источник, которым можно доверять.",
+      "vocabularyTerm": "reliable",
+      "vocabularyMeaning": "надёжный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this a ___ source of information? (Это надёжный источник? Начните с r.)",
+        "hint": "Начало ответа: reli…",
+        "explanation": "Reliable описывает вещь или источник, которым можно доверять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.reliable"
+    },
+    {
+      "id": "b2.everyday-words.evidence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There isn’t enough ___ to support that claim. (Недостаточно подтверждающих данных. Начните с e.)",
+      "answers": [
+        "evidence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: evid…",
+      "explanation": "Evidence обычно неисчисляемое. Отдельное доказательство можно назвать a piece of evidence.",
+      "vocabularyTerm": "evidence",
+      "vocabularyMeaning": "доказательства, данные в поддержку вывода",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What ___ do we have that the update helped? (Какие есть подтверждения? Начните с e.)",
+        "hint": "Начало ответа: evid…",
+        "explanation": "Evidence обычно неисчисляемое. Отдельное доказательство можно назвать a piece of evidence."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.evidence"
+    }
+  ],
+  "track": "words",
+  "theme": "ideas",
+  "status": "validated"
+}

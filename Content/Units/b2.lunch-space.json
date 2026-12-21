@@ -1,0 +1,142 @@
+{
+  "id": "b2.lunch-space",
+  "level": "B2",
+  "title": "Обед в двух залах",
+  "goal": "Сопоставить тишину, вместимость и доступность и предложить проверяемое решение.",
+  "rule": "Whereas и while помогают сопоставить варианты, may и might отмечают неопределённость. Рекомендация B2 называет критерии, признаёт ограничение и предлагает проверку вместо уверенного универсального решения.\n\nThe back room is quieter, but it may not hold the whole group.",
+  "exercises": [
+    {
+      "id": "b2.lunch-space.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A community lunch needs a quiet corner and enough seats. Which recommendation balances both needs?",
+      "answers": [
+        "We could use the back room for quiet conversation and keep the first five seats in the main hall."
+      ],
+      "options": [
+        "We could use the back room for quiet conversation and keep the first five seats in the main hall.",
+        "The quietest room is always the correct room for everyone.",
+        "There is no reason to think that seating matters.",
+        "We should remove every chair and continue."
+      ],
+      "hint": "Найдите решение, которое учитывает оба требования.",
+      "explanation": "A split arrangement can balance a quiet area and sufficient seating.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.lunch-space.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The back room would be quieter, ___ it may not hold the whole group.",
+      "answers": [
+        "but",
+        "whereas"
+      ],
+      "options": [],
+      "hint": "Введите союз сопоставления преимуществ и ограничения.",
+      "explanation": "Whereas or but can contrast quietness with capacity.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.lunch-space.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Кратко сопоставьте тишину комнаты и её вместимость.",
+      "answers": [
+        "The back room is quiet but small."
+      ],
+      "options": [],
+      "hint": "Назовите преимущество и ограничение комнаты.",
+      "explanation": "But contrasts a quiet benefit with the room’s limited capacity.",
+      "tokens": [
+        "The",
+        "back",
+        "room",
+        "is",
+        "quiet",
+        "but",
+        "small."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.lunch-space.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Lunch layout\nThe back room is quiet and holds 12 people. The main hall holds 30 and is close to the kitchen. The organiser can reserve both, but the back room needs to remain accessible.\n\nWhy might the group divide the lunch between both rooms?\n\nAnswer in three words.",
+      "answers": [
+        "noise and capacity",
+        "capacity and noise"
+      ],
+      "options": [],
+      "hint": "Сопоставьте основное ограничение и преимущество комнаты.",
+      "explanation": "The rooms differ in noise level and capacity.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.lunch-space.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Предложите два способа разместить гостей без универсального решения.",
+      "answers": [
+        "We could keep small conversations in the back room and use the hall for the rest.",
+        "A mixed layout could give quiet space to a few people while keeping the larger group in the hall."
+      ],
+      "options": [],
+      "hint": "Разделите группы по их непосредственной потребности.",
+      "explanation": "A mixed layout addresses both quietness and capacity.",
+      "dialogue": "Maya: The back room is quiet.\n\nSam: It may be too small for all 30 people.\n\nMaya: We could use a mixed layout.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.lunch-space.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите рекомендацию по размещению обеда: тихая зона на 12 человек и общий зал для остальных.",
+      "answers": [
+        "We could reserve the back room for twelve quiet seats and use the main hall for the rest. This would balance noise and capacity.",
+        "The back room could provide a quiet area, while the main hall could accommodate the larger group."
+      ],
+      "options": [],
+      "hint": "Сравните преимущества и назовите число человек.",
+      "explanation": "A recommendation should explain which need each space serves.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.lunch-space.07",
+      "prompt": "Переведите на английский",
+      "context": "Закрытая комната тихая, однако она может не вместить всех гостей.",
+      "answers": [
+        "The back room is quiet, but it may not hold all the guests.",
+        "The back room is quiet; however, it may not hold all the guests.",
+        "The back room is quiet, whereas it may not hold all the guests."
+      ],
+      "options": [],
+      "hint": "Сохраните преимущество и осторожное ограничение.",
+      "explanation": "May or may not marks uncertainty instead of a claim of fact.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.lunch-space.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Организатор обеда выбирает между тихой комнатой на 12 мест и общим залом на 30 мест. Напишите рекомендацию в четырёх предложениях: учтите тишину, вместимость, доступ к кухне и предложите проверяемое решение.",
+      "answers": [
+        "We could reserve the back room for quiet conversation and use the main hall for the larger group. The back room would be quieter, but it may not hold everyone; the hall is larger and closer to the kitchen. We can ask twelve people who prefer a quiet space to use the smaller room and confirm the layout before lunch."
+      ],
+      "options": [],
+      "hint": "Сопоставьте преимущества двух зон и назовите конкретную проверку.",
+      "explanation": "Модель treats space as a constrained choice and invites confirmation rather than assumption.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "A mixed layout could balance quiet space and capacity.",
+  "theme": "ideas",
+  "canDo": [
+    "сопоставить вместимость, тишину и удобство и предложить проверяемое размещение группы."
+  ],
+  "status": "validated"
+}

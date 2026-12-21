@@ -1,0 +1,143 @@
+{
+  "id": "b1.return-refund",
+  "level": "B1",
+  "title": "Попросить обмен или возврат денег",
+  "goal": "Объяснить причину возврата покупки и вежливо попросить о подходящем решении.",
+  "rule": "Сначала назовите проверяемую проблему и факт покупки, затем попросите обмен или возврат.\n\nCould I return it for a refund? — Можно вернуть это и получить деньги обратно?",
+  "exercises": [
+    {
+      "id": "b1.return-refund.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A jacket has a broken zip. Which is a polite way to ask for help?",
+      "answers": [
+        "Could I return it for a refund, please?"
+      ],
+      "options": [
+        "Could I return it for a refund, please?",
+        "Give me the money now.",
+        "I want money because broken.",
+        "You must pay me."
+      ],
+      "hint": "Назовите действие с вещью и вежливую просьбу.",
+      "explanation": "Could I return it for a refund, please? — вежливая просьба о возврате денег.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.return-refund.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I still have the ___. I bought the jacket last week.",
+      "answers": [
+        "receipt"
+      ],
+      "options": [],
+      "hint": "Нужен документ, подтверждающий покупку.",
+      "explanation": "A receipt — чек.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.return-refund.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите вернуть деньги: «Можно мне оформить возврат, пожалуйста?»",
+      "answers": [
+        "Could I get a refund, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Could I…",
+      "explanation": "Could I get a refund, please? — вежливая просьба о возврате денег.",
+      "tokens": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "refund,",
+        "please?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.return-refund.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Return policy: Bring the item and receipt within 14 days. Refunds go to the original payment method.\n\nWhere does the refund go? Use three words.",
+      "answers": [
+        "the original payment method"
+      ],
+      "options": [],
+      "hint": "Найдите предложение со словом Refunds.",
+      "explanation": "По правилам деньги возвращают на первоначальный способ оплаты.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.return-refund.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за сотрудника: подтвердите, что чек подходит, и попросите показать его.",
+      "answers": [
+        "Yes, that is fine. Could I see the receipt, please?",
+        "Yes, the receipt is fine. May I see it, please?"
+      ],
+      "options": [],
+      "hint": "Подтвердите возможность возврата, затем попросите показать чек.",
+      "explanation": "Короткая вежливая просьба помогает перейти к проверке покупки.",
+      "dialogue": "Customer: I bought this kettle on Monday, but it does not switch on.\n\nAssistant: I’m sorry about that. Do you have the receipt?\n\nCustomer: Yes, I do. Could I return it for a refund?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.return-refund.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Роль: куртка куплена на прошлой неделе, молния сломана, чек у вас. Попросите вернуть вещь и получить refund.",
+      "answers": [
+        "The jacket has a broken zip. Could I return it for a refund?",
+        "I bought this jacket last week, but the zip is broken. Could I get a refund?"
+      ],
+      "options": [],
+      "hint": "Кратко назовите проблему и задайте вежливый вопрос с Could I…?",
+      "explanation": "Сообщите наблюдаемую проблему и отдельно попросите о возврате денег.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.return-refund.07",
+      "prompt": "Переведите на английский",
+      "context": "Я купил это на прошлой неделе, но молния сломана.",
+      "answers": [
+        "I bought it last week, but the zip is broken.",
+        "I bought it last week, but the zipper is broken."
+      ],
+      "options": [],
+      "hint": "Для покупки укажите завершённое время: last week.",
+      "explanation": "Past Simple сообщает, когда вы купили вещь; zip/zipper называет поломку.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.return-refund.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Онлайн-заказ: кружка приехала треснутой. Напишите продавцу, что случилось, и попросите возврат денег.",
+      "answers": [
+        "The mug arrived cracked. Could I get a refund, please?",
+        "My mug arrived with a crack. Could you refund the cost, please?"
+      ],
+      "options": [],
+      "hint": "Опишите состояние при получении и задайте вежливый вопрос о возврате.",
+      "explanation": "Тот же навык применяется к повреждённой посылке, а не к покупке в магазине.",
+      "reviewContext": {
+        "context": "Вы получили повреждённую настольную лампу по почте. Кратко опишите проблему и попросите вернуть деньги: ___",
+        "hint": "Опишите состояние при получении и задайте вежливый вопрос о возврате.",
+        "explanation": "Укажите, что повреждение было при получении, затем вежливо попросите refund."
+      },
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Could I return this jacket for a refund? The zip is broken.",
+  "theme": "food",
+  "canDo": [
+    "объяснить причину возврата покупки и вежливо попросить о подходящем решении."
+  ],
+  "status": "reviewed"
+}

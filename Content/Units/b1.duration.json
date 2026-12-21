@@ -1,0 +1,498 @@
+{
+  "id": "b1.duration",
+  "level": "B1",
+  "title": "Опыт работы и длительность",
+  "goal": "Различить начало периода и его продолжительность.",
+  "rule": "For — продолжительность; since — момент начала. Present Perfect Continuous подчёркивает продолжающуюся деятельность.\n\nI have worked here since 2020.\nI have been studying for two hours.",
+  "exercises": [
+    {
+      "id": "b1.duration.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have worked here ___ 2020.",
+      "answers": [
+        "since"
+      ],
+      "options": [
+        "for",
+        "since",
+        "during",
+        "until"
+      ],
+      "hint": "2020 — точка начала, а не длительность.",
+      "explanation": "Since обозначает начало периода.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.duration.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I have been studying ___ two hours.",
+      "answers": [
+        "for"
+      ],
+      "options": [],
+      "hint": "Two hours — длительность.",
+      "explanation": "For two hours — в течение двух часов.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.duration.03",
+      "prompt": "Переведите на английский",
+      "context": "Я работаю здесь с 2020 года.",
+      "answers": [
+        "I have worked here since 2020",
+        "I've worked here since 2020",
+        "I have been working here since 2020",
+        "I've been working here since 2020"
+      ],
+      "options": [],
+      "hint": "Действие началось в прошлом и связано с настоящим.",
+      "explanation": "Оба варианта Present Perfect допустимы для этой ситуации.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.duration.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Mia joined the team in 2021. She still works there and leads the support group.\n\nWhich year did she join? Write the year in digits.",
+      "answers": [
+        "2021"
+      ],
+      "options": [],
+      "hint": "Найдите момент начала работы.",
+      "explanation": "Mia joined the team in 2021.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.duration.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have been waiting for the delivery ___ nine o’clock.",
+      "answers": [
+        "since"
+      ],
+      "options": [
+        "during",
+        "since",
+        "for",
+        "ago"
+      ],
+      "hint": "Nine o’clock — момент начала.",
+      "explanation": "Since указывает момент начала: since nine o’clock.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.duration.work-experience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She has five years of ___ in customer support. (У неё пять лет опыта работы в поддержке клиентов. Начните с w.)",
+      "answers": [
+        "work experience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work experience — опыт работы. She has five years of work experience in customer support.",
+      "vocabularyTerm": "work experience",
+      "vocabularyMeaning": "опыт работы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please list your ___ in the form. (Укажите опыт работы в анкете. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work experience — опыт работы. Please list your work experience in the form."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.work-experience"
+    },
+    {
+      "id": "b1.duration.part-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have worked ___ since March. (Я работаю на неполную ставку с марта. Начните с p.)",
+      "answers": [
+        "part-time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: part…",
+      "explanation": "Part-time — на неполную ставку. I have worked part-time since March.",
+      "vocabularyTerm": "part-time",
+      "vocabularyMeaning": "на неполную ставку",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Many students work ___ during the year. (Многие студенты подрабатывают в течение года. Начните с p.)",
+        "hint": "Начало ответа: part…",
+        "explanation": "Part-time — на неполную ставку. Many students work part-time during the year."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.part-time"
+    },
+    {
+      "id": "b1.duration.full-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She has worked ___ for three years. (Она работает на полную ставку три года. Начните с f.)",
+      "answers": [
+        "full-time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: full…",
+      "explanation": "Full-time — на полную ставку. She has worked full-time for three years.",
+      "vocabularyTerm": "full-time",
+      "vocabularyMeaning": "на полную ставку",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this a ___ position? (Это должность на полную ставку?. Начните с f.)",
+        "hint": "Начало ответа: full…",
+        "explanation": "Full-time — на полную ставку. Is this a full-time position?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.full-time"
+    },
+    {
+      "id": "b1.duration.up-to-now",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have hired three new people ___. (До сих пор мы наняли трёх новых сотрудников. Начните с u.)",
+      "answers": [
+        "up to now"
+      ],
+      "options": [],
+      "hint": "Начало ответа: up to…",
+      "explanation": "Up to now — до сих пор, на данный момент. We have hired three new people up to now.",
+      "vocabularyTerm": "up to now",
+      "vocabularyMeaning": "до сих пор, на данный момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Has the work been easy ___? (Работа до сих пор была лёгкой?. Начните с u.)",
+        "hint": "Начало ответа: up to…",
+        "explanation": "Up to now — до сих пор, на данный момент. Has the work been easy up to now?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.up-to-now"
+    },
+    {
+      "id": "b1.duration.lately",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have been working late ___. (В последнее время я задерживаюсь на работе. Начните с l.)",
+      "answers": [
+        "lately"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lat…",
+      "explanation": "Lately — в последнее время. I have been working late lately.",
+      "vocabularyTerm": "lately",
+      "vocabularyMeaning": "в последнее время",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Have you been sleeping well ___? (Вы хорошо спите в последнее время?. Начните с l.)",
+        "hint": "Начало ответа: lat…",
+        "explanation": "Lately — в последнее время. Have you been sleeping well lately?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.lately"
+    },
+    {
+      "id": "b1.duration.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я жду уже двадцать минут».",
+      "answers": [
+        "I have been waiting for twenty minutes."
+      ],
+      "options": [],
+      "hint": "Начните с I have been.",
+      "explanation": "Present Perfect Continuous с for показывает, сколько длится ожидание.",
+      "tokens": [
+        "I",
+        "have",
+        "been",
+        "waiting",
+        "for",
+        "twenty",
+        "minutes."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.duration.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How long ___ you been working on this report?",
+      "answers": [
+        "have"
+      ],
+      "options": [
+        "were",
+        "have",
+        "did",
+        "are"
+      ],
+      "hint": "Present Perfect Continuous: have + been + -ing.",
+      "explanation": "How long have you been working…? — как долго вы уже работаете…?",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.duration.ever-since",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He moved to Riga in 2019 and has lived there ___. (Он переехал в Ригу в 2019 году и с тех пор живёт там. Начните с e.)",
+      "answers": [
+        "ever since"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ever…",
+      "explanation": "Ever since — с тех пор (и до сих пор). He moved to Riga in 2019 and has lived there ever since.",
+      "vocabularyTerm": "ever since",
+      "vocabularyMeaning": "с тех пор (и до сих пор)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I joined the club last spring and have enjoyed it ___. (Я вступил в клуб прошлой весной, и с тех пор мне там нравится. Начните с e.)",
+        "hint": "Начало ответа: ever…",
+        "explanation": "Ever since — с тех пор (и до сих пор). I joined the club last spring and have enjoyed it ever since."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.ever-since"
+    },
+    {
+      "id": "b1.duration.trainee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She started as a ___ two years ago. (Она начинала стажёром два года назад. Начните с t.)",
+      "answers": [
+        "trainee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trai…",
+      "explanation": "Trainee — стажёр. She started as a trainee two years ago.",
+      "vocabularyTerm": "trainee",
+      "vocabularyMeaning": "стажёр",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Each ___ works with an experienced mentor. (Каждый стажёр работает с опытным наставником. Начните с t.)",
+        "hint": "Начало ответа: trai…",
+        "explanation": "Trainee — стажёр. Each trainee works with an experienced mentor."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.trainee"
+    },
+    {
+      "id": "b1.duration.promotion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She has led the team since her ___ in May. (Она руководит командой с момента повышения в мае. Начните с p.)",
+      "answers": [
+        "promotion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prom…",
+      "explanation": "Promotion — повышение (в должности). She has led the team since her promotion in May.",
+      "vocabularyTerm": "promotion",
+      "vocabularyMeaning": "повышение (в должности)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He is hoping for a ___ next year. (Он надеется на повышение в следующем году. Начните с p.)",
+        "hint": "Начало ответа: prom…",
+        "explanation": "Promotion — повышение (в должности). He is hoping for a promotion next year."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.promotion"
+    },
+    {
+      "id": "b1.duration.previous-job",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "In my ___, I spoke to clients every day. (На предыдущей работе я каждый день общался с клиентами. Начните с p.)",
+      "answers": [
+        "previous job"
+      ],
+      "options": [],
+      "hint": "Начало ответа: previous…",
+      "explanation": "Previous job — предыдущая работа. In my previous job, I spoke to clients every day.",
+      "vocabularyTerm": "previous job",
+      "vocabularyMeaning": "предыдущая работа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Why did you leave your ___? (Почему вы ушли с предыдущей работы?. Начните с p.)",
+        "hint": "Начало ответа: previous…",
+        "explanation": "Previous job — предыдущая работа. Why did you leave your previous job?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.previous-job"
+    },
+    {
+      "id": "b1.duration.career-break",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "After a ___ of one year, she returned to teaching. (После года перерыва в карьере она вернулась к преподаванию. Начните с c.)",
+      "answers": [
+        "career break"
+      ],
+      "options": [],
+      "hint": "Начало ответа: career…",
+      "explanation": "Career break — перерыв в карьере. After a career break of one year, she returned to teaching.",
+      "vocabularyTerm": "career break",
+      "vocabularyMeaning": "перерыв в карьере",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He took a ___ to travel around Asia. (Он взял перерыв в карьере, чтобы поездить по Азии. Начните с c.)",
+        "hint": "Начало ответа: career…",
+        "explanation": "Career break — перерыв в карьере. He took a career break to travel around Asia."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.career-break"
+    },
+    {
+      "id": "b1.duration.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I work here since 2021. Исправьте фразу.",
+      "answers": [
+        "I have worked here since 2021",
+        "I’ve worked here since 2021",
+        "I have been working here since 2021",
+        "I’ve been working here since 2021"
+      ],
+      "options": [],
+      "hint": "С since нужен Present Perfect.",
+      "explanation": "Since 2021 связывает прошлое с настоящим, поэтому нужно have worked или have been working.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.duration.09",
+      "prompt": "Переведите на английский",
+      "context": "Мы знакомы уже десять лет.",
+      "answers": [
+        "We have known each other for ten years",
+        "We’ve known each other for ten years"
+      ],
+      "options": [],
+      "hint": "Know не используют в Continuous.",
+      "explanation": "We have known each other for ten years. For обозначает продолжительность.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.duration.contract",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ ends in December. (Мой контракт заканчивается в декабре. Начните с c.)",
+      "answers": [
+        "contract"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cont…",
+      "explanation": "Contract — договор, контракт. My contract ends in December.",
+      "vocabularyTerm": "contract",
+      "vocabularyMeaning": "договор, контракт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Read the ___ before you sign it. (Прочитайте договор, прежде чем подписывать. Начните с c.)",
+        "hint": "Начало ответа: cont…",
+        "explanation": "Contract — договор, контракт. Read the contract before you sign it."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.contract"
+    },
+    {
+      "id": "b1.duration.shift",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have been on the night ___ since Monday. (С понедельника я работаю в ночную смену. Начните с s.)",
+      "answers": [
+        "shift"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shi…",
+      "explanation": "Shift — смена. I have been on the night shift since Monday.",
+      "vocabularyTerm": "shift",
+      "vocabularyMeaning": "смена",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Her ___ starts at seven. (Её смена начинается в семь. Начните с s.)",
+        "hint": "Начало ответа: shi…",
+        "explanation": "Shift — смена. Her shift starts at seven."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.shift"
+    },
+    {
+      "id": "b1.duration.overtime",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have done a lot of ___ this month. (В этом месяце мы много работали сверхурочно. Начните с o.)",
+      "answers": [
+        "overtime"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overtime — сверхурочная работа. We have done a lot of overtime this month.",
+      "vocabularyTerm": "overtime",
+      "vocabularyMeaning": "сверхурочная работа",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is ___ paid in your company? (В вашей компании оплачивают сверхурочные?. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overtime — сверхурочная работа. Is overtime paid in your company?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.overtime"
+    },
+    {
+      "id": "b1.duration.retire",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My manager plans to ___ next year. (Мой руководитель собирается выйти на пенсию в следующем году. Начните с r.)",
+      "answers": [
+        "retire"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ret…",
+      "explanation": "Retire — выйти на пенсию. My manager plans to retire next year.",
+      "vocabularyTerm": "retire",
+      "vocabularyMeaning": "выйти на пенсию",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He wants to ___ early and travel. (Он хочет рано выйти на пенсию и путешествовать. Начните с r.)",
+        "hint": "Начало ответа: ret…",
+        "explanation": "Retire — выйти на пенсию. He wants to retire early and travel."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.retire"
+    },
+    {
+      "id": "b1.duration.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Lena joined the support team in 2022. She worked part-time for the first year. Since last summer, she has been working full-time and training new staff.\n\nSince when has Lena worked full-time? Answer with a short phrase.",
+      "answers": [
+        "last summer",
+        "since last summer"
+      ],
+      "options": [],
+      "hint": "Найдите фразу со since.",
+      "explanation": "Since last summer, she has been working full-time.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.duration.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает в чате, как долго вы работаете над новым отчётом и когда он будет готов. Ответьте 2–3 предложениями. Рубрика: укажите длительность через for или начало через since и реалистичный срок.",
+      "answers": [
+        "I have been working on the report since Monday. I need two more days, so it should be ready by Thursday."
+      ],
+      "options": [],
+      "hint": "Начните с I have been working… since / for…",
+      "explanation": "Present Perfect Continuous описывает работу, которая ещё идёт; by Thursday называет срок.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Projects and workplace",
+  "theme": "work",
+  "status": "validated"
+}

@@ -1,0 +1,611 @@
+{
+  "id": "b1.learning-progress",
+  "level": "B1",
+  "title": "Прогресс на учебном курсе",
+  "goal": "Обсудить прогресс в обучении, объяснить затруднение и уточнить следующий практический шаг.",
+  "rule": "Present Perfect связывает недавний результат с текущей задачей; Present Perfect Continuous подчёркивает продолжающееся обучение. Since указывает на начало периода, for — на его длительность. Although вводит уступку, а после suggest можно использовать that + подлежащее + начальную форму глагола.\n\nI have completed the first module, but I still need to revise my listening notes.\nI have been attending the course since September.",
+  "exercises": [
+    {
+      "id": "b1.learning-progress.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You missed one class because of a work shift and have access to the lesson recording. What is the most useful first step?",
+      "answers": [
+        "Watch the missed lesson and note one question"
+      ],
+      "options": [
+        "Watch the missed lesson and note one question",
+        "Skip the rest of the course",
+        "Ask another learner to do your assignment",
+        "Change every answer in the workbook"
+      ],
+      "hint": "Use the available material to identify what you need to clarify.",
+      "explanation": "Reviewing the recording helps you catch up and prepare a focused question.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.learning-progress.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите преподавателя: «Какую тему мне повторить перед следующим занятием?»",
+      "answers": [
+        "Which topic should I revise before class?"
+      ],
+      "options": [],
+      "hint": "Начните с Which topic should I revise.",
+      "explanation": "После should используйте начальную форму revise.",
+      "tokens": [
+        "Which",
+        "topic",
+        "should",
+        "I",
+        "revise",
+        "before",
+        "class?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.learning-progress.course-outline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ shows which topics we will cover each week. (В плане курса указано, какие темы мы будем проходить каждую неделю.)",
+      "answers": [
+        "course outline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: course…",
+      "explanation": "Course outline — краткий план тем и занятий курса.",
+      "vocabularyTerm": "course outline",
+      "vocabularyMeaning": "план курса",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check the ___ before choosing an optional workshop. (Проверьте план курса перед выбором дополнительного семинара.)",
+        "hint": "Начало ответа: course…",
+        "explanation": "Course outline — краткий план тем и занятий курса."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.course-outline"
+    },
+    {
+      "id": "b1.learning-progress.learning-objective",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "By the end of this module, learners should meet one clear ___. (К концу модуля учащиеся должны достичь одной чёткой цели обучения.)",
+      "answers": [
+        "learning objective"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learning…",
+      "explanation": "Learning objective — конкретный результат, которого нужно достичь в обучении.",
+      "vocabularyTerm": "learning objective",
+      "vocabularyMeaning": "цель обучения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Write a ___ before you choose a practice activity. (Запишите цель обучения перед выбором упражнения.)",
+        "hint": "Начало ответа: learning…",
+        "explanation": "Learning objective — конкретный результат, которого нужно достичь в обучении."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.learning-objective"
+    },
+    {
+      "id": "b1.learning-progress.entry-requirement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A short placement check is the only ___. (Короткая проверка уровня — единственное условие для поступления на курс.)",
+      "answers": [
+        "entry requirement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: entry re…",
+      "explanation": "Entry requirement — условие, которому нужно соответствовать, чтобы начать курс.",
+      "vocabularyTerm": "entry requirement",
+      "vocabularyMeaning": "условие для поступления на курс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Ask the organiser whether you meet each ___. (Уточните у организатора, выполняете ли вы все условия для поступления.)",
+        "hint": "Начало ответа: entry re…",
+        "explanation": "Entry requirement — условие, которому нужно соответствовать, чтобы начать курс."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.entry-requirement"
+    },
+    {
+      "id": "b1.learning-progress.assignment-deadline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is listed in the course outline. (Срок сдачи задания указан в плане курса.)",
+      "answers": [
+        "assignment deadline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: assignmen…",
+      "explanation": "Assignment deadline — последний срок, к которому нужно сдать учебную работу.",
+      "vocabularyTerm": "assignment deadline",
+      "vocabularyMeaning": "срок сдачи задания",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Set a reminder a day before the ___. (Поставьте напоминание за день до срока сдачи задания.)",
+        "hint": "Начало ответа: assignmen…",
+        "explanation": "Assignment deadline — последний срок, к которому нужно сдать учебную работу."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.assignment-deadline"
+    },
+    {
+      "id": "b1.learning-progress.study-group",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ meets online every Wednesday. (Наша учебная группа встречается онлайн каждую среду.)",
+      "answers": [
+        "study group"
+      ],
+      "options": [],
+      "hint": "Начало ответа: study…",
+      "explanation": "Study group — несколько учащихся, которые вместе повторяют материал.",
+      "vocabularyTerm": "study group",
+      "vocabularyMeaning": "учебная группа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A small ___ can compare answers after the lesson. (Небольшая учебная группа может сравнить ответы после занятия.)",
+        "hint": "Начало ответа: study…",
+        "explanation": "Study group — несколько учащихся, которые вместе повторяют материал."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.study-group"
+    },
+    {
+      "id": "b1.learning-progress.feedback-session",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The tutor booked a ___ to discuss our first drafts. (Преподаватель назначил разбор обратной связи по первым черновикам.)",
+      "answers": [
+        "feedback session"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feedback…",
+      "explanation": "Feedback session — занятие, на котором обсуждают комментарии к работе.",
+      "vocabularyTerm": "feedback session",
+      "vocabularyMeaning": "разбор обратной связи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Bring one question to the ___ about your writing. (Подготовьте один вопрос о своей письменной работе к разбору обратной связи.)",
+        "hint": "Начало ответа: feedback…",
+        "explanation": "Feedback session — занятие, на котором обсуждают комментарии к работе."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.feedback-session"
+    },
+    {
+      "id": "b1.learning-progress.catch-up-on-a-lesson",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I used the recording to ___ after missing Tuesday’s class. (Я воспользовался записью, чтобы наверстать пропущенное занятие во вторник.)",
+      "answers": [
+        "catch up on a lesson"
+      ],
+      "options": [],
+      "hint": "Начало ответа: catch up o…",
+      "explanation": "Catch up on a lesson — изучить материал пропущенного занятия.",
+      "vocabularyTerm": "catch up on a lesson",
+      "vocabularyMeaning": "наверстать пропущенное занятие",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The notes helped her ___ before the study group met. (Заметки помогли ей наверстать пропущенное занятие до встречи учебной группы.)",
+        "hint": "Начало ответа: catch up o…",
+        "explanation": "Catch up on a lesson — изучить материал пропущенного занятия."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.catch-up-on-a-lesson"
+    },
+    {
+      "id": "b1.learning-progress.keep-up-with-the-course",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A weekly study plan helps me ___. (Недельный план занятий помогает мне не отставать от курса.)",
+      "answers": [
+        "keep up with the course"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep up wit…",
+      "explanation": "Keep up with the course — продолжать заниматься в темпе программы.",
+      "vocabularyTerm": "keep up with the course",
+      "vocabularyMeaning": "не отставать от курса",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "He reduced optional tasks so he could ___. (Он сократил дополнительные задания, чтобы не отставать от курса.)",
+        "hint": "Начало ответа: keep up wit…",
+        "explanation": "Keep up with the course — продолжать заниматься в темпе программы."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.keep-up-with-the-course"
+    },
+    {
+      "id": "b1.learning-progress.learning-strategy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A weekly review is one useful ___. (Еженедельное повторение — одна из полезных учебных стратегий.)",
+      "answers": [
+        "learning strategy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learning…",
+      "explanation": "Learning strategy — способ, который помогает организовать обучение и закреплять материал.",
+      "vocabularyTerm": "learning strategy",
+      "vocabularyMeaning": "учебная стратегия",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The tutor suggested a ___ for remembering new phrases. (Преподаватель предложил учебную стратегию для запоминания новых выражений.)",
+        "hint": "Начало ответа: learning…",
+        "explanation": "Learning strategy — способ, который помогает организовать обучение и закреплять материал."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.learning-strategy"
+    },
+    {
+      "id": "b1.learning-progress.revise-your-notes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ before the short review quiz. (Повторите свои записи перед короткой проверочной работой.)",
+      "answers": [
+        "revise your notes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: revise y…",
+      "explanation": "Revise your notes — снова просмотреть записи, чтобы закрепить материал.",
+      "vocabularyTerm": "revise your notes",
+      "vocabularyMeaning": "повторить свои записи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You should ___ after class so that the new phrases stay clear. (После занятия стоит повторить записи, чтобы не забыть новые выражения.)",
+        "hint": "Начало ответа: revise y…",
+        "explanation": "Revise your notes — снова просмотреть записи, чтобы закрепить материал."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.revise-your-notes"
+    },
+    {
+      "id": "b1.learning-progress.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I ___ the first two units, so I can join the study group now.",
+      "answers": [
+        "have completed"
+      ],
+      "options": [],
+      "hint": "Недавнее действие важно для текущей ситуации.",
+      "explanation": "Present Perfect: have completed показывает, что первые два модуля уже завершены и теперь можно присоединиться к группе.",
+      "reviewContext": {
+        "context": "She ___ the practice tasks, so she is ready for the feedback session.",
+        "hint": "Недавнее действие важно для текущей ситуации.",
+        "explanation": "Свяжите завершённые задания с готовностью к разбору: has completed."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.04",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I attend this course since September. Исправьте фразу.",
+      "answers": [
+        "I have been attending this course since September"
+      ],
+      "options": [],
+      "hint": "Since указывает на момент начала, а обучение продолжается сейчас.",
+      "explanation": "Используйте Present Perfect Continuous: have been attending.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.05",
+      "prompt": "Переведите на английский",
+      "context": "Я пропустил занятие, поэтому посмотрю запись сегодня вечером.",
+      "answers": [
+        "I missed the class, so I will watch the recording this evening"
+      ],
+      "options": [],
+      "hint": "Передайте завершённое событие и план на вечер.",
+      "explanation": "Past Simple сообщает о пропуске, а will watch — о плане посмотреть запись.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.06",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Course note: The first module introduces note-taking. The second module practises short presentations. A feedback session is scheduled for Friday at 16:00. Bring one question about your draft.\n\nWhen is the feedback session? Answer with the day and time.",
+      "answers": [
+        "Friday at 16:00",
+        "Friday at four"
+      ],
+      "options": [],
+      "hint": "Найдите время рядом со словами feedback session.",
+      "explanation": "Разбор обратной связи запланирован на Friday at 16:00.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.07",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What will Mila ask the tutor about?",
+      "answers": [
+        "how to group the key phrases",
+        "grouping the key phrases"
+      ],
+      "options": [],
+      "hint": "Найдите план в последней реплике.",
+      "explanation": "Mila спросит, как сгруппировать основные выражения.",
+      "dialogue": "Mila: I understand the examples, but I am not sure how to organise my notes.\n\nJon: The tutor is holding a feedback session after class.\n\nMila: I will ask how to group the key phrases.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите преподавателю: вы закончили первый черновик и хотите узнать, когда можно обсудить обратную связь.",
+      "answers": [
+        "I have finished my first draft. Could you let me know when we can discuss the feedback?"
+      ],
+      "options": [],
+      "hint": "Сообщите о завершённой работе и задайте вежливый вопрос о времени.",
+      "explanation": "Present Perfect связывает готовый черновик с текущей просьбой.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Когда встречается учебная группа? Ответьте днём и временем.",
+      "answers": [
+        "Thursday at six",
+        "six on Thursday"
+      ],
+      "options": [],
+      "hint": "Прослушайте первое предложение.",
+      "explanation": "Группа встречается at six on Thursday.",
+      "transcript": "The study group meets at six on Thursday. Bring your notes from unit four.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You are falling behind because the course has two optional practice tasks each week. What is a sensible plan?",
+      "answers": [
+        "Prioritise the required work and ask which optional task matters most"
+      ],
+      "options": [
+        "Prioritise the required work and ask which optional task matters most",
+        "Stop attending without telling anyone",
+        "Submit unfinished work as complete",
+        "Try to finish every task in one evening"
+      ],
+      "hint": "Keep a realistic workload and clarify priorities.",
+      "explanation": "A manageable plan protects the required learning goals and makes it easier to keep up.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.learning-progress.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я занимаюсь на курсе уже три месяца».",
+      "answers": [
+        "I have been studying for three months."
+      ],
+      "options": [],
+      "hint": "Начните с I have been studying.",
+      "explanation": "For three months обозначает длительность, а Present Perfect Continuous — продолжающееся обучение.",
+      "tokens": [
+        "I",
+        "have",
+        "been",
+        "studying",
+        "for",
+        "three",
+        "months."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b1.learning-progress.12",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "___ I had prepared my notes, I still needed to check two examples.",
+      "answers": [
+        "Although"
+      ],
+      "options": [],
+      "hint": "Свяжите ожидание и факт, который ему противоречит.",
+      "explanation": "Although вводит уступку: подготовленные записи не отменили необходимость проверить примеры.",
+      "reviewContext": {
+        "context": "___ the first draft was complete, I asked a classmate to read it once more.",
+        "hint": "Свяжите ожидание и факт, который ему противоречит.",
+        "explanation": "Although вводит факт, который не отменяет следующую просьбу."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The tutor suggested me to review unit three. Исправьте фразу.",
+      "answers": [
+        "The tutor suggested that I review unit three"
+      ],
+      "options": [],
+      "hint": "После suggest не используйте конструкцию suggest someone to do.",
+      "explanation": "Скажите suggested that I review unit three.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Study plan: The learner has completed the first two modules and can attend a practice group on Monday. The next assignment is due on 18 March. The tutor recommends reviewing the listening notes before starting it.\n\nWhat should the learner review before starting the assignment?",
+      "answers": [
+        "the listening notes"
+      ],
+      "options": [],
+      "hint": "Найдите рекомендацию в последнем предложении.",
+      "explanation": "До задания преподаватель советует повторить записи по аудированию.",
+      "transfer": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.15",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What strategy does the tutor suggest?",
+      "answers": [
+        "underline the action words",
+        "underline action words"
+      ],
+      "options": [],
+      "hint": "Найдите совет в последней реплике.",
+      "explanation": "Преподаватель предлагает подчёркивать слова, обозначающие действия.",
+      "dialogue": "Tutor: You have made steady progress with the weekly tasks.\n\nArun: I still find the longer instructions difficult.\n\nTutor: Try underlining the action words before you begin.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите участнику учебной группы: вы посмотрите запись пропущенного занятия и попросите его проверить ваши записи после этого.",
+      "answers": [
+        "I will watch the recording of the class I missed. Could you check my notes afterwards?"
+      ],
+      "options": [],
+      "hint": "Назовите два последовательных действия и вежливо попросите о помощи.",
+      "explanation": "Сообщение отделяет ваш план от просьбы коллеге.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Напоминание преподавателя: “Bring one question about your assignment to Friday’s feedback session.”\n\nПередайте напоминание участнику группы по-английски.",
+      "answers": [
+        "Bring one question about your assignment to Friday’s feedback session"
+      ],
+      "options": [],
+      "hint": "Сохраните предмет вопроса и время встречи.",
+      "explanation": "К пятничному разбору нужно подготовить вопрос о задании.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Во сколько начинается онлайн-занятие? Ответьте временем.",
+      "answers": [
+        "7:30",
+        "half past seven"
+      ],
+      "options": [],
+      "hint": "Прослушайте первое предложение.",
+      "explanation": "Занятие начинается at half past seven.",
+      "transcript": "The lesson starts at half past seven. The worksheet is optional today.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Your course outline lists an extra workshop, but it is not part of the required assessment. What should you do if time is limited?",
+      "answers": [
+        "Complete the required task first and decide whether the workshop supports your goal"
+      ],
+      "options": [
+        "Complete the required task first and decide whether the workshop supports your goal",
+        "Assume the workshop replaces the assignment",
+        "Ignore the course outline",
+        "Ask someone else to attend for you"
+      ],
+      "hint": "Check how the optional activity relates to your current objective.",
+      "explanation": "Prioritise required work, then choose optional practice based on your learning objective.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.learning-progress.20",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "If I ___ the next module this week, I will have time to revise before the quiz.",
+      "answers": [
+        "finish"
+      ],
+      "options": [],
+      "hint": "Это реальный план на будущее.",
+      "explanation": "First conditional: после if используйте Present Simple finish; в главной части — will have.",
+      "reviewContext": {
+        "context": "If the group ___ early, we will compare our answers before class.",
+        "hint": "Это реальный план на будущее.",
+        "explanation": "В реальном условии после if используйте Present Simple: finishes."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.21",
+      "prompt": "Переведите на английский",
+      "context": "Я добился прогресса, но мне ещё нужно повторить записи по аудированию.",
+      "answers": [
+        "I have made progress, but I still need to revise my listening notes"
+      ],
+      "options": [],
+      "hint": "Соедините результат с задачей, которая остаётся.",
+      "explanation": "Have made описывает результат к настоящему моменту; still need указывает на оставшуюся задачу.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.learning-progress.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Class update: The tutor moved the optional workshop to 21 March. The assignment deadline remains 18 March. Learners who need extra practice can join the study group on Monday.\n\nWhat is the assignment deadline? Answer with the date.",
+      "answers": [
+        "18 March"
+      ],
+      "options": [],
+      "hint": "Сравните даты задания и дополнительного семинара.",
+      "explanation": "Срок задания остался 18 March.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сообщите преподавателю: вы посмотрели запись, выполнили обязательное задание и попросите подсказать, какой навык стоит практиковать дальше.",
+      "answers": [
+        "I watched the recording and completed the required assignment. Could you suggest which skill I should practise next?"
+      ],
+      "options": [],
+      "hint": "Кратко перечислите завершённые действия и задайте вопрос о следующем шаге.",
+      "explanation": "В сообщении факты о проделанной работе отделены от запроса рекомендации.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.learning-progress.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Tutor’s note: Several learners have completed the outline, but the examples section is still missing. Please add two examples before sharing the draft with the study group.\n\nWhat should learners add before sharing the draft?",
+      "answers": [
+        "two examples"
+      ],
+      "options": [],
+      "hint": "Найдите инструкцию после слова Please.",
+      "explanation": "До отправки черновика нужно добавить два примера.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b1.interaction.learning-progress"
+  ],
+  "modelPhrase": "Could you suggest which topic I should revise before the next class?",
+  "cluster": "Learning and study",
+  "theme": "work",
+  "status": "validated"
+}

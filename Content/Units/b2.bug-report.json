@@ -1,0 +1,138 @@
+{
+  "id": "b2.bug-report",
+  "level": "B2",
+  "title": "Составить воспроизводимый bug report",
+  "goal": "Описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки.",
+  "rule": "Для полезного bug report укажите среду, шаги, ожидаемый результат и фактическое поведение. Не выдавайте предположение о причине за факт.\n\nExpected: the file is saved. Actual: no file appears.",
+  "exercises": [
+    {
+      "id": "b2.bug-report.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Which issue report is easiest to reproduce?",
+      "answers": [
+        "On desktop, open Reports, select Export and choose CSV. The file is not saved, although the progress bar reaches 100%."
+      ],
+      "options": [
+        "On desktop, open Reports, select Export and choose CSV. The file is not saved, although the progress bar reaches 100%.",
+        "Export is terrible and everything is broken.",
+        "The app sometimes has problems.",
+        "The developer should rewrite the whole system."
+      ],
+      "hint": "Include the environment, action and observed result.",
+      "explanation": "A reproducible report separates observable facts from a guess about the cause.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.bug-report.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The issue occurs ___ I select Export.",
+      "answers": [
+        "when"
+      ],
+      "options": [],
+      "hint": "Свяжите наблюдение с условием его появления.",
+      "explanation": "When I select Export указывает, при каком действии возникает проблема.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.bug-report.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Сообщите: «Ошибка появляется после загрузки файла».",
+      "answers": [
+        "The error appears after file upload."
+      ],
+      "options": [],
+      "hint": "Начните с The error appears…",
+      "explanation": "Фраза описывает наблюдаемое поведение без догадки о причине.",
+      "tokens": [
+        "The",
+        "error",
+        "appears",
+        "after",
+        "file",
+        "upload."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.bug-report.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Issue 248\nEnvironment: desktop, version 3.2. Steps: open Reports; select Export; choose CSV. Expected: a CSV file is saved. Actual: progress reaches 100%, then the dashboard opens and no file appears.\n\nWhat should happen after export? Answer with five words.",
+      "answers": [
+        "a CSV file is saved"
+      ],
+      "options": [],
+      "hint": "Найдите строку Expected.",
+      "explanation": "Expected поведение: a CSV file is saved.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "При каком условии не удаётся экспорт?",
+      "answers": [
+        "a file with more than five hundred rows"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после after I upload.",
+      "explanation": "Сбой происходит с файлом больше пятисот строк.",
+      "transcript": "The export fails after I upload a file with more than five hundred rows.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.06",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "При каком размере отчёта воспроизводится ошибка? Ответьте кратко.",
+      "answers": [
+        "larger than five hundred rows",
+        "reports larger than five hundred rows"
+      ],
+      "options": [],
+      "hint": "Найдите условие в последней реплике.",
+      "explanation": "Ошибка воспроизводится на отчётах больше пятисот строк.",
+      "dialogue": "Tester: The CSV export reaches 100%, but no file appears.\n\nEngineer: Does it happen with every report?\n\nTester: It happens with reports larger than five hundred rows.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.07",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Опишите наблюдение: экспорт завершается на 100%, но CSV-файл не появляется.",
+      "answers": [
+        "The export reaches 100%, but the CSV file does not appear.",
+        "The progress reaches 100%, but no CSV file appears."
+      ],
+      "options": [],
+      "hint": "Отделите завершение индикатора от фактического результата.",
+      "explanation": "Сообщите ожидаемое отличие без предположения о технической причине.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сценарий: на desktop версии 3.2 откройте Reports, выберите Export и CSV; индикатор доходит до 100%, но файл не появляется. Напишите bug report. Рубрика: укажите среду, шаги воспроизведения, ожидаемое и фактическое поведение; не выдумывайте причину.",
+      "answers": [
+        "Desktop 3.2: open Reports, select Export and choose CSV. Expected: the CSV file is saved. Actual: progress reaches 100%, but no file appears."
+      ],
+      "options": [],
+      "hint": "Разделите сообщение на среду/шаги, Expected и Actual.",
+      "explanation": "В отчёте зафиксированы воспроизводимые шаги и наблюдаемое расхождение, без диагноза причины.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "The export reaches 100%, but the CSV file does not appear.",
+  "theme": "tech",
+  "canDo": [
+    "описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки."
+  ],
+  "status": "reviewed"
+}

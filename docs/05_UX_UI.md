@@ -2,16 +2,16 @@
 
 ## Навигация
 
-Четыре основных раздела: Сегодня, Практика, Мои слова, Прогресс. Верхняя панель показывает четыре явные навигационные вкладки: Сегодня и Практика переводят к соответствующим блокам текущей прокручиваемой главной поверхности, Мои слова и Прогресс открывают свои экраны. Настройки — отдельная иконка; навигация не должна прерывать активный ответ или несохранённый ввод. В интерфейсе настроек доступны focus и цветовая тема; аудио-кнопки остаются рядом с упражнением и появляются при доступном провайдере. Переключателя языка нет, пока существует только русский UI-ресурс. Каталог тем, уровни, лестницы и специальные треки находятся в Практике. На главной поверхности карточка Today расположена над доступным каталогом тем и ручными занятиями; у Today одна главная кнопка. Не создавать новую сцену для каждой карточки; сохранить UI Toolkit и текущий App scene.
+The four main sections are Today, Practice, My Words, and Progress. The top bar exposes four navigation tabs: Today and Practice switch between separate areas of the home screen, while My Words and Progress open their own screens. Today keeps starting or continuing a lesson in view; the route goal, plan composition, time budget, and progress summary are behind the “План и прогресс” button. The topic catalog, levels, ladders, filters, and special tracks appear only in Practice. Settings remains a separate icon; navigation must not interrupt an active response or unsaved input. Settings offers focus and color themes; audio buttons stay beside exercises and appear only when a provider is available. There is no language switch while Russian is the only UI resource. Do not create a scene for each card; keep UI Toolkit and the current App scene.
 
 | Экран | Основное действие | Дополнительное |
 |---|---|---|
-| Сегодня | Начать 10 мин / продолжить | Цель маршрута, состав конечного плана, бюджет 5/10/15 мин; таймер не ограничивает ответ |
+| Сегодня | Start / continue a lesson | Route goal, plan composition, 5/10/15-minute or unlimited budget, and progress summary under “План и прогресс”; the timer never limits an answer |
 | План занятия | Начать или пропустить вступление | Что сегодня: повторы / новое / миссия |
 | Упражнение | Ответить / послушать | Подсказка, пропустить, выйти |
 | Миссия | Ответить NPC | Образец, повтор аудио, self-check |
 | Результат | Завершить | Темы и шаги, только подтверждённые can-do, один совет; новый конечный план ещё на 5 минут |
-| Практика | Открыть выбранный маршрут | Повторить, уроки, истории, speaking, work |
+| Практика | Browse topics or start manual practice | Catalog, levels, filters, review, lessons, stories, speaking, work |
 | Мои слова | Найти / добавить фразу | Произношение, контекст, любимое, повторить |
 | Прогресс | Посмотреть статус навыков и недельный обзор | Отложенное воспроизведение, перенос и необходимость повтора показаны отдельно; цель минут необязательна |
 | Настройки | Выбрать фокус практики | General/work/listening/speaking; цветовая тема; optional Android-only daily-word toggle. Фокус мягко меняет порядок новых элементов Today, без строгой недельной квоты и без изменения сохранённого маршрута |
@@ -25,6 +25,8 @@ Settings displays the picture catalog's source and a collapsible section with th
 The Progress screen lists skills from the authored skill catalog dynamically, with each skill's theme, intended level, and title. Show its derived knowledge status and recorded practice channels separately; present delayed recall, successful use in a distinct authored context, and `NeedsRefresh` as independent facts. A due flag never removes or downgrades an earned status.
 
 Channel counts describe recorded practice, not proficiency: Choice, Matching, Assembly, Reading, assistance, and self-report do not establish independent recall or transfer. Label self-report as a learner reflection, never as assessed speaking. Only the evidence policy may produce `Applied`; historical recall alone and choice must not imply it. Keep the list scrollable and data-driven, without XP, rankings, or fixed ladder rows. With no skill evidence, catalog skills remain visible as `New`.
+
+Above the weekly review, a course card shows course card tiers (practised, recalled independently, recalled after a delay) as “X of Y” with a stacked bar and a plain legend, plus started and fully recalled topic counts. Below it, authored rows break the same tiers down by intended content level (Start/A0–C1) and by theme. The skill catalog list follows under its own heading together with its four skill counters. Home shows the same course bar, the three card counts, the due-review count and the current route topic with its recalled count. The lesson header shows the current topic's recalled count, and lesson, plan and closing result cards show the changes since the session was opened. Personal vocabulary practice shows none of these course counts.
 
 Add a weekly review card above the skill list with active practice minutes, an optional goal selector (off by default), completion marks for stories, and a neutral four-strand activity balance: input, output, language focus and fluency. Use the UTC Monday-start week; changing or missing a goal never blocks practice, clears history, creates a streak, or presents a penalty. Strand time describes the visible activity format only; do not label typed dialogue or self-report as assessed speaking or mastery. Preserve completed-story marks independently from skill evidence.
 
@@ -54,12 +56,9 @@ The My Words screen offers export to a read-only, versioned JSON field with an e
 │                                                   │
 │ Добро пожаловать                                 │
 │ Сегодня: рассказать о ходе работы                 │
-│ [5 минут · лёгкий день] [10 минут ✓] [15 минут]   │
-│                                                   │
-│ План: N шагов · N повторов · N новых целей        │
 │               [ Начать занятие ]                  │
 │                                                   │
-│ Каталог тем и ручная практика доступны ниже       │
+│                 [ План и прогресс ]               │
 └───────────────────────────────────────────────────┘
 ```
 
@@ -83,7 +82,7 @@ The My Words screen offers export to a read-only, versioned JSON field with an e
 └───────────────────────────────────────────────────┘
 ```
 
-After the placement guide, the learner can open optional diagnostics: a separate independent-writing field with an example-comparison button, a speaking self-report, and a listening control only when a designated recording exists. Unavailable audio shows a clear skip state, never blocks continuation, and never credits listening. The result states that the default Today plan may begin below the suggested band when higher-level units are draft; “Choose a level manually” returns to the home screen and scrolls to the authored level tabs, where the learner can select any level. “Skip probes” returns to the result. Diagnostics do not save typed responses or present speaking as an assessed skill.
+After the placement guide, the learner can open optional diagnostics: a separate independent-writing field with an example-comparison button, a speaking self-report, and a listening control only when a designated recording exists. Unavailable audio shows a clear skip state, never blocks continuation, and never credits listening. The result states that the default Today plan may begin below the suggested band when higher-level units are draft; “Choose a level manually” opens Practice and scrolls to the authored level tabs, where the learner can select any level. “Skip probes” returns to the result. Diagnostics do not save typed responses or present speaking as an assessed skill.
 
 ## Визуальная система
 

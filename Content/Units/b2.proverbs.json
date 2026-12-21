@@ -1,0 +1,78 @@
+{
+  "id": "b2.proverbs",
+  "level": "B2",
+  "title": "Пословицы в живом контексте",
+  "goal": "Понять смысл и уместность знакомых выражений.",
+  "rule": "Better late than never — лучше поздно, чем никогда: часто мягкая реакция на запоздалое действие. Actions speak louder than words — поступки важнее слов. Пословица не заменяет конкретный совет и может прозвучать назидательно.\n\nYou finally backed up your files? Better late than never.\nActions speak louder than words: show the working result.",
+  "exercises": [
+    {
+      "id": "b2.proverbs.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Someone finally starts learning after years of delay. Which saying fits?",
+      "answers": [
+        "Better late than never."
+      ],
+      "options": [
+        "Better late than never.",
+        "Too many cooks spoil the broth.",
+        "No news is good news.",
+        "The early bird catches the worm."
+      ],
+      "hint": "Важен смысл: действие сделано поздно, но всё-таки сделано.",
+      "explanation": "Better late than never подходит к позднему началу. В серьёзном разговоре простой ответ может быть тактичнее.",
+      "reviewContext": {
+        "context": "I finally started saving for emergencies at forty. A friend replied: ___. (Use the proverb about a late start.)",
+        "hint": "В пословице позднее начало сравнивается с полным бездействием.",
+        "explanation": "Better late than never — лучше поздно, чем никогда. В дружеском разговоре это может звучать ободряюще."
+      },
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.proverbs.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Actions speak louder than ___.",
+      "answers": [
+        "words"
+      ],
+      "options": [],
+      "hint": "Противопоставляются поступки и обещания.",
+      "explanation": "Actions speak louder than words — важны реальные действия.",
+      "reviewContext": {
+        "context": "He promised to help, but she showed up and did the work. Actions speak louder than ___.",
+        "hint": "Противопоставьте действия обещаниям.",
+        "explanation": "Actions speak louder than words. Здесь помощь на деле значит больше, чем обещание помочь."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.proverbs.03",
+      "prompt": "Переведите на английский",
+      "context": "Лучше поздно, чем никогда. Используйте английскую пословицу.",
+      "answers": [
+        "Better late than never"
+      ],
+      "options": [],
+      "hint": "Не переводите каждое русское слово отдельно.",
+      "explanation": "Better late than never — устойчивое выражение, без it is в стандартной короткой форме.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.proverbs.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "A supplier keeps promising improvements but never changes the product. The customer says, \"Actions speak louder than words.\"\n\nDoes the customer want more promises or real changes? Use one of these phrases.",
+      "answers": [
+        "real changes"
+      ],
+      "options": [],
+      "hint": "Важны действия, подтверждающие обещания.",
+      "explanation": "Покупатель ждёт real changes. Пословица здесь выражает недоверие к словам.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "theme": "ideas",
+  "status": "validated"
+}

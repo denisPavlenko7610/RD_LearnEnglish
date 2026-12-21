@@ -1,0 +1,148 @@
+{
+  "id": "b1.meet-new-people",
+  "level": "B1",
+  "title": "Познакомиться в новой группе",
+  "goal": "Кратко представиться на встрече клуба и задать собеседнику вопрос по теме.",
+  "rule": "Для знакомства назовите один факт о себе и интерес. Затем задайте простой открытый вопрос.\n\nI'm new to the group. — Я впервые в этой группе.\nI'm interested in local history. — Я интересуюсь местной историей.",
+  "exercises": [
+    {
+      "id": "b1.meet-new-people.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "At a community group: “I work in design, and I am ___ in local history.”",
+      "answers": [
+        "interested"
+      ],
+      "options": [
+        "interested",
+        "interesting",
+        "interest",
+        "interests"
+      ],
+      "hint": "После be здесь нужно прилагательное.",
+      "explanation": "Interested in описывает интерес человека; interesting — то, что вызывает интерес.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.meet-new-people.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I am new to the group, and I am ___ in learning about local history.",
+      "answers": [
+        "interested"
+      ],
+      "options": [],
+      "hint": "После interested используйте in.",
+      "explanation": "Interested in learning — заинтересован в том, чтобы узнать больше.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.meet-new-people.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Познакомьтесь с участниками группы: «Я здесь впервые».",
+      "answers": [
+        "I'm new to the group."
+      ],
+      "options": [],
+      "hint": "Начните с I'm new…",
+      "explanation": "I'm new to the group. — Я впервые в этой группе.",
+      "tokens": [
+        "I'm",
+        "new",
+        "to",
+        "the",
+        "group."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.meet-new-people.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "At a weekend history walk, Nina works in design. She joined because she wants to learn about old buildings.\n\nWhat is Nina’s job? Answer with two words.",
+      "answers": [
+        "works in design"
+      ],
+      "options": [],
+      "hint": "Найдите предложение с Nina works…",
+      "explanation": "Nina works in design. Причина участия — интерес к старым зданиям.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.meet-new-people.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Вы впервые на встрече клуба. Скажите, что вы здесь впервые, и спросите, чем группа занимается по выходным.",
+      "answers": [
+        "I'm new here. What does the group do at weekends?",
+        "Yes, it's my first time. What do you do at weekends?",
+        "I am new here. What does the group do at weekends?"
+      ],
+      "options": [],
+      "hint": "Сначала скажите, что вы здесь впервые; затем задайте вопрос о занятиях группы.",
+      "explanation": "Краткое представление и вопрос по теме помогают начать знакомство.",
+      "dialogue": "Maya: Hi, I’m Maya. Is this your first time here?\n\nAlex: Yes, it is. I work in design.\n\nMaya: We talk about local history and visit old buildings.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.meet-new-people.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Карточка участника: вы работаете в дизайне и интересуетесь местной историей. Кратко представьтесь новому участнику.",
+      "answers": [
+        "I'm new to the group. I work in design, and I'm interested in local history.",
+        "I work in design and I'm interested in local history.",
+        "I am new to the group. I work in design, and I'm interested in local history.",
+        "I'm new to the group. I work in design, and I am interested in local history.",
+        "I am new to the group. I work in design, and I am interested in local history.",
+        "I work in design and I am interested in local history."
+      ],
+      "options": [],
+      "hint": "Соедините занятие и интерес с помощью I work… и I’m interested in…",
+      "explanation": "Представление сообщает два факта, которые собеседнику удобно поддержать вопросом.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.meet-new-people.07",
+      "prompt": "Переведите на английский",
+      "context": "Я работаю в дизайне и интересуюсь местной историей.",
+      "answers": [
+        "I work in design, and I'm interested in local history.",
+        "I work in design, and I am interested in local history"
+      ],
+      "options": [],
+      "hint": "Для интереса используйте be interested in.",
+      "explanation": "I work in design. I’m interested in local history.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.meet-new-people.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы впервые пришли в группу выходных прогулок. Вы работаете в IT и любите пешие маршруты. Представьтесь и спросите о любимом маршруте собеседника.",
+      "answers": [
+        "I'm new to the group. I work in IT, and I enjoy walking. What is your favourite route?",
+        "I work in IT and enjoy walking. What is your favorite route?",
+        "I am new to the group. I work in IT, and I enjoy walking. What is your favourite route?"
+      ],
+      "options": [],
+      "hint": "Назовите знакомство, занятие и интерес; задайте один вопрос.",
+      "explanation": "Здесь та же схема представления используется в новом контексте — группе прогулок.",
+      "reviewContext": {
+        "context": "На встрече книжного клуба вы работаете в дизайне и любите историю. Представьтесь и спросите, какие книги нравятся собеседнику: ___",
+        "hint": "Назовите знакомство, занятие и интерес; задайте один вопрос.",
+        "explanation": "Можно назвать работу и интерес, затем задать простой открытый вопрос."
+      },
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I'm new to the group. I'm interested in local history.",
+  "theme": "people",
+  "canDo": [
+    "познакомиться на встрече клуба, кратко рассказать о себе и задать вопрос по теме."
+  ],
+  "status": "reviewed"
+}

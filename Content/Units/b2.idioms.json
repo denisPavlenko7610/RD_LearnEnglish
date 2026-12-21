@@ -1,0 +1,74 @@
+{
+  "id": "b2.idioms",
+  "level": "B2",
+  "title": "Идиомы без буквального перевода",
+  "goal": "Понять on the same page и a rule of thumb.",
+  "rule": "Be on the same page — одинаково понимать ситуацию; уместно в обычном рабочем общении. A rule of thumb — приблизительное практическое правило, не гарантия.\n\nLet’s make sure we’re on the same page.\nAs a rule of thumb, allow extra time.",
+  "exercises": [
+    {
+      "id": "b2.idioms.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let’s make sure we’re on the same page before we start. This means:",
+      "answers": [
+        "We understand the plan in the same way."
+      ],
+      "options": [
+        "We understand the plan in the same way.",
+        "We must buy the same book.",
+        "We have finished all the work.",
+        "We disagree about every detail."
+      ],
+      "hint": "Выражение переносное: речь об общем понимании.",
+      "explanation": "On the same page — одинаково понимать план или ситуацию.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.idioms.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "As a rule of ___, allow extra time for testing.",
+      "answers": [
+        "thumb"
+      ],
+      "options": [],
+      "hint": "Это устойчивое выражение о практическом ориентире.",
+      "explanation": "A rule of thumb — приблизительное практическое правило.",
+      "reviewContext": {
+        "context": "As a rule of ___, arrive ten minutes before the interview.",
+        "hint": "Совет приблизительный и допускает исключения.",
+        "explanation": "A rule of thumb — практический ориентир. Совет прийти пораньше не является формальным требованием."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.idioms.03",
+      "prompt": "Переведите на английский",
+      "context": "Мы одинаково понимаем ситуацию. Используйте on the same page.",
+      "answers": [
+        "We are on the same page",
+        "We're on the same page"
+      ],
+      "options": [],
+      "hint": "Нужна форма be, затем всё выражение.",
+      "explanation": "We are on the same page. Буквальный перевод здесь не помогает.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.idioms.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "This estimate is only a rule of thumb; measure the actual load before ordering equipment.\n\nIs the estimate an exact guarantee? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Обратите внимание на only и необходимость измерения.",
+      "explanation": "Rule of thumb — ориентир, который не заменяет точные данные.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "theme": "ideas",
+  "status": "validated"
+}

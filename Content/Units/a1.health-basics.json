@@ -1,0 +1,772 @@
+{
+  "id": "a1.health-basics",
+  "level": "A1",
+  "title": "Самочувствие и помощь",
+  "goal": "Сказать, что болит или как вы себя чувствуете, попросить помощи и понять простой совет.",
+  "rule": "Жалобу описывают так: I have a headache — «у меня болит голова»; I feel ill — «я плохо себя чувствую»; My back hurts — «болит спина». Совет: You should rest — «вам стоит отдохнуть». Вопрос What’s the matter? — «Что случилось?» Для русскоязычных: при боли говорят I have a headache с артиклем, а не «I have headache».\n\nI have a headache. — У меня болит голова.\nWhat’s the matter? — Что случилось?",
+  "exercises": [
+    {
+      "id": "a1.health-basics.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ headache.",
+      "answers": [
+        "a"
+      ],
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ],
+      "hint": "Headache — один предмет, начинается с согласного звука.",
+      "explanation": "I have a headache. Перед одной болью используется a.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.health-basics.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___? You look ill.",
+      "answers": [
+        "matter"
+      ],
+      "options": [
+        "matter",
+        "mean",
+        "ill",
+        "doctor"
+      ],
+      "hint": "Это устойчивое выражение.",
+      "explanation": "What is the matter? — Что случилось? Устойчивый вопрос о проблеме.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.health-basics.headache",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a ___. I need a tablet. (У меня болит голова. Мне нужна таблетка. Начните с h.)",
+      "answers": [
+        "headache"
+      ],
+      "options": [
+        "headache",
+        "doctor",
+        "back",
+        "pharmacy"
+      ],
+      "hint": "Начало ответа: head…",
+      "explanation": "Headache — головная боль. I have a headache — у меня болит голова.",
+      "vocabularyTerm": "headache",
+      "vocabularyMeaning": "головная боль",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She has a ___ today. (У неё сегодня болит голова. Начните с h.)",
+        "hint": "Начало ответа: head…",
+        "explanation": "Headache — головная боль. I have a headache — у меня болит голова."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.headache"
+    },
+    {
+      "id": "a1.health-basics.ill",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I feel ___ today. (Я сегодня плохо себя чувствую. Начните с i.)",
+      "answers": [
+        "ill"
+      ],
+      "options": [
+        "ill",
+        "back",
+        "pharmacy",
+        "tablet"
+      ],
+      "hint": "Начало ответа: il…",
+      "explanation": "Ill — больной. Be ill — болеть.",
+      "vocabularyTerm": "ill",
+      "vocabularyMeaning": "больной",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He is ___, so he is at home. (Он болен, поэтому он дома. Начните с i.)",
+        "hint": "Начало ответа: il…",
+        "explanation": "Ill — больной. Be ill — болеть."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.ill"
+    },
+    {
+      "id": "a1.health-basics.doctor",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want to see a ___. (Я хочу сходить к врачу. Начните с d.)",
+      "answers": [
+        "doctor"
+      ],
+      "options": [
+        "doctor",
+        "hurt",
+        "headache",
+        "medicine"
+      ],
+      "hint": "Начало ответа: doc…",
+      "explanation": "Doctor — врач. See a doctor — сходить к врачу.",
+      "vocabularyTerm": "doctor",
+      "vocabularyMeaning": "врач",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is in room five. (Врач в пятой комнате. Начните с d.)",
+        "hint": "Начало ответа: doc…",
+        "explanation": "Doctor — врач. See a doctor — сходить к врачу."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.doctor"
+    },
+    {
+      "id": "a1.health-basics.pharmacy",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I buy medicine at the ___. (Я покупаю лекарства в аптеке. Начните с p.)",
+      "answers": [
+        "pharmacy",
+        "chemist"
+      ],
+      "options": [
+        "pharmacy",
+        "rest",
+        "ill",
+        "doctor"
+      ],
+      "hint": "Начало ответа: phar…",
+      "explanation": "Pharmacy — аптека. В Британии говорят и chemist’s.",
+      "vocabularyTerm": "pharmacy",
+      "vocabularyMeaning": "аптека",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is next to the bank. (Аптека рядом с банком. Начните с p.)",
+        "hint": "Начало ответа: phar…",
+        "explanation": "Pharmacy — аптека. В Британии говорят и chemist’s."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.pharmacy"
+    },
+    {
+      "id": "a1.health-basics.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «головная боль»?",
+      "answers": [
+        "headache"
+      ],
+      "options": [],
+      "hint": "Начало ответа: head…",
+      "explanation": "Пары: headache — головная боль; ill — больной; doctor — врач; pharmacy — аптека.",
+      "pairs": [
+        {
+          "left": "headache",
+          "right": "головная боль"
+        },
+        {
+          "left": "ill",
+          "right": "больной"
+        },
+        {
+          "left": "doctor",
+          "right": "врач"
+        },
+        {
+          "left": "pharmacy",
+          "right": "аптека"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.health-basics.medicine",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Take this ___ twice a day. (Принимайте это лекарство два раза в день. Начните с m.)",
+      "answers": [
+        "medicine"
+      ],
+      "options": [
+        "medicine",
+        "pharmacy",
+        "rest",
+        "hurt"
+      ],
+      "hint": "Начало ответа: medi…",
+      "explanation": "Medicine — лекарство. Слово несчитаемое: some medicine.",
+      "vocabularyTerm": "medicine",
+      "vocabularyMeaning": "лекарство",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need some ___ for my cold. (Мне нужно лекарство от простуды. Начните с m.)",
+        "hint": "Начало ответа: medi…",
+        "explanation": "Medicine — лекарство. Слово несчитаемое: some medicine."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.medicine"
+    },
+    {
+      "id": "a1.health-basics.hurt",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Does your head ___? (У вас болит голова? Начните с h.)",
+      "answers": [
+        "hurt"
+      ],
+      "options": [
+        "hurt",
+        "ill",
+        "rest",
+        "headache"
+      ],
+      "hint": "Начало ответа: hu…",
+      "explanation": "Hurt — болеть. С he, she, it: it hurts. В вопросе с does глагол без -s.",
+      "vocabularyTerm": "hurt",
+      "vocabularyMeaning": "болеть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do your feet ___? (У вас болят ноги? Начните с h.)",
+        "hint": "Начало ответа: hu…",
+        "explanation": "Hurt — болеть. С he, she, it: it hurts. В вопросе с does глагол без -s."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.hurt"
+    },
+    {
+      "id": "a1.health-basics.rest",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You should ___ today. (Вам стоит сегодня отдохнуть. Начните с r.)",
+      "answers": [
+        "rest"
+      ],
+      "options": [
+        "rest",
+        "doctor",
+        "tablet",
+        "ill"
+      ],
+      "hint": "Начало ответа: re…",
+      "explanation": "Rest — отдыхать и отдых.",
+      "vocabularyTerm": "rest",
+      "vocabularyMeaning": "отдыхать, отдых",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need a ___. I am tired. (Мне нужен отдых. Я устал. Начните с r.)",
+        "hint": "Начало ответа: re…",
+        "explanation": "Rest — отдыхать и отдых."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.rest"
+    },
+    {
+      "id": "a1.health-basics.tablet",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Take one ___ after lunch. (Принимайте по одной таблетке после обеда. Начните с t.)",
+      "answers": [
+        "tablet"
+      ],
+      "options": [
+        "tablet",
+        "back",
+        "headache",
+        "medicine"
+      ],
+      "hint": "Начало ответа: tab…",
+      "explanation": "Tablet — таблетка.",
+      "vocabularyTerm": "tablet",
+      "vocabularyMeaning": "таблетка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need a ___ for my headache. (Мне нужна таблетка от головной боли. Начните с t.)",
+        "hint": "Начало ответа: tab…",
+        "explanation": "Tablet — таблетка."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.tablet"
+    },
+    {
+      "id": "a1.health-basics.back",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ hurts. (У меня болит спина. Начните с b.)",
+      "answers": [
+        "back"
+      ],
+      "options": [
+        "back",
+        "rest",
+        "headache",
+        "medicine"
+      ],
+      "hint": "Начало ответа: ba…",
+      "explanation": "Back — спина. Также «назад»: come back.",
+      "vocabularyTerm": "back",
+      "vocabularyMeaning": "спина",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She cannot sit for a long time because of her ___. (Она не может долго сидеть из-за спины. Начните с b.)",
+        "hint": "Начало ответа: ba…",
+        "explanation": "Back — спина. Также «назад»: come back."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.back"
+    },
+    {
+      "id": "a1.health-basics.sore-throat",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a ___. (У меня болит горло. Два слова. Начните с s.)",
+      "answers": [
+        "sore throat"
+      ],
+      "options": [
+        "sore throat",
+        "feel better",
+        "what's the matter",
+        "back"
+      ],
+      "hint": "Начало ответа: sore…",
+      "explanation": "Sore throat — боль в горле. Sore — болезненный.",
+      "vocabularyTerm": "sore throat",
+      "vocabularyMeaning": "боль в горле",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tea with honey is good for a ___. (Чай с мёдом полезен при боли в горле. Два слова. Начните с s.)",
+        "hint": "Начало ответа: sore…",
+        "explanation": "Sore throat — боль в горле. Sore — болезненный."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.sore-throat"
+    },
+    {
+      "id": "a1.health-basics.feel-better",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want to ___ soon. (Я хочу скоро почувствовать себя лучше. Два слова. Начните с f.)",
+      "answers": [
+        "feel better"
+      ],
+      "options": [
+        "feel better",
+        "sore throat",
+        "what's the matter",
+        "pharmacy"
+      ],
+      "hint": "Начало ответа: feel…",
+      "explanation": "Feel better — почувствовать себя лучше. Get better — поправиться.",
+      "vocabularyTerm": "feel better",
+      "vocabularyMeaning": "почувствовать себя лучше",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Rest and you will ___. (Отдохните, и вам станет лучше. Два слова. Начните с f.)",
+        "hint": "Начало ответа: feel…",
+        "explanation": "Feel better — почувствовать себя лучше. Get better — поправиться."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.feel-better"
+    },
+    {
+      "id": "a1.health-basics.what-s-the-matter",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___? You look ill. (Что случилось? Вы плохо выглядите. Три слова. Начните с w.)",
+      "answers": [
+        "what's the matter",
+        "what is the matter"
+      ],
+      "options": [
+        "what's the matter",
+        "feel better",
+        "sore throat",
+        "hurt"
+      ],
+      "hint": "Начало ответа: what's t…",
+      "explanation": "What’s the matter? — Что случилось? Так спрашивают, когда человеку плохо или у него проблема.",
+      "vocabularyTerm": "what's the matter",
+      "vocabularyMeaning": "что случилось",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Doctor: ___? Patient: I have a headache. (Врач: Что случилось? Три слова. Начните с w.)",
+        "hint": "Начало ответа: what's t…",
+        "explanation": "What’s the matter? — Что случилось? Так спрашивают, когда человеку плохо или у него проблема."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.what-s-the-matter"
+    },
+    {
+      "id": "a1.health-basics.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "My back ___. (У меня болит спина.)",
+      "answers": [
+        "hurts"
+      ],
+      "options": [],
+      "hint": "Подлежащее back — как it.",
+      "explanation": "My back hurts. С he, she, it и существительным в единственном числе к глаголу добавляется -s.",
+      "reviewContext": {
+        "context": "My head ___. (У меня болит голова.)",
+        "hint": "Подлежащее back — как it.",
+        "explanation": "My head hurts. С существительным в единственном числе к глаголу добавляется -s."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.health-basics.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "You should ___ to the doctor. (Вам стоит пойти к врачу.)",
+      "answers": [
+        "go"
+      ],
+      "options": [],
+      "hint": "После should глагол без to.",
+      "explanation": "You should go to the doctor. После should глагол стоит в начальной форме.",
+      "reviewContext": {
+        "context": "You should ___ to bed early. (Вам стоит лечь спать пораньше.)",
+        "hint": "После should глагол без to.",
+        "explanation": "You should go to bed early. После should глагол стоит в начальной форме."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.health-basics.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «У меня болит голова.»",
+      "answers": [
+        "I have a headache."
+      ],
+      "options": [],
+      "hint": "Начните с I have.",
+      "explanation": "I have a headache. Перед headache нужен артикль a.",
+      "tokens": [
+        "I",
+        "have",
+        "a",
+        "headache."
+      ],
+      "distractors": [
+        "has",
+        "an"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.health-basics.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что случилось?»",
+      "answers": [
+        "What's the matter?",
+        "What is the matter?"
+      ],
+      "options": [],
+      "hint": "Начните с What’s.",
+      "explanation": "What's the matter? — вопрос о проблеме.",
+      "tokens": [
+        "What's",
+        "the",
+        "matter?"
+      ],
+      "distractors": [
+        "are",
+        "matters"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.health-basics.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Посоветуйте: «Вам стоит отдохнуть.»",
+      "answers": [
+        "You should rest."
+      ],
+      "options": [],
+      "hint": "Начните с You should.",
+      "explanation": "You should rest. После should глагол стоит без to.",
+      "tokens": [
+        "You",
+        "should",
+        "rest."
+      ],
+      "distractors": [
+        "to",
+        "resting"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.health-basics.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have headache. Исправьте фразу.",
+      "answers": [
+        "I have a headache"
+      ],
+      "options": [],
+      "hint": "Перед headache нужен артикль.",
+      "explanation": "I have a headache. Перед одной болью нужен артикль a.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.health-basics.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "My back hurt. Исправьте глагол.",
+      "answers": [
+        "My back hurts"
+      ],
+      "options": [],
+      "hint": "Подлежащее в единственном числе.",
+      "explanation": "My back hurts. С существительным в единственном числе нужен -s.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.health-basics.10",
+      "prompt": "Переведите на английский",
+      "context": "Мне плохо. Используйте ill. Начните с I feel.",
+      "answers": [
+        "I feel ill"
+      ],
+      "options": [],
+      "hint": "Нужны feel и ill.",
+      "explanation": "I feel ill. Feel ill — плохо себя чувствовать.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.health-basics.11",
+      "prompt": "Переведите на английский",
+      "context": "Мне нужен врач. Начните с I need.",
+      "answers": [
+        "I need a doctor"
+      ],
+      "options": [],
+      "hint": "Перед doctor нужен артикль.",
+      "explanation": "I need a doctor. Перед исчисляемым предметом нужен a.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.health-basics.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Врач спрашивает: “What’s the matter?” Ответьте: «У меня болит горло.» Начните с I have.",
+      "answers": [
+        "I have a sore throat"
+      ],
+      "options": [],
+      "hint": "Перед sore throat нужен артикль a.",
+      "explanation": "I have a sore throat. Артикль a нужен перед названием боли.",
+      "reviewContext": {
+        "context": "Медсестра спрашивает: “What is the problem?” Ответьте: «У меня болит горло.» Напишите: ___",
+        "hint": "Перед sore throat нужен артикль a.",
+        "explanation": "I have a sore throat. Артикль a нужен перед названием боли."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Дайте совет другу: «Вам стоит пойти к врачу.» Начните с You should.",
+      "answers": [
+        "You should go to the doctor",
+        "You should see a doctor"
+      ],
+      "options": [],
+      "hint": "После should глагол без to.",
+      "explanation": "You should go to the doctor. Should — совет.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит вывеску. На вывеске: Pharmacy — open 9:00 to 18:00\n\nСкажите ему по-английски, во сколько аптека закрывается. Начните с The pharmacy closes at.",
+      "answers": [
+        "The pharmacy closes at six",
+        "The pharmacy closes at 6",
+        "The pharmacy closes at 18:00"
+      ],
+      "options": [],
+      "hint": "Возьмите время закрытия с вывески.",
+      "explanation": "The pharmacy closes at six. 18:00 — шесть вечера.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Doctor’s note: Take one tablet after lunch. Drink water. Rest for two days.\n\nHow long should the patient rest? Answer with the number in digits.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [
+        "2",
+        "1",
+        "3",
+        "7"
+      ],
+      "hint": "Найдите слово rest.",
+      "explanation": "Rest for two days — отдыхать два дня.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.health-basics.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Anna, I feel ill today and I have a headache. I am at home. I will call the doctor. Tom\n\nWhere is Tom? Answer with one word.",
+      "answers": [
+        "home",
+        "at home"
+      ],
+      "options": [
+        "home",
+        "work",
+        "school",
+        "hospital"
+      ],
+      "hint": "Найдите слова I am at.",
+      "explanation": "Tom пишет: I am at home. Он дома.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.health-basics.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Pharmacy sign: Open Monday to Saturday, 9:00 to 18:00. Closed on Sunday.\n\nIs the pharmacy open on Sunday? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Найдите слово Sunday.",
+      "explanation": "Closed on Sunday — по воскресеньям закрыто.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Фармацевт объясняет, как принимать лекарство. Сколько раз в день? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two",
+        "twice"
+      ],
+      "options": [],
+      "hint": "Слово twice означает «два раза».",
+      "explanation": "Говорящий: twice a day. Лекарство принимают два раза в день.",
+      "transcript": "Take this medicine twice a day.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что врач советует пить? Напишите одно слово.",
+      "answers": [
+        "water"
+      ],
+      "options": [],
+      "hint": "Совет врача в последней реплике.",
+      "explanation": "Врач говорит: drink water. Нужно пить воду.",
+      "dialogue": "Doctor: What is the matter?\n\nYou: I have a headache and a sore throat.\n\nDoctor: You should rest and drink water.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что болит у Тома? Напишите одно слово.",
+      "answers": [
+        "back",
+        "his back"
+      ],
+      "options": [],
+      "hint": "Ответ Тома во второй реплике.",
+      "explanation": "Том говорит: my back hurts. У него болит спина.",
+      "dialogue": "Anna: You look ill. Do you feel OK?\n\nTom: No, my back hurts.\n\nAnna: You should see a doctor.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Человек говорит, что болен. Где он сегодня? Напишите одно слово.",
+      "answers": [
+        "home",
+        "at home"
+      ],
+      "options": [],
+      "hint": "Место названо после слов I am at.",
+      "explanation": "Говорящий: I am at home. Он сегодня дома.",
+      "transcript": "I have a headache, so I am at home today.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Sign: Doctor Green sees patients on Monday and Thursday from 9:00 to 12:00.\n\nOn which days does Doctor Green see patients? Write two days with and.",
+      "answers": [
+        "Monday and Thursday"
+      ],
+      "options": [],
+      "hint": "Дни названы после слов sees patients on.",
+      "explanation": "Doctor Green sees patients on Monday and Thursday.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Аптекарь спрашивает: “What is the matter?” Ответьте: «У меня болит голова.» Начните с I have.",
+      "answers": [
+        "I have a headache"
+      ],
+      "options": [],
+      "hint": "Перед headache нужен артикль.",
+      "explanation": "I have a headache. Артикль a нужен перед названием боли.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.health-basics.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда вы придёте к врачу? Напишите одно слово.",
+      "answers": [
+        "tomorrow"
+      ],
+      "options": [],
+      "hint": "Вы соглашаетесь на день, который предлагают.",
+      "explanation": "Вы говорите: tomorrow is fine. Вы придёте завтра.",
+      "dialogue": "You: Can I see the doctor today?\n\nReceptionist: Sorry, the doctor is out today. Can you come tomorrow?\n\nYou: Yes, tomorrow is fine.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "I have a headache and I feel ill.",
+  "cluster": "Health and services",
+  "theme": "health",
+  "status": "validated"
+}

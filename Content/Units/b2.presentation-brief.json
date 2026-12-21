@@ -1,0 +1,615 @@
+{
+  "id": "b2.presentation-brief",
+  "level": "B2",
+  "title": "Рабочая презентация и вопросы аудитории",
+  "goal": "Представить рекомендацию на основе данных и уверенно отвечать на уточняющие вопросы аудитории.",
+  "rule": "Whereas помогает сопоставить варианты, а provided that вводит обязательное условие. В косвенном вопросе сохраняется прямой порядок слов. Для гипотезы используйте if + Past Simple и would + глагол.\n\nOption A is faster, whereas Option B costs less.\nWe can recommend the wider trial provided that the results remain consistent.",
+  "exercises": [
+    {
+      "id": "b2.presentation-brief.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A team has time to trial only one of two scheduling options. Which opening makes a clear, evidence-led recommendation?",
+      "answers": [
+        "I recommend option B because the trial showed fewer missed handovers"
+      ],
+      "options": [
+        "I recommend option B because the trial showed fewer missed handovers",
+        "Option B is obviously better and needs no explanation",
+        "We can choose anything because both options are identical",
+        "I will describe the slides without stating a recommendation"
+      ],
+      "hint": "State the proposal and give a relevant reason.",
+      "explanation": "A useful recommendation names an option and connects it to evidence from the trial.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.presentation-brief.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Начните вывод: «Наш основной вывод основан на результатах испытания».",
+      "answers": [
+        "Our finding is based on trial results."
+      ],
+      "options": [],
+      "hint": "Начните с Our key finding.",
+      "explanation": "Based on показывает, на каких данных основан вывод.",
+      "tokens": [
+        "Our",
+        "finding",
+        "is",
+        "based",
+        "on",
+        "trial",
+        "results."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.presentation-brief.presentation-outline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ gives each section a clear purpose. (В плане презентации каждому разделу отведена чёткая цель.)",
+      "answers": [
+        "presentation outline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: presentati…",
+      "explanation": "Presentation outline — план разделов и основных мыслей выступления.",
+      "vocabularyTerm": "presentation outline",
+      "vocabularyMeaning": "план презентации",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We shortened the ___ after the speaking slot was reduced. (Мы сократили план презентации, когда время выступления уменьшили.)",
+        "hint": "Начало ответа: presentati…",
+        "explanation": "Presentation outline — план разделов и основных мыслей выступления."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.presentation-outline"
+    },
+    {
+      "id": "b2.presentation-brief.opening-statement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ explains why the recommendation matters. (Вступительное утверждение объясняет, почему рекомендация важна.)",
+      "answers": [
+        "opening statement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: opening…",
+      "explanation": "Opening statement — начальная фраза, которая обозначает тему и цель выступления.",
+      "vocabularyTerm": "opening statement",
+      "vocabularyMeaning": "вступительное утверждение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A concise ___ helps the audience understand the topic. (Краткое вступительное утверждение помогает аудитории понять тему.)",
+        "hint": "Начало ответа: opening…",
+        "explanation": "Opening statement — начальная фраза, которая обозначает тему и цель выступления."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.opening-statement"
+    },
+    {
+      "id": "b2.presentation-brief.key-finding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The survey’s ___ was that response times varied by region. (Основной вывод опроса состоял в том, что время ответа различалось по регионам.)",
+      "answers": [
+        "key finding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: key f…",
+      "explanation": "Key finding — наиболее важный результат анализа или исследования.",
+      "vocabularyTerm": "key finding",
+      "vocabularyMeaning": "основной вывод",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "State one ___ before you explain the supporting details. (Назовите один основной вывод, прежде чем объяснять детали.)",
+        "hint": "Начало ответа: key f…",
+        "explanation": "Key finding — наиболее важный результат анализа или исследования."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.key-finding"
+    },
+    {
+      "id": "b2.presentation-brief.supporting-evidence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Include ___ for each major claim. (Приведите подтверждающие данные к каждому важному утверждению.)",
+      "answers": [
+        "supporting evidence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: supportin…",
+      "explanation": "Supporting evidence — факты или результаты, которые обосновывают вывод.",
+      "vocabularyTerm": "supporting evidence",
+      "vocabularyMeaning": "подтверждающие данные",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The audience asked whether the ___ came from a recent trial. (Аудитория спросила, получены ли подтверждающие данные из недавнего испытания.)",
+        "hint": "Начало ответа: supportin…",
+        "explanation": "Supporting evidence — факты или результаты, которые обосновывают вывод."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.supporting-evidence"
+    },
+    {
+      "id": "b2.presentation-brief.slide-deck",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please send the ___ to the team before the rehearsal. (Отправьте набор слайдов команде до репетиции.)",
+      "answers": [
+        "slide deck"
+      ],
+      "options": [],
+      "hint": "Начало ответа: slide…",
+      "explanation": "Slide deck — комплект слайдов, используемых во время презентации.",
+      "vocabularyTerm": "slide deck",
+      "vocabularyMeaning": "набор слайдов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The revised ___ contains a chart and a short summary. (В обновлённом наборе слайдов есть диаграмма и краткое резюме.)",
+        "hint": "Начало ответа: slide…",
+        "explanation": "Slide deck — комплект слайдов, используемых во время презентации."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.slide-deck"
+    },
+    {
+      "id": "b2.presentation-brief.time-limit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is eight minutes, including the introduction. (Ограничение по времени — восемь минут, включая вступление.)",
+      "answers": [
+        "time limit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: time…",
+      "explanation": "Time limit — максимальная продолжительность выступления или задания.",
+      "vocabularyTerm": "time limit",
+      "vocabularyMeaning": "ограничение по времени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We removed one example to stay within the ___. (Мы убрали один пример, чтобы уложиться в ограничение по времени.)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Time limit — максимальная продолжительность выступления или задания."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.time-limit"
+    },
+    {
+      "id": "b2.presentation-brief.audience-question",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Leave a moment at the end for an ___. (Оставьте в конце время для вопроса аудитории.)",
+      "answers": [
+        "audience question"
+      ],
+      "options": [],
+      "hint": "Начало ответа: audience…",
+      "explanation": "Audience question — вопрос, который слушатель задаёт выступающему.",
+      "vocabularyTerm": "audience question",
+      "vocabularyMeaning": "вопрос аудитории",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The first ___ asked us to explain the cost estimate. (Первый вопрос аудитории касался оценки стоимости.)",
+        "hint": "Начало ответа: audience…",
+        "explanation": "Audience question — вопрос, который слушатель задаёт выступающему."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.audience-question"
+    },
+    {
+      "id": "b2.presentation-brief.transition-phrase",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use a ___ to signal that the next point is a limitation. (Используйте переходное выражение, чтобы обозначить ограничение.)",
+      "answers": [
+        "transition phrase"
+      ],
+      "options": [],
+      "hint": "Начало ответа: transiti…",
+      "explanation": "Transition phrase — выражение, которое связывает части выступления.",
+      "vocabularyTerm": "transition phrase",
+      "vocabularyMeaning": "переходное выражение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A clear ___ helps listeners follow the change of topic. (Понятное переходное выражение помогает слушателям следить за сменой темы.)",
+        "hint": "Начало ответа: transiti…",
+        "explanation": "Transition phrase — выражение, которое связывает части выступления."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.transition-phrase"
+    },
+    {
+      "id": "b2.presentation-brief.counterargument",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A fair ___ recognises a reasonable concern before responding. (В корректном контраргументе признают обоснованное сомнение, прежде чем ответить на него.)",
+      "answers": [
+        "counterargument"
+      ],
+      "options": [],
+      "hint": "Начало ответа: counter…",
+      "explanation": "Counterargument — довод против предлагаемой позиции, который нужно рассмотреть.",
+      "vocabularyTerm": "counterargument",
+      "vocabularyMeaning": "контраргумент",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Mention the strongest ___ and explain how the evidence addresses it. (Назовите самый убедительный контраргумент и объясните, как на него отвечают данные.)",
+        "hint": "Начало ответа: counter…",
+        "explanation": "Counterargument — довод против предлагаемой позиции, который нужно рассмотреть."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.counterargument"
+    },
+    {
+      "id": "b2.presentation-brief.follow-up-question",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The chair asked a ___ about the expected cost. (Председатель задал уточняющий вопрос об ожидаемой стоимости.)",
+      "answers": [
+        "follow-up question"
+      ],
+      "options": [],
+      "hint": "Начало ответа: follow-up…",
+      "explanation": "Follow-up question — дополнительный вопрос по уже изложенной теме.",
+      "vocabularyTerm": "follow-up question",
+      "vocabularyMeaning": "уточняющий вопрос",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Prepare for a ___ after you present the timeline. (Подготовьтесь к уточняющему вопросу после представления графика.)",
+        "hint": "Начало ответа: follow-up…",
+        "explanation": "Follow-up question — дополнительный вопрос по уже изложенной теме."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.follow-up-question"
+    },
+    {
+      "id": "b2.presentation-brief.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Option A is faster, ___ option B is less expensive.",
+      "answers": [
+        "whereas"
+      ],
+      "options": [],
+      "hint": "Сопоставьте два разных преимущества.",
+      "explanation": "Whereas связывает контрастные свойства двух вариантов.",
+      "reviewContext": {
+        "context": "The first design is easier to maintain, ___ the second uses less storage.",
+        "hint": "Сопоставьте два разных преимущества.",
+        "explanation": "Whereas противопоставляет два преимущества разных вариантов."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.04",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Could you explain why does the trial exclude remote teams? Исправьте фразу.",
+      "answers": [
+        "Could you explain why the trial excludes remote teams"
+      ],
+      "options": [],
+      "hint": "После вводного вопроса why используйте прямой порядок слов.",
+      "explanation": "В косвенном вопросе подлежащее the trial стоит перед сказуемым excludes.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.05",
+      "prompt": "Переведите на английский",
+      "context": "Наше предложение основано на результатах двухнедельного испытания.",
+      "answers": [
+        "Our recommendation is based on the results of a two-week trial"
+      ],
+      "options": [],
+      "hint": "Используйте recommendation и укажите источник данных.",
+      "explanation": "Is based on обозначает основание рекомендации.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.06",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Trial summary: Option A reduced handover delays from six per week to three. Option B had no measurable effect on delays but required less staff time. The team recommends testing Option A with one additional group.\n\nWhich option does the team recommend testing next?",
+      "answers": [
+        "Option A",
+        "A"
+      ],
+      "options": [],
+      "hint": "Найдите рекомендацию в последнем предложении.",
+      "explanation": "Команда рекомендует продолжить испытание Option A.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.07",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Which group still needs to be tested?",
+      "answers": [
+        "the evening shift",
+        "evening shift"
+      ],
+      "options": [],
+      "hint": "Найдите уточнение в последней реплике.",
+      "explanation": "Пока отдельно нужно проверить вечернюю смену.",
+      "dialogue": "Priya: I recommend option A because the trial reduced delays.\n\nMark: Does the result include the evening shift?\n\nPriya: Not yet. We should test that group before making a wider change.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите команде: в приложенной презентации вы рекомендуете сначала испытать вариант B и просите прислать уточняющие вопросы до четверга.",
+      "answers": [
+        "The attached presentation recommends trialling option B first. Please send any follow-up questions by Thursday"
+      ],
+      "options": [],
+      "hint": "Передайте рекомендацию и задайте срок для вопросов.",
+      "explanation": "Краткое сообщение сообщает решение и конкретное ожидаемое действие.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Чьих отзывов нет в опросе? Ответьте двумя словами.",
+      "answers": [
+        "new users"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после but.",
+      "explanation": "Опрос не включает отзывы новых пользователей.",
+      "transcript": "The survey supports the proposal, but it excludes feedback from new users.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A listener asks about a cost that is not in the presentation. What is the most responsible reply?",
+      "answers": [
+        "I do not have that figure yet; I will confirm it after checking the latest estimate"
+      ],
+      "options": [
+        "I do not have that figure yet; I will confirm it after checking the latest estimate",
+        "The cost is certainly zero",
+        "We should ignore the question",
+        "The figure is final even though I have not checked it"
+      ],
+      "hint": "Be transparent about what is known and identify a next step.",
+      "explanation": "Acknowledge the information gap and offer to verify the figure rather than guessing.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.presentation-brief.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Перейдите к ограничению: «Теперь рассмотрим, что испытание пока не показывает».",
+      "answers": [
+        "Now consider what the trial does not show."
+      ],
+      "options": [],
+      "hint": "Начните с Now consider.",
+      "explanation": "После does используйте начальную форму show.",
+      "tokens": [
+        "Now",
+        "consider",
+        "what",
+        "the",
+        "trial",
+        "does",
+        "not",
+        "show."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b2.presentation-brief.12",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "If we ___ more time, we would test the second option with a larger group.",
+      "answers": [
+        "had"
+      ],
+      "options": [],
+      "hint": "Это гипотетическая ситуация, а не утверждённый план.",
+      "explanation": "Second conditional: после if используйте Past Simple had, а в главной части — would test.",
+      "reviewContext": {
+        "context": "If the audience ___ more detail, I would add a short appendix.",
+        "hint": "Это гипотетическая ситуация, а не утверждённый план.",
+        "explanation": "В гипотезе после if используйте Past Simple: needed."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The three findings supports the recommendation. Исправьте фразу.",
+      "answers": [
+        "The three findings support the recommendation"
+      ],
+      "options": [],
+      "hint": "Подлежащее findings стоит во множественном числе.",
+      "explanation": "Используйте support без окончания -s.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Presentation brief: The speaker has six minutes for the recommendation and two minutes for questions. The chair will stop the session at 11:30, so the final slide should include the contact details.\n\nHow long is the question period? Answer with the number of minutes.",
+      "answers": [
+        "two minutes",
+        "2 minutes",
+        "two"
+      ],
+      "options": [],
+      "hint": "Сравните время выступления и время для вопросов.",
+      "explanation": "На вопросы отведено two minutes.",
+      "transfer": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.15",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What issue will Eli include in the next review?",
+      "answers": [
+        "the effect on remote teams",
+        "remote teams"
+      ],
+      "options": [],
+      "hint": "Найдите вопрос Rosa и ответ Eli.",
+      "explanation": "В следующем обзоре проверят влияние на удалённые команды.",
+      "dialogue": "Eli: The recommendation is to move the trial to the west office.\n\nRosa: Would that affect the teams who work remotely?\n\nEli: We have not checked that yet, so I will include it in the next review.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подготовьте краткий ответ аудитории: испытание проходило только в одном офисе, поэтому результат пока нельзя переносить на все команды; предложите следующий шаг.",
+      "answers": [
+        "The trial covered only one office, so we cannot apply the result to every team yet. I suggest testing it with another group"
+      ],
+      "options": [],
+      "hint": "Назовите ограничение данных и предложите проверяемое действие.",
+      "explanation": "Ответ отделяет подтверждённый охват испытания от следующего предложения.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Заметка для выступающего: “Show the cost estimate, mention that remote teams were not included, and invite questions about the next trial.”\n\nПередайте коллеге три пункта подготовки по-английски.",
+      "answers": [
+        "Show the cost estimate, mention that remote teams were not included, and invite questions about the next trial"
+      ],
+      "options": [],
+      "hint": "Сохраните все действия и ограничение по удалённым командам.",
+      "explanation": "В подготовке нужно показать оценку стоимости, назвать ограничение и пригласить вопросы.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Какой вариант можно внедрить раньше? Ответьте вариантом.",
+      "answers": [
+        "the second option",
+        "option two"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после whereas.",
+      "explanation": "Второй вариант можно внедрить раньше.",
+      "transcript": "The first option costs less, whereas the second can be introduced sooner.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The audience raises a concern that the team has already considered. What response keeps the discussion constructive?",
+      "answers": [
+        "That is an important concern; we compared it with the trial results on the next slide"
+      ],
+      "options": [
+        "That is an important concern; we compared it with the trial results on the next slide",
+        "That concern is not worth discussing",
+        "The audience should accept the recommendation without questions",
+        "I will change the recommendation without checking the evidence"
+      ],
+      "hint": "Recognise the question and explain where the relevant evidence appears.",
+      "explanation": "A calm response acknowledges the concern and directs listeners to the supporting evidence.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.presentation-brief.20",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We can recommend the wider rollout ___ the next trial confirms the same result.",
+      "answers": [
+        "provided that"
+      ],
+      "options": [],
+      "hint": "Укажите обязательное условие для рекомендации.",
+      "explanation": "Provided that вводит условие, которое должно выполниться до расширения запуска.",
+      "reviewContext": {
+        "context": "The team can publish the final figures ___ the finance group approves them.",
+        "hint": "Укажите обязательное условие для рекомендации.",
+        "explanation": "Provided that вводит необходимое подтверждение перед публикацией."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.21",
+      "prompt": "Переведите на английский",
+      "context": "Если аудитория спросит о сроках, я покажу график на следующем слайде.",
+      "answers": [
+        "If the audience asks about the timing, I will show the schedule on the next slide"
+      ],
+      "options": [],
+      "hint": "Используйте реальное условие и конкретный ответ.",
+      "explanation": "В First Conditional после if используется Present Simple, затем will + глагол.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.presentation-brief.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Questions from the rehearsal: One listener asked whether the estimate includes staff training. The current slide deck does not show that cost. The presenter will check with Finance and add a note before Friday.\n\nWhat will the presenter check before Friday?",
+      "answers": [
+        "whether the estimate includes staff training",
+        "the training cost"
+      ],
+      "options": [],
+      "hint": "Найдите план после слов will check.",
+      "explanation": "Выступающий уточнит, включено ли обучение сотрудников в смету.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Отправьте организатору последующее сообщение: вы добавили данные о расходах на обучение и просите подтвердить, что слайд с ограничениями останется в презентации.",
+      "answers": [
+        "I have added the staff training costs. Could you confirm that the slide on limitations will remain in the presentation?"
+      ],
+      "options": [],
+      "hint": "Сообщите об изменении и задайте косвенный вопрос.",
+      "explanation": "Вопрос просит подтвердить конкретное решение о слайде.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.presentation-brief.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Final rehearsal note: The recommendation is clear, but the opening statement names the result before the audience knows the problem. Start with the problem, then show the key finding and the proposed action.\n\nWhat should the speaker explain before showing the key finding?",
+      "answers": [
+        "the problem"
+      ],
+      "options": [],
+      "hint": "Следуйте порядку действий в последнем предложении.",
+      "explanation": "Сначала нужно обозначить проблему.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b2.speaking.presentations"
+  ],
+  "modelPhrase": "The trial supports this recommendation, but remote teams still need testing.",
+  "cluster": "Interviews and presentations",
+  "theme": "work",
+  "status": "validated"
+}

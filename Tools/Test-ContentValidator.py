@@ -4,39 +4,32 @@ import json
 import unittest
 from pathlib import Path
 from runpy import run_path
-from unittest.mock import patch
 
-from CurriculumBuild import merge_units
-from ContentV1CCommunication import build_v1c_communication
-from ContentV1DAppliedB2 import build_v1d_applied_b2
 
 ROOT = Path(__file__).resolve().parents[1]
 VALIDATOR_PATH = ROOT / 'Tools/Validate-Content.py'
 SPEC = importlib.util.spec_from_file_location('validate_content', VALIDATOR_PATH)
 VALIDATOR = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(VALIDATOR)
-PLACEMENT_PATH = ROOT / 'Tools/ContentPlacement.py'
-PLACEMENT_SPEC = importlib.util.spec_from_file_location('content_placement', PLACEMENT_PATH)
-PLACEMENT = importlib.util.module_from_spec(PLACEMENT_SPEC)
-PLACEMENT_SPEC.loader.exec_module(PLACEMENT)
+from EnglishTextCheck import english_text_problems
+
+BUILD = run_path(str(ROOT / 'Tools/Build-Content.py'))
+
+
+def source_units(unit_ids):
+    return [json.loads((ROOT / 'Content/Units' / f'{unit_id}.json').read_text(encoding='utf-8')) for unit_id in unit_ids]
 
 
 class ContentValidatorFixtureTests(unittest.TestCase):
-    def test_full_build_preserves_checked_in_catalogue(self):
-        build = run_path(str(ROOT / 'Tools/Build-Content.py'))
-        with patch('builtins.print'):
-            rebuilt = build['build_curriculum'](copy.deepcopy(self.curriculum))
-        self.assertTrue(rebuilt == self.curriculum, 'Full build differs from the checked-in catalogue')
+    def test_full_build_is_byte_identical_to_checked_in_catalogue(self):
+        checked_in = (ROOT / 'Assets/_Project/Content/Resources/Curriculum.json').read_bytes().decode('utf-8')
+        self.assertTrue(BUILD['build_text']() == checked_in.replace('\r\n', '\n'),
+                        'Content sources differ from the checked-in catalogue')
 
-    def test_generated_unit_cannot_drop_existing_exercise(self):
-        existing = {
-            'id': 'sample',
-            'level': 'A1',
-            'exercises': [{'id': 'sample.01'}, {'id': 'sample.02'}],
-        }
-        generated = dict(existing, exercises=[{'id': 'sample.01'}])
-        with self.assertRaisesRegex(ValueError, r'sample\.02'):
-            merge_units([existing], [generated])
+    def test_rebuilt_catalogue_cannot_drop_published_exercise(self):
+        published = {'units': [{'id': 'sample', 'exercises': [{'id': 'sample.01'}, {'id': 'sample.02'}]}]}
+        rebuilt = {'units': [{'id': 'sample', 'exercises': [{'id': 'sample.01'}]}]}
+        self.assertEqual(BUILD['lost_exercise_ids'](published, rebuilt), ['sample.02'])
 
     @classmethod
     def setUpClass(cls):
@@ -50,6 +43,50 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         cls.available_resources = {
             path.relative_to(resources).with_suffix('').as_posix() for path in resources.rglob('*.json')
         }
+
+    def english_problems(self, exercise):
+        unit = {'id': 'sample', 'exercises': [dict({
+            'id': 'sample.01', 'prompt': 'Ответьте', 'context': 'Where is the station?', 'answers': ['near the park'],
+            'options': [], 'hint': 'Подумайте.', 'explanation': 'Ответ: near the park.',
+        }, **exercise)]}
+        return english_text_problems({'units': [unit]}, {}, {}, lexicon={
+            'where', 'is', 'the', 'station', 'near', 'park',
+        }, allowed=set())
+
+    def test_english_check_accepts_known_words_and_inflections(self):
+        self.assertEqual(self.english_problems({}), [])
+
+    def test_english_check_flags_misspelled_word(self):
+        problems = self.english_problems({'answers': ['naer the park']})
+        self.assertIn('Unknown English word "naer" in sample.01.answers', problems)
+
+    def test_english_check_ignores_answer_start_hint(self):
+        self.assertEqual(self.english_problems({'hint': 'Начало ответа: ne…'}), [])
+
+    def test_english_check_flags_duplicate_answers_after_normalization(self):
+        problems = self.english_problems({'answers': ['near the park', 'Near the park.']})
+        self.assertIn('Duplicate answers in sample.01', problems)
+
+    def test_english_check_flags_long_typed_answer(self):
+        problems = self.english_problems({'answers': ['near the park ' * 12]})
+        self.assertIn('answers longer than 160 characters in sample.01', problems)
+
+    def test_english_check_flags_repeated_word_and_double_space(self):
+        problems = self.english_problems({'context': 'Where is the  the station?'})
+        self.assertIn('Double space in sample.01.context', problems)
+        self.assertIn('Repeated word "the" in sample.01.context', problems)
+
+    def test_english_check_requires_expanded_alternative_for_typed_contraction(self):
+        problems = self.english_problems({'answers': ["It isn't near the park"]})
+        self.assertIn('Missing expanded alternative "It is not near the park" in sample.01', problems)
+
+    def test_english_check_skips_question_inversion_and_choice_cards(self):
+        self.assertFalse(any('expanded' in problem for problem in self.english_problems({
+            'answers': ["Isn't it near the park?"],
+        })))
+        self.assertFalse(any('expanded' in problem for problem in self.english_problems({
+            'answers': ["It isn't"], 'options': ["It isn't", 'It is'],
+        })))
 
     def test_invalid_json_reports_fixture_source(self):
         with self.assertRaisesRegex(ValueError, 'invalid-fixture.json'):
@@ -124,6 +161,22 @@ class ContentValidatorFixtureTests(unittest.TestCase):
     def test_story_catalog_accepts_no_authored_stories_yet(self):
         VALIDATOR.validate_story_content({'stories': []})
 
+    def test_story_catalog_requires_two_stories_per_level_within_word_targets(self):
+        def sample(level, words, status='validated'):
+            return {'id': f'story.{level}', 'level': level, 'status': status,
+                    'episodes': [{'text': ' '.join(['word'] * words)}]}
+
+        stories = [sample(level, 150) for level in ('A2', 'B1', 'B2')] * 2 + [sample('C1', 200)] * 2
+        stories += [sample('A1', 150), sample('A1', 80, 'draft')]
+        problems = VALIDATOR.story_catalog_problems(stories)
+        self.assertIn('story.A1 has 150 words; A1 stories need 60-120', problems)
+        self.assertIn('A1 needs at least two non-draft stories', problems)
+        self.assertEqual(len(problems), 2)
+
+    def test_listening_mode_is_rejected_while_out_of_scope(self):
+        content = {'transferLessons': [{'variants': [{'mode': 'TypedRecall'}, {'mode': 'Listening'}]}]}
+        self.assertEqual(list(VALIDATOR.listening_content_paths(content)), ['$.transferLessons[0].variants[1].mode'])
+
     def test_story_rejects_episode_count_outside_four_to_six(self):
         story = self.story_fixture()
         story['episodes'].pop()
@@ -183,7 +236,8 @@ class ContentValidatorFixtureTests(unittest.TestCase):
             VALIDATOR.validate_placement_probes(probes, occupied_ids)
 
     def test_placement_probe_resource_matches_authoring_source(self):
-        self.assertEqual(self.curriculum['placementProbes'], PLACEMENT.build_placement_probes())
+        source = json.loads((ROOT / 'Content/PlacementProbes.json').read_text(encoding='utf-8'))
+        self.assertEqual(self.curriculum['placementProbes'], source)
 
     def test_placement_probes_reject_duplicate_ids(self):
         probes = copy.deepcopy(self.curriculum['placementProbes'])
@@ -269,21 +323,16 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Unknown mission status'):
             VALIDATOR.validate_mission_content(missions, copy.deepcopy(self.skills))
 
-    def test_v1c_builder_adds_six_lessons_with_expected_card_counts_without_vocab_targets(self):
-        units = []
-        build_v1c_communication(units)
+    def test_v1c_source_has_six_lessons_with_expected_card_counts_without_vocab_targets(self):
+        units = source_units((
+            'b1.share-opinion',
+            'b1.support-a-point',
+            'b1.express-concerns',
+            'b2.negotiate-compromise',
+            'b2.write-clear-email',
+            'b2.summarize-discussion',
+        ))
 
-        self.assertEqual(
-            {unit['id'] for unit in units},
-            {
-                'b1.share-opinion',
-                'b1.support-a-point',
-                'b1.express-concerns',
-                'b2.negotiate-compromise',
-                'b2.write-clear-email',
-                'b2.summarize-discussion',
-            }
-        )
         expected_exercise_counts = {
             unit['id']: 10 if unit['id'] == 'b2.write-clear-email' else 8
             for unit in units
@@ -296,21 +345,16 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         email_ids = {exercise['id'] for exercise in email_unit['exercises']}
         self.assertTrue({'b2.write-clear-email.09', 'b2.write-clear-email.10'}.issubset(email_ids))
 
-    def test_v1d_builder_adds_six_applied_b2_lessons_with_expected_card_counts(self):
-        units = []
-        build_v1d_applied_b2(units)
+    def test_v1d_source_has_six_applied_b2_lessons_with_expected_card_counts(self):
+        units = source_units((
+            'b2.weigh-trade-offs',
+            'b2.code-review-feedback',
+            'b2.write-procedure',
+            'b2.follow-complex-instructions',
+            'b2.meeting-follow-up',
+            'b2.disagree-with-evidence',
+        ))
 
-        self.assertEqual(
-            {unit['id'] for unit in units},
-            {
-                'b2.weigh-trade-offs',
-                'b2.code-review-feedback',
-                'b2.write-procedure',
-                'b2.follow-complex-instructions',
-                'b2.meeting-follow-up',
-                'b2.disagree-with-evidence',
-            }
-        )
         expected_exercise_counts = {
             unit['id']: 12 if unit['id'] == 'b2.weigh-trade-offs' else 8
             for unit in units

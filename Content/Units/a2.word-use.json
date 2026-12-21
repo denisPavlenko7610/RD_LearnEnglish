@@ -1,0 +1,948 @@
+{
+  "id": "a2.word-use",
+  "level": "A2",
+  "title": "Слова в полезных сочетаниях",
+  "goal": "Выбрать точное слово для повседневной ситуации.",
+  "rule": "Слова учите вместе с их окружением. Borrow — взять на время, lend — дать на время: I borrow your pen, you lend me your pen. Say — произнести слова (say hello), tell — сообщить кому-то (tell me, tell a story). У do и make свои сочетания: make a mistake, make a phone call, но do the shopping и do me a favour. Для русскоязычных: не говорите do a mistake — ошибку «делают» глаголом make.\n\nCan you lend me your pen? — Можете одолжить мне ручку?\nI made a mistake. — Я ошибся.",
+  "exercises": [
+    {
+      "id": "a2.word-use.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ your charger? I will return it tonight.",
+      "answers": [
+        "borrow"
+      ],
+      "options": [
+        "borrow",
+        "lend",
+        "keep forever",
+        "spend"
+      ],
+      "hint": "Говорящий хочет взять предмет на время.",
+      "explanation": "Borrow — взять у другого; lend — дать другому.",
+      "reviewContext": {
+        "context": "I left my umbrella at home. Can I ___ yours until tomorrow? (Use borrow or lend.)",
+        "hint": "Говорящий хочет взять зонт на время.",
+        "explanation": "Borrow — взять на время. Can I borrow yours? — Можно взять твой зонт?"
+      },
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-use.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Please ___ me the address. Choose say or tell.",
+      "answers": [
+        "tell"
+      ],
+      "options": [],
+      "hint": "После пропуска сразу указан получатель me.",
+      "explanation": "Tell me the address. С say нужно было бы say ... to me.",
+      "reviewContext": {
+        "context": "Please ___ me your order number. (Use say or tell.)",
+        "hint": "Сразу за глаголом стоит получатель me.",
+        "explanation": "Tell me your order number — сообщите мне номер заказа. Say требует другой конструкции."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-use.03",
+      "prompt": "Переведите на английский",
+      "context": "Можно мне одолжить твою ручку? Начните с Can I borrow.",
+      "answers": [
+        "Can I borrow your pen"
+      ],
+      "options": [],
+      "hint": "Pen — один исчисляемый предмет; your заменяет артикль.",
+      "explanation": "Can I borrow your pen? Здесь borrow — взять на время.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-use.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "I lent Sam my charger yesterday. He will give it back tonight.\n\nWho owns the charger: the speaker or Sam?",
+      "answers": [
+        "the speaker",
+        "speaker"
+      ],
+      "options": [],
+      "hint": "Lent — прошедшая форма lend: дал на время.",
+      "explanation": "Зарядка принадлежит говорящему; Sam лишь пользуется ей.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.lend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I can ___ you my umbrella. (Я могу одолжить вам зонт. Начните с l.)",
+      "answers": [
+        "lend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: le…",
+      "explanation": "Lend — дать на время: lend someone something. Borrow — взять на время. Это одно действие с двух сторон.",
+      "vocabularyTerm": "lend",
+      "vocabularyMeaning": "одолжить (дать на время)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Could you ___ me ten pounds until Friday? (Можете одолжить мне десять фунтов до пятницы? Начните с l.)",
+        "hint": "Начало ответа: le…",
+        "explanation": "Lend — дать на время: lend someone something. Borrow — взять на время. Это одно действие с двух сторон."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.lend"
+    },
+    {
+      "id": "a2.word-use.say",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ that again. (Пожалуйста, скажите это ещё раз. Начните с s.)",
+      "answers": [
+        "say"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sa…",
+      "explanation": "Say — произнести слова: say hello, say thank you. Кому говорят, обычно не называют.",
+      "vocabularyTerm": "say",
+      "vocabularyMeaning": "сказать (произнести)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to ___ thank you. (Я хочу сказать спасибо. Начните с s.)",
+        "hint": "Начало ответа: sa…",
+        "explanation": "Say — произнести слова: say hello, say thank you. Кому говорят, обычно не называют."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.say"
+    },
+    {
+      "id": "a2.word-use.tell",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ me the time? (Скажите мне, сколько времени. Начните с t.)",
+      "answers": [
+        "tell"
+      ],
+      "options": [],
+      "hint": "Начало ответа: te…",
+      "explanation": "Tell — сказать кому-то: tell me, tell Anna. Устойчивые сочетания: tell the truth, tell a story.",
+      "vocabularyTerm": "tell",
+      "vocabularyMeaning": "сказать, рассказать (кому-то)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My sister likes to ___ stories. (Моя сестра любит рассказывать истории. Начните с t.)",
+        "hint": "Начало ответа: te…",
+        "explanation": "Tell — сказать кому-то: tell me, tell Anna. Устойчивые сочетания: tell the truth, tell a story."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.tell"
+    },
+    {
+      "id": "a2.word-use.make-a-mistake",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Don’t worry if you ___ in class. (Не волнуйтесь, если ошибётесь на уроке. Три слова с make.)",
+      "answers": [
+        "make a mistake"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make a…",
+      "explanation": "Make a mistake — ошибиться. Ошибку «делают» глаголом make, а не do.",
+      "vocabularyTerm": "make a mistake",
+      "vocabularyMeaning": "ошибиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please check the form again. It is easy to ___. (Проверьте форму ещё раз. Ошибиться легко. Три слова с make.)",
+        "hint": "Начало ответа: make a…",
+        "explanation": "Make a mistake — ошибиться. Ошибку «делают» глаголом make, а не do."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.make-a-mistake"
+    },
+    {
+      "id": "a2.word-use.take-a-photo",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ of you? (Можно вас сфотографировать? Три слова с take.)",
+      "answers": [
+        "take a photo",
+        "take a picture"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take a…",
+      "explanation": "Take a photo — сфотографировать. Можно сказать и take a picture.",
+      "vocabularyTerm": "take a photo",
+      "vocabularyMeaning": "сфотографировать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ of our group. (Пожалуйста, сфотографируйте нашу группу. Три слова с take.)",
+        "hint": "Начало ответа: take a…",
+        "explanation": "Take a photo — сфотографировать. Можно сказать и take a picture."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.take-a-photo"
+    },
+    {
+      "id": "a2.word-use.have-a-look",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ at your map? (Можно взглянуть на вашу карту? Три слова с have.)",
+      "answers": [
+        "have a look",
+        "take a look"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have a look at — взглянуть на что-то. Возможен и вариант take a look.",
+      "vocabularyTerm": "have a look",
+      "vocabularyMeaning": "взглянуть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let me ___ at the menu. (Дайте мне взглянуть на меню. Три слова с have.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have a look at — взглянуть на что-то. Возможен и вариант take a look."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.have-a-look"
+    },
+    {
+      "id": "a2.word-use.pay-attention",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ to the signs on the road. (Пожалуйста, обращайте внимание на знаки на дороге. Два слова с pay.)",
+      "answers": [
+        "pay attention"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pay at…",
+      "explanation": "Pay attention to — обращать внимание на что-то. После attention идёт to.",
+      "vocabularyTerm": "pay attention",
+      "vocabularyMeaning": "обращать внимание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I can’t ___ when it is noisy. (Я не могу сосредоточиться, когда шумно. Два слова с pay.)",
+        "hint": "Начало ответа: pay at…",
+        "explanation": "Pay attention to — обращать внимание на что-то. После attention идёт to."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.pay-attention"
+    },
+    {
+      "id": "a2.word-use.do-the-shopping",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ on Saturday morning. (Я делаю покупки в субботу утром. Три слова с do.)",
+      "answers": [
+        "do the shopping"
+      ],
+      "options": [],
+      "hint": "Начало ответа: do the…",
+      "explanation": "Do the shopping — купить продукты и нужные вещи. Go shopping — пойти по магазинам для удовольствия.",
+      "vocabularyTerm": "do the shopping",
+      "vocabularyMeaning": "сделать покупки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ for me today? (Можешь сегодня сделать за меня покупки? Три слова с do.)",
+        "hint": "Начало ответа: do the…",
+        "explanation": "Do the shopping — купить продукты и нужные вещи. Go shopping — пойти по магазинам для удовольствия."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.do-the-shopping"
+    },
+    {
+      "id": "a2.word-use.do-me-a-favour",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___? I need a lift to the station. (Можешь сделать мне одолжение? Мне нужно подвезти до вокзала. Четыре слова с do.)",
+      "answers": [
+        "do me a favour",
+        "do me a favor"
+      ],
+      "options": [],
+      "hint": "Начало ответа: do me a…",
+      "explanation": "Do someone a favour — сделать кому-то одолжение. Американское написание: favor.",
+      "vocabularyTerm": "do me a favour",
+      "vocabularyMeaning": "сделать мне одолжение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Hi Tom, can you ___? Please send me the file. (Привет, Том, сделаешь мне одолжение? Отправь мне файл. Четыре слова с do.)",
+        "hint": "Начало ответа: do me a…",
+        "explanation": "Do someone a favour — сделать кому-то одолжение. Американское написание: favor."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.do-me-a-favour"
+    },
+    {
+      "id": "a2.word-use.make-a-phone-call",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ before the office closes. (Мне нужно позвонить до закрытия офиса. Начните с make.)",
+      "answers": [
+        "make a phone call",
+        "make a call"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make a p…",
+      "explanation": "Make a phone call — позвонить. Допустим и короткий вариант make a call.",
+      "vocabularyTerm": "make a phone call",
+      "vocabularyMeaning": "позвонить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can I ___ from your office? (Можно позвонить из вашего офиса? Начните с make.)",
+        "hint": "Начало ответа: make a p…",
+        "explanation": "Make a phone call — позвонить. Допустим и короткий вариант make a call."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.make-a-phone-call"
+    },
+    {
+      "id": "a2.word-use.spend-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I like to ___ with my family at the weekend. (Я люблю проводить время с семьёй на выходных. Два слова с spend.)",
+      "answers": [
+        "spend time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spend…",
+      "explanation": "Spend time — проводить время. Spend также значит «тратить деньги».",
+      "vocabularyTerm": "spend time",
+      "vocabularyMeaning": "проводить время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Where do you like to ___ with your friends? (Где вы любите проводить время с друзьями? Два слова с spend.)",
+        "hint": "Начало ответа: spend…",
+        "explanation": "Spend time — проводить время. Spend также значит «тратить деньги»."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.spend-time"
+    },
+    {
+      "id": "a2.word-use.take-part-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you want to ___ the English club? (Вы хотите участвовать в английском клубе? Три слова с take.)",
+      "answers": [
+        "take part in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take p…",
+      "explanation": "Take part in — участвовать в чём-то. После part всегда идёт in.",
+      "vocabularyTerm": "take part in",
+      "vocabularyMeaning": "участвовать в",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Many students ___ the sports day. (Многие студенты участвуют в спортивном дне. Три слова с take.)",
+        "hint": "Начало ответа: take p…",
+        "explanation": "Take part in — участвовать в чём-то. После part всегда идёт in."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.take-part-in"
+    },
+    {
+      "id": "a2.word-use.catch-a-cold",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Wear a coat, or you will ___. (Надень пальто, иначе простудишься. Три слова с catch.)",
+      "answers": [
+        "catch a cold"
+      ],
+      "options": [],
+      "hint": "Начало ответа: catch…",
+      "explanation": "Catch a cold — простудиться. Глагол catch здесь значит «подхватить».",
+      "vocabularyTerm": "catch a cold",
+      "vocabularyMeaning": "простудиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I don’t want to ___ before the trip. (Я не хочу простудиться перед поездкой. Три слова с catch.)",
+        "hint": "Начало ответа: catch…",
+        "explanation": "Catch a cold — простудиться. Глагол catch здесь значит «подхватить»."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.catch-a-cold"
+    },
+    {
+      "id": "a2.word-use.have-a-rest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I’m tired. I need to ___. (Я устал. Мне нужно отдохнуть. Три слова с have.)",
+      "answers": [
+        "have a rest",
+        "take a rest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have a rest — немного отдохнуть. Допустим и вариант take a rest.",
+      "vocabularyTerm": "have a rest",
+      "vocabularyMeaning": "отдохнуть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let’s ___ before we walk to the park. (Давайте отдохнём перед прогулкой в парк. Три слова с have.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have a rest — немного отдохнуть. Допустим и вариант take a rest."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.have-a-rest"
+    },
+    {
+      "id": "a2.word-use.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ me your pen for a minute? I will give it back.",
+      "answers": [
+        "lend"
+      ],
+      "options": [
+        "lend",
+        "borrow",
+        "say",
+        "tell"
+      ],
+      "hint": "Вы просите дать вам ручку на время.",
+      "explanation": "Lend me your pen — одолжите мне ручку. Borrow — взять на время: I want to borrow your pen.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-use.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She wants to ___ us a story about her trip.",
+      "answers": [
+        "tell"
+      ],
+      "options": [
+        "tell",
+        "say",
+        "speak",
+        "talk"
+      ],
+      "hint": "После глагола идут слова us и a story.",
+      "explanation": "Tell us a story — рассказать нам историю. Tell всегда называет того, кому говорят.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-use.07",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I did a mistake in the form. Исправьте фразу.",
+      "answers": [
+        "I made a mistake in the form"
+      ],
+      "options": [],
+      "hint": "Ошибку «делают» другим глаголом.",
+      "explanation": "I made a mistake in the form. Make a mistake — ошибиться, а не do.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-use.08",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можно вас сфотографировать?»",
+      "answers": [
+        "Can I take a photo of you?"
+      ],
+      "options": [],
+      "hint": "Начните с Can I.",
+      "explanation": "Can I take a photo of you? Take a photo of — сфотографировать кого-то.",
+      "tokens": [
+        "Can",
+        "I",
+        "take",
+        "a",
+        "photo",
+        "of",
+        "you?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.word-use.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мне нужно сделать покупки.»",
+      "answers": [
+        "I need to do the shopping."
+      ],
+      "options": [],
+      "hint": "Начните с I need to.",
+      "explanation": "I need to do the shopping. Do the shopping — сделать покупки.",
+      "tokens": [
+        "I",
+        "need",
+        "to",
+        "do",
+        "the",
+        "shopping."
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.word-use.do-the-dishes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ after dinner. (вымыть посуду)",
+      "answers": [
+        "do the dishes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: do the…",
+      "explanation": "Do the dishes — вымыть посуду. I will do the dishes after dinner.",
+      "vocabularyTerm": "do the dishes",
+      "vocabularyMeaning": "вымыть посуду",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We take turns to ___ in our flat. (вымыть посуду)",
+        "hint": "Начало ответа: do the…",
+        "explanation": "Do the dishes — вымыть посуду. We take turns to do the dishes in our flat."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.do-the-dishes"
+    },
+    {
+      "id": "a2.word-use.make-a-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let's ___ before we go shopping. (составить список)",
+      "answers": [
+        "make a list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a list — составить список. Let's make a list before we go shopping.",
+      "vocabularyTerm": "make a list",
+      "vocabularyMeaning": "составить список",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ of the rooms we need to clean? (составить список)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a list — составить список. Can you make a list of the rooms we need to clean?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.make-a-list"
+    },
+    {
+      "id": "a2.word-use.take-notes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I always ___ during a lesson. (делать записи)",
+      "answers": [
+        "take notes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take notes — делать записи. I always take notes during a lesson.",
+      "vocabularyTerm": "take notes",
+      "vocabularyMeaning": "делать записи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ while the guide explains the rules. (делать записи)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take notes — делать записи. Please take notes while the guide explains the rules."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.take-notes"
+    },
+    {
+      "id": "a2.word-use.keep-a-promise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is important to ___ once you make it. (сдержать обещание)",
+      "answers": [
+        "keep a promise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep a…",
+      "explanation": "Keep a promise — сдержать обещание. It is important to keep a promise once you make it.",
+      "vocabularyTerm": "keep a promise",
+      "vocabularyMeaning": "сдержать обещание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He came on Sunday to ___ he had made. (сдержать обещание)",
+        "hint": "Начало ответа: keep a…",
+        "explanation": "Keep a promise — сдержать обещание. He came on Sunday to keep a promise he had made."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.keep-a-promise"
+    },
+    {
+      "id": "a2.word-use.tell-a-joke",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Ben likes to ___ at the end of dinner. (рассказать шутку)",
+      "answers": [
+        "tell a joke"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tell…",
+      "explanation": "Tell a joke — рассказать шутку. Ben likes to tell a joke at the end of dinner.",
+      "vocabularyTerm": "tell a joke",
+      "vocabularyMeaning": "рассказать шутку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ to make us laugh? (рассказать шутку)",
+        "hint": "Начало ответа: tell…",
+        "explanation": "Tell a joke — рассказать шутку. Can you tell a joke to make us laugh?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.tell-a-joke"
+    },
+    {
+      "id": "a2.word-use.say-goodbye",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We went outside to ___ to our guests. (попрощаться)",
+      "answers": [
+        "say goodbye"
+      ],
+      "options": [],
+      "hint": "Начало ответа: say g…",
+      "explanation": "Say goodbye — попрощаться. We went outside to say goodbye to our guests.",
+      "vocabularyTerm": "say goodbye",
+      "vocabularyMeaning": "попрощаться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I forgot to ___ before I left. (попрощаться)",
+        "hint": "Начало ответа: say g…",
+        "explanation": "Say goodbye — попрощаться. I forgot to say goodbye before I left."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.say-goodbye"
+    },
+    {
+      "id": "a2.word-use.do-some-exercise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I try to ___ before work. (немного позаниматься физическими упражнениями)",
+      "answers": [
+        "do some exercise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: do some…",
+      "explanation": "Do some exercise — немного позаниматься физическими упражнениями. I try to do some exercise before work.",
+      "vocabularyTerm": "do some exercise",
+      "vocabularyMeaning": "немного позаниматься физическими упражнениями",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let's ___ in the park this afternoon. (немного позаниматься физическими упражнениями)",
+        "hint": "Начало ответа: do some…",
+        "explanation": "Do some exercise — немного позаниматься физическими упражнениями. Let's do some exercise in the park this afternoon."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.do-some-exercise"
+    },
+    {
+      "id": "a2.word-use.make-a-mess",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please do not ___ in the kitchen. (устроить беспорядок)",
+      "answers": [
+        "make a mess"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a mess — устроить беспорядок. Please do not make a mess in the kitchen.",
+      "vocabularyTerm": "make a mess",
+      "vocabularyMeaning": "устроить беспорядок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Wet shoes always ___ in the hall. (устроить беспорядок)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a mess — устроить беспорядок. Wet shoes always make a mess in the hall."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.make-a-mess"
+    },
+    {
+      "id": "a2.word-use.take-a-seat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ while I get the form. (присесть)",
+      "answers": [
+        "take a seat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take a seat — присесть. Please take a seat while I get the form.",
+      "vocabularyTerm": "take a seat",
+      "vocabularyMeaning": "присесть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can ___ by the window. (присесть)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take a seat — присесть. You can take a seat by the window."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.take-a-seat"
+    },
+    {
+      "id": "a2.word-use.have-a-chat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We stopped to ___ with our neighbour. (поболтать)",
+      "answers": [
+        "have a chat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have a chat — поболтать. We stopped to have a chat with our neighbour.",
+      "vocabularyTerm": "have a chat",
+      "vocabularyMeaning": "поболтать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we ___ after the meeting? (поболтать)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have a chat — поболтать. Can we have a chat after the meeting?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.have-a-chat"
+    },
+    {
+      "id": "a2.word-use.pay-a-visit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let's ___ to Aunt May this weekend. (нанести визит)",
+      "answers": [
+        "pay a visit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pay a…",
+      "explanation": "Pay a visit — нанести визит. Let's pay a visit to Aunt May this weekend.",
+      "vocabularyTerm": "pay a visit",
+      "vocabularyMeaning": "нанести визит",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She went north to ___ to her old teacher. (нанести визит)",
+        "hint": "Начало ответа: pay a…",
+        "explanation": "Pay a visit — нанести визит. She went north to pay a visit to her old teacher."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.pay-a-visit"
+    },
+    {
+      "id": "a2.word-use.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need to ___ a list before we go shopping.",
+      "answers": [
+        "make"
+      ],
+      "options": [
+        "make",
+        "do",
+        "take",
+        "say"
+      ],
+      "hint": "Какой глагол сочетается с a list?",
+      "explanation": "Make a list — составить список.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-use.11",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The guide speaks quickly, so I always ___ during the tour. (Делаю записи, два слова.)",
+      "answers": [
+        "take notes"
+      ],
+      "options": [],
+      "hint": "После take нужно существительное во множественном числе.",
+      "explanation": "Take notes — делать записи во время рассказа или обсуждения.",
+      "reviewContext": {
+        "context": "Please ___ while we discuss the dates. (Делайте записи, два слова.)",
+        "hint": "После take нужно существительное во множественном числе.",
+        "explanation": "Take notes — делать записи во время рассказа или обсуждения. Please take notes while we discuss the dates. (Делайте записи, два слова.)"
+      },
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-use.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Our guide said us a funny story. Замените только said.",
+      "answers": [
+        "Our guide told us a funny story"
+      ],
+      "options": [],
+      "hint": "Нужна прошедшая форма tell.",
+      "explanation": "Told us a story — рассказал нам историю. Tell может сразу вводить адресата.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-use.13",
+      "prompt": "Переведите на английский",
+      "context": "Можете одолжить мне зонт? Используйте lend и an umbrella.",
+      "answers": [
+        "Can you lend me an umbrella",
+        "Could you lend me an umbrella"
+      ],
+      "options": [],
+      "hint": "Кто отдаёт вещь на время? Ваш собеседник.",
+      "explanation": "При lend порядок такой: lend + кому + что.",
+      "lesson": 6,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-use.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What should volunteers do during the talk? Use two words.",
+      "answers": [
+        "take notes"
+      ],
+      "options": [],
+      "hint": "Ищите действие после Please.",
+      "explanation": "Во время инструктажа нужно делать записи. Ограничение на фотографии относится к прогулке.",
+      "transcript": "Notice for volunteers: Please take notes during the safety talk. During the walk, do not take photos of other groups. You will meet your group by the front gate afterwards. Bring a bottle of water and something warm to wear. If you have a question, ask the guide before the group leaves.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Who lent the ladder? Write the name.",
+      "answers": [
+        "Rob"
+      ],
+      "options": [],
+      "hint": "From показывает, у кого взяли лестницу.",
+      "explanation": "Nina borrowed the ladder from Rob. Значит, её дал Rob.",
+      "transcript": "Nina borrowed a ladder from Rob. She used it on Monday and will give it back on Tuesday. She needed it to reach a high shelf at home. There was a little room near her front door, so she left it there until it was time to carry it back.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Please do the shopping after work. I made a list and left it by the kettle. We already have rice.\n\nWhere is the list? Use three words.",
+      "answers": [
+        "by the kettle"
+      ],
+      "options": [],
+      "hint": "После left it указано место.",
+      "explanation": "By the kettle — рядом с чайником. За рисом идти не нужно.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The speaker asked us to have a look at page three first. Then she told us to close the books and listen.\n\nWhich page should the group look at first? Write the page number.",
+      "answers": [
+        "3",
+        "three"
+      ],
+      "options": [],
+      "hint": "Ищите page рядом с first.",
+      "explanation": "Page three — третья страница. Книги закрывают после этого.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "At the repair class, a neighbour lent me a screwdriver, but the instructor asked me to bring my own gloves.\n\nWhat did the neighbour lend? Use two words.",
+      "answers": [
+        "a screwdriver"
+      ],
+      "options": [],
+      "hint": "Разделите то, что дали, и то, что нужно принести.",
+      "explanation": "A screwdriver — отвёртка. Перчатки нужно принести самостоятельно.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите одну просьбу к соседу: «Сделай мне одолжение, пожалуйста». Начните с Please и используйте британское favour или американское favor.",
+      "answers": [
+        "Please do me a favour",
+        "Please do me a favor"
+      ],
+      "options": [],
+      "hint": "С favour употребляется do.",
+      "explanation": "Do me a favour — сделай мне одолжение. Please смягчает просьбу.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.20",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сообщите организатору встречи: «Мне нужно позвонить». Начните с I need to и используйте a phone call.",
+      "answers": [
+        "I need to make a phone call"
+      ],
+      "options": [],
+      "hint": "После need to нужен глагол.",
+      "explanation": "Make a phone call — позвонить. Do с a phone call не употребляется.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы впервые в клубе настольных игр. Напишите организатору: «Можно мне принять участие?» Начните с Can I.",
+      "answers": [
+        "Can I take part"
+      ],
+      "options": [],
+      "hint": "Take part — участвовать.",
+      "explanation": "Can I take part? — просьба присоединиться. Дополнение с in нужно, только если вы называете занятие.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "На кулинарном мастер-классе вы перепутали две миски. Напишите: «Я допустил ошибку». Начните с I.",
+      "answers": [
+        "I made a mistake"
+      ],
+      "options": [],
+      "hint": "Make в прошедшем времени — made.",
+      "explanation": "I made a mistake — я допустил ошибку. Make сочетается с a mistake.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.23",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Еву: «Да, я могу одолжить его тебе». Используйте Yes и lend it to you.",
+      "answers": [
+        "Yes, I can lend it to you",
+        "Yes I can lend it to you"
+      ],
+      "options": [],
+      "hint": "Ева даёт блокнот, поэтому нужен lend.",
+      "explanation": "С местоимением it естествен порядок lend it to you.",
+      "dialogue": "Alex: I forgot my notebook.\n\nEva: I have a spare one.\n\nAlex: Can I borrow it until lunch?",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-use.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Сообщение экскурсовода: “Please take a seat before I show the first slide.” Передайте другу действие по-английски. Начните с We need to.",
+      "answers": [
+        "We need to take a seat"
+      ],
+      "options": [],
+      "hint": "Take a seat — присесть.",
+      "explanation": "We need to take a seat передаёт просьбу экскурсовода без деталей о слайде.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a2.vocabulary.range",
+    "a2.reading.messages"
+  ],
+  "cluster": "Work updates and messages",
+  "theme": "people",
+  "status": "validated"
+}

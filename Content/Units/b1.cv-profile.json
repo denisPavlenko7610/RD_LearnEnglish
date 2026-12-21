@@ -1,0 +1,140 @@
+{
+  "id": "b1.cv-profile",
+  "level": "B1",
+  "title": "Составить краткий профиль CV",
+  "goal": "Кратко описать проверяемые навыки и релевантные обязанности в профиле CV.",
+  "rule": "В кратком профиле назовите релевантную обязанность и навык, которыми можете подтвердить опыт. Не добавляйте вымышленные квалификации.\n\nI have experience preparing weekly reports. — У меня есть опыт подготовки еженедельных отчётов.",
+  "exercises": [
+    {
+      "id": "b1.cv-profile.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Which CV profile gives a specific, supportable fact?",
+      "answers": [
+        "I have experience preparing weekly reports for a small team."
+      ],
+      "options": [
+        "I have experience preparing weekly reports for a small team.",
+        "I am the best person in every team.",
+        "I can do any job perfectly.",
+        "I have every qualification."
+      ],
+      "hint": "Prefer a concrete responsibility over an absolute claim.",
+      "explanation": "A useful profile gives a relevant fact that the applicant can explain.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.cv-profile.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I was responsible ___ preparing the weekly report.",
+      "answers": [
+        "for"
+      ],
+      "options": [],
+      "hint": "После responsible используйте устойчивый предлог.",
+      "explanation": "Responsible for — отвечать за что-либо.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.cv-profile.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «У меня есть опыт подготовки еженедельных отчётов».",
+      "answers": [
+        "I have experience preparing weekly reports."
+      ],
+      "options": [],
+      "hint": "Начните с I have experience…",
+      "explanation": "Experience preparing — опыт подготовки чего-либо.",
+      "tokens": [
+        "I",
+        "have",
+        "experience",
+        "preparing",
+        "weekly",
+        "reports."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.cv-profile.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What is the main point of Jordan’s profile? Answer in one sentence.",
+      "answers": [
+        "Jordan supports an operations team by preparing reports and checking spreadsheet totals.",
+        "Jordan has practical experience supporting a team with reports, spreadsheet checks and an issue tracker."
+      ],
+      "options": [],
+      "hint": "Сведите роль и регулярные обязанности в общий вывод, а не только найдите название инструмента.",
+      "explanation": "Профиль показывает практическую поддержку команды: подготовку отчётов и проверку таблиц; инструмент дополняет этот опыт.",
+      "transcript": "CV profile\nJordan supports a small operations team. Jordan prepares weekly reports and checks spreadsheet totals. Jordan has used the team issue tracker for two years.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.cv-profile.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Какую задачу выполняет человек перед отправкой отчётов?",
+      "answers": [
+        "check the totals"
+      ],
+      "options": [],
+      "hint": "Прослушайте действие перед sharing them.",
+      "explanation": "Перед отправкой человек проверяет суммы: check the totals.",
+      "transcript": "I prepare weekly reports and check the totals before sharing them.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.cv-profile.06",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что Jordan проверяет перед отправкой отчёта? Ответьте коротко.",
+      "answers": [
+        "the totals",
+        "spreadsheet totals"
+      ],
+      "options": [],
+      "hint": "Найдите, что Jordan проверяет в CV profile.",
+      "explanation": "Jordan checks spreadsheet totals before sharing the reports.",
+      "dialogue": "Recruiter: Which part of the role have you done before?\n\nJordan: I have prepared weekly reports for a small team.\n\nRecruiter: What do you check before sending them?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.cv-profile.07",
+      "prompt": "Переведите на английский",
+      "context": "Я отвечал за еженедельные отчёты.",
+      "answers": [
+        "I was responsible for weekly reports.",
+        "I was responsible for the weekly reports."
+      ],
+      "options": [],
+      "hint": "Используйте конструкцию was responsible for.",
+      "explanation": "I was responsible for weekly reports. — Я отвечал за еженедельные отчёты.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.cv-profile.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вымышленный пример для CV: вы два года готовили недельные отчёты и проверяли таблицы. Напишите две короткие строки профиля. Рубрика: назовите одну обязанность и один инструмент; не добавляйте неуказанные квалификации.",
+      "answers": [
+        "I have two years of experience preparing weekly reports. I use spreadsheets to check the totals."
+      ],
+      "options": [],
+      "hint": "Назовите длительность опыта, конкретную обязанность и инструмент.",
+      "explanation": "Это модель для сравнения, а не утверждение о вашем личном опыте.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I have experience preparing weekly reports.",
+  "theme": "work",
+  "canDo": [
+    "кратко описать проверяемые навыки и релевантные обязанности в профиле CV."
+  ],
+  "status": "reviewed"
+}

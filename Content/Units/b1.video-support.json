@@ -1,0 +1,610 @@
+{
+  "id": "b1.video-support",
+  "level": "B1",
+  "title": "Безопасность видеовстреч",
+  "goal": "Проверить запросы приложения и выбрать безопасный способ участия во встрече.",
+  "rule": "Проверяйте, зачем приложению нужны личные данные и разрешения. Unless означает «если не» и вводит исключение; whereas сопоставляет два факта. Вежливый вопрос помогает уточнить цель запроса.\n\nDo not share personal data unless you know who will receive it.\nThe call needs camera access, whereas it does not need your location.",
+  "exercises": [
+    {
+      "id": "b1.video-support.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A video app asks to use your location, although you only need to join a call. What is the safest first step?",
+      "answers": [
+        "Check whether location access is necessary"
+      ],
+      "options": [
+        "Check whether location access is necessary",
+        "Send the host your password",
+        "Post the invitation in a public chat",
+        "Accept every request"
+      ],
+      "hint": "The request is unrelated to joining the call.",
+      "explanation": "Check the purpose of a permission before allowing it. Location access is not needed for every call.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.video-support.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Зачем приложению нужен доступ к камере?»",
+      "answers": [
+        "Why does the app need camera access?"
+      ],
+      "options": [],
+      "hint": "Начните с Why does the app need.",
+      "explanation": "В вопросе с does используйте начальную форму need.",
+      "tokens": [
+        "Why",
+        "does",
+        "the",
+        "app",
+        "need",
+        "camera",
+        "access?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.video-support.permission",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app needs your ___ before it can use the camera. (Приложению нужно разрешение перед использованием камеры.)",
+      "answers": [
+        "permission"
+      ],
+      "options": [],
+      "hint": "Начало ответа: permi…",
+      "explanation": "Permission — разрешение. Camera permission — разрешение на использование камеры.",
+      "vocabularyTerm": "permission",
+      "vocabularyMeaning": "разрешение на доступ",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can change this ___ in your account settings. (Это разрешение можно изменить в настройках аккаунта.)",
+        "hint": "Начало ответа: permi…",
+        "explanation": "Permission — разрешение. Camera permission — разрешение на использование камеры."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.permission"
+    },
+    {
+      "id": "b1.video-support.personal-data",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not enter your ___ on a public page. (Не вводите персональные данные на открытой странице.)",
+      "answers": [
+        "personal data"
+      ],
+      "options": [],
+      "hint": "Начало ответа: person…",
+      "explanation": "Personal data — сведения, по которым можно определить человека.",
+      "vocabularyTerm": "personal data",
+      "vocabularyMeaning": "персональные данные",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The service should protect your ___. (Сервис должен защищать ваши персональные данные.)",
+        "hint": "Начало ответа: person…",
+        "explanation": "Personal data — сведения, по которым можно определить человека."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.personal-data"
+    },
+    {
+      "id": "b1.video-support.suspicious-link",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The message contains a ___ that asks for your password. (В сообщении есть подозрительная ссылка с просьбой ввести пароль.)",
+      "answers": [
+        "suspicious link"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suspici…",
+      "explanation": "Suspicious link — ссылка, которая может вести на небезопасную страницу.",
+      "vocabularyTerm": "suspicious link",
+      "vocabularyMeaning": "подозрительная ссылка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check with the sender before you open a ___. (Уточните у отправителя, прежде чем открывать подозрительную ссылку.)",
+        "hint": "Начало ответа: suspici…",
+        "explanation": "Suspicious link — ссылка, которая может вести на небезопасную страницу."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.suspicious-link"
+    },
+    {
+      "id": "b1.video-support.privacy-notice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read the ___ to see how the app uses your information. (Прочитайте уведомление о конфиденциальности, чтобы узнать, как приложение использует ваши данные.)",
+      "answers": [
+        "privacy notice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: privacy…",
+      "explanation": "Privacy notice — текст о сборе и использовании личной информации.",
+      "vocabularyTerm": "privacy notice",
+      "vocabularyMeaning": "уведомление о конфиденциальности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ explains how long the service keeps account details. (В уведомлении о конфиденциальности объясняется, как долго сервис хранит данные аккаунта.)",
+        "hint": "Начало ответа: privacy…",
+        "explanation": "Privacy notice — текст о сборе и использовании личной информации."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.privacy-notice"
+    },
+    {
+      "id": "b1.video-support.public-wi-fi",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Avoid entering account details over ___. (Не вводите данные аккаунта через общедоступную сеть Wi-Fi.)",
+      "answers": [
+        "public Wi-Fi"
+      ],
+      "options": [],
+      "hint": "Начало ответа: public…",
+      "explanation": "Public Wi-Fi — сеть, доступная многим посетителям, например в кафе или аэропорту.",
+      "vocabularyTerm": "public Wi-Fi",
+      "vocabularyMeaning": "общедоступная сеть Wi-Fi",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I use mobile data instead of ___ for work accounts. (Для рабочих аккаунтов я использую мобильный интернет вместо общедоступной сети Wi-Fi.)",
+        "hint": "Начало ответа: public…",
+        "explanation": "Public Wi-Fi — сеть, доступная многим посетителям, например в кафе или аэропорту."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.public-wi-fi"
+    },
+    {
+      "id": "b1.video-support.two-step-verification",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "With ___, you need a code as well as a password. (При двухэтапной проверке нужен и пароль, и код.)",
+      "answers": [
+        "two-step verification"
+      ],
+      "options": [],
+      "hint": "Начало ответа: two-step v…",
+      "explanation": "Two-step verification — дополнительная проверка при входе в аккаунт.",
+      "vocabularyTerm": "two-step verification",
+      "vocabularyMeaning": "двухэтапная проверка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The account uses ___ to confirm a new sign-in. (В аккаунте используют двухэтапную проверку при новом входе.)",
+        "hint": "Начало ответа: two-step v…",
+        "explanation": "Two-step verification — дополнительная проверка при входе в аккаунт."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.two-step-verification"
+    },
+    {
+      "id": "b1.video-support.data-breach",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The company informed its users about a ___ last week. (На прошлой неделе компания сообщила пользователям об утечке данных.)",
+      "answers": [
+        "data breach"
+      ],
+      "options": [],
+      "hint": "Начало ответа: data…",
+      "explanation": "Data breach — случай, когда защищённые данные становятся доступны без разрешения.",
+      "vocabularyTerm": "data breach",
+      "vocabularyMeaning": "утечка данных",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ can expose customers’ private information. (При утечке данных личная информация клиентов может стать доступной посторонним.)",
+        "hint": "Начало ответа: data…",
+        "explanation": "Data breach — случай, когда защищённые данные становятся доступны без разрешения."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.data-breach"
+    },
+    {
+      "id": "b1.video-support.share-your-location",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You do not need to ___ to join the video call. (Чтобы присоединиться к видеозвонку, не нужно сообщать своё местоположение.)",
+      "answers": [
+        "share your location"
+      ],
+      "options": [],
+      "hint": "Начало ответа: share you…",
+      "explanation": "Share your location — сообщить приложению или людям, где вы находитесь.",
+      "vocabularyTerm": "share your location",
+      "vocabularyMeaning": "делиться своим местоположением",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The app asks whether you want to ___ with other participants. (Приложение спрашивает, хотите ли вы сообщить местоположение другим участникам.)",
+        "hint": "Начало ответа: share you…",
+        "explanation": "Share your location — сообщить приложению или людям, где вы находитесь."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.share-your-location"
+    },
+    {
+      "id": "b1.video-support.report-a-message",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If a stranger sends a suspicious link, ___ and block the sender. (Если незнакомец прислал подозрительную ссылку, пожалуйтесь на сообщение и заблокируйте отправителя.)",
+      "answers": [
+        "report a message"
+      ],
+      "options": [],
+      "hint": "Начало ответа: report a…",
+      "explanation": "Report a message — сообщить сервису о сообщении, которое кажется небезопасным.",
+      "vocabularyTerm": "report a message",
+      "vocabularyMeaning": "пожаловаться на сообщение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can ___ that asks for your account password. (Можно пожаловаться на сообщение с просьбой сообщить пароль.)",
+        "hint": "Начало ответа: report a…",
+        "explanation": "Report a message — сообщить сервису о сообщении, которое кажется небезопасным."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.report-a-message"
+    },
+    {
+      "id": "b1.video-support.meeting-passcode",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The invitation includes a ___ for the private session. (В приглашении есть код доступа к закрытой встрече.)",
+      "answers": [
+        "meeting passcode"
+      ],
+      "options": [],
+      "hint": "Начало ответа: meeting…",
+      "explanation": "Meeting passcode — код, который помогает ограничить доступ к онлайн-встрече.",
+      "vocabularyTerm": "meeting passcode",
+      "vocabularyMeaning": "код доступа к встрече",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Send the ___ only to people who were invited. (Отправляйте код доступа к встрече только приглашённым.)",
+        "hint": "Начало ответа: meeting…",
+        "explanation": "Meeting passcode — код, который помогает ограничить доступ к онлайн-встрече."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.meeting-passcode"
+    },
+    {
+      "id": "b1.video-support.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "You can join the call ___ you enter the meeting passcode.",
+      "answers": [
+        "if"
+      ],
+      "options": [],
+      "hint": "Назовите условие, которое должно выполниться.",
+      "explanation": "If вводит условие: сначала нужно ввести код доступа.",
+      "reviewContext": {
+        "context": "The recording can start ___ all participants give permission.",
+        "hint": "Назовите условие, которое должно выполниться.",
+        "explanation": "If вводит условие, при котором можно начать запись."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.04",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The invitation link look suspicious, so I did not open it. Исправьте фразу.",
+      "answers": [
+        "The invitation link looks suspicious, so I did not open it"
+      ],
+      "options": [],
+      "hint": "Подлежащее link стоит в единственном числе.",
+      "explanation": "В Present Simple после link нужен looks.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.05",
+      "prompt": "Переведите на английский",
+      "context": "Не отправляйте персональные данные в открытый чат.",
+      "answers": [
+        "Do not send personal data in a public chat",
+        "Don’t send personal data in a public chat"
+      ],
+      "options": [],
+      "hint": "Используйте отрицательный повелительный оборот.",
+      "explanation": "Do not send personal data — не отправляйте персональные данные.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.06",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Meeting app notice: Camera and microphone access are used during a call. Location access is optional. The host can admit people from the waiting room. Read the privacy notice before changing account settings.\n\nWhich permission is described as optional? Answer with two words.",
+      "answers": [
+        "location access"
+      ],
+      "options": [],
+      "hint": "Найдите предложение со словом optional.",
+      "explanation": "В уведомлении сказано, что location access is optional.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.07",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Why can Kai refuse the request? Answer with a short phrase.",
+      "answers": [
+        "The permission is optional",
+        "Because the permission is optional"
+      ],
+      "options": [],
+      "hint": "Найдите причину в последней реплике.",
+      "explanation": "Kai говорит, что разрешение optional — необязательное.",
+      "dialogue": "Kai: The app asks to use my contacts.\n\nNoor: Do you need to share contacts for this meeting?\n\nKai: No. The host said that permission is optional.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Попросите ведущего отправить код доступа к встрече лично вам. Начните с Could you.",
+      "answers": [
+        "Could you send me the meeting passcode privately"
+      ],
+      "options": [],
+      "hint": "После send me укажите, что именно нужно отправить.",
+      "explanation": "Could you send me the meeting passcode privately? — вежливая просьба отправить код лично.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Что не следует публиковать в открытом чате? Ответьте двумя словами.",
+      "answers": [
+        "the link"
+      ],
+      "options": [],
+      "hint": "Прослушайте второе предложение.",
+      "explanation": "Говорящий просит не публиковать the link — ссылку.",
+      "transcript": "The passcode is on the invitation. Do not post the link publicly.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A message says your account will close unless you enter your password on an unfamiliar page. What should you do?",
+      "answers": [
+        "Check with the service using a known contact method"
+      ],
+      "options": [
+        "Check with the service using a known contact method",
+        "Enter the password to avoid a delay",
+        "Forward the link to all colleagues",
+        "Share the password with the sender"
+      ],
+      "hint": "Do not rely on contact details supplied in a suspicious message.",
+      "explanation": "Verify an unexpected request through a contact method you already trust.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.video-support.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я пожалуюсь на сообщение и заблокирую отправителя».",
+      "answers": [
+        "I will report it and block the sender."
+      ],
+      "options": [],
+      "hint": "Начните с I will.",
+      "explanation": "Report it и block the sender называют два последовательных действия.",
+      "tokens": [
+        "I",
+        "will",
+        "report",
+        "it",
+        "and",
+        "block",
+        "the",
+        "sender."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b1.video-support.12",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We should not share personal data ___ we know who will receive it.",
+      "answers": [
+        "unless"
+      ],
+      "options": [],
+      "hint": "Нужен союз со значением «если не».",
+      "explanation": "Unless означает «если не»: не делитесь данными, если не знаете получателя.",
+      "reviewContext": {
+        "context": "Do not approve the request ___ the host confirms that it is needed.",
+        "hint": "Нужен союз со значением «если не».",
+        "explanation": "Unless вводит условие, без которого запрос не следует одобрять."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "They did not checked the privacy notice before joining. Исправьте фразу.",
+      "answers": [
+        "They did not check the privacy notice before joining"
+      ],
+      "options": [],
+      "hint": "После did not используйте начальную форму глагола.",
+      "explanation": "После did not нужен check, а не checked.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Online class access: The host enabled a waiting room. Only invited participants may join. If an unfamiliar name requests access, do not admit the person; send the name to the organiser.\n\nWhat should the host do first when an unfamiliar name requests access?",
+      "answers": [
+        "Do not admit the person",
+        "Do not admit them"
+      ],
+      "options": [],
+      "hint": "Следуйте инструкции после условия If an unfamiliar name requests access.",
+      "explanation": "Инструкция прямо говорит не допускать незнакомого участника.",
+      "transfer": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.15",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What will Nora do? Answer with a short phrase.",
+      "answers": [
+        "deny that permission",
+        "deny the permission"
+      ],
+      "options": [],
+      "hint": "Найдите решение в последней реплике.",
+      "explanation": "Nora says she will deny — отклонить — запрос.",
+      "dialogue": "Nora: Should we allow the app to use our contacts?\n\nBen: The meeting only needs audio and video.\n\nNora: Then I will deny that permission.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сообщите коллеге: «Для этого звонка доступ к местоположению необязателен».",
+      "answers": [
+        "Location access is optional for this call"
+      ],
+      "options": [],
+      "hint": "Начните с Location access.",
+      "explanation": "Optional означает «необязательный».",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Сообщение ведущего: “Send the new meeting passcode only to invited participants.”\n\nПередайте правило коллеге по-английски. Начните с Send.",
+      "answers": [
+        "Send the new meeting passcode only to invited participants"
+      ],
+      "options": [],
+      "hint": "Сохраните ограничение для invited participants.",
+      "explanation": "Код нужно отправлять только тем, кого пригласили.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Что следует сделать перед открытием неожиданной ссылки?",
+      "answers": [
+        "Ask the meeting host",
+        "Check with the meeting host"
+      ],
+      "options": [],
+      "hint": "Прослушайте условие с If.",
+      "explanation": "Сначала нужно спросить meeting host — ведущего встречи.",
+      "transcript": "For an unexpected link, ask the host before opening it.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The app requests permission to send notifications. You can still join the meeting without them. What is a reasonable choice?",
+      "answers": [
+        "Decline the request if you do not need notifications"
+      ],
+      "options": [
+        "Decline the request if you do not need notifications",
+        "Share your location instead",
+        "Send the passcode to a stranger",
+        "Give the app your account password"
+      ],
+      "hint": "A non-essential permission can be declined.",
+      "explanation": "The notice says notifications are not required to join the meeting.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.video-support.20",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The call needs camera access, ___ it does not need access to your contacts.",
+      "answers": [
+        "whereas"
+      ],
+      "options": [],
+      "hint": "Сопоставьте две противоположные потребности.",
+      "explanation": "Whereas противопоставляет доступ к камере и ненужный доступ к контактам.",
+      "reviewContext": {
+        "context": "The host can see the invited users, ___ the app does not need your location.",
+        "hint": "Сопоставьте две противоположные потребности.",
+        "explanation": "Whereas связывает две сопоставленные части."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.21",
+      "prompt": "Переведите на английский",
+      "context": "Ведущий отправит ссылку только приглашённым участникам.",
+      "answers": [
+        "The host will send the link only to invited participants"
+      ],
+      "options": [],
+      "hint": "Для будущего действия используйте will.",
+      "explanation": "Only invited participants ограничивает круг получателей ссылки.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.video-support.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Work device guidance: If you entered your password after opening an unexpected link, disconnect the device from the network and contact IT using the number in the staff directory. Keep the message for review.\n\nWhat should you do first after entering the password? Answer with a short action.",
+      "answers": [
+        "Disconnect the device from the network"
+      ],
+      "options": [],
+      "hint": "Найдите первое действие после If you entered your password.",
+      "explanation": "Первым пунктом указано disconnect the device from the network.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы не уверены, действительно ли ведущему нужны ваши личные данные. Попросите его подтвердить запрос. Начните с Could you confirm.",
+      "answers": [
+        "Could you confirm whether you need my personal data"
+      ],
+      "options": [],
+      "hint": "Задайте уточняющий вопрос, прежде чем отправлять данные.",
+      "explanation": "Could you confirm whether you need my personal data? — просьба подтвердить необходимость данных.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.video-support.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Permission summary: Camera and microphone access are used during calls. Location access is optional and only sets the time zone. Contacts are not used. You can change permissions in Settings.\n\nWhich access can you decline without affecting the call? Answer with two words.",
+      "answers": [
+        "location access"
+      ],
+      "options": [],
+      "hint": "Найдите permission, которое названо optional.",
+      "explanation": "Location access is optional, а камера и микрофон используются во время звонка.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b1.interaction.digital-safety"
+  ],
+  "modelPhrase": "Could you explain why the app needs camera access?",
+  "cluster": "Media and technology",
+  "theme": "tech",
+  "status": "validated"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "b2.meeting-follow-up",
+  "level": "B2",
+  "title": "Зафиксировать итог встречи без выдуманных решений",
+  "goal": "Зафиксировать согласованное решение и действия отдельно от вопросов, которые ещё не решены.",
+  "rule": "В follow-up отдельно обозначайте согласованные решения, действия с ответственными и сроки, а также открытые вопросы. Предложение участника не становится решением, пока группа его не подтвердила.\n\nWe agreed to extend the pilot by a week. The second session is still undecided.",
+  "exercises": [
+    {
+      "id": "b2.meeting-follow-up.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Meeting notes: “The team agreed to keep the pilot open for one week. Priya will check room availability by Tuesday. A larger venue was suggested but not decided.” Which recap is accurate?",
+      "answers": [
+        "The pilot continues for one week; Priya checks room availability by Tuesday, and the venue choice is still open."
+      ],
+      "options": [
+        "The pilot continues for one week; Priya checks room availability by Tuesday, and the venue choice is still open.",
+        "The team approved a larger venue and a one-week extension.",
+        "Priya will book the larger venue by Tuesday.",
+        "The venue decision was cancelled."
+      ],
+      "hint": "Разделите согласованные действия и предложение, по которому решения ещё нет.",
+      "explanation": "Заметки подтверждают продление пилота и проверку комнаты, но не выбор площадки.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.meeting-follow-up.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The team agreed to extend the pilot, but the venue choice is still ___.",
+      "answers": [
+        "open"
+      ],
+      "options": [],
+      "hint": "Назовите состояние вопроса, который ещё не решён.",
+      "explanation": "Still open означает, что решения пока нет.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-follow-up.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Зафиксируйте срок проверки и нерешённый вопрос.",
+      "answers": [
+        "Check room availability by Tuesday; venue undecided."
+      ],
+      "options": [],
+      "hint": "Свяжите действие Priya со сроком и не превращайте выбор площадки в решение.",
+      "explanation": "Remains open показывает, что обсуждение выбора ещё не завершено.",
+      "tokens": [
+        "Check",
+        "room",
+        "availability",
+        "by",
+        "Tuesday;",
+        "venue",
+        "undecided."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.meeting-follow-up.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Meeting notes\nDecision: keep the community workshop pilot open for one more week.\nAction: Lee checks room availability by Tuesday.\nOpen question: whether to add a second session; no decision was made.\nSuggestion: Sam mentioned inviting another instructor.\n\nWhich point is explicitly still undecided?",
+      "answers": [
+        "whether to add a second session"
+      ],
+      "options": [],
+      "hint": "Найдите строку Open question.",
+      "explanation": "Заметки прямо говорят, что решение о второй сессии ещё не принято.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-follow-up.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Sam: кратко подведите итог и не выдавайте открытый вопрос за решение.",
+      "answers": [
+        "The pilot continues for one more week, and Lee checks the room by Tuesday. The second session is still undecided.",
+        "We agreed to extend the pilot and check the room; we have not decided about a second session."
+      ],
+      "options": [],
+      "hint": "Включите продление, действие Lee и нерешённый вопрос.",
+      "explanation": "Точный итог различает согласованное действие и вопрос без решения.",
+      "dialogue": "Sam: We agreed to keep the pilot open for another week.\n\nRina: Correct. Lee will check the room by Tuesday.\n\nSam: And did we agree to add a second session?\n\nRina: No, that question is still open.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-follow-up.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подготовьте две строки заметок: принято решение оставить тестирование ещё на неделю; Jordan проверит доступность команды к четвергу; формат отчёта пока не выбран.",
+      "answers": [
+        "Decision: keep the trial open for one more week. Jordan will check team availability by Thursday. The report format is still undecided.",
+        "We agreed to extend the trial by a week. Jordan checks team availability by Thursday; the report format remains open."
+      ],
+      "options": [],
+      "hint": "Пометьте решение и действие отдельно от вопроса, который ещё обсуждается.",
+      "explanation": "Статус still open не превращает предложенный формат в утверждённое решение.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-follow-up.07",
+      "prompt": "Переведите на английский",
+      "context": "Мы подтвердили срок черновика, но окончательное решение по формату остаётся открытым.",
+      "answers": [
+        "We confirmed the draft deadline, but the final decision on the format remains open.",
+        "The draft deadline is confirmed, but we have not made a final decision about the format."
+      ],
+      "options": [],
+      "hint": "Сохраните контраст между подтверждённым сроком и открытым решением.",
+      "explanation": "Confirmed и remains open обозначают разный статус двух пунктов.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-follow-up.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Составьте итог встречи. Подтверждено: пилот продолжается ещё неделю. Действие: Lee проверит комнату к вторнику. Открытый вопрос: добавлять ли вторую сессию. Рубрика: сообщите все три пункта и не утверждайте, что сессию уже добавили.",
+      "answers": [
+        "We agreed to keep the pilot open for one more week. Lee will check room availability by Tuesday. Whether to add a second session remains open."
+      ],
+      "options": [],
+      "hint": "Разделите confirmed decision, assigned action и вопрос без решения.",
+      "explanation": "Итог точно фиксирует договорённость, владельца действия и нерешённый вопрос.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "The pilot continues for one week; the second session remains an open question.",
+  "theme": "work",
+  "canDo": [
+    "зафиксировать согласованное решение и действия отдельно от вопросов, которые ещё не решены."
+  ],
+  "status": "reviewed"
+}

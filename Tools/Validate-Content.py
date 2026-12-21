@@ -10,6 +10,7 @@ from ContentThemes import THEMES, THEME_BY_UNIT
 from LessonPlan import lesson_problems
 from CoursePlan import CLUSTERS, LEXICAL_LESSONS, TEMPLATE_UNITS
 from CourseDescriptors import DESCRIPTORS
+from EnglishTextCheck import english_text_problems
 from UnitTemplate import lexical_template_problems, template_problems
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = ('draft', 'validated', 'reviewed', 'native', 'trialled')
@@ -376,11 +377,41 @@ def validate_story_content(content):
                 choice_ids.add(choice_id)
 
 
+def listening_content_paths(value, path='$'):
+    if isinstance(value, dict):
+        for key, child in value.items():
+            if key in ('mode', 'channel') and child == 'Listening':
+                yield f'{path}.{key}'
+            yield from listening_content_paths(child, f'{path}.{key}')
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from listening_content_paths(child, f'{path}[{index}]')
+
+
+STORY_WORD_TARGETS = {'A1': (60, 120), 'A2': (100, 180), 'B1': (100, 200), 'B2': (150, 260), 'C1': (180, 320)}
+
+
+def story_catalog_problems(stories):
+    problems = []
+    for story in stories:
+        low, high = STORY_WORD_TARGETS[story['level']]
+        words = sum(len(episode['text'].split()) for episode in story['episodes'])
+        if not low <= words <= high:
+            problems.append(f'{story["id"]} has {words} words; {story["level"]} stories need {low}-{high}')
+    for level in STORY_WORD_TARGETS:
+        published = [story for story in stories if story['level'] == level and story['status'] != 'draft']
+        if len(published) < 2:
+            problems.append(f'{level} needs at least two non-draft stories')
+    return problems
+
+
 def check_story_content(project_root=ROOT):
     resources = project_root / 'Assets/_Project/Content/Resources'
     pack = read_json(resources / 'ContentPackManifest.json')
     content = read_json(resources / (pack['storiesResource'] + '.json'))
     validate_story_content(content)
+    problems = story_catalog_problems(content['stories'])
+    assert not problems, 'Story catalogue problems:\n' + '\n'.join(problems)
     return len(content['stories'])
 
 
@@ -651,6 +682,14 @@ def validate(curriculum=None):
     check_placement(data, units)
     missions = check_mission_content()
     story_count = check_story_content()
+    resources = ROOT / 'Assets/_Project/Content/Resources'
+    text_problems = english_text_problems(
+        data, missions, read_json(resources / 'StoryContent.json')
+    )
+    assert not text_problems, 'English text problems:\n' + '\n'.join(text_problems)
+    for name in ('Curriculum', 'MissionContent', 'SkillCatalog', 'StoryContent'):
+        listening = list(listening_content_paths(data if name == 'Curriculum' else read_json(resources / f'{name}.json')))
+        assert not listening, f'Listening is out of scope (GDD LE-152): {name} {listening[:3]}'
     for unit_id in TEMPLATE_UNITS:
         problems = template_problems(next(u for u in units if u['id'] == unit_id))
         assert not problems, f'Unit template problems in {unit_id}: {problems}'

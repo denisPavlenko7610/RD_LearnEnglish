@@ -37,50 +37,60 @@
                             <ui:Button name="continueButton" class="accent grow"/>
                             <ui:Button name="reviewButton" class="ghost hidden"/>
                         </ui:VisualElement>
-                        <ui:VisualElement class="today-focus">
-                            <ui:Label name="todayGoal" class="today-goal"/>
-                            <ui:Label name="todayComposition" class="today-composition"/>
-                        </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement name="checkpointRecovery" class="progress-card hidden">
                         <ui:Label name="checkpointRecoveryTitle" class="card-title"/>
                         <ui:Label name="checkpointRecoveryNote" class="small"/>
                         <ui:Button name="checkpointDiscard" class="primary"/>
                     </ui:VisualElement>
-                    <ui:VisualElement name="timeCard" class="progress-card time-card">
-                        <ui:Label name="timeTitle" class="card-title"/>
-                        <ui:VisualElement name="timeRow" class="tabs">
-                            <ui:Button name="time5"/>
-                            <ui:Button name="time10"/>
-                            <ui:Button name="time15"/>
-                            <ui:Button name="timeFree"/>
+                    <ui:Button name="todayDetailsButton" class="ghost today-details-toggle"/>
+                    <ui:VisualElement name="todayDetails" class="today-details hidden">
+                        <ui:VisualElement class="progress-card today-details-plan">
+                            <ui:Label name="todayGoal" class="card-title"/>
+                            <ui:Label name="todayComposition" class="small"/>
                         </ui:VisualElement>
-                        <ui:Label name="timeNote" class="small"/>
-                    </ui:VisualElement>
-                    <ui:VisualElement class="progress-card">
-                        <ui:VisualElement class="row progress-head">
-                            <ui:Label name="progressTitle" class="card-title"/>
-                            <ui:VisualElement class="grow"/>
-                            <ui:Label name="reviewCount" class="pill"/>
-                            <ui:Button name="progressButton" class="ghost"/>
+                        <ui:VisualElement name="timeCard" class="progress-card time-card">
+                            <ui:Label name="timeTitle" class="card-title"/>
+                            <ui:VisualElement name="timeRow" class="tabs">
+                                <ui:Button name="time5"/>
+                                <ui:Button name="time10"/>
+                                <ui:Button name="time15"/>
+                                <ui:Button name="timeFree"/>
+                            </ui:VisualElement>
+                            <ui:Label name="timeNote" class="small"/>
                         </ui:VisualElement>
-                        <ui:VisualElement class="stats">
-                            <ui:VisualElement class="stat">
-                                <ui:Label name="statSeen" class="stat-value"/>
-                                <ui:Label name="statSeenLabel" class="stat-label"/>
+                        <ui:VisualElement class="progress-card">
+                            <ui:VisualElement class="row progress-head">
+                                <ui:Label name="progressTitle" class="card-title"/>
+                                <ui:VisualElement class="grow"/>
+                                <ui:Label name="reviewCount" class="pill"/>
+                                <ui:Button name="progressButton" class="ghost"/>
                             </ui:VisualElement>
-                            <ui:VisualElement class="stat stat-recall">
-                                <ui:Label name="statRecall" class="stat-value"/>
-                                <ui:Label name="statRecallLabel" class="stat-label"/>
+                            <ui:Label name="homeRouteProgress" class="rule home-route-progress"/>
+                            <ui:Label name="homeCourseProgress" class="small"/>
+                            <ui:VisualElement name="homeCourseBar" class="progress-stack">
+                                <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                                <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                                <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
                             </ui:VisualElement>
-                            <ui:VisualElement class="stat stat-delayed">
-                                <ui:Label name="statDelayed" class="stat-value"/>
-                                <ui:Label name="statDelayedLabel" class="stat-label"/>
+                            <ui:VisualElement class="stats">
+                                <ui:VisualElement class="stat">
+                                    <ui:Label name="statSeen" class="stat-value"/>
+                                    <ui:Label name="statSeenLabel" class="stat-label"/>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="stat stat-recall">
+                                    <ui:Label name="statRecall" class="stat-value"/>
+                                    <ui:Label name="statRecallLabel" class="stat-label"/>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="stat stat-delayed">
+                                    <ui:Label name="statDelayed" class="stat-value"/>
+                                    <ui:Label name="statDelayedLabel" class="stat-label"/>
+                                </ui:VisualElement>
                             </ui:VisualElement>
                         </ui:VisualElement>
                     </ui:VisualElement>
                 </ui:VisualElement>
-                <ui:VisualElement name="practiceSection" class="course">
+                <ui:VisualElement name="practiceSection" class="course hidden">
                     <ui:VisualElement class="row">
                         <ui:Label name="courseLabel" class="eyebrow"/>
                         <ui:VisualElement class="grow"/>
@@ -746,22 +756,168 @@
                     <ui:Label name="progressScreenTitle" class="topic-title"/>
                 </ui:VisualElement>
                 <ui:Label name="progressScreenNote" class="small"/>
-                <ui:VisualElement class="stats progress-summary">
-                    <ui:VisualElement class="stat">
-                        <ui:Label name="progressSkillCount" class="stat-value"/>
-                        <ui:Label name="progressSkillCountLabel" class="stat-label"/>
+                <ui:VisualElement name="courseProgressCard" class="progress-card course-progress">
+                    <ui:Label name="courseProgressTitle" class="card-title"/>
+                    <ui:Label name="courseProgressSummary" class="rule"/>
+                    <ui:VisualElement name="courseProgressBar" class="progress-stack">
+                        <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                        <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                        <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
                     </ui:VisualElement>
-                    <ui:VisualElement class="stat stat-recall">
-                        <ui:Label name="progressIndependentCount" class="stat-value"/>
-                        <ui:Label name="progressIndependentCountLabel" class="stat-label"/>
+                    <ui:VisualElement class="progress-legend">
+                        <ui:VisualElement class="row progress-legend-item">
+                            <ui:VisualElement class="progress-swatch progress-stack-delayed"/>
+                            <ui:Label name="courseLegendDelayed" class="small progress-legend-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="row progress-legend-item">
+                            <ui:VisualElement class="progress-swatch progress-stack-recalled"/>
+                            <ui:Label name="courseLegendRecalled" class="small progress-legend-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="row progress-legend-item">
+                            <ui:VisualElement class="progress-swatch progress-stack-practised"/>
+                            <ui:Label name="courseLegendPractised" class="small progress-legend-text"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="row progress-legend-item">
+                            <ui:VisualElement class="progress-swatch progress-stack-empty"/>
+                            <ui:Label name="courseLegendNotStarted" class="small progress-legend-text"/>
+                        </ui:VisualElement>
                     </ui:VisualElement>
-                    <ui:VisualElement class="stat stat-delayed">
-                        <ui:Label name="progressAppliedCount" class="stat-value"/>
-                        <ui:Label name="progressAppliedCountLabel" class="stat-label"/>
+                    <ui:Label name="courseProgressTopics" class="small"/>
+                    <ui:Label name="courseProgressNote" class="small"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="levelProgressCard" class="progress-card">
+                    <ui:Label name="levelProgressTitle" class="card-title"/>
+                    <ui:Label name="levelProgressNote" class="small"/>
+                    <ui:VisualElement name="levelProgressA0Row" class="progress-breakdown-row">
+                        <ui:Label name="levelProgressA0" class="small"/>
+                        <ui:VisualElement name="levelProgressA0Bar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
                     </ui:VisualElement>
-                    <ui:VisualElement class="stat">
-                        <ui:Label name="progressNeedsRefreshCount" class="stat-value"/>
-                        <ui:Label name="progressNeedsRefreshCountLabel" class="stat-label"/>
+                    <ui:VisualElement name="levelProgressA1Row" class="progress-breakdown-row">
+                        <ui:Label name="levelProgressA1" class="small"/>
+                        <ui:VisualElement name="levelProgressA1Bar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="levelProgressA2Row" class="progress-breakdown-row">
+                        <ui:Label name="levelProgressA2" class="small"/>
+                        <ui:VisualElement name="levelProgressA2Bar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="levelProgressB1Row" class="progress-breakdown-row">
+                        <ui:Label name="levelProgressB1" class="small"/>
+                        <ui:VisualElement name="levelProgressB1Bar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="levelProgressB2Row" class="progress-breakdown-row">
+                        <ui:Label name="levelProgressB2" class="small"/>
+                        <ui:VisualElement name="levelProgressB2Bar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="levelProgressC1Row" class="progress-breakdown-row">
+                        <ui:Label name="levelProgressC1" class="small"/>
+                        <ui:VisualElement name="levelProgressC1Bar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="themeProgressCard" class="progress-card">
+                    <ui:Label name="themeProgressTitle" class="card-title"/>
+                    <ui:VisualElement name="themeProgresspeopleRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresspeople" class="small"/>
+                        <ui:VisualElement name="themeProgresspeopleBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgressfoodRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgressfood" class="small"/>
+                        <ui:VisualElement name="themeProgressfoodBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgresshomeRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresshome" class="small"/>
+                        <ui:VisualElement name="themeProgresshomeBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgresscityRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresscity" class="small"/>
+                        <ui:VisualElement name="themeProgresscityBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgresstimeRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresstime" class="small"/>
+                        <ui:VisualElement name="themeProgresstimeBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgressleisureRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgressleisure" class="small"/>
+                        <ui:VisualElement name="themeProgressleisureBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgressworkRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresswork" class="small"/>
+                        <ui:VisualElement name="themeProgressworkBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgresshealthRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresshealth" class="small"/>
+                        <ui:VisualElement name="themeProgresshealthBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgresstechRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgresstech" class="small"/>
+                        <ui:VisualElement name="themeProgresstechBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="themeProgressideasRow" class="progress-breakdown-row">
+                        <ui:Label name="themeProgressideas" class="small"/>
+                        <ui:VisualElement name="themeProgressideasBar" class="progress-stack">
+                            <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                            <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                        </ui:VisualElement>
                     </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="weeklyReviewCard" class="progress-card weekly-review">
@@ -796,6 +952,25 @@
                     <ui:Button name="weeklyReviewRetry" class="ghost hidden"/>
                 </ui:VisualElement>
                 <ui:VisualElement class="progress-card progress-skills-card">
+                    <ui:Label name="progressSkillsTitle" class="card-title"/>
+                    <ui:VisualElement class="stats progress-summary">
+                        <ui:VisualElement class="stat">
+                            <ui:Label name="progressSkillCount" class="stat-value"/>
+                            <ui:Label name="progressSkillCountLabel" class="stat-label"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="stat stat-recall">
+                            <ui:Label name="progressIndependentCount" class="stat-value"/>
+                            <ui:Label name="progressIndependentCountLabel" class="stat-label"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="stat stat-delayed">
+                            <ui:Label name="progressAppliedCount" class="stat-value"/>
+                            <ui:Label name="progressAppliedCountLabel" class="stat-label"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="stat">
+                            <ui:Label name="progressNeedsRefreshCount" class="stat-value"/>
+                            <ui:Label name="progressNeedsRefreshCountLabel" class="stat-label"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
                     <ui:Label name="progressChannelsNote" class="small"/>
                     <ui:Label name="progressSkillListEmpty" class="small hidden"/>
                     <ui:ListView name="progressSkillList" item-template="ProgressSkillRow.uxml" virtualization-method="DynamicHeight" selection-type="None" class="progress-skill-list"/>
@@ -991,6 +1166,7 @@
                 <ui:Label name="lessonTopic" class="topic-title"/>
                 <ui:Label name="lessonEvidence" class="evidence-note"/>
                 <ui:Label name="lessonStep" class="small hidden"/>
+                <ui:Label name="lessonTopicProgress" class="small hidden"/>
                 <ui:VisualElement name="lessonExitConfirmation" class="reference lesson-exit-confirmation hidden">
                     <ui:Label name="lessonExitTitle" class="feedback-title"/>
                     <ui:Label name="lessonExitNote" class="rule"/>
@@ -1110,6 +1286,7 @@
                     <ui:Label name="doneCanDoNote" class="small hidden"/>
                     <ui:Label name="donePractice" class="rule hidden"/>
                     <ui:Label name="doneNote" class="rule"/>
+                    <ui:Label name="doneProgress" class="rule done-progress hidden"/>
                     <ui:Label name="doneTip" class="small hidden"/>
                     <ui:Label name="rateTitle" class="small"/>
                     <ui:VisualElement name="rateRow" class="row rate-row">

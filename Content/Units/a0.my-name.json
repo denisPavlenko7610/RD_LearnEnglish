@@ -1,0 +1,417 @@
+{
+  "id": "a0.my-name",
+  "level": "A0",
+  "title": "Меня зовут…",
+  "goal": "Назвать своё имя, спросить имя и сказать, откуда вы.",
+  "rule": "My name is Anna — «Меня зовут Анна». Короче: I'm Anna (I'm = I am). What's your name? — «Как вас зовут?». Nice to meet you — «приятно познакомиться». Where are you from? — «Откуда вы?». I'm from Ukraine — «Я из Украины».\n\nWhat's your name? — Как вас зовут?\nI'm from Poland. — Я из Польши.",
+  "exercises": [
+    {
+      "id": "a0.my-name.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «Меня зовут Анна»?",
+      "answers": [
+        "My name is Anna",
+        "I'm Anna",
+        "I am Anna"
+      ],
+      "options": [
+        "My name is Anna",
+        "Your name is Anna",
+        "His name is Anna",
+        "What is your name"
+      ],
+      "hint": "Меня — это my.",
+      "explanation": "My name is Anna — «Меня зовут Анна». Короче: I'm Anna.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "What's your name?"
+      ],
+      "options": [
+        "What's your name?",
+        "Where are you from?",
+        "Nice to meet you.",
+        "Thank you."
+      ],
+      "hint": "Вопрос про имя.",
+      "explanation": "What's your name? — «Как вас зовут?»",
+      "transcript": "What's your name?",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как спросить «Как вас зовут?»",
+      "answers": [
+        "What's your name?",
+        "What is your name?"
+      ],
+      "options": [
+        "What's your name?",
+        "Where are you from?",
+        "My name is Anna.",
+        "Nice to meet you."
+      ],
+      "hint": "Слово name — «имя».",
+      "explanation": "What's your name? — «Как вас зовут?»",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вам представили человека. Что вы скажете?",
+      "answers": [
+        "Nice to meet you."
+      ],
+      "options": [
+        "Nice to meet you.",
+        "Goodbye.",
+        "Please.",
+        "Where are you from?"
+      ],
+      "hint": "Вы рады знакомству.",
+      "explanation": "Nice to meet you. — «Приятно познакомиться».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "I'm from Ukraine."
+      ],
+      "options": [
+        "I'm from Ukraine.",
+        "I'm from Poland.",
+        "I'm from Spain.",
+        "I'm from Italy."
+      ],
+      "hint": "Слушайте название страны.",
+      "explanation": "I'm from Ukraine. — «Я из Украины». From — «из».",
+      "transcript": "I'm from Ukraine.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ответит Анна?",
+      "answers": [
+        "I'm Anna.",
+        "My name is Anna.",
+        "I am Anna."
+      ],
+      "options": [
+        "I'm Anna.",
+        "I'm from Anna.",
+        "You're Anna.",
+        "Anna, please."
+      ],
+      "hint": "Анна называет своё имя.",
+      "explanation": "I'm Anna. — «Я Анна». Можно и My name is Anna.",
+      "dialogue": "Anna: Hello! What's your name?\n\nTom: I'm Tom. What's your name?",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Меня зовут Том.»",
+      "answers": [
+        "My name is Tom",
+        "I'm Tom"
+      ],
+      "options": [],
+      "hint": "Начните со слова my.",
+      "explanation": "My name is Tom. Короче: I'm Tom.",
+      "tokens": [
+        "My",
+        "name",
+        "is",
+        "Tom"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.my-name.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как сказать «Я из Польши»?",
+      "answers": [
+        "I'm from Poland",
+        "I am from Poland"
+      ],
+      "options": [
+        "I'm from Poland",
+        "I'm from Germany",
+        "I'm from Spain",
+        "I'm from Italy"
+      ],
+      "hint": "Poland — «Польша».",
+      "explanation": "I'm from Poland — «Я из Польши».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «Откуда вы?»",
+      "answers": [
+        "Where are you from?"
+      ],
+      "options": [
+        "Where are you from?",
+        "What's your name?",
+        "Nice to meet you.",
+        "Thank you."
+      ],
+      "hint": "Вопрос начинается с where — «где, откуда».",
+      "explanation": "Where are you from? — «Откуда вы?»",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ответит Майя?",
+      "answers": [
+        "Nice to meet you, Ben."
+      ],
+      "options": [
+        "Nice to meet you, Ben.",
+        "Goodbye, Ben.",
+        "Please, Ben.",
+        "Where is Ben?"
+      ],
+      "hint": "Ответьте так же вежливо.",
+      "explanation": "Nice to meet you, Ben. — «Приятно познакомиться, Бен».",
+      "dialogue": "Ben: Nice to meet you. I'm Ben.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Откуда вы?»",
+      "answers": [
+        "Where are you from?"
+      ],
+      "options": [],
+      "hint": "Вопрос начинается с where.",
+      "explanation": "Where are you from? В конце стоит from.",
+      "tokens": [
+        "Where",
+        "are",
+        "you",
+        "from?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.my-name.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Приятно познакомиться, Анна.»",
+      "answers": [
+        "Nice to meet you, Anna"
+      ],
+      "options": [],
+      "hint": "Имя ставят в конце.",
+      "explanation": "Nice to meet you, Anna.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you,",
+        "Anna"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.my-name.13",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "My name is Maya."
+      ],
+      "options": [
+        "My name is Maya.",
+        "My name is Tom.",
+        "My name is Ben.",
+        "My name is Anna."
+      ],
+      "hint": "Слушайте имя в конце.",
+      "explanation": "My name is Maya. — «Меня зовут Майя».",
+      "transcript": "My name is Maya.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.14",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Анна из Польши. Что она ответит?",
+      "answers": [
+        "I'm from Poland.",
+        "I am from Poland."
+      ],
+      "options": [
+        "I'm from Poland.",
+        "I'm from Germany.",
+        "I'm from Spain.",
+        "I'm from Italy."
+      ],
+      "hint": "Poland — «Польша».",
+      "explanation": "I'm from Poland. — «Я из Польши».",
+      "dialogue": "Tom: Where are you from?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.name",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is your ___? (Как ваше имя? Начните с n.)",
+      "answers": [
+        "name"
+      ],
+      "options": [],
+      "hint": "Начало ответа: na…",
+      "explanation": "Name — «имя». My name is… — «Меня зовут…».",
+      "vocabularyTerm": "name",
+      "vocabularyMeaning": "имя, название",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is Tom. (Меня зовут Том. Начните с n.)",
+        "hint": "Начало ответа: na…",
+        "explanation": "Name — «имя». My name is… — «Меня зовут…»."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.name"
+    },
+    {
+      "id": "a0.my-name.15",
+      "prompt": "Переведите на английский",
+      "context": "Приятно познакомиться.",
+      "answers": [
+        "Nice to meet you"
+      ],
+      "options": [],
+      "hint": "Слово meet — «встретить».",
+      "explanation": "Nice to meet you. — «Приятно познакомиться».",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.my-name.16",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите Тому: «Я из Германии.»",
+      "answers": [
+        "I'm from Germany",
+        "I am from Germany"
+      ],
+      "options": [],
+      "hint": "Начните с I'm.",
+      "explanation": "I'm from Germany. — «Я из Германии».",
+      "tokens": [
+        "I'm",
+        "from",
+        "Germany"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.my-name.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вас спросили: «Where are you from?» Выберите ответ.",
+      "answers": [
+        "I'm from Ukraine."
+      ],
+      "options": [
+        "I'm from Ukraine.",
+        "My name is Anna.",
+        "Nice to meet you.",
+        "Goodbye."
+      ],
+      "hint": "Нужен ответ про страну.",
+      "explanation": "I'm from Ukraine. — «Я из Украины».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.18",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Выберите полное приветствие.",
+      "answers": [
+        "Hello! I'm Anna."
+      ],
+      "options": [
+        "Hello! I'm Anna.",
+        "Goodbye! I'm Anna.",
+        "Please! I'm Anna.",
+        "Thank you! I'm Anna."
+      ],
+      "hint": "Так знакомятся.",
+      "explanation": "Hello! I'm Anna. — «Здравствуйте! Я Анна».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Nice to meet you, Tom."
+      ],
+      "options": [
+        "Nice to meet you, Tom.",
+        "Nice to meet you, Ben.",
+        "Nice to meet you, Anna.",
+        "Nice to meet you, Maya."
+      ],
+      "hint": "Слушайте имя в конце.",
+      "explanation": "Nice to meet you, Tom. — «Приятно познакомиться, Том».",
+      "transcript": "Nice to meet you, Tom.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.my-name.20",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Майя из Испании. Что она ответит?",
+      "answers": [
+        "I'm from Spain.",
+        "I am from Spain."
+      ],
+      "options": [
+        "I'm from Spain.",
+        "I'm from Germany.",
+        "I'm from Poland.",
+        "I'm from Italy."
+      ],
+      "hint": "Spain — «Испания».",
+      "explanation": "I'm from Spain. — «Я из Испании».",
+      "dialogue": "Maya: Where are you from?\n\nBen: I'm from Germany. Where are you from?",
+      "lesson": 3,
+      "stage": "recognise"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Hello! My name is Anna.",
+  "theme": "people",
+  "status": "validated",
+  "canDo": [
+    "сказать, как вас зовут, и спросить имя: My name is Anna. What’s your name?",
+    "спросить «Откуда вы?» и сказать, откуда вы: Where are you from? I’m from Poland.",
+    "познакомиться: Hello! I’m Anna. Nice to meet you."
+  ]
+}

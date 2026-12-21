@@ -1,0 +1,551 @@
+{
+  "id": "a1.getting-around",
+  "level": "A1",
+  "title": "Ориентиры и дорога",
+  "goal": "Понять, где повернуть и как найти нужное место.",
+  "rule": "Дорогу объясняют короткими командами: go straight, turn left, turn right. Слева и справа — on the left и on the right. Go past — пройти мимо, cross the road — перейти дорогу, at the end of the street — в конце улицы. Для русскоязычных: место поворота называют с at: turn left at the bank, а не in the bank.\n\nGo straight, then turn left at the bank. — Идите прямо, потом поверните налево у банка.\nThe station is on the right. — Вокзал справа.",
+  "exercises": [
+    {
+      "id": "a1.getting-around.go-straight",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ and you’ll see the station. (Идите прямо. Два слова с go.)",
+      "answers": [
+        "go straight"
+      ],
+      "options": [
+        "go straight",
+        "traffic lights",
+        "next to",
+        "turn left"
+      ],
+      "hint": "Начало ответа: go st…",
+      "explanation": "Go straight — продолжить путь без поворота.",
+      "vocabularyTerm": "go straight",
+      "vocabularyMeaning": "идти прямо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "At the corner, ___ towards the park. (Идите прямо. Два слова с go.)",
+        "hint": "Начало ответа: go st…",
+        "explanation": "Go straight — продолжить путь без поворота."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.go-straight"
+    },
+    {
+      "id": "a1.getting-around.turn-left",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ at the bank. (Поверните налево. Два слова с turn.)",
+      "answers": [
+        "turn left"
+      ],
+      "options": [
+        "turn left",
+        "go past",
+        "traffic lights",
+        "next to"
+      ],
+      "hint": "Начало ответа: turn…",
+      "explanation": "Turn left — повернуть налево. At указывает место поворота.",
+      "vocabularyTerm": "turn left",
+      "vocabularyMeaning": "повернуть налево",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Walk past the café, then ___. (Затем поверните налево. Два слова с turn.)",
+        "hint": "Начало ответа: turn…",
+        "explanation": "Turn left — повернуть налево. At указывает место поворота."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.turn-left"
+    },
+    {
+      "id": "a1.getting-around.next-to",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The pharmacy is right ___ the café. (Прямо рядом с кафе. Начните с next.)",
+      "answers": [
+        "next to"
+      ],
+      "options": [
+        "next to",
+        "go past",
+        "traffic lights",
+        "turn left"
+      ],
+      "hint": "Начало ответа: nex…",
+      "explanation": "Next to означает непосредственное соседство.",
+      "vocabularyTerm": "next to",
+      "vocabularyMeaning": "рядом с",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Sit ___ me, please. (Рядом со мной. Начните с next.)",
+        "hint": "Начало ответа: nex…",
+        "explanation": "Next to означает непосредственное соседство."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.next-to"
+    },
+    {
+      "id": "a1.getting-around.on-the-right",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The shop is ___, after the bridge. (Справа. Три слова с right.)",
+      "answers": [
+        "on the right"
+      ],
+      "options": [
+        "on the right",
+        "across the street",
+        "cross the road",
+        "on the left"
+      ],
+      "hint": "Начало ответа: on the…",
+      "explanation": "On the right указывает сторону по ходу движения или взгляда.",
+      "vocabularyTerm": "on the right",
+      "vocabularyMeaning": "справа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The café is the second door ___. (Вторая дверь справа. Три слова с right.)",
+        "hint": "Начало ответа: on the…",
+        "explanation": "On the right указывает сторону по ходу движения или взгляда."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.on-the-right"
+    },
+    {
+      "id": "a1.getting-around.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «идти прямо»?",
+      "answers": [
+        "go straight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go st…",
+      "explanation": "Пары: go straight — идти прямо; turn left — повернуть налево; next to — рядом с; on the right — справа.",
+      "pairs": [
+        {
+          "left": "go straight",
+          "right": "идти прямо"
+        },
+        {
+          "left": "turn left",
+          "right": "повернуть налево"
+        },
+        {
+          "left": "next to",
+          "right": "рядом с"
+        },
+        {
+          "left": "on the right",
+          "right": "справа"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.getting-around.across-the-street",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bank is ___ from the bakery. (Через дорогу от пекарни. Три слова с street.)",
+      "answers": [
+        "across the street"
+      ],
+      "options": [
+        "across the street",
+        "cross the road",
+        "on the right",
+        "on the left"
+      ],
+      "hint": "Начало ответа: across t…",
+      "explanation": "Across the street from — по ту сторону улицы от указанного места.",
+      "vocabularyTerm": "across the street",
+      "vocabularyMeaning": "на другой стороне улицы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There is a shop ___ from our hotel. (Через дорогу. Три слова с street.)",
+        "hint": "Начало ответа: across t…",
+        "explanation": "Across the street from — по ту сторону улицы от указанного места."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.across-the-street"
+    },
+    {
+      "id": "a1.getting-around.turn-right",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ at the traffic lights. (Поверните направо у светофора. Два слова с turn.)",
+      "answers": [
+        "turn right"
+      ],
+      "options": [
+        "turn right",
+        "next to",
+        "go past",
+        "go straight"
+      ],
+      "hint": "Начало ответа: turn…",
+      "explanation": "Turn right — повернуть направо. Turn left — повернуть налево.",
+      "vocabularyTerm": "turn right",
+      "vocabularyMeaning": "повернуть направо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Go straight, then ___ at the bank. (Идите прямо, потом поверните направо у банка. Два слова с turn.)",
+        "hint": "Начало ответа: turn…",
+        "explanation": "Turn right — повернуть направо. Turn left — повернуть налево."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.turn-right"
+    },
+    {
+      "id": "a1.getting-around.on-the-left",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The post office is ___. (Почта слева. Три слова с left.)",
+      "answers": [
+        "on the left"
+      ],
+      "options": [
+        "on the left",
+        "cross the road",
+        "across the street",
+        "on the right"
+      ],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the left — слева. On the right — справа.",
+      "vocabularyTerm": "on the left",
+      "vocabularyMeaning": "слева",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can see the park ___ after the bridge. (Парк виден слева после моста. Три слова с left.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the left — слева. On the right — справа."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.on-the-left"
+    },
+    {
+      "id": "a1.getting-around.go-past",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the bank and turn left. (Пройдите мимо банка и поверните налево. Два слова с go.)",
+      "answers": [
+        "go past"
+      ],
+      "options": [
+        "go past",
+        "turn right",
+        "traffic lights",
+        "go straight"
+      ],
+      "hint": "Начало ответа: go…",
+      "explanation": "Go past — пройти или проехать мимо.",
+      "vocabularyTerm": "go past",
+      "vocabularyMeaning": "пройти мимо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You will ___ a small shop. (Вы пройдёте мимо маленького магазина. Два слова с go.)",
+        "hint": "Начало ответа: go…",
+        "explanation": "Go past — пройти или проехать мимо."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.go-past"
+    },
+    {
+      "id": "a1.getting-around.cross-the-road",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Be careful when you ___. (Будьте осторожны, когда переходите дорогу. Три слова с cross.)",
+      "answers": [
+        "cross the road",
+        "cross the street"
+      ],
+      "options": [
+        "cross the road",
+        "across the street",
+        "on the left",
+        "on the right"
+      ],
+      "hint": "Начало ответа: cross t…",
+      "explanation": "Cross the road — перейти дорогу (британский английский); в американском: cross the street.",
+      "vocabularyTerm": "cross the road",
+      "vocabularyMeaning": "перейти дорогу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ at the traffic lights. (Переходите дорогу у светофора. Три слова с cross.)",
+        "hint": "Начало ответа: cross t…",
+        "explanation": "Cross the road — перейти дорогу (британский английский); в американском: cross the street."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.cross-the-road"
+    },
+    {
+      "id": "a1.getting-around.traffic-lights",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Turn left at the ___. (Поверните налево у светофора. Два слова с traffic.)",
+      "answers": [
+        "traffic lights"
+      ],
+      "options": [
+        "traffic lights",
+        "next to",
+        "turn right",
+        "go straight"
+      ],
+      "hint": "Начало ответа: traffic…",
+      "explanation": "Traffic lights — светофор. Слово lights всегда во множественном числе.",
+      "vocabularyTerm": "traffic lights",
+      "vocabularyMeaning": "светофор",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There are ___ at the corner. (На углу стоит светофор. Два слова с traffic.)",
+        "hint": "Начало ответа: traffic…",
+        "explanation": "Traffic lights — светофор. Слово lights всегда во множественном числе."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.traffic-lights"
+    },
+    {
+      "id": "a1.getting-around.at-the-end-of",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bank is ___ the street. (Банк в конце улицы. Три слова. Начните с a.)",
+      "answers": [
+        "at the end of"
+      ],
+      "options": [
+        "at the end of",
+        "on the right",
+        "cross the road",
+        "on the left"
+      ],
+      "hint": "Начало ответа: at the…",
+      "explanation": "At the end of — в конце: at the end of the street.",
+      "vocabularyTerm": "at the end of",
+      "vocabularyMeaning": "в конце",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The station is ___ this road. (Вокзал в конце этой дороги. Три слова. Начните с a.)",
+        "hint": "Начало ответа: at the…",
+        "explanation": "At the end of — в конце: at the end of the street."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.at-the-end-of"
+    },
+    {
+      "id": "a1.getting-around.map",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can show you on the ___. (Я могу показать вам на карте. Начните с m.)",
+      "answers": [
+        "map"
+      ],
+      "options": [
+        "map",
+        "far",
+        "lost",
+        "turn right"
+      ],
+      "hint": "Начало ответа: ma…",
+      "explanation": "Map — карта, план.",
+      "vocabularyTerm": "map",
+      "vocabularyMeaning": "карта, план",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you have a ___ of the city? (У вас есть карта города? Начните с m.)",
+        "hint": "Начало ответа: ma…",
+        "explanation": "Map — карта, план."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.map"
+    },
+    {
+      "id": "a1.getting-around.far",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the station ___? (Вокзал далеко? Начните с f.)",
+      "answers": [
+        "far"
+      ],
+      "options": [
+        "far",
+        "map",
+        "lost",
+        "go straight"
+      ],
+      "hint": "Начало ответа: fa…",
+      "explanation": "Far — далеко. Обычно в вопросах и отрицаниях: Is it far? It is not far.",
+      "vocabularyTerm": "far",
+      "vocabularyMeaning": "далеко",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "No, it is not ___. Five minutes on foot. (Нет, недалеко. Пять минут пешком. Начните с f.)",
+        "hint": "Начало ответа: fa…",
+        "explanation": "Far — далеко. Обычно в вопросах и отрицаниях: Is it far? It is not far."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.far"
+    },
+    {
+      "id": "a1.getting-around.lost",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Excuse me, I am ___. Where is the station? (Простите, я заблудился. Где вокзал? Начните с l.)",
+      "answers": [
+        "lost"
+      ],
+      "options": [
+        "lost",
+        "far",
+        "map",
+        "go past"
+      ],
+      "hint": "Начало ответа: lo…",
+      "explanation": "Lost — потерявшийся, заблудившийся. Be lost — заблудиться.",
+      "vocabularyTerm": "lost",
+      "vocabularyMeaning": "потерявшийся, заблудившийся",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We are ___. Let’s look at the map. (Мы заблудились. Посмотрим на карту. Начните с l.)",
+        "hint": "Начало ответа: lo…",
+        "explanation": "Lost — потерявшийся, заблудившийся. Be lost — заблудиться."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.lost"
+    },
+    {
+      "id": "a1.getting-around.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Go straight and ___ left at the bank.",
+      "answers": [
+        "turn"
+      ],
+      "options": [
+        "turn",
+        "turns",
+        "turning",
+        "to turn"
+      ],
+      "hint": "Команда строится с глаголом без -s.",
+      "explanation": "Turn left at the bank. В указании пути глагол стоит в начальной форме.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.getting-around.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bank is ___ the end of the street.",
+      "answers": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "hint": "Устойчивое выражение at the end of.",
+      "explanation": "At the end of the street — в конце улицы.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.getting-around.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Turn left in the bank. Исправьте предлог.",
+      "answers": [
+        "Turn left at the bank"
+      ],
+      "options": [],
+      "hint": "У банка — at.",
+      "explanation": "Turn left at the bank. Место поворота называют с at.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.getting-around.04",
+      "prompt": "Переведите на английский",
+      "context": "Вокзал далеко? Начните с Is.",
+      "answers": [
+        "Is the station far"
+      ],
+      "options": [],
+      "hint": "Нужны be и far.",
+      "explanation": "Is the station far? В вопросе с be глагол стоит перед подлежащим.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.getting-around.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы заблудились.»",
+      "answers": [
+        "We are lost."
+      ],
+      "options": [],
+      "hint": "Нужны be и lost.",
+      "explanation": "We are lost. Lost — заблудившиеся, be lost — заблудиться.",
+      "tokens": [
+        "We",
+        "are",
+        "lost."
+      ],
+      "distractors": [
+        "is",
+        "lose"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.getting-around.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Идите прямо до светофора.»",
+      "answers": [
+        "Go straight to the traffic lights."
+      ],
+      "options": [],
+      "hint": "Начните с Go straight.",
+      "explanation": "Go straight to the traffic lights. Go straight — идти прямо.",
+      "tokens": [
+        "Go",
+        "straight",
+        "to",
+        "the",
+        "traffic",
+        "lights."
+      ],
+      "distractors": [
+        "goes",
+        "in"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.getting-around.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Go straight. Go past the bank. Turn right at the traffic lights. The station is on the left.\n\nWhere do you turn right? Write the place.",
+      "answers": [
+        "traffic lights",
+        "the traffic lights",
+        "at the traffic lights"
+      ],
+      "options": [],
+      "hint": "Найдите слова turn right.",
+      "explanation": "Turn right at the traffic lights — поверните направо у светофора.",
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a1.vocabulary.range",
+    "a1.reading.orientation"
+  ],
+  "cluster": "Places, directions and transport",
+  "theme": "city",
+  "status": "validated"
+}

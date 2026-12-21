@@ -1,0 +1,520 @@
+{
+  "id": "b1.travel-repair",
+  "level": "B1",
+  "title": "Когда планы в дороге меняются",
+  "goal": "Согласовать следующий шаг после отмены поездки.",
+  "rule": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.\n\nOur train has been cancelled. — Наш поезд отменили.\nIf the next train is full, we can take a bus. — Если мест нет, можем поехать автобусом.",
+  "exercises": [
+    {
+      "id": "b1.travel-repair.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The train will run, but it is leaving forty minutes late. It is ___.",
+      "answers": [
+        "delayed"
+      ],
+      "options": [
+        "delayed",
+        "cancelled",
+        "sold out",
+        "on time"
+      ],
+      "hint": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.",
+      "explanation": "Delayed означает задержку. Cancelled означает отмену.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.travel-repair.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите «Мы можем поехать автобусом». Используйте take.",
+      "answers": [
+        "We can take a bus."
+      ],
+      "options": [],
+      "hint": "Начните с We can.",
+      "explanation": "Take a bus — поехать на автобусе.",
+      "tokens": [
+        "We",
+        "can",
+        "take",
+        "a",
+        "bus."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.travel-repair.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "If the train ___ full, we can take a bus. (Используйте be в настоящем.)",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.",
+      "explanation": "После if здесь Present Simple. С the train используйте is.",
+      "reviewContext": {
+        "context": "If the next flight ___ full, we can travel tomorrow. (Используйте be в настоящем.)",
+        "hint": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.",
+        "explanation": "С the next flight в условной части употребляется is."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.travel-repair.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните по смыслу. We can wait ___ six. (До шести.)",
+      "answers": [
+        "until"
+      ],
+      "options": [],
+      "hint": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.",
+      "explanation": "Until описывает, как долго будет продолжаться ожидание.",
+      "dialogue": "You: Has our train been cancelled?\n\nStaff: Yes. The next one leaves at six.\n\nYou: Right. We can wait here until then.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.travel-repair.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The 17:10 train is cancelled. Tickets for it will be accepted on the 17:40 service. The 18:20 service requires a new ticket.\n\nНа какой поезд можно сесть со старым билетом? Формат ЧЧ:ММ.",
+      "answers": [
+        "17:40"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "На 17:40 принимают билеты с отменённого поезда.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.travel-repair.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our train ___ cancelled because of the storm.",
+      "answers": [
+        "has been"
+      ],
+      "options": [
+        "have been",
+        "has",
+        "has been",
+        "was being"
+      ],
+      "hint": "Пассив в Present Perfect, подлежащее в единственном числе.",
+      "explanation": "Our train has been cancelled — поезд отменён (результат важен сейчас).",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.travel-repair.alternative-route",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there an ___ to the airport? (Есть ли другой маршрут до аэропорта?. Начните с a.)",
+      "answers": [
+        "alternative route"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alternative…",
+      "explanation": "Alternative route — другой маршрут. Is there an alternative route to the airport?",
+      "vocabularyTerm": "alternative route",
+      "vocabularyMeaning": "другой маршрут",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The driver took an ___ because of the traffic. (Водитель поехал другим маршрутом из-за пробок. Начните с a.)",
+        "hint": "Начало ответа: alternative…",
+        "explanation": "Alternative route — другой маршрут. The driver took an alternative route because of the traffic."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.alternative-route"
+    },
+    {
+      "id": "b1.travel-repair.roadworks",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There are ___ on the main road. (На главной дороге идут дорожные работы. Начните с r.)",
+      "answers": [
+        "roadworks"
+      ],
+      "options": [],
+      "hint": "Начало ответа: road…",
+      "explanation": "Roadworks — дорожные работы. There are roadworks on the main road.",
+      "vocabularyTerm": "roadworks",
+      "vocabularyMeaning": "дорожные работы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bus is late because of ___. (Автобус опаздывает из-за дорожных работ. Начните с r.)",
+        "hint": "Начало ответа: road…",
+        "explanation": "Roadworks — дорожные работы. The bus is late because of roadworks."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.roadworks"
+    },
+    {
+      "id": "b1.travel-repair.diversion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Follow the ___ signs. (Следуйте знакам объезда. Начните с d.)",
+      "answers": [
+        "diversion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dive…",
+      "explanation": "Diversion — объезд. Follow the diversion signs.",
+      "vocabularyTerm": "diversion",
+      "vocabularyMeaning": "объезд",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a ___ near the bridge. (Возле моста объезд. Начните с d.)",
+        "hint": "Начало ответа: dive…",
+        "explanation": "Diversion — объезд. There is a diversion near the bridge."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.diversion"
+    },
+    {
+      "id": "b1.travel-repair.rebook",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ my ticket for tomorrow? (Можно перебронировать билет на завтра?. Начните с r.)",
+      "answers": [
+        "rebook"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reb…",
+      "explanation": "Rebook — перебронировать. Can I rebook my ticket for tomorrow?",
+      "vocabularyTerm": "rebook",
+      "vocabularyMeaning": "перебронировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can ___ online for free. (Перебронировать можно онлайн бесплатно. Начните с r.)",
+        "hint": "Начало ответа: reb…",
+        "explanation": "Rebook — перебронировать. You can rebook online for free."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.rebook"
+    },
+    {
+      "id": "b1.travel-repair.compensation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I claim ___ for the delay? (Могу я потребовать компенсацию за задержку?. Начните с c.)",
+      "answers": [
+        "compensation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Compensation — компенсация. Can I claim compensation for the delay?",
+      "vocabularyTerm": "compensation",
+      "vocabularyMeaning": "компенсация",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Passengers may get ___ after a long delay. (После долгой задержки пассажиры могут получить компенсацию. Начните с c.)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Compensation — компенсация. Passengers may get compensation after a long delay."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.compensation"
+    },
+    {
+      "id": "b1.travel-repair.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Наш рейс задержали на два часа».",
+      "answers": [
+        "Our flight has been delayed by two hours."
+      ],
+      "options": [],
+      "hint": "Начните с Our flight has been.",
+      "explanation": "Has been delayed — пассив в Present Perfect; by two hours — на два часа.",
+      "tokens": [
+        "Our",
+        "flight",
+        "has",
+        "been",
+        "delayed",
+        "by",
+        "two",
+        "hours."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.travel-repair.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "If the next train is full, we ___ take a bus.",
+      "answers": [
+        "can"
+      ],
+      "options": [
+        "could to",
+        "would",
+        "must to",
+        "can"
+      ],
+      "hint": "В результате реального условия — доступный вариант.",
+      "explanation": "If + Present Simple, can + глагол — реальная возможность.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.travel-repair.voucher",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They gave us a meal ___. (Нам дали талон на питание. Начните с v.)",
+      "answers": [
+        "voucher"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vouc…",
+      "explanation": "Voucher — ваучер, талон. They gave us a meal voucher.",
+      "vocabularyTerm": "voucher",
+      "vocabularyMeaning": "ваучер, талон",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can use the ___ at any café in the station. (Ваучер можно использовать в любом кафе вокзала. Начните с v.)",
+        "hint": "Начало ответа: vouc…",
+        "explanation": "Voucher — ваучер, талон. You can use the voucher at any café in the station."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.voucher"
+    },
+    {
+      "id": "b1.travel-repair.strike",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a train ___ on Monday. (В понедельник забастовка на железной дороге. Начните с s.)",
+      "answers": [
+        "strike"
+      ],
+      "options": [],
+      "hint": "Начало ответа: str…",
+      "explanation": "Strike — забастовка. There is a train strike on Monday.",
+      "vocabularyTerm": "strike",
+      "vocabularyMeaning": "забастовка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Many flights were cancelled because of the ___. (Многие рейсы отменили из-за забастовки. Начните с s.)",
+        "hint": "Начало ответа: str…",
+        "explanation": "Strike — забастовка. Many flights were cancelled because of the strike."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.strike"
+    },
+    {
+      "id": "b1.travel-repair.stranded",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We were ___ at the airport for six hours. (Мы застряли в аэропорту на шесть часов. Начните с s.)",
+      "answers": [
+        "stranded"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stra…",
+      "explanation": "Stranded — застрявший (без возможности уехать). We were stranded at the airport for six hours.",
+      "vocabularyTerm": "stranded",
+      "vocabularyMeaning": "застрявший (без возможности уехать)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Hundreds of passengers are ___ at the station. (Сотни пассажиров застряли на вокзале. Начните с s.)",
+        "hint": "Начало ответа: stra…",
+        "explanation": "Stranded — застрявший (без возможности уехать). Hundreds of passengers are stranded at the station."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.stranded"
+    },
+    {
+      "id": "b1.travel-repair.shuttle-bus",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A free ___ runs to the hotel. (До отеля ходит бесплатный шаттл. Начните с s.)",
+      "answers": [
+        "shuttle bus"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shuttle…",
+      "explanation": "Shuttle bus — автобус-шаттл. A free shuttle bus runs to the hotel.",
+      "vocabularyTerm": "shuttle bus",
+      "vocabularyMeaning": "автобус-шаттл",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Where does the ___ leave from? (Откуда отправляется шаттл?. Начните с s.)",
+        "hint": "Начало ответа: shuttle…",
+        "explanation": "Shuttle bus — автобус-шаттл. Where does the shuttle bus leave from?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.shuttle-bus"
+    },
+    {
+      "id": "b1.travel-repair.transfer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The hotel offers a free airport ___. (Отель предлагает бесплатный трансфер из аэропорта. Начните с t.)",
+      "answers": [
+        "transfer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tran…",
+      "explanation": "Transfer — трансфер; переезд. The hotel offers a free airport transfer.",
+      "vocabularyTerm": "transfer",
+      "vocabularyMeaning": "трансфер; переезд",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How long is the ___ to the city? (Сколько длится переезд до города?. Начните с t.)",
+        "hint": "Начало ответа: tran…",
+        "explanation": "Transfer — трансфер; переезд. How long is the transfer to the city?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.transfer"
+    },
+    {
+      "id": "b1.travel-repair.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "If the bus will be late, we can take a taxi. Исправьте фразу.",
+      "answers": [
+        "If the bus is late, we can take a taxi"
+      ],
+      "options": [],
+      "hint": "После if will не ставится.",
+      "explanation": "В условии нужен Present Simple: If the bus is late.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.travel-repair.10",
+      "prompt": "Переведите на английский",
+      "context": "Если поезд отменят, мы можем поехать на автобусе.",
+      "answers": [
+        "If the train is cancelled, we can take a bus",
+        "If the train is cancelled, we can go by bus",
+        "If the train is canceled, we can take a bus",
+        "If the train is canceled, we can go by bus"
+      ],
+      "options": [],
+      "hint": "If + Present Simple в пассиве, затем can.",
+      "explanation": "If the train is cancelled, we can take a bus.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.travel-repair.information-desk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Ask at the ___ about the next train. (Спросите о следующем поезде в справочной. Начните с i.)",
+      "answers": [
+        "information desk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: information…",
+      "explanation": "Information desk — справочная, стойка информации. Ask at the information desk about the next train.",
+      "vocabularyTerm": "information desk",
+      "vocabularyMeaning": "справочная, стойка информации",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is next to the ticket office. (Справочная рядом с кассой. Начните с i.)",
+        "hint": "Начало ответа: information…",
+        "explanation": "Information desk — справочная, стойка информации. The information desk is next to the ticket office."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.information-desk"
+    },
+    {
+      "id": "b1.travel-repair.make-it",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Will we ___ to the concert on time? (Успеем ли мы на концерт вовремя?. Начните с m.)",
+      "answers": [
+        "make it"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make it — успеть, добраться. Will we make it to the concert on time?",
+      "vocabularyTerm": "make it",
+      "vocabularyMeaning": "успеть, добраться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I do not think we will ___ before midnight. (Не думаю, что мы доберёмся до полуночи. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make it — успеть, добраться. I do not think we will make it before midnight."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.make-it"
+    },
+    {
+      "id": "b1.travel-repair.travel-insurance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does your ___ cover delays? (Ваша страховка покрывает задержки?. Начните с t.)",
+      "answers": [
+        "travel insurance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: travel…",
+      "explanation": "Travel insurance — туристическая страховка. Does your travel insurance cover delays?",
+      "vocabularyTerm": "travel insurance",
+      "vocabularyMeaning": "туристическая страховка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Always buy ___ before a long trip. (Всегда покупайте страховку перед долгой поездкой. Начните с t.)",
+        "hint": "Начало ответа: travel…",
+        "explanation": "Travel insurance — туристическая страховка. Always buy travel insurance before a long trip."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.travel-insurance"
+    },
+    {
+      "id": "b1.travel-repair.head-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If the road is closed, we will ___ to the hotel. (Если дорогу закроют, мы вернёмся в отель. Начните с h.)",
+      "answers": [
+        "head back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: head…",
+      "explanation": "Head back — направиться обратно. If the road is closed, we will head back to the hotel.",
+      "vocabularyTerm": "head back",
+      "vocabularyMeaning": "направиться обратно",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ before it gets dark. (Давайте вернёмся, пока не стемнело. Начните с h.)",
+        "hint": "Начало ответа: head…",
+        "explanation": "Head back — направиться обратно. Let us head back before it gets dark."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.head-back"
+    },
+    {
+      "id": "b1.travel-repair.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notice: Because of roadworks, the 14 bus will not stop at Park Street this week. Please use the stop on Hill Road. A shuttle bus runs from the station every twenty minutes.\n\nWhich street should passengers use this week? Answer with two words.",
+      "answers": [
+        "Hill Road"
+      ],
+      "options": [],
+      "hint": "Найдите Please use.",
+      "explanation": "Please use the stop on Hill Road.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.travel-repair.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ваш поезд отменили. Напишите другу, с которым должны были встретиться, 2–3 предложения. Рубрика: сообщите об отмене (has been cancelled), предложите вариант с if и назовите время.",
+      "answers": [
+        "My train has been cancelled because of a strike. If I can get a seat on the next bus, I will arrive at about six."
+      ],
+      "options": [],
+      "hint": "Начните с My train has been cancelled…",
+      "explanation": "Пассив сообщает об отмене, if — о запасном варианте.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Travel and service problems",
+  "theme": "city",
+  "status": "validated"
+}

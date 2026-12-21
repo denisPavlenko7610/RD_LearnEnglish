@@ -1,0 +1,963 @@
+{
+  "id": "a2.during-outage",
+  "level": "A2",
+  "title": "Что случилось во время звонка",
+  "goal": "Описать, что происходило, когда что-то прервало действие.",
+  "rule": "Past Continuous (was или were + -ing) описывает процесс в прошлом. Past Simple называет короткое событие на его фоне. When вводит короткое событие, while — процесс. Для русскоязычных: после was и were нужен -ing.\n\nI was talking when the call dropped. — Я говорил, когда звонок оборвался.\nWe were waiting when the lights went out. — Мы ждали, когда погас свет.",
+  "exercises": [
+    {
+      "id": "a2.during-outage.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I was taking notes when my screen suddenly ___.",
+      "answers": [
+        "froze"
+      ],
+      "options": [
+        "froze",
+        "freeze",
+        "frozen",
+        "was freeze"
+      ],
+      "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
+      "explanation": "Suddenly выделяет событие. Past Simple от freeze — froze.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.during-outage.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите «Я работал». Подчеркните процесс, используя Past Continuous и work.",
+      "answers": [
+        "I was working."
+      ],
+      "options": [],
+      "hint": "С I используйте was.",
+      "explanation": "Was working показывает действие в процессе.",
+      "tokens": [
+        "I",
+        "was",
+        "working."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.during-outage.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We ___ waiting when the lights went out.",
+      "answers": [
+        "were"
+      ],
+      "options": [],
+      "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
+      "explanation": "С we в Past Continuous используется were.",
+      "reviewContext": {
+        "context": "They ___ talking when the connection failed.",
+        "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
+        "explanation": "С they нужна форма were: were talking."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.during-outage.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте, что вы в тот момент писали. I ___ writing.",
+      "answers": [
+        "was"
+      ],
+      "options": [],
+      "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
+      "explanation": "I was writing — процесс в момент перезапуска.",
+      "dialogue": "Jo: What happened to your call?\n\nYou: My laptop restarted.\n\nJo: What were you doing at the time?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "I was saving the report when the power went out. After the power came back, I reopened the file.\n\nЧто сохраняли в момент отключения? Выпишите существительное с артиклем.",
+      "answers": [
+        "the report"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Was saving the report описывает действие в момент отключения.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.connection",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My internet ___ is slow. (Моё интернет-соединение медленное. Начните с c.)",
+      "answers": [
+        "connection"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conne…",
+      "explanation": "Connection — соединение, связь.",
+      "vocabularyTerm": "connection",
+      "vocabularyMeaning": "соединение, связь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We lost the ___ during the call. (Во время звонка пропала связь. Начните с c.)",
+        "hint": "Начало ответа: conne…",
+        "explanation": "Connection — соединение, связь."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.connection"
+    },
+    {
+      "id": "a2.during-outage.signal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have no ___ here. (Здесь у меня нет сигнала. Начните с s.)",
+      "answers": [
+        "signal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sig…",
+      "explanation": "Signal — сигнал связи.",
+      "vocabularyTerm": "signal",
+      "vocabularyMeaning": "сигнал",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is weak in the basement. (В подвале слабый сигнал. Начните с s.)",
+        "hint": "Начало ответа: sig…",
+        "explanation": "Signal — сигнал связи."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.signal"
+    },
+    {
+      "id": "a2.during-outage.screen",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ went black. (Экран стал чёрным. Начните с s.)",
+      "answers": [
+        "screen"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scr…",
+      "explanation": "Screen — экран.",
+      "vocabularyTerm": "screen",
+      "vocabularyMeaning": "экран",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is too bright. (Экран слишком яркий. Начните с s.)",
+        "hint": "Начало ответа: scr…",
+        "explanation": "Screen — экран."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.screen"
+    },
+    {
+      "id": "a2.during-outage.battery",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My phone ___ is dead. (У моего телефона села батарея. Начните с b.)",
+      "answers": [
+        "battery"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bat…",
+      "explanation": "Battery — батарея, аккумулятор.",
+      "vocabularyTerm": "battery",
+      "vocabularyMeaning": "батарея, аккумулятор",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ lasts all day. (Батареи хватает на весь день. Начните с b.)",
+        "hint": "Начало ответа: bat…",
+        "explanation": "Battery — батарея, аккумулятор."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.battery"
+    },
+    {
+      "id": "a2.during-outage.freeze",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app can ___ if the connection is slow. (Приложение может зависнуть при медленном соединении. Начните с f.)",
+      "answers": [
+        "freeze"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fre…",
+      "explanation": "Freeze — зависать. Прошедшее время: froze.",
+      "vocabularyTerm": "freeze",
+      "vocabularyMeaning": "зависать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I hope my laptop will not ___ again. (Надеюсь, ноутбук снова не зависнет. Начните с f.)",
+        "hint": "Начало ответа: fre…",
+        "explanation": "Freeze — зависать. Прошедшее время: froze."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.freeze"
+    },
+    {
+      "id": "a2.during-outage.restart",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the computer. (Пожалуйста, перезагрузите компьютер. Начните с r.)",
+      "answers": [
+        "restart"
+      ],
+      "options": [],
+      "hint": "Начало ответа: res…",
+      "explanation": "Restart — перезапустить, перезагрузить.",
+      "vocabularyTerm": "restart",
+      "vocabularyMeaning": "перезагружать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I had to ___ my phone. (Мне пришлось перезагрузить телефон. Начните с r.)",
+        "hint": "Начало ответа: res…",
+        "explanation": "Restart — перезапустить, перезагрузить."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.restart"
+    },
+    {
+      "id": "a2.during-outage.power-cut",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There was a ___ last night. (Прошлой ночью отключили электричество. Два слова. Начните с p.)",
+      "answers": [
+        "power cut",
+        "power outage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: powe…",
+      "explanation": "Power cut — отключение электричества. Также говорят power outage.",
+      "vocabularyTerm": "power cut",
+      "vocabularyMeaning": "отключение электричества",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "During the ___, we used candles. (Во время отключения электричества мы зажгли свечи. Два слова. Начните с p.)",
+        "hint": "Начало ответа: powe…",
+        "explanation": "Power cut — отключение электричества. Также говорят power outage."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.power-cut"
+    },
+    {
+      "id": "a2.during-outage.crash",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app can ___ if you open too many files. (Приложение может вылететь, если открыть много файлов. Начните с c.)",
+      "answers": [
+        "crash"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cr…",
+      "explanation": "Crash — аварийно завершиться, вылететь.",
+      "vocabularyTerm": "crash",
+      "vocabularyMeaning": "вылетать, аварийно завершаться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My computer started to ___. (Мой компьютер начал сбоить. Начните с c.)",
+        "hint": "Начало ответа: cr…",
+        "explanation": "Crash — аварийно завершиться, вылететь."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.crash"
+    },
+    {
+      "id": "a2.during-outage.drop",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The call began to ___. (Звонок начал прерываться. Начните с d.)",
+      "answers": [
+        "drop"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dr…",
+      "explanation": "Drop — оборваться (о связи); также «уронить».",
+      "vocabularyTerm": "drop",
+      "vocabularyMeaning": "обрываться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not want the connection to ___. (Не хочу, чтобы связь оборвалась. Начните с d.)",
+        "hint": "Начало ответа: dr…",
+        "explanation": "Drop — оборваться (о связи); также «уронить»."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.drop"
+    },
+    {
+      "id": "a2.during-outage.save",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the file before you close it. (Пожалуйста, сохраните файл перед закрытием. Начните с s.)",
+      "answers": [
+        "save"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sa…",
+      "explanation": "Save — сохранять.",
+      "vocabularyTerm": "save",
+      "vocabularyMeaning": "сохранять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I forgot to ___ my work. (Я забыл сохранить работу. Начните с s.)",
+        "hint": "Начало ответа: sa…",
+        "explanation": "Save — сохранять."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.save"
+    },
+    {
+      "id": "a2.during-outage.lose-signal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I often ___ in the tunnel. (В туннеле я часто теряю сигнал. Два слова. Начните с l.)",
+      "answers": [
+        "lose signal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lose…",
+      "explanation": "Lose signal — потерять сигнал связи.",
+      "vocabularyTerm": "lose signal",
+      "vocabularyMeaning": "потерять сигнал",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The phone can ___ in the lift. (В лифте телефон может потерять сигнал. Два слова. Начните с l.)",
+        "hint": "Начало ответа: lose…",
+        "explanation": "Lose signal — потерять сигнал связи."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.lose-signal"
+    },
+    {
+      "id": "a2.during-outage.work-again",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hope it will ___ soon. (Надеюсь, скоро снова заработает. Два слова. Начните с w.)",
+      "answers": [
+        "work again"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work again — снова заработать.",
+      "vocabularyTerm": "work again",
+      "vocabularyMeaning": "снова заработать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "After the restart, the app began to ___. (После перезагрузки приложение снова начало работать. Два слова. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work again — снова заработать."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.work-again"
+    },
+    {
+      "id": "a2.during-outage.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I was writing an email when the screen ___.",
+      "answers": [
+        "went black"
+      ],
+      "options": [
+        "went black",
+        "go black",
+        "was going black",
+        "goes black"
+      ],
+      "hint": "Короткое событие прервало процесс.",
+      "explanation": "The screen went black — короткое событие в Past Simple.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.during-outage.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We were waiting ___ the lights went out. (Мы ждали, когда погас свет.)",
+      "answers": [
+        "when"
+      ],
+      "options": [],
+      "hint": "Нужен союз для короткого события.",
+      "explanation": "We were waiting when the lights went out. When вводит короткое событие.",
+      "reviewContext": {
+        "context": "I was saving the file ___ the power went out. (Я сохранял файл, когда отключили электричество.)",
+        "hint": "Нужен союз для короткого события.",
+        "explanation": "I was saving the file when the power went out. When вводит короткое событие."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.during-outage.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "What ___ you doing when the call dropped? (Что вы делали, когда оборвался звонок?)",
+      "answers": [
+        "were"
+      ],
+      "options": [],
+      "hint": "Подлежащее you.",
+      "explanation": "What were you doing? С you и they используется were.",
+      "reviewContext": {
+        "context": "What ___ they doing when the screen froze? (Что они делали, когда экран завис?)",
+        "hint": "Подлежащее you.",
+        "explanation": "What were they doing? С you и they используется were."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.during-outage.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я говорил, когда звонок оборвался.»",
+      "answers": [
+        "I was talking when the call dropped."
+      ],
+      "options": [],
+      "hint": "Начните с I was.",
+      "explanation": "I was talking when the call dropped. Был процесс, и его прервал обрыв.",
+      "tokens": [
+        "I",
+        "was",
+        "talking",
+        "when",
+        "the",
+        "call",
+        "dropped."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.during-outage.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что вы делали, когда оно зависло?»",
+      "answers": [
+        "What were you doing when it froze?"
+      ],
+      "options": [],
+      "hint": "Начните с What were.",
+      "explanation": "What were you doing when it froze? Past Continuous и Past Simple.",
+      "tokens": [
+        "What",
+        "were",
+        "you",
+        "doing",
+        "when",
+        "it",
+        "froze?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.during-outage.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы не работали, когда погас свет.»",
+      "answers": [
+        "We weren't working when the lights went out.",
+        "We were not working when the lights went out."
+      ],
+      "options": [],
+      "hint": "Начните с We.",
+      "explanation": "We weren't working when the lights went out. Отрицание: weren't и -ing.",
+      "tokens": [
+        "We",
+        "weren't",
+        "working",
+        "when",
+        "the",
+        "lights",
+        "went",
+        "out."
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.during-outage.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I was save the file when the power went out. Исправьте фразу.",
+      "answers": [
+        "I was saving the file when the power went out"
+      ],
+      "options": [],
+      "hint": "После was нужен -ing.",
+      "explanation": "I was saving the file when the power went out. После was глагол получает -ing.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.during-outage.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The call dropped while I am talking. Исправьте фразу.",
+      "answers": [
+        "The call dropped while I was talking"
+      ],
+      "options": [],
+      "hint": "Рассказ о прошлом.",
+      "explanation": "The call dropped while I was talking. В прошлом нужен Past Continuous.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.during-outage.14",
+      "prompt": "Переведите на английский",
+      "context": "Я сохранял файл, когда отключили электричество. Начните с I was.",
+      "answers": [
+        "I was saving the file when the power went out",
+        "I was saving a file when the power went out"
+      ],
+      "options": [],
+      "hint": "Нужны was и -ing.",
+      "explanation": "I was saving the file when the power went out. Процесс и короткое событие.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.during-outage.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “What happened to your call?” Ответьте: «Я потерял сигнал.» Начните с I lost.",
+      "answers": [
+        "I lost the signal",
+        "I lost signal"
+      ],
+      "options": [],
+      "hint": "Lose — неправильный глагол.",
+      "explanation": "I lost the signal. Lost — Past Simple от lose.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Объясните: «Я не слышал вас, потому что связь была плохая.» Начните с I could not hear you.",
+      "answers": [
+        "I could not hear you because the connection was bad",
+        "I couldn't hear you because the connection was bad"
+      ],
+      "options": [],
+      "hint": "Причину вводит слово because.",
+      "explanation": "I could not hear you because the connection was bad. Because вводит причину.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит экран. На экране: No signal\n\nСкажите ему по-английски, что на телефоне нет сигнала. Начните с There is.",
+      "answers": [
+        "There is no signal",
+        "There is no signal on the phone"
+      ],
+      "options": [],
+      "hint": "Возьмите сообщение с экрана.",
+      "explanation": "There is no signal. There is no — «нет».",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Yesterday I was writing a report when the power went out. I had not saved the file, so I lost one hour of work. After the power came back, I restarted the laptop and began again.\n\nWhat was the writer doing when the power went out? Write three words.",
+      "answers": [
+        "writing a report"
+      ],
+      "options": [],
+      "hint": "Найдите слова was writing.",
+      "explanation": "I was writing a report when the power went out — автор писал отчёт.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.19",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает. Что он делал, когда оборвался звонок? Напишите одно слово.",
+      "answers": [
+        "driving"
+      ],
+      "options": [],
+      "hint": "Процесс назван после слов I was.",
+      "explanation": "Говорящий: I was driving. Он вёл машину.",
+      "transcript": "The call dropped when I was driving. I was on my way home and could not stop right away. I stopped at the next petrol station and tried again. The second call worked, so we were able to finish talking there.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Где был герой? Напишите три слова.",
+      "answers": [
+        "in the lift"
+      ],
+      "options": [],
+      "hint": "Место названо во второй реплике.",
+      "explanation": "Вы говорите: I was in the lift. Вы были в лифте.",
+      "dialogue": "Jo: Why did the call drop?\n\nYou: I was in the lift and I lost the signal.\n\nJo: OK. Call me back when you are out.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает. Что произошло с экраном? Напишите одно слово.",
+      "answers": [
+        "froze",
+        "it froze"
+      ],
+      "options": [],
+      "hint": "Событие названо после слова suddenly.",
+      "explanation": "Говорящий: the screen suddenly froze. Экран завис.",
+      "transcript": "We were talking when the screen suddenly froze. I could still hear my colleague, but the picture did not move. I waited a minute and then closed the app. When I joined the meeting again, both the sound and the picture were clear.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Sorry, my battery was dead and I could not call. I was working when the phone switched off. I am charging it now. Ben\n\nWhy could Ben not call? Write three words.",
+      "answers": [
+        "battery was dead",
+        "his battery was dead",
+        "the battery was dead",
+        "my battery was dead"
+      ],
+      "options": [],
+      "hint": "Найдите слова could not call.",
+      "explanation": "My battery was dead — у Бена села батарея.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Менеджер спрашивает: “What were you doing when the power went out?” Ответьте: «Я сохранял файл.» Начните с I was.",
+      "answers": [
+        "I was saving a file",
+        "I was saving the file"
+      ],
+      "options": [],
+      "hint": "После was нужен -ing.",
+      "explanation": "I was saving the file. После was глагол получает -ing.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что делал коллега, когда приложение вылетело? Напишите три слова.",
+      "answers": [
+        "uploading the photos",
+        "uploading photos"
+      ],
+      "options": [],
+      "hint": "Процесс назван после слова while.",
+      "explanation": "Коллега говорит: while I was uploading the photos. Он загружал фотографии.",
+      "dialogue": "You: What happened to the app?\n\nColleague: It crashed while I was uploading the photos.\n\nYou: Did you lose them?",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.during-outage.outage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There was an internet ___ yesterday. (временное отключение услуги)",
+      "answers": [
+        "outage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: out…",
+      "explanation": "Outage — временное отключение услуги. There was an internet outage yesterday.",
+      "vocabularyTerm": "outage",
+      "vocabularyMeaning": "временное отключение услуги",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The provider posted a message about the ___. (временное отключение услуги)",
+        "hint": "Начало ответа: out…",
+        "explanation": "Outage — временное отключение услуги. The provider posted a message about the outage."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.outage"
+    },
+    {
+      "id": "a2.during-outage.router",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The lights on the ___ are off. (роутер)",
+      "answers": [
+        "router"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rou…",
+      "explanation": "Router — роутер. The lights on the router are off.",
+      "vocabularyTerm": "router",
+      "vocabularyMeaning": "роутер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Move the ___ closer to your desk. (роутер)",
+        "hint": "Начало ответа: rou…",
+        "explanation": "Router — роутер. Move the router closer to your desk."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.router"
+    },
+    {
+      "id": "a2.during-outage.power-socket",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Plug the charger into the ___ by the door. (розетка)",
+      "answers": [
+        "power socket"
+      ],
+      "options": [],
+      "hint": "Начало ответа: power…",
+      "explanation": "Power socket — розетка. Plug the charger into the power socket by the door.",
+      "vocabularyTerm": "power socket",
+      "vocabularyMeaning": "розетка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there a spare ___ near your desk? (розетка)",
+        "hint": "Начало ответа: power…",
+        "explanation": "Power socket — розетка. Is there a spare power socket near your desk?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.power-socket"
+    },
+    {
+      "id": "a2.during-outage.extension-lead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The cable is too short, so I need an ___. (электрический удлинитель)",
+      "answers": [
+        "extension lead",
+        "extension cord"
+      ],
+      "options": [],
+      "hint": "Начало ответа: extensi…",
+      "explanation": "Extension lead — электрический удлинитель. The cable is too short, so I need an extension lead.",
+      "vocabularyTerm": "extension lead",
+      "vocabularyMeaning": "электрический удлинитель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We used an ___ to reach the wall socket. (электрический удлинитель)",
+        "hint": "Начало ответа: extensi…",
+        "explanation": "Extension lead — электрический удлинитель. We used an extension lead to reach the wall socket."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.extension-lead"
+    },
+    {
+      "id": "a2.during-outage.backup-copy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Make a ___ before you change the file. (резервная копия)",
+      "answers": [
+        "backup copy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: backu…",
+      "explanation": "Backup copy — резервная копия. Make a backup copy before you change the file.",
+      "vocabularyTerm": "backup copy",
+      "vocabularyMeaning": "резервная копия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I got the document back from a ___. (резервная копия)",
+        "hint": "Начало ответа: backu…",
+        "explanation": "Backup copy — резервная копия. I got the document back from a backup copy."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.backup-copy"
+    },
+    {
+      "id": "a2.during-outage.offline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app still works when I am ___. (без подключения к сети)",
+      "answers": [
+        "offline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: off…",
+      "explanation": "Offline — без подключения к сети. The app still works when I am offline.",
+      "vocabularyTerm": "offline",
+      "vocabularyMeaning": "без подключения к сети",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The printer has been ___ since the power cut. (без подключения к сети)",
+        "hint": "Начало ответа: off…",
+        "explanation": "Offline — без подключения к сети. The printer has been offline since the power cut."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.offline"
+    },
+    {
+      "id": "a2.during-outage.online-again",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Tell me when the router is ___. (снова в сети)",
+      "answers": [
+        "online again"
+      ],
+      "options": [],
+      "hint": "Начало ответа: online…",
+      "explanation": "Online again — снова в сети. Tell me when the router is online again.",
+      "vocabularyTerm": "online again",
+      "vocabularyMeaning": "снова в сети",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We were ___ ten minutes after restarting the computer. (снова в сети)",
+        "hint": "Начало ответа: online…",
+        "explanation": "Online again — снова в сети. We were online again ten minutes after restarting the computer."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.online-again"
+    },
+    {
+      "id": "a2.during-outage.unplug",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the lamp before you move it? (вынуть вилку из розетки)",
+      "answers": [
+        "unplug"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unp…",
+      "explanation": "Unplug — вынуть вилку из розетки. Could you unplug the lamp before you move it?",
+      "vocabularyTerm": "unplug",
+      "vocabularyMeaning": "вынуть вилку из розетки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I had to ___ the heater to free a socket. (вынуть вилку из розетки)",
+        "hint": "Начало ответа: unp…",
+        "explanation": "Unplug — вынуть вилку из розетки. I had to unplug the heater to free a socket."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.unplug"
+    },
+    {
+      "id": "a2.during-outage.reconnect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ to the network? (снова подключить или подключиться)",
+      "answers": [
+        "reconnect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reco…",
+      "explanation": "Reconnect — снова подключить или подключиться. Can you reconnect to the network?",
+      "vocabularyTerm": "reconnect",
+      "vocabularyMeaning": "снова подключить или подключиться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the cable you removed. (снова подключить или подключиться)",
+        "hint": "Начало ответа: reco…",
+        "explanation": "Reconnect — снова подключить или подключиться. Please reconnect the cable you removed."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.reconnect"
+    },
+    {
+      "id": "a2.during-outage.lose-power",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did the house ___ during the storm? (остаться без электропитания)",
+      "answers": [
+        "lose power"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lose…",
+      "explanation": "Lose power — остаться без электропитания. Did the house lose power during the storm?",
+      "vocabularyTerm": "lose power",
+      "vocabularyMeaning": "остаться без электропитания",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If we ___, the lamp will go out. (остаться без электропитания)",
+        "hint": "Начало ответа: lose…",
+        "explanation": "Lose power — остаться без электропитания. If we lose power, the lamp will go out."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.lose-power"
+    },
+    {
+      "id": "a2.during-outage.come-back-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What time did the lights ___? (снова включиться о свете или питании)",
+      "answers": [
+        "come back on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: come b…",
+      "explanation": "Come back on — снова включиться о свете или питании. What time did the lights come back on?",
+      "vocabularyTerm": "come back on",
+      "vocabularyMeaning": "снова включиться о свете или питании",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We waited for the electricity to ___. (снова включиться о свете или питании)",
+        "hint": "Начало ответа: come b…",
+        "explanation": "Come back on — снова включиться о свете или питании. We waited for the electricity to come back on."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.come-back-on"
+    },
+    {
+      "id": "a2.during-outage.save-a-copy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ before editing the file. (сохранить копию)",
+      "answers": [
+        "save a copy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: save…",
+      "explanation": "Save a copy — сохранить копию. Please save a copy before editing the file.",
+      "vocabularyTerm": "save a copy",
+      "vocabularyMeaning": "сохранить копию",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I always ___ of the receipt on my phone. (сохранить копию)",
+        "hint": "Начало ответа: save…",
+        "explanation": "Save a copy — сохранить копию. I always save a copy of the receipt on my phone."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.save-a-copy"
+    },
+    {
+      "id": "a2.during-outage.plug-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where can I ___ the charger? (подключить к розетке)",
+      "answers": [
+        "plug in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: plu…",
+      "explanation": "Plug in — подключить к розетке. Where can I plug in the charger?",
+      "vocabularyTerm": "plug in",
+      "vocabularyMeaning": "подключить к розетке",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We need to ___ the router before we test it. (подключить к розетке)",
+        "hint": "Начало ответа: plu…",
+        "explanation": "Plug in — подключить к розетке. We need to plug in the router before we test it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.plug-in"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "I was talking when the call dropped.",
+  "cluster": "Technology help",
+  "theme": "tech",
+  "status": "validated"
+}

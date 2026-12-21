@@ -1,0 +1,782 @@
+{
+  "id": "a1.bus-stop",
+  "level": "A1",
+  "title": "Остановка и автобус",
+  "goal": "Найти нужный автобус, спросить водителя, купить билет и сказать, где вы выйдете.",
+  "rule": "Does this bus go to …? — «Этот автобус едет до …?». После does глагол без -s. Which bus goes to …? — «Какой автобус едет до …?»: Which bus здесь подлежащее, поэтому does не нужен. Get off — выйти, get on — сесть, wait for — ждать. Для русскоязычных: be обязателен (The bus is late), перед ticket нужен артикль (a ticket), после wait нужен for.\n\nDoes this bus go to the airport? — Этот автобус едет в аэропорт?\nGet off at the next stop. — Выйдите на следующей остановке.",
+  "exercises": [
+    {
+      "id": "a1.bus-stop.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Does this bus ___ to the city centre?",
+      "answers": [
+        "go"
+      ],
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "be"
+      ],
+      "hint": "Does this bus go to …? — «Этот автобус едет до …?». После does используйте go. Get off означает «выйти из транспорта».",
+      "explanation": "После does нужна начальная форма go.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите, едет ли этот автобус до вокзала.",
+      "answers": [
+        "Does this bus go to the station?"
+      ],
+      "options": [],
+      "hint": "Начните с Does this bus.",
+      "explanation": "Go to the station — ехать до вокзала.",
+      "tokens": [
+        "Does",
+        "this",
+        "bus",
+        "go",
+        "to",
+        "the",
+        "station?"
+      ],
+      "distractors": [
+        "do",
+        "goes"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a1.bus-stop.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Get ___ at the next stop. (Выйдите на следующей остановке.)",
+      "answers": [
+        "off"
+      ],
+      "options": [],
+      "hint": "Does this bus go to …? — «Этот автобус едет до …?». После does используйте go. Get off означает «выйти из транспорта».",
+      "explanation": "Get off означает «выйти»; get on — «сесть» в автобус.",
+      "reviewContext": {
+        "context": "Passengers for the museum should get ___ here. (Пассажирам нужно выйти.)",
+        "hint": "Does this bus go to …? — «Этот автобус едет до …?». После does используйте go. Get off означает «выйти из транспорта».",
+        "explanation": "Get off here — выйти здесь."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-stop.04",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Дополните совет водителя. Get off at the ___ stop. (На следующей.)",
+      "answers": [
+        "next"
+      ],
+      "options": [
+        "next",
+        "last",
+        "first",
+        "same"
+      ],
+      "hint": "Does this bus go to …? — «Этот автобус едет до …?». После does используйте go. Get off означает «выйти из транспорта».",
+      "explanation": "At the next stop — на следующей остановке.",
+      "dialogue": "You: Does this bus go to the museum?\n\nDriver: Yes. Get off at the next stop.\n\nYou: Thanks!",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.05",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Route 6 stops at the library. Route 9 stops at the station.\n\nКакой автобус едет до библиотеки? Ответьте номером.",
+      "answers": [
+        "6"
+      ],
+      "options": [
+        "6",
+        "9",
+        "7",
+        "16"
+      ],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Маршрут 6 останавливается у библиотеки.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг ждёт вас у остановки и пишет: “Where will you get off?”\n\nОтветьте одним предложением: «Я выйду на следующей остановке». Используйте get off.",
+      "answers": [
+        "I'll get off at the next stop.",
+        "I will get off at the next stop."
+      ],
+      "options": [],
+      "hint": "Начните с I’ll или I will. После get off укажите остановку.",
+      "explanation": "После will нужна форма get. At the next stop указывает, где вы выйдете.",
+      "reviewContext": {
+        "context": "Вы договорились встретиться у библиотеки. Она у следующей остановки. Коллега спрашивает: “Where will you get off?”\n\nНапишите полное предложение: ___",
+        "hint": "Сообщите, что выйдете на следующей остановке. Используйте will и get off.",
+        "explanation": "В сообщении I’ll get off at the next stop. фраза at the next stop уточняет место выхода."
+      },
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.07",
+      "prompt": "Поймите реплику водителя",
+      "context": "Водитель объясняет, как доехать до рынка. Какой автобус туда едет? Укажите номер цифрой.",
+      "answers": [
+        "8",
+        "eight"
+      ],
+      "options": [],
+      "hint": "Номер назван сразу после слова bus.",
+      "explanation": "Водитель говорит Bus eight goes to the market: до рынка идёт автобус №8.",
+      "transcript": "Bus eight goes to the market. Get off at the next stop.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.08",
+      "prompt": "Сравните маршруты и напишите ответ",
+      "context": "Bus 4: Park → Library → Station\nBus 7: Park → Museum → Hospital\n\nВы у парка и хотите доехать до музея. Напишите «Я сяду на автобус №7». Начните с I, используйте take и номер цифрой.",
+      "answers": [
+        "I'll take bus 7",
+        "I will take bus 7",
+        "I'll take the number 7 bus",
+        "I will take the number 7 bus",
+        "I'll take the 7 bus",
+        "I will take the 7 bus"
+      ],
+      "options": [],
+      "hint": "Для решения на месте используйте I’ll или I will. До музея идёт маршрут 7.",
+      "explanation": "Bus 7 проходит через Museum. Take bus 7 — поехать на автобусе №7.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.seat",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Excuse me, is this ___ free? (Это место свободно? Начните с s.)",
+      "answers": [
+        "seat"
+      ],
+      "options": [
+        "seat",
+        "pay",
+        "late",
+        "passenger"
+      ],
+      "hint": "Начало ответа: se…",
+      "explanation": "A seat — место, на котором сидят. Is this seat free? — вежливый вопрос в автобусе.",
+      "vocabularyTerm": "seat",
+      "vocabularyMeaning": "место для сидения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is one free ___ at the back of the bus. (Одно свободное место сзади. Начните с s.)",
+        "hint": "Начало ответа: se…",
+        "explanation": "A seat — место, на котором сидят. Is this seat free? — вежливый вопрос в автобусе."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.seat"
+    },
+    {
+      "id": "a1.bus-stop.timetable",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Where can I see the bus ___? (Где посмотреть расписание автобусов? Начните с t.)",
+      "answers": [
+        "timetable"
+      ],
+      "options": [
+        "timetable",
+        "pay",
+        "passenger",
+        "fare"
+      ],
+      "hint": "Начало ответа: time…",
+      "explanation": "Timetable — расписание движения транспорта. Check the timetable — посмотреть расписание.",
+      "vocabularyTerm": "timetable",
+      "vocabularyMeaning": "расписание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ says the next bus is at nine. (В расписании сказано, что следующий автобус в девять. Начните с t.)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Timetable — расписание движения транспорта. Check the timetable — посмотреть расписание."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.timetable"
+    },
+    {
+      "id": "a1.bus-stop.fare",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ to the airport? (Сколько стоит проезд до аэропорта? Начните с f.)",
+      "answers": [
+        "fare"
+      ],
+      "options": [
+        "fare",
+        "timetable",
+        "passenger",
+        "pay"
+      ],
+      "hint": "Начало ответа: fa…",
+      "explanation": "Fare — плата за проезд. Ticket — документ на поездку, а fare — его цена.",
+      "vocabularyTerm": "fare",
+      "vocabularyMeaning": "стоимость проезда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is two pounds for adults. (Проезд для взрослых стоит два фунта. Начните с f.)",
+        "hint": "Начало ответа: fa…",
+        "explanation": "Fare — плата за проезд. Ticket — документ на поездку, а fare — его цена."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.fare"
+    },
+    {
+      "id": "a1.bus-stop.passenger",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Every ___ must show a ticket. (Каждый пассажир должен показать билет. Начните с p.)",
+      "answers": [
+        "passenger"
+      ],
+      "options": [
+        "passenger",
+        "seat",
+        "fare",
+        "pay"
+      ],
+      "hint": "Начало ответа: pass…",
+      "explanation": "Passenger — человек, который едет в транспорте, но не управляет им.",
+      "vocabularyTerm": "passenger",
+      "vocabularyMeaning": "пассажир",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bus was full, so one ___ stood near the door. (Автобус был полон, и один пассажир стоял у двери. Начните с p.)",
+        "hint": "Начало ответа: pass…",
+        "explanation": "Passenger — человек, который едет в транспорте, но не управляет им."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.passenger"
+    },
+    {
+      "id": "a1.bus-stop.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «место для сидения»?",
+      "answers": [
+        "seat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: se…",
+      "explanation": "Пары: seat — место для сидения; timetable — расписание; fare — стоимость проезда; passenger — пассажир.",
+      "pairs": [
+        {
+          "left": "seat",
+          "right": "место для сидения"
+        },
+        {
+          "left": "timetable",
+          "right": "расписание"
+        },
+        {
+          "left": "fare",
+          "right": "стоимость проезда"
+        },
+        {
+          "left": "passenger",
+          "right": "пассажир"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.late",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bus is ten minutes ___ today. (Сегодня автобус опаздывает на десять минут. Начните с l.)",
+      "answers": [
+        "late"
+      ],
+      "options": [
+        "late",
+        "timetable",
+        "passenger",
+        "pay"
+      ],
+      "hint": "Начало ответа: la…",
+      "explanation": "Late — позже назначенного времени. Be late for work — опоздать на работу. Противоположность — early.",
+      "vocabularyTerm": "late",
+      "vocabularyMeaning": "позже нужного времени",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am ___ for work because the bus was slow. (Я опаздываю на работу, потому что автобус задержался. Начните с l.)",
+        "hint": "Начало ответа: la…",
+        "explanation": "Late — позже назначенного времени. Be late for work — опоздать на работу. Противоположность — early."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.late"
+    },
+    {
+      "id": "a1.bus-stop.pay",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ by card on the bus? (Можно заплатить картой в автобусе? Начните с p.)",
+      "answers": [
+        "pay"
+      ],
+      "options": [
+        "pay",
+        "passenger",
+        "timetable",
+        "late"
+      ],
+      "hint": "Начало ответа: pa…",
+      "explanation": "Pay by card — заплатить картой. Pay the driver — заплатить водителю.",
+      "vocabularyTerm": "pay",
+      "vocabularyMeaning": "платить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the driver when you get on. (Заплатите водителю при посадке. Начните с p.)",
+        "hint": "Начало ответа: pa…",
+        "explanation": "Pay by card — заплатить картой. Pay the driver — заплатить водителю."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.pay"
+    },
+    {
+      "id": "a1.bus-stop.ticket-machine",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I bought my ticket at the ___. (Я купил билет в автомате. Два слова. Начните с t.)",
+      "answers": [
+        "ticket machine"
+      ],
+      "options": [
+        "ticket machine",
+        "city centre",
+        "wait for",
+        "every ten minutes"
+      ],
+      "hint": "Начало ответа: ticket…",
+      "explanation": "Ticket machine — автомат, в котором покупают билеты. Machine — машина, аппарат.",
+      "vocabularyTerm": "ticket machine",
+      "vocabularyMeaning": "автомат для продажи билетов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is broken. Please ask the driver. (Автомат не работает. Спросите водителя. Два слова. Начните с t.)",
+        "hint": "Начало ответа: ticket…",
+        "explanation": "Ticket machine — автомат, в котором покупают билеты. Machine — машина, аппарат."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.ticket-machine"
+    },
+    {
+      "id": "a1.bus-stop.single-ticket",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I only need a ___ to the market. I will walk back. (Мне нужен билет в один конец. Два слова. Начните с s.)",
+      "answers": [
+        "single ticket",
+        "one-way ticket"
+      ],
+      "options": [
+        "single ticket",
+        "city centre",
+        "wait for",
+        "every ten minutes"
+      ],
+      "hint": "Начало ответа: single…",
+      "explanation": "Single ticket (и one-way ticket) — билет в один конец.",
+      "vocabularyTerm": "single ticket",
+      "vocabularyMeaning": "билет в один конец",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ is cheaper if you travel one way. (Билет в один конец дешевле, если едешь в одну сторону. Два слова. Начните с s.)",
+        "hint": "Начало ответа: single…",
+        "explanation": "Single ticket (и one-way ticket) — билет в один конец."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.single-ticket"
+    },
+    {
+      "id": "a1.bus-stop.wait-for",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I usually ___ the bus at this stop. (Я обычно жду автобус на этой остановке. Два слова. Начните с w.)",
+      "answers": [
+        "wait for"
+      ],
+      "options": [
+        "wait for",
+        "city centre",
+        "single ticket",
+        "ticket machine"
+      ],
+      "hint": "Начало ответа: wait…",
+      "explanation": "Wait for + кого-то или что-то: wait for the bus. После wait нужен предлог for.",
+      "vocabularyTerm": "wait for",
+      "vocabularyMeaning": "ждать кого-то или что-то",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ me at the bus stop. (Подождите меня на остановке. Два слова. Начните с w.)",
+        "hint": "Начало ответа: wait…",
+        "explanation": "Wait for + кого-то или что-то: wait for the bus. После wait нужен предлог for."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.wait-for"
+    },
+    {
+      "id": "a1.bus-stop.every-ten-minutes",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A bus comes ___. (Автобус приходит каждые десять минут. Три слова. Начните с e.)",
+      "answers": [
+        "every ten minutes",
+        "every 10 minutes"
+      ],
+      "options": [
+        "every ten minutes",
+        "wait for",
+        "single ticket",
+        "ticket machine"
+      ],
+      "hint": "Начало ответа: every te…",
+      "explanation": "Every ten minutes — каждые десять минут. Every + число + minutes описывает регулярность.",
+      "vocabularyTerm": "every ten minutes",
+      "vocabularyMeaning": "каждые десять минут",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There is a bus to the airport ___. (Автобус до аэропорта ходит каждые десять минут. Три слова. Начните с e.)",
+        "hint": "Начало ответа: every te…",
+        "explanation": "Every ten minutes — каждые десять минут. Every + число + minutes описывает регулярность."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.every-ten-minutes"
+    },
+    {
+      "id": "a1.bus-stop.city-centre",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I work in the ___, near the station. (Я работаю в центре города рядом с вокзалом. Два слова. Начните с c.)",
+      "answers": [
+        "city centre",
+        "city center"
+      ],
+      "options": [
+        "city centre",
+        "single ticket",
+        "ticket machine",
+        "wait for"
+      ],
+      "hint": "Начало ответа: city…",
+      "explanation": "City centre — центр города (британское написание; американское — city center).",
+      "vocabularyTerm": "city centre",
+      "vocabularyMeaning": "центр города",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Many shops are in the ___. (Много магазинов находятся в центре города. Два слова. Начните с c.)",
+        "hint": "Начало ответа: city…",
+        "explanation": "City centre — центр города (британское написание; американское — city center)."
+      },
+      "lesson": 4,
+      "stage": "recognise",
+      "senseId": "expressions.city-centre"
+    },
+    {
+      "id": "a1.bus-stop.09",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "___ this bus go to the airport? (Этот автобус едет в аэропорт?)",
+      "answers": [
+        "Does"
+      ],
+      "options": [],
+      "hint": "Это вопрос о регулярном маршруте, подлежащее this bus.",
+      "explanation": "Does this bus go to the airport? После this bus в вопросе нужен does, а go остаётся без -s.",
+      "reviewContext": {
+        "context": "___ this bus stop at the hospital? (Этот автобус останавливается у больницы?)",
+        "hint": "Вопрос о маршруте с подлежащим this bus.",
+        "explanation": "Does this bus stop at the hospital? Does стоит перед this bus, а stop остаётся без -s."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-stop.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ this the bus to the airport?",
+      "answers": [
+        "Is"
+      ],
+      "options": [
+        "Is",
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "hint": "Здесь нет другого глагола, кроме be.",
+      "explanation": "Is this the bus to the airport? В вопросе с be глагол стоит перед подлежащим. Does нужен перед обычным глаголом, например Does this bus go…?",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Which bus ___ to the market?",
+      "answers": [
+        "goes"
+      ],
+      "options": [
+        "goes",
+        "go",
+        "does goes",
+        "going"
+      ],
+      "hint": "Which bus отвечает на вопрос «какой автобус?» и сам является подлежащим.",
+      "explanation": "Which bus goes to the market? Which bus — подлежащее, как he, she или it, поэтому нужна форма goes и не нужен does. Сравните: Does this bus go…?",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Когда следующий автобус?»",
+      "answers": [
+        "When is the next bus?"
+      ],
+      "options": [],
+      "hint": "Начните с When is.",
+      "explanation": "When is the next bus? — вопрос о времени. Be стоит перед подлежащим the next bus.",
+      "tokens": [
+        "When",
+        "is",
+        "the",
+        "next",
+        "bus?"
+      ],
+      "distractors": [
+        "are",
+        "does"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.bus-stop.13",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The bus to the airport leaves ___ the station at nine. (От вокзала. Одно слово.)",
+      "answers": [
+        "from"
+      ],
+      "options": [],
+      "hint": "Нужно слово для места отправления.",
+      "explanation": "Leaves from the station — отправляется от вокзала. At стоит перед временем: at nine.",
+      "reviewContext": {
+        "context": "The bus to the museum leaves ___ stop B at ten. (От остановки B. Одно слово.)",
+        "hint": "Нужно слово для места отправления.",
+        "explanation": "Leaves from stop B — отправляется от остановки B. At ten — в десять."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-stop.14",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Does this bus goes to the station? Исправьте только форму глагола.",
+      "answers": [
+        "Does this bus go to the station?"
+      ],
+      "options": [],
+      "hint": "После does глагол стоит в начальной форме.",
+      "explanation": "Does this bus go to the station? Окончание -s уже передаёт does, поэтому go без -s.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-stop.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Bus 12 to the hospital\nMonday to Friday: every 20 minutes\nSaturday: every 40 minutes\nSunday: no bus\n\nHow many minutes are there between buses on Saturday? Answer with the number in digits.",
+      "answers": [
+        "40"
+      ],
+      "options": [
+        "40",
+        "20",
+        "12",
+        "0"
+      ],
+      "hint": "Найдите строку Saturday.",
+      "explanation": "В строке Saturday указано every 40 minutes — автобусы ходят каждые 40 минут.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-stop.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notice at the stop: Bus 3 does not stop here today. Please use the stop on Green Street.\n\nWhere should passengers wait for bus 3 today? Write the street name only.",
+      "answers": [
+        "Green Street",
+        "Green"
+      ],
+      "options": [],
+      "hint": "Найдите слова use the stop on.",
+      "explanation": "В объявлении сказано: use the stop on Green Street. Сегодня автобус 3 здесь не останавливается, поэтому ждать нужно на Green Street.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.17",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько фунтов стоит билет? Напишите только число цифрой.",
+      "answers": [
+        "3",
+        "£3"
+      ],
+      "options": [],
+      "hint": "Водитель называет цену во второй реплике.",
+      "explanation": "Водитель говорит: Three pounds, please. Билет стоит три фунта.",
+      "dialogue": "You: A single ticket to the station, please.\n\nDriver: Three pounds, please.\n\nYou: Here you are.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.18",
+      "prompt": "Переведите на английский",
+      "context": "Мне нужен билет до вокзала, пожалуйста. Начните с I need.",
+      "answers": [
+        "I need a ticket to the station, please",
+        "I need a ticket to the station please"
+      ],
+      "options": [],
+      "hint": "Ticket — исчисляемое существительное, поэтому нужен артикль a.",
+      "explanation": "I need a ticket to the station, please. A ставится перед ticket, а to the station отвечает на вопрос «куда».",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-stop.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подруга пишет: “When is your bus?” Ответьте: «Мой автобус в девять часов.» Начните с My bus is at и назовите время словом nine.",
+      "answers": [
+        "My bus is at nine",
+        "My bus is at nine o'clock"
+      ],
+      "options": [],
+      "hint": "Нужна структура My bus is at + время.",
+      "explanation": "My bus is at nine. At стоит перед точным временем. O’clock можно добавить, но это не обязательно.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “What time is your bus?” Ответьте: «Мой автобус в девять часов.» Напишите полное предложение: ___ Используйте слово nine.",
+        "hint": "Нужна структура My bus is at + время.",
+        "explanation": "My bus is at nine. At стоит перед точным временем."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.20",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит табло. На табло написано:\nStation — 9:15\n\nСкажите ему по-английски, во сколько отправляется автобус. Начните с The bus leaves at и назовите время цифрами.",
+      "answers": [
+        "The bus leaves at 9:15",
+        "The bus leaves at 9.15"
+      ],
+      "options": [],
+      "hint": "Используйте время с табло: 9:15.",
+      "explanation": "The bus leaves at 9:15 — автобус отправляется в 9:15. Leave at + время передаёт информацию из расписания.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.21",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Вы хотите узнать, где сесть. Допишите вопрос: Where can I get ___ bus 9? (Где я могу сесть на автобус 9?)",
+      "answers": [
+        "on"
+      ],
+      "options": [],
+      "hint": "Get on — сесть в автобус.",
+      "explanation": "Where can I get on bus 9? Get on — сесть в транспорт, get off — выйти из него.",
+      "dialogue": "You: Does this bus go to the hospital?\n\nDriver: No, it doesn’t. Take bus 9 from the other side of the road.\n\nYou: Thank you.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Bus 21: Market → School → Park\nBus 34: Market → Station → Bridge\n\nYou are at the market and want to go to the bridge. Write the number of the bus.",
+      "answers": [
+        "34",
+        "bus 34"
+      ],
+      "options": [],
+      "hint": "Найдите маршрут, в котором есть Bridge.",
+      "explanation": "Bridge есть только в маршруте Bus 34, значит нужен автобус 34.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подруга спрашивает: “Which bus goes to your office?” Ответьте: «Автобус 15 едет до моего офиса.» Начните с Bus 15.",
+      "answers": [
+        "Bus 15 goes to my office",
+        "Bus fifteen goes to my office"
+      ],
+      "options": [],
+      "hint": "Подлежащее Bus 15 соответствует it, поэтому глагол с -s.",
+      "explanation": "Bus 15 goes to my office. Для автобуса в Present Simple добавляется -s: goes.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.24",
+      "prompt": "Поймите объявление на остановке",
+      "context": "Диктор объявляет следующий автобус до вокзала. Какой у него номер? Укажите цифрой.",
+      "answers": [
+        "9",
+        "nine"
+      ],
+      "options": [],
+      "hint": "Номер назван после слова number.",
+      "explanation": "Диктор говорит: The next bus to the station is number nine. Нужная цифра — 9.",
+      "transcript": "The next bus to the station is number nine. It leaves at ten past two.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.bus-stop.25",
+      "prompt": "Поймите реплику водителя",
+      "context": "Вы едете в музей. Водитель говорит, где нужно выйти. Укажите по-английски название остановки.",
+      "answers": [
+        "River Road"
+      ],
+      "options": [],
+      "hint": "Ищите название сразу после get off at.",
+      "explanation": "Get off at River Road означает «выйдите на остановке River Road».",
+      "transcript": "For the museum, get off at River Road. It is the second stop.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "modelPhrase": "Does this bus go to the train station?",
+  "descriptors": [
+    "a1.listening.announcements",
+    "a1.reading.orientation",
+    "a1.interaction.transactions",
+    "a1.interaction.information",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "cluster": "Places, directions and transport",
+  "theme": "city",
+  "status": "validated"
+}

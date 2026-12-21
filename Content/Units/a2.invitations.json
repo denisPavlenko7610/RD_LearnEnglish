@@ -1,0 +1,971 @@
+{
+  "id": "a2.invitations",
+  "level": "A2",
+  "title": "Приглашения и предложения",
+  "goal": "Пригласить, принять приглашение или вежливо отказаться и договориться о времени.",
+  "rule": "Would you like to …? — приглашение: Would you like to come to dinner? Принять: I’d love to. Отказаться вежливо: I’m afraid I can’t, but thanks for asking. Предложить: Why don’t we …? Shall we …? Let’s …. Для русскоязычных: после would like нужен to + глагол, а после why don’t we, shall we и let’s глагол стоит без to.\n\nWould you like to come to dinner on Friday? — Хотите прийти на ужин в пятницу?\nI’d love to, but I’m afraid I’m busy. — С удовольствием, но, боюсь, я занят.",
+  "exercises": [
+    {
+      "id": "a2.invitations.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Would you like ___ come to the party?",
+      "answers": [
+        "to"
+      ],
+      "options": [
+        "to",
+        "for",
+        "at",
+        "in"
+      ],
+      "hint": "После would like нужен инфинитив с to.",
+      "explanation": "Would you like to come? После would like нужен to + глагол.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.invitations.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Why don’t we ___ at six?",
+      "answers": [
+        "meet"
+      ],
+      "options": [
+        "meet",
+        "to meet",
+        "meeting",
+        "meets"
+      ],
+      "hint": "После why don’t we глагол без to.",
+      "explanation": "Why don’t we meet at six? После why don’t we глагол стоит без to.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.invitations.join",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Would you like to ___ us for dinner? (Хотите присоединиться к нам на ужин? Начните с j.)",
+      "answers": [
+        "join"
+      ],
+      "options": [],
+      "hint": "Начало ответа: jo…",
+      "explanation": "Join — присоединиться.",
+      "vocabularyTerm": "join",
+      "vocabularyMeaning": "присоединяться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I ___ you? (Можно к вам присоединиться? Начните с j.)",
+        "hint": "Начало ответа: jo…",
+        "explanation": "Join — присоединиться."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.join"
+    },
+    {
+      "id": "a2.invitations.accept",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would like to ___ your invitation. (Я хотел бы принять ваше приглашение. Начните с a.)",
+      "answers": [
+        "accept"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acc…",
+      "explanation": "Accept — принять.",
+      "vocabularyTerm": "accept",
+      "vocabularyMeaning": "принимать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ our invitation. (Пожалуйста, примите наше приглашение. Начните с a.)",
+        "hint": "Начало ответа: acc…",
+        "explanation": "Accept — принять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.accept"
+    },
+    {
+      "id": "a2.invitations.decline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have to ___ the invitation. (Мне придётся отклонить приглашение. Начните с d.)",
+      "answers": [
+        "decline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dec…",
+      "explanation": "Decline — вежливо отказаться, отклонить.",
+      "vocabularyTerm": "decline",
+      "vocabularyMeaning": "вежливо отказаться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He had to ___ politely. (Ему пришлось вежливо отказаться. Начните с d.)",
+        "hint": "Начало ответа: dec…",
+        "explanation": "Decline — вежливо отказаться, отклонить."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.decline"
+    },
+    {
+      "id": "a2.invitations.guest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She is my ___ at the party. (Она моя гостья на вечеринке. Начните с g.)",
+      "answers": [
+        "guest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: gu…",
+      "explanation": "Guest — гость.",
+      "vocabularyTerm": "guest",
+      "vocabularyMeaning": "гость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Every ___ got a small gift. (Каждый гость получил небольшой подарок. Начните с g.)",
+        "hint": "Начало ответа: gu…",
+        "explanation": "Guest — гость."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.guest"
+    },
+    {
+      "id": "a2.invitations.host",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank the ___ for the dinner. (Поблагодарите хозяина за ужин. Начните с h.)",
+      "answers": [
+        "host"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ho…",
+      "explanation": "Host — хозяин, принимающая сторона.",
+      "vocabularyTerm": "host",
+      "vocabularyMeaning": "хозяин, принимающая сторона",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ opened the door. (Хозяин открыл дверь. Начните с h.)",
+        "hint": "Начало ответа: ho…",
+        "explanation": "Host — хозяин, принимающая сторона."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.host"
+    },
+    {
+      "id": "a2.invitations.party",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am having a ___ on Saturday. (В субботу я устраиваю вечеринку. Начните с p.)",
+      "answers": [
+        "party"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pa…",
+      "explanation": "Party — вечеринка.",
+      "vocabularyTerm": "party",
+      "vocabularyMeaning": "вечеринка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ starts at eight. (Вечеринка начинается в восемь. Начните с p.)",
+        "hint": "Начало ответа: pa…",
+        "explanation": "Party — вечеринка."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.party"
+    },
+    {
+      "id": "a2.invitations.come-along",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you want to ___? We have a free seat. (Хотите пойти с нами? У нас есть свободное место. Два слова. Начните с c.)",
+      "answers": [
+        "come along"
+      ],
+      "options": [],
+      "hint": "Начало ответа: come…",
+      "explanation": "Come along — пойти вместе с кем-то.",
+      "vocabularyTerm": "come along",
+      "vocabularyMeaning": "пойти вместе",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Why don’t you ___ with us? (Почему бы вам не пойти с нами? Два слова. Начните с c.)",
+        "hint": "Начало ответа: come…",
+        "explanation": "Come along — пойти вместе с кем-то."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.come-along"
+    },
+    {
+      "id": "a2.invitations.drop-by",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ any time. (Заходите в любое время. Два слова. Начните с d.)",
+      "answers": [
+        "drop by"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dro…",
+      "explanation": "Drop by — зайти ненадолго.",
+      "vocabularyTerm": "drop by",
+      "vocabularyMeaning": "зайти ненадолго",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ after work. (Я зайду после работы. Два слова. Начните с d.)",
+        "hint": "Начало ответа: dro…",
+        "explanation": "Drop by — зайти ненадолго."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.drop-by"
+    },
+    {
+      "id": "a2.invitations.another-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sorry, I am busy. Maybe ___? (Простите, я занят. Может быть, в другой раз? Два слова. Начните с a.)",
+      "answers": [
+        "another time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anothe…",
+      "explanation": "Another time — в другой раз.",
+      "vocabularyTerm": "another time",
+      "vocabularyMeaning": "в другой раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we do it ___? (Можем сделать это в другой раз? Два слова. Начните с a.)",
+        "hint": "Начало ответа: anothe…",
+        "explanation": "Another time — в другой раз."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.another-time"
+    },
+    {
+      "id": "a2.invitations.thanks-for-asking",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot come, but ___. (Я не смогу прийти, но спасибо, что позвали. Три слова. Начните с t.)",
+      "answers": [
+        "thanks for asking",
+        "thank you for asking"
+      ],
+      "options": [],
+      "hint": "Начало ответа: thanks f…",
+      "explanation": "Thanks for asking — «спасибо, что спросили или позвали».",
+      "vocabularyTerm": "thanks for asking",
+      "vocabularyMeaning": "спасибо, что позвали",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A: Would you like some tea? B: No, ___. (А: Хотите чаю? Б: Нет, спасибо, что предложили. Три слова. Начните с t.)",
+        "hint": "Начало ответа: thanks f…",
+        "explanation": "Thanks for asking — «спасибо, что спросили или позвали»."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.thanks-for-asking"
+    },
+    {
+      "id": "a2.invitations.why-don-t-we",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ go to the cinema? (Почему бы нам не сходить в кино? Три слова. Начните с w.)",
+      "answers": [
+        "why don't we",
+        "why do not we"
+      ],
+      "options": [],
+      "hint": "Начало ответа: why do…",
+      "explanation": "Why don’t we …? — предложение. После why don’t we глагол без to.",
+      "vocabularyTerm": "why don't we",
+      "vocabularyMeaning": "почему бы нам не",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ meet at six? (Почему бы нам не встретиться в шесть? Три слова. Начните с w.)",
+        "hint": "Начало ответа: why do…",
+        "explanation": "Why don’t we …? — предложение. После why don’t we глагол без to."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.why-don-t-we"
+    },
+    {
+      "id": "a2.invitations.it-depends",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "‘Can you come on Friday?’ ‘___. I do not know my schedule yet.’ (Можете в пятницу? — Зависит. Пока не знаю расписание. Два слова. Начните с i.)",
+      "answers": [
+        "it depends"
+      ],
+      "options": [],
+      "hint": "Начало ответа: it de…",
+      "explanation": "It depends — «это зависит», когда нельзя ответить сразу.",
+      "vocabularyTerm": "it depends",
+      "vocabularyMeaning": "это зависит от обстоятельств",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "‘Do you like tea?’ ‘___. Which kind?’ (Любите чай? — Зависит. Какой? Два слова. Начните с i.)",
+        "hint": "Начало ответа: it de…",
+        "explanation": "It depends — «это зависит», когда нельзя ответить сразу."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.it-depends"
+    },
+    {
+      "id": "a2.invitations.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Would you ___ to join us? (Хотите присоединиться к нам?)",
+      "answers": [
+        "like"
+      ],
+      "options": [],
+      "hint": "Нужен глагол вежливого приглашения.",
+      "explanation": "Would you like to join us? — вежливое приглашение.",
+      "reviewContext": {
+        "context": "Would you ___ to have some tea? (Хотите чаю?)",
+        "hint": "Нужен глагол вежливого приглашения.",
+        "explanation": "Would you like to have some tea? — вежливое предложение."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.invitations.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I am afraid I ___ come on Friday. (К сожалению, я не смогу прийти в пятницу.)",
+      "answers": [
+        "can't",
+        "cannot"
+      ],
+      "options": [],
+      "hint": "Нужна отрицательная форма can.",
+      "explanation": "I am afraid I can't come on Friday. I am afraid смягчает отказ.",
+      "reviewContext": {
+        "context": "I am afraid I ___ join you tonight. (К сожалению, я не смогу присоединиться сегодня вечером.)",
+        "hint": "Нужна отрицательная форма can.",
+        "explanation": "I am afraid I can't join you tonight. I am afraid смягчает отказ."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.invitations.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Пригласите: «Хотите прийти на ужин?»",
+      "answers": [
+        "Would you like to come for dinner?"
+      ],
+      "options": [],
+      "hint": "Начните с Would you like.",
+      "explanation": "Would you like to come for dinner? — вежливое приглашение.",
+      "tokens": [
+        "Would",
+        "you",
+        "like",
+        "to",
+        "come",
+        "for",
+        "dinner?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.invitations.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите: «Почему бы нам не сходить в кино?»",
+      "answers": [
+        "Why don't we go to the cinema?"
+      ],
+      "options": [],
+      "hint": "Начните с Why.",
+      "explanation": "Why don't we go to the cinema? После why don't we глагол без to.",
+      "tokens": [
+        "Why",
+        "don't",
+        "we",
+        "go",
+        "to",
+        "the",
+        "cinema?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.invitations.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Откажитесь вежливо: «К сожалению, я занят в субботу.»",
+      "answers": [
+        "I'm afraid I'm busy on Saturday.",
+        "I am afraid I am busy on Saturday."
+      ],
+      "options": [],
+      "hint": "Начните с I’m afraid.",
+      "explanation": "I'm afraid I'm busy on Saturday. I’m afraid смягчает отказ.",
+      "tokens": [
+        "I'm",
+        "afraid",
+        "I'm",
+        "busy",
+        "on",
+        "Saturday."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.invitations.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Would you like come to dinner? Исправьте фразу.",
+      "answers": [
+        "Would you like to come to dinner"
+      ],
+      "options": [],
+      "hint": "После would like нужен to.",
+      "explanation": "Would you like to come to dinner? После would like нужен to + глагол.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.invitations.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Why don’t we to meet at six? Исправьте фразу.",
+      "answers": [
+        "Why don’t we meet at six"
+      ],
+      "options": [],
+      "hint": "После why don’t we нет to.",
+      "explanation": "Why don’t we meet at six? После why don’t we глагол без to.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.invitations.10",
+      "prompt": "Переведите на английский",
+      "context": "Хотите присоединиться к нам? Начните с Would you like.",
+      "answers": [
+        "Would you like to join us"
+      ],
+      "options": [],
+      "hint": "После would like нужен to.",
+      "explanation": "Would you like to join us? — вежливое приглашение.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.invitations.11",
+      "prompt": "Переведите на английский",
+      "context": "Спасибо, что пригласили. Начните с Thank you.",
+      "answers": [
+        "Thank you for inviting me",
+        "Thank you for the invitation"
+      ],
+      "options": [],
+      "hint": "После for идёт существительное или -ing.",
+      "explanation": "Thank you for inviting me. После for глагол получает -ing.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.invitations.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг приглашает: “Would you like to come to my party on Saturday?” Примите приглашение: «С удовольствием, спасибо!» Начните с Yes.",
+      "answers": [
+        "Yes, I'd love to, thank you",
+        "Yes, I would love to, thank you",
+        "Yes, I'd love to",
+        "Yes, I would love to"
+      ],
+      "options": [],
+      "hint": "Нужно выражение I’d love to.",
+      "explanation": "Yes, I’d love to, thank you. I’d love to — вежливое согласие.",
+      "reviewContext": {
+        "context": "Коллега зовёт вас на ужин. Примите: «С удовольствием, спасибо!» Напишите: ___",
+        "hint": "Нужно выражение I’d love to.",
+        "explanation": "Yes, I’d love to, thank you. I’d love to — вежливое согласие."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Откажитесь вежливо: «К сожалению, не смогу, но спасибо, что позвали.» Начните с I’m afraid.",
+      "answers": [
+        "I'm afraid I can't, but thanks for asking",
+        "I am afraid I cannot, but thanks for asking",
+        "I'm afraid I can't, but thank you for asking",
+        "I am afraid I cannot, but thank you for asking",
+        "I am afraid I can't, but thanks for asking",
+        "I'm afraid I cannot, but thanks for asking",
+        "I am afraid I can't, but thank you for asking",
+        "I'm afraid I cannot, but thank you for asking"
+      ],
+      "options": [],
+      "hint": "Отказ смягчается словами thanks for asking.",
+      "explanation": "I’m afraid I can’t, but thanks for asking. Вежливый отказ.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Гость не видит приглашение. В приглашении: Dinner — Friday, 8 p.m., Park Road 5\n\nСкажите ему по-английски, во сколько ужин. Начните с Dinner is at.",
+      "answers": [
+        "Dinner is at eight",
+        "Dinner is at 8",
+        "Dinner is at 8 p.m."
+      ],
+      "options": [],
+      "hint": "Возьмите время из приглашения.",
+      "explanation": "Dinner is at eight. Перед временем используется at.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Hi Tom! I am having a small party on Saturday at seven. We are going to have pizza and music. Would you like to come? Please let me know by Thursday. Nina\n\nWhen must Tom reply? Write the day.",
+      "answers": [
+        "Thursday",
+        "by Thursday"
+      ],
+      "options": [],
+      "hint": "Найдите слова let me know by.",
+      "explanation": "Let me know by Thursday — ответить нужно до четверга.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Thank you for asking, but I cannot come on Friday. I have a lesson. Maybe next week? Sam\n\nWhy can Sam not come? Write two words.",
+      "answers": [
+        "a lesson",
+        "has a lesson",
+        "he has a lesson"
+      ],
+      "options": [],
+      "hint": "Найдите слова I have.",
+      "explanation": "I have a lesson — у Сэма урок в пятницу.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Invitation: Join us for coffee on Sunday at four! Drop by anytime. Address: 12 Green Street. Ben and Eva\n\nWhat is the address? Write the number and street.",
+      "answers": [
+        "12 Green Street"
+      ],
+      "options": [],
+      "hint": "Найдите слово Address.",
+      "explanation": "Address: 12 Green Street — адрес указан в приглашении.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Вас приглашают. На какой день? Напишите день.",
+      "answers": [
+        "Sunday",
+        "on Sunday"
+      ],
+      "options": [],
+      "hint": "День назван в конце.",
+      "explanation": "Говорящий: lunch on Sunday. Приглашение на воскресенье.",
+      "transcript": "Would you like to join us for lunch on Sunday? We are meeting in the park near my flat. You do not need to bring food, but please bring something to drink. If the weather is bad, we can have lunch at my place.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда они пойдут в кино? Напишите день.",
+      "answers": [
+        "Saturday",
+        "on Saturday"
+      ],
+      "options": [],
+      "hint": "Том соглашается на другой день.",
+      "explanation": "Том говорит: Saturday works for me. Они пойдут в субботу.",
+      "dialogue": "Anna: Would you like to come to the cinema on Friday?\n\nTom: I would love to, but I am busy on Friday.\n\nAnna: How about Saturday?\n\nTom: Saturday works for me.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Куда предлагает пойти Кейт? Напишите три слова.",
+      "answers": [
+        "the new café",
+        "the new cafe"
+      ],
+      "options": [],
+      "hint": "Место названо в последней реплике.",
+      "explanation": "Кейт говорит: Let’s try the new café. Она предлагает новое кафе.",
+      "dialogue": "Kate: Why don’t we have lunch together?\n\nYou: Good idea. Where shall we go?\n\nKate: Let’s try the new café.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Приглашение. Что планируют? Напишите одно слово.",
+      "answers": [
+        "party",
+        "a party"
+      ],
+      "options": [],
+      "hint": "Событие названо после слов having.",
+      "explanation": "Говорящий: having a party. Планируют вечеринку.",
+      "transcript": "We are having a party on Friday. Please come along! It will be a small group, mostly people from our class. We will start at seven, but you can come later if you are working. I can send you the address this afternoon.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Thank you for the invitation. I would love to come, but I will be late because I finish work at eight. Is that OK? Max\n\nWhen does Max finish work? Write the time in digits.",
+      "answers": [
+        "8",
+        "8:00",
+        "eight"
+      ],
+      "options": [],
+      "hint": "Найдите слова finish work at.",
+      "explanation": "I finish work at eight — Макс заканчивает работу в восемь.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега зовёт вас на кофе. Предложите другой день: «Может, в другой раз?» Начните с Maybe.",
+      "answers": [
+        "Maybe another time",
+        "Maybe some other time"
+      ],
+      "options": [],
+      "hint": "Нужно выражение another time.",
+      "explanation": "Maybe another time? — вежливое предложение другого раза.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Во сколько ужин? Напишите цифрой.",
+      "answers": [
+        "7",
+        "seven"
+      ],
+      "options": [],
+      "hint": "Время названо в третьей реплике.",
+      "explanation": "Вы говорите: At seven. Ужин в семь.",
+      "dialogue": "You: Would you like to join us for dinner?\n\nFriend: It depends. What time?\n\nYou: At seven.\n\nFriend: OK, I can come at seven.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.invitations.invitation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thanks for the ___ to dinner. (приглашение)",
+      "answers": [
+        "invitation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: invit…",
+      "explanation": "Invitation — приглашение. Thanks for the invitation to dinner.",
+      "vocabularyTerm": "invitation",
+      "vocabularyMeaning": "приглашение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I got an ___ to the opening night. (приглашение)",
+        "hint": "Начало ответа: invit…",
+        "explanation": "Invitation — приглашение. I got an invitation to the opening night."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.invitation"
+    },
+    {
+      "id": "a2.invitations.gathering",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are having a small ___ at my flat. (встреча, небольшое собрание)",
+      "answers": [
+        "gathering"
+      ],
+      "options": [],
+      "hint": "Начало ответа: gath…",
+      "explanation": "Gathering — встреча, небольшое собрание. We are having a small gathering at my flat.",
+      "vocabularyTerm": "gathering",
+      "vocabularyMeaning": "встреча, небольшое собрание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The club had a ___ for new members. (встреча, небольшое собрание)",
+        "hint": "Начало ответа: gath…",
+        "explanation": "Gathering — встреча, небольшое собрание. The club had a gathering for new members."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.gathering"
+    },
+    {
+      "id": "a2.invitations.celebration",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ after the concert. (празднование)",
+      "answers": [
+        "celebration"
+      ],
+      "options": [],
+      "hint": "Начало ответа: celeb…",
+      "explanation": "Celebration — празднование. There is a celebration after the concert.",
+      "vocabularyTerm": "celebration",
+      "vocabularyMeaning": "празднование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The office ___ starts at six. (празднование)",
+        "hint": "Начало ответа: celeb…",
+        "explanation": "Celebration — празднование. The office celebration starts at six."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.celebration"
+    },
+    {
+      "id": "a2.invitations.barbecue",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are having a ___ in the garden. (встреча с едой, приготовленной на гриле)",
+      "answers": [
+        "barbecue"
+      ],
+      "options": [],
+      "hint": "Начало ответа: barb…",
+      "explanation": "Barbecue — встреча с едой, приготовленной на гриле. We are having a barbecue in the garden.",
+      "vocabularyTerm": "barbecue",
+      "vocabularyMeaning": "встреча с едой, приготовленной на гриле",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Bring a salad to the ___ on Sunday. (встреча с едой, приготовленной на гриле)",
+        "hint": "Начало ответа: barb…",
+        "explanation": "Barbecue — встреча с едой, приготовленной на гриле. Bring a salad to the barbecue on Sunday."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.barbecue"
+    },
+    {
+      "id": "a2.invitations.potluck",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Everyone is bringing a dish to the ___. (встреча, на которую каждый приносит блюдо)",
+      "answers": [
+        "potluck"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pot…",
+      "explanation": "Potluck — встреча, на которую каждый приносит блюдо. Everyone is bringing a dish to the potluck.",
+      "vocabularyTerm": "potluck",
+      "vocabularyMeaning": "встреча, на которую каждый приносит блюдо",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We planned a ___ and offered to bring soup. (встреча, на которую каждый приносит блюдо)",
+        "hint": "Начало ответа: pot…",
+        "explanation": "Potluck — встреча, на которую каждый приносит блюдо. We planned a potluck and offered to bring soup."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.potluck"
+    },
+    {
+      "id": "a2.invitations.bring-a-friend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ to the opening. (привести с собой друга)",
+      "answers": [
+        "bring a friend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bring a…",
+      "explanation": "Bring a friend — привести с собой друга. You can bring a friend to the opening.",
+      "vocabularyTerm": "bring a friend",
+      "vocabularyMeaning": "привести с собой друга",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it all right if I ___ to the picnic? (привести с собой друга)",
+        "hint": "Начало ответа: bring a…",
+        "explanation": "Bring a friend — привести с собой друга. Is it all right if I bring a friend to the picnic?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.bring-a-friend"
+    },
+    {
+      "id": "a2.invitations.save-me-a-seat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ near the front. (оставьте мне место)",
+      "answers": [
+        "save me a seat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: save me…",
+      "explanation": "Save me a seat — оставьте мне место. Please save me a seat near the front.",
+      "vocabularyTerm": "save me a seat",
+      "vocabularyMeaning": "оставьте мне место",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If you get there first, could you ___? (оставьте мне место)",
+        "hint": "Начало ответа: save me…",
+        "explanation": "Save me a seat — оставьте мне место. If you get there first, could you save me a seat?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.save-me-a-seat"
+    },
+    {
+      "id": "a2.invitations.count-me-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A walk on Sunday? ___! (я участвую, рассчитывайте на меня)",
+      "answers": [
+        "count me in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: count…",
+      "explanation": "Count me in — я участвую, рассчитывайте на меня. A walk on Sunday? count me in!",
+      "vocabularyTerm": "count me in",
+      "vocabularyMeaning": "я участвую, рассчитывайте на меня",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If there is room on the team, ___. (я участвую, рассчитывайте на меня)",
+        "hint": "Начало ответа: count…",
+        "explanation": "Count me in — я участвую, рассчитывайте на меня. If there is room on the team, count me in."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.count-me-in"
+    },
+    {
+      "id": "a2.invitations.maybe-next-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have to work tonight. ___? (возможно, в следующий раз)",
+      "answers": [
+        "maybe next time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: maybe n…",
+      "explanation": "Maybe next time — возможно, в следующий раз. I have to work tonight. maybe next time?",
+      "vocabularyTerm": "maybe next time",
+      "vocabularyMeaning": "возможно, в следующий раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I cannot come on Saturday, but ___. (возможно, в следующий раз)",
+        "hint": "Начало ответа: maybe n…",
+        "explanation": "Maybe next time — возможно, в следующий раз. I cannot come on Saturday, but maybe next time."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.maybe-next-time"
+    },
+    {
+      "id": "a2.invitations.are-you-free",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ on Friday evening? (вы свободны)",
+      "answers": [
+        "are you free"
+      ],
+      "options": [],
+      "hint": "Начало ответа: are yo…",
+      "explanation": "Are you free — вы свободны. Are you free on Friday evening?",
+      "vocabularyTerm": "are you free",
+      "vocabularyMeaning": "вы свободны",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ for lunch tomorrow? (вы свободны)",
+        "hint": "Начало ответа: are yo…",
+        "explanation": "Are you free — вы свободны. Are you free for lunch tomorrow?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.are-you-free"
+    },
+    {
+      "id": "a2.invitations.see-you-there",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The film starts at eight. ___! (увидимся на месте)",
+      "answers": [
+        "see you there"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see yo…",
+      "explanation": "See you there — увидимся на месте. The film starts at eight. see you there!",
+      "vocabularyTerm": "see you there",
+      "vocabularyMeaning": "увидимся на месте",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I know the café. ___ at seven. (увидимся на месте)",
+        "hint": "Начало ответа: see yo…",
+        "explanation": "See you there — увидимся на месте. I know the café. see you there at seven."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.see-you-there"
+    },
+    {
+      "id": "a2.invitations.take-a-rain-check",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am busy tonight. Can I ___? (перенести приглашение на другой раз)",
+      "answers": [
+        "take a rain check"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take a r…",
+      "explanation": "Take a rain check — перенести приглашение на другой раз. I am busy tonight. Can I take a rain check?",
+      "vocabularyTerm": "take a rain check",
+      "vocabularyMeaning": "перенести приглашение на другой раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Thanks for asking, but I will ___ this time. (перенести приглашение на другой раз)",
+        "hint": "Начало ответа: take a r…",
+        "explanation": "Take a rain check — перенести приглашение на другой раз. Thanks for asking, but I will take a rain check this time."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.take-a-rain-check"
+    },
+    {
+      "id": "a2.invitations.feel-free-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ bring some snacks if you like. (можете смело, не стесняйтесь)",
+      "answers": [
+        "feel free to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feel f…",
+      "explanation": "Feel free to — можете смело, не стесняйтесь. Feel free to bring some snacks if you like.",
+      "vocabularyTerm": "feel free to",
+      "vocabularyMeaning": "можете смело, не стесняйтесь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ invite a friend. (можете смело, не стесняйтесь)",
+        "hint": "Начало ответа: feel f…",
+        "explanation": "Feel free to — можете смело, не стесняйтесь. Feel free to invite a friend."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.feel-free-to"
+    }
+  ],
+  "descriptors": [
+    "a2.production.plans",
+    "a2.interaction.conversation",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Would you like to come to dinner on Friday?",
+  "cluster": "Plans and arrangements",
+  "theme": "time",
+  "status": "validated"
+}

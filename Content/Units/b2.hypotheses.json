@@ -1,0 +1,72 @@
+{
+  "id": "b2.hypotheses",
+  "level": "B2",
+  "title": "Ошибки прошлого и выводы",
+  "goal": "Обсудить нереальное прошлое и обоснованный вывод.",
+  "rule": "Third conditional: if + had + participle, would have + participle. Must have + participle — уверенный вывод о прошлом.\n\nIf we had tested it, we would have found the bug.\nShe must have missed the email.",
+  "exercises": [
+    {
+      "id": "b2.hypotheses.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "If we had tested it earlier, we ___ the bug.",
+      "answers": [
+        "would have found"
+      ],
+      "options": [
+        "will find",
+        "would have found",
+        "had find",
+        "would finding"
+      ],
+      "hint": "Нереальное условие относится к прошлому.",
+      "explanation": "Результат third conditional: would have found.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.hypotheses.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "She must ___ missed the email.",
+      "answers": [
+        "have"
+      ],
+      "options": [],
+      "hint": "Для вывода о прошлом нужна конструкция modal + have + participle.",
+      "explanation": "Must have missed — должно быть, пропустила.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.hypotheses.03",
+      "prompt": "Переведите на английский",
+      "context": "Если бы я знал, я бы помог.",
+      "answers": [
+        "If I had known, I would have helped",
+        "If I had known, I'd have helped",
+        "If I'd known, I would have helped",
+        "If I'd known, I'd have helped"
+      ],
+      "options": [],
+      "hint": "Обе части относятся к несостоявшемуся прошлому.",
+      "explanation": "If I had known, I would have helped.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.hypotheses.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The server logs show successful requests until 14:05. No requests were recorded after the power failure at 14:06.\n\nWhen did the power fail? Use HH:MM.",
+      "answers": [
+        "14:06"
+      ],
+      "options": [],
+      "hint": "Отделите время последнего запроса от времени сбоя.",
+      "explanation": "The power failure произошёл at 14:06.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Technical discussion",
+  "theme": "ideas",
+  "status": "validated"
+}

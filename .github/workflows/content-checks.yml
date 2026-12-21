@@ -1,0 +1,19 @@
+name: Content checks
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  content:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Run content checks
+        shell: pwsh
+        run: ./Tools/Run-Checks.ps1

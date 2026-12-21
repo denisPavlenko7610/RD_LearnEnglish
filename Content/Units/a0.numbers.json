@@ -1,0 +1,403 @@
+{
+  "id": "a0.numbers",
+  "level": "A0",
+  "title": "Числа от 1 до 10",
+  "goal": "Назвать число и заказать несколько напитков.",
+  "rule": "1 — one, 2 — two, 3 — three, 4 — four, 5 — five, 6 — six, 7 — seven, 8 — eight, 9 — nine, 10 — ten. Чтобы заказать несколько напитков, назовите число: Two coffees, please. Во множественном числе обычно добавляют -s: one coffee, two coffees.\n\nTwo teas, please. — Два чая, пожалуйста.\nOne water, please. — Одну воду, пожалуйста.",
+  "exercises": [
+    {
+      "id": "a0.numbers.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 1?",
+      "answers": [
+        "one"
+      ],
+      "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "hint": "Первое число.",
+      "explanation": "One — «один».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 2?",
+      "answers": [
+        "two"
+      ],
+      "options": [
+        "two",
+        "ten",
+        "three",
+        "one"
+      ],
+      "hint": "Читается [ту].",
+      "explanation": "Two — «два».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "three"
+      ],
+      "options": [
+        "three",
+        "one",
+        "two",
+        "four"
+      ],
+      "hint": "Слушайте начало слова.",
+      "explanation": "Three — «три». Читается [сри].",
+      "transcript": "three",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 4?",
+      "answers": [
+        "four"
+      ],
+      "options": [
+        "four",
+        "five",
+        "nine",
+        "ten"
+      ],
+      "hint": "Читается [фо].",
+      "explanation": "Four — «четыре».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 5?",
+      "answers": [
+        "five"
+      ],
+      "options": [
+        "five",
+        "four",
+        "six",
+        "nine"
+      ],
+      "hint": "Читается [файв].",
+      "explanation": "Five — «пять».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "five"
+      ],
+      "options": [
+        "five",
+        "four",
+        "six",
+        "nine"
+      ],
+      "hint": "Слушайте конец слова.",
+      "explanation": "Five — «пять». Читается [файв].",
+      "transcript": "five",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите по порядку: 1, 2, 3.",
+      "answers": [
+        "one two three"
+      ],
+      "options": [],
+      "hint": "Сначала один.",
+      "explanation": "One, two, three.",
+      "tokens": [
+        "one",
+        "two",
+        "three"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.numbers.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 6?",
+      "answers": [
+        "six"
+      ],
+      "options": [
+        "six",
+        "seven",
+        "eight",
+        "ten"
+      ],
+      "hint": "Читается [сикс].",
+      "explanation": "Six — «шесть».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 7?",
+      "answers": [
+        "seven"
+      ],
+      "options": [
+        "seven",
+        "six",
+        "eight",
+        "nine"
+      ],
+      "hint": "Читается [сэвен].",
+      "explanation": "Seven — «семь».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 8?",
+      "answers": [
+        "eight"
+      ],
+      "options": [
+        "eight",
+        "seven",
+        "nine",
+        "ten"
+      ],
+      "hint": "Читается [эйт].",
+      "explanation": "Eight — «восемь».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "nine"
+      ],
+      "options": [
+        "nine",
+        "five",
+        "ten",
+        "one"
+      ],
+      "hint": "Читается [найн].",
+      "explanation": "Nine — «девять».",
+      "transcript": "nine",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.12",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски 10?",
+      "answers": [
+        "ten"
+      ],
+      "options": [
+        "ten",
+        "nine",
+        "two",
+        "three"
+      ],
+      "hint": "Читается [тэн].",
+      "explanation": "Ten — «десять».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.13",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите по порядку: 8, 9, 10.",
+      "answers": [
+        "eight nine ten"
+      ],
+      "options": [],
+      "hint": "Сначала восемь.",
+      "explanation": "Eight, nine, ten.",
+      "tokens": [
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.numbers.14",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Сколько кофе заказал Том?",
+      "answers": [
+        "Two.",
+        "Two coffees."
+      ],
+      "options": [
+        "Two.",
+        "One.",
+        "Three.",
+        "Ten."
+      ],
+      "hint": "Число в первой реплике.",
+      "explanation": "Two — «два». Two coffees — «два кофе».",
+      "dialogue": "Tom: Two coffees, please.\n\nWaiter: Here you are.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.two",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ coffees. (У меня два кофе. Начните с t.)",
+      "answers": [
+        "two"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tw…",
+      "explanation": "Two — «два». Читается [ту].",
+      "vocabularyTerm": "two",
+      "vocabularyMeaning": "два",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Table for ___, please. (Столик на двоих. Начните с t.)",
+        "hint": "Начало ответа: tw…",
+        "explanation": "Two — «два». Читается [ту]."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.two"
+    },
+    {
+      "id": "a0.numbers.15",
+      "prompt": "Переведите на английский",
+      "context": "Два кофе, пожалуйста.",
+      "answers": [
+        "Two coffees, please"
+      ],
+      "options": [],
+      "hint": "Число, напиток, please.",
+      "explanation": "Two coffees, please. Во множественном числе добавляется -s.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.numbers.16",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Закажите три чая. Какая фраза верная?",
+      "answers": [
+        "Three teas, please."
+      ],
+      "options": [
+        "Three teas, please.",
+        "Two teas, please.",
+        "Four teas, please.",
+        "One tea, please."
+      ],
+      "hint": "Три — three.",
+      "explanation": "Three teas, please. — «Три чая, пожалуйста».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Two teas, please."
+      ],
+      "options": [
+        "Two teas, please.",
+        "Three teas, please.",
+        "Two coffees, please.",
+        "Ten teas, please."
+      ],
+      "hint": "Слушайте число и напиток.",
+      "explanation": "Two teas, please. — «Два чая, пожалуйста».",
+      "transcript": "Two teas, please.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.numbers.18",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Закажите: «Одна вода, пожалуйста.»",
+      "answers": [
+        "One water, please"
+      ],
+      "options": [],
+      "hint": "Число, напиток, please.",
+      "explanation": "One water, please.",
+      "tokens": [
+        "One",
+        "water,",
+        "please"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.numbers.19",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Закажите: «Четыре кофе, пожалуйста.»",
+      "answers": [
+        "Four coffees, please"
+      ],
+      "options": [],
+      "hint": "Число, напиток, please.",
+      "explanation": "Four coffees, please.",
+      "tokens": [
+        "Four",
+        "coffees,",
+        "please"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.numbers.20",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что скажет Майя?",
+      "answers": [
+        "Thank you.",
+        "Thanks."
+      ],
+      "options": [
+        "Thank you.",
+        "Goodbye.",
+        "Good morning.",
+        "Please."
+      ],
+      "hint": "Майя получила чай.",
+      "explanation": "Thank you. — «Спасибо».",
+      "dialogue": "Maya: Two teas, please.\n\nWaiter: Two teas. Here you are.",
+      "lesson": 3,
+      "stage": "recognise"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Two coffees, please.",
+  "theme": "food",
+  "status": "validated",
+  "canDo": [
+    "считать от одного до пяти: one, two, three, four, five.",
+    "считать от шести до десяти: six, seven, eight, nine, ten.",
+    "заказать несколько напитков: Two coffees, please."
+  ]
+}

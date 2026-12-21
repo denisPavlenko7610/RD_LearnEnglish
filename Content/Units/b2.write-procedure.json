@@ -1,0 +1,139 @@
+{
+  "id": "b2.write-procedure",
+  "level": "B2",
+  "title": "Написать ясную рабочую процедуру",
+  "goal": "Описать рабочую процедуру с предварительным условием, последовательностью действий и проверяемым результатом.",
+  "rule": "Пишите инструкции как последовательность наблюдаемых действий. Укажите доступ или другой предварительный шаг, затем само действие и проверку результата до замены или отправки. Условия с if и before помогают не перепутать порядок.\n\nFirst save a copy of the current report; then check the month and total before replacing it.",
+  "exercises": [
+    {
+      "id": "b2.write-procedure.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A teammate needs to replace a shared report safely. Which instruction makes the prerequisite and result clear?",
+      "answers": [
+        "First save a copy of the current file; then replace it and confirm that the new report opens."
+      ],
+      "options": [
+        "First save a copy of the current file; then replace it and confirm that the new report opens.",
+        "Replace the file and hope the report is correct.",
+        "Save a copy only if the new report fails.",
+        "The report should probably be changed soon."
+      ],
+      "hint": "Проверьте, названы ли предварительное условие, действие и итоговая проверка.",
+      "explanation": "Инструкция сохраняет копию до замены и требует проверить результат.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.write-procedure.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Before you replace the shared report, make sure the latest copy has been ___.",
+      "answers": [
+        "saved"
+      ],
+      "options": [],
+      "hint": "Назовите, что нужно сделать с актуальным файлом заранее.",
+      "explanation": "Saved завершает условие до замены общего отчёта.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-procedure.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Опишите первый шаг перед заменой настроек.",
+      "answers": [
+        "Save a copy before replacing it."
+      ],
+      "options": [],
+      "hint": "Начните с First и сохраните исходный файл до изменения.",
+      "explanation": "First маркирует начальный шаг последовательности.",
+      "tokens": [
+        "Save",
+        "a",
+        "copy",
+        "before",
+        "replacing",
+        "it."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.write-procedure.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Monthly export procedure\n1. Confirm that you have access to the shared report folder.\n2. Save a copy of the current report.\n3. Export the new report to the review folder.\n4. Open it and check the month and total before replacing the shared copy.\n\nWhat should you check before replacing the shared copy?",
+      "answers": [
+        "the month and total in the exported report",
+        "the month and the total in the exported report"
+      ],
+      "options": [],
+      "hint": "Найдите проверку после экспорта и до замены.",
+      "explanation": "Перед заменой нужно проверить месяц и итоговую сумму в новом отчёте.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-procedure.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Maya: объясните назначение предварительного шага.",
+      "answers": [
+        "It confirms that the person can use the shared export folder before starting.",
+        "It checks access to the shared folder before the export begins."
+      ],
+      "options": [],
+      "hint": "Свяжите разрешение на папку с началом экспорта.",
+      "explanation": "Предварительное условие предотвращает начало процедуры без нужного доступа.",
+      "dialogue": "Alex: The new guide says to request access before exporting.\n\nMaya: Why is that step needed?\n\nAlex: The export folder is shared only with authorised team members.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-procedure.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите коллеге короткую инструкцию: сначала запросить доступ к папке, затем сохранить копию, после экспорта проверить месяц и итог.",
+      "answers": [
+        "First request access to the shared folder. Then save a copy before exporting, and check the month and total before replacing the report.",
+        "Request access first, save a copy before you export, and verify the month and total before replacing the shared report."
+      ],
+      "options": [],
+      "hint": "Сохраните порядок: доступ, копия, экспорт, проверка.",
+      "explanation": "Порядковые маркеры и before помогают сделать процедуру однозначной.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-procedure.07",
+      "prompt": "Переведите на английский",
+      "context": "Если файл уже существует, сохраните его копию перед заменой.",
+      "answers": [
+        "If the file already exists, save a copy before replacing it.",
+        "If there is already a file, save a copy before you replace it."
+      ],
+      "options": [],
+      "hint": "Сохраните условие if и действие, которое нужно выполнить до замены.",
+      "explanation": "If задаёт условие, а before устанавливает нужный порядок действий.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-procedure.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллеге нужно передать отчёт в общую папку. Напишите краткую процедуру. Рубрика: укажите предварительный доступ, резервную копию, куда сохранить экспорт и какие два значения проверить до замены; не добавляйте неуказанные шаги.",
+      "answers": [
+        "First confirm that you have access to the shared folder and save a copy of the current report. Export the new report to the review folder, then check the month and total before replacing the shared copy."
+      ],
+      "options": [],
+      "hint": "Включите доступ, копию, папку экспорта и проверку месяца с итогом.",
+      "explanation": "Модель содержит условия и порядок; формулировка не обещает автоматической проверки других данных.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Save a copy, export the report, and verify its month and total.",
+  "theme": "work",
+  "canDo": [
+    "описать рабочую процедуру с предварительным условием, последовательностью действий и проверяемым результатом."
+  ],
+  "status": "reviewed"
+}

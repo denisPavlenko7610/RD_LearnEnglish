@@ -1,0 +1,972 @@
+{
+  "id": "a2.change-booking",
+  "level": "A2",
+  "title": "Перенос записи",
+  "goal": "Предложить другой день и подтвердить договорённость.",
+  "rule": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? — «Вам подходит пятница?» Reschedule — перенести на другое время, change — изменить, confirm — подтвердить. Для русскоязычных: «в пятницу» — on Friday, «в десять» — at ten, а «на пятницу» после move — to Friday.\n\nCould we move it to Friday? — Можем перенести на пятницу?\nFriday works for me. — Мне подходит пятница.",
+  "exercises": [
+    {
+      "id": "a2.change-booking.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could we move our appointment ___ Thursday?",
+      "answers": [
+        "to"
+      ],
+      "options": [
+        "to",
+        "at",
+        "of",
+        "by"
+      ],
+      "hint": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? спрашивает, подходит ли пятница.",
+      "explanation": "Move an appointment to Thursday — перенести запись на четверг.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.change-booking.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите перенести это на пятницу. Начните с Could we move.",
+      "answers": [
+        "Could we move it to Friday?"
+      ],
+      "options": [],
+      "hint": "После move it поставьте to.",
+      "explanation": "To Friday обозначает новый день.",
+      "tokens": [
+        "Could",
+        "we",
+        "move",
+        "it",
+        "to",
+        "Friday?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.change-booking.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Does Tuesday work ___ you?",
+      "answers": [
+        "for"
+      ],
+      "options": [],
+      "hint": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? спрашивает, подходит ли пятница.",
+      "explanation": "Work for you здесь значит «вам подходит».",
+      "reviewContext": {
+        "context": "Ten in the morning works ___ me. (Мне подходит.)",
+        "hint": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? спрашивает, подходит ли пятница.",
+        "explanation": "В выражении work for me предлог for указывает, кому удобно."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.change-booking.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Вставьте глагол. Friday at ten ___ for me. (Используйте work.)",
+      "answers": [
+        "works"
+      ],
+      "options": [],
+      "hint": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? спрашивает, подходит ли пятница.",
+      "explanation": "Friday at ten — один вариант времени, поэтому works.",
+      "dialogue": "Reception: We have a slot on Thursday.\n\nYou: Could we move it to Friday?\n\nReception: Yes, Friday at ten works.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Your 2 p.m. appointment on Monday has been moved to Wednesday. The time is unchanged.\n\nВ какой день теперь запись? Одно слово.",
+      "answers": [
+        "Wednesday"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Изменился день с понедельника на среду. Время осталось прежним.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.reschedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ my appointment. (Мне нужно перенести встречу. Начните с r.)",
+      "answers": [
+        "reschedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resch…",
+      "explanation": "Reschedule — перенести на другое время.",
+      "vocabularyTerm": "reschedule",
+      "vocabularyMeaning": "перенести на другое время",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can we ___ the meeting for Friday? (Можем перенести встречу на пятницу? Начните с r.)",
+        "hint": "Начало ответа: resch…",
+        "explanation": "Reschedule — перенести на другое время."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.reschedule"
+    },
+    {
+      "id": "a2.change-booking.slot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you have a free ___ on Friday? (Есть свободное время в пятницу? Начните с s.)",
+      "answers": [
+        "slot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sl…",
+      "explanation": "Slot — свободное время для записи.",
+      "vocabularyTerm": "slot",
+      "vocabularyMeaning": "свободное время для записи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The last ___ is at five. (Последнее время для записи в пять. Начните с s.)",
+        "hint": "Начало ответа: sl…",
+        "explanation": "Slot — свободное время для записи."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.slot"
+    },
+    {
+      "id": "a2.change-booking.convenient",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is Friday ___ for you? (Вам удобна пятница? Начните с c.)",
+      "answers": [
+        "convenient"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conve…",
+      "explanation": "Convenient — удобный.",
+      "vocabularyTerm": "convenient",
+      "vocabularyMeaning": "удобный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What time is ___? (Какое время вам удобно? Начните с c.)",
+        "hint": "Начало ответа: conve…",
+        "explanation": "Convenient — удобный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.convenient"
+    },
+    {
+      "id": "a2.change-booking.earlier",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there an ___ time? (Есть время пораньше? Начните с e.)",
+      "answers": [
+        "earlier"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ear…",
+      "explanation": "Earlier — раньше. Later — позже.",
+      "vocabularyTerm": "earlier",
+      "vocabularyMeaning": "раньше, более ранний",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Could we meet ___? (Можем встретиться раньше? Начните с e.)",
+        "hint": "Начало ответа: ear…",
+        "explanation": "Earlier — раньше. Later — позже."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.earlier"
+    },
+    {
+      "id": "a2.change-booking.later",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we talk ___? (Можем поговорить позже? Начните с l.)",
+      "answers": [
+        "later"
+      ],
+      "options": [],
+      "hint": "Начало ответа: la…",
+      "explanation": "Later — позже, более поздний.",
+      "vocabularyTerm": "later",
+      "vocabularyMeaning": "позже, более поздний",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ time is better for me. (Более позднее время мне удобнее. Начните с l.)",
+        "hint": "Начало ответа: la…",
+        "explanation": "Later — позже, более поздний."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.later"
+    },
+    {
+      "id": "a2.change-booking.instead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot come on Monday. How about Tuesday ___? (Я не могу в понедельник. Как насчёт вторника вместо этого? Начните с i.)",
+      "answers": [
+        "instead"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ins…",
+      "explanation": "Instead — вместо этого.",
+      "vocabularyTerm": "instead",
+      "vocabularyMeaning": "вместо этого",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We cannot meet on Friday, so let’s meet on Saturday ___. (В пятницу не получится, давайте встретимся вместо этого в субботу. Начните с i.)",
+        "hint": "Начало ответа: ins…",
+        "explanation": "Instead — вместо этого."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.instead"
+    },
+    {
+      "id": "a2.change-booking.booking",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a ___ for Friday. (У меня бронь на пятницу. Начните с b.)",
+      "answers": [
+        "booking"
+      ],
+      "options": [],
+      "hint": "Начало ответа: boo…",
+      "explanation": "Booking — бронирование.",
+      "vocabularyTerm": "booking",
+      "vocabularyMeaning": "бронирование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I change my ___? (Могу я изменить бронь? Начните с b.)",
+        "hint": "Начало ответа: boo…",
+        "explanation": "Booking — бронирование."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.booking"
+    },
+    {
+      "id": "a2.change-booking.change",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ my appointment? (Могу я изменить время приёма? Начните с c.)",
+      "answers": [
+        "change"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cha…",
+      "explanation": "Change — менять, изменять.",
+      "vocabularyTerm": "change",
+      "vocabularyMeaning": "менять, изменять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to ___ the date. (Я хочу изменить дату. Начните с c.)",
+        "hint": "Начало ответа: cha…",
+        "explanation": "Change — менять, изменять."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.change"
+    },
+    {
+      "id": "a2.change-booking.that-works-for-me",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "‘How about Friday at ten?’ ‘___.’ (Как насчёт пятницы в десять? — Мне подходит. Четыре слова. Начните с t.)",
+      "answers": [
+        "that works for me",
+        "that works"
+      ],
+      "options": [],
+      "hint": "Начало ответа: that wor…",
+      "explanation": "That works for me — «мне подходит», согласие с предложением времени.",
+      "vocabularyTerm": "that works for me",
+      "vocabularyMeaning": "мне подходит",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tuesday at six? Yes, ___. (Вторник в шесть? Да, мне подходит. Четыре слова. Начните с t.)",
+        "hint": "Начало ответа: that wor…",
+        "explanation": "That works for me — «мне подходит», согласие с предложением времени."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.that-works-for-me"
+    },
+    {
+      "id": "a2.change-booking.in-the-afternoon",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am free ___. (Днём я свободен. Три слова. Начните с i.)",
+      "answers": [
+        "in the afternoon"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in the a…",
+      "explanation": "In the afternoon — днём, после обеда.",
+      "vocabularyTerm": "in the afternoon",
+      "vocabularyMeaning": "днём, после обеда",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is ___ OK for you? (Вам подходит время после обеда? Три слова. Начните с i.)",
+        "hint": "Начало ответа: in the a…",
+        "explanation": "In the afternoon — днём, после обеда."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-the-afternoon"
+    },
+    {
+      "id": "a2.change-booking.first-thing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I can meet you ___ on Monday. (Я могу встретиться с вами с самого утра в понедельник. Два слова. Начните с f.)",
+      "answers": [
+        "first thing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: first…",
+      "explanation": "First thing — с самого утра, в первую очередь.",
+      "vocabularyTerm": "first thing",
+      "vocabularyMeaning": "с самого утра",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The doctor sees patients ___ in the morning. (Врач принимает с самого начала утра. Два слова. Начните с f.)",
+        "hint": "Начало ответа: first…",
+        "explanation": "First thing — с самого утра, в первую очередь."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.first-thing"
+    },
+    {
+      "id": "a2.change-booking.at-short-notice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am sorry to cancel ___. (Простите, что отменяю в последний момент. Три слова. Начните с a.)",
+      "answers": [
+        "at short notice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at shor…",
+      "explanation": "At short notice — в последний момент, с коротким предупреждением.",
+      "vocabularyTerm": "at short notice",
+      "vocabularyMeaning": "в последний момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They changed the plan ___. (Они изменили план в последний момент. Три слова. Начните с a.)",
+        "hint": "Начало ответа: at shor…",
+        "explanation": "At short notice — в последний момент, с коротким предупреждением."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.at-short-notice"
+    },
+    {
+      "id": "a2.change-booking.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Does Tuesday work ___ you?",
+      "answers": [
+        "for"
+      ],
+      "options": [
+        "for",
+        "to",
+        "at",
+        "of"
+      ],
+      "hint": "Нужен предлог, который показывает, для кого.",
+      "explanation": "Does Tuesday work for you? Work for you — подходить вам.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.change-booking.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could we move it ___ Monday? (Можем перенести на понедельник?)",
+      "answers": [
+        "to"
+      ],
+      "options": [],
+      "hint": "Нужен предлог направления.",
+      "explanation": "Could we move it to Monday? Move it to — перенести на.",
+      "reviewContext": {
+        "context": "Could we move the meeting ___ Wednesday? (Можем перенести встречу на среду?)",
+        "hint": "Нужен предлог направления.",
+        "explanation": "Could we move the meeting to Wednesday? Move it to — перенести на."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.change-booking.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Friday at ten ___ for me. (Пятница в десять мне подходит. Используйте work.)",
+      "answers": [
+        "works"
+      ],
+      "options": [],
+      "hint": "Friday at ten — одно время, нужно -s.",
+      "explanation": "Friday at ten works for me. С одним подлежащим глагол получает -s.",
+      "reviewContext": {
+        "context": "Tuesday ___ for me. (Вторник мне подходит. Используйте work.)",
+        "hint": "Friday at ten — одно время, нужно -s.",
+        "explanation": "Tuesday works for me. С одним подлежащим глагол получает -s."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.change-booking.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вам подходит пятница?»",
+      "answers": [
+        "Does Friday work for you?"
+      ],
+      "options": [],
+      "hint": "Начните с Does.",
+      "explanation": "Does Friday work for you? После does глагол без -s.",
+      "tokens": [
+        "Does",
+        "Friday",
+        "work",
+        "for",
+        "you?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.change-booking.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите: «Можем встретиться пораньше в пятницу?»",
+      "answers": [
+        "Could we meet earlier on Friday?"
+      ],
+      "options": [],
+      "hint": "Начните с Could we.",
+      "explanation": "Could we meet earlier on Friday? Earlier — раньше.",
+      "tokens": [
+        "Could",
+        "we",
+        "meet",
+        "earlier",
+        "on",
+        "Friday?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.change-booking.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «К сожалению, мне нужно всё перенести.»",
+      "answers": [
+        "I am afraid I need to reschedule.",
+        "I'm afraid I need to reschedule."
+      ],
+      "options": [],
+      "hint": "Начните с I am afraid.",
+      "explanation": "I am afraid I need to reschedule. I am afraid смягчает плохую новость.",
+      "tokens": [
+        "I",
+        "am",
+        "afraid",
+        "I",
+        "need",
+        "to",
+        "reschedule."
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.change-booking.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Could we move it on Friday? Исправьте предлог.",
+      "answers": [
+        "Could we move it to Friday"
+      ],
+      "options": [],
+      "hint": "Нужен предлог направления.",
+      "explanation": "Could we move it to Friday? Move it to — перенести на.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.change-booking.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Does Friday works for you? Исправьте глагол.",
+      "answers": [
+        "Does Friday work for you"
+      ],
+      "options": [],
+      "hint": "После does глагол без -s.",
+      "explanation": "Does Friday work for you? После does глагол не меняется.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.change-booking.14",
+      "prompt": "Переведите на английский",
+      "context": "Мне подходит пятница в десять. Начните с Friday.",
+      "answers": [
+        "Friday at ten works for me",
+        "Friday at 10 works for me"
+      ],
+      "options": [],
+      "hint": "Нужно слово works.",
+      "explanation": "Friday at ten works for me. Works for me — мне подходит.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.change-booking.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Регистратор: “We have a slot on Thursday.” Предложите другой день: «Можем перенести на понедельник?» Начните с Could we.",
+      "answers": [
+        "Could we move it to Monday"
+      ],
+      "options": [],
+      "hint": "Нужны move it to.",
+      "explanation": "Could we move it to Monday? — вежливое предложение переноса.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подтвердите: «Да, вторник в три мне подходит.» Начните с Yes.",
+      "answers": [
+        "Yes, Tuesday at three works for me",
+        "Yes, Tuesday at three works",
+        "Yes, Tuesday at 3 works for me",
+        "Yes, Tuesday at 3 works"
+      ],
+      "dialogue": "Receptionist: We have an opening on Tuesday at three.\n\nYou: Is that the only available time?\n\nReceptionist: That is our only opening this week.",
+      "options": [],
+      "hint": "Нужно слово works.",
+      "explanation": "Yes, Tuesday at three works for me. Works for me — подходит.",
+      "reviewContext": {
+        "context": "Врач предлагает вторник в три. Ответьте: «Да, вторник в три мне подходит.» Напишите: ___",
+        "hint": "Нужно слово works.",
+        "explanation": "Yes, Tuesday at three works for me. Works for me — подходит."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит письмо. В письме: Your appointment: Wed 15 May, 10:00\n\nСкажите ему по-английски, когда запись. Начните с The appointment is on.",
+      "answers": [
+        "The appointment is on Wednesday at ten",
+        "The appointment is on Wednesday at 10",
+        "The appointment is on Wednesday at 10:00"
+      ],
+      "options": [],
+      "hint": "Возьмите день и время из письма.",
+      "explanation": "The appointment is on Wednesday at ten. On — перед днём, at — перед временем.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Hello Mr Park, I am sorry, but I have to cancel your appointment on Monday because the doctor is ill. We have a new slot on Thursday at nine. Please confirm by email. Reception\n\nWhen is the new slot? Write the day and time.",
+      "answers": [
+        "Thursday at nine",
+        "Thursday at 9",
+        "Thursday at 9:00"
+      ],
+      "options": [],
+      "hint": "Найдите слова new slot.",
+      "explanation": "We have a new slot on Thursday at nine — новое время в четверг в девять.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.19",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Коллега предлагает перенос. На какой день? Напишите день.",
+      "answers": [
+        "Friday",
+        "to Friday"
+      ],
+      "options": [],
+      "hint": "День назван после слов move our meeting to.",
+      "explanation": "Говорящий: to Friday at two. Перенос на пятницу.",
+      "transcript": "Can we move our meeting to Friday at two? The room is not free at our old time, and I need to finish a call first. If the new time works for you, I will reserve the room and tell the rest of the team.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Во сколько герой запишется? Напишите цифрой.",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "options": [],
+      "hint": "Герой соглашается на предложенное время.",
+      "explanation": "Регистратор предлагает Monday at four, и вы отвечаете: That works for me.",
+      "dialogue": "Reception: We have a slot on Monday at nine.\n\nYou: Sorry, I cannot do mornings. Is there anything later?\n\nReception: Yes, Monday at four.\n\nYou: That works for me.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Человек просит о переносе. На какой день он предлагает? Напишите день.",
+      "answers": [
+        "Monday",
+        "on Monday"
+      ],
+      "options": [],
+      "hint": "Новый день назван во втором предложении.",
+      "explanation": "Говорящий: meet on Monday. Он предлагает понедельник.",
+      "transcript": "I am afraid I cannot come on Friday. Could we meet on Monday? I have to take my car to the garage at the old time. I am free in the morning or after lunch on the new day. Please let me know which time is better for you.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Hi Eva, my train is late, so I will be there at eleven, not at ten. Could we start the meeting at eleven? Tom\n\nWhat time does Tom suggest? Write the time in digits.",
+      "answers": [
+        "11",
+        "11:00",
+        "eleven"
+      ],
+      "options": [],
+      "hint": "Найдите слова start the meeting at.",
+      "explanation": "Tom предлагает: start the meeting at eleven. Встреча в 11.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Врач предлагает среду. Предложите четверг: «Может, лучше четверг?» Начните с How about.",
+      "answers": [
+        "How about Thursday",
+        "How about Thursday instead"
+      ],
+      "options": [],
+      "hint": "Нужно выражение how about.",
+      "explanation": "How about Thursday? — предложение другого дня.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "На какой день перенесли запись? Напишите день.",
+      "answers": [
+        "Thursday",
+        "on Thursday"
+      ],
+      "options": [],
+      "hint": "Герой соглашается на предложенный день.",
+      "explanation": "Вы говорите: Thursday is fine. Запись перенесли на четверг.",
+      "dialogue": "You: Could we move my appointment to Friday?\n\nReceptionist: I am sorry, Friday is full. We have Thursday.\n\nYou: Thursday is fine.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.change-booking.booking-confirmation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I got a ___ by email last night. (подтверждение брони)",
+      "answers": [
+        "booking confirmation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: booking co…",
+      "explanation": "Booking confirmation — подтверждение брони. I got a booking confirmation by email last night.",
+      "vocabularyTerm": "booking confirmation",
+      "vocabularyMeaning": "подтверждение брони",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Bring your ___ to show the new time. (подтверждение брони)",
+        "hint": "Начало ответа: booking co…",
+        "explanation": "Booking confirmation — подтверждение брони. Bring your booking confirmation to show the new time."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.booking-confirmation"
+    },
+    {
+      "id": "a2.change-booking.booking-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ on the form is 12 May. (дата бронирования, указанная в записи)",
+      "answers": [
+        "booking date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bookin…",
+      "explanation": "Booking date — дата бронирования, указанная в записи. The booking date on the form is 12 May.",
+      "vocabularyTerm": "booking date",
+      "vocabularyMeaning": "дата бронирования, указанная в записи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Enter the ___ shown in your email. (дата бронирования, указанная в записи)",
+        "hint": "Начало ответа: bookin…",
+        "explanation": "Booking date — дата бронирования, указанная в записи. Enter the booking date shown in your email."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.booking-date"
+    },
+    {
+      "id": "a2.change-booking.amend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ my booking? (внести изменение)",
+      "answers": [
+        "amend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: am…",
+      "explanation": "Amend — внести изменение. Could you amend my booking?",
+      "vocabularyTerm": "amend",
+      "vocabularyMeaning": "внести изменение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can ___ the reservation online. (внести изменение)",
+        "hint": "Начало ответа: am…",
+        "explanation": "Amend — внести изменение. You can amend the reservation online."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.amend"
+    },
+    {
+      "id": "a2.change-booking.cancellation-fee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there a ___ if I cancel today? (плата за отмену)",
+      "answers": [
+        "cancellation fee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cancella…",
+      "explanation": "Cancellation fee — плата за отмену. Is there a cancellation fee if I cancel today?",
+      "vocabularyTerm": "cancellation fee",
+      "vocabularyMeaning": "плата за отмену",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We paid a ___ when we moved the date. (плата за отмену)",
+        "hint": "Начало ответа: cancella…",
+        "explanation": "Cancellation fee — плата за отмену. We paid a cancellation fee when we moved the date."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.cancellation-fee"
+    },
+    {
+      "id": "a2.change-booking.fully-booked",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Saturday is ___. Can you come on Sunday? (все места заняты)",
+      "answers": [
+        "fully booked"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fully…",
+      "explanation": "Fully booked — все места заняты. Saturday is fully booked. Can you come on Sunday?",
+      "vocabularyTerm": "fully booked",
+      "vocabularyMeaning": "все места заняты",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The morning tour is ___, but there are two places at noon. (все места заняты)",
+        "hint": "Начало ответа: fully…",
+        "explanation": "Fully booked — все места заняты. The morning tour is fully booked, but there are two places at noon."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.fully-booked"
+    },
+    {
+      "id": "a2.change-booking.free-slot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you have a ___ on Monday? (свободное время для записи)",
+      "answers": [
+        "free slot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: free…",
+      "explanation": "Free slot — свободное время для записи. Do you have a free slot on Monday?",
+      "vocabularyTerm": "free slot",
+      "vocabularyMeaning": "свободное время для записи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I can wait until the next ___. (свободное время для записи)",
+        "hint": "Начало ответа: free…",
+        "explanation": "Free slot — свободное время для записи. I can wait until the next free slot."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.free-slot"
+    },
+    {
+      "id": "a2.change-booking.waiting-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I join the ___ for Saturday's tour? (список ожидающих свободного места)",
+      "answers": [
+        "waiting list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: waitin…",
+      "explanation": "Waiting list — список ожидающих свободного места. Can I join the waiting list for Saturday's tour?",
+      "vocabularyTerm": "waiting list",
+      "vocabularyMeaning": "список ожидающих свободного места",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A place opened up, so the clinic called someone on the ___. (список ожидающих свободного места)",
+        "hint": "Начало ответа: waitin…",
+        "explanation": "Waiting list — список ожидающих свободного места. A place opened up, so the clinic called someone on the waiting list."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.waiting-list"
+    },
+    {
+      "id": "a2.change-booking.same-day",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you move the booking to a later time on the ___? (тот же день)",
+      "answers": [
+        "same day"
+      ],
+      "options": [],
+      "hint": "Начало ответа: same…",
+      "explanation": "Same day — тот же день. Can you move the booking to a later time on the same day?",
+      "vocabularyTerm": "same day",
+      "vocabularyMeaning": "тот же день",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We asked for a reply by the end of the ___. (тот же день)",
+        "hint": "Начало ответа: same…",
+        "explanation": "Same day — тот же день. We asked for a reply by the end of the same day."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.same-day"
+    },
+    {
+      "id": "a2.change-booking.move-it-to-friday",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thursday is difficult for me. Could we ___? (перенести это на пятницу)",
+      "answers": [
+        "move it to Friday"
+      ],
+      "options": [],
+      "hint": "Начало ответа: move it…",
+      "explanation": "Move it to Friday — перенести это на пятницу. Thursday is difficult for me. Could we move it to Friday?",
+      "vocabularyTerm": "move it to Friday",
+      "vocabularyMeaning": "перенести это на пятницу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If you cannot make Tuesday, let's ___. (перенести это на пятницу)",
+        "hint": "Начало ответа: move it…",
+        "explanation": "Move it to Friday — перенести это на пятницу. If you cannot make Tuesday, let's move it to Friday."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.move-it-to-friday"
+    },
+    {
+      "id": "a2.change-booking.make-it-earlier",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Five is too late. Can we ___? (перенести на более раннее время)",
+      "answers": [
+        "make it earlier"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make it…",
+      "explanation": "Make it earlier — перенести на более раннее время. Five is too late. Can we make it earlier?",
+      "vocabularyTerm": "make it earlier",
+      "vocabularyMeaning": "перенести на более раннее время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If the room is free at two, let's ___. (перенести на более раннее время)",
+        "hint": "Начало ответа: make it…",
+        "explanation": "Make it earlier — перенести на более раннее время. If the room is free at two, let's make it earlier."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.make-it-earlier"
+    },
+    {
+      "id": "a2.change-booking.keep-the-original-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Nothing else is free, so let's ___. (оставить прежнее время)",
+      "answers": [
+        "keep the original time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep the or…",
+      "explanation": "Keep the original time — оставить прежнее время. Nothing else is free, so let's keep the original time.",
+      "vocabularyTerm": "keep the original time",
+      "vocabularyMeaning": "оставить прежнее время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I'd prefer to ___ if both of you can still come. (оставить прежнее время)",
+        "hint": "Начало ответа: keep the or…",
+        "explanation": "Keep the original time — оставить прежнее время. I'd prefer to keep the original time if both of you can still come."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-the-original-time"
+    },
+    {
+      "id": "a2.change-booking.put-me-on-the-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If all the slots are taken, please ___. (внесите меня в список)",
+      "answers": [
+        "put me on the list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put me on…",
+      "explanation": "Put me on the list — внесите меня в список. If all the slots are taken, please put me on the list.",
+      "vocabularyTerm": "put me on the list",
+      "vocabularyMeaning": "внесите меня в список",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ in case a place becomes free? (внесите меня в список)",
+        "hint": "Начало ответа: put me on…",
+        "explanation": "Put me on the list — внесите меня в список. Can you put me on the list in case a place becomes free?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.put-me-on-the-list"
+    },
+    {
+      "id": "a2.change-booking.suit-you",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Would ten on Thursday ___? (подойти вам о времени)",
+      "answers": [
+        "suit you"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suit…",
+      "explanation": "Suit you — подойти вам о времени. Would ten on Thursday suit you?",
+      "vocabularyTerm": "suit you",
+      "vocabularyMeaning": "подойти вам о времени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Does the new time ___? (подойти вам о времени)",
+        "hint": "Начало ответа: suit…",
+        "explanation": "Suit you — подойти вам о времени. Does the new time suit you?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.suit-you"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.services",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Could we move our appointment to Friday?",
+  "cluster": "Appointments and services",
+  "theme": "health",
+  "status": "validated"
+}

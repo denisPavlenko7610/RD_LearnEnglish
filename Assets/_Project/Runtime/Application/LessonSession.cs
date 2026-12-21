@@ -18,13 +18,12 @@ namespace LearnEnglish
 		Empty
 	}
 
-	public sealed partial class LessonSession
+	public sealed class LessonSession
 	{
 		private const int MaxSessionRepairs = 2;
 		private const int HintRungCount = 4;
 		private readonly Curriculum _curriculum;
-		private readonly IProfileRepository _repository;
-		private readonly ISkillProfileRepository _skillRepository;
+		private readonly LessonCheckpointStore _checkpoints;
 		private readonly SkillCatalogIndex _skillCatalog;
 		private readonly HashSet<string> _mappedExerciseIds;
 		private readonly HashSet<string> _sessionFailedExerciseIds = new(StringComparer.Ordinal);
@@ -34,13 +33,7 @@ namespace LearnEnglish
 		private SkillProfile _pendingSkillProfile;
 		private SessionStepOutcome _pendingOutcome;
 		private readonly List<SessionStepOutcome> _sessionOutcomes = new();
-		private SessionCheckpoint _lastCheckpoint;
 		private string _currentAttemptId;
-		private bool _checkpointUnavailable;
-		private bool _v1CheckpointUnavailable;
-		private bool _skillCheckpointUnavailable;
-		private bool _checkpointInSkillProfile;
-		private bool _saving;
 		private bool _currentIsReview;
 		private bool _currentIsRepair;
 		private bool _isMainPractice;
@@ -63,14 +56,14 @@ namespace LearnEnglish
 		public ReviewContext AlternateContext { get; private set; }
 		public LessonSessionState State { get; private set; }
 		public string Source { get; private set; }
-		public SessionCheckpoint LastCheckpoint => _lastCheckpoint?.Copy();
-		public bool CheckpointInSkillProfile => _checkpointInSkillProfile;
-		public bool CheckpointUnavailable => _checkpointUnavailable;
+		public SessionCheckpoint LastCheckpoint => _checkpoints.LastCheckpoint;
+		public bool CheckpointInSkillProfile => _checkpoints.CheckpointInSkillProfile;
+		public bool CheckpointUnavailable => _checkpoints.CheckpointUnavailable;
 		public bool IsPlanSession => _plan != null;
 		public bool HasPersonalVocabularySteps =>
 			_planSteps?.Any(step => step.source == SessionPlanner.PersonalVocabularySource) == true;
 		public bool HasPersonalVocabularyCheckpoint =>
-			_lastCheckpoint?.plan?.steps?.Any(step => step?.source == SessionPlanner.PersonalVocabularySource) == true;
+			_checkpoints.LastCheckpoint?.plan?.steps?.Any(step => step?.source == SessionPlanner.PersonalVocabularySource) == true;
 		public bool PlanCompleted => _planCompleted;
 		public int PlanStepNumber => _planSteps == null || _planSteps.Count == 0 ? 0 : _planIndex + 1;
 		public int PlanStepCount => _planSteps?.Count ?? 0;
@@ -155,12 +148,7 @@ namespace LearnEnglish
 			if (previousVersion == _curriculum.PersonalVocabularyVersion || !HasPersonalVocabularyCheckpoint)
 				return;
 
-			_checkpointUnavailable = true;
-			if (_checkpointInSkillProfile)
-				_skillCheckpointUnavailable = true;
-			else
-				_v1CheckpointUnavailable = true;
-			_lastCheckpoint = null;
+			_checkpoints.MarkUnavailable();
 		}
 
 		public SkillProgress SkillProgressForExercise(string exerciseId)
@@ -198,8 +186,6 @@ namespace LearnEnglish
 			if ((checkpointUnavailable || skillCheckpointUnavailable) && checkpoint != null)
 				throw new ArgumentException("An unavailable checkpoint cannot be restored.", nameof(checkpoint));
 			_curriculum = curriculum;
-			_repository = repository ?? throw new ArgumentNullException(nameof(repository));
-			_skillRepository = skillRepository;
 			_skillCatalog = skillCatalog;
 			_mappedExerciseIds = new HashSet<string>(skillCatalog?.LegacyMappedExerciseIds ?? Array.Empty<string>(),
 				StringComparer.Ordinal);
@@ -208,13 +194,17 @@ namespace LearnEnglish
 			_skillProfile.Validate();
 			checkpoint?.Validate(curriculum);
 			if (checkpoint?.plan?.steps?.Any(step => step != null && step.isSkillStep) == true &&
-				(_skillRepository == null || _skillCatalog == null))
+				(skillRepository == null || _skillCatalog == null))
 				throw new ArgumentException("Skill session checkpoint requires its profile repository and catalog.", nameof(checkpoint));
-			_lastCheckpoint = checkpoint?.Copy();
-			_v1CheckpointUnavailable = checkpointUnavailable;
-			_skillCheckpointUnavailable = skillCheckpointUnavailable;
-			_checkpointUnavailable = checkpointUnavailable || skillCheckpointUnavailable || checkpointConflict;
-			_checkpointInSkillProfile = checkpointInSkillProfile;
+			_checkpoints = new LessonCheckpointStore(
+				repository,
+				skillRepository,
+				checkpoint,
+				checkpointUnavailable,
+				skillCheckpointUnavailable,
+				checkpointInSkillProfile,
+				checkpointConflict
+			);
 		}
 
 		public void Start(Unit unit, DateTime utcNow)
@@ -312,9 +302,9 @@ namespace LearnEnglish
 
 		private void ValidateStartState()
 		{
-			if (_checkpointUnavailable)
+			if (_checkpoints.CheckpointUnavailable)
 				throw new InvalidOperationException("Discard the unavailable checkpoint before starting a session.");
-			if (HasPendingSave || _saving)
+			if (HasPendingSave || _checkpoints.Saving)
 				throw new InvalidOperationException("Save the pending answer first.");
 			if (State != LessonSessionState.Ready && State != LessonSessionState.Presenting)
 				throw new InvalidOperationException("Exit the current session before starting another.");
@@ -415,7 +405,7 @@ namespace LearnEnglish
 
 					var skill = _skillCatalog?.FindSkillForExercise(step.exerciseId);
 					var variant = _skillCatalog?.FindVariant(step.exerciseId);
-					if (_skillRepository == null || skill == null || variant == null ||
+					if (!_checkpoints.HasSkillRepository || skill == null || variant == null ||
 						skill.id != step.skillId ||
 						_skillCatalog.FindContextIdForExercise(step.exerciseId) != step.contextId ||
 						variant.mode != step.mode || plan.source is not (SessionPlanner.TodaySource or SessionPlanner.ReviewOnlySource))
@@ -620,7 +610,7 @@ namespace LearnEnglish
 
 		public bool ReportSelfCheck(DateTime utcNow)
 		{
-			if (!CanSelfReport || _skillRepository == null || utcNow.Kind != DateTimeKind.Utc)
+			if (!CanSelfReport || !_checkpoints.HasSkillRepository || utcNow.Kind != DateTimeKind.Utc)
 				return false;
 
 			_pendingSkillProfile = ApplySkillEvidence(
@@ -710,7 +700,7 @@ namespace LearnEnglish
 
 		public void Next(DateTime utcNow)
 		{
-			if (HasPendingSave || _saving)
+			if (HasPendingSave || _checkpoints.Saving)
 				throw new InvalidOperationException("Save the pending answer first.");
 			if (State != LessonSessionState.Answered && State != LessonSessionState.Completed)
 				throw new InvalidOperationException("An answered or completed session is required to advance.");
@@ -758,7 +748,7 @@ namespace LearnEnglish
 
 		public bool TryExit()
 		{
-			if (_saving || HasPendingSave || State == LessonSessionState.Persisting || State == LessonSessionState.SaveError ||
+			if (_checkpoints.Saving || HasPendingSave || State == LessonSessionState.Persisting || State == LessonSessionState.SaveError ||
 				State == LessonSessionState.Next)
 				return false;
 
@@ -783,13 +773,11 @@ namespace LearnEnglish
 
 		public void ConfirmExternalCheckpointCleared()
 		{
-			if (_saving || HasPendingSave || State == LessonSessionState.Persisting || State == LessonSessionState.SaveError)
+			if (_checkpoints.Saving || HasPendingSave || State == LessonSessionState.Persisting || State == LessonSessionState.SaveError)
 				throw new InvalidOperationException("A pending exercise checkpoint cannot be cleared externally.");
 
 			_skillProfile.sessionCheckpoint = null;
-			_lastCheckpoint = null;
-			_checkpointUnavailable = false;
-			_checkpointInSkillProfile = false;
+			_checkpoints.ForgetCleared();
 		}
 
 		private void SetManualExercise(DateTime utcNow)
@@ -993,6 +981,171 @@ namespace LearnEnglish
 				return null;
 
 			return _curriculum.Exercises.Single(x => x.id == repair.Key);
+		}
+
+		public void RestorePlan(SessionCheckpoint checkpoint, DateTime utcNow)
+		{
+			if (checkpoint == null)
+				throw new ArgumentNullException(nameof(checkpoint));
+			checkpoint.Validate(_curriculum);
+			if (checkpoint.missionCheckpoint != null)
+				throw new ArgumentException("Resume a mission checkpoint through MissionSession.", nameof(checkpoint));
+			if (checkpoint.plan.mission != null && checkpoint.plan.steps.Length == 0)
+				throw new ArgumentException("Resume an empty exercise plan through MissionSession.", nameof(checkpoint));
+			ValidateStartState();
+
+			_plan = CopyPlan(checkpoint.plan);
+			_checkpoints.Remember(checkpoint);
+			_planSteps = _plan.steps.Select(CopyStep).ToList();
+			_planIndex = checkpoint.cursor;
+			_planCompleted = _planIndex == _planSteps.Count;
+			Source = _plan.source;
+			_isMainPractice = Source == SessionPlanner.TodaySource;
+			_isManualPractice = Source == SessionPlanner.ManualPracticeSource;
+			_isVocabularyPractice = Source == SessionPlanner.VocabularySource;
+			_forceTypedRecall = false;
+			IsColdRecall = false;
+			_manualExercises = Array.Empty<Exercise>();
+			Unit = string.IsNullOrEmpty(_plan.resumeUnitId)
+				? _curriculum.UnitFor(_planSteps[Math.Min(_planIndex, _planSteps.Count - 1)].exerciseId)
+				: _curriculum.UnitById(_plan.resumeUnitId);
+			Current = null;
+			CurrentExerciseUnit = null;
+			_currentIsReview = false;
+			ResetRepairState();
+			_sessionOutcomes.Clear();
+			_sessionOutcomes.AddRange(checkpoint.outcomes.Select(outcome => outcome.Copy()));
+			_pendingOutcome = null;
+			_currentAttemptId = null;
+			foreach (var outcome in _sessionOutcomes)
+			{
+				if (!outcome.isMainPractice || outcome.skipped || outcome.answerOutcome == nameof(AnswerOutcome.NeedsSelfCheck))
+					continue;
+
+				_sessionActions++;
+				if (outcome.correct)
+					continue;
+
+				_sessionFailedExerciseIds.Add(outcome.exerciseId);
+				if (!outcome.isRepair)
+					_repairActionByExerciseId.TryAdd(outcome.exerciseId, _sessionActions);
+			}
+
+			for (int index = 0; index <= _planIndex && index < _planSteps.Count; index++)
+			{
+				if (!_planSteps[index].isRepair)
+					continue;
+
+				_repairActionByExerciseId.Remove(_planSteps[index].exerciseId);
+				_sessionRepairs++;
+			}
+
+			ResetAnswer();
+			if (_planCompleted)
+			{
+				State = LessonSessionState.Completed;
+				return;
+			}
+
+			SetPlanExercise(utcNow, _planSteps[_planIndex].isRepair);
+		}
+
+		public async Awaitable PersistAsync(double activeSeconds = 0d)
+		{
+			if (_checkpoints.Saving)
+				throw new InvalidOperationException("A save is already running.");
+			if ((_pending == null && _pendingSkillProfile == null && _pendingOutcome == null) ||
+				(State != LessonSessionState.Answered && State != LessonSessionState.SaveError))
+				throw new InvalidOperationException("There is no answered result to save.");
+
+			State = LessonSessionState.Persisting;
+			try
+			{
+				var checkpoint = _pendingOutcome == null || _plan == null
+					? _checkpoints.LastCheckpoint
+					: CreateCheckpoint(Profile, activeSeconds);
+				if (IsCurrentSkillStep && _checkpoints.HasSkillRepository)
+				{
+					var skillSnapshot = _pendingSkillProfile?.Copy() ?? _skillProfile.Copy();
+					await _checkpoints.SaveSkillProfileAsync(skillSnapshot, checkpoint);
+					_skillProfile = skillSnapshot;
+				}
+				else
+				{
+					var profileSnapshot = _pending?.Copy() ?? Profile.Copy();
+					await _checkpoints.SaveProfileAsync(profileSnapshot, checkpoint);
+					Profile = profileSnapshot;
+				}
+
+				_pending = null;
+				_pendingSkillProfile = null;
+				if (_pendingOutcome != null)
+				{
+					_sessionOutcomes.Add(_pendingOutcome.Copy());
+					_pendingOutcome = null;
+				}
+				State = LessonSessionState.Answered;
+			}
+			catch
+			{
+				State = LessonSessionState.SaveError;
+				throw;
+			}
+		}
+
+		public async Awaitable ClearCheckpointAsync()
+		{
+			if (_checkpoints.Saving || HasPendingSave || State != LessonSessionState.Completed || !_planCompleted)
+				throw new InvalidOperationException("Only a saved completed plan checkpoint can be cleared.");
+
+			_skillProfile = await _checkpoints.ClearAsync(Profile, _skillProfile);
+		}
+
+		public async Awaitable DiscardUnavailableCheckpointAsync()
+		{
+			if (!_checkpoints.CheckpointUnavailable || _checkpoints.Saving || HasPendingSave ||
+				State != LessonSessionState.Ready)
+				throw new InvalidOperationException("Only an unavailable checkpoint can be discarded from the ready state.");
+
+			_skillProfile = await _checkpoints.DiscardUnavailableAsync(Profile, _skillProfile);
+		}
+
+		private SessionCheckpoint CreateCheckpoint(Profile profile, double activeSeconds)
+		{
+			if (_pendingOutcome == null)
+				throw new InvalidOperationException("A plan answer outcome is required for its checkpoint.");
+
+			var steps = _planSteps.Select(CopyStep).ToList();
+			int cursor = _planIndex + 1;
+			var repair = FindReadyRepair(profile);
+			if (repair != null)
+			{
+				var repairUnit = _curriculum.UnitFor(repair.id);
+				steps.Insert(cursor, new SessionStep
+				{
+					unitId = repairUnit.id,
+					exerciseId = repair.id,
+					source = string.IsNullOrEmpty(repairUnit.personalEntryId)
+						? string.Empty
+						: SessionPlanner.PersonalVocabularySource,
+					personalEntryId = repairUnit.personalEntryId ?? string.Empty,
+					isRepair = true
+				});
+			}
+
+			var plan = CopyPlan(_plan);
+			plan.steps = steps.ToArray();
+			var outcomes = _sessionOutcomes.Select(outcome => outcome.Copy()).ToList();
+			outcomes.Add(_pendingOutcome.Copy());
+			return new SessionCheckpoint
+			{
+				plan = plan,
+				cursor = cursor,
+				outcomes = outcomes.ToArray(),
+				activeSeconds = activeSeconds,
+				contentVersion = plan.contentVersion,
+				attemptId = _pendingOutcome.attemptId
+			};
 		}
 
 		private static SessionStep CopyStep(SessionStep step) => new()

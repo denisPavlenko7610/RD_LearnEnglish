@@ -2,6 +2,349 @@
   "stories": [
     {
       "contentVersion": "story-v1",
+      "id": "story.s05.the-wrong-door",
+      "title": "The wrong door",
+      "level": "A1",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s05.the-wrong-door.episode.01",
+          "text": "Lena has a new flat on the third floor. She has two bags, one plant and one big key. It is her first evening there.",
+          "glosses": [
+            {
+              "term": "flat",
+              "meaning": "квартира"
+            },
+            {
+              "term": "floor",
+              "meaning": "этаж"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s05.the-wrong-door.episode.02",
+          "text": "She goes up the stairs and stops at a green door. She tries the key. It does not turn. She tries again. Nothing.",
+          "glosses": [
+            {
+              "term": "stairs",
+              "meaning": "лестница"
+            },
+            {
+              "term": "turn",
+              "meaning": "поворачиваться"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s05.the-wrong-door.choice.call-landlord",
+              "text": "Call the landlord."
+            },
+            {
+              "id": "story.s05.the-wrong-door.choice.try-again",
+              "text": "Try the key one more time."
+            }
+          ]
+        },
+        {
+          "id": "story.s05.the-wrong-door.episode.03",
+          "text": "The door opens from the inside. A man with a cup of tea looks at her. “Hello,” he says. “Are you my new neighbour?”",
+          "glosses": [
+            {
+              "term": "inside",
+              "meaning": "изнутри"
+            },
+            {
+              "term": "neighbour",
+              "meaning": "сосед"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s05.the-wrong-door.episode.04",
+          "text": "Lena looks at the number. Her flat is 3B, not 3A. They both laugh. The man helps her with the bags, and the plant gets the best place by the window.",
+          "glosses": [
+            {
+              "term": "laugh",
+              "meaning": "смеяться"
+            },
+            {
+              "term": "place",
+              "meaning": "место"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s06.saturday-market",
+      "title": "Saturday at the market",
+      "level": "A1",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s06.saturday-market.episode.01",
+          "text": "On Saturday, Tom goes to the market. He has a short list: apples, bread and milk. He also has a lot of time.",
+          "glosses": [
+            {
+              "term": "market",
+              "meaning": "рынок"
+            },
+            {
+              "term": "list",
+              "meaning": "список"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s06.saturday-market.episode.02",
+          "text": "The first stall has red apples and green apples. Tom cannot choose, so he buys both. The seller gives him a free banana.",
+          "glosses": [
+            {
+              "term": "stall",
+              "meaning": "прилавок"
+            },
+            {
+              "term": "seller",
+              "meaning": "продавец"
+            },
+            {
+              "term": "free",
+              "meaning": "бесплатный"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s06.saturday-market.choice.bread-stall",
+              "text": "Go to the bread stall."
+            },
+            {
+              "id": "story.s06.saturday-market.choice.flowers",
+              "text": "Look at the flowers first."
+            }
+          ]
+        },
+        {
+          "id": "story.s06.saturday-market.episode.03",
+          "text": "At the bread stall, the bread is still warm. Tom buys one loaf. Then he sees cheese, honey and small cakes.",
+          "glosses": [
+            {
+              "term": "warm",
+              "meaning": "тёплый"
+            },
+            {
+              "term": "loaf",
+              "meaning": "буханка"
+            },
+            {
+              "term": "honey",
+              "meaning": "мёд"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s06.saturday-market.episode.04",
+          "text": "At home, Tom opens his bags. He has apples, bread, cheese, honey, cakes and a banana. He does not have milk. He makes tea without milk and smiles.",
+          "glosses": [
+            {
+              "term": "without",
+              "meaning": "без"
+            },
+            {
+              "term": "smile",
+              "meaning": "улыбаться"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s07.the-cake-box",
+      "title": "The cake box",
+      "level": "A2",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s07.the-cake-box.episode.01",
+          "text": "Anna was going to visit her friend Kate for the weekend. She arrived at the station early, bought a coffee and checked the board. Her train was twenty minutes late.",
+          "glosses": [
+            {
+              "term": "arrive",
+              "meaning": "прибывать"
+            },
+            {
+              "term": "board",
+              "meaning": "табло"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s07.the-cake-box.episode.02",
+          "text": "Then the board changed again: forty minutes. Anna sat on a bench next to an older woman with a large cake box. The woman was worried about the cake.",
+          "glosses": [
+            {
+              "term": "bench",
+              "meaning": "скамейка"
+            },
+            {
+              "term": "worried",
+              "meaning": "обеспокоенный"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s07.the-cake-box.choice.hold-box",
+              "text": "Offer to hold the box."
+            },
+            {
+              "id": "story.s07.the-cake-box.choice.ask-cake",
+              "text": "Ask about the cake."
+            }
+          ]
+        },
+        {
+          "id": "story.s07.the-cake-box.episode.03",
+          "text": "They started talking. The cake was for a birthday party. The woman’s daughter was turning thirty, and the party was in the same city as Kate’s flat.",
+          "glosses": [
+            {
+              "term": "turn thirty",
+              "meaning": "исполняться тридцать лет"
+            },
+            {
+              "term": "the same",
+              "meaning": "тот же самый"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s07.the-cake-box.episode.04",
+          "text": "When the train finally arrived, Anna carried the cake box onto the train. The woman told her about the party, and Anna told her about Kate.",
+          "glosses": [
+            {
+              "term": "finally",
+              "meaning": "наконец"
+            },
+            {
+              "term": "carry",
+              "meaning": "нести"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s07.the-cake-box.episode.05",
+          "text": "At the other station, Kate was waiting on the platform. She hugged Anna, then looked at the woman and said, “Mum? Why are you on Anna’s train?” Nobody had to explain the cake.",
+          "glosses": [
+            {
+              "term": "platform",
+              "meaning": "платформа"
+            },
+            {
+              "term": "hug",
+              "meaning": "обнимать"
+            },
+            {
+              "term": "explain",
+              "meaning": "объяснять"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s08.ten-minutes-a-day",
+      "title": "Ten minutes a day",
+      "level": "A2",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s08.ten-minutes-a-day.episode.01",
+          "text": "Omar signed up for an online guitar class for adults. The first lesson was on Tuesday at seven. At six fifty, he tuned his guitar and opened the link.",
+          "glosses": [
+            {
+              "term": "sign up",
+              "meaning": "записаться"
+            },
+            {
+              "term": "tune",
+              "meaning": "настраивать (инструмент)"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s08.ten-minutes-a-day.episode.02",
+          "text": "The teacher said hello, but Omar could not hear anything. He checked the sound, then the cable, then the volume on his laptop. The problem was simple: his headphones were in the kitchen.",
+          "glosses": [
+            {
+              "term": "cable",
+              "meaning": "кабель"
+            },
+            {
+              "term": "volume",
+              "meaning": "громкость"
+            },
+            {
+              "term": "headphones",
+              "meaning": "наушники"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s08.ten-minutes-a-day.choice.get-headphones",
+              "text": "Get the headphones."
+            },
+            {
+              "id": "story.s08.ten-minutes-a-day.choice.use-speakers",
+              "text": "Use the laptop speakers."
+            }
+          ]
+        },
+        {
+          "id": "story.s08.ten-minutes-a-day.episode.03",
+          "text": "When he came back, everyone was playing the first chord. Omar tried it too. His fingers felt slow, and the sound was not very nice.",
+          "glosses": [
+            {
+              "term": "chord",
+              "meaning": "аккорд"
+            },
+            {
+              "term": "fingers",
+              "meaning": "пальцы"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s08.ten-minutes-a-day.episode.04",
+          "text": "After the lesson, the teacher wrote in the chat: “Practise ten minutes every day. Slow is fine.” Omar put a small note on his guitar: ten minutes, slow is fine.",
+          "glosses": [
+            {
+              "term": "practise",
+              "meaning": "упражняться"
+            },
+            {
+              "term": "note",
+              "meaning": "записка"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
       "id": "story.s01.missing-parcel",
       "title": "The missing parcel",
       "level": "B1",
@@ -106,7 +449,7 @@
       "id": "story.s03.the-long-way-home",
       "title": "The long way home",
       "level": "B1",
-      "status": "draft",
+      "status": "validated",
       "episodes": [
         {
           "id": "story.s03.the-long-way-home.episode.01",
@@ -157,7 +500,7 @@
       "id": "story.s04.quick-dinner",
       "title": "A quick dinner",
       "level": "B1",
-      "status": "draft",
+      "status": "validated",
       "episodes": [
         {
           "id": "story.s04.quick-dinner.episode.01",
@@ -203,6 +546,410 @@
           "text": "At the table, Sam admitted that “quick” in the title was optimistic. Maya wrote on the recipe: “Step one: do not believe the word ‘quick’.” They ate, laughed, and agreed to keep the pan they had finally found.",
           "glosses": [
             { "term": "optimistic", "meaning": "слишком оптимистичный" }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s09.the-ghost-meeting",
+      "title": "The ghost meeting",
+      "level": "B2",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s09.the-ghost-meeting.episode.01",
+          "text": "When the office moved to a new booking system, everyone was told the change would be seamless. On Monday morning, Priya discovered that the large meeting room had been booked twice for the same hour: once by her team and once by the finance department.",
+          "glosses": [
+            {
+              "term": "booking system",
+              "meaning": "система бронирования"
+            },
+            {
+              "term": "seamless",
+              "meaning": "незаметный, без сбоев"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s09.the-ghost-meeting.episode.02",
+          "text": "Her first instinct was to write a firm message, but she checked the history first. The finance booking had been created by the migration script, which had copied an old recurring meeting that nobody had attended for months.",
+          "glosses": [
+            {
+              "term": "instinct",
+              "meaning": "первое побуждение"
+            },
+            {
+              "term": "firm",
+              "meaning": "твёрдый, жёсткий"
+            },
+            {
+              "term": "recurring",
+              "meaning": "повторяющийся"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s09.the-ghost-meeting.choice.contact-finance",
+              "text": "Contact the finance team directly."
+            },
+            {
+              "id": "story.s09.the-ghost-meeting.choice.report-admin",
+              "text": "Report the problem to the system administrator."
+            }
+          ]
+        },
+        {
+          "id": "story.s09.the-ghost-meeting.episode.03",
+          "text": "She called Marek from finance, who sounded relieved rather than defensive. He admitted he had been wondering why his calendar kept reminding him about a meeting called “Budget planning 2023”.",
+          "glosses": [
+            {
+              "term": "relieved",
+              "meaning": "испытывающий облегчение"
+            },
+            {
+              "term": "defensive",
+              "meaning": "оправдывающийся"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s09.the-ghost-meeting.episode.04",
+          "text": "Together they deleted the ghost meeting and wrote a short note for the support team, explaining how recurring bookings had been duplicated. Within an hour, three other colleagues replied that they had found similar ghosts in their calendars.",
+          "glosses": [
+            {
+              "term": "duplicate",
+              "meaning": "дублировать"
+            },
+            {
+              "term": "similar",
+              "meaning": "похожий"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s09.the-ghost-meeting.episode.05",
+          "text": "By Friday, the support team had fixed the script and sent a thank-you message to Priya and Marek. The large meeting room, finally free, hosted a quiet lunch for the two of them.",
+          "glosses": [
+            {
+              "term": "host",
+              "meaning": "принимать (мероприятие)"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s10.the-compost-question",
+      "title": "The compost question",
+      "level": "B2",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s10.the-compost-question.episode.01",
+          "text": "The community garden behind the apartment block had always run on goodwill rather than rules. That changed when someone proposed moving the compost bins closer to the entrance, where they would be easier to reach.",
+          "glosses": [
+            {
+              "term": "goodwill",
+              "meaning": "добрая воля"
+            },
+            {
+              "term": "compost bin",
+              "meaning": "компостный ящик"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s10.the-compost-question.episode.02",
+          "text": "At the next meeting, opinions were divided. Nadia, who lived on the ground floor, pointed out that her kitchen window faced the entrance. Leo argued that older members struggled to carry heavy buckets across the garden.",
+          "glosses": [
+            {
+              "term": "divided",
+              "meaning": "разделённый"
+            },
+            {
+              "term": "face",
+              "meaning": "выходить на"
+            },
+            {
+              "term": "struggle",
+              "meaning": "с трудом справляться"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s10.the-compost-question.choice.support-nadia",
+              "text": "Support Nadia’s concern."
+            },
+            {
+              "id": "story.s10.the-compost-question.choice.support-leo",
+              "text": "Support Leo’s proposal."
+            }
+          ]
+        },
+        {
+          "id": "story.s10.the-compost-question.episode.03",
+          "text": "Instead of voting immediately, the group agreed to test both options for a month. They kept a simple record: how many people used the bins, and whether anyone noticed a smell.",
+          "glosses": [
+            {
+              "term": "vote",
+              "meaning": "голосовать"
+            },
+            {
+              "term": "record",
+              "meaning": "запись, учёт"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s10.the-compost-question.episode.04",
+          "text": "The results were surprisingly clear. Use increased near the entrance, but so did complaints on warm days. The solution turned out to be a third option: a smaller bin near the entrance, emptied twice a week into the main bins.",
+          "glosses": [
+            {
+              "term": "turn out",
+              "meaning": "оказаться"
+            },
+            {
+              "term": "empty",
+              "meaning": "опорожнять"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s10.the-compost-question.episode.05",
+          "text": "Nadia volunteered to manage the schedule, and Leo built a small cart for the buckets. Nobody remembered who had suggested it first, which, as one member said, was probably the sign of a good compromise.",
+          "glosses": [
+            {
+              "term": "volunteer",
+              "meaning": "вызваться"
+            },
+            {
+              "term": "cart",
+              "meaning": "тележка"
+            },
+            {
+              "term": "compromise",
+              "meaning": "компромисс"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s11.when-the-machine-sulks",
+      "title": "When the machine sulks",
+      "level": "C1",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s11.when-the-machine-sulks.episode.01",
+          "text": "Elena had translated technical manuals for years, so the request seemed routine: a short guide for a new coffee machine, due by Thursday. The source text, however, had been written in a hurry, and several sentences could be read in more than one way.",
+          "glosses": [
+            {
+              "term": "routine",
+              "meaning": "обычный, рутинный"
+            },
+            {
+              "term": "source text",
+              "meaning": "исходный текст"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s11.when-the-machine-sulks.episode.02",
+          "text": "The most puzzling line instructed users to “descale the machine whenever it starts to sulk”. Elena suspected the writer meant that the machine would run more slowly, but she was reluctant to base a safety instruction on a guess.",
+          "glosses": [
+            {
+              "term": "puzzling",
+              "meaning": "озадачивающий"
+            },
+            {
+              "term": "descale",
+              "meaning": "удалять накипь"
+            },
+            {
+              "term": "sulk",
+              "meaning": "дуться"
+            },
+            {
+              "term": "reluctant",
+              "meaning": "не желающий"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s11.when-the-machine-sulks.choice.ask-client",
+              "text": "Ask the client for clarification."
+            },
+            {
+              "id": "story.s11.when-the-machine-sulks.choice.translate-literally",
+              "text": "Translate the sentence literally and add a note."
+            }
+          ]
+        },
+        {
+          "id": "story.s11.when-the-machine-sulks.episode.03",
+          "text": "She sent a carefully worded query to the client. The reply came from an engineer who apologised for the metaphor and explained that “sulk” referred to a specific warning light, which the manual never mentioned elsewhere.",
+          "glosses": [
+            {
+              "term": "query",
+              "meaning": "запрос"
+            },
+            {
+              "term": "warning light",
+              "meaning": "предупреждающий индикатор"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s11.when-the-machine-sulks.episode.04",
+          "text": "That answer raised a broader question: if the warning light was missing from this section, what else had been left out? Elena compared the guide with the product specification and found two further gaps, both of which the engineer confirmed.",
+          "glosses": [
+            {
+              "term": "raise a question",
+              "meaning": "поднимать вопрос"
+            },
+            {
+              "term": "gap",
+              "meaning": "пробел"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s11.when-the-machine-sulks.episode.05",
+          "text": "The final translation arrived a day late, accompanied by a list of suggested corrections to the original. The client extended the deadline without complaint and, a week later, asked Elena to review the English version of their next manual before anything was translated at all.",
+          "glosses": [
+            {
+              "term": "accompanied by",
+              "meaning": "сопровождаемый"
+            },
+            {
+              "term": "extend",
+              "meaning": "продлевать"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "contentVersion": "story-v1",
+      "id": "story.s12.the-quiet-carriage",
+      "title": "The quiet carriage",
+      "level": "C1",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "story.s12.the-quiet-carriage.episode.01",
+          "text": "The quiet carriage on the early train lived up to its name: laptops open, headphones on, conversations reduced to apologetic gestures. So when a loud ringtone broke the silence for the third time in ten minutes, several passengers looked up at once.",
+          "glosses": [
+            {
+              "term": "carriage",
+              "meaning": "вагон"
+            },
+            {
+              "term": "live up to",
+              "meaning": "оправдывать"
+            },
+            {
+              "term": "apologetic",
+              "meaning": "извиняющийся"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s12.the-quiet-carriage.episode.02",
+          "text": "The phone belonged to a man in a grey coat who was pressing every button with growing desperation. He explained in a whisper that the phone was his daughter’s, borrowed for the day, and that he had no idea how to switch off the alarm she had set.",
+          "glosses": [
+            {
+              "term": "desperation",
+              "meaning": "отчаяние"
+            },
+            {
+              "term": "whisper",
+              "meaning": "шёпот"
+            },
+            {
+              "term": "borrow",
+              "meaning": "брать на время"
+            }
+          ],
+          "choices": [
+            {
+              "id": "story.s12.the-quiet-carriage.choice.help-phone",
+              "text": "Offer to help with the phone."
+            },
+            {
+              "id": "story.s12.the-quiet-carriage.choice.next-carriage",
+              "text": "Suggest moving to the next carriage."
+            }
+          ]
+        },
+        {
+          "id": "story.s12.the-quiet-carriage.episode.03",
+          "text": "A student across the aisle offered to help, followed by a retired engineer and a woman who turned out to own the same model. Within a minute, the four of them were bent over the screen, debating settings in increasingly animated whispers.",
+          "glosses": [
+            {
+              "term": "aisle",
+              "meaning": "проход"
+            },
+            {
+              "term": "retired",
+              "meaning": "на пенсии"
+            },
+            {
+              "term": "animated",
+              "meaning": "оживлённый"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s12.the-quiet-carriage.episode.04",
+          "text": "The cause was not one alarm but a whole series, labelled with cheerful reminders: “Drink water”, “Stretch!”, “Call Dad”. The man laughed quietly at the last one and admitted that he was, in fact, the dad in question.",
+          "glosses": [
+            {
+              "term": "labelled",
+              "meaning": "подписанный"
+            },
+            {
+              "term": "in question",
+              "meaning": "о котором идёт речь"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "id": "story.s12.the-quiet-carriage.episode.05",
+          "text": "They disabled the remaining alarms, except one. At the next station, the man stepped onto the platform and made a call, and the quiet carriage, having briefly abandoned its principles, settled back into silence.",
+          "glosses": [
+            {
+              "term": "disable",
+              "meaning": "отключать"
+            },
+            {
+              "term": "abandon",
+              "meaning": "отказываться от"
+            },
+            {
+              "term": "settle",
+              "meaning": "возвращаться к"
+            }
           ],
           "choices": []
         }

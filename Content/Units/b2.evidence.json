@@ -1,0 +1,95 @@
+{
+  "id": "b2.evidence",
+  "level": "B2",
+  "title": "Причина или совпадение",
+  "goal": "Отделить наблюдение от вывода о причине.",
+  "rule": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.\n\nThe figures suggest a small improvement. — Цифры указывают на небольшое улучшение.\nSeasonal demand may have affected the results. — На результаты мог повлиять сезонный спрос.",
+  "exercises": [
+    {
+      "id": "b2.evidence.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Usage rose after the update, but several things changed at once. What can we reasonably say?",
+      "answers": [
+        "The update may have helped."
+      ],
+      "options": [
+        "The update may have helped.",
+        "The update definitely caused the rise.",
+        "The update cannot have had any effect.",
+        "The rise proves the update was essential."
+      ],
+      "hint": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.",
+      "explanation": "May have helped допускает влияние обновления, не утверждая причинную связь.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.evidence.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите «Другие факторы могли повлиять». Используйте may и matter.",
+      "answers": [
+        "Other factors may have mattered."
+      ],
+      "options": [],
+      "hint": "После may нужен have, затем mattered.",
+      "explanation": "May have mattered выражает осторожный вывод о прошлом.",
+      "tokens": [
+        "Other",
+        "factors",
+        "may",
+        "have",
+        "mattered."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.evidence.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "A holiday might account ___ the temporary drop.",
+      "answers": [
+        "for"
+      ],
+      "options": [],
+      "hint": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.",
+      "explanation": "Account for the drop — объяснять снижение.",
+      "reviewContext": {
+        "context": "A smaller sample could account ___ the different result.",
+        "hint": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.",
+        "explanation": "Account for the result — объяснять результат."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.evidence.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните осторожный вывод. The promotion may have ___ sign-ups. (Используйте increase.)",
+      "answers": [
+        "increased"
+      ],
+      "options": [],
+      "hint": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.",
+      "explanation": "May have increased указывает на возможную причину в прошлом.",
+      "dialogue": "Kim: Sign-ups rose after the redesign.\n\nYou: We also ran a large promotion that week.\n\nKim: Good point. We can’t isolate the effect of the redesign.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.evidence.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "One office trialled a new tool in June. Productivity rose, but three contractors also joined in June. No comparison office was tracked.\n\nЧто ещё могло повлиять на результат? Дополните вывод словом из текста. The arrival of three ___ may have affected the results.",
+      "answers": [
+        "contractors"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "В июне пришли contractors. Из-за одновременных изменений эффект инструмента трудно выделить.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Longer articles and arguments",
+  "theme": "ideas",
+  "status": "validated"
+}

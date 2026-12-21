@@ -1,0 +1,106 @@
+{
+  "id": "b1.disagree-politely",
+  "level": "B1",
+  "cluster": "Projects and workplace",
+  "title": "Вежливо не согласиться",
+  "goal": "Вежливо выразить несогласие и кратко объяснить свою позицию.",
+  "rule": "Смягчите несогласие, сначала признав мысль собеседника: I see your point, but... — Я понимаю вашу точку зрения, но... Затем назовите свою позицию и причину. I'm not sure (that)... — Я не уверен, что... — звучит мягче, чем прямое You're wrong. Выберите выражение, которое подходит к смыслу и регистру ситуации.\n\nI see your point, but keeping the tests will help us find regressions. — Я понимаю вашу точку зрения, но тесты помогут нам находить регрессии.\nI'm not sure that's the best approach. — Не уверен, что это лучший подход.",
+  "canDo": [
+    "Я могу вежливо не согласиться и кратко объяснить свою позицию в рабочей и повседневной ситуации."
+  ],
+  "modelPhrase": "I see your point, but I'm not sure that's the best approach.",
+  "theme": "work",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "b1.disagree-politely.recognise-polite-disagreement",
+      "prompt": "Выберите вежливый ответ, который признаёт мысль собеседника, но не соглашается с его предложением.",
+      "context": "На code review коллега предлагает удалить автоматические проверки ради экономии времени. Вы считаете, что тесты помогут находить регрессии.",
+      "answers": ["I see your point, but keeping the tests will help us find regressions."],
+      "options": ["I see your point, but keeping the tests will help us find regressions.", "You're wrong, and this suggestion makes no sense.", "I agree; let's remove all the tests.", "I see your point, so I will remove the tests."],
+      "hint": "Ищите ответ, который признаёт мнение коллеги и затем ясно объясняет другую позицию.",
+      "explanation": "I see your point, but... признаёт точку зрения собеседника и вводит мягкое несогласие. You're wrong звучит резко, а I agree выражает согласие.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.disagree-politely.recognise-softened-doubt",
+      "prompt": "Выберите фразу, которая мягко выражает другое мнение о выборе транспорта.",
+      "context": "Друг предлагает ехать на машине, а вы считаете, что автобус быстрее.",
+      "answers": ["I'm not sure the car is the best option; the bus is quicker."],
+      "options": ["I'm not sure the car is the best option; the bus is quicker.", "I don't know where the bus stop is.", "The car is definitely the best option.", "You should have taken the bus yesterday."],
+      "hint": "I'm not sure + предложение может смягчить несогласие; проверьте, что фраза выражает именно другую точку зрения.",
+      "explanation": "I'm not sure the car is the best option мягко выражает сомнение в предложении; продолжение объясняет предпочтение автобуса.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.disagree-politely.build-acknowledge-and-disagree",
+      "prompt": "Соберите фразу: «Я понимаю вашу точку зрения, но тесты находят регрессии».",
+      "context": "Обсуждение изменения в коде.",
+      "answers": ["I see your point, but tests catch regressions."],
+      "options": [],
+      "tokens": ["I", "see", "your", "point,", "but", "tests", "catch", "regressions."],
+      "hint": "После признания чужой точки зрения используйте but, чтобы обозначить контраст.",
+      "explanation": "I see your point признаёт мнение коллеги; but вводит вашу отличающуюся позицию и причину.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.disagree-politely.build-softened-doubt",
+      "prompt": "Соберите фразу: «Не уверен, что это лучший план».",
+      "context": "Вы выбираете план на вечер с другом.",
+      "answers": ["I'm not sure that's the best plan."],
+      "options": [],
+      "tokens": ["I'm", "not", "sure", "that's", "the", "best", "plan."],
+      "hint": "После I'm not sure добавьте предложение, которое сообщает вашу оценку варианта.",
+      "explanation": "I'm not sure that... смягчает несогласие; that часто опускается перед придаточным.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.disagree-politely.recall-code-review",
+      "prompt": "Вежливо не согласитесь с идеей убрать тесты и кратко объясните почему.",
+      "context": "На code review коллега предлагает удалить проверки, чтобы быстрее закончить работу; вы хотите сохранить тесты для поиска регрессий.",
+      "answers": ["I see your point, but we need these tests to catch regressions.", "I understand why you want to remove them, but they help us catch regressions."],
+      "options": [],
+      "hint": "Сначала признайте понятную причину коллеги, затем назовите пользу тестов.",
+      "explanation": "Оба ответа вежливо признают причину предложения и объясняют несогласие. Второй — уместный парафраз, поэтому он принимается как отдельный authored answer.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.disagree-politely.recall-transport-choice",
+      "prompt": "Вежливо объясните, почему вы предпочитаете автобус предложенной машине.",
+      "context": "Друг предлагает ехать на машине, но сейчас автобус быстрее.",
+      "answers": ["I'm not sure the car is the best option; the bus is quicker.", "I see your point, but the bus will get us there faster.", "I am not sure the car is the best option; the bus is quicker."],
+      "options": [],
+      "hint": "Можно выразить сомнение в предложении или признать точку зрения и назвать причину предпочтения автобуса.",
+      "explanation": "Оба ответа вежливо выражают несогласие и сохраняют причину выбора; они используют разные, но подходящие формулировки.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.disagree-politely.use-work-review",
+      "prompt": "Ответьте на code review: не соглашайтесь с удалением проверок, сохраняя доброжелательный тон и предлагая разумный компромисс.",
+      "context": "Команда торопится выпустить обновление, и коллега предлагает удалить все проверки входа. Вы хотите сохранить важные проверки и при необходимости убрать только дублирующие.",
+      "answers": ["I see your point about the deadline, but we should keep the tests for the sign-in flow and remove only the duplicates.", "I understand the time concern, but removing those checks could let a sign-in bug through; we can trim the redundant tests instead."],
+      "options": [],
+      "hint": "Признайте ограничение по времени, затем спокойно объясните риск и предложите компромисс.",
+      "explanation": "Оба ответа показывают уважение к коллеге, ясно не соглашаются с полным удалением тестов и предлагают сохранить важные проверки.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.disagree-politely.use-everyday-choice",
+      "prompt": "Вежливо возразите соседу, который предлагает купить новый стол: вы считаете, что старый можно починить.",
+      "context": "Вы вместе обустраиваете квартиру; сосед хочет заменить стол, а вы предлагаете сначала попробовать небольшой ремонт.",
+      "answers": ["I see your point, but repairing the desk should cost less.", "I'm not sure we need a new desk; a small repair may be enough.", "I am not sure we need a new desk; a small repair may be enough."],
+      "options": [],
+      "hint": "Признайте точку зрения соседа или мягко выразите сомнение, затем назовите причину.",
+      "explanation": "Оба ответа остаются вежливыми, передают несогласие и объясняют более экономичную альтернативу.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ]
+}

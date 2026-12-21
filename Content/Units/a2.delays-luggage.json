@@ -1,0 +1,954 @@
+{
+  "id": "a2.delays-luggage",
+  "level": "A2",
+  "title": "Задержки и потерянный багаж",
+  "goal": "Узнать о задержке рейса, сообщить о потерянном багаже и понять объявление.",
+  "rule": "Если рейс задержали, говорят: The flight is delayed. Спросить: How long is the delay? Сообщить о потерянном багаже: My luggage hasn’t arrived. Delay — задержка (существительное), delayed — задержанный (прилагательное). Для русскоязычных: luggage несчитаемое — my luggage is, а не «my luggages are».\n\nOur flight is delayed by two hours. — Наш рейс задержан на два часа.\nMy suitcase hasn’t arrived. — Мой чемодан не прибыл.",
+  "exercises": [
+    {
+      "id": "a2.delays-luggage.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our flight ___ by two hours.",
+      "answers": [
+        "is delayed"
+      ],
+      "options": [
+        "is delayed",
+        "delays",
+        "delaying",
+        "is delay"
+      ],
+      "hint": "Рейс задержан.",
+      "explanation": "Our flight is delayed — рейс задержан. Delayed — прилагательное.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.delays-luggage.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My luggage ___ arrived yet.",
+      "answers": [
+        "hasn't"
+      ],
+      "options": [
+        "hasn't",
+        "doesn't",
+        "isn't",
+        "didn't"
+      ],
+      "hint": "Present Perfect с yet.",
+      "explanation": "My luggage hasn't arrived yet. Present Perfect с yet.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.delays-luggage.flight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ leaves at six. (Мой рейс вылетает в шесть. Начните с f.)",
+      "answers": [
+        "flight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fli…",
+      "explanation": "Flight — рейс, перелёт.",
+      "vocabularyTerm": "flight",
+      "vocabularyMeaning": "рейс, перелёт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How long is the ___? (Сколько длится перелёт? Начните с f.)",
+        "hint": "Начало ответа: fli…",
+        "explanation": "Flight — рейс, перелёт."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.flight"
+    },
+    {
+      "id": "a2.delays-luggage.delayed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The train is ___ by twenty minutes. (Поезд задержан на двадцать минут. Начните с d.)",
+      "answers": [
+        "delayed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: del…",
+      "explanation": "Delayed — задержанный.",
+      "vocabularyTerm": "delayed",
+      "vocabularyMeaning": "задержанный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Our flight is ___. (Наш рейс задержан. Начните с d.)",
+        "hint": "Начало ответа: del…",
+        "explanation": "Delayed — задержанный."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.delayed"
+    },
+    {
+      "id": "a2.delays-luggage.gate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please go to ___ 12. (Пожалуйста, пройдите к выходу 12. Начните с g.)",
+      "answers": [
+        "gate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ga…",
+      "explanation": "Gate — выход на посадку.",
+      "vocabularyTerm": "gate",
+      "vocabularyMeaning": "выход на посадку",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ closes at five. (Выход на посадку закрывается в пять. Начните с g.)",
+        "hint": "Начало ответа: ga…",
+        "explanation": "Gate — выход на посадку."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.gate"
+    },
+    {
+      "id": "a2.delays-luggage.boarding-pass",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please show your ___. (Покажите, пожалуйста, посадочный талон. Два слова. Начните с b.)",
+      "answers": [
+        "boarding pass"
+      ],
+      "options": [],
+      "hint": "Начало ответа: boardi…",
+      "explanation": "Boarding pass — посадочный талон.",
+      "vocabularyTerm": "boarding pass",
+      "vocabularyMeaning": "посадочный талон",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I cannot find my ___. (Я не могу найти посадочный талон. Два слова. Начните с b.)",
+        "hint": "Начало ответа: boardi…",
+        "explanation": "Boarding pass — посадочный талон."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.boarding-pass"
+    },
+    {
+      "id": "a2.delays-luggage.departure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ time is 10:30. (Время вылета 10:30. Начните с d.)",
+      "answers": [
+        "departure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depa…",
+      "explanation": "Departure — отправление, вылет. Arrival — прибытие.",
+      "vocabularyTerm": "departure",
+      "vocabularyMeaning": "отправление, вылет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is delayed. (Вылет задерживается. Начните с d.)",
+        "hint": "Начало ответа: depa…",
+        "explanation": "Departure — отправление, вылет. Arrival — прибытие."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.departure"
+    },
+    {
+      "id": "a2.delays-luggage.baggage-claim",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our bags are at the ___. (Наш багаж в зоне выдачи багажа. Два слова. Начните с b.)",
+      "answers": [
+        "baggage claim"
+      ],
+      "options": [],
+      "hint": "Начало ответа: baggag…",
+      "explanation": "Baggage claim — зона выдачи багажа.",
+      "vocabularyTerm": "baggage claim",
+      "vocabularyMeaning": "зона выдачи багажа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Where is the ___? (Где зона выдачи багажа? Два слова. Начните с b.)",
+        "hint": "Начало ответа: baggag…",
+        "explanation": "Baggage claim — зона выдачи багажа."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.baggage-claim"
+    },
+    {
+      "id": "a2.delays-luggage.connecting-flight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I missed my ___. (Я опоздал на стыковочный рейс. Два слова. Начните с c.)",
+      "answers": [
+        "connecting flight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: connecti…",
+      "explanation": "Connecting flight — стыковочный рейс.",
+      "vocabularyTerm": "connecting flight",
+      "vocabularyMeaning": "стыковочный рейс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there a ___ to Rome? (Есть стыковочный рейс до Рима? Два слова. Начните с c.)",
+        "hint": "Начало ответа: connecti…",
+        "explanation": "Connecting flight — стыковочный рейс."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.connecting-flight"
+    },
+    {
+      "id": "a2.delays-luggage.announcement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Listen to the ___. (Слушайте объявление. Начните с a.)",
+      "answers": [
+        "announcement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: announ…",
+      "explanation": "Announcement — объявление, оповещение.",
+      "vocabularyTerm": "announcement",
+      "vocabularyMeaning": "объявление",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There was an ___ about the delay. (Было объявление о задержке. Начните с a.)",
+        "hint": "Начало ответа: announ…",
+        "explanation": "Announcement — объявление, оповещение."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.announcement"
+    },
+    {
+      "id": "a2.delays-luggage.lost-property",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Go to the ___ office. (Обратитесь в бюро находок. Два слова. Начните с l.)",
+      "answers": [
+        "lost property"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lost p…",
+      "explanation": "Lost property — бюро находок, потерянные вещи.",
+      "vocabularyTerm": "lost property",
+      "vocabularyMeaning": "бюро находок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I left my bag in the ___. (Я оставил сумку в бюро находок. Два слова. Начните с l.)",
+        "hint": "Начало ответа: lost p…",
+        "explanation": "Lost property — бюро находок, потерянные вещи."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.lost-property"
+    },
+    {
+      "id": "a2.delays-luggage.miss-a-flight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Hurry up, or we will ___. (Поторопитесь, или мы опоздаем на рейс. Три слова. Начните с m.)",
+      "answers": [
+        "miss a flight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: miss a…",
+      "explanation": "Miss a flight — опоздать на рейс.",
+      "vocabularyTerm": "miss a flight",
+      "vocabularyMeaning": "опоздать на рейс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I do not want to ___. (Я не хочу опоздать на рейс. Три слова. Начните с m.)",
+        "hint": "Начало ответа: miss a…",
+        "explanation": "Miss a flight — опоздать на рейс."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.miss-a-flight"
+    },
+    {
+      "id": "a2.delays-luggage.terminal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The flight leaves from ___ 2. (Рейс вылетает из терминала 2. Начните с t.)",
+      "answers": [
+        "terminal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: term…",
+      "explanation": "Terminal — терминал аэропорта.",
+      "vocabularyTerm": "terminal",
+      "vocabularyMeaning": "терминал",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ is it? (Какой это терминал? Начните с t.)",
+        "hint": "Начало ответа: term…",
+        "explanation": "Terminal — терминал аэропорта."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.terminal"
+    },
+    {
+      "id": "a2.delays-luggage.land",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The plane will ___ at nine. (Самолёт приземлится в девять. Начните с l.)",
+      "answers": [
+        "land"
+      ],
+      "options": [],
+      "hint": "Начало ответа: la…",
+      "explanation": "Land — приземляться. Прошедшее время: landed.",
+      "vocabularyTerm": "land",
+      "vocabularyMeaning": "приземляться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "When did the flight ___? (Когда приземлился рейс? Начните с l.)",
+        "hint": "Начало ответа: la…",
+        "explanation": "Land — приземляться. Прошедшее время: landed."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.land"
+    },
+    {
+      "id": "a2.delays-luggage.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "How long is the ___? (Какова задержка? Используйте delay.)",
+      "answers": [
+        "delay"
+      ],
+      "options": [],
+      "hint": "Нужно существительное.",
+      "explanation": "How long is the delay? Delay — задержка, delayed — задержанный.",
+      "reviewContext": {
+        "context": "There is a short ___ because of the weather. (Небольшая задержка из-за погоды. Используйте delay.)",
+        "hint": "Нужно существительное.",
+        "explanation": "There is a short delay. Delay — существительное."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delays-luggage.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I have ___ my suitcase. (Я потерял чемодан. Используйте lose.)",
+      "answers": [
+        "lost"
+      ],
+      "options": [],
+      "hint": "Нужна третья форма lose.",
+      "explanation": "I have lost my suitcase. Lost — причастие от lose.",
+      "reviewContext": {
+        "context": "She has ___ her passport. (Она потеряла паспорт. Используйте lose.)",
+        "hint": "Нужна третья форма lose.",
+        "explanation": "She has lost her passport. Lost — причастие от lose."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delays-luggage.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Наш рейс задержан.»",
+      "answers": [
+        "Our flight is delayed."
+      ],
+      "options": [],
+      "hint": "Начните с Our flight.",
+      "explanation": "Our flight is delayed. Delayed — задержан.",
+      "tokens": [
+        "Our",
+        "flight",
+        "is",
+        "delayed."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delays-luggage.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Где находится выход номер десять?»",
+      "answers": [
+        "Where is gate ten?"
+      ],
+      "options": [],
+      "hint": "Начните с Where.",
+      "explanation": "Where is gate ten? В вопросе с be глагол стоит после where.",
+      "tokens": [
+        "Where",
+        "is",
+        "gate",
+        "ten?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delays-luggage.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мой чемодан ещё не прибыл.»",
+      "answers": [
+        "My suitcase hasn't arrived yet.",
+        "My suitcase has not arrived yet."
+      ],
+      "options": [],
+      "hint": "Начните с My suitcase.",
+      "explanation": "My suitcase hasn't arrived yet. Yet стоит в конце отрицания.",
+      "tokens": [
+        "My",
+        "suitcase",
+        "hasn't",
+        "arrived",
+        "yet."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delays-luggage.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "My luggages are lost. Исправьте фразу.",
+      "answers": [
+        "My luggage is lost"
+      ],
+      "options": [],
+      "hint": "Luggage несчитаемое.",
+      "explanation": "My luggage is lost. Luggage несчитаемое, поэтому is.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delays-luggage.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The flight has delayed. Исправьте фразу.",
+      "answers": [
+        "The flight is delayed",
+        "The flight has been delayed"
+      ],
+      "options": [],
+      "hint": "Нужна форма be.",
+      "explanation": "The flight is delayed. Delayed — «задержан», нужна форма be.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delays-luggage.10",
+      "prompt": "Переведите на английский",
+      "context": "Когда вылетает мой рейс? Начните с When.",
+      "answers": [
+        "When does my flight leave",
+        "When does my flight depart",
+        "When does my flight take off"
+      ],
+      "options": [],
+      "hint": "После does глагол без -s.",
+      "explanation": "When does my flight leave? После does глагол не меняется.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delays-luggage.11",
+      "prompt": "Переведите на английский",
+      "context": "Я опоздал на стыковочный рейс. Начните с I missed.",
+      "answers": [
+        "I missed my connecting flight"
+      ],
+      "options": [],
+      "hint": "Miss — правильный глагол.",
+      "explanation": "I missed my connecting flight. Missed — Past Simple от miss.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delays-luggage.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сотрудник спрашивает: “How can I help you?” Ответьте: «Мой багаж не прибыл.» Начните с My luggage.",
+      "answers": [
+        "My luggage hasn't arrived",
+        "My luggage has not arrived",
+        "My luggage hasn't arrived yet",
+        "My luggage has not arrived yet"
+      ],
+      "options": [],
+      "hint": "Нужен Present Perfect.",
+      "explanation": "My luggage hasn't arrived. Present Perfect: ожидаемое ещё не произошло.",
+      "reviewContext": {
+        "context": "Сотрудница аэропорта спрашивает: “What is the problem?” Ответьте: «Мой багаж не прибыл.» Напишите: ___",
+        "hint": "Нужен Present Perfect.",
+        "explanation": "My luggage hasn't arrived. Present Perfect: ожидаемое ещё не произошло."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Спросите: «Как долго продлится задержка?» Начните с How long.",
+      "answers": [
+        "How long is the delay",
+        "How long will the delay be",
+        "How long will the delay last"
+      ],
+      "options": [],
+      "hint": "Нужно слово delay.",
+      "explanation": "How long is the delay? How long — как долго.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Попутчик не слышит объявление. В объявлении: Flight BA204 delayed — new departure 11:45\n\nСкажите ему по-английски, во сколько новый вылет. Начните с The new departure is at.",
+      "answers": [
+        "The new departure is at 11:45",
+        "The new departure is at eleven forty-five",
+        "The new departure is at a quarter to twelve"
+      ],
+      "options": [],
+      "hint": "Возьмите время из объявления.",
+      "explanation": "The new departure is at 11:45. Перед временем используется at.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Flight information\nBA204 to Rome — Gate 12 — 10:30 — DELAYED (11:45)\nBA310 to Paris — Gate 5 — 10:40 — On time\n\nWhich gate is the Paris flight? Write the number in digits.",
+      "answers": [
+        "5",
+        "gate 5"
+      ],
+      "options": [],
+      "hint": "Найдите строку Paris.",
+      "explanation": "BA310 to Paris — Gate 5. Рейс в Париж у выхода 5.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Sorry, my flight is delayed and I missed my connecting flight. I will arrive tomorrow morning. Can you tell the hotel? Ana\n\nWhen will Ana arrive? Write two words.",
+      "answers": [
+        "tomorrow morning"
+      ],
+      "options": [],
+      "hint": "Найдите слова I will arrive.",
+      "explanation": "I will arrive tomorrow morning — Ана приедет завтра утром.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Lost property form\nName: Ali Reza\nItem: black suitcase\nLast seen: baggage claim 3\nPhone: 07700 900111\n\nWhere was the suitcase last seen? Write three words.",
+      "answers": [
+        "baggage claim 3"
+      ],
+      "options": [],
+      "hint": "Найдите строку Last seen.",
+      "explanation": "Last seen: baggage claim 3 — чемодан видели в зоне выдачи 3.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Объявление. На сколько задержан рейс? Напишите цифрой.",
+      "answers": [
+        "1",
+        "one"
+      ],
+      "options": [],
+      "hint": "Срок назван после слов delayed by.",
+      "explanation": "Диктор: delayed by one hour. Задержка на час.",
+      "transcript": "Flight 204 to Rome is delayed by one hour. The departure board will show the new time when it is ready. Please stay in this part of the terminal. You can buy food nearby, but make sure you can still hear the announcements.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какого цвета чемодан? Напишите одно слово.",
+      "answers": [
+        "black"
+      ],
+      "options": [],
+      "hint": "Цвет назван в третьей реплике.",
+      "explanation": "Вы говорите: It is black. Чемодан чёрный.",
+      "dialogue": "You: Excuse me, my suitcase has not arrived.\n\nStaff: I am sorry. What does it look like?\n\nYou: It is black and has a red label.\n\nStaff: Please fill in this form.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "На сколько часов задержан рейс? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Срок назван во второй реплике.",
+      "explanation": "Том говорит: delayed by two hours. Задержка два часа.",
+      "dialogue": "Anna: Is our flight on time?\n\nTom: No, it is delayed by two hours.\n\nAnna: Then we have time for lunch.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Объявление. К какому выходу? Напишите цифрой.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Номер назван в конце.",
+      "explanation": "Диктор: gate five. Нужно идти к выходу 5.",
+      "transcript": "Passengers for Paris, please go to gate five. Boarding will begin in a few minutes. Please have your documents ready and wait until your group is called. If you need help getting to the plane, speak to a member of staff by the doors.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Email: We are sorry that your flight was delayed. We will send your luggage to your hotel tomorrow. Please keep this email.\n\nWhere will they send the luggage? Write two words.",
+      "answers": [
+        "your hotel",
+        "to your hotel",
+        "the hotel"
+      ],
+      "options": [],
+      "hint": "Найдите слова send your luggage to.",
+      "explanation": "We will send your luggage to your hotel — багаж привезут в отель.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сотрудник спрашивает: “Which flight?” Ответьте: «Рейс из Рима.» Начните с The flight.",
+      "answers": [
+        "The flight from Rome"
+      ],
+      "options": [],
+      "hint": "Нужен предлог from.",
+      "explanation": "The flight from Rome. From — откуда.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда вылетает рейс в Берлин? Напишите цифрой.",
+      "answers": [
+        "6",
+        "six"
+      ],
+      "options": [],
+      "hint": "Время названо во второй реплике.",
+      "explanation": "Сотрудник говорит: It leaves at six. Рейс вылетает в шесть.",
+      "dialogue": "You: Has the flight to Berlin left yet?\n\nStaff: No, it is delayed. It leaves at six.\n\nYou: Thank you.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delays-luggage.airline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ operates this flight? (авиакомпания)",
+      "answers": [
+        "airline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: air…",
+      "explanation": "Airline — авиакомпания. Which airline operates this flight?",
+      "vocabularyTerm": "airline",
+      "vocabularyMeaning": "авиакомпания",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ sent me a text about the delay. (авиакомпания)",
+        "hint": "Начало ответа: air…",
+        "explanation": "Airline — авиакомпания. The airline sent me a text about the delay."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.airline"
+    },
+    {
+      "id": "a2.delays-luggage.baggage-belt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our bags have not reached the ___ yet. (багажная лента)",
+      "answers": [
+        "baggage belt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: baggag…",
+      "explanation": "Baggage belt — багажная лента. Our bags have not reached the baggage belt yet.",
+      "vocabularyTerm": "baggage belt",
+      "vocabularyMeaning": "багажная лента",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The screen says to go to ___ number five. (багажная лента)",
+        "hint": "Начало ответа: baggag…",
+        "explanation": "Baggage belt — багажная лента. The screen says to go to baggage belt number five."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.baggage-belt"
+    },
+    {
+      "id": "a2.delays-luggage.checked-bag",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My jacket is in my ___. (сумка, сданная в багаж)",
+      "answers": [
+        "checked bag"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Checked bag — сумка, сданная в багаж. My jacket is in my checked bag.",
+      "vocabularyTerm": "checked bag",
+      "vocabularyMeaning": "сумка, сданная в багаж",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can take one ___ of up to twenty kilos. (сумка, сданная в багаж)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Checked bag — сумка, сданная в багаж. You can take one checked bag of up to twenty kilos."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.checked-bag"
+    },
+    {
+      "id": "a2.delays-luggage.cabin-bag",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Put your ___ under the seat in front. (небольшая сумка для салона самолёта)",
+      "answers": [
+        "cabin bag"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cabi…",
+      "explanation": "Cabin bag — небольшая сумка для салона самолёта. Put your cabin bag under the seat in front.",
+      "vocabularyTerm": "cabin bag",
+      "vocabularyMeaning": "небольшая сумка для салона самолёта",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Does the ticket include a ___? (небольшая сумка для салона самолёта)",
+        "hint": "Начало ответа: cabi…",
+        "explanation": "Cabin bag — небольшая сумка для салона самолёта. Does the ticket include a cabin bag?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.cabin-bag"
+    },
+    {
+      "id": "a2.delays-luggage.claim-form",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The agent gave me a ___ for the missing bag. (бланк заявления о возмещении или розыске)",
+      "answers": [
+        "claim form"
+      ],
+      "options": [],
+      "hint": "Начало ответа: claim…",
+      "explanation": "Claim form — бланк заявления о возмещении или розыске. The agent gave me a claim form for the missing bag.",
+      "vocabularyTerm": "claim form",
+      "vocabularyMeaning": "бланк заявления о возмещении или розыске",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please give the date of the flight on the ___. (бланк заявления о возмещении или розыске)",
+        "hint": "Начало ответа: claim…",
+        "explanation": "Claim form — бланк заявления о возмещении или розыске. Please give the date of the flight on the claim form."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.claim-form"
+    },
+    {
+      "id": "a2.delays-luggage.overnight-delay",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ meant we needed a hotel room. (задержка до следующего дня)",
+      "answers": [
+        "overnight delay"
+      ],
+      "options": [],
+      "hint": "Начало ответа: overnig…",
+      "explanation": "Overnight delay — задержка до следующего дня. The overnight delay meant we needed a hotel room.",
+      "vocabularyTerm": "overnight delay",
+      "vocabularyMeaning": "задержка до следующего дня",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We asked where we could sleep during the ___. (задержка до следующего дня)",
+        "hint": "Начало ответа: overnig…",
+        "explanation": "Overnight delay — задержка до следующего дня. We asked where we could sleep during the overnight delay."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.overnight-delay"
+    },
+    {
+      "id": "a2.delays-luggage.final-call",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They are making the ___ for our flight. (последнее объявление о посадке)",
+      "answers": [
+        "final call"
+      ],
+      "options": [],
+      "hint": "Начало ответа: final…",
+      "explanation": "Final call — последнее объявление о посадке. They are making the final call for our flight.",
+      "vocabularyTerm": "final call",
+      "vocabularyMeaning": "последнее объявление о посадке",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We arrived at the gate just after the ___. (последнее объявление о посадке)",
+        "hint": "Начало ответа: final…",
+        "explanation": "Final call — последнее объявление о посадке. We arrived at the gate just after the final call."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.final-call"
+    },
+    {
+      "id": "a2.delays-luggage.board-the-plane",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Passengers in row ten can ___ now. (сесть в самолёт)",
+      "answers": [
+        "board the plane"
+      ],
+      "options": [],
+      "hint": "Начало ответа: board t…",
+      "explanation": "Board the plane — сесть в самолёт. Passengers in row ten can board the plane now.",
+      "vocabularyTerm": "board the plane",
+      "vocabularyMeaning": "сесть в самолёт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Show your pass before you ___. (сесть в самолёт)",
+        "hint": "Начало ответа: board t…",
+        "explanation": "Board the plane — сесть в самолёт. Show your pass before you board the plane."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.board-the-plane"
+    },
+    {
+      "id": "a2.delays-luggage.report-a-missing-bag",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where can I ___? (заявить о пропаже сумки)",
+      "answers": [
+        "report a missing bag"
+      ],
+      "options": [],
+      "hint": "Начало ответа: report a m…",
+      "explanation": "Report a missing bag — заявить о пропаже сумки. Where can I report a missing bag?",
+      "vocabularyTerm": "report a missing bag",
+      "vocabularyMeaning": "заявить о пропаже сумки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I went to the airline desk to ___. (заявить о пропаже сумки)",
+        "hint": "Начало ответа: report a m…",
+        "explanation": "Report a missing bag — заявить о пропаже сумки. I went to the airline desk to report a missing bag."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.report-a-missing-bag"
+    },
+    {
+      "id": "a2.delays-luggage.miss-a-connection",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ if we land any later. (не успеть на стыковочный рейс)",
+      "answers": [
+        "miss a connection"
+      ],
+      "options": [],
+      "hint": "Начало ответа: miss a c…",
+      "explanation": "Miss a connection — не успеть на стыковочный рейс. I will miss a connection if we land any later.",
+      "vocabularyTerm": "miss a connection",
+      "vocabularyMeaning": "не успеть на стыковочный рейс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What should I do if I ___? (не успеть на стыковочный рейс)",
+        "hint": "Начало ответа: miss a c…",
+        "explanation": "Miss a connection — не успеть на стыковочный рейс. What should I do if I miss a connection?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.miss-a-connection"
+    },
+    {
+      "id": "a2.delays-luggage.go-through-security",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ before we reach the gate. (пройти досмотр)",
+      "answers": [
+        "go through security"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go throug…",
+      "explanation": "Go through security — пройти досмотр. We need to go through security before we reach the gate.",
+      "vocabularyTerm": "go through security",
+      "vocabularyMeaning": "пройти досмотр",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Allow extra time to ___ at busy airports. (пройти досмотр)",
+        "hint": "Начало ответа: go throug…",
+        "explanation": "Go through security — пройти досмотр. Allow extra time to go through security at busy airports."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.go-through-security"
+    },
+    {
+      "id": "a2.delays-luggage.departure-lounge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We waited in the ___ until the gate opened. (зал ожидания перед вылетом)",
+      "answers": [
+        "departure lounge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: departur…",
+      "explanation": "Departure lounge — зал ожидания перед вылетом. We waited in the departure lounge until the gate opened.",
+      "vocabularyTerm": "departure lounge",
+      "vocabularyMeaning": "зал ожидания перед вылетом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There are shops in the ___ after security. (зал ожидания перед вылетом)",
+        "hint": "Начало ответа: departur…",
+        "explanation": "Departure lounge — зал ожидания перед вылетом. There are shops in the departure lounge after security."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.departure-lounge"
+    },
+    {
+      "id": "a2.delays-luggage.hold-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Bad weather may ___ flights this evening. (задержать, замедлить)",
+      "answers": [
+        "hold up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hol…",
+      "explanation": "Hold up — задержать, замедлить. Bad weather may hold up flights this evening.",
+      "vocabularyTerm": "hold up",
+      "vocabularyMeaning": "задержать, замедлить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "A problem with the door could ___ our flight. (задержать, замедлить)",
+        "hint": "Начало ответа: hol…",
+        "explanation": "Hold up — задержать, замедлить. A problem with the door could hold up our flight."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.hold-up"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Excuse me, my flight is delayed. What should I do?",
+  "cluster": "Travel problems",
+  "theme": "city",
+  "status": "validated"
+}

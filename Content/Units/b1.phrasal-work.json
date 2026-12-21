@@ -1,0 +1,517 @@
+{
+  "id": "b1.phrasal-work",
+  "level": "B1",
+  "title": "Фразовые глаголы: рабочие вопросы",
+  "goal": "Разобраться в look into и run out of.",
+  "rule": "Look into an issue — изучить проблему, разобраться. Это значение не отделяется: look into it. Run out of — исчерпать запас. Учим конкретное значение с ситуацией.\n\nI will look into it.\nWe have run out of paper.",
+  "exercises": [
+    {
+      "id": "b1.phrasal-work.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The cause is unclear. I will ___ tomorrow.",
+      "answers": [
+        "look into it"
+      ],
+      "options": [
+        "look it into",
+        "look into it",
+        "look it after",
+        "look to into it"
+      ],
+      "hint": "В значении investigate сочетание look into не разделяется.",
+      "explanation": "Look into it — разобраться в этом.",
+      "reviewContext": {
+        "context": "I noticed an unexpected charge on the invoice. I will ___ today. (Use look and it.)",
+        "hint": "Нужно разобраться с начислением. Местоимение идёт после частицы.",
+        "explanation": "Look into it — разобраться в вопросе. В этом значении look и into стоят вместе."
+      },
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.phrasal-work.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We have run out ___ paper.",
+      "answers": [
+        "of"
+      ],
+      "options": [],
+      "hint": "Устойчивое сочетание состоит из run + out + предлог.",
+      "explanation": "Run out of paper — бумага закончилась.",
+      "reviewContext": {
+        "context": "We ran out ___ milk during the breakfast rush.",
+        "hint": "После run out нужен предлог перед тем, что закончилось.",
+        "explanation": "Run out of milk — остаться без молока. Прошедшее время ran не меняет предлог."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.phrasal-work.03",
+      "prompt": "Переведите на английский",
+      "context": "Я разберусь в этом. Используйте look into.",
+      "answers": [
+        "I will look into it",
+        "I'll look into it"
+      ],
+      "options": [],
+      "hint": "Не помещайте it между look и into.",
+      "explanation": "I will look into it.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.phrasal-work.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "We have run out of ink, so we cannot print the tickets yet.\n\nWhat needs replacing: ink or paper?",
+      "answers": [
+        "ink"
+      ],
+      "options": [],
+      "hint": "Нужен предмет после run out of.",
+      "explanation": "Закончились ink — чернила, а не paper.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.phrasal-work.dialogue.missing-delivery",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Which three-word phrase means Mark will investigate? Write the phrase only.",
+      "answers": [
+        "look into it"
+      ],
+      "options": [],
+      "hint": "Ищите выражение со значением «разобраться в этом» в ответе Марка.",
+      "explanation": "Look into it — «разобраться в этом». В этом значении into стоит перед дополнением it.",
+      "dialogue": "Ellie: The tracking page says it was delivered, but there’s nothing at the door.\n\nMark: I’ll look into it. Could you send me the tracking number?\n\nEllie: Sure, I’ll forward the email now.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.phrasal-work.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am not sure why the report is late, but I will look ___ it.",
+      "answers": [
+        "into"
+      ],
+      "options": [
+        "up",
+        "into",
+        "after",
+        "for"
+      ],
+      "hint": "Нужен глагол со значением «разобраться».",
+      "explanation": "Look into it — разобраться в проблеме.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.phrasal-work.deal-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who will ___ the customer complaint? (Кто займётся жалобой клиента?. Начните с d.)",
+      "answers": [
+        "deal with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deal…",
+      "explanation": "Deal with — заниматься, разбираться с. Who will deal with the customer complaint?",
+      "vocabularyTerm": "deal with",
+      "vocabularyMeaning": "заниматься, разбираться с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I can ___ this request tomorrow. (Я могу заняться этим запросом завтра. Начните с d.)",
+        "hint": "Начало ответа: deal…",
+        "explanation": "Deal with — заниматься, разбираться с. I can deal with this request tomorrow."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.deal-with"
+    },
+    {
+      "id": "b1.phrasal-work.draw-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ a plan for next week. (Давайте составим план на следующую неделю. Начните с d.)",
+      "answers": [
+        "draw up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draw…",
+      "explanation": "Draw up — составить (план, список). Let us draw up a plan for next week.",
+      "vocabularyTerm": "draw up",
+      "vocabularyMeaning": "составить (план, список)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Could you ___ a list of tasks? (Можете составить список задач?. Начните с d.)",
+        "hint": "Начало ответа: draw…",
+        "explanation": "Draw up — составить (план, список). Could you draw up a list of tasks?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.draw-up"
+    },
+    {
+      "id": "b1.phrasal-work.move-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ to the next item. (Перейдём к следующему пункту. Начните с m.)",
+      "answers": [
+        "move on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: move…",
+      "explanation": "Move on — перейти (к следующему). Let us move on to the next item.",
+      "vocabularyTerm": "move on",
+      "vocabularyMeaning": "перейти (к следующему)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can we ___ to the budget now? (Можем теперь перейти к бюджету?. Начните с m.)",
+        "hint": "Начало ответа: move…",
+        "explanation": "Move on — перейти (к следующему). Can we move on to the budget now?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.move-on"
+    },
+    {
+      "id": "b1.phrasal-work.send-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the invitations tomorrow. (Мы разошлём приглашения завтра. Начните с s.)",
+      "answers": [
+        "send out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: send…",
+      "explanation": "Send out — разослать. We will send out the invitations tomorrow.",
+      "vocabularyTerm": "send out",
+      "vocabularyMeaning": "разослать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ the agenda before the meeting. (Разошлите, пожалуйста, повестку до встречи. Начните с s.)",
+        "hint": "Начало ответа: send…",
+        "explanation": "Send out — разослать. Please send out the agenda before the meeting."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.send-out"
+    },
+    {
+      "id": "b1.phrasal-work.take-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the project while I am away? (Можешь взять проект на себя, пока меня нет?. Начните с t.)",
+      "answers": [
+        "take over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take over — взять на себя (чужую работу). Can you take over the project while I am away?",
+      "vocabularyTerm": "take over",
+      "vocabularyMeaning": "взять на себя (чужую работу)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Ben will ___ the team next month. (В следующем месяце Бен возглавит команду. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take over — взять на себя (чужую работу). Ben will take over the team next month."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.take-over"
+    },
+    {
+      "id": "b1.phrasal-work.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я разберусь с этим сегодня».",
+      "answers": [
+        "I will look into it today."
+      ],
+      "options": [],
+      "hint": "Начните с I will look.",
+      "explanation": "Look into не разделяется: look into it.",
+      "tokens": [
+        "I",
+        "will",
+        "look",
+        "into",
+        "it",
+        "today."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.phrasal-work.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have run ___ of printer paper.",
+      "answers": [
+        "out"
+      ],
+      "options": [
+        "out",
+        "off",
+        "away",
+        "down"
+      ],
+      "hint": "Нужен глагол со значением «закончиться».",
+      "explanation": "Run out of — исчерпать запас.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.phrasal-work.point-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ any errors in the draft? (Можете указать на ошибки в черновике?. Начните с p.)",
+      "answers": [
+        "point out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: point…",
+      "explanation": "Point out — указать (на что-то). Could you point out any errors in the draft?",
+      "vocabularyTerm": "point out",
+      "vocabularyMeaning": "указать (на что-то)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I want to ___ one important risk. (Я хочу указать на один важный риск. Начните с p.)",
+        "hint": "Начало ответа: point…",
+        "explanation": "Point out — указать (на что-то). I want to point out one important risk."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.point-out"
+    },
+    {
+      "id": "b1.phrasal-work.check-in-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the client tomorrow. (Завтра я свяжусь с клиентом. Начните с c.)",
+      "answers": [
+        "check in with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Check in with — связаться, узнать, как дела. I will check in with the client tomorrow.",
+      "vocabularyTerm": "check in with",
+      "vocabularyMeaning": "связаться, узнать, как дела",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ the team on Monday. (Давайте узнаем у команды, как дела, в понедельник. Начните с c.)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Check in with — связаться, узнать, как дела. Let us check in with the team on Monday."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.check-in-with"
+    },
+    {
+      "id": "b1.phrasal-work.catch-up-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ my emails. (Мне нужно разобрать накопившиеся письма. Начните с c.)",
+      "answers": [
+        "catch up on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: catch…",
+      "explanation": "Catch up on — наверстать. I need to catch up on my emails.",
+      "vocabularyTerm": "catch up on",
+      "vocabularyMeaning": "наверстать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ the news after lunch. (Давайте обсудим новости после обеда. Начните с c.)",
+        "hint": "Начало ответа: catch…",
+        "explanation": "Catch up on — наверстать. Let us catch up on the news after lunch."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.catch-up-on"
+    },
+    {
+      "id": "b1.phrasal-work.keep-up-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is hard to ___ all the changes. (Трудно успевать за всеми изменениями. Начните с k.)",
+      "answers": [
+        "keep up with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep up with — успевать за, не отставать. It is hard to keep up with all the changes.",
+      "vocabularyTerm": "keep up with",
+      "vocabularyMeaning": "успевать за, не отставать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can you ___ the new requests? (Ты успеваешь обрабатывать новые запросы?. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep up with — успевать за, не отставать. Can you keep up with the new requests?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.keep-up-with"
+    },
+    {
+      "id": "b1.phrasal-work.set-aside",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ an hour for training. (Выделите, пожалуйста, час на обучение. Начните с s.)",
+      "answers": [
+        "set aside"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set aside — выделить, отложить (время, деньги). Please set aside an hour for training.",
+      "vocabularyTerm": "set aside",
+      "vocabularyMeaning": "выделить, отложить (время, деньги)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We should ___ some money for repairs. (Нам стоит отложить немного денег на ремонт. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set aside — выделить, отложить (время, деньги). We should set aside some money for repairs."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.set-aside"
+    },
+    {
+      "id": "b1.phrasal-work.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I will look it into tomorrow. Исправьте фразу.",
+      "answers": [
+        "I will look into it tomorrow",
+        "I’ll look into it tomorrow"
+      ],
+      "options": [],
+      "hint": "Look into не разделяется.",
+      "explanation": "В неотделяемом фразовом глаголе местоимение стоит после частицы: look into it.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.phrasal-work.10",
+      "prompt": "Переведите на английский",
+      "context": "У нас закончились чистые чашки.",
+      "answers": [
+        "We have run out of clean cups",
+        "We’ve run out of clean cups",
+        "We ran out of clean cups"
+      ],
+      "options": [],
+      "hint": "Run out of — закончиться (о запасе).",
+      "explanation": "We have run out of clean cups.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.phrasal-work.figure-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot ___ why the printer is so slow. (Не могу понять, почему принтер так медленно работает. Начните с f.)",
+      "answers": [
+        "figure out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: figure…",
+      "explanation": "Figure out — понять, разобраться. I cannot figure out why the printer is so slow.",
+      "vocabularyTerm": "figure out",
+      "vocabularyMeaning": "понять, разобраться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We need to ___ a solution. (Нам нужно найти решение. Начните с f.)",
+        "hint": "Начало ответа: figure…",
+        "explanation": "Figure out — понять, разобраться. We need to figure out a solution."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.figure-out"
+    },
+    {
+      "id": "b1.phrasal-work.run-into",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We might ___ problems with the new software. (Мы можем столкнуться с проблемами в новой программе. Начните с r.)",
+      "answers": [
+        "run into"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run…",
+      "explanation": "Run into — столкнуться (с проблемой). We might run into problems with the new software.",
+      "vocabularyTerm": "run into",
+      "vocabularyMeaning": "столкнуться (с проблемой)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ any issues? (Вы столкнулись с какими-нибудь трудностями?. Начните с r.)",
+        "hint": "Начало ответа: run…",
+        "explanation": "Run into — столкнуться (с проблемой). Did you run into any issues?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.run-into"
+    },
+    {
+      "id": "b1.phrasal-work.put-forward",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Would you like to ___ an idea? (Хотите предложить идею?. Начните с p.)",
+      "answers": [
+        "put forward"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put forward — выдвинуть, предложить. Would you like to put forward an idea?",
+      "vocabularyTerm": "put forward",
+      "vocabularyMeaning": "выдвинуть, предложить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Anyone can ___ a suggestion. (Любой может внести предложение. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put forward — выдвинуть, предложить. Anyone can put forward a suggestion."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.put-forward"
+    },
+    {
+      "id": "b1.phrasal-work.fall-behind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "If we stop now, we will ___. (Если сейчас остановимся, то отстанем. Начните с f.)",
+      "answers": [
+        "fall behind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fall…",
+      "explanation": "Fall behind — отстать. If we stop now, we will fall behind.",
+      "vocabularyTerm": "fall behind",
+      "vocabularyMeaning": "отстать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Try not to ___ with your tasks. (Старайтесь не отставать с задачами. Начните с f.)",
+        "hint": "Начало ответа: fall…",
+        "explanation": "Fall behind — отстать. Try not to fall behind with your tasks."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.fall-behind"
+    },
+    {
+      "id": "b1.phrasal-work.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Update: The team ran into a problem with the new printer. Mark is looking into it, and Julia has taken over the weekly report until Friday.\n\nWho is writing the weekly report this week? Answer with one word.",
+      "answers": [
+        "Julia"
+      ],
+      "options": [],
+      "hint": "Найдите taken over.",
+      "explanation": "Julia has taken over the weekly report.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.phrasal-work.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Руководитель спрашивает, почему задерживается отчёт. Ответьте 2–3 предложениями. Рубрика: используйте look into или run out of и предложите следующий шаг.",
+      "answers": [
+        "We have run out of time to check the figures. I am looking into the missing data and will send the report tomorrow morning."
+      ],
+      "options": [],
+      "hint": "Начните с We have run out of…",
+      "explanation": "Фразовые глаголы описывают причину и действие; следующий шаг назван конкретно.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "phrasal",
+  "theme": "work",
+  "status": "validated"
+}

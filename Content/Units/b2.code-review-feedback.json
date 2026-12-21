@@ -1,0 +1,140 @@
+{
+  "id": "b2.code-review-feedback",
+  "level": "B2",
+  "title": "Ответить на комментарий code review",
+  "goal": "Ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку.",
+  "rule": "В code review отвечайте по наблюдаемому поведению: подтвердите замечание, уточните границу изменения, предложите небольшой шаг и проверку именно этого случая. Не приписывайте комментарию намерения и не обещайте лишний рефакторинг.\n\nThanks for pointing this out. I will add a clear message for an empty date filter and test it separately.",
+  "exercises": [
+    {
+      "id": "b2.code-review-feedback.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A reviewer reports that an empty date filter returns an unclear blank page. Which reply is specific and collaborative?",
+      "answers": [
+        "Could we show a clear prompt when the date is empty, then add a test for that case?"
+      ],
+      "options": [
+        "Could we show a clear prompt when the date is empty, then add a test for that case?",
+        "This review makes no sense.",
+        "I will rewrite the whole report before checking the filter.",
+        "The page is fine; the reviewer should try harder."
+      ],
+      "hint": "Назовите конкретное состояние и предложите ограниченную проверку.",
+      "explanation": "Ответ переводит замечание в конкретное изменение и проверку без личной оценки.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.code-review-feedback.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could we show a message when the date field is empty, rather than ___ an unclear blank page?",
+      "answers": [
+        "returning"
+      ],
+      "options": [],
+      "hint": "После rather than используйте форму глагола с окончанием -ing.",
+      "explanation": "Rather than returning описывает действие, которое предложение предлагает заменить.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.code-review-feedback.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите проверить пустое поле до отправки запроса.",
+      "answers": [
+        "Could we check the empty date first?"
+      ],
+      "options": [],
+      "hint": "Используйте вежливую форму Could we… и назовите конкретный шаг.",
+      "explanation": "Validate the field означает проверить введённое значение до следующего действия.",
+      "tokens": [
+        "Could",
+        "we",
+        "check",
+        "the",
+        "empty",
+        "date",
+        "first?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.code-review-feedback.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Review comment\n“When the date is empty, the page shows no results without explaining why. Could we distinguish an empty filter from a search with no matching records?”\nCurrent behavior\nThe report request is sent with an empty date value.\n\nWhat two cases should the page distinguish?",
+      "answers": [
+        "an empty filter and a search with no matching records",
+        "an empty date filter and a search with no matching records"
+      ],
+      "options": [],
+      "hint": "Сравните вопрос в комментарии с текущим поведением.",
+      "explanation": "Замечание различает неуказанный фильтр и запрос, у которого нет совпадений.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.code-review-feedback.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Sam: проверьте, правильно ли вы поняли область изменения.",
+      "answers": [
+        "So the prompt should explain the empty filter, while searches with no matches keep their own message?",
+        "You mean we should explain an empty filter without changing the no-results message?"
+      ],
+      "options": [],
+      "hint": "Переспросите о двух состояниях, не предлагая переписывать весь экран.",
+      "explanation": "Уточняющий вопрос сохраняет различие, которое обозначила Rina.",
+      "dialogue": "Rina: I left a review comment about the empty date filter.\n\nSam: Do you want the page to reject every search without a date?\n\nRina: No, I want the empty filter explained separately from a search with no matches.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.code-review-feedback.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ответьте на комментарий ревьюера: поле даты может быть пустым, и пользователю нужно понятное сообщение. Назовите изменение и соответствующий тест.",
+      "answers": [
+        "Thanks for catching this. I will add a prompt for an empty date field and test it separately from a search with no matching records.",
+        "Good point. I will explain the empty filter and add a test to keep its message distinct from the no-results state."
+      ],
+      "options": [],
+      "hint": "Поблагодарите за конкретное замечание, назовите правку и случай для теста.",
+      "explanation": "Полный ответ показывает, что будет изменено и чем проверят оба состояния.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.code-review-feedback.07",
+      "prompt": "Переведите на английский",
+      "context": "Я добавлю проверку пустого поля и отдельный тест перед слиянием изменений.",
+      "answers": [
+        "I will validate the empty field and add a separate test before merging the changes.",
+        "I will check the empty field and add a separate test before I merge the changes."
+      ],
+      "options": [],
+      "hint": "Назовите проверку поля и тест до слияния.",
+      "explanation": "Before merging задаёт последовательность действий, а не срок ответа.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.code-review-feedback.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ревьюер отметил, что пустой фильтр даты показывает непонятную пустую страницу. Напишите ответ. Рубрика: поблагодарите за замечание, ограничьте изменение этим состоянием и назовите отдельную проверку; не обещайте переписывать весь отчёт.",
+      "answers": [
+        "Thanks for pointing this out. I will add a clear message for an empty date filter and test it separately from a search with no matching records."
+      ],
+      "options": [],
+      "hint": "Подтвердите замечание, назовите точечную правку и случай для проверки.",
+      "explanation": "Модель отвечает по существу и не расширяет изменение за пределы найденного риска.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Could we validate the date field before sending the request?",
+  "theme": "tech",
+  "canDo": [
+    "ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку."
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,401 @@
+{
+  "id": "a0.days",
+  "level": "A0",
+  "title": "Дни недели",
+  "goal": "Назвать день недели и сказать, какой сегодня день.",
+  "rule": "Monday — понедельник, Tuesday — вторник, Wednesday — среда, Thursday — четверг, Friday — пятница, Saturday — суббота, Sunday — воскресенье. Названия дней пишут с большой буквы. Today is Monday. — «Сегодня понедельник». Читаются: Monday [мандэй], Friday [фрайдэй], Sunday [сандэй].\n\nToday is Friday. — Сегодня пятница.\nToday is Saturday. — Сегодня суббота.",
+  "exercises": [
+    {
+      "id": "a0.days.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «понедельник»?",
+      "answers": [
+        "Monday"
+      ],
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Friday",
+        "Sunday"
+      ],
+      "hint": "Первый день недели.",
+      "explanation": "Monday — «понедельник». Читается [мандэй].",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «вторник»?",
+      "answers": [
+        "Tuesday"
+      ],
+      "options": [
+        "Tuesday",
+        "Monday",
+        "Thursday",
+        "Saturday"
+      ],
+      "hint": "Второй день недели.",
+      "explanation": "Tuesday — «вторник».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Wednesday"
+      ],
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "hint": "Это середина недели.",
+      "explanation": "Wednesday — «среда». Читается [уэнзди].",
+      "transcript": "Wednesday",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «четверг»?",
+      "answers": [
+        "Thursday"
+      ],
+      "options": [
+        "Thursday",
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ],
+      "hint": "Четвёртый день недели.",
+      "explanation": "Thursday — «четверг».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «пятница»?",
+      "answers": [
+        "Friday"
+      ],
+      "options": [
+        "Friday",
+        "Monday",
+        "Thursday",
+        "Sunday"
+      ],
+      "hint": "Слово читается [фрайдэй].",
+      "explanation": "Friday — «пятница».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Какой сегодня день?",
+      "answers": [
+        "Monday."
+      ],
+      "options": [
+        "Monday.",
+        "Friday.",
+        "Sunday.",
+        "Tuesday."
+      ],
+      "hint": "Слово в конце реплики.",
+      "explanation": "Monday — «понедельник».",
+      "dialogue": "Anna: Today is Monday.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Сегодня понедельник.»",
+      "answers": [
+        "Today is Monday"
+      ],
+      "options": [],
+      "hint": "Начните со слова today.",
+      "explanation": "Today is Monday. Today — «сегодня».",
+      "tokens": [
+        "Today",
+        "is",
+        "Monday"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.days.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «суббота»?",
+      "answers": [
+        "Saturday"
+      ],
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "Tuesday"
+      ],
+      "hint": "Шестой день недели.",
+      "explanation": "Saturday — «суббота».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «воскресенье»?",
+      "answers": [
+        "Sunday"
+      ],
+      "options": [
+        "Sunday",
+        "Saturday",
+        "Monday",
+        "Thursday"
+      ],
+      "hint": "Слово читается [сандэй].",
+      "explanation": "Sunday — «воскресенье».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Today is Friday."
+      ],
+      "options": [
+        "Today is Friday.",
+        "Today is Thursday.",
+        "Today is Sunday.",
+        "Today is Monday."
+      ],
+      "hint": "Слушайте последнее слово.",
+      "explanation": "Today is Friday. — «Сегодня пятница».",
+      "transcript": "Today is Friday.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Сегодня пятница.»",
+      "answers": [
+        "Today is Friday"
+      ],
+      "options": [],
+      "hint": "Начните со слова today.",
+      "explanation": "Today is Friday.",
+      "tokens": [
+        "Today",
+        "is",
+        "Friday"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.days.12",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Какой день назвал Бен?",
+      "answers": [
+        "Sunday."
+      ],
+      "options": [
+        "Sunday.",
+        "Saturday.",
+        "Monday.",
+        "Friday."
+      ],
+      "hint": "Слово в первой реплике.",
+      "explanation": "Sunday — «воскресенье».",
+      "dialogue": "Ben: Today is Sunday.\n\nMaya: Thank you.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.13",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Какой день идёт после понедельника?",
+      "answers": [
+        "Tuesday"
+      ],
+      "options": [
+        "Tuesday",
+        "Friday",
+        "Sunday",
+        "Thursday"
+      ],
+      "hint": "После Monday.",
+      "explanation": "Tuesday — «вторник», он идёт после понедельника.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.14",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Какой день идёт перед пятницей?",
+      "answers": [
+        "Thursday"
+      ],
+      "options": [
+        "Thursday",
+        "Saturday",
+        "Monday",
+        "Sunday"
+      ],
+      "hint": "Перед Friday.",
+      "explanation": "Thursday — «четверг», он идёт перед пятницей.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.monday",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Today is ___. (Сегодня понедельник. Начните с M.)",
+      "answers": [
+        "Monday"
+      ],
+      "options": [],
+      "hint": "Начало ответа: Mon…",
+      "explanation": "Monday — «понедельник». Читается [мандэй].",
+      "vocabularyTerm": "Monday",
+      "vocabularyMeaning": "понедельник",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "See you on ___. (До встречи в понедельник. Начните с M.)",
+        "hint": "Начало ответа: Mon…",
+        "explanation": "Monday — «понедельник». Читается [мандэй]."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.monday"
+    },
+    {
+      "id": "a0.days.15",
+      "prompt": "Переведите на английский",
+      "context": "Сегодня среда.",
+      "answers": [
+        "Today is Wednesday"
+      ],
+      "options": [],
+      "hint": "Начните со слова today.",
+      "explanation": "Today is Wednesday. — «Сегодня среда».",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.days.16",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы говорите: «Сегодня вторник». Какая фраза верна?",
+      "answers": [
+        "Today is Tuesday."
+      ],
+      "options": [
+        "Today is Tuesday.",
+        "Today is Thursday.",
+        "Today is Saturday.",
+        "Today is Sunday."
+      ],
+      "hint": "Вторник — Tuesday.",
+      "explanation": "Today is Tuesday. — «Сегодня вторник».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Saturday"
+      ],
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "hint": "Слушайте начало слова.",
+      "explanation": "Saturday — «суббота». Читается [сэтэдэй].",
+      "transcript": "Saturday",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.18",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Сегодня суббота.»",
+      "answers": [
+        "Today is Saturday"
+      ],
+      "options": [],
+      "hint": "Начните со слова today.",
+      "explanation": "Today is Saturday.",
+      "tokens": [
+        "Today",
+        "is",
+        "Saturday"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.days.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как Анна поздоровалась?",
+      "answers": [
+        "Good morning."
+      ],
+      "options": [
+        "Good morning.",
+        "Goodbye.",
+        "Thank you.",
+        "Please."
+      ],
+      "hint": "Первые слова Анны.",
+      "explanation": "Good morning. — «Доброе утро».",
+      "dialogue": "Tom: Today is Friday!\n\nAnna: Good morning, Tom.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.days.20",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Выберите день, который идёт после субботы.",
+      "answers": [
+        "Sunday"
+      ],
+      "options": [
+        "Sunday",
+        "Monday",
+        "Friday",
+        "Tuesday"
+      ],
+      "hint": "После Saturday.",
+      "explanation": "Sunday — «воскресенье», он идёт после субботы.",
+      "lesson": 3,
+      "stage": "recognise"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Today is Friday.",
+  "theme": "time",
+  "status": "validated",
+  "canDo": [
+    "назвать дни с понедельника по пятницу: Monday, Tuesday, Wednesday, Thursday, Friday.",
+    "назвать выходные и сказать, какой сегодня день: Saturday, Sunday. Today is Friday.",
+    "сказать, какой сегодня день недели: Today is Saturday."
+  ]
+}

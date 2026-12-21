@@ -4,11 +4,11 @@ This guide provides copyable starting points for the current content assets. Rep
 
 ## Adding a lesson without changing Core
 
-For a lesson that uses the existing exercise UI, add a `Unit` record to the `units` array in `Assets/_Project/Content/Resources/Curriculum.json`. Core already deserializes and validates this shape. Keep stable IDs, use a known level and theme, and leave the unit at `draft` until automated content validation passes. Do not add a new runtime type for a content-only lesson.
+For a lesson that uses the existing exercise UI, add a `Unit` record as `Content/Units/<unit-id>.json`, list its ID in `Content/Course.json` at its place in the route, and run `python Tools/Build-Content.py` to regenerate `Assets/_Project/Content/Resources/Curriculum.json`. Core already deserializes and validates this shape. Keep stable IDs, use a known level and theme, and leave the unit at `draft` until automated content validation passes. Do not add a new runtime type for a content-only lesson.
 
 The Python validator also maintains pilot-specific content metadata and inventory assumptions. A new unit ID must be registered in `Tools/ContentThemes.py`; if it changes the pilot baseline, descriptor/template coverage, or the established A2 recording inventory, update the corresponding validation data/checks in the same change without weakening existing checks. This is content-validation tooling, not a Core change. Keep the content-pack resource references unchanged when extending an existing JSON resource.
 
-`Unit` template for `Curriculum.json`:
+`Unit` template for a `Content/Units` file:
 
 ```json
 {

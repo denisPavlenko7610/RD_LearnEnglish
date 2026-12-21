@@ -1,0 +1,84 @@
+{
+  "id": "b2.phrasal-followup",
+  "level": "B2",
+  "title": "Разобраться и довести до конца",
+  "goal": "Освоить look into, follow up on и carry out в рабочем контексте.",
+  "rule": "Look into — разобраться в проблеме. Follow up on — вернуться к вопросу или проверить, что дальше. Carry out — выполнить задачу, проверку или исследование.\n\nI’ll follow up on the request tomorrow.\nThey carried out the safety checks.",
+  "exercises": [
+    {
+      "id": "b2.phrasal-followup.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We already sent a request, but received no reply. I’ll ___ it.",
+      "answers": [
+        "follow up on"
+      ],
+      "options": [
+        "carry out",
+        "follow up on",
+        "call off",
+        "put away"
+      ],
+      "hint": "Нужно вернуться к уже отправленной просьбе.",
+      "explanation": "Follow up on a request — уточнить судьбу запроса или продолжить работу по нему.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.phrasal-followup.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We need to carry ___ the safety checks. (Use the particle for performing a task.)",
+      "answers": [
+        "out"
+      ],
+      "options": [],
+      "hint": "Здесь речь о выполнении проверок.",
+      "explanation": "Carry out the checks — выполнить проверки.",
+      "reviewContext": {
+        "context": "They carried ___ an independent review. (Use the particle for performing a task.)",
+        "hint": "Речь о проведённой проверке.",
+        "explanation": "Carry out a review — провести проверку или анализ."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.phrasal-followup.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I’ll follow it up on tomorrow. Move it after the full verb phrase.",
+      "answers": [
+        "I'll follow up on it tomorrow",
+        "I will follow up on it tomorrow"
+      ],
+      "options": [],
+      "hint": "После follow up on ставится дополнение.",
+      "explanation": "Follow up on it — вернуться к этому вопросу.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.phrasal-followup.04",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Мы выполним проверки. Используйте carry out.",
+      "answers": [
+        "We will carry out the checks",
+        "We'll carry out the checks"
+      ],
+      "options": [],
+      "hint": "После will нужен глагол в начальной форме.",
+      "explanation": "We will carry out the checks — мы проведём проверки.",
+      "tokens": [
+        "We",
+        "will",
+        "carry",
+        "out",
+        "the",
+        "checks"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    }
+  ],
+  "track": "phrasal",
+  "theme": "work",
+  "status": "validated"
+}

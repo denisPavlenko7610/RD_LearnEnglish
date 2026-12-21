@@ -1,0 +1,881 @@
+{
+  "id": "a1.contact-details",
+  "level": "A1",
+  "title": "Контакты и запись",
+  "goal": "Назвать свои контакты, записаться на приём или забронировать столик и попросить повторить.",
+  "rule": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to. What’s your phone number? — «Какой у вас номер телефона?» Номер называют по цифрам, а дату — с днём недели: Monday, 5 May. Для русскоязычных: в адресе электронной почты @ читают at, а точку — dot; после can нет to.\n\nCan you spell your name? — Можете назвать имя по буквам?\nCan you repeat that, please? — Можете повторить, пожалуйста?",
+  "exercises": [
+    {
+      "id": "a1.contact-details.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы расслышали фамилию, но хотите узнать написание. Что спросить?",
+      "answers": [
+        "Can you spell your surname?"
+      ],
+      "options": [
+        "Can you spell your surname?",
+        "Can you call me later?",
+        "Can you send a photo?",
+        "Can you open the door?"
+      ],
+      "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+      "explanation": "Spell — произнести по буквам.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите повторить только что сказанное. Используйте repeat и that.",
+      "answers": [
+        "Can you repeat that?"
+      ],
+      "options": [],
+      "hint": "Начните с Can you.",
+      "explanation": "That здесь относится к только что сказанному.",
+      "tokens": [
+        "Can",
+        "you",
+        "repeat",
+        "that?"
+      ],
+      "distractors": [
+        "do",
+        "repeats"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a1.contact-details.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Can you ___ your surname? (Назовите по буквам.)",
+      "answers": [
+        "spell"
+      ],
+      "options": [],
+      "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+      "explanation": "Spell your surname — назвать фамилию по буквам.",
+      "reviewContext": {
+        "context": "Please ___ the street name, letter by letter. (По буквам.)",
+        "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+        "explanation": "Spell подходит, когда нужны отдельные буквы."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.04",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Дополните следующий вопрос сотрудника. Can you ___ that for me, letter by letter?",
+      "answers": [
+        "spell"
+      ],
+      "options": [
+        "spell",
+        "spells",
+        "spelling",
+        "to spell"
+      ],
+      "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+      "explanation": "Здесь просят назвать Reed по буквам.",
+      "dialogue": "You: I’d like to book a table.\n\nHost: Sure. What’s your surname?\n\nYou: Reed.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.05",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Please email Maya to book a desk. Call Ben to cancel a booking.\n\nКак зовут человека, которому нужно написать для бронирования?",
+      "answers": [
+        "Maya"
+      ],
+      "options": [
+        "Maya",
+        "Ben",
+        "Anna",
+        "Sam"
+      ],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "В первом предложении указан контакт для бронирования.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.phone-number",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___? — 07700 900123. (Какой у вас номер телефона? Два слова. Начните с p.)",
+      "answers": [
+        "phone number",
+        "telephone number"
+      ],
+      "options": [
+        "phone number",
+        "email address",
+        "date of birth",
+        "a table for two"
+      ],
+      "hint": "Начало ответа: phone…",
+      "explanation": "Phone number — номер телефона. Номер называют по цифрам: zero seven seven…",
+      "vocabularyTerm": "phone number",
+      "vocabularyMeaning": "номер телефона",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please write your ___ on the form. (Напишите номер телефона в форме. Два слова. Начните с p.)",
+        "hint": "Начало ответа: phone…",
+        "explanation": "Phone number — номер телефона. Номер называют по цифрам: zero seven seven…"
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.phone-number"
+    },
+    {
+      "id": "a1.contact-details.email-address",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have your ___, please? (Можно ваш адрес электронной почты? Два слова. Начните с e.)",
+      "answers": [
+        "email address"
+      ],
+      "options": [
+        "email address",
+        "phone number",
+        "date of birth",
+        "a table for two"
+      ],
+      "hint": "Начало ответа: email…",
+      "explanation": "Email address — адрес электронной почты. В нём @ читают at, а точку — dot.",
+      "vocabularyTerm": "email address",
+      "vocabularyMeaning": "адрес электронной почты",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will send you the form to your ___. (Я пришлю форму на ваш адрес электронной почты. Два слова. Начните с e.)",
+        "hint": "Начало ответа: email…",
+        "explanation": "Email address — адрес электронной почты. В нём @ читают at, а точку — dot."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.email-address"
+    },
+    {
+      "id": "a1.contact-details.address",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your home ___? (Какой у вас домашний адрес? Начните с a.)",
+      "answers": [
+        "address"
+      ],
+      "options": [
+        "address",
+        "postcode",
+        "slowly",
+        "book"
+      ],
+      "hint": "Начало ответа: add…",
+      "explanation": "Address — адрес места жительства. Email address — адрес электронной почты.",
+      "vocabularyTerm": "address",
+      "vocabularyMeaning": "адрес",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please write your ___ in the box. (Напишите ваш адрес в этой графе. Начните с a.)",
+        "hint": "Начало ответа: add…",
+        "explanation": "Address — адрес места жительства. Email address — адрес электронной почты."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.address"
+    },
+    {
+      "id": "a1.contact-details.postcode",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___? — SW1A 1AA. (Какой у вас почтовый индекс? Начните с p.)",
+      "answers": [
+        "postcode",
+        "zip code"
+      ],
+      "options": [
+        "postcode",
+        "slowly",
+        "address",
+        "pardon"
+      ],
+      "hint": "Начало ответа: post…",
+      "explanation": "Postcode — почтовый индекс в Великобритании. В США: zip code.",
+      "vocabularyTerm": "postcode",
+      "vocabularyMeaning": "почтовый индекс",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need your ___ for the delivery. (Мне нужен ваш почтовый индекс для доставки. Начните с p.)",
+        "hint": "Начало ответа: post…",
+        "explanation": "Postcode — почтовый индекс в Великобритании. В США: zip code."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.postcode"
+    },
+    {
+      "id": "a1.contact-details.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «номер телефона»?",
+      "answers": [
+        "phone number",
+        "telephone number"
+      ],
+      "options": [],
+      "hint": "Начало ответа: phone…",
+      "explanation": "Пары: phone number — номер телефона; email address — адрес электронной почты; address — адрес; postcode — почтовый индекс.",
+      "pairs": [
+        {
+          "left": "phone number",
+          "right": "номер телефона"
+        },
+        {
+          "left": "email address",
+          "right": "адрес электронной почты"
+        },
+        {
+          "left": "address",
+          "right": "адрес"
+        },
+        {
+          "left": "postcode",
+          "right": "почтовый индекс"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.date-of-birth",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___? — 5 May 1990. (Какова ваша дата рождения? Три слова. Начните с d.)",
+      "answers": [
+        "date of birth"
+      ],
+      "options": [
+        "date of birth",
+        "email address",
+        "a table for two",
+        "phone number"
+      ],
+      "hint": "Начало ответа: date o…",
+      "explanation": "Date of birth — дата рождения. В анкетах часто сокращают: DOB.",
+      "vocabularyTerm": "date of birth",
+      "vocabularyMeaning": "дата рождения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please write your name and ___. (Напишите имя и дату рождения. Три слова. Начните с d.)",
+        "hint": "Начало ответа: date o…",
+        "explanation": "Date of birth — дата рождения. В анкетах часто сокращают: DOB."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.date-of-birth"
+    },
+    {
+      "id": "a1.contact-details.call",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ you tomorrow. (Я позвоню вам завтра. Начните с c.)",
+      "answers": [
+        "call",
+        "phone",
+        "ring"
+      ],
+      "options": [
+        "call",
+        "again",
+        "pardon",
+        "slowly"
+      ],
+      "hint": "Начало ответа: ca…",
+      "explanation": "Call — звонить. Call me — позвони мне, предлог to не нужен.",
+      "vocabularyTerm": "call",
+      "vocabularyMeaning": "звонить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the office after nine. (Позвоните в офис после девяти. Начните с c.)",
+        "hint": "Начало ответа: ca…",
+        "explanation": "Call — звонить. Call me — позвони мне, предлог to не нужен."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.call"
+    },
+    {
+      "id": "a1.contact-details.again",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you say that ___, please? (Можете сказать это ещё раз? Начните с a.)",
+      "answers": [
+        "again"
+      ],
+      "options": [
+        "again",
+        "book",
+        "postcode",
+        "call"
+      ],
+      "hint": "Начало ответа: ag…",
+      "explanation": "Again — ещё раз, снова.",
+      "vocabularyTerm": "again",
+      "vocabularyMeaning": "ещё раз",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please call ___ tomorrow. (Пожалуйста, позвоните ещё раз завтра. Начните с a.)",
+        "hint": "Начало ответа: ag…",
+        "explanation": "Again — ещё раз, снова."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.again"
+    },
+    {
+      "id": "a1.contact-details.slowly",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you speak more ___, please? (Говорите, пожалуйста, медленнее. Начните с s.)",
+      "answers": [
+        "slowly"
+      ],
+      "options": [
+        "slowly",
+        "address",
+        "pardon",
+        "postcode"
+      ],
+      "hint": "Начало ответа: slo…",
+      "explanation": "Slowly — медленно. Slow — медленный, а slowly — наречие: speak slowly.",
+      "vocabularyTerm": "slowly",
+      "vocabularyMeaning": "медленно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please write it down ___. (Пожалуйста, записывайте медленно. Начните с s.)",
+        "hint": "Начало ответа: slo…",
+        "explanation": "Slowly — медленно. Slow — медленный, а slowly — наречие: speak slowly."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.slowly"
+    },
+    {
+      "id": "a1.contact-details.pardon",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___? I did not hear your name. (Простите? Я не расслышал ваше имя. Начните с p.)",
+      "answers": [
+        "pardon",
+        "sorry"
+      ],
+      "options": [
+        "pardon",
+        "dot",
+        "slowly",
+        "postcode"
+      ],
+      "hint": "Начало ответа: par…",
+      "explanation": "Pardon? — вежливая просьба повторить, если вы не расслышали. Можно сказать и Sorry?",
+      "vocabularyTerm": "pardon",
+      "vocabularyMeaning": "простите? (переспросить)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A: It is seven five two. B: ___? A: Seven, five, two. (Б: Простите? Начните с p.)",
+        "hint": "Начало ответа: par…",
+        "explanation": "Pardon? — вежливая просьба повторить, если вы не расслышали. Можно сказать и Sorry?"
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.pardon"
+    },
+    {
+      "id": "a1.contact-details.dot",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My email is anna at mail ___ com. (Мой адрес: anna@mail.com. Начните с d.)",
+      "answers": [
+        "dot"
+      ],
+      "options": [
+        "dot",
+        "again",
+        "slowly",
+        "postcode"
+      ],
+      "hint": "Начало ответа: do…",
+      "explanation": "Dot — точка в адресе: mail dot com. Знак @ читают at.",
+      "vocabularyTerm": "dot",
+      "vocabularyMeaning": "точка (в адресе)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "In an email address, we say “at” for @ and “___” for the point. (Точку в адресе читают так. Начните с d.)",
+        "hint": "Начало ответа: do…",
+        "explanation": "Dot — точка в адресе: mail dot com. Знак @ читают at."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.dot"
+    },
+    {
+      "id": "a1.contact-details.book",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like to ___ a table for tonight. (Я хочу забронировать столик на вечер. Начните с b.)",
+      "answers": [
+        "book",
+        "reserve"
+      ],
+      "options": [
+        "book",
+        "dot",
+        "address",
+        "pardon"
+      ],
+      "hint": "Начало ответа: bo…",
+      "explanation": "Book — бронировать, записываться: book a table, book a room.",
+      "vocabularyTerm": "book",
+      "vocabularyMeaning": "бронировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can ___ online or by phone. (Забронировать можно онлайн или по телефону. Начните с b.)",
+        "hint": "Начало ответа: bo…",
+        "explanation": "Book — бронировать, записываться: book a table, book a room."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.book"
+    },
+    {
+      "id": "a1.contact-details.a-table-for-two",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Good evening. I’d like ___, please. (Добрый вечер. Мне нужен столик на двоих. Четыре слова. Начните с a.)",
+      "answers": [
+        "a table for two"
+      ],
+      "options": [
+        "a table for two",
+        "date of birth",
+        "email address",
+        "phone number"
+      ],
+      "hint": "Начало ответа: a table…",
+      "explanation": "A table for two — столик на двоих. Число называют через for: a table for four.",
+      "vocabularyTerm": "a table for two",
+      "vocabularyMeaning": "столик на двоих",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Customer: ___ at eight. Host: Of course. (Клиент: Столик на двоих на восемь. Четыре слова. Начните с a.)",
+        "hint": "Начало ответа: a table…",
+        "explanation": "A table for two — столик на двоих. Число называют через for: a table for four."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.a-table-for-two"
+    },
+    {
+      "id": "a1.contact-details.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What ___ your phone number?",
+      "answers": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "are",
+        "do",
+        "does"
+      ],
+      "hint": "Number — один предмет.",
+      "explanation": "What is your phone number? После what в вопросе с be стоит is.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ that, please?",
+      "answers": [
+        "repeat"
+      ],
+      "options": [
+        "repeat",
+        "repeats",
+        "repeating",
+        "to repeat"
+      ],
+      "hint": "После can глагол без to и без -s.",
+      "explanation": "Can you repeat that? После can глагол стоит в начальной форме.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "My email is anna ___ mail dot com. (В адресе: anna@mail.com.)",
+      "answers": [
+        "at"
+      ],
+      "options": [],
+      "hint": "Так читают знак @.",
+      "explanation": "At — так читают @ в адресе: anna at mail dot com.",
+      "reviewContext": {
+        "context": "Her email is tom ___ work dot com. (tom@work.com.)",
+        "hint": "Так читают знак @.",
+        "explanation": "At — так читают @ в адресе: tom at work dot com."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.09",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The appointment is ___ Tuesday at ten. (Запись на вторник в десять.)",
+      "answers": [
+        "on"
+      ],
+      "options": [],
+      "hint": "Перед днём недели нужен предлог.",
+      "explanation": "On Tuesday — во вторник. Перед днями недели используется on.",
+      "reviewContext": {
+        "context": "My lesson is ___ Friday at four. (Урок в пятницу в четыре.)",
+        "hint": "Перед днём недели нужен предлог.",
+        "explanation": "On Friday — в пятницу. Перед днями недели используется on."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Какой у вас номер телефона?»",
+      "answers": [
+        "What's your phone number?",
+        "What is your phone number?"
+      ],
+      "options": [],
+      "hint": "Начните с What’s.",
+      "explanation": "What's your phone number? Вопрос о номере телефона.",
+      "tokens": [
+        "What's",
+        "your",
+        "phone",
+        "number?"
+      ],
+      "distractors": [
+        "you",
+        "numbers"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.contact-details.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Можно ваш адрес электронной почты?»",
+      "answers": [
+        "Can I have your email address?"
+      ],
+      "options": [],
+      "hint": "Начните с Can I have.",
+      "explanation": "Can I have your email address? — вежливая просьба.",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "your",
+        "email",
+        "address?"
+      ],
+      "distractors": [
+        "you",
+        "has"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.contact-details.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мне нужен столик на двоих.»",
+      "answers": [
+        "I need a table for two."
+      ],
+      "options": [],
+      "hint": "Начните с I need.",
+      "explanation": "I need a table for two. Перед table нужен артикль a.",
+      "tokens": [
+        "I",
+        "need",
+        "a",
+        "table",
+        "for",
+        "two."
+      ],
+      "distractors": [
+        "needs",
+        "an"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.contact-details.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Can you to repeat that? Исправьте фразу.",
+      "answers": [
+        "Can you repeat that"
+      ],
+      "options": [],
+      "hint": "После can нет to.",
+      "explanation": "Can you repeat that? После can глагол стоит без to.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.14",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "My name are Anna. Исправьте форму be.",
+      "answers": [
+        "My name is Anna"
+      ],
+      "options": [],
+      "hint": "Name — один предмет.",
+      "explanation": "My name is Anna. С одним предметом используется is.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Booking form\nName: Ruth Green\nPhone: 07700 900123\nDate: Friday, 12 June\nTime: 7 p.m.\n\nWhat day is the booking? Answer with the day.",
+      "answers": [
+        "Friday",
+        "on Friday"
+      ],
+      "options": [
+        "Friday",
+        "Thursday",
+        "Saturday",
+        "Sunday"
+      ],
+      "hint": "Найдите строку Date.",
+      "explanation": "В строке Date указано Friday, 12 June. Бронь на пятницу.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi, this is Sam. Please call me on 07700 900456 after six. Thanks!\n\nWhen should you call Sam? Answer with two words.",
+      "answers": [
+        "after six",
+        "after 6"
+      ],
+      "options": [
+        "after six",
+        "before six",
+        "at six",
+        "after seven"
+      ],
+      "hint": "Время названо после слова after.",
+      "explanation": "Sam пишет: call me after six. Звонить нужно после шести.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Звонившая оставляет сообщение. Когда ей перезвонить? Напишите день.",
+      "answers": [
+        "Friday",
+        "on Friday"
+      ],
+      "options": [],
+      "hint": "День назван в конце сообщения.",
+      "explanation": "Говорящая: call me on Friday. Перезвонить нужно в пятницу.",
+      "transcript": "My name is Rita Brown. Please call me on Friday.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.18",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Какую фамилию называет Anna? Ответьте одним словом.",
+      "answers": [
+        "Cole"
+      ],
+      "options": [
+        "Cole",
+        "Anna",
+        "Coal",
+        "Cold"
+      ],
+      "hint": "Фамилия стоит после имени Anna.",
+      "explanation": "Anna называет фамилию Cole и затем читает её по буквам: C-O-L-E.",
+      "dialogue": "Clerk: Hello. What is your name?\n\nYou: Anna Cole.\n\nClerk: How do you spell Cole?\n\nYou: C-O-L-E.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.19",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hello Mr Park, your appointment is on Monday at nine thirty. Please bring your ID. Reception\n\nWhat time is the appointment? Answer with the time, like 9:15.",
+      "answers": [
+        "9:30",
+        "09:30",
+        "9.30"
+      ],
+      "options": [
+        "9:30",
+        "9:00",
+        "10:30",
+        "8:30"
+      ],
+      "hint": "Время названо после слов on Monday at.",
+      "explanation": "Appointment is at nine thirty — запись на 9:30.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.contact-details.20",
+      "prompt": "Переведите на английский",
+      "context": "Можете повторить, пожалуйста? Начните с Can you.",
+      "answers": [
+        "Can you repeat that, please",
+        "Can you repeat that please"
+      ],
+      "options": [],
+      "hint": "После can глагол без to.",
+      "explanation": "Can you repeat that, please? — вежливая просьба повторить.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.21",
+      "prompt": "Переведите на английский",
+      "context": "Какой у вас адрес электронной почты? Начните с What.",
+      "answers": [
+        "What's your email address",
+        "What is your email address"
+      ],
+      "options": [],
+      "hint": "Нужен вопрос с be.",
+      "explanation": "What is your email address? — вопрос об адресе электронной почты.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.contact-details.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Администратор спрашивает: “Which day do you want?” Ответьте: «В пятницу, пожалуйста.»",
+      "answers": [
+        "Friday, please",
+        "On Friday, please",
+        "Friday please",
+        "On Friday please"
+      ],
+      "options": [],
+      "hint": "Назовите день и добавьте please.",
+      "explanation": "Friday, please. Вежливый короткий ответ с please.",
+      "reviewContext": {
+        "context": "Врач спрашивает: “What day is good for you?” Ответьте: «В пятницу, пожалуйста.» Напишите: ___",
+        "hint": "Назовите день и добавьте please.",
+        "explanation": "Friday, please. Вежливый короткий ответ с please."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы звоните в ресторан. Скажите: «Я хочу забронировать столик на пятницу.» Начните с I would like to book.",
+      "answers": [
+        "I would like to book a table for Friday"
+      ],
+      "options": [],
+      "hint": "Столик на пятницу — a table for Friday.",
+      "explanation": "I would like to book a table for Friday. For показывает, на какой день столик.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Пациент не видит карточку. На карточке: Dr Smith, Monday 9:00\n\nСкажите ему по-английски, когда запись. Начните с Your appointment is on.",
+      "answers": [
+        "Your appointment is on Monday at nine",
+        "Your appointment is on Monday at 9",
+        "Your appointment is on Monday at 9:00"
+      ],
+      "options": [],
+      "hint": "Возьмите день и время с карточки.",
+      "explanation": "Your appointment is on Monday at nine. On — перед днём, at — перед временем.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.25",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Том оставляет сообщение. После какого времени ему можно перезвонить? Напишите цифрой.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Время названо после слова after.",
+      "explanation": "Говорящий: call me back after five. Перезвонить можно после пяти.",
+      "transcript": "Hello, this is Tom Green. Please call me back after five.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.26",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Form\nName: Li Wei\nCity: Leeds\nPhone: 07700 900789\nEmail: liwei@mail.com\n\nWhat is Li Wei’s email address? Write the address.",
+      "answers": [
+        "liwei@mail.com"
+      ],
+      "options": [],
+      "hint": "Найдите строку Email.",
+      "explanation": "В строке Email указано liwei@mail.com.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.27",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы записываетесь к врачу. Скажите: «Мне нужна запись на среду.» Начните с I need an appointment.",
+      "answers": [
+        "I need an appointment for Wednesday",
+        "I need an appointment on Wednesday"
+      ],
+      "options": [],
+      "hint": "Перед appointment нужен артикль an.",
+      "explanation": "I need an appointment for Wednesday. An стоит перед гласным звуком.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a1.contact-details.28",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "На какой день они забронируют столик? Напишите день.",
+      "answers": [
+        "Saturday",
+        "on Saturday"
+      ],
+      "options": [],
+      "hint": "Вы соглашаетесь на день, который предлагает сотрудник.",
+      "explanation": "Вы говорите: Saturday is fine. Столик забронирован на субботу.",
+      "dialogue": "You: Can I book a table for two?\n\nHost: Sorry, we are full on Friday. Is Saturday OK?\n\nYou: Yes, Saturday is fine.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.interaction.transactions",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "modelPhrase": "Can you repeat that, please?",
+  "cluster": "Health and services",
+  "theme": "health",
+  "status": "validated"
+}

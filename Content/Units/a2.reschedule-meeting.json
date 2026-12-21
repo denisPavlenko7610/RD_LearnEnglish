@@ -1,0 +1,151 @@
+{
+  "id": "a2.reschedule-meeting",
+  "level": "A2",
+  "title": "Перенести встречу",
+  "goal": "Вежливо попросить перенести уже назначенную встречу, предложить новое время и подтвердить договорённость.",
+  "rule": "Could we move ... to + новое время? — вежливая просьба изменить время уже назначенной встречи. Can we reschedule ... for + новое время? — ещё один способ предложить перенос. Например: Can we reschedule for this afternoon? — Можем перенести на сегодня после обеда. Для подтверждения подойдут Thursday afternoon works for me. или That works for me.\n\nCould we move our meeting to Thursday afternoon? — Можем перенести нашу встречу на четверг после обеда?\nThursday afternoon works for me. — Четверг после обеда мне подходит.",
+  "canDo": [
+    "Я могу попросить перенести встречу на другое время и подтвердить, что новое время мне подходит."
+  ],
+  "modelPhrase": "Could we move our meeting to Thursday afternoon?",
+  "theme": "time",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "a2.reschedule-meeting.recognition-request",
+      "prompt": "Что вы хотите сделать этой фразой?",
+      "context": "A teammate calls about a meeting already planned for Thursday. You ask: “Could we move our meeting to Thursday afternoon?”",
+      "answers": [
+        "Ask to change the meeting to a new time."
+      ],
+      "options": [
+        "Ask to change the meeting to a new time.",
+        "Cancel the meeting permanently.",
+        "Ask where the meeting will take place.",
+        "Confirm that the meeting is already over."
+      ],
+      "hint": "Move a meeting to a new time — перенести встречу.",
+      "explanation": "Could we move our meeting to Thursday afternoon? — вежливая просьба перенести встречу на другое время.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.reschedule-meeting.assembly-request",
+      "prompt": "Соберите вопрос из слов.",
+      "context": "Во время звонка попросите коллегу перенести встречу на пятницу утром.",
+      "answers": [
+        "Could we move our meeting to Friday morning?"
+      ],
+      "options": [],
+      "hint": "Начните с Could we move; после move используйте to.",
+      "explanation": "Could we move our meeting to Friday morning? — можем перенести встречу на пятницу утром?",
+      "tokens": [
+        "Could",
+        "we",
+        "move",
+        "our",
+        "meeting",
+        "to",
+        "Friday",
+        "morning?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.reschedule-meeting.recall-call-request",
+      "prompt": "Попросите перенести встречу по-английски.",
+      "context": "Представитель поставщика звонит насчёт демонстрации продукта, назначенной на среду. Он не сможет прийти; предложите перенести встречу на пятницу утром.",
+      "answers": [
+        "Could we move our meeting to Friday morning?",
+        "Could we move the meeting to Friday morning?",
+        "Can we reschedule our meeting for Friday morning?"
+      ],
+      "options": [],
+      "hint": "Используйте Could we move ... to или Can we reschedule ... for.",
+      "explanation": "Обе конструкции вежливо предлагают новое время: move ... to Friday morning и reschedule ... for Friday morning.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.reschedule-meeting.recognition-reschedule",
+      "prompt": "Что означает просьба коллеги?",
+      "context": "Your teammate asks: “Can we reschedule for this afternoon?”",
+      "answers": [
+        "Can we change the planned time to this afternoon?"
+      ],
+      "options": [
+        "Can we change the planned time to this afternoon?",
+        "Can we finish the meeting this afternoon?",
+        "Can we meet at a different place this afternoon?",
+        "Can we cancel every plan for this afternoon?"
+      ],
+      "hint": "Reschedule значит перенести запланированное событие на другое время.",
+      "explanation": "Can we reschedule for this afternoon? спрашивает, можно ли перенести встречу на послеобеденное время.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.reschedule-meeting.assembly-confirmation",
+      "prompt": "Соберите ответ из слов.",
+      "context": "Коллега предлагает четверг после обеда. Подтвердите, что новое время вам подходит.",
+      "answers": [
+        "Thursday afternoon works for me."
+      ],
+      "options": [],
+      "hint": "После названия времени поставьте works for me.",
+      "explanation": "Thursday afternoon works for me. подтверждает, что предложенное время удобно.",
+      "tokens": [
+        "Thursday",
+        "afternoon",
+        "works",
+        "for",
+        "me."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.reschedule-meeting.recall-call-confirmation",
+      "prompt": "Подтвердите предложенное время по-английски.",
+      "context": "Во время звонка коллега предлагает перенести встречу на пятницу в 15:00. Это время вам подходит.",
+      "answers": [
+        "That works for me.",
+        "Friday at 3 p.m. works for me."
+      ],
+      "options": [],
+      "hint": "Подойдёт короткий ответ That works for me или фраза с новым временем.",
+      "explanation": "That works for me. и Friday at 3 p.m. works for me. подтверждают, что новое время удобно.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.reschedule-meeting.recall-booking-request",
+      "prompt": "Попросите перенести запись по-английски.",
+      "context": "Вам звонят из клиники по поводу обычной записи на среду. Попросите перенести её на пятницу утром.",
+      "answers": [
+        "Could we move my appointment to Friday morning?",
+        "Can I reschedule my appointment for Friday morning?"
+      ],
+      "options": [],
+      "hint": "Теперь речь о записи в клинику: используйте appointment вместо meeting.",
+      "explanation": "В новом контексте можно попросить перенести запись фразой Could we move my appointment to Friday morning? или Can I reschedule my appointment for Friday morning?",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.reschedule-meeting.recall-booking-confirmation",
+      "prompt": "Подтвердите время записи по-английски.",
+      "context": "Администратор клиники предлагает пятницу утром. Это время вам подходит.",
+      "answers": [
+        "Friday morning works for me.",
+        "That works for me."
+      ],
+      "options": [],
+      "hint": "Подтвердите, что предложенное время вам подходит.",
+      "explanation": "Friday morning works for me. сообщает, что пятница утром вам подходит; That works for me. тоже подтверждает предложение.",
+      "lesson": 1,
+      "stage": "recall"
+    }
+  ]
+}

@@ -53,7 +53,7 @@
 
 ## Story content and progress
 
-`StoryContent.json` contains a `stories` array of `StoryDefinition` records. A story has a stable ID, `story-v1` content version, title, intended level (A1–B2, with optional C1 extension), publication status, and four to six ordered episodes. Status is one of `draft`, `validated`, `reviewed`, `native`, or `trialled`; all structurally validated non-draft stories appear in the reader. `reviewed`, `native` and `trialled` are optional factual labels and are not publication requirements. Each episode has a stable ID, English narrative text, optional validated `audioId`, zero or more Russian term/meaning glosses, and zero to three optional choices with stable IDs and display text. A choice is not an answer key or a branch gate; the next ordered episode is always available. The B1 pilot target is 100–200 words across the complete story, not per episode.
+`StoryContent.json` contains a `stories` array of `StoryDefinition` records. A story has a stable ID, `story-v1` content version, title, intended level (A1–B2, with optional C1 extension), publication status, and four to six ordered episodes. Status is one of `draft`, `validated`, `reviewed`, `native`, or `trialled`; all structurally validated non-draft stories appear in the reader. `reviewed`, `native` and `trialled` are optional factual labels and are not publication requirements. Each episode has a stable ID, English narrative text, optional validated `audioId`, zero or more Russian term/meaning glosses, and zero to three optional choices with stable IDs and display text. A choice is not an answer key or a branch gate; the next ordered episode is always available. Word targets count the complete story, not one episode: 60–120 at A1, 100–180 at A2, 100–200 at B1, 150–260 at B2 and 180–320 at C1. The validator enforces these ranges and at least two non-draft stories per level.
 
 Reader progress is stored separately from authored content and learning profiles in the version-1 `story-progress-v1` save slot. It records the current/resume episode, completion state and UTC timestamps only; it does not store a quiz result, mastery evidence or selected choices. Completed stories reopen from the beginning and can be reread without clearing their completion record. Missing optional audio never blocks reading or progression.
 
@@ -220,9 +220,13 @@ The current runtime pilot uses a separate `LegacyProfileMappingManifest.json` wi
 
 ## Content authoring and validation
 
-Run `python Tools/Build-Content.py` after editing the Python curriculum sources. The command combines the base and
-five generated packs with the manually authored pilot units in the checked-in catalogue. It preserves existing route
-order, checks existing exercise IDs and validates the candidate before replacing the catalogue. Maintain localization
+Authored curriculum data lives under `Content/` at the repository root: one `Content/Units/<unit-id>.json` file per
+unit, the route order in `Content/Course.json`, and the placement check in `Content/Placement.json` and
+`Content/PlacementProbes.json`. Lesson numbers, stages, sense IDs and distractors are stored in the unit files. Run
+`python Tools/Build-Content.py` after editing them. The command assembles `Curriculum.json` in route order, refuses a
+unit file missing from `Course.json` or a build that would drop a published exercise ID, and validates the candidate
+before replacing the catalogue. `python Tools/Build-Content.py --check` fails when the catalogue differs from the
+sources. Maintain localization
 directly in `UIStrings.json`. The build reads and validates it alongside mission, skill and story resources.
 
 Use the copyable schemas and validation guidance in `CONTENT_AUTHORING_TEMPLATES.md`. Editorial and native-speaker review are not required for publication or course completion.

@@ -1,0 +1,142 @@
+{
+  "id": "b1.neighbour-surprise-day",
+  "level": "B1",
+  "title": "Небольшой сюрприз для соседа",
+  "goal": "Спланировать тихое спокойное мероприятие с понятными ограничениями.",
+  "rule": "Could и would помогают предлагать варианты. Past Simple сообщает о завершённой подготовке; при изменении плана укажите причину. Учитывайте предпочтения человека и не предполагайте, что ему понравится любой сюрприз.\n\nWe could keep the event small and meet in the garden.",
+  "exercises": [
+    {
+      "id": "b1.neighbour-surprise-day.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Maya wants to organise a quiet surprise for Sam. Which answer is considerate and practical?",
+      "answers": [
+        "We could meet in the garden and keep the plan small."
+      ],
+      "options": [
+        "We could meet in the garden and keep the plan small.",
+        "We should make him guess every detail all day.",
+        "The surprise will be better if nobody tells him what he likes.",
+        "People should not be invited if they prefer quiet plans."
+      ],
+      "hint": "Выберите небольшой план и учтите предпочтения человека.",
+      "explanation": "Could suggests a practical option without pretending to know Sam’s preference.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We ___ get Sam to help with the decorations; it should be a surprise.",
+      "answers": [
+        "should not",
+        "shouldn’t"
+      ],
+      "options": [],
+      "hint": "Выберите форму, обозначающую нежелательное действие.",
+      "explanation": "Should not expresses advice in a practical plan.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите встретиться в саду перед обедом.",
+      "answers": [
+        "We could meet in the garden before lunch."
+      ],
+      "options": [],
+      "hint": "Используйте Could и конкретное время.",
+      "explanation": "Could предлагает вариант и makes the plan easy to discuss.",
+      "tokens": [
+        "We",
+        "could",
+        "meet",
+        "in",
+        "the",
+        "garden",
+        "before",
+        "lunch."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The neighbours agreed on a simple plan. Sam believed they were meeting for tea. Maya prepared sandwiches, and Leo brought two folding chairs. Everyone hid the chairs behind the garden shed until Sam arrived.\n\nWhy were the chairs hidden?\n\nAnswer with four words.",
+      "answers": [
+        "to keep the surprise"
+      ],
+      "options": [],
+      "hint": "Найдите цель действия с chairs.",
+      "explanation": "The chairs were hidden to keep Sam from seeing the plan.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Предложите небольшой вариант сюрприза для спокойного человека.",
+      "answers": [
+        "We could organise a quiet lunch with a few neighbours.",
+        "A small lunch in the garden would fit his preference."
+      ],
+      "options": [],
+      "hint": "Назовите размер и место встречи.",
+      "explanation": "The answer links the plan to Sam’s preference without insulting anyone.",
+      "dialogue": "Maya: Sam likes small gatherings.\n\nLeo: A big surprise may be too much.\n\nMaya: I agree. What could we organise instead?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите Maya план праздника: место, количество гостей и один способ сохранить сюрприз.",
+      "answers": [
+        "We could keep the party small and meet in the garden. Please keep the plan quiet until Saturday.",
+        "A small lunch in the garden would fit Sam’s preference. Let us not tell him the details before Saturday."
+      ],
+      "options": [],
+      "hint": "Укажите место, размер группы и ограничение для сюрприза.",
+      "explanation": "A calm plan describes the number of people and the information that should stay private.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.07",
+      "prompt": "Переведите на английский",
+      "context": "Давайте сохраним мероприятие небольшим и встретимся в саду.",
+      "answers": [
+        "Let’s keep the event small and meet in the garden.",
+        "We could keep the event small and meet in the garden.",
+        "Let us keep the event small and meet in the garden."
+      ],
+      "options": [],
+      "hint": "Let’s или could оба подходят для предложения.",
+      "explanation": "Small and specific plans are easier to arrange.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.neighbour-surprise-day.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы организуете тихое собрание для соседки. Напишите короткий план: место, примерное число участников и один способ сообщить приглашение без испорченного сюрприза.",
+      "answers": [
+        "We could meet in the garden with five or six neighbours. Let us send the invitations privately and tell everyone not to mention the plan."
+      ],
+      "options": [],
+      "hint": "Используйте Could для предложения и назовите практическую меру конфиденциальности.",
+      "explanation": "Модель учитывает предпочтение человека и не превращает сюрприз в наказание.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "A small lunch in the garden would fit Sam’s preference.",
+  "theme": "people",
+  "canDo": [
+    "спланировать небольшое спокойное мероприятие с учётом предпочтений участника."
+  ],
+  "status": "validated"
+}

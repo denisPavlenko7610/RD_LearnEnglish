@@ -1,0 +1,580 @@
+{
+  "id": "b1.propose-solutions",
+  "level": "B1",
+  "title": "Предложить решение",
+  "goal": "Предложить практичный вариант и показать, что решение ещё обсуждается.",
+  "rule": "We could + глагол в начальной форме — один из возможных вариантов. What if + подлежащее + глагол в Past Simple? — предложение рассмотреть возможный вариант; Past Simple здесь не говорит о прошлом. Обе конструкции предлагают идею, а не утверждают, что решение уже принято.\n\nWe could share the agenda first. — Мы могли бы сначала поделиться повесткой.\nWhat if we moved the review online? — Что, если мы проведём обзор онлайн?",
+  "canDo": [
+    "Я могу предложить практичный вариант решения, не выдавая его за уже принятое.",
+    "Вспоминать и применять выражения: option, feasible, brainstorm.",
+    "Вспоминать и применять выражения: middle ground, benefit, drawback.",
+    "Вспоминать и применять выражения: put into practice, suggestion, approach."
+  ],
+  "modelPhrase": "We could share the agenda first. What if we moved the review online?",
+  "theme": "work",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "b1.propose-solutions.recognise-intent",
+      "prompt": "Выберите полезное действие, которое позволит удалённым коллегам участвовать в обсуждении.",
+      "context": "Время обзора проекта уже согласовано, но часть команды будет работать из другого города.",
+      "answers": [
+        "Hold the review online so remote colleagues can join."
+      ],
+      "options": [
+        "Hold the review online so remote colleagues can join.",
+        "Move the review to next week and keep it in person.",
+        "Record the review for anyone who cannot attend.",
+        "Send the final design without holding a review."
+      ],
+      "hint": "Оцените, какое действие решает задачу участия; здесь проверяется смысл, а не целевая грамматическая форма.",
+      "explanation": "Онлайн-обзор позволит удалённым коллегам участвовать в обсуждении. Здесь оценивается уместность действия, а не конструкция We could или What if.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.propose-solutions.recognise-we-could",
+      "prompt": "Выберите вариант с We could, который предлагает возможность, а не сообщает о готовом решении.",
+      "context": "Перед коротким design review коллегам нужно получить план обсуждения.",
+      "answers": [
+        "We could send a short agenda first."
+      ],
+      "options": [
+        "We could send a short agenda first.",
+        "We sent a short agenda first.",
+        "We must send a short agenda first.",
+        "We have sent a short agenda first."
+      ],
+      "hint": "После We could используйте начальную форму глагола.",
+      "explanation": "We could send... предлагает возможный шаг, не утверждая, что он уже выполнен или обязателен.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.propose-solutions.build-we-could",
+      "prompt": "Соберите предложение, чтобы предложить поделиться повесткой до звонка.",
+      "context": "Участники дизайн-обсуждения хотят заранее знать, что будут рассматривать.",
+      "answers": [
+        "We could share the agenda first."
+      ],
+      "options": [],
+      "tokens": [
+        "We",
+        "could",
+        "share",
+        "the",
+        "agenda",
+        "first."
+      ],
+      "hint": "Начните с We could и поставьте после него глагол в начальной форме.",
+      "explanation": "После could используется начальная форма share; эта конструкция оставляет решение открытым для обсуждения.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.propose-solutions.build-what-if",
+      "prompt": "Соберите вопрос-предложение о переносе обзора в онлайн.",
+      "context": "Не все участники смогут присутствовать в офисе.",
+      "answers": [
+        "What if we moved the review online?"
+      ],
+      "options": [],
+      "tokens": [
+        "What",
+        "if",
+        "we",
+        "moved",
+        "the",
+        "review",
+        "online?"
+      ],
+      "hint": "Начните с What if; для предложения здесь используется форма moved.",
+      "explanation": "What if we moved...? предлагает рассмотреть вариант; форма moved смягчает предложение и не обозначает прошлое.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.propose-solutions.recall-time",
+      "prompt": "Предложите по-английски перенести событие на четверг.",
+      "context": "Обзор проекта назначен на среду, но ключевые участники заняты. Предложите четверг как вариант, не объявляя окончательное решение.",
+      "answers": [
+        "We could move it to Thursday.",
+        "What if we moved it to Thursday?"
+      ],
+      "options": [],
+      "hint": "Представьте четверг как один из возможных вариантов.",
+      "explanation": "Обе фразы предлагают перенос, не утверждая, что новая дата уже согласована.",
+      "reviewContext": {
+        "context": "Вы с другом собирались поужинать в среду, но оба заняты. Чтобы предложить четверг, скажите: ___",
+        "hint": "Представьте четверг как один из возможных вариантов.",
+        "explanation": "Те же конструкции подходят для переноса повседневных планов; четверг остаётся предложением, а не решением."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.propose-solutions.recall-agenda",
+      "prompt": "Предложите по-английски отправить план до начала обсуждения.",
+      "context": "Коллеги не уверены, с чего начать короткое обсуждение проекта. Вы предлагаете заранее отправить повестку.",
+      "answers": [
+        "We could send the agenda in advance."
+      ],
+      "options": [],
+      "hint": "Скажите, какой возможный шаг поможет подготовиться.",
+      "explanation": "We could send... предлагает отправить план, не утверждая, что это уже согласованное действие.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.propose-solutions.use-work",
+      "prompt": "Предложите по-английски практичный следующий шаг; допустимы обе изученные конструкции.",
+      "context": "На короткий обзор проекта осталось десять минут, а команде нужно обсудить два нерешённых вопроса.",
+      "answers": [
+        "We could focus on the two open questions first.",
+        "What if we focused on the two open questions first?"
+      ],
+      "options": [],
+      "hint": "Предложите сначала сосредоточиться на вопросах, которые ещё не решены.",
+      "explanation": "Обе фразы предлагают один и тот же уместный шаг. После What if используется focused, хотя речь идёт о возможном плане.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.propose-solutions.use-everyday",
+      "prompt": "Предложите по-английски уместную альтернативу прогулке.",
+      "context": "Вы с другом планировали прогулку по городу, но прогноз обещает сильный дождь. Предложите сходить в музей.",
+      "answers": [
+        "We could visit the museum instead.",
+        "What if we visited the museum instead?"
+      ],
+      "options": [],
+      "hint": "Предложите музей как один из возможных планов.",
+      "explanation": "Обе конструкции подходят для предложения повседневного плана; после What if используется visited.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.propose-solutions.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ share the agenda before the meeting.",
+      "answers": [
+        "could"
+      ],
+      "options": [
+        "would to",
+        "must to",
+        "could",
+        "can to"
+      ],
+      "hint": "После модального глагола частица to не нужна.",
+      "explanation": "We could share the agenda… — один из возможных вариантов.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.propose-solutions.option",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Another ___ is to meet online. (Другой вариант — встретиться онлайн. Начните с o.)",
+      "answers": [
+        "option"
+      ],
+      "options": [],
+      "hint": "Начало ответа: opt…",
+      "explanation": "Option — вариант. Another option is to meet online.",
+      "vocabularyTerm": "option",
+      "vocabularyMeaning": "вариант",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ do you prefer? (Какой вариант вы предпочитаете?. Начните с o.)",
+        "hint": "Начало ответа: opt…",
+        "explanation": "Option — вариант. Which option do you prefer?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.option"
+    },
+    {
+      "id": "b1.propose-solutions.feasible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this plan ___ with our budget? (Осуществим ли этот план при нашем бюджете?. Начните с f.)",
+      "answers": [
+        "feasible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feas…",
+      "explanation": "Feasible — осуществимый. Is this plan feasible with our budget?",
+      "vocabularyTerm": "feasible",
+      "vocabularyMeaning": "осуществимый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A daily meeting is not ___ for everyone. (Ежедневная встреча подходит не всем. Начните с f.)",
+        "hint": "Начало ответа: feas…",
+        "explanation": "Feasible — осуществимый. A daily meeting is not feasible for everyone."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.feasible"
+    },
+    {
+      "id": "b1.propose-solutions.brainstorm",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ some ideas. (Давайте устроим мозговой штурм. Начните с b.)",
+      "answers": [
+        "brainstorm"
+      ],
+      "options": [],
+      "hint": "Начало ответа: brai…",
+      "explanation": "Brainstorm — устроить мозговой штурм. Let us brainstorm some ideas.",
+      "vocabularyTerm": "brainstorm",
+      "vocabularyMeaning": "устроить мозговой штурм",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We can ___ solutions after lunch. (После обеда можем накидать варианты решений. Начните с b.)",
+        "hint": "Начало ответа: brai…",
+        "explanation": "Brainstorm — устроить мозговой штурм. We can brainstorm solutions after lunch."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.brainstorm"
+    },
+    {
+      "id": "b1.propose-solutions.pros-and-cons",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us list the ___ of each option. (Давайте перечислим плюсы и минусы каждого варианта. Начните с p.)",
+      "answers": [
+        "pros and cons"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pros…",
+      "explanation": "Pros and cons — плюсы и минусы. Let us list the pros and cons of each option.",
+      "vocabularyTerm": "pros and cons",
+      "vocabularyMeaning": "плюсы и минусы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What are the ___ of working from home? (Каковы плюсы и минусы работы из дома?. Начните с p.)",
+        "hint": "Начало ответа: pros…",
+        "explanation": "Pros and cons — плюсы и минусы. What are the pros and cons of working from home?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.pros-and-cons"
+    },
+    {
+      "id": "b1.propose-solutions.trial-run",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could do a ___ next week. (Можно провести пробный запуск на следующей неделе. Начните с t.)",
+      "answers": [
+        "trial run"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trial…",
+      "explanation": "Trial run — пробный запуск. We could do a trial run next week.",
+      "vocabularyTerm": "trial run",
+      "vocabularyMeaning": "пробный запуск",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ showed two small problems. (Пробный запуск выявил две небольшие проблемы. Начните с t.)",
+        "hint": "Начало ответа: trial…",
+        "explanation": "Trial run — пробный запуск. The trial run showed two small problems."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.trial-run"
+    },
+    {
+      "id": "b1.propose-solutions.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Может, начнём на час раньше?»",
+      "answers": [
+        "What if we started an hour earlier?",
+        "What if we start an hour earlier?"
+      ],
+      "options": [],
+      "hint": "Начните с What if we.",
+      "explanation": "What if + Past Simple предлагает вариант.",
+      "tokens": [
+        "What",
+        "if",
+        "we",
+        "started",
+        "an",
+        "hour",
+        "earlier?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.propose-solutions.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What if we ___ the meeting to Thursday?",
+      "answers": [
+        "moved"
+      ],
+      "options": [
+        "will move",
+        "moving",
+        "to move",
+        "moved"
+      ],
+      "hint": "What if + Past Simple для предложения.",
+      "explanation": "What if we moved…? — Past Simple здесь не про прошлое, а про возможный вариант.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.propose-solutions.middle-ground",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we find some ___? (Можем найти золотую середину?. Начните с m.)",
+      "answers": [
+        "middle ground"
+      ],
+      "options": [],
+      "hint": "Начало ответа: middle…",
+      "explanation": "Middle ground — компромисс, золотая середина. Can we find some middle ground?",
+      "vocabularyTerm": "middle ground",
+      "vocabularyMeaning": "компромисс, золотая середина",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Two office days a week is a good ___. (Два офисных дня в неделю — хороший компромисс. Начните с m.)",
+        "hint": "Начало ответа: middle…",
+        "explanation": "Middle ground — компромисс, золотая середина. Two office days a week is a good middle ground."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.middle-ground"
+    },
+    {
+      "id": "b1.propose-solutions.benefit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The main ___ is that it saves time. (Главное преимущество в том, что это экономит время. Начните с b.)",
+      "answers": [
+        "benefit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bene…",
+      "explanation": "Benefit — польза, преимущество. The main benefit is that it saves time.",
+      "vocabularyTerm": "benefit",
+      "vocabularyMeaning": "польза, преимущество",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the ___ for customers? (Какая от этого польза клиентам?. Начните с b.)",
+        "hint": "Начало ответа: bene…",
+        "explanation": "Benefit — польза, преимущество. What is the benefit for customers?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.benefit"
+    },
+    {
+      "id": "b1.propose-solutions.drawback",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The only ___ is the price. (Единственный недостаток — цена. Начните с d.)",
+      "answers": [
+        "drawback"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draw…",
+      "explanation": "Drawback — недостаток. The only drawback is the price.",
+      "vocabularyTerm": "drawback",
+      "vocabularyMeaning": "недостаток",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there any ___ to this idea? (У этой идеи есть недостатки?. Начните с d.)",
+        "hint": "Начало ответа: draw…",
+        "explanation": "Drawback — недостаток. Is there any drawback to this idea?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.drawback"
+    },
+    {
+      "id": "b1.propose-solutions.give-it-a-try",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Why not ___? (Почему бы не попробовать?. Начните с g.)",
+      "answers": [
+        "give it a try"
+      ],
+      "options": [],
+      "hint": "Начало ответа: give…",
+      "explanation": "Give it a try — попробовать. Why not give it a try?",
+      "vocabularyTerm": "give it a try",
+      "vocabularyMeaning": "попробовать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The idea is new, but let us ___. (Идея новая, но давайте попробуем. Начните с g.)",
+        "hint": "Начало ответа: give…",
+        "explanation": "Give it a try — попробовать. The idea is new, but let us give it a try."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.give-it-a-try"
+    },
+    {
+      "id": "b1.propose-solutions.cost-effective",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this the most ___ solution? (Это самое выгодное решение?. Начните с c.)",
+      "answers": [
+        "cost-effective"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cost…",
+      "explanation": "Cost-effective — экономически выгодный. Is this the most cost-effective solution?",
+      "vocabularyTerm": "cost-effective",
+      "vocabularyMeaning": "экономически выгодный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Buying in bulk is more ___. (Покупать оптом выгоднее. Начните с c.)",
+        "hint": "Начало ответа: cost…",
+        "explanation": "Cost-effective — экономически выгодный. Buying in bulk is more cost-effective."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.cost-effective"
+    },
+    {
+      "id": "b1.propose-solutions.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We could to ask the client first. Исправьте фразу.",
+      "answers": [
+        "We could ask the client first"
+      ],
+      "options": [],
+      "hint": "После could — глагол без to.",
+      "explanation": "Could + начальная форма: We could ask.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.propose-solutions.13",
+      "prompt": "Переведите на английский",
+      "context": "Мы могли бы попробовать новый инструмент.",
+      "answers": [
+        "We could try the new tool",
+        "We could try a new tool"
+      ],
+      "options": [],
+      "hint": "Предложение варианта — We could.",
+      "explanation": "We could try the new tool.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.propose-solutions.put-into-practice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "When can we ___ the new idea? (Когда мы сможем применить новую идею на практике?. Начните с p.)",
+      "answers": [
+        "put into practice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put into practice — применить на практике. When can we put into practice the new idea?",
+      "vocabularyTerm": "put into practice",
+      "vocabularyMeaning": "применить на практике",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is time to ___ what we learned. (Пора применить на практике то, что мы узнали. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put into practice — применить на практике. It is time to put into practice what we learned."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.put-into-practice"
+    },
+    {
+      "id": "b1.propose-solutions.suggestion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank you for your ___. (Спасибо за ваше предложение. Начните с s.)",
+      "answers": [
+        "suggestion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sugg…",
+      "explanation": "Suggestion — предложение, идея. Thank you for your suggestion.",
+      "vocabularyTerm": "suggestion",
+      "vocabularyMeaning": "предложение, идея",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is to start earlier. (Я предлагаю начать раньше. Начните с s.)",
+        "hint": "Начало ответа: sugg…",
+        "explanation": "Suggestion — предложение, идея. My suggestion is to start earlier."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.suggestion"
+    },
+    {
+      "id": "b1.propose-solutions.approach",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could try a different ___. (Можно попробовать другой подход. Начните с a.)",
+      "answers": [
+        "approach"
+      ],
+      "options": [],
+      "hint": "Начало ответа: appr…",
+      "explanation": "Approach — подход. We could try a different approach.",
+      "vocabularyTerm": "approach",
+      "vocabularyMeaning": "подход",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ worked well last year. (Этот подход хорошо сработал в прошлом году. Начните с a.)",
+        "hint": "Начало ответа: appr…",
+        "explanation": "Approach — подход. This approach worked well last year."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.approach"
+    },
+    {
+      "id": "b1.propose-solutions.think-outside-the-box",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ to solve this. (Чтобы решить это, нужно мыслить нестандартно. Начните с t.)",
+      "answers": [
+        "think outside the box"
+      ],
+      "options": [],
+      "hint": "Начало ответа: think…",
+      "explanation": "Think outside the box — мыслить нестандартно. We need to think outside the box to solve this.",
+      "vocabularyTerm": "think outside the box",
+      "vocabularyMeaning": "мыслить нестандартно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This job requires you to ___. (На этой работе нужно мыслить нестандартно. Начните с t.)",
+        "hint": "Начало ответа: think…",
+        "explanation": "Think outside the box — мыслить нестандартно. This job requires you to think outside the box."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.think-outside-the-box"
+    },
+    {
+      "id": "b1.propose-solutions.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Ideas from the team: Lisa suggested a shorter weekly call. Omar asked, “What if we shared updates in writing?” Nobody has decided yet.\n\nWhat did Omar want to share in writing? Answer with one word.",
+      "answers": [
+        "updates"
+      ],
+      "options": [],
+      "hint": "Найдите What if.",
+      "explanation": "What if we shared updates in writing?",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.propose-solutions.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Команда не успевает разбирать запросы клиентов. Напишите 2–3 предложения с предложением решения. Рубрика: используйте We could… и What if…? и не утверждайте, что решение уже принято.",
+      "answers": [
+        "We could answer simple questions with a short template. What if one person checked the requests every morning?"
+      ],
+      "options": [],
+      "hint": "Начните с We could…",
+      "explanation": "Could и What if предлагают варианты, а не объявляют решение.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "a2.tell-what-happened",
+  "level": "A2",
+  "title": "Рассказать, что случилось",
+  "goal": "Рассказать о завершённом событии и указать, когда оно произошло.",
+  "rule": "Past Simple описывает завершённое событие. Правильные глаголы получают -ed (report → reported), неправильные меняют форму (find → found; miss → missed). С yesterday говорим о событии вчера; ago ставится после промежутка времени: two days ago. В вопросе используйте did + начальная форма, в отрицании — didn't + начальная форма. С завершённым временем yesterday или two days ago нужен Past Simple, а не Present Perfect.\n\nI reported the bug yesterday. — Вчера я сообщил об ошибке.\nThe parcel arrived two days ago. — Посылка прибыла два дня назад.",
+  "canDo": [
+    "Я могу рассказать о завершённом событии и указать, когда оно произошло."
+  ],
+  "modelPhrase": "I reported the bug yesterday.",
+  "theme": "tech",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "a2.tell-what-happened.recognition-bug",
+      "prompt": "Что команда обнаружила во время вчерашнего теста?",
+      "context": "During yesterday's test, your teammate said: “We found a bug yesterday.”",
+      "answers": [
+        "They discovered a software problem."
+      ],
+      "options": [
+        "They discovered a software problem.",
+        "They fixed the software problem.",
+        "They tested the software last week.",
+        "They found a parcel at the office."
+      ],
+      "hint": "Found — прошедшая форма find; bug здесь означает ошибку в программе.",
+      "explanation": "We found a bug yesterday. — Мы обнаружили ошибку в программе вчера.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.tell-what-happened.assembly-parcel",
+      "prompt": "Соберите фразу о доставке.",
+      "context": "Служба доставки сообщает, что посылка прибыла два дня назад.",
+      "answers": [
+        "The parcel arrived two days ago."
+      ],
+      "options": [],
+      "hint": "Используйте arrived для завершённого события; ago поставьте после периода времени.",
+      "explanation": "The parcel arrived two days ago. — Посылка прибыла два дня назад.",
+      "tokens": [
+        "The",
+        "parcel",
+        "arrived",
+        "two",
+        "days",
+        "ago."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.tell-what-happened.recall-parcel",
+      "prompt": "Сообщите службе доставки, что произошло.",
+      "context": "Вчера статус посылки сменился на Delivered, но вы её не получили.",
+      "answers": [
+        "I didn't receive the parcel yesterday.",
+        "I didn't get the parcel yesterday.",
+        "I did not receive the parcel yesterday.",
+        "I did not get the parcel yesterday."
+      ],
+      "options": [],
+      "hint": "После didn't используйте начальную форму receive или get.",
+      "explanation": "После didn't нужен receive или get, а не received или got. Yesterday указывает на завершённое прошлое.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.tell-what-happened.recognition-ago",
+      "prompt": "Когда Alex сообщил об ошибке?",
+      "context": "Alex says: “I reported the bug three days ago.”",
+      "answers": [
+        "He reported it three days ago."
+      ],
+      "options": [
+        "He reported it three days ago.",
+        "He will report it in three days.",
+        "He reports it every three days.",
+        "He is reporting it now."
+      ],
+      "hint": "Ago означает «назад», а in three days — «через три дня».",
+      "explanation": "Three days ago — три дня назад; действие уже завершилось.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.tell-what-happened.assembly-question",
+      "prompt": "Соберите вопрос о вчерашнем тесте.",
+      "context": "Уточните у коллеги, остановило ли приложение работу вчера.",
+      "answers": [
+        "Did the app stop working yesterday?"
+      ],
+      "options": [],
+      "hint": "Начните с Did; после подлежащего используйте stop без окончания.",
+      "explanation": "В вопросе Past Simple используется Did + subject + начальная форма: Did the app stop, не Did the app stopped.",
+      "tokens": [
+        "Did",
+        "the",
+        "app",
+        "stop",
+        "working",
+        "yesterday?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.tell-what-happened.recall-train",
+      "prompt": "Объясните, почему вы всё ещё ждёте на станции.",
+      "context": "Друг видит вас на платформе. Ваш поезд ушёл час назад.",
+      "answers": [
+        "I missed my train an hour ago.",
+        "I missed the train an hour ago."
+      ],
+      "options": [],
+      "hint": "Используйте missed для завершённого события; an hour ago поставьте в конец.",
+      "explanation": "I missed my train an hour ago. — Я опоздал на поезд час назад. Это новый контекст, отличный от посылки и ошибки в программе.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.tell-what-happened.recall-bug-report",
+      "prompt": "Расскажите коллеге, что вы сделали вчера.",
+      "context": "На сегодняшнем разборе теста коллега спрашивает, что произошло вчера. Вы нашли и зарегистрировали ошибку.",
+      "answers": [
+        "I found and reported a bug yesterday.",
+        "I found a bug and reported it yesterday."
+      ],
+      "options": [],
+      "hint": "Find меняется на found, report — на reported; yesterday задаёт завершённое прошлое.",
+      "explanation": "I found and reported a bug yesterday. — Вчера я обнаружил ошибку и сообщил о ней.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.tell-what-happened.use-update",
+      "prompt": "Ответьте коллеге по-английски.",
+      "context": "A teammate asks: “Did you test the update yesterday?” You did. Confirm and say when.",
+      "answers": [
+        "Yes, I tested the update yesterday.",
+        "I tested the update yesterday."
+      ],
+      "options": [],
+      "hint": "В ответе используйте tested и повторите yesterday.",
+      "explanation": "Yes, I tested the update yesterday. — Да, я проверил обновление вчера.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ]
+}

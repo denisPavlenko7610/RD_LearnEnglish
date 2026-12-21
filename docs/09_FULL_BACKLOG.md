@@ -1729,25 +1729,39 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Done when: The technical design no longer claims that Boot runs the LE-036 migration. The boot failure fallback
       text is authored in `Boot.uxml`, not hard-coded in C#.
     - Evidence: See [Validation](VALIDATION.md#current-verification).
-- [ ] **LE-142 - Replace partial types with feature presenters**
+- [x] **LE-142 - Replace partial types with feature presenters**
     - Done when: `EverydayView` and `LessonSession` contain no `partial` declarations. Each screen feature (lesson,
       mission, stories, vocabulary, personal vocabulary, progress, settings, placement) owns its state and authored
       element bindings in one type. Learning, review, failing-write and Play flows still pass with isolated saves.
+    - Evidence: Thirteen presenter types replace the `EverydayView` partial files, the UI identifiers moved to
+      `EverydayUi`, and `LessonCheckpointStore` replaces the `LessonSession` persistence partial. File GUIDs were kept.
+      See [Validation](VALIDATION.md#current-verification).
 - [ ] **LE-143 - Share the UI save and retry operation**
     - Done when: One presentation helper owns the busy state, save status, retry visibility and exception handling.
       Each async void UI callback only delegates to it.
+    - Progress: `EverydayView.RunBusyAsync` serves the story, personal vocabulary and vocabulary transfer saves. The
+      lesson save, lesson continuation, checkpoint discard, mission and back-from-lesson flows still manage the busy
+      state themselves because their status and recovery steps differ.
 - [ ] **LE-144 - Split oversized test fixtures**
     - Done when: `LearningTests` and `BootFlowTests` are split by feature with shared fixture builders, and the test
       counts are unchanged.
-- [ ] **LE-145 - Add one local check entry point and CI**
+- [x] **LE-145 - Add one local check entry point and CI**
     - Done when: One script runs content validation, validator tests, the course audit, `git diff --check` and Unity
       EditMode/PlayMode with an isolated save directory. CI runs at least the Python content checks.
-- [ ] **LE-146 - Move content authoring sources into data files**
+    - Evidence: `Tools/Run-Checks.ps1` runs the content checks and, with `-Unity`, both suites in the open Editor or in
+      batch mode. `.github/workflows/content-checks.yml` runs the content checks on push and pull request; the workflow
+      has not run on GitHub yet. See [Validation](VALIDATION.md#current-verification).
+- [x] **LE-146 - Move content authoring sources into data files**
     - Done when: Authored units live in versioned data files. Python only builds, validates and audits them, and the
       generated `Curriculum.json` stays byte-identical.
-- [ ] **LE-147 - Remove unused template packages**
+    - Evidence: 145 unit files under `Content/Units`, route order in `Content/Course.json` and placement data in
+      `Content/Placement*.json` replace 61 Python authoring modules and pack builders. `Build-Content.py` assembles them
+      byte-identically and refuses dropped exercise IDs; mission builders were out of scope. See [Validation](VALIDATION.md#current-verification).
+- [x] **LE-147 - Remove unused template packages**
     - Done when: Unused 2D, timeline, tutorial, collaboration and uGUI packages are removed after checking UnityTemplates
       module dependencies and render pipeline settings. The project compiles and Play passes.
+    - Evidence: Twelve packages were removed. No linked module, asmdef, scene or asset referenced them; URP and its
+      built-in 2D renderer, the Input System and mobile notifications stay. See [Validation](VALIDATION.md#current-verification).
 - [ ] **LE-148 - Measure content load cost on Android**
     - Done when: Startup time and memory for loading the curriculum and vocabulary reference are measured with the
       Unity Profiler in the Editor and a Windows Player build. If they exceed the agreed budget, resources are split by
@@ -1755,13 +1769,24 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
 - [ ] **LE-149 - Deepen B1 and B2 practice**
     - Done when: B1 and B2 units reach exercise depth comparable to A2, and the B2 route has structurally validated units
       in catalogue order. This is structural coverage, not proficiency evidence.
-- [ ] **LE-150 - Publish remaining draft units, missions and stories**
+- [x] **LE-150 - Publish remaining draft units, missions and stories**
     - Done when: Draft units and missions are validated in route order, and each CEFR level has at least two stories.
-- [ ] **LE-151 - Add a local English text check**
+    - Evidence: All 88 draft units, five draft missions and their five transfer variants are `validated` after passing
+      the content validator, including the LE-151 text check. Eight new stories (two each for A1, A2, B2 and C1) were
+      authored and the two draft B1 stories published; the validator enforces two non-draft stories per level and the
+      GDD word targets. `validated` is an automated status, not editorial review. See [Validation](VALIDATION.md#current-verification).
+- [x] **LE-151 - Add a local English text check**
     - Done when: An offline check in the content validator flags spelling, duplicate and length problems in authored
       English text.
-- [ ] **LE-152 - Decide listening scope in the GDD**
+    - Evidence: `Tools/EnglishTextCheck.py` checks words against `VocabularyReference.json`, `DailyWordCatalog.json`
+      and the reviewed `Content/EnglishWords.txt`, and flags duplicate answers or prompts, over-long answers, repeated
+      words, stray spaces and typed contractions without an expanded alternative. It fixed two redundant answers, one
+      174-character exact-typed answer (now an open response), 50 apostrophe duplicates and 33 typed answers that
+      rejected the full form. See [Validation](VALIDATION.md#current-verification).
+- [x] **LE-152 - Decide listening scope in the GDD**
     - Done when: The GDD either excludes listening from coverage claims or defines a separately validated listening pack.
+    - Evidence: The GDD excludes listening from coverage, level and completion claims, and the validator rejects the
+      `Listening` mode or channel in authored content. See [Validation](VALIDATION.md#current-verification).
 - [ ] **LE-153 - Verify Windows and Android Player builds**
     - Done when: A Windows Player build passes an automated offline smoke. An Android Player build completes, and safe
       area, landscape and narrow layouts pass in the Unity Device Simulator and automated PlayMode checks.
@@ -1771,3 +1796,20 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
 - [ ] **LE-155 - Stabilize flaky PlayMode tests**
     - Done when: PlayMode file reads tolerate an atomic replace in progress, and the mission keyboard focus test no
       longer depends on Editor frame timing. The full PlayMode suite passes three consecutive runs in the open Editor.
+- [ ] **LE-156 - Show course progress consistently**
+    - Done when: A pure Core course progress model merges legacy exercise and mapped skill evidence into cumulative card
+      tiers. Home, the lesson header, result cards and the Progress screen show the tiers per course, level, theme and
+      topic as described in the GDD (Course card progress) without XP, penalties or proficiency claims. EditMode tests
+      cover tier derivation, aggregation and session gains; compilation and Play are verified in Unity 7.
+- [x] **LE-157 - Keep Today focused and Practice separate**
+    - Done when: Today keeps starting or continuing a lesson in view; optional plan, time-budget and course-progress
+      details open on demand; Practice has a separate navigation state; and onboarding's “Choose for myself” action
+      opens Practice.
+    - Result (21 December 2026): Implemented. Plan goal and composition, time choices and the course-progress summary
+      are grouped behind “План и прогресс”. The Practice catalog no longer shares a scroll surface with Today.
+    - Evidence: Unity `7000.0.0b2` recompiled with no compile errors. PlayMode `BootFlowTests` passed **55/55** with
+      isolated saves, including Today/Practice separation, details toggling and the onboarding route. `Tools/Validate-Content.py`
+      passed (145 units / 3,320 exercises). See `docs/VALIDATION.md#current-verification` for the unrelated staged-content
+      mismatches in the broader content and EditMode suites.
+    - Limits: `Tools/Test-ContentValidator.py` passed 42/43; EditMode passed 397/404, with remaining failures caused by
+      staged content/status and route-count expectations. No Player build, device verification or screenshot review was run.

@@ -1,0 +1,942 @@
+{
+  "id": "a2.word-choice",
+  "level": "A2",
+  "title": "Цена и ценность",
+  "goal": "Выбирать price, cost и worth по смыслу.",
+  "rule": "Price — цена, которую назначил продавец: The price is fifty pounds. Cost — стоимость или расход: How much does it cost? Worth — ценность: it is worth fifty pounds, it is worth trying. Charge — брать плату: they charge a fee. Spend — тратить деньги или время, waste — тратить зря. Для русскоязычных: платят за что-то с for — pay for dinner.\n\nThe price is fifty pounds. — Цена пятьдесят фунтов.\nIt is worth trying. — Это стоит попробовать.",
+  "exercises": [
+    {
+      "id": "a2.word-choice.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The shop displayed a ___ of fifty pounds on the tag.",
+      "answers": [
+        "price"
+      ],
+      "options": [
+        "price",
+        "worth",
+        "fee",
+        "budget"
+      ],
+      "hint": "Речь о цене на ярлыке.",
+      "explanation": "Price — цена, указанная продавцом.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-choice.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "These shoes will ___ me sixty pounds. (Use the verb meaning «стоить».)",
+      "answers": [
+        "cost"
+      ],
+      "options": [],
+      "hint": "Здесь после слова идут человек и сумма.",
+      "explanation": "Cost me sixty pounds — стоить мне шестьдесят фунтов.",
+      "reviewContext": {
+        "context": "The service will ___ us twenty pounds. (Use the verb meaning «стоить».)",
+        "hint": "Нужен глагол перед us и суммой.",
+        "explanation": "Cost us twenty pounds — обойтись нам в двадцать фунтов."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-choice.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "It is worth repair. Replace only the form of repair.",
+      "answers": [
+        "It is worth repairing"
+      ],
+      "options": [],
+      "hint": "После worth действие выражают формой на -ing.",
+      "explanation": "Worth repairing — «стоит починить». После worth здесь нужна форма repairing.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-choice.04",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Это стоит попробовать. Используйте worth и it.",
+      "answers": [
+        "It is worth trying",
+        "It's worth trying"
+      ],
+      "options": [],
+      "hint": "Начните с it + be. Try поставьте в форму на -ing.",
+      "explanation": "It is worth trying. Worth + -ing означает, что действие имеет смысл.",
+      "tokens": [
+        "It",
+        "is",
+        "worth",
+        "trying"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.word-choice.worth",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This old bike is not ___ fifty pounds. (Этот старый велосипед не стоит пятидесяти фунтов. Начните с w.)",
+      "answers": [
+        "worth"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wo…",
+      "explanation": "Be worth — стоить, быть достойным: it is worth fifty pounds, it is worth visiting.",
+      "vocabularyTerm": "worth",
+      "vocabularyMeaning": "стоящий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is the museum ___ a visit? (Музей стоит посещения? Начните с w.)",
+        "hint": "Начало ответа: wo…",
+        "explanation": "Be worth — стоить, быть достойным: it is worth fifty pounds, it is worth visiting."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.worth"
+    },
+    {
+      "id": "a2.word-choice.discount",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Students get a ten percent ___. (Студенты получают скидку десять процентов. Начните с d.)",
+      "answers": [
+        "discount"
+      ],
+      "options": [],
+      "hint": "Начало ответа: disc…",
+      "explanation": "Discount — скидка: a ten percent discount, a student discount.",
+      "vocabularyTerm": "discount",
+      "vocabularyMeaning": "скидка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there a ___ on this jacket? (Есть ли скидка на эту куртку? Начните с d.)",
+        "hint": "Начало ответа: disc…",
+        "explanation": "Discount — скидка: a ten percent discount, a student discount."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.discount"
+    },
+    {
+      "id": "a2.word-choice.bargain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "At that price the coat is a ___. (По такой цене пальто — выгодная покупка. Начните с b.)",
+      "answers": [
+        "bargain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bar…",
+      "explanation": "Bargain — вещь, которую вы купили дёшево по сравнению с её ценностью.",
+      "vocabularyTerm": "bargain",
+      "vocabularyMeaning": "выгодная покупка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I found a real ___ at the market. (Я нашёл на рынке по-настоящему выгодную покупку. Начните с b.)",
+        "hint": "Начало ответа: bar…",
+        "explanation": "Bargain — вещь, которую вы купили дёшево по сравнению с её ценностью."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.bargain"
+    },
+    {
+      "id": "a2.word-choice.afford",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I can’t ___ a new phone this month. (Я не могу позволить себе новый телефон в этом месяце. Начните с a.)",
+      "answers": [
+        "afford"
+      ],
+      "options": [],
+      "hint": "Начало ответа: aff…",
+      "explanation": "Afford — иметь достаточно денег для покупки. Обычно с can или cannot.",
+      "vocabularyTerm": "afford",
+      "vocabularyMeaning": "позволить себе",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can we ___ a bigger flat? (Можем ли мы позволить себе квартиру побольше? Начните с a.)",
+        "hint": "Начало ответа: aff…",
+        "explanation": "Afford — иметь достаточно денег для покупки. Обычно с can или cannot."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.afford"
+    },
+    {
+      "id": "a2.word-choice.spend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ too much money on coffee. (Я трачу слишком много денег на кофе. Начните с s.)",
+      "answers": [
+        "spend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sp…",
+      "explanation": "Spend — тратить деньги или время: spend money on, spend time with.",
+      "vocabularyTerm": "spend",
+      "vocabularyMeaning": "тратить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We usually ___ about fifty pounds on food every week. (Мы обычно тратим около пятидесяти фунтов на еду в неделю. Начните с s.)",
+        "hint": "Начало ответа: sp…",
+        "explanation": "Spend — тратить деньги или время: spend money on, spend time with."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.spend"
+    },
+    {
+      "id": "a2.word-choice.waste",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Don’t ___ water. Turn off the tap. (Не тратьте воду зря. Закройте кран. Начните с w.)",
+      "answers": [
+        "waste"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wa…",
+      "explanation": "Waste — тратить зря. Как существительное: a waste of money, a waste of time.",
+      "vocabularyTerm": "waste",
+      "vocabularyMeaning": "тратить впустую",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is a ___ of money to buy two of them. (Покупать два таких — пустая трата денег. Начните с w.)",
+        "hint": "Начало ответа: wa…",
+        "explanation": "Waste — тратить зря. Как существительное: a waste of money, a waste of time."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.waste"
+    },
+    {
+      "id": "a2.word-choice.charge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The hotel will ___ you ten pounds for breakfast. (Отель возьмёт с вас десять фунтов за завтрак. Начните с c.)",
+      "answers": [
+        "charge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cha…",
+      "explanation": "Charge — брать плату: they charge ten pounds. Платит клиент, а charge делает продавец.",
+      "vocabularyTerm": "charge",
+      "vocabularyMeaning": "брать плату",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do they ___ for parking here? (Здесь берут плату за парковку? Начните с c.)",
+        "hint": "Начало ответа: cha…",
+        "explanation": "Charge — брать плату: they charge ten pounds. Платит клиент, а charge делает продавец."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.charge"
+    },
+    {
+      "id": "a2.word-choice.fee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a small ___ to enter the museum. (За вход в музей берут небольшую плату. Начните с f.)",
+      "answers": [
+        "fee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fe…",
+      "explanation": "Fee — плата за услугу или вход: a course fee, an entrance fee.",
+      "vocabularyTerm": "fee",
+      "vocabularyMeaning": "плата, взнос",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the ___ for the course? (Сколько стоит курс? Начните с f.)",
+        "hint": "Начало ответа: fe…",
+        "explanation": "Fee — плата за услугу или вход: a course fee, an entrance fee."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.fee"
+    },
+    {
+      "id": "a2.word-choice.value-for-money",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The hotel is cheap and it is good ___. (Отель недорогой, и он стоит своих денег. Три слова. Начните с v.)",
+      "answers": [
+        "value for money"
+      ],
+      "options": [],
+      "hint": "Начало ответа: value f…",
+      "explanation": "Value for money — выгодное соотношение цены и качества: good value for money.",
+      "vocabularyTerm": "value for money",
+      "vocabularyMeaning": "соотношение цены и качества",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This phone is not great ___. (Этот телефон не очень выгоден по цене. Три слова. Начните с v.)",
+        "hint": "Начало ответа: value f…",
+        "explanation": "Value for money — выгодное соотношение цены и качества: good value for money."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.value-for-money"
+    },
+    {
+      "id": "a2.word-choice.special-offer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Today there is a ___ on bread. (Сегодня на хлеб специальное предложение. Два слова. Начните с s.)",
+      "answers": [
+        "special offer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: specia…",
+      "explanation": "Special offer — акция: on special offer — по акции.",
+      "vocabularyTerm": "special offer",
+      "vocabularyMeaning": "специальное предложение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Look! This is a ___ this week. (Смотрите! На этой неделе это по специальному предложению. Два слова. Начните с s.)",
+        "hint": "Начало ответа: specia…",
+        "explanation": "Special offer — акция: on special offer — по акции."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.special-offer"
+    },
+    {
+      "id": "a2.word-choice.save-money",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I take the bus to ___. (Я езжу на автобусе, чтобы экономить деньги. Два слова с save.)",
+      "answers": [
+        "save money"
+      ],
+      "options": [],
+      "hint": "Начало ответа: save…",
+      "explanation": "Save money — экономить или откладывать деньги.",
+      "vocabularyTerm": "save money",
+      "vocabularyMeaning": "экономить деньги",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Cooking at home helps us ___. (Готовка дома помогает нам экономить. Два слова с save.)",
+        "hint": "Начало ответа: save…",
+        "explanation": "Save money — экономить или откладывать деньги."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.save-money"
+    },
+    {
+      "id": "a2.word-choice.pay-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the tickets. (Я заплачу за билеты. Два слова с pay.)",
+      "answers": [
+        "pay for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pay…",
+      "explanation": "Pay for — заплатить за что-то. Для русскоязычных: в английском нужен предлог for.",
+      "vocabularyTerm": "pay for",
+      "vocabularyMeaning": "заплатить за",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who is going to ___ dinner? (Кто заплатит за ужин? Два слова с pay.)",
+        "hint": "Начало ответа: pay…",
+        "explanation": "Pay for — заплатить за что-то. Для русскоязычных: в английском нужен предлог for."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.pay-for"
+    },
+    {
+      "id": "a2.word-choice.tip",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do I need to leave a ___ in the café? (Нужно ли оставлять чаевые в кафе? Начните с t.)",
+      "answers": [
+        "tip"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ti…",
+      "explanation": "Tip — чаевые: leave a tip.",
+      "vocabularyTerm": "tip",
+      "vocabularyMeaning": "чаевые",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We left a ten percent ___ for the waiter. (Мы оставили официанту десять процентов чаевых. Начните с t.)",
+        "hint": "Начало ответа: ti…",
+        "explanation": "Tip — чаевые: leave a tip."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.tip"
+    },
+    {
+      "id": "a2.word-choice.pay-by-card",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ here? (Можно оплатить здесь картой? Три слова с pay.)",
+      "answers": [
+        "pay by card"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pay b…",
+      "explanation": "Pay by card — платить картой. Так же: pay by cash, pay by phone.",
+      "vocabularyTerm": "pay by card",
+      "vocabularyMeaning": "платить картой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Sorry, you can’t ___ in this shop. (Простите, в этом магазине нельзя платить картой. Три слова с pay.)",
+        "hint": "Начало ответа: pay b…",
+        "explanation": "Pay by card — платить картой. Так же: pay by cash, pay by phone."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.pay-by-card"
+    },
+    {
+      "id": "a2.word-choice.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This coat is a good ___. It costs only twenty pounds.",
+      "answers": [
+        "bargain"
+      ],
+      "options": [
+        "bargain",
+        "fee",
+        "tip",
+        "charge"
+      ],
+      "hint": "Нужно слово «выгодная покупка».",
+      "explanation": "A good bargain — выгодная покупка. Fee и charge — это плата.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-choice.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It costs a lot, but it is ___ it.",
+      "answers": [
+        "worth"
+      ],
+      "options": [
+        "worth",
+        "price",
+        "cost",
+        "charge"
+      ],
+      "hint": "После be стоит слово «стоящий».",
+      "explanation": "It is worth it — это того стоит. Worth не бывает существительным цены.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-choice.07",
+      "prompt": "Переведите на английский",
+      "context": "Эти туфли стоят шестьдесят фунтов. Начните с These.",
+      "answers": [
+        "These shoes cost sixty pounds"
+      ],
+      "options": [],
+      "hint": "Нужен глагол cost без артикля перед суммой.",
+      "explanation": "These shoes cost sixty pounds. Cost — стоить.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-choice.08",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я не могу позволить себе новый телефон.»",
+      "answers": [
+        "I cannot afford a new phone."
+      ],
+      "options": [],
+      "hint": "Начните с I cannot.",
+      "explanation": "I cannot afford a new phone. Afford — позволить себе покупку.",
+      "tokens": [
+        "I",
+        "cannot",
+        "afford",
+        "a",
+        "new",
+        "phone."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.word-choice.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Есть ли скидка для студентов?»",
+      "answers": [
+        "Is there a discount for students?"
+      ],
+      "options": [],
+      "hint": "Начните с Is there.",
+      "explanation": "Is there a discount for students? Discount — скидка.",
+      "tokens": [
+        "Is",
+        "there",
+        "a",
+        "discount",
+        "for",
+        "students?"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.word-choice.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The café has a special offer today: a coffee and a cake for five pounds. The coffee costs three pounds and the cake costs three pounds.\n\nHow much do you save with the special offer? Write the number in digits.",
+      "answers": [
+        "1"
+      ],
+      "options": [],
+      "hint": "Сложите обе цены и вычтите цену предложения.",
+      "explanation": "Six pounds minus five pounds is one pound — вы экономите один фунт.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.budget",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ for the trip is £300. (бюджет, допустимая сумма расходов)",
+      "answers": [
+        "budget"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bud…",
+      "explanation": "Budget — бюджет, допустимая сумма расходов. Our budget for the trip is £300.",
+      "vocabularyTerm": "budget",
+      "vocabularyMeaning": "бюджет, допустимая сумма расходов",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This room is too expensive for my ___. (бюджет, допустимая сумма расходов)",
+        "hint": "Начало ответа: bud…",
+        "explanation": "Budget — бюджет, допустимая сумма расходов. This room is too expensive for my budget."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.budget"
+    },
+    {
+      "id": "a2.word-choice.second-hand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I bought a ___ desk to save money. (подержанный, бывший в употреблении)",
+      "answers": [
+        "second-hand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: secon…",
+      "explanation": "Second-hand — подержанный, бывший в употреблении. I bought a second-hand desk to save money.",
+      "vocabularyTerm": "second-hand",
+      "vocabularyMeaning": "подержанный, бывший в употреблении",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shop sells ___ bikes that have been checked. (подержанный, бывший в употреблении)",
+        "hint": "Начало ответа: secon…",
+        "explanation": "Second-hand — подержанный, бывший в употреблении. The shop sells second-hand bikes that have been checked."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.second-hand"
+    },
+    {
+      "id": "a2.word-choice.overpriced",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I think this small bag is ___ at £80. (с завышенной ценой)",
+      "answers": [
+        "overpriced"
+      ],
+      "options": [],
+      "hint": "Начало ответа: overp…",
+      "explanation": "Overpriced — с завышенной ценой. I think this small bag is overpriced at £80.",
+      "vocabularyTerm": "overpriced",
+      "vocabularyMeaning": "с завышенной ценой",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The room looked nice, but it was ___. (с завышенной ценой)",
+        "hint": "Начало ответа: overp…",
+        "explanation": "Overpriced — с завышенной ценой. The room looked nice, but it was overpriced."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.overpriced"
+    },
+    {
+      "id": "a2.word-choice.reasonable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "£10 seems like a ___ price for lunch. (приемлемый, умеренный о цене)",
+      "answers": [
+        "reasonable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reaso…",
+      "explanation": "Reasonable — приемлемый, умеренный о цене. £10 seems like a reasonable price for lunch.",
+      "vocabularyTerm": "reasonable",
+      "vocabularyMeaning": "приемлемый, умеренный о цене",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We found a room at a ___ rate. (приемлемый, умеренный о цене)",
+        "hint": "Начало ответа: reaso…",
+        "explanation": "Reasonable — приемлемый, умеренный о цене. We found a room at a reasonable rate."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.reasonable"
+    },
+    {
+      "id": "a2.word-choice.sale-price",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is £40 this week. (цена со скидкой)",
+      "answers": [
+        "sale price"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sale…",
+      "explanation": "Sale price — цена со скидкой. The sale price is £40 this week.",
+      "vocabularyTerm": "sale price",
+      "vocabularyMeaning": "цена со скидкой",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The tag shows the old price and the ___. (цена со скидкой)",
+        "hint": "Начало ответа: sale…",
+        "explanation": "Sale price — цена со скидкой. The tag shows the old price and the sale price."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.sale-price"
+    },
+    {
+      "id": "a2.word-choice.total-cost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ including delivery? (общая стоимость)",
+      "answers": [
+        "total cost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: total…",
+      "explanation": "Total cost — общая стоимость. What is the total cost including delivery?",
+      "vocabularyTerm": "total cost",
+      "vocabularyMeaning": "общая стоимость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ of the trip was £200. (общая стоимость)",
+        "hint": "Начало ответа: total…",
+        "explanation": "Total cost — общая стоимость. The total cost of the trip was £200."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.total-cost"
+    },
+    {
+      "id": "a2.word-choice.extra-charge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is an ___ for breakfast. (дополнительная плата)",
+      "answers": [
+        "extra charge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: extra…",
+      "explanation": "Extra charge — дополнительная плата. There is an extra charge for breakfast.",
+      "vocabularyTerm": "extra charge",
+      "vocabularyMeaning": "дополнительная плата",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I choose a seat without an ___? (дополнительная плата)",
+        "hint": "Начало ответа: extra…",
+        "explanation": "Extra charge — дополнительная плата. Can I choose a seat without an extra charge?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.extra-charge"
+    },
+    {
+      "id": "a2.word-choice.compare-prices",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I always ___ before I buy a phone. (сравнить цены)",
+      "answers": [
+        "compare prices"
+      ],
+      "options": [],
+      "hint": "Начало ответа: compare…",
+      "explanation": "Compare prices — сравнить цены. I always compare prices before I buy a phone.",
+      "vocabularyTerm": "compare prices",
+      "vocabularyMeaning": "сравнить цены",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We went online to ___ for the same hotel. (сравнить цены)",
+        "hint": "Начало ответа: compare…",
+        "explanation": "Compare prices — сравнить цены. We went online to compare prices for the same hotel."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.compare-prices"
+    },
+    {
+      "id": "a2.word-choice.stick-to-a-budget",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Make a list to help you ___. (придерживаться бюджета)",
+      "answers": [
+        "stick to a budget"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stick to…",
+      "explanation": "Stick to a budget — придерживаться бюджета. Make a list to help you stick to a budget.",
+      "vocabularyTerm": "stick to a budget",
+      "vocabularyMeaning": "придерживаться бюджета",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is hard to ___ when you eat out every day. (придерживаться бюджета)",
+        "hint": "Начало ответа: stick to…",
+        "explanation": "Stick to a budget — придерживаться бюджета. It is hard to stick to a budget when you eat out every day."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.stick-to-a-budget"
+    },
+    {
+      "id": "a2.word-choice.pay-in-cash",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The card reader is broken. Can you ___? (заплатить наличными)",
+      "answers": [
+        "pay in cash"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pay i…",
+      "explanation": "Pay in cash — заплатить наличными. The card reader is broken. Can you pay in cash?",
+      "vocabularyTerm": "pay in cash",
+      "vocabularyMeaning": "заплатить наличными",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I usually ___ at the market. (заплатить наличными)",
+        "hint": "Начало ответа: pay i…",
+        "explanation": "Pay in cash — заплатить наличными. I usually pay in cash at the market."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.pay-in-cash"
+    },
+    {
+      "id": "a2.word-choice.cost-less",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Will it ___ if I book online? (стоить дешевле)",
+      "answers": [
+        "cost less"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cost…",
+      "explanation": "Cost less — стоить дешевле. Will it cost less if I book online?",
+      "vocabularyTerm": "cost less",
+      "vocabularyMeaning": "стоить дешевле",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "These tickets ___ on weekdays. (стоить дешевле)",
+        "hint": "Начало ответа: cost…",
+        "explanation": "Cost less — стоить дешевле. These tickets cost less on weekdays."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.cost-less"
+    },
+    {
+      "id": "a2.word-choice.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The workshop is free, but they ___ five pounds for materials.",
+      "answers": [
+        "charge"
+      ],
+      "options": [
+        "charge",
+        "afford",
+        "spend",
+        "waste"
+      ],
+      "hint": "Здесь организаторы берут деньги.",
+      "explanation": "Charge five pounds for materials — брать пять фунтов за материалы.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.word-choice.12",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The printer works well. It is ___ keeping. (Стоит оставить.)",
+      "answers": [
+        "worth"
+      ],
+      "options": [],
+      "hint": "Смотрите на форму с -ing после пропуска.",
+      "explanation": "Worth + форма с -ing означает, что действие имеет смысл.",
+      "reviewContext": {
+        "context": "The second-hand bike is ___ buying at this price. (Стоит купить.)",
+        "hint": "Смотрите на форму с -ing после пропуска.",
+        "explanation": "Worth + форма с -ing означает, что действие имеет смысл. The second-hand bike is worth buying at this price. (Стоит купить.)"
+      },
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-choice.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We paid the tickets at the desk. Добавьте for между глаголом и предметом оплаты.",
+      "answers": [
+        "We paid for the tickets at the desk"
+      ],
+      "options": [],
+      "hint": "Pay for отвечает на вопрос «за что».",
+      "explanation": "Pay for the tickets — заплатить за билеты.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.word-choice.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Bike shop: Used helmets £12, new helmets £20. All used helmets are checked before sale.\n\nWhat is the price of a used helmet? Write the number only.",
+      "answers": [
+        "12"
+      ],
+      "options": [],
+      "hint": "Used означает «бывший в употреблении».",
+      "explanation": "Подержанный шлем стоит 12 фунтов. 20 — цена нового.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Art class: The workshop costs £15. Materials cost another £4. Please pay for both when you book.\n\nWhat is the total cost? Write the number only.",
+      "answers": [
+        "19"
+      ],
+      "options": [],
+      "hint": "Сложите цену занятия и материалов.",
+      "explanation": "15 + 4 = 19. Another £4 — ещё четыре фунта.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "How should customers in the garden pay? Use two words.",
+      "answers": [
+        "in cash"
+      ],
+      "options": [],
+      "hint": "Правило для сада стоит во втором предложении.",
+      "explanation": "In cash — наличными. На кассе можно платить картой.",
+      "transcript": "Café note: You can pay by card at the counter. At the garden table, please pay in cash. The tables by the window are free all afternoon. If you want to sit outside, ask at the door first. We will bring the menu to you when you are ready to order.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which option is cheaper for three visits? Write three words.",
+      "answers": [
+        "a weekly pass",
+        "the weekly pass"
+      ],
+      "options": [],
+      "hint": "Сравните 10 фунтов с тремя отдельными билетами.",
+      "explanation": "Три разовых билета стоят 18 фунтов. Недельный абонемент стоит 10.",
+      "transcript": "Park pass: One visit costs £6. A weekly pass costs £10 and covers as many visits as you want. You can buy your ticket at the main entrance. Keep it with you when you leave, because staff may ask to see it when you come back another day.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Boat hire: £18 for one hour. Life jackets are included. A waterproof bag costs £3 extra.\n\nWhat costs extra? Use three words.",
+      "answers": [
+        "a waterproof bag",
+        "the waterproof bag"
+      ],
+      "options": [],
+      "hint": "Included означает «уже включено в цену».",
+      "explanation": "Дополнительно оплачивается только непромокаемая сумка.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите в мастерскую: «Сколько стоит ремонт?» Начните с How much, используйте the repair и cost.",
+      "answers": [
+        "How much does the repair cost"
+      ],
+      "options": [],
+      "hint": "The repair — единственное число.",
+      "explanation": "После does нужен cost без -s.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.20",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Спросите продавца: «Могу я заплатить наличными?» Начните с Can I.",
+      "answers": [
+        "Can I pay in cash"
+      ],
+      "options": [],
+      "hint": "Наличными — in cash.",
+      "explanation": "Can I pay in cash? — вопрос о способе оплаты.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В веломастерской вам предлагают новый велосипед. Ответьте: «Это превышает мой бюджет». Используйте over и начните с That is.",
+      "answers": [
+        "That is over my budget"
+      ],
+      "options": [],
+      "hint": "Over здесь значит «выше допустимой суммы».",
+      "explanation": "That is over my budget — цена выше выделенной суммы.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы нашли дорогую парковку при гостинице. Напишите другу: «Парковка стоит дополнительно». Начните с Parking.",
+      "answers": [
+        "Parking costs extra"
+      ],
+      "options": [],
+      "hint": "Parking — подлежащее в единственном числе.",
+      "explanation": "Costs extra — оплачивается дополнительно.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.23",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Спросите от лица Лео: «Могу я заплатить картой?» Начните с Can I.",
+      "answers": [
+        "Can I pay by card"
+      ],
+      "options": [],
+      "hint": "Картой — by card.",
+      "explanation": "Способы оплаты: by card и in cash.",
+      "dialogue": "Mina: This desk is forty pounds.\n\nLeo: Does delivery cost extra?\n\nMina: No, delivery is included.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "На прачечной висит объявление “Drying costs an extra pound.” Передайте стоимость другу. Начните с Drying.",
+      "answers": [
+        "Drying costs an extra pound",
+        "Drying costs one pound extra"
+      ],
+      "options": [],
+      "hint": "An extra pound — ещё один фунт.",
+      "explanation": "Drying costs an extra pound — за сушку берут дополнительно фунт.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a2.vocabulary.range",
+    "a2.reading.messages"
+  ],
+  "cluster": "Home and housing",
+  "theme": "food",
+  "status": "validated"
+}

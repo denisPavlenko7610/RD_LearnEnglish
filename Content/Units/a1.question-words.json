@@ -1,0 +1,770 @@
+{
+  "id": "a1.question-words",
+  "level": "A1",
+  "title": "Вопросительные слова",
+  "goal": "Задавать простые вопросы с what, where, who, when, why и how и понимать ответ.",
+  "rule": "What — что, where — где, who — кто, when — когда, why — почему, how — как. Вопросительное слово стоит в начале: Where do you live? С be глагол идёт после него: Where is the bank? Why — вопрос, because — ответ. Для русскоязычных: после вопросительного слова нужен do или does — Where do you work?, а не «Where you work?».\n\nWhere do you live? — Где вы живёте?\nWhy are you late? — Почему вы опоздали?",
+  "exercises": [
+    {
+      "id": "a1.question-words.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ do you live?",
+      "answers": [
+        "Where"
+      ],
+      "options": [
+        "Where",
+        "Who",
+        "When",
+        "Why"
+      ],
+      "hint": "Нужно слово «где».",
+      "explanation": "Where do you live? Where — где.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.question-words.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ are you late? — Because the bus is slow.",
+      "answers": [
+        "Why"
+      ],
+      "options": [
+        "Why",
+        "Where",
+        "Who",
+        "Which"
+      ],
+      "hint": "Ответ начинается с because.",
+      "explanation": "Why are you late? Why — почему, ответ начинают с because.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.question-words.what",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ is your name? (Как вас зовут? Начните с w.)",
+      "answers": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "because",
+        "how",
+        "whose"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "What — что, какой.",
+      "vocabularyTerm": "what",
+      "vocabularyMeaning": "что, какой",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ do you want? (Что вы хотите? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "What — что, какой."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.what"
+    },
+    {
+      "id": "a1.question-words.where",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ do you live? (Где вы живёте? Начните с w.)",
+      "answers": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "because",
+        "when",
+        "whose"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "Where — где, куда.",
+      "vocabularyTerm": "where",
+      "vocabularyMeaning": "где, куда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ is the station? (Где вокзал? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "Where — где, куда."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.where"
+    },
+    {
+      "id": "a1.question-words.who",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ is that man? (Кто этот мужчина? Начните с w.)",
+      "answers": [
+        "who"
+      ],
+      "options": [
+        "who",
+        "when",
+        "how",
+        "because"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "Who — кто.",
+      "vocabularyTerm": "who",
+      "vocabularyMeaning": "кто",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ is your teacher? (Кто ваш учитель? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "Who — кто."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.who"
+    },
+    {
+      "id": "a1.question-words.when",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ is the meeting? (Когда встреча? Начните с w.)",
+      "answers": [
+        "when"
+      ],
+      "options": [
+        "when",
+        "how",
+        "what",
+        "who"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "When — когда.",
+      "vocabularyTerm": "when",
+      "vocabularyMeaning": "когда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ do you start work? (Когда вы начинаете работу? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "When — когда."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.when"
+    },
+    {
+      "id": "a1.question-words.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «что, какой»?",
+      "answers": [
+        "what"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wh…",
+      "explanation": "Пары: what — что, какой; where — где, куда; who — кто; when — когда.",
+      "pairs": [
+        {
+          "left": "what",
+          "right": "что, какой"
+        },
+        {
+          "left": "where",
+          "right": "где, куда"
+        },
+        {
+          "left": "who",
+          "right": "кто"
+        },
+        {
+          "left": "when",
+          "right": "когда"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.question-words.why",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ are you late? (Почему вы опоздали? Начните с w.)",
+      "answers": [
+        "why"
+      ],
+      "options": [
+        "why",
+        "because",
+        "where",
+        "whose"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "Why — почему. Ответ начинают с because.",
+      "vocabularyTerm": "why",
+      "vocabularyMeaning": "почему",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ do you learn English? (Почему вы учите английский? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "Why — почему. Ответ начинают с because."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.why"
+    },
+    {
+      "id": "a1.question-words.because",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am tired ___ I work a lot. (Я устал, потому что много работаю. Начните с b.)",
+      "answers": [
+        "because"
+      ],
+      "options": [
+        "because",
+        "whose",
+        "where",
+        "how"
+      ],
+      "hint": "Начало ответа: bec…",
+      "explanation": "Because — потому что. Так отвечают на вопрос why.",
+      "vocabularyTerm": "because",
+      "vocabularyMeaning": "потому что",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "‘Why are you late?’ ‘___ the bus is slow.’ (Потому что автобус медленный. Начните с b.)",
+        "hint": "Начало ответа: bec…",
+        "explanation": "Because — потому что. Так отвечают на вопрос why."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.because"
+    },
+    {
+      "id": "a1.question-words.which",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ bus goes to the station? (Какой автобус идёт до вокзала? Начните с w.)",
+      "answers": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "who",
+        "how",
+        "when"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "Which — какой из нескольких, который.",
+      "vocabularyTerm": "which",
+      "vocabularyMeaning": "какой (из нескольких)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ do you like, tea or coffee? (Что вы любите больше: чай или кофе? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "Which — какой из нескольких, который."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.which"
+    },
+    {
+      "id": "a1.question-words.how",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ do you spell your name? (Как вы пишете своё имя? Начните с h.)",
+      "answers": [
+        "how"
+      ],
+      "options": [
+        "how",
+        "why",
+        "what",
+        "where"
+      ],
+      "hint": "Начало ответа: ho…",
+      "explanation": "How — как, каким образом.",
+      "vocabularyTerm": "how",
+      "vocabularyMeaning": "как, каким образом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ do you go to work? By bus. (Как вы добираетесь на работу? На автобусе. Начните с h.)",
+        "hint": "Начало ответа: ho…",
+        "explanation": "How — как, каким образом."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.how"
+    },
+    {
+      "id": "a1.question-words.how-often",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ do you go to the gym? (Как часто вы ходите в спортзал? Два слова. Начните с h.)",
+      "answers": [
+        "how often"
+      ],
+      "options": [
+        "how often",
+        "what time",
+        "how long",
+        "when"
+      ],
+      "hint": "Начало ответа: how…",
+      "explanation": "How often — как часто. Ответ: every day, twice a week.",
+      "vocabularyTerm": "how often",
+      "vocabularyMeaning": "как часто",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ does the bus come? (Как часто приходит автобус? Два слова. Начните с h.)",
+        "hint": "Начало ответа: how…",
+        "explanation": "How often — как часто. Ответ: every day, twice a week."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.how-often"
+    },
+    {
+      "id": "a1.question-words.what-time",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ does the shop open? (Во сколько открывается магазин? Два слова. Начните с w.)",
+      "answers": [
+        "what time"
+      ],
+      "options": [
+        "what time",
+        "how often",
+        "how long",
+        "when"
+      ],
+      "hint": "Начало ответа: what…",
+      "explanation": "What time — во сколько, который час.",
+      "vocabularyTerm": "what time",
+      "vocabularyMeaning": "во сколько, который час",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ is it? (Который час? Два слова. Начните с w.)",
+        "hint": "Начало ответа: what…",
+        "explanation": "What time — во сколько, который час."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.what-time"
+    },
+    {
+      "id": "a1.question-words.how-long",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ is the journey? (Как долго длится поездка? Два слова. Начните с h.)",
+      "answers": [
+        "how long"
+      ],
+      "options": [
+        "how long",
+        "how often",
+        "what time",
+        "where"
+      ],
+      "hint": "Начало ответа: how…",
+      "explanation": "How long — как долго, сколько времени.",
+      "vocabularyTerm": "how long",
+      "vocabularyMeaning": "как долго",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ does the lesson take? (Сколько длится урок? Два слова. Начните с h.)",
+        "hint": "Начало ответа: how…",
+        "explanation": "How long — как долго, сколько времени."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.how-long"
+    },
+    {
+      "id": "a1.question-words.whose",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ bag is this? (Чья это сумка? Начните с w.)",
+      "answers": [
+        "whose"
+      ],
+      "options": [
+        "whose",
+        "how",
+        "when",
+        "who"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "Whose — чей. Не путайте с who’s — «кто это».",
+      "vocabularyTerm": "whose",
+      "vocabularyMeaning": "чей",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ phone is on the desk? (Чей телефон на столе? Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "Whose — чей. Не путайте с who’s — «кто это»."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.whose"
+    },
+    {
+      "id": "a1.question-words.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Where ___ you work? (Где вы работаете?)",
+      "answers": [
+        "do"
+      ],
+      "options": [],
+      "hint": "Нужен вспомогательный глагол.",
+      "explanation": "Where do you work? После вопросительного слова нужен do.",
+      "reviewContext": {
+        "context": "What ___ you want? (Что вы хотите?)",
+        "hint": "Нужен вспомогательный глагол.",
+        "explanation": "What do you want? После вопросительного слова нужен do."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.question-words.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Who ___ your teacher? (Кто ваш учитель?)",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "Нужна форма be.",
+      "explanation": "Who is your teacher? С who и be глагол стоит в форме is.",
+      "reviewContext": {
+        "context": "Who ___ your neighbour? (Кто ваш сосед?)",
+        "hint": "Нужна форма be.",
+        "explanation": "Who is your neighbour? С who и be глагол стоит в форме is."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.question-words.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Где вы живёте?»",
+      "answers": [
+        "Where do you live?"
+      ],
+      "options": [],
+      "hint": "Начните с Where.",
+      "explanation": "Where do you live? После where нужен do.",
+      "tokens": [
+        "Where",
+        "do",
+        "you",
+        "live?"
+      ],
+      "distractors": [
+        "does"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.question-words.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Почему вы опоздали?»",
+      "answers": [
+        "Why are you late?"
+      ],
+      "options": [],
+      "hint": "Начните с Why.",
+      "explanation": "Why are you late? После why с be стоит are.",
+      "tokens": [
+        "Why",
+        "are",
+        "you",
+        "late?"
+      ],
+      "distractors": [
+        "is",
+        "do"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.question-words.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Кто ваш учитель?»",
+      "answers": [
+        "Who is your teacher?"
+      ],
+      "options": [],
+      "hint": "Начните с Who.",
+      "explanation": "Who is your teacher? После who с be стоит is.",
+      "tokens": [
+        "Who",
+        "is",
+        "your",
+        "teacher?"
+      ],
+      "distractors": [
+        "are",
+        "you"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.question-words.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Where you live? Исправьте вопрос.",
+      "answers": [
+        "Where do you live"
+      ],
+      "options": [],
+      "hint": "Нужен вспомогательный глагол.",
+      "explanation": "Where do you live? В вопросе нужен do.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.question-words.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "What time opens the shop? Исправьте порядок слов.",
+      "answers": [
+        "What time does the shop open"
+      ],
+      "options": [],
+      "hint": "В вопросе нужен does.",
+      "explanation": "What time does the shop open? В вопросе нужен does, а open без -s.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.question-words.10",
+      "prompt": "Переведите на английский",
+      "context": "Когда у вас урок? Начните с When.",
+      "answers": [
+        "When is your lesson",
+        "When do you have a lesson",
+        "When do you have your lesson"
+      ],
+      "options": [],
+      "hint": "Можно использовать be или have.",
+      "explanation": "When is your lesson? Когда урок?",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.question-words.11",
+      "prompt": "Переведите на английский",
+      "context": "Как часто вы ходите в спортзал? Начните с How often.",
+      "answers": [
+        "How often do you go to the gym"
+      ],
+      "options": [],
+      "hint": "Нужен вспомогательный глагол do.",
+      "explanation": "How often do you go to the gym? После how often нужен do.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.question-words.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сосед спрашивает: “Where do you work?” Ответьте: «Я работаю в банке.» Начните с I work.",
+      "answers": [
+        "I work in a bank"
+      ],
+      "options": [],
+      "hint": "Перед bank нужен артикль.",
+      "explanation": "I work in a bank. In a bank — в банке.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Объясните причину: «Я опоздал, потому что автобус медленный.» Начните с I am late.",
+      "answers": [
+        "I am late because the bus is slow"
+      ],
+      "options": [],
+      "hint": "Причину вводит слово because.",
+      "explanation": "I am late because the bus is slow. Because вводит причину.",
+      "reviewContext": {
+        "context": "Менеджер спрашивает: “Why are you late?” Ответьте: «Я опоздал, потому что автобус медленный.» Напишите полное предложение: ___",
+        "hint": "Причину вводит слово because.",
+        "explanation": "I am late because the bus is slow. Because вводит причину."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит расписание. В расписании: Bus 5 — every 10 minutes\n\nСкажите ему по-английски, как часто ходит автобус 5. Начните с Bus 5 comes.",
+      "answers": [
+        "Bus 5 comes every ten minutes",
+        "Bus 5 comes every 10 minutes"
+      ],
+      "options": [],
+      "hint": "Возьмите интервал из расписания.",
+      "explanation": "Bus 5 comes every ten minutes. Every ten minutes — каждые десять минут.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi! I am Rita. I live in Leeds. I work in a school. I start at eight because the lesson is at nine.\n\nWhere does Rita live? Answer with one word.",
+      "answers": [
+        "Leeds",
+        "in Leeds"
+      ],
+      "options": [
+        "Leeds",
+        "London",
+        "Bristol",
+        "Manchester"
+      ],
+      "hint": "Найдите слова I live in.",
+      "explanation": "I live in Leeds — Рита живёт в Лидсе.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.question-words.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Form\nName: Omar\nAge: 28\nCity: Bristol\nJob: nurse\n\nWhere does Omar live? Answer with one word.",
+      "answers": [
+        "Bristol"
+      ],
+      "options": [
+        "Bristol",
+        "Leeds",
+        "London",
+        "Madrid"
+      ],
+      "hint": "Найдите строку City.",
+      "explanation": "City: Bristol — Омар живёт в Бристоле.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.question-words.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notice: Who? The new manager. When? Monday at ten. Where? Room 4.\n\nWhere is the meeting? Write the room number in digits.",
+      "answers": [
+        "4",
+        "room 4"
+      ],
+      "options": [],
+      "hint": "Найдите слово Where.",
+      "explanation": "Where? Room 4 — встреча в комнате 4.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Прохожий отвечает на вопрос «Где вокзал?». Что рядом с вокзалом? Напишите одно слово.",
+      "answers": [
+        "bank",
+        "the bank"
+      ],
+      "options": [],
+      "hint": "Место названо после слов next to.",
+      "explanation": "Прохожий говорит: next to the bank. Рядом банк.",
+      "transcript": "Where is the station? It is next to the bank.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Как зовут учителя? Напишите два слова.",
+      "answers": [
+        "Mrs Green"
+      ],
+      "options": [],
+      "hint": "Имя названо в последней реплике.",
+      "explanation": "Том говорит: Her name is Mrs Green. Учителя зовут миссис Грин.",
+      "dialogue": "Anna: Who is that?\n\nTom: That is my teacher.\n\nAnna: What is her name?\n\nTom: Her name is Mrs Green.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Как часто герой работает ночью? Напишите три слова.",
+      "answers": [
+        "twice a week"
+      ],
+      "options": [],
+      "hint": "Ответ героя на вопрос How often.",
+      "explanation": "Герой говорит: Twice a week. Он работает ночью два раза в неделю.",
+      "dialogue": "Kate: Why are you tired?\n\nYou: Because I work a lot.\n\nKate: How often do you work at night?\n\nYou: Twice a week.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Вопрос и ответ о занятии. Когда урок? Напишите день.",
+      "answers": [
+        "Friday",
+        "on Friday"
+      ],
+      "options": [],
+      "hint": "День назван после слова on.",
+      "explanation": "Говорящий: on Friday at six. Урок в пятницу.",
+      "transcript": "When is the lesson? It is on Friday at six.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Poster: Who? Anna and Tom. What? Concert. When? Saturday. Where? The park.\n\nWhere is the concert? Write two words.",
+      "answers": [
+        "the park",
+        "in the park"
+      ],
+      "options": [],
+      "hint": "Найдите слово Where.",
+      "explanation": "Where? The park — концерт в парке.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Спросите коллегу: «Где ваш офис?» Начните с Where.",
+      "answers": [
+        "Where is your office"
+      ],
+      "options": [],
+      "hint": "После where с be стоит is.",
+      "explanation": "Where is your office? В вопросе с be глагол стоит после where.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.question-words.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Чья это сумка? Напишите имя.",
+      "answers": [
+        "Anna",
+        "Anna’s"
+      ],
+      "options": [],
+      "hint": "Коллега называет имя после слов It is.",
+      "explanation": "Коллега говорит: It is Anna’s. Сумка принадлежит Анне.",
+      "dialogue": "You: Whose bag is this?\n\nColleague: It is Anna’s. She is in the meeting room.\n\nYou: Thanks.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "Where do you live? I live in London.",
+  "cluster": "Identity and introductions",
+  "theme": "people",
+  "status": "validated"
+}

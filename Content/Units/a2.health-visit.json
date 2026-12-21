@@ -1,0 +1,939 @@
+{
+  "id": "a2.health-visit",
+  "level": "A2",
+  "title": "Запись к врачу",
+  "goal": "Объяснить простую проблему и понять детали записи.",
+  "rule": "Для записи скажите make an appointment. Routine check-up — профилактический осмотр, а follow-up — повторный приём после первого визита. Symptom — признак болезни, prescription — рецепт на лекарство. В русском «у меня кашель» нет артикля, а по-английски нужен a: a cough, a fever, a runny nose.\n\nI’d like to make an appointment. — Я хотел бы записаться.\nI have a runny nose. — У меня насморк.",
+  "exercises": [
+    {
+      "id": "a2.health-visit.appointment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I’d like to make an ___ with a doctor. (Записаться. На app.)",
+      "answers": [
+        "appointment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: appoi…",
+      "explanation": "Make an appointment — записаться на приём или назначить встречу.",
+      "vocabularyTerm": "appointment",
+      "vocabularyMeaning": "запись, назначенная встреча",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is at half past two. (Приём. На app.)",
+        "hint": "Начало ответа: appoi…",
+        "explanation": "Make an appointment — записаться на приём или назначить встречу."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.appointment"
+    },
+    {
+      "id": "a2.health-visit.fever",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a ___ and I feel cold. (Жар. На f.)",
+      "answers": [
+        "fever"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fe…",
+      "explanation": "Have a fever — иметь повышенную температуру тела.",
+      "vocabularyTerm": "fever",
+      "vocabularyMeaning": "высокая температура, жар",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you still have a ___ today? (Высокая температура. На f.)",
+        "hint": "Начало ответа: fe…",
+        "explanation": "Have a fever — иметь повышенную температуру тела."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.fever"
+    },
+    {
+      "id": "a2.health-visit.cough",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I’ve had a ___ for three days. (Кашель. На c.)",
+      "answers": [
+        "cough"
+      ],
+      "options": [],
+      "hint": "Начало ответа: co…",
+      "explanation": "A cough — кашель. Have a cough — кашлять, иметь кашель.",
+      "vocabularyTerm": "cough",
+      "vocabularyMeaning": "кашель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The doctor asked about my ___. (Про кашель. На c.)",
+        "hint": "Начало ответа: co…",
+        "explanation": "A cough — кашель. Have a cough — кашлять, иметь кашель."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.cough"
+    },
+    {
+      "id": "a2.health-visit.prescription",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I collect this medicine without a ___? (Без рецепта. На pr.)",
+      "answers": [
+        "prescription"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prescr…",
+      "explanation": "Prescription — назначение врача на лекарство. Recipe — рецепт приготовления еды.",
+      "vocabularyTerm": "prescription",
+      "vocabularyMeaning": "рецепт врача",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The doctor wrote a ___ for the medicine. (Выписал рецепт. На pr.)",
+        "hint": "Начало ответа: prescr…",
+        "explanation": "Prescription — назначение врача на лекарство. Recipe — рецепт приготовления еды."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.prescription"
+    },
+    {
+      "id": "a2.health-visit.symptom",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is a sore throat a common ___? (Симптом. На sy.)",
+      "answers": [
+        "symptom"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sym…",
+      "explanation": "A symptom — признак состояния, который замечает пациент, например боль или кашель.",
+      "vocabularyTerm": "symptom",
+      "vocabularyMeaning": "симптом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Tell the doctor when this ___ started. (Когда появился симптом. На sy.)",
+        "hint": "Начало ответа: sym…",
+        "explanation": "A symptom — признак состояния, который замечает пациент, например боль или кашель."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.symptom"
+    },
+    {
+      "id": "a2.health-visit.waiting-room",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please take a seat in the ___. (Зал ожидания, два слова на w.)",
+      "answers": [
+        "waiting room"
+      ],
+      "options": [],
+      "hint": "Начало ответа: waitin…",
+      "explanation": "Waiting room — зал ожидания. In the waiting room — в зале ожидания.",
+      "vocabularyTerm": "waiting room",
+      "vocabularyMeaning": "зал ожидания",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The dentist called my name while I was in the ___. (Зал ожидания, два слова на w.)",
+        "hint": "Начало ответа: waitin…",
+        "explanation": "Waiting room — зал ожидания. In the waiting room — в зале ожидания."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.waiting-room"
+    },
+    {
+      "id": "a2.health-visit.receptionist",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Tell the ___ your name when you arrive at the clinic. (Администратор, на r.)",
+      "answers": [
+        "receptionist"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recept…",
+      "explanation": "Receptionist — человек на стойке, reception — стойка или зона приёма.",
+      "vocabularyTerm": "receptionist",
+      "vocabularyMeaning": "администратор на стойке регистрации",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ at the dental clinic moved my appointment to Friday. (Администратор, на r.)",
+        "hint": "Начало ответа: recept…",
+        "explanation": "Receptionist — человек на стойке, reception — стойка или зона приёма."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.receptionist"
+    },
+    {
+      "id": "a2.health-visit.runny-nose",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My eyes are fine, but I have a ___. (Насморк, два слова на r.)",
+      "answers": [
+        "runny nose"
+      ],
+      "options": [],
+      "hint": "Начало ответа: runny…",
+      "explanation": "A runny nose — насморк. Говорят have a runny nose.",
+      "vocabularyTerm": "runny nose",
+      "vocabularyMeaning": "насморк",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I woke up with a ___ and a cough. (Насморк, два слова на r.)",
+        "hint": "Начало ответа: runny…",
+        "explanation": "A runny nose — насморк. Говорят have a runny nose."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.runny-nose"
+    },
+    {
+      "id": "a2.health-visit.medical-history",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The doctor asked about my ___ before the examination. (История болезней, два слова на m.)",
+      "answers": [
+        "medical history"
+      ],
+      "options": [],
+      "hint": "Начало ответа: medical…",
+      "explanation": "Medical history — сведения о перенесённых заболеваниях и лечении.",
+      "vocabularyTerm": "medical history",
+      "vocabularyMeaning": "история перенесённых заболеваний",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "On the form, write about past illnesses under “___”. (История болезней, два слова на m.)",
+        "hint": "Начало ответа: medical…",
+        "explanation": "Medical history — сведения о перенесённых заболеваниях и лечении."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.medical-history"
+    },
+    {
+      "id": "a2.health-visit.check-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I feel fine. I am here for a routine ___. (Профилактический осмотр, на c.)",
+      "answers": [
+        "check-up",
+        "checkup"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chec…",
+      "explanation": "Check-up — профилактический осмотр. Американское написание: checkup.",
+      "vocabularyTerm": "check-up",
+      "vocabularyMeaning": "профилактический осмотр",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I booked a dental ___, although my teeth feel fine. (Профилактический осмотр, на c.)",
+        "hint": "Начало ответа: chec…",
+        "explanation": "Check-up — профилактический осмотр. Американское написание: checkup."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.check-up"
+    },
+    {
+      "id": "a2.health-visit.painkiller",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I asked the pharmacist whether this ___ could help with my headache. (Обезболивающее, на p.)",
+      "answers": [
+        "painkiller"
+      ],
+      "options": [],
+      "hint": "Начало ответа: paink…",
+      "explanation": "Painkiller — лекарство, которое уменьшает боль.",
+      "vocabularyTerm": "painkiller",
+      "vocabularyMeaning": "обезболивающее",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The dentist told me the name of a ___ for my toothache. (Обезболивающее, на p.)",
+        "hint": "Начало ответа: paink…",
+        "explanation": "Painkiller — лекарство, которое уменьшает боль."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.painkiller"
+    },
+    {
+      "id": "a2.health-visit.side-effect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is feeling sleepy a common ___ of this medicine? (Побочный эффект, два слова на s.)",
+      "answers": [
+        "side effect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: side…",
+      "explanation": "Side effect — побочный эффект. A side effect of the medicine — побочный эффект лекарства.",
+      "vocabularyTerm": "side effect",
+      "vocabularyMeaning": "побочный эффект",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I asked the pharmacist if dry mouth could be a ___. (Побочный эффект, два слова на s.)",
+        "hint": "Начало ответа: side…",
+        "explanation": "Side effect — побочный эффект. A side effect of the medicine — побочный эффект лекарства."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.side-effect"
+    },
+    {
+      "id": "a2.health-visit.follow-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The nurse booked a ___ for next week so we can discuss the test results. (Повторный приём, на f.)",
+      "answers": [
+        "follow-up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: foll…",
+      "explanation": "Follow-up — повторный приём в этом контексте. Как глагол follow up пишется без дефиса.",
+      "vocabularyTerm": "follow-up",
+      "vocabularyMeaning": "повторный приём",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "After my first visit, the clinic called to arrange a ___. (Повторный приём, на f.)",
+        "hint": "Начало ответа: foll…",
+        "explanation": "Follow-up — повторный приём в этом контексте. Как глагол follow up пишется без дефиса."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.follow-up"
+    },
+    {
+      "id": "a2.health-visit.blood-test",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The nurse took a small sample for a ___. (Анализ крови, два слова на b.)",
+      "answers": [
+        "blood test"
+      ],
+      "options": [],
+      "hint": "Начало ответа: blood…",
+      "explanation": "Blood test — анализ крови. The results of a blood test — результаты анализа крови.",
+      "vocabularyTerm": "blood test",
+      "vocabularyMeaning": "анализ крови",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will get the results of my ___ on Monday. (Анализ крови, два слова на b.)",
+        "hint": "Начало ответа: blood…",
+        "explanation": "Blood test — анализ крови. The results of a blood test — результаты анализа крови."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.blood-test"
+    },
+    {
+      "id": "a2.health-visit.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like to ___ an appointment with Dr Lee.",
+      "answers": [
+        "make"
+      ],
+      "options": [
+        "make",
+        "do",
+        "put",
+        "take"
+      ],
+      "hint": "Как говорят «записаться на приём»?",
+      "explanation": "Make an appointment — записаться на приём.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.health-visit.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a fever. I still need to see the doctor. A fever is a ___.",
+      "answers": [
+        "symptom"
+      ],
+      "options": [
+        "symptom",
+        "prescription",
+        "receptionist",
+        "check-up"
+      ],
+      "hint": "Жар — признак болезни.",
+      "explanation": "Symptom — симптом. Prescription — рецепт, а check-up — осмотр.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.health-visit.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have runny nose. Добавьте пропущенное слово.",
+      "answers": [
+        "I have a runny nose"
+      ],
+      "options": [],
+      "hint": "Перед runny nose нужен артикль.",
+      "explanation": "A runny nose — устойчивое сочетание с артиклем a.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-visit.04",
+      "prompt": "Переведите на английский",
+      "context": "У меня кашель. Начните с I have.",
+      "answers": [
+        "I have a cough"
+      ],
+      "options": [],
+      "hint": "Перед cough нужен артикль a.",
+      "explanation": "I have a cough — у меня кашель.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-visit.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Это побочный эффект?»",
+      "answers": [
+        "Is this a side effect?"
+      ],
+      "options": [],
+      "hint": "Начните с Is this.",
+      "explanation": "В общем вопросе Is стоит перед this.",
+      "tokens": [
+        "Is",
+        "this",
+        "a",
+        "side",
+        "effect?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.health-visit.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мне нужен повторный приём».",
+      "answers": [
+        "I need a follow-up."
+      ],
+      "options": [],
+      "hint": "Начните с I need.",
+      "explanation": "A follow-up — повторный приём после первого визита.",
+      "tokens": [
+        "I",
+        "need",
+        "a",
+        "follow-up."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.health-visit.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Clinic message: Your check-up on Monday will start at 10:30. Please wait in room 4.\n\nWhich room should you wait in? Write the number.",
+      "answers": [
+        "4"
+      ],
+      "options": [],
+      "hint": "Ищите room.",
+      "explanation": "Room 4 — кабинет 4. 10:30 — время начала.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.clinic",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I called the ___ to book a visit. (клиника, амбулаторный центр)",
+      "answers": [
+        "clinic"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cli…",
+      "explanation": "Clinic — клиника, амбулаторный центр. I called the clinic to book a visit.",
+      "vocabularyTerm": "clinic",
+      "vocabularyMeaning": "клиника, амбулаторный центр",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is opposite the pharmacy. (клиника, амбулаторный центр)",
+        "hint": "Начало ответа: cli…",
+        "explanation": "Clinic — клиника, амбулаторный центр. The clinic is opposite the pharmacy."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.clinic"
+    },
+    {
+      "id": "a2.health-visit.reception-desk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Give your name at the ___. (стойка регистрации)",
+      "answers": [
+        "reception desk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recepti…",
+      "explanation": "Reception desk — стойка регистрации. Give your name at the reception desk.",
+      "vocabularyTerm": "reception desk",
+      "vocabularyMeaning": "стойка регистрации",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is just inside the main door. (стойка регистрации)",
+        "hint": "Начало ответа: recepti…",
+        "explanation": "Reception desk — стойка регистрации. The reception desk is just inside the main door."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.reception-desk"
+    },
+    {
+      "id": "a2.health-visit.patient",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The doctor will see the next ___ now. (пациент)",
+      "answers": [
+        "patient"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pat…",
+      "explanation": "Patient — пациент. The doctor will see the next patient now.",
+      "vocabularyTerm": "patient",
+      "vocabularyMeaning": "пациент",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A nurse showed the ___ to a room. (пациент)",
+        "hint": "Начало ответа: pat…",
+        "explanation": "Patient — пациент. A nurse showed the patient to a room."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.patient"
+    },
+    {
+      "id": "a2.health-visit.temperature",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The nurse took my ___. (температура тела)",
+      "answers": [
+        "temperature"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tempe…",
+      "explanation": "Temperature — температура тела. The nurse took my temperature.",
+      "vocabularyTerm": "temperature",
+      "vocabularyMeaning": "температура тела",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ went down last night. (температура тела)",
+        "hint": "Начало ответа: tempe…",
+        "explanation": "Temperature — температура тела. My temperature went down last night."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.temperature"
+    },
+    {
+      "id": "a2.health-visit.thermometer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where is the ___? I want to check my temperature. (термометр)",
+      "answers": [
+        "thermometer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: therm…",
+      "explanation": "Thermometer — термометр. Where is the thermometer? I want to check my temperature.",
+      "vocabularyTerm": "thermometer",
+      "vocabularyMeaning": "термометр",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The digital ___ says 37.2. (термометр)",
+        "hint": "Начало ответа: therm…",
+        "explanation": "Thermometer — термометр. The digital thermometer says 37.2."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.thermometer"
+    },
+    {
+      "id": "a2.health-visit.dizziness",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I mentioned the ___ at my appointment. (головокружение)",
+      "answers": [
+        "dizziness"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dizz…",
+      "explanation": "Dizziness — головокружение. I mentioned the dizziness at my appointment.",
+      "vocabularyTerm": "dizziness",
+      "vocabularyMeaning": "головокружение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The doctor asked when the ___ had started. (головокружение)",
+        "hint": "Начало ответа: dizz…",
+        "explanation": "Dizziness — головокружение. The doctor asked when the dizziness had started."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.dizziness"
+    },
+    {
+      "id": "a2.health-visit.toothache",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I called the dentist because of a ___. (зубная боль)",
+      "answers": [
+        "toothache"
+      ],
+      "options": [],
+      "hint": "Начало ответа: toot…",
+      "explanation": "Toothache — зубная боль. I called the dentist because of a toothache.",
+      "vocabularyTerm": "toothache",
+      "vocabularyMeaning": "зубная боль",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ gets worse when I drink something cold. (зубная боль)",
+        "hint": "Начало ответа: toot…",
+        "explanation": "Toothache — зубная боль. My toothache gets worse when I drink something cold."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.toothache"
+    },
+    {
+      "id": "a2.health-visit.stomach-ache",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I went home early with a ___. (боль в животе)",
+      "answers": [
+        "stomach ache",
+        "stomachache"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stomac…",
+      "explanation": "Stomach ache — боль в животе. I went home early with a stomach ache.",
+      "vocabularyTerm": "stomach ache",
+      "vocabularyMeaning": "боль в животе",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The nurse asked when the ___ had started. (боль в животе)",
+        "hint": "Начало ответа: stomac…",
+        "explanation": "Stomach ache — боль в животе. The nurse asked when the stomach ache had started."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.stomach-ache"
+    },
+    {
+      "id": "a2.health-visit.swelling",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is some ___ around my ankle. (отёк)",
+      "answers": [
+        "swelling"
+      ],
+      "options": [],
+      "hint": "Начало ответа: swel…",
+      "explanation": "Swelling — отёк. There is some swelling around my ankle.",
+      "vocabularyTerm": "swelling",
+      "vocabularyMeaning": "отёк",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The doctor asked whether the ___ had got worse. (отёк)",
+        "hint": "Начало ответа: swel…",
+        "explanation": "Swelling — отёк. The doctor asked whether the swelling had got worse."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.swelling"
+    },
+    {
+      "id": "a2.health-visit.test-results",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The clinic will send my ___ next week. (результаты анализов или обследования)",
+      "answers": [
+        "test results"
+      ],
+      "options": [],
+      "hint": "Начало ответа: test r…",
+      "explanation": "Test results — результаты анализов или обследования. The clinic will send my test results next week.",
+      "vocabularyTerm": "test results",
+      "vocabularyMeaning": "результаты анализов или обследования",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I made another appointment to discuss the ___. (результаты анализов или обследования)",
+        "hint": "Начало ответа: test r…",
+        "explanation": "Test results — результаты анализов или обследования. I made another appointment to discuss the test results."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.test-results"
+    },
+    {
+      "id": "a2.health-visit.see-a-doctor",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ about this cough. (обратиться к врачу)",
+      "answers": [
+        "see a doctor"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see a…",
+      "explanation": "See a doctor — обратиться к врачу. I need to see a doctor about this cough.",
+      "vocabularyTerm": "see a doctor",
+      "vocabularyMeaning": "обратиться к врачу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it possible to ___ this afternoon? (обратиться к врачу)",
+        "hint": "Начало ответа: see a…",
+        "explanation": "See a doctor — обратиться к врачу. Is it possible to see a doctor this afternoon?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.see-a-doctor"
+    },
+    {
+      "id": "a2.health-visit.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I called to ___ my appointment from Tuesday to Thursday.",
+      "answers": [
+        "move"
+      ],
+      "options": [
+        "move",
+        "take",
+        "give",
+        "bring"
+      ],
+      "hint": "Встречу переносят на другой день.",
+      "explanation": "Move an appointment from Tuesday to Thursday — перенести запись со вторника на четверг.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.health-visit.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have had a cough ___ three days.",
+      "answers": [
+        "for"
+      ],
+      "options": [
+        "for",
+        "since",
+        "at",
+        "in"
+      ],
+      "hint": "Three days — длительность состояния.",
+      "explanation": "For указывает длительность. Since указывает начальный момент, например since Monday.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.health-visit.10",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The nurse took ___ temperature before I saw the doctor. (Мою.)",
+      "answers": [
+        "my"
+      ],
+      "options": [],
+      "hint": "Нужна форма, отвечающая на вопрос «чей?».",
+      "explanation": "My — притяжательная форма перед существительным.",
+      "reviewContext": {
+        "context": "At the clinic, the receptionist checked ___ name against the list. (Моё.)",
+        "hint": "Нужна форма, отвечающая на вопрос «чей?».",
+        "explanation": "My — притяжательная форма перед существительным. At the clinic, the receptionist checked my name against the list. (Моё.)"
+      },
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-visit.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have an toothache. Замените an на правильный артикль.",
+      "answers": [
+        "I have a toothache"
+      ],
+      "options": [],
+      "hint": "Toothache начинается с согласного звука.",
+      "explanation": "A toothache — зубная боль. В этом примере употребляется a.",
+      "lesson": 6,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-visit.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Соберите «Мне нужно поговорить с администратором». Используйте receptionist.",
+      "answers": [
+        "I need to speak to the receptionist."
+      ],
+      "options": [],
+      "hint": "После speak поставьте to перед собеседником.",
+      "explanation": "Speak to the receptionist — поговорить с администратором.",
+      "tokens": [
+        "I",
+        "need",
+        "to",
+        "speak",
+        "to",
+        "the",
+        "receptionist."
+      ],
+      "lesson": 6,
+      "stage": "build"
+    },
+    {
+      "id": "a2.health-visit.13",
+      "prompt": "Переведите на английский",
+      "context": "Я записался на осмотр. Начните с I booked и используйте check-up или checkup.",
+      "answers": [
+        "I booked a check-up",
+        "I booked a checkup"
+      ],
+      "options": [],
+      "hint": "Перед осмотром нужен a.",
+      "explanation": "Book a check-up — записаться на профилактический осмотр.",
+      "lesson": 6,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.health-visit.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What time should you arrive? Write the time in digits.",
+      "answers": [
+        "8:30",
+        "08:30"
+      ],
+      "options": [],
+      "hint": "Вычтите десять минут из времени приёма.",
+      "explanation": "Приём начинается в 8:40. Прийти нужно в 8:30.",
+      "transcript": "Clinic text: Your visit is on Tuesday at 8:40. Please arrive ten minutes early with your ID. Go directly to reception. The desk is just inside the main door. If you cannot make it that morning, call our office when you get this message and we will look for another time.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Our clinic moved. The old entrance on King Street is closed. Use the entrance on Park Road this week.\n\nWhich road should patients use this week? Write the name.",
+      "answers": [
+        "Park Road"
+      ],
+      "options": [],
+      "hint": "Найдите указание после Use.",
+      "explanation": "На этой неделе пользуются входом с Park Road.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which day should you call? Use one word.",
+      "answers": [
+        "Friday"
+      ],
+      "options": [],
+      "hint": "That day отсылает к дню готовности результатов.",
+      "explanation": "Звонить нужно в пятницу после полудня.",
+      "transcript": "The nurse took a sample on Wednesday. Your test results will be ready on Friday. Call after noon that day. Have your reference number ready when you call. It is at the top of the letter we gave you. You can speak to the nurse if you have any questions.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Your check-up is confirmed. Bring a list of the medicines you take and show it to the doctor. You do not need to bring the boxes.\n\nWhat should you bring? Use two words.",
+      "answers": [
+        "a list"
+      ],
+      "options": [],
+      "hint": "Перечень и упаковки упомянуты отдельно.",
+      "explanation": "Нужно принести список лекарств. Упаковки не требуются.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The travel clinic offers walk-in visits in the morning. After lunch, only patients with an appointment can see a nurse.\n\nWhen can you go without an appointment? Use three words.",
+      "answers": [
+        "in the morning"
+      ],
+      "options": [],
+      "hint": "Walk-in означает, что предварительная запись не нужна.",
+      "explanation": "Без записи можно прийти утром. После обеда нужна запись.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Составьте сообщение: «Я хотел бы записаться на четверг». Начните с I would like, используйте an appointment.",
+      "answers": [
+        "I would like an appointment on Thursday",
+        "I would like an appointment for Thursday"
+      ],
+      "options": [],
+      "hint": "С днём приёма можно употребить on или for.",
+      "explanation": "An appointment on Thursday — приём в четверг; for Thursday подчёркивает, на какой день вы записываетесь.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.20",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите в регистратуру: «Где я могу подождать?» Начните с Where.",
+      "answers": [
+        "Where can I wait"
+      ],
+      "options": [],
+      "hint": "Can стоит перед I в вопросе.",
+      "explanation": "Where can I wait? — вопрос о месте ожидания.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В стоматологии вы описываете жалобу: «У меня болит зуб с понедельника». Начните с I have had, используйте toothache.",
+      "answers": [
+        "I have had a toothache since Monday"
+      ],
+      "options": [],
+      "hint": "Since указывает, с какого дня сохраняется состояние.",
+      "explanation": "I have had a toothache since Monday связывает прошлое начало с настоящим.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы переносите профилактический осмотр в новой клинике. Спросите: «Можно перенести мой осмотр на пятницу?» Начните с Can I, используйте move и check-up.",
+      "answers": [
+        "Can I move my check-up to Friday",
+        "Can I move my checkup to Friday"
+      ],
+      "options": [],
+      "hint": "Для новой даты после move используйте to.",
+      "explanation": "Move my check-up to Friday — перенести мой осмотр на пятницу.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.23",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Спросите от лица пациента: «Здесь зал ожидания?» Используйте Is this и waiting room.",
+      "answers": [
+        "Is this the waiting room"
+      ],
+      "options": [],
+      "hint": "Вопрос про конкретное помещение, поэтому нужен the.",
+      "explanation": "Is this the waiting room? уточняет, можно ли ждать здесь.",
+      "dialogue": "Receptionist: The doctor is running ten minutes late.\n\nPatient: I have not been here before.\n\nReceptionist: Please take a seat.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Сообщение стоматологии: “Please call us if the swelling gets worse.” Передайте его человеку, которому адресовано сообщение. Начните с Please call the clinic.",
+      "answers": [
+        "Please call the clinic if the swelling gets worse"
+      ],
+      "options": [],
+      "hint": "В части после if здесь используйте настоящее время.",
+      "explanation": "Условие звонка — усиление отёка. Gets worse — становится хуже.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a2.vocabulary.range",
+    "a2.reading.messages"
+  ],
+  "cluster": "Health",
+  "theme": "health",
+  "status": "validated"
+}

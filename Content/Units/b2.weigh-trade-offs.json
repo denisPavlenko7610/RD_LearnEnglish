@@ -1,0 +1,204 @@
+{
+  "id": "b2.weigh-trade-offs",
+  "level": "B2",
+  "title": "Взвесить преимущества и ограничения вариантов",
+  "goal": "Сопоставить практические преимущества и ограничения вариантов и обосновать рекомендацию.",
+  "rule": "Сравнивая варианты, называйте критерии, важные именно для этой ситуации: кому удобно читать, что можно проверить или отфильтровать и сколько поддержки потребуется. Не представляйте рекомендацию как универсально лучшую.\n\nA PDF is easy to scan, whereas a CSV lets the operations team filter the figures.",
+  "exercises": [
+    {
+      "id": "b2.weigh-trade-offs.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A team needs a report that managers can scan and analysts can filter. Which recommendation addresses both needs?",
+      "answers": [
+        "We could send a short PDF summary and provide a CSV for filtering the monthly figures."
+      ],
+      "options": [
+        "We could send a short PDF summary and provide a CSV for filtering the monthly figures.",
+        "A PDF is best for every reader, so we should remove the CSV.",
+        "The team should choose one format before checking how anyone uses it.",
+        "CSV is always clearer than a short summary."
+      ],
+      "hint": "Учитывайте, кому важно быстро читать итог, а кому нужно фильтровать данные.",
+      "explanation": "Краткий PDF удобен для обзора, а CSV позволяет анализировать отдельные показатели.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.weigh-trade-offs.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The PDF is easier to scan, ___ the CSV lets the operations team filter individual totals.",
+      "answers": [
+        "whereas"
+      ],
+      "options": [],
+      "hint": "Введите союз для сопоставления двух различий.",
+      "explanation": "Whereas связывает два параллельных, но различающихся свойства.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.weigh-trade-offs.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Сопоставьте удобство PDF для чтения и возможность фильтровать данные в CSV.",
+      "answers": [
+        "PDFs are easy to scan; CSVs allow filtering."
+      ],
+      "options": [],
+      "hint": "Сопоставьте удобство обзора PDF и фильтрации данных в CSV.",
+      "explanation": "PDF подходит для краткого обзора, а CSV позволяет фильтровать показатели.",
+      "tokens": [
+        "PDFs",
+        "are",
+        "easy",
+        "to",
+        "scan;",
+        "CSVs",
+        "allow",
+        "filtering."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.weigh-trade-offs.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "How do the two formats address different reader needs, and what practical advantage does the tool provide?",
+      "answers": [
+        "It can create a scannable PDF and a CSV that filters figures by month or team from the same saved data.",
+        "A short PDF supports meeting review, while the CSV lets operations filter figures; both use the same saved data."
+      ],
+      "options": [],
+      "hint": "Свяжите потребность в кратком обзоре с фильтрацией данных и общим источником.",
+      "explanation": "PDF помогает быстро просмотреть итоги, CSV — фильтровать показатели, а оба формата создаются из одних данных.",
+      "transcript": "Monthly report options\nPDF summary: easy to scan in a meeting; figures cannot be filtered.\nCSV export: figures can be filtered by month or team; readers need a spreadsheet.\nThe reporting tool can create both from the same saved data.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Alex: предложите два взаимодополняющих формата и объясните их пользу.",
+      "answers": [
+        "We could send a short PDF summary for the meeting and keep a CSV for filtering the totals.",
+        "A PDF would be easy to scan, while a CSV would let operations compare the monthly figures."
+      ],
+      "options": [],
+      "hint": "Разделите краткий обзор и фильтрацию данных между форматами.",
+      "explanation": "Рекомендация учитывает разные задачи читателей, не объявляя один формат универсальным.",
+      "dialogue": "Maya: The managers want something they can scan before the meeting.\n\nAlex: Operations still needs to compare monthly totals.\n\nMaya: Can one format meet both needs?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Команда выбирает между печатным расписанием и общей электронной таблицей. Предложите сочетание для посетителей и организаторов, учитывая, что таблица уже обновляется из одного источника.",
+      "answers": [
+        "We could display a short printed schedule for visitors and keep the shared sheet for organisers who need to check changes. The sheet can remain the single source for updates.",
+        "A printed overview would be easy to read on site, whereas the shared sheet would help organisers check changes without maintaining a second data source."
+      ],
+      "options": [],
+      "hint": "Назовите полезный вариант для каждой группы и учтите единый источник обновлений.",
+      "explanation": "Сопоставление показывает преимущества вариантов и не предлагает дублировать данные.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.07",
+      "prompt": "Переведите на английский",
+      "context": "PDF удобно быстро просмотреть, тогда как в таблице проще отфильтровать показатели.",
+      "answers": [
+        "A PDF is easy to scan, whereas a spreadsheet makes it easier to filter the figures.",
+        "A PDF is convenient for a quick overview, while a spreadsheet makes the figures easier to filter."
+      ],
+      "options": [],
+      "hint": "Сохраните оба преимущества и используйте whereas или while для сопоставления.",
+      "explanation": "Whereas и while здесь сопоставляют удобство обзора с возможностью фильтрации.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.weigh-trade-offs.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "У небольшой команды два варианта ежемесячного отчёта: один файл PDF или краткий PDF вместе с CSV из того же источника данных. Напишите рекомендацию. Рубрика: учтите читаемость, фильтрацию и обслуживание; не утверждайте, что один вариант подходит всем.",
+      "answers": [
+        "I would send a short PDF summary and keep the CSV export for people who need to filter the figures. Both can come from the same saved data, so the team can meet both needs without maintaining duplicate totals."
+      ],
+      "options": [],
+      "hint": "Сравните, кому нужен обзор, кому нужна фильтрация и как избежать дублирования.",
+      "explanation": "Это модель для сравнения ограничений и преимуществ; другие формулировки доступны для самостоятельной проверки.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "How can the centre keep one current record and give visitors a readable schedule?",
+      "answers": [
+        "use the shared calendar as the current record and replace the printed schedule after changes",
+        "keep the shared calendar current and update the printed weekly schedule when bookings change"
+      ],
+      "options": [],
+      "hint": "Сопоставьте единый источник изменений с удобным расписанием для посетителей.",
+      "explanation": "Общий календарь остаётся текущей записью, а печатное расписание обновляют при изменениях.",
+      "transcript": "Community centre booking options\nThe shared calendar shows staff the latest room changes. A printed weekly schedule is easier for visitors to read, but staff must replace it when a booking changes. The centre already updates a shared calendar.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "What can the team conclude now, and what should it check before choosing a format?",
+      "answers": [
+        "the online module reaches every shift; check the availability of the three evening staff who have not replied",
+        "an online module is available to all shifts, but the evening staff availability is still unknown"
+      ],
+      "options": [],
+      "hint": "Отделите известную доступность от мнения, которое ещё не получено.",
+      "explanation": "Онлайн-модуль доступен всем сменам, но трое вечерних сотрудников ещё не ответили.",
+      "transcript": "Training plan review\nA short online module reaches staff on every shift, but the practice room is available only in the afternoon. Survey replies came from nine of twelve staff members; three evening staff have not replied. The coordinator will confirm the format after checking their availability.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "The community centre records room bookings in a shared spreadsheet and on paper. Staff have found conflicting times, and there is no budget for new software. Write a recommendation to the coordinator. Include one booking record, a readable update for visitors and a practical check; do not claim one format suits everyone.",
+      "answers": [
+        "I recommend using the shared spreadsheet as the single booking record and printing a weekly schedule for visitors. This would avoid entering bookings twice; the coordinator could check the notice against the calendar each Monday.",
+        "We could keep the spreadsheet as the current record and post a printed weekly copy for visitors. That should reduce conflicting entries, and the coordinator can review the update at the start of each week."
+      ],
+      "options": [],
+      "hint": "Свяжите единый источник с удобным обзором и назовите проверку.",
+      "explanation": "Оба варианта предлагают ограниченный процесс без новой программы и дублирующей записи.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "A small team receives maintenance requests by email. Same-day issues are hard to spot among routine requests, and the team already uses a shared spreadsheet. Write a recommendation. Include a way to flag urgency, who reviews it and how to check the process; do not propose new software.",
+      "answers": [
+        "I recommend adding an urgency field to the shared spreadsheet and asking the duty coordinator to review it each morning. The team could try this for two weeks and check whether any same-day request was missed.",
+        "The team could label requests that need same-day action and have the coordinator review the list daily. After two weeks, they can check for missed urgent items before deciding whether to keep the process."
+      ],
+      "options": [],
+      "hint": "Предложите ограниченную правку, ответственного и проверку результата.",
+      "explanation": "Оба варианта используют существующую таблицу и предусматривают проверку после пробного периода.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "A short PDF summary and a CSV export can serve different readers.",
+  "theme": "work",
+  "canDo": [
+    "сопоставить практические преимущества и ограничения вариантов и обосновать рекомендацию.",
+    "прочитать данные о расписании и обучении и предложить проверяемое рабочее решение."
+  ],
+  "status": "reviewed"
+}

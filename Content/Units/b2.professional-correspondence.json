@@ -1,0 +1,613 @@
+{
+  "id": "b2.professional-correspondence",
+  "level": "B2",
+  "title": "Деловая переписка о сроках",
+  "goal": "Написать ясное и тактичное деловое письмо с уточнением сроков, условий и следующего действия.",
+  "rule": "В деловом письме кратко подтвердите получение, назовите конкретное уточнение и предложите следующий шаг. Косвенный вопрос сохраняет прямой порядок слов; would appreciate it if смягчает просьбу. Не представляйте предварительную дату как окончательно согласованную.\n\nCould you confirm when the revised estimate will be ready?\nWe would appreciate written confirmation by Wednesday.",
+  "exercises": [
+    {
+      "id": "b2.professional-correspondence.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You need one detail clarified in a supplier email. Which reply is most appropriate?",
+      "answers": [
+        "Could you clarify one point about the revised estimate?"
+      ],
+      "options": [
+        "Could you clarify one point about the revised estimate?",
+        "You did not explain this properly",
+        "Send the answer immediately",
+        "This makes no sense"
+      ],
+      "hint": "Keep the request specific and neutral.",
+      "explanation": "A focused question invites clarification without sounding accusatory.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.professional-correspondence.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите подтвердить обновлённую смету к пятнице.",
+      "answers": [
+        "Could you confirm the revised estimate by Friday?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you confirm the revised estimate.",
+      "explanation": "By Friday задаёт срок, к которому нужно подтвердить смету.",
+      "tokens": [
+        "Could",
+        "you",
+        "confirm",
+        "the",
+        "revised",
+        "estimate",
+        "by",
+        "Friday?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.professional-correspondence.acknowledge-receipt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ of the revised proposal by email. (Подтвердите получение обновлённого предложения по электронной почте.)",
+      "answers": [
+        "acknowledge receipt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acknowled…",
+      "explanation": "Acknowledge receipt — письменно сообщить, что документ получен.",
+      "vocabularyTerm": "acknowledge receipt",
+      "vocabularyMeaning": "подтвердить получение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The coordinator will ___ once the document has arrived. (Координатор подтвердит получение, как только документ поступит.)",
+        "hint": "Начало ответа: acknowled…",
+        "explanation": "Acknowledge receipt — письменно сообщить, что документ получен."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.acknowledge-receipt"
+    },
+    {
+      "id": "b2.professional-correspondence.revised-estimate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The supplier sent a ___ after the delivery date changed. (Поставщик прислал обновлённую смету после изменения даты поставки.)",
+      "answers": [
+        "revised estimate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: revised…",
+      "explanation": "Revised estimate — обновлённая оценка стоимости или объёма работ.",
+      "vocabularyTerm": "revised estimate",
+      "vocabularyMeaning": "обновлённая смета",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Could you compare the ___ with the original figures? (Сравните обновлённую смету с исходными цифрами.)",
+        "hint": "Начало ответа: revised…",
+        "explanation": "Revised estimate — обновлённая оценка стоимости или объёма работ."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.revised-estimate"
+    },
+    {
+      "id": "b2.professional-correspondence.point-of-contact",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who will be our ___ during the installation? (Кто будет нашим контактным лицом во время установки?)",
+      "answers": [
+        "point of contact"
+      ],
+      "options": [],
+      "hint": "Начало ответа: point of…",
+      "explanation": "Point of contact — человек, к которому обращаются по конкретному вопросу.",
+      "vocabularyTerm": "point of contact",
+      "vocabularyMeaning": "контактное лицо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The project lead is the main ___ for schedule questions. (Руководитель проекта — основное контактное лицо по вопросам сроков.)",
+        "hint": "Начало ответа: point of…",
+        "explanation": "Point of contact — человек, к которому обращаются по конкретному вопросу."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.point-of-contact"
+    },
+    {
+      "id": "b2.professional-correspondence.subject-line",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use a clear ___ so the recipient can find the email later. (Укажите понятную тему письма, чтобы получатель мог найти его позже.)",
+      "answers": [
+        "subject line"
+      ],
+      "options": [],
+      "hint": "Начало ответа: subjec…",
+      "explanation": "Subject line — короткий заголовок электронного письма.",
+      "vocabularyTerm": "subject line",
+      "vocabularyMeaning": "тема письма",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ should state the project and the requested date. (В теме письма укажите проект и нужную дату.)",
+        "hint": "Начало ответа: subjec…",
+        "explanation": "Subject line — короткий заголовок электронного письма."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.subject-line"
+    },
+    {
+      "id": "b2.professional-correspondence.proposed-timetable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ allows two days for testing. (Предлагаемый график отводит на проверку два дня.)",
+      "answers": [
+        "proposed timetable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proposed…",
+      "explanation": "Proposed timetable — предложенная последовательность этапов и сроков.",
+      "vocabularyTerm": "proposed timetable",
+      "vocabularyMeaning": "предлагаемый график",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We reviewed the ___ before confirming the delivery date. (Мы рассмотрели предлагаемый график до подтверждения даты поставки.)",
+        "hint": "Начало ответа: proposed…",
+        "explanation": "Proposed timetable — предложенная последовательность этапов и сроков."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.proposed-timetable"
+    },
+    {
+      "id": "b2.professional-correspondence.confirmation-deadline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is Thursday at noon. (Срок подтверждения — четверг, полдень.)",
+      "answers": [
+        "confirmation deadline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: confirmati…",
+      "explanation": "Confirmation deadline — последний момент, когда нужно подтвердить решение.",
+      "vocabularyTerm": "confirmation deadline",
+      "vocabularyMeaning": "срок подтверждения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please note the ___ before reserving the earlier date. (Перед резервированием ранней даты учтите срок подтверждения.)",
+        "hint": "Начало ответа: confirmati…",
+        "explanation": "Confirmation deadline — последний момент, когда нужно подтвердить решение."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.confirmation-deadline"
+    },
+    {
+      "id": "b2.professional-correspondence.alternative-arrangement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A later start is an ___ if the first date is unavailable. (Более позднее начало — альтернативный вариант, если первая дата недоступна.)",
+      "answers": [
+        "alternative arrangement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alternative…",
+      "explanation": "Alternative arrangement — другой практический вариант, согласованный сторонами.",
+      "vocabularyTerm": "alternative arrangement",
+      "vocabularyMeaning": "альтернативный вариант договорённости",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can discuss an ___ that gives both teams more preparation time. (Можно обсудить альтернативный вариант, который даст обеим командам больше времени на подготовку.)",
+        "hint": "Начало ответа: alternative…",
+        "explanation": "Alternative arrangement — другой практический вариант, согласованный сторонами."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.alternative-arrangement"
+    },
+    {
+      "id": "b2.professional-correspondence.formal-request",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The client sent a ___ for a cost breakdown. (Клиент направил официальную просьбу предоставить разбивку стоимости.)",
+      "answers": [
+        "formal request"
+      ],
+      "options": [],
+      "hint": "Начало ответа: formal…",
+      "explanation": "Formal request — вежливо и ясно сформулированная просьба в деловой переписке.",
+      "vocabularyTerm": "formal request",
+      "vocabularyMeaning": "официальная просьба",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ should state what information is needed and by when. (В официальной просьбе следует указать нужные сведения и срок.)",
+        "hint": "Начало ответа: formal…",
+        "explanation": "Formal request — вежливо и ясно сформулированная просьба в деловой переписке."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.formal-request"
+    },
+    {
+      "id": "b2.professional-correspondence.response-deadline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ gives the team time to review both options. (Срок ответа даёт команде время рассмотреть оба варианта.)",
+      "answers": [
+        "response deadline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: response…",
+      "explanation": "Response deadline — дата или время, к которому ожидается ответ.",
+      "vocabularyTerm": "response deadline",
+      "vocabularyMeaning": "срок ответа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need to agree on a realistic ___ before sending the proposal. (Перед отправкой предложения нужно согласовать реалистичный срок ответа.)",
+        "hint": "Начало ответа: response…",
+        "explanation": "Response deadline — дата или время, к которому ожидается ответ."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.response-deadline"
+    },
+    {
+      "id": "b2.professional-correspondence.written-confirmation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need ___ before booking the room. (Перед бронированием помещения нужно письменное подтверждение.)",
+      "answers": [
+        "written confirmation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: written co…",
+      "explanation": "Written confirmation — зафиксированное письменно согласие или подтверждение.",
+      "vocabularyTerm": "written confirmation",
+      "vocabularyMeaning": "письменное подтверждение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please keep the ___ with the project records. (Сохраните письменное подтверждение в документах проекта.)",
+        "hint": "Начало ответа: written co…",
+        "explanation": "Written confirmation — зафиксированное письменно согласие или подтверждение."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.written-confirmation"
+    },
+    {
+      "id": "b2.professional-correspondence.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We would appreciate it if you ___ the delivery date by Wednesday.",
+      "answers": [
+        "confirmed"
+      ],
+      "options": [],
+      "hint": "Используйте вежливую конструкцию с would appreciate it if.",
+      "explanation": "После would appreciate it if уместна форма прошедшего времени confirmed для вежливой просьбы.",
+      "reviewContext": {
+        "context": "I would be grateful if you ___ the proposed timetable today.",
+        "hint": "Используйте вежливую конструкцию с would appreciate it if.",
+        "explanation": "В вежливой просьбе после if используйте confirmed."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.04",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Could you tell us when will the revised estimate be ready? Исправьте фразу.",
+      "answers": [
+        "Could you tell us when the revised estimate will be ready"
+      ],
+      "options": [],
+      "hint": "В косвенном вопросе используйте прямой порядок слов.",
+      "explanation": "После when подлежащее предшествует will: when the estimate will be ready.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.05",
+      "prompt": "Переведите на английский",
+      "context": "Мы получили ваше письмо и уточним срок после обсуждения с командой.",
+      "answers": [
+        "We have received your email and will confirm the date after discussing it with the team"
+      ],
+      "options": [],
+      "hint": "Обозначьте полученное письмо и последующее действие.",
+      "explanation": "Have received сообщает о получении; will confirm — о следующем шаге.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.06",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Dear team,\n\nWe can deliver the equipment on 12 June or 19 June. The earlier date requires written confirmation by Thursday noon. Please tell us which option suits your schedule.\n\nBy when is confirmation needed for the earlier date?",
+      "answers": [
+        "Thursday noon",
+        "by Thursday noon"
+      ],
+      "options": [],
+      "hint": "Найдите срок рядом с earlier date.",
+      "explanation": "Для ранней даты письменное подтверждение нужно by Thursday noon.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.07",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What should they request in writing? Answer with a short phrase.",
+      "answers": [
+        "confirmation of the date",
+        "written confirmation of the date"
+      ],
+      "options": [],
+      "hint": "Найдите просьбу в последней реплике.",
+      "explanation": "Nadia предлагает запросить письменное подтверждение даты.",
+      "dialogue": "Nadia: The supplier has sent a revised estimate, but the date is still tentative.\n\nOleg: Should we ask who will be our point of contact?\n\nNadia: Yes, and request written confirmation of the date.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подтвердите получение обновлённой сметы и спросите, кто будет вашим контактным лицом.",
+      "answers": [
+        "Thank you for the revised estimate. Could you confirm who our point of contact will be?"
+      ],
+      "options": [],
+      "hint": "Сначала подтвердите получение, затем задайте косвенный вопрос.",
+      "explanation": "В вопросе после confirm сохраняется прямой порядок слов.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Что пока не подтверждено? Ответьте коротко.",
+      "answers": [
+        "the delivery date",
+        "Friday’s delivery date"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после but.",
+      "explanation": "Пока остаётся предварительной дата поставки в пятницу.",
+      "transcript": "The estimate is ready, but Friday’s delivery date is still tentative.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A supplier offers two dates, and your team needs more time to review the estimate. What is a tactful reply?",
+      "answers": [
+        "Would it be possible to hold both dates until Tuesday?"
+      ],
+      "options": [
+        "Would it be possible to hold both dates until Tuesday?",
+        "We refuse to decide today",
+        "You must keep every date open",
+        "Your options are unacceptable"
+      ],
+      "hint": "Ask for a specific and reasonable next step.",
+      "explanation": "The question makes a clear request without claiming that the supplier has agreed.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.professional-correspondence.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Буду признателен за письменное подтверждение до вторника».",
+      "answers": [
+        "I would appreciate your written confirmation by Tuesday."
+      ],
+      "options": [],
+      "hint": "Начните с I would appreciate your.",
+      "explanation": "Would appreciate смягчает просьбу о письменном подтверждении.",
+      "tokens": [
+        "I",
+        "would",
+        "appreciate",
+        "your",
+        "written",
+        "confirmation",
+        "by",
+        "Tuesday."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b2.professional-correspondence.12",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "___ the proposed timetable is workable, we still need written confirmation.",
+      "answers": [
+        "Although"
+      ],
+      "options": [],
+      "hint": "Сопоставьте положительную оценку с ещё не выполненным условием.",
+      "explanation": "Although вводит уступку: график приемлем, но подтверждение ещё нужно.",
+      "reviewContext": {
+        "context": "___ we received the estimate, the delivery date remains tentative.",
+        "hint": "Сопоставьте положительную оценку с ещё не выполненным условием.",
+        "explanation": "Although связывает получение сметы с тем, что дата пока не подтверждена."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Could you tell us when will you send the revised estimate? Исправьте фразу.",
+      "answers": [
+        "Could you tell us when you will send the revised estimate"
+      ],
+      "options": [],
+      "hint": "В косвенном вопросе не меняйте порядок слов на вопросительный.",
+      "explanation": "Правильно: when you will send, а не when will you send.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Schedule update: The first delivery date is unavailable. The supplier can offer 18 July instead, provided that the team sends the final specifications to the installation team by 10 July.\n\nWhat must the team send by 10 July? Answer with two words.",
+      "answers": [
+        "final specifications"
+      ],
+      "options": [],
+      "hint": "Найдите условие, введённое provided that.",
+      "explanation": "Для даты 18 July команда должна отправить final specifications к 10 июля.",
+      "transfer": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.15",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What should they request? Answer with a short phrase.",
+      "answers": [
+        "an alternative arrangement",
+        "alternative arrangement"
+      ],
+      "options": [],
+      "hint": "Найдите план в последней реплике.",
+      "explanation": "Marek предлагает запросить альтернативный вариант.",
+      "dialogue": "Marek: The supplier can hold the earlier date until Tuesday.\n\nLina: We will not have the cost review until Wednesday.\n\nMarek: Then let us request an alternative arrangement and explain the timing.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ответьте поставщику: предложенный график подходит, но попросите письменно подтвердить дату установки до среды.",
+      "answers": [
+        "The proposed timetable works for us. Could you provide written confirmation of the installation date by Wednesday?"
+      ],
+      "options": [],
+      "hint": "Сначала подтвердите согласие с графиком, затем попросите конкретное подтверждение.",
+      "explanation": "Сообщение ясно обозначает согласованный пункт и срок ответа.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Поручение руководителя: “Acknowledge receipt, request a revised estimate by Thursday, and keep the delivery date tentative.”\n\nПередайте три действия в деловом письме.",
+      "answers": [
+        "Please acknowledge receipt and send a revised estimate by Thursday. The delivery date remains tentative."
+      ],
+      "options": [],
+      "hint": "Передайте получение, новый срок и статус даты.",
+      "explanation": "Не выдавайте предварительную дату за подтверждённую.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "До какого срока нужно отправить подтверждение?",
+      "answers": [
+        "Wednesday noon",
+        "by Wednesday noon"
+      ],
+      "options": [],
+      "hint": "Прослушайте последнее предложение.",
+      "explanation": "Подтверждение нужно отправить до среды, полудня.",
+      "transcript": "The later slot is open until Wednesday noon. Please confirm before then.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The estimate includes installation but excludes travel. What should your reply do?",
+      "answers": [
+        "Ask whether travel costs can be added as a separate item"
+      ],
+      "options": [
+        "Ask whether travel costs can be added as a separate item",
+        "Assume travel is included",
+        "Confirm the full price without checking",
+        "Remove the installation request"
+      ],
+      "hint": "Clarify the scope before confirming the total.",
+      "explanation": "The email explicitly excludes travel, so ask for the missing cost rather than assume it.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.professional-correspondence.20",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "If we receive the revised estimate today, we ___ it with finance tomorrow.",
+      "answers": [
+        "will review"
+      ],
+      "options": [],
+      "hint": "Постройте реальное условие о будущем действии.",
+      "explanation": "В первой части используйте Present Simple, в главной — will review.",
+      "reviewContext": {
+        "context": "If we receive approval today, we ___ the final draft tomorrow.",
+        "hint": "Постройте реальное условие о будущем действии.",
+        "explanation": "В главной части первого условного предложения используйте will review."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.21",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы подтвердить, кто будет нашим контактным лицом на период проекта?",
+      "answers": [
+        "Could you confirm who our point of contact will be during the project"
+      ],
+      "options": [],
+      "hint": "Сформулируйте вежливую просьбу и используйте прямой порядок слов.",
+      "explanation": "После confirm: who our point of contact will be.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.professional-correspondence.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Supplier update: The revised estimate includes installation but excludes travel. The total is valid until 30 June. Please reply if this scope suits your team.\n\nWhich cost is excluded from the estimate? Answer with one word.",
+      "answers": [
+        "travel"
+      ],
+      "options": [],
+      "hint": "Найдите слово после excludes.",
+      "explanation": "В смету не включены travel costs.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Попросите поставщика прислать обновлённую смету к четвергу и указать отдельной строкой расходы на поездку.",
+      "answers": [
+        "Could you send the revised estimate by Thursday and list the travel costs separately"
+      ],
+      "options": [],
+      "hint": "Сформулируйте две связанные просьбы одним вежливым предложением.",
+      "explanation": "By Thursday задаёт срок, а separately уточняет способ указать расходы.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.professional-correspondence.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Project email: The supplier can deliver in June if the final specifications arrive by 20 May. The price is unchanged. A July slot must be confirmed by 15 May.\n\nWhat must arrive by 20 May for a June delivery? Answer with two words.",
+      "answers": [
+        "final specifications"
+      ],
+      "options": [],
+      "hint": "Найдите условие в первом предложении.",
+      "explanation": "Для июньской поставки нужны final specifications к 20 мая.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b2.writing.professional-correspondence"
+  ],
+  "modelPhrase": "Could you confirm who will be our point of contact for the revised timetable?",
+  "cluster": "Professional correspondence",
+  "theme": "work",
+  "status": "validated"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "a2.ask-to-repeat",
+  "level": "A2",
+  "title": "Попросить повторить",
+  "goal": "Попросить собеседника повторить сказанное или говорить немного медленнее.",
+  "rule": "Если вы не расслышали, вежливо попросите повторить: Could you say that again? Если собеседник говорит слишком быстро, попросите его говорить a bit more slowly; вариант a bit slower тоже естественен. После could используйте глагол без to.\n\nCould you say that again, please? — Не могли бы вы повторить, пожалуйста?\nCould you speak a bit more slowly? — Не могли бы вы говорить немного медленнее?",
+  "canDo": [
+    "Я могу вежливо попросить повторить сказанное или говорить медленнее."
+  ],
+  "modelPhrase": "Could you say that again, please?",
+  "theme": "people",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "a2.ask-to-repeat.recognition.address",
+      "prompt": "Что означает эта вежливая просьба?",
+      "context": "At a reception desk, you did not hear the street name in an address. You ask: “Could you say that again, please?”",
+      "answers": [
+        "Please repeat what you said."
+      ],
+      "options": [
+        "Please repeat what you said.",
+        "Please speak more slowly.",
+        "Please write a different address.",
+        "Please show me the way."
+      ],
+      "hint": "Здесь просят повторить уже сказанную информацию.",
+      "explanation": "Could you say that again? — вежливая просьба повторить; здесь вы не расслышали название улицы.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.ask-to-repeat.assembly.address",
+      "prompt": "Соберите вежливую просьбу из слов.",
+      "context": "Вы не расслышали номер дома, который назвали на стойке регистрации. Попросите повторить.",
+      "answers": [
+        "Could you say that again, please?"
+      ],
+      "options": [],
+      "tokens": [
+        "Could",
+        "you",
+        "say",
+        "that",
+        "again,",
+        "please?"
+      ],
+      "hint": "После Could you используйте say, затем добавьте that again.",
+      "explanation": "Could you say that again? просит повторить то, что вы не расслышали.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.ask-to-repeat.recall.address",
+      "prompt": "Напишите просьбу по-английски.",
+      "context": "На стойке регистрации вам быстро назвали адрес и номер дома. Попросите повторить номер немного медленнее.",
+      "answers": [
+        "Could you say the number again a bit more slowly, please?",
+        "Could you say that number again a bit more slowly, please?",
+        "Could you repeat the number a bit slower, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you; для скорости добавьте a bit more slowly или a bit slower.",
+      "explanation": "Say или repeat просит повторить номер; a bit more slowly и a bit slower просят говорить немного медленнее.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.ask-to-repeat.recognition.colleague",
+      "prompt": "Что именно вы просите сделать?",
+      "context": "During a video call, your colleague gives the next steps very quickly. You ask: “Could you speak a bit more slowly, please?”",
+      "answers": [
+        "Please slow down while speaking."
+      ],
+      "options": [
+        "Please slow down while speaking.",
+        "Please repeat the same sentence.",
+        "Please speak louder.",
+        "Please stop the meeting."
+      ],
+      "hint": "Речь не о повторении уже сказанной фразы, а о скорости речи.",
+      "explanation": "Could you speak a bit more slowly? просит коллегу говорить медленнее.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.ask-to-repeat.assembly.colleague",
+      "prompt": "Соберите просьбу к коллеге.",
+      "context": "Коллега быстро перечисляет шаги на видеозвонке. Попросите его говорить немного медленнее.",
+      "answers": [
+        "Could you speak a bit more slowly, please?"
+      ],
+      "options": [],
+      "tokens": [
+        "Could",
+        "you",
+        "speak",
+        "a",
+        "bit",
+        "more",
+        "slowly,",
+        "please?"
+      ],
+      "hint": "После Could you поставьте speak; a bit more slowly описывает скорость.",
+      "explanation": "Could you speak a bit more slowly, please? — вежливая просьба замедлить речь.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.ask-to-repeat.recall.colleague",
+      "prompt": "Напишите просьбу по-английски.",
+      "context": "Во время рабочего созвона коллега быстро назвал время встречи. Попросите повторить его медленнее.",
+      "answers": [
+        "Could you say that time again a bit more slowly, please?",
+        "Could you repeat that time a bit more slowly, please?",
+        "Could you repeat the time a bit slower, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you; повторите информацию и добавьте просьбу говорить медленнее.",
+      "explanation": "В новом рабочем контексте вы используете просьбу повторить информацию и замедлить речь.",
+      "lesson": 1,
+      "stage": "recall"
+    }
+  ]
+}

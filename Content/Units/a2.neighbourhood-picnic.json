@@ -1,0 +1,204 @@
+{
+  "id": "a2.neighbourhood-picnic",
+  "level": "A2",
+  "title": "План пикника с запасным вариантом",
+  "goal": "Договориться о пикнике и понятном плане на случай дождя.",
+  "rule": "First Conditional описывает реальное условие в будущем: if + Present Simple, will + base verb. Хороший план называет основное место, погодное условие и запасной вариант.\n\nIf it rains, we will use the community room.",
+  "exercises": [
+    {
+      "id": "a2.neighbourhood-picnic.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The picnic is at 13:00. Which sentence gives the plan and a weather condition clearly?",
+      "answers": [
+        "If it is sunny, we will meet in the park at 13:00."
+      ],
+      "options": [
+        "If it is sunny, we will meet in the park at 13:00.",
+        "We meet maybe park 13 sunny.",
+        "The picnic is perhaps tomorrow forever.",
+        "Everyone must choose the biggest umbrella."
+      ],
+      "hint": "Найдите условие и конкретное время.",
+      "explanation": "First conditional uses if + Present Simple, will + base verb.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "If it rains, we ___ meet in the community room.",
+      "answers": [
+        "will"
+      ],
+      "options": [],
+      "hint": "Введите вспомогательный глагол для второго действия.",
+      "explanation": "The result of a first conditional uses will.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите принести бутерброды, если будет солнечно.",
+      "answers": [
+        "If it is sunny, I will bring sandwiches."
+      ],
+      "options": [],
+      "hint": "Сначала назовите условие, затем практическое действие.",
+      "explanation": "If + Present Simple, will + base verb.",
+      "tokens": [
+        "If",
+        "it",
+        "is",
+        "sunny,",
+        "I",
+        "will",
+        "bring",
+        "sandwiches."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The neighbours will have a picnic at 13:00. If it rains, they will use the community room. Maya will bring lemonade; Sam will bring sandwiches.\n\nWhere will the picnic happen if it rains?\n\nAnswer with four words.",
+      "answers": [
+        "in the community room",
+        "at the community room"
+      ],
+      "options": [],
+      "hint": "Найдите предложение после If it rains.",
+      "explanation": "The community room is the rain plan.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Sam: попросите каждый предложить по одной вещи.",
+      "answers": [
+        "Could everyone bring one useful item?",
+        "Can we decide who brings food and drinks?"
+      ],
+      "options": [],
+      "hint": "Задайте практический вопрос о распределении вещей.",
+      "explanation": "A clear division of items makes the plan workable.",
+      "dialogue": "Maya: If it is sunny, we can meet outside.\n\nSam: And if it rains?\n\nMaya: We can use the room. I will bring lemonade.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите план пикника для соседей: время, место в хорошую погоду и запасной вариант.",
+      "answers": [
+        "We will meet in the park at 13:00 if it is sunny. If it rains, we will use the community room.",
+        "If the weather is good, we will meet in the park at 13:00. If it rains, the community room is the backup plan."
+      ],
+      "options": [],
+      "hint": "Сначала назовите основное место, затем запасной вариант.",
+      "explanation": "A real plan has a trigger, a main action and a fallback.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.07",
+      "prompt": "Переведите на английский",
+      "context": "Если пойдёт дождь, мы встретимся в комнате.",
+      "answers": [
+        "If it rains, we will meet in the room.",
+        "We will meet in the room if it rains.",
+        "If it rains, we will use the community room.",
+        "We will use the community room if it rains."
+      ],
+      "options": [],
+      "hint": "Условие if может стоять до или после основного предложения.",
+      "explanation": "Keep will in the result, not in the if-clause.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Maya пишет: “The forecast says rain later. Should we still meet in the park at one?” Ответьте коротким сообщением: подтвердите условный план и запасное место, затем попросите всех принести одну вещь.",
+      "answers": [
+        "Let’s meet in the park at one if the weather stays fine. If it rains, we can use the community room. Could everyone bring one snack or drink?",
+        "The park is good for one if it is sunny. If it rains, we should move to the community room. Please bring a snack or drink."
+      ],
+      "options": [],
+      "hint": "Назовите время, решение при дожде и одну просьбу.",
+      "explanation": "Оба ответа подтверждают план, содержат запасной вариант и отвечают на вопрос Maya.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.09",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Составьте две фразы для личного плана пикника: назовите основное место и запасной вариант на случай дождя.",
+      "answers": [
+        "We will meet in the park at one. If it rains, we can use the community room.",
+        "The picnic will be in the park if the weather is good. If it rains, we can meet in the community room."
+      ],
+      "options": [],
+      "hint": "Сначала назовите основное место, затем запасной вариант.",
+      "explanation": "Оба варианта связывают место встречи с понятным планом на случай дождя.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which bus should you take after 18:00?",
+      "answers": [
+        "bus 8"
+      ],
+      "options": [],
+      "hint": "Найдите указание, которое начинается с After 18:00.",
+      "explanation": "После 18:00 нужно ехать на автобусе 8.",
+      "transcript": "Bus service update\nBus 12 stops at Market Street every twenty minutes until 18:00. After 18:00, use bus 8.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Write two connected sentences about a picnic changed by rain. Facts: the group moved to the community room; Maya brought lemonade.",
+      "answers": [
+        "It rained, so we moved the picnic to the community room. Maya brought lemonade.",
+        "Because it rained, we had the picnic in the community room. Maya brought lemonade."
+      ],
+      "options": [],
+      "hint": "Назовите причину смены места и что принесла Maya.",
+      "explanation": "Оба варианта связывают дождь, запасное место и напиток Maya.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Maya writes: “Can you bring cups and plates to the picnic on Sunday? We will meet at one.” Reply: confirm you can bring plates, offer cups too, and confirm the time.",
+      "answers": [
+        "Yes, I can bring plates and cups on Sunday. See you at one.",
+        "I will bring the plates and some cups. I will meet you at one on Sunday."
+      ],
+      "options": [],
+      "hint": "Подтвердите две вещи и время встречи.",
+      "explanation": "Оба ответа подтверждают принадлежности и воскресную встречу в час.",
+      "openResponse": true,
+      "lesson": 2,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "We will meet in the park if the weather is good.",
+  "theme": "leisure",
+  "canDo": [
+    "ответить на сообщение о встрече, подтвердить план и запасной вариант на случай дождя.",
+    "прочитать маршрутное сообщение и написать о переносе пикника и нужных принадлежностях."
+  ],
+  "status": "validated"
+}

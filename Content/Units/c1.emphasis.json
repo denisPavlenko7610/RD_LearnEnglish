@@ -1,0 +1,69 @@
+{
+  "id": "c1.emphasis",
+  "level": "C1",
+  "title": "Акцент в формальной речи",
+  "goal": "Ознакомиться с инверсией после ограничительных выражений.",
+  "rule": "Предварительный модуль C1. После Only then / Not until в начале предложения возникает инверсия во главной части.\n\nOnly then did we understand the risk.\nNot until Friday did we receive confirmation.",
+  "exercises": [
+    {
+      "id": "c1.emphasis.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Only then ___ the full impact.",
+      "answers": [
+        "did we understand"
+      ],
+      "options": [
+        "we understood",
+        "did we understand",
+        "we did understood",
+        "understood we did"
+      ],
+      "hint": "Выражение Only then вынесено в начало.",
+      "explanation": "Инверсия: did + subject + base verb.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "c1.emphasis.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Not until Friday ___ we receive confirmation.",
+      "answers": [
+        "did"
+      ],
+      "options": [],
+      "hint": "Инверсия в Past Simple требует вспомогательного глагола.",
+      "explanation": "Not until Friday did we receive confirmation.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "c1.emphasis.03",
+      "prompt": "Переведите на английский",
+      "context": "Только тогда мы поняли риск. Начните с Only then.",
+      "answers": [
+        "Only then did we understand the risk"
+      ],
+      "options": [],
+      "hint": "После did используйте начальную форму understand.",
+      "explanation": "Only then did we understand the risk.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "c1.emphasis.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Only after the audit did the team discover the discrepancy. Before the audit, the figures had appeared consistent.\n\nWas the discrepancy discovered before the audit? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Only after указывает, когда стало известно о расхождении.",
+      "explanation": "Расхождение обнаружили только после аудита.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Hedging and emphasis",
+  "theme": "ideas",
+  "status": "validated"
+}

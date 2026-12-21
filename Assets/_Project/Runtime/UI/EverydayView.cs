@@ -9,316 +9,104 @@ using UnityEngine.UIElements;
 namespace LearnEnglish
 {
 	[RequireComponent(typeof(UIDocument))]
-	public sealed partial class EverydayView : MonoBehaviour
+	public sealed class EverydayView : MonoBehaviour
 	{
-		private const string Hidden = "hidden";
-		private const string Selected = "selected";
-		private const string MainNavigation = "mainNavigation";
-		private const string MainNavToday = "mainNavToday";
-		private const string MainNavPractice = "mainNavPractice";
-		private const string MainNavWords = "mainNavWords";
-		private const string MainNavProgress = "mainNavProgress";
-		private const string CafeUnit = "a1.services";
+		internal const string Hidden = "hidden";
+		internal const string Selected = "selected";
+		internal const string MainNavigation = "mainNavigation";
+		internal const string MainNavToday = "mainNavToday";
+		internal const string MainNavPractice = "mainNavPractice";
+		internal const string MainNavWords = "mainNavWords";
+		internal const string MainNavProgress = "mainNavProgress";
+		internal const string CafeUnit = "a1.services";
 		private const float CompactWidth = 1100;
 		private const string TokenPrefix = "token";
-		private const string WordTheme = "topic-words";
-		private const string PhrasalTheme = "topic-phrasal";
-		private const string ChoiceCorrect = "choice-correct";
-		private const string ChoiceWrong = "choice-wrong";
-		private const string ThemeCardPrefix = "theme";
+		internal const string WordTheme = "topic-words";
+		internal const string PhrasalTheme = "topic-phrasal";
+		internal const string ChoiceCorrect = "choice-correct";
+		internal const string ChoiceWrong = "choice-wrong";
+		internal const string ThemeCardPrefix = "theme";
 		private const string SubjectNameClass = "subject-name";
-		private const string SubjectRungClass = "subject-rung";
-		private const string SubjectRangeClass = "subject-range";
-		private const string SubjectEvidenceClass = "subject-evidence";
+		internal const string SubjectRungClass = "subject-rung";
+		internal const string SubjectRangeClass = "subject-range";
+		internal const string SubjectEvidenceClass = "subject-evidence";
 		private const string LadderRowPrefix = "ladderRow";
 		private const int LadderRowCount = 44;
-		private const string LadderLevelClass = "ladder-level";
-		private const string LadderTitleClass = "ladder-title";
-		private const string LadderTagClass = "ladder-tag";
-		private const string LadderEvidenceClass = "ladder-evidence";
-		private static readonly Ui[] TimeButtons = { Ui.time5, Ui.time10, Ui.time15 };
-		private Curriculum _curriculum;
-		private SkillCatalogIndex _skillCatalog;
+		internal const string LadderLevelClass = "ladder-level";
+		internal const string LadderTitleClass = "ladder-title";
+		internal const string LadderTagClass = "ladder-tag";
+		internal const string LadderEvidenceClass = "ladder-evidence";
+		internal ExercisePresenter ExercisePresenter { get; private set; }
+		internal MissionPresenter MissionPresenter { get; private set; }
+		internal NavigationPresenter NavigationPresenter { get; private set; }
+		internal PairsPresenter PairsPresenter { get; private set; }
+		internal PersonalVocabularyPresenter PersonalVocabularyPresenter { get; private set; }
+		internal PersonalVocabularyTransferPresenter PersonalVocabularyTransferPresenter { get; private set; }
+		internal PlacementPresenter PlacementPresenter { get; private set; }
+		internal PracticePresenter PracticePresenter { get; private set; }
+		internal ProgressPresenter ProgressPresenter { get; private set; }
+		internal RehearsalPresenter RehearsalPresenter { get; private set; }
+		internal SettingsPresenter SettingsPresenter { get; private set; }
+		internal StoriesPresenter StoriesPresenter { get; private set; }
+		internal VocabularyPresenter VocabularyPresenter { get; private set; }
+		private static readonly EverydayUi[] TimeButtons = { EverydayUi.time5, EverydayUi.time10, EverydayUi.time15 };
+		internal Curriculum Curriculum { get; set; }
+		internal SkillCatalogIndex SkillCatalog { get; set; }
 		private LessonDefinition[] _skillLessons = Array.Empty<LessonDefinition>();
 		private LocalizationService _strings;
-		private LessonSession _session;
-		private SettingsSession _settings;
-		private DailyWordReminderSession _dailyWordReminder;
-		private WeeklyReviewSession _weeklyReview;
-		private IClock _clock;
-		private bool _settingsOpen;
-		private string _homeNavigationTarget = MainNavToday;
-		private string _selectedNavigationTarget = MainNavToday;
+		internal LessonSession Session { get; set; }
+		internal SettingsSession SettingsSession { get; set; }
+		internal DailyWordReminderSession DailyWordReminderSession { get; set; }
+		internal WeeklyReviewSession WeeklyReviewSession { get; set; }
+		internal IClock Clock { get; set; }
+		internal bool SettingsOpen { get; set; }
+		internal string HomeNavigationTarget { get; set; } = MainNavToday;
+		internal string SelectedNavigationTarget { get; set; } = MainNavToday;
+		internal bool TodayDetailsOpen { get; set; }
 		private bool _lightReturnSuggested;
-		private VisualElement _root;
-		private int _selected;
-		private bool _lesson;
-		private bool _lessonExitOpen;
-		private bool _busy;
-		private bool _intro;
-		private bool _done;
+		internal VisualElement Root { get; set; }
+		internal int SelectedUnitIndex { get; set; }
+		internal bool LessonOpen { get; set; }
+		internal bool LessonExitOpen { get; set; }
+		internal bool Busy { get; set; }
+		internal bool IntroOpen { get; set; }
+		internal bool LessonDone { get; set; }
 		private Unit _doneUnit;
 		private Exercise _doneExercise;
 		private int _adviceTarget;
-		private string[] _options;
-		private string _track;
-		private string _subject;
-		private Button[] _ladderRows;
-		private int[] _ladderUnits = Array.Empty<int>();
+		internal string[] Options { get; set; }
+		internal string Track { get; set; }
+		internal string Subject { get; set; }
+		internal Button[] LadderRows { get; set; }
+		internal int[] LadderUnits { get; set; } = Array.Empty<int>();
 		private bool _closing;
-		private SessionBudget _budget;
-		private string _previewUnitId;
-		private bool _rulePreviewOpen;
-		private string[] _tokens;
-		private Button[] _tokenButtons;
-		private readonly List<int> _pickedTokens = new();
+		internal SessionBudget Budget { get; set; }
+		internal string PreviewUnitId { get; set; }
+		internal bool RulePreviewOpen { get; set; }
+		internal string[] Tokens { get; set; }
+		internal Button[] TokenButtons { get; set; }
+		internal List<int> PickedTokens { get; } = new();
 
-		private enum Ui
+		private void Awake() => CreatePresenters();
+
+		private void CreatePresenters()
 		{
-			brand,
-			tagline,
-			eyebrow,
-			headline,
-			subtitle,
-			continueButton,
-			reviewButton,
-			checkpointRecovery,
-			checkpointRecoveryTitle,
-			checkpointRecoveryNote,
-			checkpointDiscard,
-			courseLabel,
-			previousUnit,
-			nextUnit,
-			startButton,
-			homeButton,
-			hintButton,
-			ruleButton,
-			checkButton,
-			skipButton,
-			advanceButton,
-			retryButton,
-			dismissButton,
-			pilotNotice,
-			homeScreen,
-			lessonScreen,
-			statSeen,
-			statRecall,
-			statDelayed,
-			statSeenLabel,
-			statRecallLabel,
-			statDelayedLabel,
-			appRoot,
-			settingsButton,
-			settingsScreen,
-			settingsTitle,
-			settingsSubtitle,
-			pictureAttributionNote,
-			pictureAttributionLicense,
-			pictureAttributionText,
-			settingsDone,
-			settingsStatus,
-			reviewCount,
-			topicTitle,
-			topicGoal,
-			topicProgress,
-			topicRule,
-			unitCounter,
-			lessonLevel,
-			lessonTopic,
-			lessonEvidence,
-			lessonStep,
-			lessonDone,
-			doneTitle,
-			doneNote,
-			doneContinue,
-			doneHome,
-			prompt,
-			context,
-			answerControls,
-			choices,
-			answerInput,
-			assistedStatus,
-			reference,
-			referenceTitle,
-			referenceText,
-			feedback,
-			feedbackTitle,
-			expectedAnswer,
-			selfReportButton,
-			selfReportStatus,
-			explanation,
-			saveStatus,
-			topicImage,
-			levelA0,
-			levelA1,
-			levelA2,
-			levelB1,
-			levelB2,
-			levelC1,
-			option0,
-			option1,
-			option2,
-			option3,
-			lessonIntro,
-			introTitle,
-			introRule,
-			beginButton,
-			exerciseBody,
-			progressTitle,
-			topicDialogue,
-			dialogueText,
-			filterAll,
-			filterWords,
-			filterPhrasal,
-			levelTabs,
-			subjectTabs,
-			doneCanDoTitle,
-			doneCanDo,
-			doneCanDoNote,
-			donePractice,
-			doneTip,
-			rateTitle,
-			rateRow,
-			rateEasy,
-			rateRight,
-			rateHard,
-			rateThanks,
-			coldRecallNote,
-			coldRecallButton,
-			placementScreen,
-			placementTitle,
-			placementNote,
-			placementStep,
-			placementQuestion,
-			placementPrompt,
-			placementText,
-			place0,
-			place1,
-			place2,
-			place3,
-			placeUnknown,
-			placeLeave,
-			placementResult,
-			placementResultTitle,
-			placementReason,
-			placementResultNote,
-			placementStart,
-			placementManual,
-			placementAgain,
-			placementDiagnosticsButton,
-			placementDiagnostics,
-			placementProbeTitle,
-			placementProbeNote,
-			placementWritingTitle,
-			placementWritingPrompt,
-			placementWritingInput,
-			placementWritingCheck,
-			placementWritingStatus,
-			placementWritingSamples,
-			placementSpeakingTitle,
-			placementSpeakingPrompt,
-			placementSpeakingNeedSupport,
-			placementSpeakingFamiliar,
-			placementSpeakingDetailed,
-			placementSpeakingStatus,
-			placementProbeSkip,
-			placementProbeManual,
-			placementButton,
-			welcomeFind,
-			welcomeFindNote,
-			timeCard,
-			timeTitle,
-			timeRow,
-			time5,
-			time10,
-			time15,
-			timeFree,
-			timeNote,
-			todayGoal,
-			todayComposition,
-			adviceCard,
-			adviceNote,
-			adviceMove,
-			adviceStay,
-			welcomeCard,
-			welcomeTitle,
-			welcomeNote,
-			welcomeZero,
-			welcomeZeroNote,
-			welcomeChoose,
-			welcomeChooseNote,
-			subjectNote,
-			subjectAll,
-			ladder,
-			ladderTitle,
-			assembly,
-			assemblyAnswer,
-			assemblyUndo,
-			pairs,
-			topicPreview,
-			topicLevel,
-			topicMeter,
-			previewRule,
-			vocabularyButton,
-			pictureVocabularyButton,
-			pictureVocabularyCard,
-			pictureVocabularyImage,
-			pictureVocabularyTerm,
-			pictureVocabularyMeaning,
-			pictureVocabularySave,
-			pictureVocabularySpeak,
-			vocabularySpeechStatus,
-			personalVocabularySpeechStatus,
-			personalVocabularyButton,
-			vocabularyScreen,
-			personalVocabularyScreen,
-			personalVocabularyList,
-			vocabularyBack,
-			vocabularyTitle,
-			vocabularySearch,
-			vocabularyLevel,
-			vocabularyKind,
-			vocabularyScope,
-			vocabularyTheme,
-			phrasebookButton,
-			vocabularyEmpty,
-			vocabularyPrevious,
-			vocabularyNext,
-			vocabularyPage,
-			vocabularySources,
-			personalVocabularyBack,
-			personalVocabularyTitle,
-			personalVocabularySearch,
-			personalVocabularyAdd,
-			personalVocabularyEmpty,
-			personalVocabularyNotice,
-			personalVocabularyStatus,
-			personalVocabularyRetry,
-			personalVocabularyPrevious,
-			personalVocabularyNext,
-			personalVocabularyPage,
-			personalEntryForm,
-			personalEntryFormTitle,
-			personalEntryTerm,
-			personalEntryMeaning,
-			personalEntryExample,
-			personalEntrySourceNote,
-			personalEntrySave,
-			personalEntryCancel,
-			personalDeleteConfirmation,
-			personalDeletePrompt,
-			personalDeleteConfirm,
-			personalDeleteCancel,
-			addExerciseToPersonalVocabulary,
-			modelPractice,
-			modelInstruction,
-			modelPhrase,
-			sourcePractice,
-			sourceTranscript,
-			recordModel,
-			playRecording,
-			clearRecording,
-			recordingStatus
+			if (ExercisePresenter != null)
+				return;
+
+			ExercisePresenter = new ExercisePresenter(this);
+			MissionPresenter = new MissionPresenter(this);
+			NavigationPresenter = new NavigationPresenter(this);
+			PairsPresenter = new PairsPresenter(this);
+			PersonalVocabularyPresenter = new PersonalVocabularyPresenter(this);
+			PersonalVocabularyTransferPresenter = new PersonalVocabularyTransferPresenter(this);
+			PlacementPresenter = new PlacementPresenter(this);
+			PracticePresenter = new PracticePresenter(this);
+			ProgressPresenter = new ProgressPresenter(this);
+			RehearsalPresenter = new RehearsalPresenter(this);
+			SettingsPresenter = new SettingsPresenter(this);
+			StoriesPresenter = new StoriesPresenter(this);
+			VocabularyPresenter = new VocabularyPresenter(this);
 		}
 
 		public void Construct(
@@ -346,25 +134,28 @@ namespace LearnEnglish
 			IWordSpeech wordSpeech = null
 		)
 		{
-			if (_session != null)
+			if (Session != null)
 				throw new InvalidOperationException("View already constructed.");
 
-			_curriculum = curriculum;
-			_skillCatalog = skillCatalog;
+			CreatePresenters();
+
+			Curriculum = curriculum;
+			SkillCatalog = skillCatalog;
 			_skillLessons = skillLessons ?? Array.Empty<LessonDefinition>();
 			_strings = strings;
-			_settings = settings ?? throw new ArgumentNullException(nameof(settings));
-			_dailyWordReminder = dailyWordReminder;
-			_wordSpeech = wordSpeech;
-			_weeklyReview = weeklyReview;
-			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
-			_lightReturnSuggested = _settings.ShouldOfferLightReturn(_clock.UtcNow);
-			_missionSessionFactory = missionSessionFactory;
-			_personalVocabulary = personalVocabulary ?? throw new ArgumentNullException(nameof(personalVocabulary));
-			_personalVocabularyTransfer = personalVocabularyTransfer;
-			_budget = new SessionBudget(_clock);
-			_budget.Choose(_lightReturnSuggested ? 5 : 10);
-			_session = new LessonSession(
+			SettingsSession = settings ?? throw new ArgumentNullException(nameof(settings));
+			DailyWordReminderSession = dailyWordReminder;
+			VocabularyPresenter.WordSpeech = wordSpeech;
+			WeeklyReviewSession = weeklyReview;
+			Clock = clock ?? throw new ArgumentNullException(nameof(clock));
+			_lightReturnSuggested = SettingsSession.ShouldOfferLightReturn(Clock.UtcNow);
+			MissionPresenter.MissionSessionFactory = missionSessionFactory;
+			PersonalVocabularyPresenter.PersonalVocabularySession = personalVocabulary
+				?? throw new ArgumentNullException(nameof(personalVocabulary));
+			PersonalVocabularyTransferPresenter.PersonalVocabularyTransferService = personalVocabularyTransfer;
+			Budget = new SessionBudget(Clock);
+			Budget.Choose(_lightReturnSuggested ? 5 : 10);
+			Session = new LessonSession(
 				curriculum,
 				repository,
 				profile,
@@ -377,180 +168,191 @@ namespace LearnEnglish
 				checkpointInSkillProfile,
 				checkpointConflict
 			);
-			_root = GetComponent<UIDocument>().rootVisualElement;
-			foreach (Ui id in new[]
+			Root = GetComponent<UIDocument>().rootVisualElement;
+			foreach (EverydayUi id in new[]
 				{
-					Ui.brand, Ui.tagline, Ui.eyebrow, Ui.headline, Ui.subtitle, Ui.courseLabel, Ui.pilotNotice,
-					Ui.progressTitle, Ui.topicDialogue, Ui.statSeenLabel, Ui.statRecallLabel, Ui.statDelayedLabel,
-					Ui.settingsTitle, Ui.settingsSubtitle, Ui.pictureAttributionNote,
-					Ui.welcomeTitle, Ui.welcomeNote, Ui.welcomeZeroNote,
-					Ui.welcomeChooseNote, Ui.checkpointRecoveryTitle, Ui.checkpointRecoveryNote,
-					Ui.doneCanDoTitle, Ui.doneCanDoNote, Ui.rateTitle, Ui.rateThanks, Ui.coldRecallNote,
-					Ui.timeTitle, Ui.timeNote
+					EverydayUi.brand, EverydayUi.tagline, EverydayUi.eyebrow, EverydayUi.headline, EverydayUi.subtitle,
+					EverydayUi.courseLabel, EverydayUi.pilotNotice,
+					EverydayUi.progressTitle, EverydayUi.topicDialogue, EverydayUi.statSeenLabel,
+					EverydayUi.statRecallLabel, EverydayUi.statDelayedLabel,
+					EverydayUi.settingsTitle, EverydayUi.settingsSubtitle, EverydayUi.pictureAttributionNote,
+					EverydayUi.welcomeTitle, EverydayUi.welcomeNote, EverydayUi.welcomeZeroNote,
+					EverydayUi.welcomeChooseNote, EverydayUi.checkpointRecoveryTitle, EverydayUi.checkpointRecoveryNote,
+					EverydayUi.doneCanDoTitle, EverydayUi.doneCanDoNote, EverydayUi.rateTitle, EverydayUi.rateThanks,
+					EverydayUi.coldRecallNote,
+					EverydayUi.timeTitle, EverydayUi.timeNote
 				})
 				L(id).text = T(id.ToString());
-			foreach (Ui id in new[]
+			foreach (EverydayUi id in new[]
 				{
-					Ui.continueButton, Ui.reviewButton, Ui.previousUnit, Ui.nextUnit, Ui.startButton, Ui.homeButton,
-					Ui.hintButton, Ui.ruleButton, Ui.checkButton, Ui.skipButton, Ui.advanceButton, Ui.retryButton,
-					Ui.dismissButton,
-					Ui.settingsButton, Ui.settingsDone, Ui.doneContinue, Ui.doneHome, Ui.welcomeZero, Ui.welcomeChoose,
-					Ui.checkpointDiscard, Ui.rateEasy, Ui.rateRight, Ui.rateHard, Ui.coldRecallButton, Ui.adviceStay,
-					Ui.timeFree, Ui.selfReportButton
+					EverydayUi.continueButton, EverydayUi.reviewButton, EverydayUi.previousUnit, EverydayUi.nextUnit,
+					EverydayUi.startButton, EverydayUi.homeButton,
+					EverydayUi.hintButton, EverydayUi.ruleButton, EverydayUi.checkButton, EverydayUi.skipButton,
+					EverydayUi.advanceButton, EverydayUi.retryButton,
+					EverydayUi.dismissButton,
+					EverydayUi.settingsButton, EverydayUi.settingsDone, EverydayUi.doneContinue, EverydayUi.doneHome,
+					EverydayUi.welcomeZero, EverydayUi.welcomeChoose,
+					EverydayUi.checkpointDiscard, EverydayUi.rateEasy, EverydayUi.rateRight, EverydayUi.rateHard,
+					EverydayUi.coldRecallButton, EverydayUi.adviceStay,
+					EverydayUi.timeFree, EverydayUi.selfReportButton
 				})
 				B(id).text = T(id.ToString());
-			B(Ui.settingsButton).clicked += ToggleSettings;
-			B(Ui.settingsDone).clicked += CloseSettings;
-			BindMainNavigation();
+			B(EverydayUi.settingsButton).clicked += SettingsPresenter.ToggleSettings;
+			B(EverydayUi.settingsDone).clicked += SettingsPresenter.CloseSettings;
+			NavigationPresenter.BindMainNavigation();
 			L("focusTitle").text = T("focusTitle");
 			L("focusNote").text = T("focusNote");
 			L("dailyWordReminderTitle").text = T("dailyWordReminderTitle");
 			L("dailyWordReminderNote").text = T("dailyWordReminderNote");
-			var dailyWordReminderToggle = _root.Q<Toggle>("dailyWordReminderToggle");
+			var dailyWordReminderToggle = Root.Q<Toggle>("dailyWordReminderToggle");
 			dailyWordReminderToggle.label = T("dailyWordReminderLabel");
-			dailyWordReminderToggle.SetValueWithoutNotify(_settings.DailyWordReminderEnabled);
-			ShowDailyWordReminder(_dailyWordReminder?.IsSupported == true);
-			dailyWordReminderToggle.RegisterValueChangedCallback(evt => SetDailyWordReminder(evt.newValue));
+			dailyWordReminderToggle.SetValueWithoutNotify(SettingsSession.DailyWordReminderEnabled);
+			SettingsPresenter.ShowDailyWordReminder(DailyWordReminderSession?.IsSupported == true);
+			dailyWordReminderToggle.RegisterValueChangedCallback(evt =>
+				SettingsPresenter.SetDailyWordReminder(evt.newValue));
 			foreach (string focus in StudyFocus.All)
 			{
 				string captured = focus;
 				var button = B("focus" + char.ToUpperInvariant(focus[0]) + focus.Substring(1));
 				button.text = T(button.name);
-				button.clicked += () => SelectFocus(captured);
+				button.clicked += () => SettingsPresenter.SelectFocus(captured);
 			}
 			foreach (string theme in AppThemes.All)
 			{
 				string captured = theme;
-				string card = ThemeCardName(theme);
+				string card = SettingsPresenter.ThemeCardName(theme);
 				L(card + "Name").text = T(card + "Name");
 				L(card + "Note").text = T(card + "Note");
 				L(card + "Tag").text = T("themeSelected");
-				_root.Q<Button>(card).clicked += () => SelectTheme(captured);
+				Root.Q<Button>(card).clicked += () => SettingsPresenter.SelectTheme(captured);
 			}
-			ApplyTheme();
-			RenderFocus();
+			SettingsPresenter.ApplyTheme();
+			SettingsPresenter.RenderFocus();
 			Input.label = T("answerLabel");
-			B(Ui.beginButton).text = T("beginButton");
-			B(Ui.beginButton).clicked += BeginPractice;
-			L(Ui.modelInstruction).text = T("modelPractice");
-			BindRehearsal();
-			B(Ui.continueButton).clicked += Continue;
-			B(Ui.checkpointDiscard).clicked += DiscardUnavailableCheckpoint;
-			B(Ui.reviewButton).clicked += StartReviewOnly;
-			B(Ui.startButton).clicked += StartTopic;
-			B(Ui.previousUnit).clicked += () => MoveTopic(-1);
-			B(Ui.nextUnit).clicked += () => MoveTopic(1);
-			B(Ui.homeButton).clicked += BackFromLesson;
+			B(EverydayUi.beginButton).text = T("beginButton");
+			B(EverydayUi.beginButton).clicked += BeginPractice;
+			L(EverydayUi.modelInstruction).text = T("modelPractice");
+			RehearsalPresenter.BindRehearsal();
+			B(EverydayUi.continueButton).clicked += Continue;
+			B(EverydayUi.checkpointDiscard).clicked += DiscardUnavailableCheckpoint;
+			B(EverydayUi.reviewButton).clicked += StartReviewOnly;
+			B(EverydayUi.startButton).clicked += StartTopic;
+			B(EverydayUi.previousUnit).clicked += () => PracticePresenter.MoveTopic(-1);
+			B(EverydayUi.nextUnit).clicked += () => PracticePresenter.MoveTopic(1);
+			B(EverydayUi.homeButton).clicked += VocabularyPresenter.BackFromLesson;
 			B("lessonExitStay").clicked += CancelLessonExit;
 			B("lessonExitConfirm").clicked += ConfirmLessonExit;
-			B(Ui.welcomeZero).clicked += StartFromZero;
-			B(Ui.welcomeChoose).clicked += ChooseMyself;
-			B(Ui.rateEasy).clicked += () => RateLesson(DifficultyAnswer.TooEasy);
-			B(Ui.rateRight).clicked += () => RateLesson(DifficultyAnswer.Right);
-			B(Ui.rateHard).clicked += () => RateLesson(DifficultyAnswer.TooHard);
-			foreach (Ui id in TimeButtons)
+			B(EverydayUi.welcomeZero).clicked += StartFromZero;
+			B(EverydayUi.welcomeChoose).clicked += ChooseMyself;
+			B(EverydayUi.rateEasy).clicked += () => RateLesson(DifficultyAnswer.TooEasy);
+			B(EverydayUi.rateRight).clicked += () => RateLesson(DifficultyAnswer.Right);
+			B(EverydayUi.rateHard).clicked += () => RateLesson(DifficultyAnswer.TooHard);
+			foreach (EverydayUi id in TimeButtons)
 			{
 				int minutes = int.Parse(id.ToString().Substring(4));
-				B(id).text = id == Ui.time5 ? T("timeLightOption") : T("timeOption", minutes);
+				B(id).text = id == EverydayUi.time5 ? T("timeLightOption") : T("timeOption", minutes);
 				B(id).clicked += () => ChooseTime(minutes);
 			}
-			B(Ui.timeFree).clicked += () => ChooseTime(0);
-			B(Ui.adviceMove).clicked += AcceptAdvice;
-			B(Ui.adviceStay).clicked += DismissAdvice;
-			B(Ui.doneContinue).clicked += ContinueLesson;
-			B(Ui.doneHome).clicked += BackFromLesson;
-			B(Ui.coldRecallButton).clicked += StartColdRecall;
-			B(Ui.hintButton).clicked += ShowNextHint;
-			B(Ui.ruleButton).clicked += () => ShowReference(true);
-			B(Ui.skipButton).clicked += SkipCurrent;
-			B(Ui.dismissButton).clicked += () => Show(Ui.reference, false);
-			B(Ui.checkButton).clicked += Check;
-			B(Ui.advanceButton).clicked += Advance;
-			B(Ui.retryButton).clicked += Save;
-			B(Ui.selfReportButton).clicked += SaveSelfReport;
-			B(Ui.previewRule).clicked += ToggleRulePreview;
-			B(Ui.filterAll).text = T("filterAll");
-			B(Ui.filterWords).text = T("filterWords");
-			B(Ui.filterPhrasal).text = T("filterPhrasal");
-			B(Ui.filterAll).clicked += () => SelectTrack(null);
-			B(Ui.filterWords).clicked += () => SelectTrack(Unit.WordTrack);
-			B(Ui.filterPhrasal).clicked += () => SelectTrack(Unit.PhrasalTrack);
-			B(Ui.subjectAll).text = T("subjectAll");
-			B(Ui.subjectAll).clicked += () => SelectSubject(null);
+			B(EverydayUi.timeFree).clicked += () => ChooseTime(0);
+			B(EverydayUi.adviceMove).clicked += AcceptAdvice;
+			B(EverydayUi.adviceStay).clicked += DismissAdvice;
+			B(EverydayUi.doneContinue).clicked += ContinueLesson;
+			B(EverydayUi.doneHome).clicked += VocabularyPresenter.BackFromLesson;
+			B(EverydayUi.coldRecallButton).clicked += StartColdRecall;
+			B(EverydayUi.hintButton).clicked += ExercisePresenter.ShowNextHint;
+			B(EverydayUi.ruleButton).clicked += () => ExercisePresenter.ShowReference(true);
+			B(EverydayUi.skipButton).clicked += ExercisePresenter.SkipCurrent;
+			B(EverydayUi.dismissButton).clicked += () => Show(EverydayUi.reference, false);
+			B(EverydayUi.checkButton).clicked += ExercisePresenter.Check;
+			B(EverydayUi.advanceButton).clicked += Advance;
+			B(EverydayUi.retryButton).clicked += Save;
+			B(EverydayUi.selfReportButton).clicked += ExercisePresenter.SaveSelfReport;
+			B(EverydayUi.previewRule).clicked += PracticePresenter.ToggleRulePreview;
+			B(EverydayUi.filterAll).text = T("filterAll");
+			B(EverydayUi.filterWords).text = T("filterWords");
+			B(EverydayUi.filterPhrasal).text = T("filterPhrasal");
+			B(EverydayUi.filterAll).clicked += () => PracticePresenter.SelectTrack(null);
+			B(EverydayUi.filterWords).clicked += () => PracticePresenter.SelectTrack(Unit.WordTrack);
+			B(EverydayUi.filterPhrasal).clicked += () => PracticePresenter.SelectTrack(Unit.PhrasalTrack);
+			B(EverydayUi.subjectAll).text = T("subjectAll");
+			B(EverydayUi.subjectAll).clicked += () => PracticePresenter.SelectSubject(null);
 			foreach (string subject in Themes.Ids)
 			{
 				string captured = subject;
-				var button = _root.Q<Button>(SubjectButtonName(subject));
+				var button = Root.Q<Button>(SubjectButtonName(subject));
 				button.Q<Label>(className: SubjectNameClass).text = T("subject_" + subject);
-				button.clicked += () => SelectSubject(captured);
+				button.clicked += () => PracticePresenter.SelectSubject(captured);
 			}
-			_ladderRows = Enumerable.Range(0, LadderRowCount)
-				.Select(i => _root.Q<Button>(LadderRowPrefix + i.ToString("00"))).ToArray();
-			for (int i = 0; i < _ladderRows.Length; i++)
+			LadderRows = Enumerable.Range(0, LadderRowCount)
+				.Select(i => Root.Q<Button>(LadderRowPrefix + i.ToString("00"))).ToArray();
+			for (int i = 0; i < LadderRows.Length; i++)
 			{
 				int row = i;
-				_ladderRows[i].clicked += () => SelectLadderRow(row);
+				LadderRows[i].clicked += () => PracticePresenter.SelectLadderRow(row);
 			}
-			B(Ui.assemblyUndo).text = T("assemblyUndo");
-			B(Ui.assemblyUndo).clicked += UndoToken;
-			_tokenButtons = Enumerable.Range(0, Exercise.MaxTiles).Select(i => _root.Q<Button>(TokenPrefix + i))
+			B(EverydayUi.assemblyUndo).text = T("assemblyUndo");
+			B(EverydayUi.assemblyUndo).clicked += ExercisePresenter.UndoToken;
+			TokenButtons = Enumerable.Range(0, Exercise.MaxTiles).Select(i => Root.Q<Button>(TokenPrefix + i))
 				.ToArray();
-			for (int i = 0; i < _tokenButtons.Length; i++)
+			for (int i = 0; i < TokenButtons.Length; i++)
 			{
 				int index = i;
-				_tokenButtons[i].clicked += () => PickToken(index);
+				TokenButtons[i].clicked += () => ExercisePresenter.PickToken(index);
 			}
-			B(Ui.levelA0).text = T("levelStart");
-			foreach (Ui id in new[] { Ui.levelA0, Ui.levelA1, Ui.levelA2, Ui.levelB1, Ui.levelB2, Ui.levelC1 })
+			B(EverydayUi.levelA0).text = T("levelStart");
+			foreach (EverydayUi id in new[] { EverydayUi.levelA0, EverydayUi.levelA1, EverydayUi.levelA2,
+				EverydayUi.levelB1, EverydayUi.levelB2, EverydayUi.levelC1 })
 			{
-				Ui captured = id;
-				B(id).clicked += () => SelectLevel(captured.ToString().Substring(5));
+				EverydayUi captured = id;
+				B(id).clicked += () => PracticePresenter.SelectLevel(captured.ToString().Substring(5));
 			}
-			foreach (Ui id in new[] { Ui.option0, Ui.option1, Ui.option2, Ui.option3 })
+			foreach (EverydayUi id in new[] { EverydayUi.option0, EverydayUi.option1, EverydayUi.option2,
+				EverydayUi.option3 })
 			{
-				int index = (int)id - (int)Ui.option0;
-				B(id).clicked += () => Submit(_options[index]);
+				int index = (int)id - (int)EverydayUi.option0;
+				B(id).clicked += () => ExercisePresenter.Submit(Options[index]);
 			}
-			_root.RegisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
-			_root.RegisterCallback<GeometryChangedEvent>(OnGeometry);
-			_selected = Math.Max(0, Array.FindIndex(curriculum.units, x => x.id == profile.lastUnit));
-			BindVocabulary();
-			BindPairs();
-			BindPlacement();
-			BindMissionUi();
-			_storyProgress = storyProgress;
-			BindStoryUi();
-			BindProgressUi();
+			Root.RegisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
+			Root.RegisterCallback<GeometryChangedEvent>(OnGeometry);
+			SelectedUnitIndex = Math.Max(0, Array.FindIndex(curriculum.units, x => x.id == profile.lastUnit));
+			VocabularyPresenter.BindVocabulary();
+			PairsPresenter.BindPairs();
+			PlacementPresenter.BindPlacement();
+			MissionPresenter.BindMissionUi();
+			StoriesPresenter.StoryProgressSession = storyProgress;
+			StoriesPresenter.BindStoryUi();
+			ProgressPresenter.BindProgressUi();
 			ShowHome();
 		}
 
-		private VisualElement E(Ui id) => _root.Q(id.ToString());
-		private VisualElement E(string name) => _root.Q(name);
-		private Label L(Ui id) => _root.Q<Label>(id.ToString());
-		private Label L(string name) => _root.Q<Label>(name);
-		private Button B(Ui id) => _root.Q<Button>(id.ToString());
-		private Button B(string name) => _root.Q<Button>(name);
-		private TextField Input => _root.Q<TextField>(Ui.answerInput.ToString());
-		private string T(string key, params object[] arguments) => _strings.Get(key, arguments);
-		private void Show(Ui id, bool visible)
+		internal VisualElement E(EverydayUi id) => Root.Q(id.ToString());
+		internal VisualElement E(string name) => Root.Q(name);
+		internal Label L(EverydayUi id) => Root.Q<Label>(id.ToString());
+		internal Label L(string name) => Root.Q<Label>(name);
+		internal Button B(EverydayUi id) => Root.Q<Button>(id.ToString());
+		internal Button B(string name) => Root.Q<Button>(name);
+		internal TextField Input => Root.Q<TextField>(EverydayUi.answerInput.ToString());
+		internal string T(string key, params object[] arguments) => _strings.Get(key, arguments);
+		internal void Show(EverydayUi id, bool visible)
 		{
 			var element = E(id);
-			if (!visible && (id == Ui.vocabularyScreen || id == Ui.personalVocabularyScreen || id == Ui.personalVocabularyList)
+			if (!visible && (id == EverydayUi.vocabularyScreen || id == EverydayUi.personalVocabularyScreen ||
+				id == EverydayUi.personalVocabularyList)
 				&& !element.ClassListContains(Hidden))
-				StopWordSpeech();
+				VocabularyPresenter.StopWordSpeech();
 			element.EnableInClassList(Hidden, !visible);
-			UpdateMainNavigation();
+			NavigationPresenter.UpdateMainNavigation();
 		}
 
-		private void Show(string name, bool visible)
+		internal void Show(string name, bool visible)
 		{
 			E(name).EnableInClassList(Hidden, !visible);
-			UpdateMainNavigation();
+			NavigationPresenter.UpdateMainNavigation();
 		}
 
-		private void FocusAndReveal(VisualElement element)
+		internal void FocusAndReveal(VisualElement element)
 		{
-			var scroll = _root.Q<ScrollView>(Ui.lessonScreen.ToString());
+			var scroll = Root.Q<ScrollView>(EverydayUi.lessonScreen.ToString());
 			if (!CanFocus(element))
 				return;
 
@@ -587,135 +389,129 @@ namespace LearnEnglish
 
 		private void FocusCurrentResponse()
 		{
-			if (_session == null)
+			if (Session == null)
 				return;
 
 			VisualElement target = Input;
-			if (_session.UsesChoices)
-				target = B(Ui.option0);
-			else if (_session.UsesAssembly)
-				target = _tokenButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
-			else if (_session.UsesPairs)
-				target = _pairLeftButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
+			if (Session.UsesChoices)
+				target = B(EverydayUi.option0);
+			else if (Session.UsesAssembly)
+				target = TokenButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
+			else if (Session.UsesPairs)
+				target = PairsPresenter.PairLeftButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
 
 			if (target != null)
 				FocusAndReveal(target);
 		}
 
 		private void OnGeometry(GeometryChangedEvent evt) =>
-			_root.EnableInClassList("compact", evt.newRect.width < CompactWidth);
+			Root.EnableInClassList("compact", evt.newRect.width < CompactWidth);
 
-		private void ShowHome()
+		internal void ShowHome()
 		{
-			if (_busy || _session.HasPendingSave || _personalVocabulary.HasPendingSave || _storyProgress?.HasPendingSave == true)
+			if (Busy || Session.HasPendingSave ||
+				PersonalVocabularyPresenter.PersonalVocabularySession.HasPendingSave ||
+				StoriesPresenter.StoryProgressSession?.HasPendingSave == true)
 				return;
 
-			_lesson = false;
-			_done = false;
+			LessonOpen = false;
+			LessonDone = false;
 			_doneUnit = null;
 			_doneExercise = null;
-			ClearRehearsal();
-			_settingsOpen = false;
-			_vocabularyOpen = false;
-			_personalVocabularyOpen = false;
-			_returnToPersonalVocabulary = false;
-			_returnToVocabulary = false;
-			_placementOpen = false;
-			_progressOpen = false;
-			Show(Ui.placementScreen, false);
-			Show(Ui.vocabularyScreen, false);
-			Show(Ui.personalVocabularyScreen, false);
+			RehearsalPresenter.ClearRehearsal();
+			SettingsOpen = false;
+			VocabularyPresenter.VocabularyOpen = false;
+			PersonalVocabularyPresenter.PersonalVocabularyOpen = false;
+			PersonalVocabularyPresenter.ReturnToPersonalVocabulary = false;
+			VocabularyPresenter.ReturnToVocabulary = false;
+			PlacementPresenter.PlacementOpen = false;
+			ProgressPresenter.ProgressOpen = false;
+			Show(EverydayUi.placementScreen, false);
+			Show(EverydayUi.vocabularyScreen, false);
+			Show(EverydayUi.personalVocabularyScreen, false);
 			Show("storyScreen", false);
 			Show("progressScreen", false);
-			Show(Ui.homeScreen, true);
-			Show(Ui.lessonScreen, false);
-			Show(Ui.settingsScreen, false);
-			B(Ui.settingsButton).EnableInClassList(Selected, false);
-			var mappedExerciseIds = new HashSet<string>(_skillCatalog?.LegacyMappedExerciseIds ?? Array.Empty<string>(),
-				StringComparer.Ordinal);
-			var items = _session.Profile.items.Where(item => !mappedExerciseIds.Contains(item.id)).ToArray();
-			var skillProgress = _session.SkillProfile.skills;
-			L(Ui.statSeen).text = (items.Length + skillProgress.Count(progress =>
-				progress.history.Any(evidence => evidence.result != AttemptOutcome.SelfReported))).ToString();
-			L(Ui.statRecall).text = (items.Count(item => item.recalls > 0) +
-				skillProgress.Count(progress => progress.independentCount > 0)).ToString();
-			L(Ui.statDelayed).text = (items.Count(item => item.delayedRecalls > 0) +
-				skillProgress.Count(progress => !string.IsNullOrEmpty(progress.lastDelayedRecallUtc))).ToString();
-			int pending = _session.PendingCount(_clock.UtcNow);
-			L(Ui.reviewCount).text = T("reviewCount", pending);
-			Show(Ui.reviewButton, pending > 0);
-			Show(Ui.welcomeCard, ShouldWelcome());
+			Show(EverydayUi.homeScreen, true);
+			Show(EverydayUi.lessonScreen, false);
+			Show(EverydayUi.settingsScreen, false);
+			B(EverydayUi.settingsButton).EnableInClassList(Selected, false);
+			ProgressPresenter.RenderHomeProgress();
+			int pending = Session.PendingCount(Clock.UtcNow);
+			L(EverydayUi.reviewCount).text = T("reviewCount", pending);
+			Show(EverydayUi.reviewButton, pending > 0);
+			Show(EverydayUi.welcomeCard, ShouldWelcome());
 			RenderCheckpointRecovery();
 			RenderTime();
-			RenderTopic();
-			RefreshDailyWordReminder();
-			SetMainNavigationSelection(_homeNavigationTarget);
+			PracticePresenter.RenderTopic();
+			SettingsPresenter.RefreshDailyWordReminder();
+			NavigationPresenter.SetMainNavigationSelection(HomeNavigationTarget);
+			NavigationPresenter.ShowHomeTarget();
 		}
 
 		private void RenderCheckpointRecovery()
 		{
-			bool unavailable = _session.CheckpointUnavailable;
-			Show(Ui.checkpointRecovery, unavailable);
-			B(Ui.continueButton).SetEnabled(!unavailable);
-			B(Ui.reviewButton).SetEnabled(!unavailable);
-			B(Ui.startButton).SetEnabled(!unavailable);
-			B(Ui.welcomeZero).SetEnabled(!unavailable);
-			B(Ui.welcomeFind).SetEnabled(!unavailable);
-			B(Ui.placementButton).SetEnabled(!unavailable);
-			B(Ui.vocabularyButton).SetEnabled(!unavailable);
-			B(Ui.pictureVocabularyButton).SetEnabled(!unavailable);
-			B(Ui.phrasebookButton).SetEnabled(!unavailable);
-			B("storiesButton").SetEnabled(!unavailable && _storyProgress != null);
-			B(Ui.checkpointDiscard).SetEnabled(unavailable && !_busy);
+			bool unavailable = Session.CheckpointUnavailable;
+			Show(EverydayUi.checkpointRecovery, unavailable);
+			B(EverydayUi.continueButton).SetEnabled(!unavailable);
+			B(EverydayUi.reviewButton).SetEnabled(!unavailable);
+			B(EverydayUi.startButton).SetEnabled(!unavailable);
+			B(EverydayUi.welcomeZero).SetEnabled(!unavailable);
+			B(EverydayUi.welcomeFind).SetEnabled(!unavailable);
+			B(EverydayUi.placementButton).SetEnabled(!unavailable);
+			B(EverydayUi.vocabularyButton).SetEnabled(!unavailable);
+			B(EverydayUi.pictureVocabularyButton).SetEnabled(!unavailable);
+			B(EverydayUi.phrasebookButton).SetEnabled(!unavailable);
+			B("storiesButton").SetEnabled(!unavailable && StoriesPresenter.StoryProgressSession != null);
+			B(EverydayUi.checkpointDiscard).SetEnabled(unavailable && !Busy);
 		}
 
 		private bool ShouldWelcome() =>
-			!_settings.Welcomed && _session.Profile.attempts == 0 && string.IsNullOrEmpty(_session.Profile.lastUnit);
+			!SettingsSession.Welcomed && Session.Profile.attempts == 0 &&
+			string.IsNullOrEmpty(Session.Profile.lastUnit);
 
-		private void RememberWelcome()
+		internal void RememberWelcome()
 		{
-			if (_settings.MarkWelcomed())
-				SaveSettings(false);
+			if (SettingsSession.MarkWelcomed())
+				SettingsPresenter.SaveSettings(false);
 
-			Show(Ui.welcomeCard, false);
+			Show(EverydayUi.welcomeCard, false);
 		}
 
 		private void StartFromZero()
 		{
 			RememberWelcome();
-			_track = null;
-			_subject = null;
-			_selected = Math.Max(0, Array.FindIndex(_curriculum.units, x => x.level == "A0"));
+			Track = null;
+			Subject = null;
+			SelectedUnitIndex = Math.Max(0, Array.FindIndex(Curriculum.units, x => x.level == "A0"));
 			StartTopic(true);
 		}
 
 		private void ChooseMyself()
 		{
 			RememberWelcome();
-			var scroll = _root.Q<ScrollView>(nameof(Ui.homeScreen));
-			scroll.schedule.Execute(() => scroll.ScrollTo(E(Ui.courseLabel)));
+			NavigationPresenter.NavigateToPractice();
 		}
 
-		private static string SubjectButtonName(string subject) =>
+		internal static string SubjectButtonName(string subject) =>
 			"subject" + char.ToUpperInvariant(subject[0]) + subject.Substring(1);
 
-		private bool InSubject(Unit unit) => _subject == null || unit.theme == _subject;
+		internal bool InSubject(Unit unit) => Subject == null || unit.theme == Subject;
 
-		private void RecordLearningActivity()
+		internal void RecordLearningActivity()
 		{
-			if (!_settings.RecordLearningActivity(_clock.UtcNow))
+			if (!SettingsSession.RecordLearningActivity(Clock.UtcNow))
 				return;
 
 			_lightReturnSuggested = false;
-			SaveSettings(false);
+			SettingsPresenter.SaveSettings(false);
 		}
 
 		private void Continue()
 		{
-			if (_session.CheckpointUnavailable)
+			if (Session.CheckpointUnavailable)
 				return;
 
-			var checkpoint = _session.LastCheckpoint;
+			var checkpoint = Session.LastCheckpoint;
 			if (checkpoint != null)
 			{
 				ResumeCheckpoint(checkpoint);
@@ -725,17 +521,39 @@ namespace LearnEnglish
 			ContinueToday(2);
 		}
 
-		private async void DiscardUnavailableCheckpoint()
+		internal async Awaitable RunBusyAsync(Func<Awaitable> action, Action refresh, Action<Exception> onFailure)
 		{
-			if (_busy || !_session.CheckpointUnavailable)
-				return;
-
-			_busy = true;
-			B(Ui.checkpointDiscard).SetEnabled(false);
-			L(Ui.checkpointRecoveryNote).text = T("saving");
+			Busy = true;
+			refresh();
 			try
 			{
-				await _session.DiscardUnavailableCheckpointAsync();
+				await action();
+			}
+			catch (Exception error)
+			{
+				onFailure(error);
+			}
+			finally
+			{
+				if (this)
+				{
+					Busy = false;
+					refresh();
+				}
+			}
+		}
+
+		private async void DiscardUnavailableCheckpoint()
+		{
+			if (Busy || !Session.CheckpointUnavailable)
+				return;
+
+			Busy = true;
+			B(EverydayUi.checkpointDiscard).SetEnabled(false);
+			L(EverydayUi.checkpointRecoveryNote).text = T("saving");
+			try
+			{
+				await Session.DiscardUnavailableCheckpointAsync();
 				if (!this)
 					return;
 
@@ -747,13 +565,13 @@ namespace LearnEnglish
 			{
 				Debug.LogWarning("English unavailable checkpoint discard failed: " + error.Message);
 				if (this)
-					L(Ui.checkpointRecoveryNote).text = T("checkpointDiscardError");
+					L(EverydayUi.checkpointRecoveryNote).text = T("checkpointDiscardError");
 			}
 			finally
 			{
 				if (this)
 				{
-					_busy = false;
+					Busy = false;
 					RenderCheckpointRecovery();
 				}
 			}
@@ -762,78 +580,80 @@ namespace LearnEnglish
 		private void ResumeCheckpoint(SessionCheckpoint checkpoint)
 		{
 			RememberWelcome();
+			ProgressPresenter.CaptureSessionBaseline();
 			if (checkpoint.plan.mission != null &&
 				(checkpoint.missionCheckpoint != null || checkpoint.cursor == checkpoint.plan.steps.Length))
 			{
 				if (checkpoint.missionCheckpoint == null && checkpoint.plan.steps.Length > 0)
-					_session.RestorePlan(checkpoint, _clock.UtcNow);
+					Session.RestorePlan(checkpoint, Clock.UtcNow);
 
-				_budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
-				_budget.Begin();
-				_lesson = true;
-				Show(Ui.homeScreen, false);
-				Show(Ui.lessonScreen, true);
-				StartMission(checkpoint.plan, checkpoint);
+				Budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
+				Budget.Begin();
+				LessonOpen = true;
+				Show(EverydayUi.homeScreen, false);
+				Show(EverydayUi.lessonScreen, true);
+				MissionPresenter.StartMission(checkpoint.plan, checkpoint);
 				return;
 			}
 
-			_session.RestorePlan(checkpoint, _clock.UtcNow);
-			_budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
-			_budget.Begin();
-			_lesson = true;
-			Show(Ui.homeScreen, false);
-			Show(Ui.lessonScreen, true);
-			if (_session.PlanCompleted)
+			Session.RestorePlan(checkpoint, Clock.UtcNow);
+			Budget.Restore(checkpoint.plan.budget, checkpoint.activeSeconds, checkpoint.outcomes);
+			Budget.Begin();
+			LessonOpen = true;
+			Show(EverydayUi.homeScreen, false);
+			Show(EverydayUi.lessonScreen, true);
+			if (Session.PlanCompleted)
 			{
-				ShowPlanDone(_session.Unit);
+				ShowPlanDone(Session.Unit);
 				return;
 			}
 
 			var previousOutcome = checkpoint.outcomes[checkpoint.cursor - 1];
-			ShowCurrent(_curriculum.UnitFor(previousOutcome.exerciseId));
+			ShowCurrent(Curriculum.UnitFor(previousOutcome.exerciseId));
 		}
 
 		private void ContinueToday(int maxRepairs, int maxPlanSteps = 0)
 		{
-			int saved = Array.FindIndex(_curriculum.units, x => x.id == _session.Profile.lastUnit);
+			int saved = Array.FindIndex(Curriculum.units, x => x.id == Session.Profile.lastUnit);
 			if (saved >= 0)
 			{
-				_selected = saved;
-				if (_track != _curriculum.units[saved].track)
-					_track = null;
-				if (!InSubject(_curriculum.units[saved]))
-					_subject = null;
+				SelectedUnitIndex = saved;
+				if (Track != Curriculum.units[saved].track)
+					Track = null;
+				if (!InSubject(Curriculum.units[saved]))
+					Subject = null;
 			}
 			StartTopic(SessionPlanner.TodaySource, maxRepairs, maxPlanSteps);
 		}
 
-		private void StartTopic() => StartTopic(SessionPlanner.ManualPracticeSource);
-		private void StartTopic(bool today) => StartTopic(
+		internal void StartTopic() => StartTopic(SessionPlanner.ManualPracticeSource);
+		internal void StartTopic(bool today) => StartTopic(
 			today ? SessionPlanner.TodaySource : SessionPlanner.ManualPracticeSource
 		);
 		private void StartReviewOnly() => StartTopic(SessionPlanner.ReviewOnlySource);
 
-		private void StartTopic(string source) => StartTopic(source, 2);
+		internal void StartTopic(string source) => StartTopic(source, 2);
 
-		private void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0, bool includeMission = true)
+		internal void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0, bool includeMission = true)
 		{
-			if (_session.CheckpointUnavailable)
+			if (Session.CheckpointUnavailable)
 				return;
 
 			RememberWelcome();
-			_budget.Choose(_budget.Minutes);
-			_budget.Begin();
+			ProgressPresenter.CaptureSessionBaseline();
+			Budget.Choose(Budget.Minutes);
+			Budget.Begin();
 			if (source == SessionPlanner.TodaySource || source == SessionPlanner.ReviewOnlySource)
 			{
 				var request = new SessionRequest
 				{
 					source = source,
-					budget = _budget.Minutes == 0 ? 10 : _budget.Minutes,
-					seed = _session.Profile.attempts,
-					focus = source == SessionPlanner.TodaySource ? _settings.Focus : null,
+					budget = Budget.Minutes == 0 ? 10 : Budget.Minutes,
+					seed = Session.Profile.attempts,
+					focus = source == SessionPlanner.TodaySource ? SettingsSession.Focus : null,
 					resumeUnitId = source == SessionPlanner.TodaySource
-						? _curriculum.units[_selected].id
-						: _session.Profile.lastUnit,
+						? Curriculum.units[SelectedUnitIndex].id
+						: Session.Profile.lastUnit,
 					maxRepairs = source == SessionPlanner.TodaySource ? maxRepairs : 0
 				};
 				var plan = BuildTodayPlan(request, includeMission);
@@ -848,72 +668,73 @@ namespace LearnEnglish
 				}
 				if (plan.mission != null && plan.steps.Length == 0)
 				{
-					_lesson = true;
-					Show(Ui.homeScreen, false);
-					Show(Ui.lessonScreen, true);
-					StartMission(plan, null);
+					LessonOpen = true;
+					Show(EverydayUi.homeScreen, false);
+					Show(EverydayUi.lessonScreen, true);
+					MissionPresenter.StartMission(plan, null);
 					return;
 				}
 
-				_session.StartPlan(plan, _clock.UtcNow);
+				Session.StartPlan(plan, Clock.UtcNow);
 			}
 			else if (source == SessionPlanner.ManualPracticeSource)
-				_session.StartManualPractice(_curriculum.units[_selected], _clock.UtcNow);
+				Session.StartManualPractice(Curriculum.units[SelectedUnitIndex], Clock.UtcNow);
 			else
 				throw new ArgumentException("Unknown session source.", nameof(source));
 
-			_lesson = true;
-			Show(Ui.homeScreen, false);
-			Show(Ui.lessonScreen, true);
-			if (_session.State == LessonSessionState.Empty)
+			LessonOpen = true;
+			Show(EverydayUi.homeScreen, false);
+			Show(EverydayUi.lessonScreen, true);
+			if (Session.State == LessonSessionState.Empty)
 			{
 				ShowEmptySession();
 				return;
 			}
 
-			RenderExercise();
+			ExercisePresenter.RenderExercise();
 			ShowIntroduction();
 		}
 
-		private void ShowIntroduction()
+		internal void ShowIntroduction()
 		{
-			_intro = true;
-			L(Ui.introTitle).text = T("ruleTitle");
-			var unit = _curriculum.UnitFor(_session.Current.id);
-			L(Ui.introRule).text = _session.CurrentIsPersonalVocabulary
+			IntroOpen = true;
+			L(EverydayUi.introTitle).text = T("ruleTitle");
+			var unit = Curriculum.UnitFor(Session.Current.id);
+			L(EverydayUi.introRule).text = Session.CurrentIsPersonalVocabulary
 				? T("personalVocabularyIntroduction")
 				: unit.rule;
-			bool hasModel = !_session.CurrentIsPersonalVocabulary && !string.IsNullOrEmpty(unit.modelPhrase);
-			Show(Ui.modelPractice, hasModel);
-			L(Ui.modelPhrase).text = unit.modelPhrase;
-			Show(Ui.lessonIntro, true);
-			Show(Ui.exerciseBody, false);
-			FocusAndReveal(B(Ui.beginButton));
+			bool hasModel = !Session.CurrentIsPersonalVocabulary && !string.IsNullOrEmpty(unit.modelPhrase);
+			Show(EverydayUi.modelPractice, hasModel);
+			L(EverydayUi.modelPhrase).text = unit.modelPhrase;
+			Show(EverydayUi.lessonIntro, true);
+			Show(EverydayUi.exerciseBody, false);
+			FocusAndReveal(B(EverydayUi.beginButton));
 		}
 
-		private void BeginPractice()
+		internal void BeginPractice()
 		{
-			if (_intro)
+			if (IntroOpen)
 			{
-				ClearRehearsal();
+				RehearsalPresenter.ClearRehearsal();
 			}
-			_intro = false;
-			Show(Ui.lessonIntro, false);
-			Show(Ui.exerciseBody, true);
-			var exercise = _session.Current;
+			IntroOpen = false;
+			Show(EverydayUi.lessonIntro, false);
+			Show(EverydayUi.exerciseBody, true);
+			var exercise = Session.Current;
 			FocusCurrentResponse();
 		}
 
-		private bool HasPendingLessonSave => _session?.HasPendingSave == true || _missionSession?.HasPendingSave == true;
+		private bool HasPendingLessonSave => Session?.HasPendingSave == true ||
+			MissionPresenter.MissionSession?.HasPendingSave == true;
 
 		private void OpenLessonExitConfirmation()
 		{
-			if (_busy || _lessonExitOpen)
+			if (Busy || LessonExitOpen)
 				return;
 
 			bool missionOpen = !E("missionPanel").ClassListContains(Hidden);
 			bool pendingSave = HasPendingLessonSave;
-			_lessonExitOpen = true;
+			LessonExitOpen = true;
 			L("lessonExitTitle").text = T(missionOpen ? "missionExitTitle" : "lessonExitTitle");
 			L("lessonExitNote").text = T(pendingSave
 				? "lessonExitPendingSave"
@@ -921,84 +742,85 @@ namespace LearnEnglish
 			B("lessonExitStay").text = T("lessonExitStay");
 			B("lessonExitConfirm").text = T(missionOpen ? "missionExit" : "lessonExitConfirm");
 			B("lessonExitConfirm").SetEnabled(!pendingSave);
-			B(Ui.homeButton).SetEnabled(false);
+			B(EverydayUi.homeButton).SetEnabled(false);
 			Show("lessonExitConfirmation", true);
 			FocusAndReveal(B("lessonExitStay"));
 		}
 
 		private void CancelLessonExit()
 		{
-			if (!_lessonExitOpen)
+			if (!LessonExitOpen)
 				return;
 
-			_lessonExitOpen = false;
+			LessonExitOpen = false;
 			Show("lessonExitConfirmation", false);
-			B(Ui.homeButton).SetEnabled(!_busy && !HasPendingLessonSave);
-			if (_session?.HasPendingSave == true)
-				FocusAndReveal(B(Ui.retryButton));
-			else if (_missionSession?.HasPendingSave == true)
-				FocusAndReveal(MissionButton("missionRetry"));
+			B(EverydayUi.homeButton).SetEnabled(!Busy && !HasPendingLessonSave);
+			if (Session?.HasPendingSave == true)
+				FocusAndReveal(B(EverydayUi.retryButton));
+			else if (MissionPresenter.MissionSession?.HasPendingSave == true)
+				FocusAndReveal(MissionPresenter.MissionButton("missionRetry"));
 			else if (!E("missionPanel").ClassListContains(Hidden))
-				FocusAndReveal(_missionSession?.State == MissionSessionState.Running
-					? _missionAnswerField
-					: MissionButton("missionContinue"));
-			else if (_session?.Answered == true)
-				FocusAndReveal(B(Ui.advanceButton));
-			else if (_done)
-				FocusAndReveal(E(Ui.doneContinue).ClassListContains(Hidden) ? B(Ui.doneHome) : B(Ui.doneContinue));
-			else if (_intro)
-				FocusAndReveal(B(Ui.beginButton));
+				FocusAndReveal(MissionPresenter.MissionSession?.State == MissionSessionState.Running
+					? MissionPresenter.MissionAnswerField
+					: MissionPresenter.MissionButton("missionContinue"));
+			else if (Session?.Answered == true)
+				FocusAndReveal(B(EverydayUi.advanceButton));
+			else if (LessonDone)
+				FocusAndReveal(E(EverydayUi.doneContinue).ClassListContains(Hidden) ? B(EverydayUi.doneHome)
+					: B(EverydayUi.doneContinue));
+			else if (IntroOpen)
+				FocusAndReveal(B(EverydayUi.beginButton));
 			else
 				FocusCurrentResponse();
 		}
 
 		private void ConfirmLessonExit()
 		{
-			if (!_lessonExitOpen || _busy || HasPendingLessonSave)
+			if (!LessonExitOpen || Busy || HasPendingLessonSave)
 				return;
 
-			_lessonExitOpen = false;
+			LessonExitOpen = false;
 			Show("lessonExitConfirmation", false);
-			BackFromLesson();
+			VocabularyPresenter.BackFromLesson();
 		}
 
-		private async void Save()
+		internal async void Save()
 		{
-			if (_busy)
+			if (Busy)
 				return;
 
-			_busy = true;
-			B(Ui.homeButton).SetEnabled(false);
-			Show(Ui.retryButton, false);
-			L(Ui.saveStatus).text = T("saving");
+			Busy = true;
+			B(EverydayUi.homeButton).SetEnabled(false);
+			Show(EverydayUi.retryButton, false);
+			L(EverydayUi.saveStatus).text = T("saving");
 			try
 			{
-				await _session.PersistAsync(_budget.ActiveSeconds);
+				await Session.PersistAsync(Budget.ActiveSeconds);
 				if (!this)
 					return;
 
-				var outcome = _session.Evaluation?.Outcome;
-				if (!_session.Skipped &&
+				var outcome = Session.Evaluation?.Outcome;
+				if (!Session.Skipped &&
 					(outcome is AnswerOutcome.Correct or AnswerOutcome.Incorrect or AnswerOutcome.MinorTypo) &&
-					!_session.HasPendingSave)
+					!Session.HasPendingSave)
 					RecordLearningActivity();
 
-				string saveStatusKey = _session.Skipped
+				string saveStatusKey = Session.Skipped
 					? "skipNoProgress"
-					: _session.SelfReportSaved
+					: Session.SelfReportSaved
 						? "selfReportSaved"
-						: _session.Evaluation?.Outcome == AnswerOutcome.MinorTypo
+						: Session.Evaluation?.Outcome == AnswerOutcome.MinorTypo
 							? "minorTypoSaved"
-							: _session.Evaluation?.Outcome == AnswerOutcome.NeedsSelfCheck
+							: Session.Evaluation?.Outcome == AnswerOutcome.NeedsSelfCheck
 								? "selfCheckNoProgress"
 								: "saved";
-				L(Ui.saveStatus).text = T(saveStatusKey);
-				Show(Ui.selfReportButton, _session.CanSelfReport);
-				Show(Ui.selfReportStatus, _session.SelfReportSaved);
-				if (_session.SelfReportSaved)
-					L(Ui.selfReportStatus).text = T("selfReportSaved");
-				Show(Ui.advanceButton, true);
-				FocusAndReveal(B(Ui.advanceButton));
+				L(EverydayUi.saveStatus).text = T(saveStatusKey);
+				Show(EverydayUi.selfReportButton, Session.CanSelfReport);
+				Show(EverydayUi.selfReportStatus, Session.SelfReportSaved);
+				if (Session.SelfReportSaved)
+					L(EverydayUi.selfReportStatus).text = T("selfReportSaved");
+				Show(EverydayUi.advanceButton, true);
+				FocusAndReveal(B(EverydayUi.advanceButton));
 			}
 			catch (Exception error)
 			{
@@ -1006,59 +828,59 @@ namespace LearnEnglish
 				if (!this)
 					return;
 
-				L(Ui.saveStatus).text = T("saveError");
-				Show(Ui.retryButton, true);
-				FocusAndReveal(B(Ui.retryButton));
+				L(EverydayUi.saveStatus).text = T("saveError");
+				Show(EverydayUi.retryButton, true);
+				FocusAndReveal(B(EverydayUi.retryButton));
 			}
 			finally
 			{
-				_busy = false;
+				Busy = false;
 				if (this)
-					B(Ui.homeButton).SetEnabled(!_session.HasPendingSave);
+					B(EverydayUi.homeButton).SetEnabled(!Session.HasPendingSave);
 			}
 		}
 
 		private void Advance()
 		{
-			if (_busy || !_session.Answered || _session.HasPendingSave)
+			if (Busy || !Session.Answered || Session.HasPendingSave)
 				return;
 
-			if (_returnToVocabulary)
+			if (VocabularyPresenter.ReturnToVocabulary)
 			{
-				OpenVocabulary();
+				VocabularyPresenter.OpenVocabulary();
 				return;
 			}
 
-			var previous = _session.Current;
-			var previousUnit = _curriculum.UnitFor(previous.id);
-			bool finished = _session.LessonFinished;
-			bool canDoConfirmed = _session.CanDoConfirmed;
+			var previous = Session.Current;
+			var previousUnit = Curriculum.UnitFor(previous.id);
+			bool finished = Session.LessonFinished;
+			bool canDoConfirmed = Session.CanDoConfirmed;
 			if (finished)
 			{
-				_session.CompleteLesson();
+				Session.CompleteLesson();
 				ShowLessonDone(previousUnit, previous, canDoConfirmed);
 				return;
 			}
 
-			_session.Next(_clock.UtcNow);
-			if (_session.PlanCompleted)
+			Session.Next(Clock.UtcNow);
+			if (Session.PlanCompleted)
 			{
 				ShowPlanDone(previousUnit);
 				return;
 			}
 
-			if (_session.State == LessonSessionState.Empty)
+			if (Session.State == LessonSessionState.Empty)
 			{
 				ShowEmptySession();
 				return;
 			}
-			if (_session.Current == null)
+			if (Session.Current == null)
 			{
-				_session.TryExit();
+				Session.TryExit();
 				ShowHome();
 				return;
 			}
-			if (_session.Source == SessionPlanner.TodaySource && _budget.Reached)
+			if (Session.Source == SessionPlanner.TodaySource && Budget.Reached)
 			{
 				ShowBudgetReached(previousUnit);
 				return;
@@ -1069,290 +891,296 @@ namespace LearnEnglish
 
 		private void ShowCurrent(Unit previousUnit)
 		{
-			RenderExercise();
-			var nextUnit = _curriculum.UnitFor(_session.Current.id);
-			if (previousUnit != nextUnit && !_session.HasLearningEvidenceForExercise(_session.Current.id))
+			ExercisePresenter.RenderExercise();
+			var nextUnit = Curriculum.UnitFor(Session.Current.id);
+			if (previousUnit != nextUnit && !Session.HasLearningEvidenceForExercise(Session.Current.id))
 				ShowIntroduction();
 		}
 
 		private void ShowLessonDone(Unit unit, Exercise exercise, bool canDoConfirmed)
 		{
-			_done = true;
+			LessonDone = true;
 			_doneUnit = unit;
 			_doneExercise = exercise;
 			int lesson = exercise.lesson;
 			string canDo = canDoConfirmed && unit.canDo != null && lesson <= unit.canDo.Length
 				? unit.canDo[lesson - 1]
 				: null;
-			if (_session.Source == SessionPlanner.TodaySource)
-				_budget.LessonDone(canDo);
-			_closing = _session.Source == SessionPlanner.TodaySource && _budget.Reached;
+			if (Session.Source == SessionPlanner.TodaySource)
+				Budget.LessonDone(canDo);
+			_closing = Session.Source == SessionPlanner.TodaySource && Budget.Reached;
 			string statements = _closing ? SessionCanDo() : canDo;
 			bool hasCanDo = !string.IsNullOrEmpty(statements);
 			bool canDoPending = !canDoConfirmed && unit.canDo != null && lesson > 0 && lesson <= unit.canDo.Length;
 			bool showCanDoFeedback = hasCanDo || canDoPending;
-			Show(Ui.doneCanDoTitle, showCanDoFeedback);
-			Show(Ui.doneCanDo, hasCanDo);
-			Show(Ui.doneCanDoNote, showCanDoFeedback);
-			Show(Ui.donePractice, false);
-			Show(Ui.doneTip, false);
-			L(Ui.doneCanDoTitle).text = T(hasCanDo ? "doneCanDoTitle" : "doneCanDoPendingTitle");
-			L(Ui.doneCanDo).text = statements ?? string.Empty;
-			L(Ui.doneCanDoNote).text = T(hasCanDo ? "doneCanDoNote" : "doneCanDoPendingNote");
+			Show(EverydayUi.doneCanDoTitle, showCanDoFeedback);
+			Show(EverydayUi.doneCanDo, hasCanDo);
+			Show(EverydayUi.doneCanDoNote, showCanDoFeedback);
+			Show(EverydayUi.donePractice, false);
+			Show(EverydayUi.doneTip, false);
+			L(EverydayUi.doneCanDoTitle).text = T(hasCanDo ? "doneCanDoTitle" : "doneCanDoPendingTitle");
+			L(EverydayUi.doneCanDo).text = statements ?? string.Empty;
+			L(EverydayUi.doneCanDoNote).text = T(hasCanDo ? "doneCanDoNote" : "doneCanDoPendingNote");
+			ProgressPresenter.RenderSessionProgress(unit);
 			bool canRate = !string.IsNullOrEmpty(unit.theme) &&
-				_session.Source == SessionPlanner.ManualPracticeSource && !_session.IsColdRecall;
-			Show(Ui.rateTitle, canRate);
-			Show(Ui.rateRow, canRate);
-			Show(Ui.rateThanks, false);
-			Show(Ui.coldRecallNote, false);
-			Show(Ui.coldRecallButton, false);
+				Session.Source == SessionPlanner.ManualPracticeSource && !Session.IsColdRecall;
+			Show(EverydayUi.rateTitle, canRate);
+			Show(EverydayUi.rateRow, canRate);
+			Show(EverydayUi.rateThanks, false);
+			Show(EverydayUi.coldRecallNote, false);
+			Show(EverydayUi.coldRecallButton, false);
 			bool last = lesson == unit.LessonCount;
-			bool personalPractice = _session.CurrentIsPersonalVocabulary;
-			L(Ui.doneTitle).text = personalPractice
+			bool personalPractice = Session.CurrentIsPersonalVocabulary;
+			L(EverydayUi.doneTitle).text = personalPractice
 				? T("personalVocabularyPracticeDone", unit.title)
 				: _closing
 				? T("closingTitle")
 				: last ? T("lessonDoneLast", unit.title) : T("lessonDoneTitle", lesson, unit.LessonCount);
-			L(Ui.doneNote).text = personalPractice
+			L(EverydayUi.doneNote).text = personalPractice
 				? T("personalVocabularyPracticeDoneNote")
 				: _closing
 				? T("closingSaved") + " " + ReviewSummary()
 				: last ? T("lessonDoneLastNote") : T("lessonDoneNote", unit.LessonSize(lesson));
-			B(Ui.doneContinue).text = T(_closing ? "closingContinue" : "doneContinue");
-			B(Ui.doneHome).text = T(personalPractice ? "personalVocabularyReturn" : _closing ? "closingHome" : "doneHome");
-			Show(Ui.doneContinue, !personalPractice);
-			Show(Ui.doneHome, true);
-			B(Ui.doneContinue).EnableInClassList("primary", !_closing && !personalPractice);
-			B(Ui.doneContinue).EnableInClassList("ghost", _closing || personalPractice);
-			B(Ui.doneContinue).EnableInClassList("grow", !_closing && !personalPractice);
-			B(Ui.doneHome).EnableInClassList("primary", _closing || personalPractice);
-			B(Ui.doneHome).EnableInClassList("ghost", !_closing && !personalPractice);
-			B(Ui.doneHome).EnableInClassList("grow", _closing || personalPractice);
-			Show(Ui.lessonDone, true);
-			Show(Ui.exerciseBody, false);
-			FocusAndReveal(B(personalPractice ? Ui.doneHome : Ui.doneContinue));
+			B(EverydayUi.doneContinue).text = T(_closing ? "closingContinue" : "doneContinue");
+			B(EverydayUi.doneHome).text = T(personalPractice ? "personalVocabularyReturn" : _closing ? "closingHome"
+				: "doneHome");
+			Show(EverydayUi.doneContinue, !personalPractice);
+			Show(EverydayUi.doneHome, true);
+			B(EverydayUi.doneContinue).EnableInClassList("primary", !_closing && !personalPractice);
+			B(EverydayUi.doneContinue).EnableInClassList("ghost", _closing || personalPractice);
+			B(EverydayUi.doneContinue).EnableInClassList("grow", !_closing && !personalPractice);
+			B(EverydayUi.doneHome).EnableInClassList("primary", _closing || personalPractice);
+			B(EverydayUi.doneHome).EnableInClassList("ghost", !_closing && !personalPractice);
+			B(EverydayUi.doneHome).EnableInClassList("grow", _closing || personalPractice);
+			Show(EverydayUi.lessonDone, true);
+			Show(EverydayUi.exerciseBody, false);
+			FocusAndReveal(B(personalPractice ? EverydayUi.doneHome : EverydayUi.doneContinue));
 		}
 
 		private void ShowBudgetReached(Unit unit)
 		{
-			_done = true;
+			LessonDone = true;
 			_doneUnit = unit;
 			_closing = true;
-			_intro = false;
-			Show(Ui.doneCanDoTitle, false);
-			Show(Ui.doneCanDo, false);
-			Show(Ui.doneCanDoNote, false);
-			Show(Ui.donePractice, false);
-			Show(Ui.doneTip, false);
-			Show(Ui.rateTitle, false);
-			Show(Ui.rateRow, false);
-			Show(Ui.rateThanks, false);
-			Show(Ui.coldRecallNote, false);
-			Show(Ui.coldRecallButton, false);
-			L(Ui.doneTitle).text = T("closingTitle");
-			L(Ui.doneNote).text = T("closingSaved") + " " + ReviewSummary();
-			B(Ui.doneContinue).text = T("closingContinue");
-			B(Ui.doneHome).text = T("closingHome");
-			Show(Ui.doneContinue, true);
-			Show(Ui.doneHome, true);
-			B(Ui.doneContinue).EnableInClassList("primary", false);
-			B(Ui.doneContinue).EnableInClassList("ghost", true);
-			B(Ui.doneContinue).EnableInClassList("grow", false);
-			B(Ui.doneHome).EnableInClassList("primary", true);
-			B(Ui.doneHome).EnableInClassList("ghost", false);
-			B(Ui.doneHome).EnableInClassList("grow", true);
-			Show(Ui.lessonIntro, false);
-			Show(Ui.lessonDone, true);
-			Show(Ui.exerciseBody, false);
-			FocusAndReveal(B(Ui.doneContinue));
+			IntroOpen = false;
+			Show(EverydayUi.doneCanDoTitle, false);
+			Show(EverydayUi.doneCanDo, false);
+			Show(EverydayUi.doneCanDoNote, false);
+			Show(EverydayUi.donePractice, false);
+			Show(EverydayUi.doneTip, false);
+			Show(EverydayUi.rateTitle, false);
+			Show(EverydayUi.rateRow, false);
+			Show(EverydayUi.rateThanks, false);
+			Show(EverydayUi.coldRecallNote, false);
+			Show(EverydayUi.coldRecallButton, false);
+			L(EverydayUi.doneTitle).text = T("closingTitle");
+			L(EverydayUi.doneNote).text = T("closingSaved") + " " + ReviewSummary();
+			ProgressPresenter.RenderSessionProgress(unit);
+			B(EverydayUi.doneContinue).text = T("closingContinue");
+			B(EverydayUi.doneHome).text = T("closingHome");
+			Show(EverydayUi.doneContinue, true);
+			Show(EverydayUi.doneHome, true);
+			B(EverydayUi.doneContinue).EnableInClassList("primary", false);
+			B(EverydayUi.doneContinue).EnableInClassList("ghost", true);
+			B(EverydayUi.doneContinue).EnableInClassList("grow", false);
+			B(EverydayUi.doneHome).EnableInClassList("primary", true);
+			B(EverydayUi.doneHome).EnableInClassList("ghost", false);
+			B(EverydayUi.doneHome).EnableInClassList("grow", true);
+			Show(EverydayUi.lessonIntro, false);
+			Show(EverydayUi.lessonDone, true);
+			Show(EverydayUi.exerciseBody, false);
+			FocusAndReveal(B(EverydayUi.doneContinue));
 		}
 
 		private void ShowPlanDone(Unit unit)
 		{
-			var checkpoint = _session.LastCheckpoint;
-			if (_missionSessionFactory != null && checkpoint?.plan?.mission != null)
+			var checkpoint = Session.LastCheckpoint;
+			if (MissionPresenter.MissionSessionFactory != null && checkpoint?.plan?.mission != null)
 			{
-				StartMission(checkpoint.plan, checkpoint);
+				MissionPresenter.StartMission(checkpoint.plan, checkpoint);
 				return;
 			}
 
-			_done = true;
+			LessonDone = true;
 			_doneUnit = unit;
 			_closing = false;
-			_intro = false;
-			string statements = _session.Source == SessionPlanner.TodaySource ? SessionCanDo() : null;
+			IntroOpen = false;
+			string statements = Session.Source == SessionPlanner.TodaySource ? SessionCanDo() : null;
 			bool hasCanDo = !string.IsNullOrEmpty(statements);
-			Show(Ui.doneCanDoTitle, hasCanDo);
-			Show(Ui.doneCanDo, hasCanDo);
-			Show(Ui.doneCanDoNote, hasCanDo);
-			L(Ui.donePractice).text = T(
+			Show(EverydayUi.doneCanDoTitle, hasCanDo);
+			Show(EverydayUi.doneCanDo, hasCanDo);
+			Show(EverydayUi.doneCanDoNote, hasCanDo);
+			L(EverydayUi.donePractice).text = T(
 				"sessionPlanPractice",
-				_session.PlanStepCount,
-				string.Join(" · ", _session.PlanUnitTitles)
+				Session.PlanStepCount,
+				string.Join(" · ", Session.PlanUnitTitles)
 			);
-			Show(Ui.donePractice, true);
-			L(Ui.doneTip).text = T("sessionPlanTip");
-			Show(Ui.doneTip, true);
-			L(Ui.doneCanDoTitle).text = T("doneCanDoTitle");
-			L(Ui.doneCanDo).text = statements ?? string.Empty;
-			L(Ui.doneCanDoNote).text = T("doneCanDoNote");
-			Show(Ui.rateTitle, false);
-			Show(Ui.rateRow, false);
-			Show(Ui.rateThanks, false);
-			Show(Ui.coldRecallNote, false);
-			Show(Ui.coldRecallButton, false);
-			L(Ui.doneTitle).text = T("sessionPlanDoneTitle");
-			L(Ui.doneNote).text = T("sessionPlanDoneNote");
-			Show(Ui.doneContinue, true);
-			B(Ui.doneContinue).text = T("sessionPlanContinue");
-			B(Ui.doneContinue).EnableInClassList("primary", false);
-			B(Ui.doneContinue).EnableInClassList("ghost", true);
-			B(Ui.doneContinue).EnableInClassList("grow", false);
-			Show(Ui.doneHome, true);
-			B(Ui.doneHome).text = T("sessionPlanFinish");
-			B(Ui.doneHome).EnableInClassList("primary", true);
-			B(Ui.doneHome).EnableInClassList("ghost", false);
-			B(Ui.doneHome).EnableInClassList("grow", true);
-			Show(Ui.lessonIntro, false);
-			Show(Ui.lessonDone, true);
-			Show(Ui.exerciseBody, false);
-			FocusAndReveal(B(Ui.doneContinue));
+			Show(EverydayUi.donePractice, true);
+			L(EverydayUi.doneTip).text = T("sessionPlanTip");
+			Show(EverydayUi.doneTip, true);
+			L(EverydayUi.doneCanDoTitle).text = T("doneCanDoTitle");
+			L(EverydayUi.doneCanDo).text = statements ?? string.Empty;
+			L(EverydayUi.doneCanDoNote).text = T("doneCanDoNote");
+			Show(EverydayUi.rateTitle, false);
+			Show(EverydayUi.rateRow, false);
+			Show(EverydayUi.rateThanks, false);
+			Show(EverydayUi.coldRecallNote, false);
+			Show(EverydayUi.coldRecallButton, false);
+			L(EverydayUi.doneTitle).text = T("sessionPlanDoneTitle");
+			L(EverydayUi.doneNote).text = T("sessionPlanDoneNote");
+			ProgressPresenter.RenderSessionProgress(null);
+			Show(EverydayUi.doneContinue, true);
+			B(EverydayUi.doneContinue).text = T("sessionPlanContinue");
+			B(EverydayUi.doneContinue).EnableInClassList("primary", false);
+			B(EverydayUi.doneContinue).EnableInClassList("ghost", true);
+			B(EverydayUi.doneContinue).EnableInClassList("grow", false);
+			Show(EverydayUi.doneHome, true);
+			B(EverydayUi.doneHome).text = T("sessionPlanFinish");
+			B(EverydayUi.doneHome).EnableInClassList("primary", true);
+			B(EverydayUi.doneHome).EnableInClassList("ghost", false);
+			B(EverydayUi.doneHome).EnableInClassList("grow", true);
+			Show(EverydayUi.lessonIntro, false);
+			Show(EverydayUi.lessonDone, true);
+			Show(EverydayUi.exerciseBody, false);
+			FocusAndReveal(B(EverydayUi.doneContinue));
 		}
 
 		private void ShowEmptySession()
 		{
-			_done = true;
+			LessonDone = true;
 			_doneUnit = null;
 			_closing = false;
-			_intro = false;
-			Show(Ui.lessonIntro, false);
-			Show(Ui.exerciseBody, false);
-			Show(Ui.lessonDone, true);
-			Show(Ui.doneCanDoTitle, false);
-			Show(Ui.doneCanDo, false);
-			Show(Ui.doneCanDoNote, false);
-			Show(Ui.donePractice, false);
-			Show(Ui.doneTip, false);
-			Show(Ui.rateTitle, false);
-			Show(Ui.rateRow, false);
-			Show(Ui.rateThanks, false);
-			Show(Ui.coldRecallNote, false);
-			Show(Ui.coldRecallButton, false);
-			Show(Ui.doneContinue, false);
-			Show(Ui.doneHome, true);
-			L(Ui.doneTitle).text = T("sessionEmptyTitle");
-			L(Ui.doneNote).text = T("sessionEmptyNote");
-			B(Ui.doneHome).text = T("doneHome");
-			FocusAndReveal(B(Ui.doneHome));
+			IntroOpen = false;
+			Show(EverydayUi.lessonIntro, false);
+			Show(EverydayUi.exerciseBody, false);
+			Show(EverydayUi.lessonDone, true);
+			Show(EverydayUi.doneCanDoTitle, false);
+			Show(EverydayUi.doneCanDo, false);
+			Show(EverydayUi.doneCanDoNote, false);
+			Show("doneProgress", false);
+			Show(EverydayUi.donePractice, false);
+			Show(EverydayUi.doneTip, false);
+			Show(EverydayUi.rateTitle, false);
+			Show(EverydayUi.rateRow, false);
+			Show(EverydayUi.rateThanks, false);
+			Show(EverydayUi.coldRecallNote, false);
+			Show(EverydayUi.coldRecallButton, false);
+			Show(EverydayUi.doneContinue, false);
+			Show(EverydayUi.doneHome, true);
+			L(EverydayUi.doneTitle).text = T("sessionEmptyTitle");
+			L(EverydayUi.doneNote).text = T("sessionEmptyNote");
+			B(EverydayUi.doneHome).text = T("doneHome");
+			FocusAndReveal(B(EverydayUi.doneHome));
 		}
 
 		private void RateLesson(int answer)
 		{
-			if (!_done || _doneUnit == null || _session.Source != SessionPlanner.ManualPracticeSource ||
+			if (!LessonDone || _doneUnit == null || Session.Source != SessionPlanner.ManualPracticeSource ||
 				string.IsNullOrEmpty(_doneUnit.theme))
 				return;
 
-			_settings.RecordDifficulty(_doneUnit.theme, _doneUnit.level, answer);
-			SaveSettings(false);
-			Show(Ui.rateTitle, false);
-			Show(Ui.rateRow, false);
-			Show(Ui.rateThanks, true);
+			SettingsSession.RecordDifficulty(_doneUnit.theme, _doneUnit.level, answer);
+			SettingsPresenter.SaveSettings(false);
+			Show(EverydayUi.rateTitle, false);
+			Show(EverydayUi.rateRow, false);
+			Show(EverydayUi.rateThanks, true);
 			bool offerColdRecall = answer == DifficultyAnswer.TooEasy &&
-				_session.Source == SessionPlanner.ManualPracticeSource && _doneExercise != null &&
-				_session.Profile.items.Any(item => item.id == _doneExercise.id);
-			Show(Ui.coldRecallNote, offerColdRecall);
-			Show(Ui.coldRecallButton, offerColdRecall);
+				Session.Source == SessionPlanner.ManualPracticeSource && _doneExercise != null &&
+				Session.Profile.items.Any(item => item.id == _doneExercise.id);
+			Show(EverydayUi.coldRecallNote, offerColdRecall);
+			Show(EverydayUi.coldRecallButton, offerColdRecall);
 		}
 
 		private void StartColdRecall()
 		{
-			if (_busy || !_done || _session.Source != SessionPlanner.ManualPracticeSource || _doneExercise == null)
+			if (Busy || !LessonDone || Session.Source != SessionPlanner.ManualPracticeSource || _doneExercise == null)
 				return;
 
 			string exerciseId = _doneExercise.id;
-			if (!_session.TryExit())
+			if (!Session.TryExit())
 				return;
 
-			_session.StartColdRecall(exerciseId, _clock.UtcNow);
-			_done = false;
+			Session.StartColdRecall(exerciseId, Clock.UtcNow);
+			LessonDone = false;
 			_doneUnit = null;
-			_intro = false;
+			IntroOpen = false;
 			_closing = false;
-			_lesson = true;
-			Show(Ui.homeScreen, false);
-			Show(Ui.lessonScreen, true);
-			RenderExercise();
+			LessonOpen = true;
+			Show(EverydayUi.homeScreen, false);
+			Show(EverydayUi.lessonScreen, true);
+			ExercisePresenter.RenderExercise();
 		}
 
-		private void RenderAdvice(Unit unit)
+		internal void RenderAdvice(Unit unit)
 		{
-			int direction = string.IsNullOrEmpty(unit.theme) ? 0 : _settings.Advice(unit.theme, unit.level);
-			int target = direction == 0 ? -1 : _curriculum.AdjacentUnit(unit.theme, unit.level, direction);
-			Show(Ui.adviceCard, target >= 0);
+			int direction = string.IsNullOrEmpty(unit.theme) ? 0 : SettingsSession.Advice(unit.theme, unit.level);
+			int target = direction == 0 ? -1 : Curriculum.AdjacentUnit(unit.theme, unit.level, direction);
+			Show(EverydayUi.adviceCard, target >= 0);
 			if (target < 0)
 				return;
 
 			_adviceTarget = target;
-			L(Ui.adviceNote).text = T(
+			L(EverydayUi.adviceNote).text = T(
 				direction < 0 ? "adviceEasier" : "adviceHarder",
 				T("subject_" + unit.theme),
-				LevelLabel(unit.level)
+				PracticePresenter.LevelLabel(unit.level)
 			);
-			B(Ui.adviceMove).text = T("adviceMove", LevelLabel(_curriculum.units[target].level));
+			B(EverydayUi.adviceMove).text = T("adviceMove",
+				PracticePresenter.LevelLabel(Curriculum.units[target].level));
 		}
 
 		private void AcceptAdvice()
 		{
-			var unit = _curriculum.units[_selected];
-			_settings.ClearDifficulty(unit.theme, unit.level);
-			SaveSettings(false);
-			_track = null;
-			_subject = unit.theme;
-			_selected = _adviceTarget;
-			RenderTopic();
+			var unit = Curriculum.units[SelectedUnitIndex];
+			SettingsSession.ClearDifficulty(unit.theme, unit.level);
+			SettingsPresenter.SaveSettings(false);
+			Track = null;
+			Subject = unit.theme;
+			SelectedUnitIndex = _adviceTarget;
+			PracticePresenter.RenderTopic();
 		}
 
 		private void DismissAdvice()
 		{
-			var unit = _curriculum.units[_selected];
-			_settings.ClearDifficulty(unit.theme, unit.level);
-			SaveSettings(false);
-			RenderTopic();
+			var unit = Curriculum.units[SelectedUnitIndex];
+			SettingsSession.ClearDifficulty(unit.theme, unit.level);
+			SettingsPresenter.SaveSettings(false);
+			PracticePresenter.RenderTopic();
 		}
 
 		private void ChooseTime(int minutes)
 		{
-			_budget.Choose(minutes);
+			Budget.Choose(minutes);
 			_closing = false;
 			RenderTime();
 			RenderTodayPreview();
 		}
 
-		private void RenderTime()
+		internal void RenderTime()
 		{
-			foreach (Ui id in TimeButtons)
-				B(id).EnableInClassList(Selected, _budget.Minutes == int.Parse(id.ToString().Substring(4)));
+			foreach (EverydayUi id in TimeButtons)
+				B(id).EnableInClassList(Selected, Budget.Minutes == int.Parse(id.ToString().Substring(4)));
 
-			B(Ui.timeFree).EnableInClassList(Selected, !_budget.IsSet);
-			L(Ui.timeNote).text = T(
-				_budget.Minutes == 5
+			B(EverydayUi.timeFree).EnableInClassList(Selected, !Budget.IsSet);
+			L(EverydayUi.timeNote).text = T(
+				Budget.Minutes == 5
 					? _lightReturnSuggested ? "returnLightNote" : "timeLightNote"
-					: _budget.IsSet ? "timeNote" : "timeFreeNote"
+					: Budget.IsSet ? "timeNote" : "timeFreeNote"
 			);
 		}
 
-		private void RenderTodayPreview()
+		internal void RenderTodayPreview()
 		{
-			var profile = _session.Profile;
-			var skillProfile = _session.SkillProfile;
-			int routeIndex = Array.FindIndex(_curriculum.units, unit => unit.id == profile.lastUnit);
-			var routeUnit = routeIndex >= 0 ? _curriculum.units[routeIndex] : _curriculum.units[_selected];
+			var profile = Session.Profile;
+			var skillProfile = Session.SkillProfile;
+			int routeIndex = Array.FindIndex(Curriculum.units, unit => unit.id == profile.lastUnit);
+			var routeUnit = routeIndex >= 0 ? Curriculum.units[routeIndex] : Curriculum.units[SelectedUnitIndex];
 			var plan = BuildTodayPlan(new SessionRequest
 			{
 				source = SessionPlanner.TodaySource,
-				budget = _budget.Minutes == 0 ? 10 : _budget.Minutes,
+				budget = Budget.Minutes == 0 ? 10 : Budget.Minutes,
 				seed = profile.attempts,
-				focus = _settings.Focus,
+				focus = SettingsSession.Focus,
 				resumeUnitId = routeUnit.id,
 				maxRepairs = 2
 			});
@@ -1372,48 +1200,48 @@ namespace LearnEnglish
 				.Distinct(StringComparer.Ordinal)
 				.Count();
 
-			L(Ui.todayGoal).text = T("todayGoal", routeUnit.title, routeUnit.goal);
+			L(EverydayUi.todayGoal).text = T("todayGoal", routeUnit.title, routeUnit.goal);
 			string composition = T(
 				"todayComposition",
 				plan.steps.Length,
 				reviewCount,
 				newGoalCount
 			);
-			L(Ui.todayComposition).text = plan.mission == null
+			L(EverydayUi.todayComposition).text = plan.mission == null
 				? composition
 				: composition + " · " + T("todayMissionIncluded");
-			B(Ui.continueButton).text = T(routeIndex >= 0 ? "continueButton" : "todayStartButton");
+			B(EverydayUi.continueButton).text = T(routeIndex >= 0 ? "continueButton" : "todayStartButton");
 		}
 
 		private SessionPlan BuildTodayPlan(SessionRequest request, bool includeMission = true)
 		{
-			var plan = _skillCatalog == null || _skillLessons.Length == 0
-				? SessionPlanner.Build(request, _curriculum, _session.Profile, _clock.UtcNow)
+			var plan = SkillCatalog == null || _skillLessons.Length == 0
+				? SessionPlanner.Build(request, Curriculum, Session.Profile, Clock.UtcNow)
 				: SkillTodayPlanBuilder.Build(
 				request,
-				_curriculum,
-				_session.Profile,
-				_session.SkillProfile,
-				_skillCatalog,
+				Curriculum,
+				Session.Profile,
+				Session.SkillProfile,
+				SkillCatalog,
 				_skillLessons,
-				_clock.UtcNow
+				Clock.UtcNow
 			);
-			return includeMission ? (_missionSessionFactory?.AttachIfFits(plan) ?? plan) : plan;
+			return includeMission ? (MissionPresenter.MissionSessionFactory?.AttachIfFits(plan) ?? plan) : plan;
 		}
 
-		private void ReopenAfterClosing()
+		internal void ReopenAfterClosing()
 		{
 			if (!_closing)
 				return;
 
 			_closing = false;
-			_budget.Restart();
-			_budget.Begin();
+			Budget.Restart();
+			Budget.Begin();
 		}
 
-		private string SessionCanDo()
+		internal string SessionCanDo()
 		{
-			var statements = _budget.CanDo;
+			var statements = Budget.CanDo;
 			if (statements.Count == 0)
 				return null;
 
@@ -1422,12 +1250,12 @@ namespace LearnEnglish
 
 		private string ReviewSummary()
 		{
-			var now = _clock.UtcNow;
-			int due = _session.PendingCount(now);
+			var now = Clock.UtcNow;
+			int due = Session.PendingCount(now);
 			if (due > 0)
 				return T("closingDue", due);
 
-			long next = LearningPolicy.NextDueTicks(_session.Profile, now);
+			long next = LearningPolicy.NextDueTicks(Session.Profile, now);
 			if (next <= 0)
 				return T("closingNone");
 
@@ -1437,30 +1265,30 @@ namespace LearnEnglish
 
 		private async void ContinueLesson()
 		{
-			bool budgetedPlanReady = _closing && _session.IsPlanSession &&
-				_session.State == LessonSessionState.Presenting;
-			if (_busy || !_done || (!budgetedPlanReady && _session.State != LessonSessionState.Completed))
+			bool budgetedPlanReady = _closing && Session.IsPlanSession &&
+				Session.State == LessonSessionState.Presenting;
+			if (Busy || !LessonDone || (!budgetedPlanReady && Session.State != LessonSessionState.Completed))
 				return;
 			if (budgetedPlanReady)
 			{
-				_done = false;
+				LessonDone = false;
 				ShowCurrent(_doneUnit);
 				return;
 			}
 
-			if (_session.PlanCompleted)
+			if (Session.PlanCompleted)
 			{
-				_busy = true;
-				B(Ui.doneContinue).SetEnabled(false);
-				B(Ui.doneHome).SetEnabled(false);
+				Busy = true;
+				B(EverydayUi.doneContinue).SetEnabled(false);
+				B(EverydayUi.doneHome).SetEnabled(false);
 				try
 				{
-					if (_session.LastCheckpoint != null)
-						await _session.ClearCheckpointAsync();
-					if (!this || !_session.TryExit())
+					if (Session.LastCheckpoint != null)
+						await Session.ClearCheckpointAsync();
+					if (!this || !Session.TryExit())
 						return;
 
-					_budget.Choose(5);
+					Budget.Choose(5);
 					RenderTime();
 					RenderTodayPreview();
 					ContinueToday(2, 5);
@@ -1469,15 +1297,15 @@ namespace LearnEnglish
 				{
 					Debug.LogWarning("English checkpoint clear failed: " + error.Message);
 					if (this)
-						L(Ui.doneNote).text = T("saveError");
+						L(EverydayUi.doneNote).text = T("saveError");
 				}
 				finally
 				{
 					if (this)
 					{
-						_busy = false;
-						B(Ui.doneContinue).SetEnabled(true);
-						B(Ui.doneHome).SetEnabled(true);
+						Busy = false;
+						B(EverydayUi.doneContinue).SetEnabled(true);
+						B(EverydayUi.doneHome).SetEnabled(true);
 					}
 				}
 
@@ -1485,22 +1313,22 @@ namespace LearnEnglish
 			}
 
 			var previousUnit = _doneUnit;
-			_session.Next(_clock.UtcNow);
-			_done = false;
-			if (_session.PlanCompleted)
+			Session.Next(Clock.UtcNow);
+			LessonDone = false;
+			if (Session.PlanCompleted)
 			{
 				ShowPlanDone(previousUnit);
 				return;
 			}
 
-			if (_session.State == LessonSessionState.Empty)
+			if (Session.State == LessonSessionState.Empty)
 			{
 				ShowEmptySession();
 				return;
 			}
-			if (_session.Current == null)
+			if (Session.Current == null)
 			{
-				_session.TryExit();
+				Session.TryExit();
 				ShowHome();
 				return;
 			}
@@ -1510,7 +1338,7 @@ namespace LearnEnglish
 
 		private void OnKey(KeyDownEvent evt)
 		{
-			if (_lessonExitOpen)
+			if (LessonExitOpen)
 			{
 				if (evt.keyCode == KeyCode.Escape)
 				{
@@ -1522,40 +1350,40 @@ namespace LearnEnglish
 				return;
 			}
 
-			if (_settingsOpen)
+			if (SettingsOpen)
 			{
 				if (evt.keyCode == KeyCode.Escape)
-					CloseSettings();
+					SettingsPresenter.CloseSettings();
 
 				return;
 			}
-			if (_vocabularyOpen && evt.keyCode == KeyCode.Escape)
+			if (VocabularyPresenter.VocabularyOpen && evt.keyCode == KeyCode.Escape)
 			{
 				ShowHome();
 				return;
 			}
-			if (_personalVocabularyOpen)
+			if (PersonalVocabularyPresenter.PersonalVocabularyOpen)
 			{
 				if (evt.keyCode == KeyCode.Escape)
-					BackFromPersonalVocabulary();
+					PersonalVocabularyPresenter.BackFromPersonalVocabulary();
 
 				return;
 			}
 			if (!E("storyScreen").ClassListContains(Hidden))
 			{
 				if (evt.keyCode == KeyCode.Escape)
-					BackFromStoryScreen();
+					StoriesPresenter.BackFromStoryScreen();
 
 				return;
 			}
-			if (_placementOpen)
+			if (PlacementPresenter.PlacementOpen)
 			{
 				if (evt.keyCode == KeyCode.Escape)
-					LeavePlacement();
+					PlacementPresenter.LeavePlacement();
 
 				return;
 			}
-			if (!_lesson)
+			if (!LessonOpen)
 				return;
 
 			if (evt.keyCode == KeyCode.Escape)
@@ -1567,13 +1395,13 @@ namespace LearnEnglish
 			}
 			if (evt.keyCode != KeyCode.Return && evt.keyCode != KeyCode.KeypadEnter)
 				return;
-			if (_missionSession != null)
+			if (MissionPresenter.MissionSession != null)
 			{
-				if (evt.target is not Button && _missionSession.State == MissionSessionState.Running)
+				if (evt.target is not Button && MissionPresenter.MissionSession.State == MissionSessionState.Running)
 				{
 					evt.StopImmediatePropagation();
 					evt.PreventDefault();
-					SubmitMissionResponse();
+					MissionPresenter.SubmitMissionResponse();
 				}
 
 				return;
@@ -1585,48 +1413,53 @@ namespace LearnEnglish
 			}
 			evt.StopImmediatePropagation();
 			evt.PreventDefault();
-			if (_done)
+			if (LessonDone)
 			{
 				ContinueLesson();
 				return;
 			}
-			if (_intro)
+			if (IntroOpen)
 			{
 				BeginPractice();
 				return;
 			}
-			if (_session.Answered)
+			if (Session.Answered)
 				Advance();
-			else if (!_session.UsesChoices && !_session.UsesPairs)
-				Check();
+			else if (!Session.UsesChoices && !Session.UsesPairs)
+				ExercisePresenter.Check();
 		}
 
 		private void Update()
 		{
-			if (_vocabularyOpen || _personalVocabularyOpen)
-				RefreshWordSpeechAvailability();
-			if (_weeklyReview == null)
+			if (VocabularyPresenter.VocabularyOpen || PersonalVocabularyPresenter.PersonalVocabularyOpen)
+				VocabularyPresenter.RefreshWordSpeechAvailability();
+			if (WeeklyReviewSession == null)
 				return;
 
 			try
 			{
-				_weeklyReview.TrackActivity(CurrentPracticeStrand());
-				if (_weeklyReview.HasPendingSave && !_weeklyReviewSaveFailed && !_weeklyReview.WritesBlocked)
-					PersistWeeklyReview();
+				WeeklyReviewSession.TrackActivity(ProgressPresenter.CurrentPracticeStrand());
+				if (WeeklyReviewSession.HasPendingSave && !ProgressPresenter.WeeklyReviewSaveFailed &&
+					!WeeklyReviewSession.WritesBlocked)
+					ProgressPresenter.PersistWeeklyReview();
 			}
 			catch (Exception error)
 			{
 				Debug.LogWarning("Weekly review tracking failed: " + error.Message);
-				_weeklyReviewSaveFailed = true;
+				ProgressPresenter.WeeklyReviewSaveFailed = true;
 			}
 		}
 
+		private void OnApplicationPause(bool paused) => RehearsalPresenter?.HandleApplicationPause(paused);
+
+		private void OnApplicationFocus(bool hasFocus) => RehearsalPresenter?.HandleApplicationFocus(hasFocus);
+
 		private void OnDestroy()
 		{
-			StopWordSpeech();
-			ReleaseRecording();
-			_root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
-			_root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
+			VocabularyPresenter.StopWordSpeech();
+			RehearsalPresenter.ReleaseRecording();
+			Root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
+			Root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
 		}
 	}
 }

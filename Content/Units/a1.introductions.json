@@ -1,0 +1,809 @@
+{
+  "id": "a1.introductions",
+  "level": "A1",
+  "title": "Знакомство и работа",
+  "goal": "Представиться, спросить имя и профессию, сказать, откуда вы, и представить коллегу.",
+  "rule": "Для I используйте am, для he/she/it — is, для you/we/they — are. В вопросе be стоит перед подлежащим: Are you ready? Where are you from? — «Откуда вы?». Перед профессией нужен артикль: a teacher, an engineer. Притяжательные слова: my, your, his, her. Для русскоязычных: be обязателен — I am a teacher, а не «I teacher».\n\nI am an engineer. — Я инженер.\nAre you ready? — Вы готовы?",
+  "exercises": [
+    {
+      "id": "a1.introductions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ a software developer.",
+      "answers": [
+        "am"
+      ],
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "hint": "Сначала найдите подлежащее: здесь это I.",
+      "explanation": "После I нужна форма am: I am a software developer.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "My colleague ___ from London.",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "My colleague можно заменить местоимением he или she.",
+      "explanation": "Единственное число третьего лица требует is.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.03",
+      "prompt": "Переведите на английский",
+      "context": "Мы готовы.",
+      "answers": [
+        "We are ready",
+        "We're ready"
+      ],
+      "options": [],
+      "hint": "Глагол be нужен и там, где в русском его нет.",
+      "explanation": "We are ready. Сокращённая форма: We’re ready.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.04",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "My name is Alex. I am an engineer. I work in Kyiv.\n\nWhat is Alex’s job? Answer with the job only.",
+      "answers": [
+        "an engineer",
+        "engineer"
+      ],
+      "options": [
+        "an engineer",
+        "a driver",
+        "a teacher",
+        "a doctor"
+      ],
+      "hint": "Найдите предложение с I am.",
+      "explanation": "Alex говорит: I am an engineer.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.dialogue.office-introduction",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "What team does Maya work in? Answer with the department.",
+      "answers": [
+        "support",
+        "the support team",
+        "customer support"
+      ],
+      "options": [
+        "support",
+        "sales",
+        "design",
+        "finance"
+      ],
+      "hint": "Посмотрите на последнюю реплику Майи.",
+      "explanation": "I work in support — «я работаю в службе поддержки». Sales относится к Бену.",
+      "dialogue": "Maya: Hi, I’m Maya. Is this your first day?\n\nBen: Yes, it is. I’m Ben. I work in sales.\n\nMaya: Nice to meet you, Ben. I work in support.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.first-name",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___? — Anna. (Как ваше имя? Два слова. Начните с f.)",
+      "answers": [
+        "first name"
+      ],
+      "options": [
+        "first name",
+        "this is",
+        "nice to meet you",
+        "what do you do"
+      ],
+      "hint": "Начало ответа: first…",
+      "explanation": "First name — личное имя. Surname — фамилия.",
+      "vocabularyTerm": "first name",
+      "vocabularyMeaning": "личное имя",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please write your ___ in the first box. (Напишите ваше имя в первой строке. Два слова. Начните с f.)",
+        "hint": "Начало ответа: first…",
+        "explanation": "First name — личное имя. Surname — фамилия."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.first-name"
+    },
+    {
+      "id": "a1.introductions.surname",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is Brown. (Моя фамилия Браун. Начните с s.)",
+      "answers": [
+        "surname",
+        "family name"
+      ],
+      "options": [
+        "surname",
+        "manager",
+        "teacher",
+        "student"
+      ],
+      "hint": "Начало ответа: sur…",
+      "explanation": "Surname — фамилия. Можно сказать и family name.",
+      "vocabularyTerm": "surname",
+      "vocabularyMeaning": "фамилия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please write your first name and your ___. (Напишите имя и фамилию. Начните с s.)",
+        "hint": "Начало ответа: sur…",
+        "explanation": "Surname — фамилия. Можно сказать и family name."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.surname"
+    },
+    {
+      "id": "a1.introductions.job",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___? — I am a nurse. (Кем вы работаете? Начните с j.)",
+      "answers": [
+        "job"
+      ],
+      "options": [
+        "job",
+        "student",
+        "teacher",
+        "surname"
+      ],
+      "hint": "Начало ответа: jo…",
+      "explanation": "Job — работа, профессия. What is your job? — Кем вы работаете?",
+      "vocabularyTerm": "job",
+      "vocabularyMeaning": "работа, профессия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I like my ___ because I help people. (Мне нравится моя работа, потому что я помогаю людям. Начните с j.)",
+        "hint": "Начало ответа: jo…",
+        "explanation": "Job — работа, профессия. What is your job? — Кем вы работаете?"
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.job"
+    },
+    {
+      "id": "a1.introductions.teacher",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My sister is a ___ at a school. (Моя сестра — учительница в школе. Начните с t.)",
+      "answers": [
+        "teacher"
+      ],
+      "options": [
+        "teacher",
+        "surname",
+        "manager",
+        "colleague"
+      ],
+      "hint": "Начало ответа: tea…",
+      "explanation": "Teacher — человек, который преподаёт. Перед профессией нужен артикль: a teacher.",
+      "vocabularyTerm": "teacher",
+      "vocabularyMeaning": "учитель, учительница",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is in the classroom. (Учитель в классе. Начните с t.)",
+        "hint": "Начало ответа: tea…",
+        "explanation": "Teacher — человек, который преподаёт. Перед профессией нужен артикль: a teacher."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.teacher"
+    },
+    {
+      "id": "a1.introductions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «личное имя»?",
+      "answers": [
+        "first name"
+      ],
+      "options": [],
+      "hint": "Начало ответа: first…",
+      "explanation": "Пары: first name — личное имя; surname — фамилия; job — работа, профессия; teacher — учитель, учительница.",
+      "pairs": [
+        {
+          "left": "first name",
+          "right": "личное имя"
+        },
+        {
+          "left": "surname",
+          "right": "фамилия"
+        },
+        {
+          "left": "job",
+          "right": "работа, профессия"
+        },
+        {
+          "left": "teacher",
+          "right": "учитель, учительница"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.nurse",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She is a ___ in a hospital. (Она медсестра в больнице. Начните с n.)",
+      "answers": [
+        "nurse"
+      ],
+      "options": [
+        "nurse",
+        "student",
+        "teacher",
+        "surname"
+      ],
+      "hint": "Начало ответа: nu…",
+      "explanation": "Nurse — медсестра или медбрат. Перед профессией нужен артикль: a nurse.",
+      "vocabularyTerm": "nurse",
+      "vocabularyMeaning": "медсестра, медбрат",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ helps the doctor. (Медсестра помогает врачу. Начните с n.)",
+        "hint": "Начало ответа: nu…",
+        "explanation": "Nurse — медсестра или медбрат. Перед профессией нужен артикль: a nurse."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.nurse"
+    },
+    {
+      "id": "a1.introductions.manager",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Ask the ___ about your schedule. (Спросите руководителя о графике. Начните с m.)",
+      "answers": [
+        "manager"
+      ],
+      "options": [
+        "manager",
+        "surname",
+        "student",
+        "nurse"
+      ],
+      "hint": "Начало ответа: man…",
+      "explanation": "Manager — человек, который руководит командой или отделом.",
+      "vocabularyTerm": "manager",
+      "vocabularyMeaning": "руководитель, менеджер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The new ___ starts on Monday. (Новый руководитель начинает в понедельник. Начните с m.)",
+        "hint": "Начало ответа: man…",
+        "explanation": "Manager — человек, который руководит командой или отделом."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.manager"
+    },
+    {
+      "id": "a1.introductions.student",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am a ___ at a language school. (Я учусь в языковой школе. Начните с s.)",
+      "answers": [
+        "student"
+      ],
+      "options": [
+        "student",
+        "country",
+        "colleague",
+        "manager"
+      ],
+      "hint": "Начало ответа: stu…",
+      "explanation": "Student — человек, который учится.",
+      "vocabularyTerm": "student",
+      "vocabularyMeaning": "студент, учащийся",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Every ___ has a card. (У каждого студента есть карта. Начните с s.)",
+        "hint": "Начало ответа: stu…",
+        "explanation": "Student — человек, который учится."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.student"
+    },
+    {
+      "id": "a1.introductions.colleague",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is my ___, Anna. We work together. (Это моя коллега Анна. Начните с c.)",
+      "answers": [
+        "colleague"
+      ],
+      "options": [
+        "colleague",
+        "manager",
+        "surname",
+        "student"
+      ],
+      "hint": "Начало ответа: coll…",
+      "explanation": "Colleague — человек, с которым вы работаете.",
+      "vocabularyTerm": "colleague",
+      "vocabularyMeaning": "коллега",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ helps me with new tasks. (Мой коллега помогает мне с новыми задачами. Начните с c.)",
+        "hint": "Начало ответа: coll…",
+        "explanation": "Colleague — человек, с которым вы работаете."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.colleague"
+    },
+    {
+      "id": "a1.introductions.country",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Spain is a ___ in Europe. (Испания — страна в Европе. Начните с c.)",
+      "answers": [
+        "country"
+      ],
+      "options": [
+        "country",
+        "job",
+        "student",
+        "teacher"
+      ],
+      "hint": "Начало ответа: cou…",
+      "explanation": "Country — страна. Названия стран пишутся с большой буквы: Spain, Poland.",
+      "vocabularyTerm": "country",
+      "vocabularyMeaning": "страна",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ are you from? (Из какой вы страны? Начните с c.)",
+        "hint": "Начало ответа: cou…",
+        "explanation": "Country — страна. Названия стран пишутся с большой буквы: Spain, Poland."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.country"
+    },
+    {
+      "id": "a1.introductions.nice-to-meet-you",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Hello, I am Tom. ___ (Рад познакомиться. Четыре слова. Начните с n.)",
+      "answers": [
+        "nice to meet you"
+      ],
+      "options": [
+        "nice to meet you",
+        "what do you do",
+        "this is",
+        "first name"
+      ],
+      "hint": "Начало ответа: nice to…",
+      "explanation": "Nice to meet you — вежливая фраза при знакомстве. Ответ: Nice to meet you too.",
+      "vocabularyTerm": "nice to meet you",
+      "vocabularyMeaning": "приятно познакомиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Anna: This is Mark. — Mark: Hello, Anna. ___ (Приятно познакомиться. Четыре слова. Начните с n.)",
+        "hint": "Начало ответа: nice to…",
+        "explanation": "Nice to meet you — вежливая фраза при знакомстве. Ответ: Nice to meet you too."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.nice-to-meet-you"
+    },
+    {
+      "id": "a1.introductions.what-do-you-do",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A: ___? B: I am a teacher. (А: Чем вы занимаетесь? Четыре слова. Начните с w.)",
+      "answers": [
+        "what do you do"
+      ],
+      "options": [
+        "what do you do",
+        "nice to meet you",
+        "first name",
+        "this is"
+      ],
+      "hint": "Начало ответа: what do…",
+      "explanation": "What do you do? — вопрос о профессии, а не о том, что человек делает сейчас. Ответ: I am a …",
+      "vocabularyTerm": "what do you do",
+      "vocabularyMeaning": "чем вы занимаетесь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "At a party, people ask: “___?” (На вечеринке спрашивают: «Чем вы занимаетесь?» Четыре слова. Начните с w.)",
+        "hint": "Начало ответа: what do…",
+        "explanation": "What do you do? — вопрос о профессии, а не о том, что человек делает сейчас. Ответ: I am a …"
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.what-do-you-do"
+    },
+    {
+      "id": "a1.introductions.this-is",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ my colleague, Anna. (Это моя коллега Анна. Два слова. Начните с t.)",
+      "answers": [
+        "this is"
+      ],
+      "options": [
+        "this is",
+        "first name",
+        "nice to meet you",
+        "what do you do"
+      ],
+      "hint": "Начало ответа: thi…",
+      "explanation": "This is … — так представляют человека, который рядом с вами.",
+      "vocabularyTerm": "this is",
+      "vocabularyMeaning": "это (при представлении)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ Tom. He is from Canada. (Это Том. Он из Канады. Два слова. Начните с t.)",
+        "hint": "Начало ответа: thi…",
+        "explanation": "This is … — так представляют человека, который рядом с вами."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.this-is"
+    },
+    {
+      "id": "a1.introductions.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Where ___ you from?",
+      "answers": [
+        "are"
+      ],
+      "options": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "hint": "Подлежащее you, нужна форма be.",
+      "explanation": "Where are you from? После where в вопросе с be глагол стоит перед подлежащим: are you.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Anna is my colleague. ___ job is support.",
+      "answers": [
+        "Her"
+      ],
+      "options": [
+        "Her",
+        "She",
+        "His",
+        "Hers"
+      ],
+      "hint": "Нужно притяжательное слово перед job.",
+      "explanation": "Her job — её работа. She — «она», а her показывает, кому принадлежит работа.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I am ___ engineer. (Я инженер.)",
+      "answers": [
+        "an"
+      ],
+      "options": [],
+      "hint": "Следующее слово начинается с гласного звука.",
+      "explanation": "An engineer: an стоит перед гласным звуком.",
+      "reviewContext": {
+        "context": "She is ___ electrician. (Она электрик.)",
+        "hint": "Следующее слово начинается с гласного звука.",
+        "explanation": "An electrician: electrician начинается с гласного звука, поэтому an."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We ___ from Spain.",
+      "answers": [
+        "are"
+      ],
+      "options": [],
+      "hint": "Подлежащее we.",
+      "explanation": "We are from Spain. С we, you и they используется are.",
+      "reviewContext": {
+        "context": "They ___ from Poland.",
+        "hint": "Подлежащее we.",
+        "explanation": "They are from Poland. С they используется are."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Откуда вы?»",
+      "answers": [
+        "Where are you from?"
+      ],
+      "options": [],
+      "hint": "Начните с Where are.",
+      "explanation": "Where are you from? — вопрос о стране или городе. Be стоит перед you.",
+      "tokens": [
+        "Where",
+        "are",
+        "you",
+        "from?"
+      ],
+      "distractors": [
+        "do",
+        "is"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.introductions.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Приятно познакомиться.»",
+      "answers": [
+        "Nice to meet you."
+      ],
+      "options": [],
+      "hint": "Начните со слова Nice.",
+      "explanation": "Nice to meet you. — вежливая фраза при знакомстве.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you."
+      ],
+      "distractors": [
+        "met"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.introductions.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I am teacher. Добавьте пропущенное слово.",
+      "answers": [
+        "I am a teacher"
+      ],
+      "options": [],
+      "hint": "Перед профессией нужен артикль.",
+      "explanation": "I am a teacher. В русском артикля нет, а в английском перед названием профессии нужен a или an.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "He are from Italy. Исправьте форму be.",
+      "answers": [
+        "He is from Italy"
+      ],
+      "options": [],
+      "hint": "Для he нужна форма is.",
+      "explanation": "He is from Italy. С he, she и it используется is.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.13",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Мария представляется. Из какой она страны? Напишите страну.",
+      "answers": [
+        "Poland"
+      ],
+      "options": [],
+      "hint": "Страна названа после слов I am from.",
+      "explanation": "Мария говорит: I am from Poland. Страна — Poland.",
+      "transcript": "My name is Maria. I am from Poland. I am a nurse.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.14",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi! I am Sam. I live in Leeds. I am a driver.\n\nWhere does Sam live? Answer with the city.",
+      "answers": [
+        "Leeds",
+        "in Leeds"
+      ],
+      "options": [
+        "Leeds",
+        "London",
+        "Bristol",
+        "Oxford"
+      ],
+      "hint": "Город назван после слов I live in.",
+      "explanation": "Sam says: I live in Leeds. Он живёт в Лидсе.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Name: Omar Hassan\nJob: driver\nCity: Bristol\n\nWhat is Omar’s job? Answer with one word.",
+      "answers": [
+        "driver"
+      ],
+      "options": [
+        "driver",
+        "nurse",
+        "teacher",
+        "doctor"
+      ],
+      "hint": "Найдите строку Job.",
+      "explanation": "В строке Job написано driver — Омар водитель.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.16",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "What is Tom’s job? Answer with one word.",
+      "answers": [
+        "designer",
+        "a designer"
+      ],
+      "options": [
+        "designer",
+        "manager",
+        "teacher",
+        "driver"
+      ],
+      "hint": "Анна спрашивает о должности, Том отвечает Yes, I am.",
+      "explanation": "Анна спрашивает: Are you the new designer? Том отвечает: Yes, I am. Значит, он дизайнер.",
+      "dialogue": "Anna: Hello, I am Anna. Are you the new designer?\n\nTom: Yes, I am. My name is Tom.\n\nAnna: Nice to meet you, Tom.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.introductions.17",
+      "prompt": "Переведите на английский",
+      "context": "Меня зовут Тим. Начните с My name.",
+      "answers": [
+        "My name is Tim"
+      ],
+      "options": [],
+      "hint": "Здесь нужна форма is.",
+      "explanation": "My name is Tim. My — «мой», name is — «имя есть»: be обязателен.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.18",
+      "prompt": "Переведите на английский",
+      "context": "Я из Испании.",
+      "answers": [
+        "I am from Spain",
+        "I'm from Spain"
+      ],
+      "options": [],
+      "hint": "Нужны be и from.",
+      "explanation": "I am from Spain. Сокращённая форма: I’m from Spain.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.introductions.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “What is your job?” Ответьте: «Я врач.» Используйте doctor.",
+      "answers": [
+        "I am a doctor",
+        "I'm a doctor"
+      ],
+      "options": [],
+      "hint": "Перед doctor нужен артикль a.",
+      "explanation": "I am a doctor. Артикль a нужен перед названием профессии.",
+      "reviewContext": {
+        "context": "Новый сосед спрашивает: “What do you do?” Ответьте: «Я врач.» Напишите полное предложение: ___",
+        "hint": "Перед doctor нужен артикль a.",
+        "explanation": "I am a doctor. Артикль a нужен перед названием профессии."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.20",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Представьте коллегу: «Это моя коллега Анна.» Начните с This is.",
+      "answers": [
+        "This is my colleague Anna",
+        "This is my colleague, Anna"
+      ],
+      "options": [],
+      "hint": "Перед colleague нужно слово my.",
+      "explanation": "This is my colleague Anna. This is вводит человека, my показывает, чья это коллега.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.21",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Гость не видит табличку. На табличке:\nManager: Ms Lee\n\nСкажите ему по-английски, кто менеджер. Начните с The manager is.",
+      "answers": [
+        "The manager is Ms Lee"
+      ],
+      "options": [],
+      "hint": "Возьмите имя с таблички.",
+      "explanation": "The manager is Ms Lee. Be связывает менеджера и имя.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.22",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Вы знаете, что менеджер — Ms Lee, женщина. Допишите ответ: ___ is the manager. (Она — менеджер.)",
+      "answers": [
+        "She"
+      ],
+      "options": [],
+      "hint": "Ms Lee — женщина, нужно местоимение she.",
+      "explanation": "She is the manager. Для женщины вместо имени используют she.",
+      "dialogue": "Guest: Hello. Are you the manager?\n\nYou: No, I am a developer.\n\nGuest: Oh, sorry. Who is the manager?",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.23",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Name: Lucia Torres\nJob: nurse\nCity: Madrid\n\nWhat is Lucia’s job? Write one word.",
+      "answers": [
+        "nurse"
+      ],
+      "options": [],
+      "hint": "Найдите строку Job.",
+      "explanation": "В строке Job написано nurse.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.24",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Новая коллега спрашивает: “Where are you from?” Ответьте: «Я из Италии.»",
+      "answers": [
+        "I am from Italy",
+        "I'm from Italy"
+      ],
+      "options": [],
+      "hint": "Нужны be и from.",
+      "explanation": "I am from Italy. Названия стран пишутся с большой буквы.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.25",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Питер представляется. Кем он работает? Напишите одно слово.",
+      "answers": [
+        "teacher",
+        "a teacher"
+      ],
+      "options": [],
+      "hint": "Профессия названа после слов I am a.",
+      "explanation": "Питер говорит: I am a teacher. Профессия — teacher.",
+      "transcript": "Hello, I am Peter. I am a teacher from Canada.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.conversation",
+    "a1.production.self-description",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "modelPhrase": "Hello, I am Anna. Nice to meet you.",
+  "cluster": "Identity and introductions",
+  "theme": "people",
+  "status": "validated"
+}

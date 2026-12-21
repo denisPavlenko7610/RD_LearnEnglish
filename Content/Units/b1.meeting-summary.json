@@ -1,0 +1,106 @@
+{
+  "id": "b1.meeting-summary",
+  "level": "B1",
+  "cluster": "Projects and workplace",
+  "title": "Подвести итог обсуждения",
+  "goal": "Кратко обозначить согласованный следующий шаг и пообещать сообщить о результате.",
+  "rule": "Чтобы подвести итог, назовите конкретное действие: So, the next step is... — Итак, следующий шаг — ... Затем обозначьте, когда сообщите о результате: I'll let you know... — Я сообщу вам... Уточните срок или условие, если это важно. Не заменяйте итог расплывчатым Sounds good.\n\nSo, the next step is to send the draft by Thursday. I'll let you know when it's ready. — Итак, следующий шаг — отправить черновик к четвергу. Я сообщу вам, когда он будет готов.",
+  "canDo": [
+    "Я могу кратко подвести итог обсуждения, назвав следующий шаг и обещая сообщить о результате."
+  ],
+  "modelPhrase": "So, the next step is to send the draft; I'll let you know by Friday.",
+  "theme": "work",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "b1.meeting-summary.recognise-next-step",
+      "prompt": "Выберите итог, который ясно называет согласованное действие и срок.",
+      "context": "В конце встречи команда договорилась отправить обновлённое руководство для новых сотрудников к четвергу.",
+      "answers": ["So, the next step is to send the revised guide by Thursday."],
+      "options": ["So, the next step is to send the revised guide by Thursday.", "The team sent the guide last week.", "Could you explain what onboarding means?", "Let me know if you finish the guide."],
+      "hint": "Ищите формулировку, которая называет и действие, и его срок.",
+      "explanation": "So, the next step is... подводит итог договорённости; by Thursday задаёт срок следующего действия.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.meeting-summary.recognise-follow-up",
+      "prompt": "Выберите обещание сообщить коллеге результат после проверки.",
+      "context": "Коллега спрашивает, когда узнает, что показала повторная проверка обновления.",
+      "answers": ["I'll let you know once I've checked the results."],
+      "options": ["I'll let you know once I've checked the results.", "Do you know the results already?", "You let me know about the results yesterday.", "Can you check the results for me?"],
+      "hint": "Нужна реплика, в которой говорящий обещает сам вернуться с новостями.",
+      "explanation": "I'll let you know обещает сообщить информацию позже; once I've checked the results задаёт условие для обновления.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.meeting-summary.build-next-step",
+      "prompt": "Соберите фразу: «Итак, следующий шаг — тестирование».",
+      "context": "Вы подводите итог короткого планирования запуска.",
+      "answers": ["So, the next step is testing."],
+      "options": [],
+      "tokens": ["So,", "the", "next", "step", "is", "testing."],
+      "hint": "Начните с So, the next step is... и добавьте действие.",
+      "explanation": "So вводит итог, а the next step is называет действие, которое команда согласовала выполнить дальше.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.meeting-summary.build-promise",
+      "prompt": "Соберите фразу: «Я сообщу вам завтра».",
+      "context": "Вы обещаете коллеге вернуться с обновлением на следующий день.",
+      "answers": ["I'll let you know tomorrow."],
+      "options": [],
+      "tokens": ["I'll", "let", "you", "know", "tomorrow."],
+      "hint": "Используйте I'll let you know и добавьте срок.",
+      "explanation": "I'll let you know — обещание сообщить информацию; tomorrow указывает, когда вы вернётесь с обновлением.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.meeting-summary.recall-work-summary",
+      "prompt": "Подведите итог рабочего обсуждения: назовите согласованное действие и срок, затем пообещайте сообщить, когда всё будет готово.",
+      "context": "Команда договорилась, что вы отправите черновик руководства для новых сотрудников к четвергу; коллега ждёт сообщения, когда файл будет готов.",
+      "answers": ["So, the next step is for me to send the revised onboarding draft by Thursday. I'll let you know when it's ready.", "I'll send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.", "So, the next step is for me to send the revised onboarding draft by Thursday. I will let you know when it's ready.", "I will send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.", "I'll send the revised onboarding draft by Thursday, and I will update you as soon as it's ready.", "I will send the revised onboarding draft by Thursday, and I will update you as soon as it's ready."],
+      "options": [],
+      "hint": "Назовите действие и срок, затем добавьте обещание сообщить о готовности.",
+      "explanation": "Оба ответа называют следующий шаг и содержат обещание вернуться с обновлением после подготовки черновика.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.meeting-summary.recall-update-promise",
+      "prompt": "Пообещайте коллеге сообщить результат повторной проверки.",
+      "context": "Вы договорились повторно проверить обновление завтра, а коллега просит сообщить, если проблема останется.",
+      "answers": ["I'll let you know once I've rerun the checks tomorrow.", "I'll update you when the checks are finished tomorrow.", "I will let you know once I've rerun the checks tomorrow.", "I'll let you know once I have rerun the checks tomorrow.", "I will let you know once I have rerun the checks tomorrow.", "I will update you when the checks are finished tomorrow."],
+      "options": [],
+      "hint": "Пообещайте сообщить результат и уточните, после какого действия или когда это сделаете.",
+      "explanation": "Обе фразы обещают обновление после проверки и сохраняют срок tomorrow.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.meeting-summary.use-community-event",
+      "prompt": "Подведите итог планирования книжного обмена: назовите следующий шаг и пообещайте сообщить организатору о результате.",
+      "context": "Вы помогаете организовать местный обмен книгами. Команда договорилась, что вы напечатаете указатели к пятнице, а организатор просит сообщить, когда они будут готовы.",
+      "answers": ["So, the next step is to print the signs by Friday. I'll let you know when they're ready.", "I'll print the signs by Friday and update you as soon as they're ready.", "So, the next step is to print the signs by Friday. I will let you know when they're ready.", "So, the next step is to print the signs by Friday. I'll let you know when they are ready.", "So, the next step is to print the signs by Friday. I will let you know when they are ready.", "I will print the signs by Friday and update you as soon as they're ready.", "I'll print the signs by Friday and update you as soon as they are ready.", "I will print the signs by Friday and update you as soon as they are ready."],
+      "options": [],
+      "hint": "Перенесите структуру итога в новый контекст: действие со сроком и отдельное обещание.",
+      "explanation": "Ответы переносят целевую функцию из рабочего созвона в планирование общественного мероприятия и сохраняют оба обязательных элемента.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.meeting-summary.use-home-repair",
+      "prompt": "Кратко подведите итог разговора с соседкой: назовите следующий шаг и пообещайте сообщить стоимость ремонта.",
+      "context": "Вы с соседкой обсуждаете ремонт общего стола. Вы договорились сегодня запросить смету и сообщить ей стоимость завтра.",
+      "answers": ["The next step is to get a repair estimate today; I'll let you know the cost tomorrow.", "I'll ask for a repair estimate today and tell you the cost tomorrow.", "The next step is to get a repair estimate today; I will let you know the cost tomorrow.", "I will ask for a repair estimate today and tell you the cost tomorrow."],
+      "options": [],
+      "hint": "Сначала сообщите, что сделаете сегодня, затем пообещайте передать результат завтра.",
+      "explanation": "Оба ответа связывают конкретный следующий шаг со сроком и обещают сообщить полученную стоимость.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ]
+}

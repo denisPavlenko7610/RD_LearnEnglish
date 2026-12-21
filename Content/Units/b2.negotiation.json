@@ -1,0 +1,96 @@
+{
+  "id": "b2.negotiation",
+  "level": "B2",
+  "title": "Переговоры о сроках",
+  "goal": "Предложить встречное условие и смягчить отказ.",
+  "rule": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.\n\nI’m afraid Friday won’t work for us. — Боюсь, пятница нам не подходит.\nWould you be willing to extend the deadline? — Вы готовы продлить срок?",
+  "exercises": [
+    {
+      "id": "b2.negotiation.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Пятница не подходит. Как сообщить об этом с оговоркой?",
+      "answers": [
+        "I'm afraid Friday won't work for us."
+      ],
+      "options": [
+        "I'm afraid Friday won't work for us.",
+        "Friday might be acceptable.",
+        "I look forward to Friday.",
+        "Friday suits us perfectly."
+      ],
+      "hint": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.",
+      "explanation": "I’m afraid вводит прямой, но смягчённый ответ.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.negotiation.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Уточните, готовы ли они подождать. Используйте willing и wait.",
+      "answers": [
+        "Would you be willing to wait?"
+      ],
+      "options": [],
+      "hint": "Начните с Would you be.",
+      "explanation": "После willing используйте to wait.",
+      "tokens": [
+        "Would",
+        "you",
+        "be",
+        "willing",
+        "to",
+        "wait?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.negotiation.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We can pay upfront in ___ for a lower price.",
+      "answers": [
+        "return"
+      ],
+      "options": [],
+      "hint": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.",
+      "explanation": "In return for выражает встречное условие.",
+      "reviewContext": {
+        "context": "They offered extra support in ___ for a longer contract.",
+        "hint": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.",
+        "explanation": "In return for a longer contract — взамен на более долгий контракт."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.negotiation.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Продолжите предложение. We could send the first ___ on Tuesday.",
+      "answers": [
+        "batch"
+      ],
+      "options": [],
+      "hint": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.",
+      "explanation": "Batch — партия. Собеседник предложил отправить первую партию отдельно.",
+      "dialogue": "Client: Could you deliver everything by Tuesday?\n\nYou: I’m afraid Tuesday won’t work for the full order.\n\nClient: What about just the first batch?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.negotiation.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The supplier can cut the price if we extend the contract to two years. The payment schedule would stay the same.\n\nДо скольких лет нужно продлить договор? Напишите число английским словом.",
+      "answers": [
+        "two"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Условие скидки — двухлетний договор. График платежей не меняется.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Negotiation and decisions",
+  "theme": "work",
+  "status": "validated"
+}

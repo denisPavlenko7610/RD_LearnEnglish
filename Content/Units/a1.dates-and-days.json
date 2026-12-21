@@ -1,0 +1,770 @@
+{
+  "id": "a1.dates-and-days",
+  "level": "A1",
+  "title": "Дни, даты и месяцы",
+  "goal": "Назвать день недели, месяц и дату и договориться о дне встречи.",
+  "rule": "Дни недели и месяцы пишутся с большой буквы: Monday, May. День недели — с on: on Friday; месяц — с in: in May. Порядковые числа: first, second, third, fourth, fifth. What day is it? — «Какой сегодня день?» What’s the date? — «Какое сегодня число?» Для русскоязычных: по-английски on Monday, а не «in Monday».\n\nThe meeting is on Friday. — Встреча в пятницу.\nMy birthday is in May. — Мой день рождения в мае.",
+  "exercises": [
+    {
+      "id": "a1.dates-and-days.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The meeting is ___ Friday.",
+      "answers": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "hint": "Перед днём недели нужен предлог.",
+      "explanation": "On Friday — в пятницу. Перед днями недели используется on.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.dates-and-days.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My birthday is ___ May.",
+      "answers": [
+        "in"
+      ],
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "hint": "Перед месяцем нужен предлог.",
+      "explanation": "In May — в мае. Перед месяцем используется in.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.dates-and-days.week",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There are seven days in a ___. (В неделе семь дней. Начните с w.)",
+      "answers": [
+        "week"
+      ],
+      "options": [
+        "week",
+        "calendar",
+        "birthday",
+        "first"
+      ],
+      "hint": "Начало ответа: we…",
+      "explanation": "Week — неделя. Three times a week — три раза в неделю.",
+      "vocabularyTerm": "week",
+      "vocabularyMeaning": "неделя",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I go to the gym three times a ___. (Я хожу в спортзал три раза в неделю. Начните с w.)",
+        "hint": "Начало ответа: we…",
+        "explanation": "Week — неделя. Three times a week — три раза в неделю."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.week"
+    },
+    {
+      "id": "a1.dates-and-days.month",
+      "prompt": "Выберите подходящий вариант",
+      "context": "May is the fifth ___ of the year. (Май — пятый месяц года. Начните с m.)",
+      "answers": [
+        "month"
+      ],
+      "options": [
+        "month",
+        "tonight",
+        "birthday",
+        "week"
+      ],
+      "hint": "Начало ответа: mo…",
+      "explanation": "Month — месяц.",
+      "vocabularyTerm": "month",
+      "vocabularyMeaning": "месяц",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The rent is 700 pounds a ___. (Аренда стоит 700 фунтов в месяц. Начните с m.)",
+        "hint": "Начало ответа: mo…",
+        "explanation": "Month — месяц."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.month"
+    },
+    {
+      "id": "a1.dates-and-days.year",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This ___ I start a new job. (В этом году я начинаю новую работу. Начните с y.)",
+      "answers": [
+        "year"
+      ],
+      "options": [
+        "year",
+        "week",
+        "calendar",
+        "birthday"
+      ],
+      "hint": "Начало ответа: ye…",
+      "explanation": "Year — год.",
+      "vocabularyTerm": "year",
+      "vocabularyMeaning": "год",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ has twelve months. (В году двенадцать месяцев. Начните с y.)",
+        "hint": "Начало ответа: ye…",
+        "explanation": "Year — год."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.year"
+    },
+    {
+      "id": "a1.dates-and-days.date",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ today? (Какое сегодня число? Начните с d.)",
+      "answers": [
+        "date"
+      ],
+      "options": [
+        "date",
+        "month",
+        "calendar",
+        "week"
+      ],
+      "hint": "Начало ответа: da…",
+      "explanation": "Date — дата, число. What’s the date? — Какое сегодня число?",
+      "vocabularyTerm": "date",
+      "vocabularyMeaning": "дата, число",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please write the ___ at the top. (Пожалуйста, напишите дату сверху. Начните с d.)",
+        "hint": "Начало ответа: da…",
+        "explanation": "Date — дата, число. What’s the date? — Какое сегодня число?"
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.date"
+    },
+    {
+      "id": "a1.dates-and-days.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «неделя»?",
+      "answers": [
+        "week"
+      ],
+      "options": [],
+      "hint": "Начало ответа: we…",
+      "explanation": "Пары: week — неделя; month — месяц; year — год; date — дата, число.",
+      "pairs": [
+        {
+          "left": "week",
+          "right": "неделя"
+        },
+        {
+          "left": "month",
+          "right": "месяц"
+        },
+        {
+          "left": "year",
+          "right": "год"
+        },
+        {
+          "left": "date",
+          "right": "дата, число"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.dates-and-days.birthday",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is in May. (Мой день рождения в мае. Начните с b.)",
+      "answers": [
+        "birthday"
+      ],
+      "options": [
+        "birthday",
+        "tonight",
+        "year",
+        "date"
+      ],
+      "hint": "Начало ответа: birt…",
+      "explanation": "Birthday — день рождения. Happy birthday! — С днём рождения!",
+      "vocabularyTerm": "birthday",
+      "vocabularyMeaning": "день рождения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Happy ___! (С днём рождения! Начните с b.)",
+        "hint": "Начало ответа: birt…",
+        "explanation": "Birthday — день рождения. Happy birthday! — С днём рождения!"
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.birthday"
+    },
+    {
+      "id": "a1.dates-and-days.tonight",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Are you free ___? Let’s have dinner. (Вы свободны сегодня вечером? Давайте поужинаем. Начните с t.)",
+      "answers": [
+        "tonight"
+      ],
+      "options": [
+        "tonight",
+        "week",
+        "birthday",
+        "calendar"
+      ],
+      "hint": "Начало ответа: ton…",
+      "explanation": "Tonight — сегодня вечером. Предлог перед tonight не нужен.",
+      "vocabularyTerm": "tonight",
+      "vocabularyMeaning": "сегодня вечером",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am busy ___. (Я занят сегодня вечером. Начните с t.)",
+        "hint": "Начало ответа: ton…",
+        "explanation": "Tonight — сегодня вечером. Предлог перед tonight не нужен."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.tonight"
+    },
+    {
+      "id": "a1.dates-and-days.calendar",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I write the meeting in my ___. (Я записываю встречу в календарь. Начните с c.)",
+      "answers": [
+        "calendar"
+      ],
+      "options": [
+        "calendar",
+        "tonight",
+        "birthday",
+        "week"
+      ],
+      "hint": "Начало ответа: cale…",
+      "explanation": "Calendar — календарь.",
+      "vocabularyTerm": "calendar",
+      "vocabularyMeaning": "календарь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a ___ on the wall. (На стене висит календарь. Начните с c.)",
+        "hint": "Начало ответа: cale…",
+        "explanation": "Calendar — календарь."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.calendar"
+    },
+    {
+      "id": "a1.dates-and-days.first",
+      "prompt": "Выберите подходящий вариант",
+      "context": "January is the ___ month. (Январь — первый месяц. Начните с f.)",
+      "answers": [
+        "first"
+      ],
+      "options": [
+        "first",
+        "date",
+        "year",
+        "calendar"
+      ],
+      "hint": "Начало ответа: fi…",
+      "explanation": "First — первый. Порядковые числа: first, second, third.",
+      "vocabularyTerm": "first",
+      "vocabularyMeaning": "первый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My birthday is on the ___ of May. (Мой день рождения первого мая. Начните с f.)",
+        "hint": "Начало ответа: fi…",
+        "explanation": "First — первый. Порядковые числа: first, second, third."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.first"
+    },
+    {
+      "id": "a1.dates-and-days.every-week",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I go to the market ___. (Я хожу на рынок каждую неделю. Два слова. Начните с e.)",
+      "answers": [
+        "every week"
+      ],
+      "options": [
+        "every week",
+        "on Monday",
+        "next month",
+        "birthday"
+      ],
+      "hint": "Начало ответа: every…",
+      "explanation": "Every week — каждую неделю, без предлога.",
+      "vocabularyTerm": "every week",
+      "vocabularyMeaning": "каждую неделю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We have a team meeting ___. (У нас командное совещание каждую неделю. Два слова. Начните с e.)",
+        "hint": "Начало ответа: every…",
+        "explanation": "Every week — каждую неделю, без предлога."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.every-week"
+    },
+    {
+      "id": "a1.dates-and-days.every-month",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I pay the rent ___. (Я плачу аренду каждый месяц. Два слова. Начните с e.)",
+      "answers": [
+        "every month"
+      ],
+      "options": [
+        "every month",
+        "on Monday",
+        "birthday",
+        "week"
+      ],
+      "hint": "Начало ответа: every…",
+      "explanation": "Every month — каждый месяц, без предлога.",
+      "vocabularyTerm": "every month",
+      "vocabularyMeaning": "каждый месяц",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She calls her mother ___. (Она звонит маме каждый месяц. Два слова. Начните с e.)",
+        "hint": "Начало ответа: every…",
+        "explanation": "Every month — каждый месяц, без предлога."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.every-month"
+    },
+    {
+      "id": "a1.dates-and-days.next-month",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The course starts ___. (Курс начинается в следующем месяце. Два слова. Начните с n.)",
+      "answers": [
+        "next month"
+      ],
+      "options": [
+        "next month",
+        "every week",
+        "on Monday",
+        "week"
+      ],
+      "hint": "Начало ответа: next…",
+      "explanation": "Next month — в следующем месяце, без предлога.",
+      "vocabularyTerm": "next month",
+      "vocabularyMeaning": "в следующем месяце",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We move to a new flat ___. (В следующем месяце мы переезжаем в новую квартиру. Два слова. Начните с n.)",
+        "hint": "Начало ответа: next…",
+        "explanation": "Next month — в следующем месяце, без предлога."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.next-month"
+    },
+    {
+      "id": "a1.dates-and-days.on-monday",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The meeting is ___. (Встреча в понедельник. Два слова. Начните с o.)",
+      "answers": [
+        "on Monday"
+      ],
+      "options": [
+        "on Monday",
+        "every month",
+        "every week",
+        "next month"
+      ],
+      "hint": "Начало ответа: on M…",
+      "explanation": "On Monday — в понедельник. Перед днём недели нужен on.",
+      "vocabularyTerm": "on Monday",
+      "vocabularyMeaning": "в понедельник",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I have a lesson ___ at six. (У меня урок в понедельник в шесть. Два слова. Начните с o.)",
+        "hint": "Начало ответа: on M…",
+        "explanation": "On Monday — в понедельник. Перед днём недели нужен on."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.on-monday"
+    },
+    {
+      "id": "a1.dates-and-days.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "What day ___ it today? (Какой сегодня день?)",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "Нужна форма be.",
+      "explanation": "What day is it today? После what в вопросе с be стоит is.",
+      "reviewContext": {
+        "context": "What time ___ it now? (Который сейчас час?)",
+        "hint": "Нужна форма be.",
+        "explanation": "What time is it now? После what в вопросе с be стоит is."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.dates-and-days.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Today is the ___ of May. It is 5 May. (Сегодня пятое мая.)",
+      "answers": [
+        "fifth"
+      ],
+      "options": [],
+      "hint": "Порядковое число от five.",
+      "explanation": "Fifth — пятое. Порядковые числа: first, second, third, fourth, fifth.",
+      "reviewContext": {
+        "context": "My birthday is on the ___ of May. It is 5 May. (Мой день рождения пятого мая.)",
+        "hint": "Порядковое число от five.",
+        "explanation": "Fifth — пятое. Порядковые числа: first, second, third, fourth, fifth."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.dates-and-days.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Какое сегодня число?»",
+      "answers": [
+        "What's the date today?",
+        "What is the date today?"
+      ],
+      "options": [],
+      "hint": "Начните с What’s.",
+      "explanation": "What's the date today? — вопрос о сегодняшнем числе.",
+      "tokens": [
+        "What's",
+        "the",
+        "date",
+        "today?"
+      ],
+      "distractors": [
+        "are",
+        "dates"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.dates-and-days.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мой день рождения в мае.»",
+      "answers": [
+        "My birthday is in May."
+      ],
+      "options": [],
+      "hint": "Начните с My birthday.",
+      "explanation": "My birthday is in May. Перед месяцем используется in.",
+      "tokens": [
+        "My",
+        "birthday",
+        "is",
+        "in",
+        "May."
+      ],
+      "distractors": [
+        "on",
+        "at"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.dates-and-days.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Встреча в пятницу.»",
+      "answers": [
+        "The meeting is on Friday."
+      ],
+      "options": [],
+      "hint": "Начните с The meeting.",
+      "explanation": "The meeting is on Friday. Перед днём недели используется on.",
+      "tokens": [
+        "The",
+        "meeting",
+        "is",
+        "on",
+        "Friday."
+      ],
+      "distractors": [
+        "in",
+        "at"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.dates-and-days.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The meeting is in Friday. Исправьте предлог.",
+      "answers": [
+        "The meeting is on Friday"
+      ],
+      "options": [],
+      "hint": "Перед днём недели нужен on.",
+      "explanation": "The meeting is on Friday. Перед днями недели используется on.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.dates-and-days.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "My birthday is on May. Исправьте предлог.",
+      "answers": [
+        "My birthday is in May"
+      ],
+      "options": [],
+      "hint": "Перед месяцем нужен in.",
+      "explanation": "My birthday is in May. Перед месяцем используется in.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.dates-and-days.10",
+      "prompt": "Переведите на английский",
+      "context": "Какой сегодня день? Начните с What day.",
+      "answers": [
+        "What day is it today",
+        "What day is today"
+      ],
+      "options": [],
+      "hint": "Нужен вопрос с be.",
+      "explanation": "What day is it today? — вопрос о дне недели.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.dates-and-days.11",
+      "prompt": "Переведите на английский",
+      "context": "Мы встречаемся каждую неделю. Начните с We.",
+      "answers": [
+        "We meet every week"
+      ],
+      "options": [],
+      "hint": "Предлог перед every не нужен.",
+      "explanation": "We meet every week. Every week — каждую неделю.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.dates-and-days.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “When is your birthday?” Ответьте: «В мае.» Начните с In.",
+      "answers": [
+        "In May"
+      ],
+      "options": [],
+      "hint": "Перед месяцем нужен in.",
+      "explanation": "In May. Перед месяцем используется in.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “What month is your birthday?” Ответьте: «В мае.» Напишите: ___",
+        "hint": "Перед месяцем нужен in.",
+        "explanation": "In May. Перед месяцем используется in."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “When is the meeting?” Ответьте: «В понедельник.» Начните с On.",
+      "answers": [
+        "On Monday"
+      ],
+      "options": [],
+      "hint": "Перед днём недели нужен on.",
+      "explanation": "On Monday. Перед днями недели используется on.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит календарь. В календаре: Museum — closed on Monday\n\nСкажите ему по-английски, в какой день музей закрыт. Начните с The museum is closed on.",
+      "answers": [
+        "The museum is closed on Monday"
+      ],
+      "options": [],
+      "hint": "Возьмите день из календаря.",
+      "explanation": "The museum is closed on Monday. Перед днём недели используется on.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Calendar: Monday — gym. Tuesday — English lesson. Wednesday — free. Thursday — meeting.\n\nWhat day is free? Answer with the day.",
+      "answers": [
+        "Wednesday"
+      ],
+      "options": [
+        "Wednesday",
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "hint": "Найдите слово free.",
+      "explanation": "Wednesday — free. В среду день свободен.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.dates-and-days.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Sam, my birthday is on the tenth of June. Please come at seven. Ana\n\nIn which month is Ana’s birthday? Answer with one word.",
+      "answers": [
+        "June"
+      ],
+      "options": [
+        "June",
+        "May",
+        "July",
+        "October"
+      ],
+      "hint": "Месяц назван после слов the tenth of.",
+      "explanation": "Ana пишет: the tenth of June. Её день рождения в июне.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.dates-and-days.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notice: The library is closed every Sunday and on the first of May.\n\nIs the library open on Sunday? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Найдите слова every Sunday.",
+      "explanation": "The library is closed every Sunday — по воскресеньям библиотека закрыта.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Учитель называет день занятия. Какой это день? Напишите день.",
+      "answers": [
+        "Thursday",
+        "on Thursday"
+      ],
+      "options": [],
+      "hint": "День назван после слова on.",
+      "explanation": "Говорящий: on Thursday. Занятие в четверг.",
+      "transcript": "The lesson is on Thursday at six.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какого числа урок у Анны? Напишите порядковое число словом.",
+      "answers": [
+        "fifteenth",
+        "the fifteenth"
+      ],
+      "options": [],
+      "hint": "Число названо в последней реплике.",
+      "explanation": "Анна говорит: on the fifteenth. Урок пятнадцатого.",
+      "dialogue": "Anna: What is the date today?\n\nTom: It is the twelfth of March.\n\nAnna: Thanks. My lesson is on the fifteenth.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "На какой день они договорились? Напишите одно слово.",
+      "answers": [
+        "tomorrow"
+      ],
+      "options": [],
+      "hint": "Кейт соглашается на день, который вы предлагаете.",
+      "explanation": "Кейт говорит: Tomorrow is fine. Они встретятся завтра.",
+      "dialogue": "Kate: Are you free tonight?\n\nYou: No, I have a lesson. How about tomorrow?\n\nKate: Tomorrow is fine.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий называет дату дня рождения. В каком месяце? Напишите одно слово.",
+      "answers": [
+        "April"
+      ],
+      "options": [],
+      "hint": "Месяц назван после слов the second of.",
+      "explanation": "Говорящий: the second of April. День рождения в апреле.",
+      "transcript": "My birthday is on the second of April.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Class schedule\nEnglish — Tuesday and Thursday\nSpanish — Friday\n\nWhich day is Spanish? Write the day.",
+      "answers": [
+        "Friday",
+        "on Friday"
+      ],
+      "options": [],
+      "hint": "Найдите слово Spanish.",
+      "explanation": "Spanish — Friday. Испанский в пятницу.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подруга спрашивает: “Are you free on Saturday?” Ответьте: «Да, в субботу я свободна.» Начните с Yes.",
+      "answers": [
+        "Yes, I am free on Saturday",
+        "Yes, I'm free on Saturday"
+      ],
+      "options": [],
+      "hint": "Нужны be и free.",
+      "explanation": "Yes, I am free on Saturday. Перед днём недели используется on.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.dates-and-days.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "В каком месяце вечеринка? Напишите одно слово.",
+      "answers": [
+        "June"
+      ],
+      "options": [],
+      "hint": "Месяц назван после слов the twentieth of.",
+      "explanation": "Друг говорит: the twentieth of June. Вечеринка в июне.",
+      "dialogue": "You: When is the party?\n\nFriend: It is on the twentieth of June.\n\nYou: Great, see you there.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "What day is it today?",
+  "cluster": "Routines and time",
+  "theme": "time",
+  "status": "validated"
+}

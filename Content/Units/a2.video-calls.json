@@ -1,0 +1,957 @@
+{
+  "id": "a2.video-calls",
+  "level": "A2",
+  "title": "Видеозвонки и сообщения",
+  "goal": "Провести рабочий видеозвонок: проверить звук, показать экран и исправить простые проблемы.",
+  "rule": "На видеозвонке часто нужны фразы: Can you hear me? — «Вы меня слышите?», You’re on mute — «У вас выключен микрофон», I can’t see your screen — «Я не вижу ваш экран». Share your screen — показать экран, turn up и turn down — сделать громче и тише. Для русскоязычных: после can’t hear и can’t see нужен объект — I can’t hear you.\n\nCan you hear me? — Вы меня слышите?\nYou’re on mute. — У вас выключен микрофон.",
+  "exercises": [
+    {
+      "id": "a2.video-calls.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ me?",
+      "answers": [
+        "hear"
+      ],
+      "options": [
+        "hear",
+        "listen",
+        "hearing",
+        "hears"
+      ],
+      "hint": "Нужно слово о звуке.",
+      "explanation": "Can you hear me? После can глагол без to.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.video-calls.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You are ___ mute. We cannot hear you.",
+      "answers": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "hint": "Устойчивое выражение.",
+      "explanation": "On mute — с выключенным микрофоном.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.video-calls.microphone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ does not work. (Мой микрофон не работает. Начните с m.)",
+      "answers": [
+        "microphone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: micro…",
+      "explanation": "Microphone — микрофон.",
+      "vocabularyTerm": "microphone",
+      "vocabularyMeaning": "микрофон",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please check your ___. (Пожалуйста, проверьте микрофон. Начните с m.)",
+        "hint": "Начало ответа: micro…",
+        "explanation": "Microphone — микрофон."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.microphone"
+    },
+    {
+      "id": "a2.video-calls.camera",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please turn on your ___. (Пожалуйста, включите камеру. Начните с c.)",
+      "answers": [
+        "camera"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cam…",
+      "explanation": "Camera — камера.",
+      "vocabularyTerm": "camera",
+      "vocabularyMeaning": "камера",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is off. (Камера выключена. Начните с c.)",
+        "hint": "Начало ответа: cam…",
+        "explanation": "Camera — камера."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.camera"
+    },
+    {
+      "id": "a2.video-calls.speaker",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is too quiet. (Динамик слишком тихий. Начните с s.)",
+      "answers": [
+        "speaker"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spe…",
+      "explanation": "Speaker — динамик, а также докладчик.",
+      "vocabularyTerm": "speaker",
+      "vocabularyMeaning": "динамик, докладчик",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who is the next ___? (Кто следующий докладчик? Начните с s.)",
+        "hint": "Начало ответа: spe…",
+        "explanation": "Speaker — динамик, а также докладчик."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.speaker"
+    },
+    {
+      "id": "a2.video-calls.mute",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ your microphone. (Пожалуйста, отключите свой микрофон. Начните с m.)",
+      "answers": [
+        "mute"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mu…",
+      "explanation": "Mute — отключить звук.",
+      "vocabularyTerm": "mute",
+      "vocabularyMeaning": "отключать звук",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ myself while others speak. (Я отключу звук, пока говорят другие. Начните с m.)",
+        "hint": "Начало ответа: mu…",
+        "explanation": "Mute — отключить звук."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.mute"
+    },
+    {
+      "id": "a2.video-calls.share",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ my screen. (Я покажу свой экран. Начните с s.)",
+      "answers": [
+        "share"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sh…",
+      "explanation": "Share — делиться, показывать.",
+      "vocabularyTerm": "share",
+      "vocabularyMeaning": "делиться, показывать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ the file? (Можете поделиться файлом? Начните с s.)",
+        "hint": "Начало ответа: sh…",
+        "explanation": "Share — делиться, показывать."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.share"
+    },
+    {
+      "id": "a2.video-calls.link",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will send you the ___. (Я пришлю вам ссылку. Начните с l.)",
+      "answers": [
+        "link"
+      ],
+      "options": [],
+      "hint": "Начало ответа: li…",
+      "explanation": "Link — ссылка.",
+      "vocabularyTerm": "link",
+      "vocabularyMeaning": "ссылка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Click the ___ to join. (Нажмите на ссылку, чтобы подключиться. Начните с l.)",
+        "hint": "Начало ответа: li…",
+        "explanation": "Link — ссылка."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.link"
+    },
+    {
+      "id": "a2.video-calls.echo",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is an ___ on the line. (В линии эхо. Начните с e.)",
+      "answers": [
+        "echo"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ec…",
+      "explanation": "Echo — эхо.",
+      "vocabularyTerm": "echo",
+      "vocabularyMeaning": "эхо",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I can hear an ___ when you speak. (Я слышу эхо, когда вы говорите. Начните с e.)",
+        "hint": "Начало ответа: ec…",
+        "explanation": "Echo — эхо."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.echo"
+    },
+    {
+      "id": "a2.video-calls.volume",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please turn the ___ up. (Пожалуйста, сделайте громче. Начните с v.)",
+      "answers": [
+        "volume"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vol…",
+      "explanation": "Volume — громкость.",
+      "vocabularyTerm": "volume",
+      "vocabularyMeaning": "громкость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is too low. (Громкость слишком низкая. Начните с v.)",
+        "hint": "Начало ответа: vol…",
+        "explanation": "Volume — громкость."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.volume"
+    },
+    {
+      "id": "a2.video-calls.turn-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the sound? (Можете сделать звук громче? Два слова. Начните с t.)",
+      "answers": [
+        "turn up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tur…",
+      "explanation": "Turn up — сделать громче. Turn down — сделать тише.",
+      "vocabularyTerm": "turn up",
+      "vocabularyMeaning": "сделать громче",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ the volume. (Я сделаю громче. Два слова. Начните с t.)",
+        "hint": "Начало ответа: tur…",
+        "explanation": "Turn up — сделать громче. Turn down — сделать тише."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.turn-up"
+    },
+    {
+      "id": "a2.video-calls.turn-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the music. (Пожалуйста, сделайте музыку потише. Два слова. Начните с t.)",
+      "answers": [
+        "turn down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: turn…",
+      "explanation": "Turn down — сделать тише.",
+      "vocabularyTerm": "turn down",
+      "vocabularyMeaning": "сделать тише",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Could you ___ the volume? (Можете убавить громкость? Два слова. Начните с t.)",
+        "hint": "Начало ответа: turn…",
+        "explanation": "Turn down — сделать тише."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.turn-down"
+    },
+    {
+      "id": "a2.video-calls.break-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your voice is starting to ___. (Ваш голос начинает прерываться. Два слова. Начните с b.)",
+      "answers": [
+        "break up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: brea…",
+      "explanation": "Break up — прерываться (о связи или звуке).",
+      "vocabularyTerm": "break up",
+      "vocabularyMeaning": "прерываться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I think the line will ___. (Думаю, связь будет прерываться. Два слова. Начните с b.)",
+        "hint": "Начало ответа: brea…",
+        "explanation": "Break up — прерываться (о связи или звуке)."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.break-up"
+    },
+    {
+      "id": "a2.video-calls.on-mute",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sorry, I was ___. (Простите, у меня был выключен микрофон. Три слова. Начните с o.)",
+      "answers": [
+        "on mute"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on…",
+      "explanation": "On mute — с выключенным микрофоном.",
+      "vocabularyTerm": "on mute",
+      "vocabularyMeaning": "с выключенным микрофоном",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You are ___. We cannot hear you. (У вас выключен микрофон. Нас не слышно. Три слова. Начните с o.)",
+        "hint": "Начало ответа: on…",
+        "explanation": "On mute — с выключенным микрофоном."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.on-mute"
+    },
+    {
+      "id": "a2.video-calls.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I cannot ___ your screen. (Я не вижу ваш экран.)",
+      "answers": [
+        "see"
+      ],
+      "options": [],
+      "hint": "Нужен глагол зрения.",
+      "explanation": "I cannot see your screen. После cannot глагол без to.",
+      "reviewContext": {
+        "context": "We cannot ___ you. Please turn on the camera. (Мы вас не видим. Включите камеру.)",
+        "hint": "Нужен глагол зрения.",
+        "explanation": "We cannot see you. После cannot глагол без to."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.video-calls.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could you turn the volume ___? (Можете сделать громче?)",
+      "answers": [
+        "up"
+      ],
+      "options": [],
+      "hint": "Громче — вверх.",
+      "explanation": "Turn the volume up — сделать громче.",
+      "reviewContext": {
+        "context": "Please turn the sound ___. (Пожалуйста, сделайте звук громче.)",
+        "hint": "Громче — вверх.",
+        "explanation": "Turn the sound up — сделать звук громче."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.video-calls.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вы меня слышите?»",
+      "answers": [
+        "Can you hear me?"
+      ],
+      "options": [],
+      "hint": "Начните с Can you.",
+      "explanation": "Can you hear me? После can глагол без to.",
+      "tokens": [
+        "Can",
+        "you",
+        "hear",
+        "me?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.video-calls.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я не вижу ваш экран.»",
+      "answers": [
+        "I can't see your screen.",
+        "I cannot see your screen."
+      ],
+      "options": [],
+      "hint": "Начните с I can’t.",
+      "explanation": "I can't see your screen. После can't глагол без to.",
+      "tokens": [
+        "I",
+        "can't",
+        "see",
+        "your",
+        "screen."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.video-calls.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я покажу свой экран.»",
+      "answers": [
+        "I will share my screen."
+      ],
+      "options": [],
+      "hint": "Начните с I will.",
+      "explanation": "I will share my screen. Share — показывать.",
+      "tokens": [
+        "I",
+        "will",
+        "share",
+        "my",
+        "screen."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.video-calls.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I cannot hear you good. Исправьте фразу.",
+      "answers": [
+        "I cannot hear you well",
+        "I can't hear you well"
+      ],
+      "options": [],
+      "hint": "Нужно наречие.",
+      "explanation": "I cannot hear you well. Well — наречие, good — прилагательное.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.video-calls.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "You are in mute. Исправьте предлог.",
+      "answers": [
+        "You are on mute"
+      ],
+      "options": [],
+      "hint": "Нужен другой предлог.",
+      "explanation": "You are on mute. On mute — устойчивое выражение.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.video-calls.10",
+      "prompt": "Переведите на английский",
+      "context": "У вас выключен микрофон. Начните с You are.",
+      "answers": [
+        "You are on mute",
+        "You're on mute"
+      ],
+      "options": [],
+      "hint": "Нужно выражение on mute.",
+      "explanation": "You are on mute. On mute — с выключенным микрофоном.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.video-calls.11",
+      "prompt": "Переведите на английский",
+      "context": "Можете сделать погромче? Начните с Could you.",
+      "answers": [
+        "Could you turn it up",
+        "Could you turn the volume up",
+        "Could you turn up the volume"
+      ],
+      "options": [],
+      "hint": "Нужно turn up.",
+      "explanation": "Could you turn it up? Turn up — сделать громче.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.video-calls.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Докладчик молчит. Скажите: «Мы вас не слышим.» Начните с We cannot.",
+      "answers": [
+        "We cannot hear you",
+        "We can't hear you"
+      ],
+      "options": [],
+      "hint": "После cannot глагол без to.",
+      "explanation": "We cannot hear you. После cannot глагол стоит без to.",
+      "reviewContext": {
+        "context": "Докладчик говорит, но звука нет. Скажите: «Мы вас не слышим.» Напишите: ___",
+        "hint": "После cannot глагол без to.",
+        "explanation": "We cannot hear you. После cannot глагол стоит без to."
+      },
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Предложите: «Я пришлю вам ссылку.» Начните с I will.",
+      "answers": [
+        "I will send you the link",
+        "I will send you a link"
+      ],
+      "options": [],
+      "hint": "Нужно слово link.",
+      "explanation": "I will send you the link. Will — обещание.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит чат. В чате: Meeting link: meet.example.com/abc\n\nСкажите ему по-английски, что ссылка в чате. Начните с The link is.",
+      "answers": [
+        "The link is in the chat"
+      ],
+      "options": [],
+      "hint": "Возьмите место ссылки из чата.",
+      "explanation": "The link is in the chat. In the chat — в чате.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: The call is at ten. Click the link, turn on your camera and mute your microphone until you speak. If the sound is bad, use headphones.\n\nWhat should you mute? Write two words.",
+      "answers": [
+        "your microphone",
+        "the microphone",
+        "microphone"
+      ],
+      "options": [],
+      "hint": "Найдите слово mute.",
+      "explanation": "Mute your microphone — отключите микрофон, пока не говорите.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Chat: Anna: I can hear an echo. Tom: Sorry, I will turn down the speaker. Anna: Better now, thanks.\n\nWhat will Tom turn down? Write two words.",
+      "answers": [
+        "the speaker",
+        "speaker"
+      ],
+      "options": [],
+      "hint": "Найдите слова turn down.",
+      "explanation": "I will turn down the speaker — Том убавит динамик.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: The link does not work. I will send you a new one in five minutes. Please wait. Eva\n\nHow long will Eva take? Write the number in digits.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Найдите слова in … minutes.",
+      "explanation": "In five minutes — через пять минут.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий извиняется. Что с его микрофоном было? Напишите одно слово.",
+      "answers": [
+        "mute",
+        "on mute",
+        "muted"
+      ],
+      "options": [],
+      "hint": "Причина названа после слов I was.",
+      "explanation": "Говорящий: I was on mute. Микрофон был выключен.",
+      "transcript": "Sorry, I was on mute. Can you hear me now? I could hear the question, but I was using the wrong button. Let me answer it now. I can show the group a picture after that if it helps explain what I mean.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что Sam сделает снова? Напишите три слова.",
+      "answers": [
+        "share it again"
+      ],
+      "options": [],
+      "hint": "Действие названо в третьей реплике.",
+      "explanation": "Sam говорит: I will share it again. Он снова покажет экран.",
+      "dialogue": "Sam: Can you see my screen?\n\nYou: No, I cannot. It is black.\n\nSam: Wait, I will share it again.\n\nYou: Now I can see it.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что выключит герой? Напишите два слова.",
+      "answers": [
+        "the camera",
+        "camera"
+      ],
+      "options": [],
+      "hint": "Действие названо во второй реплике.",
+      "explanation": "Вы говорите: I will turn off the camera. Вы выключите камеру.",
+      "dialogue": "Jo: Your voice is breaking up.\n\nYou: Sorry, my connection is bad. I will turn off the camera.\n\nJo: Good idea.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Инструкция. Что нужно включить? Напишите два слова.",
+      "answers": [
+        "your camera",
+        "the camera",
+        "camera"
+      ],
+      "options": [],
+      "hint": "Включить нужно первое названное.",
+      "explanation": "Инструкция: turn on your camera. Нужно включить камеру.",
+      "transcript": "Please turn on your camera and mute your microphone. We will take a quick picture of the whole group before the session starts. There will be time to ask questions at the end. You can also type a question in the chat at any time.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: I cannot join the call because my microphone does not work. I will write in the chat. Please share the link again. Ben\n\nWhere will Ben write? Write two words.",
+      "answers": [
+        "the chat",
+        "in the chat"
+      ],
+      "options": [],
+      "hint": "Найдите слова I will write.",
+      "explanation": "I will write in the chat — Бен будет писать в чате.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “Can you hear me?” Ответьте: «Да, но звук слишком тихий.» Начните с Yes.",
+      "answers": [
+        "Yes, but the sound is too quiet",
+        "Yes but the sound is too quiet",
+        "Yes, but the volume is too low",
+        "Yes but the volume is too low"
+      ],
+      "options": [],
+      "hint": "Нужно слово too.",
+      "explanation": "Yes, but the sound is too quiet. Too quiet — слишком тихий.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Чем воспользуется коллега? Напишите одно слово.",
+      "answers": [
+        "headphones"
+      ],
+      "options": [],
+      "hint": "Предмет назван во второй реплике.",
+      "explanation": "Коллега говорит: I will use headphones. Он наденет наушники.",
+      "dialogue": "You: I can hear an echo.\n\nColleague: Sorry, I will use headphones.\n\nYou: Thanks, that is better.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.video-calls.headset",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ has a microphone on the left. (гарнитура с микрофоном)",
+      "answers": [
+        "headset"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hea…",
+      "explanation": "Headset — гарнитура с микрофоном. My headset has a microphone on the left.",
+      "vocabularyTerm": "headset",
+      "vocabularyMeaning": "гарнитура с микрофоном",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Try using a ___ so the microphone is closer to your mouth. (гарнитура с микрофоном)",
+        "hint": "Начало ответа: hea…",
+        "explanation": "Headset — гарнитура с микрофоном. Try using a headset so the microphone is closer to your mouth."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.headset"
+    },
+    {
+      "id": "a2.video-calls.webcam",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is pointing at the ceiling. (веб-камера)",
+      "answers": [
+        "webcam"
+      ],
+      "options": [],
+      "hint": "Начало ответа: web…",
+      "explanation": "Webcam — веб-камера. My webcam is pointing at the ceiling.",
+      "vocabularyTerm": "webcam",
+      "vocabularyMeaning": "веб-камера",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The laptop does not have a built-in ___. (веб-камера)",
+        "hint": "Начало ответа: web…",
+        "explanation": "Webcam — веб-камера. The laptop does not have a built-in webcam."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.webcam"
+    },
+    {
+      "id": "a2.video-calls.background-noise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hear a lot of ___ from the street. (фоновый шум)",
+      "answers": [
+        "background noise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: backgrou…",
+      "explanation": "Background noise — фоновый шум. I hear a lot of background noise from the street.",
+      "vocabularyTerm": "background noise",
+      "vocabularyMeaning": "фоновый шум",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you close the door to reduce the ___? (фоновый шум)",
+        "hint": "Начало ответа: backgrou…",
+        "explanation": "Background noise — фоновый шум. Can you close the door to reduce the background noise?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.background-noise"
+    },
+    {
+      "id": "a2.video-calls.meeting-link",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you send me the ___ again? (ссылка на встречу)",
+      "answers": [
+        "meeting link"
+      ],
+      "options": [],
+      "hint": "Начало ответа: meetin…",
+      "explanation": "Meeting link — ссылка на встречу. Could you send me the meeting link again?",
+      "vocabularyTerm": "meeting link",
+      "vocabularyMeaning": "ссылка на встречу",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Click on the ___ when you are ready to join. (ссылка на встречу)",
+        "hint": "Начало ответа: meetin…",
+        "explanation": "Meeting link — ссылка на встречу. Click on the meeting link when you are ready to join."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.meeting-link"
+    },
+    {
+      "id": "a2.video-calls.screen-sharing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will stop ___ so you can present. (демонстрация экрана)",
+      "answers": [
+        "screen sharing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: screen…",
+      "explanation": "Screen sharing — демонстрация экрана. I will stop screen sharing so you can present.",
+      "vocabularyTerm": "screen sharing",
+      "vocabularyMeaning": "демонстрация экрана",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Turn on ___ to show us the chart. (демонстрация экрана)",
+        "hint": "Начало ответа: screen…",
+        "explanation": "Screen sharing — демонстрация экрана. Turn on screen sharing to show us the chart."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.screen-sharing"
+    },
+    {
+      "id": "a2.video-calls.chat-box",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please type the address in the ___. (поле чата)",
+      "answers": [
+        "chat box"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chat…",
+      "explanation": "Chat box — поле чата. Please type the address in the chat box.",
+      "vocabularyTerm": "chat box",
+      "vocabularyMeaning": "поле чата",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I put my question in the ___. (поле чата)",
+        "hint": "Начало ответа: chat…",
+        "explanation": "Chat box — поле чата. I put my question in the chat box."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.chat-box"
+    },
+    {
+      "id": "a2.video-calls.video-feed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your ___ is frozen, but your voice is clear. (изображение с камеры в видеозвонке)",
+      "answers": [
+        "video feed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: video…",
+      "explanation": "Video feed — изображение с камеры в видеозвонке. Your video feed is frozen, but your voice is clear.",
+      "vocabularyTerm": "video feed",
+      "vocabularyMeaning": "изображение с камеры в видеозвонке",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The app showed my ___ upside down. (изображение с камеры в видеозвонке)",
+        "hint": "Начало ответа: video…",
+        "explanation": "Video feed — изображение с камеры в видеозвонке. The app showed my video feed upside down."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.video-feed"
+    },
+    {
+      "id": "a2.video-calls.can-you-hear-me",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I changed microphones. ___ now? (вы меня слышите)",
+      "answers": [
+        "can you hear me"
+      ],
+      "options": [],
+      "hint": "Начало ответа: can you…",
+      "explanation": "Can you hear me — вы меня слышите. I changed microphones. can you hear me now?",
+      "vocabularyTerm": "can you hear me",
+      "vocabularyMeaning": "вы меня слышите",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ at the back of the room? (вы меня слышите)",
+        "hint": "Начало ответа: can you…",
+        "explanation": "Can you hear me — вы меня слышите. Can you hear me at the back of the room?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.can-you-hear-me"
+    },
+    {
+      "id": "a2.video-calls.you-are-on-mute",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can see you speaking, but ___. (у вас выключен микрофон)",
+      "answers": [
+        "you are on mute"
+      ],
+      "options": [],
+      "hint": "Начало ответа: you are…",
+      "explanation": "You are on mute — у вас выключен микрофон. We can see you speaking, but you are on mute.",
+      "vocabularyTerm": "you are on mute",
+      "vocabularyMeaning": "у вас выключен микрофон",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Click the microphone button. ___. (у вас выключен микрофон)",
+        "hint": "Начало ответа: you are…",
+        "explanation": "You are on mute — у вас выключен микрофон. Click the microphone button. you are on mute."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.you-are-on-mute"
+    },
+    {
+      "id": "a2.video-calls.share-your-screen",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ so I can see the error? (показать свой экран)",
+      "answers": [
+        "share your screen"
+      ],
+      "options": [],
+      "hint": "Начало ответа: share yo…",
+      "explanation": "Share your screen — показать свой экран. Can you share your screen so I can see the error?",
+      "vocabularyTerm": "share your screen",
+      "vocabularyMeaning": "показать свой экран",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is easier to explain if you ___. (показать свой экран)",
+        "hint": "Начало ответа: share yo…",
+        "explanation": "Share your screen — показать свой экран. It is easier to explain if you share your screen."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.share-your-screen"
+    },
+    {
+      "id": "a2.video-calls.join-the-call",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Click the green button to ___. (подключиться к звонку)",
+      "answers": [
+        "join the call"
+      ],
+      "options": [],
+      "hint": "Начало ответа: join t…",
+      "explanation": "Join the call — подключиться к звонку. Click the green button to join the call.",
+      "vocabularyTerm": "join the call",
+      "vocabularyMeaning": "подключиться к звонку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Maya will ___ when she gets back. (подключиться к звонку)",
+        "hint": "Начало ответа: join t…",
+        "explanation": "Join the call — подключиться к звонку. Maya will join the call when she gets back."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.join-the-call"
+    },
+    {
+      "id": "a2.video-calls.leave-the-call",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ at half past three. (выйти из звонка)",
+      "answers": [
+        "leave the call"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave t…",
+      "explanation": "Leave the call — выйти из звонка. I need to leave the call at half past three.",
+      "vocabularyTerm": "leave the call",
+      "vocabularyMeaning": "выйти из звонка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Click the red button to ___ when we finish. (выйти из звонка)",
+        "hint": "Начало ответа: leave t…",
+        "explanation": "Leave the call — выйти из звонка. Click the red button to leave the call when we finish."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.leave-the-call"
+    },
+    {
+      "id": "a2.video-calls.cut-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The sound may ___ if you move away from the router. (пропадать на короткое время о звуке)",
+      "answers": [
+        "cut out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cut…",
+      "explanation": "Cut out — пропадать на короткое время о звуке. The sound may cut out if you move away from the router.",
+      "vocabularyTerm": "cut out",
+      "vocabularyMeaning": "пропадать на короткое время о звуке",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did my voice ___ just then? (пропадать на короткое время о звуке)",
+        "hint": "Начало ответа: cut…",
+        "explanation": "Cut out — пропадать на короткое время о звуке. Did my voice cut out just then?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.cut-out"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Can you hear me? I will share my screen.",
+  "cluster": "Technology help",
+  "theme": "tech",
+  "status": "validated"
+}

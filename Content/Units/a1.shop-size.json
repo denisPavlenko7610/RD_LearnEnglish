@@ -1,0 +1,875 @@
+{
+  "id": "a1.shop-size",
+  "level": "A1",
+  "title": "Размер одежды",
+  "goal": "Спросить о размере и цвете, примерить вещь и сказать, что вы берёте.",
+  "rule": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on. This и that — для одной вещи, these и those — для нескольких: these shoes. Too big — «слишком большой». Для русскоязычных: shoes, jeans и trousers — во множественном числе, поэтому these jeans, try them on.\n\nDo you have this in a larger size? — Есть это на размер больше?\nCan I try it on? — Можно это примерить?",
+  "exercises": [
+    {
+      "id": "a1.shop-size.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I like this jacket. Can I try it ___? (Можно примерить?)",
+      "answers": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "out",
+        "off",
+        "away"
+      ],
+      "hint": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on.",
+      "explanation": "Try on — примерять одежду; try out — опробовать вещь.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите, можно ли это примерить. Начните с Can I и используйте it.",
+      "answers": [
+        "Can I try it on?"
+      ],
+      "options": [],
+      "hint": "Попробуйте фразовый глагол try on.",
+      "explanation": "В сочетании try it on слово it стоит посередине.",
+      "tokens": [
+        "Can",
+        "I",
+        "try",
+        "it",
+        "on?"
+      ],
+      "distractors": [
+        "in",
+        "off"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a1.shop-size.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Do you have this ___ a smaller size?",
+      "answers": [
+        "in"
+      ],
+      "options": [],
+      "hint": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on.",
+      "explanation": "In a smaller size — меньшего размера.",
+      "reviewContext": {
+        "context": "Do you have this ___ size ten?",
+        "hint": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on.",
+        "explanation": "Размер указывают после in: in size ten."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.04",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Вставьте слово в просьбу о примерке. Can I try it ___?",
+      "answers": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "hint": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on.",
+      "explanation": "Try it on — примерить именно эту вещь.",
+      "dialogue": "You: Do you have this in a smaller size?\n\nAssistant: Yes, here you are.\n\nYou: Great, thanks.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.05",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Fitting rooms are upstairs. The checkout is near the entrance.\n\nГде можно примерить одежду? Ответьте одним словом из объявления.",
+      "answers": [
+        "upstairs"
+      ],
+      "options": [
+        "upstairs",
+        "downstairs",
+        "entrance",
+        "checkout"
+      ],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Fitting rooms — примерочные. Upstairs — этажом выше.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.size",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What ___ are you? — Medium. (Какой у вас размер? Начните с s.)",
+      "answers": [
+        "size"
+      ],
+      "options": [
+        "size",
+        "shirt",
+        "trousers",
+        "receipt"
+      ],
+      "hint": "Начало ответа: si…",
+      "explanation": "Size — размер. A larger size — размер побольше.",
+      "vocabularyTerm": "size",
+      "vocabularyMeaning": "размер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you have this in a bigger ___? (Есть это размером больше? Начните с s.)",
+        "hint": "Начало ответа: si…",
+        "explanation": "Size — размер. A larger size — размер побольше."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.size"
+    },
+    {
+      "id": "a1.shop-size.colour",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What ___ is the shirt? — Blue. (Какого цвета рубашка? Начните с c.)",
+      "answers": [
+        "colour",
+        "color"
+      ],
+      "options": [
+        "colour",
+        "receipt",
+        "shoes",
+        "trousers"
+      ],
+      "hint": "Начало ответа: col…",
+      "explanation": "Colour — цвет (британское написание; американское — color).",
+      "vocabularyTerm": "colour",
+      "vocabularyMeaning": "цвет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you have this jacket in another ___? (Есть эта куртка другого цвета? Начните с c.)",
+        "hint": "Начало ответа: col…",
+        "explanation": "Colour — цвет (британское написание; американское — color)."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.colour"
+    },
+    {
+      "id": "a1.shop-size.shirt",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need a white ___ for work. (Мне нужна белая рубашка для работы. Начните с s.)",
+      "answers": [
+        "shirt"
+      ],
+      "options": [
+        "shirt",
+        "receipt",
+        "shoes",
+        "colour"
+      ],
+      "hint": "Начало ответа: sh…",
+      "explanation": "Shirt — рубашка. Перед названием одной вещи нужен артикль: a shirt.",
+      "vocabularyTerm": "shirt",
+      "vocabularyMeaning": "рубашка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ is blue. (Эта рубашка синяя. Начните с s.)",
+        "hint": "Начало ответа: sh…",
+        "explanation": "Shirt — рубашка. Перед названием одной вещи нужен артикль: a shirt."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.shirt"
+    },
+    {
+      "id": "a1.shop-size.trousers",
+      "prompt": "Выберите подходящий вариант",
+      "context": "These ___ are black. (Эти брюки чёрные. Начните с t.)",
+      "answers": [
+        "trousers"
+      ],
+      "options": [
+        "trousers",
+        "shirt",
+        "colour",
+        "receipt"
+      ],
+      "hint": "Начало ответа: trou…",
+      "explanation": "Trousers — брюки. Слово всегда во множественном числе: these trousers, a pair of trousers.",
+      "vocabularyTerm": "trousers",
+      "vocabularyMeaning": "брюки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need new ___ for work. (Мне нужны новые брюки для работы. Начните с t.)",
+        "hint": "Начало ответа: trou…",
+        "explanation": "Trousers — брюки. Слово всегда во множественном числе: these trousers, a pair of trousers."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.trousers"
+    },
+    {
+      "id": "a1.shop-size.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «размер»?",
+      "answers": [
+        "size"
+      ],
+      "options": [],
+      "hint": "Начало ответа: si…",
+      "explanation": "Пары: size — размер; colour — цвет; shirt — рубашка; trousers — брюки.",
+      "pairs": [
+        {
+          "left": "size",
+          "right": "размер"
+        },
+        {
+          "left": "colour",
+          "right": "цвет"
+        },
+        {
+          "left": "shirt",
+          "right": "рубашка"
+        },
+        {
+          "left": "trousers",
+          "right": "брюки"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.shoes",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ are old. (Моя обувь старая. Начните с s.)",
+      "answers": [
+        "shoes"
+      ],
+      "options": [
+        "shoes",
+        "trousers",
+        "receipt",
+        "shirt"
+      ],
+      "hint": "Начало ответа: sh…",
+      "explanation": "Shoes — обувь, туфли. Обычно во множественном числе: a pair of shoes.",
+      "vocabularyTerm": "shoes",
+      "vocabularyMeaning": "обувь, туфли",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I try these ___ in size 42? (Можно примерить эти туфли сорок второго размера? Начните с s.)",
+        "hint": "Начало ответа: sh…",
+        "explanation": "Shoes — обувь, туфли. Обычно во множественном числе: a pair of shoes."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.shoes"
+    },
+    {
+      "id": "a1.shop-size.too-big",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This jacket is ___ for me. (Эта куртка мне велика. Два слова. Начните с t.)",
+      "answers": [
+        "too big"
+      ],
+      "options": [
+        "too big",
+        "fitting room",
+        "I'll take it",
+        "try on"
+      ],
+      "hint": "Начало ответа: too…",
+      "explanation": "Too big — слишком большой, велик. Too стоит перед прилагательным.",
+      "vocabularyTerm": "too big",
+      "vocabularyMeaning": "слишком большой, велик",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The shoes are ___. I need a smaller size. (Туфли велики. Мне нужен размер поменьше. Два слова. Начните с t.)",
+        "hint": "Начало ответа: too…",
+        "explanation": "Too big — слишком большой, велик. Too стоит перед прилагательным."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.too-big"
+    },
+    {
+      "id": "a1.shop-size.too-small",
+      "prompt": "Выберите подходящий вариант",
+      "context": "These trousers are ___. Do you have a larger size? (Эти брюки малы. Есть размер побольше? Два слова. Начните с t.)",
+      "answers": [
+        "too small"
+      ],
+      "options": [
+        "too small",
+        "fitting room",
+        "I'll take it",
+        "try on"
+      ],
+      "hint": "Начало ответа: too…",
+      "explanation": "Too small — слишком маленький, мал.",
+      "vocabularyTerm": "too small",
+      "vocabularyMeaning": "слишком маленький, мал",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The shirt is ___ for me. (Рубашка мне мала. Два слова. Начните с t.)",
+        "hint": "Начало ответа: too…",
+        "explanation": "Too small — слишком маленький, мал."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.too-small"
+    },
+    {
+      "id": "a1.shop-size.try-on",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ these shoes, please? (Можно примерить эти туфли? Два слова. Начните с t.)",
+      "answers": [
+        "try on"
+      ],
+      "options": [
+        "try on",
+        "too big",
+        "too small",
+        "receipt"
+      ],
+      "hint": "Начало ответа: try…",
+      "explanation": "Try on — примерить одежду. С существительным: try on a jacket; с местоимением: try it on.",
+      "vocabularyTerm": "try on",
+      "vocabularyMeaning": "примерить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I want to ___ the blue shirt first. (Сначала я хочу примерить синюю рубашку. Два слова. Начните с t.)",
+        "hint": "Начало ответа: try…",
+        "explanation": "Try on — примерить одежду. С существительным: try on a jacket; с местоимением: try it on."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "phrasal.try-on"
+    },
+    {
+      "id": "a1.shop-size.fitting-room",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is on the second floor. (Примерочная на втором этаже. Два слова. Начните с f.)",
+      "answers": [
+        "fitting room",
+        "changing room"
+      ],
+      "options": [
+        "fitting room",
+        "too big",
+        "too small",
+        "I'll take it"
+      ],
+      "hint": "Начало ответа: fittin…",
+      "explanation": "Fitting room — примерочная. Также говорят changing room.",
+      "vocabularyTerm": "fitting room",
+      "vocabularyMeaning": "примерочная",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Where is the ___? I want to try this on. (Где примерочная? Хочу это примерить. Два слова. Начните с f.)",
+        "hint": "Начало ответа: fittin…",
+        "explanation": "Fitting room — примерочная. Также говорят changing room."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.fitting-room"
+    },
+    {
+      "id": "a1.shop-size.receipt",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have a ___, please? (Можно чек, пожалуйста? Начните с r.)",
+      "answers": [
+        "receipt"
+      ],
+      "options": [
+        "receipt",
+        "colour",
+        "size",
+        "sale"
+      ],
+      "hint": "Начало ответа: rec…",
+      "explanation": "Receipt — чек, подтверждение покупки.",
+      "vocabularyTerm": "receipt",
+      "vocabularyMeaning": "чек",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Keep the ___ if you want to return it. (Сохраните чек, если захотите вернуть вещь. Начните с r.)",
+        "hint": "Начало ответа: rec…",
+        "explanation": "Receipt — чек, подтверждение покупки."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.receipt"
+    },
+    {
+      "id": "a1.shop-size.i-ll-take-it",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It fits well. ___ (Мне подходит. Я беру. Три слова. Начните с i.)",
+      "answers": [
+        "I'll take it",
+        "I will take it"
+      ],
+      "options": [
+        "I'll take it",
+        "fitting room",
+        "too small",
+        "too big"
+      ],
+      "hint": "Начало ответа: I'll t…",
+      "explanation": "I’ll take it — решение купить на месте. Will используется для решения в момент речи.",
+      "vocabularyTerm": "I'll take it",
+      "vocabularyMeaning": "я беру это",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Customer: ___. Assistant: Great, this way to the checkout. (Покупатель: Беру. Три слова. Начните с i.)",
+        "hint": "Начало ответа: I'll t…",
+        "explanation": "I’ll take it — решение купить на месте. Will используется для решения в момент речи."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.i-ll-take-it"
+    },
+    {
+      "id": "a1.shop-size.sale",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ in the shop this week. (На этой неделе в магазине распродажа. Начните с s.)",
+      "answers": [
+        "sale"
+      ],
+      "options": [
+        "sale",
+        "shirt",
+        "trousers",
+        "receipt"
+      ],
+      "hint": "Начало ответа: sa…",
+      "explanation": "Sale — распродажа: товары продаются дешевле. On sale — со скидкой.",
+      "vocabularyTerm": "sale",
+      "vocabularyMeaning": "распродажа",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "These jeans are in the ___. (Эти джинсы в распродаже. Начните с s.)",
+        "hint": "Начало ответа: sa…",
+        "explanation": "Sale — распродажа: товары продаются дешевле. On sale — со скидкой."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.sale"
+    },
+    {
+      "id": "a1.shop-size.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I like ___ jacket. How much is it?",
+      "answers": [
+        "this"
+      ],
+      "options": [
+        "this",
+        "these",
+        "those",
+        "them"
+      ],
+      "hint": "Jacket — один предмет.",
+      "explanation": "This jacket — эта куртка. Для одной вещи рядом с вами используется this.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ shoes are too small.",
+      "answers": [
+        "These"
+      ],
+      "options": [
+        "These",
+        "This",
+        "That",
+        "It"
+      ],
+      "hint": "Shoes — несколько предметов.",
+      "explanation": "These shoes — эти туфли. Для нескольких вещей рядом с вами используется these.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I like these jeans. Can I try ___ on? (Можно их примерить?)",
+      "answers": [
+        "them"
+      ],
+      "options": [],
+      "hint": "Jeans — несколько предметов.",
+      "explanation": "Try them on — примерить их. Местоимение ставится между try и on.",
+      "reviewContext": {
+        "context": "I like these shoes. Can I try ___ on? (Можно их примерить?)",
+        "hint": "Jeans — несколько предметов.",
+        "explanation": "Try them on — примерить их. Местоимение ставится между try и on."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.09",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "This jacket is ___ big for me. (Мне эта куртка велика.)",
+      "answers": [
+        "too"
+      ],
+      "options": [],
+      "hint": "Нужно слово «слишком».",
+      "explanation": "Too big — слишком большой. Too стоит перед прилагательным.",
+      "reviewContext": {
+        "context": "The shoes are ___ small for me. (Туфли мне малы.)",
+        "hint": "Нужно слово «слишком».",
+        "explanation": "Too small — слишком маленький. Too стоит перед прилагательным."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Эта рубашка есть синего цвета?»",
+      "answers": [
+        "Do you have this shirt in blue?"
+      ],
+      "options": [],
+      "hint": "Начните с Do you have.",
+      "explanation": "Do you have this shirt in blue? In blue — синего цвета.",
+      "tokens": [
+        "Do",
+        "you",
+        "have",
+        "this",
+        "shirt",
+        "in",
+        "blue?"
+      ],
+      "distractors": [
+        "does",
+        "these"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.shop-size.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Эти брюки мне велики.»",
+      "answers": [
+        "These trousers are too big."
+      ],
+      "options": [],
+      "hint": "Начните с These.",
+      "explanation": "These trousers are too big. Trousers — множественное число, поэтому these и are.",
+      "tokens": [
+        "These",
+        "trousers",
+        "are",
+        "too",
+        "big."
+      ],
+      "distractors": [
+        "is",
+        "much"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.shop-size.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я беру это.»",
+      "answers": [
+        "I'll take it.",
+        "I will take it."
+      ],
+      "options": [],
+      "hint": "Начните с I’ll.",
+      "explanation": "I’ll take it. Будущее с will — решение на месте.",
+      "tokens": [
+        "I'll",
+        "take",
+        "it."
+      ],
+      "distractors": [
+        "takes",
+        "taking"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.shop-size.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "This shoes are too small. Исправьте слово this.",
+      "answers": [
+        "These shoes are too small"
+      ],
+      "options": [],
+      "hint": "Shoes — несколько предметов.",
+      "explanation": "These shoes are too small. Для нескольких вещей нужно these.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.14",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Can I try on it? Исправьте порядок слов.",
+      "answers": [
+        "Can I try it on"
+      ],
+      "options": [],
+      "hint": "Местоимение ставится между try и on.",
+      "explanation": "Can I try it on? С местоимением it стоит между try и on.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Price list\nJacket £60\nShirt £25\nShoes £45\n\nHow much are the shirt and the shoes together? Answer with the number in digits.",
+      "answers": [
+        "70",
+        "£70"
+      ],
+      "options": [
+        "70",
+        "85",
+        "105",
+        "60"
+      ],
+      "hint": "Сложите цены рубашки и туфель.",
+      "explanation": "Shirt — £25, shoes — £45. Вместе £70.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Sale: all jeans £20. Shoes are not in the sale.\n\nAre the shoes in the sale? Answer with yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [
+        "no",
+        "yes"
+      ],
+      "hint": "Слова are not in the sale означают, что скидки нет.",
+      "explanation": "Shoes are not in the sale — на туфли скидки нет.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Продавец говорит о рубашке. Сколько она стоит? Напишите цифрой.",
+      "answers": [
+        "20",
+        "£20",
+        "twenty"
+      ],
+      "options": [],
+      "hint": "Цена названа после слов It is.",
+      "explanation": "Продавец говорит: It is twenty pounds. Рубашка стоит 20 фунтов.",
+      "transcript": "The blue shirt is size medium. It is twenty pounds.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.18",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Какой размер просит покупатель? Ответьте цифрой.",
+      "answers": [
+        "40",
+        "forty"
+      ],
+      "options": [
+        "40",
+        "14",
+        "44",
+        "38"
+      ],
+      "hint": "Размер назван в первой реплике.",
+      "explanation": "Покупатель просит size 40 — сороковой размер.",
+      "dialogue": "Customer: Excuse me, do you have these shoes in size 40?\n\nAssistant: Let me check. Yes, here you are.\n\nCustomer: Thanks. Can I try them on?",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.19",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Mia, I am at the shop. They have your jacket in black and grey. Which colour do you want? Ben\n\nIn which two colours is the jacket? Answer with two colours joined by and.",
+      "answers": [
+        "black and grey",
+        "black and gray"
+      ],
+      "options": [
+        "black and grey",
+        "black and white",
+        "blue and grey",
+        "blue and white"
+      ],
+      "hint": "Цвета названы после слов in.",
+      "explanation": "Ben пишет: in black and grey. Куртка чёрная и серая.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.shop-size.20",
+      "prompt": "Переведите на английский",
+      "context": "Эта куртка мне мала. Начните с This jacket.",
+      "answers": [
+        "This jacket is too small for me",
+        "This jacket is too small"
+      ],
+      "options": [],
+      "hint": "Нужны be и too.",
+      "explanation": "This jacket is too small for me. Too small — слишком маленькая.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.21",
+      "prompt": "Переведите на английский",
+      "context": "Можно их примерить? Начните с Can I try.",
+      "answers": [
+        "Can I try them on"
+      ],
+      "options": [],
+      "hint": "Их — это them, оно стоит между try и on.",
+      "explanation": "Can I try them on? Them — «их», стоит между try и on.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.shop-size.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Продавец спрашивает: “What size are you?” Ответьте: «Мой размер средний (medium).» Начните с I am.",
+      "answers": [
+        "I am medium",
+        "I am a medium",
+        "I'm medium",
+        "I'm a medium"
+      ],
+      "options": [],
+      "hint": "Начните с I am и назовите размер.",
+      "explanation": "I am medium. Можно сказать и I am a medium.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Продавец спрашивает: “Is it OK?” Ответьте: «Да, беру.»",
+      "answers": [
+        "Yes, I'll take it",
+        "Yes, I will take it",
+        "Yes I'll take it",
+        "Yes I will take it"
+      ],
+      "options": [],
+      "hint": "Решение на месте — I’ll или I will.",
+      "explanation": "Yes, I’ll take it. Будущее с will — решение на месте.",
+      "reviewContext": {
+        "context": "Продавец спрашивает: “Does it fit?” Ответьте: «Да, беру.» Напишите: ___",
+        "hint": "Решение на месте — I’ll или I will.",
+        "explanation": "Yes, I’ll take it. Будущее с will — решение на месте."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не понимает табличку. На табличке: Fitting rooms: second floor\n\nСкажите ему по-английски, где примерочные. Начните с The fitting rooms are.",
+      "answers": [
+        "The fitting rooms are on the second floor"
+      ],
+      "options": [],
+      "hint": "Возьмите этаж с таблички.",
+      "explanation": "The fitting rooms are on the second floor. Fitting rooms — множественное число, поэтому are.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.25",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Продавец описывает джинсы. Какого они размера? Напишите цифрой.",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "options": [],
+      "hint": "Размер назван после слова size.",
+      "explanation": "Продавец говорит: size thirty. Размер — 30.",
+      "transcript": "The black jeans are size thirty. They are on sale.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.26",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Price list\nSocks £4\nBelt £12\nHat £9\n\nHow much are the socks and the hat together? Write the number in digits.",
+      "answers": [
+        "13",
+        "£13"
+      ],
+      "options": [],
+      "hint": "Сложите цены носков и шляпы.",
+      "explanation": "Socks — £4, hat — £9. Вместе £13.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.27",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Продавец спрашивает: “Do you need a different size?” Ответьте: «Да, мне нужен размер побольше.» Начните с Yes, I need.",
+      "answers": [
+        "Yes, I need a larger size",
+        "Yes, I need a bigger size"
+      ],
+      "options": [],
+      "hint": "Larger или bigger — побольше.",
+      "explanation": "Yes, I need a larger size. Larger size — размер побольше.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a1.shop-size.28",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Можно ли сегодня примерить рубашку? Напишите yes или no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Ассистент говорит, что примерочные закрыты.",
+      "explanation": "The fitting rooms are closed — примерочные закрыты, примерить нельзя.",
+      "dialogue": "Customer: Can I try this shirt on?\n\nAssistant: Sorry, the fitting rooms are closed today.\n\nCustomer: Oh. Can I return it later?",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.transactions",
+    "a1.reading.orientation",
+    "a1.listening.short-statements",
+    "a1.interaction.information",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "modelPhrase": "Do you have this in a larger size?",
+  "cluster": "Food and shopping",
+  "theme": "food",
+  "status": "validated"
+}

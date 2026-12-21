@@ -1,0 +1,97 @@
+{
+  "id": "b2.project-risk",
+  "level": "B2",
+  "title": "Риски и оговорки",
+  "goal": "Дать рекомендацию и назвать условие, при котором она подходит.",
+  "rule": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.\n\nWe can launch provided that the tests pass. — Можно запускать при условии успешных тестов.\nWe’ll wait unless the issue is resolved. — Мы подождём, если проблему не решат.",
+  "exercises": [
+    {
+      "id": "b2.project-risk.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ship on Friday ___ that the tests pass first.",
+      "answers": [
+        "provided"
+      ],
+      "options": [
+        "provided",
+        "unless",
+        "despite",
+        "whereas"
+      ],
+      "hint": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.",
+      "explanation": "Provided that вводит условие, которое должно выполниться.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.project-risk.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите «Мы могли бы пока отложить запуск». Используйте delay the launch и for now.",
+      "answers": [
+        "We could delay the launch for now."
+      ],
+      "options": [],
+      "hint": "Начните с We could.",
+      "explanation": "Could оформляет предложение как вариант для обсуждения.",
+      "tokens": [
+        "We",
+        "could",
+        "delay",
+        "the",
+        "launch",
+        "for",
+        "now."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.project-risk.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We’ll pause the rollout ___ the fault is fixed. (Use the word meaning 'if not'.)",
+      "answers": [
+        "unless"
+      ],
+      "options": [],
+      "hint": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.",
+      "explanation": "Unless the fault is fixed — если проблему не устранят.",
+      "reviewContext": {
+        "context": "We’ll need a backup venue ___ the original one becomes available. (Use the word meaning 'if not'.)",
+        "hint": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.",
+        "explanation": "Unless вводит исключение из плана поиска запасного места."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.project-risk.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Передайте условие. We can migrate on Friday ___ that Support is available.",
+      "answers": [
+        "provided"
+      ],
+      "options": [],
+      "hint": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.",
+      "explanation": "Provided that сохраняет смысл обязательного условия only if.",
+      "dialogue": "Lena: Can we migrate the data on Friday?\n\nPavel: Only if Support is available.\n\nLena: Let’s check with them first.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.project-risk.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The backup is complete. The switch can go ahead provided that the client approves the downtime. Operations is already ready.\n\nЧьего согласия ещё ждут? Выпишите два слова с артиклем.",
+      "answers": [
+        "the client"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Готовность Operations уже подтверждена; условие касается клиента.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Reports and recommendations",
+  "theme": "work",
+  "status": "validated"
+}

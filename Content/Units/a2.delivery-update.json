@@ -1,0 +1,953 @@
+{
+  "id": "a2.delivery-update",
+  "level": "A2",
+  "title": "Где моя посылка",
+  "goal": "Уточнить, доставлена ли посылка и когда её ждать.",
+  "rule": "Has it arrived yet? — «Она уже пришла?». Yet стоит в конце вопроса или отрицания; already — «уже» в утверждении. Track — отслеживать посылку, deliver — доставлять, collect — забирать. Для русскоязычных: в вопросе с yet нужен Present Perfect, а не Past Simple.\n\nHas the parcel arrived yet? — Посылка уже пришла?\nIt hasn’t arrived yet. — Она ещё не пришла.",
+  "exercises": [
+    {
+      "id": "a2.delivery-update.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "На сайте нет отметки о доставке. Спросите, пришла ли посылка.",
+      "answers": [
+        "Has the parcel arrived yet?"
+      ],
+      "options": [
+        "Has the parcel arrived yet?",
+        "Has the parcel arrived yesterday?",
+        "Does the parcel arriving?",
+        "Has the parcel arrive yet?"
+      ],
+      "hint": "Has it arrived yet? — «Она уже пришла?». Yet часто стоит в конце вопроса или отрицания; already обозначает, что действие уже произошло.",
+      "explanation": "Для результата к настоящему моменту подходит has + arrived; yet ставится в конце.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.delivery-update.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите, пришла ли она уже. Используйте it, arrive и yet.",
+      "answers": [
+        "Has it arrived yet?"
+      ],
+      "options": [],
+      "hint": "Начните с Has it.",
+      "explanation": "После has здесь нужно arrived.",
+      "tokens": [
+        "Has",
+        "it",
+        "arrived",
+        "yet?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delivery-update.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "It hasn’t arrived ___. (Всё ещё ждём; одно слово.)",
+      "answers": [
+        "yet"
+      ],
+      "options": [],
+      "hint": "Has it arrived yet? — «Она уже пришла?». Yet часто стоит в конце вопроса или отрицания; already обозначает, что действие уже произошло.",
+      "explanation": "В отрицании not … yet значит «ещё не».",
+      "reviewContext": {
+        "context": "The replacement hasn’t arrived ___. (Ещё не пришла.)",
+        "hint": "Has it arrived yet? — «Она уже пришла?». Yet часто стоит в конце вопроса или отрицания; already обозначает, что действие уже произошло.",
+        "explanation": "Yet завершает отрицание и указывает, что действие пока не произошло."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delivery-update.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните по смыслу. It hasn’t ___ yet. (Используйте arrive.)",
+      "answers": [
+        "arrived"
+      ],
+      "options": [],
+      "hint": "Has it arrived yet? — «Она уже пришла?». Yet часто стоит в конце вопроса или отрицания; already обозначает, что действие уже произошло.",
+      "explanation": "После hasn’t нужна форма arrived.",
+      "dialogue": "You: Has the parcel arrived yet?\n\nSupport: No, it’s still at the depot.\n\nYou: Thanks. I’ll check again tomorrow.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Delivery attempt: Tuesday. Nobody was home. We’ll try again on Thursday.\n\nКогда попробуют доставить снова? Одно английское слово.",
+      "answers": [
+        "Thursday"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Повторную доставку обещают на четверг.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.parcel",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ has not arrived yet. (Моя посылка ещё не пришла. Начните с p.)",
+      "answers": [
+        "parcel"
+      ],
+      "options": [],
+      "hint": "Начало ответа: par…",
+      "explanation": "Parcel — посылка.",
+      "vocabularyTerm": "parcel",
+      "vocabularyMeaning": "посылка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am waiting for a ___ from Spain. (Я жду посылку из Испании. Начните с p.)",
+        "hint": "Начало ответа: par…",
+        "explanation": "Parcel — посылка."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.parcel"
+    },
+    {
+      "id": "a2.delivery-update.deliver",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They ___ on Mondays. (Они доставляют по понедельникам. Начните с d.)",
+      "answers": [
+        "deliver"
+      ],
+      "options": [],
+      "hint": "Начало ответа: del…",
+      "explanation": "Deliver — доставлять.",
+      "vocabularyTerm": "deliver",
+      "vocabularyMeaning": "доставлять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ it to my office? (Можете доставить это в мой офис? Начните с d.)",
+        "hint": "Начало ответа: del…",
+        "explanation": "Deliver — доставлять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.deliver"
+    },
+    {
+      "id": "a2.delivery-update.delivery",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is on Thursday. (Доставка в четверг. Начните с d.)",
+      "answers": [
+        "delivery"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deli…",
+      "explanation": "Delivery — доставка.",
+      "vocabularyTerm": "delivery",
+      "vocabularyMeaning": "доставка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is ___ free? (Доставка бесплатная? Начните с d.)",
+        "hint": "Начало ответа: deli…",
+        "explanation": "Delivery — доставка."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.delivery"
+    },
+    {
+      "id": "a2.delivery-update.courier",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ called me an hour ago. (Курьер позвонил мне час назад. Начните с c.)",
+      "answers": [
+        "courier"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cou…",
+      "explanation": "Courier — курьер.",
+      "vocabularyTerm": "courier",
+      "vocabularyMeaning": "курьер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ brought the parcel. (Курьер привёз посылку. Начните с c.)",
+        "hint": "Начало ответа: cou…",
+        "explanation": "Courier — курьер."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.courier"
+    },
+    {
+      "id": "a2.delivery-update.track",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ your parcel online. (Вы можете отслеживать посылку онлайн. Начните с t.)",
+      "answers": [
+        "track"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tr…",
+      "explanation": "Track — отслеживать.",
+      "vocabularyTerm": "track",
+      "vocabularyMeaning": "отслеживать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to ___ my order. (Я хочу отследить свой заказ. Начните с t.)",
+        "hint": "Начало ответа: tr…",
+        "explanation": "Track — отслеживать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.track"
+    },
+    {
+      "id": "a2.delivery-update.tracking-number",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I have the ___, please? (Можно номер для отслеживания? Два слова. Начните с t.)",
+      "answers": [
+        "tracking number"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trackin…",
+      "explanation": "Tracking number — номер для отслеживания посылки.",
+      "vocabularyTerm": "tracking number",
+      "vocabularyMeaning": "номер для отслеживания",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I lost the ___ for my parcel. (Я потерял номер для отслеживания посылки. Два слова. Начните с t.)",
+        "hint": "Начало ответа: trackin…",
+        "explanation": "Tracking number — номер для отслеживания посылки."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.tracking-number"
+    },
+    {
+      "id": "a2.delivery-update.depot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The parcel is still at the ___. (Посылка всё ещё на складе. Начните с d.)",
+      "answers": [
+        "depot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: de…",
+      "explanation": "Depot — склад, пункт выдачи у перевозчика.",
+      "vocabularyTerm": "depot",
+      "vocabularyMeaning": "склад, пункт выдачи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can collect it from the ___. (Вы можете забрать её со склада. Начните с d.)",
+        "hint": "Начало ответа: de…",
+        "explanation": "Depot — склад, пункт выдачи у перевозчика."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.depot"
+    },
+    {
+      "id": "a2.delivery-update.collect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ the parcel tomorrow. (Вы можете забрать посылку завтра. Начните с c.)",
+      "answers": [
+        "collect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: col…",
+      "explanation": "Collect — забирать.",
+      "vocabularyTerm": "collect",
+      "vocabularyMeaning": "забирать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need to ___ my keys from the office. (Мне нужно забрать ключи из офиса. Начните с c.)",
+        "hint": "Начало ответа: col…",
+        "explanation": "Collect — забирать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.collect"
+    },
+    {
+      "id": "a2.delivery-update.still",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___ at the depot. (Она всё ещё на складе. Начните с s.)",
+      "answers": [
+        "still"
+      ],
+      "options": [],
+      "hint": "Начало ответа: st…",
+      "explanation": "Still — всё ещё.",
+      "vocabularyTerm": "still",
+      "vocabularyMeaning": "всё ещё",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The parcel is ___ on the way. (Посылка всё ещё в пути. Начните с s.)",
+        "hint": "Начало ответа: st…",
+        "explanation": "Still — всё ещё."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.still"
+    },
+    {
+      "id": "a2.delivery-update.on-its-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your parcel is ___. (Ваша посылка в пути. Три слова. Начните с o.)",
+      "answers": [
+        "on its way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on it…",
+      "explanation": "On its way — в пути, уже едет.",
+      "vocabularyTerm": "on its way",
+      "vocabularyMeaning": "в пути",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The order is ___ to you. (Заказ идёт к вам. Три слова. Начните с o.)",
+        "hint": "Начало ответа: on it…",
+        "explanation": "On its way — в пути, уже едет."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.on-its-way"
+    },
+    {
+      "id": "a2.delivery-update.out-for-delivery",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The status says: ___. (В статусе написано: передано курьеру. Четыре слова. Начните с o.)",
+      "answers": [
+        "out for delivery"
+      ],
+      "options": [],
+      "hint": "Начало ответа: out for…",
+      "explanation": "Out for delivery — передано курьеру для доставки.",
+      "vocabularyTerm": "out for delivery",
+      "vocabularyMeaning": "передано курьеру",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is ___ today. (Сегодня посылка у курьера на доставке. Четыре слова. Начните с o.)",
+        "hint": "Начало ответа: out for…",
+        "explanation": "Out for delivery — передано курьеру для доставки."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.out-for-delivery"
+    },
+    {
+      "id": "a2.delivery-update.sign-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You need to ___ the parcel. (Вам нужно расписаться за посылку. Два слова. Начните с s.)",
+      "answers": [
+        "sign for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sign…",
+      "explanation": "Sign for — расписаться при получении.",
+      "vocabularyTerm": "sign for",
+      "vocabularyMeaning": "расписаться при получении",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can my neighbour ___ it? (Может мой сосед расписаться за неё? Два слова. Начните с s.)",
+        "hint": "Начало ответа: sign…",
+        "explanation": "Sign for — расписаться при получении."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.sign-for"
+    },
+    {
+      "id": "a2.delivery-update.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Has the parcel arrived ___?",
+      "answers": [
+        "yet"
+      ],
+      "options": [
+        "yet",
+        "already",
+        "ago",
+        "before"
+      ],
+      "hint": "Вопрос о том, пришла ли она уже.",
+      "explanation": "Has the parcel arrived yet? Yet стоит в конце вопроса.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.delivery-update.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "It has ___ arrived. It is on my desk. (Она уже пришла. Она у меня на столе.)",
+      "answers": [
+        "already"
+      ],
+      "options": [],
+      "hint": "Действие уже произошло.",
+      "explanation": "It has already arrived. Already — «уже» в утверждении.",
+      "reviewContext": {
+        "context": "The courier has ___ called. He is outside. (Курьер уже позвонил. Он снаружи.)",
+        "hint": "Действие уже произошло.",
+        "explanation": "The courier has already called. Already — «уже» в утверждении."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delivery-update.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We ___ the parcel yesterday. (Мы отправили посылку вчера. Используйте send.)",
+      "answers": [
+        "sent"
+      ],
+      "options": [],
+      "hint": "Yesterday — Past Simple.",
+      "explanation": "We sent the parcel yesterday. Sent — Past Simple от send.",
+      "reviewContext": {
+        "context": "They ___ my order last week. (Они отправили мой заказ на прошлой неделе. Используйте send.)",
+        "hint": "Yesterday — Past Simple.",
+        "explanation": "They sent my order last week. Sent — Past Simple от send."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delivery-update.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Моя посылка уже пришла?»",
+      "answers": [
+        "Has my parcel arrived yet?"
+      ],
+      "options": [],
+      "hint": "Начните с Has.",
+      "explanation": "Has my parcel arrived yet? Has + причастие и yet в конце.",
+      "tokens": [
+        "Has",
+        "my",
+        "parcel",
+        "arrived",
+        "yet?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delivery-update.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Она ещё не пришла.»",
+      "answers": [
+        "It hasn't arrived yet.",
+        "It has not arrived yet."
+      ],
+      "options": [],
+      "hint": "Начните с It.",
+      "explanation": "It hasn't arrived yet. Yet стоит в конце отрицания.",
+      "tokens": [
+        "It",
+        "hasn't",
+        "arrived",
+        "yet."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delivery-update.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можно отследить мою посылку?»",
+      "answers": [
+        "Can I track my parcel?"
+      ],
+      "options": [],
+      "hint": "Начните с Can I.",
+      "explanation": "Can I track my parcel? Track — отслеживать.",
+      "tokens": [
+        "Can",
+        "I",
+        "track",
+        "my",
+        "parcel?"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.delivery-update.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Has the parcel arrive yet? Исправьте глагол.",
+      "answers": [
+        "Has the parcel arrived yet"
+      ],
+      "options": [],
+      "hint": "После has нужно причастие.",
+      "explanation": "Has the parcel arrived yet? После has глагол стоит в форме причастия.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delivery-update.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The parcel has arrived yesterday. Исправьте фразу.",
+      "answers": [
+        "The parcel arrived yesterday"
+      ],
+      "options": [],
+      "hint": "Со словом yesterday нужен Past Simple.",
+      "explanation": "The parcel arrived yesterday. Точное время в прошлом требует Past Simple.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delivery-update.14",
+      "prompt": "Переведите на английский",
+      "context": "Курьер уже приехал. Начните с The courier.",
+      "answers": [
+        "The courier has already arrived",
+        "The courier has arrived already"
+      ],
+      "options": [],
+      "hint": "Нужны has и already.",
+      "explanation": "The courier has already arrived. Present Perfect с already.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.delivery-update.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Поддержка спрашивает: “What is your tracking number?” Ответьте: «У меня нет номера для отслеживания.» Начните с I do not have.",
+      "answers": [
+        "I do not have a tracking number",
+        "I don't have a tracking number"
+      ],
+      "options": [],
+      "hint": "Перед tracking number нужен артикль a.",
+      "explanation": "I do not have a tracking number. Артикль a нужен перед number.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Спросите в магазине: «Когда придёт моя посылка?» Начните с When.",
+      "answers": [
+        "When will my parcel arrive",
+        "When is my parcel going to arrive"
+      ],
+      "options": [],
+      "hint": "Нужны will или going to.",
+      "explanation": "When will my parcel arrive? Will — вопрос о будущем.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Сосед не видит сообщение. В сообщении: Parcel: out for delivery, today\n\nСкажите ему по-английски, что посылка сегодня у курьера. Начните с Your parcel is.",
+      "answers": [
+        "Your parcel is out for delivery today"
+      ],
+      "options": [],
+      "hint": "Возьмите статус из сообщения.",
+      "explanation": "Your parcel is out for delivery today. Out for delivery — передано курьеру.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Tracking update\nMonday: Parcel left the depot.\nTuesday: Delivery attempt. Nobody at home.\nWednesday: Parcel at local depot. Collect from the depot.\n\nWhere can you collect the parcel? Write two words.",
+      "answers": [
+        "the depot",
+        "local depot",
+        "the local depot"
+      ],
+      "options": [],
+      "hint": "Найдите слова Collect from.",
+      "explanation": "Collect from the depot — забрать можно со склада.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.19",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Сообщение о доставке. Когда доставят? Напишите одно слово.",
+      "answers": [
+        "today"
+      ],
+      "options": [],
+      "hint": "Время названо в конце.",
+      "explanation": "Сообщение: out for delivery today. Доставят сегодня.",
+      "transcript": "Your parcel is out for delivery today. The driver left our office this morning and will be in your area after lunch. If nobody answers the door, we will leave a note. You can use the number on the note to contact us.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что герой будет делать? Напишите три слова.",
+      "answers": [
+        "wait at home"
+      ],
+      "options": [],
+      "hint": "Ответ героя в последней реплике.",
+      "explanation": "Вы говорите: I will wait at home. Вы будете ждать дома.",
+      "dialogue": "Support: Have you checked the tracking number?\n\nYou: Yes. It says out for delivery.\n\nSupport: Then the courier is on the way.\n\nYou: Thanks. I will wait at home.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Курьер сообщает. Во сколько он приезжал? Напишите цифрами.",
+      "answers": [
+        "10",
+        "ten"
+      ],
+      "options": [],
+      "hint": "Время названо после слов deliver at.",
+      "explanation": "Курьер говорит: at ten. Он приезжал в десять.",
+      "transcript": "The courier tried to deliver at ten, but nobody was home. The driver waited for a few minutes and then left a card near the door. Please use the number on the card to arrange a new time. We can come back when someone is there.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Your parcel has not arrived yet. It is delayed because of the snow. We will deliver it on Friday. Sorry for the delay.\n\nWhen will they deliver it? Write the day.",
+      "answers": [
+        "Friday",
+        "on Friday"
+      ],
+      "options": [],
+      "hint": "Найдите слова We will deliver it.",
+      "explanation": "We will deliver it on Friday — доставят в пятницу.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы звоните в службу доставки. Спросите: «Посылка уже в пути?» Начните с Is my parcel.",
+      "answers": [
+        "Is my parcel on its way",
+        "Is my parcel on its way yet"
+      ],
+      "options": [],
+      "hint": "Нужно выражение on its way.",
+      "explanation": "Is my parcel on its way? On its way — в пути.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда можно забрать заказ? Напишите одно слово.",
+      "answers": [
+        "tomorrow",
+        "from tomorrow"
+      ],
+      "options": [],
+      "hint": "Ответ магазина в последней реплике.",
+      "explanation": "Магазин говорит: from tomorrow. Забрать можно завтра.",
+      "dialogue": "You: Has my order arrived yet?\n\nShop: Not yet. It is still at the depot.\n\nYou: Can I collect it myself?\n\nShop: Yes, from tomorrow.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.delivery-update.sender",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ wrote the wrong address on the parcel. (отправитель)",
+      "answers": [
+        "sender"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sen…",
+      "explanation": "Sender — отправитель. The sender wrote the wrong address on the parcel.",
+      "vocabularyTerm": "sender",
+      "vocabularyMeaning": "отправитель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The label gives the name of the ___. (отправитель)",
+        "hint": "Начало ответа: sen…",
+        "explanation": "Sender — отправитель. The label gives the name of the sender."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.sender"
+    },
+    {
+      "id": "a2.delivery-update.recipient",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The driver asked for the name of the ___. (получатель)",
+      "answers": [
+        "recipient"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reci…",
+      "explanation": "Recipient — получатель. The driver asked for the name of the recipient.",
+      "vocabularyTerm": "recipient",
+      "vocabularyMeaning": "получатель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "If the ___ is out, leave a card. (получатель)",
+        "hint": "Начало ответа: reci…",
+        "explanation": "Recipient — получатель. If the recipient is out, leave a card."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.recipient"
+    },
+    {
+      "id": "a2.delivery-update.delivery-address",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this your correct ___? (адрес доставки)",
+      "answers": [
+        "delivery address"
+      ],
+      "options": [],
+      "hint": "Начало ответа: delivery…",
+      "explanation": "Delivery address — адрес доставки. Is this your correct delivery address?",
+      "vocabularyTerm": "delivery address",
+      "vocabularyMeaning": "адрес доставки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I changed the ___ to my office. (адрес доставки)",
+        "hint": "Начало ответа: delivery…",
+        "explanation": "Delivery address — адрес доставки. I changed the delivery address to my office."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.delivery-address"
+    },
+    {
+      "id": "a2.delivery-update.delivery-window",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is from noon to three. (интервал времени доставки)",
+      "answers": [
+        "delivery window"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deliver…",
+      "explanation": "Delivery window — интервал времени доставки. The delivery window is from noon to three.",
+      "vocabularyTerm": "delivery window",
+      "vocabularyMeaning": "интервал времени доставки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need to be home during the ___. (интервал времени доставки)",
+        "hint": "Начало ответа: deliver…",
+        "explanation": "Delivery window — интервал времени доставки. I need to be home during the delivery window."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.delivery-window"
+    },
+    {
+      "id": "a2.delivery-update.estimated-arrival",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is now 4:30 p.m. (предполагаемое время прибытия)",
+      "answers": [
+        "estimated arrival"
+      ],
+      "options": [],
+      "hint": "Начало ответа: estimate…",
+      "explanation": "Estimated arrival — предполагаемое время прибытия. The estimated arrival is now 4:30 p.m.",
+      "vocabularyTerm": "estimated arrival",
+      "vocabularyMeaning": "предполагаемое время прибытия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The app changed the ___ to tomorrow morning. (предполагаемое время прибытия)",
+        "hint": "Начало ответа: estimate…",
+        "explanation": "Estimated arrival — предполагаемое время прибытия. The app changed the estimated arrival to tomorrow morning."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.estimated-arrival"
+    },
+    {
+      "id": "a2.delivery-update.parcel-locker",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My order is in a ___ near the station. (постамат)",
+      "answers": [
+        "parcel locker"
+      ],
+      "options": [],
+      "hint": "Начало ответа: parcel…",
+      "explanation": "Parcel locker — постамат. My order is in a parcel locker near the station.",
+      "vocabularyTerm": "parcel locker",
+      "vocabularyMeaning": "постамат",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Scan the code to open the ___. (постамат)",
+        "hint": "Начало ответа: parcel…",
+        "explanation": "Parcel locker — постамат. Scan the code to open the parcel locker."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.parcel-locker"
+    },
+    {
+      "id": "a2.delivery-update.delivery-note",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the items on the ___ before you sign. (накладная, сопроводительный лист доставки)",
+      "answers": [
+        "delivery note"
+      ],
+      "options": [],
+      "hint": "Начало ответа: delive…",
+      "explanation": "Delivery note — накладная, сопроводительный лист доставки. Check the items on the delivery note before you sign.",
+      "vocabularyTerm": "delivery note",
+      "vocabularyMeaning": "накладная, сопроводительный лист доставки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The driver left a ___ with the boxes. (накладная, сопроводительный лист доставки)",
+        "hint": "Начало ответа: delive…",
+        "explanation": "Delivery note — накладная, сопроводительный лист доставки. The driver left a delivery note with the boxes."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.delivery-note"
+    },
+    {
+      "id": "a2.delivery-update.safe-place",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Leave the parcel in a ___ if nobody answers. (безопасное место для оставления посылки)",
+      "answers": [
+        "safe place"
+      ],
+      "options": [],
+      "hint": "Начало ответа: safe…",
+      "explanation": "Safe place — безопасное место для оставления посылки. Leave the parcel in a safe place if nobody answers.",
+      "vocabularyTerm": "safe place",
+      "vocabularyMeaning": "безопасное место для оставления посылки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shed is our usual ___ for deliveries. (безопасное место для оставления посылки)",
+        "hint": "Начало ответа: safe…",
+        "explanation": "Safe place — безопасное место для оставления посылки. The shed is our usual safe place for deliveries."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.safe-place"
+    },
+    {
+      "id": "a2.delivery-update.resend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the delivery code? (отправить повторно)",
+      "answers": [
+        "resend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: res…",
+      "explanation": "Resend — отправить повторно. Could you resend the delivery code?",
+      "vocabularyTerm": "resend",
+      "vocabularyMeaning": "отправить повторно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shop agreed to ___ the order. (отправить повторно)",
+        "hint": "Начало ответа: res…",
+        "explanation": "Resend — отправить повторно. The shop agreed to resend the order."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.resend"
+    },
+    {
+      "id": "a2.delivery-update.missing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One item is ___ from the box. (пропавший, недостающий)",
+      "answers": [
+        "missing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mis…",
+      "explanation": "Missing — пропавший, недостающий. One item is missing from the box.",
+      "vocabularyTerm": "missing",
+      "vocabularyMeaning": "пропавший, недостающий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Report a ___ parcel to the shop. (пропавший, недостающий)",
+        "hint": "Начало ответа: mis…",
+        "explanation": "Missing — пропавший, недостающий. Report a missing parcel to the shop."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.missing"
+    },
+    {
+      "id": "a2.delivery-update.leave-at-the-door",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Choose “___” if you do not want the driver to ring. (оставить у двери)",
+      "answers": [
+        "leave at the door"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave at…",
+      "explanation": "Leave at the door — оставить у двери. Choose “leave at the door” if you do not want the driver to ring.",
+      "vocabularyTerm": "leave at the door",
+      "vocabularyMeaning": "оставить у двери",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I wrote “___” in the delivery instructions. (оставить у двери)",
+        "hint": "Начало ответа: leave at…",
+        "explanation": "Leave at the door — оставить у двери. I wrote “leave at the door” in the delivery instructions."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.leave-at-the-door"
+    },
+    {
+      "id": "a2.delivery-update.deliver-in-person",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ because I need to sign for it. (вручить лично)",
+      "answers": [
+        "deliver in person"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deliver…",
+      "explanation": "Deliver in person — вручить лично. Please deliver in person because I need to sign for it.",
+      "vocabularyTerm": "deliver in person",
+      "vocabularyMeaning": "вручить лично",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The driver must ___ if the parcel contains documents. (вручить лично)",
+        "hint": "Начало ответа: deliver…",
+        "explanation": "Deliver in person — вручить лично. The driver must deliver in person if the parcel contains documents."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.deliver-in-person"
+    },
+    {
+      "id": "a2.delivery-update.in-transit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The parcel is still ___. (в пути между пунктами доставки)",
+      "answers": [
+        "in transit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in tr…",
+      "explanation": "In transit — в пути между пунктами доставки. The parcel is still in transit.",
+      "vocabularyTerm": "in transit",
+      "vocabularyMeaning": "в пути между пунктами доставки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The tracking page showed the order was ___. (в пути между пунктами доставки)",
+        "hint": "Начало ответа: in tr…",
+        "explanation": "In transit — в пути между пунктами доставки. The tracking page showed the order was in transit."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-transit"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.information",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Has my parcel arrived yet?",
+  "cluster": "Appointments and services",
+  "theme": "health",
+  "status": "validated"
+}

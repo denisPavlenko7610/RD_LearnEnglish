@@ -1,0 +1,517 @@
+{
+  "id": "b1.project-brief",
+  "level": "B1",
+  "title": "Уточнение требований",
+  "goal": "Уточнить, что входит в задачу, и проверить понимание.",
+  "rule": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.\n\nDo you mean the first draft? — Вы имеете в виду первый черновик?\nJust to confirm, we only need the totals. — Уточню: нам нужны только итоги.",
+  "exercises": [
+    {
+      "id": "b1.project-brief.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вам сказали «the brief», но есть две версии. Как уточнить?",
+      "answers": [
+        "Do you mean the latest version?"
+      ],
+      "options": [
+        "Do you mean the latest version?",
+        "How many people were there?",
+        "I’ll remove both versions.",
+        "Can we cancel the meeting?"
+      ],
+      "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
+      "explanation": "Do you mean …? проверяет, о какой версии идёт речь.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.project-brief.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Уточните «Вы имеете в виду первую версию?». Используйте mean и version.",
+      "answers": [
+        "Do you mean the first version?"
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean.",
+      "explanation": "The first version уточняет, о каком варианте речь.",
+      "tokens": [
+        "Do",
+        "you",
+        "mean",
+        "the",
+        "first",
+        "version?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.project-brief.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Just to ___, the deadline is Monday. (Используйте глагол «подтвердить».)",
+      "answers": [
+        "confirm"
+      ],
+      "options": [],
+      "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
+      "explanation": "Just to confirm предваряет проверку конкретной договорённости.",
+      "reviewContext": {
+        "context": "Just to ___, we only need one page. (Начните со значения «подтвердить».)",
+        "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
+        "explanation": "Confirm вводит краткое уточнение о составе работы."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.project-brief.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните проверку. Just to confirm, we should ___ out the raw figures.",
+      "answers": [
+        "leave"
+      ],
+      "options": [],
+      "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
+      "explanation": "Leave out — опустить, не включать.",
+      "dialogue": "Alex: Please send me a short summary.\n\nYou: Do you mean just the main findings?\n\nAlex: Yes, leave out the raw figures.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.project-brief.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "For Friday, send a one-page overview. Include costs, but leave out the full schedule until the next version.\n\nЧто нужно отложить до следующей версии? Выпишите словосочетание с артиклем.",
+      "answers": [
+        "the full schedule"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Leave out … until the next version обозначает, что полное расписание пока не нужно.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.project-brief.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ you mean the summary or the full report?",
+      "answers": [
+        "Do"
+      ],
+      "options": [
+        "Does",
+        "Do",
+        "Are",
+        "Did"
+      ],
+      "hint": "Вопрос о том, что человек имеет в виду сейчас.",
+      "explanation": "Do you mean …? — Вы имеете в виду …?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.project-brief.scope",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is the website part of the ___? (Сайт входит в объём работ?. Начните с s.)",
+      "answers": [
+        "scope"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sco…",
+      "explanation": "Scope — рамки, объём работы. Is the website part of the scope?",
+      "vocabularyTerm": "scope",
+      "vocabularyMeaning": "рамки, объём работы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us agree on the ___ before we start. (Давайте согласуем объём работ до начала. Начните с s.)",
+        "hint": "Начало ответа: sco…",
+        "explanation": "Scope — рамки, объём работы. Let us agree on the scope before we start."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.scope"
+    },
+    {
+      "id": "b1.project-brief.requirement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the main ___ for this report? (Какое главное требование к этому отчёту?. Начните с r.)",
+      "answers": [
+        "requirement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: requ…",
+      "explanation": "Requirement — требование. What is the main requirement for this report?",
+      "vocabularyTerm": "requirement",
+      "vocabularyMeaning": "требование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Each ___ should be easy to test. (Каждое требование должно легко проверяться. Начните с r.)",
+        "hint": "Начало ответа: requ…",
+        "explanation": "Requirement — требование. Each requirement should be easy to test."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.requirement"
+    },
+    {
+      "id": "b1.project-brief.exclude",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Should we ___ last year’s data? (Нужно исключить данные прошлого года?. Начните с e.)",
+      "answers": [
+        "exclude"
+      ],
+      "options": [],
+      "hint": "Начало ответа: excl…",
+      "explanation": "Exclude — исключить. Should we exclude last year’s data?",
+      "vocabularyTerm": "exclude",
+      "vocabularyMeaning": "исключить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ personal details from the list. (Пожалуйста, исключите личные данные из списка. Начните с e.)",
+        "hint": "Начало ответа: excl…",
+        "explanation": "Exclude — исключить. Please exclude personal details from the list."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.exclude"
+    },
+    {
+      "id": "b1.project-brief.brief",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The client sent a short ___ for the project. (Клиент прислал краткое задание по проекту. Начните с b.)",
+      "answers": [
+        "brief"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bri…",
+      "explanation": "Brief — бриф, краткое задание. The client sent a short brief for the project.",
+      "vocabularyTerm": "brief",
+      "vocabularyMeaning": "бриф, краткое задание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Read the ___ before the first meeting. (Прочитайте бриф до первой встречи. Начните с b.)",
+        "hint": "Начало ответа: bri…",
+        "explanation": "Brief — бриф, краткое задание. Read the brief before the first meeting."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.brief"
+    },
+    {
+      "id": "b1.project-brief.deliverable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The first ___ is a short report. (Первый результат к сдаче — краткий отчёт. Начните с d.)",
+      "answers": [
+        "deliverable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deli…",
+      "explanation": "Deliverable — результат работы (к сдаче). The first deliverable is a short report.",
+      "vocabularyTerm": "deliverable",
+      "vocabularyMeaning": "результат работы (к сдаче)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Each ___ has its own deadline. (У каждого результата свой срок. Начните с d.)",
+        "hint": "Начало ответа: deli…",
+        "explanation": "Deliverable — результат работы (к сдаче). Each deliverable has its own deadline."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.deliverable"
+    },
+    {
+      "id": "b1.project-brief.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Доставка входит в стоимость?»",
+      "answers": [
+        "Does the price include delivery?"
+      ],
+      "options": [],
+      "hint": "Начните с Does the price.",
+      "explanation": "Include — включать в состав.",
+      "tokens": [
+        "Does",
+        "the",
+        "price",
+        "include",
+        "delivery?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.project-brief.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Just to ___, we only need the totals for March.",
+      "answers": [
+        "confirm"
+      ],
+      "options": [
+        "confirm",
+        "confirming",
+        "confirmed",
+        "be confirm"
+      ],
+      "hint": "После to — начальная форма глагола.",
+      "explanation": "Just to confirm, … — уточню, …",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.project-brief.clarify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ what you mean by “short”? (Можете уточнить, что вы имеете в виду под «коротким»?. Начните с c.)",
+      "answers": [
+        "clarify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: clar…",
+      "explanation": "Clarify — уточнить, прояснить. Could you clarify what you mean by “short”?",
+      "vocabularyTerm": "clarify",
+      "vocabularyMeaning": "уточнить, прояснить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I would like to ___ one detail. (Я хотел бы уточнить одну деталь. Начните с c.)",
+        "hint": "Начало ответа: clar…",
+        "explanation": "Clarify — уточнить, прояснить. I would like to clarify one detail."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.clarify"
+    },
+    {
+      "id": "b1.project-brief.rough-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you give me a ___ of the budget? (Можете дать примерное представление о бюджете?. Начните с r.)",
+      "answers": [
+        "rough idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rough…",
+      "explanation": "Rough idea — примерное представление. Can you give me a rough idea of the budget?",
+      "vocabularyTerm": "rough idea",
+      "vocabularyMeaning": "примерное представление",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I only have a ___ of the timeline. (У меня есть только примерное представление о сроках. Начните с r.)",
+        "hint": "Начало ответа: rough…",
+        "explanation": "Rough idea — примерное представление. I only have a rough idea of the timeline."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.rough-idea"
+    },
+    {
+      "id": "b1.project-brief.in-detail",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you explain the task ___? (Можете подробно объяснить задачу?. Начните с i.)",
+      "answers": [
+        "in detail"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in de…",
+      "explanation": "In detail — подробно. Could you explain the task in detail?",
+      "vocabularyTerm": "in detail",
+      "vocabularyMeaning": "подробно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will discuss the design ___ tomorrow. (Завтра мы подробно обсудим дизайн. Начните с i.)",
+        "hint": "Начало ответа: in de…",
+        "explanation": "In detail — подробно. We will discuss the design in detail tomorrow."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-detail"
+    },
+    {
+      "id": "b1.project-brief.priority",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is our top ___ this week? (Что у нас главный приоритет на этой неделе?. Начните с p.)",
+      "answers": [
+        "priority"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prio…",
+      "explanation": "Priority — приоритет. What is our top priority this week?",
+      "vocabularyTerm": "priority",
+      "vocabularyMeaning": "приоритет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Speed is not the main ___. (Скорость — не главный приоритет. Начните с p.)",
+        "hint": "Начало ответа: prio…",
+        "explanation": "Priority — приоритет. Speed is not the main priority."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.priority"
+    },
+    {
+      "id": "b1.project-brief.assumption",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is that the client wants a printed copy. (Я исхожу из того, что клиенту нужна печатная копия. Начните с a.)",
+      "answers": [
+        "assumption"
+      ],
+      "options": [],
+      "hint": "Начало ответа: assu…",
+      "explanation": "Assumption — допущение, предположение. My assumption is that the client wants a printed copy.",
+      "vocabularyTerm": "assumption",
+      "vocabularyMeaning": "допущение, предположение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us check this ___ with the team. (Давайте проверим это допущение с командой. Начните с a.)",
+        "hint": "Начало ответа: assu…",
+        "explanation": "Assumption — допущение, предположение. Let us check this assumption with the team."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.assumption"
+    },
+    {
+      "id": "b1.project-brief.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Just to confirm, we needs only the totals. Исправьте фразу.",
+      "answers": [
+        "Just to confirm, we only need the totals",
+        "Just to confirm, we need only the totals"
+      ],
+      "options": [],
+      "hint": "После we глагол без -s.",
+      "explanation": "We need — форма без окончания -s.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.project-brief.10",
+      "prompt": "Переведите на английский",
+      "context": "Вы имеете в виду печатную версию?",
+      "answers": [
+        "Do you mean the printed version",
+        "Do you mean the print version"
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean.",
+      "explanation": "Do you mean the printed version? — проверка понимания.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.project-brief.target-audience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who is the ___ for this guide? (Кто целевая аудитория этого руководства?. Начните с t.)",
+      "answers": [
+        "target audience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: target…",
+      "explanation": "Target audience — целевая аудитория. Who is the target audience for this guide?",
+      "vocabularyTerm": "target audience",
+      "vocabularyMeaning": "целевая аудитория",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is new employees. (Целевая аудитория — новые сотрудники. Начните с t.)",
+        "hint": "Начало ответа: target…",
+        "explanation": "Target audience — целевая аудитория. The target audience is new employees."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.target-audience"
+    },
+    {
+      "id": "b1.project-brief.constraint",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Time is our biggest ___. (Время — наше главное ограничение. Начните с c.)",
+      "answers": [
+        "constraint"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cons…",
+      "explanation": "Constraint — ограничение. Time is our biggest constraint.",
+      "vocabularyTerm": "constraint",
+      "vocabularyMeaning": "ограничение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there any budget ___? (Есть ли ограничения по бюджету?. Начните с c.)",
+        "hint": "Начало ответа: cons…",
+        "explanation": "Constraint — ограничение. Is there any budget constraint?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.constraint"
+    },
+    {
+      "id": "b1.project-brief.template",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please use the company ___ for the report. (Используйте, пожалуйста, корпоративный шаблон отчёта. Начните с t.)",
+      "answers": [
+        "template"
+      ],
+      "options": [],
+      "hint": "Начало ответа: temp…",
+      "explanation": "Template — шаблон. Please use the company template for the report.",
+      "vocabularyTerm": "template",
+      "vocabularyMeaning": "шаблон",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there a ___ for this kind of request? (Есть ли шаблон для такого запроса?. Начните с t.)",
+        "hint": "Начало ответа: temp…",
+        "explanation": "Template — шаблон. Is there a template for this kind of request?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.template"
+    },
+    {
+      "id": "b1.project-brief.go-ahead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___ with the first draft? (Можем приступать к первому черновику?. Начните с g.)",
+      "answers": [
+        "go ahead"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go ah…",
+      "explanation": "Go ahead — приступить, начать. Can we go ahead with the first draft?",
+      "vocabularyTerm": "go ahead",
+      "vocabularyMeaning": "приступить, начать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The client asked us to ___ next week. (Клиент попросил нас начать на следующей неделе. Начните с g.)",
+        "hint": "Начало ответа: go ah…",
+        "explanation": "Go ahead — приступить, начать. The client asked us to go ahead next week."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.go-ahead"
+    },
+    {
+      "id": "b1.project-brief.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Brief: Prepare a two-page guide for new staff. Include the office map and the main contacts. Do not include salary information. The first draft is due on 12 May.\n\nWhat should the guide not include? Answer with two words.",
+      "answers": [
+        "salary information"
+      ],
+      "options": [],
+      "hint": "Найдите Do not include.",
+      "explanation": "Do not include salary information.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.project-brief.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Руководитель просит «короткий отчёт к понедельнику». Напишите 2–3 предложения, чтобы уточнить задание. Рубрика: задайте вопрос с Do you mean…? и подтвердите срок с Just to confirm…",
+      "answers": [
+        "Do you mean a one-page summary or the full report? Just to confirm, you need it by Monday morning."
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean…?",
+      "explanation": "Do you mean проверяет понимание, Just to confirm закрепляет срок.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Projects and workplace",
+  "theme": "work",
+  "status": "validated"
+}

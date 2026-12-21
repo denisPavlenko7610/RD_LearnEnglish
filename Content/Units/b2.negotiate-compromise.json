@@ -1,0 +1,141 @@
+{
+  "id": "b2.negotiate-compromise",
+  "level": "B2",
+  "title": "Найти рабочий компромисс",
+  "goal": "Согласовать промежуточный результат и условие для окончательного действия.",
+  "rule": "Компромисс учитывает реальные ограничения обеих сторон. Разделите доступный промежуточный шаг и окончательный результат; условие обозначьте через as long as или provided that. Не обещайте результат до завершения необходимой проверки.\n\nWe could send a brief status on Wednesday and share the final file on Thursday, provided that the checks are complete.",
+  "exercises": [
+    {
+      "id": "b2.negotiate-compromise.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A team needs to share an update on Thursday, but testing needs one more day. Which reply offers a workable compromise?",
+      "answers": [
+        "We could share a brief status on Thursday and send the tested version on Friday."
+      ],
+      "options": [
+        "We could share a brief status on Thursday and send the tested version on Friday.",
+        "We must publish everything on Thursday, even if testing is unfinished.",
+        "The schedule is your problem.",
+        "Let us cancel the update without discussing another option."
+      ],
+      "hint": "Разделите короткое обновление и проверенную версию на два шага.",
+      "explanation": "Компромисс учитывает срок общения и необходимость завершить проверку.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.negotiate-compromise.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We can send the full report on Friday, as long as testing ___ complete.",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "После as long as укажите условие в Present Simple.",
+      "explanation": "As long as вводит условие, при котором предложение остаётся приемлемым.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.negotiate-compromise.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите отправить итог в пятницу, если проверка будет завершена.",
+      "answers": [
+        "Send it Friday if testing is complete."
+      ],
+      "options": [],
+      "hint": "Назовите день и условие отправки.",
+      "explanation": "If testing is complete задаёт условие для отправки результата.",
+      "tokens": [
+        "Send",
+        "it",
+        "Friday",
+        "if",
+        "testing",
+        "is",
+        "complete."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.negotiate-compromise.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Release plan\nThe team can send a short progress note on Thursday. The tested package will be ready on Friday if the final check finds no blocking issue. The client needs an update before the weekly call.\n\nWhat can the team send before the tested package is ready? Answer with three words.",
+      "answers": [
+        "a short progress note"
+      ],
+      "options": [],
+      "hint": "Найдите, что можно отправить в четверг.",
+      "explanation": "Клиент может получить короткое обновление до готовности проверенного пакета.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.negotiate-compromise.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Omar: предложите компромисс, сохранив завтрашнее обновление и время для проверки.",
+      "answers": [
+        "We could send a brief update tomorrow and share the checked package on Friday.",
+        "That could work if we send the status tomorrow and keep Friday for the final check."
+      ],
+      "options": [],
+      "hint": "Сохраните короткий срок для статуса, а проверку не сокращайте.",
+      "explanation": "Ответ предлагает два шага и не утверждает, что финальный пакет уже готов.",
+      "dialogue": "Nadia: The draft is ready, but the accessibility check needs another day.\n\nOmar: The client still needs an update tomorrow.\n\nNadia: Could we separate the update from the final package?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.negotiate-compromise.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вам нужно согласовать срок короткого руководства. Предложите прислать оглавление в четверг, если полная проверка завершится в пятницу.",
+      "answers": [
+        "We could send the contents page on Thursday, provided that the full review is finished on Friday.",
+        "Would Thursday work for the contents page, as long as we keep Friday for the full review?"
+      ],
+      "options": [],
+      "hint": "Назовите ранний частичный результат и условие для полного завершения.",
+      "explanation": "Компромисс позволяет продвинуть работу, не обещая непроверенный результат.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.negotiate-compromise.07",
+      "prompt": "Переведите на английский",
+      "context": "Мы можем подтвердить дату сегодня, если команда сначала проверит доступность комнаты.",
+      "answers": [
+        "We can confirm the date today as long as the team checks that the room is available first.",
+        "We could confirm the date today provided that the team checks the room availability first."
+      ],
+      "options": [],
+      "hint": "Назовите действие и условие, которое должно быть выполнено заранее.",
+      "explanation": "As long as и provided that вводят явное условие договорённости.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.negotiate-compromise.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "План выпуска запрашивает короткий отчёт в среду, но итоговый файл требует проверки до четверга. Напишите коллеге. Рубрика: сохраните промежуточный статус в среду, не обещайте непроверенный итог и явно укажите условие для отправки финального файла.",
+      "answers": [
+        "We could send a brief status on Wednesday and share the final file on Thursday, provided that the checks are complete."
+      ],
+      "options": [],
+      "hint": "Разделите промежуточный статус и финальный результат; добавьте условие.",
+      "explanation": "Модель согласует промежуточную коммуникацию с проверкой перед отправкой окончательного файла.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b2.interaction.meetings"
+  ],
+  "modelPhrase": "We could share a brief status on Thursday and send the tested version on Friday.",
+  "theme": "work",
+  "canDo": [
+    "согласовать промежуточный шаг и условие для окончательного действия."
+  ],
+  "status": "reviewed"
+}

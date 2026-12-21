@@ -1,0 +1,781 @@
+{
+  "id": "a1.work-messages",
+  "level": "A1",
+  "title": "Короткие сообщения коллегам",
+  "goal": "Написать и понять короткое рабочее сообщение: просьба, срок и подтверждение.",
+  "rule": "В коротком сообщении используют простые структуры: Can you …? — просьба, I will … — обещание, Please … — вежливое указание. Время и срок: at ten, on Monday, by Friday — «не позже пятницы». Thanks for your help и Best wishes завершают письмо. Для русскоязычных: после by нужен срок (by Friday), а не «to Friday».\n\nPlease send me the file by Friday. — Пришлите мне файл до пятницы.\nI will call you at ten. — Я позвоню вам в десять.",
+  "exercises": [
+    {
+      "id": "a1.work-messages.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please send me the report ___ Friday.",
+      "answers": [
+        "by"
+      ],
+      "options": [
+        "by",
+        "to",
+        "at",
+        "in"
+      ],
+      "hint": "Нужно слово «не позже».",
+      "explanation": "By Friday — не позже пятницы. Срок называют после by.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.work-messages.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ call you tomorrow.",
+      "answers": [
+        "will"
+      ],
+      "options": [
+        "will",
+        "am",
+        "do",
+        "does"
+      ],
+      "hint": "Это обещание о будущем.",
+      "explanation": "I will call you — я позвоню. Will показывает решение или обещание.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.work-messages.message",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will send you a ___ later. (Я пришлю вам сообщение позже. Начните с m.)",
+      "answers": [
+        "message"
+      ],
+      "options": [
+        "message",
+        "tomorrow",
+        "report",
+        "attach"
+      ],
+      "hint": "Начало ответа: mes…",
+      "explanation": "Message — сообщение. Send a message — отправить сообщение.",
+      "vocabularyTerm": "message",
+      "vocabularyMeaning": "сообщение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please read my ___ about the meeting. (Прочитайте моё сообщение о встрече. Начните с m.)",
+        "hint": "Начало ответа: mes…",
+        "explanation": "Message — сообщение. Send a message — отправить сообщение."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.message"
+    },
+    {
+      "id": "a1.work-messages.report",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is ready. (Отчёт готов. Начните с r.)",
+      "answers": [
+        "report"
+      ],
+      "options": [
+        "report",
+        "attach",
+        "reply",
+        "message"
+      ],
+      "hint": "Начало ответа: rep…",
+      "explanation": "Report — отчёт.",
+      "vocabularyTerm": "report",
+      "vocabularyMeaning": "отчёт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please send me the ___ by Friday. (Пришлите мне отчёт до пятницы. Начните с r.)",
+        "hint": "Начало ответа: rep…",
+        "explanation": "Report — отчёт."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.report"
+    },
+    {
+      "id": "a1.work-messages.reply",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ to this email today. (Пожалуйста, ответьте на это письмо сегодня. Начните с r.)",
+      "answers": [
+        "reply"
+      ],
+      "options": [
+        "reply",
+        "tomorrow",
+        "message",
+        "attach"
+      ],
+      "hint": "Начало ответа: re…",
+      "explanation": "Reply — отвечать. Reply to an email — ответить на письмо; после reply нужен предлог to.",
+      "vocabularyTerm": "reply",
+      "vocabularyMeaning": "отвечать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ tomorrow. (Я отвечу завтра. Начните с r.)",
+        "hint": "Начало ответа: re…",
+        "explanation": "Reply — отвечать. Reply to an email — ответить на письмо; после reply нужен предлог to."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.reply"
+    },
+    {
+      "id": "a1.work-messages.attach",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ the file to this email. (Я прикрепляю файл к этому письму. Начните с a.)",
+      "answers": [
+        "attach"
+      ],
+      "options": [
+        "attach",
+        "reply",
+        "today",
+        "report"
+      ],
+      "hint": "Начало ответа: att…",
+      "explanation": "Attach — прикреплять. Attached — во вложении.",
+      "vocabularyTerm": "attach",
+      "vocabularyMeaning": "прикреплять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ your photo to the form. (Пожалуйста, прикрепите фото к форме. Начните с a.)",
+        "hint": "Начало ответа: att…",
+        "explanation": "Attach — прикреплять. Attached — во вложении."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.attach"
+    },
+    {
+      "id": "a1.work-messages.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «сообщение»?",
+      "answers": [
+        "message"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mes…",
+      "explanation": "Пары: message — сообщение; report — отчёт; reply — отвечать; attach — прикреплять.",
+      "pairs": [
+        {
+          "left": "message",
+          "right": "сообщение"
+        },
+        {
+          "left": "report",
+          "right": "отчёт"
+        },
+        {
+          "left": "reply",
+          "right": "отвечать"
+        },
+        {
+          "left": "attach",
+          "right": "прикреплять"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.work-messages.today",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am in the office ___. (Сегодня я в офисе. Начните с t.)",
+      "answers": [
+        "today"
+      ],
+      "options": [
+        "today",
+        "tomorrow",
+        "attach",
+        "reply"
+      ],
+      "hint": "Начало ответа: to…",
+      "explanation": "Today — сегодня.",
+      "vocabularyTerm": "today",
+      "vocabularyMeaning": "сегодня",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The meeting is ___ at three. (Встреча сегодня в три. Начните с t.)",
+        "hint": "Начало ответа: to…",
+        "explanation": "Today — сегодня."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.today"
+    },
+    {
+      "id": "a1.work-messages.tomorrow",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can send it ___. (Я могу прислать это завтра. Начните с t.)",
+      "answers": [
+        "tomorrow"
+      ],
+      "options": [
+        "tomorrow",
+        "attach",
+        "report",
+        "reply"
+      ],
+      "hint": "Начало ответа: tomo…",
+      "explanation": "Tomorrow — завтра.",
+      "vocabularyTerm": "tomorrow",
+      "vocabularyMeaning": "завтра",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "See you ___ morning. (Увидимся завтра утром. Начните с t.)",
+        "hint": "Начало ответа: tomo…",
+        "explanation": "Tomorrow — завтра."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.tomorrow"
+    },
+    {
+      "id": "a1.work-messages.next-week",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The new manager starts ___. (Новый руководитель начинает на следующей неделе. Два слова. Начните с n.)",
+      "answers": [
+        "next week"
+      ],
+      "options": [
+        "next week",
+        "best wishes",
+        "by Friday",
+        "out of the office"
+      ],
+      "hint": "Начало ответа: next…",
+      "explanation": "Next week — на следующей неделе. Перед next week предлог не нужен.",
+      "vocabularyTerm": "next week",
+      "vocabularyMeaning": "на следующей неделе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let’s meet ___ on Monday. (Давайте встретимся на следующей неделе в понедельник. Два слова. Начните с n.)",
+        "hint": "Начало ответа: next…",
+        "explanation": "Next week — на следующей неделе. Перед next week предлог не нужен."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.next-week"
+    },
+    {
+      "id": "a1.work-messages.this-week",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am very busy ___. (Я очень занят на этой неделе. Два слова. Начните с t.)",
+      "answers": [
+        "this week"
+      ],
+      "options": [
+        "this week",
+        "by Friday",
+        "best wishes",
+        "out of the office"
+      ],
+      "hint": "Начало ответа: this…",
+      "explanation": "This week — на этой неделе, без предлога.",
+      "vocabularyTerm": "this week",
+      "vocabularyMeaning": "на этой неделе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is the report ready ___? (Отчёт будет готов на этой неделе? Два слова. Начните с t.)",
+        "hint": "Начало ответа: this…",
+        "explanation": "This week — на этой неделе, без предлога."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.this-week"
+    },
+    {
+      "id": "a1.work-messages.by-friday",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please send me the report ___. (Пришлите мне отчёт до пятницы. Два слова. Начните с b.)",
+      "answers": [
+        "by Friday"
+      ],
+      "options": [
+        "by Friday",
+        "best wishes",
+        "this week",
+        "next week"
+      ],
+      "hint": "Начало ответа: by F…",
+      "explanation": "By Friday — не позже пятницы. By показывает срок.",
+      "vocabularyTerm": "by Friday",
+      "vocabularyMeaning": "до пятницы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will finish it ___. (Я закончу это к пятнице. Два слова. Начните с b.)",
+        "hint": "Начало ответа: by F…",
+        "explanation": "By Friday — не позже пятницы. By показывает срок."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.by-friday"
+    },
+    {
+      "id": "a1.work-messages.best-wishes",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Thanks for your help. ___, Anna (Спасибо за помощь. С наилучшими пожеланиями, Анна. Два слова. Начните с b.)",
+      "answers": [
+        "best wishes",
+        "best regards",
+        "kind regards"
+      ],
+      "options": [
+        "best wishes",
+        "next week",
+        "this week",
+        "by Friday"
+      ],
+      "hint": "Начало ответа: best…",
+      "explanation": "Best wishes — вежливая концовка письма. Также: best regards.",
+      "vocabularyTerm": "best wishes",
+      "vocabularyMeaning": "с наилучшими пожеланиями",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "At the end of an email, you can write “___”. (В конце письма можно написать «С наилучшими пожеланиями». Два слова. Начните с b.)",
+        "hint": "Начало ответа: best…",
+        "explanation": "Best wishes — вежливая концовка письма. Также: best regards."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.best-wishes"
+    },
+    {
+      "id": "a1.work-messages.thanks-for-your-help",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, Tom. I can do it now. (Спасибо за помощь, Том. Теперь я справлюсь. Четыре слова. Начните с t.)",
+      "answers": [
+        "thanks for your help",
+        "thank you for your help"
+      ],
+      "options": [
+        "thanks for your help",
+        "out of the office",
+        "by Friday",
+        "this week"
+      ],
+      "hint": "Начало ответа: thanks for…",
+      "explanation": "Thanks for your help — спасибо за помощь. После for идёт существительное.",
+      "vocabularyTerm": "thanks for your help",
+      "vocabularyMeaning": "спасибо за помощь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "At the end of the message, write “___”. (В конце сообщения напишите «Спасибо за помощь». Четыре слова. Начните с t.)",
+        "hint": "Начало ответа: thanks for…",
+        "explanation": "Thanks for your help — спасибо за помощь. После for идёт существительное."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.thanks-for-your-help"
+    },
+    {
+      "id": "a1.work-messages.out-of-the-office",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___ on Friday. (В пятницу меня не будет в офисе. Четыре слова. Начните с o.)",
+      "answers": [
+        "out of the office"
+      ],
+      "options": [
+        "out of the office",
+        "thanks for your help",
+        "best wishes",
+        "next week"
+      ],
+      "hint": "Начало ответа: out of t…",
+      "explanation": "Out of the office — вне офиса (в отпуске или в командировке).",
+      "vocabularyTerm": "out of the office",
+      "vocabularyMeaning": "вне офиса",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She is ___ this week. (На этой неделе её нет в офисе. Четыре слова. Начните с o.)",
+        "hint": "Начало ответа: out of t…",
+        "explanation": "Out of the office — вне офиса (в отпуске или в командировке)."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.out-of-the-office"
+    },
+    {
+      "id": "a1.work-messages.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The meeting is ___ Tuesday. (Встреча во вторник.)",
+      "answers": [
+        "on"
+      ],
+      "options": [],
+      "hint": "Перед днём недели нужен предлог.",
+      "explanation": "On Tuesday — во вторник. Перед днями недели используется on.",
+      "reviewContext": {
+        "context": "We have a class ___ Thursday. (Занятие в четверг.)",
+        "hint": "Перед днём недели нужен предлог.",
+        "explanation": "On Thursday — в четверг. Перед днями недели используется on."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.work-messages.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Please reply ___ this email. (Пожалуйста, ответьте на это письмо.)",
+      "answers": [
+        "to"
+      ],
+      "options": [],
+      "hint": "После reply нужен предлог.",
+      "explanation": "Reply to this email — ответить на это письмо. После reply ставится to.",
+      "reviewContext": {
+        "context": "Can you reply ___ my message? (Можете ответить на моё сообщение?)",
+        "hint": "После reply нужен предлог.",
+        "explanation": "Reply to my message — ответить на моё сообщение. После reply ставится to."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.work-messages.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я пришлю вам файл завтра.»",
+      "answers": [
+        "I will send you the file tomorrow."
+      ],
+      "options": [],
+      "hint": "Начните с I will.",
+      "explanation": "I will send you the file tomorrow. Will — обещание.",
+      "tokens": [
+        "I",
+        "will",
+        "send",
+        "you",
+        "the",
+        "file",
+        "tomorrow."
+      ],
+      "distractors": [
+        "sent",
+        "sends"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.work-messages.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Пожалуйста, ответьте сегодня.»",
+      "answers": [
+        "Please reply today."
+      ],
+      "options": [],
+      "hint": "Начните с Please.",
+      "explanation": "Please reply today. Please делает просьбу вежливой.",
+      "tokens": [
+        "Please",
+        "reply",
+        "today."
+      ],
+      "distractors": [
+        "replies",
+        "replied"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.work-messages.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Отчёт будет готов в пятницу.»",
+      "answers": [
+        "The report will be ready on Friday."
+      ],
+      "options": [],
+      "hint": "Начните с The report.",
+      "explanation": "The report will be ready on Friday. Перед днём недели используется on.",
+      "tokens": [
+        "The",
+        "report",
+        "will",
+        "be",
+        "ready",
+        "on",
+        "Friday."
+      ],
+      "distractors": [
+        "was",
+        "in"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.work-messages.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I send you the file tomorrow. Исправьте фразу, чтобы это было обещание.",
+      "answers": [
+        "I will send you the file tomorrow"
+      ],
+      "options": [],
+      "hint": "Для обещания нужно will.",
+      "explanation": "I will send you the file tomorrow. Will показывает обещание о будущем.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.work-messages.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Please send me the file to Friday. Исправьте предлог.",
+      "answers": [
+        "Please send me the file by Friday"
+      ],
+      "options": [],
+      "hint": "Срок называют с другим предлогом.",
+      "explanation": "Please send me the file by Friday. By Friday — не позже пятницы.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.work-messages.10",
+      "prompt": "Переведите на английский",
+      "context": "Я позвоню вам в десять. Начните с I will.",
+      "answers": [
+        "I will call you at ten",
+        "I will call you at 10"
+      ],
+      "options": [],
+      "hint": "Нужны will и at.",
+      "explanation": "I will call you at ten. Call you — позвоню вам, без to.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.work-messages.11",
+      "prompt": "Переведите на английский",
+      "context": "Пожалуйста, пришлите мне отчёт. Начните с Please.",
+      "answers": [
+        "Please send me the report"
+      ],
+      "options": [],
+      "hint": "Начните с Please send.",
+      "explanation": "Please send me the report. Send me — пришлите мне.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.work-messages.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега пишет: “Can you send the report today?” Ответьте: «Да, пришлю сегодня.» Начните с Yes, I will.",
+      "answers": [
+        "Yes, I will send it today",
+        "Yes, I will send the report today"
+      ],
+      "options": [],
+      "hint": "Нужны will и today.",
+      "explanation": "Yes, I will send it today. Will — обещание.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите концовку письма: «Спасибо за помощь.» Начните с Thanks.",
+      "answers": [
+        "Thanks for your help",
+        "Thank you for your help"
+      ],
+      "options": [],
+      "hint": "После for идёт существительное.",
+      "explanation": "Thanks for your help. For your help — за вашу помощь.",
+      "reviewContext": {
+        "context": "Закончите сообщение коллеге: «Спасибо за помощь.» Напишите: ___",
+        "hint": "После for идёт существительное.",
+        "explanation": "Thanks for your help. For your help — за вашу помощь."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Гость не видит объявление. В объявлении: Meeting: next week, Monday 10:00\n\nСкажите ему по-английски, в какой день встреча. Начните с The meeting is on.",
+      "answers": [
+        "The meeting is on Monday"
+      ],
+      "options": [],
+      "hint": "Возьмите день из объявления.",
+      "explanation": "The meeting is on Monday. Перед днём недели используется on.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Ben, I am out of the office this week. I will reply to your email on Monday. Best wishes, Kate\n\nWhen will Kate reply? Answer with the day.",
+      "answers": [
+        "Monday",
+        "on Monday"
+      ],
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ],
+      "hint": "День назван после слов reply to your email on.",
+      "explanation": "Kate пишет: I will reply on Monday. Она ответит в понедельник.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.work-messages.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Subject: Report\nHi Dan, the report is attached. Please read it by Thursday and reply with your ideas. Thanks, Mia\n\nWhat is attached to the email? Answer with one word.",
+      "answers": [
+        "report",
+        "the report"
+      ],
+      "options": [
+        "report",
+        "photo",
+        "list",
+        "menu"
+      ],
+      "hint": "Найдите слово attached.",
+      "explanation": "Mia пишет: the report is attached. К письму прикреплён отчёт.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.work-messages.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Meeting today? Sorry, I cannot come at ten. I can come at eleven. Is that OK?\n\nWhat time can the person come? Write the time in words.",
+      "answers": [
+        "eleven",
+        "at eleven"
+      ],
+      "options": [],
+      "hint": "Время названо после слов I can come at.",
+      "explanation": "The person says: I can come at eleven. Он может прийти в одиннадцать.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Коллега обещает прислать отчёт. К какому дню? Напишите день.",
+      "answers": [
+        "Friday",
+        "by Friday"
+      ],
+      "options": [],
+      "hint": "Срок назван после слова by.",
+      "explanation": "Говорящий: by Friday. Отчёт будет к пятнице.",
+      "transcript": "I will send you the report by Friday.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда Том закончит отчёт? Напишите одно слово.",
+      "answers": [
+        "tomorrow"
+      ],
+      "options": [],
+      "hint": "Ответ Тома на вопрос о готовности.",
+      "explanation": "Том говорит: I will finish it tomorrow. Отчёт будет завтра.",
+      "dialogue": "Anna: Is the report ready?\n\nTom: Not yet. I will finish it tomorrow.\n\nAnna: OK. Please send it by ten.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Кто напишет Бену? Напишите одно слово.",
+      "answers": [
+        "Kate"
+      ],
+      "options": [],
+      "hint": "Ответ в последней реплике.",
+      "explanation": "Кейт говорит: I will write to him. Бену напишет Кейт.",
+      "dialogue": "Kate: Can you reply to Ben today?\n\nYou: Sorry, I am busy this week.\n\nKate: OK, I will write to him.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Автоответчик сообщает, что человека нет. До какого дня его не будет? Напишите день.",
+      "answers": [
+        "Monday",
+        "until Monday"
+      ],
+      "options": [],
+      "hint": "День назван после слова until.",
+      "explanation": "Говорящий: until Monday. Человека не будет до понедельника.",
+      "transcript": "I am out of the office until Monday.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Hi team, the meeting is next week on Wednesday at nine. Please read the report before the meeting. Sam\n\nWhat should the team read? Write one word.",
+      "answers": [
+        "report",
+        "the report"
+      ],
+      "options": [],
+      "hint": "Найдите слова please read.",
+      "explanation": "Sam просит: read the report. Команде нужно прочитать отчёт.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Начальник спрашивает: “When will you send the file?” Ответьте: «Я пришлю его завтра.» Начните с I will.",
+      "answers": [
+        "I will send it tomorrow",
+        "I will send the file tomorrow"
+      ],
+      "options": [],
+      "hint": "Нужны will и tomorrow.",
+      "explanation": "I will send it tomorrow. Will — обещание.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.work-messages.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "К какому времени коллега пришлёт отчёт? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Срок назван после слова by.",
+      "explanation": "Коллега говорит: by two. Отчёт будет к двум.",
+      "dialogue": "You: Is the report ready?\n\nColleague: Almost. I will send it by two.\n\nYou: Great, thanks.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "I will send you the file by Friday.",
+  "cluster": "Work and study",
+  "theme": "work",
+  "status": "validated"
+}

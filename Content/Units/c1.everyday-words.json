@@ -1,0 +1,122 @@
+{
+  "id": "c1.everyday-words",
+  "level": "C1",
+  "title": "Точность в сложных обсуждениях",
+  "goal": "Выбрать точный глагол для анализа рисков, данных и позиции.",
+  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+  "exercises": [
+    {
+      "id": "c1.everyday-words.mitigate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The backup plan should ___ the impact of an outage. (План должен смягчить последствия сбоя. Начните с m.)",
+      "answers": [
+        "mitigate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: miti…",
+      "explanation": "Mitigate the impact or risk — уменьшить тяжесть последствий или снизить риск.",
+      "vocabularyTerm": "mitigate",
+      "vocabularyMeaning": "смягчить последствия, снизить риск",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We can add a review step to ___ the risk of errors. (Нужно снизить риск ошибок. Начните с m.)",
+        "hint": "Начало ответа: miti…",
+        "explanation": "Mitigate the impact or risk — уменьшить тяжесть последствий или снизить риск."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.mitigate"
+    },
+    {
+      "id": "c1.everyday-words.substantiate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The report cites two studies to ___ its claim. (Подкрепить утверждение. Начните с sub.)",
+      "answers": [
+        "substantiate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: substa…",
+      "explanation": "Substantiate a claim — привести подтверждение. Формальный аналог back up.",
+      "vocabularyTerm": "substantiate",
+      "vocabularyMeaning": "подкрепить утверждение доказательствами",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ that conclusion with verifiable data? (Обосновать вывод данными. Начните с sub.)",
+        "hint": "Начало ответа: substa…",
+        "explanation": "Substantiate a claim — привести подтверждение. Формальный аналог back up."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.substantiate"
+    },
+    {
+      "id": "c1.everyday-words.undermine",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Conflicting figures could ___ confidence in the report. (Могут подорвать доверие. Начните с u.)",
+      "answers": [
+        "undermine"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unde…",
+      "explanation": "Undermine описывает ослабление аргумента, доверия или усилий.",
+      "vocabularyTerm": "undermine",
+      "vocabularyMeaning": "подорвать доверие или ослабить позицию",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The missing records may ___ our argument. (Отсутствие записей может ослабить аргумент. Начните с u.)",
+        "hint": "Начало ответа: unde…",
+        "explanation": "Undermine описывает ослабление аргумента, доверия или усилий."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.undermine"
+    },
+    {
+      "id": "c1.everyday-words.tentative",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We made a ___ plan while we wait for approval. (План предварительный. Начните с t.)",
+      "answers": [
+        "tentative"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tent…",
+      "explanation": "Tentative подчёркивает, что решение или вывод ещё могут измениться.",
+      "vocabularyTerm": "tentative",
+      "vocabularyMeaning": "предварительный, ещё не окончательный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This is a ___ conclusion based on a small sample. (Вывод предварительный. Начните с t.)",
+        "hint": "Начало ответа: tent…",
+        "explanation": "Tentative подчёркивает, что решение или вывод ещё могут измениться."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.tentative"
+    },
+    {
+      "id": "c1.everyday-words.discrepancy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There’s a ___ between the two sets of figures. (Между двумя наборами цифр есть расхождение. Начните с d.)",
+      "answers": [
+        "discrepancy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: discr…",
+      "explanation": "Discrepancy between X and Y — несоответствие между двумя источниками или величинами.",
+      "vocabularyTerm": "discrepancy",
+      "vocabularyMeaning": "расхождение между данными",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The accountant found a ___ between the invoice and the receipt. (Бухгалтер нашёл расхождение. Начните с d.)",
+        "hint": "Начало ответа: discr…",
+        "explanation": "Discrepancy between X and Y — несоответствие между двумя источниками или величинами."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.discrepancy"
+    }
+  ],
+  "track": "words",
+  "theme": "ideas",
+  "status": "validated"
+}

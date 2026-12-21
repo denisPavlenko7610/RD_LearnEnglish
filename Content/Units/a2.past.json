@@ -1,0 +1,954 @@
+{
+  "id": "a2.past",
+  "level": "A2",
+  "title": "Как прошёл день",
+  "goal": "Рассказать о завершённых событиях.",
+  "rule": "Past Simple нужен для завершённого прошлого. Правильные глаголы получают -ed (worked, called), неправильные меняют форму (go — went, see — saw, have — had). Вопрос и отрицание строят с did: Did you go? I didn’t go. После did глагол в начальной форме. Время: yesterday, last week, two days ago. Для русскоязычных: в вопросе нужен did — Did you work?, а не «You worked?».\n\nI finished the report yesterday. — Вчера я закончил отчёт.\nI didn’t go to the office. — Я не ходил в офис.",
+  "exercises": [
+    {
+      "id": "a2.past.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Yesterday I ___ the report.",
+      "answers": [
+        "finished"
+      ],
+      "options": [
+        "finish",
+        "finished",
+        "have finish",
+        "finishing"
+      ],
+      "hint": "Yesterday задаёт завершённое прошлое.",
+      "explanation": "Finished — Past Simple от finish.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.past.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I did not ___ to the office yesterday.",
+      "answers": [
+        "go"
+      ],
+      "options": [],
+      "hint": "После did not глагол возвращается к начальной форме.",
+      "explanation": "Did not go, а не did not went.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.03",
+      "prompt": "Переведите на английский",
+      "context": "Я работал вчера.",
+      "answers": [
+        "I worked yesterday"
+      ],
+      "options": [],
+      "hint": "Work — правильный глагол.",
+      "explanation": "I worked yesterday. Для Past Simple добавлено -ed.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "I called the hotel on Monday and arrived on Wednesday.\n\nWhen did I arrive? Write the day.",
+      "answers": [
+        "Wednesday",
+        "on Wednesday"
+      ],
+      "options": [],
+      "hint": "Различайте called и arrived.",
+      "explanation": "Arrived on Wednesday — приехал в среду.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.yesterday",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I worked at home ___. (Вчера я работал дома. Начните с y.)",
+      "answers": [
+        "yesterday"
+      ],
+      "options": [],
+      "hint": "Начало ответа: yest…",
+      "explanation": "Yesterday — вчера. Со словом yesterday используется Past Simple.",
+      "vocabularyTerm": "yesterday",
+      "vocabularyMeaning": "вчера",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ was a busy day. (Вчера был напряжённый день. Начните с y.)",
+        "hint": "Начало ответа: yest…",
+        "explanation": "Yesterday — вчера. Со словом yesterday используется Past Simple."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.yesterday"
+    },
+    {
+      "id": "a2.past.last-night",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I went to bed early ___. (Прошлой ночью я рано лёг спать. Два слова. Начните с l.)",
+      "answers": [
+        "last night"
+      ],
+      "options": [],
+      "hint": "Начало ответа: last…",
+      "explanation": "Last night — вчера вечером или прошлой ночью. Предлог не нужен.",
+      "vocabularyTerm": "last night",
+      "vocabularyMeaning": "вчера вечером, прошлой ночью",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We watched a film ___. (Вчера вечером мы смотрели фильм. Два слова. Начните с l.)",
+        "hint": "Начало ответа: last…",
+        "explanation": "Last night — вчера вечером или прошлой ночью. Предлог не нужен."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.last-night"
+    },
+    {
+      "id": "a2.past.last-week",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I started my new job ___. (На прошлой неделе я начал новую работу. Два слова. Начните с l.)",
+      "answers": [
+        "last week"
+      ],
+      "options": [],
+      "hint": "Начало ответа: last…",
+      "explanation": "Last week — на прошлой неделе. Предлог не нужен.",
+      "vocabularyTerm": "last week",
+      "vocabularyMeaning": "на прошлой неделе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ we had a meeting. (На прошлой неделе у нас была встреча. Два слова. Начните с l.)",
+        "hint": "Начало ответа: last…",
+        "explanation": "Last week — на прошлой неделе. Предлог не нужен."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.last-week"
+    },
+    {
+      "id": "a2.past.ago",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I called her two days ___. (Я звонил ей два дня назад. Начните с a.)",
+      "answers": [
+        "ago"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ag…",
+      "explanation": "Ago — назад. Слово стоит после периода времени: two days ago.",
+      "vocabularyTerm": "ago",
+      "vocabularyMeaning": "назад",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He left ten minutes ___. (Он ушёл десять минут назад. Начните с a.)",
+        "hint": "Начало ответа: ag…",
+        "explanation": "Ago — назад. Слово стоит после периода времени: two days ago."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.ago"
+    },
+    {
+      "id": "a2.past.miss-the-bus",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Hurry up, or we will ___. (Поторопитесь, или мы опоздаем на автобус. Три слова. Начните с m.)",
+      "answers": [
+        "miss the bus"
+      ],
+      "options": [],
+      "hint": "Начало ответа: miss t…",
+      "explanation": "Miss the bus — не успеть на автобус.",
+      "vocabularyTerm": "miss the bus",
+      "vocabularyMeaning": "опоздать на автобус",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I did not want to ___. (Я не хотел опоздать на автобус. Три слова. Начните с m.)",
+        "hint": "Начало ответа: miss t…",
+        "explanation": "Miss the bus — не успеть на автобус."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.miss-the-bus"
+    },
+    {
+      "id": "a2.past.stay-at-home",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is cold, so I want to ___. (Холодно, поэтому я хочу остаться дома. Три слова. Начните с s.)",
+      "answers": [
+        "stay at home"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stay a…",
+      "explanation": "Stay at home — остаться дома.",
+      "vocabularyTerm": "stay at home",
+      "vocabularyMeaning": "остаться дома",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I did not go out. I decided to ___. (Я не выходил. Я решил остаться дома. Три слова. Начните с s.)",
+        "hint": "Начало ответа: stay a…",
+        "explanation": "Stay at home — остаться дома."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.stay-at-home"
+    },
+    {
+      "id": "a2.past.take-a-taxi",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was late, so we decided to ___. (Было поздно, поэтому мы решили поехать на такси. Три слова. Начните с t.)",
+      "answers": [
+        "take a taxi"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take a taxi — поехать на такси.",
+      "vocabularyTerm": "take a taxi",
+      "vocabularyMeaning": "поехать на такси",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let’s ___ to the airport. (Давайте поедем на такси в аэропорт. Три слова. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take a taxi — поехать на такси."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.take-a-taxi"
+    },
+    {
+      "id": "a2.past.visit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ my parents at the weekend. (Я хочу навестить родителей в выходные. Начните с v.)",
+      "answers": [
+        "visit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vi…",
+      "explanation": "Visit — навещать, посещать.",
+      "vocabularyTerm": "visit",
+      "vocabularyMeaning": "навещать, посещать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did you ___ the museum? (Вы посетили музей? Начните с v.)",
+        "hint": "Начало ответа: vi…",
+        "explanation": "Visit — навещать, посещать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.visit"
+    },
+    {
+      "id": "a2.past.decide",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot ___. Tea or coffee? (Я не могу решить. Чай или кофе? Начните с d.)",
+      "answers": [
+        "decide"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dec…",
+      "explanation": "Decide — решать. Decide to go — решить пойти.",
+      "vocabularyTerm": "decide",
+      "vocabularyMeaning": "решать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need to ___ today. (Нам нужно решить сегодня. Начните с d.)",
+        "hint": "Начало ответа: dec…",
+        "explanation": "Decide — решать. Decide to go — решить пойти."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.decide"
+    },
+    {
+      "id": "a2.past.forget",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please do not ___ your keys. (Пожалуйста, не забудьте ключи. Начните с f.)",
+      "answers": [
+        "forget"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "Forget — забывать. Противоположное слово: remember.",
+      "vocabularyTerm": "forget",
+      "vocabularyMeaning": "забывать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I never ___ his name. (Я никогда не забываю его имя. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "Forget — забывать. Противоположное слово: remember."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.forget"
+    },
+    {
+      "id": "a2.past.lose",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Be careful, do not ___ your ticket. (Осторожно, не потеряйте билет. Начните с l.)",
+      "answers": [
+        "lose"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lo…",
+      "explanation": "Lose — терять. Прошедшее время: lost.",
+      "vocabularyTerm": "lose",
+      "vocabularyMeaning": "терять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am afraid I will ___ my phone. (Боюсь потерять телефон. Начните с l.)",
+        "hint": "Начало ответа: lo…",
+        "explanation": "Lose — терять. Прошедшее время: lost."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.lose"
+    },
+    {
+      "id": "a2.past.invite",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ you to dinner. (Я хочу пригласить вас на ужин. Начните с i.)",
+      "answers": [
+        "invite"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inv…",
+      "explanation": "Invite — приглашать. Invite someone to dinner — пригласить на ужин.",
+      "vocabularyTerm": "invite",
+      "vocabularyMeaning": "приглашать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I ___ my colleague too? (Можно пригласить и коллегу? Начните с i.)",
+        "hint": "Начало ответа: inv…",
+        "explanation": "Invite — приглашать. Invite someone to dinner — пригласить на ужин."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.invite"
+    },
+    {
+      "id": "a2.past.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ to the cinema last night.",
+      "answers": [
+        "went"
+      ],
+      "options": [
+        "went",
+        "go",
+        "goes",
+        "have gone"
+      ],
+      "hint": "Last night — завершённое прошлое.",
+      "explanation": "Went — Past Simple от go. С last night нужен Past Simple.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.past.06",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Did you ___ the email yesterday? (Вы отправили письмо вчера?)",
+      "answers": [
+        "send"
+      ],
+      "options": [],
+      "hint": "После did глагол в начальной форме.",
+      "explanation": "Did you send …? После did глагол не меняется.",
+      "reviewContext": {
+        "context": "Did she ___ the report last week? (Она отправила отчёт на прошлой неделе?)",
+        "hint": "После did глагол в начальной форме.",
+        "explanation": "Did she send …? После did глагол не меняется."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We ___ a great film last Friday. (Мы посмотрели отличный фильм в прошлую пятницу. Используйте see.)",
+      "answers": [
+        "saw"
+      ],
+      "options": [],
+      "hint": "Это неправильная форма от see.",
+      "explanation": "Saw — Past Simple от see.",
+      "reviewContext": {
+        "context": "I ___ my old friend at the station yesterday. (Вчера я увидел старого друга на вокзале. Используйте see.)",
+        "hint": "Это неправильная форма от see.",
+        "explanation": "Saw — Past Simple от see."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.08",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Вчера я не ходил на работу.»",
+      "answers": [
+        "I didn't go to work yesterday.",
+        "I did not go to work yesterday."
+      ],
+      "options": [],
+      "hint": "Начните с I didn’t.",
+      "explanation": "I didn't go to work yesterday. После didn't глагол в начальной форме.",
+      "tokens": [
+        "I",
+        "didn't",
+        "go",
+        "to",
+        "work",
+        "yesterday."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.past.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вы вчера звонили в отель?»",
+      "answers": [
+        "Did you call the hotel yesterday?"
+      ],
+      "options": [],
+      "hint": "Начните с Did you.",
+      "explanation": "Did you call the hotel yesterday? После did глагол call без -ed.",
+      "tokens": [
+        "Did",
+        "you",
+        "call",
+        "the",
+        "hotel",
+        "yesterday?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.past.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы приехали два дня назад.»",
+      "answers": [
+        "We arrived two days ago."
+      ],
+      "options": [],
+      "hint": "Ago стоит в конце.",
+      "explanation": "We arrived two days ago. Ago стоит после периода времени.",
+      "tokens": [
+        "We",
+        "arrived",
+        "two",
+        "days",
+        "ago."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.past.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I goed to the office on Monday. Исправьте глагол.",
+      "answers": [
+        "I went to the office on Monday"
+      ],
+      "options": [],
+      "hint": "Go — неправильный глагол.",
+      "explanation": "I went to the office on Monday. Went — Past Simple от go.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Did you went to the party? Исправьте вопрос.",
+      "answers": [
+        "Did you go to the party"
+      ],
+      "options": [],
+      "hint": "После did глагол в начальной форме.",
+      "explanation": "Did you go to the party? После did глагол не меняется.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.13",
+      "prompt": "Переведите на английский",
+      "context": "Я потерял ключи вчера. Начните с I.",
+      "answers": [
+        "I lost my keys yesterday",
+        "I lost the keys yesterday"
+      ],
+      "options": [],
+      "hint": "Lose — неправильный глагол.",
+      "explanation": "I lost my keys yesterday. Lost — Past Simple от lose.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.past.14",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “What did you do yesterday?” Ответьте: «Вчера я закончил отчёт и пошёл домой.» Начните с Yesterday.",
+      "answers": [
+        "Yesterday I finished the report and went home",
+        "Yesterday, I finished the report and went home"
+      ],
+      "options": [],
+      "hint": "Оба глагола в Past Simple.",
+      "explanation": "Yesterday I finished the report and went home. Оба глагола стоят в Past Simple.",
+      "reviewContext": {
+        "context": "Менеджер спрашивает о вашем вчерашнем дне. Напишите: «Вчера я закончил отчёт и пошёл домой.» ___",
+        "hint": "Оба глагола в Past Simple.",
+        "explanation": "Yesterday I finished the report and went home. Оба глагола стоят в Past Simple."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Скажите: «Прошлой ночью я мало спал.» Начните с I did not.",
+      "answers": [
+        "I did not sleep much last night",
+        "I didn't sleep much last night"
+      ],
+      "options": [],
+      "hint": "После did not глагол в начальной форме.",
+      "explanation": "I did not sleep much last night. После did not глагол не меняется.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.16",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит журнал. В журнале: Delivery arrived Tuesday 10:00\n\nСкажите ему по-английски, когда пришла доставка. Начните с The delivery arrived.",
+      "answers": [
+        "The delivery arrived on Tuesday at ten",
+        "The delivery arrived on Tuesday at 10",
+        "The delivery arrived on Tuesday at 10:00"
+      ],
+      "options": [],
+      "hint": "Возьмите день и время из журнала.",
+      "explanation": "The delivery arrived on Tuesday at ten. On — перед днём, at — перед временем.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "On Saturday I visited my parents. We had lunch together and then we walked in the park. I took a taxi home because it was late.\n\nWhat did the writer do after lunch? Write four words.",
+      "answers": [
+        "walked in the park"
+      ],
+      "options": [],
+      "hint": "Найдите слова after lunch: and then.",
+      "explanation": "We had lunch and then we walked in the park — после обеда гуляли в парке.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о поездке. Что он сделал, когда опоздал на автобус? Напишите три слова.",
+      "answers": [
+        "took a taxi",
+        "take a taxi"
+      ],
+      "options": [],
+      "hint": "Действие названо после слова so.",
+      "explanation": "Говорящий: I took a taxi. Он поехал на такси.",
+      "transcript": "I missed the bus, so I took a taxi. It was raining when I left the house, and I did not want to wait in the rain. I got to the office just before the meeting started, so I had time to make a coffee.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Где был Том в выходные? Напишите три слова.",
+      "answers": [
+        "at home",
+        "stayed at home"
+      ],
+      "options": [],
+      "hint": "Место названо во второй реплике.",
+      "explanation": "Том говорит: I stayed at home. Он оставался дома.",
+      "dialogue": "Anna: What did you do at the weekend?\n\nTom: I stayed at home. I watched a film.\n\nAnna: Was it good?\n\nTom: Yes, I loved it.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответили ли в отеле? Напишите yes или no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Ответ в последней реплике.",
+      "explanation": "Вы говорите: No, they did not. В отеле не ответили.",
+      "dialogue": "Kate: Did you call the hotel?\n\nYou: Yes, I called yesterday.\n\nKate: And did they answer?\n\nYou: No, they did not.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о приезде. Сколько часов назад они приехали? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Число стоит перед словом hours.",
+      "explanation": "Говорящий: two hours ago. Они приехали два часа назад.",
+      "transcript": "We arrived at the hotel two hours ago. The room was ready when we got here. We left our coats upstairs and went out for a walk. Now we are back in the room, and we are going to have dinner soon.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Hi Sam, I tried to call you yesterday, but you did not answer. I left a message at ten. Call me back. Eva\n\nWhen did Eva leave a message? Write the time in digits.",
+      "answers": [
+        "10",
+        "10:00",
+        "ten"
+      ],
+      "options": [],
+      "hint": "Время названо после слов left a message at.",
+      "explanation": "Eva пишет: I left a message at ten. Сообщение в десять.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Менеджер спрашивает: “Did you finish the report?” Ответьте: «Нет, я не закончил его вчера.» Начните с No.",
+      "answers": [
+        "No, I did not finish it yesterday",
+        "No, I didn't finish it yesterday"
+      ],
+      "options": [],
+      "hint": "После did not глагол в начальной форме.",
+      "explanation": "No, I did not finish it yesterday. После did not глагол не меняется.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Почему коллега не пришёл вчера? Напишите одно слово.",
+      "answers": [
+        "ill",
+        "was ill"
+      ],
+      "options": [],
+      "hint": "Причина названа после слов I was.",
+      "explanation": "Коллега говорит: I was ill. Он болел.",
+      "dialogue": "You: Where were you yesterday?\n\nColleague: I was ill, so I stayed at home. I did not come to work.\n\nYou: I am sorry.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.past.unfortunately",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the last train had already left. (к сожалению)",
+      "answers": [
+        "unfortunately"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unfort…",
+      "explanation": "Unfortunately — к сожалению. Unfortunately, the last train had already left.",
+      "vocabularyTerm": "unfortunately",
+      "vocabularyMeaning": "к сожалению",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I wanted to call, but ___ my phone was dead. (к сожалению)",
+        "hint": "Начало ответа: unfort…",
+        "explanation": "Unfortunately — к сожалению. I wanted to call, but unfortunately my phone was dead."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.unfortunately"
+    },
+    {
+      "id": "a2.past.accidentally",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ deleted the message instead of saving it. (случайно, нечаянно)",
+      "answers": [
+        "accidentally"
+      ],
+      "options": [],
+      "hint": "Начало ответа: accide…",
+      "explanation": "Accidentally — случайно, нечаянно. I accidentally deleted the message instead of saving it.",
+      "vocabularyTerm": "accidentally",
+      "vocabularyMeaning": "случайно, нечаянно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ___ took the wrong suitcase. (случайно, нечаянно)",
+        "hint": "Начало ответа: accide…",
+        "explanation": "Accidentally — случайно, нечаянно. We accidentally took the wrong suitcase."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.accidentally"
+    },
+    {
+      "id": "a2.past.last-month",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We moved here ___. (в прошлом месяце)",
+      "answers": [
+        "last month"
+      ],
+      "options": [],
+      "hint": "Начало ответа: last…",
+      "explanation": "Last month — в прошлом месяце. We moved here last month.",
+      "vocabularyTerm": "last month",
+      "vocabularyMeaning": "в прошлом месяце",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The museum was closed ___ for repairs. (в прошлом месяце)",
+        "hint": "Начало ответа: last…",
+        "explanation": "Last month — в прошлом месяце. The museum was closed last month for repairs."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.last-month"
+    },
+    {
+      "id": "a2.past.the-day-before-yesterday",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Today is Monday. I sent it on Saturday, ___. (позавчера)",
+      "answers": [
+        "the day before yesterday"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the day befo…",
+      "explanation": "The day before yesterday — позавчера. Today is Monday. I sent it on Saturday, the day before yesterday.",
+      "vocabularyTerm": "the day before yesterday",
+      "vocabularyMeaning": "позавчера",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The shop opened two days ago, ___. (позавчера)",
+        "hint": "Начало ответа: the day befo…",
+        "explanation": "The day before yesterday — позавчера. The shop opened two days ago, the day before yesterday."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.the-day-before-yesterday"
+    },
+    {
+      "id": "a2.past.a-long-time-ago",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That photo was taken ___, when I was a child. (давным-давно)",
+      "answers": [
+        "a long time ago"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a long…",
+      "explanation": "A long time ago — давным-давно. That photo was taken a long time ago, when I was a child.",
+      "vocabularyTerm": "a long time ago",
+      "vocabularyMeaning": "давным-давно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The old bridge fell down ___. (давным-давно)",
+        "hint": "Начало ответа: a long…",
+        "explanation": "A long time ago — давным-давно. The old bridge fell down a long time ago."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-long-time-ago"
+    },
+    {
+      "id": "a2.past.make-an-excuse",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not want to ___ for being late. (придумать оправдание)",
+      "answers": [
+        "make an excuse"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make an…",
+      "explanation": "Make an excuse — придумать оправдание. I did not want to make an excuse for being late.",
+      "vocabularyTerm": "make an excuse",
+      "vocabularyMeaning": "придумать оправдание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She did not ___; she just said sorry. (придумать оправдание)",
+        "hint": "Начало ответа: make an…",
+        "explanation": "Make an excuse — придумать оправдание. She did not make an excuse; she just said sorry."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.make-an-excuse"
+    },
+    {
+      "id": "a2.past.forget-your-keys",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did you ___ when you left the flat? (забыть свои ключи)",
+      "answers": [
+        "forget your keys"
+      ],
+      "options": [],
+      "hint": "Начало ответа: forget y…",
+      "explanation": "Forget your keys — забыть свои ключи. Did you forget your keys when you left the flat?",
+      "vocabularyTerm": "forget your keys",
+      "vocabularyMeaning": "забыть свои ключи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is easy to ___ when you are late. (забыть свои ключи)",
+        "hint": "Начало ответа: forget y…",
+        "explanation": "Forget your keys — забыть свои ключи. It is easy to forget your keys when you are late."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.forget-your-keys"
+    },
+    {
+      "id": "a2.past.get-lost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We managed to ___ on the way back. (заблудиться)",
+      "answers": [
+        "get lost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get lost — заблудиться. We managed to get lost on the way back.",
+      "vocabularyTerm": "get lost",
+      "vocabularyMeaning": "заблудиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Take a map so you do not ___. (заблудиться)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get lost — заблудиться. Take a map so you do not get lost."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.get-lost"
+    },
+    {
+      "id": "a2.past.run-to-catch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I had to ___ the last train. (побежать, чтобы успеть на транспорт)",
+      "answers": [
+        "run to catch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run to…",
+      "explanation": "Run to catch — побежать, чтобы успеть на транспорт. I had to run to catch the last train.",
+      "vocabularyTerm": "run to catch",
+      "vocabularyMeaning": "побежать, чтобы успеть на транспорт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We watched Ben ___ the bus. (побежать, чтобы успеть на транспорт)",
+        "hint": "Начало ответа: run to…",
+        "explanation": "Run to catch — побежать, чтобы успеть на транспорт. We watched Ben run to catch the bus."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.run-to-catch"
+    },
+    {
+      "id": "a2.past.change-your-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did you ___ about taking the evening train? (передумать)",
+      "answers": [
+        "change your mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: change y…",
+      "explanation": "Change your mind — передумать. Did you change your mind about taking the evening train?",
+      "vocabularyTerm": "change your mind",
+      "vocabularyMeaning": "передумать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can ___ before you sign. (передумать)",
+        "hint": "Начало ответа: change y…",
+        "explanation": "Change your mind — передумать. You can change your mind before you sign."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.change-your-mind"
+    },
+    {
+      "id": "a2.past.get-home-late",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did you ___ after the concert? (вернуться домой поздно)",
+      "answers": [
+        "get home late"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get ho…",
+      "explanation": "Get home late — вернуться домой поздно. Did you get home late after the concert?",
+      "vocabularyTerm": "get home late",
+      "vocabularyMeaning": "вернуться домой поздно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We often ___ when the last train is delayed. (вернуться домой поздно)",
+        "hint": "Начало ответа: get ho…",
+        "explanation": "Get home late — вернуться домой поздно. We often get home late when the last train is delayed."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.get-home-late"
+    },
+    {
+      "id": "a2.past.fortunately",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the driver waited for us. (к счастью)",
+      "answers": [
+        "fortunately"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fortu…",
+      "explanation": "Fortunately — к счастью. Fortunately, the driver waited for us.",
+      "vocabularyTerm": "fortunately",
+      "vocabularyMeaning": "к счастью",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I lost my wallet, but ___ someone found it. (к счастью)",
+        "hint": "Начало ответа: fortu…",
+        "explanation": "Fortunately — к счастью. I lost my wallet, but fortunately someone found it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.fortunately"
+    },
+    {
+      "id": "a2.past.the-next-day",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We arrived on Friday and called her ___. (на следующий день)",
+      "answers": [
+        "the next day"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the ne…",
+      "explanation": "The next day — на следующий день. We arrived on Friday and called her the next day.",
+      "vocabularyTerm": "the next day",
+      "vocabularyMeaning": "на следующий день",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The rain stopped after dinner and we left ___. (на следующий день)",
+        "hint": "Начало ответа: the ne…",
+        "explanation": "The next day — на следующий день. The rain stopped after dinner and we left the next day."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.the-next-day"
+    }
+  ],
+  "descriptors": [
+    "a2.production.experience",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Yesterday I finished the report and went home.",
+  "cluster": "Past experiences",
+  "theme": "leisure",
+  "status": "validated"
+}

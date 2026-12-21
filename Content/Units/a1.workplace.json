@@ -1,0 +1,774 @@
+{
+  "id": "a1.workplace",
+  "level": "A1",
+  "title": "Рабочее место и помощь",
+  "goal": "Назвать вещи на рабочем месте, попросить о помощи и понять простую просьбу коллеги.",
+  "rule": "Can you help me? — просьба о помощи; Can you send me the file? — просьба что-то сделать. Please и thanks делают просьбу вежливой. I need … — «мне нужно …», I have a meeting — «у меня встреча». Для русскоязычных: перед исчисляемым предметом нужен артикль (a computer), а после can глагол стоит без to.\n\nCan you help me, please? — Можете мне помочь, пожалуйста?\nI need a pen. — Мне нужна ручка.",
+  "exercises": [
+    {
+      "id": "a1.workplace.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ me, please?",
+      "answers": [
+        "help"
+      ],
+      "options": [
+        "help",
+        "helps",
+        "helping",
+        "to help"
+      ],
+      "hint": "После can глагол без to и без -s.",
+      "explanation": "Can you help me? После can глагол стоит в начальной форме.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.workplace.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There ___ a printer in the office.",
+      "answers": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "are",
+        "be",
+        "do"
+      ],
+      "hint": "Printer — один предмет.",
+      "explanation": "There is a printer. С одним предметом используется there is.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.workplace.desk",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My laptop is on my ___. (Мой ноутбук на моём рабочем столе. Начните с d.)",
+      "answers": [
+        "desk"
+      ],
+      "options": [
+        "desk",
+        "send",
+        "print",
+        "file"
+      ],
+      "hint": "Начало ответа: de…",
+      "explanation": "Desk — рабочий стол. Table — стол вообще.",
+      "vocabularyTerm": "desk",
+      "vocabularyMeaning": "рабочий стол",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please put the files on my ___. (Пожалуйста, положите файлы на мой стол. Начните с d.)",
+        "hint": "Начало ответа: de…",
+        "explanation": "Desk — рабочий стол. Table — стол вообще."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.desk"
+    },
+    {
+      "id": "a1.workplace.computer",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I work on a ___ all day. (Я целый день работаю за компьютером. Начните с c.)",
+      "answers": [
+        "computer"
+      ],
+      "options": [
+        "computer",
+        "meeting",
+        "printer",
+        "desk"
+      ],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Computer — компьютер. On a computer — за компьютером.",
+      "vocabularyTerm": "computer",
+      "vocabularyMeaning": "компьютер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is slow today. (Мой компьютер сегодня тормозит. Начните с c.)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Computer — компьютер. On a computer — за компьютером."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.computer"
+    },
+    {
+      "id": "a1.workplace.printer",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is next to the door. (Принтер стоит у двери. Начните с p.)",
+      "answers": [
+        "printer"
+      ],
+      "options": [
+        "printer",
+        "email",
+        "notebook",
+        "meeting"
+      ],
+      "hint": "Начало ответа: pri…",
+      "explanation": "Printer — принтер. Глагол print — печатать.",
+      "vocabularyTerm": "printer",
+      "vocabularyMeaning": "принтер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is no paper in the ___. (В принтере нет бумаги. Начните с p.)",
+        "hint": "Начало ответа: pri…",
+        "explanation": "Printer — принтер. Глагол print — печатать."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.printer"
+    },
+    {
+      "id": "a1.workplace.meeting",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a ___ at ten. (У меня встреча в десять. Начните с m.)",
+      "answers": [
+        "meeting"
+      ],
+      "options": [
+        "meeting",
+        "file",
+        "send",
+        "office"
+      ],
+      "hint": "Начало ответа: mee…",
+      "explanation": "Meeting — рабочая встреча, совещание. Have a meeting — иметь встречу.",
+      "vocabularyTerm": "meeting",
+      "vocabularyMeaning": "рабочая встреча, совещание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The team ___ is on Tuesday. (Командное совещание во вторник. Начните с m.)",
+        "hint": "Начало ответа: mee…",
+        "explanation": "Meeting — рабочая встреча, совещание. Have a meeting — иметь встречу."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.meeting"
+    },
+    {
+      "id": "a1.workplace.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «рабочий стол»?",
+      "answers": [
+        "desk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: de…",
+      "explanation": "Пары: desk — рабочий стол; computer — компьютер; printer — принтер; meeting — рабочая встреча, совещание.",
+      "pairs": [
+        {
+          "left": "desk",
+          "right": "рабочий стол"
+        },
+        {
+          "left": "computer",
+          "right": "компьютер"
+        },
+        {
+          "left": "printer",
+          "right": "принтер"
+        },
+        {
+          "left": "meeting",
+          "right": "рабочая встреча, совещание"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.workplace.email",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will send you an ___ today. (Я пришлю вам письмо сегодня. Начните с e.)",
+      "answers": [
+        "email"
+      ],
+      "options": [
+        "email",
+        "file",
+        "office",
+        "print"
+      ],
+      "hint": "Начало ответа: em…",
+      "explanation": "Email — электронное письмо. Перед гласным звуком нужен an: an email.",
+      "vocabularyTerm": "email",
+      "vocabularyMeaning": "электронное письмо",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please read my ___ before the meeting. (Прочитайте моё письмо до встречи. Начните с e.)",
+        "hint": "Начало ответа: em…",
+        "explanation": "Email — электронное письмо. Перед гласным звуком нужен an: an email."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.email"
+    },
+    {
+      "id": "a1.workplace.file",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you send me the ___, please? (Можете прислать мне файл? Начните с f.)",
+      "answers": [
+        "file"
+      ],
+      "options": [
+        "file",
+        "print",
+        "notebook",
+        "computer"
+      ],
+      "hint": "Начало ответа: fi…",
+      "explanation": "File — файл, документ.",
+      "vocabularyTerm": "file",
+      "vocabularyMeaning": "файл, документ",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I cannot open the ___. (Я не могу открыть файл. Начните с f.)",
+        "hint": "Начало ответа: fi…",
+        "explanation": "File — файл, документ."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.file"
+    },
+    {
+      "id": "a1.workplace.notebook",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I write the date in my ___. (Я записываю дату в блокнот. Начните с n.)",
+      "answers": [
+        "notebook"
+      ],
+      "options": [
+        "notebook",
+        "printer",
+        "desk",
+        "print"
+      ],
+      "hint": "Начало ответа: note…",
+      "explanation": "Notebook — блокнот, тетрадь для записей.",
+      "vocabularyTerm": "notebook",
+      "vocabularyMeaning": "блокнот, тетрадь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She has a pen and a ___. (У неё ручка и блокнот. Начните с n.)",
+        "hint": "Начало ответа: note…",
+        "explanation": "Notebook — блокнот, тетрадь для записей."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.notebook"
+    },
+    {
+      "id": "a1.workplace.office",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I work in an ___ in the city centre. (Я работаю в офисе в центре города. Начните с o.)",
+      "answers": [
+        "office"
+      ],
+      "options": [
+        "office",
+        "send",
+        "meeting",
+        "computer"
+      ],
+      "hint": "Начало ответа: off…",
+      "explanation": "Office — офис. In the office — в офисе.",
+      "vocabularyTerm": "office",
+      "vocabularyMeaning": "офис",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ opens at nine. (Офис открывается в девять. Начните с o.)",
+        "hint": "Начало ответа: off…",
+        "explanation": "Office — офис. In the office — в офисе."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.office"
+    },
+    {
+      "id": "a1.workplace.help",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ me, please? (Можете мне помочь, пожалуйста? Начните с h.)",
+      "answers": [
+        "help"
+      ],
+      "options": [
+        "help",
+        "meeting",
+        "desk",
+        "email"
+      ],
+      "hint": "Начало ответа: he…",
+      "explanation": "Help — помогать и помощь. Help me — помогите мне, без to.",
+      "vocabularyTerm": "help",
+      "vocabularyMeaning": "помогать, помощь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need some ___ with this form. (Мне нужна помощь с этой формой. Начните с h.)",
+        "hint": "Начало ответа: he…",
+        "explanation": "Help — помогать и помощь. Help me — помогите мне, без to."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.help"
+    },
+    {
+      "id": "a1.workplace.send",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ me the file. (Пожалуйста, пришлите мне файл. Начните с s.)",
+      "answers": [
+        "send"
+      ],
+      "options": [
+        "send",
+        "computer",
+        "email",
+        "help"
+      ],
+      "hint": "Начало ответа: se…",
+      "explanation": "Send — посылать. Send me — пришлите мне; send an email — отправить письмо.",
+      "vocabularyTerm": "send",
+      "vocabularyMeaning": "посылать, отправлять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ you the address by email. (Я пришлю вам адрес по почте. Начните с s.)",
+        "hint": "Начало ответа: se…",
+        "explanation": "Send — посылать. Send me — пришлите мне; send an email — отправить письмо."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.send"
+    },
+    {
+      "id": "a1.workplace.print",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ this page here? (Можно распечатать эту страницу здесь? Начните с p.)",
+      "answers": [
+        "print"
+      ],
+      "options": [
+        "print",
+        "printer",
+        "office",
+        "email"
+      ],
+      "hint": "Начало ответа: pr…",
+      "explanation": "Print — печатать, распечатывать.",
+      "vocabularyTerm": "print",
+      "vocabularyMeaning": "печатать, распечатывать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ two copies. (Пожалуйста, распечатайте две копии. Начните с p.)",
+        "hint": "Начало ответа: pr…",
+        "explanation": "Print — печатать, распечатывать."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.print"
+    },
+    {
+      "id": "a1.workplace.meeting-room",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The team is in the ___. (Команда в переговорной. Два слова. Начните с m.)",
+      "answers": [
+        "meeting room"
+      ],
+      "options": [
+        "meeting room",
+        "notebook",
+        "office",
+        "printer"
+      ],
+      "hint": "Начало ответа: meetin…",
+      "explanation": "Meeting room — переговорная комната.",
+      "vocabularyTerm": "meeting room",
+      "vocabularyMeaning": "переговорная",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is the ___ free at three? (Переговорная свободна в три? Два слова. Начните с m.)",
+        "hint": "Начало ответа: meetin…",
+        "explanation": "Meeting room — переговорная комната."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.meeting-room"
+    },
+    {
+      "id": "a1.workplace.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I have a meeting ___ ten o’clock. (В десять.)",
+      "answers": [
+        "at"
+      ],
+      "options": [],
+      "hint": "Перед точным временем нужен предлог.",
+      "explanation": "At ten o’clock — в десять часов. Перед точным временем используется at.",
+      "reviewContext": {
+        "context": "The lesson starts ___ nine. (Урок начинается в девять.)",
+        "hint": "Перед точным временем нужен предлог.",
+        "explanation": "At nine — в девять. Перед точным временем используется at."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.workplace.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Can you send ___ the file? (Можете прислать мне файл?)",
+      "answers": [
+        "me"
+      ],
+      "options": [],
+      "hint": "Нужно местоимение «мне».",
+      "explanation": "Send me the file — пришлите мне файл. Me — форма местоимения I после глагола.",
+      "reviewContext": {
+        "context": "Please give ___ the notebook. (Пожалуйста, дайте мне блокнот.)",
+        "hint": "Нужно местоимение «мне».",
+        "explanation": "Give me the notebook — дайте мне блокнот. Me — форма местоимения I после глагола."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.workplace.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Можете помочь мне, пожалуйста?»",
+      "answers": [
+        "Can you help me, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Can you.",
+      "explanation": "Can you help me, please? — вежливая просьба о помощи.",
+      "tokens": [
+        "Can",
+        "you",
+        "help",
+        "me,",
+        "please?"
+      ],
+      "distractors": [
+        "do",
+        "helps"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.workplace.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мне нужна ручка.»",
+      "answers": [
+        "I need a pen."
+      ],
+      "options": [],
+      "hint": "Начните с I need.",
+      "explanation": "I need a pen. Перед pen нужен артикль a.",
+      "tokens": [
+        "I",
+        "need",
+        "a",
+        "pen."
+      ],
+      "distractors": [
+        "needs",
+        "an"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.workplace.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Где переговорная?»",
+      "answers": [
+        "Where is the meeting room?"
+      ],
+      "options": [],
+      "hint": "Начните с Where is.",
+      "explanation": "Where is the meeting room? В вопросе с be глагол стоит перед подлежащим.",
+      "tokens": [
+        "Where",
+        "is",
+        "the",
+        "meeting",
+        "room?"
+      ],
+      "distractors": [
+        "are",
+        "meet"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.workplace.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Can you to help me? Исправьте фразу.",
+      "answers": [
+        "Can you help me"
+      ],
+      "options": [],
+      "hint": "После can нет to.",
+      "explanation": "Can you help me? После can глагол стоит без to.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.workplace.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I need pen. Добавьте пропущенное слово.",
+      "answers": [
+        "I need a pen"
+      ],
+      "options": [],
+      "hint": "Перед pen нужен артикль.",
+      "explanation": "I need a pen. Перед исчисляемым предметом в единственном числе нужен a или an.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.workplace.10",
+      "prompt": "Переведите на английский",
+      "context": "У меня встреча в десять. Начните с I have.",
+      "answers": [
+        "I have a meeting at ten",
+        "I have a meeting at 10"
+      ],
+      "options": [],
+      "hint": "Перед точным временем нужен at.",
+      "explanation": "I have a meeting at ten. Have a meeting — иметь встречу.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.workplace.11",
+      "prompt": "Переведите на английский",
+      "context": "Можете прислать мне файл? Начните с Can you.",
+      "answers": [
+        "Can you send me the file"
+      ],
+      "options": [],
+      "hint": "После can глагол без to.",
+      "explanation": "Can you send me the file? Send me — пришлите мне.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.workplace.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега просит: “Can you print this?” Ответьте: «Да, конечно.»",
+      "answers": [
+        "Yes, of course",
+        "Yes of course",
+        "Of course"
+      ],
+      "options": [],
+      "hint": "Of course — конечно.",
+      "explanation": "Yes, of course. Of course — вежливое согласие.",
+      "reviewContext": {
+        "context": "Менеджер просит: “Can you help me?” Ответьте: «Да, конечно.» Напишите: ___",
+        "hint": "Of course — конечно.",
+        "explanation": "Yes, of course. Of course — вежливое согласие."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Попросите коллегу: «Пожалуйста, пришлите мне письмо.» Начните с Please.",
+      "answers": [
+        "Please send me an email"
+      ],
+      "options": [],
+      "hint": "Перед email нужен an.",
+      "explanation": "Please send me an email. An стоит перед гласным звуком.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Гость не видит табличку. На табличке: Meeting room 2 — second floor\n\nСкажите ему по-английски, где переговорная 2. Начните с Meeting room 2 is.",
+      "answers": [
+        "Meeting room 2 is on the second floor"
+      ],
+      "options": [],
+      "hint": "Возьмите этаж с таблички.",
+      "explanation": "Meeting room 2 is on the second floor. Перед этажом используется on.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Notice: The printer is not working today. Please use the printer in room 5.\n\nWhere can you print today? Answer with the room number in digits.",
+      "answers": [
+        "5",
+        "room 5"
+      ],
+      "options": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "hint": "Найдите слова use the printer in.",
+      "explanation": "Notice говорит: use the printer in room 5. Печатать можно в комнате 5.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.workplace.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Tom, the team meeting is on Wednesday at nine in the meeting room. Please bring your notebook. Anna\n\nWhat should Tom bring? Answer with one word.",
+      "answers": [
+        "notebook",
+        "a notebook",
+        "his notebook"
+      ],
+      "options": [
+        "notebook",
+        "laptop",
+        "pen",
+        "phone"
+      ],
+      "hint": "Найдите слова please bring.",
+      "explanation": "Anna просит: bring your notebook. Нужно принести блокнот.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.workplace.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Subject: Files\nHi, I am in the office on Monday and Tuesday. Please send me the files by Monday. Thanks, Eva\n\nWhen must Eva get the files? Write the day.",
+      "answers": [
+        "Monday",
+        "by Monday"
+      ],
+      "options": [],
+      "hint": "Срок назван после слова by.",
+      "explanation": "Eva просит: send me the files by Monday. Файлы нужны не позже понедельника.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Коллега напоминает о встрече. Во сколько встреча? Напишите цифрой.",
+      "answers": [
+        "10",
+        "ten"
+      ],
+      "options": [],
+      "hint": "Время названо после слова at.",
+      "explanation": "Говорящий: The meeting is at ten. Встреча в десять.",
+      "transcript": "The meeting is at ten in the meeting room.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Чего нет в принтере? Напишите одно слово.",
+      "answers": [
+        "paper"
+      ],
+      "options": [],
+      "hint": "Ответ Анны на вопрос о проблеме.",
+      "explanation": "Анна говорит: There is no paper. В принтере нет бумаги.",
+      "dialogue": "Anna: Can you help me with the printer?\n\nTom: Sure. What is the problem?\n\nAnna: There is no paper.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "К какому времени нужно прислать отчёт? Напишите цифрой.",
+      "answers": [
+        "3",
+        "three"
+      ],
+      "options": [],
+      "hint": "Срок назван после слова by.",
+      "explanation": "Руководитель говорит: send it by three. Отчёт нужен к трём.",
+      "dialogue": "Boss: Is the report ready?\n\nYou: Not yet. I need one more hour.\n\nBoss: OK, send it by three.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Коллега просит прислать файл. Кому нужно его отправить? Напишите имя.",
+      "answers": [
+        "Anna"
+      ],
+      "options": [],
+      "hint": "Имя названо после слова to.",
+      "explanation": "Говорящий: send the file to Anna. Файл нужно отправить Анне.",
+      "transcript": "Please send the file to Anna by Friday.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Office notice\nThe printer is in room 3.\nThe meeting room is in room 7.\nThe kitchen is in room 9.\n\nWhich room is the meeting room? Write the number in digits.",
+      "answers": [
+        "7",
+        "room 7"
+      ],
+      "options": [],
+      "hint": "Найдите строку meeting room.",
+      "explanation": "The meeting room is in room 7. Переговорная в комнате 7.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “Where is the meeting?” Ответьте: «В переговорной.» Начните с It is in the.",
+      "answers": [
+        "It is in the meeting room"
+      ],
+      "options": [],
+      "hint": "Место называют после in the.",
+      "explanation": "It is in the meeting room. In the meeting room — в переговорной.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.workplace.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда коллега пришлёт файл? Напишите одно слово.",
+      "answers": [
+        "tomorrow"
+      ],
+      "options": [],
+      "hint": "Коллега называет день после слов I can send it.",
+      "explanation": "Коллега говорит: I can send it tomorrow. Файл придёт завтра.",
+      "dialogue": "You: Can you send me the file?\n\nColleague: Sorry, I am out of the office today. I can send it tomorrow.\n\nYou: OK, thanks.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "Can you help me with this email, please?",
+  "cluster": "Work and study",
+  "theme": "work",
+  "status": "validated"
+}

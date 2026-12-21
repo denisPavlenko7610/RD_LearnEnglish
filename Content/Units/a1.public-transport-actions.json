@@ -1,0 +1,547 @@
+{
+  "id": "a1.public-transport-actions",
+  "level": "A1",
+  "title": "Действия в дороге",
+  "goal": "Сесть в транспорт, выйти и вернуться за вещью.",
+  "rule": "Фразовый глагол — это глагол с частицей, и его значение часто нельзя угадать. Get on и get off — сесть в автобус или поезд и выйти из них; get in и get out of — сесть в машину или такси и выйти из них. Come back — вернуться, set off — отправиться в путь, slow down — снизить скорость. Для русскоязычных: частица зависит от транспорта — get on the bus, но get in the taxi.\n\nGet on the bus here. — Садитесь на автобус здесь.\nPlease get out of the taxi. — Пожалуйста, выйдите из такси.",
+  "exercises": [
+    {
+      "id": "a1.public-transport-actions.get-on",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You can ___ the bus here. (Сесть в автобус. Два слова с get.)",
+      "answers": [
+        "get on"
+      ],
+      "options": [
+        "get on",
+        "take off",
+        "break down",
+        "come back"
+      ],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get on a bus or train — сесть в автобус или поезд.",
+      "vocabularyTerm": "get on",
+      "vocabularyMeaning": "сесть в автобус или поезд",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let’s ___ the train now. (Сядем в поезд. Два слова с get.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get on a bus or train — сесть в автобус или поезд."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "phrasal.get-on"
+    },
+    {
+      "id": "a1.public-transport-actions.get-off",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need to ___ at the library. (Выйти у библиотеки. Два слова с get.)",
+      "answers": [
+        "get off"
+      ],
+      "options": [
+        "get off",
+        "look out",
+        "get in",
+        "come back"
+      ],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get off — выйти из автобуса, поезда или трамвая.",
+      "vocabularyTerm": "get off",
+      "vocabularyMeaning": "выйти из транспорта",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Where do we ___ the tram? (Где выйти из трамвая? Два слова с get.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get off — выйти из автобуса, поезда или трамвая."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "phrasal.get-off"
+    },
+    {
+      "id": "a1.public-transport-actions.come-back",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ here at six. (Вернитесь сюда. Два слова с come.)",
+      "answers": [
+        "come back"
+      ],
+      "options": [
+        "come back",
+        "get out",
+        "set off",
+        "slow down"
+      ],
+      "hint": "Начало ответа: come…",
+      "explanation": "Come back — вернуться к говорящему или в согласованное место.",
+      "vocabularyTerm": "come back",
+      "vocabularyMeaning": "вернуться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can you ___ tomorrow to collect your bag? (Можете вернуться завтра? Два слова с come.)",
+        "hint": "Начало ответа: come…",
+        "explanation": "Come back — вернуться к говорящему или в согласованное место."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "phrasal.come-back"
+    },
+    {
+      "id": "a1.public-transport-actions.hurry-up",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ or we’ll miss the bus. (Поторопитесь. Используйте hurry.)",
+      "answers": [
+        "hurry up"
+      ],
+      "options": [
+        "hurry up",
+        "get in",
+        "speed up",
+        "stay on"
+      ],
+      "hint": "Начало ответа: hurr…",
+      "explanation": "Hurry up — поторопиться. В просьбе можно добавить please.",
+      "vocabularyTerm": "hurry up",
+      "vocabularyMeaning": "поторопиться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We need to ___ before the doors close. (Нужно поторопиться. Используйте hurry.)",
+        "hint": "Начало ответа: hurr…",
+        "explanation": "Hurry up — поторопиться. В просьбе можно добавить please."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "phrasal.hurry-up"
+    },
+    {
+      "id": "a1.public-transport-actions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «сесть в автобус или поезд»?",
+      "answers": [
+        "get on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Пары: get on — сесть в автобус или поезд; get off — выйти из транспорта; come back — вернуться; hurry up — поторопиться.",
+      "pairs": [
+        {
+          "left": "get on",
+          "right": "сесть в автобус или поезд"
+        },
+        {
+          "left": "get off",
+          "right": "выйти из транспорта"
+        },
+        {
+          "left": "come back",
+          "right": "вернуться"
+        },
+        {
+          "left": "hurry up",
+          "right": "поторопиться"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.public-transport-actions.get-in",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the taxi and close the door. (Садитесь в такси. Два слова с get.)",
+      "answers": [
+        "get in"
+      ],
+      "options": [
+        "get in",
+        "come back",
+        "set off",
+        "speed up"
+      ],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get in a car or taxi — сесть внутрь автомобиля. Для автобуса обычно говорят get on.",
+      "vocabularyTerm": "get in",
+      "vocabularyMeaning": "сесть внутрь машины",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "You can ___ the car now. (Можете сесть в машину. Два слова с get.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get in a car or taxi — сесть внутрь автомобиля. Для автобуса обычно говорят get on."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "phrasal.get-in"
+    },
+    {
+      "id": "a1.public-transport-actions.get-out",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ of the taxi at the corner. (Выйдите из такси на углу. Два слова с get.)",
+      "answers": [
+        "get out"
+      ],
+      "options": [
+        "get out",
+        "take off",
+        "turn around",
+        "slow down"
+      ],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get out of — выйти из машины или такси. Из автобуса и поезда выходят: get off.",
+      "vocabularyTerm": "get out",
+      "vocabularyMeaning": "выйти (из машины)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We can ___ of the car here. (Здесь можно выйти из машины. Два слова с get.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get out of — выйти из машины или такси. Из автобуса и поезда выходят: get off."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "phrasal.get-out"
+    },
+    {
+      "id": "a1.public-transport-actions.set-off",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ at six in the morning. (Мы отправляемся в путь в шесть утра. Два слова с set.)",
+      "answers": [
+        "set off"
+      ],
+      "options": [
+        "set off",
+        "get off",
+        "stay on",
+        "take off"
+      ],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set off — отправиться в путь, начать поездку.",
+      "vocabularyTerm": "set off",
+      "vocabularyMeaning": "отправиться в путь",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "What time do you ___ for the airport? (Во сколько вы отправляетесь в аэропорт? Два слова с set.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set off — отправиться в путь, начать поездку."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "phrasal.set-off"
+    },
+    {
+      "id": "a1.public-transport-actions.slow-down",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ near the school. (Пожалуйста, снизьте скорость у школы. Два слова с slow.)",
+      "answers": [
+        "slow down"
+      ],
+      "options": [
+        "slow down",
+        "come back",
+        "hurry up",
+        "set off"
+      ],
+      "hint": "Начало ответа: slow…",
+      "explanation": "Slow down — снизить скорость, ехать медленнее.",
+      "vocabularyTerm": "slow down",
+      "vocabularyMeaning": "снизить скорость",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The bus must ___ at the corner. (Автобус должен сбавить скорость на повороте. Два слова с slow.)",
+        "hint": "Начало ответа: slow…",
+        "explanation": "Slow down — снизить скорость, ехать медленнее."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "phrasal.slow-down"
+    },
+    {
+      "id": "a1.public-transport-actions.speed-up",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The road is empty, so you can ___. (Дорога пустая, можно ехать быстрее. Два слова с speed.)",
+      "answers": [
+        "speed up"
+      ],
+      "options": [
+        "speed up",
+        "get in",
+        "hurry up",
+        "come back"
+      ],
+      "hint": "Начало ответа: spee…",
+      "explanation": "Speed up — ускориться, ехать быстрее. Противоположное выражение: slow down.",
+      "vocabularyTerm": "speed up",
+      "vocabularyMeaning": "ускориться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The train starts to ___ after the station. (После станции поезд начинает набирать скорость. Два слова с speed.)",
+        "hint": "Начало ответа: spee…",
+        "explanation": "Speed up — ускориться, ехать быстрее. Противоположное выражение: slow down."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "phrasal.speed-up"
+    },
+    {
+      "id": "a1.public-transport-actions.look-out",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___! There is a car! (Осторожно! Там машина! Два слова с look.)",
+      "answers": [
+        "look out"
+      ],
+      "options": [
+        "look out",
+        "get on",
+        "get out",
+        "set off"
+      ],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look out — осторожно! Look out for … — следить, остерегаться.",
+      "vocabularyTerm": "look out",
+      "vocabularyMeaning": "осторожно, остерегаться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "___ for cars when you cross the road. (Следите за машинами, когда переходите дорогу. Два слова с look.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look out — осторожно! Look out for … — следить, остерегаться."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "phrasal.look-out"
+    },
+    {
+      "id": "a1.public-transport-actions.take-off",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The plane will ___ in ten minutes. (Самолёт взлетит через десять минут. Два слова с take.)",
+      "answers": [
+        "take off"
+      ],
+      "options": [
+        "take off",
+        "get on",
+        "stay on",
+        "get off"
+      ],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take off — взлетать (о самолёте). Тот же глагол означает и «снять одежду».",
+      "vocabularyTerm": "take off",
+      "vocabularyMeaning": "взлететь",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please sit down before the plane starts to ___. (Сядьте до того, как самолёт взлетит. Два слова с take.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take off — взлетать (о самолёте). Тот же глагол означает и «снять одежду»."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "phrasal.take-off"
+    },
+    {
+      "id": "a1.public-transport-actions.break-down",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our car will ___ if we do not fix it. (Наша машина сломается, если мы её не починим. Два слова с break.)",
+      "answers": [
+        "break down"
+      ],
+      "options": [
+        "break down",
+        "slow down",
+        "take off",
+        "turn around"
+      ],
+      "hint": "Начало ответа: break…",
+      "explanation": "Break down — сломаться (о машине, автобусе). Не путайте с break — разбить.",
+      "vocabularyTerm": "break down",
+      "vocabularyMeaning": "сломаться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The bus can ___ on a long journey. (Автобус может сломаться в долгой поездке. Два слова с break.)",
+        "hint": "Начало ответа: break…",
+        "explanation": "Break down — сломаться (о машине, автобусе). Не путайте с break — разбить."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "phrasal.break-down"
+    },
+    {
+      "id": "a1.public-transport-actions.turn-around",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are lost. Let’s ___ and go back. (Мы заблудились. Давайте развернёмся и поедем назад. Два слова с turn.)",
+      "answers": [
+        "turn around",
+        "turn round"
+      ],
+      "options": [
+        "turn around",
+        "hurry up",
+        "speed up",
+        "come back"
+      ],
+      "hint": "Начало ответа: turn…",
+      "explanation": "Turn around — развернуться. Британский вариант: turn round.",
+      "vocabularyTerm": "turn around",
+      "vocabularyMeaning": "развернуться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ at the next corner. (Развернитесь на следующем углу. Два слова с turn.)",
+        "hint": "Начало ответа: turn…",
+        "explanation": "Turn around — развернуться. Британский вариант: turn round."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "phrasal.turn-around"
+    },
+    {
+      "id": "a1.public-transport-actions.stay-on",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the bus until the station. (Оставайтесь в автобусе до вокзала. Два слова с stay.)",
+      "answers": [
+        "stay on"
+      ],
+      "options": [
+        "stay on",
+        "get on",
+        "come back",
+        "hurry up"
+      ],
+      "hint": "Начало ответа: sta…",
+      "explanation": "Stay on — остаться в транспорте, не выходить.",
+      "vocabularyTerm": "stay on",
+      "vocabularyMeaning": "остаться в транспорте",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "You can ___ the train for two more stops. (Можно остаться в поезде ещё на две остановки. Два слова с stay.)",
+        "hint": "Начало ответа: sta…",
+        "explanation": "Stay on — остаться в транспорте, не выходить."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "phrasal.stay-on"
+    },
+    {
+      "id": "a1.public-transport-actions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the bus at the next stop.",
+      "answers": [
+        "get off"
+      ],
+      "options": [
+        "get off",
+        "get out",
+        "get in",
+        "get on"
+      ],
+      "hint": "Из автобуса выходят.",
+      "explanation": "Get off — выйти из автобуса или поезда. Get out of — из машины или такси.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.public-transport-actions.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The taxi is here. Please ___ the taxi.",
+      "answers": [
+        "get in"
+      ],
+      "options": [
+        "get in",
+        "get on",
+        "get off",
+        "get up"
+      ],
+      "hint": "Такси — машина.",
+      "explanation": "Get in — сесть в машину или такси. Get on — в автобус или поезд.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.public-transport-actions.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Please get on of the taxi. Исправьте фразу.",
+      "answers": [
+        "Please get out of the taxi"
+      ],
+      "options": [],
+      "hint": "Из такси — get out of.",
+      "explanation": "Please get out of the taxi. Из машины и такси выходят: get out of.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.public-transport-actions.04",
+      "prompt": "Переведите на английский",
+      "context": "Мы отправляемся в шесть. Начните с We.",
+      "answers": [
+        "We set off at six"
+      ],
+      "options": [],
+      "hint": "Отправиться в путь — set off.",
+      "explanation": "We set off at six. Set off — отправиться в путь.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.public-transport-actions.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Автобус сломался.»",
+      "answers": [
+        "The bus broke down."
+      ],
+      "options": [],
+      "hint": "Break down в прошедшем: broke down.",
+      "explanation": "The bus broke down. Broke down — прошедшее время от break down.",
+      "tokens": [
+        "The",
+        "bus",
+        "broke",
+        "down."
+      ],
+      "distractors": [
+        "break",
+        "broken"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.public-transport-actions.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Пожалуйста, сбавьте скорость.»",
+      "answers": [
+        "Please slow down."
+      ],
+      "options": [],
+      "hint": "Начните с Please.",
+      "explanation": "Please slow down. Slow down — снизить скорость.",
+      "tokens": [
+        "Please",
+        "slow",
+        "down."
+      ],
+      "distractors": [
+        "slowly",
+        "to"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.public-transport-actions.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The bus broke down near the bridge. All passengers got off and waited for a taxi.\n\nWhat happened to the bus? Write two words.",
+      "answers": [
+        "broke down"
+      ],
+      "options": [],
+      "hint": "Найдите слова near the bridge.",
+      "explanation": "The bus broke down — автобус сломался.",
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "phrasal",
+  "descriptors": [
+    "a1.vocabulary.range",
+    "a1.reading.orientation"
+  ],
+  "cluster": "Places, directions and transport",
+  "theme": "city",
+  "status": "validated"
+}

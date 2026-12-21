@@ -1,0 +1,845 @@
+{
+  "id": "a1.routines",
+  "level": "A1",
+  "title": "Обычный рабочий день",
+  "goal": "Рассказать о своём дне, назвать время и частоту и задать вопрос о привычках.",
+  "rule": "Present Simple описывает привычки и расписание. После he/she/it добавляйте -s. В вопросах и отрицаниях используйте do/does и don’t/doesn’t; после does глагол без -s: Does she work…? Время: at nine, on Monday, in the morning. Для русскоязычных: -s нужен только с he/she/it, а в вопросе он «переходит» к does.\n\nI work from home.\nDoes she work on Fridays?",
+  "exercises": [
+    {
+      "id": "a1.routines.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She ___ work at nine every day.",
+      "answers": [
+        "starts"
+      ],
+      "options": [
+        "start",
+        "starting",
+        "starts",
+        "is start"
+      ],
+      "hint": "Every day указывает на привычку.",
+      "explanation": "She — третье лицо: starts.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "___ you work from home?",
+      "answers": [
+        "Do"
+      ],
+      "options": [],
+      "hint": "Это вопрос о привычке с подлежащим you.",
+      "explanation": "Вопрос Present Simple: Do you work from home?",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.03",
+      "prompt": "Переведите на английский",
+      "context": "Я работаю каждый день.",
+      "answers": [
+        "I work every day"
+      ],
+      "options": [],
+      "hint": "Для регулярного действия используйте Present Simple.",
+      "explanation": "I work every day. После I окончание -s не нужно.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.04",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Dan works from home on Mondays. On Tuesdays he goes to the office.\n\nWhen does he work from home? Answer with the day.",
+      "answers": [
+        "Monday",
+        "Mondays",
+        "on Mondays",
+        "on Monday"
+      ],
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ],
+      "hint": "Нужен день работы из дома, а не поездки в офис.",
+      "explanation": "В тексте: from home on Mondays.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.start",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ work at nine. (Я начинаю работу в девять. Начните с s.)",
+      "answers": [
+        "start",
+        "begin"
+      ],
+      "options": [
+        "start",
+        "finish",
+        "sometimes",
+        "always"
+      ],
+      "hint": "Начало ответа: st…",
+      "explanation": "Start — начинать или начинаться. Start work — начинать работу. Синоним: begin.",
+      "vocabularyTerm": "start",
+      "vocabularyMeaning": "начинать, начинаться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The lesson will ___ in five minutes. (Урок начнётся через пять минут. Начните с s.)",
+        "hint": "Начало ответа: st…",
+        "explanation": "Start — начинать или начинаться. Start work — начинать работу. Синоним: begin."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.start"
+    },
+    {
+      "id": "a1.routines.finish",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ work at five. (Я заканчиваю работу в пять. Начните с f.)",
+      "answers": [
+        "finish"
+      ],
+      "options": [
+        "finish",
+        "never",
+        "always",
+        "usually"
+      ],
+      "hint": "Начало ответа: fin…",
+      "explanation": "Finish — заканчивать. Finish work — закончить работу.",
+      "vocabularyTerm": "finish",
+      "vocabularyMeaning": "заканчивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ your coffee before the meeting. (Допейте кофе до встречи. Начните с f.)",
+        "hint": "Начало ответа: fin…",
+        "explanation": "Finish — заканчивать. Finish work — закончить работу."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.finish"
+    },
+    {
+      "id": "a1.routines.have-lunch",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ at one o’clock. (Мы обедаем в час. Два слова. Начните с h.)",
+      "answers": [
+        "have lunch"
+      ],
+      "options": [
+        "have lunch",
+        "go home",
+        "every day",
+        "day off"
+      ],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have lunch — обедать. Глагол have используется и для еды: have breakfast, have dinner.",
+      "vocabularyTerm": "have lunch",
+      "vocabularyMeaning": "обедать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we ___ together today? (Пообедаем вместе сегодня? Два слова. Начните с h.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have lunch — обедать. Глагол have используется и для еды: have breakfast, have dinner."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.have-lunch"
+    },
+    {
+      "id": "a1.routines.go-home",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ at five o’clock. (Я иду домой в пять. Два слова. Начните с g.)",
+      "answers": [
+        "go home"
+      ],
+      "options": [
+        "go home",
+        "day off",
+        "have lunch",
+        "every day"
+      ],
+      "hint": "Начало ответа: go…",
+      "explanation": "Go home — идти или ехать домой. Перед home предлог to не нужен.",
+      "vocabularyTerm": "go home",
+      "vocabularyMeaning": "идти или ехать домой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let’s ___ now. It is late. (Пойдём домой. Уже поздно. Два слова. Начните с g.)",
+        "hint": "Начало ответа: go…",
+        "explanation": "Go home — идти или ехать домой. Перед home предлог to не нужен."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "expressions.go-home"
+    },
+    {
+      "id": "a1.routines.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «начинать, начинаться»?",
+      "answers": [
+        "start",
+        "begin"
+      ],
+      "options": [],
+      "hint": "Начало ответа: st…",
+      "explanation": "Пары: start — начинать, начинаться; finish — заканчивать; have lunch — обедать; go home — идти или ехать домой.",
+      "pairs": [
+        {
+          "left": "start",
+          "right": "начинать, начинаться"
+        },
+        {
+          "left": "finish",
+          "right": "заканчивать"
+        },
+        {
+          "left": "have lunch",
+          "right": "обедать"
+        },
+        {
+          "left": "go home",
+          "right": "идти или ехать домой"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.in-the-morning",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I drink coffee ___. (Я пью кофе утром. Три слова. Начните с i.)",
+      "answers": [
+        "in the morning"
+      ],
+      "options": [
+        "in the morning",
+        "at the weekend",
+        "have lunch",
+        "every day"
+      ],
+      "hint": "Начало ответа: in the…",
+      "explanation": "In the morning — утром. С временем суток используют in: in the morning, in the evening, но at night.",
+      "vocabularyTerm": "in the morning",
+      "vocabularyMeaning": "утром",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The shop is busy ___. (Магазин людный утром. Три слова. Начните с i.)",
+        "hint": "Начало ответа: in the…",
+        "explanation": "In the morning — утром. С временем суток используют in: in the morning, in the evening, но at night."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.in-the-morning"
+    },
+    {
+      "id": "a1.routines.at-the-weekend",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I visit my parents ___. (Я навещаю родителей в выходные. Три слова. Начните с a.)",
+      "answers": [
+        "at the weekend",
+        "on the weekend"
+      ],
+      "options": [
+        "at the weekend",
+        "in the morning",
+        "every day",
+        "have lunch"
+      ],
+      "hint": "Начало ответа: at the…",
+      "explanation": "At the weekend — в выходные (британский английский). В американском: on the weekend.",
+      "vocabularyTerm": "at the weekend",
+      "vocabularyMeaning": "в выходные",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We do not work ___. (Мы не работаем в выходные. Три слова. Начните с a.)",
+        "hint": "Начало ответа: at the…",
+        "explanation": "At the weekend — в выходные (британский английский). В американском: on the weekend."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "expressions.at-the-weekend"
+    },
+    {
+      "id": "a1.routines.usually",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ have lunch at one. (Обычно я обедаю в час. Начните с u.)",
+      "answers": [
+        "usually"
+      ],
+      "options": [
+        "usually",
+        "always",
+        "start",
+        "finish"
+      ],
+      "hint": "Начало ответа: usu…",
+      "explanation": "Usually — обычно. Наречие стоит перед основным глаголом, но после be: He is usually late.",
+      "vocabularyTerm": "usually",
+      "vocabularyMeaning": "обычно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She ___ walks to work. (Обычно она ходит на работу пешком. Начните с u.)",
+        "hint": "Начало ответа: usu…",
+        "explanation": "Usually — обычно. Наречие стоит перед основным глаголом, но после be: He is usually late."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.usually"
+    },
+    {
+      "id": "a1.routines.always",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ drink tea in the morning. (Я всегда пью чай по утрам. Начните с a.)",
+      "answers": [
+        "always"
+      ],
+      "options": [
+        "always",
+        "sometimes",
+        "start",
+        "usually"
+      ],
+      "hint": "Начало ответа: alw…",
+      "explanation": "Always — всегда. Стоит перед глаголом: I always work; после be: She is always on time.",
+      "vocabularyTerm": "always",
+      "vocabularyMeaning": "всегда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He is ___ on time. (Он всегда приходит вовремя. Начните с a.)",
+        "hint": "Начало ответа: alw…",
+        "explanation": "Always — всегда. Стоит перед глаголом: I always work; после be: She is always on time."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.always"
+    },
+    {
+      "id": "a1.routines.sometimes",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ work from home. (Иногда я работаю из дома. Начните с s.)",
+      "answers": [
+        "sometimes"
+      ],
+      "options": [
+        "sometimes",
+        "always",
+        "start",
+        "usually"
+      ],
+      "hint": "Начало ответа: some…",
+      "explanation": "Sometimes — иногда, не каждый раз. Слово пишется с -s на конце.",
+      "vocabularyTerm": "sometimes",
+      "vocabularyMeaning": "иногда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ___ eat out on Fridays. (Иногда мы обедаем вне дома по пятницам. Начните с s.)",
+        "hint": "Начало ответа: some…",
+        "explanation": "Sometimes — иногда, не каждый раз. Слово пишется с -s на конце."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.sometimes"
+    },
+    {
+      "id": "a1.routines.never",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ drink coffee at night. (Я никогда не пью кофе ночью. Начните с n.)",
+      "answers": [
+        "never"
+      ],
+      "options": [
+        "never",
+        "usually",
+        "always",
+        "start"
+      ],
+      "hint": "Начало ответа: ne…",
+      "explanation": "Never — никогда. Слово уже содержит отрицание, поэтому don’t не нужен: I never drink.",
+      "vocabularyTerm": "never",
+      "vocabularyMeaning": "никогда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She is ___ late for work. (Она никогда не опаздывает. Начните с n.)",
+        "hint": "Начало ответа: ne…",
+        "explanation": "Never — никогда. Слово уже содержит отрицание, поэтому don’t не нужен: I never drink."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.never"
+    },
+    {
+      "id": "a1.routines.every-day",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I walk to work ___. (Я хожу на работу каждый день. Два слова. Начните с e.)",
+      "answers": [
+        "every day"
+      ],
+      "options": [
+        "every day",
+        "have lunch",
+        "go home",
+        "at the weekend"
+      ],
+      "hint": "Начало ответа: ever…",
+      "explanation": "Every day — каждый день (два слова). Everyday — прилагательное «повседневный».",
+      "vocabularyTerm": "every day",
+      "vocabularyMeaning": "каждый день",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She studies English ___. (Она учит английский каждый день. Два слова. Начните с e.)",
+        "hint": "Начало ответа: ever…",
+        "explanation": "Every day — каждый день (два слова). Everyday — прилагательное «повседневный»."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.every-day"
+    },
+    {
+      "id": "a1.routines.day-off",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Tomorrow is my ___. (Завтра мой выходной. Два слова. Начните с d.)",
+      "answers": [
+        "day off"
+      ],
+      "options": [
+        "day off",
+        "have lunch",
+        "go home",
+        "in the morning"
+      ],
+      "hint": "Начало ответа: day…",
+      "explanation": "Day off — свободный от работы день.",
+      "vocabularyTerm": "day off",
+      "vocabularyMeaning": "выходной день",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Everyone needs a ___ after a long week. (Всем нужен выходной после долгой недели. Два слова. Начните с d.)",
+        "hint": "Начало ответа: day…",
+        "explanation": "Day off — свободный от работы день."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.day-off"
+    },
+    {
+      "id": "a1.routines.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "He ___ coffee in the morning.",
+      "answers": [
+        "drinks"
+      ],
+      "options": [
+        "drinks",
+        "drink",
+        "drinking",
+        "is drink"
+      ],
+      "hint": "Подлежащее he — третье лицо.",
+      "explanation": "Для he в Present Simple к глаголу добавляется -s: drinks.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ work on Sundays.",
+      "answers": [
+        "don't"
+      ],
+      "options": [
+        "don't",
+        "doesn't",
+        "not",
+        "am not"
+      ],
+      "hint": "Нужно отрицание для I.",
+      "explanation": "С I в отрицании используется don't: I don't work on Sundays.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We have a meeting ___ Monday.",
+      "answers": [
+        "on"
+      ],
+      "options": [],
+      "hint": "Перед днём недели нужен предлог.",
+      "explanation": "On Monday — в понедельник. Перед днями недели используется on.",
+      "reviewContext": {
+        "context": "I swim ___ Fridays.",
+        "hint": "Перед днём недели нужен предлог.",
+        "explanation": "On Fridays — по пятницам. Перед днями недели используется on."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The shop opens ___ eight o’clock.",
+      "answers": [
+        "at"
+      ],
+      "options": [],
+      "hint": "Перед точным временем нужен предлог.",
+      "explanation": "At eight o’clock — в восемь часов. Перед точным временем используется at.",
+      "reviewContext": {
+        "context": "The meeting starts ___ ten.",
+        "hint": "Перед точным временем нужен предлог.",
+        "explanation": "At ten — в десять. Перед точным временем используется at."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я обедаю в час.»",
+      "answers": [
+        "I have lunch at one."
+      ],
+      "options": [],
+      "hint": "Начните с I have.",
+      "explanation": "I have lunch at one. Have lunch — обедать, at one — в час.",
+      "tokens": [
+        "I",
+        "have",
+        "lunch",
+        "at",
+        "one."
+      ],
+      "distractors": [
+        "on",
+        "in"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.routines.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Она не работает по пятницам.»",
+      "answers": [
+        "She doesn't work on Fridays.",
+        "She does not work on Fridays."
+      ],
+      "options": [],
+      "hint": "После doesn’t глагол без -s.",
+      "explanation": "She doesn't work on Fridays. После doesn't глагол work остаётся без -s.",
+      "tokens": [
+        "She",
+        "doesn't",
+        "work",
+        "on",
+        "Fridays."
+      ],
+      "distractors": [
+        "don't",
+        "works"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.routines.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Во сколько вы начинаете работу?»",
+      "answers": [
+        "What time do you start work?"
+      ],
+      "options": [],
+      "hint": "Начните с What time.",
+      "explanation": "What time do you start work? После do глагол start без -s.",
+      "tokens": [
+        "What",
+        "time",
+        "do",
+        "you",
+        "start",
+        "work?"
+      ],
+      "distractors": [
+        "does",
+        "starts"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.routines.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She work from home on Mondays. Исправьте глагол.",
+      "answers": [
+        "She works from home on Mondays"
+      ],
+      "options": [],
+      "hint": "Подлежащее she — нужен -s.",
+      "explanation": "She works from home on Mondays. С she к глаголу добавляется -s.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.13",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Every weekday I walk to work. I ___ walk to work on weekdays.",
+      "answers": [
+        "always"
+      ],
+      "options": [
+        "always",
+        "never",
+        "sometimes",
+        "rarely"
+      ],
+      "hint": "Каждый день — это всегда.",
+      "explanation": "Always — всегда. Every weekday означает без исключений.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.14",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Mia gets up at six. She starts work at eight. She has lunch at one. She goes home at five.\n\nWhat time does Mia have lunch? Answer with the hour in digits.",
+      "answers": [
+        "1",
+        "1:00"
+      ],
+      "options": [
+        "1",
+        "6",
+        "8",
+        "5"
+      ],
+      "hint": "Найдите слова has lunch.",
+      "explanation": "Mia has lunch at one — в час.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о рабочем дне. Во сколько он заканчивает работу? Напишите цифрой.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Окончание работы названо после слова finish.",
+      "explanation": "Говорящий: I finish at five. Он заканчивает в пять.",
+      "transcript": "I start work at nine. I have lunch at one. I finish at five.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.16",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "Во сколько Том заканчивает работу? Ответьте цифрой.",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "options": [
+        "4",
+        "8",
+        "3",
+        "5"
+      ],
+      "hint": "Ответ Тома на вопрос о конце работы.",
+      "explanation": "Том отвечает на вопрос When do you finish? словами At four.",
+      "dialogue": "Anna: What time do you start work?\n\nTom: I start at eight.\n\nAnna: And when do you finish?\n\nTom: At four.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.17",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi Ben, our team meeting is on Tuesday at ten. We meet every week. See you there, Laura\n\nWhat day is the team meeting? Answer with the day.",
+      "answers": [
+        "Tuesday",
+        "on Tuesday"
+      ],
+      "options": [
+        "Tuesday",
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "hint": "День называется после слов meeting is on.",
+      "explanation": "Laura пишет: meeting is on Tuesday. Встреча по вторникам.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.routines.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Tom goes to the gym on Monday, Wednesday and Friday.\n\nDoes Tom go to the gym on Tuesday? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Вторника нет среди названных дней.",
+      "explanation": "Tuesday нет среди дней: Monday, Wednesday and Friday. Ответ no.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.19",
+      "prompt": "Переведите на английский",
+      "context": "Я начинаю работу в девять. Начните с I start work.",
+      "answers": [
+        "I start work at nine",
+        "I start work at 9"
+      ],
+      "options": [],
+      "hint": "Время называется с предлогом at.",
+      "explanation": "I start work at nine. Перед точным временем используется at.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.20",
+      "prompt": "Переведите на английский",
+      "context": "Он не работает по субботам. Начните с He.",
+      "answers": [
+        "He doesn't work on Saturdays",
+        "He does not work on Saturdays"
+      ],
+      "options": [],
+      "hint": "После doesn’t глагол без -s.",
+      "explanation": "He doesn't work on Saturdays. После doesn't глагол work без -s.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.routines.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “What time do you get up?” Ответьте: «Я встаю в семь.»",
+      "answers": [
+        "I get up at seven",
+        "I get up at 7"
+      ],
+      "options": [],
+      "hint": "Get up — вставать, перед временем нужен at.",
+      "explanation": "I get up at seven. Get up — встать с постели.",
+      "reviewContext": {
+        "context": "Коллега спрашивает: “When do you get up?” Ответьте: «Я встаю в семь.» Напишите полное предложение: ___",
+        "hint": "Get up — вставать, перед временем нужен at.",
+        "explanation": "I get up at seven. Get up — встать с постели."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “Do you work on Saturdays?” Ответьте: «Нет, не работаю.»",
+      "answers": [
+        "No, I don't",
+        "No, I do not"
+      ],
+      "options": [],
+      "hint": "Нужны No и вспомогательный глагол с not.",
+      "explanation": "No, I don't. В кратком ответе повторяется do, а глагол work не нужен.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.23",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит табличку. На табличке:\nOpen: Monday to Friday, 8:00 to 17:00\nClosed: Saturday and Sunday\n\nСкажите ему по-английски, что в субботу закрыто. Начните с It is closed.",
+      "answers": [
+        "It is closed on Saturday",
+        "It's closed on Saturday",
+        "It is closed on Saturdays",
+        "It's closed on Saturdays"
+      ],
+      "options": [],
+      "hint": "Возьмите слово closed с таблички.",
+      "explanation": "It is closed on Saturday. В субботу закрыто.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Анна рассказывает о своём утре. Во сколько она начинает работу? Напишите цифрой.",
+      "answers": [
+        "7",
+        "seven"
+      ],
+      "options": [],
+      "hint": "Начало работы названо после слова starts.",
+      "explanation": "Анна говорит: She starts work at seven. Работа начинается в семь.",
+      "transcript": "Anna gets up at six. She starts work at seven.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.25",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "On Saturday Ravi sleeps until nine, plays football at eleven and sees friends at three.\n\nWhat does Ravi do at eleven? Write two words.",
+      "answers": [
+        "plays football"
+      ],
+      "options": [],
+      "hint": "Найдите время eleven.",
+      "explanation": "Ravi plays football at eleven. Он играет в футбол в одиннадцать.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.26",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Новая коллега спрашивает: “When do you have lunch?” Ответьте: «Я обедаю в двенадцать.»",
+      "answers": [
+        "I have lunch at twelve",
+        "I have lunch at 12"
+      ],
+      "options": [],
+      "hint": "Обедать — have lunch, время называется с at.",
+      "explanation": "I have lunch at twelve. Have lunch — обедать.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.routines.27",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда снова откроется офис? Напишите день.",
+      "answers": [
+        "Monday",
+        "on Monday"
+      ],
+      "options": [],
+      "hint": "Том называет день после слов It opens on.",
+      "explanation": "Том говорит: It opens on Monday. Офис откроется в понедельник.",
+      "dialogue": "Anna: Is the office open on Saturday?\n\nTom: No, it isn’t. It opens on Monday at eight.\n\nAnna: Thanks!",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.production.routines",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.interaction.information",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "modelPhrase": "I start work at nine and finish at five.",
+  "cluster": "Routines and time",
+  "theme": "time",
+  "status": "validated"
+}

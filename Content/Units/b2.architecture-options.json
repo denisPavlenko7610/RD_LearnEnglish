@@ -1,0 +1,139 @@
+{
+  "id": "b2.architecture-options",
+  "level": "B2",
+  "title": "Обсудить архитектурные варианты",
+  "goal": "Сравнить технические подходы по ограничениям и предложить проверяемый выбор.",
+  "rule": "Сравнивайте варианты по конкретным ограничениям и последствиям. Разделяйте наблюдаемые преимущества, риски и гипотезы; при неопределённости предложите ограниченный пилот.\n\nA shared queue is simpler to monitor, while separate queues isolate failures.",
+  "exercises": [
+    {
+      "id": "b2.architecture-options.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A shared queue is easier to monitor, while separate queues isolate failures but need more setup. Which summary is accurate?",
+      "answers": [
+        "The shared queue is simpler to monitor; separate queues reduce the impact of a failure."
+      ],
+      "options": [
+        "The shared queue is simpler to monitor; separate queues reduce the impact of a failure.",
+        "Separate queues need no setup.",
+        "The shared queue guarantees there will be no failures.",
+        "Both options have exactly the same operational cost."
+      ],
+      "hint": "Keep both the benefit and the limitation of each option.",
+      "explanation": "A balanced comparison describes trade-offs without claiming a guarantee.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.architecture-options.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "A shared service is simpler to monitor; ___, one failure could affect every team.",
+      "answers": [
+        "however"
+      ],
+      "options": [],
+      "hint": "Свяжите преимущество с ограничением.",
+      "explanation": "However вводит ограничение, противопоставленное первому преимуществу.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.architecture-options.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите сравнить оба варианта на небольшом пилоте.",
+      "answers": [
+        "A small pilot can compare both options."
+      ],
+      "options": [],
+      "hint": "Назовите небольшой pilot и действие.",
+      "explanation": "A small pilot can compare both options — небольшой пилот позволит сравнить варианты.",
+      "tokens": [
+        "A",
+        "small",
+        "pilot",
+        "can",
+        "compare",
+        "both",
+        "options."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.architecture-options.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Architecture note\nOption A uses one shared queue. It needs less setup and is easy to monitor, but a queue failure could interrupt all services. Option B uses separate queues. It requires more setup, but failures are isolated. The team expects to add three services next quarter.\n\nWhat is the main risk of Option A? Answer with five words.",
+      "answers": [
+        "a queue failure could interrupt all services"
+      ],
+      "options": [],
+      "hint": "Найдите ограничение после but.",
+      "explanation": "Сбой общей очереди может прервать работу всех сервисов.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.architecture-options.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Какой дополнительный недостаток есть у отдельных очередей?",
+      "answers": [
+        "they need more setup"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после but.",
+      "explanation": "Отдельные очереди изолируют сбои, но требуют больше настройки.",
+      "transcript": "Separate queues isolate failures, but they need more setup.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.architecture-options.06",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какой риск может затронуть все сервисы? Ответьте кратко.",
+      "answers": [
+        "a failure in the shared queue",
+        "a shared-queue failure"
+      ],
+      "options": [],
+      "hint": "Сравните последствие общей и отдельных очередей.",
+      "explanation": "Общая очередь удобнее, но её сбой может затронуть все сервисы.",
+      "dialogue": "Ava: One shared queue would be easier to monitor.\n\nOmar: Separate queues could isolate a failure to one service.\n\nAva: Which risk matters more for the next release?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.architecture-options.07",
+      "prompt": "Переведите на английский",
+      "context": "Перед выбором стоит сравнить стоимость поддержки.",
+      "answers": [
+        "We should compare the support cost before choosing.",
+        "We should compare support costs before we choose."
+      ],
+      "options": [],
+      "hint": "Сначала назовите действие, которое нужно сделать до выбора.",
+      "explanation": "Compare the support cost before choosing — сравнить затраты на поддержку до выбора.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.architecture-options.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Обсуждение архитектуры: команда выбирает одну общую очередь или отдельные очереди для сервисов; на запуске будет три сервиса, позже их станет больше. Напишите рекомендацию. Рубрика: назовите ограничение масштаба, по одному trade-off вариантов, выберите шаг проверки; не объявляйте риск невозможным.",
+      "answers": [
+        "Separate queues need more setup, but they limit the impact of a failure as the number of services grows. I would test them with one service before the wider rollout."
+      ],
+      "options": [],
+      "hint": "Сопоставьте цену настройки с изоляцией сбоев и предложите ограниченный тест.",
+      "explanation": "Модель связывает ограничение роста, компромисс и обратимый способ проверить решение.",
+      "openResponse": true,
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "A small pilot can compare both options.",
+  "theme": "work",
+  "canDo": [
+    "сравнить технические подходы по ограничениям и предложить проверяемый выбор."
+  ],
+  "status": "reviewed"
+}

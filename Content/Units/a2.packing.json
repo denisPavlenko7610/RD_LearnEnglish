@@ -1,0 +1,956 @@
+{
+  "id": "a2.packing",
+  "level": "A2",
+  "title": "Собираемся в поездку",
+  "goal": "Сказать, достаточно ли вещей и что нужно взять.",
+  "rule": "Enough перед существительным означает «достаточно»; после прилагательного он стоит после него: big enough. Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемыми; a few — несколько, a little — немного. Для русскоязычных: enough стоит перед существительным (enough water), но после прилагательного.\n\nWe have enough water. — У нас достаточно воды.\nYou packed too many bags. — Вы взяли слишком много сумок.",
+  "exercises": [
+    {
+      "id": "a2.packing.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can’t carry all six bags. We packed ___ bags.",
+      "answers": [
+        "too many"
+      ],
+      "options": [
+        "too many",
+        "too much",
+        "too little",
+        "much too"
+      ],
+      "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+      "explanation": "Bags можно посчитать, поэтому too many.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.packing.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите, что у нас достаточно воды. Начните с We have.",
+      "answers": [
+        "We have enough water."
+      ],
+      "options": [],
+      "hint": "Enough ставится перед water.",
+      "explanation": "Enough water — достаточно воды.",
+      "tokens": [
+        "We",
+        "have",
+        "enough",
+        "water."
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.packing.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We need less luggage. This is too ___ luggage. (Используйте much или many.)",
+      "answers": [
+        "much"
+      ],
+      "options": [],
+      "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+      "explanation": "Luggage — неисчисляемое слово, поэтому too much.",
+      "reviewContext": {
+        "context": "The bottle is overflowing. There’s too ___ water in it. (Much или many?)",
+        "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+        "explanation": "Water — неисчисляемое слово, поэтому too much."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.packing.04",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Дополните по смыслу. Two bottles are ___ for us. (Достаточно.)",
+      "answers": [
+        "enough"
+      ],
+      "options": [],
+      "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+      "explanation": "После are слово enough само выражает достаточность.",
+      "dialogue": "Al: Do we have enough water?\n\nYou: Yes, two bottles should be fine.\n\nAl: Great. Let’s leave.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.05",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Bring a towel and a bottle of water. The club provides helmets and gloves.\n\nКакую вещь кроме воды нужно взять самостоятельно? Выпишите её с артиклем.",
+      "answers": [
+        "a towel"
+      ],
+      "options": [],
+      "hint": "Найдите в тексте деталь, о которой спрашивают.",
+      "explanation": "Bring a towel прямо указывает, что полотенце нужно принести.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.luggage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have too much ___. (У меня слишком много багажа. Начните с l.)",
+      "answers": [
+        "luggage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lug…",
+      "explanation": "Luggage — багаж. Слово несчитаемое: some luggage, a piece of luggage.",
+      "vocabularyTerm": "luggage",
+      "vocabularyMeaning": "багаж",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Where can I leave my ___? (Где можно оставить багаж? Начните с l.)",
+        "hint": "Начало ответа: lug…",
+        "explanation": "Luggage — багаж. Слово несчитаемое: some luggage, a piece of luggage."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.luggage"
+    },
+    {
+      "id": "a2.packing.suitcase",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is very heavy. (Мой чемодан очень тяжёлый. Начните с s.)",
+      "answers": [
+        "suitcase"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suit…",
+      "explanation": "Suitcase — чемодан.",
+      "vocabularyTerm": "suitcase",
+      "vocabularyMeaning": "чемодан",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She packed a small ___. (Она собрала небольшой чемодан. Начните с s.)",
+        "hint": "Начало ответа: suit…",
+        "explanation": "Suitcase — чемодан."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.suitcase"
+    },
+    {
+      "id": "a2.packing.backpack",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I carry my laptop in a ___. (Я ношу ноутбук в рюкзаке. Начните с b.)",
+      "answers": [
+        "backpack"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Backpack — рюкзак.",
+      "vocabularyTerm": "backpack",
+      "vocabularyMeaning": "рюкзак",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ is good for short trips. (Рюкзак хорош для коротких поездок. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Backpack — рюкзак."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.backpack"
+    },
+    {
+      "id": "a2.packing.charger",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not forget your phone ___. (Не забудьте зарядное устройство для телефона. Начните с c.)",
+      "answers": [
+        "charger"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cha…",
+      "explanation": "Charger — зарядное устройство.",
+      "vocabularyTerm": "charger",
+      "vocabularyMeaning": "зарядное устройство",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I need a ___ for my laptop. (Мне нужно зарядное устройство для ноутбука. Начните с c.)",
+        "hint": "Начало ответа: cha…",
+        "explanation": "Charger — зарядное устройство."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.charger"
+    },
+    {
+      "id": "a2.packing.passport",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You need your ___ at the airport. (В аэропорту нужен паспорт. Начните с p.)",
+      "answers": [
+        "passport"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pass…",
+      "explanation": "Passport — паспорт.",
+      "vocabularyTerm": "passport",
+      "vocabularyMeaning": "паспорт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I cannot find my ___. (Я не могу найти свой паспорт. Начните с p.)",
+        "hint": "Начало ответа: pass…",
+        "explanation": "Passport — паспорт."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.passport"
+    },
+    {
+      "id": "a2.packing.pack",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ tonight. (Мне нужно собрать вещи сегодня вечером. Начните с p.)",
+      "answers": [
+        "pack"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pa…",
+      "explanation": "Pack — собирать вещи, укладывать.",
+      "vocabularyTerm": "pack",
+      "vocabularyMeaning": "собирать вещи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did you ___ your charger? (Вы положили зарядку в багаж? Начните с p.)",
+        "hint": "Начало ответа: pa…",
+        "explanation": "Pack — собирать вещи, укладывать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.pack"
+    },
+    {
+      "id": "a2.packing.bring",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ a warm coat. (Пожалуйста, возьмите тёплое пальто. Начните с b.)",
+      "answers": [
+        "bring"
+      ],
+      "options": [],
+      "hint": "Начало ответа: br…",
+      "explanation": "Bring — принести, привести, взять с собой.",
+      "vocabularyTerm": "bring",
+      "vocabularyMeaning": "принести, взять с собой",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I ___ a friend? (Можно привести друга? Начните с b.)",
+        "hint": "Начало ответа: br…",
+        "explanation": "Bring — принести, привести, взять с собой."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.bring"
+    },
+    {
+      "id": "a2.packing.spare",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Take a ___ battery. (Возьмите запасную батарею. Начните с s.)",
+      "answers": [
+        "spare"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sp…",
+      "explanation": "Spare — запасной.",
+      "vocabularyTerm": "spare",
+      "vocabularyMeaning": "запасной",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I always have a ___ key. (У меня всегда есть запасной ключ. Начните с s.)",
+        "hint": "Начало ответа: sp…",
+        "explanation": "Spare — запасной."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.spare"
+    },
+    {
+      "id": "a2.packing.a-few",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ friends in London. (У меня есть несколько друзей в Лондоне. Два слова. Начните с a.)",
+      "answers": [
+        "a few"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a…",
+      "explanation": "A few — несколько (с исчисляемыми).",
+      "vocabularyTerm": "a few",
+      "vocabularyMeaning": "несколько",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need ___ more bottles. (Нам нужно ещё несколько бутылок. Два слова. Начните с a.)",
+        "hint": "Начало ответа: a…",
+        "explanation": "A few — несколько (с исчисляемыми)."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.a-few"
+    },
+    {
+      "id": "a2.packing.a-little",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ time. (У меня есть немного времени. Два слова. Начните с a.)",
+      "answers": [
+        "a little"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a li…",
+      "explanation": "A little — немного (с неисчисляемыми).",
+      "vocabularyTerm": "a little",
+      "vocabularyMeaning": "немного",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add ___ milk, please. (Добавьте немного молока, пожалуйста. Два слова. Начните с a.)",
+        "hint": "Начало ответа: a li…",
+        "explanation": "A little — немного (с неисчисляемыми)."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.a-little"
+    },
+    {
+      "id": "a2.packing.too-many",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You packed ___ shoes. (Вы взяли слишком много обуви. Два слова. Начните с t.)",
+      "answers": [
+        "too many"
+      ],
+      "options": [],
+      "hint": "Начало ответа: too…",
+      "explanation": "Too many — слишком много (с исчисляемыми).",
+      "vocabularyTerm": "too many",
+      "vocabularyMeaning": "слишком много (исчисляемое)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There are ___ people in the room. (В комнате слишком много людей. Два слова. Начните с t.)",
+        "hint": "Начало ответа: too…",
+        "explanation": "Too many — слишком много (с исчисляемыми)."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.too-many"
+    },
+    {
+      "id": "a2.packing.too-much",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ luggage. (У меня слишком много багажа. Два слова. Начните с t.)",
+      "answers": [
+        "too much"
+      ],
+      "options": [],
+      "hint": "Начало ответа: too…",
+      "explanation": "Too much — слишком много (с несчитаемыми).",
+      "vocabularyTerm": "too much",
+      "vocabularyMeaning": "слишком много (несчитаемое)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There is ___ traffic today. (Сегодня слишком много машин. Два слова. Начните с t.)",
+        "hint": "Начало ответа: too…",
+        "explanation": "Too much — слишком много (с несчитаемыми)."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.too-much"
+    },
+    {
+      "id": "a2.packing.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have ___ water for the trip.",
+      "answers": [
+        "enough"
+      ],
+      "options": [
+        "enough",
+        "too many",
+        "a few",
+        "a lot"
+      ],
+      "hint": "Воды достаточно.",
+      "explanation": "We have enough water. Enough перед существительным — «достаточно».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.packing.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "There are not ___ chairs for everyone. (Стульев на всех не хватает.)",
+      "answers": [
+        "enough"
+      ],
+      "options": [],
+      "hint": "Нужно слово «достаточно».",
+      "explanation": "There are not enough chairs. Not enough — не хватает.",
+      "reviewContext": {
+        "context": "We do not have ___ time. (У нас не хватает времени.)",
+        "hint": "Нужно слово «достаточно».",
+        "explanation": "We do not have enough time. Not enough — не хватает."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.packing.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "How ___ bags do you have? (Сколько у вас сумок?)",
+      "answers": [
+        "many"
+      ],
+      "options": [],
+      "hint": "Сумки можно посчитать.",
+      "explanation": "How many bags — сколько сумок. Для исчисляемых используется how many.",
+      "reviewContext": {
+        "context": "How ___ people are coming? (Сколько людей придёт?)",
+        "hint": "Сумки можно посчитать.",
+        "explanation": "How many people are coming? Для исчисляемых используется how many."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.packing.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «У нас достаточно еды.»",
+      "answers": [
+        "We have enough food."
+      ],
+      "options": [],
+      "hint": "Начните с We have.",
+      "explanation": "We have enough food. Enough стоит перед существительным.",
+      "tokens": [
+        "We",
+        "have",
+        "enough",
+        "food."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.packing.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Сколько у вас чемоданов?»",
+      "answers": [
+        "How many suitcases do you have?"
+      ],
+      "options": [],
+      "hint": "Начните с How many.",
+      "explanation": "How many suitcases do you have? Suitcases можно посчитать.",
+      "tokens": [
+        "How",
+        "many",
+        "suitcases",
+        "do",
+        "you",
+        "have?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.packing.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Эта сумка слишком тяжёлая.»",
+      "answers": [
+        "This bag is too heavy."
+      ],
+      "options": [],
+      "hint": "Начните с This bag.",
+      "explanation": "This bag is too heavy. Too heavy — слишком тяжёлая.",
+      "tokens": [
+        "This",
+        "bag",
+        "is",
+        "too",
+        "heavy."
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.packing.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We have too much bags. Исправьте фразу.",
+      "answers": [
+        "We have too many bags"
+      ],
+      "options": [],
+      "hint": "Bags можно посчитать.",
+      "explanation": "We have too many bags. С исчисляемыми используется too many.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.packing.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have too many luggage. Исправьте фразу.",
+      "answers": [
+        "I have too much luggage"
+      ],
+      "options": [],
+      "hint": "Luggage нельзя посчитать.",
+      "explanation": "I have too much luggage. С несчитаемыми используется too much.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.packing.14",
+      "prompt": "Переведите на английский",
+      "context": "У нас не хватает места. Начните с We do not have.",
+      "answers": [
+        "We do not have enough space",
+        "We don't have enough space",
+        "We do not have enough room",
+        "We don't have enough room"
+      ],
+      "options": [],
+      "hint": "Нужно слово enough.",
+      "explanation": "We do not have enough space. Not enough — не хватает.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.packing.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “Do we have enough food?” Ответьте: «Да, достаточно.» Начните с Yes.",
+      "answers": [
+        "Yes, we do",
+        "Yes we do",
+        "Yes, we have enough",
+        "Yes we have enough"
+      ],
+      "options": [],
+      "hint": "Краткий ответ повторяет do.",
+      "explanation": "Yes, we do. В кратком ответе повторяется do.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Скажите, что что-то лишнее: «Вы взяли слишком много обуви.» Начните с You packed.",
+      "answers": [
+        "You packed too many shoes",
+        "You have packed too many shoes"
+      ],
+      "options": [],
+      "hint": "Shoes можно посчитать.",
+      "explanation": "You packed too many shoes. С исчисляемыми используется too many.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит список. В списке: Bring: passport, charger, water\n\nСкажите ему по-английски, что нужно взять. Назовите только первый предмет. Начните с You need to bring your.",
+      "answers": [
+        "You need to bring your passport"
+      ],
+      "options": [],
+      "hint": "Возьмите первый предмет из списка.",
+      "explanation": "You need to bring your passport. Bring — взять с собой.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Packing list\nShoes — 2 pairs\nT-shirts — 5\nCharger — 1\nBooks — 3 (too many!)\n\nHow many T-shirts are on the list? Write the number in digits.",
+      "answers": [
+        "5"
+      ],
+      "options": [],
+      "hint": "Найдите строку T-shirts.",
+      "explanation": "T-shirts — 5: в списке пять футболок.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.19",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий жалуется. Чего не хватает? Напишите одно слово.",
+      "answers": [
+        "space",
+        "room"
+      ],
+      "options": [],
+      "hint": "Нехватку называют после слов not enough.",
+      "explanation": "Говорящий: not enough space. Не хватает места.",
+      "transcript": "We have too many bags and not enough space. The back of the car is already full. We can put the coats and shoes together in one bag. That should make it easier to carry everything from the car to the room when we arrive.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько бутылок купит Al? Напишите цифрой.",
+      "answers": [
+        "3",
+        "three"
+      ],
+      "options": [],
+      "hint": "Число названо в последней реплике.",
+      "explanation": "Al говорит: I will buy three. Он купит три бутылки.",
+      "dialogue": "Al: Do we have enough water?\n\nYou: No, only one bottle. We need a few more.\n\nAl: OK, I will buy three.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Напоминание о вещах. Какой документ нужно взять? Напишите одно слово.",
+      "answers": [
+        "passport",
+        "your passport"
+      ],
+      "options": [],
+      "hint": "Документ назван первым.",
+      "explanation": "Говорящий: your passport. Нужен паспорт.",
+      "transcript": "Do not forget your passport and your charger. Put them in your small bag so you can reach them easily. We are leaving early, and the shops near the station may still be closed. I will check that the tickets are on my phone.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I packed too much! My suitcase is full, so I will leave two books at home. I will take a small backpack for the trip. Mia\n\nWhat will Mia leave at home? Write two words.",
+      "answers": [
+        "two books"
+      ],
+      "options": [],
+      "hint": "Найдите слова leave … at home.",
+      "explanation": "I will leave two books at home — Миа оставит две книги.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “Is the bag big enough?” Ответьте: «Нет, она слишком маленькая.» Начните с No.",
+      "answers": [
+        "No, it is too small",
+        "No, it's too small"
+      ],
+      "options": [],
+      "hint": "Нужны it is и too small.",
+      "explanation": "No, it is too small. Too small — слишком маленькая.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько чемоданов поместится? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Число названо во второй реплике.",
+      "explanation": "Друг говорит: Two is OK. Поместятся два чемодана.",
+      "dialogue": "You: Is there enough space in the car?\n\nFriend: Not for three suitcases. Two is OK.\n\nYou: Then I will take a backpack.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.packing.toiletries",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Pack your ___ in a small bag. (предметы личной гигиены)",
+      "answers": [
+        "toiletries"
+      ],
+      "options": [],
+      "hint": "Начало ответа: toile…",
+      "explanation": "Toiletries — предметы личной гигиены. Pack your toiletries in a small bag.",
+      "vocabularyTerm": "toiletries",
+      "vocabularyMeaning": "предметы личной гигиены",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I bought some ___, including soap and toothpaste. (предметы личной гигиены)",
+        "hint": "Начало ответа: toile…",
+        "explanation": "Toiletries — предметы личной гигиены. I bought some toiletries, including soap and toothpaste."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.toiletries"
+    },
+    {
+      "id": "a2.packing.adapter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need an ___ for the plugs in this country. (переходник)",
+      "answers": [
+        "adapter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ada…",
+      "explanation": "Adapter — переходник. We need an adapter for the plugs in this country.",
+      "vocabularyTerm": "adapter",
+      "vocabularyMeaning": "переходник",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Put the travel ___ next to the charger. (переходник)",
+        "hint": "Начало ответа: ada…",
+        "explanation": "Adapter — переходник. Put the travel adapter next to the charger."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.adapter"
+    },
+    {
+      "id": "a2.packing.water-bottle",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Fill your ___ before the walk. (бутылка для воды)",
+      "answers": [
+        "water bottle"
+      ],
+      "options": [],
+      "hint": "Начало ответа: water…",
+      "explanation": "Water bottle — бутылка для воды. Fill your water bottle before the walk.",
+      "vocabularyTerm": "water bottle",
+      "vocabularyMeaning": "бутылка для воды",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I left my ___ in the side pocket. (бутылка для воды)",
+        "hint": "Начало ответа: water…",
+        "explanation": "Water bottle — бутылка для воды. I left my water bottle in the side pocket."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.water-bottle"
+    },
+    {
+      "id": "a2.packing.hand-luggage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I take this small bag as ___? (ручная кладь)",
+      "answers": [
+        "hand luggage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hand l…",
+      "explanation": "Hand luggage — ручная кладь. Can I take this small bag as hand luggage?",
+      "vocabularyTerm": "hand luggage",
+      "vocabularyMeaning": "ручная кладь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Keep your medicine in your ___. (ручная кладь)",
+        "hint": "Начало ответа: hand l…",
+        "explanation": "Hand luggage — ручная кладь. Keep your medicine in your hand luggage."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.hand-luggage"
+    },
+    {
+      "id": "a2.packing.luggage-tag",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Write your phone number on your ___. (багажная бирка)",
+      "answers": [
+        "luggage tag"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lugga…",
+      "explanation": "Luggage tag — багажная бирка. Write your phone number on your luggage tag.",
+      "vocabularyTerm": "luggage tag",
+      "vocabularyMeaning": "багажная бирка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ makes it easy to spot my bag. (багажная бирка)",
+        "hint": "Начало ответа: lugga…",
+        "explanation": "Luggage tag — багажная бирка. The luggage tag makes it easy to spot my bag."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.luggage-tag"
+    },
+    {
+      "id": "a2.packing.packing-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Make a ___ before you open the suitcase. (список вещей для поездки)",
+      "answers": [
+        "packing list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: packin…",
+      "explanation": "Packing list — список вещей для поездки. Make a packing list before you open the suitcase.",
+      "vocabularyTerm": "packing list",
+      "vocabularyMeaning": "список вещей для поездки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I forgot my towel because it was not on the ___. (список вещей для поездки)",
+        "hint": "Начало ответа: packin…",
+        "explanation": "Packing list — список вещей для поездки. I forgot my towel because it was not on the packing list."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.packing-list"
+    },
+    {
+      "id": "a2.packing.lightweight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Take a ___ jacket you can fold up. (лёгкий по весу)",
+      "answers": [
+        "lightweight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: light…",
+      "explanation": "Lightweight — лёгкий по весу. Take a lightweight jacket you can fold up.",
+      "vocabularyTerm": "lightweight",
+      "vocabularyMeaning": "лёгкий по весу",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want a ___ bag for day trips. (лёгкий по весу)",
+        "hint": "Начало ответа: light…",
+        "explanation": "Lightweight — лёгкий по весу. I want a lightweight bag for day trips."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.lightweight"
+    },
+    {
+      "id": "a2.packing.waterproof",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ bag will keep the papers dry. (непромокаемый)",
+      "answers": [
+        "waterproof"
+      ],
+      "options": [],
+      "hint": "Начало ответа: water…",
+      "explanation": "Waterproof — непромокаемый. A waterproof bag will keep the papers dry.",
+      "vocabularyTerm": "waterproof",
+      "vocabularyMeaning": "непромокаемый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I bought a ___ coat for the trip. (непромокаемый)",
+        "hint": "Начало ответа: water…",
+        "explanation": "Waterproof — непромокаемый. I bought a waterproof coat for the trip."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.waterproof"
+    },
+    {
+      "id": "a2.packing.fold",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ your shirts before putting them in the bag. (сложить, согнуть)",
+      "answers": [
+        "fold"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fo…",
+      "explanation": "Fold — сложить, согнуть. Fold your shirts before putting them in the bag.",
+      "vocabularyTerm": "fold",
+      "vocabularyMeaning": "сложить, согнуть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ this map so it fits in the pocket? (сложить, согнуть)",
+        "hint": "Начало ответа: fo…",
+        "explanation": "Fold — сложить, согнуть. Can you fold this map so it fits in the pocket?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.fold"
+    },
+    {
+      "id": "a2.packing.weigh",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the suitcase before we leave. (взвесить)",
+      "answers": [
+        "weigh"
+      ],
+      "options": [],
+      "hint": "Начало ответа: we…",
+      "explanation": "Weigh — взвесить. Please weigh the suitcase before we leave.",
+      "vocabularyTerm": "weigh",
+      "vocabularyMeaning": "взвесить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The airline will ___ your bag at the desk. (взвесить)",
+        "hint": "Начало ответа: we…",
+        "explanation": "Weigh — взвесить. The airline will weigh your bag at the desk."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.weigh"
+    },
+    {
+      "id": "a2.packing.pack-light",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will walk a lot, so try to ___. (взять минимум вещей)",
+      "answers": [
+        "pack light"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pack…",
+      "explanation": "Pack light — взять минимум вещей. We will walk a lot, so try to pack light.",
+      "vocabularyTerm": "pack light",
+      "vocabularyMeaning": "взять минимум вещей",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I always ___ for a weekend trip. (взять минимум вещей)",
+        "hint": "Начало ответа: pack…",
+        "explanation": "Pack light — взять минимум вещей. I always pack light for a weekend trip."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.pack-light"
+    },
+    {
+      "id": "a2.packing.take-up-space",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "These boots ___ in my bag. (занимать место)",
+      "answers": [
+        "take up space"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take u…",
+      "explanation": "Take up space — занимать место. These boots take up space in my bag.",
+      "vocabularyTerm": "take up space",
+      "vocabularyMeaning": "занимать место",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Thick towels ___, so I bring a small one. (занимать место)",
+        "hint": "Начало ответа: take u…",
+        "explanation": "Take up space — занимать место. Thick towels take up space, so I bring a small one."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.take-up-space"
+    },
+    {
+      "id": "a2.packing.leave-room-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ a coat in your suitcase. (оставить место для)",
+      "answers": [
+        "leave room for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave r…",
+      "explanation": "Leave room for — оставить место для. Leave room for a coat in your suitcase.",
+      "vocabularyTerm": "leave room for",
+      "vocabularyMeaning": "оставить место для",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need to ___ the souvenirs. (оставить место для)",
+        "hint": "Начало ответа: leave r…",
+        "explanation": "Leave room for — оставить место для. We need to leave room for the souvenirs."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.leave-room-for"
+    }
+  ],
+  "descriptors": [
+    "a2.production.plans",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "We have enough water, but too many bags.",
+  "cluster": "Plans and arrangements",
+  "theme": "city",
+  "status": "validated"
+}

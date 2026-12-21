@@ -11,14 +11,8 @@ using UnityEngine.TestTools;
 
 namespace LearnEnglish.Tests
 {
-	public sealed class LearningTests
+	public sealed class LearningTests : LearningTestBase
 	{
-		private Curriculum _curriculum;
-		private DateTime _now;
-		private Unit First => _curriculum.units.Single(x => x.id == "a1.introductions");
-		private Unit Second => _curriculum.units[Array.IndexOf(_curriculum.units, First) + 1];
-		private Exercise Card => First.exercises[0];
-
 		private SessionCheckpoint CreateValidCheckpoint(Profile profile)
 		{
 			var plan = SessionPlanner.Build(
@@ -54,152 +48,6 @@ namespace LearnEnglish.Tests
 				contentVersion = plan.contentVersion,
 				attemptId = attemptId
 			};
-		}
-
-		[SetUp]
-		public void SetUp()
-		{
-			_curriculum =
-				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
-			foreach (var unit in _curriculum.units)
-				unit.status = UnitStatus.Validated;
-
-			_now = TestClock.UtcNow;
-		}
-
-		[Test]
-		public void MissionOnlyCheckpointMustBeResumedThroughMissionSession()
-		{
-			var plan = new SessionPlan
-			{
-				id = "plan.mission-only",
-				source = SessionPlanner.TodaySource,
-				budget = 5,
-				steps = Array.Empty<SessionStep>(),
-				contentVersion = SessionPlanner.ContentVersion,
-				mission = new MissionSessionPlan
-				{
-					contentVersion = MissionSessionPlan.CurrentContentVersion,
-					missionId = "mission.reschedule",
-					missionContextId = "clinic-call",
-					estimatedSeconds = 120,
-					transfer = new MissionTransferPlan
-					{
-						skillId = "chunk:reschedule",
-						variantId = "variant.reschedule.transfer",
-						contextId = "dentist-call",
-						estimatedSeconds = 30
-					}
-				}
-			};
-			var checkpoint = new SessionCheckpoint
-			{
-				plan = plan,
-				cursor = 0,
-				outcomes = Array.Empty<SessionStepOutcome>(),
-				activeSeconds = 0d,
-				contentVersion = plan.contentVersion,
-				attemptId = "mission-entry-attempt"
-			};
-			var session = new LessonSession(_curriculum, new MemoryRepository(), new Profile());
-
-			Assert.Throws<ArgumentException>(() => session.RestorePlan(checkpoint, _now));
-		}
-
-		[Test]
-		public void EntireCurriculumHasValidChoicesAndExplanations()
-		{
-			_curriculum.Validate();
-			Assert.That(_curriculum.units.Length, Is.GreaterThanOrEqualTo(72));
-			Assert.That(_curriculum.Exercises.Count(), Is.GreaterThanOrEqualTo(344));
-			Assert.That(
-				_curriculum.Exercises.Count(x => !string.IsNullOrEmpty(x.vocabularyTerm)),
-				Is.GreaterThanOrEqualTo(121)
-			);
-			Assert.That(_curriculum.Exercises.Count(x => x.HasTokens), Is.GreaterThanOrEqualTo(26));
-			Assert.That(_curriculum.Exercises.Count(x => x.IsDialogue), Is.GreaterThanOrEqualTo(28));
-			Assert.That(
-				_curriculum.units.Select(x => x.level).Distinct(),
-				Is.EquivalentTo(new[] { "A0", "A1", "A2", "B1", "B2", "C1" })
-			);
-			Assert.That(_curriculum.units.All(x => x.rule.Contains("\n\n")), Is.True);
-		}
-
-		[Test]
-		public void B1CorrectionExerciseAcceptsAuthoredVariantsWithContextualFeedback()
-		{
-			var unit = _curriculum.units.Single(x => x.id == "b1.troubleshooting");
-			var correction = unit.exercises.Single(x => x.id == "b1.troubleshooting.13");
-
-			Assert.That(correction.prompt, Is.EqualTo("Исправьте английскую фразу целиком."));
-			Assert.That(correction.context, Does.Contain("yesterday"));
-			Assert.That(correction.answers, Is.EquivalentTo(new[]
-			{
-				"The technician checked the connection yesterday",
-				"Yesterday, the technician checked the connection",
-				"Yesterday the technician checked the connection"
-			}));
-			Assert.That(correction.hint, Does.Contain("завершён"));
-			Assert.That(correction.explanation, Does.Contain("Без такого указания"));
-			Assert.That(correction.explanation, Does.Contain("Present Perfect"));
-
-			foreach (string answer in correction.answers)
-			{
-				Assert.That(
-					AnswerEvaluator.Evaluate(answer, correction.answers, EvidenceChannel.Writing).Outcome,
-					Is.EqualTo(AnswerOutcome.Correct)
-				);
-			}
-
-			Assert.That(
-				AnswerEvaluator.Evaluate(
-					"The technician has checked the connection yesterday",
-					correction.answers,
-					EvidenceChannel.Writing
-				).Outcome,
-				Is.EqualTo(AnswerOutcome.Incorrect)
-			);
-
-			var currentResult = unit.exercises.Single(x => x.id == "b1.troubleshooting.03");
-			Assert.That(currentResult.context, Does.Contain("the error message remains"));
-			Assert.That(AnswerMatcher.Matches("restarted", currentResult.answers), Is.True);
-		}
-
-		[Test]
-		public void B1RealTaskAllowsAuthoredModelsAndNeutralSelfCheckForFreeWording()
-		{
-			var unit = _curriculum.units.Single(x => x.id == "b1.troubleshooting");
-			var task = unit.exercises.Single(x => x.id == "b1.troubleshooting.25");
-
-			Assert.That(task.openResponse, Is.True);
-			Assert.That(task.IsOpenResponse, Is.True);
-			Assert.That(task.context, Does.Contain("Intent rubric"));
-			Assert.That(task.context, Does.Contain("следующий диагностический шаг"));
-			Assert.That(task.answers, Has.Length.EqualTo(2));
-			Assert.That(task.explanation, Does.Contain("не оценивается автоматически по грамматике"));
-
-			var curriculum = TestCurriculum.Create();
-			var exercise = curriculum.units[0].exercises[0];
-			exercise.openResponse = true;
-			exercise.answers = task.answers;
-			var session = new LessonSession(curriculum, new MemoryRepository(), new Profile());
-			session.Start(curriculum.units[0], _now);
-
-			Assert.That(
-				session.Submit("The sync error is still there. I checked the connection. What should I try next?", _now),
-				Is.True
-			);
-			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.NeedsSelfCheck));
-			Assert.That(session.Profile.items, Is.Empty);
-			Assert.That(session.Profile.attempts, Is.Zero);
-
-			foreach (string model in task.answers)
-			{
-				var modelSession = new LessonSession(curriculum, new MemoryRepository(), new Profile());
-				modelSession.Start(curriculum.units[0], _now);
-				Assert.That(modelSession.Submit(model, _now), Is.True);
-				Assert.That(modelSession.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
-			}
 		}
 
 		[Test]
@@ -606,7 +454,7 @@ namespace LearnEnglish.Tests
 			).units.Single(x => x.id == unit.id);
 			var answers = exercises.SelectMany(x => x.answers).ToArray();
 
-			Assert.That(authoredUnit.status, Is.EqualTo("draft"));
+			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
 			Assert.That(unit.canDo, Has.Length.EqualTo(1));
 			Assert.That(exercises, Has.Length.EqualTo(8));
 			Assert.That(unit.modelPhrase, Is.EqualTo("What do you mean by “soon”? Do you mean today?"));
@@ -632,7 +480,7 @@ namespace LearnEnglish.Tests
 				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
 			).units.Single(x => x.id == unit.id);
 
-			Assert.That(authoredUnit.status, Is.EqualTo("draft"));
+			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
 			Assert.That(unit.canDo, Has.Length.EqualTo(1));
 			Assert.That(exercises, Has.Length.EqualTo(8));
 			Assert.That(unit.modelPhrase, Does.Contain("We could"));
@@ -665,7 +513,7 @@ namespace LearnEnglish.Tests
 				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
 			).units.Single(x => x.id == unit.id);
 
-			Assert.That(authoredUnit.status, Is.EqualTo("draft"));
+			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
 			Assert.That(unit.canDo, Has.Length.EqualTo(1));
 			Assert.That(exercises, Has.Length.EqualTo(8));
 			Assert.That(unit.rule, Does.Contain("because"));
@@ -1825,55 +1673,6 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Profile.attempts, Is.EqualTo(1));
 			Assert.That(session.Profile.items.Single().recalls, Is.Zero);
 			Assert.That(session.CanDoConfirmed, Is.False);
-		}
-
-		[UnityTest]
-		public IEnumerator CompletedCheckpointClearBlocksOverlapAndCanRetryAfterFailedWrite()
-		{
-			var curriculum = TestCurriculum.Create();
-			var profile = new Profile();
-			var repository = new MemoryRepository();
-			var plan = SessionPlanner.Build(new SessionRequest
-			{
-				source = SessionPlanner.TodaySource,
-				budget = 5,
-				seed = 42,
-				resumeUnitId = "test.greetings",
-				maxRepairs = 0
-			}, curriculum, profile, _now);
-			var session = new LessonSession(curriculum, repository, profile);
-			session.StartPlan(plan, _now);
-			Assert.That(session.Submit("hello", _now), Is.True);
-			var save = session.PersistAsync().GetAwaiter();
-			while (!save.IsCompleted)
-				yield return null;
-
-			save.GetResult();
-			session.CompleteLesson();
-			session.Next(_now);
-
-			repository.HoldWrites = true;
-			repository.Fail = true;
-			var firstClear = session.ClearCheckpointAsync().GetAwaiter();
-			var overlappingClear = session.ClearCheckpointAsync().GetAwaiter();
-			bool exitWhileSaving = session.TryExit();
-			repository.CompletePendingWrite();
-			Assert.Throws<InvalidOperationException>(() => overlappingClear.GetResult());
-			Assert.That(exitWhileSaving, Is.False);
-			Assert.Throws<IOException>(() => firstClear.GetResult());
-			Assert.That(session.LastCheckpoint, Is.Not.Null);
-			Assert.That(repository.Writes, Is.EqualTo(2));
-
-			repository.Fail = false;
-			repository.HoldWrites = false;
-			var retry = session.ClearCheckpointAsync().GetAwaiter();
-			while (!retry.IsCompleted)
-				yield return null;
-
-			retry.GetResult();
-			Assert.That(session.LastCheckpoint, Is.Null);
-			Assert.That(repository.Checkpoint, Is.Null);
-			Assert.That(repository.Snapshot.attempts, Is.EqualTo(1));
 		}
 
 		[UnityTest]

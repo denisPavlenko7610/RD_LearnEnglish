@@ -1,0 +1,955 @@
+{
+  "id": "a2.experience",
+  "level": "A2",
+  "title": "Опыт и результат",
+  "goal": "Сказать, что уже сделано, и сравнить варианты.",
+  "rule": "Present Perfect: have или has + причастие. Он связывает прошлое с настоящим: важен результат или опыт. Ever и never — «когда-либо» и «никогда»; already и yet — «уже» и «ещё». При точном завершённом времени (yesterday, last week) нужен Past Simple. Для русскоязычных: не говорите I have seen him yesterday — со словом yesterday используется Past Simple.\n\nI have sent the email. — Я отправил письмо.\nI sent it yesterday. — Я отправил его вчера.",
+  "exercises": [
+    {
+      "id": "a2.experience.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She ___ already sent the email.",
+      "answers": [
+        "has"
+      ],
+      "options": [
+        "have",
+        "has",
+        "did",
+        "is"
+      ],
+      "hint": "Нужна форма вспомогательного глагола для she.",
+      "explanation": "She has sent — Present Perfect.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.experience.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I have never ___ to London. Use the participle of be.",
+      "answers": [
+        "been"
+      ],
+      "options": [],
+      "hint": "Нужна третья форма be.",
+      "explanation": "Have been to означает опыт посещения места.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.03",
+      "prompt": "Переведите на английский",
+      "context": "Я уже закончил.",
+      "answers": [
+        "I have already finished",
+        "I've already finished"
+      ],
+      "options": [],
+      "hint": "Already обычно стоит между have и причастием.",
+      "explanation": "I have already finished.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "I have used both laptops. The black one is faster, but the silver one is cheaper.\n\nWhich one costs less? Write the colour only.",
+      "answers": [
+        "silver"
+      ],
+      "options": [],
+      "hint": "Costs less соответствует cheaper.",
+      "explanation": "The silver one is cheaper.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.ever",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Have you ___ been to Spain? (Вы когда-нибудь были в Испании? Начните с e.)",
+      "answers": [
+        "ever"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ev…",
+      "explanation": "Ever — когда-либо. Используется в вопросах: Have you ever …?",
+      "vocabularyTerm": "ever",
+      "vocabularyMeaning": "когда-либо",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this the best coffee you have ___ had? (Это лучший кофе из всех, что вы пробовали? Начните с e.)",
+        "hint": "Начало ответа: ev…",
+        "explanation": "Ever — когда-либо. Используется в вопросах: Have you ever …?"
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.ever"
+    },
+    {
+      "id": "a2.experience.already",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ sent the email. (Я уже отправил письмо. Начните с a.)",
+      "answers": [
+        "already"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alr…",
+      "explanation": "Already — уже. Слово стоит между have или has и причастием.",
+      "vocabularyTerm": "already",
+      "vocabularyMeaning": "уже",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She has ___ left. (Она уже ушла. Начните с a.)",
+        "hint": "Начало ответа: alr…",
+        "explanation": "Already — уже. Слово стоит между have или has и причастием."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.already"
+    },
+    {
+      "id": "a2.experience.yet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Have you finished the report ___? (Вы уже закончили отчёт? Начните с y.)",
+      "answers": [
+        "yet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ye…",
+      "explanation": "Yet — «уже» в вопросе и «ещё» в отрицании. Обычно стоит в конце предложения.",
+      "vocabularyTerm": "yet",
+      "vocabularyMeaning": "ещё, уже (в вопросе)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have not called him ___. (Я ещё не позвонил ему. Начните с y.)",
+        "hint": "Начало ответа: ye…",
+        "explanation": "Yet — «уже» в вопросе и «ещё» в отрицании. Обычно стоит в конце предложения."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.yet"
+    },
+    {
+      "id": "a2.experience.just",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ arrived. (Я только что приехал. Начните с j.)",
+      "answers": [
+        "just"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ju…",
+      "explanation": "Just — только что. Слово стоит между have или has и причастием.",
+      "vocabularyTerm": "just",
+      "vocabularyMeaning": "только что",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He has ___ finished the report. (Он только что закончил отчёт. Начните с j.)",
+        "hint": "Начало ответа: ju…",
+        "explanation": "Just — только что. Слово стоит между have или has и причастием."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.just"
+    },
+    {
+      "id": "a2.experience.recently",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ changed my job. (Недавно я сменил работу. Начните с r.)",
+      "answers": [
+        "recently"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rece…",
+      "explanation": "Recently — недавно, в последнее время.",
+      "vocabularyTerm": "recently",
+      "vocabularyMeaning": "недавно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Have you seen him ___? (Вы видели его в последнее время? Начните с r.)",
+        "hint": "Начало ответа: rece…",
+        "explanation": "Recently — недавно, в последнее время."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.recently"
+    },
+    {
+      "id": "a2.experience.so-far",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have visited three cities ___. (Пока я посетил три города. Два слова. Начните с s.)",
+      "answers": [
+        "so far"
+      ],
+      "options": [],
+      "hint": "Начало ответа: so…",
+      "explanation": "So far — до сих пор, пока.",
+      "vocabularyTerm": "so far",
+      "vocabularyMeaning": "до сих пор, пока",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "How many emails have you sent ___? (Сколько писем вы отправили к этому моменту? Два слова. Начните с s.)",
+        "hint": "Начало ответа: so…",
+        "explanation": "So far — до сих пор, пока."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.so-far"
+    },
+    {
+      "id": "a2.experience.before",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have never seen this film ___. (Я никогда раньше не видел этот фильм. Начните с b.)",
+      "answers": [
+        "before"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bef…",
+      "explanation": "Before — раньше. Не путайте с ago, которое называет, сколько времени прошло.",
+      "vocabularyTerm": "before",
+      "vocabularyMeaning": "раньше, прежде",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Have you been here ___? (Вы здесь бывали раньше? Начните с b.)",
+        "hint": "Начало ответа: bef…",
+        "explanation": "Before — раньше. Не путайте с ago, которое называет, сколько времени прошло."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.before"
+    },
+    {
+      "id": "a2.experience.once",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have been to Rome ___. (Я был в Риме один раз. Начните с o.)",
+      "answers": [
+        "once"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on…",
+      "explanation": "Once — один раз. Two times или twice — два раза.",
+      "vocabularyTerm": "once",
+      "vocabularyMeaning": "один раз",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We have met ___, but I do not remember his name. (Мы встречались один раз, но я не помню его имени. Начните с o.)",
+        "hint": "Начало ответа: on…",
+        "explanation": "Once — один раз. Two times или twice — два раза."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.once"
+    },
+    {
+      "id": "a2.experience.twice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have called him ___ today. (Я звонил ему дважды сегодня. Начните с t.)",
+      "answers": [
+        "twice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tw…",
+      "explanation": "Twice — дважды, два раза.",
+      "vocabularyTerm": "twice",
+      "vocabularyMeaning": "дважды",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She has been to Paris ___. (Она была в Париже дважды. Начните с t.)",
+        "hint": "Начало ответа: tw…",
+        "explanation": "Twice — дважды, два раза."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.twice"
+    },
+    {
+      "id": "a2.experience.been-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ London twice. (Я был в Лондоне дважды. Два слова. Начните с b.)",
+      "answers": [
+        "been to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bee…",
+      "explanation": "Have been to — побывать и вернуться. Have gone to — уехать и ещё быть там.",
+      "vocabularyTerm": "been to",
+      "vocabularyMeaning": "побывал в",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Have you ___ the new museum? (Вы были в новом музее? Два слова. Начните с b.)",
+        "hint": "Начало ответа: bee…",
+        "explanation": "Have been to — побывать и вернуться. Have gone to — уехать и ещё быть там."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.been-to"
+    },
+    {
+      "id": "a2.experience.for-the-first-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am flying ___. I am nervous. (Я лечу в первый раз. Мне страшно. Четыре слова. Начните с f.)",
+      "answers": [
+        "for the first time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for the f…",
+      "explanation": "For the first time — в первый раз.",
+      "vocabularyTerm": "for the first time",
+      "vocabularyMeaning": "в первый раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She tried sushi ___ yesterday. (Вчера она впервые попробовала суши. Четыре слова. Начните с f.)",
+        "hint": "Начало ответа: for the f…",
+        "explanation": "For the first time — в первый раз."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.for-the-first-time"
+    },
+    {
+      "id": "a2.experience.experience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a lot of ___ in teaching. (У меня большой опыт в преподавании. Начните с e.)",
+      "answers": [
+        "experience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exper…",
+      "explanation": "Experience — опыт. Слово несчитаемое: a lot of experience.",
+      "vocabularyTerm": "experience",
+      "vocabularyMeaning": "опыт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This job needs some ___. (Для этой работы нужен опыт. Начните с e.)",
+        "hint": "Начало ответа: exper…",
+        "explanation": "Experience — опыт. Слово несчитаемое: a lot of experience."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.experience"
+    },
+    {
+      "id": "a2.experience.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ my keys. I cannot open the door.",
+      "answers": [
+        "have lost"
+      ],
+      "options": [
+        "have lost",
+        "lost",
+        "lose",
+        "am losing"
+      ],
+      "hint": "Результат важен сейчас: ключей нет.",
+      "explanation": "I have lost my keys — Present Perfect: потерял, и ключей до сих пор нет.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.experience.06",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I have ___ been to Japan. (Я никогда не был в Японии.)",
+      "answers": [
+        "never"
+      ],
+      "options": [],
+      "hint": "Опыта нет.",
+      "explanation": "I have never been to Japan. Never — «никогда», опыта нет.",
+      "reviewContext": {
+        "context": "She has ___ seen snow. (Она никогда не видела снег.)",
+        "hint": "Опыта нет.",
+        "explanation": "She has never seen snow. Never — «никогда», опыта нет."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "He has ___ to the bank. He is not here. (Он ушёл в банк. Его нет.)",
+      "answers": [
+        "gone"
+      ],
+      "options": [],
+      "hint": "Это третья форма от go.",
+      "explanation": "He has gone to the bank. Has gone — ушёл и ещё не вернулся.",
+      "reviewContext": {
+        "context": "They have ___ to the airport. They are not here. (Они уехали в аэропорт. Их нет здесь.)",
+        "hint": "Это третья форма от go.",
+        "explanation": "They have gone to the airport. Have gone — уехали и ещё не вернулись."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.08",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я никогда не был в Лондоне.»",
+      "answers": [
+        "I have never been to London.",
+        "I've never been to London."
+      ],
+      "options": [],
+      "hint": "Начните с I have.",
+      "explanation": "I have never been to London. Never стоит между have и причастием.",
+      "tokens": [
+        "I",
+        "have",
+        "never",
+        "been",
+        "to",
+        "London."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.experience.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вы когда-нибудь были в Париже?»",
+      "answers": [
+        "Have you ever been to Paris?"
+      ],
+      "options": [],
+      "hint": "Начните с Have you ever.",
+      "explanation": "Have you ever been to Paris? Ever — «когда-либо» в вопросе.",
+      "tokens": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "to",
+        "Paris?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.experience.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Она уже отправила письмо.»",
+      "answers": [
+        "She has already sent the email."
+      ],
+      "options": [],
+      "hint": "Already стоит после has.",
+      "explanation": "She has already sent the email. Already стоит между has и причастием.",
+      "tokens": [
+        "She",
+        "has",
+        "already",
+        "sent",
+        "the",
+        "email."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.experience.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have seen him yesterday. Исправьте фразу.",
+      "answers": [
+        "I saw him yesterday"
+      ],
+      "options": [],
+      "hint": "Со словом yesterday нужен Past Simple.",
+      "explanation": "I saw him yesterday. Точное время в прошлом требует Past Simple.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She has went to the bank. Исправьте глагол.",
+      "answers": [
+        "She has gone to the bank"
+      ],
+      "options": [],
+      "hint": "Нужна третья форма go.",
+      "explanation": "She has gone to the bank. После has нужно причастие gone.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.13",
+      "prompt": "Переведите на английский",
+      "context": "Я уже закончил отчёт. Начните с I have.",
+      "answers": [
+        "I have already finished the report",
+        "I've already finished the report"
+      ],
+      "options": [],
+      "hint": "Already стоит после have.",
+      "explanation": "I have already finished the report. Present Perfect связывает прошлое с результатом.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.experience.14",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “Have you ever been to London?” Ответьте: «Да, я был там дважды.» Начните с Yes.",
+      "answers": [
+        "Yes, I have been there twice",
+        "Yes, I've been there twice",
+        "Yes, I have been to London twice",
+        "Yes, I've been to London twice"
+      ],
+      "options": [],
+      "hint": "Нужны have been и twice.",
+      "explanation": "Yes, I have been there twice. Have been — побывал, twice — дважды.",
+      "reviewContext": {
+        "context": "Друг спрашивает: “Have you been to London?” Ответьте: «Да, я был там дважды.» Напишите: ___",
+        "hint": "Нужны have been и twice.",
+        "explanation": "Yes, I have been there twice. Have been — побывал, twice — дважды."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Менеджер спрашивает: “Have you sent the email yet?” Ответьте: «Нет, ещё не отправил.» Начните с No.",
+      "answers": [
+        "No, I haven't sent it yet",
+        "No, I have not sent it yet"
+      ],
+      "options": [],
+      "hint": "Нужны have not и yet.",
+      "explanation": "No, I haven’t sent it yet. Yet стоит в конце отрицательного предложения.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.16",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не видит отчёт. В отчёте: Tasks done: 3 of 5\n\nСкажите ему по-английски, сколько задач выполнено. Начните с We have done three.",
+      "answers": [
+        "We have done three tasks",
+        "We have done three of the five tasks",
+        "We have done three of five tasks"
+      ],
+      "options": [],
+      "hint": "Возьмите число из отчёта.",
+      "explanation": "We have done three tasks. Present Perfect описывает результат на сегодня.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "I have lived in this city for two years. I have visited many museums, but I have not been to the castle yet. I am going there next week.\n\nHas the writer been to the castle? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Найдите слова have not been.",
+      "explanation": "I have not been to the castle yet — в замке автор ещё не был.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий сообщает, что он только что сделал. Что он закончил? Напишите одно слово.",
+      "answers": [
+        "work",
+        "my work"
+      ],
+      "options": [],
+      "hint": "Объект назван после слова finished.",
+      "explanation": "Говорящий: I have just finished my work. Он закончил работу.",
+      "transcript": "I have just finished my work. I started early this morning and took a break at noon. It took longer than I thought. I am free now, so I am going to meet a friend for a walk in the park.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько раз Том был в Италии? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two",
+        "twice"
+      ],
+      "options": [],
+      "hint": "Число названо во второй реплике.",
+      "explanation": "Том говорит: twice. Он был в Италии два раза.",
+      "dialogue": "Anna: Have you ever been to Italy?\n\nTom: Yes, I have. I have been there twice.\n\nAnna: Did you like it?\n\nTom: Yes, I loved it.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Закончил ли герой отчёт? Напишите yes или no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Герой отвечает Not yet.",
+      "explanation": "Not yet — ещё нет. Отчёт готов наполовину.",
+      "dialogue": "Boss: Have you finished the report yet?\n\nYou: Not yet. I have done half.\n\nBoss: OK. Send it by five.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий сообщает о приезде. Куда приехала она? Напишите два слова.",
+      "answers": [
+        "the hotel",
+        "at the hotel"
+      ],
+      "options": [],
+      "hint": "Место названо после слов arrived at.",
+      "explanation": "Говорящий: arrived at the hotel. Она приехала в отель.",
+      "transcript": "She has just arrived at the hotel. Her train was a little late. She took a taxi from the station and left her bag in her room. She is going to call us before she goes out for dinner.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Hi Ben, I have already booked the tickets, but I have not paid yet. Can you send me the money? Max\n\nHas Max paid? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Найдите слова not paid yet.",
+      "explanation": "I have not paid yet — Макс ещё не заплатил.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Подруга спрашивает: “Have you ever eaten sushi?” Ответьте: «Нет, я никогда не ел суши.» Начните с No.",
+      "answers": [
+        "No, I have never eaten sushi",
+        "No, I've never eaten sushi"
+      ],
+      "options": [],
+      "hint": "Нужны have never и eaten.",
+      "explanation": "No, I have never eaten sushi. Never стоит между have и причастием.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Где коллега только что видел ключи? Напишите три слова.",
+      "answers": [
+        "on your desk"
+      ],
+      "options": [],
+      "hint": "Место названо после слов seen them.",
+      "explanation": "Коллега говорит: on your desk. Ключи на столе.",
+      "dialogue": "You: Have you seen my keys?\n\nColleague: Yes, I have just seen them on your desk.\n\nYou: Thank you!",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.experience.beginner",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I joined a course for people like me: a complete ___. (новичок)",
+      "answers": [
+        "beginner"
+      ],
+      "options": [],
+      "hint": "Начало ответа: begi…",
+      "explanation": "Beginner — новичок. I joined a course for people like me: a complete beginner.",
+      "vocabularyTerm": "beginner",
+      "vocabularyMeaning": "новичок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The short route is fine for a ___. (новичок)",
+        "hint": "Начало ответа: begi…",
+        "explanation": "Beginner — новичок. The short route is fine for a beginner."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.beginner"
+    },
+    {
+      "id": "a2.experience.abroad",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Have you ever worked ___? (за границей, за границу)",
+      "answers": [
+        "abroad"
+      ],
+      "options": [],
+      "hint": "Начало ответа: abr…",
+      "explanation": "Abroad — за границей, за границу. Have you ever worked abroad?",
+      "vocabularyTerm": "abroad",
+      "vocabularyMeaning": "за границей, за границу",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They moved ___ last year. (за границей, за границу)",
+        "hint": "Начало ответа: abr…",
+        "explanation": "Abroad — за границей, за границу. They moved abroad last year."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.abroad"
+    },
+    {
+      "id": "a2.experience.unusual",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That was an ___ place to hold a meeting. (необычный)",
+      "answers": [
+        "unusual"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unu…",
+      "explanation": "Unusual — необычный. That was an unusual place to hold a meeting.",
+      "vocabularyTerm": "unusual",
+      "vocabularyMeaning": "необычный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Have you ever tried an ___ kind of sport? (необычный)",
+        "hint": "Начало ответа: unu…",
+        "explanation": "Unusual — необычный. Have you ever tried an unusual kind of sport?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.unusual"
+    },
+    {
+      "id": "a2.experience.memorable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had a ___ evening at the concert. (запоминающийся)",
+      "answers": [
+        "memorable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: memo…",
+      "explanation": "Memorable — запоминающийся. We had a memorable evening at the concert.",
+      "vocabularyTerm": "memorable",
+      "vocabularyMeaning": "запоминающийся",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It was one of my most ___ trips. (запоминающийся)",
+        "hint": "Начало ответа: memo…",
+        "explanation": "Memorable — запоминающийся. It was one of my most memorable trips."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.memorable"
+    },
+    {
+      "id": "a2.experience.achieve",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What do you hope to ___ this year? (достичь цели или результата)",
+      "answers": [
+        "achieve"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ach…",
+      "explanation": "Achieve — достичь цели или результата. What do you hope to achieve this year?",
+      "vocabularyTerm": "achieve",
+      "vocabularyMeaning": "достичь цели или результата",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We worked hard to ___ our goal. (достичь цели или результата)",
+        "hint": "Начало ответа: ach…",
+        "explanation": "Achieve — достичь цели или результата. We worked hard to achieve our goal."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.achieve"
+    },
+    {
+      "id": "a2.experience.attempt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "On my first ___, I forgot the last step. (попытка)",
+      "answers": [
+        "attempt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: att…",
+      "explanation": "Attempt — попытка. On my first attempt, I forgot the last step.",
+      "vocabularyTerm": "attempt",
+      "vocabularyMeaning": "попытка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Her second ___ went much better. (попытка)",
+        "hint": "Начало ответа: att…",
+        "explanation": "Attempt — попытка. Her second attempt went much better."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.attempt"
+    },
+    {
+      "id": "a2.experience.success",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The event was a great ___. (успех, удачное завершение)",
+      "answers": [
+        "success"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suc…",
+      "explanation": "Success — успех, удачное завершение. The event was a great success.",
+      "vocabularyTerm": "success",
+      "vocabularyMeaning": "успех, удачное завершение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They celebrated the ___ of the new course. (успех, удачное завершение)",
+        "hint": "Начало ответа: suc…",
+        "explanation": "Success — успех, удачное завершение. They celebrated the success of the new course."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.success"
+    },
+    {
+      "id": "a2.experience.learn-by-doing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "In this workshop, you will ___. (учиться на практике)",
+      "answers": [
+        "learn by doing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learn b…",
+      "explanation": "Learn by doing — учиться на практике. In this workshop, you will learn by doing.",
+      "vocabularyTerm": "learn by doing",
+      "vocabularyMeaning": "учиться на практике",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I had no teacher, so I had to ___. (учиться на практике)",
+        "hint": "Начало ответа: learn b…",
+        "explanation": "Learn by doing — учиться на практике. I had no teacher, so I had to learn by doing."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.learn-by-doing"
+    },
+    {
+      "id": "a2.experience.try-something-new",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This weekend I want to ___. (попробовать что-то новое)",
+      "answers": [
+        "try something new"
+      ],
+      "options": [],
+      "hint": "Начало ответа: try some…",
+      "explanation": "Try something new — попробовать что-то новое. This weekend I want to try something new.",
+      "vocabularyTerm": "try something new",
+      "vocabularyMeaning": "попробовать что-то новое",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She joined the club to ___. (попробовать что-то новое)",
+        "hint": "Начало ответа: try some…",
+        "explanation": "Try something new — попробовать что-то новое. She joined the club to try something new."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.try-something-new"
+    },
+    {
+      "id": "a2.experience.over-the-years",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have collected a lot of photos ___. (за прошедшие годы)",
+      "answers": [
+        "over the years"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over th…",
+      "explanation": "Over the years — за прошедшие годы. I have collected a lot of photos over the years.",
+      "vocabularyTerm": "over the years",
+      "vocabularyMeaning": "за прошедшие годы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The club has moved several times ___. (за прошедшие годы)",
+        "hint": "Начало ответа: over th…",
+        "explanation": "Over the years — за прошедшие годы. The club has moved several times over the years."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.over-the-years"
+    },
+    {
+      "id": "a2.experience.not-yet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Have you sent it? ___, I am still checking it. (пока нет)",
+      "answers": [
+        "not yet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not yet — пока нет. Have you sent it? not yet, I am still checking it.",
+      "vocabularyTerm": "not yet",
+      "vocabularyMeaning": "пока нет",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Have we met? ___, but I have heard about you. (пока нет)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not yet — пока нет. Have we met? not yet, but I have heard about you."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.not-yet"
+    },
+    {
+      "id": "a2.experience.one-of-my-first",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This was ___ attempts at making bread. (один из моих первых)",
+      "answers": [
+        "one of my first"
+      ],
+      "options": [],
+      "hint": "Начало ответа: one of…",
+      "explanation": "One of my first — один из моих первых. This was one of my first attempts at making bread.",
+      "vocabularyTerm": "one of my first",
+      "vocabularyMeaning": "один из моих первых",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That café was ___ stops on the trip. (один из моих первых)",
+        "hint": "Начало ответа: one of…",
+        "explanation": "One of my first — один из моих первых. That café was one of my first stops on the trip."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.one-of-my-first"
+    },
+    {
+      "id": "a2.experience.for-years",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have known each other ___. (годами, на протяжении нескольких лет)",
+      "answers": [
+        "for years"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For years — годами, на протяжении нескольких лет. We have known each other for years.",
+      "vocabularyTerm": "for years",
+      "vocabularyMeaning": "годами, на протяжении нескольких лет",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She has worked at the library ___. (годами, на протяжении нескольких лет)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For years — годами, на протяжении нескольких лет. She has worked at the library for years."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.for-years"
+    }
+  ],
+  "descriptors": [
+    "a2.production.experience",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "I have never been to London.",
+  "cluster": "Past experiences",
+  "theme": "leisure",
+  "status": "validated"
+}

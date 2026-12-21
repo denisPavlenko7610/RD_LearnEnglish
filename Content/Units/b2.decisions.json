@@ -1,0 +1,86 @@
+{
+  "id": "b2.decisions",
+  "level": "B2",
+  "title": "Сравнение решений",
+  "goal": "Построить аргумент и указать на ограничение.",
+  "rule": "Although вводит придаточное с подлежащим и глаголом. Despite ставится перед существительным или -ing. However связывает самостоятельные утверждения.\n\nAlthough it is costly, it saves time.\nDespite the cost, we chose it.",
+  "exercises": [
+    {
+      "id": "b2.decisions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the higher cost, we chose the safer option.",
+      "answers": [
+        "Despite"
+      ],
+      "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Even"
+      ],
+      "hint": "После пропуска — именная группа the higher cost.",
+      "explanation": "Despite + noun phrase. Although требует придаточного.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.decisions.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Although the tool ___ expensive, it saves time.",
+      "answers": [
+        "is"
+      ],
+      "options": [],
+      "hint": "В придаточном нужен полноценный глагол.",
+      "explanation": "Although the tool is expensive — грамматически полное придаточное.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.decisions.03",
+      "prompt": "Переведите на английский",
+      "context": "Несмотря на стоимость, мы выбрали это.",
+      "answers": [
+        "Despite the cost, we chose it",
+        "In spite of the cost, we chose it"
+      ],
+      "options": [],
+      "hint": "Перед существительным подходят despite или in spite of.",
+      "explanation": "Despite the cost, we chose it.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.decisions.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Option A is cheaper initially, but requires monthly maintenance. Option B costs more upfront and needs no monthly maintenance.\n\nWhich option needs monthly maintenance? Write A or B.",
+      "answers": [
+        "A",
+        "option A"
+      ],
+      "options": [],
+      "hint": "Сравните текущие расходы, а не начальную цену.",
+      "explanation": "Option A requires monthly maintenance.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.decisions.dialogue.choosing-a-supplier",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What should they compare before deciding? Write the two-word phrase Rita uses.",
+      "answers": [
+        "annual costs",
+        "the annual costs"
+      ],
+      "options": [],
+      "hint": "Рита предлагает сравнить расходы за целый год.",
+      "explanation": "Up front — «сразу, при покупке». Annual costs — годовые расходы. Более низкая стартовая цена может скрывать частые платежи.",
+      "dialogue": "Rita: The new supplier is cheaper up front, but they charge for every support call.\n\nDan: In that case, I’d stick with our current supplier. We call support most weeks.\n\nRita: Fair point. Let’s compare the annual costs before we decide.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Negotiation and decisions",
+  "theme": "ideas",
+  "status": "validated"
+}

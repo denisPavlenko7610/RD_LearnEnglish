@@ -1,0 +1,783 @@
+{
+  "id": "a1.family-people",
+  "level": "A1",
+  "title": "Семья и люди",
+  "goal": "Рассказать о семье и близких, назвать возраст и описать человека.",
+  "rule": "Члены семьи: mother, father, sister, brother, wife, husband, son, daughter; родители — parents, дети — children. Возраст называют с be: I am thirty, She is ten years old. Описание человека: tall — высокий. Для русскоязычных: возраст называют с be, а не с have — I am thirty, а не «I have thirty».\n\nThis is my sister. She is thirty. — Это моя сестра. Ей тридцать.\nHe has two children. — У него двое детей.",
+  "exercises": [
+    {
+      "id": "a1.family-people.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is my sister. ___ is thirty.",
+      "answers": [
+        "She"
+      ],
+      "options": [
+        "She",
+        "He",
+        "It",
+        "They"
+      ],
+      "hint": "Sister — женщина.",
+      "explanation": "She is thirty. Для женщины используется she.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.family-people.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My parents ___ in Spain.",
+      "answers": [
+        "live"
+      ],
+      "options": [
+        "live",
+        "lives",
+        "living",
+        "is live"
+      ],
+      "hint": "Parents — несколько человек.",
+      "explanation": "My parents live in Spain. С they и parents глагол без -s.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.family-people.mother",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is a teacher. (Моя мама — учительница. Начните с m.)",
+      "answers": [
+        "mother",
+        "mum",
+        "mom"
+      ],
+      "options": [
+        "mother",
+        "children",
+        "husband",
+        "sister"
+      ],
+      "hint": "Начало ответа: mot…",
+      "explanation": "Mother — мать. В разговоре чаще mum (британский английский) или mom (американский).",
+      "vocabularyTerm": "mother",
+      "vocabularyMeaning": "мать, мама",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I call my ___ every Sunday. (Я звоню маме каждое воскресенье. Начните с m.)",
+        "hint": "Начало ответа: mot…",
+        "explanation": "Mother — мать. В разговоре чаще mum (британский английский) или mom (американский)."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.mother"
+    },
+    {
+      "id": "a1.family-people.father",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ works in a bank. (Мой папа работает в банке. Начните с f.)",
+      "answers": [
+        "father",
+        "dad"
+      ],
+      "options": [
+        "father",
+        "mother",
+        "brother",
+        "daughter"
+      ],
+      "hint": "Начало ответа: fat…",
+      "explanation": "Father — отец. В разговоре часто dad.",
+      "vocabularyTerm": "father",
+      "vocabularyMeaning": "отец, папа",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Her ___ is sixty. (Её отцу шестьдесят. Начните с f.)",
+        "hint": "Начало ответа: fat…",
+        "explanation": "Father — отец. В разговоре часто dad."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.father"
+    },
+    {
+      "id": "a1.family-people.parents",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ live in Spain. (Мои родители живут в Испании. Начните с p.)",
+      "answers": [
+        "parents"
+      ],
+      "options": [
+        "parents",
+        "daughter",
+        "father",
+        "tall"
+      ],
+      "hint": "Начало ответа: par…",
+      "explanation": "Parents — родители, мать и отец. Слово всегда во множественном числе.",
+      "vocabularyTerm": "parents",
+      "vocabularyMeaning": "родители",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you live with your ___? (Вы живёте с родителями? Начните с p.)",
+        "hint": "Начало ответа: par…",
+        "explanation": "Parents — родители, мать и отец. Слово всегда во множественном числе."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.parents"
+    },
+    {
+      "id": "a1.family-people.brother",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have one ___. (У меня один брат. Начните с b.)",
+      "answers": [
+        "brother"
+      ],
+      "options": [
+        "brother",
+        "parents",
+        "husband",
+        "tall"
+      ],
+      "hint": "Начало ответа: bro…",
+      "explanation": "Brother — брат. Множественное число: brothers.",
+      "vocabularyTerm": "brother",
+      "vocabularyMeaning": "брат",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is that your ___? He looks like you. (Это ваш брат? Он на вас похож. Начните с b.)",
+        "hint": "Начало ответа: bro…",
+        "explanation": "Brother — брат. Множественное число: brothers."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.brother"
+    },
+    {
+      "id": "a1.family-people.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «мать, мама»?",
+      "answers": [
+        "mother",
+        "mum",
+        "mom"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mot…",
+      "explanation": "Пары: mother — мать, мама; father — отец, папа; parents — родители; brother — брат.",
+      "pairs": [
+        {
+          "left": "mother",
+          "right": "мать, мама"
+        },
+        {
+          "left": "father",
+          "right": "отец, папа"
+        },
+        {
+          "left": "parents",
+          "right": "родители"
+        },
+        {
+          "left": "brother",
+          "right": "брат"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.family-people.sister",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is a nurse. (Моя сестра — медсестра. Начните с s.)",
+      "answers": [
+        "sister"
+      ],
+      "options": [
+        "sister",
+        "daughter",
+        "wife",
+        "father"
+      ],
+      "hint": "Начало ответа: sis…",
+      "explanation": "Sister — сестра. Множественное число: sisters.",
+      "vocabularyTerm": "sister",
+      "vocabularyMeaning": "сестра",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you have a ___? (У вас есть сестра? Начните с s.)",
+        "hint": "Начало ответа: sis…",
+        "explanation": "Sister — сестра. Множественное число: sisters."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.sister"
+    },
+    {
+      "id": "a1.family-people.son",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They have a ___ and a daughter. (У них сын и дочь. Начните с s.)",
+      "answers": [
+        "son"
+      ],
+      "options": [
+        "son",
+        "children",
+        "mother",
+        "wife"
+      ],
+      "hint": "Начало ответа: so…",
+      "explanation": "Son — сын. Дочь называется daughter.",
+      "vocabularyTerm": "son",
+      "vocabularyMeaning": "сын",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Her ___ is five years old. (Её сыну пять лет. Начните с s.)",
+        "hint": "Начало ответа: so…",
+        "explanation": "Son — сын. Дочь называется daughter."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.son"
+    },
+    {
+      "id": "a1.family-people.daughter",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ goes to school. (Моя дочь ходит в школу. Начните с d.)",
+      "answers": [
+        "daughter"
+      ],
+      "options": [
+        "daughter",
+        "wife",
+        "father",
+        "children"
+      ],
+      "hint": "Начало ответа: daug…",
+      "explanation": "Daughter — дочь. Сын называется son.",
+      "vocabularyTerm": "daughter",
+      "vocabularyMeaning": "дочь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They have one ___. (У них одна дочь. Начните с d.)",
+        "hint": "Начало ответа: daug…",
+        "explanation": "Daughter — дочь. Сын называется son."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.daughter"
+    },
+    {
+      "id": "a1.family-people.wife",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ works at a hospital. (Моя жена работает в больнице. Начните с w.)",
+      "answers": [
+        "wife"
+      ],
+      "options": [
+        "wife",
+        "sister",
+        "mother",
+        "children"
+      ],
+      "hint": "Начало ответа: wi…",
+      "explanation": "Wife — жена. Множественное число: wives.",
+      "vocabularyTerm": "wife",
+      "vocabularyMeaning": "жена",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this your ___? (Это ваша жена? Начните с w.)",
+        "hint": "Начало ответа: wi…",
+        "explanation": "Wife — жена. Множественное число: wives."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.wife"
+    },
+    {
+      "id": "a1.family-people.husband",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Her ___ is a driver. (Её муж — водитель. Начните с h.)",
+      "answers": [
+        "husband"
+      ],
+      "options": [
+        "husband",
+        "wife",
+        "children",
+        "father"
+      ],
+      "hint": "Начало ответа: hus…",
+      "explanation": "Husband — муж.",
+      "vocabularyTerm": "husband",
+      "vocabularyMeaning": "муж",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ cooks dinner. (Мой муж готовит ужин. Начните с h.)",
+        "hint": "Начало ответа: hus…",
+        "explanation": "Husband — муж."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.husband"
+    },
+    {
+      "id": "a1.family-people.children",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They have two ___. (У них двое детей. Начните с c.)",
+      "answers": [
+        "children"
+      ],
+      "options": [
+        "children",
+        "tall",
+        "father",
+        "mother"
+      ],
+      "hint": "Начало ответа: chil…",
+      "explanation": "Children — дети. Это множественное число от child — ребёнок.",
+      "vocabularyTerm": "children",
+      "vocabularyMeaning": "дети",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ are at school. (Дети в школе. Начните с c.)",
+        "hint": "Начало ответа: chil…",
+        "explanation": "Children — дети. Это множественное число от child — ребёнок."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.children"
+    },
+    {
+      "id": "a1.family-people.years-old",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She is ten ___. (Ей десять лет. Два слова. Начните с y.)",
+      "answers": [
+        "years old"
+      ],
+      "options": [
+        "years old",
+        "wife",
+        "son",
+        "children"
+      ],
+      "hint": "Начало ответа: year…",
+      "explanation": "Years old — лет: I am thirty years old. Можно сказать и просто I am thirty.",
+      "vocabularyTerm": "years old",
+      "vocabularyMeaning": "лет (о возрасте)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "How old are you? — I am thirty ___. (Мне тридцать лет. Два слова. Начните с y.)",
+        "hint": "Начало ответа: year…",
+        "explanation": "Years old — лет: I am thirty years old. Можно сказать и просто I am thirty."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.years-old"
+    },
+    {
+      "id": "a1.family-people.tall",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My brother is very ___. (Мой брат очень высокий. Начните с t.)",
+      "answers": [
+        "tall"
+      ],
+      "options": [
+        "tall",
+        "sister",
+        "son",
+        "children"
+      ],
+      "hint": "Начало ответа: ta…",
+      "explanation": "Tall — высокий (о человеке).",
+      "vocabularyTerm": "tall",
+      "vocabularyMeaning": "высокий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She is ___ and has long hair. (Она высокая, у неё длинные волосы. Начните с t.)",
+        "hint": "Начало ответа: ta…",
+        "explanation": "Tall — высокий (о человеке)."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.tall"
+    },
+    {
+      "id": "a1.family-people.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "How ___ are you? (Сколько вам лет?)",
+      "answers": [
+        "old"
+      ],
+      "options": [],
+      "hint": "Это вопрос о возрасте.",
+      "explanation": "How old are you? — Сколько вам лет?",
+      "reviewContext": {
+        "context": "How ___ is your brother? (Сколько лет вашему брату?)",
+        "hint": "Это вопрос о возрасте.",
+        "explanation": "How old is your brother? — Сколько лет вашему брату?"
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.family-people.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "She ___ two children. (У неё двое детей.)",
+      "answers": [
+        "has"
+      ],
+      "options": [],
+      "hint": "Подлежащее she.",
+      "explanation": "She has two children. С she используется has.",
+      "reviewContext": {
+        "context": "He ___ a daughter. (У него есть дочь.)",
+        "hint": "Подлежащее she.",
+        "explanation": "He has a daughter. С he используется has."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.family-people.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Сколько вам лет?»",
+      "answers": [
+        "How old are you?"
+      ],
+      "options": [],
+      "hint": "Начните с How old.",
+      "explanation": "How old are you? — вопрос о возрасте.",
+      "tokens": [
+        "How",
+        "old",
+        "are",
+        "you?"
+      ],
+      "distractors": [
+        "is",
+        "years"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.family-people.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это моя сестра.»",
+      "answers": [
+        "This is my sister."
+      ],
+      "options": [],
+      "hint": "Начните с This is.",
+      "explanation": "This is my sister. This is вводит человека.",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "sister."
+      ],
+      "distractors": [
+        "are",
+        "mine"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.family-people.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «У меня два брата.»",
+      "answers": [
+        "I have two brothers."
+      ],
+      "options": [],
+      "hint": "Brother во множественном числе — brothers.",
+      "explanation": "I have two brothers. После two слово получает -s.",
+      "tokens": [
+        "I",
+        "have",
+        "two",
+        "brothers."
+      ],
+      "distractors": [
+        "has",
+        "brother"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.family-people.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have thirty years. Исправьте фразу.",
+      "answers": [
+        "I am thirty years old",
+        "I am thirty"
+      ],
+      "options": [],
+      "hint": "Возраст называют с be.",
+      "explanation": "I am thirty years old. Возраст называют с be, а не с have.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.family-people.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "She have two children. Исправьте глагол.",
+      "answers": [
+        "She has two children"
+      ],
+      "options": [],
+      "hint": "Подлежащее she.",
+      "explanation": "She has two children. С she используется has.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.family-people.10",
+      "prompt": "Переведите на английский",
+      "context": "Моему брату тридцать лет. Начните с My brother.",
+      "answers": [
+        "My brother is thirty",
+        "My brother is thirty years old"
+      ],
+      "options": [],
+      "hint": "Возраст называют с be.",
+      "explanation": "My brother is thirty. Возраст называют с be.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.family-people.11",
+      "prompt": "Переведите на английский",
+      "context": "У меня есть сестра. Начните с I have.",
+      "answers": [
+        "I have a sister"
+      ],
+      "options": [],
+      "hint": "Перед sister нужен артикль.",
+      "explanation": "I have a sister. Перед одним человеком нужен артикль a.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.family-people.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг спрашивает: “Do you have a brother?” Ответьте: «Да, у меня один брат.» Начните с Yes.",
+      "answers": [
+        "Yes, I have one brother",
+        "Yes, I have a brother"
+      ],
+      "options": [],
+      "hint": "Нужен глагол have.",
+      "explanation": "Yes, I have one brother. Один брат — one brother или a brother.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Скажите одним предложением: «Моему отцу шестьдесят.» Начните с My father.",
+      "answers": [
+        "My father is sixty",
+        "My father is sixty years old"
+      ],
+      "options": [],
+      "hint": "Возраст называют с be.",
+      "explanation": "My father is sixty. Возраст называют с be.",
+      "reviewContext": {
+        "context": "Врач спрашивает возраст вашего отца. Ответьте: «Моему отцу шестьдесят.» Напишите: ___",
+        "hint": "Возраст называют с be.",
+        "explanation": "My father is sixty. Возраст называют с be."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Гость не видит анкету. В анкете: Name: Anna Cole, age: 32\n\nСкажите ему по-английски, сколько лет Anna. Начните с Anna is.",
+      "answers": [
+        "Anna is thirty-two",
+        "Anna is 32",
+        "Anna is thirty-two years old",
+        "Anna is 32 years old"
+      ],
+      "options": [],
+      "hint": "Возьмите возраст из анкеты.",
+      "explanation": "Anna is thirty-two. Возраст называют с be.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Hi! I am Ben. I have a brother and a sister. My brother is twenty and my sister is seventeen.\n\nHow old is Ben’s sister? Answer with the number in digits.",
+      "answers": [
+        "17"
+      ],
+      "options": [
+        "17",
+        "20",
+        "7",
+        "70"
+      ],
+      "hint": "Найдите слово sister.",
+      "explanation": "My sister is seventeen — сестре семнадцать лет.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.family-people.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "This is my family. My mother is a nurse. My father is a driver. My sister is a student.\n\nWhat is the father’s job? Answer with one word.",
+      "answers": [
+        "driver",
+        "a driver"
+      ],
+      "options": [
+        "driver",
+        "nurse",
+        "student",
+        "teacher"
+      ],
+      "hint": "Найдите слова My father.",
+      "explanation": "My father is a driver — отец водитель.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.family-people.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Photo note: The tall man is my husband. The girl is our daughter. She is six.\n\nHow old is the daughter? Write the number in digits.",
+      "answers": [
+        "6"
+      ],
+      "options": [],
+      "hint": "Найдите слово daughter.",
+      "explanation": "The girl is our daughter. She is six — дочери шесть лет.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о семье. Сколько у него детей? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Число названо перед словом children.",
+      "explanation": "Говорящий: two children. У него двое детей.",
+      "transcript": "I have two children, a son and a daughter.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько лет сестре? Напишите цифрами.",
+      "answers": [
+        "25",
+        "twenty-five"
+      ],
+      "options": [],
+      "hint": "Возраст назван в последней реплике.",
+      "explanation": "Вы говорите: She is twenty-five. Сестре 25 лет.",
+      "dialogue": "Anna: Do you have any brothers or sisters?\n\nYou: I have one sister.\n\nAnna: How old is she?\n\nYou: She is twenty-five.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Кто на фото? Напишите одно слово.",
+      "answers": [
+        "aunt",
+        "an aunt",
+        "her aunt"
+      ],
+      "options": [],
+      "hint": "Кейт отвечает No, it is my.",
+      "explanation": "Kate говорит: it is my aunt. На фото её тётя.",
+      "dialogue": "Tom: Is this your mother?\n\nKate: No, it is my aunt. My mother is in the garden.\n\nTom: Nice.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий называет возраст матери. Сколько ей лет? Напишите цифрами.",
+      "answers": [
+        "58",
+        "fifty-eight",
+        "fifty eight"
+      ],
+      "options": [],
+      "hint": "Возраст матери назван после слов my mother is.",
+      "explanation": "Говорящий: my mother is fifty-eight. Матери 58 лет.",
+      "transcript": "My father is sixty and my mother is fifty-eight.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Family list\nMother: Maria, 45\nFather: Tom, 47\nSon: Max, 12\n\nHow old is Max? Write the number in digits.",
+      "answers": [
+        "12"
+      ],
+      "options": [],
+      "hint": "Найдите строку Son.",
+      "explanation": "Son: Max, 12 — сыну Максу 12 лет.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Новая коллега спрашивает: “Do you have children?” Ответьте: «Да, у меня двое детей.» Начните с Yes.",
+      "answers": [
+        "Yes, I have two children",
+        "Yes I have two children"
+      ],
+      "options": [],
+      "hint": "Нужен глагол have.",
+      "explanation": "Yes, I have two children. Два ребёнка — two children.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.family-people.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько лет дочери? Напишите цифрой.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Возраст дочери назван после слов my daughter.",
+      "explanation": "Коллега говорит: my daughter. She is five. Дочери пять лет.",
+      "dialogue": "You: Is that your son?\n\nColleague: Yes, he is nine. And that is my daughter. She is five.\n\nYou: They are nice.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.conversation",
+    "a1.production.self-description",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "This is my sister. She is thirty.",
+  "cluster": "Home and family",
+  "theme": "people",
+  "status": "validated"
+}

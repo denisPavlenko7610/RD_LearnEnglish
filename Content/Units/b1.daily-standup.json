@@ -1,0 +1,536 @@
+{
+  "id": "b1.daily-standup",
+  "level": "B1",
+  "title": "Ежедневный статус работы",
+  "goal": "Сообщить, что уже сделано и что ещё предстоит проверить.",
+  "rule": "Present Perfect связывает завершённое действие с текущим результатом: I've fixed the crash — «Я исправил сбой» (сбой исправлен сейчас). В отрицании haven't + причастие + yet означает, что действие пока не выполнено. Если указан завершённый момент в прошлом, например yesterday, используйте Past Simple: I fixed it yesterday. В вопросе Have you tested the build yet? естественный краткий ответ — Not yet.\n\nI've fixed the crash, but I haven't tested the build yet. — Я исправил сбой, но пока не протестировал сборку.\nI fixed the crash yesterday. — Я исправил сбой вчера.",
+  "canDo": [
+    "Я могу сообщить, что уже исправлено и что ещё предстоит проверить.",
+    "Вспоминать и применять выражения: blocker, on track, wrap up.",
+    "Вспоминать и применять выражения: merge, bug, stand-up.",
+    "Вспоминать и применять выражения: to-do list, time-consuming, roll out."
+  ],
+  "modelPhrase": "I've fixed the crash, but I haven't tested the build yet.",
+  "theme": "work",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "b1.daily-standup.choice",
+      "prompt": "Что Алекс уже сделал?",
+      "context": "Alex: How's the build going? I've fixed the crash, but I haven't tested the build yet.",
+      "answers": [
+        "Fixed the crash"
+      ],
+      "options": [
+        "Fixed the crash",
+        "Tested the build",
+        "Sent it to QA",
+        "Found another crash"
+      ],
+      "hint": "Найдите действие, которое уже завершено.",
+      "explanation": "I've fixed the crash сообщает о завершённом исправлении. Тестирование ещё впереди.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.daily-standup.assembly",
+      "prompt": "Соберите фразу: «Я ещё не протестировал сборку».",
+      "context": "Сообщите коллеге о текущем статусе тестирования.",
+      "answers": [
+        "I haven't tested the build yet."
+      ],
+      "options": [],
+      "tokens": [
+        "I",
+        "haven't",
+        "tested",
+        "the",
+        "build",
+        "yet."
+      ],
+      "hint": "После haven't нужна третья форма глагола; yet ставится в конце.",
+      "explanation": "Haven't tested yet — «пока не протестировал». Конструктор помогает подготовиться к самостоятельному ответу.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.daily-standup.past-simple-choice",
+      "prompt": "Как ответить, если вы говорите о точном завершённом времени вчера?",
+      "context": "Alex: When did you fix the crash?",
+      "answers": [
+        "I fixed it yesterday."
+      ],
+      "options": [
+        "I've fixed it yesterday.",
+        "I fixed it yesterday.",
+        "I've fixed the crash.",
+        "I have fix it yesterday."
+      ],
+      "hint": "Yesterday указывает на завершённый момент в прошлом; используйте Past Simple.",
+      "explanation": "I fixed it yesterday. С завершённым временем yesterday используется Past Simple; Present Perfect подходит, когда важен текущий результат без указанного завершённого времени.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.daily-standup.listening",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Коллега сообщает о состоянии черновика перед завтрашней встречей.",
+      "answers": [
+        "sent it",
+        "sent the draft"
+      ],
+      "options": [],
+      "transcript": "I have finished the draft, but I have not sent it yet. I need to check two names and add the correct date. After that I can email it to our manager. The meeting is tomorrow, so there is still time for her to read it.",
+      "hint": "Вспомните, какое действие названо после but.",
+      "explanation": "Говорящий закончил черновик, но пока не отправил его. Ответ требует успешно запущенного локального аудио; текст можно открыть как отдельную опору для чтения.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.daily-standup.recall",
+      "prompt": "Напишите по-английски, что вы исправили проблему, но пока не протестировали сборку.",
+      "context": "Коллега спрашивает, готова ли сборка к проверке в QA. Вы сообщаете текущий статус.",
+      "answers": [
+        "I've fixed the problem, but I haven't tested the build yet.",
+        "I have fixed the problem, but I have not tested the build yet.",
+        "I've fixed the issue, but I haven't tested the build yet.",
+        "I have fixed the problem, but I haven't tested the build yet.",
+        "I've fixed the problem, but I have not tested the build yet.",
+        "I have fixed the issue, but I haven't tested the build yet.",
+        "I've fixed the issue, but I have not tested the build yet.",
+        "I have fixed the issue, but I have not tested the build yet."
+      ],
+      "options": [],
+      "hint": "Для результата используйте I've fixed; для незавершённого действия — haven't tested ... yet.",
+      "explanation": "Present Perfect связывает исправление с текущим статусом. Yet показывает, что тестирование пока не завершено. С явно указанным завершённым временем, например yesterday, используйте Past Simple: I fixed it yesterday.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.daily-standup.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ fixed the crash, so the app works now.",
+      "answers": [
+        "have"
+      ],
+      "options": [
+        "has",
+        "did",
+        "am",
+        "have"
+      ],
+      "hint": "Present Perfect: результат важен сейчас.",
+      "explanation": "I have fixed the crash — сбой исправлен, приложение работает.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.daily-standup.blocker",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My only ___ is the missing password. (Единственное, что мне мешает, — нет пароля. Начните с b.)",
+      "answers": [
+        "blocker"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bloc…",
+      "explanation": "Blocker — препятствие, блокер. My only blocker is the missing password.",
+      "vocabularyTerm": "blocker",
+      "vocabularyMeaning": "препятствие, блокер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there a ___ we can remove? (Есть препятствие, которое мы можем убрать?. Начните с b.)",
+        "hint": "Начало ответа: bloc…",
+        "explanation": "Blocker — препятствие, блокер. Is there a blocker we can remove?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.blocker"
+    },
+    {
+      "id": "b1.daily-standup.on-track",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The project is ___ for Friday. (Проект идёт по плану к пятнице. Начните с o.)",
+      "answers": [
+        "on track"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on tr…",
+      "explanation": "On track — по плану, в графике. The project is on track for Friday.",
+      "vocabularyTerm": "on track",
+      "vocabularyMeaning": "по плану, в графике",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are we still ___? (Мы всё ещё укладываемся в план?. Начните с o.)",
+        "hint": "Начало ответа: on tr…",
+        "explanation": "On track — по плану, в графике. Are we still on track?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.on-track"
+    },
+    {
+      "id": "b1.daily-standup.wrap-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the report this morning. (Я закончу отчёт сегодня утром. Начните с w.)",
+      "answers": [
+        "wrap up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wrap…",
+      "explanation": "Wrap up — завершить. I will wrap up the report this morning.",
+      "vocabularyTerm": "wrap up",
+      "vocabularyMeaning": "завершить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ the meeting in five minutes. (Давайте закончим встречу через пять минут. Начните с w.)",
+        "hint": "Начало ответа: wrap…",
+        "explanation": "Wrap up — завершить. Let us wrap up the meeting in five minutes."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.wrap-up"
+    },
+    {
+      "id": "b1.daily-standup.in-progress",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The design is still ___. (Дизайн всё ещё в работе. Начните с i.)",
+      "answers": [
+        "in progress"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in pr…",
+      "explanation": "In progress — в работе. The design is still in progress.",
+      "vocabularyTerm": "in progress",
+      "vocabularyMeaning": "в работе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Two tasks are ___. (Две задачи в работе. Начните с i.)",
+        "hint": "Начало ответа: in pr…",
+        "explanation": "In progress — в работе. Two tasks are in progress."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-progress"
+    },
+    {
+      "id": "b1.daily-standup.hand-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the task to Nina. (Я передам задачу Нине. Начните с h.)",
+      "answers": [
+        "hand over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hand…",
+      "explanation": "Hand over — передать (работу, дела). I will hand over the task to Nina.",
+      "vocabularyTerm": "hand over",
+      "vocabularyMeaning": "передать (работу, дела)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ the keys before you leave. (Передайте, пожалуйста, ключи перед уходом. Начните с h.)",
+        "hint": "Начало ответа: hand…",
+        "explanation": "Hand over — передать (работу, дела). Please hand over the keys before you leave."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.hand-over"
+    },
+    {
+      "id": "b1.daily-standup.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я ещё не проверил данные».",
+      "answers": [
+        "I have not checked the data yet."
+      ],
+      "options": [],
+      "hint": "Начните с I have not.",
+      "explanation": "Have not + причастие + yet — действие пока не выполнено.",
+      "tokens": [
+        "I",
+        "have",
+        "not",
+        "checked",
+        "the",
+        "data",
+        "yet."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.daily-standup.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have not tested the new page ___.",
+      "answers": [
+        "yet"
+      ],
+      "options": [
+        "ago",
+        "still",
+        "yet",
+        "already"
+      ],
+      "hint": "В отрицании Present Perfect «ещё не» — yet в конце.",
+      "explanation": "I have not tested it yet — я ещё не проверил.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.daily-standup.merge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have to ___ the two documents. (Мне нужно объединить два документа. Начните с m.)",
+      "answers": [
+        "merge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mer…",
+      "explanation": "Merge — объединить. I have to merge the two documents.",
+      "vocabularyTerm": "merge",
+      "vocabularyMeaning": "объединить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We will ___ the changes tomorrow. (Завтра мы объединим изменения. Начните с m.)",
+        "hint": "Начало ответа: mer…",
+        "explanation": "Merge — объединить. We will merge the changes tomorrow."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.merge"
+    },
+    {
+      "id": "b1.daily-standup.bug",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I fixed a ___ on the login page. (Я исправил ошибку на странице входа. Начните с b.)",
+      "answers": [
+        "bug"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bu…",
+      "explanation": "Bug — ошибка (в программе). I fixed a bug on the login page.",
+      "vocabularyTerm": "bug",
+      "vocabularyMeaning": "ошибка (в программе)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Report every ___ you find. (Сообщайте о каждой найденной ошибке. Начните с b.)",
+        "hint": "Начало ответа: bu…",
+        "explanation": "Bug — ошибка (в программе). Report every bug you find."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.bug"
+    },
+    {
+      "id": "b1.daily-standup.stand-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have a ___ every morning at nine. (У нас планёрка каждое утро в девять. Начните с s.)",
+      "answers": [
+        "stand-up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stan…",
+      "explanation": "Stand-up — короткая планёрка. We have a stand-up every morning at nine.",
+      "vocabularyTerm": "stand-up",
+      "vocabularyMeaning": "короткая планёрка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ should take ten minutes. (Планёрка должна занимать десять минут. Начните с s.)",
+        "hint": "Начало ответа: stan…",
+        "explanation": "Stand-up — короткая планёрка. The stand-up should take ten minutes."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.stand-up"
+    },
+    {
+      "id": "b1.daily-standup.dependency",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This task has a ___ on the design team. (Эта задача зависит от команды дизайна. Начните с d.)",
+      "answers": [
+        "dependency"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depe…",
+      "explanation": "Dependency — зависимость (от другой задачи). This task has a dependency on the design team.",
+      "vocabularyTerm": "dependency",
+      "vocabularyMeaning": "зависимость (от другой задачи)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We cannot start until the ___ is resolved. (Мы не можем начать, пока зависимость не снята. Начните с d.)",
+        "hint": "Начало ответа: depe…",
+        "explanation": "Dependency — зависимость (от другой задачи). We cannot start until the dependency is resolved."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.dependency"
+    },
+    {
+      "id": "b1.daily-standup.pair-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___ to finish the testing? (Можем объединиться в пару, чтобы закончить тестирование?. Начните с p.)",
+      "answers": [
+        "pair up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pair…",
+      "explanation": "Pair up — объединиться в пару. Can we pair up to finish the testing?",
+      "vocabularyTerm": "pair up",
+      "vocabularyMeaning": "объединиться в пару",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "New staff ___ with a mentor. (Новые сотрудники работают в паре с наставником. Начните с p.)",
+        "hint": "Начало ответа: pair…",
+        "explanation": "Pair up — объединиться в пару. New staff pair up with a mentor."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.pair-up"
+    },
+    {
+      "id": "b1.daily-standup.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have finished the report yesterday. Исправьте фразу.",
+      "answers": [
+        "I finished the report yesterday"
+      ],
+      "options": [],
+      "hint": "С yesterday нужен Past Simple.",
+      "explanation": "Указан завершённый момент в прошлом, поэтому Present Perfect не подходит.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.daily-standup.10",
+      "prompt": "Переведите на английский",
+      "context": "Я уже обновил список задач.",
+      "answers": [
+        "I have already updated the task list",
+        "I’ve already updated the task list",
+        "I have updated the task list already",
+        "I’ve updated the task list already"
+      ],
+      "options": [],
+      "hint": "Present Perfect с already.",
+      "explanation": "I have already updated the task list.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.daily-standup.to-do-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Three items are left on my ___. (В моём списке дел осталось три пункта. Начните с t.)",
+      "answers": [
+        "to-do list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to-do…",
+      "explanation": "To-do list — список дел. Three items are left on my to-do list.",
+      "vocabularyTerm": "to-do list",
+      "vocabularyMeaning": "список дел",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I write a ___ every morning. (Каждое утро я пишу список дел. Начните с t.)",
+        "hint": "Начало ответа: to-do…",
+        "explanation": "To-do list — список дел. I write a to-do list every morning."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.to-do-list"
+    },
+    {
+      "id": "b1.daily-standup.time-consuming",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The data check is very ___. (Проверка данных отнимает много времени. Начните с t.)",
+      "answers": [
+        "time-consuming"
+      ],
+      "options": [],
+      "hint": "Начало ответа: time…",
+      "explanation": "Time-consuming — отнимающий много времени. The data check is very time-consuming.",
+      "vocabularyTerm": "time-consuming",
+      "vocabularyMeaning": "отнимающий много времени",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this task ___? (Эта задача долгая?. Начните с t.)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Time-consuming — отнимающий много времени. Is this task time-consuming?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.time-consuming"
+    },
+    {
+      "id": "b1.daily-standup.roll-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the update on Monday. (Мы выпустим обновление в понедельник. Начните с r.)",
+      "answers": [
+        "roll out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: roll…",
+      "explanation": "Roll out — выпустить, развернуть. We will roll out the update on Monday.",
+      "vocabularyTerm": "roll out",
+      "vocabularyMeaning": "выпустить, развернуть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "They plan to ___ the new app in stages. (Они планируют выпускать приложение поэтапно. Начните с r.)",
+        "hint": "Начало ответа: roll…",
+        "explanation": "Roll out — выпустить, развернуть. They plan to roll out the new app in stages."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.roll-out"
+    },
+    {
+      "id": "b1.daily-standup.tick-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I can ___ two tasks today. (Сегодня я могу отметить две задачи как выполненные. Начните с t.)",
+      "answers": [
+        "tick off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tick…",
+      "explanation": "Tick off — отметить как выполненное. I can tick off two tasks today.",
+      "vocabularyTerm": "tick off",
+      "vocabularyMeaning": "отметить как выполненное",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ each step when it is done. (Отмечайте каждый шаг, когда он выполнен. Начните с t.)",
+        "hint": "Начало ответа: tick…",
+        "explanation": "Tick off — отметить как выполненное. Please tick off each step when it is done."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.tick-off"
+    },
+    {
+      "id": "b1.daily-standup.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Stand-up notes: Alex has finished the login page. He has not tested it on phones yet. Mia is waiting for the new icons, so she cannot start the menu.\n\nWhat has Alex not done yet? Answer with a short phrase.",
+      "answers": [
+        "tested it on phones",
+        "tested the login page on phones",
+        "tested it"
+      ],
+      "options": [],
+      "hint": "Найдите has not.",
+      "explanation": "He has not tested it on phones yet.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.daily-standup.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "На утренней планёрке расскажите о своём статусе. Напишите 2–3 предложения. Рубрика: что уже сделано (Present Perfect), что ещё нет (have not … yet) и есть ли препятствие.",
+      "answers": [
+        "I have finished the first draft of the report. I have not checked the figures yet. My only blocker is the missing sales data."
+      ],
+      "options": [],
+      "hint": "Начните с I have finished…",
+      "explanation": "Present Perfect сообщает результат, not … yet — незавершённое, blocker — препятствие.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ]
+}

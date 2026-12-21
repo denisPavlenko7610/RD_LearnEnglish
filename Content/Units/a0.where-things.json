@@ -1,0 +1,409 @@
+{
+  "id": "a0.where-things",
+  "level": "A0",
+  "title": "Где что лежит",
+  "goal": "Спросить, где вещь, и сказать, где она лежит.",
+  "rule": "Where is the key? — «Где ключ?» Ответ: It's on the table. — «Он на столе». On — «на», in — «в»: on the table, in the bag. Key — ключ, bag — сумка, phone — телефон, book — книга, table — стол. Here — «здесь», there — «там». Читаются: key [ки], bag [бэг], phone [фоун], book [бук], table [тэйбл], here [хиэ].\n\nWhere is my phone? — Где мой телефон?\nIt's in the bag. — Он в сумке.",
+  "exercises": [
+    {
+      "id": "a0.where-things.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «ключ»?",
+      "answers": [
+        "Key"
+      ],
+      "options": [
+        "Key",
+        "Bag",
+        "Book",
+        "Phone"
+      ],
+      "hint": "Слово читается [ки].",
+      "explanation": "Key — «ключ».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «сумка»?",
+      "answers": [
+        "Bag"
+      ],
+      "options": [
+        "Bag",
+        "Key",
+        "Book",
+        "Table"
+      ],
+      "hint": "Слово читается [бэг].",
+      "explanation": "Bag — «сумка».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Phone"
+      ],
+      "options": [
+        "Phone",
+        "Book",
+        "Bag",
+        "Key"
+      ],
+      "hint": "Слушайте начало слова.",
+      "explanation": "Phone — «телефон». Читается [фоун].",
+      "transcript": "Phone",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «книга»?",
+      "answers": [
+        "Book"
+      ],
+      "options": [
+        "Book",
+        "Table",
+        "Phone",
+        "Bag"
+      ],
+      "hint": "Слово читается [бук].",
+      "explanation": "Book — «книга».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «стол»?",
+      "answers": [
+        "Table"
+      ],
+      "options": [
+        "Table",
+        "Book",
+        "Key",
+        "Bag"
+      ],
+      "hint": "Слово читается [тэйбл].",
+      "explanation": "Table — «стол».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ищет Анна?",
+      "answers": [
+        "Phone."
+      ],
+      "options": [
+        "Phone.",
+        "Key.",
+        "Bag.",
+        "Book."
+      ],
+      "hint": "Слово в вопросе Анны.",
+      "explanation": "Phone — «телефон». Анна спрашивает: Where is my phone?",
+      "dialogue": "Anna: Where is my phone?\n\nBen: It's on the table.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Моя сумка.»",
+      "answers": [
+        "My bag"
+      ],
+      "options": [],
+      "hint": "Начните со слова my.",
+      "explanation": "My bag. My — «моя».",
+      "tokens": [
+        "My",
+        "bag"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.where-things.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «Где ключ?»",
+      "answers": [
+        "Where is the key?"
+      ],
+      "options": [
+        "Where is the key?",
+        "Where is the bag?",
+        "Where is the book?",
+        "Here is the key."
+      ],
+      "hint": "Вопрос начинается с where — «где».",
+      "explanation": "Where is the key? — «Где ключ?»",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Where is my bag?"
+      ],
+      "options": [
+        "Where is my bag?",
+        "Where is my key?",
+        "Where is my book?",
+        "Where is my phone?"
+      ],
+      "hint": "Слушайте последнее слово.",
+      "explanation": "Where is my bag? — «Где моя сумка?»",
+      "transcript": "Where is my bag?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «в сумке»?",
+      "answers": [
+        "in the bag"
+      ],
+      "options": [
+        "in the bag",
+        "on the bag",
+        "in the book",
+        "on the table"
+      ],
+      "hint": "In — «в», bag — «сумка».",
+      "explanation": "In the bag — «в сумке». In — «в».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "On the table."
+      ],
+      "options": [
+        "On the table.",
+        "In the bag.",
+        "On the book.",
+        "In the book."
+      ],
+      "hint": "Слушайте первое слово.",
+      "explanation": "On the table. — «На столе». On — «на».",
+      "transcript": "On the table.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.12",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Где ключ?",
+      "answers": [
+        "On the table.",
+        "It's on the table."
+      ],
+      "options": [
+        "On the table.",
+        "In the bag.",
+        "On the book.",
+        "Here."
+      ],
+      "hint": "Бен говорит: «на столе».",
+      "explanation": "On the table — «на столе». Бен говорит: It's on the table.",
+      "dialogue": "Anna: Where is my key?\n\nBen: It's on the table.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.13",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Где мой ключ?»",
+      "answers": [
+        "Where is my key?"
+      ],
+      "options": [],
+      "hint": "Вопрос начинается с where.",
+      "explanation": "Where is my key? — «Где мой ключ?»",
+      "tokens": [
+        "Where",
+        "is",
+        "my",
+        "key?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.where-things.14",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Он на столе.»",
+      "answers": [
+        "It's on the table",
+        "It is on the table"
+      ],
+      "options": [],
+      "hint": "Начните с it's.",
+      "explanation": "It's on the table. — «Он на столе».",
+      "tokens": [
+        "It's",
+        "on",
+        "the",
+        "table"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.where-things.15",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «здесь»?",
+      "answers": [
+        "Here"
+      ],
+      "options": [
+        "Here",
+        "There",
+        "Where",
+        "Key"
+      ],
+      "hint": "Слово читается [хиэ].",
+      "explanation": "Here — «здесь», there — «там».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.16",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "It's in the bag."
+      ],
+      "options": [
+        "It's in the bag.",
+        "It's on the bag.",
+        "It's in the book.",
+        "It's on the table."
+      ],
+      "hint": "Слушайте предлог и последнее слово.",
+      "explanation": "It's in the bag. — «Он в сумке».",
+      "transcript": "It's in the bag.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Где телефон?",
+      "answers": [
+        "In the bag.",
+        "It's in the bag."
+      ],
+      "options": [
+        "In the bag.",
+        "On the table.",
+        "On the book.",
+        "Here."
+      ],
+      "hint": "Предлог in — «в».",
+      "explanation": "In the bag — «в сумке». Майя говорит: It's in the bag.",
+      "dialogue": "Tom: Where is my phone?\n\nMaya: It's in the bag.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.phone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where is my ___? (Где мой телефон? Начните с p.)",
+      "answers": [
+        "phone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ph…",
+      "explanation": "Phone — «телефон». Читается [фоун].",
+      "vocabularyTerm": "phone",
+      "vocabularyMeaning": "телефон",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have my ___ in my bag. (Мой телефон в моей сумке. Начните с p.)",
+        "hint": "Начало ответа: ph…",
+        "explanation": "Phone — «телефон». Читается [фоун]."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.phone"
+    },
+    {
+      "id": "a0.where-things.18",
+      "prompt": "Переведите на английский",
+      "context": "Где мой телефон?",
+      "answers": [
+        "Where is my phone?"
+      ],
+      "options": [],
+      "hint": "Начните с where.",
+      "explanation": "Where is my phone? — «Где мой телефон?»",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.where-things.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Where is my book?"
+      ],
+      "options": [
+        "Where is my book?",
+        "Where is my key?",
+        "Where is my bag?",
+        "Where is my phone?"
+      ],
+      "hint": "Слушайте последнее слово.",
+      "explanation": "Where is my book? — «Где моя книга?»",
+      "transcript": "Where is my book?",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.where-things.20",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Он в сумке.»",
+      "answers": [
+        "It's in the bag",
+        "It is in the bag"
+      ],
+      "options": [],
+      "hint": "Начните с it's.",
+      "explanation": "It's in the bag. — «Он в сумке».",
+      "tokens": [
+        "It's",
+        "in",
+        "the",
+        "bag"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "It's on the table.",
+  "theme": "home",
+  "status": "validated",
+  "canDo": [
+    "назвать ключ, сумку, телефон, книгу и стол: key, bag, phone, book, table.",
+    "спросить, где вещь, и сказать, где она лежит: Where is my key? It’s on the table.",
+    "сказать, где телефон или книга: It’s in the bag. It’s on the table."
+  ]
+}

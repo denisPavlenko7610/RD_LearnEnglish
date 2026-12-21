@@ -1,0 +1,825 @@
+{
+  "id": "a1.services",
+  "level": "A1",
+  "title": "Кафе и простые просьбы",
+  "goal": "Заказать еду и напиток, понять цену, заплатить и вежливо отказаться от лишнего.",
+  "rule": "Can I have ...? — простая вежливая просьба. Порцию в кафе называют с артиклем: a coffee, a tea, a sandwich. Воду и сахар посчитать нельзя, поэтому some water, some sugar. Would you like …? — «Хотите …?». How much is …? — «Сколько стоит …?». Для русскоязычных: артикль нужен перед исчисляемым предметом, а несколько предметов получают -s или -es (two sandwiches).\n\nCan I have a coffee, please?\nI would like an apple.",
+  "exercises": [
+    {
+      "id": "a1.services.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like ___ apple.",
+      "answers": [
+        "an"
+      ],
+      "options": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "hint": "Ориентируйтесь на первый звук следующего слова.",
+      "explanation": "Apple начинается с гласного звука, поэтому an apple.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Can I ___ a coffee, please?",
+      "answers": [
+        "have"
+      ],
+      "options": [],
+      "hint": "Это устойчивый способ попросить что-то.",
+      "explanation": "Can I have a coffee, please?",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.03",
+      "prompt": "Переведите на английский",
+      "context": "Спасибо.",
+      "answers": [
+        "Thank you",
+        "Thanks"
+      ],
+      "options": [],
+      "hint": "Подойдёт и полная, и короткая повседневная форма.",
+      "explanation": "Thank you и Thanks — стандартные способы поблагодарить.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.04",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Tea costs three pounds. Coffee costs four pounds.\n\nHow much is the coffee? Answer with the amount in words.",
+      "answers": [
+        "four pounds"
+      ],
+      "options": [
+        "four pounds",
+        "three pounds",
+        "five pounds",
+        "two pounds"
+      ],
+      "hint": "Найдите цену coffee.",
+      "explanation": "Coffee costs four pounds.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.dialogue.coffee-order",
+      "prompt": "Прочитайте диалог и выберите ответ",
+      "context": "What size coffee does Kate order? Answer with one word.",
+      "answers": [
+        "small"
+      ],
+      "options": [
+        "small",
+        "medium",
+        "large",
+        "big"
+      ],
+      "hint": "Размер указан сразу перед словом coffee.",
+      "explanation": "Small — маленький размер. To go значит «с собой» и не относится к размеру.",
+      "dialogue": "Sam: Hi. What can I get you?\n\nKate: A small coffee, please. To go.\n\nSam: Sure. Anything else?\n\nKate: No, that’s all. Thanks.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.menu",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I see the ___, please? (Можно посмотреть меню? Начните с m.)",
+      "answers": [
+        "menu"
+      ],
+      "options": [
+        "menu",
+        "sandwich",
+        "juice",
+        "expensive"
+      ],
+      "hint": "Начало ответа: me…",
+      "explanation": "Menu — список блюд и напитков в кафе или ресторане.",
+      "vocabularyTerm": "menu",
+      "vocabularyMeaning": "меню",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ has soup, salad and sandwiches. (В меню есть суп, салат и сэндвичи. Начните с m.)",
+        "hint": "Начало ответа: me…",
+        "explanation": "Menu — список блюд и напитков в кафе или ресторане."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.menu"
+    },
+    {
+      "id": "a1.services.order",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ready to ___. (Я готов сделать заказ. Начните с o.)",
+      "answers": [
+        "order"
+      ],
+      "options": [
+        "order",
+        "sandwich",
+        "juice",
+        "menu"
+      ],
+      "hint": "Начало ответа: or…",
+      "explanation": "Order — заказывать еду или напитки. Ready to order — готов сделать заказ.",
+      "vocabularyTerm": "order",
+      "vocabularyMeaning": "заказывать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We can ___ at the counter. (Мы можем сделать заказ у стойки. Начните с o.)",
+        "hint": "Начало ответа: or…",
+        "explanation": "Order — заказывать еду или напитки. Ready to order — готов сделать заказ."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.order"
+    },
+    {
+      "id": "a1.services.waiter",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ brings the menu. (Официант приносит меню. Начните с w.)",
+      "answers": [
+        "waiter"
+      ],
+      "options": [
+        "waiter",
+        "sugar",
+        "cheap",
+        "salad"
+      ],
+      "hint": "Начало ответа: wai…",
+      "explanation": "Waiter — официант. Женский вариант: waitress.",
+      "vocabularyTerm": "waiter",
+      "vocabularyMeaning": "официант",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Excuse me, ___! Can we pay? (Простите, официант! Можно расплатиться? Начните с w.)",
+        "hint": "Начало ответа: wai…",
+        "explanation": "Waiter — официант. Женский вариант: waitress."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.waiter"
+    },
+    {
+      "id": "a1.services.sandwich",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like a cheese ___. (Я бы хотел сэндвич с сыром. Начните с s.)",
+      "answers": [
+        "sandwich"
+      ],
+      "options": [
+        "sandwich",
+        "waiter",
+        "menu",
+        "juice"
+      ],
+      "hint": "Начало ответа: sand…",
+      "explanation": "Sandwich — два ломтика хлеба с начинкой. Множественное число: sandwiches.",
+      "vocabularyTerm": "sandwich",
+      "vocabularyMeaning": "сэндвич",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ and a tea, please. (Сэндвич и чай, пожалуйста. Начните с s.)",
+        "hint": "Начало ответа: sand…",
+        "explanation": "Sandwich — два ломтика хлеба с начинкой. Множественное число: sandwiches."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.sandwich"
+    },
+    {
+      "id": "a1.services.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «меню»?",
+      "answers": [
+        "menu"
+      ],
+      "options": [],
+      "hint": "Начало ответа: me…",
+      "explanation": "Пары: menu — меню; order — заказывать; waiter — официант; sandwich — сэндвич.",
+      "pairs": [
+        {
+          "left": "menu",
+          "right": "меню"
+        },
+        {
+          "left": "order",
+          "right": "заказывать"
+        },
+        {
+          "left": "waiter",
+          "right": "официант"
+        },
+        {
+          "left": "sandwich",
+          "right": "сэндвич"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.salad",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will have a green ___. (Я возьму зелёный салат. Начните с s.)",
+      "answers": [
+        "salad"
+      ],
+      "options": [
+        "salad",
+        "juice",
+        "menu",
+        "expensive"
+      ],
+      "hint": "Начало ответа: sa…",
+      "explanation": "Salad — блюдо из овощей. Один салат: a salad.",
+      "vocabularyTerm": "salad",
+      "vocabularyMeaning": "салат",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ comes with bread. (Салат подаётся с хлебом. Начните с s.)",
+        "hint": "Начало ответа: sa…",
+        "explanation": "Salad — блюдо из овощей. Один салат: a salad."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.salad"
+    },
+    {
+      "id": "a1.services.juice",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have a glass of orange ___? (Можно стакан апельсинового сока? Начните с j.)",
+      "answers": [
+        "juice"
+      ],
+      "options": [
+        "juice",
+        "salad",
+        "cheap",
+        "sugar"
+      ],
+      "hint": "Начало ответа: ju…",
+      "explanation": "Juice — сок. Слово несчитаемое: some juice, a glass of juice.",
+      "vocabularyTerm": "juice",
+      "vocabularyMeaning": "сок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not drink ___ in the evening. (Вечером я не пью сок. Начните с j.)",
+        "hint": "Начало ответа: ju…",
+        "explanation": "Juice — сок. Слово несчитаемое: some juice, a glass of juice."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.juice"
+    },
+    {
+      "id": "a1.services.sugar",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Would you like some ___ in your tea? (Хотите сахар в чай? Начните с s.)",
+      "answers": [
+        "sugar"
+      ],
+      "options": [
+        "sugar",
+        "juice",
+        "waiter",
+        "salad"
+      ],
+      "hint": "Начало ответа: su…",
+      "explanation": "Sugar — сахар. Слово несчитаемое: some sugar.",
+      "vocabularyTerm": "sugar",
+      "vocabularyMeaning": "сахар",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not take ___ in coffee. (Я не кладу сахар в кофе. Начните с s.)",
+        "hint": "Начало ответа: su…",
+        "explanation": "Sugar — сахар. Слово несчитаемое: some sugar."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.sugar"
+    },
+    {
+      "id": "a1.services.cheap",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This café is ___. Lunch is only four pounds. (Это кафе недорогое. Обед стоит четыре фунта. Начните с c.)",
+      "answers": [
+        "cheap"
+      ],
+      "options": [
+        "cheap",
+        "sugar",
+        "menu",
+        "salad"
+      ],
+      "hint": "Начало ответа: ch…",
+      "explanation": "Cheap — недорогой, дешёвый. Противоположное слово — expensive.",
+      "vocabularyTerm": "cheap",
+      "vocabularyMeaning": "дешёвый, недорогой",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Tea is ___, but coffee costs more. (Чай дешёвый, а кофе стоит дороже. Начните с c.)",
+        "hint": "Начало ответа: ch…",
+        "explanation": "Cheap — недорогой, дешёвый. Противоположное слово — expensive."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.cheap"
+    },
+    {
+      "id": "a1.services.expensive",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This restaurant is ___. A salad costs fifteen pounds. (Этот ресторан дорогой. Салат стоит пятнадцать фунтов. Начните с e.)",
+      "answers": [
+        "expensive"
+      ],
+      "options": [
+        "expensive",
+        "sandwich",
+        "order",
+        "cheap"
+      ],
+      "hint": "Начало ответа: expe…",
+      "explanation": "Expensive — дорогой. Не путайте: cost — стоить, expensive — дорогой.",
+      "vocabularyTerm": "expensive",
+      "vocabularyMeaning": "дорогой",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The coffee is nice, but it is ___. (Кофе вкусный, но дорогой. Начните с e.)",
+        "hint": "Начало ответа: expe…",
+        "explanation": "Expensive — дорогой. Не путайте: cost — стоить, expensive — дорогой."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.expensive"
+    },
+    {
+      "id": "a1.services.how-much",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ is the tea? (Сколько стоит чай? Два слова. Начните с h.)",
+      "answers": [
+        "how much"
+      ],
+      "options": [
+        "how much",
+        "a glass of water",
+        "a cup of tea",
+        "juice"
+      ],
+      "hint": "Начало ответа: how…",
+      "explanation": "How much is …? — вопрос о цене. How much are …? — если предметов несколько.",
+      "vocabularyTerm": "how much",
+      "vocabularyMeaning": "сколько стоит",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ is a sandwich and a coffee? (Сколько стоят сэндвич и кофе? Два слова. Начните с h.)",
+        "hint": "Начало ответа: how…",
+        "explanation": "How much is …? — вопрос о цене. How much are …? — если предметов несколько."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.how-much"
+    },
+    {
+      "id": "a1.services.a-cup-of-tea",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like ___, please. (Мне чашку чая. Четыре слова. Начните с a.)",
+      "answers": [
+        "a cup of tea"
+      ],
+      "options": [
+        "a cup of tea",
+        "a glass of water",
+        "how much",
+        "menu"
+      ],
+      "hint": "Начало ответа: a cup…",
+      "explanation": "A cup of tea — чашка чая. Tea несчитаемое, поэтому считают чашки: two cups of tea.",
+      "vocabularyTerm": "a cup of tea",
+      "vocabularyMeaning": "чашка чая",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She drinks ___ every morning. (Каждое утро она пьёт чашку чая. Четыре слова. Начните с a.)",
+        "hint": "Начало ответа: a cup…",
+        "explanation": "A cup of tea — чашка чая. Tea несчитаемое, поэтому считают чашки: two cups of tea."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.a-cup-of-tea"
+    },
+    {
+      "id": "a1.services.a-glass-of-water",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have ___, please? (Можно стакан воды? Четыре слова. Начните с a.)",
+      "answers": [
+        "a glass of water"
+      ],
+      "options": [
+        "a glass of water",
+        "a cup of tea",
+        "how much",
+        "sugar"
+      ],
+      "hint": "Начало ответа: a glass…",
+      "explanation": "A glass of water — стакан воды. Water несчитаемое, поэтому порцию называют через a glass of.",
+      "vocabularyTerm": "a glass of water",
+      "vocabularyMeaning": "стакан воды",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He drinks ___ after running. (Он пьёт стакан воды после бега. Четыре слова. Начните с a.)",
+        "hint": "Начало ответа: a glass…",
+        "explanation": "A glass of water — стакан воды. Water несчитаемое, поэтому порцию называют через a glass of."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.a-glass-of-water"
+    },
+    {
+      "id": "a1.services.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like ___ water.",
+      "answers": [
+        "some"
+      ],
+      "options": [
+        "some",
+        "a",
+        "an",
+        "many"
+      ],
+      "hint": "Water нельзя посчитать на штуки.",
+      "explanation": "Some water — немного воды. Water несчитаемое, поэтому a и an не нужны.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have ___ sandwich, please?",
+      "answers": [
+        "a"
+      ],
+      "options": [
+        "a",
+        "an",
+        "two",
+        "much"
+      ],
+      "hint": "Sandwich — один предмет, начинается с согласного звука.",
+      "explanation": "A sandwich — один сэндвич. Перед согласным звуком используется a.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Would you like ___ sugar?",
+      "answers": [
+        "some"
+      ],
+      "options": [
+        "some",
+        "many",
+        "a",
+        "an"
+      ],
+      "hint": "Sugar нельзя посчитать на штуки.",
+      "explanation": "Would you like some sugar? Перед несчитаемым словом в предложении используется some.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.08",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "How ___ is the tea? (Сколько стоит чай?)",
+      "answers": [
+        "much"
+      ],
+      "options": [],
+      "hint": "Вопрос о цене начинается с How.",
+      "explanation": "How much is the tea? — стандартный вопрос о цене.",
+      "reviewContext": {
+        "context": "How ___ is a sandwich? (Сколько стоит сэндвич?)",
+        "hint": "Вопрос о цене начинается с How.",
+        "explanation": "How much is a sandwich? — вопрос о цене."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.09",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Two ___, please. (Два сэндвича.)",
+      "answers": [
+        "sandwiches"
+      ],
+      "options": [],
+      "hint": "После ch во множественном числе добавляется -es.",
+      "explanation": "Sandwiches — множественное число от sandwich. После ch нужно -es.",
+      "reviewContext": {
+        "context": "We would like three ___, please. (Нам три сэндвича.)",
+        "hint": "После ch во множественном числе добавляется -es.",
+        "explanation": "Sandwiches — множественное число от sandwich. После ch нужно -es."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Можно мне чай, пожалуйста?»",
+      "answers": [
+        "Can I have a tea, please?"
+      ],
+      "options": [],
+      "hint": "Начните с Can I have.",
+      "explanation": "Can I have a tea, please? — вежливая просьба.",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "a",
+        "tea,",
+        "please?"
+      ],
+      "distractors": [
+        "an",
+        "has"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.services.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Сколько стоит чай?»",
+      "answers": [
+        "How much is the tea?"
+      ],
+      "options": [],
+      "hint": "Начните с How much.",
+      "explanation": "How much is the tea? — вопрос о цене.",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "the",
+        "tea?"
+      ],
+      "distractors": [
+        "many",
+        "are"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.services.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I would like a water. Исправьте слово перед water.",
+      "answers": [
+        "I would like some water"
+      ],
+      "options": [],
+      "hint": "Water несчитаемое.",
+      "explanation": "I would like some water. Перед несчитаемым словом ставится some, а не a.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Can I have two coffee? Исправьте слово coffee.",
+      "answers": [
+        "Can I have two coffees"
+      ],
+      "options": [],
+      "hint": "После two нужно множественное число.",
+      "explanation": "Two coffees — два кофе. После числа существительное получает -s.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.14",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Menu:\nTea £2\nCoffee £3\nSandwich £4\nSalad £5\n\nHow much are a coffee and a sandwich together? Answer with the number in digits.",
+      "answers": [
+        "7",
+        "£7"
+      ],
+      "options": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "hint": "Сложите цены кофе и сэндвича.",
+      "explanation": "Coffee — £3, sandwich — £4. Вместе £7.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Notice: Today the soup is finished. Please choose a salad or a sandwich.\n\nIs there soup today? Answer with yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [
+        "no",
+        "yes"
+      ],
+      "hint": "Слово finished означает, что суп закончился.",
+      "explanation": "Soup is finished — супа нет. Ответ no.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.services.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Гость заказывает кофе. Сколько фунтов нужно заплатить? Напишите цифрой.",
+      "answers": [
+        "6",
+        "£6",
+        "six"
+      ],
+      "options": [],
+      "hint": "Цена названа после слов That is.",
+      "explanation": "Говорящий: That is six pounds. Нужно заплатить 6 фунтов.",
+      "transcript": "Two coffees, please. That is six pounds.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.17",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Что гость заказал к чаю? Напишите одно слово.",
+      "answers": [
+        "salad"
+      ],
+      "options": [],
+      "hint": "Гость называет второй предмет после and.",
+      "explanation": "Гость говорит: A tea and a salad. Ко второму предмету — salad.",
+      "dialogue": "Waiter: Hello. What would you like?\n\nGuest: A tea and a salad, please.\n\nWaiter: Anything else?\n\nGuest: No, thank you.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.18",
+      "prompt": "Переведите на английский",
+      "context": "Сколько стоит кофе? Начните с How much is the.",
+      "answers": [
+        "How much is the coffee"
+      ],
+      "options": [],
+      "hint": "Вопрос о цене начинается с How much.",
+      "explanation": "How much is the coffee? — Сколько стоит кофе?",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.19",
+      "prompt": "Переведите на английский",
+      "context": "Мне, пожалуйста, сэндвич. Начните с Can I have a.",
+      "answers": [
+        "Can I have a sandwich, please",
+        "Can I have a sandwich please"
+      ],
+      "options": [],
+      "hint": "Перед sandwich нужен артикль a.",
+      "explanation": "Can I have a sandwich, please? — вежливая просьба.",
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.services.20",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Официант спрашивает: “Anything else?” Ответьте: «Нет, спасибо.»",
+      "answers": [
+        "No, thank you",
+        "No, thanks",
+        "No thank you",
+        "No thanks"
+      ],
+      "options": [],
+      "hint": "Короткий вежливый отказ.",
+      "explanation": "No, thank you. — вежливый отказ. No, thanks. — разговорный вариант.",
+      "reviewContext": {
+        "context": "Кассир спрашивает: “Would you like anything else?” Ответьте: «Нет, спасибо.» Напишите: ___",
+        "hint": "Короткий вежливый отказ.",
+        "explanation": "No, thank you. — вежливый отказ. No, thanks. — разговорный вариант."
+      },
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите заказ: «Я бы хотел чай и салат, пожалуйста.» Начните с I would like.",
+      "answers": [
+        "I would like a tea and a salad, please",
+        "I would like a tea and a salad please"
+      ],
+      "options": [],
+      "hint": "Перед tea и salad нужен артикль a.",
+      "explanation": "I would like a tea and a salad, please. Would like — вежливое «хотел бы».",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.22",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит меню. В меню: Soup £4\n\nСкажите ему по-английски цену супа. Начните с The soup is.",
+      "answers": [
+        "The soup is £4",
+        "The soup is 4 pounds",
+        "The soup is four pounds"
+      ],
+      "options": [],
+      "hint": "Возьмите цену из меню.",
+      "explanation": "The soup is £4. Цена супа — четыре фунта.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.23",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Гость заказывает еду. Что он берёт к сэндвичу? Напишите одно слово.",
+      "answers": [
+        "water"
+      ],
+      "options": [],
+      "hint": "Напиток назван перед словом and.",
+      "explanation": "Говорящий: Some water and a sandwich. К сэндвичу гость берёт воду.",
+      "transcript": "Some water and a sandwich, please. That is five pounds.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Menu:\nSoup £4\nPasta £6\nJuice £2\n\nHow much are the soup and the juice together? Write the number in digits.",
+      "answers": [
+        "6",
+        "£6"
+      ],
+      "options": [],
+      "hint": "Сложите цены супа и сока.",
+      "explanation": "Soup — £4, juice — £2. Вместе £6.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.25",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы в кафе. Попросите воду: «Можно мне воды, пожалуйста?» Используйте some.",
+      "answers": [
+        "Can I have some water, please",
+        "Can I have some water please"
+      ],
+      "options": [],
+      "hint": "Water несчитаемое, нужно some.",
+      "explanation": "Can I have some water, please? — вежливая просьба о воде.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.services.26",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Есть ли сегодня кофе? Напишите yes или no.",
+      "answers": [
+        "yes"
+      ],
+      "options": [],
+      "hint": "Официант отвечает Yes, we do.",
+      "explanation": "Yes, we do — да, кофе есть.",
+      "dialogue": "Waiter: Sorry, we have no tea today.\n\nGuest: OK. Do you have coffee?\n\nWaiter: Yes, we do.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.transactions",
+    "a1.reading.orientation",
+    "a1.listening.short-statements",
+    "a1.interaction.information",
+    "a1.writing.messages",
+    "a1.mediation.relay"
+  ],
+  "modelPhrase": "Can I have a coffee and a sandwich, please?",
+  "cluster": "Food and shopping",
+  "theme": "food",
+  "status": "validated"
+}

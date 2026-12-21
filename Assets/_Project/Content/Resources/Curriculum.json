@@ -403,7 +403,7 @@
       "descriptors": [],
       "modelPhrase": "Hello! Thank you. Goodbye!",
       "theme": "people",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "поздороваться и пожелать доброго утра: Hello! Good morning!",
         "поблагодарить, попрощаться и вежливо попросить: Thank you. Goodbye. Water, please.",
@@ -820,7 +820,7 @@
       "descriptors": [],
       "modelPhrase": "Hello! My name is Anna.",
       "theme": "people",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "сказать, как вас зовут, и спросить имя: My name is Anna. What’s your name?",
         "спросить «Откуда вы?» и сказать, откуда вы: Where are you from? I’m from Poland.",
@@ -1227,7 +1227,7 @@
       "descriptors": [],
       "modelPhrase": "Coffee, please.",
       "theme": "food",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "заказать кофе, чай или воду: Coffee, please.",
         "вежливо попросить напиток и поблагодарить: Can I have tea, please? Thank you.",
@@ -1630,7 +1630,7 @@
       "descriptors": [],
       "modelPhrase": "Two coffees, please.",
       "theme": "food",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "считать от одного до пяти: one, two, three, four, five.",
         "считать от шести до десяти: six, seven, eight, nine, ten.",
@@ -2035,7 +2035,7 @@
       "descriptors": [],
       "modelPhrase": "This is my family.",
       "theme": "people",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "назвать маму, папу, брата и сестру: mother, father, brother, sister.",
         "представить близких и друга: This is my brother. This is my friend.",
@@ -2436,7 +2436,7 @@
       "descriptors": [],
       "modelPhrase": "Today is Friday.",
       "theme": "time",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "назвать дни с понедельника по пятницу: Monday, Tuesday, Wednesday, Thursday, Friday.",
         "назвать выходные и сказать, какой сегодня день: Saturday, Sunday. Today is Friday.",
@@ -2845,7 +2845,7 @@
       "descriptors": [],
       "modelPhrase": "It's on the table.",
       "theme": "home",
-      "status": "draft",
+      "status": "validated",
       "canDo": [
         "назвать ключ, сумку, телефон, книгу и стол: key, bag, phone, book, table.",
         "спросить, где вещь, и сказать, где она лежит: Where is my key? It’s on the table.",
@@ -5187,8 +5187,7 @@
           "context": "Чья это сумка? Напишите имя.",
           "answers": [
             "Anna",
-            "Anna’s",
-            "Anna's"
+            "Anna’s"
           ],
           "options": [],
           "hint": "Коллега называет имя после слов It is.",
@@ -5925,8 +5924,7 @@
           "context": "Он не работает по субботам. Начните с He.",
           "answers": [
             "He doesn't work on Saturdays",
-            "He does not work on Saturdays",
-            "He doesn’t work on Saturdays"
+            "He does not work on Saturdays"
           ],
           "options": [],
           "hint": "После doesn’t глагол без -s.",
@@ -5959,8 +5957,7 @@
           "context": "Коллега спрашивает: “Do you work on Saturdays?” Ответьте: «Нет, не работаю.»",
           "answers": [
             "No, I don't",
-            "No, I do not",
-            "No, I don’t"
+            "No, I do not"
           ],
           "options": [],
           "hint": "Нужны No и вспомогательный глагол с not.",
@@ -7664,7 +7661,7 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.bus-vocabulary",
@@ -8244,7 +8241,7 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.public-transport-actions",
@@ -8791,7 +8788,7 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.shop-size",
@@ -9666,7 +9663,7 @@
       "modelPhrase": "Do you have this in a larger size?",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.opening-hours",
@@ -10110,8 +10107,7 @@
           "prompt": "Выберите подходящий вариант",
           "context": "The shop opens at nine ___. (Магазин открывается ровно в девять. Начните с o.)",
           "answers": [
-            "o'clock",
-            "o’clock"
+            "o'clock"
           ],
           "options": [
             "o'clock",
@@ -10193,8 +10189,7 @@
           "context": "Does the bank open on Saturday? — No, it ___.",
           "answers": [
             "doesn't",
-            "does not",
-            "doesn’t"
+            "does not"
           ],
           "options": [],
           "hint": "Нужен краткий отрицательный ответ с does.",
@@ -10303,7 +10298,6 @@
           "context": "The shop opens in nine o’clock. Исправьте предлог.",
           "answers": [
             "The shop opens at nine o'clock",
-            "The shop opens at nine o’clock",
             "The shop opens at nine"
           ],
           "options": [],
@@ -10457,7 +10451,6 @@
           "context": "Сосед спрашивает: “Is the bank open on Sunday?” Ответьте кратко: No и isn’t.",
           "answers": [
             "No, it isn't",
-            "No, it isn’t",
             "No, it is not"
           ],
           "options": [],
@@ -10553,7 +10546,7 @@
       "modelPhrase": "What time does the library open on Sundays?",
       "cluster": "Routines and time",
       "theme": "time",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.dates-and-days",
@@ -11323,7 +11316,7 @@
       "modelPhrase": "What day is it today?",
       "cluster": "Routines and time",
       "theme": "time",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.room-viewing",
@@ -12196,7 +12189,7 @@
       "modelPhrase": "Is there a washing machine in the kitchen?",
       "cluster": "Home and family",
       "theme": "home",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.contact-details",
@@ -13077,7 +13070,7 @@
       "modelPhrase": "Can you repeat that, please?",
       "cluster": "Health and services",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.health-basics",
@@ -13457,8 +13450,7 @@
           "context": "___? You look ill. (Что случилось? Вы плохо выглядите. Три слова. Начните с w.)",
           "answers": [
             "what's the matter",
-            "what is the matter",
-            "what’s the matter"
+            "what is the matter"
           ],
           "options": [
             "what's the matter",
@@ -13850,7 +13842,7 @@
       "modelPhrase": "I have a headache and I feel ill.",
       "cluster": "Health and services",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.meet-up",
@@ -14463,8 +14455,7 @@
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Let’s to meet at six. Исправьте фразу.",
           "answers": [
-            "Let's meet at six",
-            "Let’s meet at six"
+            "Let's meet at six"
           ],
           "options": [],
           "hint": "После Let’s нет to.",
@@ -14582,8 +14573,7 @@
           "prompt": "Переведите на английский",
           "context": "Давайте встретимся у кинотеатра. Используйте at и начните с Let’s.",
           "answers": [
-            "Let's meet at the cinema",
-            "Let’s meet at the cinema"
+            "Let's meet at the cinema"
           ],
           "options": [],
           "hint": "После Let’s глагол без to.",
@@ -14686,8 +14676,7 @@
           "prompt": "Напишите короткое сообщение по-английски",
           "context": "Новая знакомая спрашивает: “Where shall we meet?” Предложите: «Давайте встретимся у парка.» Используйте at и начните с Let’s.",
           "answers": [
-            "Let's meet at the park",
-            "Let’s meet at the park"
+            "Let's meet at the park"
           ],
           "options": [],
           "hint": "После Let’s глагол без to.",
@@ -14724,7 +14713,7 @@
       "modelPhrase": "Let’s meet outside the cinema at six.",
       "cluster": "Free time",
       "theme": "time",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.weekend-hobbies",
@@ -15227,8 +15216,7 @@
           "context": "He ___ swim, but he can run fast. (Он не умеет плавать.)",
           "answers": [
             "can't",
-            "cannot",
-            "can’t"
+            "cannot"
           ],
           "options": [],
           "hint": "Нужно отрицание от can.",
@@ -15468,8 +15456,8 @@
           "answers": [
             "I don't like playing football",
             "I don't like to play football",
-            "I don’t like playing football",
-            "I don’t like to play football"
+            "I do not like playing football",
+            "I do not like to play football"
           ],
           "options": [],
           "hint": "Отрицание: don’t like.",
@@ -15594,7 +15582,7 @@
       "modelPhrase": "I like reading and I enjoy cooking at weekends.",
       "cluster": "Free time",
       "theme": "leisure",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.weather-clothes",
@@ -16368,7 +16356,7 @@
       "modelPhrase": "It is cold today, so I wear a warm coat.",
       "cluster": "Free time",
       "theme": "leisure",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.everyday-words",
@@ -16919,7 +16907,7 @@
       ],
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.family-people",
@@ -17702,7 +17690,7 @@
       "modelPhrase": "This is my sister. She is thirty.",
       "cluster": "Home and family",
       "theme": "people",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.everyday-expressions",
@@ -17937,7 +17925,6 @@
           "context": "‘Thank you for your help.’ ‘___.’ (Спасибо за помощь. — Пожалуйста. Два слова. Начните с y.)",
           "answers": [
             "you're welcome",
-            "you’re welcome",
             "you are welcome"
           ],
           "options": [
@@ -18020,8 +18007,7 @@
           "context": "‘Where is the bank?’ ‘___.’ (Где банк? — Не знаю. Три слова. Начните с i.)",
           "answers": [
             "I don't know",
-            "I do not know",
-            "I don’t know"
+            "I do not know"
           ],
           "options": [
             "I don't know",
@@ -18049,8 +18035,7 @@
           "context": "Sorry, ___. Can you say it again? (Простите, я не понимаю. Повторите? Три слова. Начните с i.)",
           "answers": [
             "I don't understand",
-            "I do not understand",
-            "I don’t understand"
+            "I do not understand"
           ],
           "options": [
             "I don't understand",
@@ -18169,8 +18154,7 @@
           "context": "I no understand. Исправьте фразу.",
           "answers": [
             "I don't understand",
-            "I do not understand",
-            "I don’t understand"
+            "I do not understand"
           ],
           "options": [],
           "hint": "Отрицание строят с do not.",
@@ -18184,8 +18168,7 @@
           "context": "Простите, я не знаю. Начните с Sorry.",
           "answers": [
             "Sorry, I don't know",
-            "Sorry, I do not know",
-            "Sorry, I don’t know"
+            "Sorry, I do not know"
           ],
           "options": [],
           "hint": "Отрицание строят с do not.",
@@ -18261,7 +18244,7 @@
       ],
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.everyday-phrasal",
@@ -18811,7 +18794,7 @@
       ],
       "cluster": "Home and family",
       "theme": "home",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.home-essentials",
@@ -19362,7 +19345,7 @@
       ],
       "cluster": "Home and family",
       "theme": "home",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.ordering-food",
@@ -19913,7 +19896,7 @@
       ],
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.food-shopping",
@@ -20694,7 +20677,7 @@
       "modelPhrase": "I need some milk and a kilo of apples.",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.getting-around",
@@ -21245,7 +21228,7 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.workplace",
@@ -22019,7 +22002,7 @@
       "modelPhrase": "Can you help me with this email, please?",
       "cluster": "Work and study",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.work-messages",
@@ -22800,7 +22783,7 @@
       "modelPhrase": "I will send you the file by Friday.",
       "cluster": "Work and study",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.classroom",
@@ -23574,7 +23557,7 @@
       "modelPhrase": "What does this word mean?",
       "cluster": "Work and study",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a1.rainy-walk",
@@ -24496,8 +24479,7 @@
           "context": "Скажите: «Прошлой ночью я мало спал.» Начните с I did not.",
           "answers": [
             "I did not sleep much last night",
-            "I didn't sleep much last night",
-            "I didn’t sleep much last night"
+            "I didn't sleep much last night"
           ],
           "options": [],
           "hint": "После did not глагол в начальной форме.",
@@ -24615,8 +24597,7 @@
           "context": "Менеджер спрашивает: “Did you finish the report?” Ответьте: «Нет, я не закончил его вчера.» Начните с No.",
           "answers": [
             "No, I did not finish it yesterday",
-            "No, I didn't finish it yesterday",
-            "No, I didn’t finish it yesterday"
+            "No, I didn't finish it yesterday"
           ],
           "options": [],
           "hint": "После did not глагол в начальной форме.",
@@ -27133,8 +27114,7 @@
           "context": "‘Would you like to come?’ ‘Yes, ___!’ (Хотите прийти? — Да, с удовольствием! Три слова. Начните с i.)",
           "answers": [
             "I'd love to",
-            "I would love to",
-            "I’d love to"
+            "I would love to"
           ],
           "options": [],
           "hint": "Начало ответа: I'd l…",
@@ -27157,8 +27137,7 @@
           "context": "___ I cannot come on Friday. (К сожалению, я не могу прийти в пятницу. Два слова. Начните с i.)",
           "answers": [
             "I'm afraid",
-            "I am afraid",
-            "I’m afraid"
+            "I am afraid"
           ],
           "options": [],
           "hint": "Начало ответа: I'm a…",
@@ -27363,7 +27342,6 @@
           "answers": [
             "I'm afraid I can't",
             "I am afraid I cannot",
-            "I’m afraid I can’t",
             "I'm afraid I cannot",
             "I am afraid I can't"
           ],
@@ -27483,8 +27461,7 @@
           "context": "Начальник спрашивает: “Are you free on Monday?” Ответьте: «К сожалению, нет.» Начните с I’m afraid.",
           "answers": [
             "I'm afraid not",
-            "I am afraid not",
-            "I’m afraid not"
+            "I am afraid not"
           ],
           "options": [],
           "hint": "Вежливый отказ начинается с I’m afraid.",
@@ -28079,8 +28056,7 @@
           "context": "___ go to the cinema? (Почему бы нам не сходить в кино? Три слова. Начните с w.)",
           "answers": [
             "why don't we",
-            "why do not we",
-            "why don’t we"
+            "why do not we"
           ],
           "options": [],
           "hint": "Начало ответа: why do…",
@@ -28143,8 +28119,7 @@
           "context": "I am afraid I ___ come on Friday. (К сожалению, я не смогу прийти в пятницу.)",
           "answers": [
             "can't",
-            "cannot",
-            "can’t"
+            "cannot"
           ],
           "options": [],
           "hint": "Нужна отрицательная форма can.",
@@ -28241,8 +28216,7 @@
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Why don’t we to meet at six? Исправьте фразу.",
           "answers": [
-            "Why don’t we meet at six",
-            "Why don't we meet at six"
+            "Why don’t we meet at six"
           ],
           "options": [],
           "hint": "После why don’t we нет to.",
@@ -28284,10 +28258,8 @@
           "answers": [
             "Yes, I'd love to, thank you",
             "Yes, I would love to, thank you",
-            "Yes, I’d love to, thank you",
             "Yes, I'd love to",
-            "Yes, I would love to",
-            "Yes, I’d love to"
+            "Yes, I would love to"
           ],
           "options": [],
           "hint": "Нужно выражение I’d love to.",
@@ -28307,10 +28279,12 @@
           "answers": [
             "I'm afraid I can't, but thanks for asking",
             "I am afraid I cannot, but thanks for asking",
-            "I’m afraid I can’t, but thanks for asking",
             "I'm afraid I can't, but thank you for asking",
-            "I’m afraid I can’t, but thank you for asking",
-            "I am afraid I cannot, but thank you for asking"
+            "I am afraid I cannot, but thank you for asking",
+            "I am afraid I can't, but thanks for asking",
+            "I'm afraid I cannot, but thanks for asking",
+            "I am afraid I can't, but thank you for asking",
+            "I'm afraid I cannot, but thank you for asking"
           ],
           "options": [],
           "hint": "Отказ смягчается словами thanks for asking.",
@@ -29297,8 +29271,7 @@
           "context": "Менеджер спрашивает: “Have you sent the email yet?” Ответьте: «Нет, ещё не отправил.» Начните с No.",
           "answers": [
             "No, I haven't sent it yet",
-            "No, I have not sent it yet",
-            "No, I haven’t sent it yet"
+            "No, I have not sent it yet"
           ],
           "options": [],
           "hint": "Нужны have not и yet.",
@@ -29415,8 +29388,7 @@
           "context": "Подруга спрашивает: “Have you ever eaten sushi?” Ответьте: «Нет, я никогда не ел суши.» Начните с No.",
           "answers": [
             "No, I have never eaten sushi",
-            "No, I've never eaten sushi",
-            "No, I’ve never eaten sushi"
+            "No, I've never eaten sushi"
           ],
           "options": [],
           "hint": "Нужны have never и eaten.",
@@ -30686,7 +30658,7 @@
       ],
       "cluster": "Work updates and messages",
       "theme": "people",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.conversation",
@@ -31653,7 +31625,7 @@
       "modelPhrase": "Sorry, I didn’t catch that. Could you say it again?",
       "cluster": "Work updates and messages",
       "theme": "tech",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.ask-to-repeat",
@@ -32142,7 +32114,9 @@
           "context": "Вчера статус посылки сменился на Delivered, но вы её не получили.",
           "answers": [
             "I didn't receive the parcel yesterday.",
-            "I didn't get the parcel yesterday."
+            "I didn't get the parcel yesterday.",
+            "I did not receive the parcel yesterday.",
+            "I did not get the parcel yesterday."
           ],
           "options": [],
           "hint": "После didn't используйте начальную форму receive или get.",
@@ -32349,7 +32323,10 @@
           "answers": [
             "The problem is that the sign-in page doesn't load when I enter my password.",
             "The sign-in page doesn't load when I enter my password.",
-            "The login page doesn't load when I enter my password."
+            "The login page doesn't load when I enter my password.",
+            "The problem is that the sign-in page does not load when I enter my password.",
+            "The sign-in page does not load when I enter my password.",
+            "The login page does not load when I enter my password."
           ],
           "options": [],
           "hint": "Sign-in page — it; опишите, что происходит после ввода пароля.",
@@ -32363,7 +32340,9 @@
           "context": "The café worker asks when the coffee machine fails; it does not start when you press the Start button.",
           "answers": [
             "The coffee machine doesn't start when I press the Start button.",
-            "It doesn't start when I press the Start button."
+            "It doesn't start when I press the Start button.",
+            "The coffee machine does not start when I press the Start button.",
+            "It does not start when I press the Start button."
           ],
           "options": [],
           "hint": "Назовите прибор или замените его на it; после doesn't используйте start.",
@@ -32377,7 +32356,9 @@
           "context": "Your phone can see your home Wi-Fi network but cannot connect to it. Support asks: “What seems to be the problem?”",
           "answers": [
             "The problem is that my phone doesn't connect to my home Wi-Fi.",
-            "My phone won't connect to my home Wi-Fi."
+            "My phone won't connect to my home Wi-Fi.",
+            "The problem is that my phone does not connect to my home Wi-Fi.",
+            "My phone will not connect to my home Wi-Fi."
           ],
           "options": [],
           "hint": "Опишите, что именно не удаётся сделать телефону.",
@@ -32811,8 +32792,7 @@
           "context": "She has not start the test yet. Исправьте глагол.",
           "answers": [
             "She has not started the test yet",
-            "She hasn't started the test yet",
-            "She hasn’t started the test yet"
+            "She hasn't started the test yet"
           ],
           "options": [],
           "hint": "После has нужно причастие.",
@@ -32873,8 +32853,7 @@
           "context": "Сообщите о следующем шаге: «Завтра я отправлю его.» Начните с Tomorrow.",
           "answers": [
             "Tomorrow I will send it",
-            "Tomorrow I'll send it",
-            "Tomorrow I’ll send it"
+            "Tomorrow I'll send it"
           ],
           "options": [],
           "hint": "Нужно will.",
@@ -33022,7 +33001,6 @@
           "answers": [
             "No, I haven't finished it yet",
             "No, I have not finished it yet",
-            "No, I haven’t finished it yet",
             "No, not yet"
           ],
           "options": [],
@@ -33345,7 +33323,7 @@
       "modelPhrase": "I have finished the draft, but I have not sent it yet.",
       "cluster": "Work updates and messages",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.word-choice",
@@ -34287,7 +34265,7 @@
       ],
       "cluster": "Home and housing",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.choosing-flat",
@@ -34833,8 +34811,7 @@
           "prompt": "Прочитайте и ответьте по-английски",
           "context": "Viewing notes: The kitchen is more modern than in my old flat. The bedroom is smaller, but the view is nicer. The landlord says the deposit is one month’s rent.\n\nWhat is the deposit? Write three words.",
           "answers": [
-            "one month's rent",
-            "one month’s rent"
+            "one month's rent"
           ],
           "options": [],
           "hint": "Найдите слово deposit.",
@@ -35246,7 +35223,7 @@
       "modelPhrase": "This flat is cheaper than that one.",
       "cluster": "Home and housing",
       "theme": "home",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.phrasal-morning",
@@ -36196,7 +36173,7 @@
       ],
       "cluster": "Home and housing",
       "theme": "home",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.delivery-update",
@@ -36711,8 +36688,7 @@
           "context": "Поддержка спрашивает: “What is your tracking number?” Ответьте: «У меня нет номера для отслеживания.» Начните с I do not have.",
           "answers": [
             "I do not have a tracking number",
-            "I don't have a tracking number",
-            "I don’t have a tracking number"
+            "I don't have a tracking number"
           ],
           "options": [],
           "hint": "Перед tracking number нужен артикль a.",
@@ -37150,7 +37126,7 @@
       "modelPhrase": "Has my parcel arrived yet?",
       "cluster": "Appointments and services",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.change-booking",
@@ -38122,7 +38098,7 @@
       "modelPhrase": "Could we move our appointment to Friday?",
       "cluster": "Appointments and services",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.return-item",
@@ -38614,8 +38590,7 @@
           "context": "The headphones does not work. Исправьте глагол.",
           "answers": [
             "The headphones do not work",
-            "The headphones don't work",
-            "The headphones don’t work"
+            "The headphones don't work"
           ],
           "options": [],
           "hint": "Headphones — множественное число.",
@@ -38644,8 +38619,7 @@
           "context": "Продавец спрашивает: “What is the problem?” Ответьте: «Наушники не работают.» Начните с The headphones.",
           "answers": [
             "The headphones don't work",
-            "The headphones do not work",
-            "The headphones don’t work"
+            "The headphones do not work"
           ],
           "options": [],
           "hint": "Headphones — множественное число.",
@@ -39092,7 +39066,7 @@
       "modelPhrase": "Could I exchange this for a larger one?",
       "cluster": "Appointments and services",
       "theme": "food",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.during-outage",
@@ -39629,8 +39603,7 @@
           "context": "Объясните: «Я не слышал вас, потому что связь была плохая.» Начните с I could not hear you.",
           "answers": [
             "I could not hear you because the connection was bad",
-            "I couldn't hear you because the connection was bad",
-            "I couldn’t hear you because the connection was bad"
+            "I couldn't hear you because the connection was bad"
           ],
           "options": [],
           "hint": "Причину вводит слово because.",
@@ -40056,7 +40029,7 @@
       "modelPhrase": "I was talking when the call dropped.",
       "cluster": "Technology help",
       "theme": "tech",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.packing",
@@ -40558,10 +40531,8 @@
           "answers": [
             "We do not have enough space",
             "We don't have enough space",
-            "We don’t have enough space",
             "We do not have enough room",
-            "We don't have enough room",
-            "We don’t have enough room"
+            "We don't have enough room"
           ],
           "options": [],
           "hint": "Нужно слово enough.",
@@ -40691,8 +40662,7 @@
           "context": "Друг спрашивает: “Is the bag big enough?” Ответьте: «Нет, она слишком маленькая.» Начните с No.",
           "answers": [
             "No, it is too small",
-            "No, it's too small",
-            "No, it’s too small"
+            "No, it's too small"
           ],
           "options": [],
           "hint": "Нужны it is и too small.",
@@ -41015,7 +40985,7 @@
       "modelPhrase": "We have enough water, but too many bags.",
       "cluster": "Plans and arrangements",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.delays-luggage",
@@ -41481,10 +41451,8 @@
           "answers": [
             "My luggage hasn't arrived",
             "My luggage has not arrived",
-            "My luggage hasn’t arrived",
             "My luggage hasn't arrived yet",
-            "My luggage has not arrived yet",
-            "My luggage hasn’t arrived yet"
+            "My luggage has not arrived yet"
           ],
           "options": [],
           "hint": "Нужен Present Perfect.",
@@ -41971,7 +41939,7 @@
       "modelPhrase": "Excuse me, my flight is delayed. What should I do?",
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.technical-help",
@@ -42523,8 +42491,7 @@
           "answers": [
             "The page was not found",
             "The page is not found",
-            "The page wasn't found",
-            "The page wasn’t found"
+            "The page wasn't found"
           ],
           "options": [],
           "hint": "Возьмите сообщение с экрана.",
@@ -42931,7 +42898,7 @@
       "modelPhrase": "Could you help me log in to the app?",
       "cluster": "Technology help",
       "theme": "tech",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.video-calls",
@@ -43342,8 +43309,7 @@
           "context": "I cannot hear you good. Исправьте фразу.",
           "answers": [
             "I cannot hear you well",
-            "I can't hear you well",
-            "I can’t hear you well"
+            "I can't hear you well"
           ],
           "options": [],
           "hint": "Нужно наречие.",
@@ -43370,8 +43336,7 @@
           "context": "У вас выключен микрофон. Начните с You are.",
           "answers": [
             "You are on mute",
-            "You're on mute",
-            "You’re on mute"
+            "You're on mute"
           ],
           "options": [],
           "hint": "Нужно выражение on mute.",
@@ -43400,8 +43365,7 @@
           "context": "Докладчик молчит. Скажите: «Мы вас не слышим.» Начните с We cannot.",
           "answers": [
             "We cannot hear you",
-            "We can't hear you",
-            "We can’t hear you"
+            "We can't hear you"
           ],
           "options": [],
           "hint": "После cannot глагол без to.",
@@ -43891,7 +43855,7 @@
       "modelPhrase": "Can you hear me? I will share my screen.",
       "cluster": "Technology help",
       "theme": "tech",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.everyday-words",
@@ -44263,8 +44227,7 @@
           "context": "Я не получил ваше сообщение. Начните с I.",
           "answers": [
             "I did not receive your message",
-            "I didn’t receive your message",
-            "I didn't receive your message"
+            "I didn’t receive your message"
           ],
           "options": [],
           "hint": "Нужны did not и receive.",
@@ -44837,7 +44800,7 @@
       ],
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.everyday-expressions",
@@ -45777,7 +45740,7 @@
       ],
       "cluster": "Plans and arrangements",
       "theme": "time",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.everyday-phrasal",
@@ -46716,7 +46679,7 @@
       ],
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.health-visit",
@@ -47655,7 +47618,7 @@
       ],
       "cluster": "Health",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.health-advice",
@@ -48108,9 +48071,8 @@
           "answers": [
             "You shouldn't drink too much coffee",
             "You should not drink too much coffee",
-            "You shouldn’t drink too much coffee",
             "You shouldn't drink much coffee",
-            "You shouldn’t drink much coffee"
+            "You should not drink much coffee"
           ],
           "options": [],
           "hint": "После shouldn’t глагол без to.",
@@ -48605,7 +48567,7 @@
       "modelPhrase": "You should rest and drink more water.",
       "cluster": "Health",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.service-desk",
@@ -49542,7 +49504,7 @@
       ],
       "cluster": "Appointments and services",
       "theme": "health",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.forms-and-changes",
@@ -49914,8 +49876,7 @@
           "context": "Пожалуйста, не вешайте трубку. Начните с Please.",
           "answers": [
             "Please do not hang up",
-            "Please don’t hang up",
-            "Please don't hang up"
+            "Please don’t hang up"
           ],
           "options": [],
           "hint": "Нужны do not и hang up.",
@@ -50485,7 +50446,7 @@
       ],
       "cluster": "Work updates and messages",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.travel-changes",
@@ -51422,7 +51383,7 @@
       ],
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "a2.shop-for-items",
@@ -51503,7 +51464,8 @@
           "context": "Ответьте за сотрудника магазина: сообщите, что синего цвета нет, но есть зелёный.",
           "answers": [
             "We don't have it in blue, but we have it in green.",
-            "It is not available in blue, but we have a green one."
+            "It is not available in blue, but we have a green one.",
+            "We do not have it in blue, but we have it in green."
           ],
           "options": [],
           "hint": "Сначала отрицательно ответьте про синий цвет, затем предложите зелёный.",
@@ -51810,7 +51772,8 @@
           "context": "Вы звоните в общественный центр узнать о занятии в субботу. Кратко объясните причину звонка.",
           "answers": [
             "I’m calling to ask about the Saturday class.",
-            "I am calling to ask about the class on Saturday."
+            "I am calling to ask about the class on Saturday.",
+            "I am calling to ask about the Saturday class."
           ],
           "options": [],
           "hint": "Начните с I’m calling to ask about…",
@@ -51927,8 +51890,7 @@
           "prompt": "Прочитайте и ответьте по-английски",
           "context": "Maya checked the bag, the coat and the kitchen table. Leo found the keys under the cat bed.\n\nWhere were the keys?\n\nAnswer with five words.",
           "answers": [
-            "under the cat bed",
-            "under the cat bed."
+            "under the cat bed"
           ],
           "options": [],
           "hint": "Найдите точное место в конце текста.",
@@ -52221,8 +52183,7 @@
           "prompt": "Прочитайте и ответьте по-английски",
           "context": "Which bus should you take after 18:00?",
           "answers": [
-            "bus 8",
-            "Bus 8"
+            "bus 8"
           ],
           "options": [],
           "hint": "Найдите указание, которое начинается с After 18:00.",
@@ -52337,6 +52298,432 @@
           "explanation": "Mia joined the team in 2021.",
           "lesson": 1,
           "stage": "use"
+        },
+        {
+          "id": "b1.duration.05",
+          "prompt": "Выберите подходящий вариант",
+          "context": "I have been waiting for the delivery ___ nine o’clock.",
+          "answers": [
+            "since"
+          ],
+          "options": [
+            "during",
+            "since",
+            "for",
+            "ago"
+          ],
+          "hint": "Nine o’clock — момент начала.",
+          "explanation": "Since указывает момент начала: since nine o’clock.",
+          "lesson": 2,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.duration.work-experience",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "She has five years of ___ in customer support. (У неё пять лет опыта работы в поддержке клиентов. Начните с w.)",
+          "answers": [
+            "work experience"
+          ],
+          "options": [],
+          "hint": "Начало ответа: work…",
+          "explanation": "Work experience — опыт работы. She has five years of work experience in customer support.",
+          "vocabularyTerm": "work experience",
+          "vocabularyMeaning": "опыт работы",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Please list your ___ in the form. (Укажите опыт работы в анкете. Начните с w.)",
+            "hint": "Начало ответа: work…",
+            "explanation": "Work experience — опыт работы. Please list your work experience in the form."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.work-experience"
+        },
+        {
+          "id": "b1.duration.part-time",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I have worked ___ since March. (Я работаю на неполную ставку с марта. Начните с p.)",
+          "answers": [
+            "part-time"
+          ],
+          "options": [],
+          "hint": "Начало ответа: part…",
+          "explanation": "Part-time — на неполную ставку. I have worked part-time since March.",
+          "vocabularyTerm": "part-time",
+          "vocabularyMeaning": "на неполную ставку",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Many students work ___ during the year. (Многие студенты подрабатывают в течение года. Начните с p.)",
+            "hint": "Начало ответа: part…",
+            "explanation": "Part-time — на неполную ставку. Many students work part-time during the year."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.part-time"
+        },
+        {
+          "id": "b1.duration.full-time",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "She has worked ___ for three years. (Она работает на полную ставку три года. Начните с f.)",
+          "answers": [
+            "full-time"
+          ],
+          "options": [],
+          "hint": "Начало ответа: full…",
+          "explanation": "Full-time — на полную ставку. She has worked full-time for three years.",
+          "vocabularyTerm": "full-time",
+          "vocabularyMeaning": "на полную ставку",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Is this a ___ position? (Это должность на полную ставку?. Начните с f.)",
+            "hint": "Начало ответа: full…",
+            "explanation": "Full-time — на полную ставку. Is this a full-time position?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.full-time"
+        },
+        {
+          "id": "b1.duration.up-to-now",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We have hired three new people ___. (До сих пор мы наняли трёх новых сотрудников. Начните с u.)",
+          "answers": [
+            "up to now"
+          ],
+          "options": [],
+          "hint": "Начало ответа: up to…",
+          "explanation": "Up to now — до сих пор, на данный момент. We have hired three new people up to now.",
+          "vocabularyTerm": "up to now",
+          "vocabularyMeaning": "до сих пор, на данный момент",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Has the work been easy ___? (Работа до сих пор была лёгкой?. Начните с u.)",
+            "hint": "Начало ответа: up to…",
+            "explanation": "Up to now — до сих пор, на данный момент. Has the work been easy up to now?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.up-to-now"
+        },
+        {
+          "id": "b1.duration.lately",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I have been working late ___. (В последнее время я задерживаюсь на работе. Начните с l.)",
+          "answers": [
+            "lately"
+          ],
+          "options": [],
+          "hint": "Начало ответа: lat…",
+          "explanation": "Lately — в последнее время. I have been working late lately.",
+          "vocabularyTerm": "lately",
+          "vocabularyMeaning": "в последнее время",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Have you been sleeping well ___? (Вы хорошо спите в последнее время?. Начните с l.)",
+            "hint": "Начало ответа: lat…",
+            "explanation": "Lately — в последнее время. Have you been sleeping well lately?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.lately"
+        },
+        {
+          "id": "b1.duration.06",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Я жду уже двадцать минут».",
+          "answers": [
+            "I have been waiting for twenty minutes."
+          ],
+          "options": [],
+          "hint": "Начните с I have been.",
+          "explanation": "Present Perfect Continuous с for показывает, сколько длится ожидание.",
+          "tokens": [
+            "I",
+            "have",
+            "been",
+            "waiting",
+            "for",
+            "twenty",
+            "minutes."
+          ],
+          "lesson": 2,
+          "stage": "build"
+        },
+        {
+          "id": "b1.duration.07",
+          "prompt": "Выберите подходящий вариант",
+          "context": "How long ___ you been working on this report?",
+          "answers": [
+            "have"
+          ],
+          "options": [
+            "were",
+            "have",
+            "did",
+            "are"
+          ],
+          "hint": "Present Perfect Continuous: have + been + -ing.",
+          "explanation": "How long have you been working…? — как долго вы уже работаете…?",
+          "lesson": 3,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.duration.ever-since",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "He moved to Riga in 2019 and has lived there ___. (Он переехал в Ригу в 2019 году и с тех пор живёт там. Начните с e.)",
+          "answers": [
+            "ever since"
+          ],
+          "options": [],
+          "hint": "Начало ответа: ever…",
+          "explanation": "Ever since — с тех пор (и до сих пор). He moved to Riga in 2019 and has lived there ever since.",
+          "vocabularyTerm": "ever since",
+          "vocabularyMeaning": "с тех пор (и до сих пор)",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "I joined the club last spring and have enjoyed it ___. (Я вступил в клуб прошлой весной, и с тех пор мне там нравится. Начните с e.)",
+            "hint": "Начало ответа: ever…",
+            "explanation": "Ever since — с тех пор (и до сих пор). I joined the club last spring and have enjoyed it ever since."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.ever-since"
+        },
+        {
+          "id": "b1.duration.trainee",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "She started as a ___ two years ago. (Она начинала стажёром два года назад. Начните с t.)",
+          "answers": [
+            "trainee"
+          ],
+          "options": [],
+          "hint": "Начало ответа: trai…",
+          "explanation": "Trainee — стажёр. She started as a trainee two years ago.",
+          "vocabularyTerm": "trainee",
+          "vocabularyMeaning": "стажёр",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Each ___ works with an experienced mentor. (Каждый стажёр работает с опытным наставником. Начните с t.)",
+            "hint": "Начало ответа: trai…",
+            "explanation": "Trainee — стажёр. Each trainee works with an experienced mentor."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.trainee"
+        },
+        {
+          "id": "b1.duration.promotion",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "She has led the team since her ___ in May. (Она руководит командой с момента повышения в мае. Начните с p.)",
+          "answers": [
+            "promotion"
+          ],
+          "options": [],
+          "hint": "Начало ответа: prom…",
+          "explanation": "Promotion — повышение (в должности). She has led the team since her promotion in May.",
+          "vocabularyTerm": "promotion",
+          "vocabularyMeaning": "повышение (в должности)",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "He is hoping for a ___ next year. (Он надеется на повышение в следующем году. Начните с p.)",
+            "hint": "Начало ответа: prom…",
+            "explanation": "Promotion — повышение (в должности). He is hoping for a promotion next year."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.promotion"
+        },
+        {
+          "id": "b1.duration.previous-job",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "In my ___, I spoke to clients every day. (На предыдущей работе я каждый день общался с клиентами. Начните с p.)",
+          "answers": [
+            "previous job"
+          ],
+          "options": [],
+          "hint": "Начало ответа: previous…",
+          "explanation": "Previous job — предыдущая работа. In my previous job, I spoke to clients every day.",
+          "vocabularyTerm": "previous job",
+          "vocabularyMeaning": "предыдущая работа",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Why did you leave your ___? (Почему вы ушли с предыдущей работы?. Начните с p.)",
+            "hint": "Начало ответа: previous…",
+            "explanation": "Previous job — предыдущая работа. Why did you leave your previous job?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.previous-job"
+        },
+        {
+          "id": "b1.duration.career-break",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "After a ___ of one year, she returned to teaching. (После года перерыва в карьере она вернулась к преподаванию. Начните с c.)",
+          "answers": [
+            "career break"
+          ],
+          "options": [],
+          "hint": "Начало ответа: career…",
+          "explanation": "Career break — перерыв в карьере. After a career break of one year, she returned to teaching.",
+          "vocabularyTerm": "career break",
+          "vocabularyMeaning": "перерыв в карьере",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "He took a ___ to travel around Asia. (Он взял перерыв в карьере, чтобы поездить по Азии. Начните с c.)",
+            "hint": "Начало ответа: career…",
+            "explanation": "Career break — перерыв в карьере. He took a career break to travel around Asia."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.career-break"
+        },
+        {
+          "id": "b1.duration.08",
+          "prompt": "Исправьте английскую фразу целиком.",
+          "context": "I work here since 2021. Исправьте фразу.",
+          "answers": [
+            "I have worked here since 2021",
+            "I’ve worked here since 2021",
+            "I have been working here since 2021",
+            "I’ve been working here since 2021"
+          ],
+          "options": [],
+          "hint": "С since нужен Present Perfect.",
+          "explanation": "Since 2021 связывает прошлое с настоящим, поэтому нужно have worked или have been working.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.duration.09",
+          "prompt": "Переведите на английский",
+          "context": "Мы знакомы уже десять лет.",
+          "answers": [
+            "We have known each other for ten years",
+            "We’ve known each other for ten years"
+          ],
+          "options": [],
+          "hint": "Know не используют в Continuous.",
+          "explanation": "We have known each other for ten years. For обозначает продолжительность.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.duration.contract",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "My ___ ends in December. (Мой контракт заканчивается в декабре. Начните с c.)",
+          "answers": [
+            "contract"
+          ],
+          "options": [],
+          "hint": "Начало ответа: cont…",
+          "explanation": "Contract — договор, контракт. My contract ends in December.",
+          "vocabularyTerm": "contract",
+          "vocabularyMeaning": "договор, контракт",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Read the ___ before you sign it. (Прочитайте договор, прежде чем подписывать. Начните с c.)",
+            "hint": "Начало ответа: cont…",
+            "explanation": "Contract — договор, контракт. Read the contract before you sign it."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.contract"
+        },
+        {
+          "id": "b1.duration.shift",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I have been on the night ___ since Monday. (С понедельника я работаю в ночную смену. Начните с s.)",
+          "answers": [
+            "shift"
+          ],
+          "options": [],
+          "hint": "Начало ответа: shi…",
+          "explanation": "Shift — смена. I have been on the night shift since Monday.",
+          "vocabularyTerm": "shift",
+          "vocabularyMeaning": "смена",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Her ___ starts at seven. (Её смена начинается в семь. Начните с s.)",
+            "hint": "Начало ответа: shi…",
+            "explanation": "Shift — смена. Her shift starts at seven."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.shift"
+        },
+        {
+          "id": "b1.duration.overtime",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We have done a lot of ___ this month. (В этом месяце мы много работали сверхурочно. Начните с o.)",
+          "answers": [
+            "overtime"
+          ],
+          "options": [],
+          "hint": "Начало ответа: over…",
+          "explanation": "Overtime — сверхурочная работа. We have done a lot of overtime this month.",
+          "vocabularyTerm": "overtime",
+          "vocabularyMeaning": "сверхурочная работа",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Is ___ paid in your company? (В вашей компании оплачивают сверхурочные?. Начните с o.)",
+            "hint": "Начало ответа: over…",
+            "explanation": "Overtime — сверхурочная работа. Is overtime paid in your company?"
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.overtime"
+        },
+        {
+          "id": "b1.duration.retire",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "My manager plans to ___ next year. (Мой руководитель собирается выйти на пенсию в следующем году. Начните с r.)",
+          "answers": [
+            "retire"
+          ],
+          "options": [],
+          "hint": "Начало ответа: ret…",
+          "explanation": "Retire — выйти на пенсию. My manager plans to retire next year.",
+          "vocabularyTerm": "retire",
+          "vocabularyMeaning": "выйти на пенсию",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "He wants to ___ early and travel. (Он хочет рано выйти на пенсию и путешествовать. Начните с r.)",
+            "hint": "Начало ответа: ret…",
+            "explanation": "Retire — выйти на пенсию. He wants to retire early and travel."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.retire"
+        },
+        {
+          "id": "b1.duration.10",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Lena joined the support team in 2022. She worked part-time for the first year. Since last summer, she has been working full-time and training new staff.\n\nSince when has Lena worked full-time? Answer with a short phrase.",
+          "answers": [
+            "last summer",
+            "since last summer"
+          ],
+          "options": [],
+          "hint": "Найдите фразу со since.",
+          "explanation": "Since last summer, she has been working full-time.",
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
+        },
+        {
+          "id": "b1.duration.11",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Коллега спрашивает в чате, как долго вы работаете над новым отчётом и когда он будет готов. Ответьте 2–3 предложениями. Рубрика: укажите длительность через for или начало через since и реалистичный срок.",
+          "answers": [
+            "I have been working on the report since Monday. I need two more days, so it should be ready by Thursday."
+          ],
+          "options": [],
+          "hint": "Начните с I have been working… since / for…",
+          "explanation": "Present Perfect Continuous описывает работу, которая ещё идёт; by Thursday называет срок.",
+          "openResponse": true,
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
         }
       ],
       "cluster": "Projects and workplace",
@@ -52409,6 +52796,431 @@
           "explanation": "Условие before noon выполнено, значит today.",
           "lesson": 1,
           "stage": "use"
+        },
+        {
+          "id": "b1.conditions.05",
+          "prompt": "Выберите подходящий вариант",
+          "context": "If I ___ more free time, I would learn to play the piano.",
+          "answers": [
+            "had"
+          ],
+          "options": [
+            "have",
+            "will have",
+            "would have",
+            "had"
+          ],
+          "hint": "Second conditional: if + Past Simple.",
+          "explanation": "If I had more free time, I would… — гипотеза о настоящем.",
+          "lesson": 2,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.conditions.in-case",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Take an umbrella ___ it rains. (Возьмите зонт на случай дождя. Начните с i.)",
+          "answers": [
+            "in case"
+          ],
+          "options": [],
+          "hint": "Начало ответа: in ca…",
+          "explanation": "In case — на случай, если. Take an umbrella in case it rains.",
+          "vocabularyTerm": "in case",
+          "vocabularyMeaning": "на случай, если",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Save a copy ___ the laptop crashes. (Сохраните копию на случай, если ноутбук сломается. Начните с i.)",
+            "hint": "Начало ответа: in ca…",
+            "explanation": "In case — на случай, если. Save a copy in case the laptop crashes."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.in-case"
+        },
+        {
+          "id": "b1.conditions.as-long-as",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "You can borrow my bike ___ you bring it back tonight. (Можешь взять мой велосипед, если вернёшь его сегодня вечером. Начните с a.)",
+          "answers": [
+            "as long as"
+          ],
+          "options": [],
+          "hint": "Начало ответа: as lo…",
+          "explanation": "As long as — при условии, что. You can borrow my bike as long as you bring it back tonight.",
+          "vocabularyTerm": "as long as",
+          "vocabularyMeaning": "при условии, что",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "We will finish on time ___ nobody gets ill. (Мы закончим вовремя, если никто не заболеет. Начните с a.)",
+            "hint": "Начало ответа: as lo…",
+            "explanation": "As long as — при условии, что. We will finish on time as long as nobody gets ill."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.as-long-as"
+        },
+        {
+          "id": "b1.conditions.otherwise",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Leave now; ___, you will miss the bus. (Выходите сейчас, иначе опоздаете на автобус. Начните с o.)",
+          "answers": [
+            "otherwise"
+          ],
+          "options": [],
+          "hint": "Начало ответа: othe…",
+          "explanation": "Otherwise — иначе, в противном случае. Leave now; otherwise, you will miss the bus.",
+          "vocabularyTerm": "otherwise",
+          "vocabularyMeaning": "иначе, в противном случае",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Write it down; ___, you may forget it. (Запишите, иначе можете забыть. Начните с o.)",
+            "hint": "Начало ответа: othe…",
+            "explanation": "Otherwise — иначе, в противном случае. Write it down; otherwise, you may forget it."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.otherwise"
+        },
+        {
+          "id": "b1.conditions.alternative",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "If the train is full, is there an ___? (Если поезд заполнен, есть ли другой вариант?. Начните с a.)",
+          "answers": [
+            "alternative"
+          ],
+          "options": [],
+          "hint": "Начало ответа: alte…",
+          "explanation": "Alternative — альтернатива, другой вариант. If the train is full, is there an alternative?",
+          "vocabularyTerm": "alternative",
+          "vocabularyMeaning": "альтернатива, другой вариант",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "A cheaper ___ is to take the bus. (Более дешёвый вариант — поехать автобусом. Начните с a.)",
+            "hint": "Начало ответа: alte…",
+            "explanation": "Alternative — альтернатива, другой вариант. A cheaper alternative is to take the bus."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.alternative"
+        },
+        {
+          "id": "b1.conditions.possibility",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Is there any ___ of a refund? (Есть ли возможность вернуть деньги?. Начните с p.)",
+          "answers": [
+            "possibility"
+          ],
+          "options": [],
+          "hint": "Начало ответа: poss…",
+          "explanation": "Possibility — возможность. Is there any possibility of a refund?",
+          "vocabularyTerm": "possibility",
+          "vocabularyMeaning": "возможность",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "We should consider every ___. (Нужно рассмотреть каждую возможность. Начните с p.)",
+            "hint": "Начало ответа: poss…",
+            "explanation": "Possibility — возможность. We should consider every possibility."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.possibility"
+        },
+        {
+          "id": "b1.conditions.06",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Если опоздаю, я позвоню».",
+          "answers": [
+            "If I am late, I will call."
+          ],
+          "options": [],
+          "hint": "Начните с If I am.",
+          "explanation": "First conditional: if + Present Simple, will + глагол.",
+          "tokens": [
+            "If",
+            "I",
+            "am",
+            "late,",
+            "I",
+            "will",
+            "call."
+          ],
+          "lesson": 2,
+          "stage": "build"
+        },
+        {
+          "id": "b1.conditions.07",
+          "prompt": "Выберите подходящий вариант",
+          "context": "If it ___ tomorrow, we will cancel the picnic.",
+          "answers": [
+            "rains"
+          ],
+          "options": [
+            "will rain",
+            "rained",
+            "would rain",
+            "rains"
+          ],
+          "hint": "First conditional: после if — Present Simple.",
+          "explanation": "If it rains tomorrow, we will cancel… — реальная возможность.",
+          "lesson": 3,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.conditions.rely-on",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Can we ___ the bus if it snows? (Можно ли рассчитывать на автобус, если пойдёт снег?. Начните с r.)",
+          "answers": [
+            "rely on"
+          ],
+          "options": [],
+          "hint": "Начало ответа: rely…",
+          "explanation": "Rely on — полагаться, рассчитывать на. Can we rely on the bus if it snows?",
+          "vocabularyTerm": "rely on",
+          "vocabularyMeaning": "полагаться, рассчитывать на",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "You can ___ me to bring the food. (Можете рассчитывать, что еду принесу я. Начните с r.)",
+            "hint": "Начало ответа: rely…",
+            "explanation": "Rely on — полагаться, рассчитывать на. You can rely on me to bring the food."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.rely-on"
+        },
+        {
+          "id": "b1.conditions.make-a-choice",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "If I had more information, I could ___. (Будь у меня больше информации, я мог бы сделать выбор. Начните с m.)",
+          "answers": [
+            "make a choice"
+          ],
+          "options": [],
+          "hint": "Начало ответа: make…",
+          "explanation": "Make a choice — сделать выбор. If I had more information, I could make a choice.",
+          "vocabularyTerm": "make a choice",
+          "vocabularyMeaning": "сделать выбор",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "It was hard to ___ between the two jobs. (Было трудно выбрать между двумя работами. Начните с m.)",
+            "hint": "Начало ответа: make…",
+            "explanation": "Make a choice — сделать выбор. It was hard to make a choice between the two jobs."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.make-a-choice"
+        },
+        {
+          "id": "b1.conditions.take-a-risk",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I would not ___ with such an important file. (Я бы не стал рисковать таким важным файлом. Начните с t.)",
+          "answers": [
+            "take a risk"
+          ],
+          "options": [],
+          "hint": "Начало ответа: take…",
+          "explanation": "Take a risk — рискнуть. I would not take a risk with such an important file.",
+          "vocabularyTerm": "take a risk",
+          "vocabularyMeaning": "рискнуть",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "If you never ___, you may miss good chances. (Если никогда не рисковать, можно упустить хорошие шансы. Начните с t.)",
+            "hint": "Начало ответа: take…",
+            "explanation": "Take a risk — рискнуть. If you never take a risk, you may miss good chances."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.take-a-risk"
+        },
+        {
+          "id": "b1.conditions.imagine",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "___ you could live anywhere. Where would you go? (Представьте, что можете жить где угодно. Куда бы вы поехали?. Начните с i.)",
+          "answers": [
+            "imagine"
+          ],
+          "options": [],
+          "hint": "Начало ответа: imag…",
+          "explanation": "Imagine — представить. imagine you could live anywhere. Where would you go?",
+          "vocabularyTerm": "imagine",
+          "vocabularyMeaning": "представить",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Can you ___ working only four days a week? (Можете представить, что работаете только четыре дня в неделю?. Начните с i.)",
+            "hint": "Начало ответа: imag…",
+            "explanation": "Imagine — представить. Can you imagine working only four days a week?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.imagine"
+        },
+        {
+          "id": "b1.conditions.realistic",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Is this plan ___ if we only have a week? (Реалистичен ли этот план, если у нас всего неделя?. Начните с r.)",
+          "answers": [
+            "realistic"
+          ],
+          "options": [],
+          "hint": "Начало ответа: real…",
+          "explanation": "Realistic — реалистичный. Is this plan realistic if we only have a week?",
+          "vocabularyTerm": "realistic",
+          "vocabularyMeaning": "реалистичный",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Let us set a ___ goal for the month. (Давайте поставим реалистичную цель на месяц. Начните с r.)",
+            "hint": "Начало ответа: real…",
+            "explanation": "Realistic — реалистичный. Let us set a realistic goal for the month."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.realistic"
+        },
+        {
+          "id": "b1.conditions.08",
+          "prompt": "Исправьте английскую фразу целиком.",
+          "context": "If I will see Anna, I will tell her. Исправьте фразу.",
+          "answers": [
+            "If I see Anna, I will tell her",
+            "If I see Anna, I’ll tell her"
+          ],
+          "options": [],
+          "hint": "После if will не ставится.",
+          "explanation": "В условной части First conditional нужен Present Simple: If I see Anna.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.conditions.09",
+          "prompt": "Переведите на английский",
+          "context": "Если бы у меня была машина, я бы ездил на работу сам.",
+          "answers": [
+            "If I had a car, I would drive to work",
+            "If I had a car, I’d drive to work",
+            "If I had a car, I would drive to work myself",
+            "If I had a car, I’d drive to work myself"
+          ],
+          "options": [],
+          "hint": "Second conditional: had … would.",
+          "explanation": "If I had a car, I would drive to work — воображаемая ситуация.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.conditions.unless",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We will start at nine ___ the room is busy. (Начнём в девять, если комната не будет занята. Начните с u.)",
+          "answers": [
+            "unless"
+          ],
+          "options": [],
+          "hint": "Начало ответа: unl…",
+          "explanation": "Unless — если не. We will start at nine unless the room is busy.",
+          "vocabularyTerm": "unless",
+          "vocabularyMeaning": "если не",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "I will not call ___ there is a problem. (Я не буду звонить, если не возникнет проблем. Начните с u.)",
+            "hint": "Начало ответа: unl…",
+            "explanation": "Unless — если не. I will not call unless there is a problem."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.unless"
+        },
+        {
+          "id": "b1.conditions.consequence",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "If we ignore the problem, what will the ___ be? (Если проигнорировать проблему, каким будет последствие?. Начните с c.)",
+          "answers": [
+            "consequence"
+          ],
+          "options": [],
+          "hint": "Начало ответа: cons…",
+          "explanation": "Consequence — последствие. If we ignore the problem, what will the consequence be?",
+          "vocabularyTerm": "consequence",
+          "vocabularyMeaning": "последствие",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Think about every ___ before you decide. (Подумайте о каждом последствии, прежде чем решать. Начните с c.)",
+            "hint": "Начало ответа: cons…",
+            "explanation": "Consequence — последствие. Think about every consequence before you decide."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.consequence"
+        },
+        {
+          "id": "b1.conditions.in-that-case",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "The shop is closed? ___, we will go tomorrow. (Магазин закрыт? В таком случае пойдём завтра. Начните с i.)",
+          "answers": [
+            "in that case"
+          ],
+          "options": [],
+          "hint": "Начало ответа: in th…",
+          "explanation": "In that case — в таком случае. The shop is closed? in that case, we will go tomorrow.",
+          "vocabularyTerm": "in that case",
+          "vocabularyMeaning": "в таком случае",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "The meeting is cancelled? ___, I will work from home. (Встречу отменили? Тогда я поработаю из дома. Начните с i.)",
+            "hint": "Начало ответа: in th…",
+            "explanation": "In that case — в таком случае. The meeting is cancelled? in that case, I will work from home."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "expressions.in-that-case"
+        },
+        {
+          "id": "b1.conditions.come-true",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I hope your wish will ___. (Надеюсь, ваше желание сбудется. Начните с c.)",
+          "answers": [
+            "come true"
+          ],
+          "options": [],
+          "hint": "Начало ответа: come…",
+          "explanation": "Come true — сбыться. I hope your wish will come true.",
+          "vocabularyTerm": "come true",
+          "vocabularyMeaning": "сбыться",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Do you think this idea could ___? (Думаете, эта идея может осуществиться?. Начните с c.)",
+            "hint": "Начало ответа: come…",
+            "explanation": "Come true — сбыться. Do you think this idea could come true?"
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "expressions.come-true"
+        },
+        {
+          "id": "b1.conditions.10",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Team note: If the meeting room is free on Friday, we will hold the workshop there. If it is busy, we will use the library. Ola would prefer the garden, but the weather may be cold.\n\nWhere will they go if the room is busy? Answer with two words.",
+          "answers": [
+            "the library"
+          ],
+          "options": [],
+          "hint": "Найдите предложение со словом busy.",
+          "explanation": "If it is busy, we will use the library.",
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
+        },
+        {
+          "id": "b1.conditions.11",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Друг спрашивает, что вы будете делать, если в субботу пойдёт дождь. Ответьте 2–3 предложениями. Рубрика: используйте First conditional для реального плана и предложите запасной вариант.",
+          "answers": [
+            "If it rains on Saturday, we will visit the museum. If it is sunny, we will go for a walk by the river."
+          ],
+          "options": [],
+          "hint": "Начните с If it rains on Saturday, we will…",
+          "explanation": "If + Present Simple и will описывают реальные планы на разные условия.",
+          "openResponse": true,
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
         }
       ],
       "cluster": "Opinions and discussion",
@@ -52478,6 +53290,429 @@
           "hint": "У черновика и финальной версии разные сроки.",
           "explanation": "By Friday относится к draft.",
           "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.messages.05",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The files ___ deleted by mistake last night.",
+          "answers": [
+            "were"
+          ],
+          "options": [
+            "was",
+            "are being",
+            "have",
+            "were"
+          ],
+          "hint": "Files — множественное число, действие в прошлом.",
+          "explanation": "The files were deleted — пассив в Past Simple.",
+          "lesson": 2,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.messages.spam-folder",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Your invitation went to my ___. (Ваше приглашение попало в папку «Спам». Начните с s.)",
+          "answers": [
+            "spam folder"
+          ],
+          "options": [],
+          "hint": "Начало ответа: spam…",
+          "explanation": "Spam folder — папка «Спам». Your invitation went to my spam folder.",
+          "vocabularyTerm": "spam folder",
+          "vocabularyMeaning": "папка «Спам»",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Check the ___ if the email does not arrive. (Если письмо не пришло, проверьте папку «Спам». Начните с s.)",
+            "hint": "Начало ответа: spam…",
+            "explanation": "Spam folder — папка «Спам». Check the spam folder if the email does not arrive."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.spam-folder"
+        },
+        {
+          "id": "b1.messages.forward",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Could you ___ the email to Maria? (Не могли бы вы переслать письмо Марии?. Начните с f.)",
+          "answers": [
+            "forward"
+          ],
+          "options": [],
+          "hint": "Начало ответа: forw…",
+          "explanation": "Forward — переслать. Could you forward the email to Maria?",
+          "vocabularyTerm": "forward",
+          "vocabularyMeaning": "переслать",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Please ___ this message to the whole team. (Перешлите, пожалуйста, это сообщение всей команде. Начните с f.)",
+            "hint": "Начало ответа: forw…",
+            "explanation": "Forward — переслать. Please forward this message to the whole team."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.forward"
+        },
+        {
+          "id": "b1.messages.reply-to-all",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please do not ___ unless everyone needs the answer. (Не отвечайте всем, если ответ нужен не всем. Начните с r.)",
+          "answers": [
+            "reply to all"
+          ],
+          "options": [],
+          "hint": "Начало ответа: reply…",
+          "explanation": "Reply to all — ответить всем. Please do not reply to all unless everyone needs the answer.",
+          "vocabularyTerm": "reply to all",
+          "vocabularyMeaning": "ответить всем",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "I clicked ___ by mistake. (Я по ошибке нажал «ответить всем». Начните с r.)",
+            "hint": "Начало ответа: reply…",
+            "explanation": "Reply to all — ответить всем. I clicked reply to all by mistake."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.reply-to-all"
+        },
+        {
+          "id": "b1.messages.mailing-list",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please add me to the ___. (Добавьте меня, пожалуйста, в список рассылки. Начните с m.)",
+          "answers": [
+            "mailing list"
+          ],
+          "options": [],
+          "hint": "Начало ответа: mailing…",
+          "explanation": "Mailing list — список рассылки. Please add me to the mailing list.",
+          "vocabularyTerm": "mailing list",
+          "vocabularyMeaning": "список рассылки",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "The news is sent to everyone on the ___. (Новости отправляют всем из списка рассылки. Начните с m.)",
+            "hint": "Начало ответа: mailing…",
+            "explanation": "Mailing list — список рассылки. The news is sent to everyone on the mailing list."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.mailing-list"
+        },
+        {
+          "id": "b1.messages.reminder",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I will send a ___ the day before the meeting. (Я отправлю напоминание накануне встречи. Начните с r.)",
+          "answers": [
+            "reminder"
+          ],
+          "options": [],
+          "hint": "Начало ответа: remi…",
+          "explanation": "Reminder — напоминание. I will send a reminder the day before the meeting.",
+          "vocabularyTerm": "reminder",
+          "vocabularyMeaning": "напоминание",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Thanks for the ___ about the invoice. (Спасибо за напоминание о счёте. Начните с r.)",
+            "hint": "Начало ответа: remi…",
+            "explanation": "Reminder — напоминание. Thanks for the reminder about the invoice."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "words.reminder"
+        },
+        {
+          "id": "b1.messages.06",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Отчёт уже отправлен».",
+          "answers": [
+            "The report has already been sent."
+          ],
+          "options": [],
+          "hint": "Начните с The report has.",
+          "explanation": "Present Perfect Passive: has been + sent.",
+          "tokens": [
+            "The",
+            "report",
+            "has",
+            "already",
+            "been",
+            "sent."
+          ],
+          "lesson": 2,
+          "stage": "build"
+        },
+        {
+          "id": "b1.messages.07",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The meeting notes ___ shared after every call.",
+          "answers": [
+            "are"
+          ],
+          "options": [
+            "is",
+            "be",
+            "being",
+            "are"
+          ],
+          "hint": "Notes — множественное число, регулярное действие.",
+          "explanation": "The notes are shared — пассив в Present Simple.",
+          "lesson": 3,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.messages.respond",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ by the end of the week. (Пожалуйста, ответьте до конца недели. Начните с r.)",
+          "answers": [
+            "respond"
+          ],
+          "options": [],
+          "hint": "Начало ответа: resp…",
+          "explanation": "Respond — ответить, отреагировать. Please respond by the end of the week.",
+          "vocabularyTerm": "respond",
+          "vocabularyMeaning": "ответить, отреагировать",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "How quickly do you ___ to customers? (Как быстро вы отвечаете клиентам?. Начните с r.)",
+            "hint": "Начало ответа: resp…",
+            "explanation": "Respond — ответить, отреагировать. How quickly do you respond to customers?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.respond"
+        },
+        {
+          "id": "b1.messages.as-agreed",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "___, I am sending you the updated plan. (Как договаривались, отправляю вам обновлённый план. Начните с a.)",
+          "answers": [
+            "as agreed"
+          ],
+          "options": [],
+          "hint": "Начало ответа: as ag…",
+          "explanation": "As agreed — как договаривались. as agreed, I am sending you the updated plan.",
+          "vocabularyTerm": "as agreed",
+          "vocabularyMeaning": "как договаривались",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "I will call you on Monday ___. (Я позвоню вам в понедельник, как договаривались. Начните с a.)",
+            "hint": "Начало ответа: as ag…",
+            "explanation": "As agreed — как договаривались. I will call you on Monday as agreed."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.as-agreed"
+        },
+        {
+          "id": "b1.messages.urgent",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Is this request ___, or can it wait? (Это срочный запрос или он может подождать?. Начните с u.)",
+          "answers": [
+            "urgent"
+          ],
+          "options": [],
+          "hint": "Начало ответа: urg…",
+          "explanation": "Urgent — срочный. Is this request urgent, or can it wait?",
+          "vocabularyTerm": "urgent",
+          "vocabularyMeaning": "срочный",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Mark the message as ___ only when necessary. (Отмечайте сообщение как срочное только при необходимости. Начните с u.)",
+            "hint": "Начало ответа: urg…",
+            "explanation": "Urgent — срочный. Mark the message as urgent only when necessary."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.urgent"
+        },
+        {
+          "id": "b1.messages.automatic-reply",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Her ___ says she is back on Monday. (В её автоответе сказано, что она вернётся в понедельник. Начните с a.)",
+          "answers": [
+            "automatic reply"
+          ],
+          "options": [],
+          "hint": "Начало ответа: automatic…",
+          "explanation": "Automatic reply — автоответ. Her automatic reply says she is back on Monday.",
+          "vocabularyTerm": "automatic reply",
+          "vocabularyMeaning": "автоответ",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Set up an ___ before your holiday. (Настройте автоответ перед отпуском. Начните с a.)",
+            "hint": "Начало ответа: automatic…",
+            "explanation": "Automatic reply — автоответ. Set up an automatic reply before your holiday."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.automatic-reply"
+        },
+        {
+          "id": "b1.messages.inbox",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I have forty emails in my ___. (У меня во входящих сорок писем. Начните с i.)",
+          "answers": [
+            "inbox"
+          ],
+          "options": [],
+          "hint": "Начало ответа: inb…",
+          "explanation": "Inbox — входящие (папка писем). I have forty emails in my inbox.",
+          "vocabularyTerm": "inbox",
+          "vocabularyMeaning": "входящие (папка писем)",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Check your ___ for the invitation. (Проверьте входящие, там приглашение. Начните с i.)",
+            "hint": "Начало ответа: inb…",
+            "explanation": "Inbox — входящие (папка писем). Check your inbox for the invitation."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "words.inbox"
+        },
+        {
+          "id": "b1.messages.08",
+          "prompt": "Исправьте английскую фразу целиком.",
+          "context": "The invoice was send yesterday. Исправьте фразу.",
+          "answers": [
+            "The invoice was sent yesterday"
+          ],
+          "options": [],
+          "hint": "В пассиве нужна третья форма глагола.",
+          "explanation": "Пассив: was + past participle — was sent.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.messages.09",
+          "prompt": "Переведите на английский",
+          "context": "Не могли бы вы переслать мне это письмо?",
+          "answers": [
+            "Could you forward me this email",
+            "Could you forward this email to me",
+            "Could you forward me this message",
+            "Could you forward this message to me"
+          ],
+          "options": [],
+          "hint": "Вежливая просьба начинается с Could you.",
+          "explanation": "Could you forward this email to me? — вежливая просьба.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.messages.proofread",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Could you ___ my email before I send it? (Можете вычитать моё письмо перед отправкой?. Начните с p.)",
+          "answers": [
+            "proofread"
+          ],
+          "options": [],
+          "hint": "Начало ответа: proo…",
+          "explanation": "Proofread — вычитать (текст). Could you proofread my email before I send it?",
+          "vocabularyTerm": "proofread",
+          "vocabularyMeaning": "вычитать (текст)",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Always ___ important messages. (Всегда вычитывайте важные сообщения. Начните с p.)",
+            "hint": "Начало ответа: proo…",
+            "explanation": "Proofread — вычитать (текст). Always proofread important messages."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.proofread"
+        },
+        {
+          "id": "b1.messages.regarding",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I am writing ___ your order. (Пишу по поводу вашего заказа. Начните с r.)",
+          "answers": [
+            "regarding"
+          ],
+          "options": [],
+          "hint": "Начало ответа: rega…",
+          "explanation": "Regarding — относительно, по поводу. I am writing regarding your order.",
+          "vocabularyTerm": "regarding",
+          "vocabularyMeaning": "относительно, по поводу",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "Do you have any questions ___ the invoice? (У вас есть вопросы по счёту?. Начните с r.)",
+            "hint": "Начало ответа: rega…",
+            "explanation": "Regarding — относительно, по поводу. Do you have any questions regarding the invoice?"
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.regarding"
+        },
+        {
+          "id": "b1.messages.bounce-back",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Emails to that old address ___. (Письма на старый адрес возвращаются. Начните с b.)",
+          "answers": [
+            "bounce back"
+          ],
+          "options": [],
+          "hint": "Начало ответа: bounce…",
+          "explanation": "Bounce back — вернуться (о недоставленном письме). Emails to that old address bounce back.",
+          "vocabularyTerm": "bounce back",
+          "vocabularyMeaning": "вернуться (о недоставленном письме)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Will my message ___ if the inbox is full? (Вернётся ли моё письмо, если ящик переполнен?. Начните с b.)",
+            "hint": "Начало ответа: bounce…",
+            "explanation": "Bounce back — вернуться (о недоставленном письме). Will my message bounce back if the inbox is full?"
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.bounce-back"
+        },
+        {
+          "id": "b1.messages.notify",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ us if your address changes. (Пожалуйста, сообщите нам, если ваш адрес изменится. Начните с n.)",
+          "answers": [
+            "notify"
+          ],
+          "options": [],
+          "hint": "Начало ответа: not…",
+          "explanation": "Notify — уведомить. Please notify us if your address changes.",
+          "vocabularyTerm": "notify",
+          "vocabularyMeaning": "уведомить",
+          "vocabularyKind": "words",
+          "reviewContext": {
+            "context": "We will ___ you when the parcel arrives. (Мы уведомим вас, когда придёт посылка. Начните с n.)",
+            "hint": "Начало ответа: not…",
+            "explanation": "Notify — уведомить. We will notify you when the parcel arrives."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "words.notify"
+        },
+        {
+          "id": "b1.messages.10",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Hi Tom, the contract was signed this morning. It has been forwarded to the finance team. Could you send the client a short reply to confirm? Thanks, Ana\n\nWho has the contract been forwarded to? Answer with three words.",
+          "answers": [
+            "the finance team"
+          ],
+          "options": [],
+          "hint": "Найдите предложение с forwarded.",
+          "explanation": "It has been forwarded to the finance team.",
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
+        },
+        {
+          "id": "b1.messages.11",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Коллега просит прислать презентацию, но её ещё проверяют. Напишите 2–3 предложения. Рубрика: используйте пассив для статуса (is being checked, will be sent) и назовите срок.",
+          "answers": [
+            "The presentation is being checked by Sam at the moment. It will be sent to you by three o’clock today."
+          ],
+          "options": [],
+          "hint": "Начните с The presentation is being checked…",
+          "explanation": "Пассив подчёркивает статус документа, а не исполнителя; срок указан через by.",
+          "openResponse": true,
+          "transfer": true,
+          "lesson": 4,
           "stage": "use"
         }
       ],
@@ -52558,6 +53793,428 @@
           "hint": "Перенос и полная отмена — разные действия.",
           "explanation": "Put off означает postponed: встреча состоится позже.",
           "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.phrasal-actions.05",
+          "prompt": "Выберите подходящий вариант",
+          "context": "The light is too bright. Could you turn ___ off?",
+          "answers": [
+            "it"
+          ],
+          "options": [
+            "it",
+            "them",
+            "its",
+            "on it"
+          ],
+          "hint": "Местоимение ставится между глаголом и частицей.",
+          "explanation": "Turn it off — местоимение it стоит в середине.",
+          "lesson": 2,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.phrasal-actions.clear-out",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We need to ___ the garage. (Нам нужно разобрать гараж. Начните с c.)",
+          "answers": [
+            "clear out"
+          ],
+          "options": [],
+          "hint": "Начало ответа: clear…",
+          "explanation": "Clear out — освободить, разобрать (от лишнего). We need to clear out the garage.",
+          "vocabularyTerm": "clear out",
+          "vocabularyMeaning": "освободить, разобрать (от лишнего)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Let us ___ the old clothes this weekend. (Давай на выходных разберём старую одежду. Начните с c.)",
+            "hint": "Начало ответа: clear…",
+            "explanation": "Clear out — освободить, разобрать (от лишнего). Let us clear out the old clothes this weekend."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.clear-out"
+        },
+        {
+          "id": "b1.phrasal-actions.put-together",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "It took two hours to ___ the new shelf. (Новую полку собирали два часа. Начните с p.)",
+          "answers": [
+            "put together"
+          ],
+          "options": [],
+          "hint": "Начало ответа: put…",
+          "explanation": "Put together — собрать (мебель, конструкцию). It took two hours to put together the new shelf.",
+          "vocabularyTerm": "put together",
+          "vocabularyMeaning": "собрать (мебель, конструкцию)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Can you help me ___ this desk? (Поможешь собрать этот стол?. Начните с p.)",
+            "hint": "Начало ответа: put…",
+            "explanation": "Put together — собрать (мебель, конструкцию). Can you help me put together this desk?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.put-together"
+        },
+        {
+          "id": "b1.phrasal-actions.take-apart",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We had to ___ the bed to move it. (Чтобы перенести кровать, пришлось её разобрать. Начните с t.)",
+          "answers": [
+            "take apart"
+          ],
+          "options": [],
+          "hint": "Начало ответа: take…",
+          "explanation": "Take apart — разобрать на части. We had to take apart the bed to move it.",
+          "vocabularyTerm": "take apart",
+          "vocabularyMeaning": "разобрать на части",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Do not ___ the machine yourself. (Не разбирайте машину сами. Начните с t.)",
+            "hint": "Начало ответа: take…",
+            "explanation": "Take apart — разобрать на части. Do not take apart the machine yourself."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.take-apart"
+        },
+        {
+          "id": "b1.phrasal-actions.mop-up",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Can you ___ the water on the floor? (Можешь вытереть воду с пола?. Начните с m.)",
+          "answers": [
+            "mop up"
+          ],
+          "options": [],
+          "hint": "Начало ответа: mop…",
+          "explanation": "Mop up — вытереть (разлитое). Can you mop up the water on the floor?",
+          "vocabularyTerm": "mop up",
+          "vocabularyMeaning": "вытереть (разлитое)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "I will ___ the coffee I spilled. (Я вытру кофе, который пролил. Начните с m.)",
+            "hint": "Начало ответа: mop…",
+            "explanation": "Mop up — вытереть (разлитое). I will mop up the coffee I spilled."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.mop-up"
+        },
+        {
+          "id": "b1.phrasal-actions.air-out",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Open the windows to ___ the room. (Откройте окна, чтобы проветрить комнату. Начните с a.)",
+          "answers": [
+            "air out"
+          ],
+          "options": [],
+          "hint": "Начало ответа: air…",
+          "explanation": "Air out — проветрить. Open the windows to air out the room.",
+          "vocabularyTerm": "air out",
+          "vocabularyMeaning": "проветрить",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Let us ___ the flat after cooking. (Давай проветрим квартиру после готовки. Начните с a.)",
+            "hint": "Начало ответа: air…",
+            "explanation": "Air out — проветрить. Let us air out the flat after cooking."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.air-out"
+        },
+        {
+          "id": "b1.phrasal-actions.06",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Выключи его, пожалуйста».",
+          "answers": [
+            "Please turn it off."
+          ],
+          "options": [],
+          "hint": "Начните с Please turn.",
+          "explanation": "Местоимение it ставится между turn и off.",
+          "tokens": [
+            "Please",
+            "turn",
+            "it",
+            "off."
+          ],
+          "lesson": 2,
+          "stage": "build"
+        },
+        {
+          "id": "b1.phrasal-actions.07",
+          "prompt": "Выберите подходящий вариант",
+          "context": "We put ___ the meeting until next week.",
+          "answers": [
+            "off"
+          ],
+          "options": [
+            "off",
+            "out",
+            "away",
+            "down"
+          ],
+          "hint": "Нужен глагол со значением «отложить».",
+          "explanation": "Put off — отложить: We put off the meeting.",
+          "lesson": 3,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.phrasal-actions.pull-down",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Could you ___ the blinds? The sun is too bright. (Можешь опустить жалюзи? Солнце слишком яркое. Начните с p.)",
+          "answers": [
+            "pull down"
+          ],
+          "options": [],
+          "hint": "Начало ответа: pull…",
+          "explanation": "Pull down — опустить (жалюзи, штору). Could you pull down the blinds? The sun is too bright.",
+          "vocabularyTerm": "pull down",
+          "vocabularyMeaning": "опустить (жалюзи, штору)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Please ___ the blinds before you leave. (Опусти, пожалуйста, жалюзи перед уходом. Начните с p.)",
+            "hint": "Начало ответа: pull…",
+            "explanation": "Pull down — опустить (жалюзи, штору). Please pull down the blinds before you leave."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.pull-down"
+        },
+        {
+          "id": "b1.phrasal-actions.turn-over",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "You should ___ the mattress every few months. (Матрас стоит переворачивать раз в несколько месяцев. Начните с t.)",
+          "answers": [
+            "turn over"
+          ],
+          "options": [],
+          "hint": "Начало ответа: turn…",
+          "explanation": "Turn over — перевернуть. You should turn over the mattress every few months.",
+          "vocabularyTerm": "turn over",
+          "vocabularyMeaning": "перевернуть",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Can you ___ the pancake now? (Можешь перевернуть блин?. Начните с t.)",
+            "hint": "Начало ответа: turn…",
+            "explanation": "Turn over — перевернуть. Can you turn over the pancake now?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.turn-over"
+        },
+        {
+          "id": "b1.phrasal-actions.wipe-off",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Can you ___ the dust from the shelf? (Можешь стереть пыль с полки?. Начните с w.)",
+          "answers": [
+            "wipe off"
+          ],
+          "options": [],
+          "hint": "Начало ответа: wipe…",
+          "explanation": "Wipe off — стереть, вытереть. Can you wipe off the dust from the shelf?",
+          "vocabularyTerm": "wipe off",
+          "vocabularyMeaning": "стереть, вытереть",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Please ___ the marks before they dry. (Сотри пятна, пока они не засохли. Начните с w.)",
+            "hint": "Начало ответа: wipe…",
+            "explanation": "Wipe off — стереть, вытереть. Please wipe off the marks before they dry."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.wipe-off"
+        },
+        {
+          "id": "b1.phrasal-actions.leave-on",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Do not ___ the lights when you go out. (Не оставляй свет включённым, когда уходишь. Начните с l.)",
+          "answers": [
+            "leave on"
+          ],
+          "options": [],
+          "hint": "Начало ответа: leave…",
+          "explanation": "Leave on — оставить включённым. Do not leave on the lights when you go out.",
+          "vocabularyTerm": "leave on",
+          "vocabularyMeaning": "оставить включённым",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Can I ___ the heating overnight? (Можно оставить отопление на ночь?. Начните с l.)",
+            "hint": "Начало ответа: leave…",
+            "explanation": "Leave on — оставить включённым. Can I leave on the heating overnight?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.leave-on"
+        },
+        {
+          "id": "b1.phrasal-actions.pack-away",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Let us ___ the winter clothes. (Давай уберём зимнюю одежду. Начните с p.)",
+          "answers": [
+            "pack away"
+          ],
+          "options": [],
+          "hint": "Начало ответа: pack…",
+          "explanation": "Pack away — убрать, сложить на хранение. Let us pack away the winter clothes.",
+          "vocabularyTerm": "pack away",
+          "vocabularyMeaning": "убрать, сложить на хранение",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Please ___ the toys after playing. (Пожалуйста, убери игрушки после игры. Начните с p.)",
+            "hint": "Начало ответа: pack…",
+            "explanation": "Pack away — убрать, сложить на хранение. Please pack away the toys after playing."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.pack-away"
+        },
+        {
+          "id": "b1.phrasal-actions.08",
+          "prompt": "Исправьте английскую фразу целиком.",
+          "context": "Please turn off it. Исправьте фразу.",
+          "answers": [
+            "Please turn it off"
+          ],
+          "options": [],
+          "hint": "Местоимение не ставится после частицы.",
+          "explanation": "С местоимением возможен только порядок turn it off.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.phrasal-actions.09",
+          "prompt": "Переведите на английский",
+          "context": "Убери, пожалуйста, посуду.",
+          "answers": [
+            "Please put the dishes away",
+            "Please put away the dishes",
+            "Put the dishes away, please",
+            "Put away the dishes, please"
+          ],
+          "options": [],
+          "hint": "Put away — убрать на место.",
+          "explanation": "С существительным возможны оба порядка: put the dishes away и put away the dishes.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.phrasal-actions.top-up",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ the coffee machine with water. (Долей, пожалуйста, воду в кофемашину. Начните с t.)",
+          "answers": [
+            "top up"
+          ],
+          "options": [],
+          "hint": "Начало ответа: top…",
+          "explanation": "Top up — пополнить, долить. Please top up the coffee machine with water.",
+          "vocabularyTerm": "top up",
+          "vocabularyMeaning": "пополнить, долить",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "I need to ___ my phone credit. (Мне нужно пополнить баланс телефона. Начните с t.)",
+            "hint": "Начало ответа: top…",
+            "explanation": "Top up — пополнить, долить. I need to top up my phone credit."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.top-up"
+        },
+        {
+          "id": "b1.phrasal-actions.do-up",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "They plan to ___ the kitchen this year. (В этом году они планируют обновить кухню. Начните с d.)",
+          "answers": [
+            "do up"
+          ],
+          "options": [],
+          "hint": "Начало ответа: do up…",
+          "explanation": "Do up — отремонтировать, обновить. They plan to do up the kitchen this year.",
+          "vocabularyTerm": "do up",
+          "vocabularyMeaning": "отремонтировать, обновить",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "We want to ___ the old flat before we sell it. (Перед продажей мы хотим отремонтировать старую квартиру. Начните с d.)",
+            "hint": "Начало ответа: do up…",
+            "explanation": "Do up — отремонтировать, обновить. We want to do up the old flat before we sell it."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.do-up"
+        },
+        {
+          "id": "b1.phrasal-actions.put-out",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ the candles before bed. (Перед сном потуши, пожалуйста, свечи. Начните с p.)",
+          "answers": [
+            "put out"
+          ],
+          "options": [],
+          "hint": "Начало ответа: put…",
+          "explanation": "Put out — потушить. Please put out the candles before bed.",
+          "vocabularyTerm": "put out",
+          "vocabularyMeaning": "потушить",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Did you ___ the fire in the garden? (Ты потушил костёр в саду?. Начните с p.)",
+            "hint": "Начало ответа: put…",
+            "explanation": "Put out — потушить. Did you put out the fire in the garden?"
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.put-out"
+        },
+        {
+          "id": "b1.phrasal-actions.cut-up",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Can you ___ the vegetables for the salad? (Можешь нарезать овощи для салата?. Начните с c.)",
+          "answers": [
+            "cut up"
+          ],
+          "options": [],
+          "hint": "Начало ответа: cut…",
+          "explanation": "Cut up — нарезать. Can you cut up the vegetables for the salad?",
+          "vocabularyTerm": "cut up",
+          "vocabularyMeaning": "нарезать",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Please ___ the bread into small pieces. (Нарежь, пожалуйста, хлеб на маленькие кусочки. Начните с c.)",
+            "hint": "Начало ответа: cut…",
+            "explanation": "Cut up — нарезать. Please cut up the bread into small pieces."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.cut-up"
+        },
+        {
+          "id": "b1.phrasal-actions.10",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Note for the weekend: Please turn the heating down before you leave. Take the rubbish out on Sunday evening and lock the back door. Thanks!\n\nWhen should the rubbish go out? Answer with a short phrase.",
+          "answers": [
+            "Sunday evening",
+            "on Sunday evening"
+          ],
+          "options": [],
+          "hint": "Найдите предложение с rubbish.",
+          "explanation": "Take the rubbish out on Sunday evening.",
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
+        },
+        {
+          "id": "b1.phrasal-actions.11",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Вы уезжаете, а у вас поживёт друг. Напишите записку из 2–3 предложений. Рубрика: используйте минимум два фразовых глагола с объектом или местоимением (turn it off, put them away).",
+          "answers": [
+            "Please turn the lights off when you go out. The keys are on the table, so please put them away after use."
+          ],
+          "options": [],
+          "hint": "Начните с Please turn … off.",
+          "explanation": "С местоимением частица идёт после него: put them away.",
+          "openResponse": true,
+          "transfer": true,
+          "lesson": 4,
           "stage": "use"
         }
       ],
@@ -52653,6 +54310,429 @@
           "dialogue": "Ellie: The tracking page says it was delivered, but there’s nothing at the door.\n\nMark: I’ll look into it. Could you send me the tracking number?\n\nEllie: Sure, I’ll forward the email now.",
           "lesson": 1,
           "stage": "use"
+        },
+        {
+          "id": "b1.phrasal-work.06",
+          "prompt": "Выберите подходящий вариант",
+          "context": "I am not sure why the report is late, but I will look ___ it.",
+          "answers": [
+            "into"
+          ],
+          "options": [
+            "up",
+            "into",
+            "after",
+            "for"
+          ],
+          "hint": "Нужен глагол со значением «разобраться».",
+          "explanation": "Look into it — разобраться в проблеме.",
+          "lesson": 2,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.phrasal-work.deal-with",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Who will ___ the customer complaint? (Кто займётся жалобой клиента?. Начните с d.)",
+          "answers": [
+            "deal with"
+          ],
+          "options": [],
+          "hint": "Начало ответа: deal…",
+          "explanation": "Deal with — заниматься, разбираться с. Who will deal with the customer complaint?",
+          "vocabularyTerm": "deal with",
+          "vocabularyMeaning": "заниматься, разбираться с",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "I can ___ this request tomorrow. (Я могу заняться этим запросом завтра. Начните с d.)",
+            "hint": "Начало ответа: deal…",
+            "explanation": "Deal with — заниматься, разбираться с. I can deal with this request tomorrow."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.deal-with"
+        },
+        {
+          "id": "b1.phrasal-work.draw-up",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Let us ___ a plan for next week. (Давайте составим план на следующую неделю. Начните с d.)",
+          "answers": [
+            "draw up"
+          ],
+          "options": [],
+          "hint": "Начало ответа: draw…",
+          "explanation": "Draw up — составить (план, список). Let us draw up a plan for next week.",
+          "vocabularyTerm": "draw up",
+          "vocabularyMeaning": "составить (план, список)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Could you ___ a list of tasks? (Можете составить список задач?. Начните с d.)",
+            "hint": "Начало ответа: draw…",
+            "explanation": "Draw up — составить (план, список). Could you draw up a list of tasks?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.draw-up"
+        },
+        {
+          "id": "b1.phrasal-work.move-on",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Let us ___ to the next item. (Перейдём к следующему пункту. Начните с m.)",
+          "answers": [
+            "move on"
+          ],
+          "options": [],
+          "hint": "Начало ответа: move…",
+          "explanation": "Move on — перейти (к следующему). Let us move on to the next item.",
+          "vocabularyTerm": "move on",
+          "vocabularyMeaning": "перейти (к следующему)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Can we ___ to the budget now? (Можем теперь перейти к бюджету?. Начните с m.)",
+            "hint": "Начало ответа: move…",
+            "explanation": "Move on — перейти (к следующему). Can we move on to the budget now?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.move-on"
+        },
+        {
+          "id": "b1.phrasal-work.send-out",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We will ___ the invitations tomorrow. (Мы разошлём приглашения завтра. Начните с s.)",
+          "answers": [
+            "send out"
+          ],
+          "options": [],
+          "hint": "Начало ответа: send…",
+          "explanation": "Send out — разослать. We will send out the invitations tomorrow.",
+          "vocabularyTerm": "send out",
+          "vocabularyMeaning": "разослать",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Please ___ the agenda before the meeting. (Разошлите, пожалуйста, повестку до встречи. Начните с s.)",
+            "hint": "Начало ответа: send…",
+            "explanation": "Send out — разослать. Please send out the agenda before the meeting."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.send-out"
+        },
+        {
+          "id": "b1.phrasal-work.take-over",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Can you ___ the project while I am away? (Можешь взять проект на себя, пока меня нет?. Начните с t.)",
+          "answers": [
+            "take over"
+          ],
+          "options": [],
+          "hint": "Начало ответа: take…",
+          "explanation": "Take over — взять на себя (чужую работу). Can you take over the project while I am away?",
+          "vocabularyTerm": "take over",
+          "vocabularyMeaning": "взять на себя (чужую работу)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Ben will ___ the team next month. (В следующем месяце Бен возглавит команду. Начните с t.)",
+            "hint": "Начало ответа: take…",
+            "explanation": "Take over — взять на себя (чужую работу). Ben will take over the team next month."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "phrasal.take-over"
+        },
+        {
+          "id": "b1.phrasal-work.07",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Я разберусь с этим сегодня».",
+          "answers": [
+            "I will look into it today."
+          ],
+          "options": [],
+          "hint": "Начните с I will look.",
+          "explanation": "Look into не разделяется: look into it.",
+          "tokens": [
+            "I",
+            "will",
+            "look",
+            "into",
+            "it",
+            "today."
+          ],
+          "lesson": 2,
+          "stage": "build"
+        },
+        {
+          "id": "b1.phrasal-work.08",
+          "prompt": "Выберите подходящий вариант",
+          "context": "We have run ___ of printer paper.",
+          "answers": [
+            "out"
+          ],
+          "options": [
+            "out",
+            "off",
+            "away",
+            "down"
+          ],
+          "hint": "Нужен глагол со значением «закончиться».",
+          "explanation": "Run out of — исчерпать запас.",
+          "lesson": 3,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.phrasal-work.point-out",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Could you ___ any errors in the draft? (Можете указать на ошибки в черновике?. Начните с p.)",
+          "answers": [
+            "point out"
+          ],
+          "options": [],
+          "hint": "Начало ответа: point…",
+          "explanation": "Point out — указать (на что-то). Could you point out any errors in the draft?",
+          "vocabularyTerm": "point out",
+          "vocabularyMeaning": "указать (на что-то)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "I want to ___ one important risk. (Я хочу указать на один важный риск. Начните с p.)",
+            "hint": "Начало ответа: point…",
+            "explanation": "Point out — указать (на что-то). I want to point out one important risk."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.point-out"
+        },
+        {
+          "id": "b1.phrasal-work.check-in-with",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I will ___ the client tomorrow. (Завтра я свяжусь с клиентом. Начните с c.)",
+          "answers": [
+            "check in with"
+          ],
+          "options": [],
+          "hint": "Начало ответа: check…",
+          "explanation": "Check in with — связаться, узнать, как дела. I will check in with the client tomorrow.",
+          "vocabularyTerm": "check in with",
+          "vocabularyMeaning": "связаться, узнать, как дела",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Let us ___ the team on Monday. (Давайте узнаем у команды, как дела, в понедельник. Начните с c.)",
+            "hint": "Начало ответа: check…",
+            "explanation": "Check in with — связаться, узнать, как дела. Let us check in with the team on Monday."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.check-in-with"
+        },
+        {
+          "id": "b1.phrasal-work.catch-up-on",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I need to ___ my emails. (Мне нужно разобрать накопившиеся письма. Начните с c.)",
+          "answers": [
+            "catch up on"
+          ],
+          "options": [],
+          "hint": "Начало ответа: catch…",
+          "explanation": "Catch up on — наверстать. I need to catch up on my emails.",
+          "vocabularyTerm": "catch up on",
+          "vocabularyMeaning": "наверстать",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Let us ___ the news after lunch. (Давайте обсудим новости после обеда. Начните с c.)",
+            "hint": "Начало ответа: catch…",
+            "explanation": "Catch up on — наверстать. Let us catch up on the news after lunch."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.catch-up-on"
+        },
+        {
+          "id": "b1.phrasal-work.keep-up-with",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "It is hard to ___ all the changes. (Трудно успевать за всеми изменениями. Начните с k.)",
+          "answers": [
+            "keep up with"
+          ],
+          "options": [],
+          "hint": "Начало ответа: keep…",
+          "explanation": "Keep up with — успевать за, не отставать. It is hard to keep up with all the changes.",
+          "vocabularyTerm": "keep up with",
+          "vocabularyMeaning": "успевать за, не отставать",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Can you ___ the new requests? (Ты успеваешь обрабатывать новые запросы?. Начните с k.)",
+            "hint": "Начало ответа: keep…",
+            "explanation": "Keep up with — успевать за, не отставать. Can you keep up with the new requests?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.keep-up-with"
+        },
+        {
+          "id": "b1.phrasal-work.set-aside",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ an hour for training. (Выделите, пожалуйста, час на обучение. Начните с s.)",
+          "answers": [
+            "set aside"
+          ],
+          "options": [],
+          "hint": "Начало ответа: set…",
+          "explanation": "Set aside — выделить, отложить (время, деньги). Please set aside an hour for training.",
+          "vocabularyTerm": "set aside",
+          "vocabularyMeaning": "выделить, отложить (время, деньги)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "We should ___ some money for repairs. (Нам стоит отложить немного денег на ремонт. Начните с s.)",
+            "hint": "Начало ответа: set…",
+            "explanation": "Set aside — выделить, отложить (время, деньги). We should set aside some money for repairs."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "phrasal.set-aside"
+        },
+        {
+          "id": "b1.phrasal-work.09",
+          "prompt": "Исправьте английскую фразу целиком.",
+          "context": "I will look it into tomorrow. Исправьте фразу.",
+          "answers": [
+            "I will look into it tomorrow",
+            "I’ll look into it tomorrow"
+          ],
+          "options": [],
+          "hint": "Look into не разделяется.",
+          "explanation": "В неотделяемом фразовом глаголе местоимение стоит после частицы: look into it.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.phrasal-work.10",
+          "prompt": "Переведите на английский",
+          "context": "У нас закончились чистые чашки.",
+          "answers": [
+            "We have run out of clean cups",
+            "We’ve run out of clean cups",
+            "We ran out of clean cups"
+          ],
+          "options": [],
+          "hint": "Run out of — закончиться (о запасе).",
+          "explanation": "We have run out of clean cups.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.phrasal-work.figure-out",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I cannot ___ why the printer is so slow. (Не могу понять, почему принтер так медленно работает. Начните с f.)",
+          "answers": [
+            "figure out"
+          ],
+          "options": [],
+          "hint": "Начало ответа: figure…",
+          "explanation": "Figure out — понять, разобраться. I cannot figure out why the printer is so slow.",
+          "vocabularyTerm": "figure out",
+          "vocabularyMeaning": "понять, разобраться",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "We need to ___ a solution. (Нам нужно найти решение. Начните с f.)",
+            "hint": "Начало ответа: figure…",
+            "explanation": "Figure out — понять, разобраться. We need to figure out a solution."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.figure-out"
+        },
+        {
+          "id": "b1.phrasal-work.run-into",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We might ___ problems with the new software. (Мы можем столкнуться с проблемами в новой программе. Начните с r.)",
+          "answers": [
+            "run into"
+          ],
+          "options": [],
+          "hint": "Начало ответа: run…",
+          "explanation": "Run into — столкнуться (с проблемой). We might run into problems with the new software.",
+          "vocabularyTerm": "run into",
+          "vocabularyMeaning": "столкнуться (с проблемой)",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Did you ___ any issues? (Вы столкнулись с какими-нибудь трудностями?. Начните с r.)",
+            "hint": "Начало ответа: run…",
+            "explanation": "Run into — столкнуться (с проблемой). Did you run into any issues?"
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.run-into"
+        },
+        {
+          "id": "b1.phrasal-work.put-forward",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Would you like to ___ an idea? (Хотите предложить идею?. Начните с p.)",
+          "answers": [
+            "put forward"
+          ],
+          "options": [],
+          "hint": "Начало ответа: put…",
+          "explanation": "Put forward — выдвинуть, предложить. Would you like to put forward an idea?",
+          "vocabularyTerm": "put forward",
+          "vocabularyMeaning": "выдвинуть, предложить",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Anyone can ___ a suggestion. (Любой может внести предложение. Начните с p.)",
+            "hint": "Начало ответа: put…",
+            "explanation": "Put forward — выдвинуть, предложить. Anyone can put forward a suggestion."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.put-forward"
+        },
+        {
+          "id": "b1.phrasal-work.fall-behind",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "If we stop now, we will ___. (Если сейчас остановимся, то отстанем. Начните с f.)",
+          "answers": [
+            "fall behind"
+          ],
+          "options": [],
+          "hint": "Начало ответа: fall…",
+          "explanation": "Fall behind — отстать. If we stop now, we will fall behind.",
+          "vocabularyTerm": "fall behind",
+          "vocabularyMeaning": "отстать",
+          "vocabularyKind": "phrasal",
+          "reviewContext": {
+            "context": "Try not to ___ with your tasks. (Старайтесь не отставать с задачами. Начните с f.)",
+            "hint": "Начало ответа: fall…",
+            "explanation": "Fall behind — отстать. Try not to fall behind with your tasks."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "phrasal.fall-behind"
+        },
+        {
+          "id": "b1.phrasal-work.11",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Update: The team ran into a problem with the new printer. Mark is looking into it, and Julia has taken over the weekly report until Friday.\n\nWho is writing the weekly report this week? Answer with one word.",
+          "answers": [
+            "Julia"
+          ],
+          "options": [],
+          "hint": "Найдите taken over.",
+          "explanation": "Julia has taken over the weekly report.",
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
+        },
+        {
+          "id": "b1.phrasal-work.12",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Руководитель спрашивает, почему задерживается отчёт. Ответьте 2–3 предложениями. Рубрика: используйте look into или run out of и предложите следующий шаг.",
+          "answers": [
+            "We have run out of time to check the figures. I am looking into the missing data and will send the report tomorrow morning."
+          ],
+          "options": [],
+          "hint": "Начните с We have run out of…",
+          "explanation": "Фразовые глаголы описывают причину и действие; следующий шаг назван конкретно.",
+          "openResponse": true,
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
         }
       ],
       "track": "phrasal",
@@ -52746,6 +54826,430 @@
           "explanation": "Anna берёт на себя charts — диаграммы. Meet the deadline значит «уложиться в срок».",
           "dialogue": "Chris: Do you think we can meet the deadline?\n\nAnna: If we send the draft today, yes. I can take care of the charts.\n\nChris: Great. I’ll finish the summary.",
           "lesson": 1,
+          "stage": "use"
+        },
+        {
+          "id": "b1.collocations.06",
+          "prompt": "Выберите подходящий вариант",
+          "context": "We need to ___ a decision by Friday.",
+          "answers": [
+            "make"
+          ],
+          "options": [
+            "get",
+            "say",
+            "make",
+            "do"
+          ],
+          "hint": "Decision сочетается с make.",
+          "explanation": "Make a decision — принять решение.",
+          "lesson": 2,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.collocations.make-a-suggestion",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Can I ___ about the schedule? (Можно внести предложение по расписанию?. Начните с m.)",
+          "answers": [
+            "make a suggestion"
+          ],
+          "options": [],
+          "hint": "Начало ответа: make…",
+          "explanation": "Make a suggestion — внести предложение. Can I make a suggestion about the schedule?",
+          "vocabularyTerm": "make a suggestion",
+          "vocabularyMeaning": "внести предложение",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Would anyone like to ___? (Кто-нибудь хочет что-то предложить?. Начните с m.)",
+            "hint": "Начало ответа: make…",
+            "explanation": "Make a suggestion — внести предложение. Would anyone like to make a suggestion?"
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.make-a-suggestion"
+        },
+        {
+          "id": "b1.collocations.make-an-effort",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ to arrive on time. (Постарайтесь, пожалуйста, прийти вовремя. Начните с m.)",
+          "answers": [
+            "make an effort"
+          ],
+          "options": [],
+          "hint": "Начало ответа: make…",
+          "explanation": "Make an effort — приложить усилия. Please make an effort to arrive on time.",
+          "vocabularyTerm": "make an effort",
+          "vocabularyMeaning": "приложить усилия",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "We should ___ to answer every message. (Нам стоит постараться отвечать на каждое сообщение. Начните с m.)",
+            "hint": "Начало ответа: make…",
+            "explanation": "Make an effort — приложить усилия. We should make an effort to answer every message."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.make-an-effort"
+        },
+        {
+          "id": "b1.collocations.meet-expectations",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Did the new system ___? (Новая система оправдала ожидания?. Начните с m.)",
+          "answers": [
+            "meet expectations"
+          ],
+          "options": [],
+          "hint": "Начало ответа: meet…",
+          "explanation": "Meet expectations — оправдать ожидания. Did the new system meet expectations?",
+          "vocabularyTerm": "meet expectations",
+          "vocabularyMeaning": "оправдать ожидания",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "The results did not ___. (Результаты не оправдали ожиданий. Начните с m.)",
+            "hint": "Начало ответа: meet…",
+            "explanation": "Meet expectations — оправдать ожидания. The results did not meet expectations."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.meet-expectations"
+        },
+        {
+          "id": "b1.collocations.do-research",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We need to ___ before we choose a supplier. (Нужно изучить вопрос, прежде чем выбрать поставщика. Начните с d.)",
+          "answers": [
+            "do research"
+          ],
+          "options": [],
+          "hint": "Начало ответа: do re…",
+          "explanation": "Do research — проводить исследование, изучать вопрос. We need to do research before we choose a supplier.",
+          "vocabularyTerm": "do research",
+          "vocabularyMeaning": "проводить исследование, изучать вопрос",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Many students ___ online. (Многие студенты изучают информацию онлайн. Начните с d.)",
+            "hint": "Начало ответа: do re…",
+            "explanation": "Do research — проводить исследование, изучать вопрос. Many students do research online."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.do-research"
+        },
+        {
+          "id": "b1.collocations.do-your-best",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Just ___; nobody expects perfection. (Просто сделай всё, что можешь; никто не ждёт идеала. Начните с d.)",
+          "answers": [
+            "do your best"
+          ],
+          "options": [],
+          "hint": "Начало ответа: do yo…",
+          "explanation": "Do your best — сделать всё возможное. Just do your best; nobody expects perfection.",
+          "vocabularyTerm": "do your best",
+          "vocabularyMeaning": "сделать всё возможное",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Please ___ to finish the task today. (Пожалуйста, постарайтесь закончить задачу сегодня. Начните с d.)",
+            "hint": "Начало ответа: do yo…",
+            "explanation": "Do your best — сделать всё возможное. Please do your best to finish the task today."
+          },
+          "lesson": 2,
+          "stage": "recall",
+          "senseId": "expressions.do-your-best"
+        },
+        {
+          "id": "b1.collocations.07",
+          "prompt": "Соберите английскую фразу из слов.",
+          "context": "Скажите: «Кто возьмёт за это ответственность?»",
+          "answers": [
+            "Who will take responsibility for it?"
+          ],
+          "options": [],
+          "hint": "Начните с Who will.",
+          "explanation": "Take responsibility for — взять ответственность за что-то.",
+          "tokens": [
+            "Who",
+            "will",
+            "take",
+            "responsibility",
+            "for",
+            "it?"
+          ],
+          "lesson": 2,
+          "stage": "build"
+        },
+        {
+          "id": "b1.collocations.08",
+          "prompt": "Выберите подходящий вариант",
+          "context": "Can we ___ the deadline if we work on Saturday?",
+          "answers": [
+            "meet"
+          ],
+          "options": [
+            "make",
+            "do",
+            "win",
+            "meet"
+          ],
+          "hint": "Deadline сочетается с meet.",
+          "explanation": "Meet a deadline — уложиться в срок.",
+          "lesson": 3,
+          "stage": "recognise"
+        },
+        {
+          "id": "b1.collocations.set-a-goal",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Let us ___ for the next three months. (Давайте поставим цель на ближайшие три месяца. Начните с s.)",
+          "answers": [
+            "set a goal"
+          ],
+          "options": [],
+          "hint": "Начало ответа: set…",
+          "explanation": "Set a goal — поставить цель. Let us set a goal for the next three months.",
+          "vocabularyTerm": "set a goal",
+          "vocabularyMeaning": "поставить цель",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "It helps to ___ that you can measure. (Полезно ставить измеримую цель. Начните с s.)",
+            "hint": "Начало ответа: set…",
+            "explanation": "Set a goal — поставить цель. It helps to set a goal that you can measure."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.set-a-goal"
+        },
+        {
+          "id": "b1.collocations.give-feedback",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Could you ___ on my presentation? (Можете дать отзыв о моей презентации?. Начните с g.)",
+          "answers": [
+            "give feedback"
+          ],
+          "options": [],
+          "hint": "Начало ответа: give…",
+          "explanation": "Give feedback — дать обратную связь. Could you give feedback on my presentation?",
+          "vocabularyTerm": "give feedback",
+          "vocabularyMeaning": "дать обратную связь",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Managers should ___ regularly. (Руководителям стоит регулярно давать обратную связь. Начните с g.)",
+            "hint": "Начало ответа: give…",
+            "explanation": "Give feedback — дать обратную связь. Managers should give feedback regularly."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.give-feedback"
+        },
+        {
+          "id": "b1.collocations.raise-a-question",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I would like to ___ about the budget. (Я хотел бы поднять вопрос о бюджете. Начните с r.)",
+          "answers": [
+            "raise a question"
+          ],
+          "options": [],
+          "hint": "Начало ответа: raise…",
+          "explanation": "Raise a question — поднять вопрос. I would like to raise a question about the budget.",
+          "vocabularyTerm": "raise a question",
+          "vocabularyMeaning": "поднять вопрос",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "Did anyone ___ during the call? (Кто-нибудь поднимал вопросы во время звонка?. Начните с r.)",
+            "hint": "Начало ответа: raise…",
+            "explanation": "Raise a question — поднять вопрос. Did anyone raise a question during the call?"
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.raise-a-question"
+        },
+        {
+          "id": "b1.collocations.solve-a-problem",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We worked together to ___. (Мы работали вместе, чтобы решить проблему. Начните с s.)",
+          "answers": [
+            "solve a problem"
+          ],
+          "options": [],
+          "hint": "Начало ответа: solve…",
+          "explanation": "Solve a problem — решить проблему. We worked together to solve a problem.",
+          "vocabularyTerm": "solve a problem",
+          "vocabularyMeaning": "решить проблему",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "This tool can help you ___ quickly. (Этот инструмент поможет быстро решить проблему. Начните с s.)",
+            "hint": "Начало ответа: solve…",
+            "explanation": "Solve a problem — решить проблему. This tool can help you solve a problem quickly."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.solve-a-problem"
+        },
+        {
+          "id": "b1.collocations.draw-attention-to",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "I want to ___ one small error. (Я хочу обратить внимание на одну небольшую ошибку. Начните с d.)",
+          "answers": [
+            "draw attention to"
+          ],
+          "options": [],
+          "hint": "Начало ответа: draw…",
+          "explanation": "Draw attention to — обратить внимание на. I want to draw attention to one small error.",
+          "vocabularyTerm": "draw attention to",
+          "vocabularyMeaning": "обратить внимание на",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "The report should ___ the main risks. (Отчёт должен обращать внимание на главные риски. Начните с d.)",
+            "hint": "Начало ответа: draw…",
+            "explanation": "Draw attention to — обратить внимание на. The report should draw attention to the main risks."
+          },
+          "lesson": 3,
+          "stage": "recall",
+          "senseId": "expressions.draw-attention-to"
+        },
+        {
+          "id": "b1.collocations.09",
+          "prompt": "Исправьте английскую фразу целиком.",
+          "context": "We did a decision yesterday. Исправьте фразу.",
+          "answers": [
+            "We made a decision yesterday"
+          ],
+          "options": [],
+          "hint": "Decision сочетается с make.",
+          "explanation": "Правильное сочетание — make a decision, в прошедшем времени made.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.collocations.10",
+          "prompt": "Переведите на английский",
+          "context": "Мы успеем к сроку, если начнём сегодня.",
+          "answers": [
+            "We will meet the deadline if we start today",
+            "We’ll meet the deadline if we start today",
+            "We can meet the deadline if we start today"
+          ],
+          "options": [],
+          "hint": "Уложиться в срок — meet the deadline.",
+          "explanation": "We will meet the deadline if we start today.",
+          "lesson": 3,
+          "stage": "recall"
+        },
+        {
+          "id": "b1.collocations.keep-a-record",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Please ___ of all expenses. (Пожалуйста, ведите учёт всех расходов. Начните с k.)",
+          "answers": [
+            "keep a record"
+          ],
+          "options": [],
+          "hint": "Начало ответа: keep…",
+          "explanation": "Keep a record — вести учёт, записи. Please keep a record of all expenses.",
+          "vocabularyTerm": "keep a record",
+          "vocabularyMeaning": "вести учёт, записи",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "We ___ of every support request. (Мы записываем каждое обращение в поддержку. Начните с k.)",
+            "hint": "Начало ответа: keep…",
+            "explanation": "Keep a record — вести учёт, записи. We keep a record of every support request."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "expressions.keep-a-record"
+        },
+        {
+          "id": "b1.collocations.save-time",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "This shortcut will help you ___. (Это сочетание клавиш поможет сэкономить время. Начните с s.)",
+          "answers": [
+            "save time"
+          ],
+          "options": [],
+          "hint": "Начало ответа: save…",
+          "explanation": "Save time — сэкономить время. This shortcut will help you save time.",
+          "vocabularyTerm": "save time",
+          "vocabularyMeaning": "сэкономить время",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "We can ___ by sharing one calendar. (Можно сэкономить время, если вести общий календарь. Начните с s.)",
+            "hint": "Начало ответа: save…",
+            "explanation": "Save time — сэкономить время. We can save time by sharing one calendar."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "expressions.save-time"
+        },
+        {
+          "id": "b1.collocations.run-a-meeting",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "Who will ___ on Monday? (Кто будет вести встречу в понедельник?. Начните с r.)",
+          "answers": [
+            "run a meeting"
+          ],
+          "options": [],
+          "hint": "Начало ответа: run…",
+          "explanation": "Run a meeting — вести встречу. Who will run a meeting on Monday?",
+          "vocabularyTerm": "run a meeting",
+          "vocabularyMeaning": "вести встречу",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "She knows how to ___ efficiently. (Она умеет вести встречи эффективно. Начните с r.)",
+            "hint": "Начало ответа: run…",
+            "explanation": "Run a meeting — вести встречу. She knows how to run a meeting efficiently."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "expressions.run-a-meeting"
+        },
+        {
+          "id": "b1.collocations.take-action",
+          "prompt": "Введите английское слово или выражение по смыслу.",
+          "context": "We must ___ before the problem grows. (Нужно принять меры, пока проблема не разрослась. Начните с t.)",
+          "answers": [
+            "take action"
+          ],
+          "options": [],
+          "hint": "Начало ответа: take…",
+          "explanation": "Take action — принять меры. We must take action before the problem grows.",
+          "vocabularyTerm": "take action",
+          "vocabularyMeaning": "принять меры",
+          "vocabularyKind": "expressions",
+          "reviewContext": {
+            "context": "The manager promised to ___ quickly. (Руководитель пообещал быстро принять меры. Начните с t.)",
+            "hint": "Начало ответа: take…",
+            "explanation": "Take action — принять меры. The manager promised to take action quickly."
+          },
+          "lesson": 4,
+          "stage": "recall",
+          "senseId": "expressions.take-action"
+        },
+        {
+          "id": "b1.collocations.11",
+          "prompt": "Прочитайте и ответьте по-английски",
+          "context": "Meeting notes: We made good progress this week. Lina will take notes on Thursday, and Omar will give feedback on the new design by Friday.\n\nWhat will Omar do by Friday? Answer with a short phrase.",
+          "answers": [
+            "give feedback on the new design",
+            "give feedback on the design",
+            "give feedback"
+          ],
+          "options": [],
+          "hint": "Найдите имя Omar.",
+          "explanation": "Omar will give feedback on the new design by Friday.",
+          "transfer": true,
+          "lesson": 4,
+          "stage": "use"
+        },
+        {
+          "id": "b1.collocations.12",
+          "prompt": "Напишите короткое сообщение по-английски",
+          "context": "Коллега спрашивает, как идёт проект. Ответьте 2–3 предложениями. Рубрика: используйте не меньше двух устойчивых сочетаний (make progress, meet the deadline, take notes и др.).",
+          "answers": [
+            "We have made good progress this week. If nothing changes, we will meet the deadline on Friday."
+          ],
+          "options": [],
+          "hint": "Начните с We have made good progress…",
+          "explanation": "Устойчивые сочетания make progress и meet the deadline звучат естественно.",
+          "openResponse": true,
+          "transfer": true,
+          "lesson": 4,
           "stage": "use"
         }
       ],
@@ -53604,8 +56108,7 @@
           "context": "Не отправляйте персональные данные в открытый чат.",
           "answers": [
             "Do not send personal data in a public chat",
-            "Don’t send personal data in a public chat",
-            "Don't send personal data in a public chat"
+            "Don’t send personal data in a public chat"
           ],
           "options": [],
           "hint": "Используйте отрицательный повелительный оборот.",
@@ -53909,7 +56412,7 @@
       "modelPhrase": "Could you explain why the app needs camera access?",
       "cluster": "Media and technology",
       "theme": "tech",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.troubleshooting",
@@ -54536,7 +57039,7 @@
       "modelPhrase": "Could you check the sync status and suggest the next diagnostic step?",
       "cluster": "Explaining and troubleshooting",
       "theme": "tech",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.clarify-requirements",
@@ -54550,7 +57053,7 @@
       "modelPhrase": "What do you mean by “soon”? Do you mean today?",
       "theme": "work",
       "cluster": "Projects and workplace",
-      "status": "draft",
+      "status": "validated",
       "exercises": [
         {
           "id": "b1.clarify-requirements.recognise-meaning",
@@ -54660,7 +57163,7 @@
       ],
       "modelPhrase": "We could share the agenda first. What if we moved the review online?",
       "theme": "work",
-      "status": "draft",
+      "status": "validated",
       "exercises": [
         {
           "id": "b1.propose-solutions.recognise-intent",
@@ -54825,7 +57328,12 @@
           "answers": [
             "I've fixed the problem, but I haven't tested the build yet.",
             "I have fixed the problem, but I have not tested the build yet.",
-            "I've fixed the issue, but I haven't tested the build yet."
+            "I've fixed the issue, but I haven't tested the build yet.",
+            "I have fixed the problem, but I haven't tested the build yet.",
+            "I've fixed the problem, but I have not tested the build yet.",
+            "I have fixed the issue, but I haven't tested the build yet.",
+            "I've fixed the issue, but I have not tested the build yet.",
+            "I have fixed the issue, but I have not tested the build yet."
           ],
           "options": [],
           "hint": "Для результата используйте I've fixed; для незавершённого действия — haven't tested ... yet.",
@@ -55444,7 +57952,7 @@
       "modelPhrase": "Could you suggest which topic I should revise before the next class?",
       "cluster": "Learning and study",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.everyday-words",
@@ -55566,7 +58074,7 @@
       ],
       "track": "words",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.everyday-expressions",
@@ -55688,7 +58196,7 @@
       ],
       "track": "words",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.everyday-phrasal",
@@ -55810,7 +58318,7 @@
       ],
       "track": "phrasal",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.meet-new-people",
@@ -55889,7 +58397,8 @@
           "context": "Вы впервые на встрече клуба. Скажите, что вы здесь впервые, и спросите, чем группа занимается по выходным.",
           "answers": [
             "I'm new here. What does the group do at weekends?",
-            "Yes, it's my first time. What do you do at weekends?"
+            "Yes, it's my first time. What do you do at weekends?",
+            "I am new here. What does the group do at weekends?"
           ],
           "options": [],
           "hint": "Сначала скажите, что вы здесь впервые; затем задайте вопрос о занятиях группы.",
@@ -55904,7 +58413,11 @@
           "context": "Карточка участника: вы работаете в дизайне и интересуетесь местной историей. Кратко представьтесь новому участнику.",
           "answers": [
             "I'm new to the group. I work in design, and I'm interested in local history.",
-            "I work in design and I'm interested in local history."
+            "I work in design and I'm interested in local history.",
+            "I am new to the group. I work in design, and I'm interested in local history.",
+            "I'm new to the group. I work in design, and I am interested in local history.",
+            "I am new to the group. I work in design, and I am interested in local history.",
+            "I work in design and I am interested in local history."
           ],
           "options": [],
           "hint": "Соедините занятие и интерес с помощью I work… и I’m interested in…",
@@ -55932,7 +58445,8 @@
           "context": "Вы впервые пришли в группу выходных прогулок. Вы работаете в IT и любите пешие маршруты. Представьтесь и спросите о любимом маршруте собеседника.",
           "answers": [
             "I'm new to the group. I work in IT, and I enjoy walking. What is your favourite route?",
-            "I work in IT and enjoy walking. What is your favorite route?"
+            "I work in IT and enjoy walking. What is your favorite route?",
+            "I am new to the group. I work in IT, and I enjoy walking. What is your favourite route?"
           ],
           "options": [],
           "hint": "Назовите знакомство, занятие и интерес; задайте один вопрос.",
@@ -57176,7 +59690,9 @@
           "context": "Коллега предлагает отправить общий файл без проверки. Обозначьте сомнение и предложите проверить одну деталь.",
           "answers": [
             "I’m a little concerned that the dates may be out of date. Could we check the latest version first?",
-            "I’m concerned that the schedule may have changed. Could we confirm the dates before sending it?"
+            "I’m concerned that the schedule may have changed. Could we confirm the dates before sending it?",
+            "I am a little concerned that the dates may be out of date. Could we check the latest version first?",
+            "I am concerned that the schedule may have changed. Could we confirm the dates before sending it?"
           ],
           "options": [],
           "hint": "Назовите возможную проблему и задайте конкретный вопрос для проверки.",
@@ -57190,7 +59706,9 @@
           "context": "Я беспокоюсь, что расписание может измениться. Можем уточнить время до рассылки?",
           "answers": [
             "I’m concerned that the schedule may change. Could we confirm the time before we send it?",
-            "I’m a little concerned that the schedule could change. Could we check the time before sending it?"
+            "I’m a little concerned that the schedule could change. Could we check the time before sending it?",
+            "I am concerned that the schedule may change. Could we confirm the time before we send it?",
+            "I am a little concerned that the schedule could change. Could we check the time before sending it?"
           ],
           "options": [],
           "hint": "Сохраните осторожность: возможное изменение не представлено как факт.",
@@ -57361,7 +59879,7 @@
       "canDo": [
         "спланировать небольшое спокойное мероприятие с учётом предпочтений участника."
       ],
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.neighbour-project",
@@ -57473,7 +59991,8 @@
           "context": "Я беспокоюсь, что инструментов может не хватить. Можем сначала проверить сарай?",
           "answers": [
             "I am concerned that we may not have enough tools. Could we check the shed first?",
-            "I’m a little concerned that we may not have enough tools. Could we check the shed first?"
+            "I’m a little concerned that we may not have enough tools. Could we check the shed first?",
+            "I am a little concerned that we may not have enough tools. Could we check the shed first?"
           ],
           "options": [],
           "hint": "May передаёт возможность, Could we задаёт проверку.",
@@ -57666,7 +60185,7 @@
       ],
       "cluster": "Technical discussion",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.decisions",
@@ -57752,7 +60271,7 @@
       ],
       "cluster": "Negotiation and decisions",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.reporting",
@@ -57838,7 +60357,7 @@
       ],
       "cluster": "Mediation and summaries",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.idioms",
@@ -57912,7 +60431,7 @@
         }
       ],
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.proverbs",
@@ -57990,7 +60509,7 @@
         }
       ],
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.word-evidence",
@@ -58070,7 +60589,7 @@
       ],
       "track": "words",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.phrasal-followup",
@@ -58154,7 +60673,7 @@
       ],
       "track": "phrasal",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.project-risk",
@@ -58251,7 +60770,7 @@
       ],
       "cluster": "Reports and recommendations",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.negotiation",
@@ -58347,7 +60866,7 @@
       ],
       "cluster": "Negotiation and decisions",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.evidence",
@@ -58442,7 +60961,7 @@
       ],
       "cluster": "Longer articles and arguments",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.meeting-actions",
@@ -59055,7 +61574,7 @@
       "modelPhrase": "Could we agree on who will circulate the minutes?",
       "cluster": "Meetings",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.professional-correspondence",
@@ -59668,7 +62187,7 @@
       "modelPhrase": "Could you confirm who will be our point of contact for the revised timetable?",
       "cluster": "Professional correspondence",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.presentation-brief",
@@ -60283,7 +62802,7 @@
       "modelPhrase": "The trial supports this recommendation, but remote teams still need testing.",
       "cluster": "Interviews and presentations",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.everyday-words",
@@ -60405,7 +62924,7 @@
       ],
       "track": "words",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.everyday-expressions",
@@ -60527,7 +63046,7 @@
       ],
       "track": "words",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.everyday-phrasal",
@@ -60649,7 +63168,7 @@
       ],
       "track": "phrasal",
       "theme": "work",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b2.bug-report",
@@ -61482,6 +64001,7 @@
           "options": [],
           "hint": "Назовите полезный вариант для каждой группы и учтите единый источник обновлений.",
           "explanation": "Сопоставление показывает преимущества вариантов и не предлагает дублировать данные.",
+          "openResponse": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -62424,7 +64944,7 @@
       "canDo": [
         "сопоставить вместимость, тишину и удобство и предложить проверяемое размещение группы."
       ],
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "c1.precision",
@@ -62496,7 +65016,7 @@
       ],
       "cluster": "Hedging and emphasis",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "c1.emphasis",
@@ -62565,7 +65085,7 @@
       ],
       "cluster": "Hedging and emphasis",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "c1.synthesis",
@@ -62636,7 +65156,7 @@
       ],
       "cluster": "Source synthesis",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "c1.everyday-words",
@@ -62758,7 +65278,7 @@
       ],
       "track": "words",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "c1.everyday-expressions",
@@ -62880,7 +65400,7 @@
       ],
       "track": "words",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "c1.everyday-phrasal",
@@ -63002,7 +65522,7 @@
       ],
       "track": "phrasal",
       "theme": "ideas",
-      "status": "draft"
+      "status": "validated"
     },
     {
       "id": "b1.explain-reasons",
@@ -63016,7 +65536,7 @@
       ],
       "modelPhrase": "Although we planned to meet in person, we held the review online.",
       "theme": "work",
-      "status": "draft",
+      "status": "validated",
       "exercises": [
         {
           "id": "b1.explain-reasons.recognise-because",
@@ -63122,7 +65642,7 @@
       ],
       "modelPhrase": "I've worked with Figma on several projects.",
       "theme": "work",
-      "status": "draft",
+      "status": "validated",
       "exercises": [
         {
           "id": "b1.share-experience.recognise-experience",
@@ -63174,7 +65694,7 @@
           "id": "b1.share-experience.recall-interview",
           "prompt": "Расскажите на английском об опыте работы с командами поддержки в нескольких проектах.",
           "context": "На собеседовании спрашивают, с какими командами вы работали. Назовите общий опыт без точных дат.",
-          "answers": ["I've worked with support teams on several projects.", "I've worked on several projects with support teams."],
+          "answers": ["I've worked with support teams on several projects.", "I've worked on several projects with support teams.", "I have worked with support teams on several projects.", "I have worked on several projects with support teams."],
           "options": [],
           "hint": "Для общего опыта используйте I've worked; люди идут после with.",
           "explanation": "Оба ответа описывают накопленный опыт без указания завершённой даты. Work with относится к командам, work on — к проектам.",
@@ -63196,7 +65716,7 @@
           "id": "b1.share-experience.use-interview",
           "prompt": "Ответьте на два вопроса интервью: расскажите об инструментах, с которыми работали, и назовите задачу, завершённую в 2024 году.",
           "context": "Интервьюер спрашивает, с чем вы работали в нескольких проектах, а затем просит назвать конкретную задачу из 2024 года.",
-          "answers": ["I've worked with Figma on several projects. I worked on the booking update in 2024."],
+          "answers": ["I've worked with Figma on several projects. I worked on the booking update in 2024.", "I have worked with Figma on several projects. I worked on the booking update in 2024."],
           "options": [],
           "hint": "Для общего опыта используйте I've worked with; для задачи в 2024 — I worked on.",
           "explanation": "Первое предложение сообщает об опыте без завершённой даты, второе — о конкретной задаче в завершённом году.",
@@ -63207,7 +65727,7 @@
           "id": "b1.share-experience.use-community-event",
           "prompt": "Представьтесь участникам волонтёрской группы: расскажите об опыте мероприятий и назовите завершённую задачу прошлого года.",
           "context": "На встрече местной группы по организации мероприятий вы рассказываете, что участвовали в нескольких событиях и составляли расписание для весенней ярмарки в прошлом году.",
-          "answers": ["I've worked with local volunteers on several events. I worked on the spring fair schedule last year.", "I've worked with volunteers on several community events. I worked on the schedule for last year's spring fair."],
+          "answers": ["I've worked with local volunteers on several events. I worked on the spring fair schedule last year.", "I've worked with volunteers on several community events. I worked on the schedule for last year's spring fair.", "I have worked with local volunteers on several events. I worked on the spring fair schedule last year.", "I have worked with volunteers on several community events. I worked on the schedule for last year's spring fair."],
           "options": [],
           "hint": "Общий опыт: I've worked with...; завершённая задача: I worked on... last year.",
           "explanation": "Этот самостоятельный ответ переносит те же временные различия из интервью в волонтёрский контекст. Содержание остаётся точным: опыт с людьми и отдельная задача в завершённый период.",
@@ -63228,7 +65748,7 @@
       ],
       "modelPhrase": "I see your point, but I'm not sure that's the best approach.",
       "theme": "work",
-      "status": "draft",
+      "status": "validated",
       "exercises": [
         {
           "id": "b1.disagree-politely.recognise-polite-disagreement",
@@ -63291,7 +65811,7 @@
           "id": "b1.disagree-politely.recall-transport-choice",
           "prompt": "Вежливо объясните, почему вы предпочитаете автобус предложенной машине.",
           "context": "Друг предлагает ехать на машине, но сейчас автобус быстрее.",
-          "answers": ["I'm not sure the car is the best option; the bus is quicker.", "I see your point, but the bus will get us there faster."],
+          "answers": ["I'm not sure the car is the best option; the bus is quicker.", "I see your point, but the bus will get us there faster.", "I am not sure the car is the best option; the bus is quicker."],
           "options": [],
           "hint": "Можно выразить сомнение в предложении или признать точку зрения и назвать причину предпочтения автобуса.",
           "explanation": "Оба ответа вежливо выражают несогласие и сохраняют причину выбора; они используют разные, но подходящие формулировки.",
@@ -63313,7 +65833,7 @@
           "id": "b1.disagree-politely.use-everyday-choice",
           "prompt": "Вежливо возразите соседу, который предлагает купить новый стол: вы считаете, что старый можно починить.",
           "context": "Вы вместе обустраиваете квартиру; сосед хочет заменить стол, а вы предлагаете сначала попробовать небольшой ремонт.",
-          "answers": ["I see your point, but repairing the desk should cost less.", "I'm not sure we need a new desk; a small repair may be enough."],
+          "answers": ["I see your point, but repairing the desk should cost less.", "I'm not sure we need a new desk; a small repair may be enough.", "I am not sure we need a new desk; a small repair may be enough."],
           "options": [],
           "hint": "Признайте точку зрения соседа или мягко выразите сомнение, затем назовите причину.",
           "explanation": "Оба ответа остаются вежливыми, передают несогласие и объясняют более экономичную альтернативу.",
@@ -63334,7 +65854,7 @@
       ],
       "modelPhrase": "So, the next step is to send the draft; I'll let you know by Friday.",
       "theme": "work",
-      "status": "draft",
+      "status": "validated",
       "exercises": [
         {
           "id": "b1.meeting-summary.recognise-next-step",
@@ -63386,7 +65906,7 @@
           "id": "b1.meeting-summary.recall-work-summary",
           "prompt": "Подведите итог рабочего обсуждения: назовите согласованное действие и срок, затем пообещайте сообщить, когда всё будет готово.",
           "context": "Команда договорилась, что вы отправите черновик руководства для новых сотрудников к четвергу; коллега ждёт сообщения, когда файл будет готов.",
-          "answers": ["So, the next step is for me to send the revised onboarding draft by Thursday. I'll let you know when it's ready.", "I'll send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready."],
+          "answers": ["So, the next step is for me to send the revised onboarding draft by Thursday. I'll let you know when it's ready.", "I'll send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.", "So, the next step is for me to send the revised onboarding draft by Thursday. I will let you know when it's ready.", "I will send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.", "I'll send the revised onboarding draft by Thursday, and I will update you as soon as it's ready.", "I will send the revised onboarding draft by Thursday, and I will update you as soon as it's ready."],
           "options": [],
           "hint": "Назовите действие и срок, затем добавьте обещание сообщить о готовности.",
           "explanation": "Оба ответа называют следующий шаг и содержат обещание вернуться с обновлением после подготовки черновика.",
@@ -63397,7 +65917,7 @@
           "id": "b1.meeting-summary.recall-update-promise",
           "prompt": "Пообещайте коллеге сообщить результат повторной проверки.",
           "context": "Вы договорились повторно проверить обновление завтра, а коллега просит сообщить, если проблема останется.",
-          "answers": ["I'll let you know once I've rerun the checks tomorrow.", "I'll update you when the checks are finished tomorrow."],
+          "answers": ["I'll let you know once I've rerun the checks tomorrow.", "I'll update you when the checks are finished tomorrow.", "I will let you know once I've rerun the checks tomorrow.", "I'll let you know once I have rerun the checks tomorrow.", "I will let you know once I have rerun the checks tomorrow.", "I will update you when the checks are finished tomorrow."],
           "options": [],
           "hint": "Пообещайте сообщить результат и уточните, после какого действия или когда это сделаете.",
           "explanation": "Обе фразы обещают обновление после проверки и сохраняют срок tomorrow.",
@@ -63408,7 +65928,7 @@
           "id": "b1.meeting-summary.use-community-event",
           "prompt": "Подведите итог планирования книжного обмена: назовите следующий шаг и пообещайте сообщить организатору о результате.",
           "context": "Вы помогаете организовать местный обмен книгами. Команда договорилась, что вы напечатаете указатели к пятнице, а организатор просит сообщить, когда они будут готовы.",
-          "answers": ["So, the next step is to print the signs by Friday. I'll let you know when they're ready.", "I'll print the signs by Friday and update you as soon as they're ready."],
+          "answers": ["So, the next step is to print the signs by Friday. I'll let you know when they're ready.", "I'll print the signs by Friday and update you as soon as they're ready.", "So, the next step is to print the signs by Friday. I will let you know when they're ready.", "So, the next step is to print the signs by Friday. I'll let you know when they are ready.", "So, the next step is to print the signs by Friday. I will let you know when they are ready.", "I will print the signs by Friday and update you as soon as they're ready.", "I'll print the signs by Friday and update you as soon as they are ready.", "I will print the signs by Friday and update you as soon as they are ready."],
           "options": [],
           "hint": "Перенесите структуру итога в новый контекст: действие со сроком и отдельное обещание.",
           "explanation": "Ответы переносят целевую функцию из рабочего созвона в планирование общественного мероприятия и сохраняют оба обязательных элемента.",
@@ -63419,7 +65939,7 @@
           "id": "b1.meeting-summary.use-home-repair",
           "prompt": "Кратко подведите итог разговора с соседкой: назовите следующий шаг и пообещайте сообщить стоимость ремонта.",
           "context": "Вы с соседкой обсуждаете ремонт общего стола. Вы договорились сегодня запросить смету и сообщить ей стоимость завтра.",
-          "answers": ["The next step is to get a repair estimate today; I'll let you know the cost tomorrow.", "I'll ask for a repair estimate today and tell you the cost tomorrow."],
+          "answers": ["The next step is to get a repair estimate today; I'll let you know the cost tomorrow.", "I'll ask for a repair estimate today and tell you the cost tomorrow.", "The next step is to get a repair estimate today; I will let you know the cost tomorrow.", "I will ask for a repair estimate today and tell you the cost tomorrow."],
           "options": [],
           "hint": "Сначала сообщите, что сделаете сегодня, затем пообещайте передать результат завтра.",
           "explanation": "Оба ответа связывают конкретный следующий шаг со сроком и обещают сообщить полученную стоимость.",

@@ -1,0 +1,410 @@
+{
+  "id": "a0.hello",
+  "level": "A0",
+  "title": "Привет и пока",
+  "goal": "Поздороваться, попрощаться и сказать «спасибо» и «пожалуйста».",
+  "rule": "Hello и Hi — «привет». Good morning — «доброе утро». Goodbye и Bye — «до свидания», «пока». Thank you — «спасибо». Please — «пожалуйста», когда вы о чём-то просите. Читаются: hello [хэлоу], goodbye [гудбай], thank you [сэнк ю], please [плиз].\n\nHello! — Здравствуйте!\nThank you. Goodbye! — Спасибо. До свидания!",
+  "exercises": [
+    {
+      "id": "a0.hello.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «Здравствуйте!»?",
+      "answers": [
+        "Hello",
+        "Hi"
+      ],
+      "options": [
+        "Hello",
+        "Goodbye",
+        "Please",
+        "Thank you"
+      ],
+      "hint": "Это слово говорят при встрече.",
+      "explanation": "Hello — «здравствуйте», «привет». Hi — короткий неформальный вариант.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Goodbye"
+      ],
+      "options": [
+        "Goodbye",
+        "Hello",
+        "Please",
+        "Thank you"
+      ],
+      "hint": "Это слово говорят, когда уходят.",
+      "explanation": "Goodbye — «до свидания». Короткий вариант — Bye.",
+      "transcript": "Goodbye!",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «Спасибо»?",
+      "answers": [
+        "Thank you",
+        "Thanks"
+      ],
+      "options": [
+        "Thank you",
+        "Hello",
+        "Goodbye",
+        "Please"
+      ],
+      "hint": "Это слово говорят, когда вас поблагодарили или помогли.",
+      "explanation": "Thank you — «спасибо». Thanks — короче и неформальнее.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы просите воду. Какое слово пропущено? Water, ___. (Воды, пожалуйста.)",
+      "answers": [
+        "please"
+      ],
+      "options": [
+        "please",
+        "hello",
+        "goodbye",
+        "good morning"
+      ],
+      "hint": "Это вежливое слово в просьбе.",
+      "explanation": "Please — «пожалуйста» в просьбе: Water, please.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Good morning"
+      ],
+      "options": [
+        "Good morning",
+        "Goodbye",
+        "Hello",
+        "Thank you"
+      ],
+      "hint": "Первое слово — good, «хороший».",
+      "explanation": "Good morning — «доброе утро». Так здороваются утром, примерно до полудня.",
+      "transcript": "Good morning!",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ответит Том?",
+      "answers": [
+        "Hi, Anna.",
+        "Hello, Anna."
+      ],
+      "options": [
+        "Hi, Anna.",
+        "Goodbye, Anna.",
+        "Please, Anna.",
+        "Thank you, Anna."
+      ],
+      "hint": "Анна поздоровалась. Ответьте тем же.",
+      "explanation": "Hi, Anna. — «Привет, Анна». После приветствия имя называют через запятую.",
+      "dialogue": "Anna: Hello!",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Поздоровайтесь с Анной утром: «Доброе утро, Анна!»",
+      "answers": [
+        "Good morning, Anna"
+      ],
+      "options": [],
+      "hint": "Сначала приветствие, потом имя.",
+      "explanation": "Good morning, Anna. Имя после запятой.",
+      "tokens": [
+        "Good",
+        "morning,",
+        "Anna"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.hello.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вам дали ключ. Что вы скажете?",
+      "answers": [
+        "Thank you",
+        "Thanks"
+      ],
+      "options": [
+        "Thank you",
+        "Goodbye",
+        "Hello",
+        "Please"
+      ],
+      "hint": "Вы получили то, что просили.",
+      "explanation": "Thank you — «спасибо» за помощь или вещь.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Thank you"
+      ],
+      "options": [
+        "Thank you",
+        "Please",
+        "Hello",
+        "Good morning"
+      ],
+      "hint": "Это слово говорят в ответ на помощь.",
+      "explanation": "Thank you — «спасибо». Читается [сэнк ю].",
+      "transcript": "Thank you!",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Привет, Том!»",
+      "answers": [
+        "Hello, Tom",
+        "Hi, Tom"
+      ],
+      "options": [],
+      "hint": "Приветствие и имя через запятую.",
+      "explanation": "Hello, Tom. Можно и Hi, Tom.",
+      "tokens": [
+        "Hello,",
+        "Tom"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.hello.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы уходите с работы. Что вы скажете коллеге?",
+      "answers": [
+        "Goodbye",
+        "Bye"
+      ],
+      "options": [
+        "Goodbye",
+        "Hello",
+        "Good morning",
+        "Please"
+      ],
+      "hint": "Вы прощаетесь.",
+      "explanation": "Goodbye — «до свидания». Bye — «пока».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.12",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Анна подала воду. (Here you are — «вот, пожалуйста».) Что скажет Том?",
+      "answers": [
+        "Thank you.",
+        "Thanks."
+      ],
+      "options": [
+        "Thank you.",
+        "Goodbye.",
+        "Good morning.",
+        "Please."
+      ],
+      "hint": "Том получил воду.",
+      "explanation": "Thank you. — «Спасибо». Here you are говорят, когда что-то подают.",
+      "dialogue": "Tom: Water, please.\n\nAnna: Here you are.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.13",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите воду вежливо: «Воды, пожалуйста.»",
+      "answers": [
+        "Water, please"
+      ],
+      "options": [],
+      "hint": "Сначала то, что просите, потом please.",
+      "explanation": "Water, please. Please ставят в конце просьбы.",
+      "tokens": [
+        "Water,",
+        "please"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.hello.14",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы пришли на работу утром. Какая фраза подходит?",
+      "answers": [
+        "Good morning"
+      ],
+      "options": [
+        "Good morning",
+        "Goodbye",
+        "Thank you",
+        "Please"
+      ],
+      "hint": "Утро — morning.",
+      "explanation": "Good morning — «доброе утро».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.15",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «пожалуйста», когда вы просите?",
+      "answers": [
+        "Please"
+      ],
+      "options": [
+        "Please",
+        "Hello",
+        "Goodbye",
+        "Thank you"
+      ],
+      "hint": "Слово из просьбы Water, ___.",
+      "explanation": "Please — «пожалуйста» в просьбе. Читается [плиз].",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.hello",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Say ___ to a new colleague. (Скажите «привет» новому коллеге. Начните с h.)",
+      "answers": [
+        "hello"
+      ],
+      "options": [],
+      "hint": "Начало ответа: he…",
+      "explanation": "Hello — «здравствуйте», «привет». Читается [хэлоу].",
+      "vocabularyTerm": "hello",
+      "vocabularyMeaning": "привет, здравствуйте",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I say ___ when I arrive. (Я здороваюсь, когда прихожу. Начните с h.)",
+        "hint": "Начало ответа: he…",
+        "explanation": "Hello — «здравствуйте», «привет». Читается [хэлоу]."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.hello"
+    },
+    {
+      "id": "a0.hello.16",
+      "prompt": "Переведите на английский",
+      "context": "Спасибо.",
+      "answers": [
+        "Thank you",
+        "Thanks"
+      ],
+      "options": [],
+      "hint": "Два слова: thank и you.",
+      "explanation": "Thank you — «спасибо». Thanks — короткая форма.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.hello.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ответит Бен?",
+      "answers": [
+        "Good morning, Maya.",
+        "Hello, Maya."
+      ],
+      "options": [
+        "Good morning, Maya.",
+        "Goodbye, Maya.",
+        "Please, Maya.",
+        "Thank you, Maya."
+      ],
+      "hint": "Майя пожелала доброго утра.",
+      "explanation": "Good morning, Maya. — «Доброе утро, Майя». Утреннее приветствие возвращают тем же.",
+      "dialogue": "Maya: Good morning, Ben!",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.18",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Hello"
+      ],
+      "options": [
+        "Hello",
+        "Goodbye",
+        "Please",
+        "Thank you"
+      ],
+      "hint": "Это слово говорят при встрече.",
+      "explanation": "Hello — «здравствуйте». Читается [хэлоу].",
+      "transcript": "Hello!",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.hello.19",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Спасибо, до свидания!»",
+      "answers": [
+        "Thank you, goodbye",
+        "Thanks, goodbye"
+      ],
+      "options": [],
+      "hint": "Сначала благодарность, потом прощание.",
+      "explanation": "Thank you, goodbye. Слова ставят через запятую.",
+      "tokens": [
+        "Thank",
+        "you,",
+        "goodbye"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.hello.20",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы просите что-то у коллеги. Что добавите в конце?",
+      "answers": [
+        "please"
+      ],
+      "options": [
+        "please",
+        "hello",
+        "goodbye",
+        "good morning"
+      ],
+      "hint": "Вежливое слово просьбы.",
+      "explanation": "Please — «пожалуйста» в просьбе.",
+      "lesson": 3,
+      "stage": "recognise"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Hello! Thank you. Goodbye!",
+  "theme": "people",
+  "status": "validated",
+  "canDo": [
+    "поздороваться и пожелать доброго утра: Hello! Good morning!",
+    "поблагодарить, попрощаться и вежливо попросить: Thank you. Goodbye. Water, please.",
+    "ответить на приветствие и сказать «спасибо, до свидания»: Thank you, goodbye."
+  ]
+}

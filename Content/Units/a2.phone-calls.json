@@ -1,0 +1,147 @@
+{
+  "id": "a2.phone-calls",
+  "level": "A2",
+  "title": "Позвонить и уточнить информацию",
+  "goal": "Начать короткий звонок, назвать его цель и переспросить важную деталь.",
+  "rule": "В начале звонка назовите его цель: I’m calling to ask about… Если информацию не расслышали, вежливо попросите повторить.\n\nI’m calling to ask about the Saturday class. — Я звоню узнать о субботнем занятии.",
+  "exercises": [
+    {
+      "id": "a2.phone-calls.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You are calling a class organiser. What is a clear way to state your purpose?",
+      "answers": [
+        "I’m calling to ask about the Saturday class."
+      ],
+      "options": [
+        "I’m calling to ask about the Saturday class.",
+        "I call for asking class Saturday.",
+        "I am call about Saturday class.",
+        "I calling to class."
+      ],
+      "hint": "Используйте I’m calling to… и назовите тему звонка.",
+      "explanation": "I’m calling to ask about… ясно объясняет причину звонка.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.phone-calls.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could you ___ the start time, please? I did not hear it.",
+      "answers": [
+        "repeat"
+      ],
+      "options": [],
+      "hint": "Нужно попросить собеседника сказать время ещё раз.",
+      "explanation": "Could you repeat…? — вежливая просьба повторить информацию.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.phone-calls.03",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можно поговорить с организатором занятия?»",
+      "answers": [
+        "Could I speak to the class organiser?"
+      ],
+      "options": [],
+      "hint": "Начните с Could I speak…?",
+      "explanation": "Could I speak to…? — вежливая просьба соединить с человеком.",
+      "tokens": [
+        "Could",
+        "I",
+        "speak",
+        "to",
+        "the",
+        "class",
+        "organiser?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a2.phone-calls.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message from the community centre: The Saturday class now starts at 6:30 p.m. Please call if you cannot attend.\n\nWhat time does the class start now? Write the time in digits.",
+      "answers": [
+        "6:30",
+        "6.30",
+        "18:30"
+      ],
+      "options": [],
+      "hint": "Найдите время после starts at.",
+      "explanation": "Занятие начинается в 6:30 вечера; раньше время было другим.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.phone-calls.05",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Спросите, осталось ли место в субботней группе.",
+      "answers": [
+        "Is there still a place in the Saturday group?",
+        "Do you still have a place in the Saturday class?"
+      ],
+      "options": [],
+      "hint": "Спросите о наличии свободного места в группе.",
+      "explanation": "Is there still a place…? подходит для уточнения свободных мест.",
+      "dialogue": "Organiser: Good afternoon, community centre.\n\nCaller: Hello. I’m calling to ask about the Saturday class.\n\nOrganiser: Of course. What would you like to know?",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.phone-calls.06",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы звоните в общественный центр узнать о занятии в субботу. Кратко объясните причину звонка.",
+      "answers": [
+        "I’m calling to ask about the Saturday class.",
+        "I am calling to ask about the class on Saturday.",
+        "I am calling to ask about the Saturday class."
+      ],
+      "options": [],
+      "hint": "Начните с I’m calling to ask about…",
+      "explanation": "В первой фразе звонка кратко назовите его цель.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.phone-calls.07",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы перезвонить после пяти?",
+      "answers": [
+        "Could you call me back after five?",
+        "Could you call me back after 5?"
+      ],
+      "options": [],
+      "hint": "Для просьбы используйте Could you…?",
+      "explanation": "Call me back — перезвонить мне.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.phone-calls.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы звоните в библиотеку узнать время закрытия сегодня. Попросите назвать время.",
+      "answers": [
+        "Could you tell me what time the library closes today?",
+        "What time does the library close today, please?"
+      ],
+      "options": [],
+      "hint": "Задайте вежливый вопрос с Could you tell me…?",
+      "explanation": "По телефону уточняется время работы библиотеки, а не расписание занятия.",
+      "reviewContext": {
+        "context": "Вы звоните в мастерскую узнать, открыта ли она в субботу. Спросите об этом: ___",
+        "hint": "Задайте вежливый вопрос с Could you tell me…?",
+        "explanation": "Кратко назовите день и задайте вопрос о часах работы."
+      },
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "I’m calling to ask about the Saturday class.",
+  "theme": "people",
+  "canDo": [
+    "начать короткий звонок, назвать его цель и переспросить важную деталь."
+  ],
+  "status": "reviewed"
+}

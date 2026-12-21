@@ -1,0 +1,86 @@
+{
+  "id": "b2.reporting",
+  "level": "B2",
+  "title": "Передача информации",
+  "goal": "Передать сообщение и сформулировать косвенный вопрос.",
+  "rule": "В косвенном вопросе порядок слов утвердительный: where the file is. В прошедшем reported speech времена часто сдвигаются назад, если контекст этого требует.\n\nCould you tell me where the file is?\nHe said that he was busy at that moment.",
+  "exercises": [
+    {
+      "id": "b2.reporting.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you tell me ___?",
+      "answers": [
+        "where the file is"
+      ],
+      "options": [
+        "where is the file",
+        "where the file is",
+        "where does the file",
+        "where file is the"
+      ],
+      "hint": "После вводной просьбы не нужна инверсия прямого вопроса.",
+      "explanation": "Косвенный вопрос: where the file is.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.reporting.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "He said he ___ busy at that moment. Use the past form of be.",
+      "answers": [
+        "was"
+      ],
+      "options": [],
+      "hint": "Подлежащее he, время — прошедшее.",
+      "explanation": "He said he was busy at that moment.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.reporting.03",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы сказать мне, где файл?",
+      "answers": [
+        "Could you tell me where the file is",
+        "Could you please tell me where the file is"
+      ],
+      "options": [],
+      "hint": "Сохраните прямой порядок слов внутри косвенного вопроса.",
+      "explanation": "Could you tell me where the file is?",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.reporting.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The manager said the launch had been delayed because testing was incomplete. A new date has not been announced.\n\nHas a new date been announced? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Различайте причину задержки и информацию о новой дате.",
+      "explanation": "A new date has not been announced.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b2.reporting.dialogue.the-source-of-the-delay",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What caused the delay? Answer with a short noun phrase.",
+      "answers": [
+        "a missing part",
+        "the missing part",
+        "missing part"
+      ],
+      "options": [],
+      "hint": "Причина названа в первой реплике после due to.",
+      "explanation": "Due to вводит причину: a missing part — недостающая деталь. Четверг — ожидаемая дата, а не подтверждённая.",
+      "dialogue": "Iris: The installer said the delay was due to a missing part.\n\nTom: Did they say when it would arrive?\n\nIris: They expect it on Thursday, but they haven’t confirmed it.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Mediation and summaries",
+  "theme": "work",
+  "status": "validated"
+}

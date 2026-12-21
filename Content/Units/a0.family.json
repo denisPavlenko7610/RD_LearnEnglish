@@ -1,0 +1,405 @@
+{
+  "id": "a0.family",
+  "level": "A0",
+  "title": "Моя семья",
+  "goal": "Показать близких и сказать, кто это.",
+  "rule": "This is my mother. — «Это моя мама». My — «мой, моя, моё»: my mother, my brother. Mother — мама, father — папа, sister — сестра, brother — брат, friend — друг или подруга, family — семья. Читаются: mother [мазэ], father [фазэ], sister [систэ], brother [бразэ].\n\nThis is my sister. — Это моя сестра.\nThis is my friend. — Это мой друг.",
+  "exercises": [
+    {
+      "id": "a0.family.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «мама»?",
+      "answers": [
+        "Mother"
+      ],
+      "options": [
+        "Mother",
+        "Father",
+        "Sister",
+        "Brother"
+      ],
+      "hint": "Слово читается [мазэ].",
+      "explanation": "Mother — «мама».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «папа»?",
+      "answers": [
+        "Father"
+      ],
+      "options": [
+        "Father",
+        "Mother",
+        "Brother",
+        "Sister"
+      ],
+      "hint": "Слово читается [фазэ].",
+      "explanation": "Father — «папа».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "My sister."
+      ],
+      "options": [
+        "My sister.",
+        "My brother.",
+        "My mother.",
+        "My father."
+      ],
+      "hint": "Слушайте второе слово.",
+      "explanation": "My sister. — «Моя сестра».",
+      "transcript": "My sister.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «брат»?",
+      "answers": [
+        "Brother"
+      ],
+      "options": [
+        "Brother",
+        "Sister",
+        "Father",
+        "Mother"
+      ],
+      "hint": "Слово читается [бразэ].",
+      "explanation": "Brother — «брат».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «сестра»?",
+      "answers": [
+        "Sister"
+      ],
+      "options": [
+        "Sister",
+        "Brother",
+        "Mother",
+        "Father"
+      ],
+      "hint": "Слово читается [систэ].",
+      "explanation": "Sister — «сестра».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что сказала Анна первой?",
+      "answers": [
+        "This is my mother."
+      ],
+      "options": [
+        "This is my mother.",
+        "This is my sister.",
+        "This is my brother.",
+        "This is my father."
+      ],
+      "hint": "Первая реплика Анны.",
+      "explanation": "This is my mother. — «Это моя мама».",
+      "dialogue": "Anna: This is my mother.\n\nBen: Nice to meet you.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это моя мама.»",
+      "answers": [
+        "This is my mother"
+      ],
+      "options": [],
+      "hint": "Начните с this is.",
+      "explanation": "This is my mother. My — «моя».",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "mother"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.family.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «Это мой папа»?",
+      "answers": [
+        "This is my father."
+      ],
+      "options": [
+        "This is my father.",
+        "This is my mother.",
+        "This is my brother.",
+        "This is my sister."
+      ],
+      "hint": "Папа — father.",
+      "explanation": "This is my father. — «Это мой папа».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "This is my brother."
+      ],
+      "options": [
+        "This is my brother.",
+        "This is my sister.",
+        "This is my father.",
+        "This is my mother."
+      ],
+      "hint": "Слушайте последнее слово.",
+      "explanation": "This is my brother. — «Это мой брат».",
+      "transcript": "This is my brother.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «друг»?",
+      "answers": [
+        "Friend"
+      ],
+      "options": [
+        "Friend",
+        "Mother",
+        "Brother",
+        "Sister"
+      ],
+      "hint": "Слово читается [френд].",
+      "explanation": "Friend — «друг» или «подруга».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это мой друг.»",
+      "answers": [
+        "This is my friend"
+      ],
+      "options": [],
+      "hint": "Начните с this is.",
+      "explanation": "This is my friend. Одно слово friend для друга и подруги.",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "friend"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.family.12",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ответит Анна?",
+      "answers": [
+        "Nice to meet you, Ben."
+      ],
+      "options": [
+        "Nice to meet you, Ben.",
+        "Goodbye, Ben.",
+        "Please, Ben.",
+        "Thank you, Ben."
+      ],
+      "hint": "Анна отвечает так же вежливо.",
+      "explanation": "Nice to meet you, Ben. — «Приятно познакомиться, Бен».",
+      "dialogue": "Maya: This is my sister, Anna.\n\nBen: Nice to meet you, Anna.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.13",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы показываете фото брата. Что скажете?",
+      "answers": [
+        "This is my brother."
+      ],
+      "options": [
+        "This is my brother.",
+        "This is my sister.",
+        "This is my mother.",
+        "This is my father."
+      ],
+      "hint": "Брат — brother.",
+      "explanation": "This is my brother. — «Это мой брат».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.14",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это моя сестра.»",
+      "answers": [
+        "This is my sister"
+      ],
+      "options": [],
+      "hint": "Начните с this is.",
+      "explanation": "This is my sister.",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "sister"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.family.my-family",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is ___. (Это моя семья. Два слова. Начните с m.)",
+      "answers": [
+        "my family"
+      ],
+      "options": [],
+      "hint": "Начало ответа: my f…",
+      "explanation": "My family — «моя семья». Family читается [фэмили].",
+      "vocabularyTerm": "my family",
+      "vocabularyMeaning": "моя семья",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Hello! ___ is in Kyiv. (Здравствуйте! Моя семья в Киеве. Два слова. Начните с m.)",
+        "hint": "Начало ответа: my f…",
+        "explanation": "My family — «моя семья». Family читается [фэмили]."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.my-family"
+    },
+    {
+      "id": "a0.family.15",
+      "prompt": "Переведите на английский",
+      "context": "Это мой брат.",
+      "answers": [
+        "This is my brother"
+      ],
+      "options": [],
+      "hint": "Начните с this is.",
+      "explanation": "This is my brother. — «Это мой брат».",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.family.16",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «моя семья»?",
+      "answers": [
+        "my family"
+      ],
+      "options": [
+        "my family",
+        "my friend",
+        "my mother",
+        "my father"
+      ],
+      "hint": "Слово family — «семья».",
+      "explanation": "My family — «моя семья».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "This is my father."
+      ],
+      "options": [
+        "This is my father.",
+        "This is my mother.",
+        "This is my brother.",
+        "This is my sister."
+      ],
+      "hint": "Слушайте последнее слово.",
+      "explanation": "This is my father. — «Это мой папа».",
+      "transcript": "This is my father.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.18",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Кого представил Том?",
+      "answers": [
+        "Maya."
+      ],
+      "options": [
+        "Maya.",
+        "Ben.",
+        "Anna.",
+        "Tom."
+      ],
+      "hint": "Имя стоит после слова friend.",
+      "explanation": "Maya. Tom says: This is my friend, Maya.",
+      "dialogue": "Tom: Hello! This is my friend, Maya.\n\nAnna: Nice to meet you, Maya.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.family.19",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это моя семья.»",
+      "answers": [
+        "This is my family"
+      ],
+      "options": [],
+      "hint": "Начните с this is.",
+      "explanation": "This is my family.",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "family"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.family.20",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Познакомьте коллегу с братом: «Это мой брат, Том.»",
+      "answers": [
+        "This is my brother, Tom."
+      ],
+      "options": [
+        "This is my brother, Tom.",
+        "This is my mother, Tom.",
+        "This is my father, Tom.",
+        "This is my sister, Tom."
+      ],
+      "hint": "Имя ставят в конце, через запятую.",
+      "explanation": "This is my brother, Tom. — «Это мой брат, Том».",
+      "lesson": 3,
+      "stage": "recognise"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "This is my family.",
+  "theme": "people",
+  "status": "validated",
+  "canDo": [
+    "назвать маму, папу, брата и сестру: mother, father, brother, sister.",
+    "представить близких и друга: This is my brother. This is my friend.",
+    "представить семью: This is my family. This is my brother, Tom."
+  ]
+}

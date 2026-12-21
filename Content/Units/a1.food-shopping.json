@@ -1,0 +1,781 @@
+{
+  "id": "a1.food-shopping",
+  "level": "A1",
+  "title": "Покупка продуктов",
+  "goal": "Купить продукты: спросить цену и количество, назвать нужное и понять, что есть в магазине.",
+  "rule": "Продукты бывают считаемые и несчитаемые. Считаемые: an apple, two apples — вопрос How many? Несчитаемые: milk, rice, water — вопрос How much? и слова some и any: I need some milk. Do you have any eggs? Количество называют так: a kilo of rice, a bottle of water, a packet of tea. Для русскоязычных: не говорите a milk — используйте some milk или a bottle of milk.\n\nHow much is the cheese? — Сколько стоит сыр?\nI need some apples and a bottle of water. — Мне нужны яблоки и бутылка воды.",
+  "exercises": [
+    {
+      "id": "a1.food-shopping.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need ___ milk.",
+      "answers": [
+        "some"
+      ],
+      "options": [
+        "some",
+        "a",
+        "an",
+        "many"
+      ],
+      "hint": "Milk нельзя посчитать на штуки.",
+      "explanation": "Some milk — немного молока. Milk несчитаемое, поэтому a и an не нужны.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.food-shopping.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How ___ apples do you want?",
+      "answers": [
+        "many"
+      ],
+      "options": [
+        "many",
+        "much",
+        "some",
+        "a"
+      ],
+      "hint": "Яблоки можно посчитать.",
+      "explanation": "How many apples — сколько яблок. Для считаемых предметов используется how many.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.food-shopping.milk",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need some ___ for my coffee. (Мне нужно молоко для кофе. Начните с m.)",
+      "answers": [
+        "milk"
+      ],
+      "options": [
+        "milk",
+        "apple",
+        "fruit",
+        "potato"
+      ],
+      "hint": "Начало ответа: mi…",
+      "explanation": "Milk — молоко. Слово несчитаемое: some milk.",
+      "vocabularyTerm": "milk",
+      "vocabularyMeaning": "молоко",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there any ___ in the fridge? (В холодильнике есть молоко? Начните с m.)",
+        "hint": "Начало ответа: mi…",
+        "explanation": "Milk — молоко. Слово несчитаемое: some milk."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.milk"
+    },
+    {
+      "id": "a1.food-shopping.egg",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like an ___ for breakfast. (Я хочу яйцо на завтрак. Начните с e.)",
+      "answers": [
+        "egg"
+      ],
+      "options": [
+        "egg",
+        "bottle",
+        "kilo",
+        "milk"
+      ],
+      "hint": "Начало ответа: eg…",
+      "explanation": "Egg — яйцо. Перед гласным звуком нужен an: an egg.",
+      "vocabularyTerm": "egg",
+      "vocabularyMeaning": "яйцо",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need an ___ for the cake. (Нам нужно яйцо для торта. Начните с e.)",
+        "hint": "Начало ответа: eg…",
+        "explanation": "Egg — яйцо. Перед гласным звуком нужен an: an egg."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.egg"
+    },
+    {
+      "id": "a1.food-shopping.apple",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I eat an ___ every day. (Я ем яблоко каждый день. Начните с a.)",
+      "answers": [
+        "apple"
+      ],
+      "options": [
+        "apple",
+        "fruit",
+        "supermarket",
+        "packet"
+      ],
+      "hint": "Начало ответа: ap…",
+      "explanation": "Apple — яблоко.",
+      "vocabularyTerm": "apple",
+      "vocabularyMeaning": "яблоко",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is red. (Яблоко красное. Начните с a.)",
+        "hint": "Начало ответа: ap…",
+        "explanation": "Apple — яблоко."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.apple"
+    },
+    {
+      "id": "a1.food-shopping.tomato",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like a ___ salad. (Я бы хотел салат с помидорами. Начните с t.)",
+      "answers": [
+        "tomato"
+      ],
+      "options": [
+        "tomato",
+        "bag",
+        "bottle",
+        "potato"
+      ],
+      "hint": "Начало ответа: tom…",
+      "explanation": "Tomato — помидор. Множественное число: tomatoes.",
+      "vocabularyTerm": "tomato",
+      "vocabularyMeaning": "помидор",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ is red. (Помидор красный. Начните с t.)",
+        "hint": "Начало ответа: tom…",
+        "explanation": "Tomato — помидор. Множественное число: tomatoes."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.tomato"
+    },
+    {
+      "id": "a1.food-shopping.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «молоко»?",
+      "answers": [
+        "milk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mi…",
+      "explanation": "Пары: milk — молоко; egg — яйцо; apple — яблоко; tomato — помидор.",
+      "pairs": [
+        {
+          "left": "milk",
+          "right": "молоко"
+        },
+        {
+          "left": "egg",
+          "right": "яйцо"
+        },
+        {
+          "left": "apple",
+          "right": "яблоко"
+        },
+        {
+          "left": "tomato",
+          "right": "помидор"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.food-shopping.potato",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I like ___ soup. (Я люблю картофельный суп. Начните с p.)",
+      "answers": [
+        "potato"
+      ],
+      "options": [
+        "potato",
+        "supermarket",
+        "bag",
+        "kilo"
+      ],
+      "hint": "Начало ответа: pot…",
+      "explanation": "Potato — картофель. Множественное число: potatoes.",
+      "vocabularyTerm": "potato",
+      "vocabularyMeaning": "картофель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ is a vegetable. (Картофель — это овощ. Начните с p.)",
+        "hint": "Начало ответа: pot…",
+        "explanation": "Potato — картофель. Множественное число: potatoes."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.potato"
+    },
+    {
+      "id": "a1.food-shopping.supermarket",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I buy food at the ___. (Я покупаю продукты в супермаркете. Начните с s.)",
+      "answers": [
+        "supermarket"
+      ],
+      "options": [
+        "supermarket",
+        "potato",
+        "vegetables",
+        "bottle"
+      ],
+      "hint": "Начало ответа: super…",
+      "explanation": "Supermarket — супермаркет.",
+      "vocabularyTerm": "supermarket",
+      "vocabularyMeaning": "супермаркет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ opens at eight. (Супермаркет открывается в восемь. Начните с s.)",
+        "hint": "Начало ответа: super…",
+        "explanation": "Supermarket — супермаркет."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.supermarket"
+    },
+    {
+      "id": "a1.food-shopping.bottle",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have a ___ of water, please? (Можно бутылку воды? Начните с b.)",
+      "answers": [
+        "bottle"
+      ],
+      "options": [
+        "bottle",
+        "tomato",
+        "packet",
+        "egg"
+      ],
+      "hint": "Начало ответа: bot…",
+      "explanation": "Bottle — бутылка. A bottle of water — бутылка воды.",
+      "vocabularyTerm": "bottle",
+      "vocabularyMeaning": "бутылка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a ___ of milk in the fridge. (В холодильнике бутылка молока. Начните с b.)",
+        "hint": "Начало ответа: bot…",
+        "explanation": "Bottle — бутылка. A bottle of water — бутылка воды."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.bottle"
+    },
+    {
+      "id": "a1.food-shopping.packet",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need a ___ of rice. (Мне нужна пачка риса. Начните с p.)",
+      "answers": [
+        "packet",
+        "pack"
+      ],
+      "options": [
+        "packet",
+        "potato",
+        "kilo",
+        "egg"
+      ],
+      "hint": "Начало ответа: pac…",
+      "explanation": "Packet — пачка, пакет. A packet of tea — пачка чая.",
+      "vocabularyTerm": "packet",
+      "vocabularyMeaning": "пачка, пакет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a ___ of tea on the shelf. (На полке пачка чая. Начните с p.)",
+        "hint": "Начало ответа: pac…",
+        "explanation": "Packet — пачка, пакет. A packet of tea — пачка чая."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.packet"
+    },
+    {
+      "id": "a1.food-shopping.kilo",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like a ___ of apples, please. (Мне килограмм яблок, пожалуйста. Начните с k.)",
+      "answers": [
+        "kilo",
+        "kilogram"
+      ],
+      "options": [
+        "kilo",
+        "bag",
+        "packet",
+        "tomato"
+      ],
+      "hint": "Начало ответа: ki…",
+      "explanation": "Kilo — килограмм. A kilo of apples — килограмм яблок.",
+      "vocabularyTerm": "kilo",
+      "vocabularyMeaning": "килограмм",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ of rice costs two pounds. (Килограмм риса стоит два фунта. Начните с k.)",
+        "hint": "Начало ответа: ki…",
+        "explanation": "Kilo — килограмм. A kilo of apples — килограмм яблок."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.kilo"
+    },
+    {
+      "id": "a1.food-shopping.bag",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do you want a ___? (Вам нужен пакет? Начните с b.)",
+      "answers": [
+        "bag"
+      ],
+      "options": [
+        "bag",
+        "tomato",
+        "supermarket",
+        "potato"
+      ],
+      "hint": "Начало ответа: ba…",
+      "explanation": "Bag — сумка, пакет. A bag of rice — пакет риса.",
+      "vocabularyTerm": "bag",
+      "vocabularyMeaning": "сумка, пакет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I put the apples in my ___. (Я кладу яблоки в сумку. Начните с b.)",
+        "hint": "Начало ответа: ba…",
+        "explanation": "Bag — сумка, пакет. A bag of rice — пакет риса."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.bag"
+    },
+    {
+      "id": "a1.food-shopping.fruit",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I eat ___ every day. (Я ем фрукты каждый день. Начните с f.)",
+      "answers": [
+        "fruit"
+      ],
+      "options": [
+        "fruit",
+        "kilo",
+        "milk",
+        "bottle"
+      ],
+      "hint": "Начало ответа: fr…",
+      "explanation": "Fruit — фрукты. Слово несчитаемое: some fruit.",
+      "vocabularyTerm": "fruit",
+      "vocabularyMeaning": "фрукты",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Apples and bananas are ___. (Яблоки и бананы — это фрукты. Начните с f.)",
+        "hint": "Начало ответа: fr…",
+        "explanation": "Fruit — фрукты. Слово несчитаемое: some fruit."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.fruit"
+    },
+    {
+      "id": "a1.food-shopping.vegetables",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I eat ___ with lunch. (Я ем овощи на обед. Начните с v.)",
+      "answers": [
+        "vegetables"
+      ],
+      "options": [
+        "vegetables",
+        "tomato",
+        "bag",
+        "packet"
+      ],
+      "hint": "Начало ответа: veget…",
+      "explanation": "Vegetables — овощи. Один овощ: a vegetable.",
+      "vocabularyTerm": "vegetables",
+      "vocabularyMeaning": "овощи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Tomatoes and potatoes are ___. (Помидоры и картофель — овощи. Начните с v.)",
+        "hint": "Начало ответа: veget…",
+        "explanation": "Vegetables — овощи. Один овощ: a vegetable."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.vegetables"
+    },
+    {
+      "id": "a1.food-shopping.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "How ___ is the milk? (Сколько стоит молоко?)",
+      "answers": [
+        "much"
+      ],
+      "options": [],
+      "hint": "Вопрос о цене начинается с How.",
+      "explanation": "How much is the milk? — вопрос о цене.",
+      "reviewContext": {
+        "context": "How ___ is a kilo of apples? (Сколько стоит килограмм яблок?)",
+        "hint": "Вопрос о цене начинается с How.",
+        "explanation": "How much is a kilo of apples? — вопрос о цене."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.food-shopping.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Do you have ___ eggs? (У вас есть яйца?)",
+      "answers": [
+        "any"
+      ],
+      "options": [],
+      "hint": "В вопросе используется any.",
+      "explanation": "Do you have any eggs? В вопросах и отрицаниях используется any.",
+      "reviewContext": {
+        "context": "Is there ___ milk in the fridge? (В холодильнике есть молоко?)",
+        "hint": "В вопросе используется any.",
+        "explanation": "Is there any milk in the fridge? В вопросах и отрицаниях используется any."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.food-shopping.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Килограмм яблок, пожалуйста.»",
+      "answers": [
+        "A kilo of apples, please."
+      ],
+      "options": [],
+      "hint": "Начните с A kilo.",
+      "explanation": "A kilo of apples, please. A kilo of — килограмм чего-либо.",
+      "tokens": [
+        "A",
+        "kilo",
+        "of",
+        "apples,",
+        "please."
+      ],
+      "distractors": [
+        "an",
+        "apple"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.food-shopping.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Сколько стоит молоко?»",
+      "answers": [
+        "How much is the milk?"
+      ],
+      "options": [],
+      "hint": "Начните с How much.",
+      "explanation": "How much is the milk? — вопрос о цене.",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "the",
+        "milk?"
+      ],
+      "distractors": [
+        "many",
+        "are"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.food-shopping.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мне нужны яйца и молоко.»",
+      "answers": [
+        "I need some eggs and some milk.",
+        "I need eggs and milk."
+      ],
+      "options": [],
+      "hint": "Начните с I need.",
+      "explanation": "I need some eggs and some milk. Some — немного, несколько.",
+      "tokens": [
+        "I",
+        "need",
+        "some",
+        "eggs",
+        "and",
+        "some",
+        "milk."
+      ],
+      "distractors": [
+        "needs",
+        "an"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.food-shopping.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I need a milk. Исправьте фразу.",
+      "answers": [
+        "I need some milk"
+      ],
+      "options": [],
+      "hint": "Milk несчитаемое.",
+      "explanation": "I need some milk. Перед несчитаемым словом ставится some, а не a.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.food-shopping.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "How much apples do you want? Исправьте фразу.",
+      "answers": [
+        "How many apples do you want"
+      ],
+      "options": [],
+      "hint": "Яблоки можно посчитать.",
+      "explanation": "How many apples do you want? Для считаемых предметов используется how many.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.food-shopping.10",
+      "prompt": "Переведите на английский",
+      "context": "Сколько стоит килограмм яблок? Начните с How much.",
+      "answers": [
+        "How much is a kilo of apples"
+      ],
+      "options": [],
+      "hint": "Нужны how much и a kilo of.",
+      "explanation": "How much is a kilo of apples? — вопрос о цене килограмма.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.food-shopping.11",
+      "prompt": "Переведите на английский",
+      "context": "У вас есть молоко? Начните с Do you.",
+      "answers": [
+        "Do you have any milk",
+        "Do you have milk"
+      ],
+      "options": [],
+      "hint": "Нужен глагол have.",
+      "explanation": "Do you have any milk? В вопросе обычно используется any.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.food-shopping.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Продавец спрашивает: “Do you want a bag?” Ответьте: «Да, пожалуйста.»",
+      "answers": [
+        "Yes, please",
+        "Yes please"
+      ],
+      "options": [],
+      "hint": "Вежливое согласие.",
+      "explanation": "Yes, please. Please делает ответ вежливым.",
+      "reviewContext": {
+        "context": "Кассир спрашивает: “Would you like a bag?” Ответьте: «Да, пожалуйста.» Напишите: ___",
+        "hint": "Вежливое согласие.",
+        "explanation": "Yes, please. Please делает ответ вежливым."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Попросите бутылку воды: «Можно бутылку воды, пожалуйста?» Начните с Can I have.",
+      "answers": [
+        "Can I have a bottle of water, please",
+        "Can I have a bottle of water please"
+      ],
+      "options": [],
+      "hint": "Перед bottle нужен артикль a.",
+      "explanation": "Can I have a bottle of water, please? — вежливая просьба.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит ценник. На ценнике: Apples £2 a kilo\n\nСкажите ему по-английски цену яблок. Начните с The apples are.",
+      "answers": [
+        "The apples are £2 a kilo",
+        "The apples are two pounds a kilo",
+        "The apples are £2 per kilo",
+        "The apples are two pounds per kilo"
+      ],
+      "options": [],
+      "hint": "Возьмите цену с ценника.",
+      "explanation": "The apples are £2 a kilo. A kilo — за килограмм.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Shopping list: milk, eggs, tomatoes, a packet of rice\n\nHow many things are on the list? Answer with the number in digits.",
+      "answers": [
+        "4"
+      ],
+      "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "hint": "Сосчитайте продукты в списке.",
+      "explanation": "В списке четыре продукта: milk, eggs, tomatoes, rice.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.food-shopping.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Price list\nMilk £1\nEggs £2\nApples £3 a kilo\n\nHow much are eggs and milk together? Answer with the number in digits.",
+      "answers": [
+        "3",
+        "£3"
+      ],
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "hint": "Сложите цены яиц и молока.",
+      "explanation": "Eggs — £2, milk — £1. Вместе £3.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.food-shopping.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notice: Fresh fruit and vegetables are on the left. Milk and eggs are on the right.\n\nWhere are the eggs? Write one word.",
+      "answers": [
+        "right",
+        "on the right"
+      ],
+      "options": [],
+      "hint": "Найдите слово eggs.",
+      "explanation": "Milk and eggs are on the right — яйца справа.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Покупатель называет заказ. Сколько килограммов помидоров? Напишите цифрой.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Число названо перед словом kilos.",
+      "explanation": "Говорящий: Two kilos of tomatoes. Помидоров два килограмма.",
+      "transcript": "Two kilos of tomatoes and a bottle of milk, please.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Где лежат яйца? Напишите три слова.",
+      "answers": [
+        "by the door"
+      ],
+      "options": [],
+      "hint": "Место названо в последней реплике.",
+      "explanation": "Ассистент говорит: on the shelf by the door. Яйца лежат у двери.",
+      "dialogue": "Assistant: Can I help you?\n\nYou: Yes. Do you have any eggs?\n\nAssistant: Yes, on the shelf by the door.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько яблок хочет покупатель? Напишите цифрой.",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "options": [],
+      "hint": "Число названо во второй реплике.",
+      "explanation": "Покупатель говорит: Four, please. Он хочет четыре яблока.",
+      "dialogue": "Assistant: How many apples do you want?\n\nYou: Four, please.\n\nAssistant: That is two pounds.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Покупатель называет заказ. Чего он берёт килограмм? Напишите одно слово.",
+      "answers": [
+        "potatoes"
+      ],
+      "options": [],
+      "hint": "Название стоит после слов a kilo of.",
+      "explanation": "Говорящий: A kilo of potatoes. Килограмм картофеля.",
+      "transcript": "A kilo of potatoes and some eggs, please.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Price list\nBananas £2 a kilo\nPotatoes £1 a kilo\nOranges £3 a kilo\n\nWhich fruit costs £3 a kilo? Write one word.",
+      "answers": [
+        "oranges"
+      ],
+      "options": [],
+      "hint": "Найдите цену £3.",
+      "explanation": "Oranges — £3 a kilo. Апельсины стоят 3 фунта за килограмм.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы в магазине. Спросите: «Сколько стоят яйца?» Начните с How much.",
+      "answers": [
+        "How much are the eggs",
+        "How much are eggs"
+      ],
+      "options": [],
+      "hint": "Eggs — несколько предметов, нужна форма are.",
+      "explanation": "How much are the eggs? Для нескольких предметов используется are.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.food-shopping.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Есть ли сегодня молоко? Напишите yes или no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Ассистент говорит we have no milk.",
+      "explanation": "Ассистент говорит: we have no milk. Молока сегодня нет.",
+      "dialogue": "You: Do you have any milk?\n\nAssistant: Sorry, we have no milk today. We have juice.\n\nYou: OK, a bottle of juice, please.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "I need some milk and a kilo of apples.",
+  "cluster": "Food and shopping",
+  "theme": "food",
+  "status": "validated"
+}

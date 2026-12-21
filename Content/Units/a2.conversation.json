@@ -1,0 +1,967 @@
+{
+  "id": "a2.conversation",
+  "level": "A2",
+  "title": "Когда вы не расслышали",
+  "goal": "Попросить повторить и уточнить смысл без неловкости.",
+  "rule": "В разговоре важнее восстановить понимание, чем сделать вид, что всё ясно. Could you say that again? — вежливая просьба повторить. What do you mean by …? — уточнение смысла. Do you mean …? — проверка догадки. Sorry, I didn’t catch that — «Простите, я не расслышал». Для русскоязычных: после could глагол стоит без to.\n\nCould you say that again, please?\nDo you mean this Friday?",
+  "exercises": [
+    {
+      "id": "a2.conversation.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You did not hear the delivery time. Choose a polite request.",
+      "answers": [
+        "Could you say that again, please?"
+      ],
+      "options": [
+        "You are wrong.",
+        "Could you say that again, please?",
+        "I disagree with you.",
+        "Never mind the delivery."
+      ],
+      "hint": "Нужно попросить повторить, не спорить и не отказываться от информации.",
+      "explanation": "Could you say that again, please? — вежливо и естественно.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.conversation.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "What do you mean ___ \"available\"?",
+      "answers": [
+        "by"
+      ],
+      "options": [],
+      "hint": "Mean by — сочетание для вопроса о значении.",
+      "explanation": "What do you mean by ...?",
+      "reviewContext": {
+        "context": "The instructions say \"soon\". What do you mean ___ \"soon\"?",
+        "hint": "Вы уточняете, что собеседник понимает под конкретным словом.",
+        "explanation": "Mean by соединяет вопрос о смысле и слово, которое вы уточняете."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.03",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы повторить это? Используйте say ... again.",
+      "answers": [
+        "Could you say that again",
+        "Could you please say that again",
+        "Could you say that again please"
+      ],
+      "options": [],
+      "hint": "После could нужен глагол в начальной форме.",
+      "explanation": "Could you say that again? Please можно добавить для вежливости.",
+      "reviewContext": {
+        "context": "The call briefly cut out. You: ___?\n\nAsk for a repeat using could, say and again. Enter the full question.",
+        "hint": "После say поставьте that, а затем наречие со значением «снова».",
+        "explanation": "Could you say that again? подходит, когда часть разговора не была слышна."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "A: Let’s meet next Friday.\nB: Do you mean the 15th?\nA: Yes, the 15th.\n\nWhat is B checking: the date or the place?",
+      "answers": [
+        "the date",
+        "date"
+      ],
+      "options": [],
+      "hint": "B уточняет число месяца.",
+      "explanation": "Do you mean the 15th? проверяет дату, а не место.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.dialogue.checking-a-platform",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Which platform is correct? Write the number.",
+      "answers": [
+        "6",
+        "six",
+        "platform six",
+        "platform 6"
+      ],
+      "options": [],
+      "hint": "Последняя реплика исправляет недоразумение.",
+      "explanation": "Six — шесть, sixteen — шестнадцать. Did you say…? помогает уточнить то, что вы услышали.",
+      "dialogue": "Alex: Excuse me, which platform is it for Leeds?\n\nJo: Platform six. The train leaves in ten minutes.\n\nAlex: Sorry, did you say sixteen?\n\nJo: Six. Just six.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.catch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sorry, I did not ___ that. (Простите, я не расслышал. Начните с c.)",
+      "answers": [
+        "catch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ca…",
+      "explanation": "Catch — расслышать, уловить: I didn’t catch your name.",
+      "vocabularyTerm": "catch",
+      "vocabularyMeaning": "расслышать, уловить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Could you speak up? I cannot ___ you. (Говорите громче? Я вас не улавливаю. Начните с c.)",
+        "hint": "Начало ответа: ca…",
+        "explanation": "Catch — расслышать, уловить: I didn’t catch your name."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.catch"
+    },
+    {
+      "id": "a2.conversation.repeat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ that, please? (Не могли бы вы повторить? Начните с r.)",
+      "answers": [
+        "repeat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rep…",
+      "explanation": "Repeat — повторять.",
+      "vocabularyTerm": "repeat",
+      "vocabularyMeaning": "повторять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the number slowly. (Пожалуйста, повторите номер медленно. Начните с r.)",
+        "hint": "Начало ответа: rep…",
+        "explanation": "Repeat — повторять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.repeat"
+    },
+    {
+      "id": "a2.conversation.explain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ what this word means? (Можете объяснить, что значит это слово? Начните с e.)",
+      "answers": [
+        "explain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exp…",
+      "explanation": "Explain — объяснять.",
+      "vocabularyTerm": "explain",
+      "vocabularyMeaning": "объяснять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let me ___ the problem. (Позвольте объяснить проблему. Начните с e.)",
+        "hint": "Начало ответа: exp…",
+        "explanation": "Explain — объяснять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.explain"
+    },
+    {
+      "id": "a2.conversation.clear",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is that ___? (Вам понятно? Начните с c.)",
+      "answers": [
+        "clear"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cl…",
+      "explanation": "Clear — ясный, понятный.",
+      "vocabularyTerm": "clear",
+      "vocabularyMeaning": "ясный, понятный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The instructions are not ___. (Инструкции непонятны. Начните с c.)",
+        "hint": "Начало ответа: cl…",
+        "explanation": "Clear — ясный, понятный."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.clear"
+    },
+    {
+      "id": "a2.conversation.speak-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___, please? It is noisy. (Не могли бы вы говорить громче? Шумно. Два слова. Начните с s.)",
+      "answers": [
+        "speak up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spea…",
+      "explanation": "Speak up — говорить громче.",
+      "vocabularyTerm": "speak up",
+      "vocabularyMeaning": "говорить громче",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___. I cannot hear you. (Пожалуйста, говорите громче. Я вас не слышу. Два слова. Начните с s.)",
+        "hint": "Начало ответа: spea…",
+        "explanation": "Speak up — говорить громче."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.speak-up"
+    },
+    {
+      "id": "a2.conversation.in-other-words",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is too expensive. ___, we cannot buy it. (Это слишком дорого. Другими словами, мы не можем это купить. Три слова. Начните с i.)",
+      "answers": [
+        "in other words"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in othe…",
+      "explanation": "In other words — другими словами, то есть.",
+      "vocabularyTerm": "in other words",
+      "vocabularyMeaning": "другими словами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I need more time. ___, the deadline is too early. (Мне нужно больше времени. Другими словами, срок слишком ранний. Три слова. Начните с i.)",
+        "hint": "Начало ответа: in othe…",
+        "explanation": "In other words — другими словами, то есть."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-other-words"
+    },
+    {
+      "id": "a2.conversation.for-example",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I like sports, ___, football and tennis. (Я люблю спорт, например футбол и теннис. Два слова. Начните с f.)",
+      "answers": [
+        "for example"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for e…",
+      "explanation": "For example — например.",
+      "vocabularyTerm": "for example",
+      "vocabularyMeaning": "например",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please bring something warm, ___ a coat. (Принесите что-нибудь тёплое, например пальто. Два слова. Начните с f.)",
+        "hint": "Начало ответа: for e…",
+        "explanation": "For example — например."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.for-example"
+    },
+    {
+      "id": "a2.conversation.i-see",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "‘The shop is closed on Mondays.’ ‘___.’ (Магазин по понедельникам закрыт. — Понятно. Два слова. Начните с i.)",
+      "answers": [
+        "I see"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I…",
+      "explanation": "I see — «понятно», показывает, что вы поняли.",
+      "vocabularyTerm": "I see",
+      "vocabularyMeaning": "понятно, ясно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "‘The bus is late because of the snow.’ ‘Oh, ___.’ (Автобус опаздывает из-за снега. — А, понятно. Два слова. Начните с i.)",
+        "hint": "Начало ответа: I…",
+        "explanation": "I see — «понятно», показывает, что вы поняли."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.i-see"
+    },
+    {
+      "id": "a2.conversation.exactly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "‘Do you mean Friday?’ ‘___!’ (Вы имеете в виду пятницу? — Именно! Начните с e.)",
+      "answers": [
+        "exactly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exa…",
+      "explanation": "Exactly — именно, точно.",
+      "vocabularyTerm": "exactly",
+      "vocabularyMeaning": "именно, точно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That is ___ what I said. (Это именно то, что я сказал. Начните с e.)",
+        "hint": "Начало ответа: exa…",
+        "explanation": "Exactly — именно, точно."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.exactly"
+    },
+    {
+      "id": "a2.conversation.misunderstand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am sorry, I think I ___ you. (Простите, кажется, я вас неправильно понял. Начните с m.)",
+      "answers": [
+        "misunderstand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: misund…",
+      "explanation": "Misunderstand — неправильно понять. Прошедшее время: misunderstood.",
+      "vocabularyTerm": "misunderstand",
+      "vocabularyMeaning": "неправильно понять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not want to ___ the instructions. (Я не хочу неправильно понять инструкции. Начните с m.)",
+        "hint": "Начало ответа: misund…",
+        "explanation": "Misunderstand — неправильно понять. Прошедшее время: misunderstood."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.misunderstand"
+    },
+    {
+      "id": "a2.conversation.make-sense",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This does not ___. Can you explain? (Это не имеет смысла. Можете объяснить? Два слова. Начните с m.)",
+      "answers": [
+        "make sense"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make sense — иметь смысл, быть понятным.",
+      "vocabularyTerm": "make sense",
+      "vocabularyMeaning": "иметь смысл, быть понятным",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Does the plan ___? (План имеет смысл? Два слова. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make sense — иметь смысл, быть понятным."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.make-sense"
+    },
+    {
+      "id": "a2.conversation.what-do-you-mean",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ by “soon”? (Что вы имеете в виду под «скоро»? Четыре слова. Начните с w.)",
+      "answers": [
+        "what do you mean"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what do…",
+      "explanation": "What do you mean? — Что вы имеете в виду? Вопрос, чтобы уточнить смысл.",
+      "vocabularyTerm": "what do you mean",
+      "vocabularyMeaning": "что вы имеете в виду",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___? I do not follow. (Что вы имеете в виду? Я не понимаю. Четыре слова. Начните с w.)",
+        "hint": "Начало ответа: what do…",
+        "explanation": "What do you mean? — Что вы имеете в виду? Вопрос, чтобы уточнить смысл."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.what-do-you-mean"
+    },
+    {
+      "id": "a2.conversation.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Sorry, I did not ___ that. Could you repeat it?",
+      "answers": [
+        "catch"
+      ],
+      "options": [
+        "catch",
+        "catches",
+        "catching",
+        "caught"
+      ],
+      "hint": "После did not глагол в начальной форме.",
+      "explanation": "I did not catch that. После did not глагол не меняется.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.conversation.06",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Do you ___ this Friday or next Friday? (Вы имеете в виду эту пятницу или следующую?)",
+      "answers": [
+        "mean"
+      ],
+      "options": [],
+      "hint": "Нужен глагол для уточнения смысла.",
+      "explanation": "Do you mean this Friday? Do you mean … — вопрос для проверки догадки.",
+      "reviewContext": {
+        "context": "Do you ___ the blue one? (Вы имеете в виду синий?)",
+        "hint": "Нужен глагол для уточнения смысла.",
+        "explanation": "Do you mean the blue one? Do you mean … — вопрос для проверки догадки."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Could you ___ that again, please? (Не могли бы вы повторить это ещё раз? Используйте say.)",
+      "answers": [
+        "say"
+      ],
+      "options": [],
+      "hint": "После could глагол в начальной форме.",
+      "explanation": "Could you say that again? После could глагол стоит без to.",
+      "reviewContext": {
+        "context": "Could you ___ it more slowly? (Не могли бы вы сказать это помедленнее? Используйте say.)",
+        "hint": "После could глагол в начальной форме.",
+        "explanation": "Could you say it more slowly? После could глагол стоит без to."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.08",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Простите, я не расслышал.»",
+      "answers": [
+        "Sorry, I didn't catch that.",
+        "Sorry, I did not catch that."
+      ],
+      "options": [],
+      "hint": "Начните с Sorry.",
+      "explanation": "Sorry, I didn't catch that. После didn't глагол в начальной форме.",
+      "tokens": [
+        "Sorry,",
+        "I",
+        "didn't",
+        "catch",
+        "that."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.conversation.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Вы имеете в виду пятницу?»",
+      "answers": [
+        "Do you mean Friday?"
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean.",
+      "explanation": "Do you mean Friday? — вопрос для проверки догадки.",
+      "tokens": [
+        "Do",
+        "you",
+        "mean",
+        "Friday?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.conversation.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Попросите: «Можете говорить медленнее?»",
+      "answers": [
+        "Could you speak more slowly?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you.",
+      "explanation": "Could you speak more slowly? More slowly — медленнее.",
+      "tokens": [
+        "Could",
+        "you",
+        "speak",
+        "more",
+        "slowly?"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.conversation.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Could you to say that again? Исправьте фразу.",
+      "answers": [
+        "Could you say that again"
+      ],
+      "options": [],
+      "hint": "После could нет to.",
+      "explanation": "Could you say that again? После could глагол стоит без to.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "What means this word? Исправьте вопрос.",
+      "answers": [
+        "What does this word mean"
+      ],
+      "options": [],
+      "hint": "В вопросе нужен does.",
+      "explanation": "What does this word mean? В вопросе перед подлежащим стоит does.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.13",
+      "prompt": "Переведите на английский",
+      "context": "Простите, не могли бы вы повторить? Используйте repeat.",
+      "answers": [
+        "Sorry, could you repeat that",
+        "Sorry could you repeat that"
+      ],
+      "options": [],
+      "hint": "После could глагол без to.",
+      "explanation": "Sorry, could you repeat that? — вежливая просьба повторить.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.conversation.14",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега говорит быстро. Попросите: «Не могли бы вы говорить помедленнее, пожалуйста?» Начните с Could you.",
+      "answers": [
+        "Could you speak more slowly, please",
+        "Could you speak more slowly please",
+        "Could you speak slower, please",
+        "Could you speak slower please"
+      ],
+      "options": [],
+      "hint": "После could глагол без to.",
+      "explanation": "Could you speak more slowly, please? — вежливая просьба.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Проверьте понимание: «Вы имеете в виду эту пятницу?» Начните с Do you mean.",
+      "answers": [
+        "Do you mean this Friday"
+      ],
+      "options": [],
+      "hint": "Нужен вопрос с do.",
+      "explanation": "Do you mean this Friday? Do you mean … — проверка догадки.",
+      "reviewContext": {
+        "context": "Менеджер говорит “next week”. Уточните: «Вы имеете в виду эту пятницу?» Напишите: ___",
+        "hint": "Нужен вопрос с do.",
+        "explanation": "Do you mean this Friday? Do you mean … — проверка догадки."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.16",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Коллега не расслышал. В записке: Meeting moved to 3:30\n\nСкажите ему по-английски, на какое время перенесли встречу. Начните с The meeting is.",
+      "answers": [
+        "The meeting is at three thirty",
+        "The meeting is at 3:30",
+        "The meeting is at half past three"
+      ],
+      "options": [],
+      "hint": "Возьмите время из записки.",
+      "explanation": "The meeting is at three thirty. Перед точным временем используется at.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "A: The delivery is on the 13th. B: Sorry, did you say the 13th or the 30th? A: The 13th, one-three. B: Thanks, I see.\n\nWhich date is correct? Write the number in digits.",
+      "answers": [
+        "13",
+        "13th"
+      ],
+      "options": [],
+      "hint": "Ответ A после вопроса B.",
+      "explanation": "A уточняет: The 13th, one-three. Правильная дата — 13-е.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Какой день правильный? Напишите день.",
+      "answers": [
+        "Tuesday",
+        "on Tuesday"
+      ],
+      "options": [],
+      "hint": "Правильный день назван первым.",
+      "explanation": "Говорящий: on Tuesday, not Thursday. Встреча во вторник.",
+      "transcript": "The meeting is on Tuesday, not Thursday. I heard the wrong day when we spoke on the phone. I have checked the message now. The room and the time are the same as before. Please tell the rest of the group.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какое слово — первая часть пароля? Напишите слово.",
+      "answers": [
+        "blue"
+      ],
+      "options": [],
+      "hint": "Слово названо в первой реплике.",
+      "explanation": "Том говорит: blue, one, two, three. Первая часть пароля — blue.",
+      "dialogue": "Tom: The password is blue, one, two, three.\n\nAnna: Sorry, I did not catch that. Was it blue one two three?\n\nTom: Yes, exactly.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.20",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Объявление уточняет платформу. Какая платформа? Напишите цифрой.",
+      "answers": [
+        "6",
+        "six"
+      ],
+      "options": [],
+      "hint": "Правильный номер назван первым.",
+      "explanation": "Говорящий: Platform six, not sixteen. Платформа 6.",
+      "transcript": "Platform six, not sixteen. The train leaves at nine. The number on the old notice is wrong. Follow the signs down the stairs and turn left. Please have your ticket ready before you get on. The doors will close shortly before departure.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: Meeting on Monday at ten. Sorry, I mean Tuesday at ten! Please ignore the first message. Eva\n\nWhich day is the meeting? Write the day.",
+      "answers": [
+        "Tuesday",
+        "on Tuesday"
+      ],
+      "options": [],
+      "hint": "Найдите слова Sorry, I mean.",
+      "explanation": "Eva исправляется: I mean Tuesday. Встреча во вторник.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы не поняли слово. Спросите: «Что вы имеете в виду под “soon”?» Начните с What do you mean.",
+      "answers": [
+        "What do you mean by soon",
+        "What do you mean by “soon”",
+        "What do you mean by \"soon\""
+      ],
+      "options": [],
+      "hint": "После mean нужен предлог by.",
+      "explanation": "What do you mean by soon? What do you mean by … — уточнение смысла.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.23",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какое число правильное? Напишите цифрами.",
+      "answers": [
+        "15",
+        "fifteen"
+      ],
+      "options": [],
+      "hint": "Ответ коллеги на вопрос.",
+      "explanation": "Коллега уточняет: Fifteen. One-five. Правильное число — 15.",
+      "dialogue": "You: Sorry, did you say fifteen or fifty?\n\nColleague: Fifteen. One-five.\n\nYou: I see, thanks.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.conversation.meaning",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ of this word? (значение слова или фразы)",
+      "answers": [
+        "meaning"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mea…",
+      "explanation": "Meaning — значение слова или фразы. What is the meaning of this word?",
+      "vocabularyTerm": "meaning",
+      "vocabularyMeaning": "значение слова или фразы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I used the rest of the sentence to guess the ___. (значение слова или фразы)",
+        "hint": "Начало ответа: mea…",
+        "explanation": "Meaning — значение слова или фразы. I used the rest of the sentence to guess the meaning."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.meaning"
+    },
+    {
+      "id": "a2.conversation.pronounce",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How do you ___ this street name? (произносить)",
+      "answers": [
+        "pronounce"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pron…",
+      "explanation": "Pronounce — произносить. How do you pronounce this street name?",
+      "vocabularyTerm": "pronounce",
+      "vocabularyMeaning": "произносить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Could you ___ your surname for me? (произносить)",
+        "hint": "Начало ответа: pron…",
+        "explanation": "Pronounce — произносить. Could you pronounce your surname for me?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.pronounce"
+    },
+    {
+      "id": "a2.conversation.spell",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ your name for me. (произнести или написать по буквам)",
+      "answers": [
+        "spell"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sp…",
+      "explanation": "Spell — произнести или написать по буквам. Please spell your name for me.",
+      "vocabularyTerm": "spell",
+      "vocabularyMeaning": "произнести или написать по буквам",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am not sure how to ___ the street name. (произнести или написать по буквам)",
+        "hint": "Начало ответа: sp…",
+        "explanation": "Spell — произнести или написать по буквам. I am not sure how to spell the street name."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.spell"
+    },
+    {
+      "id": "a2.conversation.example",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you give me an ___? (пример)",
+      "answers": [
+        "example"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exa…",
+      "explanation": "Example — пример. Can you give me an example?",
+      "vocabularyTerm": "example",
+      "vocabularyMeaning": "пример",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The teacher wrote an ___ on the board. (пример)",
+        "hint": "Начало ответа: exa…",
+        "explanation": "Example — пример. The teacher wrote an example on the board."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.example"
+    },
+    {
+      "id": "a2.conversation.main-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I understood the ___, but I missed the details. (главная мысль)",
+      "answers": [
+        "main point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: main…",
+      "explanation": "Main point — главная мысль. I understood the main point, but I missed the details.",
+      "vocabularyTerm": "main point",
+      "vocabularyMeaning": "главная мысль",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you give me the ___ in one sentence? (главная мысль)",
+        "hint": "Начало ответа: main…",
+        "explanation": "Main point — главная мысль. Can you give me the main point in one sentence?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.main-point"
+    },
+    {
+      "id": "a2.conversation.detail",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I remember every ___ of the story. (отдельная подробность)",
+      "answers": [
+        "detail"
+      ],
+      "options": [],
+      "hint": "Начало ответа: det…",
+      "explanation": "Detail — отдельная подробность. I remember every detail of the story.",
+      "vocabularyTerm": "detail",
+      "vocabularyMeaning": "отдельная подробность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is one ___ I forgot to mention. (отдельная подробность)",
+        "hint": "Начало ответа: det…",
+        "explanation": "Detail — отдельная подробность. There is one detail I forgot to mention."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.detail"
+    },
+    {
+      "id": "a2.conversation.start-again",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I missed the beginning. Could you ___? (начать заново)",
+      "answers": [
+        "start again"
+      ],
+      "options": [],
+      "hint": "Начало ответа: start…",
+      "explanation": "Start again — начать заново. I missed the beginning. Could you start again?",
+      "vocabularyTerm": "start again",
+      "vocabularyMeaning": "начать заново",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If the instructions are confusing, we can ___. (начать заново)",
+        "hint": "Начало ответа: start…",
+        "explanation": "Start again — начать заново. If the instructions are confusing, we can start again."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.start-again"
+    },
+    {
+      "id": "a2.conversation.say-that-again",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ a little more slowly? (повторите сказанное)",
+      "answers": [
+        "say that again"
+      ],
+      "options": [],
+      "hint": "Начало ответа: say tha…",
+      "explanation": "Say that again — повторите сказанное. Could you say that again a little more slowly?",
+      "vocabularyTerm": "say that again",
+      "vocabularyMeaning": "повторите сказанное",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Sorry, can you ___? I missed the last word. (повторите сказанное)",
+        "hint": "Начало ответа: say tha…",
+        "explanation": "Say that again — повторите сказанное. Sorry, can you say that again? I missed the last word."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.say-that-again"
+    },
+    {
+      "id": "a2.conversation.am-i-right",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The last bus is at nine, ___? (я прав, я правильно понял)",
+      "answers": [
+        "am I right"
+      ],
+      "options": [],
+      "hint": "Начало ответа: am I…",
+      "explanation": "Am I right — я прав, я правильно понял. The last bus is at nine, am I right?",
+      "vocabularyTerm": "am I right",
+      "vocabularyMeaning": "я прав, я правильно понял",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You need two copies, ___? (я прав, я правильно понял)",
+        "hint": "Начало ответа: am I…",
+        "explanation": "Am I right — я прав, я правильно понял. You need two copies, am I right?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.am-i-right"
+    },
+    {
+      "id": "a2.conversation.let-me-think",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ for a second before I answer. (дайте подумать)",
+      "answers": [
+        "let me think"
+      ],
+      "options": [],
+      "hint": "Начало ответа: let me…",
+      "explanation": "Let me think — дайте подумать. Let me think for a second before I answer.",
+      "vocabularyTerm": "let me think",
+      "vocabularyMeaning": "дайте подумать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What was the name? ___. (дайте подумать)",
+        "hint": "Начало ответа: let me…",
+        "explanation": "Let me think — дайте подумать. What was the name? let me think."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.let-me-think"
+    },
+    {
+      "id": "a2.conversation.i-mean",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We met on Thursday. Sorry, ___ Friday. (я имею в виду)",
+      "answers": [
+        "I mean"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I m…",
+      "explanation": "I mean — я имею в виду. We met on Thursday. Sorry, I mean Friday.",
+      "vocabularyTerm": "I mean",
+      "vocabularyMeaning": "я имею в виду",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Take the left door. ___ the green one. (я имею в виду)",
+        "hint": "Начало ответа: I m…",
+        "explanation": "I mean — я имею в виду. Take the left door. I mean the green one."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.i-mean"
+    },
+    {
+      "id": "a2.conversation.one-at-a-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please speak ___ so I can follow. (по одному за раз)",
+      "answers": [
+        "one at a time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: one at…",
+      "explanation": "One at a time — по одному за раз. Please speak one at a time so I can follow.",
+      "vocabularyTerm": "one at a time",
+      "vocabularyMeaning": "по одному за раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Ask your questions ___. (по одному за раз)",
+        "hint": "Начало ответа: one at…",
+        "explanation": "One at a time — по одному за раз. Ask your questions one at a time."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.one-at-a-time"
+    },
+    {
+      "id": "a2.conversation.what-does-it-stand-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The sign says “WC”. ___? (что означает это сокращение)",
+      "answers": [
+        "what does it stand for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what does i…",
+      "explanation": "What does it stand for — что означает это сокращение. The sign says “WC”. what does it stand for?",
+      "vocabularyTerm": "what does it stand for",
+      "vocabularyMeaning": "что означает это сокращение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The form uses “ID”. ___? (что означает это сокращение)",
+        "hint": "Начало ответа: what does i…",
+        "explanation": "What does it stand for — что означает это сокращение. The form uses “ID”. what does it stand for?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.what-does-it-stand-for"
+    }
+  ],
+  "descriptors": [
+    "a2.interaction.conversation",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.mediation.relay",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "Sorry, I didn’t catch that. Could you say it again?",
+  "cluster": "Work updates and messages",
+  "theme": "tech",
+  "status": "validated"
+}

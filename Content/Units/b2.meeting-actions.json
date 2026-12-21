@@ -1,0 +1,613 @@
+{
+  "id": "b2.meeting-actions",
+  "level": "B2",
+  "title": "Встреча: согласовать решение",
+  "goal": "Сопоставить предложения, уточнить ограничения и зафиксировать следующие действия.",
+  "rule": "Whereas помогает сопоставить варианты, а provided that вводит необходимое условие. В косвенном вопросе сохраняется прямой порядок слов. Would be helpful смягчает просьбу.\n\nOption A saves time, whereas Option B reduces the cost.\nWe can confirm the supplier provided that support is guaranteed.",
+  "exercises": [
+    {
+      "id": "b2.meeting-actions.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Option A can be ready on Friday but costs more. Option B is cheaper but takes two extra weeks. What is the main trade-off?",
+      "answers": [
+        "Speed versus cost"
+      ],
+      "options": [
+        "Speed versus cost",
+        "Quality versus location",
+        "Training versus staffing",
+        "Risk versus ownership"
+      ],
+      "hint": "Compare the delivery time with the price.",
+      "explanation": "Option A is faster and more expensive; Option B is slower and cheaper.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.meeting-actions.02",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите назначить ответственного за рассылку протокола.",
+      "answers": [
+        "Can we assign someone to circulate the minutes?"
+      ],
+      "options": [],
+      "hint": "Начните с Can we assign someone to.",
+      "explanation": "Circulate the minutes — разослать протокол участникам.",
+      "tokens": [
+        "Can",
+        "we",
+        "assign",
+        "someone",
+        "to",
+        "circulate",
+        "the",
+        "minutes?"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b2.meeting-actions.agenda",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The team added two items to the ___. (Команда добавила два пункта в повестку встречи.)",
+      "answers": [
+        "agenda"
+      ],
+      "options": [],
+      "hint": "Начало ответа: age…",
+      "explanation": "Agenda — список вопросов, которые планируют обсудить.",
+      "vocabularyTerm": "agenda",
+      "vocabularyMeaning": "повестка встречи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please read the ___ before the discussion starts. (Прочитайте повестку до начала обсуждения.)",
+        "hint": "Начало ответа: age…",
+        "explanation": "Agenda — список вопросов, которые планируют обсудить."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.agenda"
+    },
+    {
+      "id": "b2.meeting-actions.minutes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The coordinator will circulate the ___ after the meeting. (Координатор разошлёт протокол после встречи.)",
+      "answers": [
+        "minutes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: min…",
+      "explanation": "Minutes — письменная запись основных решений и действий встречи.",
+      "vocabularyTerm": "minutes",
+      "vocabularyMeaning": "протокол встречи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check the ___ for the decisions and owners. (Посмотрите в протоколе решения и ответственных.)",
+        "hint": "Начало ответа: min…",
+        "explanation": "Minutes — письменная запись основных решений и действий встречи."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.minutes"
+    },
+    {
+      "id": "b2.meeting-actions.action-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ should have an owner and a date. (У каждого пункта о следующем действии должны быть ответственный и срок.)",
+      "answers": [
+        "action point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: action…",
+      "explanation": "Action point — конкретная задача, о которой договорились на встрече.",
+      "vocabularyTerm": "action point",
+      "vocabularyMeaning": "пункт о следующем действии",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The final ___ is to confirm the supplier’s availability. (Последний пункт — подтвердить доступность поставщика.)",
+        "hint": "Начало ответа: action…",
+        "explanation": "Action point — конкретная задача, о которой договорились на встрече."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.action-point"
+    },
+    {
+      "id": "b2.meeting-actions.facilitator",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ invited everyone to comment before the vote. (Ведущий обсуждения предложил всем высказаться до голосования.)",
+      "answers": [
+        "facilitator"
+      ],
+      "options": [],
+      "hint": "Начало ответа: facil…",
+      "explanation": "Facilitator — человек, который помогает группе организовать обсуждение.",
+      "vocabularyTerm": "facilitator",
+      "vocabularyMeaning": "ведущий обсуждения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A neutral ___ can keep a difficult discussion focused. (Нейтральный ведущий помогает не уходить от сложной темы.)",
+        "hint": "Начало ответа: facil…",
+        "explanation": "Facilitator — человек, который помогает группе организовать обсуждение."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.facilitator"
+    },
+    {
+      "id": "b2.meeting-actions.stakeholder",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should ask each ___ how the change will affect their work. (Стоит спросить каждую заинтересованную сторону о влиянии изменений.)",
+      "answers": [
+        "stakeholder"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stake…",
+      "explanation": "Stakeholder — человек или организация, на которых влияет решение.",
+      "vocabularyTerm": "stakeholder",
+      "vocabularyMeaning": "заинтересованная сторона",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The project team shared the draft with a key ___. (Команда показала проект ключевой заинтересованной стороне.)",
+        "hint": "Начало ответа: stake…",
+        "explanation": "Stakeholder — человек или организация, на которых влияет решение."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.stakeholder"
+    },
+    {
+      "id": "b2.meeting-actions.consensus",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The group reached ___ on the date, but not on the budget. (Группа согласовала дату, но не бюджет.)",
+      "answers": [
+        "consensus"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cons…",
+      "explanation": "Consensus — широкое согласие участников по вопросу.",
+      "vocabularyTerm": "consensus",
+      "vocabularyMeaning": "общее согласие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There was broad ___ that the trial should be limited to one team. (В целом согласились ограничить пробный запуск одной командой.)",
+        "hint": "Начало ответа: cons…",
+        "explanation": "Consensus — широкое согласие участников по вопросу."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.consensus"
+    },
+    {
+      "id": "b2.meeting-actions.compromise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They found a ___ that kept the launch date and reduced the cost. (Они нашли компромисс, сохранив дату запуска и снизив расходы.)",
+      "answers": [
+        "compromise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: compr…",
+      "explanation": "Compromise — решение, учитывающее разные интересы сторон.",
+      "vocabularyTerm": "compromise",
+      "vocabularyMeaning": "компромисс",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A short trial was an acceptable ___ for both teams. (Короткий пробный период стал приемлемым компромиссом для обеих команд.)",
+        "hint": "Начало ответа: compr…",
+        "explanation": "Compromise — решение, учитывающее разные интересы сторон."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.compromise"
+    },
+    {
+      "id": "b2.meeting-actions.allocate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ enough time for user feedback. (Нужно выделить достаточно времени на отзывы пользователей.)",
+      "answers": [
+        "allocate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: allo…",
+      "explanation": "Allocate — распределять ресурс или ответственность.",
+      "vocabularyTerm": "allocate",
+      "vocabularyMeaning": "распределять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The manager will ___ one person to each task. (Руководитель назначит по одному человеку на каждую задачу.)",
+        "hint": "Начало ответа: allo…",
+        "explanation": "Allocate — распределять ресурс или ответственность."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.allocate"
+    },
+    {
+      "id": "b2.meeting-actions.circulate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the revised agenda before noon. (Разошлите обновлённую повестку до полудня.)",
+      "answers": [
+        "circulate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: circ…",
+      "explanation": "Circulate — распространить документ среди группы.",
+      "vocabularyTerm": "circulate",
+      "vocabularyMeaning": "разослать участникам",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The coordinator will ___ the minutes to all participants. (Координатор разошлёт протокол всем участникам.)",
+        "hint": "Начало ответа: circ…",
+        "explanation": "Circulate — распространить документ среди группы."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.circulate"
+    },
+    {
+      "id": "b2.meeting-actions.trade-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The main ___ is speed versus cost. (Главный компромисс — скорость против стоимости.)",
+      "answers": [
+        "trade-off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trad…",
+      "explanation": "Trade-off — выбор, при котором преимущество в одном требует уступки в другом.",
+      "vocabularyTerm": "trade-off",
+      "vocabularyMeaning": "компромисс между преимуществами и затратами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We discussed the ___ between flexibility and predictability. (Мы обсудили компромисс между гибкостью и предсказуемостью.)",
+        "hint": "Начало ответа: trad…",
+        "explanation": "Trade-off — выбор, при котором преимущество в одном требует уступки в другом."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.trade-off"
+    },
+    {
+      "id": "b2.meeting-actions.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We can confirm the supplier ___ they guarantee support for six months.",
+      "answers": [
+        "provided"
+      ],
+      "options": [],
+      "hint": "Нужен союз для обязательного условия.",
+      "explanation": "Provided вводит условие: подтвердить поставщика можно при гарантии поддержки.",
+      "reviewContext": {
+        "context": "The team can publish the schedule ___ the venue confirms the room.",
+        "hint": "Нужен союз для обязательного условия.",
+        "explanation": "Provided вводит необходимое условие для публикации расписания."
+      },
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.04",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Although the room was available, but we moved the meeting online. Исправьте фразу.",
+      "answers": [
+        "Although the room was available, we moved the meeting online"
+      ],
+      "options": [],
+      "hint": "Although уже вводит уступку; уберите лишний союз.",
+      "explanation": "Although не сочетается с but в одной такой конструкции.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.05",
+      "prompt": "Переведите на английский",
+      "context": "Мы можем распределить задачи, если согласуем срок.",
+      "answers": [
+        "We can allocate the tasks if we agree on the deadline"
+      ],
+      "options": [],
+      "hint": "Используйте allocate и условие с if.",
+      "explanation": "Allocate the tasks — распределить задачи; agree on the deadline — согласовать срок.",
+      "lesson": 2,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.06",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Decision note: Option A meets the launch date but requires weekend support. Option B avoids weekend work but delays the launch by two weeks. The team will ask the client whether the later date is acceptable.\n\nWhat will the team ask the client? Answer with a short phrase.",
+      "answers": [
+        "whether the later date is acceptable",
+        "if the later date is acceptable"
+      ],
+      "options": [],
+      "hint": "Найдите действие после will ask.",
+      "explanation": "Команда уточнит, приемлема ли более поздняя дата.",
+      "lesson": 2,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.07",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What does Ava suggest doing before a decision? Answer with a short phrase.",
+      "answers": [
+        "Compare the full cost",
+        "Compare the full cost first"
+      ],
+      "options": [],
+      "hint": "Найдите предложение в последней реплике.",
+      "explanation": "Ava предлагает сначала сравнить полную стоимость.",
+      "dialogue": "Ava: The Friday launch would keep the client’s schedule.\n\nOmar: It would also require weekend support.\n\nAva: Could we compare the full cost before deciding?",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.08",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Попросите коллегу уточнить, что включает пункт о следующем действии. Начните с Could you clarify.",
+      "answers": [
+        "Could you clarify what the action point includes"
+      ],
+      "options": [],
+      "hint": "В косвенном вопросе используйте прямой порядок слов.",
+      "explanation": "Could you clarify what the action point includes? — вежливая просьба уточнить состав задачи.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.09",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Какой вариант снижает общую стоимость? Назовите вариант.",
+      "answers": [
+        "Option B",
+        "B"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после Whereas.",
+      "explanation": "Option B would reduce the total cost by ten percent.",
+      "transcript": "Option A saves time, whereas Option B cuts the cost by ten percent.",
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A participant disagrees with the proposed deadline. Which reply invites a useful discussion?",
+      "answers": [
+        "Could you explain which part of the timeline concerns you?"
+      ],
+      "options": [
+        "Could you explain which part of the timeline concerns you?",
+        "That concern is irrelevant",
+        "We will not discuss it",
+        "Everyone else has already agreed"
+      ],
+      "hint": "Ask for the specific reason before dismissing the concern.",
+      "explanation": "The open question invites the participant to explain the concern.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.meeting-actions.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы продолжим, если вскоре пересмотрим предложение».",
+      "answers": [
+        "We can proceed if we review it soon."
+      ],
+      "options": [],
+      "hint": "Начните с We can proceed.",
+      "explanation": "If вводит условие, при котором группа готова продолжить.",
+      "tokens": [
+        "We",
+        "can",
+        "proceed",
+        "if",
+        "we",
+        "review",
+        "it",
+        "soon."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b2.meeting-actions.12",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The chair asked ___ anyone had a different view on the revised schedule.",
+      "answers": [
+        "whether",
+        "if"
+      ],
+      "options": [],
+      "hint": "Выберите союз для косвенного вопроса с ответом «да» или «нет».",
+      "explanation": "Whether или if вводит косвенный вопрос; порядок слов остаётся прямым.",
+      "reviewContext": {
+        "context": "Could you confirm ___ the supplier can meet the earlier date?",
+        "hint": "Выберите союз для косвенного вопроса с ответом «да» или «нет».",
+        "explanation": "Whether или if вводит косвенный вопрос о возможности поставщика."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.13",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We should to circulate the minutes before the next meeting. Исправьте фразу.",
+      "answers": [
+        "We should circulate the minutes before the next meeting"
+      ],
+      "options": [],
+      "hint": "После should используйте начальную форму без to.",
+      "explanation": "We should circulate — после should ставится circulate без to.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Planning note: The pilot can start in May if the support team is available. If not, it will start in June. The budget remains unchanged, and the final decision is due on Thursday.\n\nWhen will the pilot start if the support team is not available? Write the month.",
+      "answers": [
+        "June"
+      ],
+      "options": [],
+      "hint": "Найдите условие If not.",
+      "explanation": "Если команда поддержки недоступна, пилот начнётся in June.",
+      "transfer": true,
+      "lesson": 3,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.15",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What smaller first step do they discuss? Answer with a short phrase.",
+      "answers": [
+        "Begin with one department",
+        "Start with one department"
+      ],
+      "options": [],
+      "hint": "Найдите предложение Pavel.",
+      "explanation": "Pavel предлагает начать с одного отдела.",
+      "dialogue": "Mina: The proposed timeline seems too short for both departments.\n\nPavel: We could begin with one department and review the results.\n\nMina: That would give us time to adjust the process.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.16",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Зафиксируйте договорённость: «Мы проведём пилот в течение одного месяца».",
+      "answers": [
+        "We will run the pilot for one month",
+        "We'll run the pilot for one month"
+      ],
+      "options": [],
+      "hint": "Начните с We will или We’ll.",
+      "explanation": "For one month обозначает продолжительность пилота.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.17",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Решение группы: “Review the supplier’s terms on Thursday. No final decision has been made.”\n\nПередайте коллеге, что произойдёт в четверг и принято ли решение.",
+      "answers": [
+        "We will review the supplier’s terms on Thursday, but no final decision has been made"
+      ],
+      "options": [],
+      "hint": "Передайте и действие, и отсутствие окончательного решения.",
+      "explanation": "В четверг группа рассмотрит условия поставщика; окончательное решение ещё не принято.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Что ещё требует утверждения? Ответьте одним словом.",
+      "answers": [
+        "the budget",
+        "budget"
+      ],
+      "options": [],
+      "hint": "Прослушайте часть после but.",
+      "explanation": "The budget still needs approval — бюджет ещё нужно утвердить.",
+      "transcript": "We have reached consensus on the timing, but the budget still needs approval.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The venue is available, but the final cost is not confirmed. What is the most accurate update?",
+      "answers": [
+        "We can proceed provided that the final cost is approved"
+      ],
+      "options": [
+        "We can proceed provided that the final cost is approved",
+        "The final cost has already been approved",
+        "The venue has refused the booking",
+        "No other condition remains"
+      ],
+      "hint": "Keep the unconfirmed cost as a condition.",
+      "explanation": "The venue is available, but the cost still needs approval.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.meeting-actions.20",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The schedule is workable; ___, we need to confirm who will cover support.",
+      "answers": [
+        "however"
+      ],
+      "options": [],
+      "hint": "Свяжите два самостоятельных утверждения с противопоставлением.",
+      "explanation": "However связывает самостоятельные мысли и вводит ограничение.",
+      "reviewContext": {
+        "context": "The draft is clear; ___, the client has not approved the figures.",
+        "hint": "Свяжите два самостоятельных утверждения с противопоставлением.",
+        "explanation": "However вводит ограничение после положительной оценки."
+      },
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.21",
+      "prompt": "Переведите на английский",
+      "context": "Было бы полезно, если бы вы разослали протокол сегодня.",
+      "answers": [
+        "It would be helpful if you circulated the minutes today"
+      ],
+      "options": [],
+      "hint": "Используйте would be helpful и форму прошедшего времени после if.",
+      "explanation": "It would be helpful if you circulated the minutes today — вежливая просьба.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.meeting-actions.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Meeting record: The group agreed to test the revised process for two weeks. Nia will collect feedback. The rollout decision will be made at the next meeting after the results are reviewed.\n\nWho will collect feedback? Write the name.",
+      "answers": [
+        "Nia"
+      ],
+      "options": [],
+      "hint": "Найдите имя перед will collect.",
+      "explanation": "В записи указано: Nia will collect feedback.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите группе: пробный запуск длится две недели, Nia собирает отзывы, а решение о запуске примут после проверки результатов.",
+      "answers": [
+        "The pilot will run for two weeks. Nia will collect feedback. We will decide on the rollout after reviewing the results"
+      ],
+      "options": [],
+      "hint": "Передайте все три пункта в указанном порядке.",
+      "explanation": "Сообщение сохраняет срок, ответственного и условие для решения.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.meeting-actions.24",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Follow-up note: The supplier can reserve the room until Tuesday. Lee will confirm the equipment list by Monday noon. If the list is late, the supplier cannot guarantee two microphones.\n\nBy when must Lee confirm the equipment list? Answer with a day and time.",
+      "answers": [
+        "Monday noon"
+      ],
+      "options": [],
+      "hint": "Найдите срок рядом с именем Lee.",
+      "explanation": "Lee will confirm the list by Monday noon.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "b2.interaction.meetings"
+  ],
+  "modelPhrase": "Could we agree on who will circulate the minutes?",
+  "cluster": "Meetings",
+  "theme": "work",
+  "status": "validated"
+}

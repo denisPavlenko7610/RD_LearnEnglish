@@ -1,0 +1,580 @@
+{
+  "id": "a1.bus-vocabulary",
+  "level": "A1",
+  "title": "Слова для поездки на автобусе",
+  "goal": "Понять, где сесть, какой маршрут выбрать и где выйти.",
+  "rule": "В городе удобно различать виды транспорта: bus — автобус, tram — трамвай, train — поезд, taxi — такси. Способ передвижения называют с by и без артикля: by bus, by train; «пешком» — on foot. Stop — остановка, station — вокзал или станция, route — маршрут, journey — поездка. Для русскоязычных: не говорите by the bus, артикль здесь не нужен.\n\nI go to work by bus. — Я езжу на работу на автобусе.\nWe go to the airport by taxi. — Мы едем в аэропорт на такси.",
+  "exercises": [
+    {
+      "id": "a1.bus-vocabulary.bus-stop",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there a ___ near here? (Автобусная остановка. Два слова.)",
+      "answers": [
+        "bus stop"
+      ],
+      "options": [
+        "bus stop",
+        "ticket",
+        "traffic",
+        "airport"
+      ],
+      "hint": "Начало ответа: bus…",
+      "explanation": "Bus stop — остановка, на которой садятся в автобус или выходят из него.",
+      "vocabularyTerm": "bus stop",
+      "vocabularyMeaning": "автобусная остановка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Wait for me at the ___. (Ждите меня на автобусной остановке. Два слова.)",
+        "hint": "Начало ответа: bus…",
+        "explanation": "Bus stop — остановка, на которой садятся в автобус или выходят из него."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.bus-stop"
+    },
+    {
+      "id": "a1.bus-vocabulary.station",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Does this bus go to the train ___? (До вокзала. Начните с st.)",
+      "answers": [
+        "station"
+      ],
+      "options": [
+        "station",
+        "traffic",
+        "airport",
+        "tram"
+      ],
+      "hint": "Начало ответа: sta…",
+      "explanation": "Train station — железнодорожный вокзал. Bus stop — автобусная остановка.",
+      "vocabularyTerm": "station",
+      "vocabularyMeaning": "вокзал, станция",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Meet me outside the train ___. (Встретимся у вокзала. Начните с st.)",
+        "hint": "Начало ответа: sta…",
+        "explanation": "Train station — железнодорожный вокзал. Bus stop — автобусная остановка."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.station"
+    },
+    {
+      "id": "a1.bus-vocabulary.ticket",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I buy a ___ on the bus? (Можно купить билет? Начните с t.)",
+      "answers": [
+        "ticket"
+      ],
+      "options": [
+        "ticket",
+        "airport",
+        "driver",
+        "taxi"
+      ],
+      "hint": "Начало ответа: tic…",
+      "explanation": "A ticket — билет на поездку. Buy a ticket — купить билет.",
+      "vocabularyTerm": "ticket",
+      "vocabularyMeaning": "билет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please show your ___ to the driver. (Покажите билет водителю. Начните с t.)",
+        "hint": "Начало ответа: tic…",
+        "explanation": "A ticket — билет на поездку. Buy a ticket — купить билет."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.ticket"
+    },
+    {
+      "id": "a1.bus-vocabulary.route",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Which bus ___ goes to the museum? (Какой маршрут? Начните с r.)",
+      "answers": [
+        "route"
+      ],
+      "options": [
+        "route",
+        "tram",
+        "airport",
+        "ticket"
+      ],
+      "hint": "Начало ответа: ro…",
+      "explanation": "Route — маршрут, по которому едет транспорт.",
+      "vocabularyTerm": "route",
+      "vocabularyMeaning": "маршрут",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Bus number 5 follows a different ___ today. (Сегодня автобус едет по другому маршруту. Начните с r.)",
+        "hint": "Начало ответа: ro…",
+        "explanation": "Route — маршрут, по которому едет транспорт."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.route"
+    },
+    {
+      "id": "a1.bus-vocabulary.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «автобусная остановка»?",
+      "answers": [
+        "bus stop"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bus…",
+      "explanation": "Пары: bus stop — автобусная остановка; station — вокзал, станция; ticket — билет; route — маршрут.",
+      "pairs": [
+        {
+          "left": "bus stop",
+          "right": "автобусная остановка"
+        },
+        {
+          "left": "station",
+          "right": "вокзал, станция"
+        },
+        {
+          "left": "ticket",
+          "right": "билет"
+        },
+        {
+          "left": "route",
+          "right": "маршрут"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-vocabulary.driver",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Ask the bus ___ where to get off. (Спросите у водителя. Начните с d.)",
+      "answers": [
+        "driver"
+      ],
+      "options": [
+        "driver",
+        "journey",
+        "tram",
+        "direct"
+      ],
+      "hint": "Начало ответа: dri…",
+      "explanation": "Driver — тот, кто управляет машиной или автобусом.",
+      "vocabularyTerm": "driver",
+      "vocabularyMeaning": "водитель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bus ___ opens the door at each stop. (Водитель открывает дверь. Начните с d.)",
+        "hint": "Начало ответа: dri…",
+        "explanation": "Driver — тот, кто управляет машиной или автобусом."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.driver"
+    },
+    {
+      "id": "a1.bus-vocabulary.next-stop",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Get off at the ___. (Выйдите на следующей остановке. Два слова.)",
+      "answers": [
+        "next stop"
+      ],
+      "options": [
+        "next stop",
+        "route",
+        "station",
+        "journey"
+      ],
+      "hint": "Начало ответа: next…",
+      "explanation": "The next stop — следующая остановка по ходу движения.",
+      "vocabularyTerm": "next stop",
+      "vocabularyMeaning": "следующая остановка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is the library at the ___? (Библиотека на следующей остановке? Два слова.)",
+        "hint": "Начало ответа: next…",
+        "explanation": "The next stop — следующая остановка по ходу движения."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.next-stop"
+    },
+    {
+      "id": "a1.bus-vocabulary.taxi",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let’s take a ___ to the airport. (Поедем в аэропорт на такси. Начните с t.)",
+      "answers": [
+        "taxi"
+      ],
+      "options": [
+        "taxi",
+        "direct",
+        "driver",
+        "traffic"
+      ],
+      "hint": "Начало ответа: ta…",
+      "explanation": "Taxi — такси. Take a taxi — поехать на такси; by taxi — на такси.",
+      "vocabularyTerm": "taxi",
+      "vocabularyMeaning": "такси",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is waiting outside. (Такси ждёт снаружи. Начните с t.)",
+        "hint": "Начало ответа: ta…",
+        "explanation": "Taxi — такси. Take a taxi — поехать на такси; by taxi — на такси."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.taxi"
+    },
+    {
+      "id": "a1.bus-vocabulary.train",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ to London leaves at ten. (Поезд до Лондона отправляется в десять. Начните с t.)",
+      "answers": [
+        "train"
+      ],
+      "options": [
+        "train",
+        "direct",
+        "tram",
+        "driver"
+      ],
+      "hint": "Начало ответа: tr…",
+      "explanation": "Train — поезд. By train — на поезде, без артикля.",
+      "vocabularyTerm": "train",
+      "vocabularyMeaning": "поезд",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I go to work by ___. (Я езжу на работу на поезде. Начните с t.)",
+        "hint": "Начало ответа: tr…",
+        "explanation": "Train — поезд. By train — на поезде, без артикля."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.train"
+    },
+    {
+      "id": "a1.bus-vocabulary.tram",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ every ten minutes. (Трамвай ходит каждые десять минут. Начните с t.)",
+      "answers": [
+        "tram"
+      ],
+      "options": [
+        "tram",
+        "train",
+        "direct",
+        "journey"
+      ],
+      "hint": "Начало ответа: tr…",
+      "explanation": "Tram — трамвай.",
+      "vocabularyTerm": "tram",
+      "vocabularyMeaning": "трамвай",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I take the ___ to the market. (Я еду на рынок на трамвае. Начните с t.)",
+        "hint": "Начало ответа: tr…",
+        "explanation": "Tram — трамвай."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.tram"
+    },
+    {
+      "id": "a1.bus-vocabulary.airport",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bus to the ___ leaves from stop B. (Автобус в аэропорт отходит от остановки B. Начните с a.)",
+      "answers": [
+        "airport"
+      ],
+      "options": [
+        "airport",
+        "journey",
+        "train",
+        "station"
+      ],
+      "hint": "Начало ответа: air…",
+      "explanation": "Airport — аэропорт. Arrive at the airport — прибыть в аэропорт.",
+      "vocabularyTerm": "airport",
+      "vocabularyMeaning": "аэропорт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We arrive at the ___ at six. (Мы приезжаем в аэропорт в шесть. Начните с a.)",
+        "hint": "Начало ответа: air…",
+        "explanation": "Airport — аэропорт. Arrive at the airport — прибыть в аэропорт."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.airport"
+    },
+    {
+      "id": "a1.bus-vocabulary.journey",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ to the city takes an hour. (Поездка до города занимает час. Начните с j.)",
+      "answers": [
+        "journey"
+      ],
+      "options": [
+        "journey",
+        "route",
+        "direct",
+        "driver"
+      ],
+      "hint": "Начало ответа: jou…",
+      "explanation": "Journey — поездка из одного места в другое. Слово journey чаще описывает путь, а trip — короткую поездку.",
+      "vocabularyTerm": "journey",
+      "vocabularyMeaning": "поездка, путь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Have a good ___! (Приятной поездки! Начните с j.)",
+        "hint": "Начало ответа: jou…",
+        "explanation": "Journey — поездка из одного места в другое. Слово journey чаще описывает путь, а trip — короткую поездку."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.journey"
+    },
+    {
+      "id": "a1.bus-vocabulary.traffic",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a lot of ___ in the morning. (Утром много транспорта на дорогах. Начните с t.)",
+      "answers": [
+        "traffic"
+      ],
+      "options": [
+        "traffic",
+        "ticket",
+        "route",
+        "taxi"
+      ],
+      "hint": "Начало ответа: tra…",
+      "explanation": "Traffic — движение транспорта, пробки. Слово несчитаемое: a lot of traffic.",
+      "vocabularyTerm": "traffic",
+      "vocabularyMeaning": "транспортный поток, пробки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bus is late because of the ___. (Автобус опаздывает из-за пробок. Начните с t.)",
+        "hint": "Начало ответа: tra…",
+        "explanation": "Traffic — движение транспорта, пробки. Слово несчитаемое: a lot of traffic."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.traffic"
+    },
+    {
+      "id": "a1.bus-vocabulary.by-bus",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I go to work ___. (Я езжу на работу на автобусе. Два слова. Начните с b.)",
+      "answers": [
+        "by bus"
+      ],
+      "options": [
+        "by bus",
+        "on foot",
+        "next stop",
+        "route"
+      ],
+      "hint": "Начало ответа: by…",
+      "explanation": "By bus — на автобусе. После by артикль не нужен.",
+      "vocabularyTerm": "by bus",
+      "vocabularyMeaning": "на автобусе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We go to the museum ___. (Мы едем в музей на автобусе. Два слова. Начните с b.)",
+        "hint": "Начало ответа: by…",
+        "explanation": "By bus — на автобусе. После by артикль не нужен."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.by-bus"
+    },
+    {
+      "id": "a1.bus-vocabulary.on-foot",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The museum is near, so we go ___. (Музей близко, поэтому мы идём пешком. Два слова. Начните с o.)",
+      "answers": [
+        "on foot"
+      ],
+      "options": [
+        "on foot",
+        "by bus",
+        "next stop",
+        "bus stop"
+      ],
+      "hint": "Начало ответа: on…",
+      "explanation": "On foot — пешком. Это единственный способ передвижения, где нужен on, а не by.",
+      "vocabularyTerm": "on foot",
+      "vocabularyMeaning": "пешком",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I get to work ___ in ten minutes. (До работы я добираюсь пешком за десять минут. Два слова. Начните с o.)",
+        "hint": "Начало ответа: on…",
+        "explanation": "On foot — пешком. Это единственный способ передвижения, где нужен on, а не by."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.on-foot"
+    },
+    {
+      "id": "a1.bus-vocabulary.direct",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ bus to the airport. (Есть прямой автобус до аэропорта. Начните с d.)",
+      "answers": [
+        "direct"
+      ],
+      "options": [
+        "direct",
+        "journey",
+        "driver",
+        "tram"
+      ],
+      "hint": "Начало ответа: dir…",
+      "explanation": "Direct — прямой, без пересадки. A direct train — прямой поезд.",
+      "vocabularyTerm": "direct",
+      "vocabularyMeaning": "прямой, без пересадки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is the train ___, or do I need to change? (Поезд прямой, или нужно пересаживаться? Начните с d.)",
+        "hint": "Начало ответа: dir…",
+        "explanation": "Direct — прямой, без пересадки. A direct train — прямой поезд."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.direct"
+    },
+    {
+      "id": "a1.bus-vocabulary.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I go to work ___ bus.",
+      "answers": [
+        "by"
+      ],
+      "options": [
+        "by",
+        "in",
+        "on",
+        "with"
+      ],
+      "hint": "Способ передвижения называют после by.",
+      "explanation": "By bus — на автобусе. Для транспорта используется by, артикль не нужен.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-vocabulary.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ takes two hours, so take some water.",
+      "answers": [
+        "journey"
+      ],
+      "options": [
+        "journey",
+        "airport",
+        "driver",
+        "ticket"
+      ],
+      "hint": "Нужно слово «поездка».",
+      "explanation": "The journey takes two hours — поездка занимает два часа.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.bus-vocabulary.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I go to work by the bus. Исправьте фразу.",
+      "answers": [
+        "I go to work by bus"
+      ],
+      "options": [],
+      "hint": "После by артикль не нужен.",
+      "explanation": "I go to work by bus. Способ передвижения называют без артикля.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-vocabulary.04",
+      "prompt": "Переведите на английский",
+      "context": "Мы едем в аэропорт на такси. Начните с We go.",
+      "answers": [
+        "We go to the airport by taxi"
+      ],
+      "options": [],
+      "hint": "Способ передвижения — by taxi.",
+      "explanation": "We go to the airport by taxi. После by артикль не нужен.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.bus-vocabulary.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Есть ли прямой автобус до вокзала?»",
+      "answers": [
+        "Is there a direct bus to the station?"
+      ],
+      "options": [],
+      "hint": "Начните с Is there.",
+      "explanation": "Is there a direct bus to the station? Direct — прямой, без пересадки.",
+      "tokens": [
+        "Is",
+        "there",
+        "a",
+        "direct",
+        "bus",
+        "to",
+        "the",
+        "station?"
+      ],
+      "distractors": [
+        "are",
+        "an"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.bus-vocabulary.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я хожу на работу пешком.»",
+      "answers": [
+        "I go to work on foot."
+      ],
+      "options": [],
+      "hint": "Пешком — on foot.",
+      "explanation": "I go to work on foot. On foot — пешком.",
+      "tokens": [
+        "I",
+        "go",
+        "to",
+        "work",
+        "on",
+        "foot."
+      ],
+      "distractors": [
+        "in",
+        "goes"
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a1.bus-vocabulary.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "There is a lot of traffic in the city centre, so many people go by tram. The tram is cheap and comes every five minutes.\n\nHow often does the tram come? Write the number of minutes in digits.",
+      "answers": [
+        "5"
+      ],
+      "options": [],
+      "hint": "Найдите слова every … minutes.",
+      "explanation": "The tram comes every five minutes — трамвай ходит каждые пять минут.",
+      "lesson": 4,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a1.vocabulary.range",
+    "a1.reading.orientation"
+  ],
+  "cluster": "Places, directions and transport",
+  "theme": "city",
+  "status": "validated"
+}

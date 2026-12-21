@@ -1,0 +1,965 @@
+{
+  "id": "a2.plans",
+  "level": "A2",
+  "title": "Планы и договорённости",
+  "goal": "Обсудить намерение и уже назначенную встречу.",
+  "rule": "Be going to + глагол — намерение: I am going to study tonight. Present Continuous с будущим временем — договорённость, которая уже назначена: We are meeting the client tomorrow. Will — решение в момент речи или обещание: I will call you. Для русскоязычных: am, is или are обязательны — I am going to, а не «I going to»; после will нет to.\n\nI am going to study tonight. — Сегодня вечером я собираюсь заниматься.\nWe are meeting the client tomorrow. — Завтра мы встречаемся с клиентом.",
+  "exercises": [
+    {
+      "id": "a2.plans.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have booked a table. We ___ the client tomorrow.",
+      "answers": [
+        "are meeting"
+      ],
+      "options": [
+        "met",
+        "are meeting",
+        "has met",
+        "meeting"
+      ],
+      "hint": "Бронирование уже сделано: встреча согласована.",
+      "explanation": "Present Continuous подходит для будущей договорённости.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.plans.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I am going ___ study tonight.",
+      "answers": [
+        "to"
+      ],
+      "options": [],
+      "hint": "После going в этой конструкции нужна связка с инфинитивом.",
+      "explanation": "Be going to + study.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.03",
+      "prompt": "Переведите на английский",
+      "context": "Я собираюсь работать завтра.",
+      "answers": [
+        "I am going to work tomorrow",
+        "I'm going to work tomorrow"
+      ],
+      "options": [],
+      "hint": "Речь о намерении: be going to.",
+      "explanation": "I am going to work tomorrow.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The meeting was planned for ten, but the client moved it to eleven.\n\nWhat time is the meeting now? Write the time in words.",
+      "answers": [
+        "eleven",
+        "at eleven",
+        "eleven o'clock",
+        "at eleven o'clock"
+      ],
+      "options": [],
+      "hint": "Нужно новое время после переноса.",
+      "explanation": "The client moved it to eleven.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.dialogue.moving-a-meeting",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "What time did they agree on? Write the hour.",
+      "answers": [
+        "three",
+        "at three",
+        "3",
+        "3:00",
+        "three o'clock",
+        "3 pm",
+        "3 p.m."
+      ],
+      "options": [],
+      "hint": "Первое время — прежняя договорённость. Найдите время, на которое они согласились.",
+      "explanation": "Could we make it three? — «Можем перенести на три?» Фраза Three works for me подтверждает согласие.",
+      "dialogue": "Nina: Are we still meeting at two?\n\nLeo: Could we make it three? My train is running late.\n\nNina: Three works for me. Same place?\n\nLeo: Yes, see you there.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is your ___ for the weekend? (Какие у вас планы на выходные? Начните с p.)",
+      "answers": [
+        "plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pl…",
+      "explanation": "Plan — план. Make a plan — составить план.",
+      "vocabularyTerm": "plan",
+      "vocabularyMeaning": "план",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We have a ___ for tomorrow. (У нас есть план на завтра. Начните с p.)",
+        "hint": "Начало ответа: pl…",
+        "explanation": "Plan — план. Make a plan — составить план."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.plan"
+    },
+    {
+      "id": "a2.plans.arrange",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ a meeting for Monday? (Можете организовать встречу на понедельник? Начните с a.)",
+      "answers": [
+        "arrange"
+      ],
+      "options": [],
+      "hint": "Начало ответа: arr…",
+      "explanation": "Arrange — организовать, договориться о чём-то.",
+      "vocabularyTerm": "arrange",
+      "vocabularyMeaning": "организовать, договориться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ a taxi for you. (Я закажу вам такси. Начните с a.)",
+        "hint": "Начало ответа: arr…",
+        "explanation": "Arrange — организовать, договориться о чём-то."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.arrange"
+    },
+    {
+      "id": "a2.plans.cancel",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have to ___ the meeting. (Мне нужно отменить встречу. Начните с c.)",
+      "answers": [
+        "cancel"
+      ],
+      "options": [],
+      "hint": "Начало ответа: can…",
+      "explanation": "Cancel — отменять.",
+      "vocabularyTerm": "cancel",
+      "vocabularyMeaning": "отменять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please do not ___ my booking. (Пожалуйста, не отменяйте моё бронирование. Начните с c.)",
+        "hint": "Начало ответа: can…",
+        "explanation": "Cancel — отменять."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.cancel"
+    },
+    {
+      "id": "a2.plans.confirm",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the time by email. (Пожалуйста, подтвердите время по почте. Начните с c.)",
+      "answers": [
+        "confirm"
+      ],
+      "options": [],
+      "hint": "Начало ответа: con…",
+      "explanation": "Confirm — подтверждать.",
+      "vocabularyTerm": "confirm",
+      "vocabularyMeaning": "подтверждать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ my booking? (Можете подтвердить моё бронирование? Начните с c.)",
+        "hint": "Начало ответа: con…",
+        "explanation": "Confirm — подтверждать."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.confirm"
+    },
+    {
+      "id": "a2.plans.prepare",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ for the meeting. (Мне нужно подготовиться к встрече. Начните с p.)",
+      "answers": [
+        "prepare"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pre…",
+      "explanation": "Prepare — готовиться, готовить.",
+      "vocabularyTerm": "prepare",
+      "vocabularyMeaning": "готовиться, готовить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She is going to ___ dinner. (Она собирается приготовить ужин. Начните с p.)",
+        "hint": "Начало ответа: pre…",
+        "explanation": "Prepare — готовиться, готовить."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.prepare"
+    },
+    {
+      "id": "a2.plans.in-two-weeks",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The course starts ___. (Курс начинается через две недели. Три слова. Начните с i.)",
+      "answers": [
+        "in two weeks"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in two…",
+      "explanation": "In two weeks — через две недели. In + период — «через».",
+      "vocabularyTerm": "in two weeks",
+      "vocabularyMeaning": "через две недели",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will call you ___. (Я позвоню вам через две недели. Три слова. Начните с i.)",
+        "hint": "Начало ответа: in two…",
+        "explanation": "In two weeks — через две недели. In + период — «через»."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-two-weeks"
+    },
+    {
+      "id": "a2.plans.tomorrow-morning",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let’s meet ___. (Давайте встретимся завтра утром. Два слова. Начните с t.)",
+      "answers": [
+        "tomorrow morning"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tomorrow…",
+      "explanation": "Tomorrow morning — завтра утром. Предлог не нужен.",
+      "vocabularyTerm": "tomorrow morning",
+      "vocabularyMeaning": "завтра утром",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I am going to call you ___. (Я позвоню вам завтра утром. Два слова. Начните с t.)",
+        "hint": "Начало ответа: tomorrow…",
+        "explanation": "Tomorrow morning — завтра утром. Предлог не нужен."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.tomorrow-morning"
+    },
+    {
+      "id": "a2.plans.next-friday",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The meeting is ___. (Встреча в следующую пятницу. Два слова. Начните с n.)",
+      "answers": [
+        "next Friday"
+      ],
+      "options": [],
+      "hint": "Начало ответа: next…",
+      "explanation": "Next Friday — в следующую пятницу. Предлог не нужен.",
+      "vocabularyTerm": "next Friday",
+      "vocabularyMeaning": "в следующую пятницу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I am flying to Paris ___. (Я лечу в Париж в следующую пятницу. Два слова. Начните с n.)",
+        "hint": "Начало ответа: next…",
+        "explanation": "Next Friday — в следующую пятницу. Предлог не нужен."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.next-friday"
+    },
+    {
+      "id": "a2.plans.sounds-good",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "‘How about six?’ ‘___.’ (Как насчёт шести? — Звучит хорошо. Два слова. Начните с s.)",
+      "answers": [
+        "sounds good",
+        "sounds great"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sound…",
+      "explanation": "Sounds good — «звучит хорошо», согласие с предложением.",
+      "vocabularyTerm": "sounds good",
+      "vocabularyMeaning": "звучит хорошо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A: Let’s meet at the café. B: ___! (Давайте встретимся в кафе. — Отлично! Два слова. Начните с s.)",
+        "hint": "Начало ответа: sound…",
+        "explanation": "Sounds good — «звучит хорошо», согласие с предложением."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.sounds-good"
+    },
+    {
+      "id": "a2.plans.i-d-love-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "‘Would you like to come?’ ‘Yes, ___!’ (Хотите прийти? — Да, с удовольствием! Три слова. Начните с i.)",
+      "answers": [
+        "I'd love to",
+        "I would love to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I'd l…",
+      "explanation": "I’d love to — вежливое согласие на приглашение.",
+      "vocabularyTerm": "I'd love to",
+      "vocabularyMeaning": "с удовольствием",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "‘Come to dinner on Friday.’ ‘___, thank you.’ (Приходите на ужин в пятницу. — С удовольствием, спасибо. Три слова. Начните с i.)",
+        "hint": "Начало ответа: I'd l…",
+        "explanation": "I’d love to — вежливое согласие на приглашение."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.i-d-love-to"
+    },
+    {
+      "id": "a2.plans.i-m-afraid",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ I cannot come on Friday. (К сожалению, я не могу прийти в пятницу. Два слова. Начните с i.)",
+      "answers": [
+        "I'm afraid",
+        "I am afraid"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I'm a…",
+      "explanation": "I’m afraid — вежливое «к сожалению», когда вы отказываете или сообщаете плохую новость.",
+      "vocabularyTerm": "I'm afraid",
+      "vocabularyMeaning": "к сожалению, боюсь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ the manager is busy. (Боюсь, менеджер занят. Два слова. Начните с i.)",
+        "hint": "Начало ответа: I'm a…",
+        "explanation": "I’m afraid — вежливое «к сожалению», когда вы отказываете или сообщаете плохую новость."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.i-m-afraid"
+    },
+    {
+      "id": "a2.plans.maybe",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ we can meet on Saturday. (Может быть, мы встретимся в субботу. Начните с m.)",
+      "answers": [
+        "maybe"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ma…",
+      "explanation": "Maybe — может быть.",
+      "vocabularyTerm": "maybe",
+      "vocabularyMeaning": "может быть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "‘Are you coming?’ ‘___. I do not know yet.’ (Вы придёте? — Может быть. Я ещё не знаю. Начните с m.)",
+        "hint": "Начало ответа: ma…",
+        "explanation": "Maybe — может быть."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.maybe"
+    },
+    {
+      "id": "a2.plans.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ my friend at six tonight. It is arranged.",
+      "answers": [
+        "am meeting"
+      ],
+      "options": [
+        "am meeting",
+        "meet",
+        "will meeting",
+        "met"
+      ],
+      "hint": "Встреча уже назначена.",
+      "explanation": "I am meeting — Present Continuous для заранее назначенной встречи.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.plans.06",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "It is cold. I think I ___ take a taxi. (Холодно. Думаю, я возьму такси.)",
+      "answers": [
+        "will"
+      ],
+      "options": [],
+      "hint": "Решение принято в момент речи.",
+      "explanation": "I will take a taxi. Will показывает решение в момент речи.",
+      "reviewContext": {
+        "context": "The phone is ringing. I ___ answer it. (Телефон звонит. Я отвечу.)",
+        "hint": "Решение принято в момент речи.",
+        "explanation": "I will answer it. Will показывает решение в момент речи."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.07",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "We are ___ to visit the museum on Sunday. (Мы собираемся посетить музей в воскресенье.)",
+      "answers": [
+        "going"
+      ],
+      "options": [],
+      "hint": "Нужна форма для намерения.",
+      "explanation": "We are going to visit the museum. Be going to показывает намерение.",
+      "reviewContext": {
+        "context": "She is ___ to study English next year. (Она собирается изучать английский в следующем году.)",
+        "hint": "Нужна форма для намерения.",
+        "explanation": "She is going to study English. Be going to показывает намерение."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.08",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Завтра я встречаюсь с клиентом.»",
+      "answers": [
+        "I am meeting a client tomorrow.",
+        "I'm meeting a client tomorrow."
+      ],
+      "options": [],
+      "hint": "Начните с I am.",
+      "explanation": "I am meeting a client tomorrow. Present Continuous для назначенной встречи.",
+      "tokens": [
+        "I",
+        "am",
+        "meeting",
+        "a",
+        "client",
+        "tomorrow."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.plans.09",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что вы собираетесь делать сегодня вечером?»",
+      "answers": [
+        "What are you going to do tonight?"
+      ],
+      "options": [],
+      "hint": "Начните с What are you.",
+      "explanation": "What are you going to do tonight? После going to глагол в начальной форме.",
+      "tokens": [
+        "What",
+        "are",
+        "you",
+        "going",
+        "to",
+        "do",
+        "tonight?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.plans.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я приеду в понедельник утром.»",
+      "answers": [
+        "I will arrive on Monday morning."
+      ],
+      "options": [],
+      "hint": "Начните с I will.",
+      "explanation": "I will arrive on Monday morning. После will глагол без to.",
+      "tokens": [
+        "I",
+        "will",
+        "arrive",
+        "on",
+        "Monday",
+        "morning."
+      ],
+      "lesson": 4,
+      "stage": "build"
+    },
+    {
+      "id": "a2.plans.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I going to visit my parents. Исправьте фразу.",
+      "answers": [
+        "I am going to visit my parents",
+        "I'm going to visit my parents"
+      ],
+      "options": [],
+      "hint": "Нужна форма be.",
+      "explanation": "I am going to visit my parents. Be going to требует am, is или are.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We will to meet at six. Исправьте фразу.",
+      "answers": [
+        "We will meet at six"
+      ],
+      "options": [],
+      "hint": "После will нет to.",
+      "explanation": "We will meet at six. После will глагол стоит без to.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.13",
+      "prompt": "Переведите на английский",
+      "context": "Мы встречаемся в пятницу в шесть. Начните с We.",
+      "answers": [
+        "We are meeting on Friday at six"
+      ],
+      "options": [],
+      "hint": "Назначенная встреча — Present Continuous.",
+      "explanation": "We are meeting on Friday at six. Present Continuous для встречи.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.plans.14",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг предлагает пойти в кино. Откажитесь вежливо: «К сожалению, я не могу.» Начните с I’m afraid.",
+      "answers": [
+        "I'm afraid I can't",
+        "I am afraid I cannot",
+        "I'm afraid I cannot",
+        "I am afraid I can't"
+      ],
+      "options": [],
+      "hint": "Вежливый отказ начинается с I’m afraid.",
+      "explanation": "I’m afraid I can’t. I’m afraid смягчает отказ.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега спрашивает: “What are you doing tomorrow?” Ответьте: «Завтра я встречаюсь с клиентом в десять.» Начните с Tomorrow.",
+      "answers": [
+        "Tomorrow I am meeting a client at ten",
+        "Tomorrow I'm meeting a client at ten",
+        "Tomorrow I am meeting a client at 10",
+        "Tomorrow I'm meeting a client at 10"
+      ],
+      "options": [],
+      "hint": "Назначенная встреча — Present Continuous.",
+      "explanation": "Tomorrow I am meeting a client at ten. Present Continuous для встречи.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.16",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Гость не видит приглашение. В приглашении: Party — Saturday, 7 p.m., my flat\n\nСкажите ему по-английски, когда вечеринка. Начните с The party is on.",
+      "answers": [
+        "The party is on Saturday at seven",
+        "The party is on Saturday at 7"
+      ],
+      "options": [],
+      "hint": "Возьмите день и время из приглашения.",
+      "explanation": "The party is on Saturday at seven. On — перед днём, at — перед временем.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Hi Tom, I am going to have a small party on Saturday. It starts at seven. Please come, and bring a friend if you want. Anna\n\nWhat time does the party start? Write the time in digits.",
+      "answers": [
+        "7",
+        "7:00",
+        "seven"
+      ],
+      "options": [],
+      "hint": "Время названо после слов It starts at.",
+      "explanation": "It starts at seven — вечеринка начинается в семь.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Говорящий рассказывает о планах. Куда он поедет? Напишите одно слово.",
+      "answers": [
+        "Spain"
+      ],
+      "options": [],
+      "hint": "Страна названа после слов travel to.",
+      "explanation": "Говорящий: travel to Spain. Он поедет в Испанию.",
+      "transcript": "I am going to travel to Spain next month. I have already booked a room near the coast. I want to spend a few days by the sea and take the train to a small town nearby. My cousin might come with me.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Когда они встретятся? Напишите день.",
+      "answers": [
+        "Saturday",
+        "on Saturday"
+      ],
+      "options": [],
+      "hint": "Том соглашается на предложенный день.",
+      "explanation": "Том говорит: Sounds good — соглашается на субботу.",
+      "dialogue": "Anna: Are you free on Friday?\n\nTom: I am afraid not. I am meeting a client.\n\nAnna: How about Saturday?\n\nTom: Sounds good.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.20",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Друг сообщает о встрече. Где они встречаются? Напишите два слова.",
+      "answers": [
+        "the station",
+        "at the station"
+      ],
+      "options": [],
+      "hint": "Место названо после слов meeting at.",
+      "explanation": "Говорящий: meeting at the station. Встреча на вокзале.",
+      "transcript": "We are meeting at the station at eight. I will wait beside the main doors so you can find me easily. The café there opens early. If you get there before me, buy your ticket and I will see you outside.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I cannot come tomorrow. I am going to see the doctor at ten. Can we meet on Thursday?\n\nWho is the writer going to see? Write two words.",
+      "answers": [
+        "the doctor"
+      ],
+      "options": [],
+      "hint": "Найдите слова going to see.",
+      "explanation": "Writer пишет: going to see the doctor. Он идёт к врачу.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Начальник спрашивает: “Are you free on Monday?” Ответьте: «К сожалению, нет.» Начните с I’m afraid.",
+      "answers": [
+        "I'm afraid not",
+        "I am afraid not"
+      ],
+      "options": [],
+      "hint": "Вежливый отказ начинается с I’m afraid.",
+      "explanation": "I’m afraid not. I’m afraid смягчает отказ.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.23",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Кого друг навестит в субботу? Напишите два слова.",
+      "answers": [
+        "my mother"
+      ],
+      "options": [],
+      "hint": "Намерение названо после going to visit.",
+      "explanation": "Друг говорит: going to visit my mother. Он навестит маму.",
+      "dialogue": "You: Shall we go out on Saturday?\n\nFriend: I would love to, but I am going to visit my mother.\n\nYou: OK, maybe next week.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a2.plans.time-frame",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ for the three visits? (отведённый период, временные рамки)",
+      "answers": [
+        "time frame"
+      ],
+      "options": [],
+      "hint": "Начало ответа: time…",
+      "explanation": "Time frame — отведённый период, временные рамки. What is the time frame for the three visits?",
+      "vocabularyTerm": "time frame",
+      "vocabularyMeaning": "отведённый период, временные рамки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We offered them a two-week ___ to finish the work. (отведённый период, временные рамки)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Time frame — отведённый период, временные рамки. We offered them a two-week time frame to finish the work."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.time-frame"
+    },
+    {
+      "id": "a2.plans.deadline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ for applications is Tuesday. (крайний срок)",
+      "answers": [
+        "deadline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dead…",
+      "explanation": "Deadline — крайний срок. The deadline for applications is Tuesday.",
+      "vocabularyTerm": "deadline",
+      "vocabularyMeaning": "крайний срок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Friday is the ___ for sending the report. (крайний срок)",
+        "hint": "Начало ответа: dead…",
+        "explanation": "Deadline — крайний срок. Friday is the deadline for sending the report."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.deadline"
+    },
+    {
+      "id": "a2.plans.available-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Friday is the first ___ for a tour. (свободная дата)",
+      "answers": [
+        "available date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: availab…",
+      "explanation": "Available date — свободная дата. Friday is the first available date for a tour.",
+      "vocabularyTerm": "available date",
+      "vocabularyMeaning": "свободная дата",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there an ___ in July? (свободная дата)",
+        "hint": "Начало ответа: availab…",
+        "explanation": "Available date — свободная дата. Is there an available date in July?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.available-date"
+    },
+    {
+      "id": "a2.plans.provisional",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We have a ___ date for the visit. (предварительный, ещё не окончательный)",
+      "answers": [
+        "provisional"
+      ],
+      "options": [],
+      "hint": "Начало ответа: provi…",
+      "explanation": "Provisional — предварительный, ещё не окончательный. We have a provisional date for the visit.",
+      "vocabularyTerm": "provisional",
+      "vocabularyMeaning": "предварительный, ещё не окончательный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The dates are ___ until the venue confirms. (предварительный, ещё не окончательный)",
+        "hint": "Начало ответа: provi…",
+        "explanation": "Provisional — предварительный, ещё не окончательный. The dates are provisional until the venue confirms."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.provisional"
+    },
+    {
+      "id": "a2.plans.organise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the meeting for Thursday? (организовать)",
+      "answers": [
+        "organise",
+        "organize"
+      ],
+      "options": [],
+      "hint": "Начало ответа: orga…",
+      "explanation": "Organise — организовать. Can you organise the meeting for Thursday?",
+      "vocabularyTerm": "organise",
+      "vocabularyMeaning": "организовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need someone to ___ the staff trip. (организовать)",
+        "hint": "Начало ответа: orga…",
+        "explanation": "Organise — организовать. We need someone to organise the staff trip."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.organise"
+    },
+    {
+      "id": "a2.plans.schedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The new ___ gives us a free afternoon. (расписание, график)",
+      "answers": [
+        "schedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sche…",
+      "explanation": "Schedule — расписание, график. The new schedule gives us a free afternoon.",
+      "vocabularyTerm": "schedule",
+      "vocabularyMeaning": "расписание, график",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check the ___ for the time of the next meeting. (расписание, график)",
+        "hint": "Начало ответа: sche…",
+        "explanation": "Schedule — расписание, график. Check the schedule for the time of the next meeting."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.schedule"
+    },
+    {
+      "id": "a2.plans.set-a-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let's ___ for the team lunch. (назначить дату)",
+      "answers": [
+        "set a date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set a…",
+      "explanation": "Set a date — назначить дату. Let's set a date for the team lunch.",
+      "vocabularyTerm": "set a date",
+      "vocabularyMeaning": "назначить дату",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We must ___ before we book a room. (назначить дату)",
+        "hint": "Начало ответа: set a…",
+        "explanation": "Set a date — назначить дату. We must set a date before we book a room."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.set-a-date"
+    },
+    {
+      "id": "a2.plans.make-time-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ a chat this week? (выделить время для)",
+      "answers": [
+        "make time for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make t…",
+      "explanation": "Make time for — выделить время для. Can you make time for a chat this week?",
+      "vocabularyTerm": "make time for",
+      "vocabularyMeaning": "выделить время для",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Try to ___ a short walk every day. (выделить время для)",
+        "hint": "Начало ответа: make t…",
+        "explanation": "Make time for — выделить время для. Try to make time for a short walk every day."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.make-time-for"
+    },
+    {
+      "id": "a2.plans.keep-the-afternoon-free",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ for the workshop. (оставить вторую половину дня свободной)",
+      "answers": [
+        "keep the afternoon free"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep the af…",
+      "explanation": "Keep the afternoon free — оставить вторую половину дня свободной. Please keep the afternoon free for the workshop.",
+      "vocabularyTerm": "keep the afternoon free",
+      "vocabularyMeaning": "оставить вторую половину дня свободной",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I can ___ if we need to meet. (оставить вторую половину дня свободной)",
+        "hint": "Начало ответа: keep the af…",
+        "explanation": "Keep the afternoon free — оставить вторую половину дня свободной. I can keep the afternoon free if we need to meet."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-the-afternoon-free"
+    },
+    {
+      "id": "a2.plans.pencil-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let's ___ a meeting for Tuesday. (предварительно вписать в календарь)",
+      "answers": [
+        "pencil in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: penc…",
+      "explanation": "Pencil in — предварительно вписать в календарь. Let's pencil in a meeting for Tuesday.",
+      "vocabularyTerm": "pencil in",
+      "vocabularyMeaning": "предварительно вписать в календарь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can I ___ a call for half past three? (предварительно вписать в календарь)",
+        "hint": "Начало ответа: penc…",
+        "explanation": "Pencil in — предварительно вписать в календарь. Can I pencil in a call for half past three?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.pencil-in"
+    },
+    {
+      "id": "a2.plans.have-plans",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you ___ for Sunday? (иметь планы, уже быть занятым)",
+      "answers": [
+        "have plans"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have plans — иметь планы, уже быть занятым. Do you have plans for Sunday?",
+      "vocabularyTerm": "have plans",
+      "vocabularyMeaning": "иметь планы, уже быть занятым",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We already ___ for tonight. (иметь планы, уже быть занятым)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have plans — иметь планы, уже быть занятым. We already have plans for tonight."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.have-plans"
+    },
+    {
+      "id": "a2.plans.leave-early",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ to catch the last bus. (уйти пораньше)",
+      "answers": [
+        "leave early"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave…",
+      "explanation": "Leave early — уйти пораньше. I need to leave early to catch the last bus.",
+      "vocabularyTerm": "leave early",
+      "vocabularyMeaning": "уйти пораньше",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we ___ if the meeting ends before four? (уйти пораньше)",
+        "hint": "Начало ответа: leave…",
+        "explanation": "Leave early — уйти пораньше. Can we leave early if the meeting ends before four?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.leave-early"
+    },
+    {
+      "id": "a2.plans.later-this-week",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will send you the details ___. (позже на этой неделе)",
+      "answers": [
+        "later this week"
+      ],
+      "options": [],
+      "hint": "Начало ответа: later t…",
+      "explanation": "Later this week — позже на этой неделе. I will send you the details later this week.",
+      "vocabularyTerm": "later this week",
+      "vocabularyMeaning": "позже на этой неделе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let's talk ___ when you are free. (позже на этой неделе)",
+        "hint": "Начало ответа: later t…",
+        "explanation": "Later this week — позже на этой неделе. Let's talk later this week when you are free."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.later-this-week"
+    }
+  ],
+  "descriptors": [
+    "a2.production.plans",
+    "a2.interaction.conversation",
+    "a2.listening.short-messages",
+    "a2.reading.messages",
+    "a2.writing.messages",
+    "a2.vocabulary.range"
+  ],
+  "modelPhrase": "I am going to visit my parents on Saturday.",
+  "cluster": "Plans and arrangements",
+  "theme": "time",
+  "status": "validated"
+}

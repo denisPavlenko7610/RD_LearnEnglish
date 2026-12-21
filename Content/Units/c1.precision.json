@@ -1,0 +1,72 @@
+{
+  "id": "c1.precision",
+  "level": "C1",
+  "title": "Точность и осторожные выводы",
+  "goal": "Ознакомиться со смягчением категоричных утверждений.",
+  "rule": "Предварительный модуль C1. Hedging помогает соотнести уверенность с доказательствами: appears to, may, is likely to. Не подменяйте вероятность гарантией.\n\nThe change appears to have improved performance.\nThe evidence suggests a possible link.",
+  "exercises": [
+    {
+      "id": "c1.precision.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Preliminary data ___ that the change may improve reliability.",
+      "answers": [
+        "suggest"
+      ],
+      "options": [
+        "prove beyond doubt",
+        "guarantee",
+        "suggest",
+        "make certain"
+      ],
+      "hint": "Preliminary data — основание для осторожного, а не окончательного вывода.",
+      "explanation": "Suggest соответствует предварительным данным и may.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "c1.precision.02",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "The change appears ___ have improved performance.",
+      "answers": [
+        "to"
+      ],
+      "options": [],
+      "hint": "После appears перед have нужен инфинитивный маркер.",
+      "explanation": "Appears to have improved — перфектный инфинитив.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "c1.precision.03",
+      "prompt": "Переведите на английский",
+      "context": "Это может быть полезно.",
+      "answers": [
+        "This may be useful",
+        "This might be useful",
+        "It may be useful",
+        "It might be useful"
+      ],
+      "options": [],
+      "hint": "Сохраните неопределённость: may или might.",
+      "explanation": "May/might выражают возможность, а не гарантию.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "c1.precision.04",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "The sample was small and drawn from one team. The results suggest a benefit, but broader testing is required.\n\nCan the results be treated as conclusive? Write yes or no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Обратите внимание на ограничения выборки.",
+      "explanation": "Малая выборка и необходимость дальнейших тестов исключают окончательный вывод.",
+      "lesson": 1,
+      "stage": "use"
+    }
+  ],
+  "cluster": "Hedging and emphasis",
+  "theme": "ideas",
+  "status": "validated"
+}

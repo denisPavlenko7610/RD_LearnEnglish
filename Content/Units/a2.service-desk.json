@@ -1,0 +1,937 @@
+{
+  "id": "a2.service-desk",
+  "level": "A2",
+  "title": "Договорённости и помощь",
+  "goal": "Вежливо попросить изменить запись или объяснить условие.",
+  "rule": "В службе поддержки удобно спросить Is it possible to …? или Would you mind …? После possible ставьте to перед глаголом, после mind — форму с -ing. In advance означает «заранее», at the latest — «самое позднее», а within two days — «в течение двух дней». В переводе «сообщите мне» в выражении let me know нужен глагол know без to.\n\nWould you mind checking the date? — Не могли бы вы проверить дату?\nPlease let me know by Friday at the latest. — Сообщите мне самое позднее к пятнице.",
+  "exercises": [
+    {
+      "id": "a2.service-desk.is-it-possible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ to change the date? (Можно ли изменить дату? Начните с Is.)",
+      "answers": [
+        "is it possible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: is it p…",
+      "explanation": "Is it possible to …? — вежливый вопрос о том, допускается ли действие.",
+      "vocabularyTerm": "is it possible",
+      "vocabularyMeaning": "можно ли",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ to pay when I arrive? (Можно ли оплатить по прибытии? Начните с Is.)",
+        "hint": "Начало ответа: is it p…",
+        "explanation": "Is it possible to …? — вежливый вопрос о том, допускается ли действие."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.is-it-possible"
+    },
+    {
+      "id": "a2.service-desk.let-me-know",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ if the room becomes free. (Сообщите мне. Три слова с know.)",
+      "answers": [
+        "let me know"
+      ],
+      "options": [],
+      "hint": "Начало ответа: let m…",
+      "explanation": "Let me know + вопрос или условие означает сообщить нужную информацию.",
+      "vocabularyTerm": "let me know",
+      "vocabularyMeaning": "дайте мне знать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ when you have the new date. (Дайте мне знать. Три слова с know.)",
+        "hint": "Начало ответа: let m…",
+        "explanation": "Let me know + вопрос или условие означает сообщить нужную информацию."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.let-me-know"
+    },
+    {
+      "id": "a2.service-desk.i-am-not-sure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ which form to fill in. (Я не уверен. Полная форма с am.)",
+      "answers": [
+        "i am not sure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: i am n…",
+      "explanation": "I am not sure + косвенный вопрос сообщает о сомнении.",
+      "vocabularyTerm": "i am not sure",
+      "vocabularyMeaning": "я не уверен",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ how much it costs. (Я не уверен. Полная форма с am.)",
+        "hint": "Начало ответа: i am n…",
+        "explanation": "I am not sure + косвенный вопрос сообщает о сомнении."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.i-am-not-sure"
+    },
+    {
+      "id": "a2.service-desk.at-the-latest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Send it by Monday ___. (Самое позднее к понедельнику. Три слова с latest.)",
+      "answers": [
+        "at the latest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at the…",
+      "explanation": "At the latest подчёркивает предельный срок.",
+      "vocabularyTerm": "at the latest",
+      "vocabularyMeaning": "самое позднее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I need the keys by five ___. (Самое позднее к пяти. Три слова с latest.)",
+        "hint": "Начало ответа: at the…",
+        "explanation": "At the latest подчёркивает предельный срок."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.at-the-latest"
+    },
+    {
+      "id": "a2.service-desk.in-advance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do we need to pay ___? (Заранее. Два слова с advance.)",
+      "answers": [
+        "in advance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ad…",
+      "explanation": "In advance — до события, заранее.",
+      "vocabularyTerm": "in advance",
+      "vocabularyMeaning": "заранее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please book your place ___. (Заранее. Два слова с advance.)",
+        "hint": "Начало ответа: in ad…",
+        "explanation": "In advance — до события, заранее."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "expressions.in-advance"
+    },
+    {
+      "id": "a2.service-desk.request",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I sent a ___ to move my booking to Friday. (Запрос, на r.)",
+      "answers": [
+        "request"
+      ],
+      "options": [],
+      "hint": "Начало ответа: req…",
+      "explanation": "Request как существительное означает «запрос» или «просьба»: send a request.",
+      "vocabularyTerm": "request",
+      "vocabularyMeaning": "запрос, просьба",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The hotel received our ___ for a quiet room. (Просьба, на r.)",
+        "hint": "Начало ответа: req…",
+        "explanation": "Request как существительное означает «запрос» или «просьба»: send a request."
+      },
+      "lesson": 1,
+      "stage": "recall",
+      "senseId": "words.request"
+    },
+    {
+      "id": "a2.service-desk.confirm-in-writing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ that the new time is 3 p.m.? (Подтвердить письменно, три слова на c.)",
+      "answers": [
+        "confirm in writing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: confirm i…",
+      "explanation": "Confirm in writing — подтвердить письменно, например по электронной почте.",
+      "vocabularyTerm": "confirm in writing",
+      "vocabularyMeaning": "подтвердить письменно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The agent agreed to ___ that the fee had been removed. (Подтвердить письменно, три слова на c.)",
+        "hint": "Начало ответа: confirm i…",
+        "explanation": "Confirm in writing — подтвердить письменно, например по электронной почте."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.confirm-in-writing"
+    },
+    {
+      "id": "a2.service-desk.reference-number",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please quote your ___ when you call us about the booking. (Номер брони, два слова на r.)",
+      "answers": [
+        "reference number"
+      ],
+      "options": [],
+      "hint": "Начало ответа: referenc…",
+      "explanation": "Reference number — номер, по которому можно найти ваше обращение или бронь.",
+      "vocabularyTerm": "reference number",
+      "vocabularyMeaning": "номер обращения или брони",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The email gives a ___ for my repair request: R341. (Номер обращения, два слова на r.)",
+        "hint": "Начало ответа: referenc…",
+        "explanation": "Reference number — номер, по которому можно найти ваше обращение или бронь."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.reference-number"
+    },
+    {
+      "id": "a2.service-desk.customer-service",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Contact ___ if your order does not arrive. (Служба поддержки, два слова на c.)",
+      "answers": [
+        "customer service"
+      ],
+      "options": [],
+      "hint": "Начало ответа: customer…",
+      "explanation": "Customer service — служба поддержки или обслуживание клиентов, в зависимости от контекста.",
+      "vocabularyTerm": "customer service",
+      "vocabularyMeaning": "служба поддержки клиентов",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The shop asked me to email ___ for a copy of the receipt. (Служба поддержки, два слова на c.)",
+        "hint": "Начало ответа: customer…",
+        "explanation": "Customer service — служба поддержки или обслуживание клиентов, в зависимости от контекста."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.customer-service"
+    },
+    {
+      "id": "a2.service-desk.get-back-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to check the fee. I will ___ you tomorrow. (Снова свяжусь, три слова на g.)",
+      "answers": [
+        "get back to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get b…",
+      "explanation": "Get back to someone — ответить или связаться с человеком позже.",
+      "vocabularyTerm": "get back to",
+      "vocabularyMeaning": "ответить позже, снова связаться с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Could you ___ me after you speak to the manager? (Связаться со мной после, три слова на g.)",
+        "hint": "Начало ответа: get b…",
+        "explanation": "Get back to someone — ответить или связаться с человеком позже."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.get-back-to"
+    },
+    {
+      "id": "a2.service-desk.within-two-days",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will reply ___. (В течение двух дней, три слова на w.)",
+      "answers": [
+        "within two days"
+      ],
+      "options": [],
+      "hint": "Начало ответа: within…",
+      "explanation": "Within two days — в любой момент до истечения двух дней.",
+      "vocabularyTerm": "within two days",
+      "vocabularyMeaning": "в течение двух дней",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If the form is complete, you will receive an email ___. (В течение двух дней, три слова на w.)",
+        "hint": "Начало ответа: within…",
+        "explanation": "Within two days — в любой момент до истечения двух дней."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.within-two-days"
+    },
+    {
+      "id": "a2.service-desk.as-soon-as-possible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please send the missing details ___. (Как можно скорее, четыре слова на a.)",
+      "answers": [
+        "as soon as possible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as soon a…",
+      "explanation": "As soon as possible — как можно скорее. Выражение не задаёт точный срок.",
+      "vocabularyTerm": "as soon as possible",
+      "vocabularyMeaning": "как можно скорее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Call us ___ if you cannot open the file. (Как можно скорее, четыре слова на a.)",
+        "hint": "Начало ответа: as soon a…",
+        "explanation": "As soon as possible — как можно скорее. Выражение не задаёт точный срок."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.as-soon-as-possible"
+    },
+    {
+      "id": "a2.service-desk.would-you-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ repeating the last number? (Вы не против повторить, три слова на w.)",
+      "answers": [
+        "would you mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: would y…",
+      "explanation": "Would you mind + глагол с -ing — вежливая просьба.",
+      "vocabularyTerm": "would you mind",
+      "vocabularyMeaning": "вы не против",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ checking the new address? (Вы не против проверить, три слова на w.)",
+        "hint": "Начало ответа: would y…",
+        "explanation": "Would you mind + глагол с -ing — вежливая просьба."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.would-you-mind"
+    },
+    {
+      "id": "a2.service-desk.thank-you-for-your-patience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ while we check your request. (Спасибо за терпение, пять слов на t.)",
+      "answers": [
+        "thank you for your patience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: thank you for…",
+      "explanation": "Thank you for your patience — вежливая благодарность за ожидание.",
+      "vocabularyTerm": "thank you for your patience",
+      "vocabularyMeaning": "спасибо за терпение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The agent ended the call by saying, “___.” (Спасибо за терпение, пять слов на t.)",
+        "hint": "Начало ответа: thank you for…",
+        "explanation": "Thank you for your patience — вежливая благодарность за ожидание."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.thank-you-for-your-patience"
+    },
+    {
+      "id": "a2.service-desk.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please let me ___ if you need a new copy.",
+      "answers": [
+        "know"
+      ],
+      "options": [
+        "know",
+        "to know",
+        "knowing",
+        "knew"
+      ],
+      "hint": "После let me нужен глагол без to.",
+      "explanation": "Let me know — сообщите мне.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.service-desk.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is now 2 p.m. I need your reply by 4 p.m. ___.",
+      "answers": [
+        "at the latest"
+      ],
+      "options": [
+        "at the latest",
+        "in advance",
+        "as usual",
+        "on average"
+      ],
+      "hint": "Четыре часа — крайний срок.",
+      "explanation": "By 4 p.m. at the latest — не позднее четырёх часов.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.service-desk.03",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Would you mind to check the date? Замените to check.",
+      "answers": [
+        "Would you mind checking the date"
+      ],
+      "options": [],
+      "hint": "После mind используйте форму с -ing.",
+      "explanation": "Would you mind checking the date? — Не могли бы вы проверить дату?",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.service-desk.04",
+      "prompt": "Переведите на английский",
+      "context": "Пожалуйста, сообщите мне заранее. Начните с Please let me.",
+      "answers": [
+        "Please let me know in advance"
+      ],
+      "options": [],
+      "hint": "Заранее — in advance.",
+      "explanation": "Please let me know — пожалуйста, сообщите мне. In advance уточняет, когда.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.service-desk.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можно ли изменить дату?»",
+      "answers": [
+        "Is it possible to change the date?"
+      ],
+      "options": [],
+      "hint": "Начните с Is it.",
+      "explanation": "Is it possible to + глагол — вежливый вопрос о возможности.",
+      "tokens": [
+        "Is",
+        "it",
+        "possible",
+        "to",
+        "change",
+        "the",
+        "date?"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.service-desk.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я отвечу вам завтра».",
+      "answers": [
+        "I will get back to you tomorrow."
+      ],
+      "options": [],
+      "hint": "Используйте get back to.",
+      "explanation": "Get back to you — ответить вам позже. Tomorrow уточняет срок.",
+      "tokens": [
+        "I",
+        "will",
+        "get",
+        "back",
+        "to",
+        "you",
+        "tomorrow."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a2.service-desk.07",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Thanks for your request. Your reference number is R341. We will get back to you within two days.\n\nWhat is the reference number?",
+      "answers": [
+        "R341"
+      ],
+      "options": [],
+      "hint": "Номер стоит после reference number.",
+      "explanation": "R341 — номер обращения. Within two days — срок ответа.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.complaint",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would like to make a ___ about the service. (жалоба)",
+      "answers": [
+        "complaint"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Complaint — жалоба. I would like to make a complaint about the service.",
+      "vocabularyTerm": "complaint",
+      "vocabularyMeaning": "жалоба",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The manager replied to my ___. (жалоба)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Complaint — жалоба. The manager replied to my complaint."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.complaint"
+    },
+    {
+      "id": "a2.service-desk.response",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We still have not received a ___ to our email. (ответ на обращение)",
+      "answers": [
+        "response"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resp…",
+      "explanation": "Response — ответ на обращение. We still have not received a response to our email.",
+      "vocabularyTerm": "response",
+      "vocabularyMeaning": "ответ на обращение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ arrived two days later. (ответ на обращение)",
+        "hint": "Начало ответа: resp…",
+        "explanation": "Response — ответ на обращение. The response arrived two days later."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.response"
+    },
+    {
+      "id": "a2.service-desk.service-counter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Ask for help at the ___. (стойка обслуживания)",
+      "answers": [
+        "service counter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: service…",
+      "explanation": "Service counter — стойка обслуживания. Ask for help at the service counter.",
+      "vocabularyTerm": "service counter",
+      "vocabularyMeaning": "стойка обслуживания",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is next to the entrance. (стойка обслуживания)",
+        "hint": "Начало ответа: service…",
+        "explanation": "Service counter — стойка обслуживания. The service counter is next to the entrance."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.service-counter"
+    },
+    {
+      "id": "a2.service-desk.opening-times",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The website lists the ___ for the office. (часы работы)",
+      "answers": [
+        "opening times"
+      ],
+      "options": [],
+      "hint": "Начало ответа: openin…",
+      "explanation": "Opening times — часы работы. The website lists the opening times for the office.",
+      "vocabularyTerm": "opening times",
+      "vocabularyMeaning": "часы работы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ are different on Sundays. (часы работы)",
+        "hint": "Начало ответа: openin…",
+        "explanation": "Opening times — часы работы. The opening times are different on Sundays."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.opening-times"
+    },
+    {
+      "id": "a2.service-desk.department",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ deals with online orders? (отдел организации)",
+      "answers": [
+        "department"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depar…",
+      "explanation": "Department — отдел организации. Which department deals with online orders?",
+      "vocabularyTerm": "department",
+      "vocabularyMeaning": "отдел организации",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The agent transferred my call to the wrong ___. (отдел организации)",
+        "hint": "Начало ответа: depar…",
+        "explanation": "Department — отдел организации. The agent transferred my call to the wrong department."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.department"
+    },
+    {
+      "id": "a2.service-desk.could-you-help-me",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ with this form? (не могли бы вы мне помочь)",
+      "answers": [
+        "could you help me"
+      ],
+      "options": [],
+      "hint": "Начало ответа: could yo…",
+      "explanation": "Could you help me — не могли бы вы мне помочь. Could you help me with this form?",
+      "vocabularyTerm": "could you help me",
+      "vocabularyMeaning": "не могли бы вы мне помочь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Excuse me, ___ find the right desk? (не могли бы вы мне помочь)",
+        "hint": "Начало ответа: could yo…",
+        "explanation": "Could you help me — не могли бы вы мне помочь. Excuse me, could you help me find the right desk?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.could-you-help-me"
+    },
+    {
+      "id": "a2.service-desk.put-me-through-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the person who handles bookings? (соедините меня по телефону с)",
+      "answers": [
+        "put me through to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put me t…",
+      "explanation": "Put me through to — соедините меня по телефону с. Could you put me through to the person who handles bookings?",
+      "vocabularyTerm": "put me through to",
+      "vocabularyMeaning": "соедините меня по телефону с",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ the service department. (соедините меня по телефону с)",
+        "hint": "Начало ответа: put me t…",
+        "explanation": "Put me through to — соедините меня по телефону с. Please put me through to the service department."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.put-me-through-to"
+    },
+    {
+      "id": "a2.service-desk.hold-the-line",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ while I check your details. (оставайтесь на линии)",
+      "answers": [
+        "hold the line"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hold t…",
+      "explanation": "Hold the line — оставайтесь на линии. Please hold the line while I check your details.",
+      "vocabularyTerm": "hold the line",
+      "vocabularyMeaning": "оставайтесь на линии",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The agent asked me to ___. (оставайтесь на линии)",
+        "hint": "Начало ответа: hold t…",
+        "explanation": "Hold the line — оставайтесь на линии. The agent asked me to hold the line."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.hold-the-line"
+    },
+    {
+      "id": "a2.service-desk.thank-you-for-letting-me-know",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The room has changed? ___! (спасибо, что сообщили)",
+      "answers": [
+        "thank you for letting me know"
+      ],
+      "options": [],
+      "hint": "Начало ответа: thank you for…",
+      "explanation": "Thank you for letting me know — спасибо, что сообщили. The room has changed? thank you for letting me know!",
+      "vocabularyTerm": "thank you for letting me know",
+      "vocabularyMeaning": "спасибо, что сообщили",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ about the delay. I will come later. (спасибо, что сообщили)",
+        "hint": "Начало ответа: thank you for…",
+        "explanation": "Thank you for letting me know — спасибо, что сообщили. Thank you for letting me know about the delay. I will come later."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.thank-you-for-letting-me-know"
+    },
+    {
+      "id": "a2.service-desk.check-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need to ___ my manager first. (уточнить у кого-то)",
+      "answers": [
+        "check with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Check with — уточнить у кого-то. I need to check with my manager first.",
+      "vocabularyTerm": "check with",
+      "vocabularyMeaning": "уточнить у кого-то",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ the receptionist before we leave? (уточнить у кого-то)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Check with — уточнить у кого-то. Can you check with the receptionist before we leave?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.check-with"
+    },
+    {
+      "id": "a2.service-desk.make-a-complaint",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where can I ___ about a delivery? (подать жалобу)",
+      "answers": [
+        "make a complaint"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make a c…",
+      "explanation": "Make a complaint — подать жалобу. Where can I make a complaint about a delivery?",
+      "vocabularyTerm": "make a complaint",
+      "vocabularyMeaning": "подать жалобу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We decided to ___ after the second delay. (подать жалобу)",
+        "hint": "Начало ответа: make a c…",
+        "explanation": "Make a complaint — подать жалобу. We decided to make a complaint after the second delay."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.make-a-complaint"
+    },
+    {
+      "id": "a2.service-desk.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please reply ___ Friday. We need your answer by then.",
+      "answers": [
+        "by"
+      ],
+      "options": [
+        "by",
+        "from",
+        "since",
+        "across"
+      ],
+      "hint": "Здесь указан крайний срок.",
+      "explanation": "By Friday означает «не позднее пятницы».",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.service-desk.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Would you mind ___ your order number?",
+      "answers": [
+        "repeating"
+      ],
+      "options": [
+        "repeating",
+        "repeat",
+        "to repeat",
+        "repeated"
+      ],
+      "hint": "После mind ставится форма с -ing.",
+      "explanation": "Would you mind repeating …? — вежливая просьба повторить.",
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.service-desk.10",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "I will get back ___ you after I speak to the manager.",
+      "answers": [
+        "to"
+      ],
+      "options": [],
+      "hint": "Нужен предлог перед адресатом ответа.",
+      "explanation": "Get back to someone — связаться с человеком позже.",
+      "reviewContext": {
+        "context": "Could you get back ___ me when the office opens?",
+        "hint": "Нужен предлог перед адресатом ответа.",
+        "explanation": "Get back to someone — связаться с человеком позже. Could you get back to me when the office opens?"
+      },
+      "lesson": 5,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.service-desk.11",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Is it possible change the time? Добавьте to.",
+      "answers": [
+        "Is it possible to change the time"
+      ],
+      "options": [],
+      "hint": "To ставится после possible.",
+      "explanation": "Is it possible to + глагол — вопрос о возможности.",
+      "lesson": 6,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.service-desk.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Соберите «Пожалуйста, оставайтесь на линии».",
+      "answers": [
+        "Please hold the line."
+      ],
+      "options": [],
+      "hint": "После Please идёт действие.",
+      "explanation": "Hold the line — не кладите трубку, подождите на линии.",
+      "tokens": [
+        "Please",
+        "hold",
+        "the",
+        "line."
+      ],
+      "lesson": 6,
+      "stage": "build"
+    },
+    {
+      "id": "a2.service-desk.13",
+      "prompt": "Переведите на английский",
+      "context": "Мы ответим в течение двух дней. Используйте полную форму We will, глагол reply и выражение within two days.",
+      "answers": [
+        "We will reply within two days"
+      ],
+      "options": [],
+      "hint": "Within значит «в пределах», то есть до истечения срока.",
+      "explanation": "Within two days — ответ может прийти и раньше двух дней.",
+      "lesson": 6,
+      "stage": "recall"
+    },
+    {
+      "id": "a2.service-desk.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "How should you request a refund? Use two words.",
+      "answers": [
+        "by email"
+      ],
+      "options": [],
+      "hint": "Найдите инструкцию после For a refund.",
+      "explanation": "Запрос на возврат денег отправляют по электронной почте.",
+      "transcript": "Customer service: Call for delivery questions. For a refund, send an email with your receipt. The phone line cannot process refunds. Include the date of your order and your contact number. We will send you a message when we receive it. If something is missing, we will ask you for it.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.15",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "We received your request on Monday. We will reply within two working days. Our office is open Monday to Friday.\n\nWhat is the latest day for a reply? Use one word.",
+      "answers": [
+        "Wednesday"
+      ],
+      "options": [],
+      "hint": "Отсчитайте два рабочих дня после понедельника.",
+      "explanation": "Вторник — первый рабочий день после понедельника, среда — второй.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Which extension handles lost cards? Write the number.",
+      "answers": [
+        "12"
+      ],
+      "options": [],
+      "hint": "Lost cards — потерянные карты.",
+      "explanation": "Добавочный номер 12 предназначен для этой ситуации.",
+      "transcript": "Self-service desk: For lost cards, call extension 12. For a new card, use extension 18. For a PIN, speak to any member of staff. If you are calling from outside the building, dial the main number first. You will hear a short message. Then you can enter the extension and wait for someone to answer.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Please pay in advance for group visits. If you come alone, you can pay when you arrive. We accept both cards and cash.\n\nWhat type of visit requires advance payment? Use two words from the notice.",
+      "answers": [
+        "group visits"
+      ],
+      "options": [],
+      "hint": "In advance означает «заранее».",
+      "explanation": "Предоплата требуется для групповых визитов.",
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Equipment hire: If a paddle is missing, tell the person at the hire desk before you leave. If your boat is damaged, call the number on your ticket.\n\nWho should you tell about a missing paddle? Use three words to name the place.",
+      "answers": [
+        "the hire desk"
+      ],
+      "options": [],
+      "hint": "Правило о весле стоит в первом предложении.",
+      "explanation": "Об отсутствии весла нужно сообщить на стойке проката.",
+      "transfer": true,
+      "lesson": 6,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите в поддержку: «Не могли бы вы подтвердить цену письменно?» Используйте Could you и confirm the price in writing.",
+      "answers": [
+        "Could you confirm the price in writing"
+      ],
+      "options": [],
+      "hint": "Confirm отвечает на вопрос «что подтвердить?».",
+      "explanation": "In writing означает «письменно», например по электронной почте.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.20",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Закончите короткое сообщение: «Сообщите мне, пожалуйста, если номер освободится». Начните с Please let me know и используйте the room becomes free.",
+      "answers": [
+        "Please let me know if the room becomes free"
+      ],
+      "options": [],
+      "hint": "После if здесь настоящее время.",
+      "explanation": "If the room becomes free передаёт условие, при котором нужно сообщить.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы звоните в библиотеку, чтобы поговорить с заведующим. Попросите: «Не могли бы вы соединить меня с заведующим?» Используйте Could you и the manager.",
+      "answers": [
+        "Could you put me through to the manager"
+      ],
+      "options": [],
+      "hint": "Put me through to — соединить меня по телефону с кем-либо.",
+      "explanation": "После through to назовите человека, с которым нужно связаться.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.22",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Ваш запрос в мастерской задерживается. Поблагодарите клиента за терпение. Начните с Thank you.",
+      "answers": [
+        "Thank you for your patience"
+      ],
+      "options": [],
+      "hint": "После thank you используйте for.",
+      "explanation": "Thank you for your patience — спасибо за то, что вы ждёте.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.23",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Ответьте за Майю: «Спасибо, что сообщили». Используйте letting me know.",
+      "answers": [
+        "Thank you for letting me know",
+        "Thanks for letting me know"
+      ],
+      "options": [],
+      "hint": "После for поставьте letting.",
+      "explanation": "Thank you for letting me know благодарит за полученную информацию.",
+      "dialogue": "Agent: I can see your booking.\n\nMaya: Is the new date confirmed?\n\nAgent: Yes, it is now the 15th.",
+      "lesson": 7,
+      "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.24",
+      "prompt": "Передайте информацию по-английски",
+      "context": "У проката спортивного инвентаря автоответчик: “Return your bikes by six at the latest.” Передайте группе срок. Начните с We need to, используйте return the bikes и by six.",
+      "answers": [
+        "We need to return the bikes by six at the latest",
+        "We need to return the bikes by six"
+      ],
+      "options": [],
+      "hint": "By six уже задаёт крайний срок.",
+      "explanation": "Велосипеды нужно вернуть не позднее шести.",
+      "transfer": true,
+      "lesson": 7,
+      "stage": "use"
+    }
+  ],
+  "track": "words",
+  "descriptors": [
+    "a2.vocabulary.range",
+    "a2.reading.messages"
+  ],
+  "cluster": "Appointments and services",
+  "theme": "health",
+  "status": "validated"
+}

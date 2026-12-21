@@ -1,0 +1,780 @@
+{
+  "id": "a1.numbers-money",
+  "level": "A1",
+  "title": "Числа, цены и деньги",
+  "goal": "Называть числа и цены, понимать сумму и расплатиться.",
+  "rule": "Числа до ста строятся просто: twenty-one, thirty-five, a hundred. Цену в фунтах читают так: £3.50 — three pounds fifty. How much is it? — «Сколько стоит?», How much are they? — о нескольких вещах. Pay by card и pay in cash — заплатить картой и наличными. Для русскоязычных: после числа больше одного нужно pounds, а числа от 21 до 99 пишутся через дефис.\n\nHow much is the ticket? — Сколько стоит билет?\nIt is three pounds fifty. — Три фунта пятьдесят.",
+  "exercises": [
+    {
+      "id": "a1.numbers-money.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ticket costs £3.50. It is three ___ fifty.",
+      "answers": [
+        "pounds"
+      ],
+      "options": [
+        "pounds",
+        "pound",
+        "pennies",
+        "money"
+      ],
+      "hint": "После числа больше одного нужно множественное число.",
+      "explanation": "Three pounds fifty — три фунта пятьдесят. После three нужно pounds.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.numbers-money.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How ___ is the ticket?",
+      "answers": [
+        "much"
+      ],
+      "options": [
+        "much",
+        "many",
+        "long",
+        "old"
+      ],
+      "hint": "Спрашиваем о цене.",
+      "explanation": "How much is the ticket? — вопрос о цене.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.numbers-money.number",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your house ___? (Какой номер у вашего дома? Начните с n.)",
+      "answers": [
+        "number"
+      ],
+      "options": [
+        "number",
+        "cash",
+        "card",
+        "free"
+      ],
+      "hint": "Начало ответа: num…",
+      "explanation": "Number — число, номер.",
+      "vocabularyTerm": "number",
+      "vocabularyMeaning": "число, номер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Write a ___ from one to ten. (Напишите число от одного до десяти. Начните с n.)",
+        "hint": "Начало ответа: num…",
+        "explanation": "Number — число, номер."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.number"
+    },
+    {
+      "id": "a1.numbers-money.price",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ of this shirt? (Какова цена этой рубашки? Начните с p.)",
+      "answers": [
+        "price"
+      ],
+      "options": [
+        "price",
+        "number",
+        "total",
+        "money"
+      ],
+      "hint": "Начало ответа: pr…",
+      "explanation": "Price — цена, которую назначил продавец.",
+      "vocabularyTerm": "price",
+      "vocabularyMeaning": "цена",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is on the label. (Цена указана на этикетке. Начните с p.)",
+        "hint": "Начало ответа: pr…",
+        "explanation": "Price — цена, которую назначил продавец."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.price"
+    },
+    {
+      "id": "a1.numbers-money.pound",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ticket is one ___ fifty. (Билет стоит один фунт пятьдесят. Начните с p.)",
+      "answers": [
+        "pound"
+      ],
+      "options": [
+        "pound",
+        "half",
+        "price",
+        "total"
+      ],
+      "hint": "Начало ответа: po…",
+      "explanation": "Pound — фунт, денежная единица Великобритании. После числа больше одного: two pounds.",
+      "vocabularyTerm": "pound",
+      "vocabularyMeaning": "фунт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have a ten-___ note. (У меня десятифунтовая банкнота. Начните с p.)",
+        "hint": "Начало ответа: po…",
+        "explanation": "Pound — фунт, денежная единица Великобритании. После числа больше одного: two pounds."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.pound"
+    },
+    {
+      "id": "a1.numbers-money.money",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I do not have much ___. (У меня мало денег. Начните с m.)",
+      "answers": [
+        "money"
+      ],
+      "options": [
+        "money",
+        "card",
+        "hundred",
+        "twenty"
+      ],
+      "hint": "Начало ответа: mo…",
+      "explanation": "Money — деньги. Слово несчитаемое: some money, а не a money.",
+      "vocabularyTerm": "money",
+      "vocabularyMeaning": "деньги",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How much ___ do you need? (Сколько денег вам нужно? Начните с m.)",
+        "hint": "Начало ответа: mo…",
+        "explanation": "Money — деньги. Слово несчитаемое: some money, а не a money."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.money"
+    },
+    {
+      "id": "a1.numbers-money.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «число, номер»?",
+      "answers": [
+        "number"
+      ],
+      "options": [],
+      "hint": "Начало ответа: num…",
+      "explanation": "Пары: number — число, номер; price — цена; pound — фунт; money — деньги.",
+      "pairs": [
+        {
+          "left": "number",
+          "right": "число, номер"
+        },
+        {
+          "left": "price",
+          "right": "цена"
+        },
+        {
+          "left": "pound",
+          "right": "фунт"
+        },
+        {
+          "left": "money",
+          "right": "деньги"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.numbers-money.cash",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I pay in ___? (Можно заплатить наличными? Начните с c.)",
+      "answers": [
+        "cash"
+      ],
+      "options": [
+        "cash",
+        "hundred",
+        "free",
+        "number"
+      ],
+      "hint": "Начало ответа: ca…",
+      "explanation": "Cash — наличные деньги. Pay in cash — платить наличными.",
+      "vocabularyTerm": "cash",
+      "vocabularyMeaning": "наличные деньги",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have no ___, only a card. (У меня нет наличных, только карта. Начните с c.)",
+        "hint": "Начало ответа: ca…",
+        "explanation": "Cash — наличные деньги. Pay in cash — платить наличными."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.cash"
+    },
+    {
+      "id": "a1.numbers-money.card",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I pay by ___? (Можно заплатить картой? Начните с c.)",
+      "answers": [
+        "card"
+      ],
+      "options": [
+        "card",
+        "cash",
+        "money",
+        "pound"
+      ],
+      "hint": "Начало ответа: ca…",
+      "explanation": "Card — банковская карта. Pay by card — платить картой.",
+      "vocabularyTerm": "card",
+      "vocabularyMeaning": "банковская карта",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ does not work. (Моя карта не работает. Начните с c.)",
+        "hint": "Начало ответа: ca…",
+        "explanation": "Card — банковская карта. Pay by card — платить картой."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.card"
+    },
+    {
+      "id": "a1.numbers-money.total",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is nine pounds. (Итого девять фунтов. Начните с t.)",
+      "answers": [
+        "total"
+      ],
+      "options": [
+        "total",
+        "price",
+        "hundred",
+        "half"
+      ],
+      "hint": "Начало ответа: to…",
+      "explanation": "Total — итоговая сумма.",
+      "vocabularyTerm": "total",
+      "vocabularyMeaning": "итоговая сумма",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the ___? (Какая общая сумма? Начните с t.)",
+        "hint": "Начало ответа: to…",
+        "explanation": "Total — итоговая сумма."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.total"
+    },
+    {
+      "id": "a1.numbers-money.hundred",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It costs a ___ pounds. (Это стоит сто фунтов. Начните с h.)",
+      "answers": [
+        "hundred"
+      ],
+      "options": [
+        "hundred",
+        "free",
+        "twenty",
+        "card"
+      ],
+      "hint": "Начало ответа: hun…",
+      "explanation": "Hundred — сто. Можно сказать a hundred или one hundred.",
+      "vocabularyTerm": "hundred",
+      "vocabularyMeaning": "сто",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There are a ___ people here. (Здесь сто человек. Начните с h.)",
+        "hint": "Начало ответа: hun…",
+        "explanation": "Hundred — сто. Можно сказать a hundred или one hundred."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.hundred"
+    },
+    {
+      "id": "a1.numbers-money.free",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The museum is ___ on Sundays. (По воскресеньям музей бесплатный. Начните с f.)",
+      "answers": [
+        "free"
+      ],
+      "options": [
+        "free",
+        "card",
+        "hundred",
+        "cash"
+      ],
+      "hint": "Начало ответа: fr…",
+      "explanation": "Free — бесплатный. Это слово означает и «свободный».",
+      "vocabularyTerm": "free",
+      "vocabularyMeaning": "бесплатный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is the water ___? (Вода бесплатная? Начните с f.)",
+        "hint": "Начало ответа: fr…",
+        "explanation": "Free — бесплатный. Это слово означает и «свободный»."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.free"
+    },
+    {
+      "id": "a1.numbers-money.half",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A ___ kilo of apples, please. (Полкило яблок, пожалуйста. Начните с h.)",
+      "answers": [
+        "half"
+      ],
+      "options": [
+        "half",
+        "total",
+        "price",
+        "twenty"
+      ],
+      "hint": "Начало ответа: ha…",
+      "explanation": "Half — половина. Half a kilo — полкило.",
+      "vocabularyTerm": "half",
+      "vocabularyMeaning": "половина",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have ___ an hour. (У меня полчаса. Начните с h.)",
+        "hint": "Начало ответа: ha…",
+        "explanation": "Half — половина. Half a kilo — полкило."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.half"
+    },
+    {
+      "id": "a1.numbers-money.how-many",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ apples do you want? (Сколько яблок вы хотите? Два слова. Начните с h.)",
+      "answers": [
+        "how many"
+      ],
+      "options": [
+        "how many",
+        "total",
+        "price",
+        "free"
+      ],
+      "hint": "Начало ответа: how…",
+      "explanation": "How many — сколько считаемых предметов. How much — сколько несчитаемого и о цене.",
+      "vocabularyTerm": "how many",
+      "vocabularyMeaning": "сколько (считаемых)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ people are there? (Сколько там людей? Два слова. Начните с h.)",
+        "hint": "Начало ответа: how…",
+        "explanation": "How many — сколько считаемых предметов. How much — сколько несчитаемого и о цене."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "expressions.how-many"
+    },
+    {
+      "id": "a1.numbers-money.twenty",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___ years old. (Мне двадцать лет. Начните с t.)",
+      "answers": [
+        "twenty"
+      ],
+      "options": [
+        "twenty",
+        "pound",
+        "money",
+        "number"
+      ],
+      "hint": "Начало ответа: twe…",
+      "explanation": "Twenty — двадцать. Двадцать один — twenty-one, через дефис.",
+      "vocabularyTerm": "twenty",
+      "vocabularyMeaning": "двадцать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bus costs ___ pounds. (Автобус стоит двадцать фунтов. Начните с t.)",
+        "hint": "Начало ответа: twe…",
+        "explanation": "Twenty — двадцать. Двадцать один — twenty-one, через дефис."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.twenty"
+    },
+    {
+      "id": "a1.numbers-money.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Twenty plus five is twenty-___. (20 + 5 = 25.)",
+      "answers": [
+        "five"
+      ],
+      "options": [],
+      "hint": "Прибавьте пять.",
+      "explanation": "Twenty-five — двадцать пять. Числа от 21 до 99 пишутся через дефис.",
+      "reviewContext": {
+        "context": "Thirty plus four is thirty-___. (30 + 4 = 34.)",
+        "hint": "Прибавьте пять.",
+        "explanation": "Thirty-four — тридцать четыре. Числа от 21 до 99 пишутся через дефис."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.numbers-money.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Can I pay ___ card? (Можно заплатить картой?)",
+      "answers": [
+        "by"
+      ],
+      "options": [],
+      "hint": "Нужен предлог способа оплаты.",
+      "explanation": "Pay by card — платить картой. Pay in cash — платить наличными.",
+      "reviewContext": {
+        "context": "I always pay ___ card. (Я всегда плачу картой.)",
+        "hint": "Нужен предлог способа оплаты.",
+        "explanation": "Pay by card — платить картой. Pay in cash — платить наличными."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.numbers-money.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Сколько это стоит?»",
+      "answers": [
+        "How much is it?"
+      ],
+      "options": [],
+      "hint": "Начните с How much.",
+      "explanation": "How much is it? — вопрос о цене.",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "it?"
+      ],
+      "distractors": [
+        "many",
+        "are"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.numbers-money.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можно заплатить картой?»",
+      "answers": [
+        "Can I pay by card?"
+      ],
+      "options": [],
+      "hint": "Начните с Can I.",
+      "explanation": "Can I pay by card? Pay by card — заплатить картой.",
+      "tokens": [
+        "Can",
+        "I",
+        "pay",
+        "by",
+        "card?"
+      ],
+      "distractors": [
+        "in"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.numbers-money.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это стоит двадцать фунтов.»",
+      "answers": [
+        "It costs twenty pounds.",
+        "It is twenty pounds."
+      ],
+      "options": [],
+      "hint": "Начните с It.",
+      "explanation": "It costs twenty pounds. Costs — стоит.",
+      "tokens": [
+        "It",
+        "costs",
+        "twenty",
+        "pounds."
+      ],
+      "distractors": [
+        "cost",
+        "twelve"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.numbers-money.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "It is two pound. Исправьте фразу.",
+      "answers": [
+        "It is two pounds"
+      ],
+      "options": [],
+      "hint": "После two нужно множественное число.",
+      "explanation": "It is two pounds. После числа больше одного к pound добавляется -s.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.numbers-money.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "How many is the ticket? Исправьте слово.",
+      "answers": [
+        "How much is the ticket"
+      ],
+      "options": [],
+      "hint": "Спрашиваем о цене.",
+      "explanation": "How much is the ticket? О цене спрашивают с how much.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.numbers-money.10",
+      "prompt": "Переведите на английский",
+      "context": "Сколько стоят эти яблоки? Начните с How much.",
+      "answers": [
+        "How much are these apples"
+      ],
+      "options": [],
+      "hint": "Apples — несколько предметов, нужна форма are.",
+      "explanation": "How much are these apples? Для нескольких предметов используется are.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.numbers-money.11",
+      "prompt": "Переведите на английский",
+      "context": "Я плачу наличными. Начните с I pay.",
+      "answers": [
+        "I pay in cash"
+      ],
+      "options": [],
+      "hint": "Наличными — in cash.",
+      "explanation": "I pay in cash. Платить наличными — pay in cash.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.numbers-money.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Кассир спрашивает: “Cash or card?” Ответьте: «Картой, пожалуйста.»",
+      "answers": [
+        "Card, please",
+        "By card, please",
+        "Card please",
+        "By card please"
+      ],
+      "options": [],
+      "hint": "Назовите способ оплаты и добавьте please.",
+      "explanation": "Card, please. Вежливый короткий ответ с please.",
+      "reviewContext": {
+        "context": "Официант спрашивает: “How would you like to pay?” Ответьте: «Картой, пожалуйста.» Напишите: ___",
+        "hint": "Назовите способ оплаты и добавьте please.",
+        "explanation": "Card, please. Вежливый короткий ответ с please."
+      },
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Скажите цену: «Это стоит пять фунтов.» Начните с It is.",
+      "answers": [
+        "It is five pounds",
+        "It is £5"
+      ],
+      "options": [],
+      "hint": "Нужно слово pounds.",
+      "explanation": "It is five pounds. После five нужно pounds.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Турист не видит чек. На чеке: Total £12\n\nСкажите ему по-английски, сколько нужно заплатить. Начните с The total is.",
+      "answers": [
+        "The total is twelve pounds",
+        "The total is £12",
+        "The total is 12 pounds"
+      ],
+      "options": [],
+      "hint": "Возьмите сумму с чека.",
+      "explanation": "The total is twelve pounds. Total — итоговая сумма.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Price list\nTea £2\nCake £3\nSoup £4\n\nHow much are tea and cake together? Answer with the number in digits.",
+      "answers": [
+        "5",
+        "£5"
+      ],
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "hint": "Сложите цены чая и пирога.",
+      "explanation": "Tea — £2, cake — £3. Вместе £5.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.numbers-money.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Notice: The museum is free on Sundays. On other days a ticket is eight pounds.\n\nHow much is a ticket on Monday? Answer with the number in digits.",
+      "answers": [
+        "8",
+        "£8"
+      ],
+      "options": [
+        "8",
+        "0",
+        "18",
+        "80"
+      ],
+      "hint": "Найдите слова on other days.",
+      "explanation": "On other days a ticket is eight pounds — в остальные дни билет стоит 8 фунтов.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.numbers-money.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Receipt: 2 coffees at £3 each. Total: £6\n\nHow much is one coffee? Write the number in digits.",
+      "answers": [
+        "3",
+        "£3"
+      ],
+      "options": [],
+      "hint": "Найдите слова at … each.",
+      "explanation": "Coffees at £3 each — каждый кофе стоит 3 фунта.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Кассир называет сумму. Сколько фунтов? Напишите цифрами.",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "options": [],
+      "hint": "Число названо перед словом pounds.",
+      "explanation": "Кассир говорит: thirty pounds. Нужно заплатить 30 фунтов.",
+      "transcript": "That is thirty pounds, please.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько стоит билет? Напишите цифрами.",
+      "answers": [
+        "12",
+        "twelve"
+      ],
+      "options": [],
+      "hint": "Цена названа во второй реплике.",
+      "explanation": "Клерк говорит: twelve pounds. Билет стоит 12 фунтов.",
+      "dialogue": "You: How much is the ticket?\n\nClerk: It is twelve pounds.\n\nYou: Can I pay by card?\n\nClerk: Yes, of course.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Сколько нужно заплатить? Напишите цифрами с точкой.",
+      "answers": [
+        "15.50",
+        "15.5",
+        "£15.50",
+        "£15.5"
+      ],
+      "options": [],
+      "hint": "Фунты и пенсы называют подряд: fifteen fifty.",
+      "explanation": "Fifteen fifty — 15 фунтов 50 пенсов, то есть £15.50.",
+      "dialogue": "Clerk: That is fifteen pounds fifty.\n\nYou: Sorry, how much?\n\nClerk: Fifteen fifty.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Кассир называет сумму. Сколько фунтов? Напишите цифрами.",
+      "answers": [
+        "19",
+        "nineteen"
+      ],
+      "options": [],
+      "hint": "Число названо перед словом pounds.",
+      "explanation": "Кассир говорит: nineteen pounds. Это 19 фунтов.",
+      "transcript": "It is nineteen pounds, please.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Bus ticket: £2. Day ticket: £6. Week ticket: £20.\n\nHow much is a week ticket? Write the number in digits.",
+      "answers": [
+        "20",
+        "£20"
+      ],
+      "options": [],
+      "hint": "Найдите слова Week ticket.",
+      "explanation": "Week ticket: £20 — недельный билет стоит 20 фунтов.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы покупаете билет. Спросите цену: «Сколько стоит этот билет?» Начните с How much.",
+      "answers": [
+        "How much is this ticket",
+        "How much is the ticket"
+      ],
+      "options": [],
+      "hint": "Ticket — один предмет, нужна форма is.",
+      "explanation": "How much is this ticket? — вопрос о цене.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.numbers-money.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Можно ли сегодня платить картой? Напишите yes или no.",
+      "answers": [
+        "no"
+      ],
+      "options": [],
+      "hint": "Ассистент говорит: Cash only.",
+      "explanation": "Cash only — только наличные. Платить картой нельзя.",
+      "dialogue": "You: Can I pay by card?\n\nShop assistant: Sorry, the machine is broken. Cash only.\n\nYou: OK. How much is it?",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.transactions",
+    "a1.listening.short-statements",
+    "a1.reading.orientation",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "How much is it? Three pounds fifty.",
+  "cluster": "Food and shopping",
+  "theme": "food",
+  "status": "validated"
+}

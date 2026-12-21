@@ -1,0 +1,774 @@
+{
+  "id": "a1.classroom",
+  "level": "A1",
+  "title": "Занятие английским",
+  "goal": "Понимать простые указания на занятии, спрашивать значение слова и просить повторить.",
+  "rule": "На занятии часто нужны вопросы: What does … mean? — «Что значит …?», How do you say … in English? — «Как сказать … по-английски?», How do you spell it? — «Как это пишется?». Учитель говорит: Open your book, Listen, Write. После please и в указаниях глагол без to. Для русскоязычных: say — «сказать» (say it), а tell требует человека (tell me).\n\nWhat does “borrow” mean? — Что значит «borrow»?\nCan you repeat that, please? — Можете повторить, пожалуйста?",
+  "exercises": [
+    {
+      "id": "a1.classroom.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What does this word ___?",
+      "answers": [
+        "mean"
+      ],
+      "options": [
+        "mean",
+        "means",
+        "meaning",
+        "to mean"
+      ],
+      "hint": "После does глагол без -s.",
+      "explanation": "What does this word mean? После does глагол стоит в начальной форме.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.classroom.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ your book at page ten.",
+      "answers": [
+        "open"
+      ],
+      "options": [
+        "open",
+        "opens",
+        "opening",
+        "to open"
+      ],
+      "hint": "Это указание учителя.",
+      "explanation": "Open your book — откройте книгу. Указание строится с глаголом без -s.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.classroom.lesson",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The English ___ starts at six. (Урок английского начинается в шесть. Начните с l.)",
+      "answers": [
+        "lesson"
+      ],
+      "options": [
+        "lesson",
+        "mean",
+        "ask",
+        "dictionary"
+      ],
+      "hint": "Начало ответа: les…",
+      "explanation": "Lesson — урок, занятие.",
+      "vocabularyTerm": "lesson",
+      "vocabularyMeaning": "урок, занятие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Today’s ___ is about food. (Сегодняшний урок посвящён еде. Начните с l.)",
+        "hint": "Начало ответа: les…",
+        "explanation": "Lesson — урок, занятие."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.lesson"
+    },
+    {
+      "id": "a1.classroom.homework",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I do my ___ in the evening. (Я делаю домашнее задание вечером. Начните с h.)",
+      "answers": [
+        "homework"
+      ],
+      "options": [
+        "homework",
+        "exercise",
+        "question",
+        "sentence"
+      ],
+      "hint": "Начало ответа: home…",
+      "explanation": "Homework — домашнее задание. Слово несчитаемое: some homework.",
+      "vocabularyTerm": "homework",
+      "vocabularyMeaning": "домашнее задание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is no ___ today. (Сегодня нет домашнего задания. Начните с h.)",
+        "hint": "Начало ответа: home…",
+        "explanation": "Homework — домашнее задание. Слово несчитаемое: some homework."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.homework"
+    },
+    {
+      "id": "a1.classroom.exercise",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please do ___ five on page ten. (Сделайте упражнение пять на странице десять. Начните с e.)",
+      "answers": [
+        "exercise"
+      ],
+      "options": [
+        "exercise",
+        "mistake",
+        "sentence",
+        "homework"
+      ],
+      "hint": "Начало ответа: exer…",
+      "explanation": "Exercise — упражнение.",
+      "vocabularyTerm": "exercise",
+      "vocabularyMeaning": "упражнение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ is easy. (Это упражнение лёгкое. Начните с e.)",
+        "hint": "Начало ответа: exer…",
+        "explanation": "Exercise — упражнение."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.exercise"
+    },
+    {
+      "id": "a1.classroom.question",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a ___. (У меня есть вопрос. Начните с q.)",
+      "answers": [
+        "question"
+      ],
+      "options": [
+        "question",
+        "mistake",
+        "dictionary",
+        "exercise"
+      ],
+      "hint": "Начало ответа: ques…",
+      "explanation": "Question — вопрос. Ask a question — задать вопрос.",
+      "vocabularyTerm": "question",
+      "vocabularyMeaning": "вопрос",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I ask a ___, please? (Можно задать вопрос? Начните с q.)",
+        "hint": "Начало ответа: ques…",
+        "explanation": "Question — вопрос. Ask a question — задать вопрос."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.question"
+    },
+    {
+      "id": "a1.classroom.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «урок, занятие»?",
+      "answers": [
+        "lesson"
+      ],
+      "options": [],
+      "hint": "Начало ответа: les…",
+      "explanation": "Пары: lesson — урок, занятие; homework — домашнее задание; exercise — упражнение; question — вопрос.",
+      "pairs": [
+        {
+          "left": "lesson",
+          "right": "урок, занятие"
+        },
+        {
+          "left": "homework",
+          "right": "домашнее задание"
+        },
+        {
+          "left": "exercise",
+          "right": "упражнение"
+        },
+        {
+          "left": "question",
+          "right": "вопрос"
+        }
+      ],
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.classroom.answer",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___? (Какой ответ? Начните с a.)",
+      "answers": [
+        "answer"
+      ],
+      "options": [
+        "answer",
+        "mistake",
+        "mean",
+        "question"
+      ],
+      "hint": "Начало ответа: ans…",
+      "explanation": "Answer — ответ и отвечать.",
+      "vocabularyTerm": "answer",
+      "vocabularyMeaning": "ответ, отвечать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not know the ___. (Я не знаю ответа. Начните с a.)",
+        "hint": "Начало ответа: ans…",
+        "explanation": "Answer — ответ и отвечать."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.answer"
+    },
+    {
+      "id": "a1.classroom.word",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I do not know this ___. (Я не знаю это слово. Начните с w.)",
+      "answers": [
+        "word"
+      ],
+      "options": [
+        "word",
+        "mistake",
+        "answer",
+        "lesson"
+      ],
+      "hint": "Начало ответа: wo…",
+      "explanation": "Word — слово.",
+      "vocabularyTerm": "word",
+      "vocabularyMeaning": "слово",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What does this ___ mean? (Что значит это слово? Начните с w.)",
+        "hint": "Начало ответа: wo…",
+        "explanation": "Word — слово."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.word"
+    },
+    {
+      "id": "a1.classroom.sentence",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please write a short ___. (Напишите, пожалуйста, короткое предложение. Начните с s.)",
+      "answers": [
+        "sentence"
+      ],
+      "options": [
+        "sentence",
+        "lesson",
+        "mean",
+        "mistake"
+      ],
+      "hint": "Начало ответа: sent…",
+      "explanation": "Sentence — предложение.",
+      "vocabularyTerm": "sentence",
+      "vocabularyMeaning": "предложение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ has five words. (В этом предложении пять слов. Начните с s.)",
+        "hint": "Начало ответа: sent…",
+        "explanation": "Sentence — предложение."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.sentence"
+    },
+    {
+      "id": "a1.classroom.mistake",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is one ___ in this sentence. (В этом предложении одна ошибка. Начните с m.)",
+      "answers": [
+        "mistake"
+      ],
+      "options": [
+        "mistake",
+        "exercise",
+        "question",
+        "homework"
+      ],
+      "hint": "Начало ответа: mis…",
+      "explanation": "Mistake — ошибка. Make a mistake — сделать ошибку.",
+      "vocabularyTerm": "mistake",
+      "vocabularyMeaning": "ошибка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not worry about a ___. (Не переживайте из-за ошибки. Начните с m.)",
+        "hint": "Начало ответа: mis…",
+        "explanation": "Mistake — ошибка. Make a mistake — сделать ошибку."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.mistake"
+    },
+    {
+      "id": "a1.classroom.page",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Open your book at ___ ten. (Откройте книгу на странице десять. Начните с p.)",
+      "answers": [
+        "page"
+      ],
+      "options": [
+        "page",
+        "mean",
+        "answer",
+        "ask"
+      ],
+      "hint": "Начало ответа: pa…",
+      "explanation": "Page — страница. On page ten — на странице десять.",
+      "vocabularyTerm": "page",
+      "vocabularyMeaning": "страница",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please read the next ___. (Пожалуйста, прочитайте следующую страницу. Начните с p.)",
+        "hint": "Начало ответа: pa…",
+        "explanation": "Page — страница. On page ten — на странице десять."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.page"
+    },
+    {
+      "id": "a1.classroom.dictionary",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I look in the ___ when I do not know a word. (Я смотрю в словарь, когда не знаю слова. Начните с d.)",
+      "answers": [
+        "dictionary"
+      ],
+      "options": [
+        "dictionary",
+        "ask",
+        "exercise",
+        "mean"
+      ],
+      "hint": "Начало ответа: dicti…",
+      "explanation": "Dictionary — словарь.",
+      "vocabularyTerm": "dictionary",
+      "vocabularyMeaning": "словарь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can I use a ___? (Можно пользоваться словарём? Начните с d.)",
+        "hint": "Начало ответа: dicti…",
+        "explanation": "Dictionary — словарь."
+      },
+      "lesson": 2,
+      "stage": "recognise",
+      "senseId": "words.dictionary"
+    },
+    {
+      "id": "a1.classroom.mean",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What does this word ___? (Что значит это слово? Начните с m.)",
+      "answers": [
+        "mean"
+      ],
+      "options": [
+        "mean",
+        "ask",
+        "answer",
+        "lesson"
+      ],
+      "hint": "Начало ответа: me…",
+      "explanation": "Mean — значить, иметь в виду. What does it mean? — Что это значит?",
+      "vocabularyTerm": "mean",
+      "vocabularyMeaning": "значить, иметь в виду",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not understand. What do you ___? (Я не понимаю. Что вы имеете в виду? Начните с m.)",
+        "hint": "Начало ответа: me…",
+        "explanation": "Mean — значить, иметь в виду. What does it mean? — Что это значит?"
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.mean"
+    },
+    {
+      "id": "a1.classroom.ask",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ me if you have a question. (Пожалуйста, спросите меня, если есть вопрос. Начните с a.)",
+      "answers": [
+        "ask"
+      ],
+      "options": [
+        "ask",
+        "word",
+        "exercise",
+        "homework"
+      ],
+      "hint": "Начало ответа: as…",
+      "explanation": "Ask — спрашивать, просить. Ask a question — задать вопрос.",
+      "vocabularyTerm": "ask",
+      "vocabularyMeaning": "спрашивать, просить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to ___ the teacher about the homework. (Я хочу спросить учителя о домашнем задании. Начните с a.)",
+        "hint": "Начало ответа: as…",
+        "explanation": "Ask — спрашивать, просить. Ask a question — задать вопрос."
+      },
+      "lesson": 3,
+      "stage": "recognise",
+      "senseId": "words.ask"
+    },
+    {
+      "id": "a1.classroom.03",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "Can you repeat that, ___? (Пожалуйста.)",
+      "answers": [
+        "please"
+      ],
+      "options": [],
+      "hint": "Нужно вежливое слово.",
+      "explanation": "Can you repeat that, please? Please делает просьбу вежливой.",
+      "reviewContext": {
+        "context": "Can I have a pen, ___? (Можно ручку, пожалуйста?)",
+        "hint": "Нужно вежливое слово.",
+        "explanation": "Can I have a pen, please? Please делает просьбу вежливой."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.classroom.04",
+      "prompt": "Введите пропущенное слово или выражение",
+      "context": "How do you say “вокзал” ___ English? (Как сказать «вокзал» по-английски?)",
+      "answers": [
+        "in"
+      ],
+      "options": [],
+      "hint": "Нужен предлог для языка.",
+      "explanation": "In English — по-английски. Перед названием языка используется in.",
+      "reviewContext": {
+        "context": "How do you say “thank you” ___ Polish? (Как сказать «спасибо» по-польски?)",
+        "hint": "Нужен предлог для языка.",
+        "explanation": "In Polish — по-польски. Перед названием языка используется in."
+      },
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.classroom.05",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Что значит это слово?»",
+      "answers": [
+        "What does this word mean?"
+      ],
+      "options": [],
+      "hint": "Начните с What does.",
+      "explanation": "What does this word mean? После does глагол mean без -s.",
+      "tokens": [
+        "What",
+        "does",
+        "this",
+        "word",
+        "mean?"
+      ],
+      "distractors": [
+        "do",
+        "means"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.classroom.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Как это пишется?»",
+      "answers": [
+        "How do you spell it?"
+      ],
+      "options": [],
+      "hint": "Начните с How do you.",
+      "explanation": "How do you spell it? Spell — назвать слово по буквам.",
+      "tokens": [
+        "How",
+        "do",
+        "you",
+        "spell",
+        "it?"
+      ],
+      "distractors": [
+        "does",
+        "spells"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.classroom.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «У меня есть вопрос.»",
+      "answers": [
+        "I have a question."
+      ],
+      "options": [],
+      "hint": "Начните с I have.",
+      "explanation": "I have a question. Перед question нужен артикль a.",
+      "tokens": [
+        "I",
+        "have",
+        "a",
+        "question."
+      ],
+      "distractors": [
+        "has",
+        "an"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a1.classroom.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "What means this word? Исправьте порядок слов.",
+      "answers": [
+        "What does this word mean"
+      ],
+      "options": [],
+      "hint": "В вопросе нужен does.",
+      "explanation": "What does this word mean? В вопросе перед подлежащим стоит does.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.classroom.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have mistake. Исправьте фразу.",
+      "answers": [
+        "I have a mistake"
+      ],
+      "options": [],
+      "hint": "Перед mistake нужен артикль.",
+      "explanation": "I have a mistake. Перед исчисляемым предметом в единственном числе нужен a.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.classroom.10",
+      "prompt": "Переведите на английский",
+      "context": "Как сказать это по-английски? Начните с How.",
+      "answers": [
+        "How do you say it in English",
+        "How do you say this in English"
+      ],
+      "options": [],
+      "hint": "Нужны do you say.",
+      "explanation": "How do you say it in English? — вопрос о том, как перевести слово.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.classroom.11",
+      "prompt": "Переведите на английский",
+      "context": "Можно задать вопрос? Начните с Can I.",
+      "answers": [
+        "Can I ask a question"
+      ],
+      "options": [],
+      "hint": "Нужен глагол ask.",
+      "explanation": "Can I ask a question? Ask a question — задать вопрос.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "a1.classroom.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Учитель спрашивает: “Do you have a question?” Ответьте: «Да, есть.»",
+      "answers": [
+        "Yes, I do",
+        "Yes I do",
+        "Yes, I have a question",
+        "Yes I have a question"
+      ],
+      "options": [],
+      "hint": "Краткий ответ повторяет do.",
+      "explanation": "Yes, I do. В кратком ответе повторяется do.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.13",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы не расслышали слово. Попросите: «Повторите, пожалуйста, слово.» Начните с Can you repeat.",
+      "answers": [
+        "Can you repeat the word, please",
+        "Can you repeat the word please"
+      ],
+      "options": [],
+      "hint": "После can глагол без to.",
+      "explanation": "Can you repeat the word, please? — вежливая просьба повторить.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.14",
+      "prompt": "Передайте информацию по-английски",
+      "context": "Одногруппник не видит доску. На доске: Homework: page 12, exercise 3\n\nСкажите ему по-английски, какое домашнее задание. Начните с The homework is.",
+      "answers": [
+        "The homework is page 12, exercise 3",
+        "The homework is page 12 exercise 3",
+        "The homework is exercise 3 on page 12"
+      ],
+      "options": [],
+      "hint": "Возьмите страницу и упражнение с доски.",
+      "explanation": "The homework is page 12, exercise 3. Домашнее задание — страница 12, упражнение 3.",
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.15",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Teacher’s note: Please do exercise four on page nine. Write five sentences. Homework is for Friday.\n\nWhen is the homework for? Answer with the day.",
+      "answers": [
+        "Friday",
+        "for Friday"
+      ],
+      "options": [
+        "Friday",
+        "Monday",
+        "Wednesday",
+        "Sunday"
+      ],
+      "hint": "Срок назван после слов for.",
+      "explanation": "Homework is for Friday — задание к пятнице.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.classroom.16",
+      "prompt": "Прочитайте и выберите ответ",
+      "context": "Today’s lesson: Monday 10:00, room 4. Bring your dictionary.\n\nWhat should you bring? Answer with one word.",
+      "answers": [
+        "dictionary",
+        "your dictionary",
+        "a dictionary"
+      ],
+      "options": [
+        "dictionary",
+        "notebook",
+        "pencil",
+        "laptop"
+      ],
+      "hint": "Найдите слово bring.",
+      "explanation": "Bring your dictionary — принесите словарь.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "a1.classroom.17",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Anna: What does “borrow” mean? Teacher: It means “take something and give it back”.\n\nWhat word does Anna ask about? Write one word.",
+      "answers": [
+        "borrow"
+      ],
+      "options": [],
+      "hint": "Слово стоит в кавычках.",
+      "explanation": "Анна спрашивает про слово borrow.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Учитель просит открыть книгу. На какой странице? Напишите цифрами.",
+      "answers": [
+        "12",
+        "twelve"
+      ],
+      "options": [],
+      "hint": "Номер назван после слова page.",
+      "explanation": "Учитель говорит: page twelve. Нужна страница 12.",
+      "transcript": "Open your book at page twelve, please.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.19",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какое слово спрашивает Анна? Напишите слово.",
+      "answers": [
+        "restaurant"
+      ],
+      "options": [],
+      "hint": "Слово названо в кавычках.",
+      "explanation": "Анна спрашивает: How do you spell “restaurant”?",
+      "dialogue": "Teacher: Do you have any questions?\n\nAnna: Yes. How do you spell “restaurant”?\n\nTeacher: R-E-S-T-A-U-R-A-N-T.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.20",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какое слово учитель использует, чтобы сказать «ошибка»? Напишите одно слово.",
+      "answers": [
+        "mistake"
+      ],
+      "options": [],
+      "hint": "Слово стоит во второй реплике после A.",
+      "explanation": "Teacher говорит: A mistake is not a problem. Ошибка — mistake.",
+      "dialogue": "Tom: Sorry, I do not understand.\n\nTeacher: Let me explain. A mistake is not a problem.\n\nTom: Thank you.",
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.21",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Учитель задаёт домашнее задание. Сколько предложений нужно написать? Напишите цифрой.",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "options": [],
+      "hint": "Число названо перед словом sentences.",
+      "explanation": "Говорящий: five sentences. Нужно написать пять предложений.",
+      "transcript": "Please write five sentences for homework.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.22",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: Lesson 3 is on Wednesday at six. Please do exercise two before the lesson.\n\nWhich exercise should you do before the lesson? Write the number in digits.",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "options": [],
+      "hint": "Найдите слова do exercise.",
+      "explanation": "Note просит: do exercise two. Нужно сделать упражнение 2.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.23",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы не поняли слово mistake. Спросите: «Что значит mistake?» Начните с What.",
+      "answers": [
+        "What does mistake mean",
+        "What does “mistake” mean",
+        "What does \"mistake\" mean"
+      ],
+      "options": [],
+      "hint": "После does глагол без -s.",
+      "explanation": "What does mistake mean? После does глагол mean без -s.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.classroom.24",
+      "prompt": "Прочитайте диалог и ответьте по-английски.",
+      "context": "Какое слово спрашивает герой? Напишите слово.",
+      "answers": [
+        "homework"
+      ],
+      "options": [],
+      "hint": "Слово стоит в кавычках.",
+      "explanation": "Герой спрашивает: How do you spell “homework”?",
+      "dialogue": "You: Excuse me, how do you spell “homework”?\n\nTeacher: H-O-M-E-W-O-R-K.\n\nYou: Thank you!",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    }
+  ],
+  "descriptors": [
+    "a1.interaction.information",
+    "a1.listening.short-statements",
+    "a1.reading.messages",
+    "a1.writing.messages",
+    "a1.mediation.relay",
+    "a1.vocabulary.range"
+  ],
+  "modelPhrase": "What does this word mean?",
+  "cluster": "Work and study",
+  "theme": "work",
+  "status": "validated"
+}

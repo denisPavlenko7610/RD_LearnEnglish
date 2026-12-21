@@ -1,0 +1,580 @@
+{
+  "id": "b1.clarify-requirements",
+  "level": "B1",
+  "title": "Уточнить требования",
+  "goal": "Уточнить неоднозначное требование и проверить, правильно ли вы его поняли.",
+  "rule": "What do you mean by + слово или фраза? — просьба объяснить конкретную формулировку. Do you mean + ваше предположение? — проверка того, верно ли вы поняли. Во втором вопросе назовите догадку, которую нужно подтвердить.\n\nWhat do you mean by “soon”? — Что вы имеете в виду под «скоро»?\nDo you mean the main entrance? — Вы имеете в виду главный вход?",
+  "canDo": [
+    "Я могу уточнить неясную формулировку и проверить своё понимание.",
+    "Вспоминать и применять выражения: ambiguous, specify, vague.",
+    "Вспоминать и применять выражения: make clear, for instance, acceptance criteria.",
+    "Вспоминать и применять выражения: spell out, double-check, level of detail."
+  ],
+  "modelPhrase": "What do you mean by “soon”? Do you mean today?",
+  "theme": "work",
+  "cluster": "Projects and workplace",
+  "status": "validated",
+  "exercises": [
+    {
+      "id": "b1.clarify-requirements.recognise-meaning",
+      "prompt": "Выберите вопрос, который просит объяснить конкретное слово в тикете.",
+      "context": "В тикете написано: “The change is urgent.” Вы не знаете, какой срок имеется в виду.",
+      "answers": [
+        "What do you mean by urgent?"
+      ],
+      "options": [
+        "What do you mean by urgent?",
+        "When did you mark it urgent?",
+        "Who is working on it?",
+        "Is the change complete?"
+      ],
+      "hint": "Спросите, что автор понимает под словом urgent.",
+      "explanation": "What do you mean by urgent? просит уточнить значение конкретного слова.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.clarify-requirements.recognise-check",
+      "prompt": "Выберите вопрос, который проверяет вашу догадку.",
+      "context": "Автор тикета пишет: “Add a summary to the report.” Вы хотите проверить, что нужен короткий итог, а не полный текст.",
+      "answers": [
+        "Do you mean a short summary rather than the full report?"
+      ],
+      "options": [
+        "Do you mean a short summary rather than the full report?",
+        "When should I finish the report?",
+        "Who will read the report?",
+        "What does a report usually contain?"
+      ],
+      "hint": "Назовите ваше предположение, чтобы собеседник мог его подтвердить или поправить.",
+      "explanation": "Do you mean...? проверяет конкретную догадку; здесь вы уточняете, нужен ли только короткий итог.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.clarify-requirements.build-meaning",
+      "prompt": "Соберите вопрос о точном значении слова soon.",
+      "context": "В комментарии к тикету срок указан только как soon.",
+      "answers": [
+        "What do you mean by soon?"
+      ],
+      "options": [],
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "mean",
+        "by",
+        "soon?"
+      ],
+      "hint": "Начните с What do you mean by...",
+      "explanation": "What do you mean by soon? уточняет, какой срок автор имеет в виду.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.clarify-requirements.build-check",
+      "prompt": "Соберите вопрос, чтобы проверить своё понимание.",
+      "context": "В тикете сказано подготовить report. Вы хотите проверить, нужен ли полный отчёт.",
+      "answers": [
+        "Do you mean the full report?"
+      ],
+      "options": [],
+      "tokens": [
+        "Do",
+        "you",
+        "mean",
+        "the",
+        "full",
+        "report?"
+      ],
+      "hint": "Начните с Do you mean и добавьте свою догадку.",
+      "explanation": "Do you mean the full report? проверяет, правильно ли вы поняли требование.",
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "b1.clarify-requirements.recall-soon",
+      "prompt": "Напишите по-английски вопрос о точном значении soon.",
+      "context": "В тикете: “Please update the dashboard soon.” Уточняющий вопрос: ___",
+      "answers": [
+        "What do you mean by soon?"
+      ],
+      "options": [],
+      "hint": "Начните с What do you mean by...",
+      "explanation": "Этот вопрос просит объяснить, какой срок подразумевается под soon.",
+      "reviewContext": {
+        "context": "В статусе интернет-заказа: “Your package should arrive soon.” Уточняющий вопрос: ___",
+        "hint": "Начните с What do you mean by...",
+        "explanation": "В новом контексте тот же вопрос уточняет срок доставки."
+      },
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.clarify-requirements.recall-check",
+      "prompt": "Спросите по-английски, правильно ли вы поняли требование.",
+      "context": "В тикете просят открыть отчёт команде. Вы предполагаете, что каждый участник сможет его редактировать.",
+      "answers": [
+        "Do you mean everyone on the team can edit the report?"
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean и сформулируйте свою догадку.",
+      "explanation": "Do you mean...? помогает проверить конкретное понимание, прежде чем действовать.",
+      "lesson": 1,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.clarify-requirements.use-deadline",
+      "prompt": "Напишите уточняющий вопрос по-английски.",
+      "context": "В задаче сказано: “The report should be ready for review.” Вы хотите проверить, что его нужно закончить до встречи в пятницу.",
+      "answers": [
+        "Do you mean it should be ready before Friday's meeting?"
+      ],
+      "options": [],
+      "hint": "Сначала сформулируйте догадку, затем спросите, верна ли она.",
+      "explanation": "Do you mean it should be ready before Friday's meeting? проверяет ваше понимание срока.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.clarify-requirements.transfer-order",
+      "prompt": "Уточните по-английски, какой вход имеется в виду.",
+      "context": "Служба доставки пишет: “Your package will be left at the entrance.” Вы хотите проверить, что речь о главном входе в здание.",
+      "answers": [
+        "Do you mean the main entrance to the building?"
+      ],
+      "options": [],
+      "hint": "Проверьте догадку с помощью Do you mean...?",
+      "explanation": "В ситуации с доставкой вы проверяете, правильно ли поняли место, куда оставят заказ.",
+      "lesson": 1,
+      "stage": "use"
+    },
+    {
+      "id": "b1.clarify-requirements.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What do you mean ___ “soon”?",
+      "answers": [
+        "by"
+      ],
+      "options": [
+        "about",
+        "for",
+        "by",
+        "with"
+      ],
+      "hint": "What do you mean + предлог + слово.",
+      "explanation": "What do you mean by “soon”? — что вы имеете в виду под «скоро»?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.clarify-requirements.ambiguous",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The instruction is ___; it can mean two things. (Инструкция неоднозначна: её можно понять двумя способами. Начните с a.)",
+      "answers": [
+        "ambiguous"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ambi…",
+      "explanation": "Ambiguous — неоднозначный. The instruction is ambiguous; it can mean two things.",
+      "vocabularyTerm": "ambiguous",
+      "vocabularyMeaning": "неоднозначный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please rewrite the ___ sentence. (Пожалуйста, перепишите неоднозначное предложение. Начните с a.)",
+        "hint": "Начало ответа: ambi…",
+        "explanation": "Ambiguous — неоднозначный. Please rewrite the ambiguous sentence."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.ambiguous"
+    },
+    {
+      "id": "b1.clarify-requirements.specify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the file format? (Можете точно указать формат файла?. Начните с s.)",
+      "answers": [
+        "specify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spec…",
+      "explanation": "Specify — указать точно. Could you specify the file format?",
+      "vocabularyTerm": "specify",
+      "vocabularyMeaning": "указать точно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The brief does not ___ a deadline. (В задании не указан срок. Начните с s.)",
+        "hint": "Начало ответа: spec…",
+        "explanation": "Specify — указать точно. The brief does not specify a deadline."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.specify"
+    },
+    {
+      "id": "b1.clarify-requirements.vague",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The request is too ___ to start work. (Запрос слишком расплывчатый, чтобы начать работу. Начните с v.)",
+      "answers": [
+        "vague"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vag…",
+      "explanation": "Vague — расплывчатый. The request is too vague to start work.",
+      "vocabularyTerm": "vague",
+      "vocabularyMeaning": "расплывчатый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "His answer was ___. (Его ответ был расплывчатым. Начните с v.)",
+        "hint": "Начало ответа: vag…",
+        "explanation": "Vague — расплывчатый. His answer was vague."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.vague"
+    },
+    {
+      "id": "b1.clarify-requirements.definition",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is your ___ of “urgent”? (Что для вас значит «срочно»?. Начните с d.)",
+      "answers": [
+        "definition"
+      ],
+      "options": [],
+      "hint": "Начало ответа: defi…",
+      "explanation": "Definition — определение. What is your definition of “urgent”?",
+      "vocabularyTerm": "definition",
+      "vocabularyMeaning": "определение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need a clear ___ of “finished”. (Нам нужно чёткое определение слова «готово». Начните с d.)",
+        "hint": "Начало ответа: defi…",
+        "explanation": "Definition — определение. We need a clear definition of “finished”."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.definition"
+    },
+    {
+      "id": "b1.clarify-requirements.misunderstanding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us avoid any ___. (Давайте избежим недоразумений. Начните с m.)",
+      "answers": [
+        "misunderstanding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: misu…",
+      "explanation": "Misunderstanding — недоразумение. Let us avoid any misunderstanding.",
+      "vocabularyTerm": "misunderstanding",
+      "vocabularyMeaning": "недоразумение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The delay was caused by a ___. (Задержка возникла из-за недоразумения. Начните с m.)",
+        "hint": "Начало ответа: misu…",
+        "explanation": "Misunderstanding — недоразумение. The delay was caused by a misunderstanding."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.misunderstanding"
+    },
+    {
+      "id": "b1.clarify-requirements.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Вы имеете в виду эту пятницу?»",
+      "answers": [
+        "Do you mean this Friday?"
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean.",
+      "explanation": "Do you mean + догадка — проверка понимания.",
+      "tokens": [
+        "Do",
+        "you",
+        "mean",
+        "this",
+        "Friday?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.clarify-requirements.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do you mean ___ we need the full report?",
+      "answers": [
+        "that"
+      ],
+      "options": [
+        "what",
+        "which",
+        "if that",
+        "that"
+      ],
+      "hint": "После mean вводится ваша догадка.",
+      "explanation": "Do you mean that…? — вы имеете в виду, что…?",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.clarify-requirements.make-clear",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ which version you need. (Пожалуйста, чётко скажите, какая версия вам нужна. Начните с m.)",
+      "answers": [
+        "make clear"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make clear — ясно дать понять, прояснить. Please make clear which version you need.",
+      "vocabularyTerm": "make clear",
+      "vocabularyMeaning": "ясно дать понять, прояснить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The manager did not ___ who was responsible. (Руководитель не прояснил, кто отвечает. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make clear — ясно дать понять, прояснить. The manager did not make clear who was responsible."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.make-clear"
+    },
+    {
+      "id": "b1.clarify-requirements.for-instance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you mean a document, ___, a short report? (Вы имеете в виду документ, например, краткий отчёт?. Начните с f.)",
+      "answers": [
+        "for instance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For instance — например. Do you mean a document, for instance, a short report?",
+      "vocabularyTerm": "for instance",
+      "vocabularyMeaning": "например",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Some tasks, ___ the weekly reports, can wait. (Некоторые задачи, например еженедельные отчёты, могут подождать. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For instance — например. Some tasks, for instance the weekly reports, can wait."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.for-instance"
+    },
+    {
+      "id": "b1.clarify-requirements.acceptance-criteria",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What are the ___ for this task? (Каковы критерии приёмки этой задачи?. Начните с a.)",
+      "answers": [
+        "acceptance criteria"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acceptance…",
+      "explanation": "Acceptance criteria — критерии приёмки. What are the acceptance criteria for this task?",
+      "vocabularyTerm": "acceptance criteria",
+      "vocabularyMeaning": "критерии приёмки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ say the page must load in two seconds. (По критериям приёмки страница должна загружаться за две секунды. Начните с a.)",
+        "hint": "Начало ответа: acceptance…",
+        "explanation": "Acceptance criteria — критерии приёмки. The acceptance criteria say the page must load in two seconds."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.acceptance-criteria"
+    },
+    {
+      "id": "b1.clarify-requirements.interpret",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How should we ___ this comment? (Как нам понимать этот комментарий?. Начните с i.)",
+      "answers": [
+        "interpret"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Interpret — истолковать, понять. How should we interpret this comment?",
+      "vocabularyTerm": "interpret",
+      "vocabularyMeaning": "истолковать, понять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "People may ___ the rule in different ways. (Люди могут по-разному толковать правило. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Interpret — истолковать, понять. People may interpret the rule in different ways."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.interpret"
+    },
+    {
+      "id": "b1.clarify-requirements.rephrase",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the question? (Можете перефразировать вопрос?. Начните с r.)",
+      "answers": [
+        "rephrase"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reph…",
+      "explanation": "Rephrase — перефразировать. Could you rephrase the question?",
+      "vocabularyTerm": "rephrase",
+      "vocabularyMeaning": "перефразировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let me ___ that more simply. (Позвольте сказать это проще. Начните с r.)",
+        "hint": "Начало ответа: reph…",
+        "explanation": "Rephrase — перефразировать. Let me rephrase that more simply."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.rephrase"
+    },
+    {
+      "id": "b1.clarify-requirements.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "What do you mean with “final”? Исправьте фразу.",
+      "answers": [
+        "What do you mean by “final”",
+        "What do you mean by \"final\"",
+        "What do you mean by final"
+      ],
+      "options": [],
+      "hint": "После mean нужен предлог by.",
+      "explanation": "What do you mean by…? — устойчивая конструкция.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.clarify-requirements.13",
+      "prompt": "Переведите на английский",
+      "context": "Вы имеете в виду, что встречу отменили?",
+      "answers": [
+        "Do you mean that the meeting was cancelled",
+        "Do you mean the meeting was cancelled",
+        "Do you mean that the meeting has been cancelled",
+        "Do you mean the meeting has been cancelled",
+        "Do you mean that the meeting was canceled",
+        "Do you mean the meeting was canceled"
+      ],
+      "options": [],
+      "hint": "Начните с Do you mean.",
+      "explanation": "Do you mean that the meeting was cancelled? — проверка своей догадки.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.clarify-requirements.spell-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ what you expect from us? (Можете подробно объяснить, чего вы от нас ждёте?. Начните с s.)",
+      "answers": [
+        "spell out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spell…",
+      "explanation": "Spell out — подробно разъяснить. Could you spell out what you expect from us?",
+      "vocabularyTerm": "spell out",
+      "vocabularyMeaning": "подробно разъяснить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The contract should ___ every step. (Договор должен подробно описывать каждый шаг. Начните с s.)",
+        "hint": "Начало ответа: spell…",
+        "explanation": "Spell out — подробно разъяснить. The contract should spell out every step."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.spell-out"
+    },
+    {
+      "id": "b1.clarify-requirements.double-check",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___ the dates with the client. (Давайте я перепроверю даты с клиентом. Начните с d.)",
+      "answers": [
+        "double-check"
+      ],
+      "options": [],
+      "hint": "Начало ответа: doub…",
+      "explanation": "Double-check — перепроверить. Let me double-check the dates with the client.",
+      "vocabularyTerm": "double-check",
+      "vocabularyMeaning": "перепроверить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the numbers before sending. (Пожалуйста, перепроверьте цифры перед отправкой. Начните с d.)",
+        "hint": "Начало ответа: doub…",
+        "explanation": "Double-check — перепроверить. Please double-check the numbers before sending."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.double-check"
+    },
+    {
+      "id": "b1.clarify-requirements.level-of-detail",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What ___ do you need in the report? (Насколько подробным должен быть отчёт?. Начните с l.)",
+      "answers": [
+        "level of detail"
+      ],
+      "options": [],
+      "hint": "Начало ответа: level…",
+      "explanation": "Level of detail — степень детализации. What level of detail do you need in the report?",
+      "vocabularyTerm": "level of detail",
+      "vocabularyMeaning": "степень детализации",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This ___ is fine for a first draft. (Для первого черновика такой детализации достаточно. Начните с l.)",
+        "hint": "Начало ответа: level…",
+        "explanation": "Level of detail — степень детализации. This level of detail is fine for a first draft."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.level-of-detail"
+    },
+    {
+      "id": "b1.clarify-requirements.nail-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ the details this week. (На этой неделе нужно окончательно согласовать детали. Начните с n.)",
+      "answers": [
+        "nail down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nail…",
+      "explanation": "Nail down — окончательно согласовать. We need to nail down the details this week.",
+      "vocabularyTerm": "nail down",
+      "vocabularyMeaning": "окончательно согласовать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can we ___ the exact date? (Можем окончательно согласовать точную дату?. Начните с n.)",
+        "hint": "Начало ответа: nail…",
+        "explanation": "Nail down — окончательно согласовать. Can we nail down the exact date?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.nail-down"
+    },
+    {
+      "id": "b1.clarify-requirements.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Client note: We need the new page soon. It should look modern and load fast. Please keep the old logo.\n\nWhat should stay the same? Answer with three words.",
+      "answers": [
+        "the old logo"
+      ],
+      "options": [],
+      "hint": "Найдите keep.",
+      "explanation": "Please keep the old logo.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.clarify-requirements.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Клиент пишет: «Сделайте отчёт покороче». Напишите 2 предложения, чтобы уточнить требование. Рубрика: спросите What do you mean by…? и проверьте догадку через Do you mean…?",
+      "answers": [
+        "What do you mean by “shorter”? Do you mean one page instead of three?"
+      ],
+      "options": [],
+      "hint": "Начните с What do you mean by…?",
+      "explanation": "Первый вопрос уточняет слово, второй проверяет вашу догадку.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    }
+  ]
+}

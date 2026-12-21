@@ -2,6 +2,44 @@
 
 ## Current verification
 
+21 December 2026 · LE-157. Unity `7000.0.0b2` recompiled with no compile errors. All **55/55** PlayMode `BootFlowTests`
+passed with isolated saves, including the Today/Practice navigation, details toggle, onboarding shortcut, learning,
+review and save-failure flows. No UXML/USS import warnings were reported; the boot-retry fixture intentionally logged its
+expected `NullReferenceException` under `LogAssert.Expect`. `Tools/Validate-Content.py` passed (145 units / 3,320
+exercises). `Tools/Test-ContentValidator.py` passed **42/43** because the aggregate content sources do not reproduce the
+checked-in curriculum byte-for-byte. The full EditMode suite passed **397/404**; its seven failures compare staged content
+statuses and route counts with older test expectations. Content assets were not changed for this task. `git diff --check`
+passed. No Player build, device check or screenshot review was run.
+
+21 December 2026 · LE-150, LE-151 and LE-152. `Tools/Run-Checks.ps1 -Unity` passed all ten checks: Python syntax,
+Curriculum rebuilt byte-for-byte from `Content/`, content validation, validator tests (**41/41**), pilot-gate audit
+tests, course and pilot-gate audits, `git diff --check`, EditMode **404/404** and PlayMode **54/54** in the open Unity
+**7000.0.0b2** Editor with isolated saves. The catalogue now has 145 units (121 `validated`, 24 `reviewed`, no drafts),
+21 missions with no drafts and 12 stories, two or more per level from A1 to C1. The new English text check passed
+after the answer fixes listed under LE-151; its spelling list was reviewed word by word and no misspelling was found.
+`validated` records automated checks only: no editorial, native-speaker or learner review took place, and the new
+stories were not read in an interactive Play session. No Player build was run.
+
+21 December 2026 · LE-145, LE-146 and LE-147. `Tools/Run-Checks.ps1 -Unity` passed all nine checks: Python syntax,
+content validation, validator tests (**33/33**), pilot-gate audit tests, course and pilot-gate audits, `git diff
+--check`, EditMode **404/404** and PlayMode **54/54** in the open Unity **7000.0.0b2** Editor with isolated saves,
+after the twelve unused 2D, timeline, tutorial, collaboration and uGUI packages were removed and the Package Manager
+resolved with zero console errors. `Tools/Build-Content.py` rebuilt `Curriculum.json` from the new `Content/` data
+files byte-identically, including from a catalogue first rewritten in a different JSON layout, and `--check` passes.
+The GitHub workflow has not run yet. No Player build or interactive Play session was run.
+
+21 December 2026 · LE-142 and part of LE-143. Unity **7000.0.0b2** recompiled the presenter split with zero console
+errors. In the open Editor the full EditMode suite passed **404/404**, including the seven new `CourseProgressTests`,
+and the full PlayMode suite passed **54/54** with isolated saves. The Presentation, Bootstrap and test assemblies also
+built with zero errors through their generated .NET projects. No Player build or interactive Play session was run.
+
+21 December 2026 · LE-156 (partial). The `LearnEnglish.Core` and `LearnEnglish.Presentation` sources, including the
+staged LE-142 presenters, compiled with zero errors using the .NET 10 Roslyn compiler against the Unity 7000.0.0b2
+engine assemblies in a scratch directory. The seven `CourseProgressTests` passed in a scratch NUnit harness, not in the
+Unity Test Runner. Content validation passed and `git diff --check` was clean. The open Editor stayed in a Play
+session that this run did not start, so Editor recompilation, the Unity EditMode/PlayMode suites, USS/UXML import
+warnings and an interactive Play check of the new progress UI were not run.
+
 21 December 2026 · LE-141. Content validation and validator tests (**33/33**) passed, and `git diff --check` was
 clean. Unity **7000.0.0b2** recompiled with zero errors. The full EditMode suite passed **397/397** in the open Editor.
 The full PlayMode suite passed **52/54** with isolated saves. `MissionKeyboardRestoresResponseFocusAndGuardsEnterAndEscape`

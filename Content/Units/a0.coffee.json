@@ -1,0 +1,407 @@
+{
+  "id": "a0.coffee",
+  "level": "A0",
+  "title": "Кофе, пожалуйста",
+  "goal": "Заказать напиток и поблагодарить.",
+  "rule": "Назовите напиток и добавьте please: Coffee, please. — «Кофе, пожалуйста». Coffee — кофе, tea — чай, water — вода. Here you are — «вот, пожалуйста», когда что-то подают. Can I have …? — «Можно мне …?». Читаются: coffee [кофи], tea [ти], water [уотэ].\n\nCoffee, please. — Кофе, пожалуйста.\nCan I have tea, please? — Можно мне чай, пожалуйста?",
+  "exercises": [
+    {
+      "id": "a0.coffee.01",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «кофе»?",
+      "answers": [
+        "Coffee"
+      ],
+      "options": [
+        "Coffee",
+        "Tea",
+        "Water",
+        "Hello"
+      ],
+      "hint": "Слово читается [кофи].",
+      "explanation": "Coffee — «кофе».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.02",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Tea, please."
+      ],
+      "options": [
+        "Tea, please.",
+        "Coffee, please.",
+        "Water, please.",
+        "Thank you."
+      ],
+      "hint": "Первое слово — напиток.",
+      "explanation": "Tea, please. — «Чай, пожалуйста».",
+      "transcript": "Tea, please.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.03",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «чай»?",
+      "answers": [
+        "Tea"
+      ],
+      "options": [
+        "Tea",
+        "Coffee",
+        "Water",
+        "Please"
+      ],
+      "hint": "Слово читается [ти].",
+      "explanation": "Tea — «чай».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.04",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как по-английски «вода»?",
+      "answers": [
+        "Water"
+      ],
+      "options": [
+        "Water",
+        "Tea",
+        "Coffee",
+        "Please"
+      ],
+      "hint": "Слово читается [уотэ].",
+      "explanation": "Water — «вода».",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Water, please."
+      ],
+      "options": [
+        "Water, please.",
+        "Tea, please.",
+        "Coffee, please.",
+        "Thank you."
+      ],
+      "hint": "Первое слово — напиток.",
+      "explanation": "Water, please. — «Воды, пожалуйста».",
+      "transcript": "Water, please.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что ответит Анна? (Here you are — «вот, пожалуйста».)",
+      "answers": [
+        "Thank you.",
+        "Thanks."
+      ],
+      "options": [
+        "Thank you.",
+        "Goodbye.",
+        "Good morning.",
+        "Please."
+      ],
+      "hint": "Анна получила кофе.",
+      "explanation": "Thank you. — «Спасибо». Here you are говорят, когда что-то подают.",
+      "dialogue": "Anna: Coffee, please.\n\nWaiter: Here you are.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Закажите кофе: «Кофе, пожалуйста.»",
+      "answers": [
+        "Coffee, please"
+      ],
+      "options": [],
+      "hint": "Сначала напиток, потом please.",
+      "explanation": "Coffee, please.",
+      "tokens": [
+        "Coffee,",
+        "please"
+      ],
+      "lesson": 1,
+      "stage": "build"
+    },
+    {
+      "id": "a0.coffee.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Вы просите чай. Как сказать вежливо?",
+      "answers": [
+        "Tea, please."
+      ],
+      "options": [
+        "Tea, please.",
+        "Tea, hello.",
+        "Tea, goodbye.",
+        "Tea, good morning."
+      ],
+      "hint": "Вежливое слово — в конце.",
+      "explanation": "Tea, please. — «Чай, пожалуйста».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Here you are."
+      ],
+      "options": [
+        "Here you are.",
+        "Thank you.",
+        "Good morning.",
+        "Coffee, please."
+      ],
+      "hint": "Это говорит официант, когда подаёт напиток.",
+      "explanation": "Here you are. — «Вот, пожалуйста».",
+      "transcript": "Here you are.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.10",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Официант подал вам кофе. Что вы скажете?",
+      "answers": [
+        "Thank you.",
+        "Thanks."
+      ],
+      "options": [
+        "Thank you.",
+        "Coffee, please.",
+        "Goodbye.",
+        "Good morning."
+      ],
+      "hint": "Вас обслужили.",
+      "explanation": "Thank you. — «Спасибо».",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.11",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Закажите воду: «Воды, пожалуйста.»",
+      "answers": [
+        "Water, please"
+      ],
+      "options": [],
+      "hint": "Напиток, потом please.",
+      "explanation": "Water, please.",
+      "tokens": [
+        "Water,",
+        "please"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.coffee.12",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Какая фраза Анны значит «Можно мне кофе, пожалуйста?»",
+      "answers": [
+        "Can I have coffee, please?"
+      ],
+      "options": [
+        "Can I have coffee, please?",
+        "Here you are.",
+        "Coffee, goodbye.",
+        "Thank you, coffee."
+      ],
+      "hint": "Начало фразы — can I have.",
+      "explanation": "Can I have coffee, please? — «Можно мне кофе, пожалуйста?»",
+      "dialogue": "Anna: Can I have coffee, please?\n\nWaiter: Yes. Here you are.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.13",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите вежливо: «Можно мне чай, пожалуйста?»",
+      "answers": [
+        "Can I have tea, please?"
+      ],
+      "options": [],
+      "hint": "Начните с can I have.",
+      "explanation": "Can I have tea, please? — вежливая просьба.",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "tea,",
+        "please?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "a0.coffee.14",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Can I have water, please?"
+      ],
+      "options": [
+        "Can I have water, please?",
+        "Can I have tea, please?",
+        "Can I have coffee, please?",
+        "Water, please."
+      ],
+      "hint": "Слушайте напиток.",
+      "explanation": "Can I have water, please? — «Можно мне воду, пожалуйста?»",
+      "transcript": "Can I have water, please?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.coffee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would like a cup of ___. (Я хочу чашку кофе. Начните с c.)",
+      "answers": [
+        "coffee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cof…",
+      "explanation": "Coffee — «кофе». Читается [кофи].",
+      "vocabularyTerm": "coffee",
+      "vocabularyMeaning": "кофе",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Good morning! ___, please. (Доброе утро! Кофе, пожалуйста. Начните с c.)",
+        "hint": "Начало ответа: cof…",
+        "explanation": "Coffee — «кофе». Читается [кофи]."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.coffee"
+    },
+    {
+      "id": "a0.coffee.15",
+      "prompt": "Переведите на английский",
+      "context": "Воды, пожалуйста.",
+      "answers": [
+        "Water, please"
+      ],
+      "options": [],
+      "hint": "Напиток, потом please.",
+      "explanation": "Water, please. — «Воды, пожалуйста».",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "a0.coffee.16",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Официант подаёт вам чай. Что он говорит?",
+      "answers": [
+        "Here you are."
+      ],
+      "options": [
+        "Here you are.",
+        "Tea, please.",
+        "Goodbye.",
+        "Good morning."
+      ],
+      "hint": "Так говорят, когда что-то подают.",
+      "explanation": "Here you are. — «Вот, пожалуйста».",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Как Майя поздоровалась?",
+      "answers": [
+        "Good morning."
+      ],
+      "options": [
+        "Good morning.",
+        "Goodbye.",
+        "Tea, please.",
+        "Here you are."
+      ],
+      "hint": "Первая фраза Майи.",
+      "explanation": "Good morning. — «Доброе утро».",
+      "dialogue": "Waiter: Good morning!\n\nMaya: Good morning. Tea, please.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.18",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Доброе утро! Кофе, пожалуйста.»",
+      "answers": [
+        "Good morning! Coffee, please"
+      ],
+      "options": [],
+      "hint": "Сначала приветствие.",
+      "explanation": "Good morning! Coffee, please.",
+      "tokens": [
+        "Good",
+        "morning!",
+        "Coffee,",
+        "please"
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "a0.coffee.19",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Прочитайте текст и выберите подходящее выражение.",
+      "answers": [
+        "Good morning! Coffee, please."
+      ],
+      "options": [
+        "Good morning! Coffee, please.",
+        "Good morning! Tea, please.",
+        "Goodbye! Coffee, please.",
+        "Good morning! Water, please."
+      ],
+      "hint": "Слушайте и приветствие, и напиток.",
+      "explanation": "Good morning! Coffee, please. — «Доброе утро! Кофе, пожалуйста».",
+      "transcript": "Good morning! Coffee, please.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "a0.coffee.20",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Что заказал Том?",
+      "answers": [
+        "Water."
+      ],
+      "options": [
+        "Water.",
+        "Tea.",
+        "Coffee.",
+        "Please."
+      ],
+      "hint": "Первая реплика Тома.",
+      "explanation": "Water — «вода». Том просит воду.",
+      "dialogue": "Tom: Water, please.\n\nWaiter: Here you are.\n\nTom: Thank you.",
+      "lesson": 3,
+      "stage": "recognise"
+    }
+  ],
+  "descriptors": [],
+  "modelPhrase": "Coffee, please.",
+  "theme": "food",
+  "status": "validated",
+  "canDo": [
+    "заказать кофе, чай или воду: Coffee, please.",
+    "вежливо попросить напиток и поблагодарить: Can I have tea, please? Thank you.",
+    "заказать напиток, поздоровавшись: Good morning! Coffee, please."
+  ]
+}
