@@ -3,7 +3,7 @@
     <ui:VisualElement class="app boot">
         <ui:Label name="brand" class="brand" text="Fox English"/>
         <ui:Label name="bootLoading" text="..."/>
-        <ui:Label name="bootError" class="hidden"/>
-        <ui:Button name="bootRetry" class="primary hidden"/>
+        <ui:Label name="bootError" class="hidden" text="Не удалось запустить приложение. Проверьте комплект ресурсов и повторите попытку."/>
+        <ui:Button name="bootRetry" class="primary hidden" text="Повторить запуск"/>
     </ui:VisualElement>
 </ui:UXML>

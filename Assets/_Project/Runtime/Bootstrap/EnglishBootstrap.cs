@@ -23,14 +23,14 @@ namespace LearnEnglish
 		public const string DailyWordCatalogResource = "DailyWordCatalog";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
-		private const string FallbackBootError = "Не удалось запустить приложение. Проверьте комплект ресурсов и повторите попытку.";
-		private const string FallbackBootRetry = "Повторить запуск";
 		[SerializeField] private SceneCatalog _scenes;
 		[SerializeField] private string _saveDirectoryOverride;
 		private LocalizationService _strings;
 		private bool _initializing;
 		private UIDocument _document;
 		private Button _retry;
+		private string _fallbackBootError;
+		private string _fallbackBootRetry;
 
 		private IWordSpeech _wordSpeech;
 
@@ -39,6 +39,8 @@ namespace LearnEnglish
 			DontDestroyOnLoad(gameObject);
 			_document = GetComponent<UIDocument>();
 			_retry = _document.rootVisualElement.Q<Button>("bootRetry");
+			_fallbackBootRetry = _retry.text;
+			_fallbackBootError = _document.rootVisualElement.Q<Label>("bootError").text;
 			_retry.clicked += Initialize;
 		}
 
@@ -207,11 +209,11 @@ namespace LearnEnglish
 
 				var root = _document.rootVisualElement;
 				var failure = root.Q<Label>("bootError");
-				failure.text = FormatBootError(_strings?.Get("bootError"), error.Message);
+				failure.text = FormatBootError(_strings?.Get("bootError"), _fallbackBootError, error.Message);
 				failure.RemoveFromClassList("hidden");
 				string retryText = _strings?.Get("bootRetry");
 				_retry.text = string.IsNullOrWhiteSpace(retryText) || retryText == "bootRetry"
-					? FallbackBootRetry
+					? _fallbackBootRetry
 					: retryText;
 				_retry.RemoveFromClassList("hidden");
 				_retry.SetEnabled(true);
@@ -222,10 +224,10 @@ namespace LearnEnglish
 			}
 		}
 
-		private static string FormatBootError(string localizedMessage, string diagnosticMessage)
+		private static string FormatBootError(string localizedMessage, string fallbackMessage, string diagnosticMessage)
 		{
 			string summary = string.IsNullOrWhiteSpace(localizedMessage) || localizedMessage == "bootError"
-				? FallbackBootError
+				? fallbackMessage
 				: localizedMessage;
 			return string.IsNullOrWhiteSpace(diagnosticMessage) ? summary : summary + "\n" + diagnosticMessage;
 		}

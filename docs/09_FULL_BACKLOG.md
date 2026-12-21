@@ -1725,3 +1725,49 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Evidence: Unity 7000.0.0b2 compiled successfully. EditMode passed 397/397, including the completed-checkpoint
       failing-write regression. PlayMode passed 54/54 with isolated saves.
       See [Validation](VALIDATION.md#current-verification).
+- [x] **LE-141 - Align save-migration documentation and authored boot fallback**
+    - Done when: The technical design no longer claims that Boot runs the LE-036 migration. The boot failure fallback
+      text is authored in `Boot.uxml`, not hard-coded in C#.
+    - Evidence: See [Validation](VALIDATION.md#current-verification).
+- [ ] **LE-142 - Replace partial types with feature presenters**
+    - Done when: `EverydayView` and `LessonSession` contain no `partial` declarations. Each screen feature (lesson,
+      mission, stories, vocabulary, personal vocabulary, progress, settings, placement) owns its state and authored
+      element bindings in one type. Learning, review, failing-write and Play flows still pass with isolated saves.
+- [ ] **LE-143 - Share the UI save and retry operation**
+    - Done when: One presentation helper owns the busy state, save status, retry visibility and exception handling.
+      Each async void UI callback only delegates to it.
+- [ ] **LE-144 - Split oversized test fixtures**
+    - Done when: `LearningTests` and `BootFlowTests` are split by feature with shared fixture builders, and the test
+      counts are unchanged.
+- [ ] **LE-145 - Add one local check entry point and CI**
+    - Done when: One script runs content validation, validator tests, the course audit, `git diff --check` and Unity
+      EditMode/PlayMode with an isolated save directory. CI runs at least the Python content checks.
+- [ ] **LE-146 - Move content authoring sources into data files**
+    - Done when: Authored units live in versioned data files. Python only builds, validates and audits them, and the
+      generated `Curriculum.json` stays byte-identical.
+- [ ] **LE-147 - Remove unused template packages**
+    - Done when: Unused 2D, timeline, tutorial, collaboration and uGUI packages are removed after checking UnityTemplates
+      module dependencies and render pipeline settings. The project compiles and Play passes.
+- [ ] **LE-148 - Measure content load cost on Android**
+    - Done when: Startup time and memory for loading the curriculum and vocabulary reference are measured with the
+      Unity Profiler in the Editor and a Windows Player build. If they exceed the agreed budget, resources are split by
+      level and loaded on demand.
+- [ ] **LE-149 - Deepen B1 and B2 practice**
+    - Done when: B1 and B2 units reach exercise depth comparable to A2, and the B2 route has structurally validated units
+      in catalogue order. This is structural coverage, not proficiency evidence.
+- [ ] **LE-150 - Publish remaining draft units, missions and stories**
+    - Done when: Draft units and missions are validated in route order, and each CEFR level has at least two stories.
+- [ ] **LE-151 - Add a local English text check**
+    - Done when: An offline check in the content validator flags spelling, duplicate and length problems in authored
+      English text.
+- [ ] **LE-152 - Decide listening scope in the GDD**
+    - Done when: The GDD either excludes listening from coverage claims or defines a separately validated listening pack.
+- [ ] **LE-153 - Verify Windows and Android Player builds**
+    - Done when: A Windows Player build passes an automated offline smoke. An Android Player build completes, and safe
+      area, landscape and narrow layouts pass in the Unity Device Simulator and automated PlayMode checks.
+- [ ] **LE-154 - Consolidate documentation history**
+    - Done when: The roadmap holds scope only, task evidence lives in the backlog with validation links, validation
+      history is archived by milestone, and project documentation is in English.
+- [ ] **LE-155 - Stabilize flaky PlayMode tests**
+    - Done when: PlayMode file reads tolerate an atomic replace in progress, and the mission keyboard focus test no
+      longer depends on Editor frame timing. The full PlayMode suite passes three consecutive runs in the open Editor.

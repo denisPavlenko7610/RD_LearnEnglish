@@ -482,11 +482,11 @@ namespace LearnEnglish
 				if (!_session.TryExit())
 					return;
 
-			_missionSession = null;
-			_missionDefinition = null;
-			_missionDisplayedNodeId = null;
-			_missionModelPhrase = null;
-			_missionModelRevealed = false;
+				_missionSession = null;
+				_missionDefinition = null;
+				_missionDisplayedNodeId = null;
+				_missionModelPhrase = null;
+				_missionModelRevealed = false;
 				_lesson = false;
 				_done = false;
 				_intro = false;

@@ -2,6 +2,13 @@
 
 ## Current verification
 
+21 December 2026 · LE-141. Content validation and validator tests (**33/33**) passed, and `git diff --check` was
+clean. Unity **7000.0.0b2** recompiled with zero errors. The full EditMode suite passed **397/397** in the open Editor.
+The full PlayMode suite passed **52/54** with isolated saves. `MissionKeyboardRestoresResponseFocusAndGuardsEnterAndEscape`
+timed out and `PersonalVocabularySearchFavoriteEditAndDeleteRequireConfirmation` read the save file during an atomic
+replace. Both passed when rerun alone, so they are tracked as flaky tests under LE-155. The boot failure fallback was
+covered by the PlayMode boot error test; no Player build was run.
+
 21 December 2026. The full curriculum builder ran twice and left the checked-in catalogue byte-identical.
 It validated 145 units and 3,194 exercises, including 88 draft, 33 validated and 24 reviewed units. The 485
 localization entries were preserved. Content validator tests passed **33/33**, pilot audit tests passed **6/6**,

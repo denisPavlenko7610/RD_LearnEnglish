@@ -86,10 +86,11 @@ namespace LearnEnglish.Tests
 			string message = (string)method.Invoke(null, new object[]
 			{
 				"bootError",
+				"Authored boot fallback",
 				"Content pack 'test.pack' is missing resource 'Curriculum'."
 			});
 
-			StringAssert.Contains("Не удалось запустить приложение", message);
+			StringAssert.Contains("Authored boot fallback", message);
 			StringAssert.Contains("Curriculum", message);
 		}
 
