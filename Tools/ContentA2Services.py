@@ -345,6 +345,7 @@ def extend_change_booking(units):
              'Yes, Tuesday at 3 works'], 'Нужно слово works.', 'Yes, Tuesday at three works for me. Works for me — подходит.',
             review=('Врач предлагает вторник в три. Ответьте: «Да, вторник в три мне подходит.» Напишите: ___',
                     'Yes, Tuesday at three works for me. Works for me — подходит.'))
+    k.skills[-1]['dialogue'] = 'Receptionist: We have an opening on Tuesday at three.\n\nYou: Is that the only available time?\n\nReceptionist: That is our only opening this week.'
     k.relay('Коллега не видит письмо. В письме: Your appointment: Wed 15 May, 10:00\n\n'
             'Скажите ему по-английски, когда запись. Начните с The appointment is on.',
             ['The appointment is on Wednesday at ten', 'The appointment is on Wednesday at 10',

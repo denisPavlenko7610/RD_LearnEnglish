@@ -641,10 +641,10 @@ def report_daily_word_catalog():
     return entry_count, counts
 
 
-def validate():
+def validate(curriculum=None):
     pack = check_content_pack()
     daily_word_entry_count, daily_word_counts = report_daily_word_catalog()
-    data = read_json(ROOT / 'Assets/_Project/Content/Resources/Curriculum.json')
+    data = curriculum if curriculum is not None else read_json(ROOT / 'Assets/_Project/Content/Resources/Curriculum.json')
     units = data['units']
     cards = validate_curriculum_structure(units)
     check_pilot_baseline(units)

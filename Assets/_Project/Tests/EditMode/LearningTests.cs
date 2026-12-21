@@ -388,11 +388,12 @@ namespace LearnEnglish.Tests
 			foreach (var unit in communicationUnits)
 			{
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed), unit.id);
-				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
+				int expectedExerciseCount = unit.id == "b2.write-clear-email" ? 10 : 8;
+				Assert.That(unit.exercises, Has.Length.EqualTo(expectedExerciseCount), unit.id);
 				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
 				Assert.That(unit.exercises.Any(exercise => exercise.HasTranscript), Is.False, unit.id);
-				int expectedOpenResponseCount = unit.id == "b2.write-clear-email" ? 2 : 1;
+				int expectedOpenResponseCount = unit.id == "b2.write-clear-email" ? 4 : 1;
 				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(expectedOpenResponseCount), unit.id);
 
 				foreach (var writtenTask in unit.exercises.Where(exercise => exercise.openResponse))
@@ -480,12 +481,14 @@ namespace LearnEnglish.Tests
 			{
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed), unit.id);
 				Assert.That(unit.level, Is.EqualTo("B2"), unit.id);
-				Assert.That(unit.exercises, Has.Length.EqualTo(8), unit.id);
-				Assert.That(unit.canDo, Has.Length.EqualTo(1), unit.id);
+				bool hasExtendedCoverage = unit.id == "b2.weigh-trade-offs";
+				Assert.That(unit.exercises, Has.Length.EqualTo(hasExtendedCoverage ? 12 : 8), unit.id);
+				Assert.That(unit.canDo, Has.Length.EqualTo(hasExtendedCoverage ? 2 : 1), unit.id);
 				Assert.That(unit.exercises.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
-				Assert.That(unit.exercises.Count(exercise => exercise.openResponse), Is.EqualTo(1), unit.id);
+				var writtenTasks = unit.exercises.Where(exercise => exercise.openResponse).ToArray();
+				Assert.That(writtenTasks, Has.Length.EqualTo(hasExtendedCoverage ? 3 : 1), unit.id);
 
-				var writtenTask = unit.exercises.Single(exercise => exercise.openResponse);
+				foreach (var writtenTask in writtenTasks)
 				foreach (string answer in writtenTask.answers)
 				{
 					Assert.That(
@@ -1822,6 +1825,55 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Profile.attempts, Is.EqualTo(1));
 			Assert.That(session.Profile.items.Single().recalls, Is.Zero);
 			Assert.That(session.CanDoConfirmed, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator CompletedCheckpointClearBlocksOverlapAndCanRetryAfterFailedWrite()
+		{
+			var curriculum = TestCurriculum.Create();
+			var profile = new Profile();
+			var repository = new MemoryRepository();
+			var plan = SessionPlanner.Build(new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = 42,
+				resumeUnitId = "test.greetings",
+				maxRepairs = 0
+			}, curriculum, profile, _now);
+			var session = new LessonSession(curriculum, repository, profile);
+			session.StartPlan(plan, _now);
+			Assert.That(session.Submit("hello", _now), Is.True);
+			var save = session.PersistAsync().GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			session.CompleteLesson();
+			session.Next(_now);
+
+			repository.HoldWrites = true;
+			repository.Fail = true;
+			var firstClear = session.ClearCheckpointAsync().GetAwaiter();
+			var overlappingClear = session.ClearCheckpointAsync().GetAwaiter();
+			bool exitWhileSaving = session.TryExit();
+			repository.CompletePendingWrite();
+			Assert.Throws<InvalidOperationException>(() => overlappingClear.GetResult());
+			Assert.That(exitWhileSaving, Is.False);
+			Assert.Throws<IOException>(() => firstClear.GetResult());
+			Assert.That(session.LastCheckpoint, Is.Not.Null);
+			Assert.That(repository.Writes, Is.EqualTo(2));
+
+			repository.Fail = false;
+			repository.HoldWrites = false;
+			var retry = session.ClearCheckpointAsync().GetAwaiter();
+			while (!retry.IsCompleted)
+				yield return null;
+
+			retry.GetResult();
+			Assert.That(session.LastCheckpoint, Is.Null);
+			Assert.That(repository.Checkpoint, Is.Null);
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(1));
 		}
 
 		[UnityTest]

@@ -3,12 +3,14 @@
 Date: 19 December 2026. Current audit: no active task is blocked or depends on user-supplied personal data, learner
 participants, third-party media or a physical device. LE-120, LE-127 and LE-128 are closed for current scope with their
 external evidence criteria waived; this does not establish save recovery, Android compatibility, course completion or
-release readiness. LE-124 remains open as agent-executable PC verification using isolated synthetic save data.
-Trial-dependent LE-110/116 and optional AI/ASR LE-112/115/129 are closed for current scope; no participant evidence or
-new service is claimed. LE-121 removed all 56 unverified lesson clips and the audio manifest; no audio rights or
-listening proficiency are claimed. LE-123 is closed by explicit user decision not to conduct learner trials. LE-126 is
-closed by scope waiver; its twelve Listening/Spoken Production/Spoken Interaction rows remain `Gap`. Audit-derived
-agent-executable work is added as LE-133–LE-136. LE IDs are stable; former T00–T28 labels remain milestone references.
+release readiness. LE-124 is closed for local PC QA using isolated synthetic save data; direct Player interaction and
+release/device readiness remain unverified. Trial-dependent LE-110/116 and optional AI/ASR LE-112/115/129 are closed
+for current scope; no participant evidence or new service is claimed. LE-121 removed all 56 unverified lesson clips and
+the audio manifest; no audio rights or listening proficiency are claimed. LE-123 is closed by explicit user decision not
+to conduct learner trials. LE-126 is closed by scope waiver; its twelve Listening/Spoken Production/Spoken Interaction
+rows remain `Gap`. LE-133–LE-138 are closed. Follow-up work appears under Project maintenance. LE IDs are stable; former
+T00–T28
+labels remain milestone references.
 
 ## Правила исполнения
 
@@ -16,16 +18,19 @@ Current update (19 December 2026): LE-003/055/078/092 and LE-120/127/128 are clo
 unmet evidence criteria waived; no real settings source, personal-save recovery, device validation, participant findings
 or release-readiness evidence is claimed. LE-091/110/116 are closed or cancelled because learner trials and participant
 feedback will not be conducted. LE-111/114 remain reversible NO-GO decisions; LE-112/115/129 are closed for current
-scope, with no AI/ASR provider or adapter authorized. LE-117 remains outside current platform scope; LE-130 is a separate
+scope, with no AI/ASR provider or adapter authorized. LE-117 remains outside current platform scope; LE-130 is a
+separate
 optional Android feature and does not claim Android compatibility. LE-121 removed unverified lesson media without
 determining its rights or creating listening evidence. LE-122 removed editorial review as a publication gate; automated
 content validation remains required, and no reviewer evidence is claimed. LE-124 uses isolated synthetic fixtures and
 has no dependency on real user data. LE-126 is closed by scope waiver; the twelve listening/speaking outcomes remain
 `Gap`. No task may remain marked `BLOCKED`: user-, participant-, asset- or device-dependent criteria are excluded from
-current scope and recorded as waived/cancelled with their evidence limits. LE-133–LE-136 are new agent-executable tasks.
+current scope and recorded as waived/cancelled with their evidence limits. LE-133–LE-138 were agent-executable tasks and
+are now closed with their evidence limits recorded.
 
 - Respect each task's documented dependencies and acceptance criteria. Every open task must be executable by the agent
-  with repository fixtures and available local tooling; do not require a user-provided file, participant, external review
+  with repository fixtures and available local tooling; do not require a user-provided file, participant, external
+  review
   or physical device. Excluded work is closed as `WAIVED` or `CANCELLED` with its unmet evidence stated honestly; do not
   leave dependent tasks blocked. Do not schedule learner trials or fabricate trial evidence.
 - `- [ ]` means active and executable; `- [x]` means complete or closed by a documented scope decision. Do not use a
@@ -927,7 +932,8 @@ target register is required.
 
 - [x] **LE-091 — Личный trial и журнал** (`T23`)
     - Result: Administratively closed under the earlier user instruction; the user's 19 December 2026 decision clarifies
-      that learner trials will not be conducted. The participant-session and findings criteria are waived, not satisfied.
+      that learner trials will not be conducted. The participant-session and findings criteria are waived, not
+      satisfied.
       No sessions, diary, observations or user-validation evidence exist; this closure does not establish feedback or
       close any remaining course/release gate.
     - Original task (not performed): Conduct 10 personal sessions over approximately two weeks and record interest,
@@ -1273,8 +1279,10 @@ target register is required.
     - Limits: The former 56 bundled audio records had `source`/`license: unverified` and have since been removed under
       LE-121; their rights remain unknown. LE-003/055/078/092 are closed by explicit user waiver, but their missing
       settings-recovery, audio-provenance and trial evidence remains unverified. No provider terms, audio rights,
-      Android device checks or additional trial findings were available. LE-117 and LE-116 were later removed from active
-      scope; physical-device checks are waived for current work, and learner trials will not be conducted. This gate does
+      Android device checks or additional trial findings were available. LE-117 and LE-116 were later removed from
+      active
+      scope; physical-device checks are waived for current work, and learner trials will not be conducted. This gate
+      does
       not certify MVP/V1/release readiness or enable save migration.
       Documentation-only; no additional Unity
       or content checks were run.
@@ -1287,17 +1295,18 @@ target register is required.
 | 4. Миссии, аудио и редактор контента                  | LE-055        |              1 closed by user waiver |
 | 5. Пилот учебного контента (MVP)                      | LE-078–LE-079 | 0 open; LE-078 closed by user waiver |
 | 6. UX, диагностика, релиз MVP                         | LE-080–LE-092 | 0 open; LE-092 closed by user waiver |
-| 7. V1 — разнообразие, личные материалы и B1/B2        | LE-093–LE-110 |     0 active; LE-110 cancelled |
-| 8. V2 — только после отдельного решения (optional)    | LE-111–LE-118 |             0 active; NO-GO |
-| 9. Production improvement plan and Android vocabulary | LE-119–LE-136 |      5 active; 0 blocked |
+| 7. V1 — разнообразие, личные материалы и B1/B2        | LE-093–LE-110 |           0 active; LE-110 cancelled |
+| 8. V2 — только после отдельного решения (optional)    | LE-111–LE-118 |                      0 active; NO-GO |
+| 9. Production improvement plan and Android vocabulary | LE-119–LE-138 |                  0 active; 0 blocked |
 
 В прежнем MVP/V1/V2 queue participant-trial and optional AI/ASR criteria are closed for current scope, not satisfied.
-Production plan now spans LE-119–LE-136: LE-120, LE-127 and LE-128 are closed with unmet external evidence waived;
-LE-124 is the only remaining task from LE-119–LE-132 and has no external dependency; LE-133–LE-136 are new
-agent-executable work. LE-123's closure does not create user findings. LE-121 closes only by removing unsupported
-recordings; no audio-rights verification or listening evidence is claimed. LE-122 removes editorial review as a
-publication gate; automated content validation remains required. LE-130/132 implementation criteria are closed, while
-Android device behavior and actual audible output remain unverified and are not current task gates. LE-003/055/078/092
+Production plan now spans LE-119–LE-138: LE-120, LE-127 and LE-128 are closed with unmet external evidence waived;
+LE-124 and LE-133–LE-138 are closed with the local evidence and limitations recorded below.
+LE-123's closure does not create user findings. LE-121 closes only by removing
+unsupported recordings; no audio-rights verification or listening evidence is claimed. LE-122 removes editorial review
+as a publication gate; automated content validation remains required. LE-130/132 implementation criteria are closed,
+while Android device behavior and actual audible output remain unverified and are not current task gates.
+LE-003/055/078/092
 remain closed by waiver; this does not establish real-data recovery, audio provenance, MVP/course completion or release
 readiness. Preserve stable IDs; do not reuse closed IDs. MVP scope: LE-001–LE-092. V1: LE-093–LE-110. V2:
 LE-111–LE-118 (optional).
@@ -1321,20 +1330,22 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Evidence: Each outcome has a CEFR Companion Volume scale reference, prerequisites, practical context,
       teaching/independent-practice task, delayed recall in a distinct context, required channel and current gap. At
       approval, the matrix mapped gaps to LE-121 and LE-123–LE-128; later scope decisions closed several of those tasks
-      with criteria waived. The current agent-executable follow-up is LE-124 and LE-133–LE-136.
+      with criteria waived. The current agent-executable follow-up was LE-124 and LE-133–LE-138; all are now closed.
       `docs/02_GDD.md`, `docs/03_LEARNING_DESIGN.md` and `docs/TASKS.md` reference the matrix.
       `python Tools\Validate-Content.py` passed on 17 December 2026; see `docs/VALIDATION.md` for exact inventory and
       limits.
     - Content evidence: `docs/04_CONTENT_SPEC.md` defines a varied 5–10 minute lesson shape and domain/genre expansion.
       Six general-life units cover rainy walking, missing keys, a neighbourhood picnic, a surprise day, a community
       project and lunch-space trade-offs. `story.s03.the-long-way-home` adds a five-episode everyday story with gentle
-      situational humour. These items remain `draft` despite the current validator passing; the active A1/A2 tasks cover
-      only their explicitly selected route batches. Other draft inventory is not an external-review gate. Learner trials
-      are excluded, and no user-validation evidence is claimed.
+      situational humour. Selected starter batches have been structurally published by LE-134, LE-135, LE-137 and
+      LE-138;
+      other draft inventory remains outside those scoped route updates and is not an external-review gate. Learner
+      trials are
+      excluded, and no user-validation evidence is claimed.
     - Limits: The former audio assets' source/license status remains unresolved despite their removal; there is no
       objective spoken-production or spoken-interaction evidence, and reading/writing coverage is partial. LE-120's
-      real-settings-source criteria and LE-127's device evidence were later waived for current scope; LE-124 remains
-      open as a local PC verification task using synthetic fixtures. No participant, device, course-completion or
+      real-settings-source criteria and LE-127's device evidence were later waived for current scope; LE-124 is closed
+      for local PC verification using synthetic fixtures. No participant, device, course-completion or
       release-readiness evidence is claimed.
 
 - [x] **LE-120 — Восстановление реального профиля**
@@ -1404,10 +1415,24 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Сделать: По одобренной matrix авторить недостающие validated units/missions вместо роста общего количества;
       сохранять 2+ контекста для ключевых skills.
     - Зависимости: LE-119, LE-121.
-    - Готово, когда: Content-addressable A1–B2 outcomes имеют авторскую практику в требуемом канале и минимум два различимых стабильных контекста; content validator и курс-аудит проходят. На момент исходной оценки listening/speaking gaps были назначены LE-126; позже LE-126 закрыт scope waiver без добавления покрытия. Проверка LE-125 подтверждает только наличие контента и контекстов, а не реальные результаты delayed recall или transfer.
-    - Scope decision (19 December 2026): The user will not provide confirmation of actual learner delayed recall or transfer, and none will be requested or inferred. That external confirmation is not a blocker for LE-125 content-task closeout; the outcomes remain unverified, and this waiver does not establish mastery or satisfy the separate course-completion gate.
-    - Result (19 December 2026): Closed against the content-task acceptance criteria. All A1–B2 Reading, Written Production and Written Interaction outcomes have two mapped exercises in two distinct contexts in their required content channels. Listening/speaking outcomes remain separate matrix rows; LE-126 was later closed by scope waiver without adding coverage. Matrix statuses and course-completion evidence are unchanged.
-    - Evidence: `python Tools\Validate-Content.py` passed (145 units / 3,170 exercises); `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py` passed (24 outcomes: 12 `Gap`, 12 `Partial`; two mapped exercises in two distinct contexts for each A1–B2 Reading, Written Production and Written Interaction outcome). Actual learner delayed recall/transfer, proficiency, course completion, Unity behavior and release readiness are not established. See `docs/VALIDATION.md`.
+    - Готово, когда: Content-addressable A1–B2 outcomes имеют авторскую практику в требуемом канале и минимум два
+      различимых стабильных контекста; content validator и курс-аудит проходят. На момент исходной оценки
+      listening/speaking gaps были назначены LE-126; позже LE-126 закрыт scope waiver без добавления покрытия. Проверка
+      LE-125 подтверждает только наличие контента и контекстов, а не реальные результаты delayed recall или transfer.
+    - Scope decision (19 December 2026): The user will not provide confirmation of actual learner delayed recall or
+      transfer, and none will be requested or inferred. That external confirmation is not a blocker for LE-125
+      content-task closeout; the outcomes remain unverified, and this waiver does not establish mastery or satisfy the
+      separate course-completion gate.
+    - Result (19 December 2026): Closed against the content-task acceptance criteria. All A1–B2 Reading, Written
+      Production and Written Interaction outcomes had two mapped exercises in two distinct contexts in their required
+      content channels at this closeout. Listening/speaking outcomes remain separate matrix rows; LE-126 was later
+      closed by scope waiver without adding coverage. Matrix statuses and course-completion evidence are unchanged.
+      LE-136 later expanded the authored Reading/Writing inventory to four contexts per outcome; see its closeout below.
+    - Evidence: `python Tools\Validate-Content.py` passed (145 units / 3,170 exercises);
+      `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py` passed (24 outcomes: 12
+      `Gap`, 12 `Partial`; two mapped exercises in two distinct contexts for each A1–B2 Reading, Written Production and
+      Written Interaction outcome). Actual learner delayed recall/transfer, proficiency, course completion, Unity
+      behavior and release readiness are not established. See `docs/VALIDATION.md`.
     - Частичный прогресс: `docs/04_CONTENT_SPEC.md` defines the A1–B2/C1 topic-track and tone plan;
       `story.s04.quick-dinner`, `mission.city.lost-headphones` and `mission.leisure.weekend-plan-compromise` are
       authored as `draft` with matching transfer variants. Existing A1 (`a1.rainy-walk.06/.08`), A2
@@ -1419,19 +1444,20 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
       `BootFlowTests.FirstLaunchWelcomeStartsFromZeroAndIsNotShownAgain` each passed **1/1**; the latter is a boot
       smoke, not a manual full-course walkthrough, and its temporary save was removed. See `docs/VALIDATION.md`.
       Four mapped reading outcomes now each have two distinct Reading-channel text-comprehension contexts, with the
-      source passage stored separately from the question: A1
-      (`a1.rainy-walk.09/.10`), A2 (`a2.shop-for-items.04`, `a2.ask-directions.04`), B1
-      (`b1.cv-profile.04`, `b1.work-requirements.04`) and B2 (`b2.weigh-trade-offs.04`,
+      source passage stored separately from the question: A1 (`a1.rainy-walk.09/.10`), A2 (`a2.shop-for-items.04`,
+      `a2.ask-directions.04`), B1 (`b1.cv-profile.04`, `b1.work-requirements.04`) and B2 (`b2.weigh-trade-offs.04`,
       `b2.disagree-with-evidence.04`). The Reading rows remain `Partial`: these focused tasks do not establish broad
       reading outcomes, transfer or delayed recall. A2 prompts now combine two practical details (price plus extra
-      charge; route turn plus landmark); B1 prompts include profile-main-point synthesis and required-vs-optional detail;
+      charge; route turn plus landmark); B1 prompts include profile-main-point synthesis and required-vs-optional
+      detail;
       B2 prompts synthesize two audiences' needs and draw a readiness conclusion bounded by the stated evidence. These
       deepen targeted practice but do not establish the full outcomes. The four Written Interaction rows
       also remain `Partial`; the other four
-      Written Production rows now each have two typed contexts: A1 (`a1.rainy-walk.11/.12`), A2
-      (`a2.missing-keys.09`, `a2.neighbourhood-picnic.09`), B1 (`b1.cv-profile.08`, `b1.work-experience.08`) and B2
+      Written Production rows now each have two typed contexts: A1 (`a1.rainy-walk.11/.12`), A2 (`a2.missing-keys.09`,
+      `a2.neighbourhood-picnic.09`), B1 (`b1.cv-profile.08`, `b1.work-experience.08`) and B2
       (`b2.weigh-trade-offs.06/.08`). All four WP rows remain `Partial` because these exact-answer or
-      authored-model tasks do not establish broad writing quality or delayed recall. Twelve listening/speaking rows remain gaps; LE-126 is closed by a later scope waiver, not by adding coverage. No
+      authored-model tasks do not establish broad writing quality or delayed recall. Twelve listening/speaking rows
+      remain gaps; LE-126 is closed by a later scope waiver, not by adding coverage. No
       participant trials or findings are claimed. Unity `7000.0.0b2` compilation, 7/7 focused `BuiltIn` EditMode tests
       and an actual-Play smoke are recorded in `docs/VALIDATION.md`; no full-course walkthrough, player build or release
       verification is claimed.
@@ -1442,14 +1468,16 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Original dependencies (waived): LE-121, LE-125.
     - Original acceptance criteria (waived): Matching activities, evidence channels and honest fallbacks for required
       listening/speaking outcomes; manual practice not represented as assessed accent.
-    - Audit snapshot before the scope decision (19 December 2026): At that time LE-126 was open. The repository had no lesson audio files,
+    - Audit snapshot before the scope decision (19 December 2026): At that time LE-126 was open. The repository had no
+      lesson audio files,
       `AudioManifest.json` or curriculum audio IDs; `ExerciseVariant.Validate` rejects Listening exercises. Existing
       transcript tasks are Reading, word pronunciation uses the separate `IWordSpeech` port, and optional mission
       recording is transient self-check only. Text mission responses do not establish spoken production or interaction;
       no objective speaking evidence path is approved while ADR-002 keeps ASR at NO-GO. Keep all 12 A1–B2 Listening,
       Spoken Production and Spoken Interaction matrix rows as `Gap`; do not turn manual rehearsal into accent or
       proficiency assessment. This historical status was superseded by the scope waiver below.
-    - Source check (19 December 2026): Mozilla's [Common Voice dataset listing](https://commonvoice.mozilla.org/datasets)
+    - Source check (19 December 2026):
+      Mozilla's [Common Voice dataset listing](https://commonvoice.mozilla.org/datasets)
       labels Corpus 22 CC-0, but it is a general speech corpus rather than level-mapped, lesson-ready recordings. The
       [Tatoeba audio FAQ](https://tatoeba.org/en/faq) says recording licenses vary by file and requires checking and
       crediting each contributor/license. No individual clip was selected, downloaded or manually auditioned; neither
@@ -1507,7 +1535,8 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Result: The offline catalog contains 1,000 entries (175 words + 25 phrasal verbs per A1–C1 level). The
       implementation provides an opt-in Android notification at local noon, selects content from the saved route level
       without creating learning progress, and cancels its scheduled notifications when disabled. LE-130's software and
-      catalog acceptance criteria are complete; Android device behavior remains unverified under the LE-127 scope waiver.
+      catalog acceptance criteria are complete; Android device behavior remains unverified under the LE-127 scope
+      waiver.
     - Evidence: `python Tools\Validate-Content.py --daily-word-catalog-only` passed on 18 December 2026: 1,000 entries,
       all five level quotas and eight localized reminder keys. The focused Unity 7000.0.0b1 EditMode `DailyWordTests`
       passed **8/8** in the previously recorded run. Source review confirms settings are opt-in and persisted,
@@ -1517,7 +1546,8 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Limits: The CMUdict revision is unpinned and IPA accuracy remains unverified; this is a documented accuracy
       limitation, not a required review gate. The focused Unity test was not rerun in this documentation-only
       continuation; no Unity compilation, build, actual Play, Android permission prompt or device delivery check was run
-      here. Android build and real-device behavior remain unverified and are not current task gates. This closure does not certify CEFR
+      here. Android build and real-device behavior remain unverified and are not current task gates. This closure does
+      not certify CEFR
       proficiency, course completeness or release readiness; see `docs/VALIDATION.md` and `docs/ASSETS.md`.
 
 - [x] **LE-131 — Words in Pictures and legacy artwork provenance**
@@ -1545,14 +1575,16 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
       requests. The offline ARM64 debug build contains the Android speech bridge and TTS service query. See
       VALIDATION.md.
     - Result: Software implementation criteria are complete. Physical-device behavior and audible output were not
-      assessed and are waived as current task requirements; this is not a hardware-compatibility or pronunciation-quality
+      assessed and are waived as current task requirements; this is not a hardware-compatibility or
+      pronunciation-quality
       claim.
 
 - [x] **LE-133 — Re-baseline and repair Unity regression suites**
     - Audit basis: The 18 December 2026 validation record reports 382/391 EditMode and 50/54 PlayMode passes, with
       failures in lesson/mission expectations, skill planning, Boot retry, bus scenario recall, mission model practice
       and placement diagnostics. This is historical evidence; current status must be reproduced before diagnosing.
-    - Do: Recompile in Unity 7, rerun full EditMode and PlayMode suites with isolated save directories, reproduce current
+    - Do: Recompile in Unity 7, rerun full EditMode and PlayMode suites with isolated save directories, reproduce
+      current
       failures and fix genuine project regressions without disabling tests or weakening assertions.
     - Dependencies: None.
     - Done when: Unity compilation succeeds, both current full suites pass, and exact results/environment are recorded
@@ -1577,7 +1609,8 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
       available to the route, and the course audit reports the updated inventory without claiming A1 completion or
       learner proficiency.
     - Result (19 December 2026): Closed. The first five existing draft A1 units by route order—`a1.introductions`,
-      `a1.numbers-money`, `a1.question-words`, `a1.routines`, and `a1.services`—are now `validated`. Their stable IDs and
+      `a1.numbers-money`, `a1.question-words`, `a1.routines`, and `a1.services`—are now `validated`. Their stable IDs
+      and
       authored exercises/answer sets were left unchanged because automated validation found no required content fix.
       `Tools/Build-Content.py` preserves these publication statuses, and the imported Unity catalog places them first in
       the non-draft A1 route, followed by the previously validated `a1.rainy-walk`.
@@ -1590,15 +1623,27 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Limits: This is structural publication and route availability, not A1 or course completion, learner proficiency,
       learner-outcome evidence, or release readiness. No Player build or device check was performed.
 
-- [ ] **LE-135 — Expand the A2 publishable route**
-    - Audit basis: The current inventory has 38 A2 units: 10 non-draft and 28 `draft`.
+- [x] **LE-135 — Expand the A2 publishable route**
+    - Audit basis: At task start, the A2 inventory had 38 units: 10 non-draft and 28 `draft`.
     - Do: Bring the next six existing draft A2 units in route order to `validated`, correcting only issues identified
       against the current content specification and validator; preserve stable IDs and answer semantics.
     - Dependencies: None.
     - Done when: At least 16 A2 units total are non-draft, the six selected units pass automated validation and appear
       in the route, and no course-completion or proficiency claim is added.
+    - Result (19 December 2026): Closed. The first six existing draft A2 units in catalogue route order—`a2.past`,
+      `a2.last-weekend`, `a2.past-continuous`, `a2.plans`, `a2.invitations` and `a2.experience`—are now `validated`.
+      Stable IDs, exercise IDs and authored answers are unchanged; automated validation found no content repairs to
+      make.
+      `Tools/Build-Content.py` records the same validated IDs.
+    - Evidence: `python Tools\Validate-Content.py` passed (145 units / 3,170 exercises; 100 `draft`, 21 `validated`,
+      24 `reviewed`); `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py` passed
+      with A2 at 22 `draft`, 13 `validated`, and 3 `reviewed` (16/38 non-draft). Unity `7000.0.0b2` recompiled with
+      no errors and the focused `ContentPackDraftEligibilityTests` passed **6/6**; the imported resource confirmed the
+      six units lead the eligible A2 route. See `docs/VALIDATION.md` for exact checks and limits.
+    - Limits: This is structural publication and route availability, not A2 or course completion, learner proficiency,
+      learner-outcome evidence, or release readiness. Editor Play, Player build and device checks were not run.
 
-- [ ] **LE-136 — Broaden mapped A1–B2 Reading/Writing practice**
+- [x] **LE-136 — Broaden mapped A1–B2 Reading/Writing practice**
     - Audit basis: All 12 A1–B2 Reading, Written Production and Written Interaction outcomes are `Partial`, each with
       two mapped exercises in two contexts; authored breadth is still limited.
     - Do: Add two distinct, correctly channeled and mapped authored practice contexts for each of those 12 outcomes;
@@ -1607,3 +1652,76 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Done when: Each of the 12 outcomes has four mapped exercises across four distinct stable contexts and all
       content/mapping checks pass. Keep matrix rows `Partial` unless actual outcome evidence exists; do not request or
       infer learner confirmation, delayed recall or transfer.
+    - Result (19 December 2026): Closed. Added two authored exercises for each A1–B2 Reading, Written Production and
+      Written Interaction outcome, so all 12 now have four mapped exercises in four distinct stable contexts. Reading
+      tasks use the Reading channel; writing tasks are typed open responses. Stable IDs and authored alternatives are
+      recorded in the source builders and `LegacyProfileMappingManifest.json`; all 24 outcome rows retain their existing
+      status (12 `Partial`, 12 `Gap`).
+    - Evidence: Regenerated the general-life, V1C communication and V1D applied-B2 resources. `python
+      Tools\Validate-Content.py` passed (145 units / 3,194 exercises; 100 `draft`, 21 `validated`, 24 `reviewed`);
+      `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py` passed with four mapped
+      exercises/four contexts for every R/WP/WI outcome. Unity `7000.0.0b2` recompile was `up_to_date`, focused
+      `SkillCatalogIndexTests` passed **16/16**, and Editor Play reached `App` from `Boot` before returning to clean
+      `Boot`; Console ground truth was 0 current errors/warnings. Exact results are in `docs/VALIDATION.md`.
+    - Limits: These are authored practice opportunities, not verified outcome mastery, actual learner transfer or
+      delayed
+      recall. The matrix remains `Partial` for Reading/Writing and `Gap` for Listening/Spoken outcomes. Full EditMode
+      and
+      PlayMode suites, Player build, device checks and learner trials were not run.
+
+- [x] **LE-137 — Publish the B1 starter block**
+    - Audit basis: The B1 inventory had 37 units: 25 `draft`, 2 `validated` and 10 `reviewed` (12 non-draft).
+    - Do: Bring the first six existing draft B1 units in catalogue route order to `validated`, preserving stable IDs and
+      answer semantics; add route-order regression coverage.
+    - Dependencies: None.
+    - Done when: At least 18 B1 units are non-draft, the selected six pass automated validation and lead the eligible B1
+      route in catalogue order, and no proficiency or course-completion claim is made.
+    - Result (19 December 2026): Closed. The first six existing draft B1 units—`b1.duration`, `b1.conditions`,
+      `b1.messages`, `b1.phrasal-actions`, `b1.phrasal-work` and `b1.collocations`—are now `validated`. Their stable
+      IDs,
+      exercise IDs and authored answers are unchanged; `Tools/Build-Content.py` records the same statuses.
+    - Evidence: `python Tools\Validate-Content.py` passed (145 units / 3,194 exercises; 94 `draft`, 27 `validated`,
+      24 `reviewed`); `python Tools\Test-ContentValidator.py` passed **31/31**; `python Tools\Audit-Course.py` passed
+      with B1 at 19 `draft`, 8 `validated` and 10 `reviewed` (18/37 non-draft). Unity `7000.0.0b2` recompiled
+      `up_to_date`; focused `ContentPackDraftEligibilityTests` passed **7/7** against the imported curriculum,
+      confirming
+      both the A2 and B1 starter routes. Exact checks and limits are in `docs/VALIDATION.md`.
+    - Limits: This is structural publication and route availability, not B1 or course completion, learner proficiency,
+      outcome mastery or release readiness. Editor Play, Player build, device checks and learner trials were not run.
+
+- [x] **LE-138 — Expand the B1 publishable route**
+    - Audit basis: After LE-137, the B1 inventory had 37 units: 19 `draft`, 8 `validated` and 10 `reviewed`; the next
+      six
+      catalogue-order units were still draft.
+    - Do: Bring the next six existing draft B1 units in catalogue route order to `validated`, preserving stable IDs and
+      answer semantics; add route-order regression coverage.
+    - Dependencies: None.
+    - Done when: At least 24 B1 units are non-draft, the selected six pass automated validation and directly follow the
+      starter block in eligible route order, and no proficiency or course-completion claim is made.
+    - Result (19 December 2026): Closed. `b1.word-deadlines`, `b1.phrasal-arrangements`, `b1.project-brief`,
+      `b1.reported-update`, `b1.used-to` and `b1.travel-repair` are now `validated`. Their stable IDs, exercise IDs and
+      authored answers are unchanged; `Tools/Build-Content.py` preserves their publication statuses.
+    - Evidence: The updated route regression first reproduced the missing six entries (18 eligible B1 units instead of
+      at least 24), then passed **7/7** focused EditMode tests against the imported Unity resource. Unity `7000.0.0b2`
+      recompiled `up_to_date`; `python Tools\Validate-Content.py` passed (145 units / 3,194 exercises; 88 `draft`, 33
+      `validated`, 24 `reviewed`); `python Tools\Test-ContentValidator.py` passed **31/31**; `python
+      Tools\Audit-Course.py` passed with B1 at 13 `draft`, 14 `validated` and 10 `reviewed` (24/37 non-draft). The
+      route test confirms the first 12 eligible B1 units in catalogue order. Exact checks and limitations are in
+      `docs/VALIDATION.md`.
+    - Limits: This is structural publication and route availability, not B1 or course completion, learner proficiency,
+      outcome mastery or release readiness. Editor Play, Player build, device checks and learner trials were not run.
+
+### 10. Project maintenance
+
+- [x] **LE-139 - Preserve the complete curriculum during a build**
+    - Done when: Build the base and every generated curriculum pack together. Preserve the existing catalogue, exercise
+      and localization content. Validate the candidate before replacing the resource.
+    - Evidence: Two consecutive successful builds left the checked-in 145-unit, 3,194-exercise catalogue byte-identical.
+      The published resource was preserved and the build left all 485 localization entries intact.
+- [x] **LE-140 - Refactor session and presentation boundaries**
+    - Done when: Separate major UI responsibilities and isolate persistence coordination. Verify learning, review,
+      interrupted writes, checkpoint recovery, authored UI bindings and scene startup in Unity 7 with isolated saves.
+    - Work in scope: UI feature bindings, lesson session persistence, time budget and Boot checkpoint selection.
+    - Evidence: Unity 7000.0.0b2 compiled successfully. EditMode passed 397/397, including the completed-checkpoint
+      failing-write regression. PlayMode passed 54/54 with isolated saves.
+      See [Validation](VALIDATION.md#current-verification).

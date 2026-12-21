@@ -1,4 +1,4 @@
-LISTEN_PROMPT = 'Послушайте и выберите, что вы услышали.'
+LISTEN_PROMPT = 'Прочитайте текст и выберите подходящее выражение.'
 
 FAMILY_RULE = (
     'This is my mother. — «Это моя мама». My — «мой, моя, моё»: my mother, my brother. '

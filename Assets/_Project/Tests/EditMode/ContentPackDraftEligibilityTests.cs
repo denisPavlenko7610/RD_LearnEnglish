@@ -1,12 +1,74 @@
 using System;
+using System.Linq;
 using LearnEnglish.Core;
 using NUnit.Framework;
+using UnityEngine;
 
 namespace LearnEnglish.Tests
 {
 	public sealed class ContentPackDraftEligibilityTests
 	{
 		private static readonly DateTime Now = new(2026, 12, 10, 12, 0, 0, DateTimeKind.Utc);
+
+		[Test]
+		public void A2StarterUnitsArePublishedInCourseRouteOrder()
+		{
+			var resource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
+			Assert.That(resource, Is.Not.Null);
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(resource.text);
+			var a2Units = curriculum.units.Where(unit => unit.level == "A2").ToArray();
+			var publishedUnits = a2Units.Where(unit => UnitStatus.IsEligibleForToday(unit.status)).ToArray();
+			var expectedIds = new[]
+			{
+				"a2.past",
+				"a2.last-weekend",
+				"a2.past-continuous",
+				"a2.plans",
+				"a2.invitations",
+				"a2.experience"
+			};
+
+			Assert.That(publishedUnits.Length, Is.GreaterThanOrEqualTo(16));
+			Assert.That(publishedUnits.Take(expectedIds.Length).Select(unit => unit.id), Is.EqualTo(expectedIds));
+			Assert.That(
+				expectedIds.Select(id => a2Units.Single(unit => unit.id == id).status),
+				Is.All.EqualTo(UnitStatus.Validated)
+			);
+		}
+
+		[Test]
+		public void B1StarterUnitsArePublishedInCourseRouteOrder()
+		{
+			var resource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
+			Assert.That(resource, Is.Not.Null);
+
+			var curriculum = JsonUtility.FromJson<Curriculum>(resource.text);
+			var b1Units = curriculum.units.Where(unit => unit.level == "B1").ToArray();
+			var publishedUnits = b1Units.Where(unit => UnitStatus.IsEligibleForToday(unit.status)).ToArray();
+			var expectedIds = new[]
+			{
+				"b1.duration",
+				"b1.conditions",
+				"b1.messages",
+				"b1.phrasal-actions",
+				"b1.phrasal-work",
+				"b1.collocations",
+				"b1.word-deadlines",
+				"b1.phrasal-arrangements",
+				"b1.project-brief",
+				"b1.reported-update",
+				"b1.used-to",
+				"b1.travel-repair"
+			};
+
+			Assert.That(publishedUnits.Length, Is.GreaterThanOrEqualTo(24));
+			Assert.That(publishedUnits.Take(expectedIds.Length).Select(unit => unit.id), Is.EqualTo(expectedIds));
+			Assert.That(
+				expectedIds.Select(id => b1Units.Single(unit => unit.id == id).status),
+				Is.All.EqualTo(UnitStatus.Validated)
+			);
+		}
 
 		[Test]
 		public void LegacyTodayDoesNotScheduleDraftUnits()

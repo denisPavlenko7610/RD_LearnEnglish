@@ -243,6 +243,18 @@ def build_write_clear_email(units):
                      'Thank you for the updated plan. Is installation part of the service? Could you confirm by Tuesday?'],
                     'Кратко подтвердите получение, затем уточните одну неизвестную деталь и срок.',
                     'Сообщение отделяет известный факт от вопроса и не выдаёт предположение за договорённость.')
+    k.open_response(WRITE,
+                    'A venue contact writes: “The room is available from 18:00. Chairs are included. Please tell me your setup time by Wednesday.” Reply: confirm the details, say your team will arrive at 18:00, ask whether you can place a small sign at the entrance, and request confirmation by Wednesday.',
+                    ['Thanks for confirming the room and chairs. Our team will arrive at 18:00. Could we put a small sign by the entrance? Please let me know by Wednesday.',
+                     'Thank you for the details. We will arrive at six. Would it be possible to place one sign at the entrance? Could you confirm by Wednesday?'],
+                    'Подтвердите детали, укажите время прибытия и задайте вопрос со сроком.',
+                    'Оба ответа подтверждают полученные сведения и уточняют разрешение на знак.')
+    k.open_response(WRITE,
+                    'A colleague writes: “We can send the figures today.” The totals will not be checked until tomorrow. Reply: acknowledge the suggestion, offer a brief status today and the checked figures tomorrow, and ask whether that plan works.',
+                    ['Thanks for the suggestion. We can send a short status today and share the figures tomorrow after the totals are checked. Would that work for you?',
+                     'I see why you want to send an update today. Let us share the status now and send the verified figures tomorrow. Does that plan work?'],
+                    'Сохраните сегодняшнее обновление, проверку и срок отправки итогов.',
+                    'Оба ответа не выдают непроверенные цифры за окончательные.')
     k.create(units, 'B2', 'Написать ясное рабочее письмо',
              'Передать контекст, сформулировать одну конкретную просьбу и обозначить срок ответа.',
              'Краткое рабочее письмо сообщает только нужный контекст, задаёт конкретный вопрос или действие и указывает срок. В косвенном вопросе сохраняйте прямой порядок слов: Could you confirm whether installation is included? Не представляйте неизвестное как факт.\n\n'

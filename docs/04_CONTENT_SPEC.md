@@ -220,6 +220,11 @@ The current runtime pilot uses a separate `LegacyProfileMappingManifest.json` wi
 
 ## Content authoring and validation
 
+Run `python Tools/Build-Content.py` after editing the Python curriculum sources. The command combines the base and
+five generated packs with the manually authored pilot units in the checked-in catalogue. It preserves existing route
+order, checks existing exercise IDs and validates the candidate before replacing the catalogue. Maintain localization
+directly in `UIStrings.json`. The build reads and validates it alongside mission, skill and story resources.
+
 Use the copyable schemas and validation guidance in `CONTENT_AUTHORING_TEMPLATES.md`. Editorial and native-speaker review are not required for publication or course completion.
 
 1. Define one observable goal and 1–3 language targets. Write the model and contexts before exercises.

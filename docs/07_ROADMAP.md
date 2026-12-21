@@ -1,69 +1,76 @@
-# 07. План разработки и backlog
+# Roadmap
 
-> Точка входа по задачам: `TASKS.md`. Детальная рабочая очередь и критерии: `09_FULL_BACKLOG.md` (stable IDs LE-001
-> onward). Ниже перечислены только open/partial milestones and the evidence-driven production plan; завершённые LE-задачи
-> отражаются в backlog и `VALIDATION.md`, а не дублируются в roadmap.
+[Tasks](TASKS.md) is the work entry point. The [backlog](09_FULL_BACKLOG.md) records individual tasks and
+scope decisions. [Validation](VALIDATION.md) records executed checks and current limits.
 
-## Метод работы
+## Implemented scope
 
-Соло-разработчик с coding agent. Каждый этап — маленький PR, тесты, запуск, review. Сначала end-to-end vertical slice,
-затем механики и данные. Не реализовывать весь GDD одним запросом. Оценка в сфокусированных рабочих днях: инженерные и
-контентные работы вместе; AI ускоряет черновики, но не исключает ручную проверку языка и сборок. Не фиксированная дата.
+- The offline PC app offers Today sessions, review, manual practice, optional placement, missions, stories,
+  personal vocabulary, progress and weekly review.
+- The dictionary and My Words integrate system pronunciation where available. Android also has opt-in local daily-word
+  reminders. Audio output and physical Android device behavior have separate verification limits.
+- The current text course includes an A0 starting route, published and draft A1-B2 units, and a C1 preview.
+  [The course outcome matrix](COURSE_OUTCOME_MATRIX.md) records the remaining gaps.
 
-| Этап                                | Результат                                                    | Ориентир        |
-|-------------------------------------|--------------------------------------------------------------|-----------------|
-| 0. Аудит и baseline                 | Полный репозиторий, воспроизводимые тесты, список контента   | 1–2 дня         |
-| 1. Исправление критических дефектов | Предсказуемое занятие, правильная история, audio fallback    | 3–5 дней        |
-| 2. Today и конечный план            | 5/10/15, review-only, checkpoint                             | 4–6 дней        |
-| 3. Навыки и адаптация               | SkillProgress, миграция, новые контексты, evaluator          | 5–8 дней        |
-| 4. Vertical slice                   | 12 микроуроков / 6 миссий, аудио, экран результата           | 6–10 дней       |
-| 5. Доработка MVP                    | Полный smoke, 2 недели личного использования параллельно     | 3–5 дней работы |
-| 6. V1                               | Истории, личный словарь, разговорная практика, 24–36 уроков  | 8–15 дней       |
-| 7. V2                               | Необязательное расширение C1 и AI/ASR только при потребности | отдельно        |
+## Planned scope
 
-Итого MVP: ориентировочно 22–36 сфокусированных дней без гарантии, плюс личное использование в календарном времени;
-оценка зависит от качества имеющегося контента, наличия тестов и аудио. V1 можно расширять постепенно. Не ждать
-завершения всего маршрута A1–B2, чтобы начать пользоваться.
+- The [GDD course gate](02_GDD.md#full-a1b2-course-completion-gate) defines the full A1-B2 course.
+  The current catalogue has partial written and reading coverage and gaps in listening and speaking.
+- Listening and assessed speech remain outside current task and release scope under LE-126.
+  Optional AI conversation and automatic speech recognition remain deferred under the technical design decisions.
+- Editorial review is optional. Participant trials and physical-device checks are outside the current work queue.
+  [Validation](VALIDATION.md) records which checks have actually run.
 
-## Full A1–B2 course gate
+## Technical acceptance
 
-Use the content-completion criteria in `02_GDD.md`; course completeness is separate from MVP/V1 scope and from release
-readiness. The full-course gate is **not met**: the latest validator reports 145 units / 3,170 exercises, including 106
-draft, 15 structurally `validated`, and 24 `reviewed` units, and the outcome matrix still contains gaps. The text-only
-package has no lesson-audio assets and provides no listening evidence; under the user's LE-126 scope waiver, audio
-checks and listening/speaking implementation are not current task or release blockers. Structural inventory does not
-establish full A1–B2 course completeness; editorial or native-speaker review is not a completion requirement. By
-explicit user decision, real-participant learner trials will not be conducted; this is a documented limitation, not
-learner-validation evidence or a remaining course gate.
+Compile on the target Unity version, run the affected content and Unity tests, and verify the applicable Player build
+and offline flows. Use isolated saves and preserve the handling of failed writes and unsupported files. Record check
+results and any limits in [Validation](VALIDATION.md).
 
-The existing 12-lesson pilot and V1 estimate of 24–36 lessons / 150–250 targets are not a full A1–B2 course definition.
-`COURSE_OUTCOME_MATRIX.md` is approved as an internal planning baseline, not course-completion evidence. LE-110 is
-closed for current scope because user trials and feedback sessions will not be conducted; LE-123 is closed with evidence
-waived, not produced. The LE-119+ plan describes local content and technical work; optional AI/ASR and device-validation
-requirements are not active tasks.
-LE-121 is closed for current scope by removing the former 56 unverified clips, not by verifying their rights or
-establishing listening ability. LE-003/055/078/092 were closed by explicit user instruction with unmet evidence criteria
-waived; this does not establish real-save recovery, trial observations, MVP completion or release readiness.
-LE-122's editorial publication gate was removed by user decision; no reviewer evidence is claimed. Remaining course gaps
-and their task breakdown still need completion; C1 and optional V2 work remain outside the core-course gate.
+## Milestone history
 
-## Next priorities
+<details>
+<summary>Earlier milestones, scope decisions and task evidence</summary>
 
-| Order | Task  | Output / status |
-|---|---|---|
-| 1 | LE-135 | Expand A2 non-draft route content from 10 to at least 16 units. |
-| 2 | LE-136 | Add mapped Reading/Writing practice contexts; no mastery claim. |
+## Recent completed work and scope decisions
 
-Current scope audit (19 December 2026): There are no active `BLOCKED` tasks or user-dependent prerequisites. LE-120
-(real personal-save source), LE-127 (physical Android device) and LE-128 (formal course/release gate) are closed for
-current scope with unmet evidence waived, not satisfied. LE-124 is now independent and uses isolated synthetic save
-data. LE-110/116 and LE-112/115/129 are closed or cancelled under the no-trial and NO-GO decisions. LE-123 is closed by
-the user's decision not to conduct learner trials; no sessions or findings exist. LE-126 is closed by scope waiver, not
-implementation or learning evidence; the twelve listening/speaking rows remain `Gap` and full-course completion is not
-claimed. Android compatibility, learner outcomes, course completion and release readiness remain unverified; they are
-limitations, not current user actions.
+19 December 2026 · LE-138 B1 route expansion: the next six draft B1 units in catalogue order—`b1.word-deadlines`,
+`b1.phrasal-arrangements`, `b1.project-brief`, `b1.reported-update`, `b1.used-to` and `b1.travel-repair`—are now
+structurally `validated` in `Curriculum.json` and registered in `Build-Content.py`. Content validation passed at 145
+units / 3,194 exercises (88 draft, 33 validated, 24 reviewed); validator tests passed **31/31**, and the audit reports
+B1 at 13 draft, 14 validated and 10 reviewed (24/37 non-draft). Unity `7000.0.0b2` recompiled `up_to_date`; focused
+route eligibility tests passed **7/7**, confirming the first 12 eligible B1 IDs in catalogue order. This is structural
+route availability only, not B1/course completion or proficiency evidence. Editor Play, Player build, device checks and
+learner trials were not run; see `VALIDATION.md`.
 
-## Active status
+19 December 2026 · LE-137 B1 route publication: the first six draft B1 units in catalogue order—`b1.duration`,
+`b1.conditions`, `b1.messages`, `b1.phrasal-actions`, `b1.phrasal-work` and `b1.collocations`—are now structurally
+`validated` in `Curriculum.json` and registered in `Build-Content.py`. Content validation passed at 145 units / 3,194
+exercises (94 draft, 27 validated, 24 reviewed); validator tests passed **31/31**, and the course audit reports B1 at
+19 draft, 8 validated and 10 reviewed (18/37 non-draft). Unity `7000.0.0b2` recompiled `up_to_date`; focused route
+eligibility tests passed **7/7** against the imported resource. This is structural route availability only, not B1/course
+completion or proficiency evidence. No Player build, Editor Play, device check or learner trial was run; see
+`VALIDATION.md`.
+
+19 December 2026 · LE-136 mapped Reading/Writing practice: added two authored exercises for each of the 12 A1–B2
+Reading, Written Production and Written Interaction outcomes, bringing each to four mapped exercises in four distinct
+stable contexts. Reading stays in the Reading channel; writing uses typed open responses. The regenerated curriculum and
+mapping manifest passed content validation (145 units / 3,194 exercises, 100 draft, 21 validated, 24 reviewed),
+`Test-ContentValidator.py` passed **31/31**, and the audit reported four contexts for all 12 outcomes. Unity
+`7000.0.0b2` recompiled `up_to_date`; focused `SkillCatalogIndexTests` passed **16/16**. Editor Play loaded
+`Boot` → `App` and returned to clean `Boot`; Console ground truth was 0 current errors and warnings. The 12 rows remain
+`Partial`, the 12 Listening/Spoken outcomes remain `Gap`, and this is not learner, proficiency, course-completion or
+release-readiness evidence. No Player build or device check was run; see `VALIDATION.md`.
+
+19 December 2026 · LE-135 A2 route expansion: the first six draft A2 units in catalogue order—`a2.past`,
+`a2.last-weekend`, `a2.past-continuous`, `a2.plans`, `a2.invitations` and `a2.experience`—are now structurally
+`validated` in `Curriculum.json` and the `Build-Content.py` authoring source. Their IDs and authored answers were left
+unchanged. Content validation passed at 145 units / 3,170 exercises (100 draft, 21 validated, 24 reviewed), validator
+tests passed **31/31**, and the A2 course audit reports 22 draft, 13 validated and 3 reviewed (16/38 non-draft). Unity
+`7000.0.0b2` recompiled without errors; focused route-eligibility tests passed **6/6** and read the imported resource.
+Console ground truth showed 0 current errors and 58 warnings before and after the test run. Editor Play, Player build,
+and device checks were not run; see `VALIDATION.md`. This is structural route availability only, not A2/course
+completion, proficiency evidence or release readiness. LE-136 was the next priority at this closeout.
 
 19 December 2026 · LE-134 A1 starter publication: the five first draft units in route order are now `validated` in both
 `Curriculum.json` and the `Build-Content.py` authoring source. Content validation passed at 145 units / 3,170 exercises
@@ -90,8 +97,8 @@ findings or user-validation claims exist; LE-110 and LE-116 were later cancelled
 `docs/GDD.md` and obsolete volume/audio budget was replaced with a current matrix inventory; its current report is not a
 course-completion verdict.
 
-19 December 2026 · LE-125 content-task scope is closed: each A1–B2 Reading, Written Production and Written Interaction
-outcome has two mapped exercises in two distinct contexts and the content validator/course audit pass. Mapped reading
+19 December 2026 · LE-125 content-task scope was closed with two mapped exercises in two distinct contexts for each
+A1–B2 Reading, Written Production and Written Interaction outcome; LE-136 later expanded each to four contexts. Mapped reading
 tasks keep the source passage separate from the question and use Reading evidence. A2 prompts combine two practical
 details (price plus extra charge; route turn plus landmark); B1 prompts include main-point synthesis and
 required-versus-optional details; B2 prompts synthesize two audiences' needs and draw a conclusion bounded by the stated
@@ -350,17 +357,4 @@ documentation-only decision.
 | T27 | B1/B2 content packs                         | T23–T26     | Блоки по 6 уроков, покрытие бытовых и рабочих задач                                                                                                                                                               |
 | T28 | Optional AI/ASR feasibility                 | T23         | LE-111/114/118 NO-GO decisions; LE-112/115 closed for current scope, LE-113 and LE-117 outside the active queue                                                                                                    |
 
-## Definition of Done
-
-Компилируется на целевой версии Unity; новые Core и Application тесты проходят; старые данные не потеряны; UI не
-содержит missing bindings и hardcoded строк вне content; обычная сборка работает; ошибки и отмена обработаны; обновлены
-docs, agent перечисляет изменённые файлы и невыполненные проверки. Если тесты/Unity недоступны агенту, прямо указать, не
-заявлять success.
-
-## Как проверять результат самому
-
-Проверять изменения автоматическими и техническими сценариями с изолированными тестовыми данными; результаты и
-ограничения записывать в `VALIDATION.md`. Реальные learner trials, participant sessions и session diaries исключены из
-текущего scope: не проводить их, не запрашивать такие findings и не выводить интерес, усталость или delayed transfer
-из автотестов. Улучшать контент по approved outcome matrix и установленным продуктовым требованиям, не по выдуманным
-пользовательским наблюдениям.
+</details>

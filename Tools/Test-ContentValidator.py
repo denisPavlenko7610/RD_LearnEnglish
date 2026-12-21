@@ -1,8 +1,12 @@
 import copy
 import importlib.util
+import json
 import unittest
 from pathlib import Path
+from runpy import run_path
+from unittest.mock import patch
 
+from CurriculumBuild import merge_units
 from ContentV1CCommunication import build_v1c_communication
 from ContentV1DAppliedB2 import build_v1d_applied_b2
 
@@ -18,6 +22,22 @@ PLACEMENT_SPEC.loader.exec_module(PLACEMENT)
 
 
 class ContentValidatorFixtureTests(unittest.TestCase):
+    def test_full_build_preserves_checked_in_catalogue(self):
+        build = run_path(str(ROOT / 'Tools/Build-Content.py'))
+        with patch('builtins.print'):
+            rebuilt = build['build_curriculum'](copy.deepcopy(self.curriculum))
+        self.assertTrue(rebuilt == self.curriculum, 'Full build differs from the checked-in catalogue')
+
+    def test_generated_unit_cannot_drop_existing_exercise(self):
+        existing = {
+            'id': 'sample',
+            'level': 'A1',
+            'exercises': [{'id': 'sample.01'}, {'id': 'sample.02'}],
+        }
+        generated = dict(existing, exercises=[{'id': 'sample.01'}])
+        with self.assertRaisesRegex(ValueError, r'sample\.02'):
+            merge_units([existing], [generated])
+
     @classmethod
     def setUpClass(cls):
         resources = ROOT / 'Assets/_Project/Content/Resources'
@@ -249,7 +269,7 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Unknown mission status'):
             VALIDATOR.validate_mission_content(missions, copy.deepcopy(self.skills))
 
-    def test_v1c_builder_adds_six_eight_card_lessons_without_vocab_targets(self):
+    def test_v1c_builder_adds_six_lessons_with_expected_card_counts_without_vocab_targets(self):
         units = []
         build_v1c_communication(units)
 
@@ -264,12 +284,19 @@ class ContentValidatorFixtureTests(unittest.TestCase):
                 'b2.summarize-discussion',
             }
         )
+        expected_exercise_counts = {
+            unit['id']: 10 if unit['id'] == 'b2.write-clear-email' else 8
+            for unit in units
+        }
         for unit in units:
-            self.assertEqual(len(unit['exercises']), 8, unit['id'])
+            self.assertEqual(len(unit['exercises']), expected_exercise_counts[unit['id']], unit['id'])
             self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in unit['exercises']), unit['id'])
             self.assertTrue(all(exercise['answers'] for exercise in unit['exercises']), unit['id'])
+        email_unit = next(unit for unit in units if unit['id'] == 'b2.write-clear-email')
+        email_ids = {exercise['id'] for exercise in email_unit['exercises']}
+        self.assertTrue({'b2.write-clear-email.09', 'b2.write-clear-email.10'}.issubset(email_ids))
 
-    def test_v1d_builder_adds_six_eight_card_applied_b2_lessons(self):
+    def test_v1d_builder_adds_six_applied_b2_lessons_with_expected_card_counts(self):
         units = []
         build_v1d_applied_b2(units)
 
@@ -284,21 +311,33 @@ class ContentValidatorFixtureTests(unittest.TestCase):
                 'b2.disagree-with-evidence',
             }
         )
+        expected_exercise_counts = {
+            unit['id']: 12 if unit['id'] == 'b2.weigh-trade-offs' else 8
+            for unit in units
+        }
         for unit in units:
             self.assertEqual(unit['level'], 'B2', unit['id'])
-            self.assertEqual(len(unit['exercises']), 8, unit['id'])
+            self.assertEqual(len(unit['exercises']), expected_exercise_counts[unit['id']], unit['id'])
             self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in unit['exercises']), unit['id'])
             self.assertTrue(all(exercise['answers'] for exercise in unit['exercises']), unit['id'])
+        trade_off_unit = next(unit for unit in units if unit['id'] == 'b2.weigh-trade-offs')
+        trade_off_ids = {exercise['id'] for exercise in trade_off_unit['exercises']}
+        self.assertTrue({
+                            'b2.weigh-trade-offs.09',
+                            'b2.weigh-trade-offs.10',
+                            'b2.weigh-trade-offs.11',
+                            'b2.weigh-trade-offs.12',
+                        }.issubset(trade_off_ids))
 
     def test_v1d_missions_are_reviewed_and_have_distinct_transfer_contexts(self):
         entries = [
             entry for entry in self.missions['entries']
             if entry['mission']['id'].startswith('mission.b2.')
-            and entry['mission']['id'] in {
-                'mission.b2.shared-report-options',
-                'mission.b2.empty-filter-code-review',
-                'mission.b2.setup-guide-release-review',
-            }
+               and entry['mission']['id'] in {
+                   'mission.b2.shared-report-options',
+                   'mission.b2.empty-filter-code-review',
+                   'mission.b2.setup-guide-release-review',
+               }
         ]
         self.assertEqual(len(entries), 3)
         transfers = {

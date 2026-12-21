@@ -9,22 +9,34 @@ LEVELS = ('A1', 'A2', 'B1', 'B2')
 OUTCOME_AREAS = ('R', 'L', 'SP', 'SI', 'WP', 'WI')
 OUTCOME_PATTERN = re.compile(r'^\|\s*((?:A1|A2|B1|B2)-(?:R|L|SP|SI|WP|WI))\s*\|', re.M)
 WRITTEN_OUTCOME_SKILLS = {
-    'A1-WI': ('chunk:write-a1-short-message', ('a1.rainy-walk.06', 'a1.rainy-walk.08')),
-    'A2-WI': ('chunk:write-a2-practical-message', ('a2.missing-keys.08', 'a2.neighbourhood-picnic.08')),
-    'B1-WI': ('chunk:write-b1-message-reply', ('b1.neighbour-project.06', 'b1.neighbour-project.08')),
-    'B2-WI': ('chunk:write-b2-exchange-reply', ('b2.write-clear-email.06', 'b2.write-clear-email.08')),
+    'A1-WI': ('chunk:write-a1-short-message', (
+        'a1.rainy-walk.06', 'a1.rainy-walk.08', 'a1.rainy-walk.17', 'a1.rainy-walk.18')),
+    'A2-WI': ('chunk:write-a2-practical-message', (
+        'a2.missing-keys.08', 'a2.neighbourhood-picnic.08', 'a2.missing-keys.12', 'a2.neighbourhood-picnic.12')),
+    'B1-WI': ('chunk:write-b1-message-reply', (
+        'b1.neighbour-project.06', 'b1.neighbour-project.08', 'b1.neighbour-project.13', 'b1.neighbour-project.14')),
+    'B2-WI': ('chunk:write-b2-exchange-reply', (
+        'b2.write-clear-email.06', 'b2.write-clear-email.08', 'b2.write-clear-email.09', 'b2.write-clear-email.10')),
 }
 READING_OUTCOME_SKILLS = {
-    'A1-R': ('chunk:read-a1-simple-notices', ('a1.rainy-walk.09', 'a1.rainy-walk.10')),
-    'A2-R': ('chunk:read-a2-practical-texts', ('a2.shop-for-items.04', 'a2.ask-directions.04')),
-    'B1-R': ('chunk:read-b1-factual-work-texts', ('b1.cv-profile.04', 'b1.work-requirements.04')),
-    'B2-R': ('chunk:read-b2-detailed-work-texts', ('b2.weigh-trade-offs.04', 'b2.disagree-with-evidence.04')),
+    'A1-R': ('chunk:read-a1-simple-notices', (
+        'a1.rainy-walk.09', 'a1.rainy-walk.10', 'a1.rainy-walk.13', 'a1.rainy-walk.14')),
+    'A2-R': ('chunk:read-a2-practical-texts', (
+        'a2.shop-for-items.04', 'a2.ask-directions.04', 'a2.missing-keys.10', 'a2.neighbourhood-picnic.10')),
+    'B1-R': ('chunk:read-b1-factual-work-texts', (
+        'b1.cv-profile.04', 'b1.work-requirements.04', 'b1.neighbour-project.09', 'b1.neighbour-project.10')),
+    'B2-R': ('chunk:read-b2-detailed-work-texts', (
+        'b2.weigh-trade-offs.04', 'b2.disagree-with-evidence.04', 'b2.weigh-trade-offs.09', 'b2.weigh-trade-offs.10')),
 }
 WRITTEN_PRODUCTION_OUTCOME_SKILLS = {
-    'A1-WP': ('chunk:write-a1-simple-description', ('a1.rainy-walk.11', 'a1.rainy-walk.12')),
-    'A2-WP': ('chunk:write-a2-familiar-account', ('a2.missing-keys.09', 'a2.neighbourhood-picnic.09')),
-    'B1-WP': ('chunk:write-b1-connected-text', ('b1.cv-profile.08', 'b1.work-experience.08')),
-    'B2-WP': ('chunk:write-b2-practical-recommendation', ('b2.weigh-trade-offs.06', 'b2.weigh-trade-offs.08')),
+    'A1-WP': ('chunk:write-a1-simple-description', (
+        'a1.rainy-walk.11', 'a1.rainy-walk.12', 'a1.rainy-walk.15', 'a1.rainy-walk.16')),
+    'A2-WP': ('chunk:write-a2-familiar-account', (
+        'a2.missing-keys.09', 'a2.neighbourhood-picnic.09', 'a2.missing-keys.11', 'a2.neighbourhood-picnic.11')),
+    'B1-WP': ('chunk:write-b1-connected-text', (
+        'b1.cv-profile.08', 'b1.work-experience.08', 'b1.neighbour-project.11', 'b1.neighbour-project.12')),
+    'B2-WP': ('chunk:write-b2-practical-recommendation', (
+        'b2.weigh-trade-offs.06', 'b2.weigh-trade-offs.08', 'b2.weigh-trade-offs.11', 'b2.weigh-trade-offs.12')),
 }
 
 
@@ -85,12 +97,15 @@ def check_written_outcome_mappings(matrix):
 
         skill_mappings = [mapping for mapping in mappings if mapping.get('skillId') == skill_id]
         actual_exercise_ids = {mapping.get('exerciseId') for mapping in skill_mappings}
-        if actual_exercise_ids != set(expected_exercise_ids):
-            problems.append(f'{outcome_id}: mapped exercises {sorted(actual_exercise_ids)} != {sorted(expected_exercise_ids)}')
+        missing_exercise_ids = set(expected_exercise_ids) - actual_exercise_ids
+        if missing_exercise_ids:
+            problems.append(f'{outcome_id}: missing expected mapped exercises {sorted(missing_exercise_ids)}')
 
         context_ids = [mapping.get('contextId') for mapping in skill_mappings]
-        if len(context_ids) != 2 or len(set(context_ids)) != 2 or any(not context_id for context_id in context_ids):
-            problems.append(f'{outcome_id}: expected two distinct stable context IDs, got {context_ids}')
+        if (len(context_ids) < 4 or len(set(context_ids)) != len(context_ids) or
+                any(not context_id or not re.fullmatch(r'[a-z0-9][a-z0-9._-]*', context_id)
+                    for context_id in context_ids)):
+            problems.append(f'{outcome_id}: expected at least four distinct stable context IDs, got {context_ids}')
 
         for mapping in skill_mappings:
             exercise_id = mapping.get('exerciseId')
@@ -133,12 +148,15 @@ def check_reading_outcome_mappings(matrix):
 
         skill_mappings = [mapping for mapping in mappings if mapping.get('skillId') == skill_id]
         actual_exercise_ids = {mapping.get('exerciseId') for mapping in skill_mappings}
-        if actual_exercise_ids != set(expected_exercise_ids):
-            problems.append(f'{outcome_id}: mapped exercises {sorted(actual_exercise_ids)} != {sorted(expected_exercise_ids)}')
+        missing_exercise_ids = set(expected_exercise_ids) - actual_exercise_ids
+        if missing_exercise_ids:
+            problems.append(f'{outcome_id}: missing expected mapped exercises {sorted(missing_exercise_ids)}')
 
         context_ids = [mapping.get('contextId') for mapping in skill_mappings]
-        if len(context_ids) != 2 or len(set(context_ids)) != 2 or any(not context_id for context_id in context_ids):
-            problems.append(f'{outcome_id}: expected two distinct stable context IDs, got {context_ids}')
+        if (len(context_ids) < 4 or len(set(context_ids)) != len(context_ids) or
+                any(not context_id or not re.fullmatch(r'[a-z0-9][a-z0-9._-]*', context_id)
+                    for context_id in context_ids)):
+            problems.append(f'{outcome_id}: expected at least four distinct stable context IDs, got {context_ids}')
 
         for mapping in skill_mappings:
             exercise_id = mapping.get('exerciseId')
@@ -186,12 +204,15 @@ def check_written_production_outcome_mappings(matrix):
 
         skill_mappings = [mapping for mapping in mappings if mapping.get('skillId') == skill_id]
         actual_exercise_ids = {mapping.get('exerciseId') for mapping in skill_mappings}
-        if actual_exercise_ids != set(expected_exercise_ids):
-            problems.append(f'{outcome_id}: mapped exercises {sorted(actual_exercise_ids)} != {sorted(expected_exercise_ids)}')
+        missing_exercise_ids = set(expected_exercise_ids) - actual_exercise_ids
+        if missing_exercise_ids:
+            problems.append(f'{outcome_id}: missing expected mapped exercises {sorted(missing_exercise_ids)}')
 
         context_ids = [mapping.get('contextId') for mapping in skill_mappings]
-        if len(context_ids) != 2 or len(set(context_ids)) != 2 or any(not context_id for context_id in context_ids):
-            problems.append(f'{outcome_id}: expected two distinct stable context IDs, got {context_ids}')
+        if (len(context_ids) < 4 or len(set(context_ids)) != len(context_ids) or
+                any(not context_id or not re.fullmatch(r'[a-z0-9][a-z0-9._-]*', context_id)
+                    for context_id in context_ids)):
+            problems.append(f'{outcome_id}: expected at least four distinct stable context IDs, got {context_ids}')
 
         for mapping in skill_mappings:
             exercise_id = mapping.get('exerciseId')

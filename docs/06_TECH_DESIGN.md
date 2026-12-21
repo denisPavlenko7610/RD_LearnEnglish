@@ -1,18 +1,23 @@
 # 06. Technical Design
 
-## Архитектурное решение
+## Runtime architecture
 
-Сохранить текущие asmdef и зависимости. Core — чистый C#, Application — оркестрация, Infrastructure — адаптеры Unity и сохранения, Presentation — UI Toolkit, Bootstrap — composition root. Не внедрять ECS, EventBus, глобальный service locator, VContainer исключительно ради этого приложения; текущий явный composition root достаточен. Если в полном проекте DI уже используется, не дублировать.
+Core contains pure C# learning and review rules. Application runs sessions through repository ports. Infrastructure
+adapts those ports to RD.Save and platform services. Presentation binds authored UI Toolkit controls. Bootstrap
+directly constructs dependencies and opens App through RD.SceneFlow.
 
 ```text
 Bootstrap -> Presentation, Application, Infrastructure, Core
-Presentation -> Application, Core
-Infrastructure -> Application contracts, Core, RD.Save/Audio/Localization, Unity Mobile Notifications
+Presentation -> Application, Core, RD.Localization
+Infrastructure -> Application, Core, RD.Save, RD.Audio, RD.Localization, Unity Mobile Notifications
 Application -> Core
-Core -> System only
+Core -> System
 ```
 
-Распределить `EverydayView` постепенно: TodayPresenter, PracticePresenter, SessionPresenter, MissionPresenter, VocabularyPresenter, ProgressPresenter, SettingsPresenter. Вид отвечает за отображение и ввод; presenter переводит UI-действие в application command; Core не знает UI. Не переносить весь view в одном PR.
+`EverydayView` owns the document and binds screen interactions. Navigation, settings, practice and exercise
+bindings are grouped with their corresponding screens. `LessonSession` retains the learning state machine.
+`LessonSession.Persistence.cs` owns checkpoint restoration and persistence coordination. `SessionBudget` tracks
+active time. Boot resolves competing saved checkpoints before opening App.
 
 ## Модель данных
 

@@ -181,7 +181,7 @@ def skill_cards(choice, gap, translate, read, dialogue_prompt):
              ['9', 'nine'], 'Номер назван после слова number.',
              'Диктор говорит: The next bus to the station is number nine. Нужная цифра — 9.',
              transcript='The next bus to the station is number nine. It leaves at ten past two.', transfer=True),
-        card(25, 'Прочитайте реплику водителя',
+        card(25, 'Поймите реплику водителя',
              'Вы едете в музей. Водитель говорит, где нужно выйти. Укажите по-английски название остановки.',
              ['River Road'], 'Ищите название сразу после get off at.',
              'Get off at River Road означает «выйдите на остановке River Road».',

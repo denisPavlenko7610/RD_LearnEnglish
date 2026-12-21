@@ -150,59 +150,16 @@ namespace LearnEnglish
 				LocalProfileDiagnostics.LogLearningActivity(skillProfile);
 
 				bool skillCheckpointUnavailable = skillRepository.CheckpointUnavailable;
-			SessionCheckpoint skillCheckpoint = skillCheckpointUnavailable ? null : skillProfile.sessionCheckpoint;
-			bool checkpointConflict = false;
-			try
-			{
-				if (skillCheckpoint != null)
-					ValidateSkillCheckpoint(skillCheckpoint, curriculum, skillIndex, missionSessionFactory);
-			}
-			catch (ArgumentException)
-			{
-				checkpointConflict = true;
-				skillCheckpoint = null;
-			}
-
-			SessionCheckpoint checkpoint = saveState.checkpoint;
-			if (checkpoint != null)
-			{
-				try
-				{
-					ValidateSkillCheckpoint(checkpoint, curriculum, skillIndex, missionSessionFactory);
-				}
-				catch (ArgumentException)
-				{
-					checkpointConflict = true;
-					checkpoint = null;
-				}
-			}
-
-			bool checkpointInSkillProfile = false;
-			bool checkpointUnavailable = saveState.checkpointUnavailable || skillCheckpointUnavailable;
-			if (!checkpointUnavailable && checkpoint != null && skillCheckpoint != null)
-			{
-				if (checkpoint.plan.id != skillCheckpoint.plan.id)
-					checkpointConflict = true;
-				else if (checkpoint.cursor == skillCheckpoint.cursor &&
-					JsonUtility.ToJson(checkpoint) != JsonUtility.ToJson(skillCheckpoint))
-					checkpointConflict = true;
-				else if (skillCheckpoint.cursor > checkpoint.cursor)
-				{
-					checkpoint = skillCheckpoint;
-					checkpointInSkillProfile = true;
-				}
-			}
-			else if (!checkpointUnavailable && skillCheckpoint != null)
-			{
-				checkpoint = skillCheckpoint;
-				checkpointInSkillProfile = true;
-			}
-
-			checkpointUnavailable |= checkpointConflict;
-			if (checkpointUnavailable)
-				checkpoint = null;
-
-			await sceneFlow.ChangeSceneAsync(AppSceneId, destroyCancellationToken);
+				var (checkpoint, checkpointInSkillProfile, checkpointConflict) = ResolveCheckpoint(
+					saveState.checkpoint,
+					saveState.checkpointUnavailable,
+					skillProfile.sessionCheckpoint,
+					skillCheckpointUnavailable,
+					curriculum,
+					skillIndex,
+					missionSessionFactory
+				);
+				await sceneFlow.ChangeSceneAsync(AppSceneId, destroyCancellationToken);
 				if (!this)
 					return;
 
@@ -326,6 +283,71 @@ namespace LearnEnglish
 		{
 			if (Resources.Load<TextAsset>(resourceName) == null)
 				throw new InvalidOperationException("Content pack '" + packId + "' is missing variant resource '" + resourceName + "'.");
+		}
+
+		private static (SessionCheckpoint Checkpoint, bool InSkillProfile, bool Conflict) ResolveCheckpoint(
+			SessionCheckpoint savedCheckpoint,
+			bool profileCheckpointUnavailable,
+			SessionCheckpoint savedSkillCheckpoint,
+			bool skillCheckpointUnavailable,
+			Curriculum curriculum,
+			SkillCatalogIndex skillIndex,
+			MissionSessionFactory missionSessionFactory
+		)
+		{
+			SessionCheckpoint skillCheckpoint = skillCheckpointUnavailable ? null : savedSkillCheckpoint;
+			bool checkpointConflict = false;
+			try
+			{
+				if (skillCheckpoint != null)
+					ValidateSkillCheckpoint(skillCheckpoint, curriculum, skillIndex, missionSessionFactory);
+			}
+			catch (ArgumentException)
+			{
+				checkpointConflict = true;
+				skillCheckpoint = null;
+			}
+
+			SessionCheckpoint checkpoint = savedCheckpoint;
+			if (checkpoint != null)
+			{
+				try
+				{
+					ValidateSkillCheckpoint(checkpoint, curriculum, skillIndex, missionSessionFactory);
+				}
+				catch (ArgumentException)
+				{
+					checkpointConflict = true;
+					checkpoint = null;
+				}
+			}
+
+			bool checkpointInSkillProfile = false;
+			bool checkpointUnavailable = profileCheckpointUnavailable || skillCheckpointUnavailable;
+			if (!checkpointUnavailable && checkpoint != null && skillCheckpoint != null)
+			{
+				if (checkpoint.plan.id != skillCheckpoint.plan.id)
+					checkpointConflict = true;
+				else if (checkpoint.cursor == skillCheckpoint.cursor &&
+					JsonUtility.ToJson(checkpoint) != JsonUtility.ToJson(skillCheckpoint))
+					checkpointConflict = true;
+				else if (skillCheckpoint.cursor > checkpoint.cursor)
+				{
+					checkpoint = skillCheckpoint;
+					checkpointInSkillProfile = true;
+				}
+			}
+			else if (!checkpointUnavailable && skillCheckpoint != null)
+			{
+				checkpoint = skillCheckpoint;
+				checkpointInSkillProfile = true;
+			}
+
+			checkpointUnavailable |= checkpointConflict;
+			if (checkpointUnavailable)
+				checkpoint = null;
+
+			return (checkpoint, checkpointInSkillProfile, checkpointConflict);
 		}
 
 		private static void ValidateSkillCheckpoint(

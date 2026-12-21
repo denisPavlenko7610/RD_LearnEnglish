@@ -71,6 +71,34 @@ def build_a1_rainy_walk(units):
                     ['I walk carefully on the wet path.', 'I walk slowly on the wet path.'],
                     'Назовите место и осторожное действие.',
                     'Оба варианта описывают безопасное действие на мокрой тропинке.')
+    k.read('Community garden notice\nThe tool shed opens at 9:00 on Saturday. Return borrowed gloves to the blue box.',
+           'What time does the tool shed open?', ['9:00', 'at 9:00', 'nine'],
+           'Найдите время после opens at.',
+           'Сарай открывается в 9:00.', as_reading_source=True)
+    k.read('Library message\nThe reading group meets in Room 2 on Thursday. Bring one book to share.',
+           'Where does the group meet?', ['Room 2', 'in Room 2'],
+           'Найдите место после meets in.',
+           'Группа встречается в Room 2.', as_reading_source=True)
+    k.open_response(WRITE,
+                    'Write one sentence about a place you visit after work. Say what you do there.',
+                    ['I go to the library after work to read.', 'After work, I visit the library and read.'],
+                    'Назовите место и простое действие после работы.',
+                    'Оба варианта описывают посещение библиотеки после работы.')
+    k.open_response(WRITE,
+                    'Write one sentence about your morning routine and include a time.',
+                    ['I have breakfast at seven in the morning.', 'I eat breakfast at seven every morning.'],
+                    'Назовите обычное утреннее действие и время.',
+                    'Оба варианта описывают завтрак в семь утра.')
+    k.open_response(WRITE,
+                    'A neighbour writes: “Can you return my library book today?” Write a short reply: say yes, name when you can return it, and thank them.',
+                    ['Yes, I can return it at four. Thanks for asking.', 'I can take it back at four today. Thank you.'],
+                    'Подтвердите действие, назовите время и поблагодарите.',
+                    'Оба варианта подтверждают возврат книги сегодня в четыре.')
+    k.open_response(WRITE,
+                    'A friend writes: “Would you like to join the reading group on Friday?” Write a short reply: accept and say what time you can meet.',
+                    ['Thanks, I would like to join. I can meet at six on Friday.', 'Yes, I can come to the reading group at six. Thank you.'],
+                    'Примите приглашение и укажите время встречи.',
+                    'Оба варианта принимают приглашение на пятницу в шесть.')
     k.create(units, 'A1', 'Зонт для дождливой прогулки',
              'Взять подходящую вещь в дождливый день и сообщить о готовности.',
              'Present Simple описывает привычку или инструкцию, а Present Continuous — происходящее сейчас или план на сегодня. Because связывает предмет с причиной.\n\n'
@@ -202,6 +230,23 @@ def build_a2_missing_keys(units):
                      'I checked the hallway bag. I will check my coat next.'],
                     'Назовите одну проверенную вещь и следующий конкретный шаг.',
                     'Первое предложение сообщает, что проверено; второе — следующий шаг.')
+    k.read('Apartment repair desk notice\nThe repair desk is open from 14:00 to 17:00 on Tuesday. Bring your receipt; no appointment is needed.',
+           'What should you bring, and when is the desk open?',
+           ['a receipt; from 14:00 to 17:00 on Tuesday', 'your receipt; Tuesday from two to five'],
+           'Найдите предмет после Bring и часы работы.',
+           'Нужно взять чек; стойка открыта во вторник с 14:00 до 17:00.', as_reading_source=True)
+    k.open_response(WRITE,
+                    'Write a short account about looking for a lost library card. Facts: you checked your coat on Monday, then asked at the front desk.',
+                    ['I could not find my library card on Monday, so I checked my coat. Then I asked at the front desk.',
+                     'I lost my library card on Monday. I checked my coat and then asked at the front desk.'],
+                    'Свяжите потерю карты с двумя последовательными действиями.',
+                    'Оба варианта сообщают о проверке пальто и вопросе на стойке.')
+    k.open_response(WRITE,
+                    'A neighbour writes: “I found a key with a blue tag near the front door. Is it yours?” Reply: confirm it is yours, ask them to leave it at the front desk, and thank them.',
+                    ['Yes, that is my key. Could you leave it at the front desk, please? Thanks for finding it.',
+                     'I think it is mine; it has a blue tag. Please leave it at reception. Thank you.'],
+                    'Подтвердите ключ, назовите место и поблагодарите.',
+                    'Оба ответа подтверждают ключ с синей меткой и просят оставить его на стойке.')
     k.create(units, 'A2', 'Ключи пропали',
              'Поискать потерянную вещь и аккуратно сообщить о возможных местах.',
              'Past Simple подходит для завершённого действия при поиске. Might, could и may показывают предположение, а не подтверждённый факт. Если место неизвестно, назовите следующий практический шаг.\n\n'
@@ -258,6 +303,22 @@ def build_a2_picnic_plan(units):
                      'The picnic will be in the park if the weather is good. If it rains, we can meet in the community room.'],
                     'Сначала назовите основное место, затем запасной вариант.',
                     'Оба варианта связывают место встречи с понятным планом на случай дождя.')
+    k.read('Bus service update\nBus 12 stops at Market Street every twenty minutes until 18:00. After 18:00, use bus 8.',
+           'Which bus should you take after 18:00?', ['bus 8', 'Bus 8'],
+           'Найдите указание, которое начинается с After 18:00.',
+           'После 18:00 нужно ехать на автобусе 8.', as_reading_source=True)
+    k.open_response(WRITE,
+                    'Write two connected sentences about a picnic changed by rain. Facts: the group moved to the community room; Maya brought lemonade.',
+                    ['It rained, so we moved the picnic to the community room. Maya brought lemonade.',
+                     'Because it rained, we had the picnic in the community room. Maya brought lemonade.'],
+                    'Назовите причину смены места и что принесла Maya.',
+                    'Оба варианта связывают дождь, запасное место и напиток Maya.')
+    k.open_response(WRITE,
+                    'Maya writes: “Can you bring cups and plates to the picnic on Sunday? We will meet at one.” Reply: confirm you can bring plates, offer cups too, and confirm the time.',
+                    ['Yes, I can bring plates and cups on Sunday. See you at one.',
+                     'I will bring the plates and some cups. I will meet you at one on Sunday.'],
+                    'Подтвердите две вещи и время встречи.',
+                    'Оба ответа подтверждают принадлежности и воскресную встречу в час.')
     k.create(units, 'A2', 'План пикника с запасным вариантом',
              'Договориться о пикнике и понятном плане на случай дождя.',
              'First Conditional описывает реальное условие в будущем: if + Present Simple, will + base verb. Хороший план называет основное место, погодное условие и запасной вариант.\n\n'
@@ -357,6 +418,43 @@ def build_b1_neighbour_project(units):
                      'I understand. We should also check how many people the room can hold before we make the booking.'],
                     'Отреагируйте на мнение и предложите проверку до окончательного решения.',
                     'Варианты сохраняют чужую точку зрения и добавляют проверяемый следующий шаг.')
+    k.read('Community repair session\nThe group will use the library workshop on Tuesday because the community room is being painted. The library has one worktable for six people. Volunteers should ask the coordinator before bringing larger items.',
+           'Why will the group meet at the library, and what should volunteers check before bringing?',
+           ['the community room is being painted; ask the coordinator about larger items',
+            'because the community room is being painted; whether larger items are allowed'],
+           'Соедините причину смены места с ограничением для больших предметов.',
+           'Комнату красят; перед тем как принести крупные предметы, нужно спросить координатора.',
+           as_reading_source=True)
+    k.read('Garden project update\nThe team cleared the path and labelled the seed boxes on Saturday. The water supply check is scheduled for Friday. The coordinator will confirm the planting day after the check.',
+           'Which part of the plan is still unconfirmed, and what will the coordinator wait for?',
+           ['the planting day; the water supply check',
+            'when planting will happen; the Friday water supply check'],
+           'Найдите, что будет подтверждено после проверки в пятницу.',
+           'День посадки объявят после проверки водоснабжения.', as_reading_source=True)
+    k.open_response(WRITE,
+                    'Write a connected two- or three-sentence update for garden volunteers. Facts: the compost delivery is delayed until Friday; volunteers can prepare the beds on Thursday; the coordinator will confirm the planting time after delivery.',
+                    ['The compost will arrive on Friday, so we can prepare the beds on Thursday. The coordinator will confirm the planting time after the delivery.',
+                     'The compost delivery is delayed until Friday. We can prepare the beds on Thursday, and the coordinator will confirm when planting can start.'],
+                    'Сохраните перенос доставки, подготовку грядок и порядок подтверждения времени.',
+                    'Оба варианта используют только заданные факты и называют следующий шаг.')
+    k.open_response(WRITE,
+                    'Write a short connected notice for a community book swap. Facts: the room holds twenty people; register before Thursday; each visitor may bring up to five books. Explain why registration helps.',
+                    ['The room can hold twenty people, so please register by Thursday. Each visitor may bring up to five books, which will help us plan the tables.',
+                     'Please register before Thursday because the room has space for twenty people. You can bring up to five books, and registration will help us prepare the tables.'],
+                    'Укажите вместимость, срок регистрации, лимит книг и практическую причину.',
+                    'Оба варианта связывают регистрацию с планированием помещения.')
+    k.open_response(WRITE,
+                    'Alex writes in the garden chat: “Could we plant on Thursday morning?” Reply in two or three sentences: acknowledge the idea, explain that the compost arrives Friday, and suggest preparing the beds on Thursday before confirming planting.',
+                    ['That sounds like a good plan. The compost arrives on Friday, so we could prepare the beds on Thursday and confirm the planting time after delivery.',
+                     'Thursday morning could work for bed preparation. Since the compost arrives on Friday, let’s confirm the planting time after it gets here.'],
+                    'Признайте предложение, сообщите о доставке и предложите последовательный следующий шаг.',
+                    'Оба ответа реагируют на идею и не назначают посадку до доставки компоста.')
+    k.open_response(WRITE,
+                    'The community workshop coordinator asks: “Which volunteers can help with Friday setup?” Reply that you can help after six, ask to start setup at 18:30, and thank the coordinator.',
+                    ['I can help after six on Friday. Could we start setting up at 18:30? Thanks for organising this.',
+                     'I am free after 18:00 on Friday. Would 18:30 work for setup? Thank you for arranging it.'],
+                    'Сообщите доступность, предложите время и поблагодарите.',
+                    'Оба ответа сообщают о доступности после шести и предлагают начать в 18:30.')
     k.create(units, 'B1', 'План общего сада',
              'Обозначить ограничение и предложить проверку для общего проекта.',
              'I am concerned that мягко обозначает опасение. May, might и could говорят о возможной, а не подтверждённой проблеме. Практичный план включает проверку, запасной вариант и время начала.\n\n'

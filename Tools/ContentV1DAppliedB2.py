@@ -57,6 +57,32 @@ def build_weigh_trade_offs(units):
                     ['I would send a short PDF summary and keep the CSV export for people who need to filter the figures. Both can come from the same saved data, so the team can meet both needs without maintaining duplicate totals.'],
                     'Сравните, кому нужен обзор, кому нужна фильтрация и как избежать дублирования.',
                     'Это модель для сравнения ограничений и преимуществ; другие формулировки доступны для самостоятельной проверки.')
+    k.read('Community centre booking options\nThe shared calendar shows staff the latest room changes. A printed weekly schedule is easier for visitors to read, but staff must replace it when a booking changes. The centre already updates a shared calendar.',
+           'How can the centre keep one current record and give visitors a readable schedule?',
+           ['use the shared calendar as the current record and replace the printed schedule after changes',
+            'keep the shared calendar current and update the printed weekly schedule when bookings change'],
+           'Сопоставьте единый источник изменений с удобным расписанием для посетителей.',
+           'Общий календарь остаётся текущей записью, а печатное расписание обновляют при изменениях.',
+           as_reading_source=True)
+    k.read('Training plan review\nA short online module reaches staff on every shift, but the practice room is available only in the afternoon. Survey replies came from nine of twelve staff members; three evening staff have not replied. The coordinator will confirm the format after checking their availability.',
+           'What can the team conclude now, and what should it check before choosing a format?',
+           ['the online module reaches every shift; check the availability of the three evening staff who have not replied',
+            'an online module is available to all shifts, but the evening staff availability is still unknown'],
+           'Отделите известную доступность от мнения, которое ещё не получено.',
+           'Онлайн-модуль доступен всем сменам, но трое вечерних сотрудников ещё не ответили.',
+           as_reading_source=True)
+    k.open_response(WRITE,
+                    'The community centre records room bookings in a shared spreadsheet and on paper. Staff have found conflicting times, and there is no budget for new software. Write a recommendation to the coordinator. Include one booking record, a readable update for visitors and a practical check; do not claim one format suits everyone.',
+                    ['I recommend using the shared spreadsheet as the single booking record and printing a weekly schedule for visitors. This would avoid entering bookings twice; the coordinator could check the notice against the calendar each Monday.',
+                     'We could keep the spreadsheet as the current record and post a printed weekly copy for visitors. That should reduce conflicting entries, and the coordinator can review the update at the start of each week.'],
+                    'Свяжите единый источник с удобным обзором и назовите проверку.',
+                    'Оба варианта предлагают ограниченный процесс без новой программы и дублирующей записи.')
+    k.open_response(WRITE,
+                    'A small team receives maintenance requests by email. Same-day issues are hard to spot among routine requests, and the team already uses a shared spreadsheet. Write a recommendation. Include a way to flag urgency, who reviews it and how to check the process; do not propose new software.',
+                    ['I recommend adding an urgency field to the shared spreadsheet and asking the duty coordinator to review it each morning. The team could try this for two weeks and check whether any same-day request was missed.',
+                     'The team could label requests that need same-day action and have the coordinator review the list daily. After two weeks, they can check for missed urgent items before deciding whether to keep the process.'],
+                    'Предложите ограниченную правку, ответственного и проверку результата.',
+                    'Оба варианта используют существующую таблицу и предусматривают проверку после пробного периода.')
     k.create(units, 'B2', 'Взвесить преимущества и ограничения вариантов',
              'Сопоставить практические преимущества и ограничения вариантов и обосновать рекомендацию.',
              'Сравнивая варианты, называйте критерии, важные именно для этой ситуации: кому удобно читать, что можно проверить или отфильтровать и сколько поддержки потребуется. Не представляйте рекомендацию как универсально лучшую.\n\n'

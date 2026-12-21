@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using UnityEngine;
@@ -25,7 +26,7 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void BuiltInWrittenInteractionPracticeUsesTwoDistinctMappedContexts()
+		public void BuiltInWrittenInteractionPracticeUsesFourDistinctMappedContextsPerLevel()
 		{
 			var curriculumResource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
 			var skillResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource);
@@ -55,10 +56,30 @@ namespace LearnEnglish.Tests
 				"work.event-thread.attendee-deadline-reply");
 			AssertMappedContext(index, "b2.write-clear-email.08", "chunk:write-b2-exchange-reply",
 				"work.vendor-plan.installation-question");
+			AssertMappedContext(index, "a1.rainy-walk.17", "chunk:write-a1-short-message",
+				"home.neighbour.book-return-message");
+			AssertMappedContext(index, "a1.rainy-walk.18", "chunk:write-a1-short-message",
+				"community.reading-group.friday-confirmation");
+			AssertMappedContext(index, "a2.missing-keys.12", "chunk:write-a2-practical-message",
+				"home.neighbour.found-key-reply");
+			AssertMappedContext(index, "a2.neighbourhood-picnic.12", "chunk:write-a2-practical-message",
+				"leisure.picnic.shared-supplies-reply");
+			AssertMappedContext(index, "b1.neighbour-project.13", "chunk:write-b1-message-reply",
+				"community.garden.compost-delay-reply");
+			AssertMappedContext(index, "b1.neighbour-project.14", "chunk:write-b1-message-reply",
+				"community.workshop.volunteer-rota-reply");
+			AssertMappedContext(index, "b2.write-clear-email.09", "chunk:write-b2-exchange-reply",
+				"work.venue-thread.room-setup-confirmation");
+			AssertMappedContext(index, "b2.write-clear-email.10", "chunk:write-b2-exchange-reply",
+				"work.review-thread.checked-file-next-step");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-a1-short-message");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-a2-practical-message");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-b1-message-reply");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-b2-exchange-reply");
 		}
 
 		[Test]
-		public void BuiltInReadingPracticeUsesTwoDistinctMappedContextsPerLevel()
+		public void BuiltInReadingPracticeUsesFourDistinctMappedContextsPerLevel()
 		{
 			var curriculumResource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
 			var skillResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource);
@@ -88,10 +109,30 @@ namespace LearnEnglish.Tests
 				"work.reporting-options.csv-purpose", ExerciseMode.Reading);
 			AssertMappedContext(index, "b2.disagree-with-evidence.04", "chunk:read-b2-detailed-work-texts",
 				"work.readiness-check.evidence-limit", ExerciseMode.Reading);
+			AssertMappedContext(index, "a1.rainy-walk.13", "chunk:read-a1-simple-notices",
+				"leisure.community-garden.tool-shed-hours", ExerciseMode.Reading);
+			AssertMappedContext(index, "a1.rainy-walk.14", "chunk:read-a1-simple-notices",
+				"community.library.reading-group-room", ExerciseMode.Reading);
+			AssertMappedContext(index, "a2.missing-keys.10", "chunk:read-a2-practical-texts",
+				"home.apartment-repair.receipt-hours", ExerciseMode.Reading);
+			AssertMappedContext(index, "a2.neighbourhood-picnic.10", "chunk:read-a2-practical-texts",
+				"city.bus-service.after-six-route", ExerciseMode.Reading);
+			AssertMappedContext(index, "b1.neighbour-project.09", "chunk:read-b1-factual-work-texts",
+				"community.repair-session.library-access", ExerciseMode.Reading);
+			AssertMappedContext(index, "b1.neighbour-project.10", "chunk:read-b1-factual-work-texts",
+				"community.garden.update.planting-decision", ExerciseMode.Reading);
+			AssertMappedContext(index, "b2.weigh-trade-offs.09", "chunk:read-b2-detailed-work-texts",
+				"work.service-options.shared-schedule", ExerciseMode.Reading);
+			AssertMappedContext(index, "b2.weigh-trade-offs.10", "chunk:read-b2-detailed-work-texts",
+				"work.training-plan.evidence-bounded-choice", ExerciseMode.Reading);
+			AssertFourDistinctMappedContexts(mappings, "chunk:read-a1-simple-notices");
+			AssertFourDistinctMappedContexts(mappings, "chunk:read-a2-practical-texts");
+			AssertFourDistinctMappedContexts(mappings, "chunk:read-b1-factual-work-texts");
+			AssertFourDistinctMappedContexts(mappings, "chunk:read-b2-detailed-work-texts");
 		}
 
 		[Test]
-		public void BuiltInWrittenProductionPracticeUsesTwoDistinctMappedContextsPerLevel()
+		public void BuiltInWrittenProductionPracticeUsesFourDistinctMappedContextsPerLevel()
 		{
 			var curriculumResource = Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource);
 			var skillResource = Resources.Load<TextAsset>(EnglishBootstrap.SkillCatalogResource);
@@ -121,6 +162,26 @@ namespace LearnEnglish.Tests
 				"work.reporting.printed-schedule-recommendation");
 			AssertMappedContext(index, "b2.weigh-trade-offs.08", "chunk:write-b2-practical-recommendation",
 				"work.reporting.pdf-csv-recommendation");
+			AssertMappedContext(index, "a1.rainy-walk.15", "chunk:write-a1-simple-description",
+				"daily.after-work.library-visit");
+			AssertMappedContext(index, "a1.rainy-walk.16", "chunk:write-a1-simple-description",
+				"daily.morning.breakfast-time");
+			AssertMappedContext(index, "a2.missing-keys.11", "chunk:write-a2-familiar-account",
+				"home.lost-card.front-desk-account");
+			AssertMappedContext(index, "a2.neighbourhood-picnic.11", "chunk:write-a2-familiar-account",
+				"leisure.picnic.rain-plan-account");
+			AssertMappedContext(index, "b1.neighbour-project.11", "chunk:write-b1-connected-text",
+				"community.garden.delivery-and-preparation-update");
+			AssertMappedContext(index, "b1.neighbour-project.12", "chunk:write-b1-connected-text",
+				"community.book-swap.notice-conditions");
+			AssertMappedContext(index, "b2.weigh-trade-offs.11", "chunk:write-b2-practical-recommendation",
+				"work.community-centre.shared-registration-plan");
+			AssertMappedContext(index, "b2.weigh-trade-offs.12", "chunk:write-b2-practical-recommendation",
+				"work.team.requests.single-tracker-recommendation");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-a1-simple-description");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-a2-familiar-account");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-b1-connected-text");
+			AssertFourDistinctMappedContexts(mappings, "chunk:write-b2-practical-recommendation");
 		}
 
 		[Test]
@@ -385,6 +446,17 @@ namespace LearnEnglish.Tests
 				Assert.That(variant?.transcript, Is.Not.Empty);
 				Assert.That(variant?.transcript, Does.Not.Contain(variant?.context));
 			}
+		}
+
+		private static void AssertFourDistinctMappedContexts(LegacyProfileMappingManifest mappings, string skillId)
+		{
+			var skillMappings = mappings.exerciseSkills.Where(mapping => mapping.skillId == skillId).ToArray();
+			Assert.That(skillMappings.Length, Is.GreaterThanOrEqualTo(4));
+			Assert.That(skillMappings.All(mapping => !string.IsNullOrWhiteSpace(mapping.contextId)), Is.True);
+			Assert.That(
+				skillMappings.Select(mapping => mapping.contextId).Distinct(StringComparer.Ordinal).Count(),
+				Is.EqualTo(skillMappings.Length)
+			);
 		}
 
 		private static LessonDefinition CreateAuthoredLesson(string lessonId = "lesson.daily", string exerciseId = "exercise.recall")

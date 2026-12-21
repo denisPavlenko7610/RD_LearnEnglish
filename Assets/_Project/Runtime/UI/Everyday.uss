@@ -1171,7 +1171,6 @@ Button:disabled {
     background-color: var(--surface-2);
     border-radius: 12px;
     font-size: 19px;
-    line-height: 1.45;
     margin: 12px 0;
     padding: 18px;
     white-space: normal;
@@ -1184,7 +1183,7 @@ Button:disabled {
 
 .story-gloss-term {
     color: var(--text-1);
-    font-weight: 700;
+    -unity-font-style: bold;
     margin-right: 16px;
 }
 

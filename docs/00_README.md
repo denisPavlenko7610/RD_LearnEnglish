@@ -1,26 +1,23 @@
-# RD_LearnEnglish — Project Documentation
+# RD_LearnEnglish documentation
 
-Date: 19 December 2026. The working product name is English Everyday; the project remains RD_LearnEnglish.
+English Everyday is an offline-first English practice app for adults. The interface and explanations are in Russian.
+The core route targets A1-B2, and C1 is an optional preview.
 
-## Document guide
+| Find | Document |
+|---|---|
+| Product, curriculum and feedback rules | [GDD](02_GDD.md) |
+| Learning evidence and review scheduling | [Learning design](03_LEARNING_DESIGN.md) |
+| Lesson format and authoring workflow | [Content specification](04_CONTENT_SPEC.md) and [templates](CONTENT_AUTHORING_TEMPLATES.md) |
+| Intended A1-B2 outcomes and their gaps | [Course outcome matrix](COURSE_OUTCOME_MATRIX.md) |
+| Screens, navigation and interaction | [UX and UI](05_UX_UI.md) |
+| Runtime responsibilities and persistence | [Technical design](06_TECH_DESIGN.md) and [code map](../CODE_MAP.md) |
+| Implemented features and remaining scope | [Roadmap](07_ROADMAP.md) |
+| Work entry point and detailed acceptance criteria | [Tasks](TASKS.md) and [backlog](09_FULL_BACKLOG.md) |
+| Executed checks and limits | [Validation](VALIDATION.md) |
+| Asset provenance and rights | [Assets](ASSETS.md) |
 
-1. `02_GDD.md` — product, curriculum and learning rules.
-2. `03_LEARNING_DESIGN.md` — learning method, evidence and review scheduling.
-3. `04_CONTENT_SPEC.md` — content format and validation workflow; `CONTENT_AUTHORING_TEMPLATES.md` contains current-schema templates and publication rules.
-4. `05_UX_UI.md` — screens, navigation, states and feedback.
-5. `06_TECH_DESIGN.md` — architecture, data, persistence, audio and testing.
-6. `07_ROADMAP.md` — milestones and implemented-versus-planned scope.
-7. `TASKS.md` — single entry point for task groups and links to the relevant design and implementation documents.
-8. `09_FULL_BACKLOG.md` — complete ordered queue, stable LE IDs, current statuses and detailed acceptance criteria.
-9. `VALIDATION.md` — checks actually run, results and limitations.
-10. `ASSETS.md` — provenance, attribution and licensing.
-11. Real personal-save recovery is outside current scope; LE-003/LE-120 are closed with evidence waived. Automated persistence checks use synthetic fixtures under `LE-003/fixtures/`.
-
-Product and design documents describe intended behavior; `TASKS.md` is the task entry point, while implementation status belongs in `07_ROADMAP.md` and `09_FULL_BACKLOG.md`. The latest 19 December validator reports 145 units and 3,170 exercises, including 106 draft, 15 structurally validated and 24 reviewed units. Editorial review is not required for publication or course completion. Structural checks do not establish course completeness, learner outcomes, audible playback or license compliance. No active task depends on user-supplied data, participant trials or physical-device checks; waivers do not imply those checks passed. Actual checks and unrun validation are recorded in `VALIDATION.md`.
-
-## Product direction
-
-Keep the existing UI Toolkit, RD.Save, RD.Audio, RD.Localization, RD.SceneFlow and assembly structure. Do not replace working modules for aesthetic reasons. The core course path is A1–B2; the current MVP is a limited pilot, not a complete course. C1 is an optional extension. PC is the current local verification target; Android implementation exists, but physical-device behavior is unverified and is not an active task gate. The base version is offline-first and requires no server, paid API, account or cloud sync.
+[Open and run the project](../README.md#open-and-run). Persistence tests use isolated directories and
+[synthetic fixtures](LE-003/fixtures/).
 
 ## Learning references
 

@@ -1,15 +1,36 @@
 import json
 import re
 from pathlib import Path
+from runpy import run_path
+
+from CurriculumBuild import merge_units, write_curriculum
 
 ROOT = Path(__file__).resolve().parents[1]
 units = []
-A1_STARTER_UNIT_IDS = {
+VALIDATED_UNIT_IDS = {
     'a1.introductions',
     'a1.numbers-money',
     'a1.question-words',
     'a1.routines',
     'a1.services',
+    'a2.past',
+    'a2.last-weekend',
+    'a2.past-continuous',
+    'a2.plans',
+    'a2.invitations',
+    'a2.experience',
+    'b1.duration',
+    'b1.conditions',
+    'b1.messages',
+    'b1.phrasal-actions',
+    'b1.phrasal-work',
+    'b1.collocations',
+    'b1.word-deadlines',
+    'b1.phrasal-arrangements',
+    'b1.project-brief',
+    'b1.reported-update',
+    'b1.used-to',
+    'b1.travel-repair',
 }
 
 
@@ -247,152 +268,8 @@ unit('c1.synthesis', 'C1', 'Сопоставление источников', '�
           'no', [], 'Совпадение по факту задержки не означает совпадение по причине.',
           'Только report A связывает задержку со staffing.')])
 
-strings = {
-    'brand': 'АНГЛИЙСКИЙ / ПРАКТИКА', 'tagline': 'Английский для реальной жизни', 'homeNav': 'Обучение',
-    'reviewNav': 'Повторение', 'eyebrow': 'ЛИЧНЫЙ КУРС',
-    'headline': 'Практика\nанглийского',
-    'subtitle': 'Слова, фразовые глаголы и практика в контексте.',
-    'continueButton': 'Продолжить обучение', 'reviewButton': 'Повторить трудное',
-    'courseLabel': 'ВЫБЕРИТЕ ТЕМУ', 'previousUnit': 'Назад', 'nextUnit': 'Далее',
-    'welcomeTitle': 'С чего начнём?',
-    'welcomeNote': 'Выбор можно изменить в любой момент. Все темы остаются открытыми.',
-    'welcomeZero': 'Начать с нуля',
-    'welcomeZeroNote': 'Приветствия, имя, числа, семья. Почти ничего не придётся печатать.',
-    'welcomeChoose': 'Выбрать уровень самому',
-    'welcomeChooseNote': 'Темы и уровни от «Старт» до C1 ниже, откройте любую.',
-    'doneCanDoTitle': 'Теперь вы можете',
-    'doneCanDoNote': 'Цель подтверждена самостоятельным ответом без подсказки.',
-    'rateTitle': 'Как этот урок? Можно не отвечать.',
-    'rateEasy': 'Слишком легко', 'rateRight': 'В самый раз', 'rateHard': 'Слишком сложно',
-    'rateThanks': 'Учтено',
-    'welcomeFind': 'Подобрать ориентир',
-    'welcomeFindNote': 'Короткие задания по чтению и грамматике подскажут, с чего начать. Это рекомендация, не сертификат CEFR.',
-    'placementButton': 'Ориентир по чтению и грамматике', 'placementTitle': 'Ориентир по чтению и грамматике',
-    'placementNote': 'Выберите ответ или нажмите «Не знаю». Подсказок здесь нет, чтобы результат показал, что вы умеете сами. Это не экзамен, и в прогресс ничего не записывается.',
-    'placementStep': 'Вопрос {0}', 'placeUnknown': 'Не знаю', 'placeLeave': 'Выйти без результата',
-    'placementResultTitle': 'Рекомендуем начать с уровня «{0}»',
-    'placementReasonStart': 'В заданиях уровня A1 верных ответов {0} из {1}. Лучше начать с уровня «Старт» и спокойно дойти до A1.',
-    'placementReason': 'В заданиях уровня {0} верных ответов {1} из {2}, уровня {3} — {4} из {5}.',
-    'placementReasonTop': 'В заданиях до B2 верных ответов достаточно (в B2 — {0} из {1}). Это не сертификат CEFR; ориентир не включает аудирование и письмо, а дополнительные пробы не меняют результат. После уроков можно менять сложность.',
-    'placementResultNote': 'Это ориентир по чтению и грамматике, а не сертификат CEFR. Занятие начнётся с доступных материалов; если их уровень отличается от рекомендации, можно выбрать уровень вручную.',
-    'placementStart': 'Начать доступное занятие', 'placementManual': 'Выбрать уровень вручную',
-    'placementAgain': 'Пройти ещё раз',
-    'placementDiagnosticsButton': 'Дополнительные пробы навыков',
-    'placementProbeTitle': 'Необязательная диагностика',
-    'placementProbeNote': 'Можно пропустить. Ответы не сохраняются и не меняют уровень или прогресс; говорение — только самооценка.',
-    'placementWritingTitle': 'Письмо — ответьте самостоятельно',
-    'placementWritingCheck': 'Сверить с примерами',
-    'placementWritingStatus': 'Сверка с примерами не подтверждает уровень владения языком.',
-    'placementWritingSamples': 'Возможные примеры',
-    'placementWritingEmpty': 'Сначала напишите ответ или пропустите пробу.',
-    'placementWritingMatches': 'Ответ совпал с примером. Это не оценка уровня владения языком.',
-    'placementWritingCompare': 'Другие формулировки не оцениваются; сравните ответ с примерами без отметки об ошибке.',
-    'placementSpeakingTitle': 'Говорение — только самооценка',
-    'placementSpeakingPrompt': 'Как вам кажется, насколько комфортно вам говорить на знакомые темы? Запись и оценка речи не выполняются.',
-    'placementSpeakingNeedSupport': 'Пока нужна опора',
-    'placementSpeakingFamiliar': 'Могу говорить о знакомом',
-    'placementSpeakingDetailed': 'Могу объяснить подробнее',
-    'placementSpeakingStatus': 'Самооценка не сохраняется и не подтверждает навык говорения.',
-    'placementSpeakingNotSaved': 'Самооценка действует только до закрытия этой пробы и не подтверждает навык.',
-    'placementProbeSkip': 'Пропустить пробы',
-    'placementProbeManual': 'Выбрать уровень вручную',
-    'timeTitle': 'Сколько у вас времени?', 'timeOption': '{0} мин', 'timeFree': 'Просто продолжить',
-    'timeNote': 'Когда это время пройдёт, после ближайшего урока приложение предложит остановиться. Остановиться можно и раньше.',
-    'closingTitle': 'Здесь можно остановиться', 'closingContinue': 'Продолжить занятие',
-    'closingHome': 'На главную', 'closingSaved': 'Прогресс сохранён.',
-    'closingDue': 'Карточек к повторению сейчас: {0}.',
-    'closingNext': 'Ближайшее повторение — через {0} дн.', 'closingNone': 'Повторять пока нечего.',
-    'adviceEasier': 'Последние уроки темы «{0}» на уровне {1} показались вам сложными. Можно перейти ниже. Решаете вы.',
-    'adviceHarder': 'Последние уроки темы «{0}» на уровне {1} показались вам лёгкими. Можно перейти выше. Решаете вы.',
-    'adviceMove': 'Перейти на {0}', 'adviceStay': 'Остаться',
-    'subjectAll': 'Все темы',
-    'subjectNote': '{0} · тем: {1} · уровни: {2} · по памяти: {3} из {4}',
-    'subjectRange': 'тем: {0} · уровни: {1}', 'subjectEvidence': 'по памяти: {0} из {1}',
-    'ladderTitle': 'Лестница темы: {0}', 'ladderRung': 'Рекомендуем',
-    'lessonStep': 'Урок {0} из {1} · карточка {2} из {3}', 'lessonDoneTitle': 'Урок {0} из {1} завершён',
-    'lessonDoneLast': 'Тема «{0}»: первый проход завершён',
-    'lessonDoneNote': 'Карточек в уроке: {0}. Прогресс сохранён: можно продолжить или вернуться позже.',
-    'lessonDoneLastNote': 'Первый проход закончен. Дальше идёт повторение: те же задания, но ответ нужно вспомнить и написать самому. Можно сделать это позже.',
-    'doneContinue': 'Дальше', 'doneHome': 'К темам',
-    'startButton': 'Разобрать тему', 'beginButton': 'Перейти к практике', 'homeButton': 'К темам',
-    'hintButton': 'Подсказка',
-    'ruleButton': 'Правило', 'checkButton': 'Проверить', 'advanceButton': 'Дальше',
-    'retryButton': 'Повторить сохранение', 'dismissButton': 'Понятно', 'answerLabel': 'Ваш ответ',
-    'pilotNotice': 'Пилотный курс · A1–B2 + предварительные темы C1',
-    'noPressure': 'Без жизней и штрафов. Возвращайтесь, когда удобно.',
-    'bootLoading': 'Готовим пространство для практики…', 'bootRetry': 'Повторить запуск',
-    'bootError': 'Не удалось загрузить данные. Файлы прогресса сохранены. Проверьте доступ к папке приложения и повторите запуск.',
-    'progress': '{0} из {1} заданий пройдено самостоятельно', 'reviewCount': 'К повторению: {0}',
-    'unitCounter': 'Тема {0} из {1}', 'correct': 'Верно', 'incorrect': 'Разберём этот ответ',
-    'assisted': 'С подсказкой · самостоятельное закрепление ещё впереди',
-    'expected': 'Вариант ответа: {0}', 'saved': 'Прогресс сохранён',
-    'saveError': 'Ответ учтён один раз. Не удалось сохранить: проверьте доступ к диску и повторите сохранение.',
-    'saving': 'Сохраняем…', 'emptyReview': 'На сегодня всё повторено. Можно выбрать новую тему.',
-    'emptyAnswer': 'Сначала введите ответ.',
-    'singleReview': 'Повторение · если других заданий пока нет, карточка может вернуться сразу.',
-    'levelPreview': 'Предварительная тема C1', 'levelStart': 'Старт', 'lessonLabel': 'ПРАКТИКА', 'ruleTitle': 'Коротко о главном',
-    'hintTitle': 'Подсказка',
-    'ruleAssisted': 'Обращение к правилу отмечает текущий ответ как выполненный с подсказкой.',
-    'statSeenLabel': 'Встречалось', 'statRecallLabel': 'По памяти', 'statDelayedLabel': 'Через время',
-    'evidenceNew': 'Новое задание · сначала разберитесь в смысле',
-    'evidenceMistake': 'Нужно повторить · раньше здесь была ошибка',
-    'evidenceRetained': 'Вспомнилось через время · это ещё не проверка свободной речи',
-    'evidenceRecall': 'Воспроизведено по памяти · предстоит проверка через время',
-    'evidenceSeen': 'Уже встречалось · теперь попробуйте без вариантов ответа',
-    'recallPrompt': 'Вспомните ответ и введите по-английски без вариантов',
-    'contextReviewPrompt': 'Повторение в новой ситуации. Заполните пропуск по-английски.',
-    'dialoguePrompt': 'Прочитайте диалог и ответьте по-английски.',
-    'progressTitle': 'Ваш прогресс',
-    'topicDialogue': 'В теме есть диалог',
-    'filterAll': 'Все темы', 'filterWords': 'Слова', 'filterPhrasal': 'Фразовые глаголы',
-    'assemblyEmpty': 'Нажимайте на слова в нужном порядке', 'assemblyUndo': 'Убрать последнее',
-    'assemblyRecall': 'Напишите фразу по-английски без подсказки из слов.',
-    'topicEvidence': 'По памяти: {0} из {2} · Через время: {1} из {2}',
-    'openPreviewRule': 'Краткое правило', 'closePreviewRule': 'Свернуть правило',
-    'wordTopicLabel': '{0} · СЛОВА', 'phrasalTopicLabel': '{0} · ФРАЗОВЫЕ ГЛАГОЛЫ',
-    'generalTopicLabel': '{0} · УРОК',
-    'settingsButton': 'Оформление', 'settingsTitle': 'Оформление',
-    'settingsSubtitle': 'Выберите цветовую тему. Она меняет только внешний вид и сохраняется на этом устройстве.',
-    'settingsDone': 'Готово', 'themeSaved': 'Тема сохранена',
-    'themeSaveError': 'Тема применена, но не сохранилась на диск. Нажмите на неё ещё раз, чтобы повторить сохранение.',
-    'themeSelected': 'Выбрано',
-    'themeMidnightName': 'Полночь', 'themeMidnightNote': 'Тёмная · индиго',
-    'themeOceanName': 'Океан', 'themeOceanNote': 'Тёмная · бирюза',
-    'themeForestName': 'Лес', 'themeForestNote': 'Тёмная · зелень',
-    'themeEmberName': 'Уголь', 'themeEmberNote': 'Тёмная · янтарь',
-    'themeDaylightName': 'День', 'themeDaylightNote': 'Светлая · фиолетовый',
-    'vocabularyButton': 'Словарь', 'vocabularyTitle': 'Словарь A1–C1', 'vocabularyBack': 'К темам',
-    'vocabularySearch': 'Поиск по-английски или по-русски', 'vocabularyLevel': 'Уровень',
-    'vocabularyKind': 'Тип', 'vocabularyScope': 'Показать', 'vocabularyAllLevels': 'Все уровни',
-    'vocabularyAllKinds': 'Все типы', 'vocabularyKind_words': 'Слова', 'vocabularyKind_expressions': 'Выражения',
-    'vocabularyKind_phrasal': 'Фразовые глаголы', 'vocabularyWithPractice': 'С заданиями',
-    'vocabularyWholeCatalog': 'Весь словарь', 'vocabularyDue': 'К повторению',
-    'vocabularyPhrasebook': 'Мой разговорник', 'phrasebookButton': 'Мой разговорник',
-    'vocabularyTheme': 'Тема', 'vocabularyAllThemes': 'Все темы',
-    'vocabularyPhrasebookEmpty': 'Пока в разговорнике пусто. Сюда попадают слова и выражения, которые вы вспомнили сами, без подсказки и без ошибки.',
-    'vocabularyEmpty': 'В этом разделе ничего не найдено. Измените поиск или фильтры.',
-    'vocabularyPrevious': 'Назад', 'vocabularyNext': 'Далее', 'vocabularyPage': '{0} / {1} · записей: {2}',
-    'vocabularyPractice': 'Проверить себя', 'vocabularyReturn': 'К словарю',
-    'modelPractice': 'Скажите фразу вслух:',
-    'recordModel': 'Записать себя', 'stopRecording': 'Остановить запись',
-    'playRecording': 'Послушать себя', 'clearRecording': 'Удалить запись',
-    'recordingActive': 'Идёт запись · до 10 секунд',
-    'microphonePermission': 'Разрешите микрофон и снова нажмите «Записать себя».',
-    'microphoneUnavailable': 'Микрофон недоступен. Можно произнести фразу вслух.',
-    'vocabularyEntry': '{0} · {1} · {2}', 'vocabularyEntryDetail': '{0}\n{1}',
-    'vocabularyNew': 'Ещё не проверено', 'vocabularyNeedsPractice': 'Нужно повторить',
-    'vocabularyAssisted': 'Самостоятельный ответ ещё впереди', 'vocabularyRecalled': 'Вспомнили самостоятельно',
-    'vocabularyRetained': 'Вспомнили через время', 'vocabularyReviewDue': '{0} · пора повторить',
-    'vocabularyReferenceOnly': 'Справочник', 'vocabularyNoGloss': 'Перевод пока отсутствует',
-    'vocabularySources': 'Уровни: CEFR-J 1.5 (Yukio Tono, TUFS), Octanove 1.0 (CC BY-SA 4.0). Частотность: NGSL 1.2 (Browne, Culligan, Phillips; CC BY-SA 4.0). Переводы: WikDict / Wiktionary / DBnary (CC BY-SA 3.0). Подробнее в docs/ASSETS.md.',
-    'vocabularyPos_noun': 'сущ.', 'vocabularyPos_verb': 'глагол', 'vocabularyPos_adjective': 'прил.',
-    'vocabularyPos_adverb': 'наречие', 'vocabularyPos_pronoun': 'местоимение', 'vocabularyPos_preposition': 'предлог',
-    'vocabularyPos_conjunction': 'союз', 'vocabularyPos_interjection': 'междометие',
-    'vocabularyPos_determiner': 'определитель', 'vocabularyPos_number': 'числительное',
-    'vocabularyPos_modal auxiliary': 'модальный глагол', 'vocabularyPos_be-verb': 'глагол be',
-    'vocabularyPos_do-verb': 'глагол do', 'vocabularyPos_have-verb': 'глагол have',
-    'vocabularyPos_infinitive-to': 'частица', 'vocabularyPos_': 'слово',
-}
+DIALOGUE_PROMPT = 'Прочитайте диалог и ответьте по-английски.'
+
 
 from ContentA1Introductions import extend_introductions
 from ContentA2Listening import add_a2_transcripts
@@ -449,10 +326,10 @@ for key in ('b1.phrasal-actions', 'b1.phrasal-work'):
     units_by_id[key]['track'] = 'phrasal'
 for topic, key, lines, question, answers, hint, explanation in DIALOGUES:
     units_by_id[topic]['exercises'].append(dict(
-        id=f'{topic}.dialogue.{key}', prompt=strings['dialoguePrompt'], context=question, answers=answers,
+        id=f'{topic}.dialogue.{key}', prompt=DIALOGUE_PROMPT, context=question, answers=answers,
         options=[], hint=hint, explanation=explanation,
         dialogue='\n\n'.join(f'{name}: {line}' for name, line in lines)))
-extend_scenarios(unit, CHOICE, GAP, READ, strings['dialoguePrompt'])
+extend_scenarios(unit, CHOICE, GAP, READ, DIALOGUE_PROMPT)
 build_video_support(units)
 build_meeting_actions(units)
 build_troubleshooting(units)
@@ -460,7 +337,7 @@ build_professional_correspondence(units)
 build_learning_progress(units)
 build_presentation_brief(units)
 extend_vocabulary(unit)
-extend_bus_unit(units, CHOICE, GAP, TRANSLATE, READ, strings['dialoguePrompt'])
+extend_bus_unit(units, CHOICE, GAP, TRANSLATE, READ, DIALOGUE_PROMPT)
 extend_introductions(units)
 extend_routines(units)
 extend_services(units)
@@ -557,11 +434,8 @@ from ContentA1Pairs import add_match_pairs
 from ContentPlacement import build_placement, build_placement_probes
 from ContentStartCanDo import CAN_DO
 from ContentClusters import CLUSTER_BY_UNIT
-from ContentThemes import THEMES, THEME_BY_UNIT
+from ContentThemes import THEME_BY_UNIT
 from LessonPlan import assign_lessons
-
-strings.update({f'subject_{theme}': title for theme, title in THEMES})
-
 
 def sense_id(card):
     slug = re.sub(r'[^a-z0-9]+', '-', card['vocabularyTerm'].lower()).strip('-')
@@ -577,7 +451,7 @@ for topic in units:
     if topic['id'] in CLUSTER_BY_UNIT:
         topic['cluster'] = CLUSTER_BY_UNIT[topic['id']]
     topic['theme'] = THEME_BY_UNIT[topic['id']]
-    topic['status'] = 'validated' if topic['id'] in A1_STARTER_UNIT_IDS else 'draft'
+    topic['status'] = 'validated' if topic['id'] in VALIDATED_UNIT_IDS else 'draft'
     assign_lessons(topic)
     if topic['id'] in CAN_DO:
         topic['canDo'] = CAN_DO[topic['id']]
@@ -585,14 +459,21 @@ for topic in units:
         if 'vocabularyTerm' in card:
             card['senseId'] = sense_id(card)
 
+def build_curriculum(current):
+    generated = units.copy()
+    for pack in ('GeneralLife', 'V1A-Everyday', 'V1B-Work', 'V1C-Communication', 'V1D-AppliedB2'):
+        generated.extend(run_path(str(Path(__file__).with_name(f'Build-{pack}.py')))['build_units']())
+    updated = dict(
+        current,
+        units=merge_units(current['units'], generated),
+        placement=build_placement(),
+        placementProbes=build_placement_probes(),
+    )
+    run_path(str(Path(__file__).with_name('Validate-Content.py')))['validate'](updated)
+    return updated
+
+
 if __name__ == '__main__':
-    targets = {
-        ROOT / 'Assets/_Project/Content/Resources/Curriculum.json': dict(
-            units=units, placement=build_placement(), placementProbes=build_placement_probes()),
-        ROOT / 'Assets/_Project/Localization/Resources/UIStrings.json': dict(
-            entries=[dict(key=k, text=v) for k, v in strings.items()]),
-    }
-    for path, data in targets.items():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(f'Built {len(units)} units / {sum(len(u["exercises"]) for u in units)} exercises; C1 is a preview.')
+    path = ROOT / 'Assets/_Project/Content/Resources/Curriculum.json'
+    current = json.loads(path.read_text(encoding='utf-8'))
+    write_curriculum(path, current, build_curriculum(current))
