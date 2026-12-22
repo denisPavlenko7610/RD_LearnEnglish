@@ -21,6 +21,7 @@ namespace LearnEnglish
 		public const string SkillMappingResource = "LegacyProfileMappingManifest";
 		public const string MissionContentResource = "MissionContent";
 		public const string DailyWordCatalogResource = "DailyWordCatalog";
+		public const string PictureVocabularyCatalogResource = "PictureVocabulary/Catalog";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
 		[SerializeField] private SceneCatalog _scenes;
@@ -29,6 +30,10 @@ namespace LearnEnglish
 		private bool _initializing;
 		private UIDocument _document;
 		private Button _retry;
+		private Button _recover;
+		private string _damagedSlot;
+		private string _saveDirectory;
+		private bool _recoveryConfirmed;
 		private string _fallbackBootError;
 		private string _fallbackBootRetry;
 
@@ -42,9 +47,53 @@ namespace LearnEnglish
 			_fallbackBootRetry = _retry.text;
 			_fallbackBootError = _document.rootVisualElement.Q<Label>("bootError").text;
 			_retry.clicked += Initialize;
+			_recover = _document.rootVisualElement.Q<Button>("bootRecover");
+			_recover.clicked += Recover;
 		}
 
 		private void Start() => Initialize();
+
+		private void Recover()
+		{
+			if (_initializing || _damagedSlot == null)
+				return;
+
+			if (!_recoveryConfirmed)
+			{
+				_recoveryConfirmed = true;
+				_recover.text = _strings.Get("bootRecoverConfirm");
+				return;
+			}
+
+			try
+			{
+				DamagedSaveQuarantine.Move(_saveDirectory, _damagedSlot, DateTime.UtcNow);
+			}
+			catch (Exception error)
+			{
+				Debug.LogException(error);
+				_document.rootVisualElement.Q<Label>("bootError").text = FormatBootError(
+					_strings?.Get("bootError"),
+					_fallbackBootError
+				);
+				return;
+			}
+
+			Initialize();
+		}
+
+		private async Awaitable<T> LoadSlotAsync<T>(string slot, Awaitable<T> load)
+		{
+			try
+			{
+				return await load;
+			}
+			catch (InvalidSaveDataException)
+			{
+				_damagedSlot = slot;
+				throw;
+			}
+		}
 
 		private async void Initialize()
 		{
@@ -53,6 +102,9 @@ namespace LearnEnglish
 
 			_initializing = true;
 			_retry.SetEnabled(false);
+			_damagedSlot = null;
+			_recoveryConfirmed = false;
+			_recover.AddToClassList("hidden");
 			try
 			{
 				_strings = null;
@@ -81,6 +133,11 @@ namespace LearnEnglish
 					DailyWordCatalogResource,
 					() => dailyWordCatalog.Validate(curriculum.vocabularyReference)
 				);
+				var pictureVocabularyCatalog = LoadRequiredResource<PictureVocabularyCatalog>(
+					PictureVocabularyCatalogResource,
+					pack.packId
+				);
+				ValidateResource(pack.packId, PictureVocabularyCatalogResource, pictureVocabularyCatalog.Validate);
 				var skillMapping = LoadRequiredResource<LegacyProfileMappingManifest>(pack.skillMappingResource, pack.packId);
 				var skillLessons = ValidateResource(
 					pack.packId,
@@ -103,6 +160,7 @@ namespace LearnEnglish
 				string directory = string.IsNullOrWhiteSpace(_saveDirectoryOverride)
 					? Path.Combine(UnityEngine.Application.persistentDataPath, SaveFolder)
 					: _saveDirectoryOverride;
+				_saveDirectory = directory;
 				var store = new SaveStore(directory);
 				var repository = new ProfileRepository(store, curriculum);
 				var skillRepository = new SkillProfileRepository(store, curriculum);
@@ -131,22 +189,22 @@ namespace LearnEnglish
 
 				_document.rootVisualElement.Q(className: "app")?.AddToClassList(AppThemes.ClassName(settings.theme));
 				_document.rootVisualElement.Q<Label>("bootLoading").text = _strings.Get("bootLoading");
-				var personalVocabulary = await personalVocabularyRepository.LoadAsync();
+				var personalVocabulary = await LoadSlotAsync(PersonalVocabularyRepository.Slot, personalVocabularyRepository.LoadAsync());
 				if (!this)
 					return;
-				var storyProgress = await storyProgressRepository.LoadAsync();
+				var storyProgress = await LoadSlotAsync(StoryProgressRepository.Slot, storyProgressRepository.LoadAsync());
 				if (!this)
 					return;
-				var weeklyReview = await weeklyReviewRepository.LoadAsync();
+				var weeklyReview = await LoadSlotAsync(WeeklyReviewRepository.Slot, weeklyReviewRepository.LoadAsync());
 				if (!this)
 					return;
 
 				curriculum.SetPersonalVocabularyEntries(personalVocabulary.entries.ToArray());
-				var saveState = await repository.LoadStateAsync();
+				var saveState = await LoadSlotAsync(ProfileRepository.Slot, repository.LoadStateAsync());
 				if (!this)
 					return;
 
-				var skillProfile = await skillRepository.LoadAsync();
+				var skillProfile = await LoadSlotAsync(SkillProfileRepository.Slot, skillRepository.LoadAsync());
 				if (!this)
 					return;
 				LocalProfileDiagnostics.LogLearningActivity(skillProfile);
@@ -171,6 +229,7 @@ namespace LearnEnglish
 				_wordSpeech ??= SystemWordSpeech.Create();
 				view.Construct(
 					curriculum,
+					pictureVocabularyCatalog,
 					repository,
 					saveState.profile,
 					_strings,
@@ -209,7 +268,7 @@ namespace LearnEnglish
 
 				var root = _document.rootVisualElement;
 				var failure = root.Q<Label>("bootError");
-				failure.text = FormatBootError(_strings?.Get("bootError"), _fallbackBootError, error.Message);
+				failure.text = FormatBootError(_strings?.Get("bootError"), _fallbackBootError);
 				failure.RemoveFromClassList("hidden");
 				string retryText = _strings?.Get("bootRetry");
 				_retry.text = string.IsNullOrWhiteSpace(retryText) || retryText == "bootRetry"
@@ -217,6 +276,11 @@ namespace LearnEnglish
 					: retryText;
 				_retry.RemoveFromClassList("hidden");
 				_retry.SetEnabled(true);
+				if (_damagedSlot != null && _strings != null)
+				{
+					_recover.text = _strings.Get("bootRecover");
+					_recover.RemoveFromClassList("hidden");
+				}
 			}
 			finally
 			{
@@ -224,12 +288,11 @@ namespace LearnEnglish
 			}
 		}
 
-		private static string FormatBootError(string localizedMessage, string fallbackMessage, string diagnosticMessage)
+		private static string FormatBootError(string localizedMessage, string fallbackMessage)
 		{
-			string summary = string.IsNullOrWhiteSpace(localizedMessage) || localizedMessage == "bootError"
+			return string.IsNullOrWhiteSpace(localizedMessage) || localizedMessage == "bootError"
 				? fallbackMessage
 				: localizedMessage;
-			return string.IsNullOrWhiteSpace(diagnosticMessage) ? summary : summary + "\n" + diagnosticMessage;
 		}
 
 		private static T LoadRequiredResource<T>(string resourceName, string packId) where T : class
@@ -326,23 +389,12 @@ namespace LearnEnglish
 
 			bool checkpointInSkillProfile = false;
 			bool checkpointUnavailable = profileCheckpointUnavailable || skillCheckpointUnavailable;
-			if (!checkpointUnavailable && checkpoint != null && skillCheckpoint != null)
+			if (!checkpointUnavailable)
 			{
-				if (checkpoint.plan.id != skillCheckpoint.plan.id)
-					checkpointConflict = true;
-				else if (checkpoint.cursor == skillCheckpoint.cursor &&
-					JsonUtility.ToJson(checkpoint) != JsonUtility.ToJson(skillCheckpoint))
-					checkpointConflict = true;
-				else if (skillCheckpoint.cursor > checkpoint.cursor)
-				{
-					checkpoint = skillCheckpoint;
-					checkpointInSkillProfile = true;
-				}
-			}
-			else if (!checkpointUnavailable && skillCheckpoint != null)
-			{
-				checkpoint = skillCheckpoint;
-				checkpointInSkillProfile = true;
+				var chosen = LessonCheckpointStore.Choose(checkpoint, skillCheckpoint);
+				checkpoint = chosen.Checkpoint;
+				checkpointInSkillProfile = chosen.InSkillProfile;
+				checkpointConflict |= chosen.Conflict;
 			}
 
 			checkpointUnavailable |= checkpointConflict;

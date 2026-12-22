@@ -13,9 +13,6 @@ namespace LearnEnglish
 
 		internal void BindMainNavigation()
 		{
-			_view.B(EverydayUi.todayDetailsButton).clicked += ToggleTodayDetails;
-			UpdateTodayDetailsButton();
-
 			string[] targets = { EverydayView.MainNavToday, EverydayView.MainNavPractice,
 				EverydayView.MainNavProgress };
 			foreach (string target in targets)
@@ -35,7 +32,10 @@ namespace LearnEnglish
 				return;
 
 			if (_view.SettingsOpen)
+			{
 				_view.SettingsPresenter.CloseSettings();
+				_view.Show("storyScreen", false);
+			}
 
 			switch (target)
 			{
@@ -74,26 +74,11 @@ namespace LearnEnglish
 			bool showToday = _view.HomeNavigationTarget == EverydayView.MainNavToday;
 			_view.E("todaySection").EnableInClassList(EverydayView.Hidden, !showToday);
 			_view.E("practiceSection").EnableInClassList(EverydayView.Hidden, showToday);
-			_view.TodayDetailsOpen = false;
-			_view.E(EverydayUi.todayDetails).EnableInClassList(EverydayView.Hidden, true);
-			UpdateTodayDetailsButton();
 
 			var home = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));
 			string targetName = showToday ? "todaySection" : "practiceSection";
 			home.schedule.Execute(() => home.ScrollTo(_view.E(targetName)));
 		}
-
-		private void ToggleTodayDetails()
-		{
-			_view.TodayDetailsOpen = !_view.TodayDetailsOpen;
-			_view.Show(EverydayUi.todayDetails, _view.TodayDetailsOpen);
-			UpdateTodayDetailsButton();
-		}
-
-		private void UpdateTodayDetailsButton() =>
-			_view.B(EverydayUi.todayDetailsButton).text = _view.T(
-				_view.TodayDetailsOpen ? "todayDetailsClose" : "todayDetailsOpen"
-			);
 
 		private bool CanNavigateMainNavigation()
 		{
@@ -101,7 +86,6 @@ namespace LearnEnglish
 				_view.VocabularyPresenter.VocabularyOpen ||
 				_view.Session?.HasPendingSave == true ||
 				_view.PersonalVocabularyPresenter.PersonalVocabularySession?.HasPendingSave == true ||
-				_view.SettingsSession?.HasPendingSave == true ||
 				_view.StoriesPresenter.StoryProgressSession?.HasPendingSave == true)
 				return false;
 

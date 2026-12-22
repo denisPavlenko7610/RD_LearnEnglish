@@ -54,6 +54,9 @@ def translations(path, terms):
     return results
 
 
+WIKI_LINK = re.compile(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]')
+
+
 def build(source):
     ranks = {row['Lemma'].lower(): int(row['SFI Rank']) for row in rows(source / 'ngsl.csv')}
     entries = {}
@@ -72,7 +75,8 @@ def build(source):
     glosses = translations(source / 'wikdict.tei', {term for term, _ in entries})
     for (term, pos), entry in entries.items():
         values = glosses.get((term, PARTS_OF_SPEECH.get(pos, '')), [])
-        entry['meaning'] = COMMON_GLOSSES.get((term, pos), ', '.join(values[:3]))
+        meaning = COMMON_GLOSSES.get((term, pos), ', '.join(values[:3]))
+        entry['meaning'] = WIKI_LINK.sub(r'\1', meaning)
 
     return sorted(entries.values(), key=lambda e: (LEVELS.index(e['level']), e['rank'] or 100_000,
                                                    e['term'].lower(), e['pos']))

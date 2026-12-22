@@ -73,7 +73,7 @@ namespace LearnEnglish.Editor
 			var curriculum =
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
 			curriculum.Validate();
-			PlayerSettings.productName = "English Everyday";
+			PlayerSettings.productName = "Fox English";
 			PlayerSettings.defaultScreenWidth = 1280;
 			PlayerSettings.defaultScreenHeight = 720;
 			PlayerSettings.fullScreenMode = FullScreenMode.Windowed;

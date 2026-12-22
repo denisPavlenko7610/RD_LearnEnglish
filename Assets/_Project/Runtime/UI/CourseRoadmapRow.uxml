@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="course-roadmap-row">
+        <ui:VisualElement class="row course-roadmap-heading">
+            <ui:Label name="roadmapUnitLevel" class="pill"/>
+            <ui:Label name="roadmapUnitTitle" class="roadmap-unit-title"/>
+            <ui:Label name="roadmapUnitCurrent" class="pill roadmap-unit-current hidden"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="row course-roadmap-progress">
+            <ui:VisualElement name="roadmapUnitBar" class="progress-stack roadmap-unit-bar">
+                <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+            </ui:VisualElement>
+            <ui:Label name="roadmapUnitTally" class="small roadmap-unit-tally"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

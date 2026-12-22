@@ -17,7 +17,7 @@
             <ui:Button name="settingsButton" class="header-button"/>
         </ui:VisualElement>
         <ui:VisualElement class="app-main">
-        <ui:ScrollView name="homeScreen" mode="Vertical">
+        <ui:ScrollView name="homeScreen" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="home-layout">
                 <ui:VisualElement name="todaySection" class="dashboard">
                     <ui:VisualElement name="welcomeCard" class="progress-card welcome-card hidden">
@@ -47,23 +47,24 @@
                         <ui:Label name="checkpointRecoveryNote" class="small"/>
                         <ui:Button name="checkpointDiscard" class="primary"/>
                     </ui:VisualElement>
-                    <ui:Button name="todayDetailsButton" class="ghost today-details-toggle"/>
-                    <ui:VisualElement name="todayDetails" class="today-details hidden">
-                        <ui:VisualElement class="progress-card today-details-plan">
-                            <ui:Label name="todayGoal" class="card-title"/>
-                            <ui:Label name="todayComposition" class="small"/>
-                        </ui:VisualElement>
-                        <ui:VisualElement name="timeCard" class="progress-card time-card">
-                            <ui:Label name="timeTitle" class="card-title"/>
-                            <ui:VisualElement name="timeRow" class="tabs">
-                                <ui:Button name="time5"/>
-                                <ui:Button name="time10"/>
-                                <ui:Button name="time15"/>
-                                <ui:Button name="timeFree"/>
+                    <ui:VisualElement name="todayOverview" class="today-summary">
+                        <ui:VisualElement class="today-plan-column">
+                            <ui:VisualElement class="progress-card today-details-plan">
+                                <ui:Label name="todayGoal" class="card-title"/>
+                                <ui:Label name="todayComposition" class="small"/>
                             </ui:VisualElement>
-                            <ui:Label name="timeNote" class="small"/>
+                            <ui:VisualElement name="timeCard" class="progress-card time-card">
+                                <ui:Label name="timeTitle" class="card-title"/>
+                                <ui:VisualElement name="timeRow" class="tabs">
+                                    <ui:Button name="time5"/>
+                                    <ui:Button name="time10"/>
+                                    <ui:Button name="time15"/>
+                                    <ui:Button name="timeFree"/>
+                                </ui:VisualElement>
+                                <ui:Label name="timeNote" class="small"/>
+                            </ui:VisualElement>
                         </ui:VisualElement>
-                        <ui:VisualElement class="progress-card">
+                        <ui:VisualElement class="progress-card today-course-progress">
                             <ui:VisualElement class="row progress-head">
                                 <ui:Label name="progressTitle" class="card-title"/>
                                 <ui:VisualElement class="grow"/>
@@ -76,20 +77,6 @@
                                 <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
                                 <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
                                 <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
-                            </ui:VisualElement>
-                            <ui:VisualElement class="stats">
-                                <ui:VisualElement class="stat">
-                                    <ui:Label name="statSeen" class="stat-value"/>
-                                    <ui:Label name="statSeenLabel" class="stat-label"/>
-                                </ui:VisualElement>
-                                <ui:VisualElement class="stat stat-recall">
-                                    <ui:Label name="statRecall" class="stat-value"/>
-                                    <ui:Label name="statRecallLabel" class="stat-label"/>
-                                </ui:VisualElement>
-                                <ui:VisualElement class="stat stat-delayed">
-                                    <ui:Label name="statDelayed" class="stat-value"/>
-                                    <ui:Label name="statDelayedLabel" class="stat-label"/>
-                                </ui:VisualElement>
                             </ui:VisualElement>
                         </ui:VisualElement>
                     </ui:VisualElement>
@@ -504,7 +491,7 @@
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
-        <ui:ScrollView name="vocabularyScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="vocabularyScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="lesson-content vocabulary-content">
                 <ui:VisualElement class="row lesson-bar">
                     <ui:Button name="vocabularyBack" class="ghost"/>
@@ -607,7 +594,7 @@
                 <ui:Label name="vocabularySources" class="footer vocabulary-sources"/>
             </ui:VisualElement>
         </ui:ScrollView>
-        <ui:ScrollView name="personalVocabularyScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="personalVocabularyScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="lesson-content personal-vocabulary-content">
                 <ui:VisualElement class="row lesson-bar">
                     <ui:Button name="personalVocabularyBack" class="ghost"/>
@@ -756,7 +743,7 @@
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
-        <ui:ScrollView name="progressScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="progressScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="progress-content">
                 <ui:VisualElement class="row lesson-bar">
                     <ui:Label name="progressScreenTitle" class="topic-title"/>
@@ -792,6 +779,12 @@
                     </ui:VisualElement>
                     <ui:Label name="courseProgressTopics" class="small"/>
                     <ui:Label name="courseProgressNote" class="small"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="courseRoadmapCard" class="progress-card course-roadmap">
+                    <ui:Label name="courseRoadmapTitle" class="card-title"/>
+                    <ui:Label name="courseRoadmapNote" class="small"/>
+                    <ui:ListView name="courseRoadmapList" item-template="CourseRoadmapRow.uxml" virtualization-method="DynamicHeight" selection-type="None" class="course-roadmap-list"/>
+                    <ui:Label name="courseRoadmapEmpty" class="small hidden"/>
                 </ui:VisualElement>
                 <ui:Foldout name="progressBreakdown" class="progress-breakdown" value="false">
                     <ui:VisualElement name="levelProgressCard" class="progress-card">
@@ -987,7 +980,7 @@
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
-        <ui:ScrollView name="storyScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="storyScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="lesson-content story-content">
                 <ui:VisualElement class="row lesson-bar">
                     <ui:Button name="storyLibraryBack" class="ghost"/>
@@ -1110,7 +1103,7 @@
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
-        <ui:ScrollView name="placementScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="placementScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="lesson-content placement-content">
                 <ui:Label name="placementTitle" class="topic-title"/>
                 <ui:Label name="placementNote" class="small"/>
@@ -1166,7 +1159,7 @@
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
-        <ui:ScrollView name="lessonScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="lessonScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="lesson-content">
                 <ui:VisualElement class="row lesson-bar">
                     <ui:Button name="homeButton" class="ghost"/>
@@ -1190,7 +1183,7 @@
                     <ui:Label name="missionGoal" class="prompt"/>
                     <ui:Label name="missionRole" class="small"/>
                     <ui:Label name="missionIntroduction" class="rule"/>
-                    <ui:ScrollView name="missionHistory" class="mission-history" mode="Vertical">
+                    <ui:ScrollView name="missionHistory" class="mission-history" mode="Vertical" focusable="true" tabindex="0">
                         <ui:VisualElement name="missionMessage0" class="mission-message hidden">
                             <ui:Label name="missionSpeaker0" class="mission-speaker"/>
                             <ui:Label name="missionText0" class="mission-text"/>
@@ -1325,10 +1318,18 @@
                     </ui:VisualElement>
                     <ui:VisualElement name="answerControls">
                         <ui:VisualElement name="choices" class="choices">
-                            <ui:Button name="option0"/>
-                            <ui:Button name="option1"/>
-                            <ui:Button name="option2"/>
-                            <ui:Button name="option3"/>
+                            <ui:Button name="option0">
+                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                            </ui:Button>
+                            <ui:Button name="option1">
+                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                            </ui:Button>
+                            <ui:Button name="option2">
+                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                            </ui:Button>
+                            <ui:Button name="option3">
+                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                            </ui:Button>
                         </ui:VisualElement>
                         <ui:VisualElement name="assembly" class="assembly hidden">
                             <ui:Label name="assemblyAnswer" class="assembly-answer"/>
@@ -1348,16 +1349,32 @@
                         </ui:VisualElement>
                         <ui:VisualElement name="pairs" class="pairs hidden">
                             <ui:VisualElement class="pair-column">
-                                <ui:Button name="pairLeft0"/>
-                                <ui:Button name="pairLeft1"/>
-                                <ui:Button name="pairLeft2"/>
-                                <ui:Button name="pairLeft3"/>
+                                <ui:Button name="pairLeft0">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
+                                <ui:Button name="pairLeft1">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
+                                <ui:Button name="pairLeft2">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
+                                <ui:Button name="pairLeft3">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
                             </ui:VisualElement>
                             <ui:VisualElement class="pair-column">
-                                <ui:Button name="pairRight0"/>
-                                <ui:Button name="pairRight1"/>
-                                <ui:Button name="pairRight2"/>
-                                <ui:Button name="pairRight3"/>
+                                <ui:Button name="pairRight0">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
+                                <ui:Button name="pairRight1">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
+                                <ui:Button name="pairRight2">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
+                                <ui:Button name="pairRight3">
+                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                </ui:Button>
                             </ui:VisualElement>
                         </ui:VisualElement>
                         <ui:TextField name="answerInput"/>
@@ -1389,7 +1406,7 @@
             <ui:Button name="retryButton" class="hidden"/>
             <ui:Button name="advanceButton" class="primary hidden"/>
         </ui:VisualElement>
-        <ui:ScrollView name="settingsScreen" class="hidden" mode="Vertical">
+        <ui:ScrollView name="settingsScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="settings-content">
                 <ui:Label name="settingsTitle" class="topic-title"/>
                 <ui:Label name="settingsSubtitle" class="topic-goal"/>

@@ -5,7 +5,6 @@ namespace LearnEnglish
 {
 	public interface ISkillProfileRepository
 	{
-		Awaitable<bool> ExistsAsync();
 		Awaitable<SkillProfile> LoadAsync();
 		Awaitable SaveAsync(SkillProfile snapshot);
 	}

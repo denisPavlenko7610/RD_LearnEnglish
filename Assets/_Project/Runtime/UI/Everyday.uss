@@ -13,10 +13,10 @@
     --line-hi: #38426f;
     --text: #eceffc;
     --text-2: #aeb5d8;
-    --text-3: #7f88b0;
+    --text-3: #979ebf;
     --accent: #7c6cff;
     --accent-hover: #9488ff;
-    --on-accent: #ffffff;
+    --on-accent: #0d0a22;
     --accent-text: #aca1ff;
     --accent-soft: rgba(124, 108, 255, 0.08);
     --accent-line: rgba(124, 108, 255, 0.6);
@@ -39,7 +39,7 @@
     --line-hi: #2c5a6b;
     --text: #e4f6f9;
     --text-2: #a2c8d0;
-    --text-3: #6f959e;
+    --text-3: #9fb9be;
     --accent: #22c4d8;
     --accent-hover: #55dcec;
     --on-accent: #03181c;
@@ -65,7 +65,7 @@
     --line-hi: #34583f;
     --text: #e8f5ec;
     --text-2: #a6c7b1;
-    --text-3: #74957f;
+    --text-3: #97b09f;
     --accent: #46c47c;
     --accent-hover: #6adb98;
     --on-accent: #04170b;
@@ -91,7 +91,7 @@
     --line-hi: #4c443a;
     --text: #f6f0e9;
     --text-2: #c7bbab;
-    --text-3: #92857a;
+    --text-3: #a99f96;
     --accent: #f2a43c;
     --accent-hover: #ffbb5e;
     --on-accent: #201202;
@@ -117,7 +117,7 @@
     --line-hi: #cbc3e2;
     --text: #1f1b33;
     --text-2: #4f4769;
-    --text-3: #635b7d;
+    --text-3: #61597a;
     --accent: #5a3cc0;
     --accent-hover: #4a2fa6;
     --on-accent: #ffffff;
@@ -127,9 +127,9 @@
     --cta: #e6f58a;
     --cta-hover: #f2ffa6;
     --on-cta: #1b2208;
-    --ok: #247a57;
+    --ok: #1c5f44;
     --ok-soft: rgba(36, 122, 87, 0.12);
-    --warn: #a85a14;
+    --warn: #81450f;
     --warn-soft: rgba(168, 90, 20, 0.12);
     --art-tint: #ffffff;
 }
@@ -258,6 +258,14 @@ Button:active {
 }
 
 Button:focus {
+    border-color: var(--accent);
+    border-width: 2px;
+}
+
+.app Toggle:focus,
+.app DropdownField:focus,
+.app Foldout:focus,
+.app ScrollView:focus {
     border-color: var(--accent);
     border-width: 2px;
 }
@@ -499,14 +507,10 @@ Button:disabled {
 
 .topic-level {
     font-size: 13px;
-    color: var(--accent-text);
+    color: var(--text);
     -unity-font-style: bold;
     letter-spacing: 1.2px;
     margin-bottom: 8px;
-}
-
-.topic-phrasal .topic-level {
-    color: var(--warn);
 }
 
 .topic-evidence {
@@ -869,6 +873,17 @@ Button:disabled {
     border-color: var(--warn);
     color: var(--warn);
     border-width: 2px;
+}
+
+.answer-feedback-cue {
+    align-self: center;
+    color: var(--text);
+    flex-shrink: 0;
+    margin-left: 8px;
+    min-width: 20px;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
 }
 
 .topic-title {
@@ -1765,11 +1780,6 @@ TextField:focus .unity-text-field__input {
     min-width: 0;
 }
 
-.today-details-toggle {
-    align-self: flex-start;
-    margin-top: 10px;
-}
-
 .rail {
     width: 188px;
     flex-shrink: 0;
@@ -1878,4 +1888,147 @@ TextField:focus .unity-text-field__input {
 
 .compact .rail .brand-mark {
     margin-right: 8px;
+}
+
+.today-summary {
+    flex-direction: row;
+    align-items: stretch;
+    margin-top: 12px;
+}
+
+.today-summary .progress-card {
+    margin-top: 0;
+    padding: 16px 18px;
+}
+
+.today-plan-column {
+    flex-grow: 0.9;
+    flex-basis: 0;
+    min-width: 0;
+    margin-right: 12px;
+}
+
+.today-details-plan {
+    margin-bottom: 10px;
+}
+
+.time-card .tabs {
+    margin-top: 8px;
+    margin-bottom: 6px;
+}
+
+.time-card .tabs Button {
+    flex-grow: 1;
+    min-width: 0;
+    min-height: 40px;
+    margin-right: 4px;
+    padding: 7px 8px;
+}
+
+.today-course-progress {
+    flex-grow: 1.1;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.today-course-progress .progress-head {
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.today-course-progress .progress-head Button {
+    min-height: 36px;
+    margin-left: 8px;
+    padding: 6px 12px;
+}
+
+.today-course-progress .progress-stack {
+    height: 8px;
+    margin-top: 8px;
+}
+
+.today-course-progress #homeCourseBar {
+    margin-bottom: 0;
+}
+
+.course-roadmap-list {
+    height: 520px;
+    min-height: 360px;
+    margin-top: 12px;
+}
+
+.course-roadmap-row {
+    margin-bottom: 8px;
+    padding: 12px 14px;
+    border-width: 1px;
+    border-color: var(--line);
+    border-radius: 14px;
+    background-color: var(--surface-2);
+}
+
+.course-roadmap-row.current-route {
+    border-color: var(--accent-line);
+    background-color: var(--accent-soft);
+}
+
+.course-roadmap-heading {
+    align-items: center;
+}
+
+.course-roadmap-heading .pill {
+    flex-shrink: 0;
+}
+
+.roadmap-unit-title {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    margin-left: 10px;
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.roadmap-unit-current {
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+.course-roadmap-progress {
+    align-items: center;
+    margin-top: 8px;
+}
+
+.roadmap-unit-bar {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    height: 8px;
+    margin-top: 0;
+    margin-right: 14px;
+}
+
+.roadmap-unit-tally {
+    width: 190px;
+    flex-shrink: 0;
+    -unity-text-align: upper-right;
+}
+
+.compact .today-summary {
+    flex-direction: column;
+}
+
+.compact .today-plan-column {
+    margin-right: 0;
+}
+
+.compact .today-course-progress {
+    margin-top: 10px;
+}
+
+.compact .roadmap-unit-tally {
+    width: 150px;
+}
+
+.compact .course-roadmap-row {
+    padding: 10px;
 }

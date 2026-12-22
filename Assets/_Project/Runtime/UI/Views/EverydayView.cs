@@ -23,6 +23,9 @@ namespace LearnEnglish
 		internal const string PhrasalTheme = "topic-phrasal";
 		internal const string ChoiceCorrect = "choice-correct";
 		internal const string ChoiceWrong = "choice-wrong";
+		internal const string FeedbackCueName = "statusCue";
+		internal const string CorrectFeedbackCue = "✓";
+		internal const string IncorrectFeedbackCue = "×";
 		internal const string ThemeCardPrefix = "theme";
 		private const string SubjectNameClass = "subject-name";
 		internal const string SubjectRungClass = "subject-rung";
@@ -49,6 +52,7 @@ namespace LearnEnglish
 		internal VocabularyPresenter VocabularyPresenter { get; private set; }
 		private static readonly EverydayUi[] TimeButtons = { EverydayUi.time5, EverydayUi.time10, EverydayUi.time15 };
 		internal Curriculum Curriculum { get; set; }
+		internal PictureVocabularyCatalog PictureVocabularyCatalog { get; private set; }
 		internal SkillCatalogIndex SkillCatalog { get; set; }
 		private LessonDefinition[] _skillLessons = Array.Empty<LessonDefinition>();
 		private LocalizationService _strings;
@@ -60,13 +64,12 @@ namespace LearnEnglish
 		internal bool SettingsOpen { get; set; }
 		internal string HomeNavigationTarget { get; set; } = MainNavToday;
 		internal string SelectedNavigationTarget { get; set; } = MainNavToday;
-		internal bool TodayDetailsOpen { get; set; }
 		private bool _lightReturnSuggested;
 		internal VisualElement Root { get; set; }
 		internal int SelectedUnitIndex { get; set; }
 		internal bool LessonOpen { get; set; }
 		internal bool LessonExitOpen { get; set; }
-		internal bool Busy { get; set; }
+		internal bool Busy { get; private set; }
 		internal bool IntroOpen { get; set; }
 		internal bool LessonDone { get; set; }
 		private Unit _doneUnit;
@@ -79,6 +82,8 @@ namespace LearnEnglish
 		internal int[] LadderUnits { get; set; } = Array.Empty<int>();
 		private bool _closing;
 		private Rect _safeArea;
+		private bool _applicationFocused = true;
+		private bool _applicationPaused;
 		internal bool TopicOpen { get; set; }
 		internal SessionBudget Budget { get; set; }
 		internal string PreviewUnitId { get; set; }
@@ -111,6 +116,7 @@ namespace LearnEnglish
 
 		public void Construct(
 			Curriculum curriculum,
+			PictureVocabularyCatalog pictureVocabularyCatalog,
 			IProfileRepository repository,
 			Profile profile,
 			LocalizationService strings,
@@ -140,6 +146,8 @@ namespace LearnEnglish
 			CreatePresenters();
 
 			Curriculum = curriculum;
+			PictureVocabularyCatalog = pictureVocabularyCatalog
+				?? throw new ArgumentNullException(nameof(pictureVocabularyCatalog));
 			SkillCatalog = skillCatalog;
 			_skillLessons = skillLessons ?? Array.Empty<LessonDefinition>();
 			_strings = strings;
@@ -180,8 +188,7 @@ namespace LearnEnglish
 				{
 					EverydayUi.brand, EverydayUi.tagline, EverydayUi.eyebrow, EverydayUi.headline, EverydayUi.subtitle,
 					EverydayUi.courseLabel, EverydayUi.pilotNotice,
-					EverydayUi.progressTitle, EverydayUi.topicDialogue, EverydayUi.statSeenLabel,
-					EverydayUi.statRecallLabel, EverydayUi.statDelayedLabel,
+					EverydayUi.progressTitle, EverydayUi.topicDialogue,
 					EverydayUi.settingsTitle, EverydayUi.settingsSubtitle, EverydayUi.pictureAttributionNote,
 					EverydayUi.welcomeTitle, EverydayUi.welcomeNote, EverydayUi.welcomeZeroNote,
 					EverydayUi.welcomeChooseNote, EverydayUi.checkpointRecoveryTitle, EverydayUi.checkpointRecoveryNote,
@@ -237,6 +244,8 @@ namespace LearnEnglish
 			}
 			SettingsPresenter.ApplyTheme();
 			SettingsPresenter.RenderFocus();
+			if (SettingsSession.HasPendingSave)
+				SettingsPresenter.SaveSettings(false);
 			Input.label = T("answerLabel");
 			B(EverydayUi.beginButton).text = T("beginButton");
 			B(EverydayUi.beginButton).clicked += BeginPractice;
@@ -321,6 +330,10 @@ namespace LearnEnglish
 				int index = (int)id - (int)EverydayUi.option0;
 				B(id).clicked += () => ExercisePresenter.Submit(Options[index]);
 			}
+			Root.RegisterCallback<PointerDownEvent>(OnPracticePointerDown, TrickleDown.TrickleDown);
+			Root.RegisterCallback<KeyDownEvent>(OnPracticeKeyDown, TrickleDown.TrickleDown);
+			Root.RegisterCallback<WheelEvent>(OnPracticeWheel, TrickleDown.TrickleDown);
+			Root.RegisterCallback<ChangeEvent<string>>(OnPracticeTextChanged, TrickleDown.TrickleDown);
 			Root.RegisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
 			Root.RegisterCallback<GeometryChangedEvent>(OnGeometry);
 			SelectedUnitIndex = Math.Max(0, Array.FindIndex(curriculum.units, x => x.id == profile.lastUnit));
@@ -568,25 +581,60 @@ namespace LearnEnglish
 			ContinueToday(2);
 		}
 
-		internal async Awaitable RunBusyAsync(Func<Awaitable> action, Action refresh, Action<Exception> onFailure)
+		internal async Awaitable RunBusyAsync(
+			Func<Awaitable> action,
+			Action refresh,
+			Action<Exception> onFailure,
+			Action onStarting = null,
+			Action onSuccess = null,
+			Action onFinally = null,
+			bool trackBusy = true)
 		{
-			Busy = true;
-			refresh();
+			if (trackBusy && Busy)
+				return;
+
+			if (trackBusy)
+				Busy = true;
 			try
 			{
+				onStarting?.Invoke();
+				refresh?.Invoke();
 				await action();
+				if (this)
+					onSuccess?.Invoke();
 			}
 			catch (Exception error)
 			{
-				onFailure(error);
+				if (this)
+				{
+					try
+					{
+						onFailure?.Invoke(error);
+					}
+					catch (Exception handlerError)
+					{
+						Debug.LogWarning("UI operation failure handler failed: " + handlerError);
+					}
+				}
 			}
 			finally
 			{
 				if (this)
 				{
-					Busy = false;
-					refresh();
+					if (trackBusy)
+						Busy = false;
+					try
+					{
+						refresh?.Invoke();
+						onFinally?.Invoke();
+					}
+					catch (Exception error)
+					{
+						Debug.LogWarning("UI operation refresh failed: " + error);
+					}
 				}
+				else if (trackBusy)
+					Busy = false;
 			}
 		}
 
@@ -595,33 +643,26 @@ namespace LearnEnglish
 			if (Busy || !Session.CheckpointUnavailable)
 				return;
 
-			Busy = true;
-			B(EverydayUi.checkpointDiscard).SetEnabled(false);
-			L(EverydayUi.checkpointRecoveryNote).text = T("saving");
-			try
-			{
-				await Session.DiscardUnavailableCheckpointAsync();
-				if (!this)
-					return;
-
-				RenderCheckpointRecovery();
-				RememberWelcome();
-				ContinueToday(2);
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("English unavailable checkpoint discard failed: " + error.Message);
-				if (this)
-					L(EverydayUi.checkpointRecoveryNote).text = T("checkpointDiscardError");
-			}
-			finally
-			{
-				if (this)
+			await RunBusyAsync(
+				() => Session.DiscardUnavailableCheckpointAsync(),
+				RenderCheckpointRecovery,
+				error =>
 				{
-					Busy = false;
+					Debug.LogWarning("English unavailable checkpoint discard failed: " + error);
+					L(EverydayUi.checkpointRecoveryNote).text = T("checkpointDiscardError");
+				},
+				() =>
+				{
+					B(EverydayUi.checkpointDiscard).SetEnabled(false);
+					L(EverydayUi.checkpointRecoveryNote).text = T("saving");
+				},
+				() =>
+				{
 					RenderCheckpointRecovery();
+					RememberWelcome();
+					ContinueToday(2);
 				}
-			}
+			);
 		}
 
 		private void ResumeCheckpoint(SessionCheckpoint checkpoint)
@@ -836,56 +877,48 @@ namespace LearnEnglish
 			if (Busy)
 				return;
 
-			Busy = true;
-			B(EverydayUi.homeButton).SetEnabled(false);
-			Show(EverydayUi.retryButton, false);
-			L(EverydayUi.saveStatus).text = T("saving");
-			try
-			{
-				await Session.PersistAsync(Budget.ActiveSeconds);
-				if (!this)
-					return;
+			await RunBusyAsync(
+				() => Session.PersistAsync(Budget.ActiveSeconds),
+				() => B(EverydayUi.homeButton).SetEnabled(!Busy && !Session.HasPendingSave),
+				error =>
+				{
+					Debug.LogWarning("English profile save failed: " + error);
+					L(EverydayUi.saveStatus).text = T("saveError");
+					Show(EverydayUi.retryButton, true);
+					FocusAndReveal(B(EverydayUi.retryButton));
+				},
+				() =>
+				{
+					Show(EverydayUi.retryButton, false);
+					L(EverydayUi.saveStatus).text = T("saving");
+				},
+				() =>
+				{
+					var outcome = Session.Evaluation?.Outcome;
+					if (!Session.Skipped &&
+						(outcome is AnswerOutcome.Correct or AnswerOutcome.Incorrect or AnswerOutcome.MinorTypo) &&
+						!Session.HasPendingSave)
+						RecordLearningActivity();
 
-				var outcome = Session.Evaluation?.Outcome;
-				if (!Session.Skipped &&
-					(outcome is AnswerOutcome.Correct or AnswerOutcome.Incorrect or AnswerOutcome.MinorTypo) &&
-					!Session.HasPendingSave)
-					RecordLearningActivity();
-
-				string saveStatusKey = Session.Skipped
-					? "skipNoProgress"
-					: Session.SelfReportSaved
-						? "selfReportSaved"
-						: Session.Evaluation?.Outcome == AnswerOutcome.MinorTypo
-							? "minorTypoSaved"
-							: Session.Evaluation?.Outcome == AnswerOutcome.NeedsSelfCheck
-								? "selfCheckNoProgress"
-								: "saved";
-				L(EverydayUi.saveStatus).text = T(saveStatusKey);
-				Show(EverydayUi.selfReportButton, Session.CanSelfReport);
-				Show(EverydayUi.selfReportStatus, Session.SelfReportSaved);
-				if (Session.SelfReportSaved)
-					L(EverydayUi.selfReportStatus).text = T("selfReportSaved");
-				Show(EverydayUi.advanceButton, true);
-				FocusAndReveal(B(EverydayUi.advanceButton));
-				RevealFeedback();
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("English profile save failed: " + error.Message);
-				if (!this)
-					return;
-
-				L(EverydayUi.saveStatus).text = T("saveError");
-				Show(EverydayUi.retryButton, true);
-				FocusAndReveal(B(EverydayUi.retryButton));
-			}
-			finally
-			{
-				Busy = false;
-				if (this)
-					B(EverydayUi.homeButton).SetEnabled(!Session.HasPendingSave);
-			}
+					string saveStatusKey = Session.Skipped
+						? "skipNoProgress"
+						: Session.SelfReportSaved
+							? "selfReportSaved"
+							: Session.Evaluation?.Outcome == AnswerOutcome.MinorTypo
+								? "minorTypoSaved"
+								: Session.Evaluation?.Outcome == AnswerOutcome.NeedsSelfCheck
+									? "selfCheckNoProgress"
+									: "saved";
+					L(EverydayUi.saveStatus).text = T(saveStatusKey);
+					Show(EverydayUi.selfReportButton, Session.CanSelfReport);
+					Show(EverydayUi.selfReportStatus, Session.SelfReportSaved);
+					if (Session.SelfReportSaved)
+						L(EverydayUi.selfReportStatus).text = T("selfReportSaved");
+					Show(EverydayUi.advanceButton, true);
+					FocusAndReveal(B(EverydayUi.advanceButton));
+					RevealFeedback();
+				}
+			);
 		}
 
 		private void Advance()
@@ -1326,36 +1359,39 @@ namespace LearnEnglish
 
 			if (Session.PlanCompleted)
 			{
-				Busy = true;
-				B(EverydayUi.doneContinue).SetEnabled(false);
-				B(EverydayUi.doneHome).SetEnabled(false);
-				try
-				{
-					if (Session.LastCheckpoint != null)
-						await Session.ClearCheckpointAsync();
-					if (!this || !Session.TryExit())
-						return;
-
-					Budget.Choose(5);
-					RenderTime();
-					RenderTodayPreview();
-					ContinueToday(2, 5);
-				}
-				catch (Exception error)
-				{
-					Debug.LogWarning("English checkpoint clear failed: " + error.Message);
-					if (this)
-						L(EverydayUi.doneNote).text = T("saveError");
-				}
-				finally
-				{
-					if (this)
+				await RunBusyAsync(
+					async () =>
 					{
-						Busy = false;
-						B(EverydayUi.doneContinue).SetEnabled(true);
-						B(EverydayUi.doneHome).SetEnabled(true);
+						if (Session.LastCheckpoint != null)
+							await Session.ClearCheckpointAsync();
+					},
+					() =>
+					{
+						B(EverydayUi.doneContinue).SetEnabled(!Busy);
+						B(EverydayUi.doneHome).SetEnabled(!Busy);
+					},
+					error =>
+					{
+						Debug.LogWarning("English checkpoint clear failed: " + error);
+						L(EverydayUi.doneNote).text = T("saveError");
+					},
+					() =>
+					{
+						B(EverydayUi.doneContinue).SetEnabled(false);
+						B(EverydayUi.doneHome).SetEnabled(false);
+						L(EverydayUi.doneNote).text = T("saving");
+					},
+					() =>
+					{
+						if (!Session.TryExit())
+							return;
+
+						Budget.Choose(5);
+						RenderTime();
+						RenderTodayPreview();
+						ContinueToday(2, 5);
 					}
-				}
+				);
 
 				return;
 			}
@@ -1431,6 +1467,17 @@ namespace LearnEnglish
 
 				return;
 			}
+			if (ProgressPresenter.ProgressOpen)
+			{
+				if (evt.keyCode == KeyCode.Escape)
+				{
+					evt.StopImmediatePropagation();
+					evt.PreventDefault();
+					ProgressPresenter.CloseProgress();
+				}
+
+				return;
+			}
 			if (!LessonOpen)
 				return;
 
@@ -1441,6 +1488,8 @@ namespace LearnEnglish
 				OpenLessonExitConfirmation();
 				return;
 			}
+			if (MissionPresenter.MissionSession == null && SubmitChoiceFromKey(evt))
+				return;
 			if (evt.keyCode != KeyCode.Return && evt.keyCode != KeyCode.KeypadEnter)
 				return;
 			if (MissionPresenter.MissionSession != null)
@@ -1477,6 +1526,28 @@ namespace LearnEnglish
 				ExercisePresenter.Check();
 		}
 
+		private bool SubmitChoiceFromKey(KeyDownEvent evt)
+		{
+			if (IntroOpen || LessonDone || Busy || Session == null || Session.Answered || !Session.UsesChoices)
+				return false;
+
+			int optionIndex = evt.keyCode switch
+			{
+				KeyCode.Alpha1 or KeyCode.Keypad1 => 0,
+				KeyCode.Alpha2 or KeyCode.Keypad2 => 1,
+				KeyCode.Alpha3 or KeyCode.Keypad3 => 2,
+				KeyCode.Alpha4 or KeyCode.Keypad4 => 3,
+				_ => -1
+			};
+			if (optionIndex < 0 || Options == null || optionIndex >= Options.Length)
+				return false;
+
+			evt.StopImmediatePropagation();
+			evt.PreventDefault();
+			ExercisePresenter.Submit(Options[optionIndex]);
+			return true;
+		}
+
 		private void Update()
 		{
 			if (Root != null && _safeArea != Screen.safeArea)
@@ -1496,19 +1567,59 @@ namespace LearnEnglish
 			}
 			catch (Exception error)
 			{
-				Debug.LogWarning("Weekly review tracking failed: " + error.Message);
+				Debug.LogWarning("Weekly review tracking failed: " + error);
 				ProgressPresenter.WeeklyReviewSaveFailed = true;
 			}
 		}
 
-		private void OnApplicationPause(bool paused) => RehearsalPresenter?.HandleApplicationPause(paused);
+		private void OnPracticePointerDown(PointerDownEvent _) => RecordPracticeInteraction();
 
-		private void OnApplicationFocus(bool hasFocus) => RehearsalPresenter?.HandleApplicationFocus(hasFocus);
+		private void OnPracticeKeyDown(KeyDownEvent _) => RecordPracticeInteraction();
+
+		private void OnPracticeWheel(WheelEvent _) => RecordPracticeInteraction();
+
+		private void OnPracticeTextChanged(ChangeEvent<string> evt)
+		{
+			if (evt.target is TextField textField && textField.panel?.focusController.focusedElement == textField)
+				RecordPracticeInteraction();
+		}
+
+		private void RecordPracticeInteraction()
+		{
+			if (WeeklyReviewSession == null || !_applicationFocused || _applicationPaused)
+				return;
+
+			try
+			{
+				WeeklyReviewSession.RecordUserInteraction(ProgressPresenter.CurrentPracticeStrand());
+			}
+			catch (Exception error)
+			{
+				Debug.LogWarning("Weekly review interaction tracking failed: " + error);
+				ProgressPresenter.WeeklyReviewSaveFailed = true;
+			}
+		}
+
+		private void OnApplicationPause(bool paused)
+		{
+			_applicationPaused = paused;
+			RehearsalPresenter?.HandleApplicationPause(paused);
+		}
+
+		private void OnApplicationFocus(bool hasFocus)
+		{
+			_applicationFocused = hasFocus;
+			RehearsalPresenter?.HandleApplicationFocus(hasFocus);
+		}
 
 		private void OnDestroy()
 		{
 			VocabularyPresenter.StopWordSpeech();
 			RehearsalPresenter.ReleaseRecording();
+			Root?.UnregisterCallback<PointerDownEvent>(OnPracticePointerDown, TrickleDown.TrickleDown);
+			Root?.UnregisterCallback<KeyDownEvent>(OnPracticeKeyDown, TrickleDown.TrickleDown);
+			Root?.UnregisterCallback<WheelEvent>(OnPracticeWheel, TrickleDown.TrickleDown);
+			Root?.UnregisterCallback<ChangeEvent<string>>(OnPracticeTextChanged, TrickleDown.TrickleDown);
 			Root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
 			Root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
 		}

@@ -6,7 +6,7 @@ This guide provides copyable starting points for the current content assets. Rep
 
 For a lesson that uses the existing exercise UI, add a `Unit` record as `Content/Units/<unit-id>.json`, list its ID in `Content/Course.json` at its place in the route, and run `python Tools/Build-Content.py` to regenerate `Assets/_Project/Content/Resources/Curriculum.json`. Core already deserializes and validates this shape. Keep stable IDs, use a known level and theme, and leave the unit at `draft` until automated content validation passes. Do not add a new runtime type for a content-only lesson.
 
-The Python validator also maintains pilot-specific content metadata and inventory assumptions. A new unit ID must be registered in `Tools/ContentThemes.py`; if it changes the pilot baseline, descriptor/template coverage, or the established A2 recording inventory, update the corresponding validation data/checks in the same change without weakening existing checks. This is content-validation tooling, not a Core change. Keep the content-pack resource references unchanged when extending an existing JSON resource.
+The Python validator also maintains pilot-specific content metadata and inventory assumptions. A new unit ID must be registered in `Tools/ContentThemes.py`; if it changes the pilot baseline, descriptor/template coverage, update the corresponding validation data/checks in the same change without weakening existing checks. This is content-validation tooling, not a Core change. Keep the content-pack resource references unchanged when extending an existing JSON resource.
 
 `Unit` template for a `Content/Units` file:
 
@@ -73,14 +73,13 @@ Use only fields required by the selected exercise format; the current `Exercise`
 | Assembly | `tokens`, optionally `distractors` | The tokens must reconstruct an accepted answer; no answer token may be repeated as a distractor. Keep within the current tile limit. |
 | Matching | `pairs` with `left` and `right` | Use distinct pairs with unambiguous mapping. Skill-linked variants also require a distinct `skillId` for each pair. |
 | Dialogue / use | `dialogue` | Provide enough turns to establish context. Keep an authored answer or route unknown intent to a neutral self-check/fallback. |
-| Listening | `speechText`; optional `recordingVoice` or explicit `audioId` | The transcript must not appear in the visible prompt/context. Use `audioId` to reference an existing manifest record when the clip ID differs from the exercise ID; the validator requires an exact transcript match. Verify the actual clip and its rights separately. |
 | Alternate review | `reviewContext` with `context`, `hint`, `explanation` | Use a meaningfully different situation from the original context. |
 
 Allowed legacy `stage` values are `meet`, `recognise`, `build`, `recall`, and `use`. Select the stage to match the activity, not to imply mastery. The exact answer matcher normalizes only its documented case, whitespace, apostrophe, and terminal-punctuation differences; spellings, grammar, negation, internal punctuation, and paraphrases must be authored explicitly. Never rely on fuzzy matching.
 
 ## Authored transfer lesson template
 
-Mission transfers are separate `LessonDefinition` records in `MissionContent.json` under `transferLessons`. Use a new stable `contextId` for the same primary skill; do not copy the mission context or merely reword its prompt. The example uses typed recall. For a listening transfer, set `mode` to `Listening`, provide a valid `audioId`, and complete the audio manifest and manual recording checks.
+Mission transfers are separate `LessonDefinition` records in `MissionContent.json` under `transferLessons`. Use a new stable `contextId` for the same primary skill; do not copy the mission context or merely reword its prompt. The example uses typed recall.
 
 ```json
 {
@@ -111,7 +110,6 @@ Mission transfers are separate `LessonDefinition` records in `MissionContent.jso
         "Replace with an explicitly accepted complete answer."
       ],
       "intentAlternatives": [],
-      "audioId": "",
       "prompt": "Replace with a Russian instruction that does not reveal the answer.",
       "context": "Replace with the new, stable learner context.",
       "hint": "Replace with an optional Russian hint.",
@@ -124,8 +122,6 @@ Mission transfers are separate `LessonDefinition` records in `MissionContent.jso
       "distractors": [],
       "pairs": [],
       "dialogue": "",
-      "speechText": "",
-      "recordingVoice": "",
       "vocabularyTerm": "",
       "vocabularyMeaning": "",
       "vocabularyKind": "",
@@ -221,27 +217,6 @@ Add the mission entry under `entries` in `MissionContent.json`; its transfer les
 
 Each intent transition has 1–6 unique, complete, explicitly accepted responses. A fallback node's NPC line supplies the clarification; do not add an unbounded extra turn. The final node has only its `npcLine`. The mission and transfer must share a primary skill, but their stable contexts must differ. A completed mission is not itself transfer or mastery evidence.
 
-## Audio manifest template
-
-Add a record under `records` in `Assets/_Project/Content/Resources/AudioManifest.json`, keeping `schemaVersion` at the supported value. Paths use forward slashes; `clipPath` is project-relative and starts with `Assets/`, while `cueResourcePath` is relative to Resources and omits the extension. Supply exactly one transcript source and exactly one voice source: inline text or a reference to an authored exercise.
-
-```json
-{
-  "audioId": "model.b1.replace-topic.line-01",
-  "legacyExerciseId": "",
-  "clipPath": "Assets/_Project/Content/Audio/ReplaceTopic/line-01.ogg",
-  "cueResourcePath": "Audio/ReplaceTopic/line-01",
-  "transcript": "Replace with the exact spoken words.",
-  "transcriptExerciseId": "",
-  "voice": "Replace with the actual speaker or approved voice/model and version.",
-  "voiceExerciseId": "",
-  "source": "Replace with the actual recording source and version.",
-  "license": "Replace with verified terms, attribution, and redistribution permission."
-}
-```
-
-This template uses inline transcript and voice values for an authored variant that references `audioId`. For a legacy `Curriculum.json` exercise, use its legacy exercise ID and the corresponding transcript/voice exercise-reference fields; the current validation inventory only expects its established A2 legacy recordings, so extending that legacy set also requires updating and rerunning those checks. Never ship placeholder or `unverified` provenance as approved. For recordings, confirm the source, voice/model version, license and redistribution rights; record attribution and evidence in `docs/ASSETS.md`. Check that the clip is present, its Unity metadata and `AudioCue` reference match, its transcript matches the spoken content, and playback is intelligible at normal speed. The validator checks file/reference structure, not audible quality or legal rights.
-
 ## Authoring checklist
 
 ### Learning and language
@@ -252,7 +227,7 @@ This template uses inline transcript and voice values for an authored variant th
 - [ ] Prompts are answerable and do not leak the target during recall; hints are optional and assisted answers are not independent mastery.
 - [ ] Every accepted answer and intent alternative is explicitly authored; no fuzzy spelling, grammar or paraphrase acceptance.
 - [ ] Distractors are plausible, distinct, and not also correct; explain likely errors without disparaging the learner.
-- [ ] The exercise sequence includes suitable input, supported practice and an independent recall/use opportunity; listening and speaking are authored and validated separately.
+- [ ] The exercise sequence includes suitable input, supported practice and an independent recall/use opportunity; listening is out of scope.
 - [ ] A transfer task reuses the target skill in a genuinely different stable context and is not credited merely for completing the lesson or mission.
 
 ### Mission and data integrity
@@ -263,14 +238,9 @@ This template uses inline transcript and voice values for an authored variant th
 - [ ] The mission references a separate transfer variant for the same skill and a different stable context.
 - [ ] JSON parses and `python Tools/Validate-Content.py` passes; errors are fixed rather than waived.
 
-### Translation, audio and rights
+### Translation
 
 - [ ] Russian UI prompts, hints and explanations are clear and consistent; there are no missing localized strings.
-- [ ] Listening prompt/context do not reveal the transcript; reveal/skip behavior remains honest when audio is unavailable.
-- [ ] Recording, transcript and voice match exactly; pronunciation, pacing, intelligibility and naturalness were manually listened to.
-- [ ] Source, creator/voice or model and version, license, attribution and redistribution terms are verified and recorded.
-- [ ] Unity clip metadata, AudioCue reference, manifest ID/path, transcript/voice links and project resource paths resolve.
-- [ ] Do not change audio provenance to verified or expose an item as production-ready while rights or quality remain uncertain.
 
 ### Publication status and optional evidence labels
 

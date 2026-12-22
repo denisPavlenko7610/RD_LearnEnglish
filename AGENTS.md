@@ -87,3 +87,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## Partial types
 
 - Do not use `partial` types. Allow `partial` only when a framework or source generator requires it (for example attributes or Unity/source-generated code); otherwise keep each type in one file.
+
+## No side branches
+
+- Commit directly to `master`. Do not create feature or task branches unless the user asks for one.

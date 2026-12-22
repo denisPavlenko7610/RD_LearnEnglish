@@ -7,15 +7,17 @@
 - Curriculum prompts, explanations, and UI Toolkit layouts are maintained in this repository under
   `Assets/_Project/Content` and `Content/`; no external lesson-corpus source is recorded. Generated volume does
   not establish accuracy or provenance.
-- `SkillCatalog.json` and `LegacyProfileMappingManifest.json` are project-authored pilot data. Their four
+- `SkillCatalog.json` and `LegacyProfileMappingManifest.json` are project-authored pilot data. Their
   exercise-to-skill and context links are explicit; they are not generated from legacy `senseId`, exercise IDs, or
   prompt text.
-- `MissionContent.json` is a limited project-authored clinic appointment dialogue and separate transfer variant, created
-  for the LE-052 runtime pilot. Its text has no external source or audio asset; automated structural validation does not
-  certify linguistic accuracy or learning outcomes, and redistribution/release readiness is not claimed.
+- `MissionContent.json` and `StoryContent.json` hold project-authored missions, transfer variants and stories with no
+  external source or audio. Automated validation does not certify linguistic accuracy or learning outcomes.
 - `CafeConversation.png` is documented as generated for this project on 18 November 2026; `EveningFox.png` and
   `LibraryOwl.png` are documented as generated for this project on 19 November 2026. The prior provenance record states
   that no reference images or third-party branding were used. All three are present and referenced by UI Toolkit styles.
+- `AppIcon.png` and the graphics in `Store/` were drawn for this project on 22 December 2026 with a local Pillow
+  script; lettering in the store graphics uses Segoe UI from Windows. `Store/screenshots` are Unity Editor captures with
+  an isolated empty save.
 - Unity's runtime font is used by the UI.
 - Shared Runtime/Editor sources from `UnityTemplates` are linked, not copied. Keep the upstream notices and licenses;
   source units are listed in `UnityTemplates.txt`.
@@ -130,16 +132,8 @@ documentation or other materials; no Player license bundle has been added.
 
 ## Audio and speech
 
-- The previous content set bundled 56 A2 `.ogg` lesson clips and an `AudioManifest.json`; all 56 clips, the manifest and
-  curriculum audio fields have now been removed from the current project. The former manifest marked every `source` and
-  `license` as `unverified`. The model/checkpoint, voice-package version, transcript alignment and redistribution terms
-  were not verified before removal; this is a distribution-risk mitigation, not a rights determination.
-- The current curriculum/resources contain no lesson audio IDs, speech text or recording-voice fields, so no current
-  lesson activity can create new Listening evidence. The Runtime retains a generic `Listening` evidence channel for
-  profile data, but the current `LessonSession` maps transcript prompts to Reading and emits no Listening result. No
-  lesson listening proficiency or audio quality is claimed; listening outcomes remain unvalidated, and any future
-  listening activity must use rights-cleared recordings and pass its own playback, transcript and evidence validation
-  before it can claim Listening evidence.
+- The 56 unverified A2 lesson clips, their manifest and curriculum audio fields were removed under LE-121; their source
+  and license were never verified. No lesson activity creates Listening evidence.
 - LE-132's optional Dictionary/My Words pronunciation uses installed system voices (Windows SAPI and Android embedded
   synthesis). It is word pronunciation, not recorded lesson audio or listening assessment, and is not required by lesson
   content. Physical-device compatibility and audible output remain unverified.

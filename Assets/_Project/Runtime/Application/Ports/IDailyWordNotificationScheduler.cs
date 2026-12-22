@@ -1,4 +1,5 @@
 using System;
+using UnityEngine;
 
 namespace LearnEnglish
 {
@@ -6,7 +7,7 @@ namespace LearnEnglish
 	{
 		bool IsSupported { get; }
 		bool HasPermission { get; }
-		void RequestPermission();
+		Awaitable RequestPermissionAsync();
 		void Schedule(int id, string title, string body, DateTime fireTime);
 		void Cancel(int id);
 	}

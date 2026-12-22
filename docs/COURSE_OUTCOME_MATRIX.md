@@ -27,7 +27,9 @@ Descriptor anchors use Chapter 3: reception, §3.1.1.1 Listening comprehension a
 - `Partial` means relevant authored material exists, but the outcome's full channel-specific teaching, independent assessment, delayed recall or distinct context has not been verified. `Gap` means the present flow cannot produce the required evidence. Editorial review is not a prerequisite. Catalogue counts are inventory only.
 - The user will not confirm actual learner delayed recall or transfer. These outcomes remain unverified; structural audits may confirm authored context opportunities only. Do not report them as learning evidence or course completion.
 - By explicit user decision, LE-126's lesson-audio, playback and mapped-speaking requirements and their manual checks are waived for current task/release scope. All twelve Listening/Spoken Production/Spoken Interaction rows remain `Gap`; closing LE-126 does not change the matrix or establish skill evidence. Full A1–B2 course completion is not claimed.
-- Latest recorded structural baseline: `Tools/Validate-Content.py` passed on 19 December 2026 with 145 units / 3,194 exercises (A1 29, including 23 draft and 6 structurally validated; A2 38, including 22 draft, 13 structurally validated and 3 reviewed; B1 37, including 13 draft, 14 structurally validated and 10 reviewed; B2 28; also A0 7 and C1 6), 88 draft / 33 structurally validated / 24 reviewed units, 21 missions/transfers and 4 stories. The current pack has no lesson-audio assets; the former 56 unverified clips were removed under LE-121. Structural validation does not establish outcome coverage, naturalness, former audio rights, listening or speaking ability, course completeness or release readiness; see `docs/VALIDATION.md` and `docs/ASSETS.md`.
+- Structural baseline (22 December 2026, `Tools/Validate-Content.py`): 145 units / 5,613 exercises; 121 `validated`, 24
+  `reviewed`, no drafts; 21 missions/transfers; 12 stories; no lesson audio. It does not establish outcome coverage,
+  naturalness, course completeness or release readiness; see `VALIDATION.md` and `ASSETS.md`.
 
 ## Outcome matrix
 

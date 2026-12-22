@@ -1,4 +1,5 @@
 using System;
+using UnityEngine;
 
 #if UNITY_ANDROID && !UNITY_EDITOR
 using Unity.Notifications.Android;
@@ -47,10 +48,14 @@ namespace LearnEnglish
 				: channelDescription;
 		}
 
-		public void RequestPermission()
+		public async Awaitable RequestPermissionAsync()
 		{
 #if UNITY_ANDROID && !UNITY_EDITOR
-			_ = new PermissionRequest();
+			var request = new PermissionRequest();
+			while (request.Status == PermissionStatus.RequestPending)
+				await Awaitable.NextFrameAsync();
+#else
+			await Awaitable.MainThreadAsync();
 #endif
 		}
 

@@ -66,7 +66,7 @@ namespace LearnEnglish
 				_view.PersonalVocabularyPresenter.UpdatePersonalVocabularyControls,
 				error =>
 				{
-					Debug.LogWarning("Personal vocabulary export failed: " + error.Message);
+					Debug.LogWarning("Personal vocabulary export failed: " + error);
 					_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("personalVocabularyTransferUnavailable");
 				}
 			);
@@ -130,7 +130,7 @@ namespace LearnEnglish
 				_view.PersonalVocabularyPresenter.UpdatePersonalVocabularyControls,
 				error =>
 				{
-					Debug.LogWarning("Personal vocabulary import preview failed: " + error.Message);
+					Debug.LogWarning("Personal vocabulary import preview failed: " + error);
 					_view.Root.Q<Label>("personalVocabularyTransferStatus").text =
 						_view.T("personalVocabularyTransferPreviewError");
 				}
@@ -162,7 +162,7 @@ namespace LearnEnglish
 				_view.PersonalVocabularyPresenter.UpdatePersonalVocabularyControls,
 				error =>
 				{
-					Debug.LogWarning("Personal vocabulary import failed: " + error.Message);
+					Debug.LogWarning("Personal vocabulary import failed: " + error);
 					_view.Root.Q<Label>("personalVocabularyTransferStatus").text =
 						_view.T("personalVocabularyTransferApplyError");
 				}

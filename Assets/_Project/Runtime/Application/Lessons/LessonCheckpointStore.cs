@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 using LearnEnglish.Core;
 using UnityEngine;
 
@@ -36,6 +37,35 @@ namespace LearnEnglish
 		public bool CheckpointUnavailable { get; private set; }
 		public bool CheckpointInSkillProfile { get; private set; }
 		public bool Saving { get; private set; }
+
+		public static (SessionCheckpoint Checkpoint, bool InSkillProfile, bool Conflict) Choose(
+			SessionCheckpoint checkpoint,
+			SessionCheckpoint skillCheckpoint
+		)
+		{
+			if (skillCheckpoint == null)
+				return (checkpoint, false, false);
+			if (checkpoint == null)
+				return (skillCheckpoint, true, false);
+			if (checkpoint.plan.id != skillCheckpoint.plan.id)
+			{
+				if (!TryParsePlanned(checkpoint, out var planned) ||
+					!TryParsePlanned(skillCheckpoint, out var skillPlanned) ||
+					planned == skillPlanned)
+					return (checkpoint, false, true);
+
+				return skillPlanned > planned ? (skillCheckpoint, true, false) : (checkpoint, false, false);
+			}
+			if (skillCheckpoint.cursor > checkpoint.cursor)
+				return (skillCheckpoint, true, false);
+
+			bool conflict = skillCheckpoint.cursor == checkpoint.cursor &&
+				JsonUtility.ToJson(checkpoint) != JsonUtility.ToJson(skillCheckpoint);
+			return (checkpoint, false, conflict);
+		}
+
+		private static bool TryParsePlanned(SessionCheckpoint checkpoint, out DateTime planned) =>
+			DateTime.TryParse(checkpoint.plan.plannedUtc, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind, out planned);
 
 		public void Remember(SessionCheckpoint checkpoint)
 		{

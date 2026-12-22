@@ -5,5 +5,6 @@
         <ui:Label name="bootLoading" text="..."/>
         <ui:Label name="bootError" class="hidden" text="Не удалось запустить приложение. Проверьте комплект ресурсов и повторите попытку."/>
         <ui:Button name="bootRetry" class="primary hidden" text="Повторить запуск"/>
+        <ui:Button name="bootRecover" class="hidden" text="Начать заново"/>
     </ui:VisualElement>
 </ui:UXML>

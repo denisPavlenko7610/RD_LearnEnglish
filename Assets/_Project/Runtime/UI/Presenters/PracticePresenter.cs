@@ -126,51 +126,19 @@ namespace LearnEnglish
 			);
 		}
 
-		private HashSet<string> RecalledIds()
+		private HashSet<string> RecalledIds() => CardIds(CardProgressState.Recalled);
+
+		private HashSet<string> DelayedRecallIds() => CardIds(CardProgressState.Delayed);
+
+		private HashSet<string> CardIds(CardProgressState minimum)
 		{
-			var mappedExerciseIds = new HashSet<string>(_view.SkillCatalog?.LegacyMappedExerciseIds
-				?? Array.Empty<string>(),
-				StringComparer.Ordinal);
-			var recalled = _view.Session.Profile.items
-				.Where(item => !mappedExerciseIds.Contains(item.id) && item.recalls > 0)
-				.Select(item => item.id)
+			var progress = _view.ProgressPresenter.BuildCourseProgress();
+			return _view.Curriculum.units
+				.SelectMany(unit => unit.exercises)
+				.Where(exercise => progress.StateOf(exercise.id) >= minimum)
+				.Select(exercise => exercise.id)
 				.ToHashSet(StringComparer.Ordinal);
-			foreach (var progress in _view.Session.SkillProfile.skills)
-			{
-				foreach (var evidence in progress.history)
-				{
-					if (IsIndependentSkillEvidence(evidence))
-						recalled.Add(evidence.variantId);
-				}
-			}
-
-			return recalled;
 		}
-
-		private HashSet<string> DelayedRecallIds()
-		{
-			var mappedExerciseIds = new HashSet<string>(_view.SkillCatalog?.LegacyMappedExerciseIds
-				?? Array.Empty<string>(),
-				StringComparer.Ordinal);
-			var delayed = _view.Session.Profile.items
-				.Where(item => !mappedExerciseIds.Contains(item.id) && item.delayedRecalls > 0)
-				.Select(item => item.id)
-				.ToHashSet(StringComparer.Ordinal);
-			foreach (var progress in _view.Session.SkillProfile.skills)
-			{
-				foreach (var evidence in progress.history)
-				{
-					if (evidence.isDueReview && IsIndependentSkillEvidence(evidence))
-						delayed.Add(evidence.variantId);
-				}
-			}
-
-			return delayed;
-		}
-
-		private static bool IsIndependentSkillEvidence(AttemptEvidence evidence) =>
-			evidence.result == AttemptOutcome.Correct && !evidence.assisted &&
-			evidence.channel is EvidenceChannel.Writing or EvidenceChannel.Listening;
 
 		private void RenderSubjectCards()
 		{

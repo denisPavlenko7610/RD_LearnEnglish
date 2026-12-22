@@ -17,6 +17,8 @@ namespace LearnEnglish
 			_store = store ?? throw new ArgumentNullException(nameof(store));
 		}
 
+		public bool WritesBlocked => _preserveStoredFile;
+
 		public async Awaitable<AppSettings> LoadAsync()
 		{
 			try

@@ -8,6 +8,7 @@ namespace LearnEnglish
 	internal sealed class SettingsPresenter
 	{
 		private readonly EverydayView _view;
+		private bool _storyOpen;
 
 		internal SettingsPresenter(EverydayView view)
 		{
@@ -16,6 +17,8 @@ namespace LearnEnglish
 
 		internal static string ThemeCardName(string theme) =>
 			EverydayView.ThemeCardPrefix + char.ToUpperInvariant(theme[0]) + theme.Substring(1);
+
+		private string SaveErrorKey => _view.SettingsSession.IsReadOnly ? "settingsReadOnly" : "settingsSaveError";
 
 		internal void ToggleSettings()
 		{
@@ -38,7 +41,11 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.personalVocabularyScreen, false);
 			_view.Show("progressScreen", false);
 			_view.B(EverydayUi.settingsButton).EnableInClassList(EverydayView.Selected, true);
-			_view.L(EverydayUi.settingsStatus).text = string.Empty;
+			_view.L(EverydayUi.settingsStatus).text = _view.SettingsSession.IsReadOnly
+				? _view.T("settingsReadOnly")
+				: string.Empty;
+			_storyOpen = !_view.E("storyScreen").ClassListContains(EverydayView.Hidden);
+			_view.Show("storyScreen", false);
 			RenderFocus();
 			_view.Root.Q<ScrollView>(nameof(EverydayUi.settingsScreen)).scrollOffset = Vector2.zero;
 		}
@@ -48,7 +55,9 @@ namespace LearnEnglish
 			_view.SettingsOpen = false;
 			_view.Show(EverydayUi.settingsScreen, false);
 			_view.Show(EverydayUi.homeScreen, !_view.LessonOpen && !_view.VocabularyPresenter.VocabularyOpen &&
-				!_view.PersonalVocabularyPresenter.PersonalVocabularyOpen && !_view.ProgressPresenter.ProgressOpen);
+				!_view.PersonalVocabularyPresenter.PersonalVocabularyOpen && !_view.ProgressPresenter.ProgressOpen &&
+				!_storyOpen);
+			_view.Show("storyScreen", _storyOpen);
 			_view.Show(EverydayUi.lessonScreen, _view.LessonOpen);
 			_view.Show(EverydayUi.vocabularyScreen, _view.VocabularyPresenter.VocabularyOpen);
 			_view.Show(EverydayUi.personalVocabularyScreen, _view.PersonalVocabularyPresenter.PersonalVocabularyOpen);
@@ -81,48 +90,67 @@ namespace LearnEnglish
 		{
 			bool changed = _view.SettingsSession.SelectDailyWordReminder(enabled);
 			Exception schedulingError = null;
-			try
-			{
-				if (changed)
+			bool permissionDenied = false;
+			await _view.RunBusyAsync(
+				async () =>
 				{
-					string level = DailyWordLevel.FromProgress(_view.Session.Profile, _view.Curriculum);
-					if (enabled)
-						_view.DailyWordReminderSession.Enable(level, DateTime.Now, DailyWordNotificationTitle,
-							DailyWordNotificationBody);
-					else
-						_view.DailyWordReminderSession.Disable();
-				}
-			}
-			catch (Exception error)
-			{
-				schedulingError = error;
-				Debug.LogWarning("Daily word reminder scheduling failed: " + error.Message);
-			}
+					try
+					{
+						if (changed)
+						{
+							string level = DailyWordLevel.FromProgress(_view.Session.Profile, _view.Curriculum);
+							if (enabled)
+							{
+								await _view.DailyWordReminderSession.EnableAsync(level, DateTime.Now, DailyWordNotificationTitle,
+									DailyWordNotificationBody);
+								permissionDenied = !_view.DailyWordReminderSession.HasPermission;
+								if (permissionDenied)
+								{
+									_view.SettingsSession.SelectDailyWordReminder(false);
+									_view.Root.Q<Toggle>("dailyWordReminderToggle").SetValueWithoutNotify(false);
+								}
+							}
+							else
+								await _view.DailyWordReminderSession.DisableAsync();
+						}
+					}
+					catch (Exception error)
+					{
+						schedulingError = error;
+						Debug.LogWarning("Daily word reminder scheduling failed: " + error);
+					}
 
-			try
-			{
-				await _view.SettingsSession.PersistAsync();
-				if (!_view)
-					return;
-				if (_view.SettingsSession.HasPendingSave)
+					await _view.SettingsSession.PersistAsync();
+				},
+				_view.NavigationPresenter.UpdateMainNavigation,
+				error =>
 				{
-					_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaveError");
-					return;
-				}
-				if (schedulingError != null)
+					Debug.LogWarning("Daily word reminder settings persistence failed: " + error);
+					_view.L(EverydayUi.settingsStatus).text = _view.T(SaveErrorKey);
+				},
+				() => _view.L(EverydayUi.settingsStatus).text = _view.T("saving"),
+				() =>
 				{
-					_view.L(EverydayUi.settingsStatus).text = _view.T("dailyWordSchedulingError");
-					return;
-				}
+					if (_view.SettingsSession.HasPendingSave)
+					{
+						_view.L(EverydayUi.settingsStatus).text = _view.T(SaveErrorKey);
+						return;
+					}
+					if (schedulingError != null)
+					{
+						_view.L(EverydayUi.settingsStatus).text = _view.T("dailyWordSchedulingError");
+						return;
+					}
+					if (permissionDenied)
+					{
+						_view.L(EverydayUi.settingsStatus).text = _view.T("dailyWordPermissionDenied");
+						return;
+					}
 
-				_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaved");
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("Daily word reminder settings persistence failed: " + error.Message);
-				if (_view)
-					_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaveError");
-			}
+					_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaved");
+				},
+				trackBusy: false
+			);
 		}
 
 		private string DailyWordNotificationTitle(string level) => _view.T("dailyWordNotificationTitle", level);
@@ -130,25 +158,34 @@ namespace LearnEnglish
 		private string DailyWordNotificationBody(DailyWordEntry entry) =>
 			_view.T("dailyWordNotificationBody", entry.term, entry.transcription, entry.meaning);
 
-		internal void RefreshDailyWordReminder()
+		internal async void RefreshDailyWordReminder()
 		{
 			if (_view.DailyWordReminderSession == null || _view.Session == null ||
 				!_view.DailyWordReminderSession.IsSupported)
 				return;
+			if (_view.DailyWordReminderSession.IsPermissionRequestPending)
+				return;
 
 			try
 			{
-				_view.DailyWordReminderSession.Refresh(
-					_view.SettingsSession.DailyWordReminderEnabled,
+				bool wasEnabled = _view.SettingsSession.DailyWordReminderEnabled;
+				bool isEffectivelyEnabled = await _view.DailyWordReminderSession.RefreshAsync(
+					wasEnabled,
 					DailyWordLevel.FromProgress(_view.Session.Profile, _view.Curriculum),
 					DateTime.Now,
 					DailyWordNotificationTitle,
 					DailyWordNotificationBody
 				);
+				if (wasEnabled && !isEffectivelyEnabled)
+				{
+					_view.SettingsSession.SelectDailyWordReminder(false);
+					_view.Root.Q<Toggle>("dailyWordReminderToggle").SetValueWithoutNotify(false);
+					SaveSettings(false);
+				}
 			}
 			catch (Exception error)
 			{
-				Debug.LogWarning("Daily word reminder scheduling failed: " + error.Message);
+				Debug.LogWarning("Daily word reminder scheduling failed: " + error);
 			}
 		}
 
@@ -175,41 +212,34 @@ namespace LearnEnglish
 
 		internal async void SaveSettings(bool announce = true)
 		{
-			_view.NavigationPresenter.UpdateMainNavigation();
-			try
-			{
-				await _view.SettingsSession.PersistAsync();
-				if (!_view || _view.SettingsSession.HasPendingSave)
-					return;
-				_view.ProgressPresenter.WeeklyGoalSaveFailed = false;
-				if (_view.ProgressPresenter.ProgressOpen && !_view.ProgressPresenter.WeeklyGoalSaveFailed)
-					_view.L("weeklyGoalStatus").text = _view.T("weeklyGoalSaved");
-				if (!announce)
-					return;
-
-				_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaved");
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("English settings save failed: " + error.Message);
-				if (!_view)
-					return;
-				if (_view.ProgressPresenter.ProgressOpen)
+			await _view.RunBusyAsync(
+				() => _view.SettingsSession.PersistAsync(),
+				_view.NavigationPresenter.UpdateMainNavigation,
+				error =>
 				{
-					_view.ProgressPresenter.WeeklyGoalSaveFailed = true;
-					_view.L("weeklyGoalStatus").text = _view.T("weeklyGoalSaveFailed");
-					_view.Show("weeklyGoalRetry", true);
-				}
-				if (!announce)
-					return;
+					Debug.LogWarning("English settings save failed: " + error);
+					if (_view.ProgressPresenter.ProgressOpen)
+					{
+						_view.ProgressPresenter.WeeklyGoalSaveFailed = true;
+						_view.L("weeklyGoalStatus").text = _view.T("weeklyGoalSaveFailed");
+						_view.Show("weeklyGoalRetry", true);
+					}
+					if (announce)
+						_view.L(EverydayUi.settingsStatus).text = _view.T(SaveErrorKey);
+				},
+				onSuccess: () =>
+				{
+					if (_view.SettingsSession.HasPendingSave)
+						return;
 
-				_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaveError");
-			}
-			finally
-			{
-				if (_view)
-					_view.NavigationPresenter.UpdateMainNavigation();
-			}
+					_view.ProgressPresenter.WeeklyGoalSaveFailed = false;
+					if (_view.ProgressPresenter.ProgressOpen)
+						_view.L("weeklyGoalStatus").text = _view.T("weeklyGoalSaved");
+					if (announce)
+						_view.L(EverydayUi.settingsStatus).text = _view.T("settingsSaved");
+				},
+				trackBusy: false
+			);
 		}
 	}
 }

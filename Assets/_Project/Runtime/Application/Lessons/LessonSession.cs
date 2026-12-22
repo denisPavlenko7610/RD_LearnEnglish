@@ -1170,6 +1170,7 @@ namespace LearnEnglish
 		{
 			id = plan.id,
 			source = plan.source,
+			focus = plan.focus,
 			resumeUnitId = plan.resumeUnitId,
 			budget = plan.budget,
 			seed = plan.seed,

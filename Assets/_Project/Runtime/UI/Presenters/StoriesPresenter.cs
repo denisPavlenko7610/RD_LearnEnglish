@@ -178,7 +178,7 @@ namespace LearnEnglish
 			}
 			catch (Exception error)
 			{
-				Debug.LogWarning("Story could not be opened: " + error.Message);
+				Debug.LogWarning("Story could not be opened: " + error);
 				_view.L("storyLibraryEmpty").text = _view.T("storyOpenError");
 				_view.Show("storyLibraryEmpty", true);
 			}
@@ -278,7 +278,7 @@ namespace LearnEnglish
 				RenderStoryReader,
 				error =>
 				{
-					Debug.LogWarning("Story progress could not be saved: " + error.Message);
+					Debug.LogWarning("Story progress could not be saved: " + error);
 				}
 			);
 		}
@@ -296,7 +296,7 @@ namespace LearnEnglish
 				RenderStoryReader,
 				error =>
 				{
-					Debug.LogWarning("Previous story episode could not be saved: " + error.Message);
+					Debug.LogWarning("Previous story episode could not be saved: " + error);
 				}
 			);
 		}
@@ -314,7 +314,7 @@ namespace LearnEnglish
 				RenderStoryReader,
 				error =>
 				{
-					Debug.LogWarning("Story progress retry failed: " + error.Message);
+					Debug.LogWarning("Story progress retry failed: " + error);
 				}
 			);
 		}

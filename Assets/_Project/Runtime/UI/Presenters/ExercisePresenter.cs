@@ -97,6 +97,9 @@ namespace LearnEnglish
 				_view.Show(id, index < _view.Options.Length);
 				_view.B(id).EnableInClassList(EverydayView.ChoiceCorrect, false);
 				_view.B(id).EnableInClassList(EverydayView.ChoiceWrong, false);
+				var cue = _view.B(id).Q<Label>(EverydayView.FeedbackCueName);
+				cue.text = string.Empty;
+				cue.EnableInClassList(EverydayView.Hidden, true);
 				if (index < _view.Options.Length)
 					_view.B(id).text = _view.Options[index];
 			}
@@ -364,8 +367,15 @@ namespace LearnEnglish
 					continue;
 
 				bool correct = AnswerMatcher.Matches(_view.Options[index], _view.Session.Current.answers);
-				_view.B(id).EnableInClassList(EverydayView.ChoiceCorrect, correct);
-				_view.B(id).EnableInClassList(EverydayView.ChoiceWrong, !correct && _view.Options[index] == picked);
+				bool selectedIncorrect = !correct && _view.Options[index] == picked;
+				var choice = _view.B(id);
+				choice.EnableInClassList(EverydayView.ChoiceCorrect, correct);
+				choice.EnableInClassList(EverydayView.ChoiceWrong, selectedIncorrect);
+				var cue = choice.Q<Label>(EverydayView.FeedbackCueName);
+				cue.text = correct
+					? EverydayView.CorrectFeedbackCue
+					: selectedIncorrect ? EverydayView.IncorrectFeedbackCue : string.Empty;
+				cue.EnableInClassList(EverydayView.Hidden, !correct && !selectedIncorrect);
 			}
 		}
 	}

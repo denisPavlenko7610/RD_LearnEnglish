@@ -64,6 +64,7 @@ namespace LearnEnglish
 					button.EnableInClassList(PairMatchedClass, false);
 					button.EnableInClassList(PairWrongClass, false);
 					button.EnableInClassList(SelectedClass, false);
+					SetFeedbackCue(button, string.Empty);
 					button.SetEnabled(true);
 				}
 				if (!used)
@@ -116,6 +117,7 @@ namespace LearnEnglish
 				foreach (var button in new[] { leftButton, rightButton })
 				{
 					button.EnableInClassList(PairMatchedClass, true);
+					SetFeedbackCue(button, EverydayView.CorrectFeedbackCue);
 					button.SetEnabled(false);
 				}
 				if (_pairMatched.All(x => x))
@@ -124,12 +126,24 @@ namespace LearnEnglish
 			}
 			_pairMistakes++;
 			foreach (var button in new[] { leftButton, rightButton })
+			{
 				button.EnableInClassList(PairWrongClass, true);
+				SetFeedbackCue(button, EverydayView.IncorrectFeedbackCue);
+			}
 			leftButton.schedule.Execute(() =>
 			{
 				leftButton.EnableInClassList(PairWrongClass, false);
 				rightButton.EnableInClassList(PairWrongClass, false);
+				SetFeedbackCue(leftButton, string.Empty);
+				SetFeedbackCue(rightButton, string.Empty);
 			}).StartingIn(PairWrongMilliseconds);
+		}
+
+		private static void SetFeedbackCue(Button button, string text)
+		{
+			var cue = button.Q<Label>(EverydayView.FeedbackCueName);
+			cue.text = text;
+			cue.EnableInClassList(EverydayView.Hidden, string.IsNullOrEmpty(text));
 		}
 
 		private void FinishPairs()

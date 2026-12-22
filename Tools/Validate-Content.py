@@ -554,6 +554,31 @@ def validate_answer_alternatives(cards):
                 card['id']
 
 
+SEPARABLE_PHRASALS = (
+    'bring up', 'call off', 'carry out', 'fill in', 'fill out', 'find out', 'give up', 'hand in', 'look up',
+    'pick up', 'point out', 'put off', 'send back', 'set up', 'sort out', 'turn down', 'turn off', 'turn on',
+    'write down'
+)
+MISPLACED_OBJECT = re.compile(
+    r'\b(?:' + '|'.join(SEPARABLE_PHRASALS) + r')\s+(?:(?:it|them|me|him|us)\b|(?:this|that)(?:\s+now)?\s*[.?!])',
+    re.IGNORECASE)
+
+
+def validate_phrasal_order(card):
+    for context in (card, card.get('reviewContext') or {}):
+        filled = context.get('context', '')
+        answers = card.get('answers') or []
+        if answers:
+            filled = filled.replace('___', answers[0])
+        if 'Исправьте' in filled + card.get('prompt', ''):
+            continue
+        for text in (filled, context.get('explanation', '')):
+            for sentence in re.split(r'(?<=[.?!])\s+', re.sub(r'\([^)]*\)', '', text)):
+                if not re.search('[А-Яа-я]', sentence):
+                    assert not MISPLACED_OBJECT.search(sentence), \
+                        f'Misplaced phrasal verb object: {card["id"]}: {sentence}'
+
+
 def validate_daily_word_catalog():
     catalog = read_json(ROOT / 'Assets/_Project/Content/Resources/DailyWordCatalog.json')
     assert isinstance(catalog, dict), 'Daily word catalog must be an object'
@@ -788,9 +813,11 @@ def validate(curriculum=None):
                 assert all(review.get(k, '').strip() for k in ('context', 'hint', 'explanation'))
                 assert review['context'] != c['context'] and review['context'].count('___') == 1
             assert all(c.get(k, '').strip() for k in ('id', 'prompt', 'context', 'hint', 'explanation'))
+            validate_phrasal_order(c)
     validate_answer_alternatives(cards)
     strings = check_localization()
     assert all('vocabularyPos_' + r['pos'] in strings for r in reference)
+    assert not any('[[' in r['meaning'] or ']]' in r['meaning'] for r in reference), 'Wiki markup in vocabulary gloss'
     for path in (ROOT / 'Assets/_Project/Runtime/UI').glob('*.uxml'):
         tree = ET.parse(path)
         names = [e.attrib['name'] for e in tree.iter() if 'name' in e.attrib]

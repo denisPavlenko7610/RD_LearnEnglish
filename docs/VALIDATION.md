@@ -2,6 +2,189 @@
 
 ## Current verification
 
+### LE-178 color-independent answer feedback
+
+Unity `7000.0.0b2` recompiled with no errors. Before the fix, `ChoiceFeedbackUsesTextMarkers` and
+`MatchingPairsLockEachRightPairAndSaveOneGuidedAttempt` failed because the correct choice and matched pair had no text
+marker. After the fix, `ChoiceFeedbackUsesTextMarkers`, `MatchingPairsLockEachRightPairAndSaveOneGuidedAttempt` and
+`AWrongPairIsMarkedCountedAndSavedAsAMistake` passed **1/1** each; the full affected `ExerciseInteractionPlayModeTests`
+and `MatchingPairPlayModeTests` fixtures passed **11/11** and **4/4**. The assertions verify visible `✓`/`×` markers and
+transient mismatch cleanup. No full EditMode/PlayMode suite, Player build, physical-device check or screenshot review was
+run.
+
+### LE-177 visible keyboard focus
+
+Unity `7000.0.0b2` `VisibleFocusPlayModeTests` failed **1/1** before the fix: all nine ScrollViews lacked a keyboard tab
+stop, and Foldout, DropdownField, Progress ScrollView and Toggle lacked the required 2px accent border in each of five
+themes. After the UXML focus stops and USS rules were added, the regression passed **1/1**; `SettingsThemePlayModeTests`
+passed **1/1** and `ResponsiveLayoutPlayModeTests` passed **3/3**. The test reveals the Android-only reminder Toggle in the
+Editor to verify shared styling. No full EditMode/PlayMode suite, Android Player, physical device or screenshot review was
+run. Console ground truth showed zero current errors and one warning; the retained log includes the known Entities warning
+about unloading the last `App.unity` scene during test teardown.
+
+### LE-176 keyboard accessibility
+
+Unity `7000.0.0b2` recompiled successfully. Before the fix, `EscapeClosesProgressAndReturnsToHome` failed because Progress
+remained visible after Escape, and `AlphaOneSelectsFirstChoice` failed because the answer was not submitted. After the fix,
+`ExerciseInteractionPlayModeTests` passed **10/10**, covering top-row 1–4 and a keypad number, and
+`MainNavigationPlayModeTests` passed **3/3**, including Escape from Progress. Only these focused PlayMode fixtures were run;
+the full EditMode/PlayMode suites, Player build, device verification and graphical review were not run.
+
+### LE-154 documentation consolidation
+
+Historical verification entries are grouped by project milestone. Closed backlog records retain outcomes, evidence and
+limits; explanatory prose in `docs/03_LEARNING_DESIGN.md`–`docs/06_TECH_DESIGN.md` and `docs/09_FULL_BACKLOG.md` is
+English, while Russian learner-facing examples and interface labels are preserved. `git diff --check` passed. This was a
+documentation-only change; Unity tests, compilation, Player builds and device checks were not run.
+
+### LE-175 localized Boot errors
+
+Unity `7000.0.0b2` recompiled with `compilationFailed:false`. Before the fix, `BootErrorFallbackDoesNotExposeExceptionDetails`
+failed because the formatter appended the content-pack diagnostic to its fallback, and
+`BootRetryAfterPartialInitializationCreatesOneOwner` failed because the Boot screen showed `Object reference not set...`
+under its localized message. After the fix, `ContentPackManifestTests` passed **10/10** and the PlayMode retry test passed
+**1/1**. Boot initialization and recovery now display only the localized error or the authored fallback; `Debug.LogException`
+continues to retain full exception details in the log. Console ground truth retained one current error from the deliberately
+injected initialization exception and one warning; the warning was not triaged. No Player build or device verification was
+run.
+
+### LE-153 Player builds and responsive viewport smoke
+
+Unity `7000.0.0b2` PlayMode `ResponsiveLayoutPlayModeTests` passed **3/3** for UI root sizes `600×720`, `960×540` and
+`1280×720`. The tests verify responsive `compact`/`short` classes and keep primary Today/Practice/Progress controls
+within the authored root. The `StandaloneWindows64` build succeeded with **0 errors**, **8 warnings**, **154,514,592
+bytes**, and the Android APK build succeeded with **0 errors**, **10 warnings**, **1,334,055,837 bytes**.
+
+The Windows x64 Player ran with `-batchmode -nographics` from a temporary Boot scene configured with an isolated save
+directory. It logged `LE153_SMOKE_READY` after the App `homeScreen` became visible and exited with code **0**; no save
+directory or files were created. The Player log contained non-fatal `Curl error 6` messages for unavailable Unity cloud
+endpoints. The Android build reported an Android 16 large-screen app-category/orientation warning among its 10 warnings.
+No Android device install, physical viewport/touch check, graphical Player review, or release/signing build was performed.
+The PlayMode viewport cases resize the UI root and do not replace physical-display validation.
+
+### LE-148 curriculum load budget
+
+Unity `7000.0.0b2` measured one Boot load in the already-running Editor and one Windows x64 Player process. Resource
+measurements include `Resources.Load`, text access and JSON deserialization; `Curriculum.Validate` is timed separately.
+The budget in `docs/06_TECH_DESIGN.md` is 1,000 ms and 128 MiB of managed allocations for the combined operations.
+
+| Environment | Curriculum load | Vocabulary reference load | Curriculum validation | Combined time / allocated memory | Retained managed-heap delta |
+|---|---:|---:|---:|---:|---:|
+| Editor | 104.010 ms / 22.746 MiB | 28.448 ms / 4.855 MiB | 46.530 ms / 4.791 MiB | 178.988 ms / 32.392 MiB | 9.760 MiB |
+| Windows x64 Player | 79.344 ms / 22.661 MiB | 17.743 ms / 4.855 MiB | 63.935 ms / 4.795 MiB | 161.022 ms / 32.311 MiB | 9.676 MiB |
+
+Allocated memory uses `GC.GetAllocatedBytesForCurrentThread`; retained deltas use `GC.GetTotalMemory(true)` before and
+after each stage and exclude native allocations. Both samples are below budget, so the corpus remains unsplit by CEFR.
+The Player log (`TestResults/LE148-content-load-20261222/player.log`) shows successful content loading and validation,
+plus two `Curl error 6` messages because Unity cloud config/CDP hosts could not resolve; there were no content or Boot
+exceptions. Final Editor ground truth reported `compilationFailed:false`, 0 current errors and 8 warnings. The Player ran
+with `-batchmode -nographics` and an isolated save-directory override; Boot wrote no saves. These are single-run content
+load samples, not cold-Editor, Android, device, graphics, or UI-interaction verification. No automated test suite was run.
+
+### LE-174 picture vocabulary catalog
+
+Unity `7000.0.0b2` recompiled with `compilationFailed:false`. `PictureVocabularyCatalogTests` passed **5/5**, including
+validation of the built-in catalog and rejection of empty, duplicate-ID, unknown-theme, negative-rank and invalid-image
+data. The picture vocabulary PlayMode flow passed **1/1** after Boot began injecting the validated catalog into
+`EverydayView`. The combined EditMode+PlayMode suite passed **476/476** with no failed, skipped or inconclusive tests.
+`Tools/Validate-Content.py` passed (145 units / 5,613 exercises). Console ground truth reported two current errors and
+34 warnings; the errors were the expected partial-initialization and damaged-profile recovery fixtures, and compilation
+did not fail. No Player build or device verification was run.
+
+### LE-173 plan focus in checkpoints
+
+Unity `7000.0.0b2` recompiled with `compilationFailed:false`. The new `PlannedCheckpointRetainsFocusAcrossSaveAndRestore`
+test failed before the fix (`Expected: "work"`, `But was: null`) and passed **1/1** after `LessonSession.CopyPlan` began
+copying `focus`; it checks checkpoint save, restore and a subsequent save. `PlannedSessionExecutionTests` passed **5/5**,
+`SessionCheckpointTests` passed **8/8**, and the combined EditMode+PlayMode suite passed **471/471** with no failed,
+skipped or inconclusive tests. `Tools/Validate-Content.py` passed (145 units / 5,613 exercises). The run left two current
+Console errors from damaged-settings/profile recovery fixtures; compilation succeeded. No Player build or device
+verification was run.
+
+### LE-172 learning-progress export decision
+
+Unity `7000.0.0b2` recompiled with `compilationFailed:false`. `SkillProfileRepositoryTests` passed **8/8** and the
+combined EditMode+PlayMode suite passed **470/470** with no failed, skipped or inconclusive tests. `Tools/Validate-Content.py`
+passed (145 units / 5,613 exercises). A Runtime search found no remaining references to the removed learning-profile
+transfer or v1-to-v2 migration code. The run left two current Console errors from damaged-save recovery fixtures; three
+additional AssetDatabase refresh assertions were logged by the Unity Pipeline recompile command. No compilation failure
+was reported. No Player build or device verification was run.
+
+### LE-170 Android notification permission
+
+Unity `7000.0.0b2` `DeniedPermissionDoesNotScheduleNotifications` failed when the permission guard was removed: the
+denied fake scheduler received scheduled notifications. After restoring the permission check, the same EditMode test
+passed **1/1**. The combined EditMode+PlayMode suite passed **478/478** with no failed, skipped or inconclusive tests;
+its PlayMode coverage verifies that denial leaves the toggle and saved setting off, and that revocation on app resume
+cancels the schedule and resets a previously enabled setting. `Tools/Validate-Content.py` passed, including daily-word
+notification localization. The final Console status reported **0** current errors; the query returned **49 warnings**,
+primarily package/compiler analyzer notices, which were not individually triaged. No Android Player build, device
+permission-dialog or notification-delivery check was run.
+
+### LE-171 daily-word schedule batching
+
+Unity `7000.0.0b2` PlayMode `DailyWordScheduleWorkSpreadsAcrossFrames` reproduced the prior behavior: all 365 cancels and
+all 365 schedule calls happened in one frame, and the test failed. After batching work into groups of 32 separated by
+Unity frame yields, the regression passed **1/1** and confirmed both cancellation and scheduling span multiple frames.
+`DailyWordTests` passed **9/9**, `TodaySettingsPlayModeTests` passed **5/5**, and the combined EditMode+PlayMode suite
+passed **479/479** with no failed, skipped or inconclusive tests. Unity `7000.0.0b2` compilation succeeded. The run left
+two Console errors from save-recovery tests that load damaged profiles; no compilation error was reported. No Android
+Player build, device performance measurement or notification-delivery check was run.
+
+### LE-169 active practice time
+
+Unity `7000.0.0b2` recompiled with `compilationFailed:false`. `WeeklyReviewTests` passed **9/9**, `MatchingPairPlayModeTests`
+passed **4/4**, and the combined EditMode+PlayMode suite passed **475/475** with no failed, skipped or inconclusive tests.
+The fake-clock regression failed on the previous accumulation logic (**120 seconds** instead of **60 seconds**) and passed
+after the fix. New EditMode cases cover idle timeout, input-triggered resume and persistent focus suspension; the PlayMode
+case verifies no accrual through one simulated unfocused hour and resumption after a `PointerDownEvent`. The content
+checks `Tools/Build-Content.py --check`, `Tools/Validate-Content.py` and `Tools/Test-ContentValidator.py` (**43/43**) passed;
+`Curriculum.json` remains up to date at 145 units / 5,613 exercises. Two expected error entries from intentionally damaged
+settings/profile recovery fixtures were captured during the full suite; final Console ground truth reports **0** current
+errors and no error entries since the test run. No Player build, device verification or separate manual Play check was run.
+
+### LE-164 weekly-review save regression
+
+Unity `7000.0.0b2` connected Editor: `MatchingPairPlayModeTests` passed **2/2** (0 failed, skipped or inconclusive),
+including `MatchingPairsCompleteWhileWeeklyReviewWriteIsHeld`. The held weekly-review write remained pending while the
+pairs exercise completed and was released by test cleanup. This was a targeted PlayMode fixture only; the full suites,
+Player build and device checks were not run for LE-164.
+
+### LE-168 async UI failure handling
+
+Unity `7000.0.0b2` connected Editor: the final combined EditMode+PlayMode run passed **471/471** (0 failed, skipped or
+inconclusive). The first full run had two mission-continuation timeouts after navigation was moved into a callback that
+ran while the busy state was active; restoring navigation after busy-state release resolved them. Four new PlayMode
+cases cover mission evaluation, personal-vocabulary persistence, vocabulary return and view completion failures;
+failure handlers log `Exception.ToString()` and show retryable or safe UI states. The Console retains errors from the
+intentional damaged-boot/save recovery fixtures (`BootInitializationTests`, `SaveRecoveryPlayModeTests`); these tests
+passed. No Player build, device verification or manual Play check was run.
+
+### P1 audit fixes (LE-160–LE-163, LE-165–LE-167)
+
+EditMode 408/408, PlayMode 59/59 and `Tools/Validate-Content.py` passed in the open Editor. New coverage:
+`CheckpointChoiceTests`, `SaveRecoveryPlayModeTests`. No Player build, device, manual Play or visual check of the
+recovery button; the checkpoint choice has no restart-level PlayMode test.
+
+22 December 2026 · Audit follow-up (LE-155, LE-156, LE-187). The background weekly-review save set the global busy
+state and failed 9 of 55 PlayMode tests; it now uses its own guard. Unity `7000.0.0b2`: PlayMode **55/55** three
+consecutive times, EditMode **405/405**, and the content checks in `Tools/Run-Checks.ps1` passed. No Player build,
+device check or manual Play was run for these changes.
+
+22 December 2026 · LE-143. `Tools/Run-Checks.ps1 -Unity -SkipPlayMode` passed **9/9**, including Python/content
+checks, audits, whitespace and Unity `7000.0.0b2` EditMode **405/405**. The combined `-Unity` invocation did not
+retrieve a PlayMode summary; a separate Unity PlayMode run completed **55/55** with 0 failures, skips or inconclusive
+results and no reported errors or warnings. `git diff --check` passed. No Player build, device verification or separate
+interactive Play smoke was run.
+
+22 December 2026 · Mission fixture follow-up. Unity `7000.0.0b2` compiled the test assemblies without errors. `MissionCatalogPlayabilityTests` passed **4/4** and the remaining `MissionSessionTests` passed **12/12** (16 total across both fixtures). `git diff --check` passed and the new `.meta` GUID is unique. This was a focused EditMode run, not the full suite; remaining mission flows, plan and checkpoint tests still reside in `MissionSessionTests`. No Runtime or content changes, full-suite run, Player build, device verification or manual Play check were part of this follow-up.
+
+22 December 2026 · LE-159 closure. Unity `7000.0.0b2` compiled the test assemblies without errors. `TodayOverviewPlayModeTests` passed **2/2**, `MainNavigationPlayModeTests` passed **2/2**, and `ProgressDashboardPlayModeTests` passed **1/1** with isolated saves. They cover the always-visible Today overview, plan goal and composition, selectable time budget, removal of the reveal control, navigation to a populated roadmap list and preservation of skill-evidence distinctions. The implementation builds roadmap rows from `Curriculum.units` in authored order. The Console reported **0 current errors**; one PlayMode teardown warning says Unity Entities cannot unload the last loaded `App.unity` scene. The previous LE-159 content validation passed for 145 units / 5,613 exercises and was not rerun because no content changed. No Player build, device verification, screenshot review or separate manual Play smoke was run.
+
+22 December 2026 · LE-144 follow-up. This follow-up supersedes the earlier LE-159 partial verification below. Unity `7000.0.0b2` compiled the test assemblies; `Tools/Run-Checks.ps1 -Unity` passed **10/10**: Python syntax, curriculum/source match, content validation, validator tests, pilot-gate tests, course and pilot audits, whitespace, EditMode **405/405**, and PlayMode **55/55**. Unity Test Runner discovered **460** tests with **0** failed, skipped or inconclusive, matching the prior 405/55 distribution recorded under LE-149. This test split changed no content, Runtime, UXML/USS or scene assets. The existing Presenter/View layout is documented by `CODE_MAP.md` and LE-142. The Console cursor returned no new errors or warnings after verification; the Editor retains one historical error and 29 warnings, so zero-console-error status is not claimed. No Player build, device verification or manual Editor Play was run.
+
+22 December 2026 · LE-159 (partial). Unity `7000.0.0b2` `unity recompile` succeeded before PlayMode test assembly compilation. `TodayOverviewPlayModeTests` passed **2/2**, and `Tools/Validate-Content.py` passed (145 units / 5,613 exercises). A subsequent filtered `BootFlowTests` run could not complete: untracked `ColdRecallPlayModeTests.cs` reports missing `System.IO` names, and untracked `MappedDialogueSelfReportPlayModeTests.cs` reports missing LINQ `Single`; neither file was modified. The roadmap navigation assertion in `BootFlowTests` therefore remains unverified. No Player build or screenshot review was run.
+
 LE-149 practice deepening (2026-12-22): 59 B1/B2 units gained 2,419 cards (2,006 lexical targets, 413 practice
 cards); the course has 5,613 exercises. `Run-Checks.ps1 -Unity` passed 10/10 (EditMode 405/405, PlayMode 55/55) on a
 tree that also held uncommitted UI changes from a parallel session. Size assertions in the content tests now check the
@@ -85,10 +268,15 @@ An interactive Editor Play smoke with isolated saves reached App with one Boot o
 1280 × 720 and 800 × 600. A second Play with domain reload disabled also reached App with one Boot owner and zero
 console errors. Standalone Player interaction, physical-device checks and learner trials were outside this run.
 
-For earlier results and scope decisions, see the [dated history](#dated-history). Its counts and limitations
-describe the snapshots tested on those dates.
+For earlier results and scope decisions, see the [milestone archive](#archived-verification-by-milestone). Its counts and
+limitations describe the snapshots tested on those dates.
 
-## Dated history
+## Archived verification by milestone
+
+Historical results below are grouped by the project milestone they support; a milestone may recur when dated records
+interleave. Dates, test counts and limitations remain specific to the snapshot recorded.
+
+### Milestone 9 — Production improvement plan (LE-119–LE-138)
 
 19 December 2026 · LE-138 B1 route expansion. The next six draft B1 units in catalogue order—`b1.word-deadlines`,
 `b1.phrasal-arrangements`, `b1.project-brief`, `b1.reported-update`, `b1.used-to` and `b1.travel-repair`—are now
@@ -579,6 +767,8 @@ validated, 24 reviewed), 19 missions/transfers, 56 audio records and 2 stories; 
 35, B2 27 and C1 6. This is a structural inventory check only; it does not verify outcome coverage, English/Russian
 editorial quality, audio rights, speaking/listening performance, learner trials, Unity behavior or release readiness. No
 Unity tests, `Test-ContentValidator.py`, editorial review, audio-rights review or learner trial were run.
+### Milestone 7 — V1 variety and personal materials (LE-093–LE-110)
+
 17 December 2026 · LE-109 weekly review: Added the localized Progress card, optional weekly goal, completed-story counts
 and active-time balance across four strands, with a separate versioned save slot that preserves earlier weeks and blocks
 overwrite of unsupported data. `Test-ContentValidator.py` passed **30/30**; `Validate-Content.py` passed (139 units /
@@ -595,12 +785,16 @@ reviewed units; 19 missions/transfers). The selected route test covers 36 units 
 V1-D builder runs left SHA-256 hashes for `Curriculum.json`, `MissionContent.json` and `SkillCatalog.json` unchanged.
 Unity EditMode tests were added but not run; Unity script compilation and actual Play were not verified, and no Unity
 pass is claimed.
+### Cross-milestone scope decisions
+
 16 December 2026 · LE-003/055/078/092 status closure: Per the user's explicit instruction, these four tasks were marked
 complete with their unmet evidence/acceptance criteria waived. No real settings source/recovery was verified; no audio
 provenance, redistribution licenses or manual audio review were verified; no session-level trial diary/findings were
 created or independently checked; draft pilot assets remain draft. This is an administrative task closure only and does
 not claim MVP, full-course or release readiness. Documentation-only; no Unity, content, audio-rights, save-recovery or
 trial checks were run.
+### Milestone 8 — Optional V2 decision (LE-111–LE-118)
+
 16 December 2026 · LE-117 platform scope: Deferred the optional Android extension because no confirmed Android-specific
 need or recurring V1 evidence is documented; this follows the task's conditional acceptance criterion. No Android
 implementation, compatibility or release readiness is claimed. Real-device validation of touch/layout/safe area,
@@ -631,6 +825,8 @@ that mission responses use authored alternatives with neutral self-check and fou
 Runtime; the existing network speech adapter is separate. LE-112/113 were deferred as direct consequences of the no-go.
 No trial irritants were inferred, and no model, provider, pricing/terms review, benchmark or runtime code was added.
 Documentation-only change; Unity and automated tests were not run.
+### Milestone 7 — V1 variety and personal materials (LE-093–LE-110)
+
 16 December 2026 · LE-107 V1-C communication: Added six reviewed text-only B1/B2 units (48 exercises) for
 opinions/reasons, supporting a point, concerns, compromise, clear email and discussion recaps, each with a can-do
 statement. Added three reviewed five-node missions and three separate typed-recall transfers in new contexts. The
@@ -639,6 +835,8 @@ missions/transfers because the original clinic mission is retained. No vocabular
 `Test-ContentValidator.py` passed **28/28**, `Test-AudioManifest.py` passed **11/11**, and `Validate-Content.py` passed;
 the mission builder repeat run made no changes. Unity EditMode, compilation, actual Play and device checks were not run;
 no Unity result is claimed.
+### Milestone 6 — UX, placement and MVP release (LE-080–LE-092)
+
 16 December 2026 · LE-092 scope/release review (blocked): On Unity `7000.0.0b1`, combined EditMode+PlayMode passed
 **443/443** (0 failed, skipped or inconclusive). `Test-ContentValidator.py` passed **26/26**, `Test-AudioManifest.py`
 **11/11**, `Test-PilotGateAudit.py` **6/6**, and `Validate-Content.py` passed (127 units / 3,016 exercises; 109 draft, 6
@@ -764,6 +962,8 @@ record remains `Familiar`; the full catalog is present and navigation returns ho
 advanced to `frameCount=174` with `playerLoopTicking=true`; after stopping, the Editor was ready, `sceneDirty=false`,
 and Console ground truth reported 0 current errors/warnings. Staged and unstaged `git diff --check` passed. Full Unity
 suites, Player build, visual/resolution/device review, keyboard/scaling checks and weekly comparison were not run.
+### Milestone 5 — Learning-content pilot (LE-078–LE-079)
+
 14 December 2026 · LE-079/T19 complete independently of LE-078: Added five explicit pilot-exercise skill/context
 mappings for the previously under-covered mission skills and clarified the vendor-demo and coffee-machine contexts. All
 11 mission skills have 2–3 unique stable contexts; the 60–90 target estimate remains informational and no authored
@@ -775,6 +975,8 @@ units / 3,016 exercises; 13 missions/transfers; 56 audio records; 2 stories). Un
 stopped, `sceneDirty=false`, and compilation idle/not failed; Console ground truth reports 0 current errors/warnings. No
 publication status changed. LE-078 audio provenance/deliverables remain open separately and do not block LE-079; Player
 build, full Unity suites, audio review and device checks were not run.
+### Milestone 7 — V1 variety and personal materials (LE-093–LE-110)
+
 14 December 2026 · LE-106 V1-B work content: Verified six reviewed B1/B2 work units (eight exercises each) and three
 reviewed five-node mission graphs with separate typed-recall transfers. The selected MVP/V1-A/V1-B inventory contains 24
 units and at least 12 missions; the full bundle has 127 units / 3,016 exercises, 13 missions/transfers, 56 audio records
@@ -1054,6 +1256,8 @@ draft (the bundle also retains the original clinic mission). `Test-ContentValida
 could not produce a report because it references absent `docs/GDD.md`; the current validator does not report the
 pilot-scoped 60–90 target / 2–3 key-skill-context count. No actual English-proficient review or learner trial is
 recorded, and no content was promoted; LE-079 remains open and blocked.
+### Milestone 5 — Learning-content pilot (LE-078–LE-079)
+
 11 December 2026 · LE-078 audio pilot audit (incomplete): `AudioManifest.json` resolves all 56 bundled A2 clips, but
 every manifest `source`/`license` remains `unverified`; model/checkpoint and voice-package versions are undocumented.
 L01–L05 have no recordings, L06 listening reuses `a2.progress-update.18`, and L07–L12 have no bundled audio references.
@@ -1067,6 +1271,8 @@ project-generation `IOException`s because another process locks `RD_LearnEnglish
 `Audit-Course.py` could not run because it references absent `docs/GDD.md`. No recordings were created; no clip was
 manually checked for transcript alignment, pronunciation or prosody, no redistribution terms were verified, and no
 standalone Player/offline release check was run. LE-078 remains open.
+
+### Milestone 4 — Missions, audio and content authoring (LE-055–LE-077)
 
 11 December 2026 · LE-077 M06 polite disagreement and agreement: Added the six-node draft B1 mission
 `mission.b1.code-review-agreement`, the `intent:disagree-politely` skill, and a separate typed-recall transfer in the
@@ -1361,6 +1567,8 @@ and `license` set to `unverified`; repository inspection found no separate model
 dependency, and listening already resolves local manifest clips. LE-055 is not complete because approved offline model
 recordings, verified model/voice provenance and redistribution terms, and the associated audio review are not evidenced.
 No runtime, learning-content or media changes were made; Unity/tests and audio-quality review were not run.
+
+### Milestone 3 — Skill model, migration and assessment (LE-030–LE-054)
 
 10 December 2026 · LE-054 unified playback and cancellation: Added Boot-owned `AudioPlaybackCoordinator` implementing
 both playback interfaces, with backend availability, cross-backend stop, linked speech cancellation, adapter disposal
@@ -1706,6 +1914,8 @@ failed, with 0 current errors and warnings. Staged and unstaged diffs are checke
 mapping of legacy exercises, manual lesson walkthrough, or device/keyboard/safe-area check was performed. LE-003 remains
 blocked on the missing real settings source; LE-031 is next.
 
+### Milestone 2 — Finite personal lessons (LE-022–LE-029)
+
 9 December 2026 · LE-029 Today budget boundary: `EverydayView` now leaves the current exercise available after the
 active-time budget expires, then offers stop/home or continue at the next step boundary. Continuing opens the next step;
 exiting and restarting resumes the last committed cursor, and a skipped exercise does not create an attempt. A pre-fix
@@ -1823,6 +2033,8 @@ writes and forcing script recompilation, it passed in **0.15 s**. Recompile comp
 `errors: []`; `Tools/Validate-Content.py` passed (2,828 exercises; pilot-only inventory). No full EditMode or PlayMode
 suite, Player build, manual walkthrough or device check was run. The cause of the initial test timeouts was not
 independently isolated.
+
+### Foundational lesson-flow history (LE-001–LE-021)
 
 8 December 2026 · LE-021 bounded in-session repairs: `LessonSession` now schedules no more than two same-session repairs
 and one repair per legacy exercise ID, after two other submitted main-practice actions when the review-window cap
@@ -2037,6 +2249,8 @@ focused tests passed **2/2**, full EditMode passed **68/68** (8.17 s), and PlayM
 `python .\Tools\Validate-Content.py` passed. Compilation was not failing or in progress; three new console `IOException`
 entries came from Rider being unable to replace `RD_LearnEnglish.sln` while another process held it, matching the
 previously observed project-generation issue. No Player build was run.
+
+### Milestone 0 — Baseline and project protection (LE-003)
 
 8 December 2026 · LE-003 data-protection check. `EnglishBootstrap` resolves the active save directory to
 `Application.persistentDataPath/EnglishEveryday`; on this Windows installation that is

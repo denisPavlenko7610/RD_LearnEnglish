@@ -8,14 +8,17 @@ namespace LearnEnglish
 	public sealed class WeeklyReviewSession
 	{
 		private const double MinimumCaptureSeconds = 30d;
-		private const double MaximumCaptureSeconds = 60d;
+		private const double InactivityTimeoutSeconds = 60d;
 		private readonly IWeeklyReviewRepository _repository;
 		private readonly IClock _clock;
 		private WeeklyReviewDocument _document;
+		private string _selectedStrand;
 		private string _activeStrand;
 		private double _lastCaptureMonotonicSeconds;
+		private double _lastInteractionMonotonicSeconds;
 		private bool _dirty;
 		private bool _saving;
+		private bool _suspended;
 
 		public bool WritesBlocked => _repository.WritesBlocked;
 		public bool HasPendingSave => _dirty || _saving;
@@ -51,6 +54,8 @@ namespace LearnEnglish
 		{
 			if (strand != null && !PracticeStrand.IsKnown(strand))
 				throw new ArgumentException("Unknown practice strand.", nameof(strand));
+			if (_suspended)
+				return false;
 
 			double monotonicNow = _clock.MonotonicSeconds;
 			if (double.IsNaN(monotonicNow) || double.IsInfinity(monotonicNow))
@@ -60,20 +65,63 @@ namespace LearnEnglish
 			if (utcNow.Kind != DateTimeKind.Utc)
 				throw new InvalidOperationException("Weekly review clock must return UTC.");
 
-			if (_activeStrand != strand)
+			if (_selectedStrand != strand)
 			{
-				bool captured = CaptureElapsed(monotonicNow, utcNow);
+				bool captured = CaptureActiveUntil(monotonicNow, utcNow);
+				_selectedStrand = strand;
 				_activeStrand = strand;
 				_lastCaptureMonotonicSeconds = monotonicNow;
+				_lastInteractionMonotonicSeconds = monotonicNow;
 				return captured;
 			}
 
-			if (_activeStrand == null || monotonicNow - _lastCaptureMonotonicSeconds < MinimumCaptureSeconds)
+			if (_activeStrand == null)
+				return false;
+
+			double activeUntil = _lastInteractionMonotonicSeconds + InactivityTimeoutSeconds;
+			if (monotonicNow >= activeUntil)
+			{
+				bool captured = CaptureElapsed(activeUntil, utcNow);
+				_lastCaptureMonotonicSeconds = activeUntil;
+				_activeStrand = null;
+				return captured;
+			}
+			if (monotonicNow - _lastCaptureMonotonicSeconds < MinimumCaptureSeconds)
 				return false;
 
 			bool updated = CaptureElapsed(monotonicNow, utcNow);
 			_lastCaptureMonotonicSeconds = monotonicNow;
 			return updated;
+		}
+
+		public void RecordUserInteraction(string strand)
+		{
+			_suspended = false;
+			TrackActivity(strand);
+			if (strand == null)
+				return;
+
+			double monotonicNow = _clock.MonotonicSeconds;
+			if (double.IsNaN(monotonicNow) || double.IsInfinity(monotonicNow))
+				throw new InvalidOperationException("Monotonic clock returned an invalid time.");
+
+			if (_activeStrand == null)
+			{
+				_activeStrand = strand;
+				_selectedStrand = strand;
+				_lastCaptureMonotonicSeconds = monotonicNow;
+			}
+
+			_lastInteractionMonotonicSeconds = monotonicNow;
+		}
+
+		public void SuspendTracking()
+		{
+			if (_suspended)
+				return;
+
+			TrackActivity(null);
+			_suspended = true;
 		}
 
 		public async Awaitable PersistAsync()
@@ -109,7 +157,7 @@ namespace LearnEnglish
 			if (_activeStrand == null)
 				return false;
 
-			double elapsed = Math.Clamp(monotonicNow - _lastCaptureMonotonicSeconds, 0d, MaximumCaptureSeconds);
+			double elapsed = Math.Max(0d, monotonicNow - _lastCaptureMonotonicSeconds);
 			if (elapsed <= 0d)
 				return false;
 
@@ -127,7 +175,19 @@ namespace LearnEnglish
 			return true;
 		}
 
+		private bool CaptureActiveUntil(double monotonicNow, DateTime utcNow)
+		{
+			if (_activeStrand == null)
+				return false;
+
+			double activeUntil = Math.Min(monotonicNow, _lastInteractionMonotonicSeconds + InactivityTimeoutSeconds);
+			bool captured = CaptureElapsed(activeUntil, utcNow);
+			_lastCaptureMonotonicSeconds = activeUntil;
+			return captured;
+		}
+
 		private double PendingSeconds() =>
-			Math.Clamp(_clock.MonotonicSeconds - _lastCaptureMonotonicSeconds, 0d, MaximumCaptureSeconds);
+			Math.Max(0d, Math.Min(_clock.MonotonicSeconds,
+				_lastInteractionMonotonicSeconds + InactivityTimeoutSeconds) - _lastCaptureMonotonicSeconds);
 	}
 }

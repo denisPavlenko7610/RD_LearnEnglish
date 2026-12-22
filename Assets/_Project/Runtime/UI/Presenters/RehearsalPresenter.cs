@@ -209,7 +209,7 @@ namespace LearnEnglish
 			if (paused && _view.Root != null)
 			{
 				_view.VocabularyPresenter.StopWordSpeech();
-				_view.WeeklyReviewSession?.TrackActivity(null);
+				_view.WeeklyReviewSession?.SuspendTracking();
 				_view.ProgressPresenter.PersistWeeklyReview();
 				ClearRehearsal();
 			}
@@ -220,7 +220,7 @@ namespace LearnEnglish
 			if (hasFocus || _view.WeeklyReviewSession == null)
 				return;
 
-			_view.WeeklyReviewSession.TrackActivity(null);
+			_view.WeeklyReviewSession.SuspendTracking();
 			_view.ProgressPresenter.PersistWeeklyReview();
 		}
 	}

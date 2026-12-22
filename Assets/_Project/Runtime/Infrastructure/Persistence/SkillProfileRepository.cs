@@ -22,8 +22,6 @@ namespace LearnEnglish
 			_curriculum = curriculum;
 		}
 
-		public Awaitable<bool> ExistsAsync() => _store.ExistsAsync(Slot);
-
 		public async Awaitable<SkillProfile> LoadAsync()
 		{
 			_loaded = false;

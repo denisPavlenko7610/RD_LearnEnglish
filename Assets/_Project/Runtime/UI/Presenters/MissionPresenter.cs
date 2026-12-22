@@ -352,7 +352,7 @@ namespace LearnEnglish
 			}
 			catch (Exception error)
 			{
-				Debug.LogWarning("Mission response evaluation failed: " + error.Message);
+				Debug.LogWarning("Mission response evaluation failed: " + error);
 				MissionLabel("missionSaveStatus").text = _view.T("missionContentUnavailable");
 				return;
 			}
@@ -378,7 +378,14 @@ namespace LearnEnglish
 
 		private async void ExitMission()
 		{
-			await ExitMissionAsync();
+			try
+			{
+				await ExitMissionAsync();
+			}
+			catch (Exception error)
+			{
+				RecoverMissionAsyncFailure(error);
+			}
 		}
 
 		internal async Awaitable ExitMissionAsync()
@@ -396,46 +403,40 @@ namespace LearnEnglish
 			if (_view.Busy)
 				return;
 
-			_view.Busy = true;
-			SetMissionControlsEnabled(false);
-			MissionLabel("missionSaveStatus").text = _view.T("saving");
-			MissionElement("missionRetry").EnableInClassList(EverydayView.Hidden, true);
-			try
-			{
-				bool saved = await action();
-				if (!_view)
-					return;
-				if (recordsLearningActivity)
+			bool saved = false;
+			await _view.RunBusyAsync(
+				async () =>
 				{
-					_missionActivityPending = MissionSession.HasPendingSave;
-					if (saved)
+					saved = await action();
+				},
+				() => SetMissionControlsEnabled(!_view.Busy),
+				error =>
+				{
+					Debug.LogWarning("Mission checkpoint save failed: " + error);
+					MissionLabel("missionSaveStatus").text = _view.T("saveError");
+				},
+				() =>
+				{
+					SetMissionControlsEnabled(false);
+					MissionLabel("missionSaveStatus").text = _view.T("saving");
+				},
+				() =>
+				{
+					if (recordsLearningActivity)
 					{
-						_missionActivityPending = false;
-						_view.RecordLearningActivity();
+						_missionActivityPending = MissionSession.HasPendingSave;
+						if (saved)
+						{
+							_missionActivityPending = false;
+							_view.RecordLearningActivity();
+						}
 					}
-				}
 
-				MissionAnswerField.SetValueWithoutNotify(string.Empty);
-				RenderMission();
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("Mission checkpoint save failed: " + error.Message);
-				if (!_view)
-					return;
-
-				MissionLabel("missionSaveStatus").text = _view.T("saveError");
-				MissionElement("missionRetry").EnableInClassList(EverydayView.Hidden, false);
-			}
-			finally
-			{
-				if (_view)
-				{
-					_view.Busy = false;
-					SetMissionControlsEnabled(true);
-					FocusMissionResponse();
-				}
-			}
+					MissionAnswerField.SetValueWithoutNotify(string.Empty);
+					RenderMission();
+				},
+				FocusMissionResponse
+			);
 		}
 
 		private async void RetryMissionSave()
@@ -443,48 +444,56 @@ namespace LearnEnglish
 			if (_view.Busy || MissionSession?.HasPendingSave != true)
 				return;
 
-			_view.Busy = true;
-			SetMissionControlsEnabled(false);
-			MissionLabel("missionSaveStatus").text = _view.T("saving");
-			try
-			{
-				await MissionSession.RetrySaveAsync();
-				if (!_view)
-					return;
-				if (_missionActivityPending && !MissionSession.HasPendingSave)
+			await _view.RunBusyAsync(
+				() => MissionSession.RetrySaveAsync(),
+				() => SetMissionControlsEnabled(!_view.Busy),
+				error =>
 				{
-					_missionActivityPending = false;
-					_view.RecordLearningActivity();
-				}
-
-				MissionAnswerField.SetValueWithoutNotify(string.Empty);
-				RenderMission();
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("Mission checkpoint retry failed: " + error.Message);
-				if (_view)
+					Debug.LogWarning("Mission checkpoint retry failed: " + error);
 					MissionLabel("missionSaveStatus").text = _view.T("saveError");
-			}
-			finally
-			{
-				if (_view)
+				},
+				() =>
 				{
-					_view.Busy = false;
-					SetMissionControlsEnabled(true);
-					FocusMissionResponse();
-				}
-			}
+					SetMissionControlsEnabled(false);
+					MissionLabel("missionSaveStatus").text = _view.T("saving");
+				},
+				() =>
+				{
+					if (_missionActivityPending && !MissionSession.HasPendingSave)
+					{
+						_missionActivityPending = false;
+						_view.RecordLearningActivity();
+					}
+
+					MissionAnswerField.SetValueWithoutNotify(string.Empty);
+					RenderMission();
+				},
+				FocusMissionResponse
+			);
 		}
 
 		private async void FinishMission()
 		{
-			await CloseMissionAsync(false);
+			try
+			{
+				await CloseMissionAsync(false);
+			}
+			catch (Exception error)
+			{
+				RecoverMissionAsyncFailure(error);
+			}
 		}
 
 		private async void ContinueMission()
 		{
-			await CloseMissionAsync(true);
+			try
+			{
+				await CloseMissionAsync(true);
+			}
+			catch (Exception error)
+			{
+				RecoverMissionAsyncFailure(error);
+			}
 		}
 
 		private async Awaitable CloseMissionAsync(bool continueToday)
@@ -492,51 +501,81 @@ namespace LearnEnglish
 			if (_view.Busy || MissionSession == null || MissionSession.State == MissionSessionState.Running)
 				return;
 
-			_view.Busy = true;
-			SetMissionControlsEnabled(false);
-			MissionLabel("missionResultNote").text = _view.T("saving");
+			bool missionClosed = false;
+			await _view.RunBusyAsync(
+				() => MissionSession.ClearCheckpointAsync(),
+				() => SetMissionControlsEnabled(!_view.Busy),
+				error =>
+				{
+					Debug.LogWarning("Mission checkpoint close failed: " + error);
+					if (MissionSession == null)
+					{
+						_view.ShowHome();
+						return;
+					}
+
+					MissionLabel("missionResultNote").text = _view.T("saveError");
+				},
+				() =>
+				{
+					SetMissionControlsEnabled(false);
+					MissionLabel("missionResultNote").text = _view.T("saving");
+				},
+				() =>
+				{
+					_view.Session.ConfirmExternalCheckpointCleared();
+					if (!_view.Session.TryExit())
+					{
+						MissionLabel("missionResultNote").text = _view.T("saveError");
+						return;
+					}
+
+					MissionSession = null;
+					_missionDefinition = null;
+					_missionDisplayedNodeId = null;
+					MissionModelPhrase = null;
+					_missionModelRevealed = false;
+					_view.LessonOpen = false;
+					_view.LessonDone = false;
+					_view.IntroOpen = false;
+					HideMissionPanel();
+					missionClosed = true;
+				}
+			);
+
+			if (!missionClosed || !_view)
+				return;
+
+			if (continueToday)
+			{
+				_view.Budget.Choose(5);
+				_view.RenderTime();
+				_view.RenderTodayPreview();
+				_view.StartTopic(SessionPlanner.TodaySource, 2, 5, false);
+			}
+			else
+				_view.ShowHome();
+		}
+
+		private void RecoverMissionAsyncFailure(Exception error)
+		{
+			Debug.LogWarning("Mission continuation failed: " + error);
+			if (!_view)
+				return;
+
 			try
 			{
-				await MissionSession.ClearCheckpointAsync();
-				if (!_view)
-					return;
-				_view.Session.ConfirmExternalCheckpointCleared();
-				if (!_view.Session.TryExit())
-					return;
-
-				MissionSession = null;
-				_missionDefinition = null;
-				_missionDisplayedNodeId = null;
-				MissionModelPhrase = null;
-				_missionModelRevealed = false;
-				_view.LessonOpen = false;
-				_view.LessonDone = false;
-				_view.IntroOpen = false;
-				HideMissionPanel();
-				_view.Busy = false;
-				if (continueToday)
-				{
-					_view.Budget.Choose(5);
-					_view.RenderTime();
-					_view.RenderTodayPreview();
-					_view.StartTopic(SessionPlanner.TodaySource, 2, 5, false);
-				}
-				else
+				if (MissionSession == null)
 					_view.ShowHome();
-			}
-			catch (Exception error)
-			{
-				Debug.LogWarning("Mission checkpoint close failed: " + error.Message);
-				if (_view)
-					MissionLabel("missionResultNote").text = _view.T("saveError");
-			}
-			finally
-			{
-				if (_view)
+				else
 				{
-					_view.Busy = false;
-					SetMissionControlsEnabled(true);
+					MissionLabel("missionResultNote").text = _view.T("saveError");
+					SetMissionControlsEnabled(!_view.Busy);
 				}
+			}
+			catch (Exception recoveryError)
+			{
+				Debug.LogWarning("Mission recovery failed: " + recoveryError);
 			}
 		}
 

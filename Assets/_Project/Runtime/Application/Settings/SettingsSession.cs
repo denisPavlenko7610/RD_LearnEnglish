@@ -20,6 +20,7 @@ namespace LearnEnglish
 		public bool Welcomed => _settings.welcomed;
 		public bool DailyWordReminderEnabled => _settings.dailyWordReminderEnabled;
 		public bool HasPendingSave => _dirty || _saving;
+		public bool IsReadOnly => _repository.WritesBlocked;
 
 		public SettingsSession(ISettingsRepository repository, AppSettings settings)
 		{

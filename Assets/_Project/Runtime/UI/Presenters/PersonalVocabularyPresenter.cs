@@ -204,7 +204,7 @@ namespace LearnEnglish
 				UpdatePersonalVocabularyControls,
 				error =>
 				{
-					UnityEngine.Debug.LogWarning("Personal vocabulary save failed: " + error.Message);
+					UnityEngine.Debug.LogWarning("Personal vocabulary save failed: " + error);
 					_pendingPersonalSaveAction = PersonalVocabularySession.HasPendingSave
 						? PersonalSaveAction.Editor
 						: PersonalSaveAction.None;
@@ -385,7 +385,7 @@ namespace LearnEnglish
 				UpdatePersonalVocabularyControls,
 				error =>
 				{
-					UnityEngine.Debug.LogWarning("Personal vocabulary favorite save failed: " + error.Message);
+					UnityEngine.Debug.LogWarning("Personal vocabulary favorite save failed: " + error);
 					_pendingPersonalSaveAction = PersonalVocabularySession.HasPendingSave ? PersonalSaveAction.List
 						: PersonalSaveAction.None;
 					_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("personalVocabularySaveError");
@@ -477,7 +477,7 @@ namespace LearnEnglish
 				UpdatePersonalVocabularyControls,
 				error =>
 				{
-					UnityEngine.Debug.LogWarning("Personal vocabulary delete failed: " + error.Message);
+					UnityEngine.Debug.LogWarning("Personal vocabulary delete failed: " + error);
 					_pendingPersonalSaveAction = PersonalVocabularySession.HasPendingSave ? PersonalSaveAction.Delete
 						: PersonalSaveAction.None;
 					_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("personalVocabularySaveError");
@@ -513,7 +513,7 @@ namespace LearnEnglish
 				UpdatePersonalVocabularyControls,
 				error =>
 				{
-					UnityEngine.Debug.LogWarning("Personal vocabulary retry failed: " + error.Message);
+					UnityEngine.Debug.LogWarning("Personal vocabulary retry failed: " + error);
 					_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("personalVocabularySaveError");
 				}
 			);

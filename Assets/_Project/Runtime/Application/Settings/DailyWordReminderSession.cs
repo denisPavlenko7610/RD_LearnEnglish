@@ -1,5 +1,6 @@
 using System;
 using LearnEnglish.Core;
+using UnityEngine;
 
 namespace LearnEnglish
 {
@@ -7,25 +8,36 @@ namespace LearnEnglish
 	{
 		public const int ScheduledDays = 365;
 		public const int FirstNotificationId = 41000;
+		private const int OperationsPerFrame = 32;
 		private readonly DailyWordCatalog _catalog;
 		private readonly IDailyWordNotificationScheduler _scheduler;
+		private readonly Func<Awaitable> _nextFrameAsync;
 		private string _scheduledLevel;
 		private string _scheduledTimeZoneId;
 		private DateTime _scheduledFirstFireTime;
 		private TimeSpan _scheduledOffset;
 		private bool _scheduleActive;
 		private bool _inactiveStateCleared;
+		private bool _permissionRequestPending;
+		private bool _scheduleOperationPending;
 
 		public bool IsSupported => _scheduler.IsSupported;
+		public bool HasPermission => _scheduler.HasPermission;
+		public bool IsPermissionRequestPending => _permissionRequestPending;
 
-		public DailyWordReminderSession(DailyWordCatalog catalog, IDailyWordNotificationScheduler scheduler)
+		public DailyWordReminderSession(
+			DailyWordCatalog catalog,
+			IDailyWordNotificationScheduler scheduler,
+			Func<Awaitable> nextFrameAsync = null
+		)
 		{
 			_catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));
 			_catalog.Validate();
 			_scheduler = scheduler ?? throw new ArgumentNullException(nameof(scheduler));
+			_nextFrameAsync = nextFrameAsync ?? (() => Awaitable.NextFrameAsync());
 		}
 
-		public void Enable(
+		public async Awaitable EnableAsync(
 			string level,
 			DateTime localNow,
 			Func<string, string> titleForLevel,
@@ -35,11 +47,35 @@ namespace LearnEnglish
 			if (!_scheduler.IsSupported)
 				return;
 
-			_scheduler.RequestPermission();
-			Schedule(level, localNow, titleForLevel, bodyForEntry);
+			await WaitForScheduleOperationAsync();
+			_scheduleOperationPending = true;
+			try
+			{
+				_permissionRequestPending = true;
+				try
+				{
+					await _scheduler.RequestPermissionAsync();
+				}
+				finally
+				{
+					_permissionRequestPending = false;
+				}
+
+				if (!_scheduler.HasPermission)
+				{
+					await CancelScheduledNotificationsAsync();
+					return;
+				}
+
+				await ScheduleAsync(level, localNow, titleForLevel, bodyForEntry);
+			}
+			finally
+			{
+				_scheduleOperationPending = false;
+			}
 		}
 
-		public void Refresh(
+		public async Awaitable<bool> RefreshAsync(
 			bool enabled,
 			string level,
 			DateTime localNow,
@@ -48,24 +84,53 @@ namespace LearnEnglish
 		)
 		{
 			if (!_scheduler.IsSupported)
-				return;
+				return false;
 
-			if (!enabled || !_scheduler.HasPermission)
+			if (_permissionRequestPending || _scheduleOperationPending)
+				return enabled && _scheduler.HasPermission;
+
+			_scheduleOperationPending = true;
+			try
 			{
-				CancelScheduledNotifications();
-				return;
+				if (!enabled || !_scheduler.HasPermission)
+				{
+					await CancelScheduledNotificationsAsync();
+					return false;
+				}
+
+				await ScheduleAsync(level, localNow, titleForLevel, bodyForEntry);
+				return true;
 			}
-
-			Schedule(level, localNow, titleForLevel, bodyForEntry);
+			finally
+			{
+				_scheduleOperationPending = false;
+			}
 		}
 
-		public void Disable()
+		public async Awaitable DisableAsync()
 		{
-			if (_scheduler.IsSupported)
-				CancelScheduledNotifications();
+			if (!_scheduler.IsSupported)
+				return;
+
+			await WaitForScheduleOperationAsync();
+			_scheduleOperationPending = true;
+			try
+			{
+				await CancelScheduledNotificationsAsync();
+			}
+			finally
+			{
+				_scheduleOperationPending = false;
+			}
 		}
 
-		private void Schedule(
+		private async Awaitable WaitForScheduleOperationAsync()
+		{
+			while (_scheduleOperationPending)
+				await _nextFrameAsync();
+		}
+
+		private async Awaitable ScheduleAsync(
 			string level,
 			DateTime localNow,
 			Func<string, string> titleForLevel,
@@ -90,7 +155,7 @@ namespace LearnEnglish
 				_scheduledTimeZoneId == timeZoneId && _scheduledOffset == offset)
 				return;
 
-			CancelScheduledNotifications();
+			await CancelScheduledNotificationsAsync();
 			_inactiveStateCleared = false;
 
 			string title = titleForLevel(level);
@@ -104,6 +169,8 @@ namespace LearnEnglish
 					bodyForEntry(entry),
 					notificationDate
 				);
+				if ((day + 1) % OperationsPerFrame == 0)
+					await _nextFrameAsync();
 			}
 
 			_scheduledLevel = level;
@@ -113,13 +180,20 @@ namespace LearnEnglish
 			_scheduleActive = true;
 		}
 
-		private void CancelScheduledNotifications()
+		private async Awaitable CancelScheduledNotificationsAsync()
 		{
 			if (_inactiveStateCleared && !_scheduleActive)
 				return;
 
 			for (int day = 0; day < ScheduledDays; day++)
+			{
 				_scheduler.Cancel(FirstNotificationId + day);
+				if ((day + 1) % OperationsPerFrame == 0)
+					await _nextFrameAsync();
+			}
+
+			if (ScheduledDays % OperationsPerFrame != 0)
+				await _nextFrameAsync();
 
 			_scheduledLevel = null;
 			_scheduledTimeZoneId = null;

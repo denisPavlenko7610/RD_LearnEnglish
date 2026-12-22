@@ -20,7 +20,7 @@ namespace LearnEnglish
 		internal const string VocabularyRowPrefix = "vocabularyRow";
 		private const int PhrasebookScope = 3;
 		private const int PictureVocabularyScope = 4;
-		private const string PictureNatureTheme = "nature";
+		private const string PictureNatureTheme = PictureVocabularyCatalog.NatureTheme;
 		private const string PictureVocabularyResourcePath = "PictureVocabulary";
 		private VocabularyRow[] _vocabulary;
 		private VocabularyRow[] _visibleVocabulary;
@@ -31,23 +31,6 @@ namespace LearnEnglish
 		private readonly List<Button> _wordSpeechButtons = new();
 		internal IWordSpeech WordSpeech { get; set; }
 		private bool _wordSpeechAvailable;
-
-		[Serializable]
-		private sealed class PictureVocabularyCatalog
-		{
-			public PictureVocabularyEntry[] entries;
-		}
-
-		[Serializable]
-		internal sealed class PictureVocabularyEntry
-		{
-			public string id;
-			public string term;
-			public string meaning;
-			public string theme;
-			public string image;
-			public int rank;
-		}
 
 		internal sealed class VocabularyRow
 		{
@@ -95,13 +78,10 @@ namespace LearnEnglish
 
 		internal void BindVocabulary()
 		{
-			var catalog = UnityEngine.Resources.Load<UnityEngine.TextAsset>(PictureVocabularyResourcePath + "/Catalog");
-			_pictureVocabulary = catalog == null
-				? Array.Empty<VocabularyRow>()
-				: UnityEngine.JsonUtility.FromJson<PictureVocabularyCatalog>(catalog.text).entries
-					.Select(entry => new VocabularyRow(entry))
-					.OrderBy(row => row.Rank > 0 ? row.Rank : int.MaxValue)
-					.ThenBy(row => row.Term, StringComparer.OrdinalIgnoreCase).ToArray();
+			_pictureVocabulary = _view.PictureVocabularyCatalog.entries
+				.Select(entry => new VocabularyRow(entry))
+				.OrderBy(row => row.Rank > 0 ? row.Rank : int.MaxValue)
+				.ThenBy(row => row.Term, StringComparer.OrdinalIgnoreCase).ToArray();
 			var practice = _view.Curriculum.units.SelectMany(unit => unit.exercises
 				.Where(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm))
 				.Select(exercise => new VocabularyRow(unit, exercise))
@@ -229,7 +209,7 @@ namespace LearnEnglish
 			}
 			catch (Exception error)
 			{
-				UnityEngine.Debug.LogWarning("Offline pronunciation failed: " + error.Message);
+				UnityEngine.Debug.LogWarning("Offline pronunciation failed: " + error);
 			}
 
 			var label = _view.L(status);
@@ -486,56 +466,71 @@ namespace LearnEnglish
 
 		internal async void BackFromLesson()
 		{
-			if (_view.Busy)
-				return;
-			if (_view.MissionPresenter.MissionSession != null)
+			try
 			{
-				await _view.MissionPresenter.ExitMissionAsync();
-				return;
-			}
-
-			if (_view.Session.PlanCompleted && _view.Session.LastCheckpoint != null)
-			{
-				_view.Busy = true;
-				_view.B(EverydayUi.doneHome).SetEnabled(false);
-				try
+				if (_view.Busy)
+					return;
+				if (_view.MissionPresenter.MissionSession != null)
 				{
-					await _view.Session.ClearCheckpointAsync();
-					if (!_view)
-						return;
-				}
-				catch (Exception error)
-				{
-					UnityEngine.Debug.LogWarning("English checkpoint clear failed: " + error.Message);
-					if (_view)
-						_view.L(EverydayUi.doneNote).text = _view.T("saveError");
+					await _view.MissionPresenter.ExitMissionAsync();
 					return;
 				}
-				finally
+
+				if (_view.Session.PlanCompleted && _view.Session.LastCheckpoint != null)
 				{
-					if (_view)
-					{
-						_view.Busy = false;
-						_view.B(EverydayUi.doneHome).SetEnabled(true);
-					}
+					bool checkpointCleared = false;
+					await _view.RunBusyAsync(
+						() => _view.Session.ClearCheckpointAsync(),
+						() => _view.B(EverydayUi.doneHome).SetEnabled(!_view.Busy),
+						error =>
+						{
+							UnityEngine.Debug.LogWarning("English checkpoint clear failed: " + error);
+							_view.L(EverydayUi.doneNote).text = _view.T("saveError");
+						},
+						() => _view.B(EverydayUi.doneHome).SetEnabled(false),
+						() => checkpointCleared = true
+					);
+					if (!checkpointCleared || !_view)
+						return;
+				}
+
+				if (!_view.Session.TryExit())
+					return;
+
+				if (ReturnToVocabulary)
+				{
+					OpenVocabulary();
+				}
+				else if (_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary)
+				{
+					_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary = false;
+					_view.PersonalVocabularyPresenter.OpenPersonalVocabulary();
+				}
+				else
+				{
+					_view.ShowHome();
 				}
 			}
+			catch (Exception error)
+			{
+				UnityEngine.Debug.LogWarning("English lesson return failed: " + error);
+				if (!_view)
+					return;
 
-			if (!_view.Session.TryExit())
-				return;
-
-			if (ReturnToVocabulary)
-			{
-				OpenVocabulary();
-			}
-			else if (_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary)
-			{
-				_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary = false;
-				_view.PersonalVocabularyPresenter.OpenPersonalVocabulary();
-			}
-			else
-			{
-				_view.ShowHome();
+				try
+				{
+					if (_view.LessonOpen)
+					{
+						_view.L(EverydayUi.saveStatus).text = _view.T("saveError");
+						_view.Show(EverydayUi.saveStatus, true);
+					}
+					else
+						_view.ShowHome();
+				}
+				catch (Exception recoveryError)
+				{
+					UnityEngine.Debug.LogWarning("English lesson return recovery failed: " + recoveryError);
+				}
 			}
 		}
 	}
