@@ -78,6 +78,872 @@
       "dialogue": "Rita: The new supplier is cheaper up front, but they charge for every support call.\n\nDan: In that case, I’d stick with our current supplier. We call support most weeks.\n\nRita: Fair point. Let’s compare the annual costs before we decide.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.decisions.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the high price, the service was poor.",
+      "answers": [
+        "Despite"
+      ],
+      "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Whereas"
+      ],
+      "hint": "Перед существительным.",
+      "explanation": "Despite + существительное.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.decisions.trade-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We may have to ___ speed for accuracy. (Возможно, придётся пожертвовать скоростью ради точности. Начните с t.)",
+      "answers": [
+        "trade off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trade…",
+      "explanation": "Trade off — пожертвовать одним ради другого. We may have to trade off speed for accuracy.",
+      "vocabularyTerm": "trade off",
+      "vocabularyMeaning": "пожертвовать одним ради другого",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ safety for a lower price. (Не жертвуйте безопасностью ради цены. Начните с t.)",
+        "hint": "Начало ответа: trade…",
+        "explanation": "Trade off — пожертвовать одним ради другого. Do not trade off safety for a lower price."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.trade-off"
+    },
+    {
+      "id": "b2.decisions.weigh-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ both options. (Нужно взвесить оба варианта. Начните с w.)",
+      "answers": [
+        "weigh up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: weigh…",
+      "explanation": "Weigh up — взвесить. We need to weigh up both options.",
+      "vocabularyTerm": "weigh up",
+      "vocabularyMeaning": "взвесить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Take time to ___ the risks. (Не спешите и взвесьте риски. Начните с w.)",
+        "hint": "Начало ответа: weigh…",
+        "explanation": "Weigh up — взвесить. Take time to weigh up the risks."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.weigh-up"
+    },
+    {
+      "id": "b2.decisions.outweigh",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The benefits ___ the costs. (Польза перевешивает затраты. Начните с o.)",
+      "answers": [
+        "outweigh"
+      ],
+      "options": [],
+      "hint": "Начало ответа: outw…",
+      "explanation": "Outweigh — перевешивать. The benefits outweigh the costs.",
+      "vocabularyTerm": "outweigh",
+      "vocabularyMeaning": "перевешивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do the risks ___ the advantages? (Перевешивают ли риски преимущества?. Начните с o.)",
+        "hint": "Начало ответа: outw…",
+        "explanation": "Outweigh — перевешивать. Do the risks outweigh the advantages?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.outweigh"
+    },
+    {
+      "id": "b2.decisions.viable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this plan ___ in the long term? (Осуществим ли этот план в долгосрочной перспективе?. Начните с v.)",
+      "answers": [
+        "viable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: via…",
+      "explanation": "Viable — жизнеспособный, осуществимый. Is this plan viable in the long term?",
+      "vocabularyTerm": "viable",
+      "vocabularyMeaning": "жизнеспособный, осуществимый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Remote work is a ___ option. (Удалённая работа — реальный вариант. Начните с v.)",
+        "hint": "Начало ответа: via…",
+        "explanation": "Viable — жизнеспособный, осуществимый. Remote work is a viable option."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.viable"
+    },
+    {
+      "id": "b2.decisions.criterion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Price is not the only ___. (Цена — не единственный критерий. Начните с c.)",
+      "answers": [
+        "criterion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: crit…",
+      "explanation": "Criterion — критерий. Price is not the only criterion.",
+      "vocabularyTerm": "criterion",
+      "vocabularyMeaning": "критерий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ matters most? (Какой критерий самый важный?. Начните с c.)",
+        "hint": "Начало ответа: crit…",
+        "explanation": "Criterion — критерий. Which criterion matters most?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.criterion"
+    },
+    {
+      "id": "b2.decisions.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Несмотря на риски, мы продолжим».",
+      "answers": [
+        "Despite the risks, we will continue."
+      ],
+      "options": [],
+      "hint": "Начните с Despite.",
+      "explanation": "Despite + существительное.",
+      "tokens": [
+        "Despite",
+        "the",
+        "risks,",
+        "we",
+        "will",
+        "continue."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.decisions.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The plan is cheap; ___, it takes longer.",
+      "answers": [
+        "however"
+      ],
+      "options": [
+        "whereas",
+        "however",
+        "although",
+        "despite"
+      ],
+      "hint": "Связь двух самостоятельных предложений.",
+      "explanation": "However после точки с запятой.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.decisions.shortlist",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We made a ___ of three suppliers. (Мы составили короткий список из трёх поставщиков. Начните с s.)",
+      "answers": [
+        "shortlist"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shor…",
+      "explanation": "Shortlist — короткий список; отобрать. We made a shortlist of three suppliers.",
+      "vocabularyTerm": "shortlist",
+      "vocabularyMeaning": "короткий список; отобрать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us ___ two candidates. (Давайте отберём двух кандидатов. Начните с s.)",
+        "hint": "Начало ответа: shor…",
+        "explanation": "Shortlist — короткий список; отобрать. Let us shortlist two candidates."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.shortlist"
+    },
+    {
+      "id": "b2.decisions.lean-towards",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ the second design. (Я склоняюсь ко второму проекту. Начните с l.)",
+      "answers": [
+        "lean towards"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lean…",
+      "explanation": "Lean towards — склоняться к. I lean towards the second design.",
+      "vocabularyTerm": "lean towards",
+      "vocabularyMeaning": "склоняться к",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Which option do you ___? (К какому варианту вы склоняетесь?. Начните с l.)",
+        "hint": "Начало ответа: lean…",
+        "explanation": "Lean towards — склоняться к. Which option do you lean towards?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.lean-towards"
+    },
+    {
+      "id": "b2.decisions.come-down-on-the-side-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ caution. (Я склоняюсь в пользу осторожности. Начните с c.)",
+      "answers": [
+        "come down on the side of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: come…",
+      "explanation": "Come down on the side of — склониться в пользу. I come down on the side of caution.",
+      "vocabularyTerm": "come down on the side of",
+      "vocabularyMeaning": "склониться в пользу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Most members ___ delay. (Большинство склоняется в пользу отсрочки. Начните с c.)",
+        "hint": "Начало ответа: come…",
+        "explanation": "Come down on the side of — склониться в пользу. Most members come down on the side of delay."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.come-down-on-the-side-of"
+    },
+    {
+      "id": "b2.decisions.provisional-decision",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is only a ___. (Это лишь предварительное решение. Начните с p.)",
+      "answers": [
+        "provisional decision"
+      ],
+      "options": [],
+      "hint": "Начало ответа: provisional…",
+      "explanation": "Provisional decision — предварительное решение. This is only a provisional decision.",
+      "vocabularyTerm": "provisional decision",
+      "vocabularyMeaning": "предварительное решение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We reached a ___ on Monday. (В понедельник мы приняли предварительное решение. Начните с p.)",
+        "hint": "Начало ответа: provisional…",
+        "explanation": "Provisional decision — предварительное решение. We reached a provisional decision on Monday."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.provisional-decision"
+    },
+    {
+      "id": "b2.decisions.sticking-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The cost is the main ___. (Главный камень преткновения — стоимость. Начните с s.)",
+      "answers": [
+        "sticking point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sticking…",
+      "explanation": "Sticking point — камень преткновения. The cost is the main sticking point.",
+      "vocabularyTerm": "sticking point",
+      "vocabularyMeaning": "камень преткновения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We hit a ___ over dates. (Мы застряли на датах. Начните с s.)",
+        "hint": "Начало ответа: sticking…",
+        "explanation": "Sticking point — камень преткновения. We hit a sticking point over dates."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.sticking-point"
+    },
+    {
+      "id": "b2.decisions.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Despite it is expensive, we bought it. Исправьте фразу.",
+      "answers": [
+        "Although it is expensive, we bought it",
+        "Although it was expensive, we bought it",
+        "Despite the price, we bought it",
+        "Despite the expense, we bought it"
+      ],
+      "options": [],
+      "hint": "Despite не вводит предложение.",
+      "explanation": "Although + подлежащее и глагол.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.decisions.10",
+      "prompt": "Переведите на английский",
+      "context": "В целом первый вариант лучше.",
+      "answers": [
+        "On balance, the first option is better",
+        "On balance the first option is better",
+        "Overall, the first option is better",
+        "Overall the first option is better"
+      ],
+      "options": [],
+      "hint": "On balance = в целом.",
+      "explanation": "On balance, the first option is better.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.decisions.nevertheless",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is risky; ___, we will try. (Это рискованно, тем не менее мы попробуем. Начните с n.)",
+      "answers": [
+        "nevertheless"
+      ],
+      "options": [],
+      "hint": "Начало ответа: neve…",
+      "explanation": "Nevertheless — тем не менее. It is risky; nevertheless, we will try.",
+      "vocabularyTerm": "nevertheless",
+      "vocabularyMeaning": "тем не менее",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The budget is small. ___, the team delivered. (Бюджет мал. Тем не менее команда справилась. Начните с n.)",
+        "hint": "Начало ответа: neve…",
+        "explanation": "Nevertheless — тем не менее. The budget is small. nevertheless, the team delivered."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.nevertheless"
+    },
+    {
+      "id": "b2.decisions.whereas",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Option A is fast, ___ option B is cheap. (Вариант А быстрый, тогда как вариант Б дешёвый. Начните с w.)",
+      "answers": [
+        "whereas"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wher…",
+      "explanation": "Whereas — тогда как. Option A is fast, whereas option B is cheap.",
+      "vocabularyTerm": "whereas",
+      "vocabularyMeaning": "тогда как",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I prefer trains, ___ he likes flying. (Я предпочитаю поезда, а он любит летать. Начните с w.)",
+        "hint": "Начало ответа: wher…",
+        "explanation": "Whereas — тогда как. I prefer trains, whereas he likes flying."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.whereas"
+    },
+    {
+      "id": "b2.decisions.deciding-factor",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Cost was the ___. (Решающим фактором стала цена. Начните с d.)",
+      "answers": [
+        "deciding factor"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deciding…",
+      "explanation": "Deciding factor — решающий фактор. Cost was the deciding factor.",
+      "vocabularyTerm": "deciding factor",
+      "vocabularyMeaning": "решающий фактор",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What was the ___ for you? (Что стало для вас решающим?. Начните с d.)",
+        "hint": "Начало ответа: deciding…",
+        "explanation": "Deciding factor — решающий фактор. What was the deciding factor for you?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.deciding-factor"
+    },
+    {
+      "id": "b2.decisions.on-balance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the move is worth it. (В целом переезд того стоит. Начните с o.)",
+      "answers": [
+        "on balance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on ba…",
+      "explanation": "On balance — в целом, взвесив всё. on balance, the move is worth it.",
+      "vocabularyTerm": "on balance",
+      "vocabularyMeaning": "в целом, взвесив всё",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, I would wait. (Взвесив всё, я бы подождал. Начните с o.)",
+        "hint": "Начало ответа: on ba…",
+        "explanation": "On balance — в целом, взвесив всё. on balance, I would wait."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.on-balance"
+    },
+    {
+      "id": "b2.decisions.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: The team compared two tools. Tool A is faster, but it cannot export data. Tool B is slower, although it exports to any format. Exporting is essential.\n\nWhich tool meets the essential requirement? Answer with two words.",
+      "answers": [
+        "Tool B"
+      ],
+      "options": [],
+      "hint": "Найдите essential.",
+      "explanation": "Tool B exports to any format.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.decisions.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Выберите между двумя офисами: дорогой рядом с центром и дешёвый далеко. Напишите 2–3 предложения. Рубрика: аргумент, ограничение и связка (although, despite, however).",
+      "answers": [
+        "Although the central office costs more, it saves staff a long journey. However, we should check the budget before we decide."
+      ],
+      "options": [],
+      "hint": "Начните с Although…",
+      "explanation": "Аргумент с уступкой и оговоркой.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.decisions.deliberate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The team will ___ tomorrow. (Команда обсудит завтра. Начните с d.)",
+      "answers": [
+        "deliberate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deli…",
+      "explanation": "Deliberate — тщательно обсуждать. The team will deliberate tomorrow.",
+      "vocabularyTerm": "deliberate",
+      "vocabularyMeaning": "тщательно обсуждать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us ___ before we vote. (Обдумаем перед голосованием. Начните с d.)",
+        "hint": "Начало ответа: deli…",
+        "explanation": "Deliberate — тщательно обсуждать. Let us deliberate before we vote."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.deliberate"
+    },
+    {
+      "id": "b2.decisions.judgement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use your ___. (Действуйте по своему усмотрению. Начните с j.)",
+      "answers": [
+        "judgement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: judg…",
+      "explanation": "Judgement — суждение, оценка. Use your judgement.",
+      "vocabularyTerm": "judgement",
+      "vocabularyMeaning": "суждение, оценка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "In my ___, it is too soon. (По моей оценке, рано. Начните с j.)",
+        "hint": "Начало ответа: judg…",
+        "explanation": "Judgement — суждение, оценка. In my judgement, it is too soon."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.judgement"
+    },
+    {
+      "id": "b2.decisions.priority",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Safety is our ___. (Безопасность — приоритет. Начните с p.)",
+      "answers": [
+        "priority"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prio…",
+      "explanation": "Priority — приоритет. Safety is our priority.",
+      "vocabularyTerm": "priority",
+      "vocabularyMeaning": "приоритет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Set each ___. (Расставьте приоритеты. Начните с p.)",
+        "hint": "Начало ответа: prio…",
+        "explanation": "Priority — приоритет. Set each priority."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.priority.2"
+    },
+    {
+      "id": "b2.decisions.alternative-route",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We found an ___. (Мы нашли другой путь. Начните с a.)",
+      "answers": [
+        "alternative route"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alternative…",
+      "explanation": "Alternative route — альтернативный путь. We found an alternative route.",
+      "vocabularyTerm": "alternative route",
+      "vocabularyMeaning": "альтернативный путь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there an ___? (Есть другой путь?. Начните с a.)",
+        "hint": "Начало ответа: alternative…",
+        "explanation": "Alternative route — альтернативный путь. Is there an alternative route?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.alternative-route.2"
+    },
+    {
+      "id": "b2.decisions.ultimately",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the client decides. (В конечном счёте решает клиент. Начните с u.)",
+      "answers": [
+        "ultimately"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ulti…",
+      "explanation": "Ultimately — в конечном счёте. ultimately, the client decides.",
+      "vocabularyTerm": "ultimately",
+      "vocabularyMeaning": "в конечном счёте",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is ___ your call. (В конце концов решать вам. Начните с u.)",
+        "hint": "Начало ответа: ulti…",
+        "explanation": "Ultimately — в конечном счёте. It is ultimately your call."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.ultimately"
+    },
+    {
+      "id": "b2.decisions.opt-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We may ___ the cheaper plan. (Мы можем выбрать план подешевле. Начните с o.)",
+      "answers": [
+        "opt for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: opt…",
+      "explanation": "Opt for — выбрать. We may opt for the cheaper plan.",
+      "vocabularyTerm": "opt for",
+      "vocabularyMeaning": "выбрать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Why did they ___ it? (Почему они это выбрали?. Начните с o.)",
+        "hint": "Начало ответа: opt…",
+        "explanation": "Opt for — выбрать. Why did they opt for it?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.opt-for"
+    },
+    {
+      "id": "b2.decisions.settle-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ a date. (Остановимся на дате. Начните с s.)",
+      "answers": [
+        "settle on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: settle…",
+      "explanation": "Settle on — остановиться на. We will settle on a date.",
+      "vocabularyTerm": "settle on",
+      "vocabularyMeaning": "остановиться на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ a name? (Вы определились с названием?. Начните с s.)",
+        "hint": "Начало ответа: settle…",
+        "explanation": "Settle on — остановиться на. Did you settle on a name?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.settle-on"
+    },
+    {
+      "id": "b2.decisions.rule-in-favour-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They may ___ the tenant. (Они могут решить в пользу жильца. Начните с r.)",
+      "answers": [
+        "rule in favour of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rule…",
+      "explanation": "Rule in favour of — решить в пользу. They may rule in favour of the tenant.",
+      "vocabularyTerm": "rule in favour of",
+      "vocabularyMeaning": "решить в пользу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The panel will ___ us. (Комиссия решит в нашу пользу. Начните с r.)",
+        "hint": "Начало ответа: rule…",
+        "explanation": "Rule in favour of — решить в пользу. The panel will rule in favour of us."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.rule-in-favour-of"
+    },
+    {
+      "id": "b2.decisions.a-close-call",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was ___. (Выбор был почти равным. Начните с a.)",
+      "answers": [
+        "a close call"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a cl…",
+      "explanation": "A close call — почти равный выбор. It was a close call.",
+      "vocabularyTerm": "a close call",
+      "vocabularyMeaning": "почти равный выбор",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The vote was ___. (Голосование почти ничейное. Начните с a.)",
+        "hint": "Начало ответа: a cl…",
+        "explanation": "A close call — почти равный выбор. The vote was a close call."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-close-call"
+    },
+    {
+      "id": "b2.decisions.hinge-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The plan may ___ one fact. (План может зависеть от одного факта. Начните с h.)",
+      "answers": [
+        "hinge on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hinge…",
+      "explanation": "Hinge on — зависеть всецело от. The plan may hinge on one fact.",
+      "vocabularyTerm": "hinge on",
+      "vocabularyMeaning": "зависеть всецело от",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Everything will ___ the budget. (Всё упрётся в бюджет. Начните с h.)",
+        "hint": "Начало ответа: hinge…",
+        "explanation": "Hinge on — зависеть всецело от. Everything will hinge on the budget."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.hinge-on"
+    },
+    {
+      "id": "b2.decisions.must-be-kept",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This date ___. (Эта дата неизменна. Начните с m.)",
+      "answers": [
+        "must be kept"
+      ],
+      "options": [],
+      "hint": "Начало ответа: must…",
+      "explanation": "Must be kept — обязательно соблюдается. This date must be kept.",
+      "vocabularyTerm": "must be kept",
+      "vocabularyMeaning": "обязательно соблюдается",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The safety rule ___. (Правило безопасности соблюдается всегда. Начните с m.)",
+        "hint": "Начало ответа: must…",
+        "explanation": "Must be kept — обязательно соблюдается. The safety rule must be kept."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.must-be-kept"
+    },
+    {
+      "id": "b2.decisions.worth-weighing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The cost is ___. (Стоимость стоит взвесить. Начните с w.)",
+      "answers": [
+        "worth weighing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: worth…",
+      "explanation": "Worth weighing — стоит взвесить. The cost is worth weighing.",
+      "vocabularyTerm": "worth weighing",
+      "vocabularyMeaning": "стоит взвесить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Both sides are ___. (Обе стороны стоит учесть. Начните с w.)",
+        "hint": "Начало ответа: worth…",
+        "explanation": "Worth weighing — стоит взвесить. Both sides are worth weighing."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.worth-weighing"
+    },
+    {
+      "id": "b2.decisions.make-a-call",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ by Friday. (Решу к пятнице. Начните с m.)",
+      "answers": [
+        "make a call"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a call — принять решение (разг.). I will make a call by Friday.",
+      "vocabularyTerm": "make a call",
+      "vocabularyMeaning": "принять решение (разг.)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Someone must ___. (Кто-то должен решить. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a call — принять решение (разг.). Someone must make a call."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.make-a-call"
+    },
+    {
+      "id": "b2.decisions.sit-on-the-fence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___. (Не отмалчивайтесь. Начните с s.)",
+      "answers": [
+        "sit on the fence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sit…",
+      "explanation": "Sit on the fence — не принимать ничью сторону. Do not sit on the fence.",
+      "vocabularyTerm": "sit on the fence",
+      "vocabularyMeaning": "не принимать ничью сторону",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He likes to ___. (Он любит оставаться в стороне. Начните с s.)",
+        "hint": "Начало ответа: sit…",
+        "explanation": "Sit on the fence — не принимать ничью сторону. He likes to sit on the fence."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.sit-on-the-fence"
+    },
+    {
+      "id": "b2.decisions.second-guess",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ yourself. (Не переигрывайте решения. Начните с s.)",
+      "answers": [
+        "second-guess"
+      ],
+      "options": [],
+      "hint": "Начало ответа: seco…",
+      "explanation": "Second-guess — сомневаться в решении. Do not second-guess yourself.",
+      "vocabularyTerm": "second-guess",
+      "vocabularyMeaning": "сомневаться в решении",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We tend to ___ it. (Мы склонны потом сомневаться. Начните с s.)",
+        "hint": "Начало ответа: seco…",
+        "explanation": "Second-guess — сомневаться в решении. We tend to second-guess it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.second-guess"
+    },
+    {
+      "id": "b2.decisions.defensible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The choice is ___. (Выбор обоснован. Начните с d.)",
+      "answers": [
+        "defensible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: defe…",
+      "explanation": "Defensible — обоснованный, защищаемый. The choice is defensible.",
+      "vocabularyTerm": "defensible",
+      "vocabularyMeaning": "обоснованный, защищаемый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this ___? (Это можно отстоять?. Начните с d.)",
+        "hint": "Начало ответа: defe…",
+        "explanation": "Defensible — обоснованный, защищаемый. Is this defensible?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.defensible"
+    },
+    {
+      "id": "b2.decisions.stand-by",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ our choice. (Мы останемся при своём решении. Начните с s.)",
+      "answers": [
+        "stand by"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stand…",
+      "explanation": "Stand by — держаться (решения). We will stand by our choice.",
+      "vocabularyTerm": "stand by",
+      "vocabularyMeaning": "держаться (решения)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I ___ what I said. (Я не отказываюсь от своих слов. Начните с s.)",
+        "hint": "Начало ответа: stand…",
+        "explanation": "Stand by — держаться (решения). I stand by what I said."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.stand-by"
+    },
+    {
+      "id": "b2.decisions.go-back-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will not ___ our word. (Мы не нарушим слово. Начните с g.)",
+      "answers": [
+        "go back on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go ba…",
+      "explanation": "Go back on — отказаться от обещания. We will not go back on our word.",
+      "vocabularyTerm": "go back on",
+      "vocabularyMeaning": "отказаться от обещания",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did they ___ the deal? (Они отступили от сделки?. Начните с g.)",
+        "hint": "Начало ответа: go ba…",
+        "explanation": "Go back on — отказаться от обещания. Did they go back on the deal?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.go-back-on"
+    },
+    {
+      "id": "b2.decisions.a-matter-of-choice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___. (Это дело выбора. Начните с a.)",
+      "answers": [
+        "a matter of choice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a ma…",
+      "explanation": "A matter of choice — дело выбора. It is a matter of choice.",
+      "vocabularyTerm": "a matter of choice",
+      "vocabularyMeaning": "дело выбора",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Which one is ___. (Какой выбрать — дело выбора. Начните с a.)",
+        "hint": "Начало ответа: a ma…",
+        "explanation": "A matter of choice — дело выбора. Which one is a matter of choice."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.a-matter-of-choice"
+    },
+    {
+      "id": "b2.decisions.exhaust-the-options",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should ___. (Нужно перебрать все варианты. Начните с e.)",
+      "answers": [
+        "exhaust the options"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exhaust…",
+      "explanation": "Exhaust the options — перебрать все варианты. We should exhaust the options.",
+      "vocabularyTerm": "exhaust the options",
+      "vocabularyMeaning": "перебрать все варианты",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We did not ___. (Мы не перебрали все варианты. Начните с e.)",
+        "hint": "Начало ответа: exhaust…",
+        "explanation": "Exhaust the options — перебрать все варианты. We did not exhaust the options."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.exhaust-the-options"
     }
   ],
   "cluster": "Negotiation and decisions",

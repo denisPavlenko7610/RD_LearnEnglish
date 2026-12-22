@@ -513,7 +513,7 @@
     {
       "id": "b1.everyday-phrasal.11",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "To-do list: Chase up the invoice from the supplier. Look over Jan’s slides before Thursday. Narrow down the venue list to two places.\n\nHow many places should stay on the venue list? Answer with one word.",
+      "context": "To-do list: Chase up the invoice from the supplier. Look over Nina’s slides before Thursday. Narrow down the venue list to two places.\n\nHow many places should stay on the venue list? Answer with one word.",
       "answers": [
         "two",
         "2"
@@ -539,6 +539,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.everyday-phrasal.bring-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ the budget. (Хочу поднять вопрос бюджета. Начните с b.)",
+      "answers": [
+        "bring up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bring…",
+      "explanation": "Bring up — поднять (тему). I want to bring up the budget.",
+      "vocabularyTerm": "bring up",
+      "vocabularyMeaning": "поднять (тему)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ that now. (Не поднимайте это сейчас. Начните с b.)",
+        "hint": "Начало ответа: bring…",
+        "explanation": "Bring up — поднять (тему). Do not bring up that now."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.bring-up.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.call-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This job may ___ patience. (Эта работа требует терпения. Начните с c.)",
+      "answers": [
+        "call for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: call…",
+      "explanation": "Call for — требовать, нуждаться в. This job may call for patience.",
+      "vocabularyTerm": "call for",
+      "vocabularyMeaning": "требовать, нуждаться в",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The plan will ___ extra help. (План потребует помощи. Начните с c.)",
+        "hint": "Начало ответа: call…",
+        "explanation": "Call for — требовать, нуждаться в. The plan will call for extra help."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.call-for"
+    },
+    {
+      "id": "b1.everyday-phrasal.come-across",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I often ___ this problem. (Я часто натыкаюсь на эту проблему. Начните с c.)",
+      "answers": [
+        "come across"
+      ],
+      "options": [],
+      "hint": "Начало ответа: come…",
+      "explanation": "Come across — наткнуться на. I often come across this problem.",
+      "vocabularyTerm": "come across",
+      "vocabularyMeaning": "наткнуться на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ my file? (Вы не видели мой файл?. Начните с c.)",
+        "hint": "Начало ответа: come…",
+        "explanation": "Come across — наткнуться на. Did you come across my file?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.come-across.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.drop-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the parcel? (Можете завезти посылку?. Начните с d.)",
+      "answers": [
+        "drop off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: drop…",
+      "explanation": "Drop off — завезти, подбросить. Can you drop off the parcel?",
+      "vocabularyTerm": "drop off",
+      "vocabularyMeaning": "завезти, подбросить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ the keys. (Я завезу ключи. Начните с d.)",
+        "hint": "Начало ответа: drop…",
+        "explanation": "Drop off — завезти, подбросить. I will drop off the keys."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.drop-off.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.get-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ at six. (Я вернусь в шесть. Начните с g.)",
+      "answers": [
+        "get back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get back — вернуться. I will get back at six.",
+      "vocabularyTerm": "get back",
+      "vocabularyMeaning": "вернуться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "When will you ___? (Когда вернётесь?. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get back — вернуться. When will you get back?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.get-back"
+    },
+    {
+      "id": "b1.everyday-phrasal.go-through",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ the list. (Пройдёмся по списку. Начните с g.)",
+      "answers": [
+        "go through"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go th…",
+      "explanation": "Go through — просмотреть подробно. Let us go through the list.",
+      "vocabularyTerm": "go through",
+      "vocabularyMeaning": "просмотреть подробно",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ the notes. (Разберу заметки. Начните с g.)",
+        "hint": "Начало ответа: go th…",
+        "explanation": "Go through — просмотреть подробно. I will go through the notes."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.go-through"
+    },
+    {
+      "id": "b1.everyday-phrasal.hand-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the forms. (Раздайте анкеты. Начните с h.)",
+      "answers": [
+        "hand out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hand…",
+      "explanation": "Hand out — раздать. Please hand out the forms.",
+      "vocabularyTerm": "hand out",
+      "vocabularyMeaning": "раздать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Who will ___ the badges? (Кто раздаст бейджи?. Начните с h.)",
+        "hint": "Начало ответа: hand…",
+        "explanation": "Hand out — раздать. Who will hand out the badges?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.hand-out.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.look-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the address. (Поищу адрес. Начните с l.)",
+      "answers": [
+        "look up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look up — поискать (информацию). I will look up the address.",
+      "vocabularyTerm": "look up",
+      "vocabularyMeaning": "поискать (информацию)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can you ___ this word? (Посмотрите это слово?. Начните с l.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look up — поискать (информацию). Can you look up this word?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.look-up.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.pass-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ this chance. (Не упускайте шанс. Начните с p.)",
+      "answers": [
+        "pass up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pass…",
+      "explanation": "Pass up — упустить (шанс). Do not pass up this chance.",
+      "vocabularyTerm": "pass up",
+      "vocabularyMeaning": "упустить (шанс)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I could not ___ the offer. (Не смог отказаться от предложения. Начните с p.)",
+        "hint": "Начало ответа: pass…",
+        "explanation": "Pass up — упустить (шанс). I could not pass up the offer."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.pass-up"
+    },
+    {
+      "id": "b1.everyday-phrasal.put-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ a notice. (Повесим объявление. Начните с p.)",
+      "answers": [
+        "put up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put up — повесить, разместить. We will put up a notice.",
+      "vocabularyTerm": "put up",
+      "vocabularyMeaning": "повесить, разместить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can you ___ the sign? (Можете повесить табличку?. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put up — повесить, разместить. Can you put up the sign?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.put-up.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.set-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Bad weather may ___ the work. (Погода может задержать работу. Начните с s.)",
+      "answers": [
+        "set back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set back — задержать. Bad weather may set back the work.",
+      "vocabularyTerm": "set back",
+      "vocabularyMeaning": "задержать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "This could ___ our plans. (Это может отбросить планы. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set back — задержать. This could set back our plans."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.set-back"
+    },
+    {
+      "id": "b1.everyday-phrasal.take-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the shirt. (Я верну рубашку. Начните с t.)",
+      "answers": [
+        "take back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take back — вернуть (в магазин). I will take back the shirt.",
+      "vocabularyTerm": "take back",
+      "vocabularyMeaning": "вернуть (в магазин)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "You can ___ your words. (Можно взять свои слова назад. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take back — вернуть (в магазин). You can take back your words."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.take-back.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.tidy-away",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the cables. (Уберите кабели. Начните с t.)",
+      "answers": [
+        "tidy away"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tidy…",
+      "explanation": "Tidy away — убрать с глаз. Please tidy away the cables.",
+      "vocabularyTerm": "tidy away",
+      "vocabularyMeaning": "убрать с глаз",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ the toys. (Уберём игрушки. Начните с t.)",
+        "hint": "Начало ответа: tidy…",
+        "explanation": "Tidy away — убрать с глаз. Let us tidy away the toys."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.tidy-away"
+    },
+    {
+      "id": "b1.everyday-phrasal.try-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ this coat? (Можно примерить пальто?. Начните с t.)",
+      "answers": [
+        "try on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: try…",
+      "explanation": "Try on — примерить. Can I try on this coat?",
+      "vocabularyTerm": "try on",
+      "vocabularyMeaning": "примерить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "You should ___ the shoes. (Примерь туфли. Начните с t.)",
+        "hint": "Начало ответа: try…",
+        "explanation": "Try on — примерить. You should try on the shoes."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.try-on.2"
+    },
+    {
+      "id": "b1.everyday-phrasal.use-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We may ___ the paper. (Мы можем израсходовать бумагу. Начните с u.)",
+      "answers": [
+        "use up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: use…",
+      "explanation": "Use up — израсходовать. We may use up the paper.",
+      "vocabularyTerm": "use up",
+      "vocabularyMeaning": "израсходовать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ all the milk. (Не выпивайте всё молоко. Начните с u.)",
+        "hint": "Начало ответа: use…",
+        "explanation": "Use up — израсходовать. Do not use up all the milk."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.use-up"
+    },
+    {
+      "id": "b1.everyday-phrasal.wait-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ your call. (Буду ждать звонка. Начните с w.)",
+      "answers": [
+        "wait for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wait…",
+      "explanation": "Wait for — ждать. I will wait for your call.",
+      "vocabularyTerm": "wait for",
+      "vocabularyMeaning": "ждать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ me. (Не ждите меня. Начните с w.)",
+        "hint": "Начало ответа: wait…",
+        "explanation": "Wait for — ждать. Do not wait for me."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.wait-for"
+    },
+    {
+      "id": "b1.everyday-phrasal.note-down-quickly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___ the number. (Дайте быстро записать номер. Начните с n.)",
+      "answers": [
+        "note down quickly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: note…",
+      "explanation": "Note down quickly — быстро записать. Let me note down quickly the number.",
+      "vocabularyTerm": "note down quickly",
+      "vocabularyMeaning": "быстро записать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___. (Быстро запишу. Начните с n.)",
+        "hint": "Начало ответа: note…",
+        "explanation": "Note down quickly — быстро записать. I will note down quickly."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.note-down-quickly"
+    },
+    {
+      "id": "b1.everyday-phrasal.write-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the minutes. (Оформлю протокол. Начните с w.)",
+      "answers": [
+        "write up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: write…",
+      "explanation": "Write up — оформить (записи). I will write up the minutes.",
+      "vocabularyTerm": "write up",
+      "vocabularyMeaning": "оформить (записи)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ your findings. (Оформите выводы. Начните с w.)",
+        "hint": "Начало ответа: write…",
+        "explanation": "Write up — оформить (записи). Please write up your findings."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.write-up"
+    },
+    {
+      "id": "b1.everyday-phrasal.build-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ a good team. (Мы выстраиваем хорошую команду. Начните с b.)",
+      "answers": [
+        "build up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: build…",
+      "explanation": "Build up — накапливать, наращивать. We build up a good team.",
+      "vocabularyTerm": "build up",
+      "vocabularyMeaning": "накапливать, наращивать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Stress can ___. (Стресс накапливается. Начните с b.)",
+        "hint": "Начало ответа: build…",
+        "explanation": "Build up — накапливать, наращивать. Stress can build up."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.build-up"
+    },
+    {
+      "id": "b1.everyday-phrasal.keep-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ trying. (Продолжайте пробовать. Начните с k.)",
+      "answers": [
+        "keep on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep on — продолжать. keep on trying.",
+      "vocabularyTerm": "keep on",
+      "vocabularyMeaning": "продолжать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "They ___ asking. (Они всё спрашивают. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep on — продолжать. They keep on asking."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.keep-on"
     }
   ],
   "track": "phrasal",

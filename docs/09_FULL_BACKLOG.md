@@ -1766,9 +1766,12 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
     - Done when: Startup time and memory for loading the curriculum and vocabulary reference are measured with the
       Unity Profiler in the Editor and a Windows Player build. If they exceed the agreed budget, resources are split by
       level and loaded on demand.
-- [ ] **LE-149 - Deepen B1 and B2 practice**
+- [x] **LE-149 - Deepen B1 and B2 practice**
     - Done when: B1 and B2 units reach exercise depth comparable to A2, and the B2 route has structurally validated units
       in catalogue order. This is structural coverage, not proficiency evidence.
+    - Evidence: 59 shallow B1/B2 units gained 34 lexical targets and 7 practice cards each. Mean depth is 46.5 (B1) and
+      46.0 (B2) cards per unit against 38.4 for A2 (median 49). Three B1 units remain `draft`. See
+      [Validation](VALIDATION.md#current-verification).
 - [x] **LE-150 - Publish remaining draft units, missions and stories**
     - Done when: Draft units and missions are validated in route order, and each CEFR level has at least two stories.
     - Evidence: All 88 draft units, five draft missions and their five transfer variants are `validated` after passing
@@ -1809,7 +1812,13 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
       are grouped behind “План и прогресс”. The Practice catalog no longer shares a scroll surface with Today.
     - Evidence: Unity `7000.0.0b2` recompiled with no compile errors. PlayMode `BootFlowTests` passed **55/55** with
       isolated saves, including Today/Practice separation, details toggling and the onboarding route. `Tools/Validate-Content.py`
-      passed (145 units / 3,320 exercises). See `docs/VALIDATION.md#current-verification` for the unrelated staged-content
-      mismatches in the broader content and EditMode suites.
-    - Limits: `Tools/Test-ContentValidator.py` passed 42/43; EditMode passed 397/404, with remaining failures caused by
-      staged content/status and route-count expectations. No Player build, device verification or screenshot review was run.
+      passed (145 units / 3,320 exercises). See [Validation](VALIDATION.md#current-verification).
+    - Limits: No Player build, device verification or screenshot review was run.
+- [x] **LE-158 - Keep optional personal vocabulary out of main navigation**
+    - Done when: Main navigation contains Today, Practice and Progress only; personal vocabulary remains optional and
+      accessible from Practice; the core learning flow requires no personal entries or import; existing saved data stays
+      intact.
+    - Evidence: GDD and UX/UI now describe personal vocabulary as optional. Removed its primary navigation tab while
+      retaining the Practice entry point, existing screen, transfer tools and saved data. The focused PlayMode test
+      passed **1/1** and the full PlayMode `BootFlowTests` passed **53/53**, verifying the three tabs, Practice access
+      and navigation while a personal entry is unsaved. See [Validation](VALIDATION.md#current-verification).

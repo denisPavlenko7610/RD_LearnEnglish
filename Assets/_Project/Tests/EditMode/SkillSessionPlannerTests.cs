@@ -69,7 +69,7 @@ namespace LearnEnglish.Tests
 			var plan = SkillSessionPlanner.Build(
 				Request(5, 23),
 				index,
-				new[] { lessons.Single(lesson => lesson.unitId == unitId) },
+				new[] { lessons.First(lesson => lesson.unitId == unitId) },
 				profile,
 				Now
 			);

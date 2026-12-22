@@ -6,9 +6,10 @@ scope decisions. [Validation](VALIDATION.md) records executed checks and current
 ## Implemented scope
 
 - The offline PC app offers Today sessions with optional plan and progress details, a separate Practice catalog, review,
-  manual practice, optional placement, missions, stories, personal vocabulary, progress and weekly review.
-- The dictionary and My Words integrate system pronunciation where available. Android also has opt-in local daily-word
-  reminders. Audio output and physical Android device behavior have separate verification limits.
+  manual practice, optional placement, missions, stories, progress and weekly review. Personal vocabulary remains an
+  optional Practice utility, not a primary navigation section.
+- The dictionary and optional personal vocabulary integrate system pronunciation where available. Android also has
+  opt-in local daily-word reminders. Audio output and physical Android device behavior have separate verification limits.
 - The current text course includes an A0 starting route, published and draft A1-B2 units, and a C1 preview.
   [The course outcome matrix](COURSE_OUTCOME_MATRIX.md) records the remaining gaps.
 
@@ -33,6 +34,10 @@ results and any limits in [Validation](VALIDATION.md).
 <summary>Earlier milestones, scope decisions and task evidence</summary>
 
 ## Recent completed work and scope decisions
+
+21 December 2026 · LE-158 removes My Words from primary navigation. It remains an optional utility in Practice; Today and
+the bundled Practice course require no manual entries or import. The existing screen, transfer tools and saved entries
+are preserved. See the backlog and `VALIDATION.md` for implementation evidence.
 
 19 December 2026 · LE-138 B1 route expansion: the next six draft B1 units in catalogue order—`b1.word-deadlines`,
 `b1.phrasal-arrangements`, `b1.project-brief`, `b1.reported-update`, `b1.used-to` and `b1.travel-repair`—are now

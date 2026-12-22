@@ -3,7 +3,7 @@
   "level": "B2",
   "title": "Фразовые глаголы в проектах",
   "goal": "Провести проверку, исключить причину и вернуться к вопросу.",
-  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+  "rule": "Фразовые глаголы проектной работы учите вместе с ситуацией: carry out — проводить, rule out — исключать причину, go back to — вернуться к вопросу. Отделяемые глаголы берут местоимение между частями.\n\nWe ruled it out. — Мы это исключили.\nI will go back to the client on Monday. — Я вернусь к клиенту в понедельник.",
   "exercises": [
     {
       "id": "b2.everyday-phrasal.carry-out",
@@ -114,6 +114,872 @@
       "lesson": 1,
       "stage": "recall",
       "senseId": "phrasal.back-up"
+    },
+    {
+      "id": "b2.everyday-phrasal.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The test helped us rule ___ a hardware fault.",
+      "answers": [
+        "out"
+      ],
+      "options": [
+        "out",
+        "off",
+        "up",
+        "in"
+      ],
+      "hint": "Исключить.",
+      "explanation": "Rule out — исключить.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.everyday-phrasal.look-through",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ the report? (Можете просмотреть отчёт?. Начните с l.)",
+      "answers": [
+        "look through"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look through — просмотреть. Could you look through the report?",
+      "vocabularyTerm": "look through",
+      "vocabularyMeaning": "просмотреть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ the notes tonight. (Вечером просмотрю заметки. Начните с l.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look through — просмотреть. I will look through the notes tonight."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.look-through"
+    },
+    {
+      "id": "b2.everyday-phrasal.bring-about",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The new rule may ___ change. (Новое правило может привести к переменам. Начните с b.)",
+      "answers": [
+        "bring about"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bring…",
+      "explanation": "Bring about — вызвать, привести к. The new rule may bring about change.",
+      "vocabularyTerm": "bring about",
+      "vocabularyMeaning": "вызвать, привести к",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "What will ___ a real improvement? (Что приведёт к настоящему улучшению?. Начните с b.)",
+        "hint": "Начало ответа: bring…",
+        "explanation": "Bring about — вызвать, привести к. What will bring about a real improvement?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.bring-about"
+    },
+    {
+      "id": "b2.everyday-phrasal.phase-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the new system. (Мы будем вводить новую систему поэтапно. Начните с p.)",
+      "answers": [
+        "phase in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: phase…",
+      "explanation": "Phase in — вводить поэтапно. We will phase in the new system.",
+      "vocabularyTerm": "phase in",
+      "vocabularyMeaning": "вводить поэтапно",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "It is safer to ___ the change. (Изменение безопаснее вводить поэтапно. Начните с p.)",
+        "hint": "Начало ответа: phase…",
+        "explanation": "Phase in — вводить поэтапно. It is safer to phase in the change."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.phase-in"
+    },
+    {
+      "id": "b2.everyday-phrasal.scale-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had to ___ the plan. (План пришлось сократить. Начните с s.)",
+      "answers": [
+        "scale back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scale…",
+      "explanation": "Scale back — сократить (объём). We had to scale back the plan.",
+      "vocabularyTerm": "scale back",
+      "vocabularyMeaning": "сократить (объём)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can we ___ the first release? (Можно сократить первый выпуск?. Начните с s.)",
+        "hint": "Начало ответа: scale…",
+        "explanation": "Scale back — сократить (объём). Can we scale back the first release?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.scale-back"
+    },
+    {
+      "id": "b2.everyday-phrasal.work-around",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ the missing feature. (Отсутствующую функцию можно обойти. Начните с w.)",
+      "answers": [
+        "work around"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work around — обойти (проблему). We can work around the missing feature.",
+      "vocabularyTerm": "work around",
+      "vocabularyMeaning": "обойти (проблему)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Is there a way to ___ it? (Есть ли способ это обойти?. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work around — обойти (проблему). Is there a way to work around it?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.work-around"
+    },
+    {
+      "id": "b2.everyday-phrasal.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Вернусь к клиенту в понедельник».",
+      "answers": [
+        "I will go back to them on Monday."
+      ],
+      "options": [],
+      "hint": "Начните с I will go back.",
+      "explanation": "Go back to — вернуться.",
+      "tokens": [
+        "I",
+        "will",
+        "go",
+        "back",
+        "to",
+        "them",
+        "on",
+        "Monday."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.everyday-phrasal.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will carry ___ a short survey.",
+      "answers": [
+        "out"
+      ],
+      "options": [
+        "away",
+        "out",
+        "on",
+        "off"
+      ],
+      "hint": "Провести.",
+      "explanation": "Carry out — провести.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.everyday-phrasal.iron-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need to ___ a few problems. (Нужно устранить несколько проблем. Начните с i.)",
+      "answers": [
+        "iron out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: iron…",
+      "explanation": "Iron out — устранить мелкие проблемы. We need to iron out a few problems.",
+      "vocabularyTerm": "iron out",
+      "vocabularyMeaning": "устранить мелкие проблемы",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The trial helps ___ the details. (Пробный запуск помогает отладить детали. Начните с i.)",
+        "hint": "Начало ответа: iron…",
+        "explanation": "Iron out — устранить мелкие проблемы. The trial helps iron out the details."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.iron-out.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.hold-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We decided to ___ the release. (Мы решили придержать релиз. Начните с h.)",
+      "answers": [
+        "hold back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hold…",
+      "explanation": "Hold back — придерживать, откладывать. We decided to hold back the release.",
+      "vocabularyTerm": "hold back",
+      "vocabularyMeaning": "придерживать, откладывать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ your feedback. (Не держите отзыв при себе. Начните с h.)",
+        "hint": "Начало ответа: hold…",
+        "explanation": "Hold back — придерживать, откладывать. Do not hold back your feedback."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.hold-back"
+    },
+    {
+      "id": "b2.everyday-phrasal.press-ahead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ with the plan. (Мы продолжим действовать по плану. Начните с p.)",
+      "answers": [
+        "press ahead"
+      ],
+      "options": [],
+      "hint": "Начало ответа: press…",
+      "explanation": "Press ahead — продолжать несмотря на трудности. We will press ahead with the plan.",
+      "vocabularyTerm": "press ahead",
+      "vocabularyMeaning": "продолжать несмотря на трудности",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Should we ___ now? (Стоит ли сейчас двигаться дальше?. Начните с p.)",
+        "hint": "Начало ответа: press…",
+        "explanation": "Press ahead — продолжать несмотря на трудности. Should we press ahead now?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.press-ahead"
+    },
+    {
+      "id": "b2.everyday-phrasal.fall-through",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The deal might ___. (Сделка может сорваться. Начните с f.)",
+      "answers": [
+        "fall through"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fall…",
+      "explanation": "Fall through — сорваться (о плане). The deal might fall through.",
+      "vocabularyTerm": "fall through",
+      "vocabularyMeaning": "сорваться (о плане)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Our plans ___ if the funding stops. (Наши планы сорвутся без финансирования. Начните с f.)",
+        "hint": "Начало ответа: fall…",
+        "explanation": "Fall through — сорваться (о плане). Our plans fall through if the funding stops."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.fall-through"
+    },
+    {
+      "id": "b2.everyday-phrasal.draw-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ our past work. (Можно опереться на прошлую работу. Начните с d.)",
+      "answers": [
+        "draw on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draw…",
+      "explanation": "Draw on — опираться на (опыт). We can draw on our past work.",
+      "vocabularyTerm": "draw on",
+      "vocabularyMeaning": "опираться на (опыт)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "She will ___ her experience. (Она будет опираться на свой опыт. Начните с d.)",
+        "hint": "Начало ответа: draw…",
+        "explanation": "Draw on — опираться на (опыт). She will draw on her experience."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.draw-on"
+    },
+    {
+      "id": "b2.everyday-phrasal.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We ruled out it yesterday. Исправьте фразу.",
+      "answers": [
+        "We ruled it out yesterday"
+      ],
+      "options": [],
+      "hint": "Местоимение между частями.",
+      "explanation": "Rule it out.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.everyday-phrasal.10",
+      "prompt": "Переведите на английский",
+      "context": "Давайте изложим шаги по порядку.",
+      "answers": [
+        "Let’s lay out the steps",
+        "Let us lay out the steps",
+        "Let’s lay the steps out",
+        "Let us lay the steps out"
+      ],
+      "options": [],
+      "hint": "Lay out.",
+      "explanation": "Let’s lay out the steps.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.everyday-phrasal.pull-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not think we could ___ this. (Я не думал, что нам это удастся. Начните с p.)",
+      "answers": [
+        "pull off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pull…",
+      "explanation": "Pull off — суметь сделать (трудное). I did not think we could pull off this.",
+      "vocabularyTerm": "pull off",
+      "vocabularyMeaning": "суметь сделать (трудное)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The team managed to ___ the launch. (Команда сумела провести запуск. Начните с p.)",
+        "hint": "Начало ответа: pull…",
+        "explanation": "Pull off — суметь сделать (трудное). The team managed to pull off the launch."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.pull-off"
+    },
+    {
+      "id": "b2.everyday-phrasal.factor-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the travel time. (Учтите время в дороге. Начните с f.)",
+      "answers": [
+        "factor in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: factor…",
+      "explanation": "Factor in — учесть. Please factor in the travel time.",
+      "vocabularyTerm": "factor in",
+      "vocabularyMeaning": "учесть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ the holidays? (Вы учли праздники?. Начните с f.)",
+        "hint": "Начало ответа: factor…",
+        "explanation": "Factor in — учесть. Did you factor in the holidays?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.factor-in"
+    },
+    {
+      "id": "b2.everyday-phrasal.lay-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___ the plan. (Позвольте изложить план. Начните с l.)",
+      "answers": [
+        "lay out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lay…",
+      "explanation": "Lay out — изложить по порядку. Let me lay out the plan.",
+      "vocabularyTerm": "lay out",
+      "vocabularyMeaning": "изложить по порядку",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The email should ___ the steps. (Письмо должно по порядку излагать шаги. Начните с l.)",
+        "hint": "Начало ответа: lay…",
+        "explanation": "Lay out — изложить по порядку. The email should lay out the steps."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.lay-out"
+    },
+    {
+      "id": "b2.everyday-phrasal.check-up-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the new tool. (Проверю, как работает новый инструмент. Начните с c.)",
+      "answers": [
+        "check up on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Check up on — проверить как идут дела. I will check up on the new tool.",
+      "vocabularyTerm": "check up on",
+      "vocabularyMeaning": "проверить как идут дела",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Someone should ___ the servers. (Кто-то должен проверить серверы. Начните с c.)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Check up on — проверить как идут дела. Someone should check up on the servers."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.check-up-on"
+    },
+    {
+      "id": "b2.everyday-phrasal.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Update: We have carried out two tests and ruled out a network problem. Next, we will check up on the database.\n\nWhat problem has been ruled out? Answer with a short phrase.",
+      "answers": [
+        "a network problem",
+        "network problem"
+      ],
+      "options": [],
+      "hint": "Найдите ruled out.",
+      "explanation": "A network problem has been ruled out.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.everyday-phrasal.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите 2–3 предложения о ходе проекта. Рубрика: минимум два фразовых глагола урока и следующий шаг.",
+      "answers": [
+        "We carried out the tests and ruled out a network fault. Next, we will iron out the last errors and press ahead with the launch."
+      ],
+      "options": [],
+      "hint": "Начните с We carried out…",
+      "explanation": "Фразовые глаголы описывают этапы.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.everyday-phrasal.cut-down-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ sugar. (Хочу есть меньше сахара. Начните с c.)",
+      "answers": [
+        "cut down on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cut…",
+      "explanation": "Cut down on — сократить потребление. I want to cut down on sugar.",
+      "vocabularyTerm": "cut down on",
+      "vocabularyMeaning": "сократить потребление",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We must ___ waste. (Нужно сокращать отходы. Начните с c.)",
+        "hint": "Начало ответа: cut…",
+        "explanation": "Cut down on — сократить потребление. We must cut down on waste."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.cut-down-on.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.do-without",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We cannot ___ it. (Без этого никак. Начните с d.)",
+      "answers": [
+        "do without"
+      ],
+      "options": [],
+      "hint": "Начало ответа: do wi…",
+      "explanation": "Do without — обходиться без. We cannot do without it.",
+      "vocabularyTerm": "do without",
+      "vocabularyMeaning": "обходиться без",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can you ___ a car? (Обойдётесь без машины?. Начните с d.)",
+        "hint": "Начало ответа: do wi…",
+        "explanation": "Do without — обходиться без. Can you do without a car?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.do-without"
+    },
+    {
+      "id": "b2.everyday-phrasal.come-to-nothing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The deal may ___. (Сделка может ничего не дать. Начните с c.)",
+      "answers": [
+        "come to nothing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: come…",
+      "explanation": "Come to nothing — сойти на нет. The deal may come to nothing.",
+      "vocabularyTerm": "come to nothing",
+      "vocabularyMeaning": "сойти на нет",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "All that work can ___. (Вся работа может пойти впустую. Начните с c.)",
+        "hint": "Начало ответа: come…",
+        "explanation": "Come to nothing — сойти на нет. All that work can come to nothing."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.come-to-nothing"
+    },
+    {
+      "id": "b2.everyday-phrasal.get-round-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I never ___ it. (Никак не доберусь. Начните с g.)",
+      "answers": [
+        "get round to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get round to — найти время на. I never get round to it.",
+      "vocabularyTerm": "get round to",
+      "vocabularyMeaning": "найти время на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "When will you ___ calling? (Когда соберётесь позвонить?. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get round to — найти время на. When will you get round to calling?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.get-round-to.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.go-along-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the plan. (Я поддержу план. Начните с g.)",
+      "answers": [
+        "go along with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go al…",
+      "explanation": "Go along with — согласиться с. I will go along with the plan.",
+      "vocabularyTerm": "go along with",
+      "vocabularyMeaning": "согласиться с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Will they ___ it? (Они согласятся?. Начните с g.)",
+        "hint": "Начало ответа: go al…",
+        "explanation": "Go along with — согласиться с. Will they go along with it?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.go-along-with"
+    },
+    {
+      "id": "b2.everyday-phrasal.keep-to-yourself",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ your view. (Не держите мнение при себе. Начните с k.)",
+      "answers": [
+        "keep to yourself"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep to yourself — держать при себе. Do not keep to yourself your view.",
+      "vocabularyTerm": "keep to yourself",
+      "vocabularyMeaning": "держать при себе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She tends to ___ her worries. (Она склонна молчать о тревогах. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep to yourself — держать при себе. She tends to keep to yourself her worries."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.keep-to-yourself"
+    },
+    {
+      "id": "b2.everyday-phrasal.keep-up-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot ___ the pace. (Не успеваю за темпом. Начните с k.)",
+      "answers": [
+        "keep up with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep up with — не отставать от. I cannot keep up with the pace.",
+      "vocabularyTerm": "keep up with",
+      "vocabularyMeaning": "не отставать от",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Try to ___ the news. (Старайтесь следить за новостями. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep up with — не отставать от. Try to keep up with the news."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.keep-up-with.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.make-up-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We must ___ lost time. (Нужно наверстать время. Начните с m.)",
+      "answers": [
+        "make up for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make up for — компенсировать. We must make up for lost time.",
+      "vocabularyTerm": "make up for",
+      "vocabularyMeaning": "компенсировать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can this ___ it? (Возместит ли это потерю?. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make up for — компенсировать. Can this make up for it?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.make-up-for"
+    },
+    {
+      "id": "b2.everyday-phrasal.put-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the call. (Не откладывайте звонок. Начните с p.)",
+      "answers": [
+        "put off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put off — отложить. Do not put off the call.",
+      "vocabularyTerm": "put off",
+      "vocabularyMeaning": "отложить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the trip. (Мы откладываем поездку. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put off — отложить. We put off the trip."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.put-off.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.run-into",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We may ___ trouble. (Можем столкнуться с трудностями. Начните с r.)",
+      "answers": [
+        "run into"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run…",
+      "explanation": "Run into — столкнуться с (проблемой). We may run into trouble.",
+      "vocabularyTerm": "run into",
+      "vocabularyMeaning": "столкнуться с (проблемой)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ a fault? (Наткнулись на сбой?. Начните с r.)",
+        "hint": "Начало ответа: run…",
+        "explanation": "Run into — столкнуться с (проблемой). Did you run into a fault?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.run-into.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.set-off-again",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ after lunch. (После обеда едем дальше. Начните с s.)",
+      "answers": [
+        "set off again"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set off again — снова отправиться. We set off again after lunch.",
+      "vocabularyTerm": "set off again",
+      "vocabularyMeaning": "снова отправиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They ___ at two. (Они выезжают снова в два. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set off again — снова отправиться. They set off again at two."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.set-off-again"
+    },
+    {
+      "id": "b2.everyday-phrasal.stand-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This file will ___. (Этот файл будет выделяться. Начните с s.)",
+      "answers": [
+        "stand out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stand…",
+      "explanation": "Stand out — выделяться. This file will stand out.",
+      "vocabularyTerm": "stand out",
+      "vocabularyMeaning": "выделяться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "She tends to ___. (Она обычно выделяется. Начните с s.)",
+        "hint": "Начало ответа: stand…",
+        "explanation": "Stand out — выделяться. She tends to stand out."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.stand-out"
+    },
+    {
+      "id": "b2.everyday-phrasal.take-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who will ___? (Кто примет дела?. Начните с t.)",
+      "answers": [
+        "take over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take over — взять на себя управление. Who will take over?",
+      "vocabularyTerm": "take over",
+      "vocabularyMeaning": "взять на себя управление",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "A new firm may ___. (Новая фирма может взять управление. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take over — взять на себя управление. A new firm may take over."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.take-over.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.turn-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It may ___ fine. (Может, всё обойдётся. Начните с t.)",
+      "answers": [
+        "turn out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: turn…",
+      "explanation": "Turn out — оказаться. It may turn out fine.",
+      "vocabularyTerm": "turn out",
+      "vocabularyMeaning": "оказаться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The rumour may ___ false. (Слух может оказаться ложным. Начните с t.)",
+        "hint": "Начало ответа: turn…",
+        "explanation": "Turn out — оказаться. The rumour may turn out false."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.turn-out.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.back-out-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ it. (Не отказывайтесь. Начните с b.)",
+      "answers": [
+        "back out of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Back out of — отказаться от (обещания). Do not back out of it.",
+      "vocabularyTerm": "back out of",
+      "vocabularyMeaning": "отказаться от (обещания)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "They ___ the event. (Они отказываются от участия. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Back out of — отказаться от (обещания). They back out of the event."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.back-out-of"
+    },
+    {
+      "id": "b2.everyday-phrasal.cope-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the load? (Справляетесь с нагрузкой?. Начните с c.)",
+      "answers": [
+        "cope with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cope…",
+      "explanation": "Cope with — справляться с. Can you cope with the load?",
+      "vocabularyTerm": "cope with",
+      "vocabularyMeaning": "справляться с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ stress. (Мы справляемся со стрессом. Начните с c.)",
+        "hint": "Начало ответа: cope…",
+        "explanation": "Cope with — справляться с. We cope with stress."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.cope-with"
+    },
+    {
+      "id": "b2.everyday-phrasal.figure-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot ___ the form. (Не могу разобраться с формой. Начните с f.)",
+      "answers": [
+        "figure out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: figure…",
+      "explanation": "Figure out — разобраться, понять. I cannot figure out the form.",
+      "vocabularyTerm": "figure out",
+      "vocabularyMeaning": "разобраться, понять",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We will ___ why. (Мы выясним почему. Начните с f.)",
+        "hint": "Начало ответа: figure…",
+        "explanation": "Figure out — разобраться, понять. We will figure out why."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.figure-out.2"
+    },
+    {
+      "id": "b2.everyday-phrasal.point-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The data ___ a leak. (Данные указывают на утечку. Начните с p.)",
+      "answers": [
+        "point to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: point…",
+      "explanation": "Point to — указывать на. The data point to a leak.",
+      "vocabularyTerm": "point to",
+      "vocabularyMeaning": "указывать на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "What do the signs ___? (На что указывают признаки?. Начните с p.)",
+        "hint": "Начало ответа: point…",
+        "explanation": "Point to — указывать на. What do the signs point to?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.point-to"
+    },
+    {
+      "id": "b2.everyday-phrasal.wind-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We may ___ late. (Мы можем в итоге опоздать. Начните с w.)",
+      "answers": [
+        "wind up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wind…",
+      "explanation": "Wind up — оказаться в итоге. We may wind up late.",
+      "vocabularyTerm": "wind up",
+      "vocabularyMeaning": "оказаться в итоге",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "You will ___ paying more. (В итоге заплатите больше. Начните с w.)",
+        "hint": "Начало ответа: wind…",
+        "explanation": "Wind up — оказаться в итоге. You will wind up paying more."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.wind-up"
+    },
+    {
+      "id": "b2.everyday-phrasal.size-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___ the job. (Позвольте оценить работу. Начните с s.)",
+      "answers": [
+        "size up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: size…",
+      "explanation": "Size up — оценить (ситуацию). Let me size up the job.",
+      "vocabularyTerm": "size up",
+      "vocabularyMeaning": "оценить (ситуацию)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We need to ___ the risk. (Нужно оценить риск. Начните с s.)",
+        "hint": "Начало ответа: size…",
+        "explanation": "Size up — оценить (ситуацию). We need to size up the risk."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.size-up"
     }
   ],
   "track": "phrasal",

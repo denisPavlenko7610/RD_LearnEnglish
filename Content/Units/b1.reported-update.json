@@ -514,6 +514,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.reported-update.reply",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not get a ___. (Я не получил ответа. Начните с r.)",
+      "answers": [
+        "reply"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rep…",
+      "explanation": "Reply — ответ; ответить. I did not get a reply.",
+      "vocabularyTerm": "reply",
+      "vocabularyMeaning": "ответ; ответить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did they ___? (Они ответили?. Начните с r.)",
+        "hint": "Начало ответа: rep…",
+        "explanation": "Reply — ответ; ответить. Did they reply?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.reply.2"
+    },
+    {
+      "id": "b1.reported-update.inform",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the team. (Сообщите команде. Начните с i.)",
+      "answers": [
+        "inform"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inf…",
+      "explanation": "Inform — сообщить. Please inform the team.",
+      "vocabularyTerm": "inform",
+      "vocabularyMeaning": "сообщить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I must ___ you of a change. (Должен сообщить вам об изменении. Начните с i.)",
+        "hint": "Начало ответа: inf…",
+        "explanation": "Inform — сообщить. I must inform you of a change."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.inform"
+    },
+    {
+      "id": "b1.reported-update.explain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the delay? (Объясните задержку?. Начните с e.)",
+      "answers": [
+        "explain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: expl…",
+      "explanation": "Explain — объяснить. Can you explain the delay?",
+      "vocabularyTerm": "explain",
+      "vocabularyMeaning": "объяснить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She tried to ___ it. (Она пыталась объяснить. Начните с e.)",
+        "hint": "Начало ответа: expl…",
+        "explanation": "Explain — объяснить. She tried to explain it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.explain.2"
+    },
+    {
+      "id": "b1.reported-update.promise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They ___ to call. (Они обещают позвонить. Начните с p.)",
+      "answers": [
+        "promise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prom…",
+      "explanation": "Promise — обещать. They promise to call.",
+      "vocabularyTerm": "promise",
+      "vocabularyMeaning": "обещать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I cannot ___ that. (Не могу этого обещать. Начните с p.)",
+        "hint": "Начало ответа: prom…",
+        "explanation": "Promise — обещать. I cannot promise that."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.promise.2"
+    },
+    {
+      "id": "b1.reported-update.suggest-meeting",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They ___ on Friday. (Они предлагают встретиться в пятницу. Начните с s.)",
+      "answers": [
+        "suggest meeting"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suggest…",
+      "explanation": "Suggest meeting — предложить встретиться. They suggest meeting on Friday.",
+      "vocabularyTerm": "suggest meeting",
+      "vocabularyMeaning": "предложить встретиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I want to ___. (Хочу предложить встретиться. Начните с s.)",
+        "hint": "Начало ответа: suggest…",
+        "explanation": "Suggest meeting — предложить встретиться. I want to suggest meeting."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.suggest-meeting"
+    },
+    {
+      "id": "b1.reported-update.report",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the fault. (Я сообщу о неисправности. Начните с r.)",
+      "answers": [
+        "report"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rep…",
+      "explanation": "Report — сообщить; доклад. I will report the fault.",
+      "vocabularyTerm": "report",
+      "vocabularyMeaning": "сообщить; доклад",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He wrote a short ___. (Он написал краткий отчёт. Начните с r.)",
+        "hint": "Начало ответа: rep…",
+        "explanation": "Report — сообщить; доклад. He wrote a short report."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.report.2"
+    },
+    {
+      "id": "b1.reported-update.remind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ me tomorrow. (Напомните мне завтра. Начните с r.)",
+      "answers": [
+        "remind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rem…",
+      "explanation": "Remind — напомнить. Please remind me tomorrow.",
+      "vocabularyTerm": "remind",
+      "vocabularyMeaning": "напомнить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did you ___ him? (Ты ему напомнил?. Начните с r.)",
+        "hint": "Начало ответа: rem…",
+        "explanation": "Remind — напомнить. Did you remind him?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.remind"
+    },
+    {
+      "id": "b1.reported-update.advise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ you to wait. (Советую подождать. Начните с a.)",
+      "answers": [
+        "advise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: adv…",
+      "explanation": "Advise — советовать. I advise you to wait.",
+      "vocabularyTerm": "advise",
+      "vocabularyMeaning": "советовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They ___ against it. (Они не советуют. Начните с a.)",
+        "hint": "Начало ответа: adv…",
+        "explanation": "Advise — советовать. They advise against it."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.advise"
+    },
+    {
+      "id": "b1.reported-update.request",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He will ___ a copy. (Он попросит копию. Начните с r.)",
+      "answers": [
+        "request"
+      ],
+      "options": [],
+      "hint": "Начало ответа: requ…",
+      "explanation": "Request — просить; просьба. He will request a copy.",
+      "vocabularyTerm": "request",
+      "vocabularyMeaning": "просить; просьба",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have a small ___. (У меня маленькая просьба. Начните с r.)",
+        "hint": "Начало ответа: requ…",
+        "explanation": "Request — просить; просьба. I have a small request."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.request.2"
+    },
+    {
+      "id": "b1.reported-update.tell-the-truth",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Говорите правду. Начните с t.)",
+      "answers": [
+        "tell the truth"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tell…",
+      "explanation": "Tell the truth — говорить правду. Please tell the truth.",
+      "vocabularyTerm": "tell the truth",
+      "vocabularyMeaning": "говорить правду",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He did not ___. (Он не сказал правду. Начните с t.)",
+        "hint": "Начало ответа: tell…",
+        "explanation": "Tell the truth — говорить правду. He did not tell the truth."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.tell-the-truth"
+    },
+    {
+      "id": "b1.reported-update.keep-it-short",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Говорите кратко. Начните с k.)",
+      "answers": [
+        "keep it short"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep it short — говорить кратко. Please keep it short.",
+      "vocabularyTerm": "keep it short",
+      "vocabularyMeaning": "говорить кратко",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___. (Я буду краток. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep it short — говорить кратко. I will keep it short."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.keep-it-short"
+    },
+    {
+      "id": "b1.reported-update.hear-from",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not ___ them. (Я не получил от них вестей. Начните с h.)",
+      "answers": [
+        "hear from"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hear…",
+      "explanation": "Hear from — получить весточку от. I did not hear from them.",
+      "vocabularyTerm": "hear from",
+      "vocabularyMeaning": "получить весточку от",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "When did you last ___ her? (Когда она в последний раз писала?. Начните с h.)",
+        "hint": "Начало ответа: hear…",
+        "explanation": "Hear from — получить весточку от. When did you last hear from her?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.hear-from"
+    },
+    {
+      "id": "b1.reported-update.call-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ later. (Я перезвоню позже. Начните с c.)",
+      "answers": [
+        "call back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: call…",
+      "explanation": "Call back — перезвонить. I will call back later.",
+      "vocabularyTerm": "call back",
+      "vocabularyMeaning": "перезвонить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ soon. (Перезвоните поскорее. Начните с c.)",
+        "hint": "Начало ответа: call…",
+        "explanation": "Call back — перезвонить. Please call back soon."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.call-back.2"
+    },
+    {
+      "id": "b1.reported-update.get-in-touch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ if you have questions. (Свяжитесь, если есть вопросы. Начните с g.)",
+      "answers": [
+        "get in touch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get in touch — связаться. Please get in touch if you have questions.",
+      "vocabularyTerm": "get in touch",
+      "vocabularyMeaning": "связаться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___ next week. (Свяжусь на следующей неделе. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get in touch — связаться. I will get in touch next week."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.get-in-touch"
+    },
+    {
+      "id": "b1.reported-update.send-word",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ when you arrive. (Дай знать, когда доедешь. Начните с s.)",
+      "answers": [
+        "send word"
+      ],
+      "options": [],
+      "hint": "Начало ответа: send…",
+      "explanation": "Send word — передать весточку. send word when you arrive.",
+      "vocabularyTerm": "send word",
+      "vocabularyMeaning": "передать весточку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did she ___ to the team? (Она передала весточку команде?. Начните с s.)",
+        "hint": "Начало ответа: send…",
+        "explanation": "Send word — передать весточку. Did she send word to the team?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.send-word"
+    },
+    {
+      "id": "b1.reported-update.speak-on-behalf",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I can ___ of the team. (Я могу говорить от имени команды. Начните с s.)",
+      "answers": [
+        "speak on behalf"
+      ],
+      "options": [],
+      "hint": "Начало ответа: speak…",
+      "explanation": "Speak on behalf — говорить от имени. I can speak on behalf of the team.",
+      "vocabularyTerm": "speak on behalf",
+      "vocabularyMeaning": "говорить от имени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___ of us? (Кто скажет от нашего имени?. Начните с s.)",
+        "hint": "Начало ответа: speak…",
+        "explanation": "Speak on behalf — говорить от имени. Who will speak on behalf of us?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.speak-on-behalf"
+    },
+    {
+      "id": "b1.reported-update.quote",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ you? (Можно вас процитировать?. Начните с q.)",
+      "answers": [
+        "quote"
+      ],
+      "options": [],
+      "hint": "Начало ответа: quo…",
+      "explanation": "Quote — процитировать. Can I quote you?",
+      "vocabularyTerm": "quote",
+      "vocabularyMeaning": "процитировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He likes to ___ the report. (Он любит цитировать отчёт. Начните с q.)",
+        "hint": "Начало ответа: quo…",
+        "explanation": "Quote — процитировать. He likes to quote the report."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.quote"
+    },
+    {
+      "id": "b1.reported-update.repeat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ that? (Повторите, пожалуйста. Начните с r.)",
+      "answers": [
+        "repeat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rep…",
+      "explanation": "Repeat — повторить. Could you repeat that?",
+      "vocabularyTerm": "repeat",
+      "vocabularyMeaning": "повторить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ the key facts. (Повторю ключевые факты. Начните с r.)",
+        "hint": "Начало ответа: rep…",
+        "explanation": "Repeat — повторить. I will repeat the key facts."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.repeat.2"
+    },
+    {
+      "id": "b1.reported-update.forward-a-message",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ to Sam. (Перешлите сообщение Сэму. Начните с f.)",
+      "answers": [
+        "forward a message"
+      ],
+      "options": [],
+      "hint": "Начало ответа: forward…",
+      "explanation": "Forward a message — переслать сообщение. Please forward a message to Sam.",
+      "vocabularyTerm": "forward a message",
+      "vocabularyMeaning": "переслать сообщение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Вы переслали сообщение?. Начните с f.)",
+        "hint": "Начало ответа: forward…",
+        "explanation": "Forward a message — переслать сообщение. Did you forward a message?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.forward-a-message"
+    },
+    {
+      "id": "b1.reported-update.leave-word",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ with reception. (Оставьте сообщение на ресепшен. Начните с l.)",
+      "answers": [
+        "leave word"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave…",
+      "explanation": "Leave word — оставить сообщение. Please leave word with reception.",
+      "vocabularyTerm": "leave word",
+      "vocabularyMeaning": "оставить сообщение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___ for Tom. (Я оставлю сообщение для Тома. Начните с l.)",
+        "hint": "Начало ответа: leave…",
+        "explanation": "Leave word — оставить сообщение. I will leave word for Tom."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.leave-word"
     }
   ],
   "cluster": "Correspondence",

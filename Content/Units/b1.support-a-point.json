@@ -127,13 +127,887 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.support-a-point.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "One reason to choose Saturday is ___ the room is free.",
+      "answers": [
+        "that"
+      ],
+      "options": [
+        "that",
+        "what",
+        "which",
+        "if"
+      ],
+      "hint": "Придаточное после is.",
+      "explanation": "The reason is that… — причина в том, что…",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.support-a-point.for-one-thing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the room is free on Saturday. (Во-первых, комната свободна в субботу. Начните с f.)",
+      "answers": [
+        "for one thing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For one thing — во-первых, хотя бы потому что. for one thing, the room is free on Saturday.",
+      "vocabularyTerm": "for one thing",
+      "vocabularyMeaning": "во-первых, хотя бы потому что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I like the plan. ___, it is cheap. (Мне нравится план. Хотя бы потому, что он дешёвый. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For one thing — во-первых, хотя бы потому что. I like the plan. for one thing, it is cheap."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.for-one-thing"
+    },
+    {
+      "id": "b1.support-a-point.what-is-more",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The park is free. ___, it is close. (Парк бесплатный. Более того, он рядом. Начните с w.)",
+      "answers": [
+        "what is more"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what…",
+      "explanation": "What is more — более того. The park is free. what is more, it is close.",
+      "vocabularyTerm": "what is more",
+      "vocabularyMeaning": "более того",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The tool is simple; ___, it is fast. (Инструмент простой, а к тому же быстрый. Начните с w.)",
+        "hint": "Начало ответа: what…",
+        "explanation": "What is more — более того. The tool is simple; what is more, it is fast."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.what-is-more"
+    },
+    {
+      "id": "b1.support-a-point.such-as",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need items ___ chairs and cups. (Нам нужны вещи вроде стульев и чашек. Начните с s.)",
+      "answers": [
+        "such as"
+      ],
+      "options": [],
+      "hint": "Начало ответа: such…",
+      "explanation": "Such as — такие как. We need items such as chairs and cups.",
+      "vocabularyTerm": "such as",
+      "vocabularyMeaning": "такие как",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Some hobbies, ___ cycling, are cheap. (Некоторые хобби, такие как велоспорт, недороги. Начните с s.)",
+        "hint": "Начало ответа: such…",
+        "explanation": "Such as — такие как. Some hobbies, such as cycling, are cheap."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.such-as"
+    },
+    {
+      "id": "b1.support-a-point.evidence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there any ___ for that? (Есть ли этому подтверждения?. Начните с e.)",
+      "answers": [
+        "evidence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: evid…",
+      "explanation": "Evidence — доказательства, данные. Is there any evidence for that?",
+      "vocabularyTerm": "evidence",
+      "vocabularyMeaning": "доказательства, данные",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We have ___ that the plan works. (У нас есть данные, что план работает. Начните с e.)",
+        "hint": "Начало ответа: evid…",
+        "explanation": "Evidence — доказательства, данные. We have evidence that the plan works."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.evidence.2"
+    },
+    {
+      "id": "b1.support-a-point.reason",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Give one ___ for your choice. (Назовите одну причину своего выбора. Начните с r.)",
+      "answers": [
+        "reason"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rea…",
+      "explanation": "Reason — причина. Give one reason for your choice.",
+      "vocabularyTerm": "reason",
+      "vocabularyMeaning": "причина",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The main ___ is safety. (Главная причина — безопасность. Начните с r.)",
+        "hint": "Начало ответа: rea…",
+        "explanation": "Reason — причина. The main reason is safety."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.reason"
+    },
+    {
+      "id": "b1.support-a-point.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Например, все четверо могут помочь».",
+      "answers": [
+        "For example, all four volunteers can help."
+      ],
+      "options": [],
+      "hint": "Начните с For example.",
+      "explanation": "For example вводит пример.",
+      "tokens": [
+        "For",
+        "example,",
+        "all",
+        "four",
+        "volunteers",
+        "can",
+        "help."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.support-a-point.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Many places, such ___ libraries, are free.",
+      "answers": [
+        "as"
+      ],
+      "options": [
+        "than",
+        "as",
+        "like",
+        "that"
+      ],
+      "hint": "Такие как.",
+      "explanation": "Such as — такие как.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.support-a-point.relevant",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please add only ___ details. (Добавляйте только относящиеся к делу детали. Начните с r.)",
+      "answers": [
+        "relevant"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rele…",
+      "explanation": "Relevant — относящийся к делу. Please add only relevant details.",
+      "vocabularyTerm": "relevant",
+      "vocabularyMeaning": "относящийся к делу",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this example ___? (Этот пример по теме?. Начните с r.)",
+        "hint": "Начало ответа: rele…",
+        "explanation": "Relevant — относящийся к делу. Is this example relevant?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.relevant"
+    },
+    {
+      "id": "b1.support-a-point.convince",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ me that it is safe? (Сможете убедить меня, что это безопасно?. Начните с c.)",
+      "answers": [
+        "convince"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conv…",
+      "explanation": "Convince — убедить. Can you convince me that it is safe?",
+      "vocabularyTerm": "convince",
+      "vocabularyMeaning": "убедить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He tried to ___ the team. (Он пытался убедить команду. Начните с c.)",
+        "hint": "Начало ответа: conv…",
+        "explanation": "Convince — убедить. He tried to convince the team."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.convince"
+    },
+    {
+      "id": "b1.support-a-point.persuasive",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your argument is very ___. (Ваш довод очень убедителен. Начните с p.)",
+      "answers": [
+        "persuasive"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pers…",
+      "explanation": "Persuasive — убедительный. Your argument is very persuasive.",
+      "vocabularyTerm": "persuasive",
+      "vocabularyMeaning": "убедительный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A short, ___ example helps. (Помогает краткий убедительный пример. Начните с p.)",
+        "hint": "Начало ответа: pers…",
+        "explanation": "Persuasive — убедительный. A short, persuasive example helps."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.persuasive"
+    },
+    {
+      "id": "b1.support-a-point.illustrate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___ this with a story. (Позвольте показать это на примере. Начните с i.)",
+      "answers": [
+        "illustrate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: illu…",
+      "explanation": "Illustrate — проиллюстрировать. Let me illustrate this with a story.",
+      "vocabularyTerm": "illustrate",
+      "vocabularyMeaning": "проиллюстрировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This chart will ___ the change. (Этот график покажет изменение. Начните с i.)",
+        "hint": "Начало ответа: illu…",
+        "explanation": "Illustrate — проиллюстрировать. This chart will illustrate the change."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.illustrate"
+    },
+    {
+      "id": "b1.support-a-point.mainly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I chose it ___ for the price. (Я выбрал это в основном из-за цены. Начните с m.)",
+      "answers": [
+        "mainly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mai…",
+      "explanation": "Mainly — в основном, главным образом. I chose it mainly for the price.",
+      "vocabularyTerm": "mainly",
+      "vocabularyMeaning": "в основном, главным образом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The group is ___ adults. (Группа состоит в основном из взрослых. Начните с m.)",
+        "hint": "Начало ответа: mai…",
+        "explanation": "Mainly — в основном, главным образом. The group is mainly adults."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.mainly"
+    },
+    {
+      "id": "b1.support-a-point.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I agree for two reason. Исправьте фразу.",
+      "answers": [
+        "I agree for two reasons"
+      ],
+      "options": [],
+      "hint": "После two — множественное число.",
+      "explanation": "Two reasons.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.support-a-point.13",
+      "prompt": "Переведите на английский",
+      "context": "Это дёшево, и, более того, это близко.",
+      "answers": [
+        "It is cheap, and what is more, it is close",
+        "It’s cheap, and what’s more, it’s close",
+        "It is cheap and what is more it is close",
+        "It’s cheap and what’s more it’s close",
+        "It is cheap, and what’s more, it is close",
+        "It’s cheap, and what is more, it’s close"
+      ],
+      "options": [],
+      "hint": "What is more = более того.",
+      "explanation": "It is cheap, and what is more, it is close.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.support-a-point.as-well-as",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It saves money ___ time. (Это экономит и деньги, и время. Начните с a.)",
+      "answers": [
+        "as well as"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as we…",
+      "explanation": "As well as — а также. It saves money as well as time.",
+      "vocabularyTerm": "as well as",
+      "vocabularyMeaning": "а также",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We invited parents ___ teachers. (Мы пригласили родителей, а также учителей. Начните с a.)",
+        "hint": "Начало ответа: as we…",
+        "explanation": "As well as — а также. We invited parents as well as teachers."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.as-well-as"
+    },
+    {
+      "id": "b1.support-a-point.the-point-is",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ that we need more space. (Дело в том, что нам нужно больше места. Начните с t.)",
+      "answers": [
+        "the point is"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The point is — дело в том, что. the point is that we need more space.",
+      "vocabularyTerm": "the point is",
+      "vocabularyMeaning": "дело в том, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, nobody has time on Monday. (Суть в том, что в понедельник ни у кого нет времени. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The point is — дело в том, что. the point is, nobody has time on Monday."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.the-point-is"
+    },
+    {
+      "id": "b1.support-a-point.back-up-your-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use facts to ___. (Подкрепляйте идею фактами. Начните с b.)",
+      "answers": [
+        "back up your idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Back up your idea — подкрепить свою идею. Use facts to back up your idea.",
+      "vocabularyTerm": "back up your idea",
+      "vocabularyMeaning": "подкрепить свою идею",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ with an example? (Можете подтвердить идею примером?. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Back up your idea — подкрепить свою идею. Can you back up your idea with an example?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.back-up-your-idea"
+    },
+    {
+      "id": "b1.support-a-point.in-other-words",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we should wait. (Другими словами, нам стоит подождать. Начните с i.)",
+      "answers": [
+        "in other words"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ot…",
+      "explanation": "In other words — другими словами. in other words, we should wait.",
+      "vocabularyTerm": "in other words",
+      "vocabularyMeaning": "другими словами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is optional; ___, you can skip it. (Это по желанию, то есть можно пропустить. Начните с i.)",
+        "hint": "Начало ответа: in ot…",
+        "explanation": "In other words — другими словами. It is optional; in other words, you can skip it."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.in-other-words.2"
+    },
+    {
+      "id": "b1.support-a-point.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Proposal: We should meet at the library on Sunday. For one thing, it is free. What is more, there is a quiet room for up to eight people.\n\nHow many people can use the quiet room? Answer with a short phrase.",
+      "answers": [
+        "up to eight",
+        "eight",
+        "up to eight people"
+      ],
+      "options": [],
+      "hint": "Найдите quiet room.",
+      "explanation": "A quiet room for up to eight people.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.support-a-point.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг сомневается, стоит ли ездить на работу на велосипеде. Напишите 2–3 предложения в поддержку идеи. Рубрика: довод и пример (for one thing, for example).",
+      "answers": [
+        "Cycling is a good idea. For one thing, it saves money. For example, you will not need to pay for parking."
+      ],
+      "options": [],
+      "hint": "Начните с For one thing…",
+      "explanation": "Позиция, причина и пример.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.support-a-point.for-example",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Some days, ___, are busy. (Некоторые дни, например, загружены. Начните с f.)",
+      "answers": [
+        "for example"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For example — например. Some days, for example, are busy.",
+      "vocabularyTerm": "for example",
+      "vocabularyMeaning": "например",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Try fruit, ___ apples. (Попробуйте фрукты, например яблоки. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For example — например. Try fruit, for example apples."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.for-example.2"
+    },
+    {
+      "id": "b1.support-a-point.to-give-an-example",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, look at last week. (Приведу пример: прошлая неделя. Начните с t.)",
+      "answers": [
+        "to give an example"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to gi…",
+      "explanation": "To give an example — приведу пример. to give an example, look at last week.",
+      "vocabularyTerm": "to give an example",
+      "vocabularyMeaning": "приведу пример",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___: our queue was long. (Например: очередь была длинной. Начните с t.)",
+        "hint": "Начало ответа: to gi…",
+        "explanation": "To give an example — приведу пример. to give an example: our queue was long."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.to-give-an-example"
+    },
+    {
+      "id": "b1.support-a-point.in-addition",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it is cheaper. (Кроме того, это дешевле. Начните с i.)",
+      "answers": [
+        "in addition"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ad…",
+      "explanation": "In addition — кроме того. in addition, it is cheaper.",
+      "vocabularyTerm": "in addition",
+      "vocabularyMeaning": "кроме того",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is fast; ___, it is free. (Это быстро и вдобавок бесплатно. Начните с i.)",
+        "hint": "Начало ответа: in ad…",
+        "explanation": "In addition — кроме того. It is fast; in addition, it is free."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-addition"
+    },
+    {
+      "id": "b1.support-a-point.besides",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I am tired. (К тому же я устал. Начните с b.)",
+      "answers": [
+        "besides"
+      ],
+      "options": [],
+      "hint": "Начало ответа: besi…",
+      "explanation": "Besides — к тому же. besides, I am tired.",
+      "vocabularyTerm": "besides",
+      "vocabularyMeaning": "к тому же",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The hotel is far; ___, it is dear. (Отель далеко, да и дорого. Начните с b.)",
+        "hint": "Начало ответа: besi…",
+        "explanation": "Besides — к тому же. The hotel is far; besides, it is dear."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.besides"
+    },
+    {
+      "id": "b1.support-a-point.moreover",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, sales rose. (Более того, продажи выросли. Начните с m.)",
+      "answers": [
+        "moreover"
+      ],
+      "options": [],
+      "hint": "Начало ответа: more…",
+      "explanation": "Moreover — более того. moreover, sales rose.",
+      "vocabularyTerm": "moreover",
+      "vocabularyMeaning": "более того",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The plan is safe; ___, it is simple. (План надёжен и к тому же прост. Начните с m.)",
+        "hint": "Начало ответа: more…",
+        "explanation": "Moreover — более того. The plan is safe; moreover, it is simple."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.moreover"
+    },
+    {
+      "id": "b1.support-a-point.as-a-matter-of-fact",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I agree. (На самом деле я согласен. Начните с a.)",
+      "answers": [
+        "as a matter of fact"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as a…",
+      "explanation": "As a matter of fact — на самом деле. as a matter of fact, I agree.",
+      "vocabularyTerm": "as a matter of fact",
+      "vocabularyMeaning": "на самом деле",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, it was my idea. (Вообще-то это была моя идея. Начните с a.)",
+        "hint": "Начало ответа: as a…",
+        "explanation": "As a matter of fact — на самом деле. as a matter of fact, it was my idea."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.as-a-matter-of-fact"
+    },
+    {
+      "id": "b1.support-a-point.the-main-reason",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ is cost. (Главная причина — цена. Начните с t.)",
+      "answers": [
+        "the main reason"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The main reason — главная причина. the main reason is cost.",
+      "vocabularyTerm": "the main reason",
+      "vocabularyMeaning": "главная причина",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That was ___. (Это была главная причина. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The main reason — главная причина. That was the main reason."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.the-main-reason"
+    },
+    {
+      "id": "b1.support-a-point.back-it-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ with data? (Можете подкрепить данными?. Начните с b.)",
+      "answers": [
+        "back it up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Back it up — подкрепить это. Can you back it up with data?",
+      "vocabularyTerm": "back it up",
+      "vocabularyMeaning": "подкрепить это",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I cannot ___. (Мне нечем это подтвердить. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Back it up — подкрепить это. I cannot back it up."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.back-it-up"
+    },
+    {
+      "id": "b1.support-a-point.survey",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ shows a change. (Опрос показывает изменение. Начните с s.)",
+      "answers": [
+        "survey"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sur…",
+      "explanation": "Survey — опрос. The survey shows a change.",
+      "vocabularyTerm": "survey",
+      "vocabularyMeaning": "опрос",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ran a ___. (Мы провели опрос. Начните с s.)",
+        "hint": "Начало ответа: sur…",
+        "explanation": "Survey — опрос. We ran a survey."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.survey"
+    },
+    {
+      "id": "b1.support-a-point.statistics",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ are clear. (Статистика ясна. Начните с s.)",
+      "answers": [
+        "statistics"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stat…",
+      "explanation": "Statistics — статистика. The statistics are clear.",
+      "vocabularyTerm": "statistics",
+      "vocabularyMeaning": "статистика",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check the ___. (Проверьте статистику. Начните с s.)",
+        "hint": "Начало ответа: stat…",
+        "explanation": "Statistics — статистика. Check the statistics."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.statistics.2"
+    },
+    {
+      "id": "b1.support-a-point.show-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Studies ___ sleep helps. (Исследования показывают, что сон помогает. Начните с s.)",
+      "answers": [
+        "show that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: show…",
+      "explanation": "Show that — показывать, что. Studies show that sleep helps.",
+      "vocabularyTerm": "show that",
+      "vocabularyMeaning": "показывать, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "These numbers ___ it works. (Цифры показывают, что это работает. Начните с s.)",
+        "hint": "Начало ответа: show…",
+        "explanation": "Show that — показывать, что. These numbers show that it works."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.show-that"
+    },
+    {
+      "id": "b1.support-a-point.first-hand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ experience. (У меня личный опыт. Начните с f.)",
+      "answers": [
+        "first-hand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: firs…",
+      "explanation": "First-hand — из первых рук. I have first-hand experience.",
+      "vocabularyTerm": "first-hand",
+      "vocabularyMeaning": "из первых рук",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This is a ___ report. (Это свидетельство очевидца. Начните с f.)",
+        "hint": "Начало ответа: firs…",
+        "explanation": "First-hand — из первых рук. This is a first-hand report."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.first-hand"
+    },
+    {
+      "id": "b1.support-a-point.convincing-case",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You make a ___. (Вы приводите убедительный довод. Начните с c.)",
+      "answers": [
+        "convincing case"
+      ],
+      "options": [],
+      "hint": "Начало ответа: convincing…",
+      "explanation": "Convincing case — убедительный довод. You make a convincing case.",
+      "vocabularyTerm": "convincing case",
+      "vocabularyMeaning": "убедительный довод",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a ___. (Нужен убедительный аргумент. Начните с c.)",
+        "hint": "Начало ответа: convincing…",
+        "explanation": "Convincing case — убедительный довод. We need a convincing case."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.convincing-case"
+    },
+    {
+      "id": "b1.support-a-point.highlight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ one fact. (Выделю один факт. Начните с h.)",
+      "answers": [
+        "highlight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: high…",
+      "explanation": "Highlight — подчеркнуть, выделить. I want to highlight one fact.",
+      "vocabularyTerm": "highlight",
+      "vocabularyMeaning": "подчеркнуть, выделить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the main risk. (Выделите главный риск. Начните с h.)",
+        "hint": "Начало ответа: high…",
+        "explanation": "Highlight — подчеркнуть, выделить. Please highlight the main risk."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.highlight"
+    },
+    {
+      "id": "b1.support-a-point.in-my-experience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, this works. (По моему опыту, это работает. Начните с i.)",
+      "answers": [
+        "in my experience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in my…",
+      "explanation": "In my experience — по моему опыту. in my experience, this works.",
+      "vocabularyTerm": "in my experience",
+      "vocabularyMeaning": "по моему опыту",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, people prefer email. (Из моего опыта, люди предпочитают почту. Начните с i.)",
+        "hint": "Начало ответа: in my…",
+        "explanation": "In my experience — по моему опыту. in my experience, people prefer email."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-my-experience"
+    },
+    {
+      "id": "b1.support-a-point.overall",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it was good. (В целом было хорошо. Начните с o.)",
+      "answers": [
+        "overall"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overall — в общем и целом. overall, it was good.",
+      "vocabularyTerm": "overall",
+      "vocabularyMeaning": "в общем и целом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ result is positive. (Общий результат положительный. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overall — в общем и целом. The overall result is positive."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.overall"
+    },
+    {
+      "id": "b1.support-a-point.argue-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Some ___ it is too late. (Некоторые утверждают, что поздно. Начните с a.)",
+      "answers": [
+        "argue that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: argue…",
+      "explanation": "Argue that — утверждать, что. Some argue that it is too late.",
+      "vocabularyTerm": "argue that",
+      "vocabularyMeaning": "утверждать, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I would ___ we can wait. (Я бы сказал, что можно подождать. Начните с a.)",
+        "hint": "Начало ответа: argue…",
+        "explanation": "Argue that — утверждать, что. I would argue that we can wait."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.argue-that"
+    },
+    {
+      "id": "b1.support-a-point.rely-on-facts",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Опирайтесь на факты. Начните с r.)",
+      "answers": [
+        "rely on facts"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rely…",
+      "explanation": "Rely on facts — опираться на факты. Please rely on facts.",
+      "vocabularyTerm": "rely on facts",
+      "vocabularyMeaning": "опираться на факты",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A good report will ___. (Хороший отчёт опирается на факты. Начните с r.)",
+        "hint": "Начало ответа: rely…",
+        "explanation": "Rely on facts — опираться на факты. A good report will rely on facts."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.rely-on-facts"
+    },
+    {
+      "id": "b1.support-a-point.weak-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is the cost. (Слабое место — стоимость. Начните с w.)",
+      "answers": [
+        "weak point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: weak…",
+      "explanation": "Weak point — слабое место. The weak point is the cost.",
+      "vocabularyTerm": "weak point",
+      "vocabularyMeaning": "слабое место",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Find the ___ in the plan. (Найдите слабое место в плане. Начните с w.)",
+        "hint": "Начало ответа: weak…",
+        "explanation": "Weak point — слабое место. Find the weak point in the plan."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.weak-point"
+    },
+    {
+      "id": "b1.support-a-point.worth-noting",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___ that fees changed. (Стоит отметить, что сборы изменились. Начните с w.)",
+      "answers": [
+        "worth noting"
+      ],
+      "options": [],
+      "hint": "Начало ответа: worth…",
+      "explanation": "Worth noting — стоит отметить. It is worth noting that fees changed.",
+      "vocabularyTerm": "worth noting",
+      "vocabularyMeaning": "стоит отметить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That is ___. (Это стоит отметить. Начните с w.)",
+        "hint": "Начало ответа: worth…",
+        "explanation": "Worth noting — стоит отметить. That is worth noting."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.worth-noting"
     }
   ],
   "descriptors": [],
   "modelPhrase": "I would choose an evening session because several members finish work at six.",
   "theme": "ideas",
   "canDo": [
-    "поддержать практическое мнение одной причиной и подходящим примером."
+    "поддержать практическое мнение одной причиной и подходящим примером.",
+    "Вспоминать и применять выражения: for one thing, what is more, such as.",
+    "Вспоминать и применять выражения: relevant, convince, persuasive.",
+    "Вспоминать и применять выражения: as well as, the point is, back up your idea.",
+    "Вспоминать и применять выражения: for example, to give an example, in addition.",
+    "Вспоминать и применять выражения: back it up, survey, statistics.",
+    "Вспоминать и применять выражения: in my experience, overall, argue that."
   ],
   "status": "reviewed"
 }

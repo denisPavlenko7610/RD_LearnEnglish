@@ -128,13 +128,884 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.share-opinion.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ my view, a morning meeting is better.",
+      "answers": [
+        "In"
+      ],
+      "options": [
+        "For",
+        "In",
+        "On",
+        "At"
+      ],
+      "hint": "View + предлог.",
+      "explanation": "In my view — по-моему.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.share-opinion.in-my-opinion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the morning is better. (По-моему, утро лучше. Начните с i.)",
+      "answers": [
+        "in my opinion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in my…",
+      "explanation": "In my opinion — по моему мнению. in my opinion, the morning is better.",
+      "vocabularyTerm": "in my opinion",
+      "vocabularyMeaning": "по моему мнению",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The new layout is better, ___. (Новый макет, по-моему, лучше. Начните с i.)",
+        "hint": "Начало ответа: in my…",
+        "explanation": "In my opinion — по моему мнению. The new layout is better, in my opinion."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-my-opinion"
+    },
+    {
+      "id": "b1.share-opinion.from-my-point-of-view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the second room is fine. (С моей точки зрения, вторая комната подходит. Начните с f.)",
+      "answers": [
+        "from my point of view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: from…",
+      "explanation": "From my point of view — с моей точки зрения. from my point of view, the second room is fine.",
+      "vocabularyTerm": "from my point of view",
+      "vocabularyMeaning": "с моей точки зрения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is a good plan ___. (С моей точки зрения, это хороший план. Начните с f.)",
+        "hint": "Начало ответа: from…",
+        "explanation": "From my point of view — с моей точки зрения. It is a good plan from my point of view."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.from-my-point-of-view"
+    },
+    {
+      "id": "b1.share-opinion.prefer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ a quiet table. (Я предпочитаю тихий столик. Начните с p.)",
+      "answers": [
+        "prefer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pre…",
+      "explanation": "Prefer — предпочитать. I prefer a quiet table.",
+      "vocabularyTerm": "prefer",
+      "vocabularyMeaning": "предпочитать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which time do you ___? (Какое время вы предпочитаете?. Начните с p.)",
+        "hint": "Начало ответа: pre…",
+        "explanation": "Prefer — предпочитать. Which time do you prefer?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.prefer.2"
+    },
+    {
+      "id": "b1.share-opinion.convenient-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is Saturday a ___? (Суббота — удобное время?. Начните с c.)",
+      "answers": [
+        "convenient time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: convenient…",
+      "explanation": "Convenient time — удобное время. Is Saturday a convenient time?",
+      "vocabularyTerm": "convenient time",
+      "vocabularyMeaning": "удобное время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please choose a ___. (Выберите, пожалуйста, удобное время. Начните с c.)",
+        "hint": "Начало ответа: convenient…",
+        "explanation": "Convenient time — удобное время. Please choose a convenient time."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.convenient-time"
+    },
+    {
+      "id": "b1.share-opinion.suit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does Friday ___ you? (Вам подходит пятница?. Начните с s.)",
+      "answers": [
+        "suit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: su…",
+      "explanation": "Suit — подходить (кому-то). Does Friday suit you?",
+      "vocabularyTerm": "suit",
+      "vocabularyMeaning": "подходить (кому-то)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That time will ___ me. (Это время мне подойдёт. Начните с s.)",
+        "hint": "Начало ответа: su…",
+        "explanation": "Suit — подходить (кому-то). That time will suit me."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.suit"
+    },
+    {
+      "id": "b1.share-opinion.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «По-моему, суббота удобнее».",
+      "answers": [
+        "I think Saturday is more convenient."
+      ],
+      "options": [],
+      "hint": "Начните с I think.",
+      "explanation": "I think + мнение.",
+      "tokens": [
+        "I",
+        "think",
+        "Saturday",
+        "is",
+        "more",
+        "convenient."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.share-opinion.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I prefer this room ___ it is quieter.",
+      "answers": [
+        "because"
+      ],
+      "options": [
+        "because",
+        "so",
+        "although",
+        "but"
+      ],
+      "hint": "Причина после союза.",
+      "explanation": "Because вводит причину.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.share-opinion.advantage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One ___ is the low price. (Одно преимущество — низкая цена. Начните с a.)",
+      "answers": [
+        "advantage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: adva…",
+      "explanation": "Advantage — преимущество. One advantage is the low price.",
+      "vocabularyTerm": "advantage",
+      "vocabularyMeaning": "преимущество",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the main ___? (В чём главное преимущество?. Начните с a.)",
+        "hint": "Начало ответа: adva…",
+        "explanation": "Advantage — преимущество. What is the main advantage?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.advantage"
+    },
+    {
+      "id": "b1.share-opinion.disadvantage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The only ___ is the distance. (Единственный недостаток — расстояние. Начните с d.)",
+      "answers": [
+        "disadvantage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: disa…",
+      "explanation": "Disadvantage — недостаток. The only disadvantage is the distance.",
+      "vocabularyTerm": "disadvantage",
+      "vocabularyMeaning": "недостаток",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Every option has a ___. (У каждого варианта есть минус. Начните с d.)",
+        "hint": "Начало ответа: disa…",
+        "explanation": "Disadvantage — недостаток. Every option has a disadvantage."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.disadvantage"
+    },
+    {
+      "id": "b1.share-opinion.to-be-fair",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the old system still works. (Справедливости ради, старая система всё ещё работает. Начните с t.)",
+      "answers": [
+        "to be fair"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to be…",
+      "explanation": "To be fair — справедливости ради. to be fair, the old system still works.",
+      "vocabularyTerm": "to be fair",
+      "vocabularyMeaning": "справедливости ради",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The price is high, but ___, it lasts. (Цена высокая, но, справедливости ради, служит долго. Начните с t.)",
+        "hint": "Начало ответа: to be…",
+        "explanation": "To be fair — справедливости ради. The price is high, but to be fair, it lasts."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.to-be-fair"
+    },
+    {
+      "id": "b1.share-opinion.be-in-favour-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ the Saturday meeting. (Я за встречу в субботу. Начните с b.)",
+      "answers": [
+        "be in favour of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be in…",
+      "explanation": "Be in favour of — выступать за. I be in favour of the Saturday meeting.",
+      "vocabularyTerm": "be in favour of",
+      "vocabularyMeaning": "выступать за",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you in favour of or against it? I ___ it. (Вы за или против? Я за. Начните с b.)",
+        "hint": "Начало ответа: be in…",
+        "explanation": "Be in favour of — выступать за. Are you in favour of or against it? I be in favour of it."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.be-in-favour-of"
+    },
+    {
+      "id": "b1.share-opinion.not-necessarily",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Cheaper is ___ better. (Дешевле не значит лучше. Начните с n.)",
+      "answers": [
+        "not necessarily"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not necessarily — не обязательно. Cheaper is not necessarily better.",
+      "vocabularyTerm": "not necessarily",
+      "vocabularyMeaning": "не обязательно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That is ___ true. (Это не обязательно так. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not necessarily — не обязательно. That is not necessarily true."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.not-necessarily"
+    },
+    {
+      "id": "b1.share-opinion.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I am agree with you. Исправьте фразу.",
+      "answers": [
+        "I agree with you"
+      ],
+      "options": [],
+      "hint": "Agree — это глагол.",
+      "explanation": "Без am: I agree.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.share-opinion.13",
+      "prompt": "Переведите на английский",
+      "context": "Я предпочитаю утро, потому что там тише.",
+      "answers": [
+        "I prefer the morning because it is quieter",
+        "I prefer the morning because it’s quieter",
+        "I prefer mornings because it is quieter",
+        "I prefer mornings because it’s quieter"
+      ],
+      "options": [],
+      "hint": "Prefer + существительное + because.",
+      "explanation": "I prefer the morning because it is quieter.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.share-opinion.as-far-as-i-can-see",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, there is no problem. (Насколько я вижу, проблем нет. Начните с a.)",
+      "answers": [
+        "as far as I can see"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as fa…",
+      "explanation": "As far as I can see — насколько я вижу. as far as I can see, there is no problem.",
+      "vocabularyTerm": "as far as I can see",
+      "vocabularyMeaning": "насколько я вижу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, both plans work. (Насколько я вижу, оба плана подходят. Начните с a.)",
+        "hint": "Начало ответа: as fa…",
+        "explanation": "As far as I can see — насколько я вижу. as far as I can see, both plans work."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.as-far-as-i-can-see"
+    },
+    {
+      "id": "b1.share-opinion.strongly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ recommend the early train. (Я настоятельно советую ранний поезд. Начните с s.)",
+      "answers": [
+        "strongly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stro…",
+      "explanation": "Strongly — твёрдо, настоятельно. I strongly recommend the early train.",
+      "vocabularyTerm": "strongly",
+      "vocabularyMeaning": "твёрдо, настоятельно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She ___ disagreed. (Она решительно не согласилась. Начните с s.)",
+        "hint": "Начало ответа: stro…",
+        "explanation": "Strongly — твёрдо, настоятельно. She strongly disagreed."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.strongly"
+    },
+    {
+      "id": "b1.share-opinion.what-about",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ meeting on Sunday? (А как насчёт встречи в воскресенье?. Начните с w.)",
+      "answers": [
+        "what about"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what…",
+      "explanation": "What about — а как насчёт. what about meeting on Sunday?",
+      "vocabularyTerm": "what about",
+      "vocabularyMeaning": "а как насчёт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The park is busy. ___ the library? (В парке людно. А библиотека?. Начните с w.)",
+        "hint": "Начало ответа: what…",
+        "explanation": "What about — а как насчёт. The park is busy. what about the library?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.what-about"
+    },
+    {
+      "id": "b1.share-opinion.make-a-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ about the price. (Хочу высказать соображение о цене. Начните с m.)",
+      "answers": [
+        "make a point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a point — высказать довод. I want to make a point about the price.",
+      "vocabularyTerm": "make a point",
+      "vocabularyMeaning": "высказать довод",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You ___ well. (Вы хорошо это аргументировали. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a point — высказать довод. You make a point well."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.make-a-point"
+    },
+    {
+      "id": "b1.share-opinion.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Chat: Kate thinks the cheaper venue is fine because it is near the station. Ben prefers the other one, although it costs more, because it has a quiet room.\n\nWhy does Ben prefer the other venue? Answer with a short phrase.",
+      "answers": [
+        "it has a quiet room",
+        "because it has a quiet room",
+        "a quiet room"
+      ],
+      "options": [],
+      "hint": "Найдите Ben prefers.",
+      "explanation": "Ben prefers it because it has a quiet room.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-opinion.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллеги выбирают время встречи: утро или вечер. Напишите 2–3 предложения со своим мнением. Рубрика: мнение и одна причина, без объявления другого варианта неправильным.",
+      "answers": [
+        "In my view, the morning is more convenient because people are less tired. The evening could also work for some of us."
+      ],
+      "options": [],
+      "hint": "Начните с In my view…",
+      "explanation": "Мнение с because и уважение к другому варианту.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-opinion.personally",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I like it. (Лично мне нравится. Начните с p.)",
+      "answers": [
+        "personally"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pers…",
+      "explanation": "Personally — лично (я). personally, I like it.",
+      "vocabularyTerm": "personally",
+      "vocabularyMeaning": "лично (я)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___, I would wait. (Я бы лично подождал. Начните с p.)",
+        "hint": "Начало ответа: pers…",
+        "explanation": "Personally — лично (я). personally, I would wait."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.personally"
+    },
+    {
+      "id": "b1.share-opinion.i-reckon",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ it will work. (Думаю, получится. Начните с i.)",
+      "answers": [
+        "I reckon"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I re…",
+      "explanation": "I reckon — я полагаю. I reckon it will work.",
+      "vocabularyTerm": "I reckon",
+      "vocabularyMeaning": "я полагаю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ we should go. (Думаю, нам стоит идти. Начните с i.)",
+        "hint": "Начало ответа: I re…",
+        "explanation": "I reckon — я полагаю. I reckon we should go."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.i-reckon"
+    },
+    {
+      "id": "b1.share-opinion.as-far-as-i-see",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it is fine. (Насколько я вижу, всё нормально. Начните с a.)",
+      "answers": [
+        "as far as I see"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as fa…",
+      "explanation": "As far as I see — насколько я вижу. as far as I see, it is fine.",
+      "vocabularyTerm": "as far as I see",
+      "vocabularyMeaning": "насколько я вижу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, nothing changed. (По-моему, ничего не изменилось. Начните с a.)",
+        "hint": "Начало ответа: as fa…",
+        "explanation": "As far as I see — насколько я вижу. as far as I see, nothing changed."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.as-far-as-i-see"
+    },
+    {
+      "id": "b1.share-opinion.to-my-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it is too early. (По-моему, рано. Начните с t.)",
+      "answers": [
+        "to my mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to my…",
+      "explanation": "To my mind — по-моему. to my mind, it is too early.",
+      "vocabularyTerm": "to my mind",
+      "vocabularyMeaning": "по-моему",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the price is fair. (На мой взгляд, цена честная. Начните с t.)",
+        "hint": "Начало ответа: to my…",
+        "explanation": "To my mind — по-моему. to my mind, the price is fair."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.to-my-mind.2"
+    },
+    {
+      "id": "b1.share-opinion.what-do-you-think",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ about this? (Что вы об этом думаете?. Начните с w.)",
+      "answers": [
+        "what do you think"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what…",
+      "explanation": "What do you think — что вы думаете. what do you think about this?",
+      "vocabularyTerm": "what do you think",
+      "vocabularyMeaning": "что вы думаете",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ of the plan? (Как вам план?. Начните с w.)",
+        "hint": "Начало ответа: what…",
+        "explanation": "What do you think — что вы думаете. what do you think of the plan?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.what-do-you-think"
+    },
+    {
+      "id": "b1.share-opinion.strongly-agree",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___. (Полностью согласен. Начните с s.)",
+      "answers": [
+        "strongly agree"
+      ],
+      "options": [],
+      "hint": "Начало ответа: strongly…",
+      "explanation": "Strongly agree — полностью согласен. I strongly agree.",
+      "vocabularyTerm": "strongly agree",
+      "vocabularyMeaning": "полностью согласен",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ___ with you. (Мы целиком с вами согласны. Начните с s.)",
+        "hint": "Начало ответа: strongly…",
+        "explanation": "Strongly agree — полностью согласен. We strongly agree with you."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.strongly-agree"
+    },
+    {
+      "id": "b1.share-opinion.not-sure-about",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ the timing. (Не уверен насчёт сроков. Начните с n.)",
+      "answers": [
+        "not sure about"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not sure about — не уверен насчёт. I am not sure about the timing.",
+      "vocabularyTerm": "not sure about",
+      "vocabularyMeaning": "не уверен насчёт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ it? (Вы не уверены в этом?. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not sure about — не уверен насчёт. Are you not sure about it?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.not-sure-about"
+    },
+    {
+      "id": "b1.share-opinion.rather-than",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would walk ___ drive. (Я лучше пойду пешком, чем поеду. Начните с r.)",
+      "answers": [
+        "rather than"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rather…",
+      "explanation": "Rather than — вместо того чтобы. I would walk rather than drive.",
+      "vocabularyTerm": "rather than",
+      "vocabularyMeaning": "вместо того чтобы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Choose tea ___ coffee. (Выберите чай вместо кофе. Начните с r.)",
+        "hint": "Начало ответа: rather…",
+        "explanation": "Rather than — вместо того чтобы. Choose tea rather than coffee."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.rather-than"
+    },
+    {
+      "id": "b1.share-opinion.it-depends-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the price. (Зависит от цены. Начните с i.)",
+      "answers": [
+        "it depends on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: it de…",
+      "explanation": "It depends on — это зависит от. it depends on the price.",
+      "vocabularyTerm": "it depends on",
+      "vocabularyMeaning": "это зависит от",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ who goes. (Зависит от того, кто идёт. Начните с i.)",
+        "hint": "Начало ответа: it de…",
+        "explanation": "It depends on — это зависит от. it depends on who goes."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.it-depends-on"
+    },
+    {
+      "id": "b1.share-opinion.good-value",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is ___. (Это выгодно. Начните с g.)",
+      "answers": [
+        "good value"
+      ],
+      "options": [],
+      "hint": "Начало ответа: good…",
+      "explanation": "Good value — выгодно. This is good value.",
+      "vocabularyTerm": "good value",
+      "vocabularyMeaning": "выгодно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it ___? (Это стоит своих денег?. Начните с g.)",
+        "hint": "Начало ответа: good…",
+        "explanation": "Good value — выгодно. Is it good value?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.good-value"
+    },
+    {
+      "id": "b1.share-opinion.overrated",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I find it ___. (Считаю это переоцененным. Начните с o.)",
+      "answers": [
+        "overrated"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overrated — переоцененный. I find it overrated.",
+      "vocabularyTerm": "overrated",
+      "vocabularyMeaning": "переоцененный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The film is ___. (Фильм переоценён. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overrated — переоцененный. The film is overrated."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.overrated"
+    },
+    {
+      "id": "b1.share-opinion.recommend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ this café. (Советую это кафе. Начните с r.)",
+      "answers": [
+        "recommend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reco…",
+      "explanation": "Recommend — рекомендовать. I recommend this café.",
+      "vocabularyTerm": "recommend",
+      "vocabularyMeaning": "рекомендовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What do you ___? (Что посоветуете?. Начните с r.)",
+        "hint": "Начало ответа: reco…",
+        "explanation": "Recommend — рекомендовать. What do you recommend?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.recommend.2"
+    },
+    {
+      "id": "b1.share-opinion.opinion-poll",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was short. (Опрос был коротким. Начните с o.)",
+      "answers": [
+        "opinion poll"
+      ],
+      "options": [],
+      "hint": "Начало ответа: opinion…",
+      "explanation": "Opinion poll — опрос мнений. The opinion poll was short.",
+      "vocabularyTerm": "opinion poll",
+      "vocabularyMeaning": "опрос мнений",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ran an ___. (Мы провели опрос. Начните с o.)",
+        "hint": "Начало ответа: opinion…",
+        "explanation": "Opinion poll — опрос мнений. We ran an opinion poll."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.opinion-poll"
+    },
+    {
+      "id": "b1.share-opinion.have-mixed-feelings",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ about it. (У меня смешанные чувства. Начните с h.)",
+      "answers": [
+        "have mixed feelings"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have mixed feelings — испытывать смешанные чувства. I have mixed feelings about it.",
+      "vocabularyTerm": "have mixed feelings",
+      "vocabularyMeaning": "испытывать смешанные чувства",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Many ___. (Многие относятся двояко. Начните с h.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have mixed feelings — испытывать смешанные чувства. Many have mixed feelings."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.have-mixed-feelings"
+    },
+    {
+      "id": "b1.share-opinion.on-balance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I prefer option A. (В целом я за вариант А. Начните с o.)",
+      "answers": [
+        "on balance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on ba…",
+      "explanation": "On balance — в целом, взвесив всё. on balance, I prefer option A.",
+      "vocabularyTerm": "on balance",
+      "vocabularyMeaning": "в целом, взвесив всё",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, it was a good trip. (В общем, поездка удалась. Начните с o.)",
+        "hint": "Начало ответа: on ba…",
+        "explanation": "On balance — в целом, взвесив всё. on balance, it was a good trip."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.on-balance.2"
+    },
+    {
+      "id": "b1.share-opinion.honestly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I do not mind. (Честно, мне всё равно. Начните с h.)",
+      "answers": [
+        "honestly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hone…",
+      "explanation": "Honestly — честно говоря. honestly, I do not mind.",
+      "vocabularyTerm": "honestly",
+      "vocabularyMeaning": "честно говоря",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___, it was dull. (Честно говоря, было скучно. Начните с h.)",
+        "hint": "Начало ответа: hone…",
+        "explanation": "Honestly — честно говоря. honestly, it was dull."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.honestly"
+    },
+    {
+      "id": "b1.share-opinion.taste",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is a matter of ___. (Это дело вкуса. Начните с t.)",
+      "answers": [
+        "taste"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tas…",
+      "explanation": "Taste — вкус (предпочтения). It is a matter of taste.",
+      "vocabularyTerm": "taste",
+      "vocabularyMeaning": "вкус (предпочтения)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I like your ___. (Мне нравится ваш вкус. Начните с t.)",
+        "hint": "Начало ответа: tas…",
+        "explanation": "Taste — вкус (предпочтения). I like your taste."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.taste"
+    },
+    {
+      "id": "b1.share-opinion.sound-reasonable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That does ___. (Это звучит разумно. Начните с s.)",
+      "answers": [
+        "sound reasonable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sound…",
+      "explanation": "Sound reasonable — звучать разумно. That does sound reasonable.",
+      "vocabularyTerm": "sound reasonable",
+      "vocabularyMeaning": "звучать разумно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Does it ___? (Звучит разумно?. Начните с s.)",
+        "hint": "Начало ответа: sound…",
+        "explanation": "Sound reasonable — звучать разумно. Does it sound reasonable?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.sound-reasonable"
+    },
+    {
+      "id": "b1.share-opinion.change-my-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You may ___. (Ты можешь меня переубедить. Начните с c.)",
+      "answers": [
+        "change my mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: change…",
+      "explanation": "Change my mind — изменить мнение. You may change my mind.",
+      "vocabularyTerm": "change my mind",
+      "vocabularyMeaning": "изменить мнение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It did not ___. (Это не изменило моё мнение. Начните с c.)",
+        "hint": "Начало ответа: change…",
+        "explanation": "Change my mind — изменить мнение. It did not change my mind."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.change-my-mind"
+    },
+    {
+      "id": "b1.share-opinion.have-a-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You ___ there. (Тут вы правы. Начните с h.)",
+      "answers": [
+        "have a point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have a point — быть правым в чём-то. You have a point there.",
+      "vocabularyTerm": "have a point",
+      "vocabularyMeaning": "быть правым в чём-то",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I think they ___. (Думаю, они правы. Начните с h.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have a point — быть правым в чём-то. I think they have a point."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.have-a-point"
     }
   ],
   "descriptors": [],
   "modelPhrase": "I think a book exchange would work well because visitors can drop in.",
   "theme": "ideas",
   "canDo": [
-    "выбрать подходящий повседневный вариант и объяснить выбор одной причиной."
+    "выбрать подходящий повседневный вариант и объяснить выбор одной причиной.",
+    "Вспоминать и применять выражения: in my opinion, from my point of view, prefer.",
+    "Вспоминать и применять выражения: advantage, disadvantage, to be fair.",
+    "Вспоминать и применять выражения: as far as I can see, strongly, what about.",
+    "Вспоминать и применять выражения: personally, I reckon, as far as I see.",
+    "Вспоминать и применять выражения: rather than, it depends on, good value.",
+    "Вспоминать и применять выражения: on balance, honestly, taste."
   ],
   "status": "reviewed"
 }

@@ -8,7 +8,10 @@
     "Я могу предложить практичный вариант решения, не выдавая его за уже принятое.",
     "Вспоминать и применять выражения: option, feasible, brainstorm.",
     "Вспоминать и применять выражения: middle ground, benefit, drawback.",
-    "Вспоминать и применять выражения: put into practice, suggestion, approach."
+    "Вспоминать и применять выражения: put into practice, suggestion, approach.",
+    "Вспоминать и применять выражения: proposal idea, alternative idea, split the work.",
+    "Вспоминать и применять выражения: simplify, automate, share the load.",
+    "Вспоминать и применять выражения: plan ahead, combine, address this."
   ],
   "modelPhrase": "We could share the agenda first. What if we moved the review online?",
   "theme": "work",
@@ -575,6 +578,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.propose-solutions.proposal-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a ___. (У меня есть идея предложения. Начните с p.)",
+      "answers": [
+        "proposal idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proposal…",
+      "explanation": "Proposal idea — идея предложения. I have a proposal idea.",
+      "vocabularyTerm": "proposal idea",
+      "vocabularyMeaning": "идея предложения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Share your ___. (Поделитесь идеей. Начните с p.)",
+        "hint": "Начало ответа: proposal…",
+        "explanation": "Proposal idea — идея предложения. Share your proposal idea."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.proposal-idea"
+    },
+    {
+      "id": "b1.propose-solutions.alternative-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you have an ___? (Есть другая идея?. Начните с a.)",
+      "answers": [
+        "alternative idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alternative…",
+      "explanation": "Alternative idea — другая идея. Do you have an alternative idea?",
+      "vocabularyTerm": "alternative idea",
+      "vocabularyMeaning": "другая идея",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Here is an ___. (Вот другая идея. Начните с a.)",
+        "hint": "Начало ответа: alternative…",
+        "explanation": "Alternative idea — другая идея. Here is an alternative idea."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.alternative-idea"
+    },
+    {
+      "id": "b1.propose-solutions.split-the-work",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could ___. (Можно разделить работу. Начните с s.)",
+      "answers": [
+        "split the work"
+      ],
+      "options": [],
+      "hint": "Начало ответа: split…",
+      "explanation": "Split the work — разделить работу. We could split the work.",
+      "vocabularyTerm": "split the work",
+      "vocabularyMeaning": "разделить работу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let us ___. (Давайте разделим работу. Начните с s.)",
+        "hint": "Начало ответа: split…",
+        "explanation": "Split the work — разделить работу. Let us split the work."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.split-the-work"
+    },
+    {
+      "id": "b1.propose-solutions.try-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ the new app. (Можно опробовать новое приложение. Начните с t.)",
+      "answers": [
+        "try out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: try…",
+      "explanation": "Try out — опробовать. We can try out the new app.",
+      "vocabularyTerm": "try out",
+      "vocabularyMeaning": "опробовать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ your idea. (Я попробую вашу идею. Начните с t.)",
+        "hint": "Начало ответа: try…",
+        "explanation": "Try out — опробовать. I will try out your idea."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.try-out"
+    },
+    {
+      "id": "b1.propose-solutions.move-forward-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ the plan. (Можно действовать по плану. Начните с m.)",
+      "answers": [
+        "move forward with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: move…",
+      "explanation": "Move forward with — двигаться дальше с. We can move forward with the plan.",
+      "vocabularyTerm": "move forward with",
+      "vocabularyMeaning": "двигаться дальше с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Shall we ___ this? (Будем двигаться с этим?. Начните с m.)",
+        "hint": "Начало ответа: move…",
+        "explanation": "Move forward with — двигаться дальше с. Shall we move forward with this?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.move-forward-with"
+    },
+    {
+      "id": "b1.propose-solutions.solve-this",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How can we ___? (Как нам это решить?. Начните с s.)",
+      "answers": [
+        "solve this"
+      ],
+      "options": [],
+      "hint": "Начало ответа: solve…",
+      "explanation": "Solve this — решить это. How can we solve this?",
+      "vocabularyTerm": "solve this",
+      "vocabularyMeaning": "решить это",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I think we can ___. (Думаю, мы это решим. Начните с s.)",
+        "hint": "Начало ответа: solve…",
+        "explanation": "Solve this — решить это. I think we can solve this."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.solve-this"
+    },
+    {
+      "id": "b1.propose-solutions.quick-win",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is a ___. (Это быстрый результат. Начните с q.)",
+      "answers": [
+        "quick win"
+      ],
+      "options": [],
+      "hint": "Начало ответа: quick…",
+      "explanation": "Quick win — быстрый результат. This is a quick win.",
+      "vocabularyTerm": "quick win",
+      "vocabularyMeaning": "быстрый результат",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Look for a ___. (Найдите быстрый эффект. Начните с q.)",
+        "hint": "Начало ответа: quick…",
+        "explanation": "Quick win — быстрый результат. Look for a quick win."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.quick-win"
+    },
+    {
+      "id": "b1.propose-solutions.simplify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ the form. (Форму можно упростить. Начните с s.)",
+      "answers": [
+        "simplify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: simp…",
+      "explanation": "Simplify — упростить. We can simplify the form.",
+      "vocabularyTerm": "simplify",
+      "vocabularyMeaning": "упростить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us ___ the steps. (Упростим шаги. Начните с s.)",
+        "hint": "Начало ответа: simp…",
+        "explanation": "Simplify — упростить. Let us simplify the steps."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.simplify"
+    },
+    {
+      "id": "b1.propose-solutions.automate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could we ___ this? (Можно это автоматизировать?. Начните с a.)",
+      "answers": [
+        "automate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: auto…",
+      "explanation": "Automate — автоматизировать. Could we automate this?",
+      "vocabularyTerm": "automate",
+      "vocabularyMeaning": "автоматизировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ___ the reminders. (Мы автоматизируем напоминания. Начните с a.)",
+        "hint": "Начало ответа: auto…",
+        "explanation": "Automate — автоматизировать. We automate the reminders."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.automate"
+    },
+    {
+      "id": "b1.propose-solutions.share-the-load",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Разделим нагрузку. Начните с s.)",
+      "answers": [
+        "share the load"
+      ],
+      "options": [],
+      "hint": "Начало ответа: share…",
+      "explanation": "Share the load — разделить нагрузку. Let us share the load.",
+      "vocabularyTerm": "share the load",
+      "vocabularyMeaning": "разделить нагрузку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "New staff can ___. (Новички могут разгрузить нас. Начните с s.)",
+        "hint": "Начало ответа: share…",
+        "explanation": "Share the load — разделить нагрузку. New staff can share the load."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.share-the-load"
+    },
+    {
+      "id": "b1.propose-solutions.start-small",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should ___. (Нужно начать с малого. Начните с s.)",
+      "answers": [
+        "start small"
+      ],
+      "options": [],
+      "hint": "Начало ответа: start…",
+      "explanation": "Start small — начать с малого. We should start small.",
+      "vocabularyTerm": "start small",
+      "vocabularyMeaning": "начать с малого",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is safer to ___. (Безопаснее начинать с малого. Начните с s.)",
+        "hint": "Начало ответа: start…",
+        "explanation": "Start small — начать с малого. It is safer to start small."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.start-small"
+    },
+    {
+      "id": "b1.propose-solutions.worth-trying",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The idea is ___. (Идея стоит того, чтобы попробовать. Начните с w.)",
+      "answers": [
+        "worth trying"
+      ],
+      "options": [],
+      "hint": "Начало ответа: worth…",
+      "explanation": "Worth trying — стоит попробовать. The idea is worth trying.",
+      "vocabularyTerm": "worth trying",
+      "vocabularyMeaning": "стоит попробовать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It might be ___. (Может, стоит попробовать. Начните с w.)",
+        "hint": "Начало ответа: worth…",
+        "explanation": "Worth trying — стоит попробовать. It might be worth trying."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.worth-trying"
+    },
+    {
+      "id": "b1.propose-solutions.open-for-discussion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The date is ___. (Дату можно обсудить. Начните с o.)",
+      "answers": [
+        "open for discussion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open for discussion — открыто для обсуждения. The date is open for discussion.",
+      "vocabularyTerm": "open for discussion",
+      "vocabularyMeaning": "открыто для обсуждения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This point is ___. (Этот пункт открыт. Начните с o.)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open for discussion — открыто для обсуждения. This point is open for discussion."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.open-for-discussion"
+    },
+    {
+      "id": "b1.propose-solutions.alternative-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there an ___? (Есть другой способ?. Начните с a.)",
+      "answers": [
+        "alternative way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alternative…",
+      "explanation": "Alternative way — другой способ. Is there an alternative way?",
+      "vocabularyTerm": "alternative way",
+      "vocabularyMeaning": "другой способ",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We found an ___. (Нашли другой способ. Начните с a.)",
+        "hint": "Начало ответа: alternative…",
+        "explanation": "Alternative way — другой способ. We found an alternative way."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.alternative-way"
+    },
+    {
+      "id": "b1.propose-solutions.plan-ahead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It helps to ___. (Полезно планировать заранее. Начните с p.)",
+      "answers": [
+        "plan ahead"
+      ],
+      "options": [],
+      "hint": "Начало ответа: plan…",
+      "explanation": "Plan ahead — планировать заранее. It helps to plan ahead.",
+      "vocabularyTerm": "plan ahead",
+      "vocabularyMeaning": "планировать заранее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We should ___. (Нужно планировать заранее. Начните с p.)",
+        "hint": "Начало ответа: plan…",
+        "explanation": "Plan ahead — планировать заранее. We should plan ahead."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.plan-ahead"
+    },
+    {
+      "id": "b1.propose-solutions.combine",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could ___ the two ideas. (Можно объединить две идеи. Начните с c.)",
+      "answers": [
+        "combine"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comb…",
+      "explanation": "Combine — объединить. We could combine the two ideas.",
+      "vocabularyTerm": "combine",
+      "vocabularyMeaning": "объединить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ the best parts. (Объедините лучшее. Начните с c.)",
+        "hint": "Начало ответа: comb…",
+        "explanation": "Combine — объединить. combine the best parts."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.combine"
+    },
+    {
+      "id": "b1.propose-solutions.address-this",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How should we ___? (Как нам этим заняться?. Начните с a.)",
+      "answers": [
+        "address this"
+      ],
+      "options": [],
+      "hint": "Начало ответа: address…",
+      "explanation": "Address this — заняться этим. How should we address this?",
+      "vocabularyTerm": "address this",
+      "vocabularyMeaning": "заняться этим",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I can ___ tomorrow. (Я займусь этим завтра. Начните с a.)",
+        "hint": "Начало ответа: address…",
+        "explanation": "Address this — заняться этим. I can address this tomorrow."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.address-this"
+    },
+    {
+      "id": "b1.propose-solutions.weigh-the-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ first. (Сначала обдумаем идею. Начните с w.)",
+      "answers": [
+        "weigh the idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: weigh…",
+      "explanation": "Weigh the idea — обдумать идею. Let us weigh the idea first.",
+      "vocabularyTerm": "weigh the idea",
+      "vocabularyMeaning": "обдумать идею",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need time to ___. (Нужно время обдумать идею. Начните с w.)",
+        "hint": "Начало ответа: weigh…",
+        "explanation": "Weigh the idea — обдумать идею. We need time to weigh the idea."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.weigh-the-idea"
+    },
+    {
+      "id": "b1.propose-solutions.take-it-in-turns",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ to present. (Будем представлять по очереди. Начните с t.)",
+      "answers": [
+        "take it in turns"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take it in turns — по очереди. Let us take it in turns to present.",
+      "vocabularyTerm": "take it in turns",
+      "vocabularyMeaning": "по очереди",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can ___. (Можем по очереди. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take it in turns — по очереди. We can take it in turns."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.take-it-in-turns"
+    },
+    {
+      "id": "b1.propose-solutions.go-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ option two. (Выберем второй вариант. Начните с g.)",
+      "answers": [
+        "go with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go wi…",
+      "explanation": "Go with — выбрать. Let us go with option two.",
+      "vocabularyTerm": "go with",
+      "vocabularyMeaning": "выбрать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I would ___ the cheaper one. (Я бы выбрал дешёвый. Начните с g.)",
+        "hint": "Начало ответа: go wi…",
+        "explanation": "Go with — выбрать. I would go with the cheaper one."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.go-with"
     }
   ]
 }

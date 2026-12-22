@@ -51,6 +51,10 @@ namespace LearnEnglish
 					unit.PositionInLesson(exercise),
 					unit.LessonSize(exercise.lesson)
 				);
+			var progress = _view.Root.Q<ProgressBar>("lessonProgress");
+			progress.highValue = _view.Session.PlanStepCount;
+			progress.value = _view.Session.PlanStepNumber;
+			_view.Show("lessonProgress", _view.Session.IsPlanSession);
 			_view.ProgressPresenter.RenderLessonTopicProgress(unit);
 			_view.L(EverydayUi.lessonEvidence).text = _view.T(EvidenceKeyForExercise(exercise.id));
 			_view.L(EverydayUi.prompt).text = _view.Session.AlternateContext != null ? _view.T("contextReviewPrompt") :

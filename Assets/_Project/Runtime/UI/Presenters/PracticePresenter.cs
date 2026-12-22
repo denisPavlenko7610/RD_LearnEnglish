@@ -15,6 +15,18 @@ namespace LearnEnglish
 			_view = view;
 		}
 
+		internal void ShowTopic(bool open)
+		{
+			_view.TopicOpen = open;
+			_view.Show("practiceCatalog", !open);
+			_view.Show("practiceTopic", open);
+			if (!open)
+				return;
+
+			var scroll = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));
+			scroll.scrollOffset = UnityEngine.Vector2.zero;
+		}
+
 		internal void RenderTopic()
 		{
 			var unit = _view.Curriculum.units[_view.SelectedUnitIndex];
@@ -232,6 +244,7 @@ namespace LearnEnglish
 				return;
 
 			_view.SelectedUnitIndex = _view.LadderUnits[row];
+			ShowTopic(true);
 			RenderTopic();
 			var scroll = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));
 			scroll.schedule.Execute(() => scroll.ScrollTo(_view.E(EverydayUi.topicPreview)));
@@ -244,6 +257,7 @@ namespace LearnEnglish
 			if (subject != null)
 				_view.SelectedUnitIndex = ThemeLadder.Summarize(_view.Curriculum, subject, RecalledIds()).RungUnit;
 
+			ShowTopic(true);
 			RenderTopic();
 		}
 
@@ -253,6 +267,7 @@ namespace LearnEnglish
 		{
 			int index = Array.FindIndex(_view.Curriculum.units, x => x.level == level && _view.InSubject(x));
 			_view.SelectedUnitIndex = index >= 0 ? index : _view.Curriculum.NearestUnit(level, _view.Subject);
+			ShowTopic(true);
 			RenderTopic();
 		}
 
@@ -277,6 +292,7 @@ namespace LearnEnglish
 			}
 			_view.Track = track;
 			_view.Subject = null;
+			ShowTopic(track != null);
 			RenderTopic();
 		}
 

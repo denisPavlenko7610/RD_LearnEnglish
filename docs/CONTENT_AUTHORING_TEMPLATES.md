@@ -65,7 +65,7 @@ Add exercises inside the parent unit's `exercises` array. Use unique IDs and con
 }
 ```
 
-Use only fields required by the selected exercise format; the current `Exercise` fields are defined in `Assets/_Project/Runtime/Core/Curriculum.cs`.
+Use only fields required by the selected exercise format; the current `Exercise` fields are defined in `Assets/_Project/Runtime/Core/Curriculum/Curriculum.cs`.
 
 | Format | Additional fields | Authoring checks |
 |---|---|---|

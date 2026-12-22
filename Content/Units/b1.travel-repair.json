@@ -512,6 +512,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.travel-repair.departure-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___. (Проверьте время отправления. Начните с d.)",
+      "answers": [
+        "departure time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: departure…",
+      "explanation": "Departure time — время отправления. Check the departure time.",
+      "vocabularyTerm": "departure time",
+      "vocabularyMeaning": "время отправления",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ has changed. (Время отправления изменилось. Начните с d.)",
+        "hint": "Начало ответа: departure…",
+        "explanation": "Departure time — время отправления. The departure time has changed."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.departure-time"
+    },
+    {
+      "id": "b1.travel-repair.arrival",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is at six. (Прибытие в шесть. Начните с a.)",
+      "answers": [
+        "arrival"
+      ],
+      "options": [],
+      "hint": "Начало ответа: arri…",
+      "explanation": "Arrival — прибытие. The arrival is at six.",
+      "vocabularyTerm": "arrival",
+      "vocabularyMeaning": "прибытие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We await their ___. (Мы ждём их прибытия. Начните с a.)",
+        "hint": "Начало ответа: arri…",
+        "explanation": "Arrival — прибытие. We await their arrival."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.arrival"
+    },
+    {
+      "id": "b1.travel-repair.luggage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is lost. (Мой багаж потерян. Начните с l.)",
+      "answers": [
+        "luggage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lugg…",
+      "explanation": "Luggage — багаж. My luggage is lost.",
+      "vocabularyTerm": "luggage",
+      "vocabularyMeaning": "багаж",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not leave your ___. (Не оставляйте багаж. Начните с l.)",
+        "hint": "Начало ответа: lugg…",
+        "explanation": "Luggage — багаж. Do not leave your luggage."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.luggage.2"
+    },
+    {
+      "id": "b1.travel-repair.platform",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ is it? (Какая платформа?. Начните с p.)",
+      "answers": [
+        "platform"
+      ],
+      "options": [],
+      "hint": "Начало ответа: plat…",
+      "explanation": "Platform — платформа. Which platform is it?",
+      "vocabularyTerm": "platform",
+      "vocabularyMeaning": "платформа",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The train leaves from ___ two. (Поезд уходит со второй платформы. Начните с p.)",
+        "hint": "Начало ответа: plat…",
+        "explanation": "Platform — платформа. The train leaves from platform two."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.platform.2"
+    },
+    {
+      "id": "b1.travel-repair.boarding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ starts at ten. (Посадка начинается в десять. Начните с b.)",
+      "answers": [
+        "boarding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: boar…",
+      "explanation": "Boarding — посадка. boarding starts at ten.",
+      "vocabularyTerm": "boarding",
+      "vocabularyMeaning": "посадка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Wait for ___. (Дождитесь посадки. Начните с b.)",
+        "hint": "Начало ответа: boar…",
+        "explanation": "Boarding — посадка. Wait for boarding."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.boarding"
+    },
+    {
+      "id": "b1.travel-repair.connection",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We missed our ___. (Мы пропустили пересадку. Начните с c.)",
+      "answers": [
+        "connection"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conn…",
+      "explanation": "Connection — пересадка. We missed our connection.",
+      "vocabularyTerm": "connection",
+      "vocabularyMeaning": "пересадка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is very short. (Пересадка очень короткая. Начните с c.)",
+        "hint": "Начало ответа: conn…",
+        "explanation": "Connection — пересадка. The connection is very short."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.connection.2"
+    },
+    {
+      "id": "b1.travel-repair.ticket-office",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where is the ___? (Где касса?. Начните с t.)",
+      "answers": [
+        "ticket office"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ticket…",
+      "explanation": "Ticket office — билетная касса. Where is the ticket office?",
+      "vocabularyTerm": "ticket office",
+      "vocabularyMeaning": "билетная касса",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is closed. (Касса закрыта. Начните с t.)",
+        "hint": "Начало ответа: ticket…",
+        "explanation": "Ticket office — билетная касса. The ticket office is closed."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.ticket-office"
+    },
+    {
+      "id": "b1.travel-repair.timetable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Look at the ___. (Посмотрите расписание. Начните с t.)",
+      "answers": [
+        "timetable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: time…",
+      "explanation": "Timetable — расписание. Look at the timetable.",
+      "vocabularyTerm": "timetable",
+      "vocabularyMeaning": "расписание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is online. (Расписание есть онлайн. Начните с t.)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Timetable — расписание. The timetable is online."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.timetable.2"
+    },
+    {
+      "id": "b1.travel-repair.reservation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a ___. (У меня бронь. Начните с r.)",
+      "answers": [
+        "reservation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rese…",
+      "explanation": "Reservation — бронирование. I have a reservation.",
+      "vocabularyTerm": "reservation",
+      "vocabularyMeaning": "бронирование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Cancel the ___. (Отмените бронь. Начните с r.)",
+        "hint": "Начало ответа: rese…",
+        "explanation": "Reservation — бронирование. Cancel the reservation."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.reservation"
+    },
+    {
+      "id": "b1.travel-repair.check-in-desk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Go to the ___. (Идите на регистрацию. Начните с c.)",
+      "answers": [
+        "check-in desk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check-in…",
+      "explanation": "Check-in desk — стойка регистрации. Go to the check-in desk.",
+      "vocabularyTerm": "check-in desk",
+      "vocabularyMeaning": "стойка регистрации",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is open. (Регистрация открыта. Начните с c.)",
+        "hint": "Начало ответа: check-in…",
+        "explanation": "Check-in desk — стойка регистрации. The check-in desk is open."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.check-in-desk"
+    },
+    {
+      "id": "b1.travel-repair.get-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ the bus. (Давай сядем в автобус. Начните с g.)",
+      "answers": [
+        "get on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get on — сесть (в транспорт). Let us get on the bus.",
+      "vocabularyTerm": "get on",
+      "vocabularyMeaning": "сесть (в транспорт)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We could not ___. (Мы не смогли сесть. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get on — сесть (в транспорт). We could not get on."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.get-on.2"
+    },
+    {
+      "id": "b1.travel-repair.get-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ at the next stop. (Выходите на следующей остановке. Начните с g.)",
+      "answers": [
+        "get off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get off — выйти (из транспорта). get off at the next stop.",
+      "vocabularyTerm": "get off",
+      "vocabularyMeaning": "выйти (из транспорта)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Where do I ___? (Где мне выходить?. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get off — выйти (из транспорта). Where do I get off?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.get-off.2"
+    },
+    {
+      "id": "b1.travel-repair.set-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ early. (Мы выезжаем рано. Начните с s.)",
+      "answers": [
+        "set off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set off — отправиться в путь. We set off early.",
+      "vocabularyTerm": "set off",
+      "vocabularyMeaning": "отправиться в путь",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "What time did you ___? (Во сколько вы выехали?. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set off — отправиться в путь. What time did you set off?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.set-off.2"
+    },
+    {
+      "id": "b1.travel-repair.check-in-online",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___. (Можно зарегистрироваться онлайн. Начните с c.)",
+      "answers": [
+        "check in online"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Check in online — зарегистрироваться онлайн. You can check in online.",
+      "vocabularyTerm": "check in online",
+      "vocabularyMeaning": "зарегистрироваться онлайн",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Ты прошёл регистрацию онлайн?. Начните с c.)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Check in online — зарегистрироваться онлайн. Did you check in online?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.check-in-online"
+    },
+    {
+      "id": "b1.travel-repair.hold-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sorry about the ___. (Извините за задержку. Начните с h.)",
+      "answers": [
+        "hold-up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hold…",
+      "explanation": "Hold-up — задержка. Sorry about the hold-up.",
+      "vocabularyTerm": "hold-up",
+      "vocabularyMeaning": "задержка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What caused the ___? (Из-за чего задержка?. Начните с h.)",
+        "hint": "Начало ответа: hold…",
+        "explanation": "Hold-up — задержка. What caused the hold-up?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.hold-up"
+    },
+    {
+      "id": "b1.travel-repair.queue",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is long. (Очередь длинная. Начните с q.)",
+      "answers": [
+        "queue"
+      ],
+      "options": [],
+      "hint": "Начало ответа: que…",
+      "explanation": "Queue — очередь; стоять в очереди. The queue is long.",
+      "vocabularyTerm": "queue",
+      "vocabularyMeaning": "очередь; стоять в очереди",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We had to ___ for an hour. (Час простояли в очереди. Начните с q.)",
+        "hint": "Начало ответа: que…",
+        "explanation": "Queue — очередь; стоять в очереди. We had to queue for an hour."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.queue"
+    },
+    {
+      "id": "b1.travel-repair.assistance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you need ___? (Вам нужна помощь?. Начните с a.)",
+      "answers": [
+        "assistance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: assi…",
+      "explanation": "Assistance — помощь. Do you need assistance?",
+      "vocabularyTerm": "assistance",
+      "vocabularyMeaning": "помощь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Ask staff for ___. (Попросите помощи у персонала. Начните с a.)",
+        "hint": "Начало ответа: assi…",
+        "explanation": "Assistance — помощь. Ask staff for assistance."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.assistance"
+    },
+    {
+      "id": "b1.travel-repair.announcement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I missed the ___. (Я пропустил объявление. Начните с a.)",
+      "answers": [
+        "announcement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anno…",
+      "explanation": "Announcement — объявление. I missed the announcement.",
+      "vocabularyTerm": "announcement",
+      "vocabularyMeaning": "объявление",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There was an ___ about the delay. (Было объявление о задержке. Начните с a.)",
+        "hint": "Начало ответа: anno…",
+        "explanation": "Announcement — объявление. There was an announcement about the delay."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.announcement.2"
+    },
+    {
+      "id": "b1.travel-repair.destination",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is your ___? (Куда вы направляетесь?. Начните с d.)",
+      "answers": [
+        "destination"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dest…",
+      "explanation": "Destination — место назначения. What is your destination?",
+      "vocabularyTerm": "destination",
+      "vocabularyMeaning": "место назначения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We reached our ___. (Мы добрались до места. Начните с d.)",
+        "hint": "Начало ответа: dest…",
+        "explanation": "Destination — место назначения. We reached our destination."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.destination"
+    },
+    {
+      "id": "b1.travel-repair.take-a-detour",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had to ___. (Пришлось поехать в объезд. Начните с t.)",
+      "answers": [
+        "take a detour"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take a detour — поехать в объезд. We had to take a detour.",
+      "vocabularyTerm": "take a detour",
+      "vocabularyMeaning": "поехать в объезд",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let us ___ to see it. (Свернём, чтобы посмотреть. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take a detour — поехать в объезд. Let us take a detour to see it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.take-a-detour"
     }
   ],
   "cluster": "Travel and service problems",

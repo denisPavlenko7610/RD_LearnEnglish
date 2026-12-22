@@ -494,6 +494,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.phrasal-actions.unplug",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the kettle. (Отключи чайник от розетки. Начните с u.)",
+      "answers": [
+        "unplug"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unp…",
+      "explanation": "Unplug — выдернуть из розетки. Please unplug the kettle.",
+      "vocabularyTerm": "unplug",
+      "vocabularyMeaning": "выдернуть из розетки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not forget to ___ the iron. (Не забудь выдернуть утюг. Начните с u.)",
+        "hint": "Начало ответа: unp…",
+        "explanation": "Unplug — выдернуть из розетки. Do not forget to unplug the iron."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.unplug.2"
+    },
+    {
+      "id": "b1.phrasal-actions.soak-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A cloth will ___ the water. (Тряпка впитает воду. Начните с s.)",
+      "answers": [
+        "soak up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: soak…",
+      "explanation": "Soak up — впитать. A cloth will soak up the water.",
+      "vocabularyTerm": "soak up",
+      "vocabularyMeaning": "впитать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Use paper to ___ the oil. (Промокни масло бумагой. Начните с s.)",
+        "hint": "Начало ответа: soak…",
+        "explanation": "Soak up — впитать. Use paper to soak up the oil."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.soak-up"
+    },
+    {
+      "id": "b1.phrasal-actions.scrub-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the dirt? (Можешь отдраить грязь?. Начните с s.)",
+      "answers": [
+        "scrub off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scrub…",
+      "explanation": "Scrub off — отдраить. Can you scrub off the dirt?",
+      "vocabularyTerm": "scrub off",
+      "vocabularyMeaning": "отдраить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I need to ___ this mark. (Мне нужно отчистить пятно. Начните с s.)",
+        "hint": "Начало ответа: scrub…",
+        "explanation": "Scrub off — отдраить. I need to scrub off this mark."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.scrub-off"
+    },
+    {
+      "id": "b1.phrasal-actions.hose-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ the patio. (Мы обливаем террасу из шланга. Начните с h.)",
+      "answers": [
+        "hose down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hose…",
+      "explanation": "Hose down — облить из шланга. We hose down the patio.",
+      "vocabularyTerm": "hose down",
+      "vocabularyMeaning": "облить из шланга",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ the car. (Пожалуйста, окати машину. Начните с h.)",
+        "hint": "Начало ответа: hose…",
+        "explanation": "Hose down — облить из шланга. Please hose down the car."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.hose-down"
+    },
+    {
+      "id": "b1.phrasal-actions.rake-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the leaves? (Можешь сгрести листья?. Начните с r.)",
+      "answers": [
+        "rake up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rake…",
+      "explanation": "Rake up — сгрести. Can you rake up the leaves?",
+      "vocabularyTerm": "rake up",
+      "vocabularyMeaning": "сгрести",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the grass. (Мы сгребаем траву. Начните с r.)",
+        "hint": "Начало ответа: rake…",
+        "explanation": "Rake up — сгрести. We rake up the grass."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.rake-up"
+    },
+    {
+      "id": "b1.phrasal-actions.dig-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They ___ the old plant. (Они выкапывают старое растение. Начните с d.)",
+      "answers": [
+        "dig up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dig…",
+      "explanation": "Dig up — выкопать. They dig up the old plant.",
+      "vocabularyTerm": "dig up",
+      "vocabularyMeaning": "выкопать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ the potatoes. (Давай выкопаем картошку. Начните с d.)",
+        "hint": "Начало ответа: dig…",
+        "explanation": "Dig up — выкопать. Let us dig up the potatoes."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.dig-up"
+    },
+    {
+      "id": "b1.phrasal-actions.pick-up-after",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ yourself. (Убирай за собой. Начните с p.)",
+      "answers": [
+        "pick up after"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pick…",
+      "explanation": "Pick up after — убирать за кем-то. Please pick up after yourself.",
+      "vocabularyTerm": "pick up after",
+      "vocabularyMeaning": "убирать за кем-то",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I ___ the children. (Я убираю за детьми. Начните с p.)",
+        "hint": "Начало ответа: pick…",
+        "explanation": "Pick up after — убирать за кем-то. I pick up after the children."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.pick-up-after"
+    },
+    {
+      "id": "b1.phrasal-actions.stack-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the boxes? (Можешь сложить коробки стопкой?. Начните с s.)",
+      "answers": [
+        "stack up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stack…",
+      "explanation": "Stack up — сложить стопкой. Can you stack up the boxes?",
+      "vocabularyTerm": "stack up",
+      "vocabularyMeaning": "сложить стопкой",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Plates ___ quickly. (Тарелки быстро накапливаются. Начните с s.)",
+        "hint": "Начало ответа: stack…",
+        "explanation": "Stack up — сложить стопкой. Plates stack up quickly."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.stack-up"
+    },
+    {
+      "id": "b1.phrasal-actions.load-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the dishwasher. (Загрузи посудомойку. Начните с l.)",
+      "answers": [
+        "load up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: load…",
+      "explanation": "Load up — загрузить. Please load up the dishwasher.",
+      "vocabularyTerm": "load up",
+      "vocabularyMeaning": "загрузить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the car. (Мы загружаем машину. Начните с l.)",
+        "hint": "Начало ответа: load…",
+        "explanation": "Load up — загрузить. We load up the car."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.load-up"
+    },
+    {
+      "id": "b1.phrasal-actions.boil-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The milk may ___. (Молоко может выкипеть. Начните с b.)",
+      "answers": [
+        "boil over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: boil…",
+      "explanation": "Boil over — выкипеть. The milk may boil over.",
+      "vocabularyTerm": "boil over",
+      "vocabularyMeaning": "выкипеть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Watch the soup; it can ___. (Следи за супом, а то выкипит. Начните с b.)",
+        "hint": "Начало ответа: boil…",
+        "explanation": "Boil over — выкипеть. Watch the soup; it can boil over."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.boil-over"
+    },
+    {
+      "id": "b1.phrasal-actions.dry-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ with a towel. (Вытрись полотенцем. Начните с d.)",
+      "answers": [
+        "dry off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dry…",
+      "explanation": "Dry off — обсушить(ся). dry off with a towel.",
+      "vocabularyTerm": "dry off",
+      "vocabularyMeaning": "обсушить(ся)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let the dog ___. (Дай собаке обсохнуть. Начните с d.)",
+        "hint": "Начало ответа: dry…",
+        "explanation": "Dry off — обсушить(ся). Let the dog dry off."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.dry-off"
+    },
+    {
+      "id": "b1.phrasal-actions.screw-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the lid. (Закрути крышку. Начните с s.)",
+      "answers": [
+        "screw on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: screw…",
+      "explanation": "Screw on — закрутить (крышку). Please screw on the lid.",
+      "vocabularyTerm": "screw on",
+      "vocabularyMeaning": "закрутить (крышку)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ the cap? (Ты закрутил колпачок?. Начните с s.)",
+        "hint": "Начало ответа: screw…",
+        "explanation": "Screw on — закрутить (крышку). Did you screw on the cap?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.screw-on"
+    },
+    {
+      "id": "b1.phrasal-actions.unscrew",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the jar? (Можешь открыть банку?. Начните с u.)",
+      "answers": [
+        "unscrew"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unsc…",
+      "explanation": "Unscrew — открутить. Can you unscrew the jar?",
+      "vocabularyTerm": "unscrew",
+      "vocabularyMeaning": "открутить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ the old bulb. (Выкрути старую лампочку. Начните с u.)",
+        "hint": "Начало ответа: unsc…",
+        "explanation": "Unscrew — открутить. unscrew the old bulb."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.unscrew"
+    },
+    {
+      "id": "b1.phrasal-actions.dust-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ the shelves. (Смахнём пыль с полок. Начните с d.)",
+      "answers": [
+        "dust off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dust…",
+      "explanation": "Dust off — смахнуть пыль. Let us dust off the shelves.",
+      "vocabularyTerm": "dust off",
+      "vocabularyMeaning": "смахнуть пыль",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I ___ the old books. (Я стряхиваю пыль со старых книг. Начните с d.)",
+        "hint": "Начало ответа: dust…",
+        "explanation": "Dust off — смахнуть пыль. I dust off the old books."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.dust-off"
+    },
+    {
+      "id": "b1.phrasal-actions.tie-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ your hair. (Подвяжи волосы. Начните с t.)",
+      "answers": [
+        "tie back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tie…",
+      "explanation": "Tie back — подвязать. tie back your hair.",
+      "vocabularyTerm": "tie back",
+      "vocabularyMeaning": "подвязать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the curtains. (Мы подвязываем шторы. Начните с t.)",
+        "hint": "Начало ответа: tie…",
+        "explanation": "Tie back — подвязать. We tie back the curtains."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.tie-back"
+    },
+    {
+      "id": "b1.phrasal-actions.spread-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the map on the table. (Разложи карту на столе. Начните с s.)",
+      "answers": [
+        "spread out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spread…",
+      "explanation": "Spread out — разложить. spread out the map on the table.",
+      "vocabularyTerm": "spread out",
+      "vocabularyMeaning": "разложить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ the blanket. (Расстелим плед. Начните с s.)",
+        "hint": "Начало ответа: spread…",
+        "explanation": "Spread out — разложить. Let us spread out the blanket."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.spread-out"
+    },
+    {
+      "id": "b1.phrasal-actions.set-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the cups. (Расставь чашки. Начните с s.)",
+      "answers": [
+        "set out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set out — расставить, выложить. Please set out the cups.",
+      "vocabularyTerm": "set out",
+      "vocabularyMeaning": "расставить, выложить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the chairs for guests. (Мы расставляем стулья для гостей. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set out — расставить, выложить. We set out the chairs for guests."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.set-out"
+    },
+    {
+      "id": "b1.phrasal-actions.heat-through",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the stew slowly. (Медленно прогрей рагу. Начните с h.)",
+      "answers": [
+        "heat through"
+      ],
+      "options": [],
+      "hint": "Начало ответа: heat…",
+      "explanation": "Heat through — прогреть. heat through the stew slowly.",
+      "vocabularyTerm": "heat through",
+      "vocabularyMeaning": "прогреть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let it ___ for ten minutes. (Дай прогреться десять минут. Начните с h.)",
+        "hint": "Начало ответа: heat…",
+        "explanation": "Heat through — прогреть. Let it heat through for ten minutes."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.heat-through"
+    },
+    {
+      "id": "b1.phrasal-actions.knock-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the vase. (Не опрокинь вазу. Начните с k.)",
+      "answers": [
+        "knock over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: knock…",
+      "explanation": "Knock over — опрокинуть. Do not knock over the vase.",
+      "vocabularyTerm": "knock over",
+      "vocabularyMeaning": "опрокинуть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The cat may ___ the glass. (Кошка может опрокинуть стакан. Начните с k.)",
+        "hint": "Начало ответа: knock…",
+        "explanation": "Knock over — опрокинуть. The cat may knock over the glass."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.knock-over"
+    },
+    {
+      "id": "b1.phrasal-actions.wrap-up-warm",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ before you go out. (Оденься потеплее перед выходом. Начните с w.)",
+      "answers": [
+        "wrap up warm"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wrap…",
+      "explanation": "Wrap up warm — одеться потеплее. wrap up warm before you go out.",
+      "vocabularyTerm": "wrap up warm",
+      "vocabularyMeaning": "одеться потеплее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Children should ___. (Дети должны тепло одеваться. Начните с w.)",
+        "hint": "Начало ответа: wrap…",
+        "explanation": "Wrap up warm — одеться потеплее. Children should wrap up warm."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.wrap-up-warm"
     }
   ],
   "track": "phrasal",

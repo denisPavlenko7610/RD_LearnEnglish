@@ -6,7 +6,13 @@
   "goal": "Объяснить, почему вы изменили план или решение.",
   "rule": "Because вводит причину и отвечает на вопрос «почему»; после него идёт полноценная часть предложения. So вводит следствие: сначала названа причина, после so — результат. Although вводит контраст: несмотря на факт в его части, произошло другое. Не добавляйте but к той же конструкции с although.\n\nWe moved the review online because two colleagues couldn't travel. — Мы перенесли обзор в онлайн, потому что двое коллег не могли приехать.\nTwo colleagues couldn't travel, so we moved the review online. — Двое коллег не могли приехать, поэтому мы перенесли обзор в онлайн.\nAlthough it was raining, we went for a walk. — Хотя шёл дождь, мы пошли гулять.",
   "canDo": [
-    "Я могу объяснить, почему изменил решение, используя связки причины, следствия и контраста."
+    "Я могу объяснить, почему изменил решение, используя связки причины, следствия и контраста.",
+    "Вспоминать и применять выражения: due to, therefore, that is why.",
+    "Вспоминать и применять выражения: cause, result in, change of plan.",
+    "Вспоминать и применять выражения: on purpose, for this reason, instead of.",
+    "Вспоминать и применять выражения: because of, owing to, since.",
+    "Вспоминать и применять выражения: the reason why, thanks to, leads to.",
+    "Вспоминать и применять выражения: mix-up, accidentally, deliberately."
   ],
   "modelPhrase": "Although we planned to meet in person, we held the review online.",
   "theme": "work",
@@ -16,8 +22,15 @@
       "id": "b1.explain-reasons.recognise-because",
       "prompt": "Выберите предложение с because, которое объясняет причину решения.",
       "context": "Двое коллег не могут приехать, поэтому вы перенесли обзор проекта в онлайн. Почему вы так решили?",
-      "answers": ["We moved the review online because two colleagues couldn't travel."],
-      "options": ["We moved the review online because two colleagues couldn't travel.", "Two colleagues couldn't travel, so we moved the review online.", "We moved the review online although the room was free.", "We moved the review online because of two colleagues couldn't travel."],
+      "answers": [
+        "We moved the review online because two colleagues couldn't travel."
+      ],
+      "options": [
+        "We moved the review online because two colleagues couldn't travel.",
+        "Two colleagues couldn't travel, so we moved the review online.",
+        "We moved the review online although the room was free.",
+        "We moved the review online because of two colleagues couldn't travel."
+      ],
       "hint": "После because назовите причину переноса полным предложением.",
       "explanation": "Because introduces the reason: two colleagues couldn't travel.",
       "lesson": 1,
@@ -27,8 +40,15 @@
       "id": "b1.explain-reasons.recognise-so",
       "prompt": "Выберите предложение, в котором so вводит результат.",
       "context": "Комната занята, и команда проводит обсуждение онлайн.",
-      "answers": ["The room was busy, so we met online."],
-      "options": ["The room was busy, so we met online.", "We met online because the room was busy.", "Although the room was busy, we met online.", "We met online, so the room was busy."],
+      "answers": [
+        "The room was busy, so we met online."
+      ],
+      "options": [
+        "The room was busy, so we met online.",
+        "We met online because the room was busy.",
+        "Although the room was busy, we met online.",
+        "We met online, so the room was busy."
+      ],
       "hint": "После so назовите, что произошло из-за занятой комнаты.",
       "explanation": "So вводит результат: комната была занята, поэтому встреча прошла онлайн.",
       "lesson": 1,
@@ -38,8 +58,15 @@
       "id": "b1.explain-reasons.recognise-although",
       "prompt": "Выберите предложение, в котором although показывает контраст.",
       "context": "Вы планировали встретиться лично, но в итоге провели обзор проекта онлайн.",
-      "answers": ["Although we planned to meet in person, we held the review online."],
-      "options": ["Although we planned to meet in person, we held the review online.", "We held the review online because we planned to meet in person.", "We planned to meet in person, so we held the review online.", "We planned to meet in person, but we held the review online."],
+      "answers": [
+        "Although we planned to meet in person, we held the review online."
+      ],
+      "options": [
+        "Although we planned to meet in person, we held the review online.",
+        "We held the review online because we planned to meet in person.",
+        "We planned to meet in person, so we held the review online.",
+        "We planned to meet in person, but we held the review online."
+      ],
       "hint": "Although вводит факт, которому противопоставлено то, что произошло.",
       "explanation": "Although показывает контраст между первоначальным планом встретиться лично и итоговым решением.",
       "lesson": 1,
@@ -49,9 +76,20 @@
       "id": "b1.explain-reasons.build-because",
       "prompt": "Соберите предложение и объясните причину встречи онлайн.",
       "context": "Комната для обзора занята; команда встретилась онлайн.",
-      "answers": ["We met online because the room was busy."],
+      "answers": [
+        "We met online because the room was busy."
+      ],
       "options": [],
-      "tokens": ["We", "met", "online", "because", "the", "room", "was", "busy."],
+      "tokens": [
+        "We",
+        "met",
+        "online",
+        "because",
+        "the",
+        "room",
+        "was",
+        "busy."
+      ],
       "hint": "Because ставьте перед причиной.",
       "explanation": "Because связывает результат с причиной: мы встретились онлайн, потому что комната была занята.",
       "lesson": 1,
@@ -61,9 +99,20 @@
       "id": "b1.explain-reasons.build-so",
       "prompt": "Соберите предложение и назовите результат.",
       "context": "Комната для обзора занята; команда встретилась онлайн.",
-      "answers": ["The room was busy, so we met online."],
+      "answers": [
+        "The room was busy, so we met online."
+      ],
       "options": [],
-      "tokens": ["The", "room", "was", "busy,", "so", "we", "met", "online."],
+      "tokens": [
+        "The",
+        "room",
+        "was",
+        "busy,",
+        "so",
+        "we",
+        "met",
+        "online."
+      ],
       "hint": "So ставьте перед результатом.",
       "explanation": "So вводит следствие: комната была занята, поэтому мы встретились онлайн.",
       "lesson": 1,
@@ -73,7 +122,10 @@
       "id": "b1.explain-reasons.recall-because",
       "prompt": "Объясните по-английски, почему вы изменили план. Используйте because.",
       "context": "Вы собирались на прогулку в парке, но прогноз обещает дождь. Вы решили встретиться в кафе.",
-      "answers": ["We changed our plan because the forecast says rain.", "Because the forecast says rain, we changed our plan."],
+      "answers": [
+        "We changed our plan because the forecast says rain.",
+        "Because the forecast says rain, we changed our plan."
+      ],
       "options": [],
       "hint": "Назовите изменённый план, затем добавьте причину с because.",
       "explanation": "Because вводит причину изменения плана; порядок главной части и придаточной причины может меняться.",
@@ -84,7 +136,10 @@
       "id": "b1.explain-reasons.recall-although",
       "prompt": "Скажите по-английски, что вы всё же пошли в кафе пешком, несмотря на дождь.",
       "context": "Вы с другом собирались на прогулку; несмотря на дождь, решили дойти пешком до кафе.",
-      "answers": ["Although it was raining, we walked to the café.", "We walked to the café although it was raining."],
+      "answers": [
+        "Although it was raining, we walked to the café.",
+        "We walked to the café although it was raining."
+      ],
       "options": [],
       "hint": "Начните с Although и закончите тем, что произошло вопреки ожиданию.",
       "explanation": "Although вводит контраст: шёл дождь, но вы всё равно пошли пешком.",
@@ -95,12 +150,881 @@
       "id": "b1.explain-reasons.use-changed-decision",
       "prompt": "Объясните по-английски, почему вы изменили решение; назовите причину и результат.",
       "context": "Вы собирались отправить отчёт сегодня, но заметили, что итоговые цифры нужно ещё раз проверить. Вы решили отложить отправку до проверки.",
-      "answers": ["I changed the plan because the figures need another check.", "The figures need another check, so I changed the plan."],
+      "answers": [
+        "I changed the plan because the figures need another check.",
+        "The figures need another check, so I changed the plan."
+      ],
       "options": [],
       "hint": "Используйте because перед причиной или so перед результатом.",
       "explanation": "Оба ответа связывают причину изменения плана с результатом; because ставит причину после связки, а so — следствие.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.explain-reasons.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the heavy rain, we went for a walk.",
+      "answers": [
+        "Despite"
+      ],
+      "options": [
+        "So",
+        "Despite",
+        "Although",
+        "Because"
+      ],
+      "hint": "Перед существительным.",
+      "explanation": "Despite + существительное.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.explain-reasons.due-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The class is cancelled ___ snow. (Занятие отменили из-за снега. Начните с d.)",
+      "answers": [
+        "due to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: due…",
+      "explanation": "Due to — из-за. The class is cancelled due to snow.",
+      "vocabularyTerm": "due to",
+      "vocabularyMeaning": "из-за",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The delay was ___ a fault. (Задержка возникла из-за неисправности. Начните с d.)",
+        "hint": "Начало ответа: due…",
+        "explanation": "Due to — из-за. The delay was due to a fault."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.due-to"
+    },
+    {
+      "id": "b1.explain-reasons.therefore",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The shop was closed; ___, we went home. (Магазин был закрыт, поэтому мы пошли домой. Начните с t.)",
+      "answers": [
+        "therefore"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ther…",
+      "explanation": "Therefore — поэтому, следовательно. The shop was closed; therefore, we went home.",
+      "vocabularyTerm": "therefore",
+      "vocabularyMeaning": "поэтому, следовательно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He has no car. ___, he takes the bus. (У него нет машины. Поэтому он ездит на автобусе. Начните с t.)",
+        "hint": "Начало ответа: ther…",
+        "explanation": "Therefore — поэтому, следовательно. He has no car. therefore, he takes the bus."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.therefore"
+    },
+    {
+      "id": "b1.explain-reasons.that-is-why",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was too loud. ___ we left. (Было слишком шумно. Вот почему мы ушли. Начните с t.)",
+      "answers": [
+        "that is why"
+      ],
+      "options": [],
+      "hint": "Начало ответа: that…",
+      "explanation": "That is why — вот почему. It was too loud. that is why we left.",
+      "vocabularyTerm": "that is why",
+      "vocabularyMeaning": "вот почему",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I missed the train; ___ I am late. (Я опоздал на поезд, вот почему задержался. Начните с t.)",
+        "hint": "Начало ответа: that…",
+        "explanation": "That is why — вот почему. I missed the train; that is why I am late."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.that-is-why"
+    },
+    {
+      "id": "b1.explain-reasons.even-though",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ it was late, we finished. (Хотя было поздно, мы закончили. Начните с e.)",
+      "answers": [
+        "even though"
+      ],
+      "options": [],
+      "hint": "Начало ответа: even…",
+      "explanation": "Even though — хотя, несмотря на то что. even though it was late, we finished.",
+      "vocabularyTerm": "even though",
+      "vocabularyMeaning": "хотя, несмотря на то что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She came ___ she was tired. (Она пришла, хотя устала. Начните с e.)",
+        "hint": "Начало ответа: even…",
+        "explanation": "Even though — хотя, несмотря на то что. She came even though she was tired."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.even-though"
+    },
+    {
+      "id": "b1.explain-reasons.despite",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We walked ___ the rain. (Мы шли несмотря на дождь. Начните с d.)",
+      "answers": [
+        "despite"
+      ],
+      "options": [],
+      "hint": "Начало ответа: desp…",
+      "explanation": "Despite — несмотря на. We walked despite the rain.",
+      "vocabularyTerm": "despite",
+      "vocabularyMeaning": "несмотря на",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ the price, I bought it. (Несмотря на цену, я купил это. Начните с d.)",
+        "hint": "Начало ответа: desp…",
+        "explanation": "Despite — несмотря на. despite the price, I bought it."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.despite"
+    },
+    {
+      "id": "b1.explain-reasons.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы изменили план: поезд отменили».",
+      "answers": [
+        "We changed plans because the train was cancelled."
+      ],
+      "options": [],
+      "hint": "Начните с We changed.",
+      "explanation": "Because + придаточное.",
+      "tokens": [
+        "We",
+        "changed",
+        "plans",
+        "because",
+        "the",
+        "train",
+        "was",
+        "cancelled."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.explain-reasons.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We cancelled the trip ___ the storm.",
+      "answers": [
+        "because of"
+      ],
+      "options": [
+        "because of",
+        "because",
+        "so",
+        "although"
+      ],
+      "hint": "Причина — существительное.",
+      "explanation": "Because of + существительное.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.explain-reasons.cause",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What was the ___ of the delay? (Что стало причиной задержки?. Начните с c.)",
+      "answers": [
+        "cause"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cau…",
+      "explanation": "Cause — причина; вызывать. What was the cause of the delay?",
+      "vocabularyTerm": "cause",
+      "vocabularyMeaning": "причина; вызывать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Cold weather can ___ problems. (Холодная погода может вызвать проблемы. Начните с c.)",
+        "hint": "Начало ответа: cau…",
+        "explanation": "Cause — причина; вызывать. Cold weather can cause problems."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.cause"
+    },
+    {
+      "id": "b1.explain-reasons.result-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This change may ___ delays. (Это изменение может привести к задержкам. Начните с r.)",
+      "answers": [
+        "result in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: result…",
+      "explanation": "Result in — приводить к. This change may result in delays.",
+      "vocabularyTerm": "result in",
+      "vocabularyMeaning": "приводить к",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Errors can ___ extra work. (Ошибки могут привести к лишней работе. Начните с r.)",
+        "hint": "Начало ответа: result…",
+        "explanation": "Result in — приводить к. Errors can result in extra work."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.result-in"
+    },
+    {
+      "id": "b1.explain-reasons.change-of-plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___. (Планы изменились. Начните с c.)",
+      "answers": [
+        "change of plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: change…",
+      "explanation": "Change of plan — изменение планов. There is a change of plan.",
+      "vocabularyTerm": "change of plan",
+      "vocabularyMeaning": "изменение планов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Sorry for the sudden ___. (Извините за внезапное изменение планов. Начните с c.)",
+        "hint": "Начало ответа: change…",
+        "explanation": "Change of plan — изменение планов. Sorry for the sudden change of plan."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.change-of-plan"
+    },
+    {
+      "id": "b1.explain-reasons.explanation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank you for your ___. (Спасибо за объяснение. Начните с e.)",
+      "answers": [
+        "explanation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: expl…",
+      "explanation": "Explanation — объяснение. Thank you for your explanation.",
+      "vocabularyTerm": "explanation",
+      "vocabularyMeaning": "объяснение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there a simple ___? (Есть ли простое объяснение?. Начните с e.)",
+        "hint": "Начало ответа: expl…",
+        "explanation": "Explanation — объяснение. Is there a simple explanation?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.explanation"
+    },
+    {
+      "id": "b1.explain-reasons.make-sense",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your reason does ___. (Ваша причина понятна. Начните с m.)",
+      "answers": [
+        "make sense"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make sense — иметь смысл, быть понятным. Your reason does make sense.",
+      "vocabularyTerm": "make sense",
+      "vocabularyMeaning": "иметь смысл, быть понятным",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It did not ___ to wait. (Ждать не имело смысла. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make sense — иметь смысл, быть понятным. It did not make sense to wait."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.make-sense.2"
+    },
+    {
+      "id": "b1.explain-reasons.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Although it was cold, but we swam. Исправьте фразу.",
+      "answers": [
+        "Although it was cold, we swam"
+      ],
+      "options": [],
+      "hint": "Не добавляйте but после although.",
+      "explanation": "Нужен только один союз.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.explain-reasons.13",
+      "prompt": "Переведите на английский",
+      "context": "Я устал, поэтому ушёл домой.",
+      "answers": [
+        "I was tired, so I went home",
+        "I was tired so I went home"
+      ],
+      "options": [],
+      "hint": "So вводит следствие.",
+      "explanation": "I was tired, so I went home.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.explain-reasons.on-purpose",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not do it ___. (Я сделал это не нарочно. Начните с o.)",
+      "answers": [
+        "on purpose"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on pu…",
+      "explanation": "On purpose — нарочно, специально. I did not do it on purpose.",
+      "vocabularyTerm": "on purpose",
+      "vocabularyMeaning": "нарочно, специально",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She left early ___. (Она специально ушла пораньше. Начните с o.)",
+        "hint": "Начало ответа: on pu…",
+        "explanation": "On purpose — нарочно, специально. She left early on purpose."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.on-purpose"
+    },
+    {
+      "id": "b1.explain-reasons.for-this-reason",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we moved the meeting. (По этой причине мы перенесли встречу. Начните с f.)",
+      "answers": [
+        "for this reason"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For this reason — по этой причине. for this reason, we moved the meeting.",
+      "vocabularyTerm": "for this reason",
+      "vocabularyMeaning": "по этой причине",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The road is closed, and ___ the bus is late. (Дорога закрыта, и по этой причине автобус опаздывает. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For this reason — по этой причине. The road is closed, and for this reason the bus is late."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.for-this-reason"
+    },
+    {
+      "id": "b1.explain-reasons.instead-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We took a taxi ___ waiting. (Мы взяли такси вместо того, чтобы ждать. Начните с i.)",
+      "answers": [
+        "instead of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: instead…",
+      "explanation": "Instead of — вместо. We took a taxi instead of waiting.",
+      "vocabularyTerm": "instead of",
+      "vocabularyMeaning": "вместо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Choose tea ___ coffee. (Выберите чай вместо кофе. Начните с i.)",
+        "hint": "Начало ответа: instead…",
+        "explanation": "Instead of — вместо. Choose tea instead of coffee."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.instead-of"
+    },
+    {
+      "id": "b1.explain-reasons.change-your-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What made you ___? (Что заставило вас передумать?. Начните с c.)",
+      "answers": [
+        "change your mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: change…",
+      "explanation": "Change your mind — передумать. What made you change your mind?",
+      "vocabularyTerm": "change your mind",
+      "vocabularyMeaning": "передумать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I often ___ after sleep. (Я часто передумываю, когда высплюсь. Начните с c.)",
+        "hint": "Начало ответа: change…",
+        "explanation": "Change your mind — передумать. I often change your mind after sleep."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.change-your-mind.2"
+    },
+    {
+      "id": "b1.explain-reasons.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Message: I am sorry, I will not come on Friday. My sister is visiting from abroad, so I want to spend the evening with her.\n\nWhy will the writer not come? Answer with a short phrase.",
+      "answers": [
+        "the writer’s sister is visiting",
+        "their sister is visiting",
+        "my sister is visiting",
+        "a sister is visiting"
+      ],
+      "options": [],
+      "hint": "Найдите My sister.",
+      "explanation": "The writer’s sister is visiting from abroad.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.explain-reasons.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Вы передумали участвовать в поездке. Напишите другу 2–3 предложения. Рубрика: причина (because), следствие (so) и предложение замены.",
+      "answers": [
+        "I will not join the trip because I have to work on Saturday. So I cannot travel early, but we could meet on Sunday instead."
+      ],
+      "options": [],
+      "hint": "Начните с I will not join…",
+      "explanation": "Because вводит причину, so — следствие.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.explain-reasons.because-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We left ___ the rain. (Мы ушли из-за дождя. Начните с b.)",
+      "answers": [
+        "because of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: because…",
+      "explanation": "Because of — из-за. We left because of the rain.",
+      "vocabularyTerm": "because of",
+      "vocabularyMeaning": "из-за",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It closed ___ repairs. (Закрылось из-за ремонта. Начните с b.)",
+        "hint": "Начало ответа: because…",
+        "explanation": "Because of — из-за. It closed because of repairs."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.because-of"
+    },
+    {
+      "id": "b1.explain-reasons.owing-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ fog, flights stopped. (Из-за тумана рейсы отменили. Начните с o.)",
+      "answers": [
+        "owing to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: owing…",
+      "explanation": "Owing to — вследствие. owing to fog, flights stopped.",
+      "vocabularyTerm": "owing to",
+      "vocabularyMeaning": "вследствие",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ a fault, we are late. (Из-за неисправности мы опаздываем. Начните с o.)",
+        "hint": "Начало ответа: owing…",
+        "explanation": "Owing to — вследствие. owing to a fault, we are late."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.owing-to"
+    },
+    {
+      "id": "b1.explain-reasons.since",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ you are here, help me. (Раз уж вы здесь, помогите. Начните с s.)",
+      "answers": [
+        "since"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sin…",
+      "explanation": "Since — поскольку. since you are here, help me.",
+      "vocabularyTerm": "since",
+      "vocabularyMeaning": "поскольку",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ it is late, we will stop. (Поскольку поздно, остановимся. Начните с s.)",
+        "hint": "Начало ответа: sin…",
+        "explanation": "Since — поскольку. since it is late, we will stop."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.since"
+    },
+    {
+      "id": "b1.explain-reasons.hence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The road is closed, ___ the delay. (Дорога закрыта, отсюда задержка. Начните с h.)",
+      "answers": [
+        "hence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hen…",
+      "explanation": "Hence — отсюда, поэтому. The road is closed, hence the delay.",
+      "vocabularyTerm": "hence",
+      "vocabularyMeaning": "отсюда, поэтому",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Costs rose, ___ the new price. (Расходы выросли, отсюда новая цена. Начните с h.)",
+        "hint": "Начало ответа: hen…",
+        "explanation": "Hence — отсюда, поэтому. Costs rose, hence the new price."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.hence"
+    },
+    {
+      "id": "b1.explain-reasons.consequently",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The bus was late; ___, I missed the call. (Автобус опоздал, и я пропустил звонок. Начните с c.)",
+      "answers": [
+        "consequently"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cons…",
+      "explanation": "Consequently — следовательно. The bus was late; consequently, I missed the call.",
+      "vocabularyTerm": "consequently",
+      "vocabularyMeaning": "следовательно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___, prices rose. (Следовательно, цены выросли. Начните с c.)",
+        "hint": "Начало ответа: cons…",
+        "explanation": "Consequently — следовательно. consequently, prices rose."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.consequently.2"
+    },
+    {
+      "id": "b1.explain-reasons.so-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Speak slowly ___ I can follow. (Говорите медленно, чтобы я понял. Начните с s.)",
+      "answers": [
+        "so that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: so th…",
+      "explanation": "So that — чтобы. Speak slowly so that I can follow.",
+      "vocabularyTerm": "so that",
+      "vocabularyMeaning": "чтобы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I saved it ___ we can check. (Я сохранил, чтобы мы проверили. Начните с s.)",
+        "hint": "Начало ответа: so th…",
+        "explanation": "So that — чтобы. I saved it so that we can check."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.so-that"
+    },
+    {
+      "id": "b1.explain-reasons.in-order-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I left early ___ catch the train. (Я вышел рано, чтобы успеть на поезд. Начните с i.)",
+      "answers": [
+        "in order to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in or…",
+      "explanation": "In order to — для того чтобы. I left early in order to catch the train.",
+      "vocabularyTerm": "in order to",
+      "vocabularyMeaning": "для того чтобы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ save money, we walk. (Чтобы сэкономить, мы ходим пешком. Начните с i.)",
+        "hint": "Начало ответа: in or…",
+        "explanation": "In order to — для того чтобы. in order to save money, we walk."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-order-to"
+    },
+    {
+      "id": "b1.explain-reasons.the-reason-why",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is ___ I called. (Вот почему я позвонил. Начните с t.)",
+      "answers": [
+        "the reason why"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The reason why — причина, по которой. That is the reason why I called.",
+      "vocabularyTerm": "the reason why",
+      "vocabularyMeaning": "причина, по которой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I do not know ___. (Не знаю, по какой причине. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The reason why — причина, по которой. I do not know the reason why."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.the-reason-why"
+    },
+    {
+      "id": "b1.explain-reasons.thanks-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ your help, we finished. (Благодаря вашей помощи мы закончили. Начните с t.)",
+      "answers": [
+        "thanks to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: thanks…",
+      "explanation": "Thanks to — благодаря. thanks to your help, we finished.",
+      "vocabularyTerm": "thanks to",
+      "vocabularyMeaning": "благодаря",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ the map, we found it. (Благодаря карте нашли. Начните с t.)",
+        "hint": "Начало ответа: thanks…",
+        "explanation": "Thanks to — благодаря. thanks to the map, we found it."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.thanks-to"
+    },
+    {
+      "id": "b1.explain-reasons.leads-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Stress ___ mistakes. (Стресс приводит к ошибкам. Начните с l.)",
+      "answers": [
+        "leads to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leads…",
+      "explanation": "Leads to — приводит к. Stress leads to mistakes.",
+      "vocabularyTerm": "leads to",
+      "vocabularyMeaning": "приводит к",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This ___ delays. (Это ведёт к задержкам. Начните с l.)",
+        "hint": "Начало ответа: leads…",
+        "explanation": "Leads to — приводит к. This leads to delays."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.leads-to"
+    },
+    {
+      "id": "b1.explain-reasons.effect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was small. (Эффект был небольшим. Начните с e.)",
+      "answers": [
+        "effect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: eff…",
+      "explanation": "Effect — эффект, следствие. The effect was small.",
+      "vocabularyTerm": "effect",
+      "vocabularyMeaning": "эффект, следствие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Sleep has an ___ on mood. (Сон влияет на настроение. Начните с e.)",
+        "hint": "Начало ответа: eff…",
+        "explanation": "Effect — эффект, следствие. Sleep has an effect on mood."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.effect"
+    },
+    {
+      "id": "b1.explain-reasons.circumstances",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Under the ___, we will wait. (В этих обстоятельствах подождём. Начните с c.)",
+      "answers": [
+        "circumstances"
+      ],
+      "options": [],
+      "hint": "Начало ответа: circ…",
+      "explanation": "Circumstances — обстоятельства. Under the circumstances, we will wait.",
+      "vocabularyTerm": "circumstances",
+      "vocabularyMeaning": "обстоятельства",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ have changed. (Обстоятельства изменились. Начните с c.)",
+        "hint": "Начало ответа: circ…",
+        "explanation": "Circumstances — обстоятельства. The circumstances have changed."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.circumstances"
+    },
+    {
+      "id": "b1.explain-reasons.no-wonder",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ you are tired. (Неудивительно, что вы устали. Начните с n.)",
+      "answers": [
+        "no wonder"
+      ],
+      "options": [],
+      "hint": "Начало ответа: no wo…",
+      "explanation": "No wonder — неудивительно. no wonder you are tired.",
+      "vocabularyTerm": "no wonder",
+      "vocabularyMeaning": "неудивительно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ it failed. (Неудивительно, что не вышло. Начните с n.)",
+        "hint": "Начало ответа: no wo…",
+        "explanation": "No wonder — неудивительно. no wonder it failed."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.no-wonder.2"
+    },
+    {
+      "id": "b1.explain-reasons.blame",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the driver. (Не вините водителя. Начните с b.)",
+      "answers": [
+        "blame"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bla…",
+      "explanation": "Blame — винить. Do not blame the driver.",
+      "vocabularyTerm": "blame",
+      "vocabularyMeaning": "винить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We cannot ___ anyone. (Никого нельзя винить. Начните с b.)",
+        "hint": "Начало ответа: bla…",
+        "explanation": "Blame — винить. We cannot blame anyone."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.blame"
+    },
+    {
+      "id": "b1.explain-reasons.mix-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There was a ___ with dates. (Вышла путаница с датами. Начните с m.)",
+      "answers": [
+        "mix-up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mix…",
+      "explanation": "Mix-up — путаница. There was a mix-up with dates.",
+      "vocabularyTerm": "mix-up",
+      "vocabularyMeaning": "путаница",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Sorry for the ___. (Извините за путаницу. Начните с m.)",
+        "hint": "Начало ответа: mix…",
+        "explanation": "Mix-up — путаница. Sorry for the mix-up."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.mix-up"
+    },
+    {
+      "id": "b1.explain-reasons.accidentally",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ deleted it. (Я нечаянно это удалил. Начните с a.)",
+      "answers": [
+        "accidentally"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acci…",
+      "explanation": "Accidentally — случайно, нечаянно. I accidentally deleted it.",
+      "vocabularyTerm": "accidentally",
+      "vocabularyMeaning": "случайно, нечаянно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She ___ sent it twice. (Она случайно отправила дважды. Начните с a.)",
+        "hint": "Начало ответа: acci…",
+        "explanation": "Accidentally — случайно, нечаянно. She accidentally sent it twice."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.accidentally.2"
+    },
+    {
+      "id": "b1.explain-reasons.deliberately",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He did not do it ___. (Он сделал это не намеренно. Начните с d.)",
+      "answers": [
+        "deliberately"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deli…",
+      "explanation": "Deliberately — намеренно. He did not do it deliberately.",
+      "vocabularyTerm": "deliberately",
+      "vocabularyMeaning": "намеренно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Was it ___ hidden? (Это спрятали специально?. Начните с d.)",
+        "hint": "Начало ответа: deli…",
+        "explanation": "Deliberately — намеренно. Was it deliberately hidden?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.deliberately"
+    },
+    {
+      "id": "b1.explain-reasons.unexpectedly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The shop closed ___. (Магазин неожиданно закрылся. Начните с u.)",
+      "answers": [
+        "unexpectedly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unex…",
+      "explanation": "Unexpectedly — неожиданно. The shop closed unexpectedly.",
+      "vocabularyTerm": "unexpectedly",
+      "vocabularyMeaning": "неожиданно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___, he agreed. (Неожиданно он согласился. Начните с u.)",
+        "hint": "Начало ответа: unex…",
+        "explanation": "Unexpectedly — неожиданно. unexpectedly, he agreed."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.unexpectedly"
+    },
+    {
+      "id": "b1.explain-reasons.account-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the gap? (Можете объяснить разрыв?. Начните с a.)",
+      "answers": [
+        "account for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: account…",
+      "explanation": "Account for — объяснять (чем-то). Can you account for the gap?",
+      "vocabularyTerm": "account for",
+      "vocabularyMeaning": "объяснять (чем-то)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "This may ___ the delay. (Возможно, этим объясняется задержка. Начните с a.)",
+        "hint": "Начало ответа: account…",
+        "explanation": "Account for — объяснять (чем-то). This may account for the delay."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.account-for"
+    },
+    {
+      "id": "b1.explain-reasons.give-grounds",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ for the change? (Можете обосновать изменение?. Начните с g.)",
+      "answers": [
+        "give grounds"
+      ],
+      "options": [],
+      "hint": "Начало ответа: give…",
+      "explanation": "Give grounds — привести основания. Can you give grounds for the change?",
+      "vocabularyTerm": "give grounds",
+      "vocabularyMeaning": "привести основания",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They did not ___. (Оснований они не привели. Начните с g.)",
+        "hint": "Начало ответа: give…",
+        "explanation": "Give grounds — привести основания. They did not give grounds."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.give-grounds"
     }
   ]
 }

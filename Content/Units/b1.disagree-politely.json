@@ -6,18 +6,31 @@
   "goal": "Вежливо выразить несогласие и кратко объяснить свою позицию.",
   "rule": "Смягчите несогласие, сначала признав мысль собеседника: I see your point, but... — Я понимаю вашу точку зрения, но... Затем назовите свою позицию и причину. I'm not sure (that)... — Я не уверен, что... — звучит мягче, чем прямое You're wrong. Выберите выражение, которое подходит к смыслу и регистру ситуации.\n\nI see your point, but keeping the tests will help us find regressions. — Я понимаю вашу точку зрения, но тесты помогут нам находить регрессии.\nI'm not sure that's the best approach. — Не уверен, что это лучший подход.",
   "canDo": [
-    "Я могу вежливо не согласиться и кратко объяснить свою позицию в рабочей и повседневной ситуации."
+    "Я могу вежливо не согласиться и кратко объяснить свою позицию в рабочей и повседневной ситуации.",
+    "Вспоминать и применять выражения: see your point, see it differently, not quite.",
+    "Вспоминать и применять выражения: on the other hand, tend to agree, partly.",
+    "Вспоминать и применять выражения: open to, common ground, respectfully.",
+    "Вспоминать и применять выражения: I take your point, I am not so sure, to be honest.",
+    "Вспоминать и применять выражения: see the other side, shared view, agree to differ.",
+    "Вспоминать и применять выражения: fair enough, on the whole, up to a point."
   ],
   "modelPhrase": "I see your point, but I'm not sure that's the best approach.",
   "theme": "work",
-  "status": "validated",
+  "status": "draft",
   "exercises": [
     {
       "id": "b1.disagree-politely.recognise-polite-disagreement",
       "prompt": "Выберите вежливый ответ, который признаёт мысль собеседника, но не соглашается с его предложением.",
       "context": "На code review коллега предлагает удалить автоматические проверки ради экономии времени. Вы считаете, что тесты помогут находить регрессии.",
-      "answers": ["I see your point, but keeping the tests will help us find regressions."],
-      "options": ["I see your point, but keeping the tests will help us find regressions.", "You're wrong, and this suggestion makes no sense.", "I agree; let's remove all the tests.", "I see your point, so I will remove the tests."],
+      "answers": [
+        "I see your point, but keeping the tests will help us find regressions."
+      ],
+      "options": [
+        "I see your point, but keeping the tests will help us find regressions.",
+        "You're wrong, and this suggestion makes no sense.",
+        "I agree; let's remove all the tests.",
+        "I see your point, so I will remove the tests."
+      ],
       "hint": "Ищите ответ, который признаёт мнение коллеги и затем ясно объясняет другую позицию.",
       "explanation": "I see your point, but... признаёт точку зрения собеседника и вводит мягкое несогласие. You're wrong звучит резко, а I agree выражает согласие.",
       "lesson": 1,
@@ -27,8 +40,15 @@
       "id": "b1.disagree-politely.recognise-softened-doubt",
       "prompt": "Выберите фразу, которая мягко выражает другое мнение о выборе транспорта.",
       "context": "Друг предлагает ехать на машине, а вы считаете, что автобус быстрее.",
-      "answers": ["I'm not sure the car is the best option; the bus is quicker."],
-      "options": ["I'm not sure the car is the best option; the bus is quicker.", "I don't know where the bus stop is.", "The car is definitely the best option.", "You should have taken the bus yesterday."],
+      "answers": [
+        "I'm not sure the car is the best option; the bus is quicker."
+      ],
+      "options": [
+        "I'm not sure the car is the best option; the bus is quicker.",
+        "I don't know where the bus stop is.",
+        "The car is definitely the best option.",
+        "You should have taken the bus yesterday."
+      ],
       "hint": "I'm not sure + предложение может смягчить несогласие; проверьте, что фраза выражает именно другую точку зрения.",
       "explanation": "I'm not sure the car is the best option мягко выражает сомнение в предложении; продолжение объясняет предпочтение автобуса.",
       "lesson": 1,
@@ -38,9 +58,20 @@
       "id": "b1.disagree-politely.build-acknowledge-and-disagree",
       "prompt": "Соберите фразу: «Я понимаю вашу точку зрения, но тесты находят регрессии».",
       "context": "Обсуждение изменения в коде.",
-      "answers": ["I see your point, but tests catch regressions."],
+      "answers": [
+        "I see your point, but tests catch regressions."
+      ],
       "options": [],
-      "tokens": ["I", "see", "your", "point,", "but", "tests", "catch", "regressions."],
+      "tokens": [
+        "I",
+        "see",
+        "your",
+        "point,",
+        "but",
+        "tests",
+        "catch",
+        "regressions."
+      ],
       "hint": "После признания чужой точки зрения используйте but, чтобы обозначить контраст.",
       "explanation": "I see your point признаёт мнение коллеги; but вводит вашу отличающуюся позицию и причину.",
       "lesson": 1,
@@ -50,9 +81,19 @@
       "id": "b1.disagree-politely.build-softened-doubt",
       "prompt": "Соберите фразу: «Не уверен, что это лучший план».",
       "context": "Вы выбираете план на вечер с другом.",
-      "answers": ["I'm not sure that's the best plan."],
+      "answers": [
+        "I'm not sure that's the best plan."
+      ],
       "options": [],
-      "tokens": ["I'm", "not", "sure", "that's", "the", "best", "plan."],
+      "tokens": [
+        "I'm",
+        "not",
+        "sure",
+        "that's",
+        "the",
+        "best",
+        "plan."
+      ],
       "hint": "После I'm not sure добавьте предложение, которое сообщает вашу оценку варианта.",
       "explanation": "I'm not sure that... смягчает несогласие; that часто опускается перед придаточным.",
       "lesson": 1,
@@ -62,7 +103,10 @@
       "id": "b1.disagree-politely.recall-code-review",
       "prompt": "Вежливо не согласитесь с идеей убрать тесты и кратко объясните почему.",
       "context": "На code review коллега предлагает удалить проверки, чтобы быстрее закончить работу; вы хотите сохранить тесты для поиска регрессий.",
-      "answers": ["I see your point, but we need these tests to catch regressions.", "I understand why you want to remove them, but they help us catch regressions."],
+      "answers": [
+        "I see your point, but we need these tests to catch regressions.",
+        "I understand why you want to remove them, but they help us catch regressions."
+      ],
       "options": [],
       "hint": "Сначала признайте понятную причину коллеги, затем назовите пользу тестов.",
       "explanation": "Оба ответа вежливо признают причину предложения и объясняют несогласие. Второй — уместный парафраз, поэтому он принимается как отдельный authored answer.",
@@ -73,7 +117,11 @@
       "id": "b1.disagree-politely.recall-transport-choice",
       "prompt": "Вежливо объясните, почему вы предпочитаете автобус предложенной машине.",
       "context": "Друг предлагает ехать на машине, но сейчас автобус быстрее.",
-      "answers": ["I'm not sure the car is the best option; the bus is quicker.", "I see your point, but the bus will get us there faster.", "I am not sure the car is the best option; the bus is quicker."],
+      "answers": [
+        "I'm not sure the car is the best option; the bus is quicker.",
+        "I see your point, but the bus will get us there faster.",
+        "I am not sure the car is the best option; the bus is quicker."
+      ],
       "options": [],
       "hint": "Можно выразить сомнение в предложении или признать точку зрения и назвать причину предпочтения автобуса.",
       "explanation": "Оба ответа вежливо выражают несогласие и сохраняют причину выбора; они используют разные, но подходящие формулировки.",
@@ -84,7 +132,10 @@
       "id": "b1.disagree-politely.use-work-review",
       "prompt": "Ответьте на code review: не соглашайтесь с удалением проверок, сохраняя доброжелательный тон и предлагая разумный компромисс.",
       "context": "Команда торопится выпустить обновление, и коллега предлагает удалить все проверки входа. Вы хотите сохранить важные проверки и при необходимости убрать только дублирующие.",
-      "answers": ["I see your point about the deadline, but we should keep the tests for the sign-in flow and remove only the duplicates.", "I understand the time concern, but removing those checks could let a sign-in bug through; we can trim the redundant tests instead."],
+      "answers": [
+        "I see your point about the deadline, but we should keep the tests for the sign-in flow and remove only the duplicates.",
+        "I understand the time concern, but removing those checks could let a sign-in bug through; we can trim the redundant tests instead."
+      ],
       "options": [],
       "hint": "Признайте ограничение по времени, затем спокойно объясните риск и предложите компромисс.",
       "explanation": "Оба ответа показывают уважение к коллеге, ясно не соглашаются с полным удалением тестов и предлагают сохранить важные проверки.",
@@ -95,12 +146,882 @@
       "id": "b1.disagree-politely.use-everyday-choice",
       "prompt": "Вежливо возразите соседу, который предлагает купить новый стол: вы считаете, что старый можно починить.",
       "context": "Вы вместе обустраиваете квартиру; сосед хочет заменить стол, а вы предлагаете сначала попробовать небольшой ремонт.",
-      "answers": ["I see your point, but repairing the desk should cost less.", "I'm not sure we need a new desk; a small repair may be enough.", "I am not sure we need a new desk; a small repair may be enough."],
+      "answers": [
+        "I see your point, but repairing the desk should cost less.",
+        "I'm not sure we need a new desk; a small repair may be enough.",
+        "I am not sure we need a new desk; a small repair may be enough."
+      ],
       "options": [],
       "hint": "Признайте точку зрения соседа или мягко выразите сомнение, затем назовите причину.",
       "explanation": "Оба ответа остаются вежливыми, передают несогласие и объясняют более экономичную альтернативу.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.disagree-politely.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I see your point, ___ I think we need more time.",
+      "answers": [
+        "but"
+      ],
+      "options": [
+        "so",
+        "because",
+        "if",
+        "but"
+      ],
+      "hint": "Противопоставление.",
+      "explanation": "I see your point, but…",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.disagree-politely.see-your-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___, but I am not sure. (Я понимаю вашу мысль, но не уверен. Начните с s.)",
+      "answers": [
+        "see your point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see…",
+      "explanation": "See your point — понимать вашу мысль. I see your point, but I am not sure.",
+      "vocabularyTerm": "see your point",
+      "vocabularyMeaning": "понимать вашу мысль",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I can ___ about the cost. (Я понимаю, что вы говорите о цене. Начните с s.)",
+        "hint": "Начало ответа: see…",
+        "explanation": "See your point — понимать вашу мысль. I can see your point about the cost."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.see-your-point"
+    },
+    {
+      "id": "b1.disagree-politely.see-it-differently",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ on this. (Я смотрю на это иначе. Начните с s.)",
+      "answers": [
+        "see it differently"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see…",
+      "explanation": "See it differently — смотреть иначе. I see it differently on this.",
+      "vocabularyTerm": "see it differently",
+      "vocabularyMeaning": "смотреть иначе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Some people ___. (Некоторые смотрят иначе. Начните с s.)",
+        "hint": "Начало ответа: see…",
+        "explanation": "See it differently — смотреть иначе. Some people see it differently."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.see-it-differently"
+    },
+    {
+      "id": "b1.disagree-politely.not-quite",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is ___ right. (Это не совсем верно. Начните с n.)",
+      "answers": [
+        "not quite"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not quite — не совсем. That is not quite right.",
+      "vocabularyTerm": "not quite",
+      "vocabularyMeaning": "не совсем",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I ___ agree. (Я не совсем согласен. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not quite — не совсем. I not quite agree."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.not-quite"
+    },
+    {
+      "id": "b1.disagree-politely.with-respect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I disagree. (При всём уважении, я не согласен. Начните с w.)",
+      "answers": [
+        "with respect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With respect — при всём уважении. with respect, I disagree.",
+      "vocabularyTerm": "with respect",
+      "vocabularyMeaning": "при всём уважении",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the data says otherwise. (При всём уважении, данные говорят обратное. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With respect — при всём уважении. with respect, the data says otherwise."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.with-respect"
+    },
+    {
+      "id": "b1.disagree-politely.actually",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the meeting is on Friday. (На самом деле встреча в пятницу. Начните с a.)",
+      "answers": [
+        "actually"
+      ],
+      "options": [],
+      "hint": "Начало ответа: actu…",
+      "explanation": "Actually — на самом деле. actually, the meeting is on Friday.",
+      "vocabularyTerm": "actually",
+      "vocabularyMeaning": "на самом деле",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I ___ think it is fine. (Вообще-то я думаю, что всё нормально. Начните с a.)",
+        "hint": "Начало ответа: actu…",
+        "explanation": "Actually — на самом деле. I actually think it is fine."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.actually"
+    },
+    {
+      "id": "b1.disagree-politely.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Понимаю вас, но сомневаюсь».",
+      "answers": [
+        "I see your point, but I doubt it."
+      ],
+      "options": [],
+      "hint": "Начните с I see your point.",
+      "explanation": "Сначала признаётся мысль собеседника.",
+      "tokens": [
+        "I",
+        "see",
+        "your",
+        "point,",
+        "but",
+        "I",
+        "doubt",
+        "it."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.disagree-politely.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am not sure ___ that works.",
+      "answers": [
+        "that"
+      ],
+      "options": [
+        "how that",
+        "which",
+        "that",
+        "what"
+      ],
+      "hint": "I am not sure that…",
+      "explanation": "Not sure that + предложение.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.disagree-politely.on-the-other-hand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is cheap. ___, it is slow. (Это дёшево. С другой стороны, медленно. Начните с o.)",
+      "answers": [
+        "on the other hand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the other hand — с другой стороны. It is cheap. on the other hand, it is slow.",
+      "vocabularyTerm": "on the other hand",
+      "vocabularyMeaning": "с другой стороны",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, waiting has some risks. (С другой стороны, ожидание рискованно. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the other hand — с другой стороны. on the other hand, waiting has some risks."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.on-the-other-hand"
+    },
+    {
+      "id": "b1.disagree-politely.tend-to-agree",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ with Anna. (Я скорее согласен с Анной. Начните с t.)",
+      "answers": [
+        "tend to agree"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tend…",
+      "explanation": "Tend to agree — скорее согласен. I tend to agree with Anna.",
+      "vocabularyTerm": "tend to agree",
+      "vocabularyMeaning": "скорее согласен",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Most people ___ on this. (Большинство с этим скорее соглашаются. Начните с t.)",
+        "hint": "Начало ответа: tend…",
+        "explanation": "Tend to agree — скорее согласен. Most people tend to agree on this."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.tend-to-agree"
+    },
+    {
+      "id": "b1.disagree-politely.partly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ agree. (Отчасти согласен. Начните с p.)",
+      "answers": [
+        "partly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: par…",
+      "explanation": "Partly — отчасти. I partly agree.",
+      "vocabularyTerm": "partly",
+      "vocabularyMeaning": "отчасти",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That is ___ true. (Это отчасти верно. Начните с p.)",
+        "hint": "Начало ответа: par…",
+        "explanation": "Partly — отчасти. That is partly true."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.partly"
+    },
+    {
+      "id": "b1.disagree-politely.sceptical",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am a bit ___ about that. (У меня есть некоторый скепсис. Начните с s.)",
+      "answers": [
+        "sceptical"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scep…",
+      "explanation": "Sceptical — скептически настроенный. I am a bit sceptical about that.",
+      "vocabularyTerm": "sceptical",
+      "vocabularyMeaning": "скептически настроенный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Many users are ___. (Многие пользователи настроены скептически. Начните с s.)",
+        "hint": "Начало ответа: scep…",
+        "explanation": "Sceptical — скептически настроенный. Many users are sceptical."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.sceptical"
+    },
+    {
+      "id": "b1.disagree-politely.counter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ that with an example? (Можно возразить на это примером?. Начните с c.)",
+      "answers": [
+        "counter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: coun…",
+      "explanation": "Counter — возразить, противопоставить. Can I counter that with an example?",
+      "vocabularyTerm": "counter",
+      "vocabularyMeaning": "возразить, противопоставить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He tried to ___ my point. (Он пытался оспорить мой довод. Начните с c.)",
+        "hint": "Начало ответа: coun…",
+        "explanation": "Counter — возразить, противопоставить. He tried to counter my point."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.counter"
+    },
+    {
+      "id": "b1.disagree-politely.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I am not agree with this. Исправьте фразу.",
+      "answers": [
+        "I do not agree with this",
+        "I don’t agree with this"
+      ],
+      "options": [],
+      "hint": "Agree — глагол.",
+      "explanation": "Do not agree.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.disagree-politely.13",
+      "prompt": "Переведите на английский",
+      "context": "Возможно, но я смотрю на это иначе.",
+      "answers": [
+        "Maybe, but I see it differently",
+        "Perhaps, but I see it differently",
+        "Maybe but I see it differently",
+        "Perhaps but I see it differently"
+      ],
+      "options": [],
+      "hint": "See it differently.",
+      "explanation": "Maybe, but I see it differently.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.disagree-politely.open-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ other ideas. (Я открыт к другим идеям. Начните с o.)",
+      "answers": [
+        "open to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open to — открытый к. I am open to other ideas.",
+      "vocabularyTerm": "open to",
+      "vocabularyMeaning": "открытый к",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ a change? (Вы готовы к изменениям?. Начните с o.)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open to — открытый к. Are you open to a change?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.open-to"
+    },
+    {
+      "id": "b1.disagree-politely.common-ground",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us find some ___. (Давайте найдём общую позицию. Начните с c.)",
+      "answers": [
+        "common ground"
+      ],
+      "options": [],
+      "hint": "Начало ответа: common…",
+      "explanation": "Common ground — общая позиция. Let us find some common ground.",
+      "vocabularyTerm": "common ground",
+      "vocabularyMeaning": "общая позиция",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We have ___ on safety. (По безопасности мы сходимся. Начните с c.)",
+        "hint": "Начало ответа: common…",
+        "explanation": "Common ground — общая позиция. We have common ground on safety."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.common-ground"
+    },
+    {
+      "id": "b1.disagree-politely.respectfully",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please disagree ___. (Возражайте, пожалуйста, уважительно. Начните с r.)",
+      "answers": [
+        "respectfully"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resp…",
+      "explanation": "Respectfully — уважительно. Please disagree respectfully.",
+      "vocabularyTerm": "respectfully",
+      "vocabularyMeaning": "уважительно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He ___ declined. (Он вежливо отказался. Начните с r.)",
+        "hint": "Начало ответа: resp…",
+        "explanation": "Respectfully — уважительно. He respectfully declined."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.respectfully"
+    },
+    {
+      "id": "b1.disagree-politely.consider",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Have you ___ the train? (Вы рассматривали поезд?. Начните с c.)",
+      "answers": [
+        "consider"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cons…",
+      "explanation": "Consider — рассмотреть, обдумать. Have you consider the train?",
+      "vocabularyTerm": "consider",
+      "vocabularyMeaning": "рассмотреть, обдумать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ this option. (Рассмотрите, пожалуйста, этот вариант. Начните с c.)",
+        "hint": "Начало ответа: cons…",
+        "explanation": "Consider — рассмотреть, обдумать. Please consider this option."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.consider.2"
+    },
+    {
+      "id": "b1.disagree-politely.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Chat: Sara thinks the workshop should be on Monday. Ivan says, “I see your point, but many people work late on Mondays. Could we try Wednesday?”\n\nWhich day does Ivan suggest? Answer with one word.",
+      "answers": [
+        "Wednesday"
+      ],
+      "options": [],
+      "hint": "Найдите Could we try.",
+      "explanation": "Could we try Wednesday?",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.disagree-politely.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега предлагает провести все встречи утром. Вежливо возразите в 2–3 предложениях. Рубрика: признайте мысль, назовите свою позицию и причину.",
+      "answers": [
+        "I see your point, but I am not sure mornings are best. Some people start later, so could we try afternoons too?"
+      ],
+      "options": [],
+      "hint": "Начните с I see your point, but…",
+      "explanation": "Признание мысли и причина смягчают несогласие.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.disagree-politely.i-take-your-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, but I disagree. (Понимаю вас, но не согласен. Начните с i.)",
+      "answers": [
+        "I take your point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I ta…",
+      "explanation": "I take your point — я вас понимаю. I take your point, but I disagree.",
+      "vocabularyTerm": "I take your point",
+      "vocabularyMeaning": "я вас понимаю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___. Still, it is costly. (Понимаю. Но это дорого. Начните с i.)",
+        "hint": "Начало ответа: I ta…",
+        "explanation": "I take your point — я вас понимаю. I take your point. Still, it is costly."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.i-take-your-point"
+    },
+    {
+      "id": "b1.disagree-politely.i-am-not-so-sure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ about that. (Не так уж я в этом уверен. Начните с i.)",
+      "answers": [
+        "I am not so sure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I am…",
+      "explanation": "I am not so sure — я не так уверен. I am not so sure about that.",
+      "vocabularyTerm": "I am not so sure",
+      "vocabularyMeaning": "я не так уверен",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ it will help. (Не уверен, что это поможет. Начните с i.)",
+        "hint": "Начало ответа: I am…",
+        "explanation": "I am not so sure — я не так уверен. I am not so sure it will help."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.i-am-not-so-sure"
+    },
+    {
+      "id": "b1.disagree-politely.to-be-honest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I would not buy it. (Честно говоря, я бы не купил. Начните с t.)",
+      "answers": [
+        "to be honest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to be…",
+      "explanation": "To be honest — если честно. to be honest, I would not buy it.",
+      "vocabularyTerm": "to be honest",
+      "vocabularyMeaning": "если честно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, I prefer the first plan. (Если честно, мне ближе первый план. Начните с t.)",
+        "hint": "Начало ответа: to be…",
+        "explanation": "To be honest — если честно. to be honest, I prefer the first plan."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.to-be-honest.2"
+    },
+    {
+      "id": "b1.disagree-politely.with-all-due-respect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, that is not right. (При всём уважении, это не так. Начните с w.)",
+      "answers": [
+        "with all due respect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With all due respect — при всём уважении. with all due respect, that is not right.",
+      "vocabularyTerm": "with all due respect",
+      "vocabularyMeaning": "при всём уважении",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, I cannot agree. (При всём уважении, не согласен. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With all due respect — при всём уважении. with all due respect, I cannot agree."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.with-all-due-respect"
+    },
+    {
+      "id": "b1.disagree-politely.that-may-be-true",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, but it costs more. (Возможно, но это дороже. Начните с t.)",
+      "answers": [
+        "that may be true"
+      ],
+      "options": [],
+      "hint": "Начало ответа: that…",
+      "explanation": "That may be true — возможно, это так. that may be true, but it costs more.",
+      "vocabularyTerm": "that may be true",
+      "vocabularyMeaning": "возможно, это так",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___. However, we are late. (Может и так. Но мы опаздываем. Начните с t.)",
+        "hint": "Начало ответа: that…",
+        "explanation": "That may be true — возможно, это так. that may be true. However, we are late."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.that-may-be-true"
+    },
+    {
+      "id": "b1.disagree-politely.i-beg-to-differ",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___. (Позволю себе не согласиться. Начните с i.)",
+      "answers": [
+        "I beg to differ"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I be…",
+      "explanation": "I beg to differ — позволю себе не согласиться. I beg to differ.",
+      "vocabularyTerm": "I beg to differ",
+      "vocabularyMeaning": "позволю себе не согласиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "On this point, ___. (Тут я не соглашусь. Начните с i.)",
+        "hint": "Начало ответа: I be…",
+        "explanation": "I beg to differ — позволю себе не согласиться. On this point, I beg to differ."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.i-beg-to-differ"
+    },
+    {
+      "id": "b1.disagree-politely.have-reservations",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ about it. (У меня есть оговорки. Начните с h.)",
+      "answers": [
+        "have reservations"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have reservations — иметь оговорки. I have reservations about it.",
+      "vocabularyTerm": "have reservations",
+      "vocabularyMeaning": "иметь оговорки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ___ about the date. (У нас сомнения насчёт даты. Начните с h.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have reservations — иметь оговорки. We have reservations about the date."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.have-reservations"
+    },
+    {
+      "id": "b1.disagree-politely.see-the-other-side",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Try to ___. (Попробуйте увидеть другую сторону. Начните с s.)",
+      "answers": [
+        "see the other side"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see…",
+      "explanation": "See the other side — увидеть другую сторону. Try to see the other side.",
+      "vocabularyTerm": "see the other side",
+      "vocabularyMeaning": "увидеть другую сторону",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I can ___. (Я понимаю и другую точку зрения. Начните с s.)",
+        "hint": "Начало ответа: see…",
+        "explanation": "See the other side — увидеть другую сторону. I can see the other side."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.see-the-other-side"
+    },
+    {
+      "id": "b1.disagree-politely.shared-view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us find a ___. (Найдём общую позицию. Начните с s.)",
+      "answers": [
+        "shared view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shared…",
+      "explanation": "Shared view — общая позиция. Let us find a shared view.",
+      "vocabularyTerm": "shared view",
+      "vocabularyMeaning": "общая позиция",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We have a ___ on cost. (По расходам мы согласны. Начните с s.)",
+        "hint": "Начало ответа: shared…",
+        "explanation": "Shared view — общая позиция. We have a shared view on cost."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.shared-view"
+    },
+    {
+      "id": "b1.disagree-politely.agree-to-differ",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Останемся при своих мнениях. Начните с a.)",
+      "answers": [
+        "agree to differ"
+      ],
+      "options": [],
+      "hint": "Начало ответа: agree…",
+      "explanation": "Agree to differ — остаться при своём. Let us agree to differ.",
+      "vocabularyTerm": "agree to differ",
+      "vocabularyMeaning": "остаться при своём",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We decided to ___. (Мы решили не спорить. Начните с a.)",
+        "hint": "Начало ответа: agree…",
+        "explanation": "Agree to differ — остаться при своём. We decided to agree to differ."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.agree-to-differ"
+    },
+    {
+      "id": "b1.disagree-politely.open-to-other-views",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___. (Я открыт к другим мнениям. Начните с o.)",
+      "answers": [
+        "open to other views"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open to other views — открытый к другим мнениям. I am open to other views.",
+      "vocabularyTerm": "open to other views",
+      "vocabularyMeaning": "открытый к другим мнениям",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___? (Вы готовы выслушать другие взгляды?. Начните с o.)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open to other views — открытый к другим мнениям. Are you open to other views?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.open-to-other-views"
+    },
+    {
+      "id": "b1.disagree-politely.heated",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The talk got ___. (Разговор стал горячим. Начните с h.)",
+      "answers": [
+        "heated"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hea…",
+      "explanation": "Heated — горячий (спор). The talk got heated.",
+      "vocabularyTerm": "heated",
+      "vocabularyMeaning": "горячий (спор)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Avoid a ___ argument. (Избегайте горячих споров. Начните с h.)",
+        "hint": "Начало ответа: hea…",
+        "explanation": "Heated — горячий (спор). Avoid a heated argument."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.heated"
+    },
+    {
+      "id": "b1.disagree-politely.calm-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Давайте успокоимся. Начните с c.)",
+      "answers": [
+        "calm down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: calm…",
+      "explanation": "Calm down — успокоиться. Let us calm down.",
+      "vocabularyTerm": "calm down",
+      "vocabularyMeaning": "успокоиться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ and talk. (Успокойтесь и поговорим. Начните с c.)",
+        "hint": "Начало ответа: calm…",
+        "explanation": "Calm down — успокоиться. Please calm down and talk."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.calm-down"
+    },
+    {
+      "id": "b1.disagree-politely.interrupt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sorry to ___. (Простите, что перебиваю. Начните с i.)",
+      "answers": [
+        "interrupt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Interrupt — перебивать. Sorry to interrupt.",
+      "vocabularyTerm": "interrupt",
+      "vocabularyMeaning": "перебивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ me. (Не перебивайте меня. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Interrupt — перебивать. Do not interrupt me."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.interrupt.2"
+    },
+    {
+      "id": "b1.disagree-politely.fair-enough",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we will try it. (Что ж, попробуем. Начните с f.)",
+      "answers": [
+        "fair enough"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fair…",
+      "explanation": "Fair enough — что ж, справедливо. fair enough, we will try it.",
+      "vocabularyTerm": "fair enough",
+      "vocabularyMeaning": "что ж, справедливо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___. You know best. (Ладно. Вам виднее. Начните с f.)",
+        "hint": "Начало ответа: fair…",
+        "explanation": "Fair enough — что ж, справедливо. fair enough. You know best."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.fair-enough"
+    },
+    {
+      "id": "b1.disagree-politely.on-the-whole",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I agree. (В целом я согласен. Начните с o.)",
+      "answers": [
+        "on the whole"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the whole — в целом. on the whole, I agree.",
+      "vocabularyTerm": "on the whole",
+      "vocabularyMeaning": "в целом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The idea is good ___. (В целом идея хороша. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the whole — в целом. The idea is good on the whole."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.on-the-whole.2"
+    },
+    {
+      "id": "b1.disagree-politely.up-to-a-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I agree ___. (Согласен отчасти. Начните с u.)",
+      "answers": [
+        "up to a point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: up to…",
+      "explanation": "Up to a point — до некоторой степени. I agree up to a point.",
+      "vocabularyTerm": "up to a point",
+      "vocabularyMeaning": "до некоторой степени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That is true ___. (Это верно лишь отчасти. Начните с u.)",
+        "hint": "Начало ответа: up to…",
+        "explanation": "Up to a point — до некоторой степени. That is true up to a point."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.up-to-a-point"
+    },
+    {
+      "id": "b1.disagree-politely.politely",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please answer ___. (Отвечайте вежливо. Начните с p.)",
+      "answers": [
+        "politely"
+      ],
+      "options": [],
+      "hint": "Начало ответа: poli…",
+      "explanation": "Politely — вежливо. Please answer politely.",
+      "vocabularyTerm": "politely",
+      "vocabularyMeaning": "вежливо",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I ___ disagree. (Позвольте вежливо не согласиться. Начните с p.)",
+        "hint": "Начало ответа: poli…",
+        "explanation": "Politely — вежливо. I politely disagree."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.politely"
+    },
+    {
+      "id": "b1.disagree-politely.suggest-instead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "May I ___ a test? (Можно вместо этого предложить тест?. Начните с s.)",
+      "answers": [
+        "suggest instead"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suggest…",
+      "explanation": "Suggest instead — предложить взамен. May I suggest instead a test?",
+      "vocabularyTerm": "suggest instead",
+      "vocabularyMeaning": "предложить взамен",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What would you ___? (Что вы предложите взамен?. Начните с s.)",
+        "hint": "Начало ответа: suggest…",
+        "explanation": "Suggest instead — предложить взамен. What would you suggest instead?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.suggest-instead"
+    },
+    {
+      "id": "b1.disagree-politely.misjudge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We may ___ the risk. (Можем неверно оценить риск. Начните с m.)",
+      "answers": [
+        "misjudge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: misj…",
+      "explanation": "Misjudge — неверно оценить. We may misjudge the risk.",
+      "vocabularyTerm": "misjudge",
+      "vocabularyMeaning": "неверно оценить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ them. (Не судите о них неверно. Начните с m.)",
+        "hint": "Начало ответа: misj…",
+        "explanation": "Misjudge — неверно оценить. Do not misjudge them."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.misjudge"
     }
   ]
 }

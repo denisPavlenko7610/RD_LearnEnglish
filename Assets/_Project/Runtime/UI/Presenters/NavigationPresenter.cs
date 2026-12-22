@@ -16,8 +16,8 @@ namespace LearnEnglish
 			_view.B(EverydayUi.todayDetailsButton).clicked += ToggleTodayDetails;
 			UpdateTodayDetailsButton();
 
-			string[] targets = { EverydayView.MainNavToday, EverydayView.MainNavPractice, EverydayView.MainNavWords,
-			EverydayView.MainNavProgress };
+			string[] targets = { EverydayView.MainNavToday, EverydayView.MainNavPractice,
+				EverydayView.MainNavProgress };
 			foreach (string target in targets)
 			{
 				_view.B(target).text = _view.T(target);
@@ -42,20 +42,12 @@ namespace LearnEnglish
 				case EverydayView.MainNavToday:
 				case EverydayView.MainNavPractice:
 					_view.HomeNavigationTarget = target;
+					_view.PracticePresenter.ShowTopic(false);
 					if (_view.E(EverydayUi.homeScreen).ClassListContains(EverydayView.Hidden))
 						_view.ShowHome();
 
 					SetMainNavigationSelection(target);
 					ShowHomeTarget();
-					break;
-				case EverydayView.MainNavWords:
-					if (_view.PersonalVocabularyPresenter.PersonalVocabularyOpen)
-					{
-						SetMainNavigationSelection(target);
-						return;
-					}
-
-					_view.PersonalVocabularyPresenter.OpenPersonalVocabulary();
 					break;
 				case EverydayView.MainNavProgress:
 					if (_view.ProgressPresenter.ProgressOpen)
@@ -72,6 +64,7 @@ namespace LearnEnglish
 		internal void NavigateToPractice()
 		{
 			_view.HomeNavigationTarget = EverydayView.MainNavPractice;
+			_view.PracticePresenter.ShowTopic(false);
 			SetMainNavigationSelection(EverydayView.MainNavPractice);
 			ShowHomeTarget();
 		}
@@ -135,7 +128,7 @@ namespace LearnEnglish
 			navigation.EnableInClassList(EverydayView.Hidden, !navigationVisible);
 			bool canNavigate = navigationVisible && CanNavigateMainNavigation();
 			foreach (string target in new[] { EverydayView.MainNavToday, EverydayView.MainNavPractice,
-				EverydayView.MainNavWords, EverydayView.MainNavProgress })
+				EverydayView.MainNavProgress })
 				_view.B(target).SetEnabled(canNavigate);
 		}
 
@@ -143,7 +136,7 @@ namespace LearnEnglish
 		{
 			_view.SelectedNavigationTarget = target;
 			foreach (string name in new[] { EverydayView.MainNavToday, EverydayView.MainNavPractice,
-				EverydayView.MainNavWords, EverydayView.MainNavProgress })
+				EverydayView.MainNavProgress })
 				_view.B(name).EnableInClassList(EverydayView.Selected, name == target);
 		}
 	}

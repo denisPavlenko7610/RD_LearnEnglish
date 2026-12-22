@@ -9,6 +9,7 @@ This is the single entry point for implementation, product and learning design, 
 | Existing app and data safety | Synthetic-fixture persistence and offline fallbacks; real-save evidence criteria are waived (`LE-003`, `LE-055`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | Learning-content pilot | Lessons, missions, authored alternatives, and automated content validation; lesson audio is outside current scope (`LE-067`–`LE-079`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | UX/UI and MVP release | Progress and practice screens, optional diagnosis, accessibility, localization, regression and offline smoke; home-screen information density (`LE-157`); user trials are excluded (`LE-080`–`LE-092`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
+| Navigation simplification | Keep optional personal vocabulary out of primary navigation (`LE-158`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | V1 | Personal vocabulary, stories, speaking, and B1/B2 content (`LE-093`–`LE-110`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | Optional V2 | AI/ASR feasibility, optional integrations, course extension, and platform decisions (`LE-111`–`LE-118`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |
 | Production improvement plan | A1–B2 content, local PC verification and Unity regression work (`LE-119`–`LE-138`). | [`09_FULL_BACKLOG.md`](09_FULL_BACKLOG.md) |

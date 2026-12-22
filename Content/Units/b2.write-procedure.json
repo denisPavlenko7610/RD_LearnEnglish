@@ -127,13 +127,889 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.write-procedure.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ you save a copy, check the month.",
+      "answers": [
+        "Before"
+      ],
+      "options": [
+        "Before",
+        "Until",
+        "Unless",
+        "During"
+      ],
+      "hint": "Порядок действий.",
+      "explanation": "Before + придаточное.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.write-procedure.prerequisite",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Admin access is a ___. (Права администратора — обязательное условие. Начните с p.)",
+      "answers": [
+        "prerequisite"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prer…",
+      "explanation": "Prerequisite — обязательное предварительное условие. Admin access is a prerequisite.",
+      "vocabularyTerm": "prerequisite",
+      "vocabularyMeaning": "обязательное предварительное условие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "List every ___ first. (Сначала перечислите все предварительные условия. Начните с p.)",
+        "hint": "Начало ответа: prer…",
+        "explanation": "Prerequisite — обязательное предварительное условие. List every prerequisite first."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.prerequisite"
+    },
+    {
+      "id": "b2.write-procedure.sequence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Follow the steps in ___. (Выполняйте шаги по порядку. Начните с s.)",
+      "answers": [
+        "sequence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sequ…",
+      "explanation": "Sequence — последовательность. Follow the steps in sequence.",
+      "vocabularyTerm": "sequence",
+      "vocabularyMeaning": "последовательность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ matters here. (Здесь важна последовательность. Начните с s.)",
+        "hint": "Начало ответа: sequ…",
+        "explanation": "Sequence — последовательность. The sequence matters here."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.sequence"
+    },
+    {
+      "id": "b2.write-procedure.verify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the total. (Проверьте итог. Начните с v.)",
+      "answers": [
+        "verify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ver…",
+      "explanation": "Verify — проверить (правильность). Please verify the total.",
+      "vocabularyTerm": "verify",
+      "vocabularyMeaning": "проверить (правильность)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ the month before sending. (Проверьте месяц перед отправкой. Начните с v.)",
+        "hint": "Начало ответа: ver…",
+        "explanation": "Verify — проверить (правильность). verify the month before sending."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.verify"
+    },
+    {
+      "id": "b2.write-procedure.overwrite",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the original file. (Не перезаписывайте исходный файл. Начните с o.)",
+      "answers": [
+        "overwrite"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overwrite — перезаписать. Do not overwrite the original file.",
+      "vocabularyTerm": "overwrite",
+      "vocabularyMeaning": "перезаписать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This will ___ your changes. (Это перезапишет ваши изменения. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overwrite — перезаписать. This will overwrite your changes."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.overwrite"
+    },
+    {
+      "id": "b2.write-procedure.archive",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the old reports. (Заархивируйте старые отчёты. Начните с a.)",
+      "answers": [
+        "archive"
+      ],
+      "options": [],
+      "hint": "Начало ответа: arch…",
+      "explanation": "Archive — архивировать. Please archive the old reports.",
+      "vocabularyTerm": "archive",
+      "vocabularyMeaning": "архивировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ___ files after a year. (Мы архивируем файлы через год. Начните с a.)",
+        "hint": "Начало ответа: arch…",
+        "explanation": "Archive — архивировать. We archive files after a year."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.archive"
+    },
+    {
+      "id": "b2.write-procedure.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Сначала сохраните копию отчёта».",
+      "answers": [
+        "First save a copy of the report."
+      ],
+      "options": [],
+      "hint": "Начните с First.",
+      "explanation": "Порядок: сначала копия.",
+      "tokens": [
+        "First",
+        "save",
+        "a",
+        "copy",
+        "of",
+        "the",
+        "report."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.write-procedure.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the total matches, submit the report.",
+      "answers": [
+        "If"
+      ],
+      "options": [
+        "Despite",
+        "If",
+        "Unless",
+        "Although"
+      ],
+      "hint": "Условие.",
+      "explanation": "If matches.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.write-procedure.proceed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ if the check fails. (Не продолжайте, если проверка не пройдена. Начните с p.)",
+      "answers": [
+        "proceed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proc…",
+      "explanation": "Proceed — продолжить (выполнять). Do not proceed if the check fails.",
+      "vocabularyTerm": "proceed",
+      "vocabularyMeaning": "продолжить (выполнять)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Click OK to ___. (Нажмите OK, чтобы продолжить. Начните с p.)",
+        "hint": "Начало ответа: proc…",
+        "explanation": "Proceed — продолжить (выполнять). Click OK to proceed."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.proceed"
+    },
+    {
+      "id": "b2.write-procedure.in-order",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Complete the steps ___. (Выполните шаги по порядку. Начните с i.)",
+      "answers": [
+        "in order"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in or…",
+      "explanation": "In order — по порядку. Complete the steps in order.",
+      "vocabularyTerm": "in order",
+      "vocabularyMeaning": "по порядку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are the files ___? (Файлы идут по порядку?. Начните с i.)",
+        "hint": "Начало ответа: in or…",
+        "explanation": "In order — по порядку. Are the files in order?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-order"
+    },
+    {
+      "id": "b2.write-procedure.step-by-step",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Follow the guide ___. (Следуйте руководству шаг за шагом. Начните с s.)",
+      "answers": [
+        "step by step"
+      ],
+      "options": [],
+      "hint": "Начало ответа: step…",
+      "explanation": "Step by step — шаг за шагом. Follow the guide step by step.",
+      "vocabularyTerm": "step by step",
+      "vocabularyMeaning": "шаг за шагом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will explain it ___. (Объясним по шагам. Начните с s.)",
+        "hint": "Начало ответа: step…",
+        "explanation": "Step by step — шаг за шагом. We will explain it step by step."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.step-by-step"
+    },
+    {
+      "id": "b2.write-procedure.checkpoint",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add a ___ after step three. (Добавьте контрольную точку после третьего шага. Начните с c.)",
+      "answers": [
+        "checkpoint"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chec…",
+      "explanation": "Checkpoint — контрольная точка. Add a checkpoint after step three.",
+      "vocabularyTerm": "checkpoint",
+      "vocabularyMeaning": "контрольная точка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "At each ___, confirm the total. (На каждой контрольной точке проверяйте итог. Начните с c.)",
+        "hint": "Начало ответа: chec…",
+        "explanation": "Checkpoint — контрольная точка. At each checkpoint, confirm the total."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.checkpoint"
+    },
+    {
+      "id": "b2.write-procedure.permission-level",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your ___ is too low. (Ваш уровень доступа слишком низкий. Начните с p.)",
+      "answers": [
+        "permission level"
+      ],
+      "options": [],
+      "hint": "Начало ответа: permission…",
+      "explanation": "Permission level — уровень доступа. Your permission level is too low.",
+      "vocabularyTerm": "permission level",
+      "vocabularyMeaning": "уровень доступа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check your ___. (Проверьте уровень доступа. Начните с p.)",
+        "hint": "Начало ответа: permission…",
+        "explanation": "Permission level — уровень доступа. Check your permission level."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.permission-level"
+    },
+    {
+      "id": "b2.write-procedure.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Before to send the file, check it. Исправьте фразу.",
+      "answers": [
+        "Before sending the file, check it",
+        "Before you send the file, check it"
+      ],
+      "options": [],
+      "hint": "Before + -ing.",
+      "explanation": "Before sending.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-procedure.13",
+      "prompt": "Переведите на английский",
+      "context": "Не отправляйте файл, пока не проверите итоги.",
+      "answers": [
+        "Do not send the file until you have checked the totals",
+        "Don’t send the file until you have checked the totals",
+        "Do not send the file until you check the totals",
+        "Don’t send the file until you check the totals",
+        "Do not send the file before you check the totals",
+        "Don’t send the file before you check the totals",
+        "Do not send the file until you’ve checked the totals",
+        "Don’t send the file until you’ve checked the totals"
+      ],
+      "options": [],
+      "hint": "Until + Present.",
+      "explanation": "Do not send the file until you check the totals.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-procedure.output-file",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is saved here. (Выходной файл сохраняется здесь. Начните с o.)",
+      "answers": [
+        "output file"
+      ],
+      "options": [],
+      "hint": "Начало ответа: output…",
+      "explanation": "Output file — выходной файл. The output file is saved here.",
+      "vocabularyTerm": "output file",
+      "vocabularyMeaning": "выходной файл",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Open the ___ to check it. (Откройте выходной файл для проверки. Начните с o.)",
+        "hint": "Начало ответа: output…",
+        "explanation": "Output file — выходной файл. Open the output file to check it."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.output-file"
+    },
+    {
+      "id": "b2.write-procedure.make-a-note-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the version number. (Запишите номер версии. Начните с m.)",
+      "answers": [
+        "make a note of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a note of — записать себе. make a note of the version number.",
+      "vocabularyTerm": "make a note of",
+      "vocabularyMeaning": "записать себе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ the time. (Запишите время. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a note of — записать себе. Please make a note of the time."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.make-a-note-of"
+    },
+    {
+      "id": "b2.write-procedure.submit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Then ___ the form. (Затем отправьте форму. Начните с s.)",
+      "answers": [
+        "submit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sub…",
+      "explanation": "Submit — отправить на рассмотрение. Then submit the form.",
+      "vocabularyTerm": "submit",
+      "vocabularyMeaning": "отправить на рассмотрение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ the report twice. (Не отправляйте отчёт дважды. Начните с s.)",
+        "hint": "Начало ответа: sub…",
+        "explanation": "Submit — отправить на рассмотрение. Do not submit the report twice."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.submit"
+    },
+    {
+      "id": "b2.write-procedure.in-advance-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Save a copy ___ any change. (Сохраните копию до любых изменений. Начните с i.)",
+      "answers": [
+        "in advance of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ad…",
+      "explanation": "In advance of — до (какого-то события). Save a copy in advance of any change.",
+      "vocabularyTerm": "in advance of",
+      "vocabularyMeaning": "до (какого-то события)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Read it ___ the meeting. (Прочитайте это до встречи. Начните с i.)",
+        "hint": "Начало ответа: in ad…",
+        "explanation": "In advance of — до (какого-то события). Read it in advance of the meeting."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.in-advance-of"
+    },
+    {
+      "id": "b2.write-procedure.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Procedure: Export the sales report. Save it as a new file. Compare the total with last month. Only then send it to the manager.\n\nWhat do you do before sending it? Answer with a short phrase.",
+      "answers": [
+        "compare the total with last month",
+        "compare the total"
+      ],
+      "options": [],
+      "hint": "Найдите Only then.",
+      "explanation": "Compare the total with last month.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-procedure.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите инструкцию из 2–3 предложений, как обновить общий файл. Рубрика: предварительное условие, порядок и проверка результата.",
+      "answers": [
+        "First make sure you have editing access. Save a copy, update the figures and check the total before you close the file."
+      ],
+      "options": [],
+      "hint": "Начните с First make sure…",
+      "explanation": "Условие, действие и проверка.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-procedure.checklist",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use a ___. (Пользуйтесь чек-листом. Начните с c.)",
+      "answers": [
+        "checklist"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chec…",
+      "explanation": "Checklist — контрольный список. Use a checklist.",
+      "vocabularyTerm": "checklist",
+      "vocabularyMeaning": "контрольный список",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ has ten items. (В списке десять пунктов. Начните с c.)",
+        "hint": "Начало ответа: chec…",
+        "explanation": "Checklist — контрольный список. The checklist has ten items."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.checklist.2"
+    },
+    {
+      "id": "b2.write-procedure.manual",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read the ___. (Прочитайте руководство. Начните с m.)",
+      "answers": [
+        "manual"
+      ],
+      "options": [],
+      "hint": "Начало ответа: man…",
+      "explanation": "Manual — руководство. Read the manual.",
+      "vocabularyTerm": "manual",
+      "vocabularyMeaning": "руководство",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is old. (Инструкция устарела. Начните с m.)",
+        "hint": "Начало ответа: man…",
+        "explanation": "Manual — руководство. The manual is old."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.manual"
+    },
+    {
+      "id": "b2.write-procedure.installation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ takes an hour. (Установка занимает час. Начните с i.)",
+      "answers": [
+        "installation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inst…",
+      "explanation": "Installation — установка. The installation takes an hour.",
+      "vocabularyTerm": "installation",
+      "vocabularyMeaning": "установка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Start the ___. (Начните установку. Начните с i.)",
+        "hint": "Начало ответа: inst…",
+        "explanation": "Installation — установка. Start the installation."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.installation"
+    },
+    {
+      "id": "b2.write-procedure.configure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the app first. (Сначала настройте приложение. Начните с c.)",
+      "answers": [
+        "configure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conf…",
+      "explanation": "Configure — настроить (конфигурацию). configure the app first.",
+      "vocabularyTerm": "configure",
+      "vocabularyMeaning": "настроить (конфигурацию)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ it? (Можете настроить?. Начните с c.)",
+        "hint": "Начало ответа: conf…",
+        "explanation": "Configure — настроить (конфигурацию). Can you configure it?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.configure"
+    },
+    {
+      "id": "b2.write-procedure.enter-the-details",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Введите данные. Начните с e.)",
+      "answers": [
+        "enter the details"
+      ],
+      "options": [],
+      "hint": "Начало ответа: enter…",
+      "explanation": "Enter the details — ввести данные. Please enter the details.",
+      "vocabularyTerm": "enter the details",
+      "vocabularyMeaning": "ввести данные",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Then ___. (Затем введите сведения. Начните с e.)",
+        "hint": "Начало ответа: enter…",
+        "explanation": "Enter the details — ввести данные. Then enter the details."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.enter-the-details"
+    },
+    {
+      "id": "b2.write-procedure.select-an-option",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ from the list. (Выберите из списка. Начните с s.)",
+      "answers": [
+        "select an option"
+      ],
+      "options": [],
+      "hint": "Начало ответа: select…",
+      "explanation": "Select an option — выбрать вариант. select an option from the list.",
+      "vocabularyTerm": "select an option",
+      "vocabularyMeaning": "выбрать вариант",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You must ___. (Нужно выбрать вариант. Начните с s.)",
+        "hint": "Начало ответа: select…",
+        "explanation": "Select an option — выбрать вариант. You must select an option."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.select-an-option"
+    },
+    {
+      "id": "b2.write-procedure.attach-a-file",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Now ___. (Теперь прикрепите файл. Начните с a.)",
+      "answers": [
+        "attach a file"
+      ],
+      "options": [],
+      "hint": "Начало ответа: attach…",
+      "explanation": "Attach a file — прикрепить файл. Now attach a file.",
+      "vocabularyTerm": "attach a file",
+      "vocabularyMeaning": "прикрепить файл",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ twice. (Не прикрепляйте дважды. Начните с a.)",
+        "hint": "Начало ответа: attach…",
+        "explanation": "Attach a file — прикрепить файл. Do not attach a file twice."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.attach-a-file"
+    },
+    {
+      "id": "b2.write-procedure.save-changes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ before you close. (Сохраните изменения перед закрытием. Начните с s.)",
+      "answers": [
+        "save changes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: save…",
+      "explanation": "Save changes — сохранить изменения. save changes before you close.",
+      "vocabularyTerm": "save changes",
+      "vocabularyMeaning": "сохранить изменения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Вы сохранили?. Начните с s.)",
+        "hint": "Начало ответа: save…",
+        "explanation": "Save changes — сохранить изменения. Did you save changes?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.save-changes"
+    },
+    {
+      "id": "b2.write-procedure.restart-the-device",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Then ___. (Затем перезагрузите. Начните с r.)",
+      "answers": [
+        "restart the device"
+      ],
+      "options": [],
+      "hint": "Начало ответа: restart…",
+      "explanation": "Restart the device — перезапустить устройство. Then restart the device.",
+      "vocabularyTerm": "restart the device",
+      "vocabularyMeaning": "перезапустить устройство",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ and wait. (Перезагрузите и ждите. Начните с r.)",
+        "hint": "Начало ответа: restart…",
+        "explanation": "Restart the device — перезапустить устройство. restart the device and wait."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.restart-the-device"
+    },
+    {
+      "id": "b2.write-procedure.sign-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ when you finish. (Выйдите, когда закончите. Начните с s.)",
+      "answers": [
+        "sign out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sign…",
+      "explanation": "Sign out — выйти из учётной записи. sign out when you finish.",
+      "vocabularyTerm": "sign out",
+      "vocabularyMeaning": "выйти из учётной записи",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___. (Выйдите из системы. Начните с s.)",
+        "hint": "Начало ответа: sign…",
+        "explanation": "Sign out — выйти из учётной записи. Please sign out."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.sign-out"
+    },
+    {
+      "id": "b2.write-procedure.double-check",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the total. (Перепроверьте итог. Начните с d.)",
+      "answers": [
+        "double-check"
+      ],
+      "options": [],
+      "hint": "Начало ответа: doub…",
+      "explanation": "Double-check — перепроверить. double-check the total.",
+      "vocabularyTerm": "double-check",
+      "vocabularyMeaning": "перепроверить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You should ___. (Стоит перепроверить. Начните с d.)",
+        "hint": "Начало ответа: doub…",
+        "explanation": "Double-check — перепроверить. You should double-check."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.double-check.2"
+    },
+    {
+      "id": "b2.write-procedure.warning-note",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read the ___. (Прочитайте предупреждение. Начните с w.)",
+      "answers": [
+        "warning note"
+      ],
+      "options": [],
+      "hint": "Начало ответа: warning…",
+      "explanation": "Warning note — предупреждение. Read the warning note.",
+      "vocabularyTerm": "warning note",
+      "vocabularyMeaning": "предупреждение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add a ___. (Добавьте предупреждение. Начните с w.)",
+        "hint": "Начало ответа: warning…",
+        "explanation": "Warning note — предупреждение. Add a warning note."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.warning-note"
+    },
+    {
+      "id": "b2.write-procedure.tip",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Here is a ___. (Вот подсказка. Начните с t.)",
+      "answers": [
+        "tip"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ti…",
+      "explanation": "Tip — совет, подсказка. Here is a tip.",
+      "vocabularyTerm": "tip",
+      "vocabularyMeaning": "совет, подсказка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Add a useful ___. (Добавьте полезный совет. Начните с t.)",
+        "hint": "Начало ответа: ti…",
+        "explanation": "Tip — совет, подсказка. Add a useful tip."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.tip.2"
+    },
+    {
+      "id": "b2.write-procedure.numbered-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use a ___. (Используйте нумерованный список. Начните с n.)",
+      "answers": [
+        "numbered list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: numbered…",
+      "explanation": "Numbered list — нумерованный список. Use a numbered list.",
+      "vocabularyTerm": "numbered list",
+      "vocabularyMeaning": "нумерованный список",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The steps form a ___. (Шаги идут списком. Начните с n.)",
+        "hint": "Начало ответа: numbered…",
+        "explanation": "Numbered list — нумерованный список. The steps form a numbered list."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.numbered-list"
+    },
+    {
+      "id": "b2.write-procedure.responsible-person",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Name the ___. (Назовите ответственного. Начните с r.)",
+      "answers": [
+        "responsible person"
+      ],
+      "options": [],
+      "hint": "Начало ответа: responsible…",
+      "explanation": "Responsible person — ответственное лицо. Name the responsible person.",
+      "vocabularyTerm": "responsible person",
+      "vocabularyMeaning": "ответственное лицо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Ask the ___. (Спросите ответственного. Начните с r.)",
+        "hint": "Начало ответа: responsible…",
+        "explanation": "Responsible person — ответственное лицо. Ask the responsible person."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.responsible-person"
+    },
+    {
+      "id": "b2.write-procedure.in-case-of-failure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, call support. (При сбое звоните в поддержку. Начните с i.)",
+      "answers": [
+        "in case of failure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ca…",
+      "explanation": "In case of failure — при сбое. in case of failure, call support.",
+      "vocabularyTerm": "in case of failure",
+      "vocabularyMeaning": "при сбое",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Stop ___. (Остановитесь при сбое. Начните с i.)",
+        "hint": "Начало ответа: in ca…",
+        "explanation": "In case of failure — при сбое. Stop in case of failure."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-case-of-failure"
+    },
+    {
+      "id": "b2.write-procedure.complete-the-form",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ first. (Сначала заполните форму. Начните с c.)",
+      "answers": [
+        "complete the form"
+      ],
+      "options": [],
+      "hint": "Начало ответа: complete…",
+      "explanation": "Complete the form — заполнить форму. complete the form first.",
+      "vocabularyTerm": "complete the form",
+      "vocabularyMeaning": "заполнить форму",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Вы заполнили форму?. Начните с c.)",
+        "hint": "Начало ответа: complete…",
+        "explanation": "Complete the form — заполнить форму. Did you complete the form?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.complete-the-form"
+    },
+    {
+      "id": "b2.write-procedure.final-step",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is to save. (Последний шаг — сохранить. Начните с f.)",
+      "answers": [
+        "final step"
+      ],
+      "options": [],
+      "hint": "Начало ответа: final…",
+      "explanation": "Final step — последний шаг. The final step is to save.",
+      "vocabularyTerm": "final step",
+      "vocabularyMeaning": "последний шаг",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That is the ___. (Это финальный шаг. Начните с f.)",
+        "hint": "Начало ответа: final…",
+        "explanation": "Final step — последний шаг. That is the final step."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.final-step"
+    },
+    {
+      "id": "b2.write-procedure.keep-a-record",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ of each change. (Фиксируйте каждое изменение. Начните с k.)",
+      "answers": [
+        "keep a record"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep a record — вести запись. keep a record of each change.",
+      "vocabularyTerm": "keep a record",
+      "vocabularyMeaning": "вести запись",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ___ of calls. (Мы фиксируем звонки. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep a record — вести запись. We keep a record of calls."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-a-record.2"
+    },
+    {
+      "id": "b2.write-procedure.run-a-backup",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ nightly. (Делайте копию каждую ночь. Начните с r.)",
+      "answers": [
+        "run a backup"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run…",
+      "explanation": "Run a backup — сделать резервное копирование. run a backup nightly.",
+      "vocabularyTerm": "run a backup",
+      "vocabularyMeaning": "сделать резервное копирование",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Always ___. (Всегда делайте копию. Начните с r.)",
+        "hint": "Начало ответа: run…",
+        "explanation": "Run a backup — сделать резервное копирование. Always run a backup."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.run-a-backup"
     }
   ],
   "descriptors": [],
   "modelPhrase": "Save a copy, export the report, and verify its month and total.",
   "theme": "work",
   "canDo": [
-    "описать рабочую процедуру с предварительным условием, последовательностью действий и проверяемым результатом."
+    "описать рабочую процедуру с предварительным условием, последовательностью действий и проверяемым результатом.",
+    "Вспоминать и применять выражения: prerequisite, sequence, verify.",
+    "Вспоминать и применять выражения: proceed, in order, step by step.",
+    "Вспоминать и применять выражения: output file, make a note of, submit.",
+    "Вспоминать и применять выражения: checklist, manual, installation.",
+    "Вспоминать и применять выражения: save changes, restart the device, sign out.",
+    "Вспоминать и применять выражения: responsible person, in case of failure, complete the form."
   ],
   "status": "reviewed"
 }

@@ -485,6 +485,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.messages.recipient-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___ before sending. (Проверьте список получателей перед отправкой. Начните с r.)",
+      "answers": [
+        "recipient list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recipient…",
+      "explanation": "Recipient list — список получателей. Check the recipient list before sending.",
+      "vocabularyTerm": "recipient list",
+      "vocabularyMeaning": "список получателей",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add Tom to the ___. (Добавьте Тома в список. Начните с r.)",
+        "hint": "Начало ответа: recipient…",
+        "explanation": "Recipient list — список получателей. Add Tom to the recipient list."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.recipient-list"
+    },
+    {
+      "id": "b1.messages.draft-folder",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The email is in the ___. (Письмо в черновиках. Начните с d.)",
+      "answers": [
+        "draft folder"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draft…",
+      "explanation": "Draft folder — папка черновиков. The email is in the draft folder.",
+      "vocabularyTerm": "draft folder",
+      "vocabularyMeaning": "папка черновиков",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Look in your ___. (Посмотрите в черновиках. Начните с d.)",
+        "hint": "Начало ответа: draft…",
+        "explanation": "Draft folder — папка черновиков. Look in your draft folder."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.draft-folder"
+    },
+    {
+      "id": "b1.messages.signature-block",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add your phone to the ___. (Добавьте телефон в подпись. Начните с s.)",
+      "answers": [
+        "signature block"
+      ],
+      "options": [],
+      "hint": "Начало ответа: signature…",
+      "explanation": "Signature block — подпись в конце письма. Add your phone to the signature block.",
+      "vocabularyTerm": "signature block",
+      "vocabularyMeaning": "подпись в конце письма",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My ___ is old. (Моя подпись устарела. Начните с s.)",
+        "hint": "Начало ответа: signature…",
+        "explanation": "Signature block — подпись в конце письма. My signature block is old."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.signature-block"
+    },
+    {
+      "id": "b1.messages.in-reply-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ your question, yes. (Отвечая на ваш вопрос: да. Начните с i.)",
+      "answers": [
+        "in reply to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in re…",
+      "explanation": "In reply to — в ответ на. in reply to your question, yes.",
+      "vocabularyTerm": "in reply to",
+      "vocabularyMeaning": "в ответ на",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I write ___ your message. (Пишу в ответ на ваше сообщение. Начните с i.)",
+        "hint": "Начало ответа: in re…",
+        "explanation": "In reply to — в ответ на. I write in reply to your message."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-reply-to"
+    },
+    {
+      "id": "b1.messages.as-follows",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The plan is ___. (План следующий. Начните с a.)",
+      "answers": [
+        "as follows"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as fo…",
+      "explanation": "As follows — следующее. The plan is as follows.",
+      "vocabularyTerm": "as follows",
+      "vocabularyMeaning": "следующее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My details are ___. (Мои данные следующие. Начните с a.)",
+        "hint": "Начало ответа: as fo…",
+        "explanation": "As follows — следующее. My details are as follows."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.as-follows"
+    },
+    {
+      "id": "b1.messages.for-your-information",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the office is closed. (К сведению: офис закрыт. Начните с f.)",
+      "answers": [
+        "for your information"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For your information — к вашему сведению. for your information, the office is closed.",
+      "vocabularyTerm": "for your information",
+      "vocabularyMeaning": "к вашему сведению",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Sharing this ___. (Сообщаю для информации. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For your information — к вашему сведению. Sharing this for your information."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.for-your-information"
+    },
+    {
+      "id": "b1.messages.at-your-earliest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please reply ___ opportunity. (Ответьте при первой возможности. Начните с a.)",
+      "answers": [
+        "at your earliest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at yo…",
+      "explanation": "At your earliest — как можно скорее. Please reply at your earliest opportunity.",
+      "vocabularyTerm": "at your earliest",
+      "vocabularyMeaning": "как можно скорее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Call me ___ chance. (Позвоните мне, как только сможете. Начните с a.)",
+        "hint": "Начало ответа: at yo…",
+        "explanation": "At your earliest — как можно скорее. Call me at your earliest chance."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.at-your-earliest"
+    },
+    {
+      "id": "b1.messages.apology",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please accept my ___. (Примите мои извинения. Начните с a.)",
+      "answers": [
+        "apology"
+      ],
+      "options": [],
+      "hint": "Начало ответа: apol…",
+      "explanation": "Apology — извинение. Please accept my apology.",
+      "vocabularyTerm": "apology",
+      "vocabularyMeaning": "извинение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He sent a short ___. (Он прислал краткое извинение. Начните с a.)",
+        "hint": "Начало ответа: apol…",
+        "explanation": "Apology — извинение. He sent a short apology."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.apology"
+    },
+    {
+      "id": "b1.messages.confirmation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have not received a ___. (Я не получил подтверждения. Начните с c.)",
+      "answers": [
+        "confirmation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conf…",
+      "explanation": "Confirmation — подтверждение. I have not received a confirmation.",
+      "vocabularyTerm": "confirmation",
+      "vocabularyMeaning": "подтверждение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Ask for a written ___. (Попросите письменное подтверждение. Начните с c.)",
+        "hint": "Начало ответа: conf…",
+        "explanation": "Confirmation — подтверждение. Ask for a written confirmation."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.confirmation"
+    },
+    {
+      "id": "b1.messages.inquiry",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank you for your ___. (Спасибо за ваш запрос. Начните с i.)",
+      "answers": [
+        "inquiry"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inqu…",
+      "explanation": "Inquiry — запрос. Thank you for your inquiry.",
+      "vocabularyTerm": "inquiry",
+      "vocabularyMeaning": "запрос",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We had an ___ about prices. (Был вопрос о ценах. Начните с i.)",
+        "hint": "Начало ответа: inqu…",
+        "explanation": "Inquiry — запрос. We had an inquiry about prices."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.inquiry"
+    },
+    {
+      "id": "b1.messages.formal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This letter is too ___. (Письмо слишком официальное. Начните с f.)",
+      "answers": [
+        "formal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "Formal — официальный. This letter is too formal.",
+      "vocabularyTerm": "formal",
+      "vocabularyMeaning": "официальный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Use a ___ tone. (Используйте официальный тон. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "Formal — официальный. Use a formal tone."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.formal"
+    },
+    {
+      "id": "b1.messages.informal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "An ___ note is fine. (Неофициальная записка подойдёт. Начните с i.)",
+      "answers": [
+        "informal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: info…",
+      "explanation": "Informal — неофициальный. An informal note is fine.",
+      "vocabularyTerm": "informal",
+      "vocabularyMeaning": "неофициальный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The meeting was ___. (Встреча была неформальной. Начните с i.)",
+        "hint": "Начало ответа: info…",
+        "explanation": "Informal — неофициальный. The meeting was informal."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.informal"
+    },
+    {
+      "id": "b1.messages.copy-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the manager. (Поставьте руководителя в копию. Начните с c.)",
+      "answers": [
+        "copy in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: copy…",
+      "explanation": "Copy in — поставить в копию. Please copy in the manager.",
+      "vocabularyTerm": "copy in",
+      "vocabularyMeaning": "поставить в копию",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Why did you ___ everyone? (Зачем ты поставил всех в копию?. Начните с c.)",
+        "hint": "Начало ответа: copy…",
+        "explanation": "Copy in — поставить в копию. Why did you copy in everyone?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.copy-in"
+    },
+    {
+      "id": "b1.messages.send-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the file? (Можешь прислать файл?. Начните с s.)",
+      "answers": [
+        "send over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: send…",
+      "explanation": "Send over — прислать. Can you send over the file?",
+      "vocabularyTerm": "send over",
+      "vocabularyMeaning": "прислать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ the photos. (Я пришлю фотографии. Начните с s.)",
+        "hint": "Начало ответа: send…",
+        "explanation": "Send over — прислать. I will send over the photos."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.send-over"
+    },
+    {
+      "id": "b1.messages.reach-out-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the client. (Я обращусь к клиенту. Начните с r.)",
+      "answers": [
+        "reach out to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reach…",
+      "explanation": "Reach out to — обратиться к. I will reach out to the client.",
+      "vocabularyTerm": "reach out to",
+      "vocabularyMeaning": "обратиться к",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ us anytime. (Обращайтесь к нам в любое время. Начните с r.)",
+        "hint": "Начало ответа: reach…",
+        "explanation": "Reach out to — обратиться к. Please reach out to us anytime."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.reach-out-to"
+    },
+    {
+      "id": "b1.messages.drop-a-line",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ when you arrive. (Напиши, когда приедешь. Начните с d.)",
+      "answers": [
+        "drop a line"
+      ],
+      "options": [],
+      "hint": "Начало ответа: drop…",
+      "explanation": "Drop a line — черкнуть пару строк. drop a line when you arrive.",
+      "vocabularyTerm": "drop a line",
+      "vocabularyMeaning": "черкнуть пару строк",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___ tomorrow. (Напишу тебе завтра. Начните с d.)",
+        "hint": "Начало ответа: drop…",
+        "explanation": "Drop a line — черкнуть пару строк. I will drop a line tomorrow."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.drop-a-line"
+    },
+    {
+      "id": "b1.messages.spell-out-in-writing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Пожалуйста, изложите письменно. Начните с s.)",
+      "answers": [
+        "spell out in writing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spell…",
+      "explanation": "Spell out in writing — зафиксировать письменно. Please spell out in writing.",
+      "vocabularyTerm": "spell out in writing",
+      "vocabularyMeaning": "зафиксировать письменно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is better to ___. (Лучше зафиксировать это письменно. Начните с s.)",
+        "hint": "Начало ответа: spell…",
+        "explanation": "Spell out in writing — зафиксировать письменно. It is better to spell out in writing."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.spell-out-in-writing"
+    },
+    {
+      "id": "b1.messages.prompt-reply",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank you for your ___. (Спасибо за быстрый ответ. Начните с p.)",
+      "answers": [
+        "prompt reply"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prompt…",
+      "explanation": "Prompt reply — быстрый ответ. Thank you for your prompt reply.",
+      "vocabularyTerm": "prompt reply",
+      "vocabularyMeaning": "быстрый ответ",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a ___. (Нужен быстрый ответ. Начните с p.)",
+        "hint": "Начало ответа: prompt…",
+        "explanation": "Prompt reply — быстрый ответ. We need a prompt reply."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.prompt-reply"
+    },
+    {
+      "id": "b1.messages.typo",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ in the date. (В дате опечатка. Начните с t.)",
+      "answers": [
+        "typo"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ty…",
+      "explanation": "Typo — опечатка. There is a typo in the date.",
+      "vocabularyTerm": "typo",
+      "vocabularyMeaning": "опечатка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Fix the ___. (Исправьте опечатку. Начните с t.)",
+        "hint": "Начало ответа: ty…",
+        "explanation": "Typo — опечатка. Fix the typo."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.typo"
+    },
+    {
+      "id": "b1.messages.paragraph",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add a short ___. (Добавьте короткий абзац. Начните с p.)",
+      "answers": [
+        "paragraph"
+      ],
+      "options": [],
+      "hint": "Начало ответа: para…",
+      "explanation": "Paragraph — абзац. Add a short paragraph.",
+      "vocabularyTerm": "paragraph",
+      "vocabularyMeaning": "абзац",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The first ___ is clear. (Первый абзац понятен. Начните с p.)",
+        "hint": "Начало ответа: para…",
+        "explanation": "Paragraph — абзац. The first paragraph is clear."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.paragraph"
     }
   ],
   "cluster": "Correspondence",

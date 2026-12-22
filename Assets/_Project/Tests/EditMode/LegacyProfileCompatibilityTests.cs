@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using RD.Save;
@@ -10,7 +11,7 @@ using UnityEngine.TestTools;
 
 namespace LearnEnglish.Tests
 {
-	public sealed class LegacyProfileCompatibilityTests
+	public sealed class LegacyProfileCompatibilityTests : LearningTestBase
 	{
 		[UnityTest]
 		public IEnumerator RemovedExerciseProgressLoadsAndRemainsUnchanged()
@@ -120,6 +121,28 @@ namespace LearnEnglish.Tests
 				TestClock.UtcNow
 			);
 			Assert.That(plan.resumeUnitId, Is.EqualTo(currentUnitId));
+		}
+
+		[UnityTest]
+		public IEnumerator VersionOneProfileWithoutRepairTicksStillLoads()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			string currentJson = JsonUtility.ToJson(profile);
+			Assert.That(currentJson, Does.Contain("\"repairTicks\":0"));
+			string legacyJson = currentJson.Replace("\"repairTicks\":0,", string.Empty);
+			Assert.That(legacyJson, Does.Not.Contain("repairTicks"));
+			File.WriteAllText(path, legacyJson);
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = repository.LoadAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var loaded = load.GetResult();
+			Assert.That(loaded.version, Is.EqualTo(Profile.CurrentVersion));
+			Assert.That(loaded.items.Single(x => x.id == Card.id).repairTicks, Is.Zero);
 		}
 	}
 }

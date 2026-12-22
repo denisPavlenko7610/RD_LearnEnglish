@@ -71,6 +71,867 @@
       "explanation": "Покупатель ждёт real changes. Пословица здесь выражает недоверие к словам.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.proverbs.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Better late ___ never.",
+      "answers": [
+        "than"
+      ],
+      "options": [
+        "than",
+        "then",
+        "as",
+        "that"
+      ],
+      "hint": "Сравнение.",
+      "explanation": "Better late than never.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.proverbs.second-nature",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Backing up files is now ___. (Делать копии файлов уже вошло в привычку. Начните с s.)",
+      "answers": [
+        "second nature"
+      ],
+      "options": [],
+      "hint": "Начало ответа: second…",
+      "explanation": "Second nature — вторая натура, привычное дело. Backing up files is now second nature.",
+      "vocabularyTerm": "second nature",
+      "vocabularyMeaning": "вторая натура, привычное дело",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "After a year, typing is ___ to me. (Через год печатать стало привычно. Начните с s.)",
+        "hint": "Начало ответа: second…",
+        "explanation": "Second nature — вторая натура, привычное дело. After a year, typing is second nature to me."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.second-nature"
+    },
+    {
+      "id": "b2.proverbs.common-sense",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use ___ with passwords. (С паролями опирайтесь на здравый смысл. Начните с c.)",
+      "answers": [
+        "common sense"
+      ],
+      "options": [],
+      "hint": "Начало ответа: common…",
+      "explanation": "Common sense — здравый смысл. Use common sense with passwords.",
+      "vocabularyTerm": "common sense",
+      "vocabularyMeaning": "здравый смысл",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is just ___ to keep a copy. (Хранить копию — просто здравый смысл. Начните с c.)",
+        "hint": "Начало ответа: common…",
+        "explanation": "Common sense — здравый смысл. It is just common sense to keep a copy."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.common-sense"
+    },
+    {
+      "id": "b2.proverbs.pros-outweigh-the-cons",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "In this case the ___. (В этом случае плюсы перевешивают минусы. Начните с p.)",
+      "answers": [
+        "pros outweigh the cons"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pros…",
+      "explanation": "Pros outweigh the cons — плюсы перевешивают минусы. In this case the pros outweigh the cons.",
+      "vocabularyTerm": "pros outweigh the cons",
+      "vocabularyMeaning": "плюсы перевешивают минусы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do the ___ here? (Перевешивают ли здесь плюсы?. Начните с p.)",
+        "hint": "Начало ответа: pros…",
+        "explanation": "Pros outweigh the cons — плюсы перевешивают минусы. Do the pros outweigh the cons here?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.pros-outweigh-the-cons"
+    },
+    {
+      "id": "b2.proverbs.well-meaning",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was a ___ comment. (Это было доброжелательное замечание. Начните с w.)",
+      "answers": [
+        "well-meaning"
+      ],
+      "options": [],
+      "hint": "Начало ответа: well…",
+      "explanation": "Well-meaning — доброжелательный (с благими намерениями). It was a well-meaning comment.",
+      "vocabularyTerm": "well-meaning",
+      "vocabularyMeaning": "доброжелательный (с благими намерениями)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The advice was ___ but not useful. (Совет был из лучших побуждений, но не помог. Начните с w.)",
+        "hint": "Начало ответа: well…",
+        "explanation": "Well-meaning — доброжелательный (с благими намерениями). The advice was well-meaning but not useful."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.well-meaning"
+    },
+    {
+      "id": "b2.proverbs.patronising",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A proverb can sound ___. (Пословица может звучать поучающе. Начните с p.)",
+      "answers": [
+        "patronising"
+      ],
+      "options": [],
+      "hint": "Начало ответа: patr…",
+      "explanation": "Patronising — снисходительный, поучающий. A proverb can sound patronising.",
+      "vocabularyTerm": "patronising",
+      "vocabularyMeaning": "снисходительный, поучающий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please avoid a ___ tone. (Избегайте, пожалуйста, поучающего тона. Начните с p.)",
+        "hint": "Начало ответа: patr…",
+        "explanation": "Patronising — снисходительный, поучающий. Please avoid a patronising tone."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.patronising"
+    },
+    {
+      "id": "b2.proverbs.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Лучше поздно, чем никогда».",
+      "answers": [
+        "Better late than never."
+      ],
+      "options": [],
+      "hint": "Начните с Better.",
+      "explanation": "Устойчивая пословица.",
+      "tokens": [
+        "Better",
+        "late",
+        "than",
+        "never."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.proverbs.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Actions speak louder than ___.",
+      "answers": [
+        "words"
+      ],
+      "options": [
+        "words",
+        "voices",
+        "talks",
+        "speeches"
+      ],
+      "hint": "Известная пословица.",
+      "explanation": "Actions speak louder than words.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.proverbs.in-moderation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Coffee is fine ___. (Кофе в меру — это нормально. Начните с i.)",
+      "answers": [
+        "in moderation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in mo…",
+      "explanation": "In moderation — в меру. Coffee is fine in moderation.",
+      "vocabularyTerm": "in moderation",
+      "vocabularyMeaning": "в меру",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Use humour ___. (Шутить нужно в меру. Начните с i.)",
+        "hint": "Начало ответа: in mo…",
+        "explanation": "In moderation — в меру. Use humour in moderation."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-moderation"
+    },
+    {
+      "id": "b2.proverbs.prevention-is-better-than-cure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We check the pipes because ___. (Мы проверяем трубы, потому что лучше предупредить, чем лечить. Начните с p.)",
+      "answers": [
+        "prevention is better than cure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prevention…",
+      "explanation": "Prevention is better than cure — лучше предупредить, чем лечить. We check the pipes because prevention is better than cure.",
+      "vocabularyTerm": "prevention is better than cure",
+      "vocabularyMeaning": "лучше предупредить, чем лечить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "In safety, ___. (В безопасности лучше предупредить, чем исправлять. Начните с p.)",
+        "hint": "Начало ответа: prevention…",
+        "explanation": "Prevention is better than cure — лучше предупредить, чем лечить. In safety, prevention is better than cure."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.prevention-is-better-than-cure"
+    },
+    {
+      "id": "b2.proverbs.the-sooner-the-better",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Send the report: ___. (Отправьте отчёт: чем скорее, тем лучше. Начните с t.)",
+      "answers": [
+        "the sooner the better"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The sooner the better — чем скорее, тем лучше. Send the report: the sooner the better.",
+      "vocabularyTerm": "the sooner the better",
+      "vocabularyMeaning": "чем скорее, тем лучше",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "When should we start? ___. (Когда начинать? Чем скорее, тем лучше. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The sooner the better — чем скорее, тем лучше. When should we start? the sooner the better."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.the-sooner-the-better"
+    },
+    {
+      "id": "b2.proverbs.easier-said-than-done",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Stopping the habit is ___. (Бросить привычку легче сказать, чем сделать. Начните с e.)",
+      "answers": [
+        "easier said than done"
+      ],
+      "options": [],
+      "hint": "Начало ответа: easier…",
+      "explanation": "Easier said than done — легче сказать, чем сделать. Stopping the habit is easier said than done.",
+      "vocabularyTerm": "easier said than done",
+      "vocabularyMeaning": "легче сказать, чем сделать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Just relax is ___. (Просто расслабиться — легче сказать, чем сделать. Начните с e.)",
+        "hint": "Начало ответа: easier…",
+        "explanation": "Easier said than done — легче сказать, чем сделать. Just relax is easier said than done."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.easier-said-than-done"
+    },
+    {
+      "id": "b2.proverbs.practice-makes-perfect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Keep speaking English; ___. (Продолжайте говорить по-английски: навык приходит с практикой. Начните с p.)",
+      "answers": [
+        "practice makes perfect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: practice…",
+      "explanation": "Practice makes perfect — повторение — мать учения. Keep speaking English; practice makes perfect.",
+      "vocabularyTerm": "practice makes perfect",
+      "vocabularyMeaning": "повторение — мать учения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "As they say, ___. (Как говорится, мастерство приходит с практикой. Начните с p.)",
+        "hint": "Начало ответа: practice…",
+        "explanation": "Practice makes perfect — повторение — мать учения. As they say, practice makes perfect."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.practice-makes-perfect"
+    },
+    {
+      "id": "b2.proverbs.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Actions speak louder than the words. Исправьте фразу.",
+      "answers": [
+        "Actions speak louder than words"
+      ],
+      "options": [],
+      "hint": "Без артикля.",
+      "explanation": "Обобщение: words без the.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.proverbs.09",
+      "prompt": "Переведите на английский",
+      "context": "Это легче сказать, чем сделать.",
+      "answers": [
+        "That is easier said than done",
+        "That’s easier said than done",
+        "It is easier said than done",
+        "It’s easier said than done"
+      ],
+      "options": [],
+      "hint": "Easier said than done.",
+      "explanation": "That is easier said than done.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.proverbs.look-before-you-leap",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read the contract first; ___. (Сначала прочитайте договор: семь раз отмерь. Начните с l.)",
+      "answers": [
+        "look before you leap"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look before you leap — семь раз отмерь. Read the contract first; look before you leap.",
+      "vocabularyTerm": "look before you leap",
+      "vocabularyMeaning": "семь раз отмерь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My advice is to ___. (Мой совет — сначала всё проверить. Начните с l.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look before you leap — семь раз отмерь. My advice is to look before you leap."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.look-before-you-leap"
+    },
+    {
+      "id": "b2.proverbs.too-good-to-be-true",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This price seems ___. (Эта цена кажется подозрительно хорошей. Начните с t.)",
+      "answers": [
+        "too good to be true"
+      ],
+      "options": [],
+      "hint": "Начало ответа: too…",
+      "explanation": "Too good to be true — слишком хорошо, чтобы быть правдой. This price seems too good to be true.",
+      "vocabularyTerm": "too good to be true",
+      "vocabularyMeaning": "слишком хорошо, чтобы быть правдой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If an offer is ___, check it. (Если предложение слишком хорошее, проверьте его. Начните с t.)",
+        "hint": "Начало ответа: too…",
+        "explanation": "Too good to be true — слишком хорошо, чтобы быть правдой. If an offer is too good to be true, check it."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.too-good-to-be-true"
+    },
+    {
+      "id": "b2.proverbs.take-with-a-pinch-of-salt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ what you read online. (Не принимайте на веру всё из интернета. Начните с t.)",
+      "answers": [
+        "take with a pinch of salt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take with a pinch of salt — не принимать на веру. take with a pinch of salt what you read online.",
+      "vocabularyTerm": "take with a pinch of salt",
+      "vocabularyMeaning": "не принимать на веру",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I would ___ that claim. (Я бы не принял это утверждение на веру. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take with a pinch of salt — не принимать на веру. I would take with a pinch of salt that claim."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.take-with-a-pinch-of-salt"
+    },
+    {
+      "id": "b2.proverbs.get-to-the-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Пожалуйста, ближе к делу. Начните с g.)",
+      "answers": [
+        "get to the point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get to the point — перейти к сути. Please get to the point.",
+      "vocabularyTerm": "get to the point",
+      "vocabularyMeaning": "перейти к сути",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The email takes long to ___. (Письмо долго переходит к сути. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get to the point — перейти к сути. The email takes long to get to the point."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.get-to-the-point"
+    },
+    {
+      "id": "b2.proverbs.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Post: I almost bought a laptop for a very low price. The offer seemed too good to be true, so I checked the shop first. It did not exist.\n\nWhat did the writer check? Answer with two words.",
+      "answers": [
+        "the shop"
+      ],
+      "options": [],
+      "hint": "Найдите checked.",
+      "explanation": "The writer checked the shop.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.proverbs.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Друг наконец сделал резервную копию после долгих отговорок. Напишите 2 предложения. Рубрика: уместная пословица и конкретный совет, без назидательного тона.",
+      "answers": [
+        "Better late than never! Now set a monthly reminder, so you do not have to think about it again."
+      ],
+      "options": [],
+      "hint": "Начните с Better late than never!",
+      "explanation": "Пословица смягчает реакцию, совет — конкретен.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.proverbs.better-late-than-never",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the report arrived. (Лучше поздно, чем никогда: отчёт пришёл. Начните с b.)",
+      "answers": [
+        "better late than never"
+      ],
+      "options": [],
+      "hint": "Начало ответа: better…",
+      "explanation": "Better late than never — лучше поздно, чем никогда. better late than never, the report arrived.",
+      "vocabularyTerm": "better late than never",
+      "vocabularyMeaning": "лучше поздно, чем никогда",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, she replied. (Лучше поздно, чем никогда: она ответила. Начните с b.)",
+        "hint": "Начало ответа: better…",
+        "explanation": "Better late than never — лучше поздно, чем никогда. better late than never, she replied."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.better-late-than-never"
+    },
+    {
+      "id": "b2.proverbs.haste-makes-waste",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Slow down: ___. (Не спешите: поспешишь — людей насмешишь. Начните с h.)",
+      "answers": [
+        "haste makes waste"
+      ],
+      "options": [],
+      "hint": "Начало ответа: haste…",
+      "explanation": "Haste makes waste — поспешишь — людей насмешишь. Slow down: haste makes waste.",
+      "vocabularyTerm": "haste makes waste",
+      "vocabularyMeaning": "поспешишь — людей насмешишь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They say that ___. (Говорят, поспешность вредит. Начните с h.)",
+        "hint": "Начало ответа: haste…",
+        "explanation": "Haste makes waste — поспешишь — людей насмешишь. They say that haste makes waste."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.haste-makes-waste"
+    },
+    {
+      "id": "b2.proverbs.rome-was-not-built-in-a-day",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___. (Рим не сразу строился. Начните с r.)",
+      "answers": [
+        "Rome was not built in a day"
+      ],
+      "options": [],
+      "hint": "Начало ответа: Rome…",
+      "explanation": "Rome was not built in a day — Рим не сразу строился. Rome was not built in a day.",
+      "vocabularyTerm": "Rome was not built in a day",
+      "vocabularyMeaning": "Рим не сразу строился",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Be patient; ___. (Наберитесь терпения, не всё сразу. Начните с r.)",
+        "hint": "Начало ответа: Rome…",
+        "explanation": "Rome was not built in a day — Рим не сразу строился. Be patient; Rome was not built in a day."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.rome-was-not-built-in-a-day"
+    },
+    {
+      "id": "b2.proverbs.actions-speak-louder-than-words",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, so fix it. (Дела важнее слов, исправьте. Начните с a.)",
+      "answers": [
+        "actions speak louder than words"
+      ],
+      "options": [],
+      "hint": "Начало ответа: actions…",
+      "explanation": "Actions speak louder than words — дела говорят громче слов. actions speak louder than words, so fix it.",
+      "vocabularyTerm": "actions speak louder than words",
+      "vocabularyMeaning": "дела говорят громче слов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They say ___. (Говорят, дела громче слов. Начните с a.)",
+        "hint": "Начало ответа: actions…",
+        "explanation": "Actions speak louder than words — дела говорят громче слов. They say actions speak louder than words."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.actions-speak-louder-than-words"
+    },
+    {
+      "id": "b2.proverbs.two-heads-are-better-than-one",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, so ask Sam. (Две головы лучше: спросите Сэма. Начните с t.)",
+      "answers": [
+        "two heads are better than one"
+      ],
+      "options": [],
+      "hint": "Начало ответа: two…",
+      "explanation": "Two heads are better than one — одна голова хорошо, а две лучше. two heads are better than one, so ask Sam.",
+      "vocabularyTerm": "two heads are better than one",
+      "vocabularyMeaning": "одна голова хорошо, а две лучше",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Remember: ___. (Одна голова хорошо, а две лучше. Начните с t.)",
+        "hint": "Начало ответа: two…",
+        "explanation": "Two heads are better than one — одна голова хорошо, а две лучше. Remember: two heads are better than one."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.two-heads-are-better-than-one"
+    },
+    {
+      "id": "b2.proverbs.all-that-glitters-is-not-gold",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Remember, ___. (Помните: не всё то золото. Начните с a.)",
+      "answers": [
+        "all that glitters is not gold"
+      ],
+      "options": [],
+      "hint": "Начало ответа: all…",
+      "explanation": "All that glitters is not gold — не всё то золото, что блестит. Remember, all that glitters is not gold.",
+      "vocabularyTerm": "all that glitters is not gold",
+      "vocabularyMeaning": "не всё то золото, что блестит",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check the offer: ___. (Проверьте предложение: не всё то золото. Начните с a.)",
+        "hint": "Начало ответа: all…",
+        "explanation": "All that glitters is not gold — не всё то золото, что блестит. Check the offer: all that glitters is not gold."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.all-that-glitters-is-not-gold"
+    },
+    {
+      "id": "b2.proverbs.cross-that-bridge-when-we-come-to-it",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___. (Решим, когда придёт время. Начните с c.)",
+      "answers": [
+        "cross that bridge when we come to it"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cross…",
+      "explanation": "Cross that bridge when we come to it — будем решать по мере поступления. We will cross that bridge when we come to it.",
+      "vocabularyTerm": "cross that bridge when we come to it",
+      "vocabularyMeaning": "будем решать по мере поступления",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let us ___. (Не будем забегать вперёд. Начните с c.)",
+        "hint": "Начало ответа: cross…",
+        "explanation": "Cross that bridge when we come to it — будем решать по мере поступления. Let us cross that bridge when we come to it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.cross-that-bridge-when-we-come-to-it"
+    },
+    {
+      "id": "b2.proverbs.a-blessing-in-disguise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The delay was ___. (Задержка оказалась во благо. Начните с a.)",
+      "answers": [
+        "a blessing in disguise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a bl…",
+      "explanation": "A blessing in disguise — нет худа без добра. The delay was a blessing in disguise.",
+      "vocabularyTerm": "a blessing in disguise",
+      "vocabularyMeaning": "нет худа без добра",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It may be ___. (Возможно, это к лучшему. Начните с a.)",
+        "hint": "Начало ответа: a bl…",
+        "explanation": "A blessing in disguise — нет худа без добра. It may be a blessing in disguise."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-blessing-in-disguise"
+    },
+    {
+      "id": "b2.proverbs.learn-from-experience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Good teams ___. (Хорошие команды учатся на опыте. Начните с l.)",
+      "answers": [
+        "learn from experience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learn…",
+      "explanation": "Learn from experience — учиться на опыте. Good teams learn from experience.",
+      "vocabularyTerm": "learn from experience",
+      "vocabularyMeaning": "учиться на опыте",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We must ___. (Надо учиться на опыте. Начните с l.)",
+        "hint": "Начало ответа: learn…",
+        "explanation": "Learn from experience — учиться на опыте. We must learn from experience."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.learn-from-experience"
+    },
+    {
+      "id": "b2.proverbs.keep-your-options-open",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is wise to ___. (Разумно оставить варианты открытыми. Начните с k.)",
+      "answers": [
+        "keep your options open"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep your options open — не отрезать пути. It is wise to keep your options open.",
+      "vocabularyTerm": "keep your options open",
+      "vocabularyMeaning": "не отрезать пути",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Try to ___. (Постарайтесь не закрывать двери. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep your options open — не отрезать пути. Try to keep your options open."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.keep-your-options-open"
+    },
+    {
+      "id": "b2.proverbs.see-how-things-go",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___. (Посмотрим, как пойдёт. Начните с s.)",
+      "answers": [
+        "see how things go"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see…",
+      "explanation": "See how things go — посмотреть, как пойдёт. We will see how things go.",
+      "vocabularyTerm": "see how things go",
+      "vocabularyMeaning": "посмотреть, как пойдёт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let us ___. (Давайте понаблюдаем. Начните с s.)",
+        "hint": "Начало ответа: see…",
+        "explanation": "See how things go — посмотреть, как пойдёт. Let us see how things go."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.see-how-things-go"
+    },
+    {
+      "id": "b2.proverbs.play-it-safe",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We decided to ___. (Решили перестраховаться. Начните с p.)",
+      "answers": [
+        "play it safe"
+      ],
+      "options": [],
+      "hint": "Начало ответа: play…",
+      "explanation": "Play it safe — перестраховаться. We decided to play it safe.",
+      "vocabularyTerm": "play it safe",
+      "vocabularyMeaning": "перестраховаться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you want to ___? (Хотите действовать осторожно?. Начните с p.)",
+        "hint": "Начало ответа: play…",
+        "explanation": "Play it safe — перестраховаться. Do you want to play it safe?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.play-it-safe"
+    },
+    {
+      "id": "b2.proverbs.trust-but-verify",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our rule is: ___. (Наше правило: доверяй, но проверяй. Начните с t.)",
+      "answers": [
+        "trust but verify"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trust…",
+      "explanation": "Trust but verify — доверяй, но проверяй. Our rule is: trust but verify.",
+      "vocabularyTerm": "trust but verify",
+      "vocabularyMeaning": "доверяй, но проверяй",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, especially with figures. (Доверяй, но проверяй, особенно цифры. Начните с t.)",
+        "hint": "Начало ответа: trust…",
+        "explanation": "Trust but verify — доверяй, но проверяй. trust but verify, especially with figures."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.trust-but-verify"
+    },
+    {
+      "id": "b2.proverbs.out-of-the-blue",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The call came ___. (Звонок раздался неожиданно. Начните с o.)",
+      "answers": [
+        "out of the blue"
+      ],
+      "options": [],
+      "hint": "Начало ответа: out…",
+      "explanation": "Out of the blue — неожиданно, как гром среди ясного неба. The call came out of the blue.",
+      "vocabularyTerm": "out of the blue",
+      "vocabularyMeaning": "неожиданно, как гром среди ясного неба",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, he resigned. (Ни с того ни с сего он уволился. Начните с o.)",
+        "hint": "Начало ответа: out…",
+        "explanation": "Out of the blue — неожиданно, как гром среди ясного неба. out of the blue, he resigned."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.out-of-the-blue"
+    },
+    {
+      "id": "b2.proverbs.at-the-drop-of-a-hat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She helps ___. (Она помогает сразу. Начните с a.)",
+      "answers": [
+        "at the drop of a hat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the drop of a hat — мгновенно, по первому зову. She helps at the drop of a hat.",
+      "vocabularyTerm": "at the drop of a hat",
+      "vocabularyMeaning": "мгновенно, по первому зову",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He changes plans ___. (Он меняет планы мгновенно. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the drop of a hat — мгновенно, по первому зову. He changes plans at the drop of a hat."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.at-the-drop-of-a-hat"
+    },
+    {
+      "id": "b2.proverbs.well-intentioned",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The advice was ___. (Совет был из лучших побуждений. Начните с w.)",
+      "answers": [
+        "well-intentioned"
+      ],
+      "options": [],
+      "hint": "Начало ответа: well…",
+      "explanation": "Well-intentioned — из лучших побуждений. The advice was well-intentioned.",
+      "vocabularyTerm": "well-intentioned",
+      "vocabularyMeaning": "из лучших побуждений",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is a ___ mistake. (Это ошибка из добрых побуждений. Начните с w.)",
+        "hint": "Начало ответа: well…",
+        "explanation": "Well-intentioned — из лучших побуждений. It is a well-intentioned mistake."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.well-intentioned"
+    },
+    {
+      "id": "b2.proverbs.short-sighted",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Cutting tests is ___. (Убирать тесты недальновидно. Начните с s.)",
+      "answers": [
+        "short-sighted"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shor…",
+      "explanation": "Short-sighted — недальновидный. Cutting tests is short-sighted.",
+      "vocabularyTerm": "short-sighted",
+      "vocabularyMeaning": "недальновидный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That is a ___ view. (Это недальновидно. Начните с s.)",
+        "hint": "Начало ответа: shor…",
+        "explanation": "Short-sighted — недальновидный. That is a short-sighted view."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.short-sighted"
+    },
+    {
+      "id": "b2.proverbs.far-sighted",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was a ___ decision. (Это было дальновидное решение. Начните с f.)",
+      "answers": [
+        "far-sighted"
+      ],
+      "options": [],
+      "hint": "Начало ответа: far-…",
+      "explanation": "Far-sighted — дальновидный. It was a far-sighted decision.",
+      "vocabularyTerm": "far-sighted",
+      "vocabularyMeaning": "дальновидный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She is a ___ manager. (Она дальновидный руководитель. Начните с f.)",
+        "hint": "Начало ответа: far-…",
+        "explanation": "Far-sighted — дальновидный. She is a far-sighted manager."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.far-sighted"
+    },
+    {
+      "id": "b2.proverbs.level-headed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___ person. (Нужен рассудительный человек. Начните с l.)",
+      "answers": [
+        "level-headed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leve…",
+      "explanation": "Level-headed — рассудительный. We need a level-headed person.",
+      "vocabularyTerm": "level-headed",
+      "vocabularyMeaning": "рассудительный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He stayed ___. (Он сохранял хладнокровие. Начните с l.)",
+        "hint": "Начало ответа: leve…",
+        "explanation": "Level-headed — рассудительный. He stayed level-headed."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.level-headed"
+    },
+    {
+      "id": "b2.proverbs.overcautious",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not be ___. (Не перестраховывайтесь. Начните с o.)",
+      "answers": [
+        "overcautious"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overcautious — чрезмерно осторожный. Do not be overcautious.",
+      "vocabularyTerm": "overcautious",
+      "vocabularyMeaning": "чрезмерно осторожный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The plan seems ___. (План кажется слишком осторожным. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overcautious — чрезмерно осторожный. The plan seems overcautious."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.overcautious"
     }
   ],
   "theme": "ideas",

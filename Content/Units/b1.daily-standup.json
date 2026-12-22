@@ -8,7 +8,10 @@
     "Я могу сообщить, что уже исправлено и что ещё предстоит проверить.",
     "Вспоминать и применять выражения: blocker, on track, wrap up.",
     "Вспоминать и применять выражения: merge, bug, stand-up.",
-    "Вспоминать и применять выражения: to-do list, time-consuming, roll out."
+    "Вспоминать и применять выражения: to-do list, time-consuming, roll out.",
+    "Вспоминать и применять выражения: yesterday's work, current task, progress update.",
+    "Вспоминать и применять выражения: unblock, deploy, test run.",
+    "Вспоминать и применять выражения: ahead of plan, slow down, help with."
   ],
   "modelPhrase": "I've fixed the crash, but I haven't tested the build yet.",
   "theme": "work",
@@ -531,6 +534,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.daily-standup.yesterdays-work",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will report on ___. (Расскажу о вчерашней работе. Начните с y.)",
+      "answers": [
+        "yesterday's work"
+      ],
+      "options": [],
+      "hint": "Начало ответа: yesterday's…",
+      "explanation": "Yesterday's work — вчерашняя работа. I will report on yesterday's work.",
+      "vocabularyTerm": "yesterday's work",
+      "vocabularyMeaning": "вчерашняя работа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ is done. (Вчерашняя работа сделана. Начните с y.)",
+        "hint": "Начало ответа: yesterday's…",
+        "explanation": "Yesterday's work — вчерашняя работа. yesterday's work is done."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.yesterdays-work"
+    },
+    {
+      "id": "b1.daily-standup.current-task",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is the login page. (Моя текущая задача — страница входа. Начните с c.)",
+      "answers": [
+        "current task"
+      ],
+      "options": [],
+      "hint": "Начало ответа: current…",
+      "explanation": "Current task — текущая задача. My current task is the login page.",
+      "vocabularyTerm": "current task",
+      "vocabularyMeaning": "текущая задача",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What is your ___? (Какая у вас задача?. Начните с c.)",
+        "hint": "Начало ответа: current…",
+        "explanation": "Current task — текущая задача. What is your current task?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.current-task"
+    },
+    {
+      "id": "b1.daily-standup.progress-update",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will give a ___. (Дам сводку о прогрессе. Начните с p.)",
+      "answers": [
+        "progress update"
+      ],
+      "options": [],
+      "hint": "Начало ответа: progress…",
+      "explanation": "Progress update — сводка о прогрессе. I will give a progress update.",
+      "vocabularyTerm": "progress update",
+      "vocabularyMeaning": "сводка о прогрессе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ takes one minute. (Сводка занимает минуту. Начните с p.)",
+        "hint": "Начало ответа: progress…",
+        "explanation": "Progress update — сводка о прогрессе. The progress update takes one minute."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.progress-update"
+    },
+    {
+      "id": "b1.daily-standup.ticket-queue",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is long. (Очередь заявок длинная. Начните с t.)",
+      "answers": [
+        "ticket queue"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ticket…",
+      "explanation": "Ticket queue — очередь заявок. The ticket queue is long.",
+      "vocabularyTerm": "ticket queue",
+      "vocabularyMeaning": "очередь заявок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I check the ___ first. (Сначала смотрю очередь. Начните с t.)",
+        "hint": "Начало ответа: ticket…",
+        "explanation": "Ticket queue — очередь заявок. I check the ticket queue first."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.ticket-queue"
+    },
+    {
+      "id": "b1.daily-standup.review-comments",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am fixing the ___. (Исправляю замечания. Начните с r.)",
+      "answers": [
+        "review comments"
+      ],
+      "options": [],
+      "hint": "Начало ответа: review…",
+      "explanation": "Review comments — замечания рецензента. I am fixing the review comments.",
+      "vocabularyTerm": "review comments",
+      "vocabularyMeaning": "замечания рецензента",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There are two ___ left. (Осталось два замечания. Начните с r.)",
+        "hint": "Начало ответа: review…",
+        "explanation": "Review comments — замечания рецензента. There are two review comments left."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.review-comments"
+    },
+    {
+      "id": "b1.daily-standup.pick-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the next ticket. (Возьму следующую заявку. Начните с p.)",
+      "answers": [
+        "pick up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pick…",
+      "explanation": "Pick up — взять (задачу). I will pick up the next ticket.",
+      "vocabularyTerm": "pick up",
+      "vocabularyMeaning": "взять (задачу)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can you ___ this? (Можете взять это?. Начните с p.)",
+        "hint": "Начало ответа: pick…",
+        "explanation": "Pick up — взять (задачу). Can you pick up this?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.pick-up.2"
+    },
+    {
+      "id": "b1.daily-standup.get-stuck",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ on the last step. (Я застрял на последнем шаге. Начните с g.)",
+      "answers": [
+        "get stuck"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get stuck — застрять. I get stuck on the last step.",
+      "vocabularyTerm": "get stuck",
+      "vocabularyMeaning": "застрять",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ alone. (Не мучайтесь в одиночку. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get stuck — застрять. Do not get stuck alone."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.get-stuck"
+    },
+    {
+      "id": "b1.daily-standup.unblock",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can someone ___ me? (Кто-нибудь поможет разблокироваться?. Начните с u.)",
+      "answers": [
+        "unblock"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unbl…",
+      "explanation": "Unblock — снять препятствие. Can someone unblock me?",
+      "vocabularyTerm": "unblock",
+      "vocabularyMeaning": "снять препятствие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The new key will ___ us. (Новый ключ нас разблокирует. Начните с u.)",
+        "hint": "Начало ответа: unbl…",
+        "explanation": "Unblock — снять препятствие. The new key will unblock us."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.unblock"
+    },
+    {
+      "id": "b1.daily-standup.deploy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ tonight. (Развернём сегодня вечером. Начните с d.)",
+      "answers": [
+        "deploy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dep…",
+      "explanation": "Deploy — развернуть. We will deploy tonight.",
+      "vocabularyTerm": "deploy",
+      "vocabularyMeaning": "развернуть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ on Friday. (Не разворачивайте в пятницу. Начните с d.)",
+        "hint": "Начало ответа: dep…",
+        "explanation": "Deploy — развернуть. Do not deploy on Friday."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.deploy"
+    },
+    {
+      "id": "b1.daily-standup.test-run",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ passed. (Пробный прогон прошёл. Начните с t.)",
+      "answers": [
+        "test run"
+      ],
+      "options": [],
+      "hint": "Начало ответа: test…",
+      "explanation": "Test run — пробный прогон. The test run passed.",
+      "vocabularyTerm": "test run",
+      "vocabularyMeaning": "пробный прогон",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need one more ___. (Нужен ещё один прогон. Начните с t.)",
+        "hint": "Начало ответа: test…",
+        "explanation": "Test run — пробный прогон. We need one more test run."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.test-run"
+    },
+    {
+      "id": "b1.daily-standup.carry-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ this task. (Задачу перенесу на завтра. Начните с c.)",
+      "answers": [
+        "carry over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: carry…",
+      "explanation": "Carry over — перенести на следующий день. I will carry over this task.",
+      "vocabularyTerm": "carry over",
+      "vocabularyMeaning": "перенести на следующий день",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Two items ___ to Monday. (Два пункта переходят на понедельник. Начните с c.)",
+        "hint": "Начало ответа: carry…",
+        "explanation": "Carry over — перенести на следующий день. Two items carry over to Monday."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.carry-over"
+    },
+    {
+      "id": "b1.daily-standup.ship",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ the update today. (Выпускаем обновление сегодня. Начните с s.)",
+      "answers": [
+        "ship"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sh…",
+      "explanation": "Ship — выпустить (продукт). We ship the update today.",
+      "vocabularyTerm": "ship",
+      "vocabularyMeaning": "выпустить (продукт)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "When will we ___? (Когда выпускаем?. Начните с s.)",
+        "hint": "Начало ответа: sh…",
+        "explanation": "Ship — выпустить (продукт). When will we ship?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.ship"
+    },
+    {
+      "id": "b1.daily-standup.sprint",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This ___ ends on Friday. (Этот спринт кончается в пятницу. Начните с s.)",
+      "answers": [
+        "sprint"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spr…",
+      "explanation": "Sprint — спринт. This sprint ends on Friday.",
+      "vocabularyTerm": "sprint",
+      "vocabularyMeaning": "спринт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Add it to the next ___. (Добавьте в следующий спринт. Начните с s.)",
+        "hint": "Начало ответа: spr…",
+        "explanation": "Sprint — спринт. Add it to the next sprint."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.sprint"
+    },
+    {
+      "id": "b1.daily-standup.estimate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the time? (Оцените время?. Начните с e.)",
+      "answers": [
+        "estimate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: esti…",
+      "explanation": "Estimate — оценить; оценка. Can you estimate the time?",
+      "vocabularyTerm": "estimate",
+      "vocabularyMeaning": "оценить; оценка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is two days. (Моя оценка — два дня. Начните с e.)",
+        "hint": "Начало ответа: esti…",
+        "explanation": "Estimate — оценить; оценка. My estimate is two days."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.estimate"
+    },
+    {
+      "id": "b1.daily-standup.ahead-of-plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are ___. (Мы опережаем план. Начните с a.)",
+      "answers": [
+        "ahead of plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ahead…",
+      "explanation": "Ahead of plan — с опережением плана. We are ahead of plan.",
+      "vocabularyTerm": "ahead of plan",
+      "vocabularyMeaning": "с опережением плана",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The team is ___. (Команда идёт с опережением. Начните с a.)",
+        "hint": "Начало ответа: ahead…",
+        "explanation": "Ahead of plan — с опережением плана. The team is ahead of plan."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.ahead-of-plan"
+    },
+    {
+      "id": "b1.daily-standup.slow-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The new rules may ___ us. (Новые правила могут нас замедлить. Начните с s.)",
+      "answers": [
+        "slow down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: slow…",
+      "explanation": "Slow down — замедлить(ся). The new rules may slow down us.",
+      "vocabularyTerm": "slow down",
+      "vocabularyMeaning": "замедлить(ся)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The server tends to ___. (Сервер начинает тормозить. Начните с s.)",
+        "hint": "Начало ответа: slow…",
+        "explanation": "Slow down — замедлить(ся). The server tends to slow down."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.slow-down.2"
+    },
+    {
+      "id": "b1.daily-standup.help-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can I ___ the tests? (Помочь с тестами?. Начните с h.)",
+      "answers": [
+        "help with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: help…",
+      "explanation": "Help with — помочь с. Can I help with the tests?",
+      "vocabularyTerm": "help with",
+      "vocabularyMeaning": "помочь с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Ask me to ___ it. (Просите помочь. Начните с h.)",
+        "hint": "Начало ответа: help…",
+        "explanation": "Help with — помочь с. Ask me to help with it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.help-with"
+    },
+    {
+      "id": "b1.daily-standup.nearly-done",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The page is ___. (Страница почти готова. Начните с n.)",
+      "answers": [
+        "nearly done"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nearly…",
+      "explanation": "Nearly done — почти готово. The page is nearly done.",
+      "vocabularyTerm": "nearly done",
+      "vocabularyMeaning": "почти готово",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I am ___. (Я почти закончил. Начните с n.)",
+        "hint": "Начало ответа: nearly…",
+        "explanation": "Nearly done — почти готово. I am nearly done."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.nearly-done"
+    },
+    {
+      "id": "b1.daily-standup.hold-up-in-testing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There was a ___. (Была задержка на тестах. Начните с h.)",
+      "answers": [
+        "hold-up in testing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hold-up…",
+      "explanation": "Hold-up in testing — задержка на тестировании. There was a hold-up in testing.",
+      "vocabularyTerm": "hold-up in testing",
+      "vocabularyMeaning": "задержка на тестировании",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is resolved. (Задержка устранена. Начните с h.)",
+        "hint": "Начало ответа: hold-up…",
+        "explanation": "Hold-up in testing — задержка на тестировании. The hold-up in testing is resolved."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.hold-up-in-testing"
+    },
+    {
+      "id": "b1.daily-standup.morning-check",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I do a ___ of the server. (Я делаю утреннюю проверку сервера. Начните с m.)",
+      "answers": [
+        "morning check"
+      ],
+      "options": [],
+      "hint": "Начало ответа: morning…",
+      "explanation": "Morning check — утренняя проверка. I do a morning check of the server.",
+      "vocabularyTerm": "morning check",
+      "vocabularyMeaning": "утренняя проверка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ found nothing. (Утренняя проверка ничего не нашла. Начните с m.)",
+        "hint": "Начало ответа: morning…",
+        "explanation": "Morning check — утренняя проверка. The morning check found nothing."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.morning-check"
     }
   ]
 }

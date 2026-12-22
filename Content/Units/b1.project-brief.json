@@ -509,6 +509,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.project-brief.goal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the main ___? (Какая главная цель?. Начните с g.)",
+      "answers": [
+        "goal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go…",
+      "explanation": "Goal — цель. What is the main goal?",
+      "vocabularyTerm": "goal",
+      "vocabularyMeaning": "цель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Our ___ is to save time. (Наша цель — экономить время. Начните с g.)",
+        "hint": "Начало ответа: go…",
+        "explanation": "Goal — цель. Our goal is to save time."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.goal"
+    },
+    {
+      "id": "b1.project-brief.objective",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ must be clear. (Каждая цель должна быть понятна. Начните с o.)",
+      "answers": [
+        "objective"
+      ],
+      "options": [],
+      "hint": "Начало ответа: obje…",
+      "explanation": "Objective — задача, цель проекта. Each objective must be clear.",
+      "vocabularyTerm": "objective",
+      "vocabularyMeaning": "задача, цель проекта",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is measurable. (Задача измерима. Начните с o.)",
+        "hint": "Начало ответа: obje…",
+        "explanation": "Objective — задача, цель проекта. The objective is measurable."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.objective"
+    },
+    {
+      "id": "b1.project-brief.resource",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Time is a key ___. (Время — важный ресурс. Начните с r.)",
+      "answers": [
+        "resource"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reso…",
+      "explanation": "Resource — ресурс. Time is a key resource.",
+      "vocabularyTerm": "resource",
+      "vocabularyMeaning": "ресурс",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do we have this ___? (Есть ли у нас этот ресурс?. Начните с r.)",
+        "hint": "Начало ответа: reso…",
+        "explanation": "Resource — ресурс. Do we have this resource?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.resource"
+    },
+    {
+      "id": "b1.project-brief.budget",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Какой бюджет?. Начните с b.)",
+      "answers": [
+        "budget"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bud…",
+      "explanation": "Budget — бюджет. What is the budget?",
+      "vocabularyTerm": "budget",
+      "vocabularyMeaning": "бюджет",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We are over ___. (Мы вышли за бюджет. Начните с b.)",
+        "hint": "Начало ответа: bud…",
+        "explanation": "Budget — бюджет. We are over budget."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.budget.2"
+    },
+    {
+      "id": "b1.project-brief.timeframe",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Какие временные рамки?. Начните с t.)",
+      "answers": [
+        "timeframe"
+      ],
+      "options": [],
+      "hint": "Начало ответа: time…",
+      "explanation": "Timeframe — временные рамки. What is the timeframe?",
+      "vocabularyTerm": "timeframe",
+      "vocabularyMeaning": "временные рамки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is short. (Сроки сжатые. Начните с t.)",
+        "hint": "Начало ответа: time…",
+        "explanation": "Timeframe — временные рамки. The timeframe is short."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.timeframe"
+    },
+    {
+      "id": "b1.project-brief.stakeholders",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "List all ___. (Перечислите всех участников. Начните с s.)",
+      "answers": [
+        "stakeholders"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stak…",
+      "explanation": "Stakeholders — заинтересованные стороны. List all stakeholders.",
+      "vocabularyTerm": "stakeholders",
+      "vocabularyMeaning": "заинтересованные стороны",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Inform the ___. (Сообщите заинтересованным сторонам. Начните с s.)",
+        "hint": "Начало ответа: stak…",
+        "explanation": "Stakeholders — заинтересованные стороны. Inform the stakeholders."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.stakeholders"
+    },
+    {
+      "id": "b1.project-brief.feature",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ is essential? (Какая функция обязательна?. Начните с f.)",
+      "answers": [
+        "feature"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feat…",
+      "explanation": "Feature — функция, возможность. Which feature is essential?",
+      "vocabularyTerm": "feature",
+      "vocabularyMeaning": "функция, возможность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We added a new ___. (Мы добавили новую функцию. Начните с f.)",
+        "hint": "Начало ответа: feat…",
+        "explanation": "Feature — функция, возможность. We added a new feature."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.feature"
+    },
+    {
+      "id": "b1.project-brief.feedback-loop",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___. (Нужен цикл обратной связи. Начните с f.)",
+      "answers": [
+        "feedback loop"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feedback…",
+      "explanation": "Feedback loop — цикл обратной связи. We need a feedback loop.",
+      "vocabularyTerm": "feedback loop",
+      "vocabularyMeaning": "цикл обратной связи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A short ___ helps. (Короткий цикл обратной связи помогает. Начните с f.)",
+        "hint": "Начало ответа: feedback…",
+        "explanation": "Feedback loop — цикл обратной связи. A short feedback loop helps."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.feedback-loop"
+    },
+    {
+      "id": "b1.project-brief.sketch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you send a ___? (Пришлёте набросок?. Начните с s.)",
+      "answers": [
+        "sketch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ske…",
+      "explanation": "Sketch — набросок. Can you send a sketch?",
+      "vocabularyTerm": "sketch",
+      "vocabularyMeaning": "набросок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I made a quick ___. (Я сделал быстрый набросок. Начните с s.)",
+        "hint": "Начало ответа: ske…",
+        "explanation": "Sketch — набросок. I made a quick sketch."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.sketch"
+    },
+    {
+      "id": "b1.project-brief.prototype",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We built a ___. (Мы сделали прототип. Начните с p.)",
+      "answers": [
+        "prototype"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prot…",
+      "explanation": "Prototype — прототип. We built a prototype.",
+      "vocabularyTerm": "prototype",
+      "vocabularyMeaning": "прототип",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is not final. (Прототип не окончательный. Начните с p.)",
+        "hint": "Начало ответа: prot…",
+        "explanation": "Prototype — прототип. The prototype is not final."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.prototype"
+    },
+    {
+      "id": "b1.project-brief.sign-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need ___ from the client. (Нужно согласование клиента. Начните с s.)",
+      "answers": [
+        "sign-off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sign…",
+      "explanation": "Sign-off — официальное согласование. We need sign-off from the client.",
+      "vocabularyTerm": "sign-off",
+      "vocabularyMeaning": "официальное согласование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Get ___ before launch. (Получите согласование до запуска. Начните с s.)",
+        "hint": "Начало ответа: sign…",
+        "explanation": "Sign-off — официальное согласование. Get sign-off before launch."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.sign-off"
+    },
+    {
+      "id": "b1.project-brief.kick-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is on Monday. (Стартовая встреча в понедельник. Начните с k.)",
+      "answers": [
+        "kick-off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: kick…",
+      "explanation": "Kick-off — стартовая встреча. The kick-off is on Monday.",
+      "vocabularyTerm": "kick-off",
+      "vocabularyMeaning": "стартовая встреча",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who will attend the ___? (Кто придёт на старт проекта?. Начните с k.)",
+        "hint": "Начало ответа: kick…",
+        "explanation": "Kick-off — стартовая встреча. Who will attend the kick-off?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.kick-off"
+    },
+    {
+      "id": "b1.project-brief.workflow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ is simple. (Порядок работы у нас простой. Начните с w.)",
+      "answers": [
+        "workflow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Workflow — порядок работы. Our workflow is simple.",
+      "vocabularyTerm": "workflow",
+      "vocabularyMeaning": "порядок работы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Change the ___. (Измените рабочий процесс. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Workflow — порядок работы. Change the workflow."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.workflow"
+    },
+    {
+      "id": "b1.project-brief.handover",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is next week. (Передача на следующей неделе. Начните с h.)",
+      "answers": [
+        "handover"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hand…",
+      "explanation": "Handover — передача проекта. The handover is next week.",
+      "vocabularyTerm": "handover",
+      "vocabularyMeaning": "передача проекта",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Prepare notes for the ___. (Подготовьте заметки для передачи. Начните с h.)",
+        "hint": "Начало ответа: hand…",
+        "explanation": "Handover — передача проекта. Prepare notes for the handover."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.handover"
+    },
+    {
+      "id": "b1.project-brief.user-needs",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Start with ___. (Начните с потребностей пользователей. Начните с u.)",
+      "answers": [
+        "user needs"
+      ],
+      "options": [],
+      "hint": "Начало ответа: user…",
+      "explanation": "User needs — потребности пользователей. Start with user needs.",
+      "vocabularyTerm": "user needs",
+      "vocabularyMeaning": "потребности пользователей",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We study ___. (Мы изучаем потребности пользователей. Начните с u.)",
+        "hint": "Начало ответа: user…",
+        "explanation": "User needs — потребности пользователей. We study user needs."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.user-needs"
+    },
+    {
+      "id": "b1.project-brief.expectations",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What are your ___? (Каковы ваши ожидания?. Начните с e.)",
+      "answers": [
+        "expectations"
+      ],
+      "options": [],
+      "hint": "Начало ответа: expe…",
+      "explanation": "Expectations — ожидания. What are your expectations?",
+      "vocabularyTerm": "expectations",
+      "vocabularyMeaning": "ожидания",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We met their ___. (Мы оправдали их ожидания. Начните с e.)",
+        "hint": "Начало ответа: expe…",
+        "explanation": "Expectations — ожидания. We met their expectations."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.expectations"
+    },
+    {
+      "id": "b1.project-brief.break-down-the-task",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Разобьём задачу. Начните с b.)",
+      "answers": [
+        "break down the task"
+      ],
+      "options": [],
+      "hint": "Начало ответа: break…",
+      "explanation": "Break down the task — разбить задачу на части. Let us break down the task.",
+      "vocabularyTerm": "break down the task",
+      "vocabularyMeaning": "разбить задачу на части",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It helps to ___. (Полезно разбить задачу. Начните с b.)",
+        "hint": "Начало ответа: break…",
+        "explanation": "Break down the task — разбить задачу на части. It helps to break down the task."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.break-down-the-task"
+    },
+    {
+      "id": "b1.project-brief.draft-a-plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___? (Можете набросать план?. Начните с d.)",
+      "answers": [
+        "draft a plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draft…",
+      "explanation": "Draft a plan — набросать план. Can you draft a plan?",
+      "vocabularyTerm": "draft a plan",
+      "vocabularyMeaning": "набросать план",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will ___ today. (Набросаем план сегодня. Начните с d.)",
+        "hint": "Начало ответа: draft…",
+        "explanation": "Draft a plan — набросать план. We will draft a plan today."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.draft-a-plan"
+    },
+    {
+      "id": "b1.project-brief.out-of-scope",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That request is ___. (Этот запрос вне рамок. Начните с o.)",
+      "answers": [
+        "out of scope"
+      ],
+      "options": [],
+      "hint": "Начало ответа: out…",
+      "explanation": "Out of scope — вне рамок проекта. That request is out of scope.",
+      "vocabularyTerm": "out of scope",
+      "vocabularyMeaning": "вне рамок проекта",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Mark it as ___. (Отметьте как вне рамок. Начните с o.)",
+        "hint": "Начало ответа: out…",
+        "explanation": "Out of scope — вне рамок проекта. Mark it as out of scope."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.out-of-scope"
+    },
+    {
+      "id": "b1.project-brief.check-understanding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Ask a question to ___. (Задайте вопрос, чтобы проверить понимание. Начните с c.)",
+      "answers": [
+        "check understanding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Check understanding — проверить понимание. Ask a question to check understanding.",
+      "vocabularyTerm": "check understanding",
+      "vocabularyMeaning": "проверить понимание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let me ___. (Позвольте проверить, так ли я понял. Начните с c.)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Check understanding — проверить понимание. Let me check understanding."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.check-understanding"
     }
   ],
   "cluster": "Projects and workplace",

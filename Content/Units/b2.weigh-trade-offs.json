@@ -191,6 +191,870 @@
       "openResponse": true,
       "lesson": 2,
       "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.13",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A PDF is easy to scan, ___ a CSV can be filtered.",
+      "answers": [
+        "whereas"
+      ],
+      "options": [
+        "whereas",
+        "despite",
+        "unless",
+        "because"
+      ],
+      "hint": "Сопоставление.",
+      "explanation": "Whereas.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.weigh-trade-offs.cumbersome",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The old form is ___. (Старая форма неудобна. Начните с c.)",
+      "answers": [
+        "cumbersome"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cumb…",
+      "explanation": "Cumbersome — громоздкий, неудобный. The old form is cumbersome.",
+      "vocabularyTerm": "cumbersome",
+      "vocabularyMeaning": "громоздкий, неудобный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A printed list can be ___. (Печатный список бывает громоздким. Начните с c.)",
+        "hint": "Начало ответа: cumb…",
+        "explanation": "Cumbersome — громоздкий, неудобный. A printed list can be cumbersome."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.cumbersome"
+    },
+    {
+      "id": "b2.weigh-trade-offs.versatile",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This format is very ___. (Этот формат очень универсален. Начните с v.)",
+      "answers": [
+        "versatile"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vers…",
+      "explanation": "Versatile — универсальный. This format is very versatile.",
+      "vocabularyTerm": "versatile",
+      "vocabularyMeaning": "универсальный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ tool can do several jobs. (Универсальный инструмент решает несколько задач. Начните с v.)",
+        "hint": "Начало ответа: vers…",
+        "explanation": "Versatile — универсальный. A versatile tool can do several jobs."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.versatile"
+    },
+    {
+      "id": "b2.weigh-trade-offs.user-friendly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is the layout ___? (Макет удобен?. Начните с u.)",
+      "answers": [
+        "user-friendly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: user…",
+      "explanation": "User-friendly — удобный для пользователя. Is the layout user-friendly?",
+      "vocabularyTerm": "user-friendly",
+      "vocabularyMeaning": "удобный для пользователя",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The new menu is more ___. (Новое меню удобнее. Начните с u.)",
+        "hint": "Начало ответа: user…",
+        "explanation": "User-friendly — удобный для пользователя. The new menu is more user-friendly."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.user-friendly"
+    },
+    {
+      "id": "b2.weigh-trade-offs.at-the-expense-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not gain speed ___ safety. (Не выигрывайте в скорости в ущерб безопасности. Начните с a.)",
+      "answers": [
+        "at the expense of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the expense of — в ущерб. Do not gain speed at the expense of safety.",
+      "vocabularyTerm": "at the expense of",
+      "vocabularyMeaning": "в ущерб",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It saves money ___ comfort. (Это экономит деньги, но за счёт удобства. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the expense of — в ущерб. It saves money at the expense of comfort."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.at-the-expense-of"
+    },
+    {
+      "id": "b2.weigh-trade-offs.a-fair-compromise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This looks like ___. (Это похоже на разумный компромисс. Начните с a.)",
+      "answers": [
+        "a fair compromise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a fa…",
+      "explanation": "A fair compromise — разумный компромисс. This looks like a fair compromise.",
+      "vocabularyTerm": "a fair compromise",
+      "vocabularyMeaning": "разумный компромисс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need ___. (Нам нужен разумный компромисс. Начните с a.)",
+        "hint": "Начало ответа: a fa…",
+        "explanation": "A fair compromise — разумный компромисс. We need a fair compromise."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.a-fair-compromise"
+    },
+    {
+      "id": "b2.weigh-trade-offs.14",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это зависит от того, кто читает».",
+      "answers": [
+        "It depends on who reads it."
+      ],
+      "options": [],
+      "hint": "Начните с It depends.",
+      "explanation": "Depends on.",
+      "tokens": [
+        "It",
+        "depends",
+        "on",
+        "who",
+        "reads",
+        "it."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b2.weigh-trade-offs.15",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It saves time ___ the expense of detail.",
+      "answers": [
+        "at"
+      ],
+      "options": [
+        "on",
+        "by",
+        "in",
+        "at"
+      ],
+      "hint": "At the expense of.",
+      "explanation": "At the expense of.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.weigh-trade-offs.easy-to-filter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A table is ___. (Таблицу удобно фильтровать. Начните с e.)",
+      "answers": [
+        "easy to filter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: easy…",
+      "explanation": "Easy to filter — удобно фильтровать. A table is easy to filter.",
+      "vocabularyTerm": "easy to filter",
+      "vocabularyMeaning": "удобно фильтровать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The raw file is not ___. (Сырой файл фильтровать неудобно. Начните с e.)",
+        "hint": "Начало ответа: easy…",
+        "explanation": "Easy to filter — удобно фильтровать. The raw file is not easy to filter."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.easy-to-filter"
+    },
+    {
+      "id": "b2.weigh-trade-offs.at-a-glance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A chart shows it ___. (График показывает это сразу. Начните с a.)",
+      "answers": [
+        "at a glance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at a…",
+      "explanation": "At a glance — с первого взгляда. A chart shows it at a glance.",
+      "vocabularyTerm": "at a glance",
+      "vocabularyMeaning": "с первого взгляда",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can see it ___. (Это видно с первого взгляда. Начните с a.)",
+        "hint": "Начало ответа: at a…",
+        "explanation": "At a glance — с первого взгляда. You can see it at a glance."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.at-a-glance"
+    },
+    {
+      "id": "b2.weigh-trade-offs.in-favour-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ the simpler option. (Я за более простой вариант. Начните с i.)",
+      "answers": [
+        "in favour of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in fa…",
+      "explanation": "In favour of — в пользу. I am in favour of the simpler option.",
+      "vocabularyTerm": "in favour of",
+      "vocabularyMeaning": "в пользу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The vote was ___ the change. (Голосование было за изменение. Начните с i.)",
+        "hint": "Начало ответа: in fa…",
+        "explanation": "In favour of — в пользу. The vote was in favour of the change."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.in-favour-of"
+    },
+    {
+      "id": "b2.weigh-trade-offs.lean-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ the support team. (Можно опереться на команду поддержки. Начните с l.)",
+      "answers": [
+        "lean on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lean…",
+      "explanation": "Lean on — опираться на. We can lean on the support team.",
+      "vocabularyTerm": "lean on",
+      "vocabularyMeaning": "опираться на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ one person. (Не полагайтесь на одного человека. Начните с l.)",
+        "hint": "Начало ответа: lean…",
+        "explanation": "Lean on — опираться на. Do not lean on one person."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.lean-on"
+    },
+    {
+      "id": "b2.weigh-trade-offs.maintenance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This option needs less ___. (Этот вариант требует меньше поддержки. Начните с m.)",
+      "answers": [
+        "maintenance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: main…",
+      "explanation": "Maintenance — обслуживание, поддержка. This option needs less maintenance.",
+      "vocabularyTerm": "maintenance",
+      "vocabularyMeaning": "обслуживание, поддержка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who will do the ___? (Кто будет заниматься поддержкой?. Начните с m.)",
+        "hint": "Начало ответа: main…",
+        "explanation": "Maintenance — обслуживание, поддержка. Who will do the maintenance?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.maintenance"
+    },
+    {
+      "id": "b2.weigh-trade-offs.16",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "This option is easier to read as that one. Исправьте фразу.",
+      "answers": [
+        "This option is easier to read than that one"
+      ],
+      "options": [],
+      "hint": "Сравнение.",
+      "explanation": "Easier than.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.weigh-trade-offs.17",
+      "prompt": "Переведите на английский",
+      "context": "Оба варианта подходят, но для разных задач.",
+      "answers": [
+        "Both options work, but for different tasks",
+        "Both options are suitable, but for different tasks",
+        "Both options work but for different tasks",
+        "Both options are suitable but for different tasks"
+      ],
+      "options": [],
+      "hint": "Both + but.",
+      "explanation": "Both options work, but for different tasks.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.weigh-trade-offs.suited-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This format is ___ busy readers. (Этот формат подходит занятым читателям. Начните с s.)",
+      "answers": [
+        "suited to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suited…",
+      "explanation": "Suited to — подходящий для. This format is suited to busy readers.",
+      "vocabularyTerm": "suited to",
+      "vocabularyMeaning": "подходящий для",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it ___ your team? (Подходит ли это вашей команде?. Начните с s.)",
+        "hint": "Начало ответа: suited…",
+        "explanation": "Suited to — подходящий для. Is it suited to your team?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.suited-to"
+    },
+    {
+      "id": "b2.weigh-trade-offs.accessibility",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___ of the page. (Проверьте доступность страницы. Начните с a.)",
+      "answers": [
+        "accessibility"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acce…",
+      "explanation": "Accessibility — доступность (для всех). Check the accessibility of the page.",
+      "vocabularyTerm": "accessibility",
+      "vocabularyMeaning": "доступность (для всех)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Large text improves ___. (Крупный текст повышает доступность. Начните с a.)",
+        "hint": "Начало ответа: acce…",
+        "explanation": "Accessibility — доступность (для всех). Large text improves accessibility."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.accessibility"
+    },
+    {
+      "id": "b2.weigh-trade-offs.portable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A PDF is very ___. (PDF легко переносить. Начните с p.)",
+      "answers": [
+        "portable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: port…",
+      "explanation": "Portable — переносимый. A PDF is very portable.",
+      "vocabularyTerm": "portable",
+      "vocabularyMeaning": "переносимый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need a ___ device. (Нужно портативное устройство. Начните с p.)",
+        "hint": "Начало ответа: port…",
+        "explanation": "Portable — переносимый. We need a portable device."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.portable"
+    },
+    {
+      "id": "b2.weigh-trade-offs.raw-data",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The analyst needs the ___. (Аналитику нужны исходные данные. Начните с r.)",
+      "answers": [
+        "raw data"
+      ],
+      "options": [],
+      "hint": "Начало ответа: raw…",
+      "explanation": "Raw data — исходные данные. The analyst needs the raw data.",
+      "vocabularyTerm": "raw data",
+      "vocabularyMeaning": "исходные данные",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Keep the ___ unchanged. (Не меняйте исходные данные. Начните с r.)",
+        "hint": "Начало ответа: raw…",
+        "explanation": "Raw data — исходные данные. Keep the raw data unchanged."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.raw-data"
+    },
+    {
+      "id": "b2.weigh-trade-offs.18",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: Managers prefer a one-page PDF because it is quick to read. The operations team needs a CSV so that they can filter the figures.\n\nWho needs a CSV? Answer with a short phrase.",
+      "answers": [
+        "the operations team",
+        "operations team"
+      ],
+      "options": [],
+      "hint": "Найдите needs a CSV.",
+      "explanation": "The operations team needs a CSV.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.19",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллеги выбирают между бумажной и электронной инструкцией. Напишите 2–3 предложения с рекомендацией. Рубрика: критерии и компромисс, без «лучше всегда».",
+      "answers": [
+        "For new staff, a printed guide is easy to use at a glance. However, an online version is easier to update, so I would offer both."
+      ],
+      "options": [],
+      "hint": "Начните с For new staff…",
+      "explanation": "Рекомендация с критериями.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "b2.weigh-trade-offs.intuitive",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The menu is ___. (Меню интуитивное. Начните с i.)",
+      "answers": [
+        "intuitive"
+      ],
+      "options": [],
+      "hint": "Начало ответа: intu…",
+      "explanation": "Intuitive — интуитивно понятный. The menu is intuitive.",
+      "vocabularyTerm": "intuitive",
+      "vocabularyMeaning": "интуитивно понятный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is it ___? (Это понятно без инструкции?. Начните с i.)",
+        "hint": "Начало ответа: intu…",
+        "explanation": "Intuitive — интуитивно понятный. Is it intuitive?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.intuitive"
+    },
+    {
+      "id": "b2.weigh-trade-offs.bulky",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The device is ___. (Устройство громоздкое. Начните с b.)",
+      "answers": [
+        "bulky"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bul…",
+      "explanation": "Bulky — громоздкий. The device is bulky.",
+      "vocabularyTerm": "bulky",
+      "vocabularyMeaning": "громоздкий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ report is hard to read. (Раздутый отчёт читать трудно. Начните с b.)",
+        "hint": "Начало ответа: bul…",
+        "explanation": "Bulky — громоздкий. A bulky report is hard to read."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.bulky"
+    },
+    {
+      "id": "b2.weigh-trade-offs.sleek",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The design is ___. (Дизайн изящный. Начните с s.)",
+      "answers": [
+        "sleek"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sle…",
+      "explanation": "Sleek — изящный, обтекаемый. The design is sleek.",
+      "vocabularyTerm": "sleek",
+      "vocabularyMeaning": "изящный, обтекаемый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It looks ___ but heavy. (Выглядит изящно, но тяжёлый. Начните с s.)",
+        "hint": "Начало ответа: sle…",
+        "explanation": "Sleek — изящный, обтекаемый. It looks sleek but heavy."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.sleek"
+    },
+    {
+      "id": "b2.weigh-trade-offs.costly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The change is ___. (Изменение дорогое. Начните с c.)",
+      "answers": [
+        "costly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cos…",
+      "explanation": "Costly — дорогостоящий. The change is costly.",
+      "vocabularyTerm": "costly",
+      "vocabularyMeaning": "дорогостоящий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That would be ___. (Это обошлось бы дорого. Начните с c.)",
+        "hint": "Начало ответа: cos…",
+        "explanation": "Costly — дорогостоящий. That would be costly."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.costly"
+    },
+    {
+      "id": "b2.weigh-trade-offs.efficient",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The new way is ___. (Новый способ эффективен. Начните с e.)",
+      "answers": [
+        "efficient"
+      ],
+      "options": [],
+      "hint": "Начало ответа: effi…",
+      "explanation": "Efficient — эффективный. The new way is efficient.",
+      "vocabularyTerm": "efficient",
+      "vocabularyMeaning": "эффективный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Be more ___. (Действуйте эффективнее. Начните с e.)",
+        "hint": "Начало ответа: effi…",
+        "explanation": "Efficient — эффективный. Be more efficient."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.efficient"
+    },
+    {
+      "id": "b2.weigh-trade-offs.durable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This case is ___. (Чехол долговечный. Начните с d.)",
+      "answers": [
+        "durable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dura…",
+      "explanation": "Durable — долговечный. This case is durable.",
+      "vocabularyTerm": "durable",
+      "vocabularyMeaning": "долговечный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We want ___ tools. (Нужны прочные инструменты. Начните с d.)",
+        "hint": "Начало ответа: dura…",
+        "explanation": "Durable — долговечный. We want durable tools."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.durable"
+    },
+    {
+      "id": "b2.weigh-trade-offs.lightweight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The screen is ___. (Экран лёгкий. Начните с l.)",
+      "answers": [
+        "lightweight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ligh…",
+      "explanation": "Lightweight — лёгкий. The screen is lightweight.",
+      "vocabularyTerm": "lightweight",
+      "vocabularyMeaning": "лёгкий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need a ___ tool. (Нужен лёгкий инструмент. Начните с l.)",
+        "hint": "Начало ответа: ligh…",
+        "explanation": "Lightweight — лёгкий. We need a lightweight tool."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.lightweight.2"
+    },
+    {
+      "id": "b2.weigh-trade-offs.customise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ it. (Можно настроить под себя. Начните с c.)",
+      "answers": [
+        "customise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cust…",
+      "explanation": "Customise — настраивать под себя. You can customise it.",
+      "vocabularyTerm": "customise",
+      "vocabularyMeaning": "настраивать под себя",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ everything. (Не настраивайте всё подряд. Начните с c.)",
+        "hint": "Начало ответа: cust…",
+        "explanation": "Customise — настраивать под себя. Do not customise everything."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.customise"
+    },
+    {
+      "id": "b2.weigh-trade-offs.learning-curve",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is steep. (Освоить трудно. Начните с l.)",
+      "answers": [
+        "learning curve"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learning…",
+      "explanation": "Learning curve — кривая освоения. The learning curve is steep.",
+      "vocabularyTerm": "learning curve",
+      "vocabularyMeaning": "кривая освоения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There is a small ___. (Освоить немного придётся. Начните с l.)",
+        "hint": "Начало ответа: learning…",
+        "explanation": "Learning curve — кривая освоения. There is a small learning curve."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.learning-curve"
+    },
+    {
+      "id": "b2.weigh-trade-offs.up-front-cost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is high. (Начальные расходы высоки. Начните с u.)",
+      "answers": [
+        "up-front cost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: up-front…",
+      "explanation": "Up-front cost — первоначальные расходы. The up-front cost is high.",
+      "vocabularyTerm": "up-front cost",
+      "vocabularyMeaning": "первоначальные расходы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Compare the ___. (Сравните первоначальные затраты. Начните с u.)",
+        "hint": "Начало ответа: up-front…",
+        "explanation": "Up-front cost — первоначальные расходы. Compare the up-front cost."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.up-front-cost"
+    },
+    {
+      "id": "b2.weigh-trade-offs.running-cost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is low. (Текущие расходы низкие. Начните с r.)",
+      "answers": [
+        "running cost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: running…",
+      "explanation": "Running cost — текущие расходы. The running cost is low.",
+      "vocabularyTerm": "running cost",
+      "vocabularyMeaning": "текущие расходы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add the ___. (Добавьте эксплуатационные расходы. Начните с r.)",
+        "hint": "Начало ответа: running…",
+        "explanation": "Running cost — текущие расходы. Add the running cost."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.running-cost"
+    },
+    {
+      "id": "b2.weigh-trade-offs.value-for-money",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It offers ___. (Хорошее соотношение цены и качества. Начните с v.)",
+      "answers": [
+        "value for money"
+      ],
+      "options": [],
+      "hint": "Начало ответа: value…",
+      "explanation": "Value for money — соотношение цены и качества. It offers value for money.",
+      "vocabularyTerm": "value for money",
+      "vocabularyMeaning": "соотношение цены и качества",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it good ___? (Это выгодно?. Начните с v.)",
+        "hint": "Начало ответа: value…",
+        "explanation": "Value for money — соотношение цены и качества. Is it good value for money?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.value-for-money.2"
+    },
+    {
+      "id": "b2.weigh-trade-offs.deal-breaker",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Noise is a ___. (Шум — это приговор. Начните с d.)",
+      "answers": [
+        "deal breaker"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deal…",
+      "explanation": "Deal breaker — решающий недостаток. Noise is a deal breaker.",
+      "vocabularyTerm": "deal breaker",
+      "vocabularyMeaning": "решающий недостаток",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That could be a ___. (Это может всё сорвать. Начните с d.)",
+        "hint": "Начало ответа: deal…",
+        "explanation": "Deal breaker — решающий недостаток. That could be a deal breaker."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.deal-breaker"
+    },
+    {
+      "id": "b2.weigh-trade-offs.side-benefit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ is less paper. (Побочная выгода — меньше бумаги. Начните с s.)",
+      "answers": [
+        "side benefit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: side…",
+      "explanation": "Side benefit — побочная выгода. A side benefit is less paper.",
+      "vocabularyTerm": "side benefit",
+      "vocabularyMeaning": "побочная выгода",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There is a ___. (Есть дополнительный плюс. Начните с s.)",
+        "hint": "Начало ответа: side…",
+        "explanation": "Side benefit — побочная выгода. There is a side benefit."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.side-benefit"
+    },
+    {
+      "id": "b2.weigh-trade-offs.drawback-to-note",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The one ___ is price. (Единственный минус — цена. Начните с d.)",
+      "answers": [
+        "drawback to note"
+      ],
+      "options": [],
+      "hint": "Начало ответа: drawback…",
+      "explanation": "Drawback to note — недостаток, который стоит отметить. The one drawback to note is price.",
+      "vocabularyTerm": "drawback to note",
+      "vocabularyMeaning": "недостаток, который стоит отметить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there a ___? (Есть ли недостаток?. Начните с d.)",
+        "hint": "Начало ответа: drawback…",
+        "explanation": "Drawback to note — недостаток, который стоит отметить. Is there a drawback to note?"
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.drawback-to-note"
+    },
+    {
+      "id": "b2.weigh-trade-offs.on-the-plus-side",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it is fast. (Из плюсов: он быстрый. Начните с o.)",
+      "answers": [
+        "on the plus side"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the plus side — из плюсов. on the plus side, it is fast.",
+      "vocabularyTerm": "on the plus side",
+      "vocabularyMeaning": "из плюсов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, support is free. (Плюс: поддержка бесплатна. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the plus side — из плюсов. on the plus side, support is free."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.on-the-plus-side"
+    },
+    {
+      "id": "b2.weigh-trade-offs.on-the-minus-side",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it costs more. (Из минусов: дороже. Начните с o.)",
+      "answers": [
+        "on the minus side"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the minus side — из минусов. on the minus side, it costs more.",
+      "vocabularyTerm": "on the minus side",
+      "vocabularyMeaning": "из минусов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, it is heavy. (Минус: тяжёлый. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the minus side — из минусов. on the minus side, it is heavy."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.on-the-minus-side"
+    },
+    {
+      "id": "b2.weigh-trade-offs.pick-one-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would ___ the other. (Я бы выбрал другое. Начните с p.)",
+      "answers": [
+        "pick one over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pick…",
+      "explanation": "Pick one over — предпочесть одно другому. I would pick one over the other.",
+      "vocabularyTerm": "pick one over",
+      "vocabularyMeaning": "предпочесть одно другому",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Why ___ this? (Почему это, а не другое?. Начните с p.)",
+        "hint": "Начало ответа: pick…",
+        "explanation": "Pick one over — предпочесть одно другому. Why pick one over this?"
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.pick-one-over"
+    },
+    {
+      "id": "b2.weigh-trade-offs.good-enough",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is ___. (Этого достаточно. Начните с g.)",
+      "answers": [
+        "good enough"
+      ],
+      "options": [],
+      "hint": "Начало ответа: good…",
+      "explanation": "Good enough — достаточно хорош. This is good enough.",
+      "vocabularyTerm": "good enough",
+      "vocabularyMeaning": "достаточно хорош",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it ___ for us? (Нам это подойдёт?. Начните с g.)",
+        "hint": "Начало ответа: good…",
+        "explanation": "Good enough — достаточно хорош. Is it good enough for us?"
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.good-enough"
+    },
+    {
+      "id": "b2.weigh-trade-offs.overkill",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A server is ___. (Сервер — это избыточно. Начните с o.)",
+      "answers": [
+        "overkill"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overkill — избыточно. A server is overkill.",
+      "vocabularyTerm": "overkill",
+      "vocabularyMeaning": "избыточно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Ten fields are ___. (Десять полей — перебор. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overkill — избыточно. Ten fields are overkill."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "words.overkill"
     }
   ],
   "descriptors": [],
@@ -198,7 +1062,13 @@
   "theme": "work",
   "canDo": [
     "сопоставить практические преимущества и ограничения вариантов и обосновать рекомендацию.",
-    "прочитать данные о расписании и обучении и предложить проверяемое рабочее решение."
+    "прочитать данные о расписании и обучении и предложить проверяемое рабочее решение.",
+    "Вспоминать и применять выражения: cumbersome, versatile, user-friendly.",
+    "Вспоминать и применять выражения: easy to filter, at a glance, in favour of.",
+    "Вспоминать и применять выражения: suited to, accessibility, portable.",
+    "Вспоминать и применять выражения: intuitive, bulky, sleek.",
+    "Вспоминать и применять выражения: customise, learning curve, up-front cost.",
+    "Вспоминать и применять выражения: drawback to note, on the plus side, on the minus side."
   ],
   "status": "reviewed"
 }

@@ -73,6 +73,7 @@ namespace LearnEnglish
 			_view.B("progressButton").clicked += OpenProgress;
 			_view.B("progressBackButton").text = _view.T("progressBackButton");
 			_view.B("progressBackButton").clicked += CloseProgress;
+			_view.Root.Q<Foldout>("progressBreakdown").text = _view.T("progressBreakdown");
 			_view.L("progressScreenTitle").text = _view.T("progressScreenTitle");
 			_view.L("progressScreenNote").text = _view.T("progressScreenNote");
 			_view.L("progressSkillCountLabel").text = _view.T("progressSkillCountLabel");

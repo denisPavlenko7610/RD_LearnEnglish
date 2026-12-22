@@ -72,6 +72,873 @@
       ],
       "lesson": 1,
       "stage": "build"
+    },
+    {
+      "id": "b2.word-evidence.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We found no ___ of a fault.",
+      "answers": [
+        "evidence"
+      ],
+      "options": [
+        "evidence",
+        "evidences",
+        "proofs",
+        "conclusion"
+      ],
+      "hint": "Неисчисляемое слово.",
+      "explanation": "Evidence не имеет множественного числа.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.word-evidence.findings",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ surprised the team. (Результаты удивили команду. Начните с f.)",
+      "answers": [
+        "findings"
+      ],
+      "options": [],
+      "hint": "Начало ответа: find…",
+      "explanation": "Findings — результаты (исследования). The findings surprised the team.",
+      "vocabularyTerm": "findings",
+      "vocabularyMeaning": "результаты (исследования)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please share your ___. (Поделитесь, пожалуйста, результатами. Начните с f.)",
+        "hint": "Начало ответа: find…",
+        "explanation": "Findings — результаты (исследования). Please share your findings."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.findings"
+    },
+    {
+      "id": "b2.word-evidence.hypothesis",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ was wrong. (Наша гипотеза оказалась неверной. Начните с h.)",
+      "answers": [
+        "hypothesis"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hypo…",
+      "explanation": "Hypothesis — гипотеза. Our hypothesis was wrong.",
+      "vocabularyTerm": "hypothesis",
+      "vocabularyMeaning": "гипотеза",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Let us test this ___. (Давайте проверим эту гипотезу. Начните с h.)",
+        "hint": "Начало ответа: hypo…",
+        "explanation": "Hypothesis — гипотеза. Let us test this hypothesis."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.hypothesis"
+    },
+    {
+      "id": "b2.word-evidence.correlation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ does not prove a cause. (Взаимосвязь не доказывает причину. Начните с c.)",
+      "answers": [
+        "correlation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: corr…",
+      "explanation": "Correlation — взаимосвязь. A correlation does not prove a cause.",
+      "vocabularyTerm": "correlation",
+      "vocabularyMeaning": "взаимосвязь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is a ___ between sleep and focus. (Есть связь между сном и вниманием. Начните с c.)",
+        "hint": "Начало ответа: corr…",
+        "explanation": "Correlation — взаимосвязь. There is a correlation between sleep and focus."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.correlation"
+    },
+    {
+      "id": "b2.word-evidence.sample-size",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is too small. (Объём выборки слишком мал. Начните с s.)",
+      "answers": [
+        "sample size"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sample…",
+      "explanation": "Sample size — объём выборки. The sample size is too small.",
+      "vocabularyTerm": "sample size",
+      "vocabularyMeaning": "объём выборки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What was the ___? (Какой был объём выборки?. Начните с s.)",
+        "hint": "Начало ответа: sample…",
+        "explanation": "Sample size — объём выборки. What was the sample size?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.sample-size"
+    },
+    {
+      "id": "b2.word-evidence.credible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this source ___? (Этому источнику можно доверять?. Начните с c.)",
+      "answers": [
+        "credible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cred…",
+      "explanation": "Credible — заслуживающий доверия. Is this source credible?",
+      "vocabularyTerm": "credible",
+      "vocabularyMeaning": "заслуживающий доверия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need more ___ data. (Нам нужны более достоверные данные. Начните с c.)",
+        "hint": "Начало ответа: cred…",
+        "explanation": "Credible — заслуживающий доверия. We need more credible data."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.credible"
+    },
+    {
+      "id": "b2.word-evidence.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Это пока не доказательство».",
+      "answers": [
+        "This is not proof yet."
+      ],
+      "options": [],
+      "hint": "Начните с This is.",
+      "explanation": "Proof — убедительное подтверждение.",
+      "tokens": [
+        "This",
+        "is",
+        "not",
+        "proof",
+        "yet."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.word-evidence.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is too early to ___ a conclusion.",
+      "answers": [
+        "draw"
+      ],
+      "options": [
+        "draw",
+        "make up",
+        "do",
+        "say"
+      ],
+      "hint": "Сочетание с conclusion.",
+      "explanation": "Draw a conclusion.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.word-evidence.corroborate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A second report may ___ the claim. (Второй отчёт может подтвердить это. Начните с c.)",
+      "answers": [
+        "corroborate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: corr…",
+      "explanation": "Corroborate — подтвердить (другими данными). A second report may corroborate the claim.",
+      "vocabularyTerm": "corroborate",
+      "vocabularyMeaning": "подтвердить (другими данными)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can anyone ___ the story? (Кто-нибудь может подтвердить этот рассказ?. Начните с c.)",
+        "hint": "Начало ответа: corr…",
+        "explanation": "Corroborate — подтвердить (другими данными). Can anyone corroborate the story?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.corroborate"
+    },
+    {
+      "id": "b2.word-evidence.refute",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The test results ___ the theory. (Результаты тестов опровергают теорию. Начните с r.)",
+      "answers": [
+        "refute"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ref…",
+      "explanation": "Refute — опровергнуть. The test results refute the theory.",
+      "vocabularyTerm": "refute",
+      "vocabularyMeaning": "опровергнуть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Nobody could ___ the argument. (Никто не смог опровергнуть довод. Начните с r.)",
+        "hint": "Начало ответа: ref…",
+        "explanation": "Refute — опровергнуть. Nobody could refute the argument."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.refute"
+    },
+    {
+      "id": "b2.word-evidence.tentative-conclusion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is a ___. (Это предварительный вывод. Начните с t.)",
+      "answers": [
+        "tentative conclusion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tentative…",
+      "explanation": "Tentative conclusion — предварительный вывод. This is a tentative conclusion.",
+      "vocabularyTerm": "tentative conclusion",
+      "vocabularyMeaning": "предварительный вывод",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can offer only a ___. (Мы можем дать лишь предварительный вывод. Начните с t.)",
+        "hint": "Начало ответа: tentative…",
+        "explanation": "Tentative conclusion — предварительный вывод. We can offer only a tentative conclusion."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.tentative-conclusion"
+    },
+    {
+      "id": "b2.word-evidence.inconclusive",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The test was ___. (Тест не дал однозначного ответа. Начните с i.)",
+      "answers": [
+        "inconclusive"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inco…",
+      "explanation": "Inconclusive — неокончательный, не дающий ответа. The test was inconclusive.",
+      "vocabularyTerm": "inconclusive",
+      "vocabularyMeaning": "неокончательный, не дающий ответа",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "So far the evidence is ___. (Пока данные не позволяют сделать вывод. Начните с i.)",
+        "hint": "Начало ответа: inco…",
+        "explanation": "Inconclusive — неокончательный, не дающий ответа. So far the evidence is inconclusive."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.inconclusive"
+    },
+    {
+      "id": "b2.word-evidence.data-set",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ has many gaps. (В наборе данных много пропусков. Начните с d.)",
+      "answers": [
+        "data set"
+      ],
+      "options": [],
+      "hint": "Начало ответа: data…",
+      "explanation": "Data set — набор данных. The data set has many gaps.",
+      "vocabularyTerm": "data set",
+      "vocabularyMeaning": "набор данных",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We cleaned the ___ first. (Сначала мы очистили набор данных. Начните с d.)",
+        "hint": "Начало ответа: data…",
+        "explanation": "Data set — набор данных. We cleaned the data set first."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.data-set"
+    },
+    {
+      "id": "b2.word-evidence.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We have many evidences. Исправьте фразу.",
+      "answers": [
+        "We have a lot of evidence",
+        "We have much evidence",
+        "We have lots of evidence",
+        "We have many pieces of evidence"
+      ],
+      "options": [],
+      "hint": "Evidence неисчисляемо.",
+      "explanation": "A lot of evidence.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.word-evidence.09",
+      "prompt": "Переведите на английский",
+      "context": "Данные пока не позволяют сделать вывод.",
+      "answers": [
+        "The data is inconclusive so far",
+        "So far the data is inconclusive",
+        "The data are inconclusive so far",
+        "So far, the data are inconclusive",
+        "So far, the data is inconclusive"
+      ],
+      "options": [],
+      "hint": "Inconclusive.",
+      "explanation": "The data is inconclusive so far.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.word-evidence.bias",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The survey may show ___. (Опрос может быть искажён. Начните с b.)",
+      "answers": [
+        "bias"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bi…",
+      "explanation": "Bias — искажение, предвзятость. The survey may show bias.",
+      "vocabularyTerm": "bias",
+      "vocabularyMeaning": "искажение, предвзятость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We tried to reduce ___. (Мы старались уменьшить искажения. Начните с b.)",
+        "hint": "Начало ответа: bi…",
+        "explanation": "Bias — искажение, предвзятость. We tried to reduce bias."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.bias"
+    },
+    {
+      "id": "b2.word-evidence.outlier",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One ___ changed the average. (Один выброс изменил среднее. Начните с o.)",
+      "answers": [
+        "outlier"
+      ],
+      "options": [],
+      "hint": "Начало ответа: outl…",
+      "explanation": "Outlier — выброс, нетипичное значение. One outlier changed the average.",
+      "vocabularyTerm": "outlier",
+      "vocabularyMeaning": "выброс, нетипичное значение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We checked every ___. (Мы проверили каждый выброс. Начните с o.)",
+        "hint": "Начало ответа: outl…",
+        "explanation": "Outlier — выброс, нетипичное значение. We checked every outlier."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.outlier"
+    },
+    {
+      "id": "b2.word-evidence.anecdotal",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is only ___ evidence. (Это лишь отдельные случаи, а не доказательство. Начните с a.)",
+      "answers": [
+        "anecdotal"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anec…",
+      "explanation": "Anecdotal — основанный на отдельных случаях. That is only anecdotal evidence.",
+      "vocabularyTerm": "anecdotal",
+      "vocabularyMeaning": "основанный на отдельных случаях",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The claim is based on ___ reports. (Утверждение основано на единичных отзывах. Начните с a.)",
+        "hint": "Начало ответа: anec…",
+        "explanation": "Anecdotal — основанный на отдельных случаях. The claim is based on anecdotal reports."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.anecdotal"
+    },
+    {
+      "id": "b2.word-evidence.statistics",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ show a clear trend. (Статистика показывает явную тенденцию. Начните с s.)",
+      "answers": [
+        "statistics"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stat…",
+      "explanation": "Statistics — статистика. The statistics show a clear trend.",
+      "vocabularyTerm": "statistics",
+      "vocabularyMeaning": "статистика",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not trust ___ without a source. (Не доверяйте статистике без источника. Начните с s.)",
+        "hint": "Начало ответа: stat…",
+        "explanation": "Statistics — статистика. Do not trust statistics without a source."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.statistics"
+    },
+    {
+      "id": "b2.word-evidence.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Report: Sales rose after the new website. However, the holiday season started in the same month, so we cannot say the website caused the rise.\n\nWhat else started in the same month? Answer with a short phrase.",
+      "answers": [
+        "the holiday season",
+        "holiday season"
+      ],
+      "options": [],
+      "hint": "Найдите started in the same month.",
+      "explanation": "The holiday season started in the same month.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.word-evidence.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега утверждает, что новый шрифт повысил продажи, потому что два клиента похвалили его. Напишите 2–3 предложения осторожного ответа. Рубрика: отличите отдельные случаи от доказательства и предложите проверку.",
+      "answers": [
+        "Two comments are only anecdotal evidence. They do not prove that the font increased sales, so could we compare two versions?"
+      ],
+      "options": [],
+      "hint": "Начните с Two comments are…",
+      "explanation": "Отдельные отзывы — не доказательство причины.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.word-evidence.evidence-base",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ is small. (Доказательная база мала. Начните с e.)",
+      "answers": [
+        "evidence base"
+      ],
+      "options": [],
+      "hint": "Начало ответа: evidence…",
+      "explanation": "Evidence base — доказательная база. Our evidence base is small.",
+      "vocabularyTerm": "evidence base",
+      "vocabularyMeaning": "доказательная база",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Build a stronger ___. (Укрепите базу данных. Начните с e.)",
+        "hint": "Начало ответа: evidence…",
+        "explanation": "Evidence base — доказательная база. Build a stronger evidence base."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.evidence-base"
+    },
+    {
+      "id": "b2.word-evidence.analysis",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ took a week. (Анализ занял неделю. Начните с a.)",
+      "answers": [
+        "analysis"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anal…",
+      "explanation": "Analysis — анализ. The analysis took a week.",
+      "vocabularyTerm": "analysis",
+      "vocabularyMeaning": "анализ",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Run a new ___. (Проведите новый анализ. Начните с a.)",
+        "hint": "Начало ответа: anal…",
+        "explanation": "Analysis — анализ. Run a new analysis."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.analysis"
+    },
+    {
+      "id": "b2.word-evidence.variable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Price is one ___. (Цена — один из факторов. Начните с v.)",
+      "answers": [
+        "variable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vari…",
+      "explanation": "Variable — переменная, фактор. Price is one variable.",
+      "vocabularyTerm": "variable",
+      "vocabularyMeaning": "переменная, фактор",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Change one ___ at a time. (Меняйте по одному фактору. Начните с v.)",
+        "hint": "Начало ответа: vari…",
+        "explanation": "Variable — переменная, фактор. Change one variable at a time."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.variable"
+    },
+    {
+      "id": "b2.word-evidence.trend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is upward. (Тенденция растущая. Начните с t.)",
+      "answers": [
+        "trend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tre…",
+      "explanation": "Trend — тенденция. The trend is upward.",
+      "vocabularyTerm": "trend",
+      "vocabularyMeaning": "тенденция",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We see a clear ___. (Видна ясная тенденция. Начните с t.)",
+        "hint": "Начало ответа: tre…",
+        "explanation": "Trend — тенденция. We see a clear trend."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.trend"
+    },
+    {
+      "id": "b2.word-evidence.anomaly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This result is an ___. (Этот результат — аномалия. Начните с a.)",
+      "answers": [
+        "anomaly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anom…",
+      "explanation": "Anomaly — аномалия. This result is an anomaly.",
+      "vocabularyTerm": "anomaly",
+      "vocabularyMeaning": "аномалия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We found one ___. (Нашли одну аномалию. Начните с a.)",
+        "hint": "Начало ответа: anom…",
+        "explanation": "Anomaly — аномалия. We found one anomaly."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.anomaly"
+    },
+    {
+      "id": "b2.word-evidence.margin-of-error",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is two points. (Погрешность два пункта. Начните с m.)",
+      "answers": [
+        "margin of error"
+      ],
+      "options": [],
+      "hint": "Начало ответа: margin…",
+      "explanation": "Margin of error — погрешность. The margin of error is two points.",
+      "vocabularyTerm": "margin of error",
+      "vocabularyMeaning": "погрешность",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Allow for a ___. (Учитывайте погрешность. Начните с m.)",
+        "hint": "Начало ответа: margin…",
+        "explanation": "Margin of error — погрешность. Allow for a margin of error."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.margin-of-error"
+    },
+    {
+      "id": "b2.word-evidence.skewed-sample",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ gives wrong results. (Смещённая выборка даёт неверный результат. Начните с s.)",
+      "answers": [
+        "skewed sample"
+      ],
+      "options": [],
+      "hint": "Начало ответа: skewed…",
+      "explanation": "Skewed sample — смещённая выборка. A skewed sample gives wrong results.",
+      "vocabularyTerm": "skewed sample",
+      "vocabularyMeaning": "смещённая выборка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it a ___? (Выборка смещена?. Начните с s.)",
+        "hint": "Начало ответа: skewed…",
+        "explanation": "Skewed sample — смещённая выборка. Is it a skewed sample?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.skewed-sample"
+    },
+    {
+      "id": "b2.word-evidence.replicate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___ the test? (Можно повторить тест?. Начните с r.)",
+      "answers": [
+        "replicate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: repl…",
+      "explanation": "Replicate — повторить (результат). Can we replicate the test?",
+      "vocabularyTerm": "replicate",
+      "vocabularyMeaning": "повторить (результат)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Others could not ___ it. (Другие не смогли повторить. Начните с r.)",
+        "hint": "Начало ответа: repl…",
+        "explanation": "Replicate — повторить (результат). Others could not replicate it."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.replicate"
+    },
+    {
+      "id": "b2.word-evidence.peer-review",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The paper passed ___. (Статья прошла рецензирование. Начните с p.)",
+      "answers": [
+        "peer review"
+      ],
+      "options": [],
+      "hint": "Начало ответа: peer…",
+      "explanation": "Peer review — рецензирование коллегами. The paper passed peer review.",
+      "vocabularyTerm": "peer review",
+      "vocabularyMeaning": "рецензирование коллегами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It needs ___. (Ей нужна проверка коллегами. Начните с p.)",
+        "hint": "Начало ответа: peer…",
+        "explanation": "Peer review — рецензирование коллегами. It needs peer review."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.peer-review"
+    },
+    {
+      "id": "b2.word-evidence.source-figures",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Send me the ___. (Пришлите исходные цифры. Начните с s.)",
+      "answers": [
+        "source figures"
+      ],
+      "options": [],
+      "hint": "Начало ответа: source…",
+      "explanation": "Source figures — исходные цифры. Send me the source figures.",
+      "vocabularyTerm": "source figures",
+      "vocabularyMeaning": "исходные цифры",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ are unclear. (Исходные цифры неясны. Начните с s.)",
+        "hint": "Начало ответа: source…",
+        "explanation": "Source figures — исходные цифры. The source figures are unclear."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.source-figures"
+    },
+    {
+      "id": "b2.word-evidence.baseline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We measured a ___. (Мы измерили исходный уровень. Начните с b.)",
+      "answers": [
+        "baseline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: base…",
+      "explanation": "Baseline — исходный уровень. We measured a baseline.",
+      "vocabularyTerm": "baseline",
+      "vocabularyMeaning": "исходный уровень",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Compare with the ___. (Сравните с базовым уровнем. Начните с b.)",
+        "hint": "Начало ответа: base…",
+        "explanation": "Baseline — исходный уровень. Compare with the baseline."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.baseline"
+    },
+    {
+      "id": "b2.word-evidence.representative",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is the sample ___? (Выборка репрезентативна?. Начните с r.)",
+      "answers": [
+        "representative"
+      ],
+      "options": [],
+      "hint": "Начало ответа: repr…",
+      "explanation": "Representative — репрезентативный. Is the sample representative?",
+      "vocabularyTerm": "representative",
+      "vocabularyMeaning": "репрезентативный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is not a ___ group. (Группа нерепрезентативна. Начните с r.)",
+        "hint": "Начало ответа: repr…",
+        "explanation": "Representative — репрезентативный. It is not a representative group."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.representative"
+    },
+    {
+      "id": "b2.word-evidence.unproven",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The idea is still ___. (Идея пока не доказана. Начните с u.)",
+      "answers": [
+        "unproven"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unpr…",
+      "explanation": "Unproven — недоказанный. The idea is still unproven.",
+      "vocabularyTerm": "unproven",
+      "vocabularyMeaning": "недоказанный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That claim is ___. (Это утверждение не доказано. Начните с u.)",
+        "hint": "Начало ответа: unpr…",
+        "explanation": "Unproven — недоказанный. That claim is unproven."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.unproven"
+    },
+    {
+      "id": "b2.word-evidence.solid-evidence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need ___. (Нужны веские доказательства. Начните с s.)",
+      "answers": [
+        "solid evidence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: solid…",
+      "explanation": "Solid evidence — веские доказательства. We need solid evidence.",
+      "vocabularyTerm": "solid evidence",
+      "vocabularyMeaning": "веские доказательства",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there ___? (Есть веские доказательства?. Начните с s.)",
+        "hint": "Начало ответа: solid…",
+        "explanation": "Solid evidence — веские доказательства. Is there solid evidence?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.solid-evidence"
+    },
+    {
+      "id": "b2.word-evidence.skew",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One case can ___ the average. (Один случай искажает среднее. Начните с s.)",
+      "answers": [
+        "skew"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sk…",
+      "explanation": "Skew — искажать. One case can skew the average.",
+      "vocabularyTerm": "skew",
+      "vocabularyMeaning": "искажать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This may ___ the results. (Это может исказить результаты. Начните с s.)",
+        "hint": "Начало ответа: sk…",
+        "explanation": "Skew — искажать. This may skew the results."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.skew"
+    },
+    {
+      "id": "b2.word-evidence.confirm-a-pattern",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "More tests may ___. (Новые тесты могут подтвердить закономерность. Начните с c.)",
+      "answers": [
+        "confirm a pattern"
+      ],
+      "options": [],
+      "hint": "Начало ответа: confirm…",
+      "explanation": "Confirm a pattern — подтвердить закономерность. More tests may confirm a pattern.",
+      "vocabularyTerm": "confirm a pattern",
+      "vocabularyMeaning": "подтвердить закономерность",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We cannot ___ yet. (Пока подтвердить нельзя. Начните с c.)",
+        "hint": "Начало ответа: confirm…",
+        "explanation": "Confirm a pattern — подтвердить закономерность. We cannot confirm a pattern yet."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.confirm-a-pattern"
+    },
+    {
+      "id": "b2.word-evidence.draw-conclusions",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is early to ___. (Рано делать выводы. Начните с d.)",
+      "answers": [
+        "draw conclusions"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draw…",
+      "explanation": "Draw conclusions — делать выводы. It is early to draw conclusions.",
+      "vocabularyTerm": "draw conclusions",
+      "vocabularyMeaning": "делать выводы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can ___ later. (Выводы сделаем позже. Начните с d.)",
+        "hint": "Начало ответа: draw…",
+        "explanation": "Draw conclusions — делать выводы. We can draw conclusions later."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.draw-conclusions"
+    },
+    {
+      "id": "b2.word-evidence.beyond-the-scope",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is ___ of this study. (Это вне рамок исследования. Начните с b.)",
+      "answers": [
+        "beyond the scope"
+      ],
+      "options": [],
+      "hint": "Начало ответа: beyond…",
+      "explanation": "Beyond the scope — за рамками. That is beyond the scope of this study.",
+      "vocabularyTerm": "beyond the scope",
+      "vocabularyMeaning": "за рамками",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The cost is ___. (Расходы вне рамок. Начните с b.)",
+        "hint": "Начало ответа: beyond…",
+        "explanation": "Beyond the scope — за рамками. The cost is beyond the scope."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.beyond-the-scope"
+    },
+    {
+      "id": "b2.word-evidence.under-review",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The report is ___. (Отчёт на рассмотрении. Начните с u.)",
+      "answers": [
+        "under review"
+      ],
+      "options": [],
+      "hint": "Начало ответа: under…",
+      "explanation": "Under review — на рассмотрении. The report is under review.",
+      "vocabularyTerm": "under review",
+      "vocabularyMeaning": "на рассмотрении",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The policy is ___. (Политика пересматривается. Начните с u.)",
+        "hint": "Начало ответа: under…",
+        "explanation": "Under review — на рассмотрении. The policy is under review."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.under-review"
+    },
+    {
+      "id": "b2.word-evidence.lack-of-data",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is a problem. (Нехватка данных мешает. Начните с l.)",
+      "answers": [
+        "lack of data"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lack…",
+      "explanation": "Lack of data — нехватка данных. The lack of data is a problem.",
+      "vocabularyTerm": "lack of data",
+      "vocabularyMeaning": "нехватка данных",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We stopped for ___. (Остановились из-за нехватки данных. Начните с l.)",
+        "hint": "Начало ответа: lack…",
+        "explanation": "Lack of data — нехватка данных. We stopped for lack of data."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.lack-of-data"
     }
   ],
   "track": "words",

@@ -6,18 +6,31 @@
   "goal": "Кратко обозначить согласованный следующий шаг и пообещать сообщить о результате.",
   "rule": "Чтобы подвести итог, назовите конкретное действие: So, the next step is... — Итак, следующий шаг — ... Затем обозначьте, когда сообщите о результате: I'll let you know... — Я сообщу вам... Уточните срок или условие, если это важно. Не заменяйте итог расплывчатым Sounds good.\n\nSo, the next step is to send the draft by Thursday. I'll let you know when it's ready. — Итак, следующий шаг — отправить черновик к четвергу. Я сообщу вам, когда он будет готов.",
   "canDo": [
-    "Я могу кратко подвести итог обсуждения, назвав следующий шаг и обещая сообщить о результате."
+    "Я могу кратко подвести итог обсуждения, назвав следующий шаг и обещая сообщить о результате.",
+    "Вспоминать и применять выражения: to sum up, action item, decide on.",
+    "Вспоминать и применять выражения: owner, due date, open question.",
+    "Вспоминать и применять выражения: report back, outstanding, recap.",
+    "Вспоминать и применять выражения: agenda, attendee, chair a meeting.",
+    "Вспоминать и применять выражения: recap email, for next time, put on hold.",
+    "Вспоминать и применять выражения: close the meeting, keep to, follow-up task."
   ],
   "modelPhrase": "So, the next step is to send the draft; I'll let you know by Friday.",
   "theme": "work",
-  "status": "validated",
+  "status": "draft",
   "exercises": [
     {
       "id": "b1.meeting-summary.recognise-next-step",
       "prompt": "Выберите итог, который ясно называет согласованное действие и срок.",
       "context": "В конце встречи команда договорилась отправить обновлённое руководство для новых сотрудников к четвергу.",
-      "answers": ["So, the next step is to send the revised guide by Thursday."],
-      "options": ["So, the next step is to send the revised guide by Thursday.", "The team sent the guide last week.", "Could you explain what onboarding means?", "Let me know if you finish the guide."],
+      "answers": [
+        "So, the next step is to send the revised guide by Thursday."
+      ],
+      "options": [
+        "So, the next step is to send the revised guide by Thursday.",
+        "The team sent the guide last week.",
+        "Could you explain what onboarding means?",
+        "Let me know if you finish the guide."
+      ],
       "hint": "Ищите формулировку, которая называет и действие, и его срок.",
       "explanation": "So, the next step is... подводит итог договорённости; by Thursday задаёт срок следующего действия.",
       "lesson": 1,
@@ -27,8 +40,15 @@
       "id": "b1.meeting-summary.recognise-follow-up",
       "prompt": "Выберите обещание сообщить коллеге результат после проверки.",
       "context": "Коллега спрашивает, когда узнает, что показала повторная проверка обновления.",
-      "answers": ["I'll let you know once I've checked the results."],
-      "options": ["I'll let you know once I've checked the results.", "Do you know the results already?", "You let me know about the results yesterday.", "Can you check the results for me?"],
+      "answers": [
+        "I'll let you know once I've checked the results."
+      ],
+      "options": [
+        "I'll let you know once I've checked the results.",
+        "Do you know the results already?",
+        "You let me know about the results yesterday.",
+        "Can you check the results for me?"
+      ],
       "hint": "Нужна реплика, в которой говорящий обещает сам вернуться с новостями.",
       "explanation": "I'll let you know обещает сообщить информацию позже; once I've checked the results задаёт условие для обновления.",
       "lesson": 1,
@@ -38,9 +58,18 @@
       "id": "b1.meeting-summary.build-next-step",
       "prompt": "Соберите фразу: «Итак, следующий шаг — тестирование».",
       "context": "Вы подводите итог короткого планирования запуска.",
-      "answers": ["So, the next step is testing."],
+      "answers": [
+        "So, the next step is testing."
+      ],
       "options": [],
-      "tokens": ["So,", "the", "next", "step", "is", "testing."],
+      "tokens": [
+        "So,",
+        "the",
+        "next",
+        "step",
+        "is",
+        "testing."
+      ],
       "hint": "Начните с So, the next step is... и добавьте действие.",
       "explanation": "So вводит итог, а the next step is называет действие, которое команда согласовала выполнить дальше.",
       "lesson": 1,
@@ -50,9 +79,17 @@
       "id": "b1.meeting-summary.build-promise",
       "prompt": "Соберите фразу: «Я сообщу вам завтра».",
       "context": "Вы обещаете коллеге вернуться с обновлением на следующий день.",
-      "answers": ["I'll let you know tomorrow."],
+      "answers": [
+        "I'll let you know tomorrow."
+      ],
       "options": [],
-      "tokens": ["I'll", "let", "you", "know", "tomorrow."],
+      "tokens": [
+        "I'll",
+        "let",
+        "you",
+        "know",
+        "tomorrow."
+      ],
       "hint": "Используйте I'll let you know и добавьте срок.",
       "explanation": "I'll let you know — обещание сообщить информацию; tomorrow указывает, когда вы вернётесь с обновлением.",
       "lesson": 1,
@@ -62,7 +99,14 @@
       "id": "b1.meeting-summary.recall-work-summary",
       "prompt": "Подведите итог рабочего обсуждения: назовите согласованное действие и срок, затем пообещайте сообщить, когда всё будет готово.",
       "context": "Команда договорилась, что вы отправите черновик руководства для новых сотрудников к четвергу; коллега ждёт сообщения, когда файл будет готов.",
-      "answers": ["So, the next step is for me to send the revised onboarding draft by Thursday. I'll let you know when it's ready.", "I'll send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.", "So, the next step is for me to send the revised onboarding draft by Thursday. I will let you know when it's ready.", "I will send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.", "I'll send the revised onboarding draft by Thursday, and I will update you as soon as it's ready.", "I will send the revised onboarding draft by Thursday, and I will update you as soon as it's ready."],
+      "answers": [
+        "So, the next step is for me to send the revised onboarding draft by Thursday. I'll let you know when it's ready.",
+        "I'll send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.",
+        "So, the next step is for me to send the revised onboarding draft by Thursday. I will let you know when it's ready.",
+        "I will send the revised onboarding draft by Thursday, and I'll update you as soon as it's ready.",
+        "I'll send the revised onboarding draft by Thursday, and I will update you as soon as it's ready.",
+        "I will send the revised onboarding draft by Thursday, and I will update you as soon as it's ready."
+      ],
       "options": [],
       "hint": "Назовите действие и срок, затем добавьте обещание сообщить о готовности.",
       "explanation": "Оба ответа называют следующий шаг и содержат обещание вернуться с обновлением после подготовки черновика.",
@@ -73,7 +117,14 @@
       "id": "b1.meeting-summary.recall-update-promise",
       "prompt": "Пообещайте коллеге сообщить результат повторной проверки.",
       "context": "Вы договорились повторно проверить обновление завтра, а коллега просит сообщить, если проблема останется.",
-      "answers": ["I'll let you know once I've rerun the checks tomorrow.", "I'll update you when the checks are finished tomorrow.", "I will let you know once I've rerun the checks tomorrow.", "I'll let you know once I have rerun the checks tomorrow.", "I will let you know once I have rerun the checks tomorrow.", "I will update you when the checks are finished tomorrow."],
+      "answers": [
+        "I'll let you know once I've rerun the checks tomorrow.",
+        "I'll update you when the checks are finished tomorrow.",
+        "I will let you know once I've rerun the checks tomorrow.",
+        "I'll let you know once I have rerun the checks tomorrow.",
+        "I will let you know once I have rerun the checks tomorrow.",
+        "I will update you when the checks are finished tomorrow."
+      ],
       "options": [],
       "hint": "Пообещайте сообщить результат и уточните, после какого действия или когда это сделаете.",
       "explanation": "Обе фразы обещают обновление после проверки и сохраняют срок tomorrow.",
@@ -84,7 +135,16 @@
       "id": "b1.meeting-summary.use-community-event",
       "prompt": "Подведите итог планирования книжного обмена: назовите следующий шаг и пообещайте сообщить организатору о результате.",
       "context": "Вы помогаете организовать местный обмен книгами. Команда договорилась, что вы напечатаете указатели к пятнице, а организатор просит сообщить, когда они будут готовы.",
-      "answers": ["So, the next step is to print the signs by Friday. I'll let you know when they're ready.", "I'll print the signs by Friday and update you as soon as they're ready.", "So, the next step is to print the signs by Friday. I will let you know when they're ready.", "So, the next step is to print the signs by Friday. I'll let you know when they are ready.", "So, the next step is to print the signs by Friday. I will let you know when they are ready.", "I will print the signs by Friday and update you as soon as they're ready.", "I'll print the signs by Friday and update you as soon as they are ready.", "I will print the signs by Friday and update you as soon as they are ready."],
+      "answers": [
+        "So, the next step is to print the signs by Friday. I'll let you know when they're ready.",
+        "I'll print the signs by Friday and update you as soon as they're ready.",
+        "So, the next step is to print the signs by Friday. I will let you know when they're ready.",
+        "So, the next step is to print the signs by Friday. I'll let you know when they are ready.",
+        "So, the next step is to print the signs by Friday. I will let you know when they are ready.",
+        "I will print the signs by Friday and update you as soon as they're ready.",
+        "I'll print the signs by Friday and update you as soon as they are ready.",
+        "I will print the signs by Friday and update you as soon as they are ready."
+      ],
       "options": [],
       "hint": "Перенесите структуру итога в новый контекст: действие со сроком и отдельное обещание.",
       "explanation": "Ответы переносят целевую функцию из рабочего созвона в планирование общественного мероприятия и сохраняют оба обязательных элемента.",
@@ -95,12 +155,883 @@
       "id": "b1.meeting-summary.use-home-repair",
       "prompt": "Кратко подведите итог разговора с соседкой: назовите следующий шаг и пообещайте сообщить стоимость ремонта.",
       "context": "Вы с соседкой обсуждаете ремонт общего стола. Вы договорились сегодня запросить смету и сообщить ей стоимость завтра.",
-      "answers": ["The next step is to get a repair estimate today; I'll let you know the cost tomorrow.", "I'll ask for a repair estimate today and tell you the cost tomorrow.", "The next step is to get a repair estimate today; I will let you know the cost tomorrow.", "I will ask for a repair estimate today and tell you the cost tomorrow."],
+      "answers": [
+        "The next step is to get a repair estimate today; I'll let you know the cost tomorrow.",
+        "I'll ask for a repair estimate today and tell you the cost tomorrow.",
+        "The next step is to get a repair estimate today; I will let you know the cost tomorrow.",
+        "I will ask for a repair estimate today and tell you the cost tomorrow."
+      ],
       "options": [],
       "hint": "Сначала сообщите, что сделаете сегодня, затем пообещайте передать результат завтра.",
       "explanation": "Оба ответа связывают конкретный следующий шаг со сроком и обещают сообщить полученную стоимость.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.meeting-summary.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "So, the next step ___ to book the room.",
+      "answers": [
+        "is"
+      ],
+      "options": [
+        "being",
+        "is",
+        "are",
+        "be"
+      ],
+      "hint": "Подлежащее в единственном числе.",
+      "explanation": "The next step is…",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.meeting-summary.to-sum-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we will meet on Friday. (Подводя итог: встречаемся в пятницу. Начните с t.)",
+      "answers": [
+        "to sum up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to su…",
+      "explanation": "To sum up — подводя итог. to sum up, we will meet on Friday.",
+      "vocabularyTerm": "to sum up",
+      "vocabularyMeaning": "подводя итог",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the plan is approved. (Итак, план одобрен. Начните с t.)",
+        "hint": "Начало ответа: to su…",
+        "explanation": "To sum up — подводя итог. to sum up, the plan is approved."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.to-sum-up"
+    },
+    {
+      "id": "b1.meeting-summary.action-item",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ has an owner. (У каждой задачи есть ответственный. Начните с a.)",
+      "answers": [
+        "action item"
+      ],
+      "options": [],
+      "hint": "Начало ответа: action…",
+      "explanation": "Action item — задача по итогам встречи. Each action item has an owner.",
+      "vocabularyTerm": "action item",
+      "vocabularyMeaning": "задача по итогам встречи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I have two ___s. (У меня две задачи по итогам. Начните с a.)",
+        "hint": "Начало ответа: action…",
+        "explanation": "Action item — задача по итогам встречи. I have two action items."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.action-item"
+    },
+    {
+      "id": "b1.meeting-summary.decide-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We did not ___ a date. (Мы не определились с датой. Начните с d.)",
+      "answers": [
+        "decide on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: decide…",
+      "explanation": "Decide on — принять решение о. We did not decide on a date.",
+      "vocabularyTerm": "decide on",
+      "vocabularyMeaning": "принять решение о",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Have you ___ the venue? (Вы выбрали площадку?. Начните с d.)",
+        "hint": "Начало ответа: decide…",
+        "explanation": "Decide on — принять решение о. Have you decide on the venue?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.decide-on"
+    },
+    {
+      "id": "b1.meeting-summary.agree-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ a new time. (Мы договорились о новом времени. Начните с a.)",
+      "answers": [
+        "agree on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: agree…",
+      "explanation": "Agree on — договориться о. We agree on a new time.",
+      "vocabularyTerm": "agree on",
+      "vocabularyMeaning": "договориться о",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can we ___ the budget? (Можем согласовать бюджет?. Начните с a.)",
+        "hint": "Начало ответа: agree…",
+        "explanation": "Agree on — договориться о. Can we agree on the budget?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.agree-on"
+    },
+    {
+      "id": "b1.meeting-summary.minutes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will send the ___ today. (Я отправлю протокол сегодня. Начните с m.)",
+      "answers": [
+        "minutes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: minu…",
+      "explanation": "Minutes — протокол встречи. I will send the minutes today.",
+      "vocabularyTerm": "minutes",
+      "vocabularyMeaning": "протокол встречи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please check the ___. (Проверьте, пожалуйста, протокол. Начните с m.)",
+        "hint": "Начало ответа: minu…",
+        "explanation": "Minutes — протокол встречи. Please check the minutes."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.minutes.2"
+    },
+    {
+      "id": "b1.meeting-summary.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я сообщу вам в пятницу».",
+      "answers": [
+        "I will let you know on Friday."
+      ],
+      "options": [],
+      "hint": "Начните с I will let you.",
+      "explanation": "Let you know — сообщить.",
+      "tokens": [
+        "I",
+        "will",
+        "let",
+        "you",
+        "know",
+        "on",
+        "Friday."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.meeting-summary.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will let you ___ tomorrow.",
+      "answers": [
+        "know"
+      ],
+      "options": [
+        "know",
+        "to know",
+        "knowing",
+        "knew"
+      ],
+      "hint": "Let + глагол без to.",
+      "explanation": "Let you know — сообщу.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.meeting-summary.owner",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who is the ___ of this task? (Кто отвечает за эту задачу?. Начните с o.)",
+      "answers": [
+        "owner"
+      ],
+      "options": [],
+      "hint": "Начало ответа: own…",
+      "explanation": "Owner — ответственный, владелец. Who is the owner of this task?",
+      "vocabularyTerm": "owner",
+      "vocabularyMeaning": "ответственный, владелец",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Name an ___ for each step. (Назначьте ответственного за каждый шаг. Начните с o.)",
+        "hint": "Начало ответа: own…",
+        "explanation": "Owner — ответственный, владелец. Name an owner for each step."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.owner"
+    },
+    {
+      "id": "b1.meeting-summary.due-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Какой срок выполнения?. Начните с d.)",
+      "answers": [
+        "due date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: due…",
+      "explanation": "Due date — срок выполнения. What is the due date?",
+      "vocabularyTerm": "due date",
+      "vocabularyMeaning": "срок выполнения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is next Monday. (Срок — следующий понедельник. Начните с d.)",
+        "hint": "Начало ответа: due…",
+        "explanation": "Due date — срок выполнения. The due date is next Monday."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.due-date"
+    },
+    {
+      "id": "b1.meeting-summary.open-question",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is one ___. (Остался один открытый вопрос. Начните с o.)",
+      "answers": [
+        "open question"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open question — открытый вопрос. There is one open question.",
+      "vocabularyTerm": "open question",
+      "vocabularyMeaning": "открытый вопрос",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We left an ___ for next time. (Открытый вопрос оставили на потом. Начните с o.)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open question — открытый вопрос. We left an open question for next time."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.open-question"
+    },
+    {
+      "id": "b1.meeting-summary.next-meeting",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will discuss it at the ___. (Обсудим это на следующей встрече. Начните с n.)",
+      "answers": [
+        "next meeting"
+      ],
+      "options": [],
+      "hint": "Начало ответа: next…",
+      "explanation": "Next meeting — следующая встреча. We will discuss it at the next meeting.",
+      "vocabularyTerm": "next meeting",
+      "vocabularyMeaning": "следующая встреча",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "When is the ___? (Когда следующая встреча?. Начните с n.)",
+        "hint": "Начало ответа: next…",
+        "explanation": "Next meeting — следующая встреча. When is the next meeting?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.next-meeting"
+    },
+    {
+      "id": "b1.meeting-summary.update",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ you on Monday. (Сообщу вам новости в понедельник. Начните с u.)",
+      "answers": [
+        "update"
+      ],
+      "options": [],
+      "hint": "Начало ответа: upd…",
+      "explanation": "Update — сообщить новости; обновление. I will update you on Monday.",
+      "vocabularyTerm": "update",
+      "vocabularyMeaning": "сообщить новости; обновление",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Thanks for the ___. (Спасибо за обновление. Начните с u.)",
+        "hint": "Начало ответа: upd…",
+        "explanation": "Update — сообщить новости; обновление. Thanks for the update."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.update.2"
+    },
+    {
+      "id": "b1.meeting-summary.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I will let you to know. Исправьте фразу.",
+      "answers": [
+        "I will let you know",
+        "I’ll let you know"
+      ],
+      "options": [],
+      "hint": "После let нет to.",
+      "explanation": "Let someone do.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.meeting-summary.13",
+      "prompt": "Переведите на английский",
+      "context": "Итак, следующий шаг — отправить письмо.",
+      "answers": [
+        "So, the next step is to send the email",
+        "So the next step is to send the email",
+        "So, the next step is sending the email",
+        "So the next step is sending the email"
+      ],
+      "options": [],
+      "hint": "The next step is to…",
+      "explanation": "So, the next step is to send the email.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.meeting-summary.report-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ by Thursday? (Сможете отчитаться к четвергу?. Начните с r.)",
+      "answers": [
+        "report back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: report…",
+      "explanation": "Report back — отчитаться, вернуться с результатом. Can you report back by Thursday?",
+      "vocabularyTerm": "report back",
+      "vocabularyMeaning": "отчитаться, вернуться с результатом",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ to the team. (Я сообщу результат команде. Начните с r.)",
+        "hint": "Начало ответа: report…",
+        "explanation": "Report back — отчитаться, вернуться с результатом. I will report back to the team."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.report-back"
+    },
+    {
+      "id": "b1.meeting-summary.outstanding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Two points are still ___. (Два пункта всё ещё не закрыты. Начните с o.)",
+      "answers": [
+        "outstanding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: outs…",
+      "explanation": "Outstanding — незакрытый, нерешённый. Two points are still outstanding.",
+      "vocabularyTerm": "outstanding",
+      "vocabularyMeaning": "незакрытый, нерешённый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is there any ___ work? (Осталась ли невыполненная работа?. Начните с o.)",
+        "hint": "Начало ответа: outs…",
+        "explanation": "Outstanding — незакрытый, нерешённый. Is there any outstanding work?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.outstanding"
+    },
+    {
+      "id": "b1.meeting-summary.recap",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___ the main points. (Позвольте кратко повторить главное. Начните с r.)",
+      "answers": [
+        "recap"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rec…",
+      "explanation": "Recap — кратко повторить. Let me recap the main points.",
+      "vocabularyTerm": "recap",
+      "vocabularyMeaning": "кратко повторить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ the decision? (Можете напомнить, что решили?. Начните с r.)",
+        "hint": "Начало ответа: rec…",
+        "explanation": "Recap — кратко повторить. Can you recap the decision?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.recap"
+    },
+    {
+      "id": "b1.meeting-summary.sum-up-the-discussion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___? (Можете подвести итог обсуждения?. Начните с s.)",
+      "answers": [
+        "sum up the discussion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sum…",
+      "explanation": "Sum up the discussion — подвести итог обсуждения. Could you sum up the discussion?",
+      "vocabularyTerm": "sum up the discussion",
+      "vocabularyMeaning": "подвести итог обсуждения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It helps to ___ at the end. (Полезно подводить итог в конце. Начните с s.)",
+        "hint": "Начало ответа: sum…",
+        "explanation": "Sum up the discussion — подвести итог обсуждения. It helps to sum up the discussion at the end."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.sum-up-the-discussion"
+    },
+    {
+      "id": "b1.meeting-summary.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Summary: We agreed to move the launch to June. Lee will update the plan by Monday. The budget is still an open question.\n\nWhat is still undecided? Answer with two words.",
+      "answers": [
+        "the budget",
+        "budget"
+      ],
+      "options": [],
+      "hint": "Найдите open question.",
+      "explanation": "The budget is still an open question.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.meeting-summary.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите коллеге 2–3 предложения с итогом встречи. Рубрика: согласованный следующий шаг, ответственный и когда сообщите о результате.",
+      "answers": [
+        "To sum up, the next step is to book the room. I will do it today and let you know by Friday."
+      ],
+      "options": [],
+      "hint": "Начните с To sum up…",
+      "explanation": "Конкретный шаг и срок вместо расплывчатого Sounds good.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.meeting-summary.agenda",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is on the ___? (Что в повестке?. Начните с a.)",
+      "answers": [
+        "agenda"
+      ],
+      "options": [],
+      "hint": "Начало ответа: age…",
+      "explanation": "Agenda — повестка. What is on the agenda?",
+      "vocabularyTerm": "agenda",
+      "vocabularyMeaning": "повестка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Send the ___ before Friday. (Пришлите повестку до пятницы. Начните с a.)",
+        "hint": "Начало ответа: age…",
+        "explanation": "Agenda — повестка. Send the agenda before Friday."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.agenda.2"
+    },
+    {
+      "id": "b1.meeting-summary.attendee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ got a copy. (Каждый участник получил копию. Начните с a.)",
+      "answers": [
+        "attendee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: atte…",
+      "explanation": "Attendee — участник. Each attendee got a copy.",
+      "vocabularyTerm": "attendee",
+      "vocabularyMeaning": "участник",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "List every ___. (Перечислите всех участников. Начните с a.)",
+        "hint": "Начало ответа: atte…",
+        "explanation": "Attendee — участник. List every attendee."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.attendee.2"
+    },
+    {
+      "id": "b1.meeting-summary.chair-a-meeting",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who will ___? (Кто будет вести встречу?. Начните с c.)",
+      "answers": [
+        "chair a meeting"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chair…",
+      "explanation": "Chair a meeting — вести совещание. Who will chair a meeting?",
+      "vocabularyTerm": "chair a meeting",
+      "vocabularyMeaning": "вести совещание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I often ___. (Я часто веду встречи. Начните с c.)",
+        "hint": "Начало ответа: chair…",
+        "explanation": "Chair a meeting — вести совещание. I often chair a meeting."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.chair-a-meeting"
+    },
+    {
+      "id": "b1.meeting-summary.key-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is a ___. (Это ключевой пункт. Начните с k.)",
+      "answers": [
+        "key point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: key…",
+      "explanation": "Key point — ключевой пункт. That is a key point.",
+      "vocabularyTerm": "key point",
+      "vocabularyMeaning": "ключевой пункт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Note each ___. (Запишите все ключевые пункты. Начните с k.)",
+        "hint": "Начало ответа: key…",
+        "explanation": "Key point — ключевой пункт. Note each key point."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.key-point.2"
+    },
+    {
+      "id": "b1.meeting-summary.end-result",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was good. (Итог хороший. Начните с e.)",
+      "answers": [
+        "end result"
+      ],
+      "options": [],
+      "hint": "Начало ответа: end…",
+      "explanation": "End result — итоговый результат. The end result was good.",
+      "vocabularyTerm": "end result",
+      "vocabularyMeaning": "итоговый результат",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Record the ___. (Зафиксируйте итоговый результат. Начните с e.)",
+        "hint": "Начало ответа: end…",
+        "explanation": "End result — итоговый результат. Record the end result."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.end-result"
+    },
+    {
+      "id": "b1.meeting-summary.task-list",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Here is the ___. (Вот список задач. Начните с t.)",
+      "answers": [
+        "task list"
+      ],
+      "options": [],
+      "hint": "Начало ответа: task…",
+      "explanation": "Task list — список задач. Here is the task list.",
+      "vocabularyTerm": "task list",
+      "vocabularyMeaning": "список задач",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Update the ___. (Обновите список. Начните с t.)",
+        "hint": "Начало ответа: task…",
+        "explanation": "Task list — список задач. Update the task list."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.task-list"
+    },
+    {
+      "id": "b1.meeting-summary.assign-a-task",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ to Sam. (Поручите задачу Сэму. Начните с a.)",
+      "answers": [
+        "assign a task"
+      ],
+      "options": [],
+      "hint": "Начало ответа: assign…",
+      "explanation": "Assign a task — поручить задачу. Please assign a task to Sam.",
+      "vocabularyTerm": "assign a task",
+      "vocabularyMeaning": "поручить задачу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___? (Кто распределит задачи?. Начните с a.)",
+        "hint": "Начало ответа: assign…",
+        "explanation": "Assign a task — поручить задачу. Who will assign a task?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.assign-a-task"
+    },
+    {
+      "id": "b1.meeting-summary.recap-email",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will send a ___. (Отправлю письмо с итогами. Начните с r.)",
+      "answers": [
+        "recap email"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recap…",
+      "explanation": "Recap email — письмо с итогами. I will send a recap email.",
+      "vocabularyTerm": "recap email",
+      "vocabularyMeaning": "письмо с итогами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you get the ___? (Получили письмо с итогами?. Начните с r.)",
+        "hint": "Начало ответа: recap…",
+        "explanation": "Recap email — письмо с итогами. Did you get the recap email?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.recap-email"
+    },
+    {
+      "id": "b1.meeting-summary.for-next-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Save it ___. (Отложите на следующий раз. Начните с f.)",
+      "answers": [
+        "for next time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For next time — на следующий раз. Save it for next time.",
+      "vocabularyTerm": "for next time",
+      "vocabularyMeaning": "на следующий раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We have a list ___. (У нас есть список на потом. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For next time — на следующий раз. We have a list for next time."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.for-next-time"
+    },
+    {
+      "id": "b1.meeting-summary.put-on-hold",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the project. (Проект приостановим. Начните с p.)",
+      "answers": [
+        "put on hold"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put on hold — приостановить. We will put on hold the project.",
+      "vocabularyTerm": "put on hold",
+      "vocabularyMeaning": "приостановить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The order was ___. (Заказ приостановили. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put on hold — приостановить. The order was put on hold."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.put-on-hold"
+    },
+    {
+      "id": "b1.meeting-summary.go-ahead-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the plan. (Приступим к плану. Начните с g.)",
+      "answers": [
+        "go ahead with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go ah…",
+      "explanation": "Go ahead with — приступать к. We will go ahead with the plan.",
+      "vocabularyTerm": "go ahead with",
+      "vocabularyMeaning": "приступать к",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Can we ___ it? (Можно приступать?. Начните с g.)",
+        "hint": "Начало ответа: go ah…",
+        "explanation": "Go ahead with — приступать к. Can we go ahead with it?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.go-ahead-with"
+    },
+    {
+      "id": "b1.meeting-summary.bring-a-query",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ to me. (С вопросом можно прийти ко мне. Начните с b.)",
+      "answers": [
+        "bring a query"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bring…",
+      "explanation": "Bring a query — прийти с вопросом. You can bring a query to me.",
+      "vocabularyTerm": "bring a query",
+      "vocabularyMeaning": "прийти с вопросом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did anyone ___? (Кто-нибудь задавал вопрос?. Начните с b.)",
+        "hint": "Начало ответа: bring…",
+        "explanation": "Bring a query — прийти с вопросом. Did anyone bring a query?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.bring-a-query"
+    },
+    {
+      "id": "b1.meeting-summary.vote-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ it. (Мы проголосуем. Начните с v.)",
+      "answers": [
+        "vote on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vote…",
+      "explanation": "Vote on — проголосовать по. We will vote on it.",
+      "vocabularyTerm": "vote on",
+      "vocabularyMeaning": "проголосовать по",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Shall we ___ the dates? (Проголосуем по датам?. Начните с v.)",
+        "hint": "Начало ответа: vote…",
+        "explanation": "Vote on — проголосовать по. Shall we vote on the dates?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.vote-on"
+    },
+    {
+      "id": "b1.meeting-summary.reach-a-consensus",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could not ___. (Мы не пришли к согласию. Начните с r.)",
+      "answers": [
+        "reach a consensus"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reach…",
+      "explanation": "Reach a consensus — достичь согласия. We could not reach a consensus.",
+      "vocabularyTerm": "reach a consensus",
+      "vocabularyMeaning": "достичь согласия",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Try to ___. (Постарайтесь договориться. Начните с r.)",
+        "hint": "Начало ответа: reach…",
+        "explanation": "Reach a consensus — достичь согласия. Try to reach a consensus."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.reach-a-consensus"
+    },
+    {
+      "id": "b1.meeting-summary.close-the-meeting",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Закончим встречу. Начните с c.)",
+      "answers": [
+        "close the meeting"
+      ],
+      "options": [],
+      "hint": "Начало ответа: close…",
+      "explanation": "Close the meeting — закрыть встречу. Let us close the meeting.",
+      "vocabularyTerm": "close the meeting",
+      "vocabularyMeaning": "закрыть встречу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She will ___. (Она закроет встречу. Начните с c.)",
+        "hint": "Начало ответа: close…",
+        "explanation": "Close the meeting — закрыть встречу. She will close the meeting."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.close-the-meeting"
+    },
+    {
+      "id": "b1.meeting-summary.keep-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ the agenda. (Держимся повестки. Начните с k.)",
+      "answers": [
+        "keep to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep to — соблюдать, держаться. Let us keep to the agenda.",
+      "vocabularyTerm": "keep to",
+      "vocabularyMeaning": "соблюдать, держаться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ the time limit. (Соблюдайте регламент. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep to — соблюдать, держаться. Please keep to the time limit."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.keep-to"
+    },
+    {
+      "id": "b1.meeting-summary.follow-up-task",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have one ___. (У меня есть одна задача на потом. Начните с f.)",
+      "answers": [
+        "follow-up task"
+      ],
+      "options": [],
+      "hint": "Начало ответа: follow-up…",
+      "explanation": "Follow-up task — последующая задача. I have one follow-up task.",
+      "vocabularyTerm": "follow-up task",
+      "vocabularyMeaning": "последующая задача",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add a ___. (Добавьте последующую задачу. Начните с f.)",
+        "hint": "Начало ответа: follow-up…",
+        "explanation": "Follow-up task — последующая задача. Add a follow-up task."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.follow-up-task"
+    },
+    {
+      "id": "b1.meeting-summary.reschedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___ for Tuesday? (Можно перенести на вторник?. Начните с r.)",
+      "answers": [
+        "reschedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resc…",
+      "explanation": "Reschedule — перенести. Can we reschedule for Tuesday?",
+      "vocabularyTerm": "reschedule",
+      "vocabularyMeaning": "перенести",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We had to ___. (Пришлось перенести. Начните с r.)",
+        "hint": "Начало ответа: resc…",
+        "explanation": "Reschedule — перенести. We had to reschedule."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.reschedule.2"
+    },
+    {
+      "id": "b1.meeting-summary.shared-notes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add it to the ___. (Добавьте в общие заметки. Начните с s.)",
+      "answers": [
+        "shared notes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shared…",
+      "explanation": "Shared notes — общие заметки. Add it to the shared notes.",
+      "vocabularyTerm": "shared notes",
+      "vocabularyMeaning": "общие заметки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ are online. (Общие заметки онлайн. Начните с s.)",
+        "hint": "Начало ответа: shared…",
+        "explanation": "Shared notes — общие заметки. The shared notes are online."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.shared-notes"
+    },
+    {
+      "id": "b1.meeting-summary.brief-recap",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Here is a ___. (Вот краткое резюме. Начните с b.)",
+      "answers": [
+        "brief recap"
+      ],
+      "options": [],
+      "hint": "Начало ответа: brief…",
+      "explanation": "Brief recap — краткое резюме. Here is a brief recap.",
+      "vocabularyTerm": "brief recap",
+      "vocabularyMeaning": "краткое резюме",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Give us a ___. (Дайте краткий итог. Начните с b.)",
+        "hint": "Начало ответа: brief…",
+        "explanation": "Brief recap — краткое резюме. Give us a brief recap."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.brief-recap"
     }
   ]
 }

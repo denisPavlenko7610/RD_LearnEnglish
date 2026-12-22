@@ -117,7 +117,7 @@
     --line-hi: #cbc3e2;
     --text: #1f1b33;
     --text-2: #4f4769;
-    --text-3: #766e90;
+    --text-3: #635b7d;
     --accent: #5a3cc0;
     --accent-hover: #4a2fa6;
     --on-accent: #ffffff;
@@ -136,37 +136,23 @@
 
 .app {
     flex-grow: 1;
-    padding: 0 38px;
+    flex-direction: row;
     background-color: var(--bg);
     color: var(--text);
 }
 
-.header {
-    flex-direction: row;
-    align-items: center;
-    min-height: 74px;
-    flex-shrink: 0;
-    border-bottom-width: 1px;
-    border-color: var(--line);
-    margin-bottom: 26px;
-}
 
 .main-navigation {
-    flex-direction: row;
-    align-self: center;
-    width: 100%;
-    max-width: 1240px;
     flex-shrink: 0;
-    margin-bottom: 16px;
 }
 
 .navigation-tab {
-    flex-grow: 1;
-    min-width: 120px;
-    min-height: 42px;
-    margin: 0 4px 0 0;
+    min-height: 46px;
+    margin: 0 0 6px 0;
     padding: 7px 12px;
     border-radius: 12px;
+    border-color: transparent;
+    -unity-text-align: middle-left;
     background-color: transparent;
     color: var(--text-2);
     font-size: 15px;
@@ -206,11 +192,6 @@
     -unity-font-style: bold;
 }
 
-.tagline {
-    font-size: 14px;
-    color: var(--text-3);
-    margin-right: 14px;
-}
 
 .grow {
     flex-grow: 1;
@@ -231,7 +212,7 @@ Label {
 }
 
 .eyebrow {
-    font-size: 12px;
+    font-size: 13px;
     letter-spacing: 1.6px;
     color: var(--accent-text);
     -unity-font-style: bold;
@@ -363,34 +344,40 @@ Button:disabled {
 }
 
 .intro {
-    background-color: #24113a;
+    flex-direction: row;
+    background-color: var(--surface);
     border-radius: 26px;
     border-width: 1px;
     border-color: var(--line-hi);
-    padding: 34px;
-    color: #ffffff;
+    color: var(--text);
     flex-shrink: 0;
-}
-
-.illustrated-hero {
-    min-height: 340px;
-    justify-content: center;
-    background-image: url("project://database/Assets/_Project/Art/EveningFox.png");
-    -unity-background-scale-mode: scale-and-crop;
     overflow: hidden;
 }
 
-.illustrated-hero .headline {
-    max-width: 63%;
+.illustrated-hero {
+    min-height: 320px;
 }
 
-.illustrated-hero .subtitle {
-    max-width: 52%;
+.hero-copy {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    justify-content: center;
+    padding: 34px;
 }
+
+.hero-art {
+    width: 42%;
+    flex-shrink: 0;
+    background-image: url("project://database/Assets/_Project/Art/EveningFox.png");
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-x: right;
+}
+
+
 
 .intro .eyebrow {
-    color: #e6f58a;
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: var(--accent-soft);
     border-radius: 12px;
     padding: 5px 12px;
     margin-bottom: 18px;
@@ -405,7 +392,7 @@ Button:disabled {
 
 .subtitle {
     font-size: 17px;
-    color: #dcd3f0;
+    color: var(--text-2);
     margin-bottom: 26px;
 }
 
@@ -511,7 +498,7 @@ Button:disabled {
 }
 
 .topic-level {
-    font-size: 12px;
+    font-size: 13px;
     color: var(--accent-text);
     -unity-font-style: bold;
     letter-spacing: 1.2px;
@@ -687,12 +674,6 @@ Button:disabled {
     font-size: 14px;
 }
 
-.subject-all.selected {
-    color: var(--accent-text);
-    background-color: var(--accent-soft);
-    border-color: var(--accent-line);
-}
-
 .subject-card {
     flex-direction: column;
     align-items: stretch;
@@ -795,13 +776,13 @@ Button:disabled {
     border-radius: 10px;
     background-color: var(--accent-soft);
     color: var(--accent-text);
-    font-size: 11px;
+    font-size: 13px;
     -unity-font-style: bold;
 }
 
 .ladder-evidence {
     margin-left: 10px;
-    font-size: 12px;
+    font-size: 13px;
     color: var(--text-3);
 }
 
@@ -934,12 +915,6 @@ Button:disabled {
     margin-top: 14px;
 }
 
-.footer {
-    color: var(--text-3);
-    font-size: 12px;
-    padding: 14px 0;
-    flex-shrink: 0;
-}
 
 .lesson-content {
     max-width: 840px;
@@ -1160,7 +1135,7 @@ Button:disabled {
 }
 
 .story-gloss-term {
-    color: var(--text-1);
+    color: var(--text);
     -unity-font-style: bold;
     margin-right: 16px;
 }
@@ -1454,7 +1429,7 @@ TextField:focus .unity-text-field__input {
     border-radius: 9px;
     background-color: var(--accent-soft);
     color: var(--accent-text);
-    font-size: 11px;
+    font-size: 13px;
     -unity-font-style: bold;
 }
 
@@ -1468,14 +1443,15 @@ TextField:focus .unity-text-field__input {
     display: none;
 }
 
-.compact .app {
-    padding: 0 15px;
+.compact .app-main {
+    padding: 0 12px;
 }
 
-.compact .header {
-    min-height: 56px;
-    margin-bottom: 14px;
+.compact .rail {
+    width: 132px;
+    padding: 10px 8px;
 }
+
 
 .compact .home-layout {
     flex-direction: column;
@@ -1491,7 +1467,7 @@ TextField:focus .unity-text-field__input {
     flex-shrink: 0;
 }
 
-.compact .intro, .compact .course, .compact .lesson-content, .compact .settings-content {
+.compact .hero-copy, .compact .course, .compact .lesson-content, .compact .settings-content {
     padding: 18px;
 }
 
@@ -1516,9 +1492,6 @@ TextField:focus .unity-text-field__input {
     font-size: 22px;
 }
 
-.compact .header .tagline {
-    display: none;
-}
 
 .compact .stat {
     padding: 11px 12px;
@@ -1795,4 +1768,114 @@ TextField:focus .unity-text-field__input {
 .today-details-toggle {
     align-self: flex-start;
     margin-top: 10px;
+}
+
+.rail {
+    width: 188px;
+    flex-shrink: 0;
+    padding: 18px 12px;
+    border-right-width: 1px;
+    border-color: var(--line);
+}
+
+.rail-brand {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-bottom: 22px;
+}
+
+.rail .brand {
+    flex-shrink: 1;
+    letter-spacing: 0;
+}
+
+.app-main {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    padding: 14px 24px 10px;
+}
+
+.practice-tools {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top-width: 1px;
+    border-top-color: var(--line);
+}
+
+.practice-back {
+    align-self: flex-start;
+    margin-bottom: 8px;
+}
+
+.lesson-progress {
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.lesson-dock {
+    width: 100%;
+    max-width: 840px;
+    align-self: center;
+    flex-shrink: 0;
+}
+
+.progress-breakdown {
+    margin-top: 18px;
+}
+
+.progress-breakdown > Toggle {
+    min-height: 46px;
+    margin: 0;
+    padding: 0 18px;
+    border-width: 1px;
+    border-color: var(--line);
+    border-radius: 12px;
+    background-color: var(--surface-2);
+}
+
+.progress-breakdown > Toggle:hover {
+    background-color: var(--surface-3);
+    border-color: var(--accent-line);
+}
+
+.progress-breakdown Toggle .unity-label {
+    color: var(--text);
+}
+
+.short .rail-brand {
+    margin-bottom: 10px;
+}
+
+.short .illustrated-hero {
+    min-height: 220px;
+}
+
+.short .hero-copy {
+    padding: 18px;
+}
+
+.short .headline {
+    font-size: 30px;
+}
+
+.touch Button {
+    min-height: 56px;
+}
+
+.touch .small, .touch .status, .touch .stat-label {
+    font-size: 16px;
+}
+
+.touch .unity-scroller--vertical {
+    width: 6px;
+}
+
+.compact .rail .brand {
+    font-size: 13px;
+}
+
+.compact .rail .brand-mark {
+    margin-right: 8px;
 }

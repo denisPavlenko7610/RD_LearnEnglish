@@ -158,6 +158,874 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you confirm whether installation ___ included?",
+      "answers": [
+        "is"
+      ],
+      "options": [
+        "is it",
+        "is",
+        "be",
+        "are"
+      ],
+      "hint": "Прямой порядок слов.",
+      "explanation": "Whether installation is included.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.write-clear-email.enquiry",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Thank you for your ___. (Спасибо за ваш запрос. Начните с e.)",
+      "answers": [
+        "enquiry"
+      ],
+      "options": [],
+      "hint": "Начало ответа: enqu…",
+      "explanation": "Enquiry — запрос, вопрос. Thank you for your enquiry.",
+      "vocabularyTerm": "enquiry",
+      "vocabularyMeaning": "запрос, вопрос",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We received an ___ yesterday. (Вчера мы получили запрос. Начните с e.)",
+        "hint": "Начало ответа: enqu…",
+        "explanation": "Enquiry — запрос, вопрос. We received an enquiry yesterday."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.enquiry"
+    },
+    {
+      "id": "b2.write-clear-email.enclosed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please find ___ the invoice. (Счёт во вложении. Начните с e.)",
+      "answers": [
+        "enclosed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: encl…",
+      "explanation": "Enclosed — приложенный (к письму). Please find enclosed the invoice.",
+      "vocabularyTerm": "enclosed",
+      "vocabularyMeaning": "приложенный (к письму)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ file has the plan. (План в приложенном файле. Начните с e.)",
+        "hint": "Начало ответа: encl…",
+        "explanation": "Enclosed — приложенный (к письму). The enclosed file has the plan."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.enclosed"
+    },
+    {
+      "id": "b2.write-clear-email.i-would-appreciate-it-if",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ you could reply by Friday. (Буду признателен, если ответите до пятницы. Начните с i.)",
+      "answers": [
+        "I would appreciate it if"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I wo…",
+      "explanation": "I would appreciate it if — буду признателен, если. I would appreciate it if you could reply by Friday.",
+      "vocabularyTerm": "I would appreciate it if",
+      "vocabularyMeaning": "буду признателен, если",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ you sent the list. (Буду признателен, если пришлёте список. Начните с i.)",
+        "hint": "Начало ответа: I wo…",
+        "explanation": "I would appreciate it if — буду признателен, если. I would appreciate it if you sent the list."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.i-would-appreciate-it-if"
+    },
+    {
+      "id": "b2.write-clear-email.further-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ our call, here is the plan. (В продолжение нашего звонка — план. Начните с f.)",
+      "answers": [
+        "further to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: further…",
+      "explanation": "Further to — в продолжение. further to our call, here is the plan.",
+      "vocabularyTerm": "further to",
+      "vocabularyMeaning": "в продолжение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ your email, we confirm. (В ответ на ваше письмо подтверждаем. Начните с f.)",
+        "hint": "Начало ответа: further…",
+        "explanation": "Further to — в продолжение. further to your email, we confirm."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.further-to"
+    },
+    {
+      "id": "b2.write-clear-email.look-forward-to-hearing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ from you. (Жду вашего ответа. Начните с l.)",
+      "answers": [
+        "look forward to hearing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look forward to hearing — ждать ответа. I look forward to hearing from you.",
+      "vocabularyTerm": "look forward to hearing",
+      "vocabularyMeaning": "ждать ответа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ___ your views. (Ждём ваших мнений. Начните с l.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look forward to hearing — ждать ответа. We look forward to hearing your views."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.look-forward-to-hearing"
+    },
+    {
+      "id": "b2.write-clear-email.12",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Заранее благодарю за ответ».",
+      "answers": [
+        "Thank you in advance for your reply."
+      ],
+      "options": [],
+      "hint": "Начните с Thank you.",
+      "explanation": "Устойчивая формула.",
+      "tokens": [
+        "Thank",
+        "you",
+        "in",
+        "advance",
+        "for",
+        "your",
+        "reply."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.write-clear-email.13",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am writing to ask ___ the delivery date.",
+      "answers": [
+        "about"
+      ],
+      "options": [
+        "at",
+        "about",
+        "on",
+        "for of"
+      ],
+      "hint": "Ask about.",
+      "explanation": "Ask about something.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.write-clear-email.at-your-earliest-convenience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please reply ___. (Ответьте, пожалуйста, при первой возможности. Начните с a.)",
+      "answers": [
+        "at your earliest convenience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at yo…",
+      "explanation": "At your earliest convenience — при первой возможности. Please reply at your earliest convenience.",
+      "vocabularyTerm": "at your earliest convenience",
+      "vocabularyMeaning": "при первой возможности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Send the form ___. (Пришлите анкету, когда будет удобно. Начните с a.)",
+        "hint": "Начало ответа: at yo…",
+        "explanation": "At your earliest convenience — при первой возможности. Send the form at your earliest convenience."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.at-your-earliest-convenience"
+    },
+    {
+      "id": "b2.write-clear-email.concise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Keep the email ___. (Пишите письмо кратко. Начните с c.)",
+      "answers": [
+        "concise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conc…",
+      "explanation": "Concise — краткий, ёмкий. Keep the email concise.",
+      "vocabularyTerm": "concise",
+      "vocabularyMeaning": "краткий, ёмкий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ request gets a quick reply. (На краткую просьбу отвечают быстро. Начните с c.)",
+        "hint": "Начало ответа: conc…",
+        "explanation": "Concise — краткий, ёмкий. A concise request gets a quick reply."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.concise"
+    },
+    {
+      "id": "b2.write-clear-email.outline",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the next steps. (Кратко изложу следующие шаги. Начните с o.)",
+      "answers": [
+        "outline"
+      ],
+      "options": [],
+      "hint": "Начало ответа: outl…",
+      "explanation": "Outline — кратко изложить. I will outline the next steps.",
+      "vocabularyTerm": "outline",
+      "vocabularyMeaning": "кратко изложить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ your concerns. (Кратко опишите свои опасения. Начните с o.)",
+        "hint": "Начало ответа: outl…",
+        "explanation": "Outline — кратко изложить. Please outline your concerns."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.outline"
+    },
+    {
+      "id": "b2.write-clear-email.confirm-receipt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ of this file. (Подтвердите получение файла. Начните с c.)",
+      "answers": [
+        "confirm receipt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: confirm…",
+      "explanation": "Confirm receipt — подтвердить получение. Please confirm receipt of this file.",
+      "vocabularyTerm": "confirm receipt",
+      "vocabularyMeaning": "подтвердить получение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Could you ___ today? (Можете сегодня подтвердить получение?. Начните с c.)",
+        "hint": "Начало ответа: confirm…",
+        "explanation": "Confirm receipt — подтвердить получение. Could you confirm receipt today?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.confirm-receipt"
+    },
+    {
+      "id": "b2.write-clear-email.apologise-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ the delay. (Приносим извинения за задержку. Начните с a.)",
+      "answers": [
+        "apologise for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: apologise…",
+      "explanation": "Apologise for — извиниться за. We apologise for the delay.",
+      "vocabularyTerm": "apologise for",
+      "vocabularyMeaning": "извиниться за",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I ___ the mistake. (Извиняюсь за ошибку. Начните с a.)",
+        "hint": "Начало ответа: apologise…",
+        "explanation": "Apologise for — извиниться за. I apologise for the mistake."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.apologise-for"
+    },
+    {
+      "id": "b2.write-clear-email.14",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I look forward to hear from you. Исправьте фразу.",
+      "answers": [
+        "I look forward to hearing from you",
+        "I am looking forward to hearing from you",
+        "I’m looking forward to hearing from you"
+      ],
+      "options": [],
+      "hint": "Look forward to + -ing.",
+      "explanation": "Hearing.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-clear-email.15",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы ответить до четверга?",
+      "answers": [
+        "Could you reply by Thursday",
+        "Could you please reply by Thursday",
+        "Could you reply before Thursday",
+        "Could you please reply before Thursday"
+      ],
+      "options": [],
+      "hint": "Конкретный срок.",
+      "explanation": "Could you reply by Thursday?",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.write-clear-email.keep-you-posted",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___. (Буду держать вас в курсе. Начните с k.)",
+      "answers": [
+        "keep you posted"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep you posted — держать вас в курсе. I will keep you posted.",
+      "vocabularyTerm": "keep you posted",
+      "vocabularyMeaning": "держать вас в курсе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will ___ on progress. (Будем сообщать о ходе работы. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep you posted — держать вас в курсе. We will keep you posted on progress."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.keep-you-posted"
+    },
+    {
+      "id": "b2.write-clear-email.in-response-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ your question, yes. (Отвечая на ваш вопрос: да. Начните с i.)",
+      "answers": [
+        "in response to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in re…",
+      "explanation": "In response to — в ответ на. in response to your question, yes.",
+      "vocabularyTerm": "in response to",
+      "vocabularyMeaning": "в ответ на",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We wrote ___ the request. (Мы написали в ответ на просьбу. Начните с i.)",
+        "hint": "Начало ответа: in re…",
+        "explanation": "In response to — в ответ на. We wrote in response to the request."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.in-response-to"
+    },
+    {
+      "id": "b2.write-clear-email.kind-regards",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "End the email with ___. (Заканчивайте письмо формулой вежливости. Начните с k.)",
+      "answers": [
+        "kind regards"
+      ],
+      "options": [],
+      "hint": "Начало ответа: kind…",
+      "explanation": "Kind regards — с уважением (в конце письма). End the email with kind regards.",
+      "vocabularyTerm": "kind regards",
+      "vocabularyMeaning": "с уважением (в конце письма)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, Anna (С уважением, Анна. Начните с k.)",
+        "hint": "Начало ответа: kind…",
+        "explanation": "Kind regards — с уважением (в конце письма). kind regards, Anna"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.kind-regards"
+    },
+    {
+      "id": "b2.write-clear-email.salutation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is “Dear Ms Lee”. (Обращение — «Уважаемая мисс Ли». Начните с s.)",
+      "answers": [
+        "salutation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: salu…",
+      "explanation": "Salutation — обращение (в начале письма). The salutation is “Dear Ms Lee”.",
+      "vocabularyTerm": "salutation",
+      "vocabularyMeaning": "обращение (в начале письма)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Choose a suitable ___. (Выберите подходящее обращение. Начните с s.)",
+        "hint": "Начало ответа: salu…",
+        "explanation": "Salutation — обращение (в начале письма). Choose a suitable salutation."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.salutation"
+    },
+    {
+      "id": "b2.write-clear-email.16",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Email: Dear Sam, further to our call, I attach the updated plan. Could you confirm by Wednesday whether the second site is included? Kind regards, Lee\n\nWhat does Lee ask Sam to confirm? Answer with a short phrase.",
+      "answers": [
+        "whether the second site is included",
+        "if the second site is included",
+        "the second site is included"
+      ],
+      "options": [],
+      "hint": "Найдите confirm.",
+      "explanation": "Whether the second site is included.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.17",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите письмо поставщику из 2–3 предложений. Рубрика: контекст, один конкретный вопрос и срок ответа.",
+      "answers": [
+        "Thank you for the quote. Could you confirm whether delivery is included? Please reply by Friday."
+      ],
+      "options": [],
+      "hint": "Начните с Thank you for…",
+      "explanation": "Контекст, вопрос и срок.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.write-clear-email.subject-heading",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Change the ___. (Измените тему. Начните с s.)",
+      "answers": [
+        "subject heading"
+      ],
+      "options": [],
+      "hint": "Начало ответа: subject…",
+      "explanation": "Subject heading — тема письма. Change the subject heading.",
+      "vocabularyTerm": "subject heading",
+      "vocabularyMeaning": "тема письма",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is vague. (Тема расплывчатая. Начните с s.)",
+        "hint": "Начало ответа: subject…",
+        "explanation": "Subject heading — тема письма. The subject heading is vague."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.subject-heading"
+    },
+    {
+      "id": "b2.write-clear-email.dear-sir-or-madam",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I write to you. (Уважаемые господа, пишу вам. Начните с d.)",
+      "answers": [
+        "Dear Sir or Madam"
+      ],
+      "options": [],
+      "hint": "Начало ответа: Dear…",
+      "explanation": "Dear Sir or Madam — уважаемые господа. Dear Sir or Madam, I write to you.",
+      "vocabularyTerm": "Dear Sir or Madam",
+      "vocabularyMeaning": "уважаемые господа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Begin with \"___\". (Начните с обращения «Уважаемые господа». Начните с d.)",
+        "hint": "Начало ответа: Dear…",
+        "explanation": "Dear Sir or Madam — уважаемые господа. Begin with \"Dear Sir or Madam\"."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.dear-sir-or-madam"
+    },
+    {
+      "id": "b2.write-clear-email.warm-wishes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, Ana. (С наилучшими пожеланиями, Ана. Начните с w.)",
+      "answers": [
+        "warm wishes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: warm…",
+      "explanation": "Warm wishes — с наилучшими пожеланиями. warm wishes, Ana.",
+      "vocabularyTerm": "warm wishes",
+      "vocabularyMeaning": "с наилучшими пожеланиями",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "End with \"___\". (Закончите «С наилучшими пожеланиями». Начните с w.)",
+        "hint": "Начало ответа: warm…",
+        "explanation": "Warm wishes — с наилучшими пожеланиями. End with \"warm wishes\"."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.warm-wishes"
+    },
+    {
+      "id": "b2.write-clear-email.yours-faithfully",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, J. Lee. (С уважением, Дж. Ли. Начните с y.)",
+      "answers": [
+        "yours faithfully"
+      ],
+      "options": [],
+      "hint": "Начало ответа: yours…",
+      "explanation": "Yours faithfully — с уважением (незнакомому). yours faithfully, J. Lee.",
+      "vocabularyTerm": "yours faithfully",
+      "vocabularyMeaning": "с уважением (незнакомому)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Use \"___\" here. (Здесь пишите эту формулу. Начните с y.)",
+        "hint": "Начало ответа: yours…",
+        "explanation": "Yours faithfully — с уважением (незнакомому). Use \"yours faithfully\" here."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.yours-faithfully"
+    },
+    {
+      "id": "b2.write-clear-email.reply-by-return",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Ответьте без задержки. Начните с r.)",
+      "answers": [
+        "reply by return"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reply…",
+      "explanation": "Reply by return — ответить без задержки. Please reply by return.",
+      "vocabularyTerm": "reply by return",
+      "vocabularyMeaning": "ответить без задержки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___. (Отвечу сразу. Начните с r.)",
+        "hint": "Начало ответа: reply…",
+        "explanation": "Reply by return — ответить без задержки. I will reply by return."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.reply-by-return"
+    },
+    {
+      "id": "b2.write-clear-email.for-your-reference",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, here is the list. (Для справки прилагаю список. Начните с f.)",
+      "answers": [
+        "for your reference"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For your reference — для справки. for your reference, here is the list.",
+      "vocabularyTerm": "for your reference",
+      "vocabularyMeaning": "для справки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I add the date ___. (Дату добавляю для справки. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For your reference — для справки. I add the date for your reference."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.for-your-reference"
+    },
+    {
+      "id": "b2.write-clear-email.please-note-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ prices rose. (Обратите внимание: цены выросли. Начните с p.)",
+      "answers": [
+        "please note that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: please…",
+      "explanation": "Please note that — обратите внимание, что. please note that prices rose.",
+      "vocabularyTerm": "please note that",
+      "vocabularyMeaning": "обратите внимание, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ the office is closed. (Учтите, что офис закрыт. Начните с p.)",
+        "hint": "Начало ответа: please…",
+        "explanation": "Please note that — обратите внимание, что. please note that the office is closed."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.please-note-that"
+    },
+    {
+      "id": "b2.write-clear-email.i-regret-to-inform",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ you of a delay. (С сожалением сообщаю о задержке. Начните с i.)",
+      "answers": [
+        "I regret to inform"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I re…",
+      "explanation": "I regret to inform — с сожалением сообщаю. I regret to inform you of a delay.",
+      "vocabularyTerm": "I regret to inform",
+      "vocabularyMeaning": "с сожалением сообщаю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ you that it is full. (К сожалению, мест нет. Начните с i.)",
+        "hint": "Начало ответа: I re…",
+        "explanation": "I regret to inform — с сожалением сообщаю. I regret to inform you that it is full."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.i-regret-to-inform"
+    },
+    {
+      "id": "b2.write-clear-email.thank-you-in-advance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ for your help. (Заранее благодарю за помощь. Начните с t.)",
+      "answers": [
+        "thank you in advance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: thank…",
+      "explanation": "Thank you in advance — заранее благодарю. thank you in advance for your help.",
+      "vocabularyTerm": "thank you in advance",
+      "vocabularyMeaning": "заранее благодарю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___. (Заранее спасибо. Начните с t.)",
+        "hint": "Начало ответа: thank…",
+        "explanation": "Thank you in advance — заранее благодарю. thank you in advance."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.thank-you-in-advance"
+    },
+    {
+      "id": "b2.write-clear-email.as-requested",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I attach the form. (По вашей просьбе прилагаю форму. Начните с a.)",
+      "answers": [
+        "as requested"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as re…",
+      "explanation": "As requested — по вашей просьбе. as requested, I attach the form.",
+      "vocabularyTerm": "as requested",
+      "vocabularyMeaning": "по вашей просьбе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Here are the figures, ___. (Вот цифры, как просили. Начните с a.)",
+        "hint": "Начало ответа: as re…",
+        "explanation": "As requested — по вашей просьбе. Here are the figures, as requested."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.as-requested"
+    },
+    {
+      "id": "b2.write-clear-email.with-reference-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ your letter, I agree. (В связи с вашим письмом согласен. Начните с w.)",
+      "answers": [
+        "with reference to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With reference to — в связи с. with reference to your letter, I agree.",
+      "vocabularyTerm": "with reference to",
+      "vocabularyMeaning": "в связи с",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I write ___ order 12. (Пишу по поводу заказа 12. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With reference to — в связи с. I write with reference to order 12."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.with-reference-to"
+    },
+    {
+      "id": "b2.write-clear-email.i-look-forward",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ to your reply. (Жду вашего ответа. Начните с i.)",
+      "answers": [
+        "I look forward"
+      ],
+      "options": [],
+      "hint": "Начало ответа: I lo…",
+      "explanation": "I look forward — с нетерпением жду. I look forward to your reply.",
+      "vocabularyTerm": "I look forward",
+      "vocabularyMeaning": "с нетерпением жду",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ to meeting you. (Жду встречи. Начните с i.)",
+        "hint": "Начало ответа: I lo…",
+        "explanation": "I look forward — с нетерпением жду. I look forward to meeting you."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.i-look-forward"
+    },
+    {
+      "id": "b2.write-clear-email.do-not-hesitate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ to ask. (Не стесняйтесь спрашивать. Начните с d.)",
+      "answers": [
+        "do not hesitate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: do no…",
+      "explanation": "Do not hesitate — не стесняйтесь. Please do not hesitate to ask.",
+      "vocabularyTerm": "do not hesitate",
+      "vocabularyMeaning": "не стесняйтесь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ to call. (Звоните без колебаний. Начните с d.)",
+        "hint": "Начало ответа: do no…",
+        "explanation": "Do not hesitate — не стесняйтесь. do not hesitate to call."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.do-not-hesitate"
+    },
+    {
+      "id": "b2.write-clear-email.clarify-a-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "May I ___? (Можно прояснить один момент?. Начните с c.)",
+      "answers": [
+        "clarify a point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: clarify…",
+      "explanation": "Clarify a point — прояснить момент. May I clarify a point?",
+      "vocabularyTerm": "clarify a point",
+      "vocabularyMeaning": "прояснить момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I want to ___. (Хочу прояснить. Начните с c.)",
+        "hint": "Начало ответа: clarify…",
+        "explanation": "Clarify a point — прояснить момент. I want to clarify a point."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.clarify-a-point"
+    },
+    {
+      "id": "b2.write-clear-email.quote-the-reference",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Укажите номер дела. Начните с q.)",
+      "answers": [
+        "quote the reference"
+      ],
+      "options": [],
+      "hint": "Начало ответа: quote…",
+      "explanation": "Quote the reference — указать номер дела. Please quote the reference.",
+      "vocabularyTerm": "quote the reference",
+      "vocabularyMeaning": "указать номер дела",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ in your reply. (Укажите номер в ответе. Начните с q.)",
+        "hint": "Начало ответа: quote…",
+        "explanation": "Quote the reference — указать номер дела. quote the reference in your reply."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.quote-the-reference"
+    },
+    {
+      "id": "b2.write-clear-email.forward-to-a-colleague",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___. (Перешлю коллеге. Начните с f.)",
+      "answers": [
+        "forward to a colleague"
+      ],
+      "options": [],
+      "hint": "Начало ответа: forward…",
+      "explanation": "Forward to a colleague — переслать коллеге. I will forward to a colleague.",
+      "vocabularyTerm": "forward to a colleague",
+      "vocabularyMeaning": "переслать коллеге",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___. (Перешлите коллеге. Начните с f.)",
+        "hint": "Начало ответа: forward…",
+        "explanation": "Forward to a colleague — переслать коллеге. Please forward to a colleague."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.forward-to-a-colleague"
+    },
+    {
+      "id": "b2.write-clear-email.keep-it-brief",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Пишите кратко. Начните с k.)",
+      "answers": [
+        "keep it brief"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep it brief — писать кратко. Please keep it brief.",
+      "vocabularyTerm": "keep it brief",
+      "vocabularyMeaning": "писать кратко",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I tried to ___. (Я старался писать кратко. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep it brief — писать кратко. I tried to keep it brief."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-it-brief"
+    },
+    {
+      "id": "b2.write-clear-email.proofread",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ it. (Вычитайте текст. Начните с p.)",
+      "answers": [
+        "proofread"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proo…",
+      "explanation": "Proofread — вычитать. Please proofread it.",
+      "vocabularyTerm": "proofread",
+      "vocabularyMeaning": "вычитать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ tonight. (Вечером перечитаю. Начните с p.)",
+        "hint": "Начало ответа: proo…",
+        "explanation": "Proofread — вычитать. I will proofread tonight."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.proofread.2"
+    },
+    {
+      "id": "b2.write-clear-email.recipient",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is busy. (Получатель занят. Начните с r.)",
+      "answers": [
+        "recipient"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reci…",
+      "explanation": "Recipient — получатель. The recipient is busy.",
+      "vocabularyTerm": "recipient",
+      "vocabularyMeaning": "получатель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check the ___. (Проверьте получателя. Начните с r.)",
+        "hint": "Начало ответа: reci…",
+        "explanation": "Recipient — получатель. Check the recipient."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.recipient.2"
+    },
+    {
+      "id": "b2.write-clear-email.sender",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is unknown. (Отправитель неизвестен. Начните с s.)",
+      "answers": [
+        "sender"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sen…",
+      "explanation": "Sender — отправитель. The sender is unknown.",
+      "vocabularyTerm": "sender",
+      "vocabularyMeaning": "отправитель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Block the ___. (Заблокируйте отправителя. Начните с s.)",
+        "hint": "Начало ответа: sen…",
+        "explanation": "Sender — отправитель. Block the sender."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.sender.2"
     }
   ],
   "descriptors": [
@@ -166,7 +1034,13 @@
   "modelPhrase": "Could you confirm whether installation is included? Please reply by Tuesday.",
   "theme": "work",
   "canDo": [
-    "ответить на рабочее сообщение, обозначить причину и предложить согласуемый следующий шаг."
+    "ответить на рабочее сообщение, обозначить причину и предложить согласуемый следующий шаг.",
+    "Вспоминать и применять выражения: enquiry, enclosed, I would appreciate it if.",
+    "Вспоминать и применять выражения: at your earliest convenience, concise, outline.",
+    "Вспоминать и применять выражения: keep you posted, in response to, kind regards.",
+    "Вспоминать и применять выражения: subject heading, Dear Sir or Madam, warm wishes.",
+    "Вспоминать и применять выражения: I regret to inform, thank you in advance, as requested.",
+    "Вспоминать и применять выражения: quote the reference, forward to a colleague, keep it brief."
   ],
   "status": "reviewed"
 }

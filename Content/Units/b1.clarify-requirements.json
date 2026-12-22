@@ -8,7 +8,10 @@
     "Я могу уточнить неясную формулировку и проверить своё понимание.",
     "Вспоминать и применять выражения: ambiguous, specify, vague.",
     "Вспоминать и применять выражения: make clear, for instance, acceptance criteria.",
-    "Вспоминать и применять выражения: spell out, double-check, level of detail."
+    "Вспоминать и применять выражения: spell out, double-check, level of detail.",
+    "Вспоминать и применять выражения: precise, exact, detail.",
+    "Вспоминать и применять выражения: if I understand correctly, which one, what exactly.",
+    "Вспоминать и применять выражения: follow you, ask a follow-up, make sure of."
   ],
   "modelPhrase": "What do you mean by “soon”? Do you mean today?",
   "theme": "work",
@@ -575,6 +578,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.clarify-requirements.precise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I need a ___ number. (Мне нужно точное число. Начните с p.)",
+      "answers": [
+        "precise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prec…",
+      "explanation": "Precise — точный. I need a precise number.",
+      "vocabularyTerm": "precise",
+      "vocabularyMeaning": "точный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you be more ___? (Можете уточнить?. Начните с p.)",
+        "hint": "Начало ответа: prec…",
+        "explanation": "Precise — точный. Can you be more precise?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.precise"
+    },
+    {
+      "id": "b1.clarify-requirements.exact",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ size? (Какой точный размер?. Начните с e.)",
+      "answers": [
+        "exact"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exa…",
+      "explanation": "Exact — точный, конкретный. What is the exact size?",
+      "vocabularyTerm": "exact",
+      "vocabularyMeaning": "точный, конкретный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not know the ___ date. (Я не знаю точную дату. Начните с e.)",
+        "hint": "Начало ответа: exa…",
+        "explanation": "Exact — точный, конкретный. I do not know the exact date."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.exact"
+    },
+    {
+      "id": "b1.clarify-requirements.detail",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there one more ___? (Есть ещё деталь?. Начните с d.)",
+      "answers": [
+        "detail"
+      ],
+      "options": [],
+      "hint": "Начало ответа: det…",
+      "explanation": "Detail — деталь. Is there one more detail?",
+      "vocabularyTerm": "detail",
+      "vocabularyMeaning": "деталь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Every ___ matters. (Важна каждая деталь. Начните с d.)",
+        "hint": "Начало ответа: det…",
+        "explanation": "Detail — деталь. Every detail matters."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.detail.2"
+    },
+    {
+      "id": "b1.clarify-requirements.unclear",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The last point is ___. (Последний пункт неясен. Начните с u.)",
+      "answers": [
+        "unclear"
+      ],
+      "options": [],
+      "hint": "Начало ответа: uncl…",
+      "explanation": "Unclear — неясный. The last point is unclear.",
+      "vocabularyTerm": "unclear",
+      "vocabularyMeaning": "неясный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is ___ who decides. (Неясно, кто решает. Начните с u.)",
+        "hint": "Начало ответа: uncl…",
+        "explanation": "Unclear — неясный. It is unclear who decides."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.unclear"
+    },
+    {
+      "id": "b1.clarify-requirements.confused",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ about the dates. (Я запутался в датах. Начните с c.)",
+      "answers": [
+        "confused"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conf…",
+      "explanation": "Confused — запутавшийся. I am confused about the dates.",
+      "vocabularyTerm": "confused",
+      "vocabularyMeaning": "запутавшийся",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Some users are ___. (Некоторые пользователи запутались. Начните с c.)",
+        "hint": "Начало ответа: conf…",
+        "explanation": "Confused — запутавшийся. Some users are confused."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.confused"
+    },
+    {
+      "id": "b1.clarify-requirements.assume-it-means",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ by Friday. (Я считаю, что это значит до пятницы. Начните с a.)",
+      "answers": [
+        "assume it means"
+      ],
+      "options": [],
+      "hint": "Начало ответа: assume…",
+      "explanation": "Assume it means — считать, что это значит. I assume it means by Friday.",
+      "vocabularyTerm": "assume it means",
+      "vocabularyMeaning": "считать, что это значит",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ anything. (Не думайте, что это значит что угодно. Начните с a.)",
+        "hint": "Начало ответа: assume…",
+        "explanation": "Assume it means — считать, что это значит. Do not assume it means anything."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.assume-it-means"
+    },
+    {
+      "id": "b1.clarify-requirements.correct-me",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ if I am wrong. (Поправьте, если я ошибаюсь. Начните с c.)",
+      "answers": [
+        "correct me"
+      ],
+      "options": [],
+      "hint": "Начало ответа: correct…",
+      "explanation": "Correct me — поправьте меня. Please correct me if I am wrong.",
+      "vocabularyTerm": "correct me",
+      "vocabularyMeaning": "поправьте меня",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can ___ on this. (Здесь меня можно поправить. Начните с c.)",
+        "hint": "Начало ответа: correct…",
+        "explanation": "Correct me — поправьте меня. You can correct me on this."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.correct-me"
+    },
+    {
+      "id": "b1.clarify-requirements.if-i-understand-correctly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, you need two copies. (Если я правильно понимаю, нужно две копии. Начните с i.)",
+      "answers": [
+        "if I understand correctly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: if I…",
+      "explanation": "If I understand correctly — если я правильно понимаю. if I understand correctly, you need two copies.",
+      "vocabularyTerm": "if I understand correctly",
+      "vocabularyMeaning": "если я правильно понимаю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the date is fixed. (Как я понимаю, дата фиксирована. Начните с i.)",
+        "hint": "Начало ответа: if I…",
+        "explanation": "If I understand correctly — если я правильно понимаю. if I understand correctly, the date is fixed."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.if-i-understand-correctly"
+    },
+    {
+      "id": "b1.clarify-requirements.which-one",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ do you mean? (Какой вы имеете в виду?. Начните с w.)",
+      "answers": [
+        "which one"
+      ],
+      "options": [],
+      "hint": "Начало ответа: which…",
+      "explanation": "Which one — который из. which one do you mean?",
+      "vocabularyTerm": "which one",
+      "vocabularyMeaning": "который из",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I am not sure ___ is right. (Я не уверен, который правильный. Начните с w.)",
+        "hint": "Начало ответа: which…",
+        "explanation": "Which one — который из. I am not sure which one is right."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.which-one"
+    },
+    {
+      "id": "b1.clarify-requirements.what-exactly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ should I do? (Что именно мне сделать?. Начните с w.)",
+      "answers": [
+        "what exactly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what…",
+      "explanation": "What exactly — что именно. what exactly should I do?",
+      "vocabularyTerm": "what exactly",
+      "vocabularyMeaning": "что именно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tell me ___ you need. (Скажите, что именно вам нужно. Начните с w.)",
+        "hint": "Начало ответа: what…",
+        "explanation": "What exactly — что именно. Tell me what exactly you need."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.what-exactly"
+    },
+    {
+      "id": "b1.clarify-requirements.go-over-again",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___ the list? (Можем ещё раз пройтись по списку?. Начните с g.)",
+      "answers": [
+        "go over again"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go ov…",
+      "explanation": "Go over again — пройтись ещё раз. Can we go over again the list?",
+      "vocabularyTerm": "go over again",
+      "vocabularyMeaning": "пройтись ещё раз",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I want to ___. (Хочу ещё раз повторить. Начните с g.)",
+        "hint": "Начало ответа: go ov…",
+        "explanation": "Go over again — пройтись ещё раз. I want to go over again."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.go-over-again"
+    },
+    {
+      "id": "b1.clarify-requirements.example-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you give an ___ the format? (Дайте пример формата. Начните с e.)",
+      "answers": [
+        "example of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: example…",
+      "explanation": "Example of — пример. Can you give an example of the format?",
+      "vocabularyTerm": "example of",
+      "vocabularyMeaning": "пример",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This is an ___ a good report. (Это пример хорошего отчёта. Начните с e.)",
+        "hint": "Начало ответа: example…",
+        "explanation": "Example of — пример. This is an example of a good report."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.example-of"
+    },
+    {
+      "id": "b1.clarify-requirements.in-what-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ is it different? (Чем это отличается?. Начните с i.)",
+      "answers": [
+        "in what way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in wh…",
+      "explanation": "In what way — каким образом. in what way is it different?",
+      "vocabularyTerm": "in what way",
+      "vocabularyMeaning": "каким образом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ should it change? (Как это должно измениться?. Начните с i.)",
+        "hint": "Начало ответа: in wh…",
+        "explanation": "In what way — каким образом. in what way should it change?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.in-what-way"
+    },
+    {
+      "id": "b1.clarify-requirements.mean-the-same",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do the two words ___? (Эти два слова значат одно?. Начните с m.)",
+      "answers": [
+        "mean the same"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mean…",
+      "explanation": "Mean the same — означать одно и то же. Do the two words mean the same?",
+      "vocabularyTerm": "mean the same",
+      "vocabularyMeaning": "означать одно и то же",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They do not ___. (Они значат разное. Начните с m.)",
+        "hint": "Начало ответа: mean…",
+        "explanation": "Mean the same — означать одно и то же. They do not mean the same."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.mean-the-same"
+    },
+    {
+      "id": "b1.clarify-requirements.follow-you",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sorry, I do not ___. (Извините, не понимаю вас. Начните с f.)",
+      "answers": [
+        "follow you"
+      ],
+      "options": [],
+      "hint": "Начало ответа: follow…",
+      "explanation": "Follow you — понимать вас. Sorry, I do not follow you.",
+      "vocabularyTerm": "follow you",
+      "vocabularyMeaning": "понимать вас",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I ___ now. (Теперь понятно. Начните с f.)",
+        "hint": "Начало ответа: follow…",
+        "explanation": "Follow you — понимать вас. I follow you now."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.follow-you"
+    },
+    {
+      "id": "b1.clarify-requirements.ask-a-follow-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "May I ___? (Можно уточнить?. Начните с a.)",
+      "answers": [
+        "ask a follow-up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ask…",
+      "explanation": "Ask a follow-up — задать уточняющий вопрос. May I ask a follow-up?",
+      "vocabularyTerm": "ask a follow-up",
+      "vocabularyMeaning": "задать уточняющий вопрос",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is polite to ___. (Уместно задать уточняющий вопрос. Начните с a.)",
+        "hint": "Начало ответа: ask…",
+        "explanation": "Ask a follow-up — задать уточняющий вопрос. It is polite to ask a follow-up."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.ask-a-follow-up"
+    },
+    {
+      "id": "b1.clarify-requirements.make-sure-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ the time. (Хочу убедиться во времени. Начните с m.)",
+      "answers": [
+        "make sure of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make sure of — убедиться в. I want to make sure of the time.",
+      "vocabularyTerm": "make sure of",
+      "vocabularyMeaning": "убедиться в",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ the name. (Убедитесь в имени. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make sure of — убедиться в. Please make sure of the name."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.make-sure-of"
+    },
+    {
+      "id": "b1.clarify-requirements.final-answer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is that your ___? (Это ваш окончательный ответ?. Начните с f.)",
+      "answers": [
+        "final answer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: final…",
+      "explanation": "Final answer — окончательный ответ. Is that your final answer?",
+      "vocabularyTerm": "final answer",
+      "vocabularyMeaning": "окончательный ответ",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a ___ today. (Окончательный ответ нужен сегодня. Начните с f.)",
+        "hint": "Начало ответа: final…",
+        "explanation": "Final answer — окончательный ответ. We need a final answer today."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.final-answer"
+    },
+    {
+      "id": "b1.clarify-requirements.wording",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is confusing. (Формулировка сбивает с толку. Начните с w.)",
+      "answers": [
+        "wording"
+      ],
+      "options": [],
+      "hint": "Начало ответа: word…",
+      "explanation": "Wording — формулировка. The wording is confusing.",
+      "vocabularyTerm": "wording",
+      "vocabularyMeaning": "формулировка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Change the ___. (Измените формулировку. Начните с w.)",
+        "hint": "Начало ответа: word…",
+        "explanation": "Wording — формулировка. Change the wording."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.wording"
+    },
+    {
+      "id": "b1.clarify-requirements.intention",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ of this rule? (Каков замысел этого правила?. Начните с i.)",
+      "answers": [
+        "intention"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Intention — намерение. What is the intention of this rule?",
+      "vocabularyTerm": "intention",
+      "vocabularyMeaning": "намерение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is to help. (Я хочу помочь. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Intention — намерение. My intention is to help."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.intention"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "level": "B2",
   "title": "Аргументы и оговорки",
   "goal": "Уточнить основание, подчеркнуть различие и смягчить вывод.",
-  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+  "rule": "Связывайте вывод с основанием и смягчайте его, когда данных мало: on the grounds that, to a certain extent, that said. Так аргумент звучит спокойно и точно.\n\nThat said, we still need more data. — При этом нам всё ещё нужны данные.\nI agree to a certain extent. — Отчасти согласен.",
   "exercises": [
     {
       "id": "b2.everyday-expressions.take-into-account",
@@ -114,6 +114,873 @@
       "lesson": 1,
       "stage": "recall",
       "senseId": "expressions.reach-an-agreement"
+    },
+    {
+      "id": "b2.everyday-expressions.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the new figures, we should revise the plan.",
+      "answers": [
+        "In light of"
+      ],
+      "options": [
+        "In light of",
+        "In case of",
+        "In spite",
+        "In fact"
+      ],
+      "hint": "С учётом.",
+      "explanation": "In light of — в свете.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.everyday-expressions.that-said",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The plan is good. ___, it needs testing. (План хороший. При этом его нужно проверить. Начните с t.)",
+      "answers": [
+        "that said"
+      ],
+      "options": [],
+      "hint": "Начало ответа: that…",
+      "explanation": "That said — при этом, тем не менее. The plan is good. that said, it needs testing.",
+      "vocabularyTerm": "that said",
+      "vocabularyMeaning": "при этом, тем не менее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I like it; ___, it is costly. (Мне нравится, но всё же дорого. Начните с t.)",
+        "hint": "Начало ответа: that…",
+        "explanation": "That said — при этом, тем не менее. I like it; that said, it is costly."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.that-said"
+    },
+    {
+      "id": "b2.everyday-expressions.to-a-certain-extent",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I agree ___. (Я согласен в некоторой степени. Начните с t.)",
+      "answers": [
+        "to a certain extent"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to a…",
+      "explanation": "To a certain extent — в некоторой степени. I agree to a certain extent.",
+      "vocabularyTerm": "to a certain extent",
+      "vocabularyMeaning": "в некоторой степени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This is true ___. (Это отчасти верно. Начните с t.)",
+        "hint": "Начало ответа: to a…",
+        "explanation": "To a certain extent — в некоторой степени. This is true to a certain extent."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.to-a-certain-extent"
+    },
+    {
+      "id": "b2.everyday-expressions.on-the-grounds-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They refused ___ it was too late. (Отказали на том основании, что слишком поздно. Начните с o.)",
+      "answers": [
+        "on the grounds that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the grounds that — на том основании, что. They refused on the grounds that it was too late.",
+      "vocabularyTerm": "on the grounds that",
+      "vocabularyMeaning": "на том основании, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I object ___ it is unfair. (Я возражаю, потому что это несправедливо. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the grounds that — на том основании, что. I object on the grounds that it is unfair."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.on-the-grounds-that"
+    },
+    {
+      "id": "b2.everyday-expressions.bear-in-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the holiday. (Имейте в виду праздник. Начните с b.)",
+      "answers": [
+        "bear in mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bear…",
+      "explanation": "Bear in mind — иметь в виду. Please bear in mind the holiday.",
+      "vocabularyTerm": "bear in mind",
+      "vocabularyMeaning": "иметь в виду",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ that the data is old. (Учтите, что данные старые. Начните с b.)",
+        "hint": "Начало ответа: bear…",
+        "explanation": "Bear in mind — иметь в виду. bear in mind that the data is old."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.bear-in-mind"
+    },
+    {
+      "id": "b2.everyday-expressions.for-the-sake-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We waited ___ safety. (Мы ждали ради безопасности. Начните с f.)",
+      "answers": [
+        "for the sake of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For the sake of — ради. We waited for the sake of safety.",
+      "vocabularyTerm": "for the sake of",
+      "vocabularyMeaning": "ради",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ clarity, let me repeat. (Для ясности повторю. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For the sake of — ради. for the sake of clarity, let me repeat."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.for-the-sake-of"
+    },
+    {
+      "id": "b2.everyday-expressions.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «При этом нам всё ещё нужны данные».",
+      "answers": [
+        "That said, we still need more data."
+      ],
+      "options": [],
+      "hint": "Начните с That said.",
+      "explanation": "That said смягчает вывод.",
+      "tokens": [
+        "That",
+        "said,",
+        "we",
+        "still",
+        "need",
+        "more",
+        "data."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.everyday-expressions.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I accept it, but only to a certain ___.",
+      "answers": [
+        "extent"
+      ],
+      "options": [
+        "amount",
+        "extent",
+        "length",
+        "size"
+      ],
+      "hint": "Степень.",
+      "explanation": "To a certain extent.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.everyday-expressions.be-that-as-it-may",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we still have a deadline. (Как бы то ни было, срок остаётся. Начните с b.)",
+      "answers": [
+        "be that as it may"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be th…",
+      "explanation": "Be that as it may — как бы то ни было. be that as it may, we still have a deadline.",
+      "vocabularyTerm": "be that as it may",
+      "vocabularyMeaning": "как бы то ни было",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He is busy. ___, we need an answer. (Он занят, но ответ всё равно нужен. Начните с b.)",
+        "hint": "Начало ответа: be th…",
+        "explanation": "Be that as it may — как бы то ни было. He is busy. be that as it may, we need an answer."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.be-that-as-it-may"
+    },
+    {
+      "id": "b2.everyday-expressions.in-light-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the new data, we should wait. (С учётом новых данных стоит подождать. Начните с i.)",
+      "answers": [
+        "in light of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in li…",
+      "explanation": "In light of — в свете. in light of the new data, we should wait.",
+      "vocabularyTerm": "in light of",
+      "vocabularyMeaning": "в свете",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ recent events, the plan changed. (В связи с последними событиями план изменён. Начните с i.)",
+        "hint": "Начало ответа: in li…",
+        "explanation": "In light of — в свете. in light of recent events, the plan changed."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-light-of.2"
+    },
+    {
+      "id": "b2.everyday-expressions.at-the-outset",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should say it ___. (Это нужно сказать с самого начала. Начните с a.)",
+      "answers": [
+        "at the outset"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the outset — с самого начала. We should say it at the outset.",
+      "vocabularyTerm": "at the outset",
+      "vocabularyMeaning": "с самого начала",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the goal was clear. (Изначально цель была ясна. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the outset — с самого начала. at the outset, the goal was clear."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.at-the-outset"
+    },
+    {
+      "id": "b2.everyday-expressions.by-and-large",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the feedback is positive. (В целом отзывы положительные. Начните с b.)",
+      "answers": [
+        "by and large"
+      ],
+      "options": [],
+      "hint": "Начало ответа: by an…",
+      "explanation": "By and large — в целом. by and large, the feedback is positive.",
+      "vocabularyTerm": "by and large",
+      "vocabularyMeaning": "в целом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The system works, ___. (Система в целом работает. Начните с b.)",
+        "hint": "Начало ответа: by an…",
+        "explanation": "By and large — в целом. The system works, by and large."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.by-and-large"
+    },
+    {
+      "id": "b2.everyday-expressions.first-and-foremost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we need safe data. (Прежде всего нам нужна безопасность данных. Начните с f.)",
+      "answers": [
+        "first and foremost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: first…",
+      "explanation": "First and foremost — прежде всего. first and foremost, we need safe data.",
+      "vocabularyTerm": "first and foremost",
+      "vocabularyMeaning": "прежде всего",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She is ___ a teacher. (Она прежде всего преподаватель. Начните с f.)",
+        "hint": "Начало ответа: first…",
+        "explanation": "First and foremost — прежде всего. She is first and foremost a teacher."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.first-and-foremost"
+    },
+    {
+      "id": "b2.everyday-expressions.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Bear in your mind that it is a draft. Исправьте фразу.",
+      "answers": [
+        "Bear in mind that it is a draft",
+        "Bear in mind that it’s a draft"
+      ],
+      "options": [],
+      "hint": "Без your.",
+      "explanation": "Bear in mind.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.everyday-expressions.10",
+      "prompt": "Переведите на английский",
+      "context": "В целом отзывы положительные.",
+      "answers": [
+        "By and large, the feedback is positive",
+        "By and large the feedback is positive",
+        "On the whole, the feedback is positive",
+        "On the whole the feedback is positive"
+      ],
+      "options": [],
+      "hint": "By and large.",
+      "explanation": "By and large, the feedback is positive.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.everyday-expressions.to-my-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, this is risky. (На мой взгляд, это рискованно. Начните с t.)",
+      "answers": [
+        "to my mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to my…",
+      "explanation": "To my mind — на мой взгляд. to my mind, this is risky.",
+      "vocabularyTerm": "to my mind",
+      "vocabularyMeaning": "на мой взгляд",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The second draft is better, ___. (Второй черновик лучше, на мой взгляд. Начните с t.)",
+        "hint": "Начало ответа: to my…",
+        "explanation": "To my mind — на мой взгляд. The second draft is better, to my mind."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.to-my-mind"
+    },
+    {
+      "id": "b2.everyday-expressions.needless-to-say",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we will keep you informed. (Само собой, мы будем держать вас в курсе. Начните с n.)",
+      "answers": [
+        "needless to say"
+      ],
+      "options": [],
+      "hint": "Начало ответа: needless…",
+      "explanation": "Needless to say — само собой разумеется. needless to say, we will keep you informed.",
+      "vocabularyTerm": "needless to say",
+      "vocabularyMeaning": "само собой разумеется",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, safety comes first. (Разумеется, безопасность на первом месте. Начните с n.)",
+        "hint": "Начало ответа: needless…",
+        "explanation": "Needless to say — само собой разумеется. needless to say, safety comes first."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.needless-to-say"
+    },
+    {
+      "id": "b2.everyday-expressions.as-things-stand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we cannot promise Friday. (При нынешнем раскладе пятницу обещать нельзя. Начните с a.)",
+      "answers": [
+        "as things stand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as th…",
+      "explanation": "As things stand — в нынешней ситуации. as things stand, we cannot promise Friday.",
+      "vocabularyTerm": "as things stand",
+      "vocabularyMeaning": "в нынешней ситуации",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the old plan is fine. (Пока всё так, старый план годится. Начните с a.)",
+        "hint": "Начало ответа: as th…",
+        "explanation": "As things stand — в нынешней ситуации. as things stand, the old plan is fine."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.as-things-stand"
+    },
+    {
+      "id": "b2.everyday-expressions.with-that-in-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, let us start small. (Учитывая это, начнём с малого. Начните с w.)",
+      "answers": [
+        "with that in mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With that in mind — учитывая это. with that in mind, let us start small.",
+      "vocabularyTerm": "with that in mind",
+      "vocabularyMeaning": "учитывая это",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Time is short. ___, we cut the list. (Времени мало, поэтому сократили список. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With that in mind — учитывая это. Time is short. with that in mind, we cut the list."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.with-that-in-mind"
+    },
+    {
+      "id": "b2.everyday-expressions.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Email: In light of the low turnout, we will move the workshop online. That said, anyone who prefers to attend in person can use room 4.\n\nWhich room is available for attendance in person? Answer with a number.",
+      "answers": [
+        "4",
+        "room 4",
+        "four"
+      ],
+      "options": [],
+      "hint": "Найдите in person.",
+      "explanation": "Room 4.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.everyday-expressions.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите 2–3 предложения, в которых вы частично соглашаетесь с предложением коллеги. Рубрика: два выражения урока и основание.",
+      "answers": [
+        "I agree to a certain extent. That said, in light of the budget, we should start with a small trial."
+      ],
+      "options": [],
+      "hint": "Начните с I agree to…",
+      "explanation": "Смягчённое согласие с оговоркой.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.everyday-expressions.with-regard-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the fee, we agree. (Что касается платы, согласны. Начните с w.)",
+      "answers": [
+        "with regard to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With regard to — что касается. with regard to the fee, we agree.",
+      "vocabularyTerm": "with regard to",
+      "vocabularyMeaning": "что касается",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I write ___ your order. (Пишу по поводу заказа. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With regard to — что касается. I write with regard to your order."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.with-regard-to"
+    },
+    {
+      "id": "b2.everyday-expressions.in-view-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the news, we will wait. (Ввиду новостей подождём. Начните с i.)",
+      "answers": [
+        "in view of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in vi…",
+      "explanation": "In view of — принимая во внимание. in view of the news, we will wait.",
+      "vocabularyTerm": "in view of",
+      "vocabularyMeaning": "принимая во внимание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ that, I changed it. (Учитывая это, я изменил. Начните с i.)",
+        "hint": "Начало ответа: in vi…",
+        "explanation": "In view of — принимая во внимание. in view of that, I changed it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-view-of"
+    },
+    {
+      "id": "b2.everyday-expressions.for-the-time-being",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, use the old form. (Пока пользуйтесь старой формой. Начните с f.)",
+      "answers": [
+        "for the time being"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For the time being — пока что. for the time being, use the old form.",
+      "vocabularyTerm": "for the time being",
+      "vocabularyMeaning": "пока что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will stay ___. (Мы пока останемся. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For the time being — пока что. We will stay for the time being."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.for-the-time-being"
+    },
+    {
+      "id": "b2.everyday-expressions.in-the-long-term",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, this pays off. (В долгосрочном плане окупается. Начните с i.)",
+      "answers": [
+        "in the long term"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in th…",
+      "explanation": "In the long term — в долгосрочном плане. in the long term, this pays off.",
+      "vocabularyTerm": "in the long term",
+      "vocabularyMeaning": "в долгосрочном плане",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Think ___. (Думайте на перспективу. Начните с i.)",
+        "hint": "Начало ответа: in th…",
+        "explanation": "In the long term — в долгосрочном плане. Think in the long term."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-the-long-term"
+    },
+    {
+      "id": "b2.everyday-expressions.on-the-whole-matter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I am neutral. (По вопросу в целом я нейтрален. Начните с o.)",
+      "answers": [
+        "on the whole matter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the whole matter — по всему вопросу. on the whole matter, I am neutral.",
+      "vocabularyTerm": "on the whole matter",
+      "vocabularyMeaning": "по всему вопросу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we agree ___? (Согласимся ли по всему вопросу?. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the whole matter — по всему вопросу. Can we agree on the whole matter?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.on-the-whole-matter"
+    },
+    {
+      "id": "b2.everyday-expressions.with-a-view-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We met ___ solving it. (Встретились, чтобы решить. Начните с w.)",
+      "answers": [
+        "with a view to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With a view to — с целью. We met with a view to solving it.",
+      "vocabularyTerm": "with a view to",
+      "vocabularyMeaning": "с целью",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She saves ___ moving. (Она копит, чтобы переехать. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With a view to — с целью. She saves with a view to moving."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.with-a-view-to"
+    },
+    {
+      "id": "b2.everyday-expressions.at-the-expense",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Speed came ___ of quality. (Скорость пошла в ущерб качеству. Начните с a.)",
+      "answers": [
+        "at the expense"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the expense — за счёт. Speed came at the expense of quality.",
+      "vocabularyTerm": "at the expense",
+      "vocabularyMeaning": "за счёт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is ___ of comfort. (Это в ущерб удобству. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the expense — за счёт. It is at the expense of comfort."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.at-the-expense"
+    },
+    {
+      "id": "b2.everyday-expressions.by-all-means",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, take one. (Конечно, берите. Начните с b.)",
+      "answers": [
+        "by all means"
+      ],
+      "options": [],
+      "hint": "Начало ответа: by al…",
+      "explanation": "By all means — конечно, пожалуйста. by all means, take one.",
+      "vocabularyTerm": "by all means",
+      "vocabularyMeaning": "конечно, пожалуйста",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ ask him. (Обязательно спросите его. Начните с b.)",
+        "hint": "Начало ответа: by al…",
+        "explanation": "By all means — конечно, пожалуйста. by all means ask him."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.by-all-means.2"
+    },
+    {
+      "id": "b2.everyday-expressions.by-no-means",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___ certain. (Это вовсе не точно. Начните с b.)",
+      "answers": [
+        "by no means"
+      ],
+      "options": [],
+      "hint": "Начало ответа: by no…",
+      "explanation": "By no means — ни в коем случае не. It is by no means certain.",
+      "vocabularyTerm": "by no means",
+      "vocabularyMeaning": "ни в коем случае не",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This is ___ the end. (Это далеко не конец. Начните с b.)",
+        "hint": "Начало ответа: by no…",
+        "explanation": "By no means — ни в коем случае не. This is by no means the end."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.by-no-means"
+    },
+    {
+      "id": "b2.everyday-expressions.all-things-considered",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it was fine. (В целом всё было нормально. Начните с a.)",
+      "answers": [
+        "all things considered"
+      ],
+      "options": [],
+      "hint": "Начало ответа: all…",
+      "explanation": "All things considered — всё взвесив. all things considered, it was fine.",
+      "vocabularyTerm": "all things considered",
+      "vocabularyMeaning": "всё взвесив",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, we did well. (С учётом всего мы справились. Начните с a.)",
+        "hint": "Начало ответа: all…",
+        "explanation": "All things considered — всё взвесив. all things considered, we did well."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.all-things-considered"
+    },
+    {
+      "id": "b2.everyday-expressions.more-often-than-not",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it works. (Чаще всего это работает. Начните с m.)",
+      "answers": [
+        "more often than not"
+      ],
+      "options": [],
+      "hint": "Начало ответа: more…",
+      "explanation": "More often than not — чаще всего. more often than not, it works.",
+      "vocabularyTerm": "more often than not",
+      "vocabularyMeaning": "чаще всего",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, he is late. (Как правило, он опаздывает. Начните с m.)",
+        "hint": "Начало ответа: more…",
+        "explanation": "More often than not — чаще всего. more often than not, he is late."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.more-often-than-not"
+    },
+    {
+      "id": "b2.everyday-expressions.above-all",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, stay safe. (Прежде всего берегите себя. Начните с a.)",
+      "answers": [
+        "above all"
+      ],
+      "options": [],
+      "hint": "Начало ответа: above…",
+      "explanation": "Above all — прежде всего. above all, stay safe.",
+      "vocabularyTerm": "above all",
+      "vocabularyMeaning": "прежде всего",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, I want to thank you. (Прежде всего спасибо. Начните с a.)",
+        "hint": "Начало ответа: above…",
+        "explanation": "Above all — прежде всего. above all, I want to thank you."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.above-all"
+    },
+    {
+      "id": "b2.everyday-expressions.even-so",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we go on. (И всё же продолжаем. Начните с e.)",
+      "answers": [
+        "even so"
+      ],
+      "options": [],
+      "hint": "Начало ответа: even…",
+      "explanation": "Even so — и всё же. even so, we go on.",
+      "vocabularyTerm": "even so",
+      "vocabularyMeaning": "и всё же",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is late; ___, let us try. (Поздно, но всё же попробуем. Начните с e.)",
+        "hint": "Начало ответа: even…",
+        "explanation": "Even so — и всё же. It is late; even so, let us try."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.even-so"
+    },
+    {
+      "id": "b2.everyday-expressions.at-present",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we cannot agree. (Сейчас мы не можем согласиться. Начните с a.)",
+      "answers": [
+        "at present"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at pr…",
+      "explanation": "At present — в настоящее время. at present, we cannot agree.",
+      "vocabularyTerm": "at present",
+      "vocabularyMeaning": "в настоящее время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, nothing changes. (Пока ничего не меняется. Начните с a.)",
+        "hint": "Начало ответа: at pr…",
+        "explanation": "At present — в настоящее время. at present, nothing changes."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.at-present"
+    },
+    {
+      "id": "b2.everyday-expressions.in-effect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the plan is cancelled. (Фактически план отменён. Начните с i.)",
+      "answers": [
+        "in effect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in ef…",
+      "explanation": "In effect — по сути, фактически. in effect, the plan is cancelled.",
+      "vocabularyTerm": "in effect",
+      "vocabularyMeaning": "по сути, фактически",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The rule is ___ a ban. (Правило по сути запрет. Начните с i.)",
+        "hint": "Начало ответа: in ef…",
+        "explanation": "In effect — по сути, фактически. The rule is in effect a ban."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-effect"
+    },
+    {
+      "id": "b2.everyday-expressions.on-the-face-of-things",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it is simple. (С виду всё просто. Начните с o.)",
+      "answers": [
+        "on the face of things"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the face of things — с первого взгляда. on the face of things, it is simple.",
+      "vocabularyTerm": "on the face of things",
+      "vocabularyMeaning": "с первого взгляда",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, the offer is good. (На первый взгляд предложение хорошее. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the face of things — с первого взгляда. on the face of things, the offer is good."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.on-the-face-of-things"
+    },
+    {
+      "id": "b2.everyday-expressions.in-practice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it rarely works. (На практике это редко работает. Начните с i.)",
+      "answers": [
+        "in practice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in pr…",
+      "explanation": "In practice — на практике. in practice, it rarely works.",
+      "vocabularyTerm": "in practice",
+      "vocabularyMeaning": "на практике",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Easy ___? (Просто на деле?. Начните с i.)",
+        "hint": "Начало ответа: in pr…",
+        "explanation": "In practice — на практике. Easy in practice?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-practice"
+    },
+    {
+      "id": "b2.everyday-expressions.in-theory",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it saves time. (Теоретически экономит время. Начните с i.)",
+      "answers": [
+        "in theory"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in th…",
+      "explanation": "In theory — в теории. in theory, it saves time.",
+      "vocabularyTerm": "in theory",
+      "vocabularyMeaning": "в теории",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, we can do it. (В теории можем. Начните с i.)",
+        "hint": "Начало ответа: in th…",
+        "explanation": "In theory — в теории. in theory, we can do it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-theory"
+    },
+    {
+      "id": "b2.everyday-expressions.in-the-event-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ it fails, we stop. (Если не выйдет, остановимся. Начните с i.)",
+      "answers": [
+        "in the event that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in th…",
+      "explanation": "In the event that — в случае если. in the event that it fails, we stop.",
+      "vocabularyTerm": "in the event that",
+      "vocabularyMeaning": "в случае если",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ he calls, tell him. (Если он позвонит, скажите. Начните с i.)",
+        "hint": "Начало ответа: in th…",
+        "explanation": "In the event that — в случае если. in the event that he calls, tell him."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-the-event-that"
+    },
+    {
+      "id": "b2.everyday-expressions.to-put-it-mildly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was odd, ___. (Мягко говоря, было странно. Начните с t.)",
+      "answers": [
+        "to put it mildly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to pu…",
+      "explanation": "To put it mildly — мягко говоря. It was odd, to put it mildly.",
+      "vocabularyTerm": "to put it mildly",
+      "vocabularyMeaning": "мягко говоря",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, we were upset. (Мягко говоря, мы расстроились. Начните с t.)",
+        "hint": "Начало ответа: to pu…",
+        "explanation": "To put it mildly — мягко говоря. to put it mildly, we were upset."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.to-put-it-mildly"
     }
   ],
   "track": "words",

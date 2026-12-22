@@ -127,13 +127,884 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.architecture-options.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A shared queue is simpler to monitor, ___ separate queues isolate failures.",
+      "answers": [
+        "while"
+      ],
+      "options": [
+        "while",
+        "despite",
+        "because of",
+        "unless"
+      ],
+      "hint": "Сопоставление.",
+      "explanation": "While — тогда как.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.architecture-options.scalable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is this design ___? (Эта архитектура масштабируется?. Начните с s.)",
+      "answers": [
+        "scalable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scal…",
+      "explanation": "Scalable — масштабируемый. Is this design scalable?",
+      "vocabularyTerm": "scalable",
+      "vocabularyMeaning": "масштабируемый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need a ___ solution. (Нужно масштабируемое решение. Начните с s.)",
+        "hint": "Начало ответа: scal…",
+        "explanation": "Scalable — масштабируемый. We need a scalable solution."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.scalable"
+    },
+    {
+      "id": "b2.architecture-options.latency",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "High ___ annoys users. (Большая задержка раздражает пользователей. Начните с l.)",
+      "answers": [
+        "latency"
+      ],
+      "options": [],
+      "hint": "Начало ответа: late…",
+      "explanation": "Latency — задержка (отклика). High latency annoys users.",
+      "vocabularyTerm": "latency",
+      "vocabularyMeaning": "задержка (отклика)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We measured the ___. (Мы измерили задержку. Начните с l.)",
+        "hint": "Начало ответа: late…",
+        "explanation": "Latency — задержка (отклика). We measured the latency."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.latency"
+    },
+    {
+      "id": "b2.architecture-options.single-point-of-failure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One server is a ___. (Один сервер — единая точка отказа. Начните с s.)",
+      "answers": [
+        "single point of failure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: single…",
+      "explanation": "Single point of failure — единая точка отказа. One server is a single point of failure.",
+      "vocabularyTerm": "single point of failure",
+      "vocabularyMeaning": "единая точка отказа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Avoid a ___. (Избегайте единой точки отказа. Начните с s.)",
+        "hint": "Начало ответа: single…",
+        "explanation": "Single point of failure — единая точка отказа. Avoid a single point of failure."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.single-point-of-failure"
+    },
+    {
+      "id": "b2.architecture-options.maintenance-overhead",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Two systems add ___. (Две системы увеличивают расходы на поддержку. Начните с m.)",
+      "answers": [
+        "maintenance overhead"
+      ],
+      "options": [],
+      "hint": "Начало ответа: maintenance…",
+      "explanation": "Maintenance overhead — накладные расходы на поддержку. Two systems add maintenance overhead.",
+      "vocabularyTerm": "maintenance overhead",
+      "vocabularyMeaning": "накладные расходы на поддержку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we reduce the ___? (Можно сократить расходы на поддержку?. Начните с m.)",
+        "hint": "Начало ответа: maintenance…",
+        "explanation": "Maintenance overhead — накладные расходы на поддержку. Can we reduce the maintenance overhead?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.maintenance-overhead"
+    },
+    {
+      "id": "b2.architecture-options.decouple",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ the two services. (Можно разделить два сервиса. Начните с d.)",
+      "answers": [
+        "decouple"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deco…",
+      "explanation": "Decouple — разделить, снять связность. We can decouple the two services.",
+      "vocabularyTerm": "decouple",
+      "vocabularyMeaning": "разделить, снять связность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It helps to ___ the storage from the logic. (Полезно отделить хранение от логики. Начните с d.)",
+        "hint": "Начало ответа: deco…",
+        "explanation": "Decouple — разделить, снять связность. It helps to decouple the storage from the logic."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.decouple"
+    },
+    {
+      "id": "b2.architecture-options.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Предложите: «Мы могли бы сначала сделать небольшой пилот».",
+      "answers": [
+        "We could run a small pilot first."
+      ],
+      "options": [],
+      "hint": "Начните с We could.",
+      "explanation": "Ограниченный пилот при неопределённости.",
+      "tokens": [
+        "We",
+        "could",
+        "run",
+        "a",
+        "small",
+        "pilot",
+        "first."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.architecture-options.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The choice depends ___ the expected load.",
+      "answers": [
+        "on"
+      ],
+      "options": [
+        "at",
+        "on",
+        "of",
+        "from"
+      ],
+      "hint": "Depend on.",
+      "explanation": "Depends on.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.architecture-options.load",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ rises at noon. (Нагрузка растёт в полдень. Начните с l.)",
+      "answers": [
+        "load"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lo…",
+      "explanation": "Load — нагрузка. The load rises at noon.",
+      "vocabularyTerm": "load",
+      "vocabularyMeaning": "нагрузка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can it handle the ___? (Выдержит ли она нагрузку?. Начните с l.)",
+        "hint": "Начало ответа: lo…",
+        "explanation": "Load — нагрузка. Can it handle the load?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.load"
+    },
+    {
+      "id": "b2.architecture-options.rollback",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Every release needs a ___ plan. (Для каждого релиза нужен план отката. Начните с r.)",
+      "answers": [
+        "rollback"
+      ],
+      "options": [],
+      "hint": "Начало ответа: roll…",
+      "explanation": "Rollback — откат. Every release needs a rollback plan.",
+      "vocabularyTerm": "rollback",
+      "vocabularyMeaning": "откат",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ took five minutes. (Откат занял пять минут. Начните с r.)",
+        "hint": "Начало ответа: roll…",
+        "explanation": "Rollback — откат. A rollback took five minutes."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.rollback"
+    },
+    {
+      "id": "b2.architecture-options.proof-of-concept",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We built a ___. (Мы сделали прототип. Начните с p.)",
+      "answers": [
+        "proof of concept"
+      ],
+      "options": [],
+      "hint": "Начало ответа: proof…",
+      "explanation": "Proof of concept — прототип для проверки идеи. We built a proof of concept.",
+      "vocabularyTerm": "proof of concept",
+      "vocabularyMeaning": "прототип для проверки идеи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A small ___ will answer this. (Небольшой прототип ответит на этот вопрос. Начните с p.)",
+        "hint": "Начало ответа: proof…",
+        "explanation": "Proof of concept — прототип для проверки идеи. A small proof of concept will answer this."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.proof-of-concept"
+    },
+    {
+      "id": "b2.architecture-options.fault-tolerance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This design improves ___. (Эта схема повышает отказоустойчивость. Начните с f.)",
+      "answers": [
+        "fault tolerance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fault…",
+      "explanation": "Fault tolerance — отказоустойчивость. This design improves fault tolerance.",
+      "vocabularyTerm": "fault tolerance",
+      "vocabularyMeaning": "отказоустойчивость",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "How much ___ do we need? (Какая отказоустойчивость нам нужна?. Начните с f.)",
+        "hint": "Начало ответа: fault…",
+        "explanation": "Fault tolerance — отказоустойчивость. How much fault tolerance do we need?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.fault-tolerance"
+    },
+    {
+      "id": "b2.architecture-options.deployment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ takes ten minutes. (Развёртывание занимает десять минут. Начните с d.)",
+      "answers": [
+        "deployment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depl…",
+      "explanation": "Deployment — развёртывание. The deployment takes ten minutes.",
+      "vocabularyTerm": "deployment",
+      "vocabularyMeaning": "развёртывание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We automated the ___. (Мы автоматизировали развёртывание. Начните с d.)",
+        "hint": "Начало ответа: depl…",
+        "explanation": "Deployment — развёртывание. We automated the deployment."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.deployment"
+    },
+    {
+      "id": "b2.architecture-options.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "This option is more simple to maintain. Исправьте фразу.",
+      "answers": [
+        "This option is simpler to maintain"
+      ],
+      "options": [],
+      "hint": "Короткое прилагательное.",
+      "explanation": "Simpler.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.architecture-options.13",
+      "prompt": "Переведите на английский",
+      "context": "Оба подхода имеют свои риски.",
+      "answers": [
+        "Both approaches have their risks",
+        "Both approaches have risks",
+        "Both approaches have their own risks"
+      ],
+      "options": [],
+      "hint": "Both + множественное число.",
+      "explanation": "Both approaches have risks.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.architecture-options.isolate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Separate queues ___ failures. (Отдельные очереди изолируют сбои. Начните с i.)",
+      "answers": [
+        "isolate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: isol…",
+      "explanation": "Isolate — изолировать. Separate queues isolate failures.",
+      "vocabularyTerm": "isolate",
+      "vocabularyMeaning": "изолировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need to ___ the fault. (Нужно изолировать неисправность. Начните с i.)",
+        "hint": "Начало ответа: isol…",
+        "explanation": "Isolate — изолировать. We need to isolate the fault."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.isolate"
+    },
+    {
+      "id": "b2.architecture-options.monolith",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The old ___ is hard to change. (Старый монолит сложно менять. Начните с m.)",
+      "answers": [
+        "monolith"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mono…",
+      "explanation": "Monolith — монолит (единое приложение). The old monolith is hard to change.",
+      "vocabularyTerm": "monolith",
+      "vocabularyMeaning": "монолит (единое приложение)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We kept the ___ for now. (Пока мы оставили монолит. Начните с m.)",
+        "hint": "Начало ответа: mono…",
+        "explanation": "Monolith — монолит (единое приложение). We kept the monolith for now."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.monolith"
+    },
+    {
+      "id": "b2.architecture-options.out-of-the-box",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It works ___. (Это работает из коробки. Начните с o.)",
+      "answers": [
+        "out of the box"
+      ],
+      "options": [],
+      "hint": "Начало ответа: out…",
+      "explanation": "Out of the box — из коробки, сразу. It works out of the box.",
+      "vocabularyTerm": "out of the box",
+      "vocabularyMeaning": "из коробки, сразу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Does it support login ___? (Есть ли вход из коробки?. Начните с o.)",
+        "hint": "Начало ответа: out…",
+        "explanation": "Out of the box — из коробки, сразу. Does it support login out of the box?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.out-of-the-box"
+    },
+    {
+      "id": "b2.architecture-options.migration-path",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Какой путь перехода?. Начните с m.)",
+      "answers": [
+        "migration path"
+      ],
+      "options": [],
+      "hint": "Начало ответа: migration…",
+      "explanation": "Migration path — путь перехода. What is the migration path?",
+      "vocabularyTerm": "migration path",
+      "vocabularyMeaning": "путь перехода",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a safe ___. (Нужен безопасный путь перехода. Начните с m.)",
+        "hint": "Начало ответа: migration…",
+        "explanation": "Migration path — путь перехода. We need a safe migration path."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.migration-path"
+    },
+    {
+      "id": "b2.architecture-options.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Proposal: A single database is cheaper to run, but it is a single point of failure. A replicated database costs more and needs extra monitoring.\n\nWhat is the disadvantage of the replicated database besides cost? Answer with a short phrase.",
+      "answers": [
+        "extra monitoring",
+        "it needs extra monitoring",
+        "needs extra monitoring"
+      ],
+      "options": [],
+      "hint": "Найдите needs.",
+      "explanation": "It needs extra monitoring.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.architecture-options.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Сравните два способа хранения файлов: облако и свой сервер. Напишите 2–3 предложения. Рубрика: критерии, компромисс и предложение проверить.",
+      "answers": [
+        "Cloud storage is easier to scale, while our own server gives more control. We could test both with a small proof of concept."
+      ],
+      "options": [],
+      "hint": "Начните с Cloud storage is…",
+      "explanation": "Критерии и проверяемый следующий шаг.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.architecture-options.component",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ is small. (Каждый компонент небольшой. Начните с c.)",
+      "answers": [
+        "component"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Component — компонент. Each component is small.",
+      "vocabularyTerm": "component",
+      "vocabularyMeaning": "компонент",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Replace one ___. (Замените один компонент. Начните с c.)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Component — компонент. Replace one component."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.component"
+    },
+    {
+      "id": "b2.architecture-options.dependency",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This adds a ___. (Это добавляет зависимость. Начните с d.)",
+      "answers": [
+        "dependency"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depe…",
+      "explanation": "Dependency — зависимость. This adds a dependency.",
+      "vocabularyTerm": "dependency",
+      "vocabularyMeaning": "зависимость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Remove the ___. (Уберите зависимость. Начните с d.)",
+        "hint": "Начало ответа: depe…",
+        "explanation": "Dependency — зависимость. Remove the dependency."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.dependency.2"
+    },
+    {
+      "id": "b2.architecture-options.bottleneck",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The database is a ___. (База данных — узкое место. Начните с b.)",
+      "answers": [
+        "bottleneck"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bott…",
+      "explanation": "Bottleneck — узкое место. The database is a bottleneck.",
+      "vocabularyTerm": "bottleneck",
+      "vocabularyMeaning": "узкое место",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Find the ___. (Найдите узкое место. Начните с b.)",
+        "hint": "Начало ответа: bott…",
+        "explanation": "Bottleneck — узкое место. Find the bottleneck."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.bottleneck"
+    },
+    {
+      "id": "b2.architecture-options.throughput",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is low. (Пропускная способность низкая. Начните с t.)",
+      "answers": [
+        "throughput"
+      ],
+      "options": [],
+      "hint": "Начало ответа: thro…",
+      "explanation": "Throughput — пропускная способность. The throughput is low.",
+      "vocabularyTerm": "throughput",
+      "vocabularyMeaning": "пропускная способность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We measured ___. (Измерили пропускную способность. Начните с t.)",
+        "hint": "Начало ответа: thro…",
+        "explanation": "Throughput — пропускная способность. We measured throughput."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.throughput"
+    },
+    {
+      "id": "b2.architecture-options.redundancy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add some ___. (Добавьте резервирование. Начните с r.)",
+      "answers": [
+        "redundancy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: redu…",
+      "explanation": "Redundancy — избыточность (резерв). Add some redundancy.",
+      "vocabularyTerm": "redundancy",
+      "vocabularyMeaning": "избыточность (резерв)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ costs money. (Резерв стоит денег. Начните с r.)",
+        "hint": "Начало ответа: redu…",
+        "explanation": "Redundancy — избыточность (резерв). redundancy costs money."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.redundancy"
+    },
+    {
+      "id": "b2.architecture-options.failover",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We tested the ___. (Проверили переключение на резерв. Начните с f.)",
+      "answers": [
+        "failover"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fail…",
+      "explanation": "Failover — переключение на резерв. We tested the failover.",
+      "vocabularyTerm": "failover",
+      "vocabularyMeaning": "переключение на резерв",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___ takes a minute. (Переключение занимает минуту. Начните с f.)",
+        "hint": "Начало ответа: fail…",
+        "explanation": "Failover — переключение на резерв. failover takes a minute."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.failover"
+    },
+    {
+      "id": "b2.architecture-options.caching",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ makes pages faster. (Кэширование ускоряет страницы. Начните с c.)",
+      "answers": [
+        "caching"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cach…",
+      "explanation": "Caching — кэширование. caching makes pages faster.",
+      "vocabularyTerm": "caching",
+      "vocabularyMeaning": "кэширование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Add ___ here. (Добавьте кэш здесь. Начните с c.)",
+        "hint": "Начало ответа: cach…",
+        "explanation": "Caching — кэширование. Add caching here."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.caching"
+    },
+    {
+      "id": "b2.architecture-options.queue-system",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ smooths peaks. (Очереди сглаживают пики. Начните с q.)",
+      "answers": [
+        "queue system"
+      ],
+      "options": [],
+      "hint": "Начало ответа: queue…",
+      "explanation": "Queue system — система очередей. A queue system smooths peaks.",
+      "vocabularyTerm": "queue system",
+      "vocabularyMeaning": "система очередей",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a ___. (Нужна система очередей. Начните с q.)",
+        "hint": "Начало ответа: queue…",
+        "explanation": "Queue system — система очередей. We need a queue system."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.queue-system"
+    },
+    {
+      "id": "b2.architecture-options.modular-design",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ is easier to change. (Модульную систему легче менять. Начните с m.)",
+      "answers": [
+        "modular design"
+      ],
+      "options": [],
+      "hint": "Начало ответа: modular…",
+      "explanation": "Modular design — модульная архитектура. A modular design is easier to change.",
+      "vocabularyTerm": "modular design",
+      "vocabularyMeaning": "модульная архитектура",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We chose ___. (Выбрали модульность. Начните с m.)",
+        "hint": "Начало ответа: modular…",
+        "explanation": "Modular design — модульная архитектура. We chose modular design."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.modular-design"
+    },
+    {
+      "id": "b2.architecture-options.legacy-system",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is slow. (Старая система медленная. Начните с l.)",
+      "answers": [
+        "legacy system"
+      ],
+      "options": [],
+      "hint": "Начало ответа: legacy…",
+      "explanation": "Legacy system — устаревшая система. The legacy system is slow.",
+      "vocabularyTerm": "legacy system",
+      "vocabularyMeaning": "устаревшая система",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Keep the ___ for now. (Пока оставим старую. Начните с l.)",
+        "hint": "Начало ответа: legacy…",
+        "explanation": "Legacy system — устаревшая система. Keep the legacy system for now."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.legacy-system"
+    },
+    {
+      "id": "b2.architecture-options.migration",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ takes a month. (Миграция займёт месяц. Начните с m.)",
+      "answers": [
+        "migration"
+      ],
+      "options": [],
+      "hint": "Начало ответа: migr…",
+      "explanation": "Migration — переезд, миграция. The migration takes a month.",
+      "vocabularyTerm": "migration",
+      "vocabularyMeaning": "переезд, миграция",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Plan the ___. (Спланируйте миграцию. Начните с m.)",
+        "hint": "Начало ответа: migr…",
+        "explanation": "Migration — переезд, миграция. Plan the migration."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.migration"
+    },
+    {
+      "id": "b2.architecture-options.backup-copy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Make a ___. (Сделайте копию. Начните с b.)",
+      "answers": [
+        "backup copy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: backup…",
+      "explanation": "Backup copy — резервная копия. Make a backup copy.",
+      "vocabularyTerm": "backup copy",
+      "vocabularyMeaning": "резервная копия",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is old. (Копия старая. Начните с b.)",
+        "hint": "Начало ответа: backup…",
+        "explanation": "Backup copy — резервная копия. The backup copy is old."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.backup-copy"
+    },
+    {
+      "id": "b2.architecture-options.downtime-window",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We booked a ___. (Выделили окно простоя. Начните с d.)",
+      "answers": [
+        "downtime window"
+      ],
+      "options": [],
+      "hint": "Начало ответа: downtime…",
+      "explanation": "Downtime window — окно простоя. We booked a downtime window.",
+      "vocabularyTerm": "downtime window",
+      "vocabularyMeaning": "окно простоя",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is at night. (Простой запланирован на ночь. Начните с d.)",
+        "hint": "Начало ответа: downtime…",
+        "explanation": "Downtime window — окно простоя. The downtime window is at night."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.downtime-window"
+    },
+    {
+      "id": "b2.architecture-options.data-store",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One ___ is enough. (Хватит одного хранилища. Начните с d.)",
+      "answers": [
+        "data store"
+      ],
+      "options": [],
+      "hint": "Начало ответа: data…",
+      "explanation": "Data store — хранилище данных. One data store is enough.",
+      "vocabularyTerm": "data store",
+      "vocabularyMeaning": "хранилище данных",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is full. (Хранилище заполнено. Начните с d.)",
+        "hint": "Начало ответа: data…",
+        "explanation": "Data store — хранилище данных. The data store is full."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.data-store"
+    },
+    {
+      "id": "b2.architecture-options.interface",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is simple. (Интерфейс простой. Начните с i.)",
+      "answers": [
+        "interface"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Interface — интерфейс. The interface is simple.",
+      "vocabularyTerm": "interface",
+      "vocabularyMeaning": "интерфейс",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Keep the ___ stable. (Держите интерфейс стабильным. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Interface — интерфейс. Keep the interface stable."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.interface"
+    },
+    {
+      "id": "b2.architecture-options.security-review",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Book a ___. (Назначьте проверку безопасности. Начните с s.)",
+      "answers": [
+        "security review"
+      ],
+      "options": [],
+      "hint": "Начало ответа: security…",
+      "explanation": "Security review — проверка безопасности. Book a security review.",
+      "vocabularyTerm": "security review",
+      "vocabularyMeaning": "проверка безопасности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It passed the ___. (Прошло проверку. Начните с s.)",
+        "hint": "Начало ответа: security…",
+        "explanation": "Security review — проверка безопасности. It passed the security review."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.security-review"
+    },
+    {
+      "id": "b2.architecture-options.cost-of-ownership",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is high. (Владение обходится дорого. Начните с c.)",
+      "answers": [
+        "cost of ownership"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cost…",
+      "explanation": "Cost of ownership — стоимость владения. The cost of ownership is high.",
+      "vocabularyTerm": "cost of ownership",
+      "vocabularyMeaning": "стоимость владения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Compare the ___. (Сравните стоимость владения. Начните с c.)",
+        "hint": "Начало ответа: cost…",
+        "explanation": "Cost of ownership — стоимость владения. Compare the cost of ownership."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.cost-of-ownership"
+    },
+    {
+      "id": "b2.architecture-options.over-engineer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ it. (Не переусложняйте. Начните с o.)",
+      "answers": [
+        "over-engineer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Over-engineer — переусложнять. Do not over-engineer it.",
+      "vocabularyTerm": "over-engineer",
+      "vocabularyMeaning": "переусложнять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We tend to ___. (Мы склонны усложнять. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Over-engineer — переусложнять. We tend to over-engineer."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.over-engineer"
+    },
+    {
+      "id": "b2.architecture-options.room-to-grow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This leaves ___. (Остаётся запас роста. Начните с r.)",
+      "answers": [
+        "room to grow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: room…",
+      "explanation": "Room to grow — запас для роста. This leaves room to grow.",
+      "vocabularyTerm": "room to grow",
+      "vocabularyMeaning": "запас для роста",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there ___? (Есть куда расти?. Начните с r.)",
+        "hint": "Начало ответа: room…",
+        "explanation": "Room to grow — запас для роста. Is there room to grow?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.room-to-grow"
+    },
+    {
+      "id": "b2.architecture-options.step-by-step-rollout",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We plan a ___. (Планируем поэтапное внедрение. Начните с s.)",
+      "answers": [
+        "step-by-step rollout"
+      ],
+      "options": [],
+      "hint": "Начало ответа: step-by-step…",
+      "explanation": "Step-by-step rollout — поэтапное внедрение. We plan a step-by-step rollout.",
+      "vocabularyTerm": "step-by-step rollout",
+      "vocabularyMeaning": "поэтапное внедрение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ is safer. (Поэтапный выпуск безопаснее. Начните с s.)",
+        "hint": "Начало ответа: step-by-step…",
+        "explanation": "Step-by-step rollout — поэтапное внедрение. A step-by-step rollout is safer."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.step-by-step-rollout"
     }
   ],
   "descriptors": [],
   "modelPhrase": "A small pilot can compare both options.",
   "theme": "work",
   "canDo": [
-    "сравнить технические подходы по ограничениям и предложить проверяемый выбор."
+    "сравнить технические подходы по ограничениям и предложить проверяемый выбор.",
+    "Вспоминать и применять выражения: scalable, latency, single point of failure.",
+    "Вспоминать и применять выражения: load, rollback, proof of concept.",
+    "Вспоминать и применять выражения: isolate, monolith, out of the box.",
+    "Вспоминать и применять выражения: component, dependency, bottleneck.",
+    "Вспоминать и применять выражения: queue system, modular design, legacy system.",
+    "Вспоминать и применять выражения: interface, security review, cost of ownership."
   ],
   "status": "reviewed"
 }

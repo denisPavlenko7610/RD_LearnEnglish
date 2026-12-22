@@ -338,8 +338,9 @@ class ContentValidatorFixtureTests(unittest.TestCase):
             for unit in units
         }
         for unit in units:
-            self.assertEqual(len(unit['exercises']), expected_exercise_counts[unit['id']], unit['id'])
-            self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in unit['exercises']), unit['id'])
+            original = unit['exercises'][:expected_exercise_counts[unit['id']]]
+            self.assertEqual(len(original), expected_exercise_counts[unit['id']], unit['id'])
+            self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in original), unit['id'])
             self.assertTrue(all(exercise['answers'] for exercise in unit['exercises']), unit['id'])
         email_unit = next(unit for unit in units if unit['id'] == 'b2.write-clear-email')
         email_ids = {exercise['id'] for exercise in email_unit['exercises']}
@@ -361,8 +362,9 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         }
         for unit in units:
             self.assertEqual(unit['level'], 'B2', unit['id'])
-            self.assertEqual(len(unit['exercises']), expected_exercise_counts[unit['id']], unit['id'])
-            self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in unit['exercises']), unit['id'])
+            original = unit['exercises'][:expected_exercise_counts[unit['id']]]
+            self.assertEqual(len(original), expected_exercise_counts[unit['id']], unit['id'])
+            self.assertFalse(any(exercise.get('vocabularyTerm') for exercise in original), unit['id'])
             self.assertTrue(all(exercise['answers'] for exercise in unit['exercises']), unit['id'])
         trade_off_unit = next(unit for unit in units if unit['id'] == 'b2.weigh-trade-offs')
         trade_off_ids = {exercise['id'] for exercise in trade_off_unit['exercises']}
@@ -452,7 +454,7 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         uxml_path = ROOT / 'Assets/_Project/Runtime/UI/Everyday.uxml'
         uxml = uxml_path.read_text(encoding='utf-8')
         row_count = uxml.count('class="ladder-row"')
-        view_source = (ROOT / 'Assets/_Project/Runtime/UI/EverydayView.cs').read_text(encoding='utf-8')
+        view_source = (ROOT / 'Assets/_Project/Runtime/UI/Views/EverydayView.cs').read_text(encoding='utf-8')
 
         self.assertGreaterEqual(row_count, max(theme_counts.values()))
         self.assertIn(f'private const int LadderRowCount = {row_count};', view_source)

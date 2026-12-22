@@ -1,14 +1,54 @@
 using System;
 using System.Collections;
 using System.IO;
+using System.Linq;
 using LearnEnglish.Core;
 using NUnit.Framework;
+using RD.Save;
+using UnityEngine;
 using UnityEngine.TestTools;
 
 namespace LearnEnglish.Tests
 {
 	public sealed class SessionCheckpointTests : LearningTestBase
 	{
+		private SessionCheckpoint CreateValidCheckpoint(Profile profile)
+		{
+			var plan = SessionPlanner.Build(
+				new SessionRequest
+				{
+					source = SessionPlanner.TodaySource,
+					budget = 5,
+					seed = profile.attempts,
+					resumeUnitId = First.id,
+					maxRepairs = 0
+				},
+				_curriculum,
+				profile,
+				_now
+			);
+			var step = plan.steps[0];
+			const string attemptId = "checkpoint-attempt";
+			return new SessionCheckpoint
+			{
+				plan = plan,
+				cursor = 1,
+				outcomes = new[]
+				{
+					new SessionStepOutcome
+					{
+						stepIndex = 0,
+						exerciseId = step.exerciseId,
+						attemptId = attemptId,
+						isMainPractice = true
+					}
+				},
+				activeSeconds = 12.5d,
+				contentVersion = plan.contentVersion,
+				attemptId = attemptId
+			};
+		}
+
 		[Test]
 		public void MissionOnlyCheckpointMustBeResumedThroughMissionSession()
 		{
@@ -95,6 +135,241 @@ namespace LearnEnglish.Tests
 			Assert.That(session.LastCheckpoint, Is.Null);
 			Assert.That(repository.Checkpoint, Is.Null);
 			Assert.That(repository.Snapshot.attempts, Is.EqualTo(1));
+		}
+
+		[UnityTest]
+		public IEnumerator PlanCheckpointIncludesRepairUnlockedByCommittedAction()
+		{
+			var exercises = _curriculum.Exercises
+				.Where(card => card.options.Length == 0 && !card.HasTokens && !card.HasPairs)
+				.Take(3)
+				.ToArray();
+			Assert.That(exercises, Has.Length.EqualTo(3));
+			var plan = new SessionPlan
+			{
+				id = "test.repair-checkpoint",
+				source = SessionPlanner.TodaySource,
+				resumeUnitId = _curriculum.UnitFor(exercises[0].id).id,
+				budget = 5,
+				maxRepairs = 2,
+				contentVersion = SessionPlanner.ContentVersion,
+				steps = exercises.Select(exercise => new SessionStep
+				{
+					unitId = _curriculum.UnitFor(exercise.id).id,
+					exerciseId = exercise.id
+				}).ToArray()
+			};
+			var repository = new MemoryRepository();
+			var session = new LessonSession(_curriculum, repository, new Profile());
+			session.StartPlan(plan, _now);
+
+			for (int index = 0; index < exercises.Length; index++)
+			{
+				string answer = index == 0 ? "__incorrect_checkpoint_answer__" : exercises[index].answers[0];
+				Assert.That(session.Submit(answer, _now), Is.True);
+				var save = session.PersistAsync().GetAwaiter();
+				while (!save.IsCompleted)
+					yield return null;
+
+				save.GetResult();
+				if (index + 1 < exercises.Length)
+					session.Next(_now);
+			}
+
+			var checkpoint = repository.Checkpoint;
+			Assert.That(checkpoint.cursor, Is.EqualTo(3));
+			Assert.That(checkpoint.plan.steps, Has.Length.EqualTo(4));
+			Assert.That(checkpoint.plan.steps[3].isRepair, Is.True);
+			Assert.That(checkpoint.plan.steps[3].exerciseId, Is.EqualTo(exercises[0].id));
+		}
+
+		[UnityTest]
+		public IEnumerator EmptyCheckpointShellLoadsAsNoCheckpoint()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var profile = new Profile();
+			var save = repository.SaveAsync(profile).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			var path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var document = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			Assert.That(document.CheckpointOrNull, Is.Null);
+
+			File.WriteAllText(path, JsonUtility.ToJson(new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				checkpoint = new SessionCheckpoint { plan = new SessionPlan() }
+			}));
+			var load = repository.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			Assert.That(load.GetResult().checkpoint, Is.Null);
+		}
+
+		[UnityTest]
+		public IEnumerator IncompleteCheckpointRequiresExplicitDiscardAndPreservesProfile()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var document = new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				checkpoint = new SessionCheckpoint { cursor = 1, activeSeconds = 1d }
+			};
+			string damaged = JsonUtility.ToJson(document);
+			File.WriteAllText(path, damaged);
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = repository.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var saveState = load.GetResult();
+			Assert.That(saveState.checkpointUnavailable, Is.True);
+			Assert.That(saveState.checkpoint, Is.Null);
+			Assert.That(saveState.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(damaged));
+
+			var blocked = repository.SaveAsync(saveState.profile).GetAwaiter();
+			while (!blocked.IsCompleted)
+				yield return null;
+
+			Assert.Throws<InvalidOperationException>(() => blocked.GetResult());
+			Assert.That(File.ReadAllText(path), Is.EqualTo(damaged));
+
+			var session = new LessonSession(
+				_curriculum,
+				repository,
+				saveState.profile,
+				saveState.checkpoint,
+				saveState.checkpointUnavailable
+			);
+			var discard = session.DiscardUnavailableCheckpointAsync().GetAwaiter();
+			while (!discard.IsCompleted)
+				yield return null;
+
+			discard.GetResult();
+			var cleared = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			Assert.That(cleared.CheckpointOrNull, Is.Null);
+			Assert.That(cleared.ToProfile().attempts, Is.EqualTo(profile.attempts));
+			Assert.That(session.CheckpointUnavailable, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator UnsupportedCheckpointContentVersionKeepsCommittedProfile()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var checkpoint = CreateValidCheckpoint(profile);
+			var save = repository.SaveAsync(profile, checkpoint).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var document = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			document.checkpoint.contentVersion = "older-content";
+			string staleSave = JsonUtility.ToJson(document);
+			File.WriteAllText(path, staleSave);
+
+			var restarted = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = restarted.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var state = load.GetResult();
+			Assert.That(state.checkpointUnavailable, Is.True);
+			Assert.That(state.checkpoint, Is.Null);
+			Assert.That(state.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(state.profile.items.Single().id, Is.EqualTo(Card.id));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(staleSave));
+		}
+
+		[UnityTest]
+		public IEnumerator MissingCheckpointExerciseKeepsCommittedProfile()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var checkpoint = CreateValidCheckpoint(profile);
+			var save = repository.SaveAsync(profile, checkpoint).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			save.GetResult();
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var document = JsonUtility.FromJson<ProfileDocument>(File.ReadAllText(path));
+			document.checkpoint.plan.steps[0].exerciseId = "removed.exercise";
+			string staleSave = JsonUtility.ToJson(document);
+			File.WriteAllText(path, staleSave);
+
+			var restarted = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = restarted.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var state = load.GetResult();
+			Assert.That(state.checkpointUnavailable, Is.True);
+			Assert.That(state.checkpoint, Is.Null);
+			Assert.That(state.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(state.profile.items.Single().id, Is.EqualTo(Card.id));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(staleSave));
+		}
+
+		[UnityTest]
+		public IEnumerator UnavailableCheckpointNeedsSuccessfulDiscardBeforeStarting()
+		{
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			var repository = new MemoryRepository
+			{
+				Snapshot = profile.Copy(),
+				CheckpointUnavailable = true,
+				Fail = true
+			};
+			var session = new LessonSession(_curriculum, repository, profile, null, true);
+			var plan = SessionPlanner.Build(new SessionRequest
+			{
+				source = SessionPlanner.TodaySource,
+				budget = 5,
+				seed = profile.attempts,
+				resumeUnitId = First.id,
+				maxRepairs = 0
+			}, _curriculum, profile, _now);
+
+			Assert.Throws<InvalidOperationException>(() => session.StartPlan(plan, _now));
+			var failed = session.DiscardUnavailableCheckpointAsync().GetAwaiter();
+			while (!failed.IsCompleted)
+				yield return null;
+
+			Assert.Throws<IOException>(() => failed.GetResult());
+			Assert.That(session.CheckpointUnavailable, Is.True);
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(profile.attempts));
+
+			repository.Fail = false;
+			var retry = session.DiscardUnavailableCheckpointAsync().GetAwaiter();
+			while (!retry.IsCompleted)
+				yield return null;
+
+			retry.GetResult();
+			Assert.That(session.CheckpointUnavailable, Is.False);
+			Assert.That(repository.Snapshot.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(repository.Checkpoint, Is.Null);
+			session.StartPlan(plan, _now);
+			Assert.That(session.Current, Is.Not.Null);
 		}
 	}
 }

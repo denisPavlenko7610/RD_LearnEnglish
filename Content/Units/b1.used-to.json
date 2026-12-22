@@ -509,6 +509,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.used-to.youth",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "In my ___, I travelled a lot. (В молодости я много путешествовал. Начните с y.)",
+      "answers": [
+        "youth"
+      ],
+      "options": [],
+      "hint": "Начало ответа: you…",
+      "explanation": "Youth — молодость. In my youth, I travelled a lot.",
+      "vocabularyTerm": "youth",
+      "vocabularyMeaning": "молодость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He spent his ___ abroad. (Он провёл молодость за границей. Начните с y.)",
+        "hint": "Начало ответа: you…",
+        "explanation": "Youth — молодость. He spent his youth abroad."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.youth"
+    },
+    {
+      "id": "b1.used-to.memory",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is a happy ___. (Это счастливое воспоминание. Начните с m.)",
+      "answers": [
+        "memory"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mem…",
+      "explanation": "Memory — воспоминание. That is a happy memory.",
+      "vocabularyTerm": "memory",
+      "vocabularyMeaning": "воспоминание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I have a clear ___ of it. (Я хорошо это помню. Начните с m.)",
+        "hint": "Начало ответа: mem…",
+        "explanation": "Memory — воспоминание. I have a clear memory of it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.memory"
+    },
+    {
+      "id": "b1.used-to.remember",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you ___ our old flat? (Помнишь нашу старую квартиру?. Начните с r.)",
+      "answers": [
+        "remember"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reme…",
+      "explanation": "Remember — помнить. Do you remember our old flat?",
+      "vocabularyTerm": "remember",
+      "vocabularyMeaning": "помнить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I still ___ him. (Я всё ещё его помню. Начните с r.)",
+        "hint": "Начало ответа: reme…",
+        "explanation": "Remember — помнить. I still remember him."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.remember.2"
+    },
+    {
+      "id": "b1.used-to.hometown",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is small. (Мой родной город маленький. Начните с h.)",
+      "answers": [
+        "hometown"
+      ],
+      "options": [],
+      "hint": "Начало ответа: home…",
+      "explanation": "Hometown — родной город. My hometown is small.",
+      "vocabularyTerm": "hometown",
+      "vocabularyMeaning": "родной город",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She misses her ___. (Она скучает по родному городу. Начните с h.)",
+        "hint": "Начало ответа: home…",
+        "explanation": "Hometown — родной город. She misses her hometown."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.hometown"
+    },
+    {
+      "id": "b1.used-to.neighbourhood",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Our ___ has changed. (Наш район изменился. Начните с n.)",
+      "answers": [
+        "neighbourhood"
+      ],
+      "options": [],
+      "hint": "Начало ответа: neig…",
+      "explanation": "Neighbourhood — район. Our neighbourhood has changed.",
+      "vocabularyTerm": "neighbourhood",
+      "vocabularyMeaning": "район",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It was a quiet ___. (Это был тихий район. Начните с n.)",
+        "hint": "Начало ответа: neig…",
+        "explanation": "Neighbourhood — район. It was a quiet neighbourhood."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.neighbourhood.2"
+    },
+    {
+      "id": "b1.used-to.move-house",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had to ___. (Пришлось переехать. Начните с m.)",
+      "answers": [
+        "move house"
+      ],
+      "options": [],
+      "hint": "Начало ответа: move…",
+      "explanation": "Move house — переехать. We had to move house.",
+      "vocabularyTerm": "move house",
+      "vocabularyMeaning": "переехать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "When did you ___? (Когда вы переехали?. Начните с m.)",
+        "hint": "Начало ответа: move…",
+        "explanation": "Move house — переехать. When did you move house?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.move-house"
+    },
+    {
+      "id": "b1.used-to.retired",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My uncle is ___. (Мой дядя на пенсии. Начните с r.)",
+      "answers": [
+        "retired"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reti…",
+      "explanation": "Retired — на пенсии. My uncle is retired.",
+      "vocabularyTerm": "retired",
+      "vocabularyMeaning": "на пенсии",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She is now ___. (Она уже на пенсии. Начните с r.)",
+        "hint": "Начало ответа: reti…",
+        "explanation": "Retired — на пенсии. She is now retired."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.retired"
+    },
+    {
+      "id": "b1.used-to.routine",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I had a strict ___. (У меня был строгий распорядок. Начните с r.)",
+      "answers": [
+        "routine"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rout…",
+      "explanation": "Routine — распорядок. I had a strict routine.",
+      "vocabularyTerm": "routine",
+      "vocabularyMeaning": "распорядок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is different now. (Теперь распорядок другой. Начните с r.)",
+        "hint": "Начало ответа: rout…",
+        "explanation": "Routine — распорядок. My routine is different now."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.routine"
+    },
+    {
+      "id": "b1.used-to.give-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I decided to ___ coffee. (Решил бросить кофе. Начните с g.)",
+      "answers": [
+        "give up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: give…",
+      "explanation": "Give up — бросить (привычку). I decided to give up coffee.",
+      "vocabularyTerm": "give up",
+      "vocabularyMeaning": "бросить (привычку)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Never ___. (Никогда не сдавайтесь. Начните с g.)",
+        "hint": "Начало ответа: give…",
+        "explanation": "Give up — бросить (привычку). Never give up."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.give-up.2"
+    },
+    {
+      "id": "b1.used-to.carry-on-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ my hobby. (Я продолжаю заниматься хобби. Начните с c.)",
+      "answers": [
+        "carry on with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: carry…",
+      "explanation": "Carry on with — продолжать заниматься. I carry on with my hobby.",
+      "vocabularyTerm": "carry on with",
+      "vocabularyMeaning": "продолжать заниматься",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Will you ___ it? (Будешь этим дальше?. Начните с c.)",
+        "hint": "Начало ответа: carry…",
+        "explanation": "Carry on with — продолжать заниматься. Will you carry on with it?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.carry-on-with"
+    },
+    {
+      "id": "b1.used-to.move-on-from",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You need to ___ it. (Нужно это отпустить. Начните с m.)",
+      "answers": [
+        "move on from"
+      ],
+      "options": [],
+      "hint": "Начало ответа: move…",
+      "explanation": "Move on from — оставить в прошлом. You need to move on from it.",
+      "vocabularyTerm": "move on from",
+      "vocabularyMeaning": "оставить в прошлом",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "He could not ___ the past. (Он не мог отпустить прошлое. Начните с m.)",
+        "hint": "Начало ответа: move…",
+        "explanation": "Move on from — оставить в прошлом. He could not move on from the past."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.move-on-from"
+    },
+    {
+      "id": "b1.used-to.grow-out-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Children ___ some habits. (Дети перерастают некоторые привычки. Начните с g.)",
+      "answers": [
+        "grow out of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: grow…",
+      "explanation": "Grow out of — вырасти из (привычки). Children grow out of some habits.",
+      "vocabularyTerm": "grow out of",
+      "vocabularyMeaning": "вырасти из (привычки)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I did not ___ it. (Я это так и не перерос. Начните с g.)",
+        "hint": "Начало ответа: grow…",
+        "explanation": "Grow out of — вырасти из (привычки). I did not grow out of it."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.grow-out-of"
+    },
+    {
+      "id": "b1.used-to.pick-up-a-skill",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ quickly. (Навык можно освоить быстро. Начните с p.)",
+      "answers": [
+        "pick up a skill"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pick…",
+      "explanation": "Pick up a skill — освоить навык. You can pick up a skill quickly.",
+      "vocabularyTerm": "pick up a skill",
+      "vocabularyMeaning": "освоить навык",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I wanted to ___. (Хотел освоить навык. Начните с p.)",
+        "hint": "Начало ответа: pick…",
+        "explanation": "Pick up a skill — освоить навык. I wanted to pick up a skill."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.pick-up-a-skill"
+    },
+    {
+      "id": "b1.used-to.give-it-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I had to ___. (Пришлось отказаться. Начните с g.)",
+      "answers": [
+        "give it up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: give…",
+      "explanation": "Give it up — отказаться (от этого). I had to give it up.",
+      "vocabularyTerm": "give it up",
+      "vocabularyMeaning": "отказаться (от этого)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ yet. (Не бросай пока. Начните с g.)",
+        "hint": "Начало ответа: give…",
+        "explanation": "Give it up — отказаться (от этого). Do not give it up yet."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.give-it-up"
+    },
+    {
+      "id": "b1.used-to.become-a-habit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Reading will ___. (Чтение станет привычкой. Начните с b.)",
+      "answers": [
+        "become a habit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: become…",
+      "explanation": "Become a habit — стать привычкой. Reading will become a habit.",
+      "vocabularyTerm": "become a habit",
+      "vocabularyMeaning": "стать привычкой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It did not ___. (Это не стало привычкой. Начните с b.)",
+        "hint": "Начало ответа: become…",
+        "explanation": "Become a habit — стать привычкой. It did not become a habit."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.become-a-habit"
+    },
+    {
+      "id": "b1.used-to.on-a-regular-basis",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I swam ___. (Я плавал регулярно. Начните с o.)",
+      "answers": [
+        "on a regular basis"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on a…",
+      "explanation": "On a regular basis — регулярно. I swam on a regular basis.",
+      "vocabularyTerm": "on a regular basis",
+      "vocabularyMeaning": "регулярно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We met ___. (Мы встречались регулярно. Начните с o.)",
+        "hint": "Начало ответа: on a…",
+        "explanation": "On a regular basis — регулярно. We met on a regular basis."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.on-a-regular-basis"
+    },
+    {
+      "id": "b1.used-to.back-then",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, there was no internet. (Тогда интернета не было. Начните с b.)",
+      "answers": [
+        "back then"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Back then — тогда, в то время. back then, there was no internet.",
+      "vocabularyTerm": "back then",
+      "vocabularyMeaning": "тогда, в то время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I was shy ___. (Тогда я был застенчивым. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Back then — тогда, в то время. I was shy back then."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.back-then"
+    },
+    {
+      "id": "b1.used-to.nowadays",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ people shop online. (Сейчас люди покупают онлайн. Начните с n.)",
+      "answers": [
+        "nowadays"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nowa…",
+      "explanation": "Nowadays — в настоящее время. nowadays people shop online.",
+      "vocabularyTerm": "nowadays",
+      "vocabularyMeaning": "в настоящее время",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is rare ___. (Сейчас это редкость. Начните с n.)",
+        "hint": "Начало ответа: nowa…",
+        "explanation": "Nowadays — в настоящее время. It is rare nowadays."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.nowadays"
+    },
+    {
+      "id": "b1.used-to.all-the-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I used to cycle ___. (Раньше я всё время ездил на велосипеде. Начните с a.)",
+      "answers": [
+        "all the time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: all…",
+      "explanation": "All the time — всё время. I used to cycle all the time.",
+      "vocabularyTerm": "all the time",
+      "vocabularyMeaning": "всё время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She talks about it ___. (Она всё время об этом говорит. Начните с a.)",
+        "hint": "Начало ответа: all…",
+        "explanation": "All the time — всё время. She talks about it all the time."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.all-the-time"
+    },
+    {
+      "id": "b1.used-to.from-time-to-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I still cook ___. (Я всё ещё иногда готовлю. Начните с f.)",
+      "answers": [
+        "from time to time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: from…",
+      "explanation": "From time to time — время от времени. I still cook from time to time.",
+      "vocabularyTerm": "from time to time",
+      "vocabularyMeaning": "время от времени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We meet ___. (Мы встречаемся время от времени. Начните с f.)",
+        "hint": "Начало ответа: from…",
+        "explanation": "From time to time — время от времени. We meet from time to time."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.from-time-to-time"
     }
   ],
   "cluster": "Narrating events",

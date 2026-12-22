@@ -16,10 +16,8 @@ namespace LearnEnglish
 		internal const string MainNavigation = "mainNavigation";
 		internal const string MainNavToday = "mainNavToday";
 		internal const string MainNavPractice = "mainNavPractice";
-		internal const string MainNavWords = "mainNavWords";
 		internal const string MainNavProgress = "mainNavProgress";
 		internal const string CafeUnit = "a1.services";
-		private const float CompactWidth = 1100;
 		private const string TokenPrefix = "token";
 		internal const string WordTheme = "topic-words";
 		internal const string PhrasalTheme = "topic-phrasal";
@@ -80,6 +78,8 @@ namespace LearnEnglish
 		internal Button[] LadderRows { get; set; }
 		internal int[] LadderUnits { get; set; } = Array.Empty<int>();
 		private bool _closing;
+		private Rect _safeArea;
+		internal bool TopicOpen { get; set; }
 		internal SessionBudget Budget { get; set; }
 		internal string PreviewUnitId { get; set; }
 		internal bool RulePreviewOpen { get; set; }
@@ -168,7 +168,14 @@ namespace LearnEnglish
 				checkpointInSkillProfile,
 				checkpointConflict
 			);
-			Root = GetComponent<UIDocument>().rootVisualElement;
+			var document = GetComponent<UIDocument>();
+			Root = document.rootVisualElement;
+			if (Application.isMobilePlatform)
+			{
+				Root.AddToClassList("touch");
+				if (!Application.isEditor)
+					document.panelSettings.referenceResolution = DeviceLayout.TouchReferenceResolution;
+			}
 			foreach (EverydayUi id in new[]
 				{
 					EverydayUi.brand, EverydayUi.tagline, EverydayUi.eyebrow, EverydayUi.headline, EverydayUi.subtitle,
@@ -200,6 +207,8 @@ namespace LearnEnglish
 			B(EverydayUi.settingsButton).clicked += SettingsPresenter.ToggleSettings;
 			B(EverydayUi.settingsDone).clicked += SettingsPresenter.CloseSettings;
 			NavigationPresenter.BindMainNavigation();
+			B("practiceBack").text = T("practiceBack");
+			B("practiceBack").clicked += () => PracticePresenter.ShowTopic(false);
 			L("focusTitle").text = T("focusTitle");
 			L("focusNote").text = T("focusNote");
 			L("dailyWordReminderTitle").text = T("dailyWordReminderTitle");
@@ -342,12 +351,22 @@ namespace LearnEnglish
 				VocabularyPresenter.StopWordSpeech();
 			element.EnableInClassList(Hidden, !visible);
 			NavigationPresenter.UpdateMainNavigation();
+			UpdateLessonDock();
 		}
 
 		internal void Show(string name, bool visible)
 		{
 			E(name).EnableInClassList(Hidden, !visible);
 			NavigationPresenter.UpdateMainNavigation();
+			UpdateLessonDock();
+		}
+
+		private void UpdateLessonDock()
+		{
+			bool visible = !E(EverydayUi.lessonScreen).ClassListContains(Hidden) &&
+				!E(EverydayUi.exerciseBody).ClassListContains(Hidden) &&
+				E("missionPanel").ClassListContains(Hidden);
+			E("lessonDock").EnableInClassList(Hidden, !visible);
 		}
 
 		internal void FocusAndReveal(VisualElement element)
@@ -383,7 +402,9 @@ namespace LearnEnglish
 			if (!CanFocus(element))
 				return;
 
-			scroll.ScrollTo(element);
+			if (scroll.Contains(element))
+				scroll.ScrollTo(element);
+
 			element.Focus();
 		}
 
@@ -404,8 +425,34 @@ namespace LearnEnglish
 				FocusAndReveal(target);
 		}
 
-		private void OnGeometry(GeometryChangedEvent evt) =>
-			Root.EnableInClassList("compact", evt.newRect.width < CompactWidth);
+		private void OnGeometry(GeometryChangedEvent evt)
+		{
+			Root.EnableInClassList("compact", evt.newRect.width < DeviceLayout.CompactWidth);
+			Root.EnableInClassList("short", evt.newRect.height < DeviceLayout.ShortHeight);
+			ApplySafeArea();
+		}
+
+		private void ApplySafeArea()
+		{
+			_safeArea = Screen.safeArea;
+			Vector4 insets = DeviceLayout.SafeInsets(_safeArea, new Vector2(Screen.width, Screen.height),
+				Root.layout.width);
+			Root.style.paddingLeft = insets.x;
+			Root.style.paddingTop = insets.y;
+			Root.style.paddingRight = insets.z;
+			Root.style.paddingBottom = insets.w;
+		}
+
+		private void RevealFeedback()
+		{
+			var scroll = Root.Q<ScrollView>(EverydayUi.lessonScreen.ToString());
+			scroll.schedule.Execute(() =>
+			{
+				var feedback = E(EverydayUi.feedback);
+				if (CanFocus(feedback))
+					scroll.ScrollTo(feedback);
+			});
+		}
 
 		internal void ShowHome()
 		{
@@ -821,6 +868,7 @@ namespace LearnEnglish
 					L(EverydayUi.selfReportStatus).text = T("selfReportSaved");
 				Show(EverydayUi.advanceButton, true);
 				FocusAndReveal(B(EverydayUi.advanceButton));
+				RevealFeedback();
 			}
 			catch (Exception error)
 			{
@@ -1431,6 +1479,9 @@ namespace LearnEnglish
 
 		private void Update()
 		{
+			if (Root != null && _safeArea != Screen.safeArea)
+				ApplySafeArea();
+
 			if (VocabularyPresenter.VocabularyOpen || PersonalVocabularyPresenter.PersonalVocabularyOpen)
 				VocabularyPresenter.RefreshWordSpeechAvailability();
 			if (WeeklyReviewSession == null)

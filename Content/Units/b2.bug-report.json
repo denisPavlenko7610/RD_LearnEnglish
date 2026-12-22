@@ -126,13 +126,888 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Progress reaches 100%, but no file ___.",
+      "answers": [
+        "appears"
+      ],
+      "options": [
+        "appear",
+        "appearing",
+        "appears",
+        "is appear"
+      ],
+      "hint": "Present Simple.",
+      "explanation": "No file appears.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.bug-report.reproduce",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I cannot ___ the fault. (Я не могу воспроизвести неисправность. Начните с r.)",
+      "answers": [
+        "reproduce"
+      ],
+      "options": [],
+      "hint": "Начало ответа: repr…",
+      "explanation": "Reproduce — воспроизвести (ошибку). I cannot reproduce the fault.",
+      "vocabularyTerm": "reproduce",
+      "vocabularyMeaning": "воспроизвести (ошибку)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ it on another device? (Можете воспроизвести это на другом устройстве?. Начните с r.)",
+        "hint": "Начало ответа: repr…",
+        "explanation": "Reproduce — воспроизвести (ошибку). Can you reproduce it on another device?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.reproduce"
+    },
+    {
+      "id": "b2.bug-report.intermittent",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The error is ___. (Ошибка появляется не всегда. Начните с i.)",
+      "answers": [
+        "intermittent"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Intermittent — периодический, нерегулярный. The error is intermittent.",
+      "vocabularyTerm": "intermittent",
+      "vocabularyMeaning": "периодический, нерегулярный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We have an ___ connection fault. (У нас периодически пропадает соединение. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Intermittent — периодический, нерегулярный. We have an intermittent connection fault."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.intermittent"
+    },
+    {
+      "id": "b2.bug-report.environment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "State your ___ in the report. (Укажите в отчёте своё окружение. Начните с e.)",
+      "answers": [
+        "environment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: envi…",
+      "explanation": "Environment — окружение (устройство, версия). State your environment in the report.",
+      "vocabularyTerm": "environment",
+      "vocabularyMeaning": "окружение (устройство, версия)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The bug only appears in one ___. (Ошибка появляется только в одном окружении. Начните с e.)",
+        "hint": "Начало ответа: envi…",
+        "explanation": "Environment — окружение (устройство, версия). The bug only appears in one environment."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.environment"
+    },
+    {
+      "id": "b2.bug-report.steps-to-reproduce",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please list the ___. (Перечислите шаги воспроизведения. Начните с s.)",
+      "answers": [
+        "steps to reproduce"
+      ],
+      "options": [],
+      "hint": "Начало ответа: steps…",
+      "explanation": "Steps to reproduce — шаги воспроизведения. Please list the steps to reproduce.",
+      "vocabularyTerm": "steps to reproduce",
+      "vocabularyMeaning": "шаги воспроизведения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ are missing. (Шагов воспроизведения нет. Начните с s.)",
+        "hint": "Начало ответа: steps…",
+        "explanation": "Steps to reproduce — шаги воспроизведения. The steps to reproduce are missing."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.steps-to-reproduce"
+    },
+    {
+      "id": "b2.bug-report.expected-behaviour",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Describe the ___. (Опишите ожидаемое поведение. Начните с e.)",
+      "answers": [
+        "expected behaviour"
+      ],
+      "options": [],
+      "hint": "Начало ответа: expected…",
+      "explanation": "Expected behaviour — ожидаемое поведение. Describe the expected behaviour.",
+      "vocabularyTerm": "expected behaviour",
+      "vocabularyMeaning": "ожидаемое поведение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is to save the file. (Ожидается, что файл сохранится. Начните с e.)",
+        "hint": "Начало ответа: expected…",
+        "explanation": "Expected behaviour — ожидаемое поведение. The expected behaviour is to save the file."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.expected-behaviour"
+    },
+    {
+      "id": "b2.bug-report.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Приложение зависает после входа».",
+      "answers": [
+        "The app freezes after I log in."
+      ],
+      "options": [],
+      "hint": "Начните с The app.",
+      "explanation": "Freeze — зависать.",
+      "tokens": [
+        "The",
+        "app",
+        "freezes",
+        "after",
+        "I",
+        "log",
+        "in."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.bug-report.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ reproduce the crash three times.",
+      "answers": [
+        "managed to"
+      ],
+      "options": [
+        "succeeded to",
+        "could to",
+        "was able",
+        "managed to"
+      ],
+      "hint": "Удалось.",
+      "explanation": "Managed to + глагол.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.bug-report.actual-behaviour",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is a blank page. (На деле открывается пустая страница. Начните с a.)",
+      "answers": [
+        "actual behaviour"
+      ],
+      "options": [],
+      "hint": "Начало ответа: actual…",
+      "explanation": "Actual behaviour — фактическое поведение. The actual behaviour is a blank page.",
+      "vocabularyTerm": "actual behaviour",
+      "vocabularyMeaning": "фактическое поведение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Compare it with the ___. (Сравните с фактическим поведением. Начните с a.)",
+        "hint": "Начало ответа: actual…",
+        "explanation": "Actual behaviour — фактическое поведение. Compare it with the actual behaviour."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.actual-behaviour"
+    },
+    {
+      "id": "b2.bug-report.severity",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ of this bug? (Насколько серьёзна эта ошибка?. Начните с s.)",
+      "answers": [
+        "severity"
+      ],
+      "options": [],
+      "hint": "Начало ответа: seve…",
+      "explanation": "Severity — серьёзность. What is the severity of this bug?",
+      "vocabularyTerm": "severity",
+      "vocabularyMeaning": "серьёзность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Set the ___ to high. (Укажите высокую серьёзность. Начните с s.)",
+        "hint": "Начало ответа: seve…",
+        "explanation": "Severity — серьёзность. Set the severity to high."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.severity"
+    },
+    {
+      "id": "b2.bug-report.screenshot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I attached a ___. (Я приложил снимок экрана. Начните с s.)",
+      "answers": [
+        "screenshot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: scre…",
+      "explanation": "Screenshot — снимок экрана. I attached a screenshot.",
+      "vocabularyTerm": "screenshot",
+      "vocabularyMeaning": "снимок экрана",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ helps a lot. (Снимок экрана очень помогает. Начните с s.)",
+        "hint": "Начало ответа: scre…",
+        "explanation": "Screenshot — снимок экрана. A screenshot helps a lot."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.screenshot"
+    },
+    {
+      "id": "b2.bug-report.workaround",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there a ___? (Есть обходное решение?. Начните с w.)",
+      "answers": [
+        "workaround"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Workaround — обходное решение. Is there a workaround?",
+      "vocabularyTerm": "workaround",
+      "vocabularyMeaning": "обходное решение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is to restart the app. (Обходной путь — перезапустить приложение. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Workaround — обходное решение. The workaround is to restart the app."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.workaround"
+    },
+    {
+      "id": "b2.bug-report.regression",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This looks like a ___. (Похоже на регрессию. Начните с r.)",
+      "answers": [
+        "regression"
+      ],
+      "options": [],
+      "hint": "Начало ответа: regr…",
+      "explanation": "Regression — регрессия (снова сломалось). This looks like a regression.",
+      "vocabularyTerm": "regression",
+      "vocabularyMeaning": "регрессия (снова сломалось)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The update caused a ___. (Обновление вызвало регрессию. Начните с r.)",
+        "hint": "Начало ответа: regr…",
+        "explanation": "Regression — регрессия (снова сломалось). The update caused a regression."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.regression"
+    },
+    {
+      "id": "b2.bug-report.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The file don’t appear after export. Исправьте фразу.",
+      "answers": [
+        "The file doesn’t appear after export",
+        "The file does not appear after export",
+        "The file didn’t appear after export",
+        "The file did not appear after export"
+      ],
+      "options": [],
+      "hint": "Единственное число.",
+      "explanation": "The file does not appear.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.bug-report.13",
+      "prompt": "Переведите на английский",
+      "context": "Ошибка возникает только на этом устройстве.",
+      "answers": [
+        "The error only occurs on this device",
+        "The error occurs only on this device",
+        "The error only happens on this device",
+        "The error happens only on this device"
+      ],
+      "options": [],
+      "hint": "Only occurs on.",
+      "explanation": "The error only occurs on this device.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.bug-report.crash-report",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app sends a ___. (Приложение отправляет отчёт о сбое. Начните с c.)",
+      "answers": [
+        "crash report"
+      ],
+      "options": [],
+      "hint": "Начало ответа: crash…",
+      "explanation": "Crash report — отчёт о сбое. The app sends a crash report.",
+      "vocabularyTerm": "crash report",
+      "vocabularyMeaning": "отчёт о сбое",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Attach the ___ if you can. (По возможности приложите отчёт о сбое. Начните с c.)",
+        "hint": "Начало ответа: crash…",
+        "explanation": "Crash report — отчёт о сбое. Attach the crash report if you can."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.crash-report"
+    },
+    {
+      "id": "b2.bug-report.log-file",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___. (Проверьте файл журнала. Начните с l.)",
+      "answers": [
+        "log file"
+      ],
+      "options": [],
+      "hint": "Начало ответа: log…",
+      "explanation": "Log file — файл журнала. Check the log file.",
+      "vocabularyTerm": "log file",
+      "vocabularyMeaning": "файл журнала",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ shows the time of the error. (В журнале видно время ошибки. Начните с l.)",
+        "hint": "Начало ответа: log…",
+        "explanation": "Log file — файл журнала. The log file shows the time of the error."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.log-file"
+    },
+    {
+      "id": "b2.bug-report.freeze-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The screen may ___. (Экран может зависнуть. Начните с f.)",
+      "answers": [
+        "freeze up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: freeze…",
+      "explanation": "Freeze up — зависнуть. The screen may freeze up.",
+      "vocabularyTerm": "freeze up",
+      "vocabularyMeaning": "зависнуть",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Why does the app ___ here? (Почему здесь приложение зависает?. Начните с f.)",
+        "hint": "Начало ответа: freeze…",
+        "explanation": "Freeze up — зависнуть. Why does the app freeze up here?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.freeze-up"
+    },
+    {
+      "id": "b2.bug-report.click-through",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the menu. (Я пройду по меню. Начните с c.)",
+      "answers": [
+        "click through"
+      ],
+      "options": [],
+      "hint": "Начало ответа: click…",
+      "explanation": "Click through — пройти по экранам. I will click through the menu.",
+      "vocabularyTerm": "click through",
+      "vocabularyMeaning": "пройти по экранам",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ the pages one by one. (Пройдите по страницам по одной. Начните с c.)",
+        "hint": "Начало ответа: click…",
+        "explanation": "Click through — пройти по экранам. Please click through the pages one by one."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.click-through"
+    },
+    {
+      "id": "b2.bug-report.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Bug: On Android 14, tapping Save closes the app. It does not happen on the web version. No workaround has been found yet.\n\nWhere does the bug not happen? Answer with a short phrase.",
+      "answers": [
+        "on the web version",
+        "web version",
+        "the web version"
+      ],
+      "options": [],
+      "hint": "Найдите does not happen.",
+      "explanation": "It does not happen on the web version.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Кнопка Print в приложении не реагирует на телефоне. Напишите краткий отчёт (2–3 предложения). Рубрика: окружение, шаги, ожидаемое и фактическое поведение без предположений о причине.",
+      "answers": [
+        "On my Android phone, open a report and tap Print. Expected: a print window opens. Actual: nothing happens."
+      ],
+      "options": [],
+      "hint": "Начните с On my…",
+      "explanation": "Отчёт: окружение, шаги, ожидание, факт.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.bug-report.defect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We logged a ___. (Мы занесли дефект. Начните с d.)",
+      "answers": [
+        "defect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: def…",
+      "explanation": "Defect — дефект. We logged a defect.",
+      "vocabularyTerm": "defect",
+      "vocabularyMeaning": "дефект",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is minor. (Дефект мелкий. Начните с d.)",
+        "hint": "Начало ответа: def…",
+        "explanation": "Defect — дефект. The defect is minor."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.defect.2"
+    },
+    {
+      "id": "b2.bug-report.stack-trace",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Attach the ___. (Приложите трассировку. Начните с s.)",
+      "answers": [
+        "stack trace"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stack…",
+      "explanation": "Stack trace — трассировка стека. Attach the stack trace.",
+      "vocabularyTerm": "stack trace",
+      "vocabularyMeaning": "трассировка стека",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ points to one file. (Трассировка указывает на один файл. Начните с s.)",
+        "hint": "Начало ответа: stack…",
+        "explanation": "Stack trace — трассировка стека. The stack trace points to one file."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.stack-trace"
+    },
+    {
+      "id": "b2.bug-report.error-message",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Copy the ___. (Скопируйте сообщение об ошибке. Начните с e.)",
+      "answers": [
+        "error message"
+      ],
+      "options": [],
+      "hint": "Начало ответа: error…",
+      "explanation": "Error message — сообщение об ошибке. Copy the error message.",
+      "vocabularyTerm": "error message",
+      "vocabularyMeaning": "сообщение об ошибке",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is unclear. (Сообщение непонятное. Начните с e.)",
+        "hint": "Начало ответа: error…",
+        "explanation": "Error message — сообщение об ошибке. The error message is unclear."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.error-message.2"
+    },
+    {
+      "id": "b2.bug-report.build-number",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "State the ___. (Укажите номер сборки. Начните с b.)",
+      "answers": [
+        "build number"
+      ],
+      "options": [],
+      "hint": "Начало ответа: build…",
+      "explanation": "Build number — номер сборки. State the build number.",
+      "vocabularyTerm": "build number",
+      "vocabularyMeaning": "номер сборки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Which ___ is this? (Какая это сборка?. Начните с b.)",
+        "hint": "Начало ответа: build…",
+        "explanation": "Build number — номер сборки. Which build number is this?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.build-number"
+    },
+    {
+      "id": "b2.bug-report.console-output",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Copy the ___. (Скопируйте вывод консоли. Начните с c.)",
+      "answers": [
+        "console output"
+      ],
+      "options": [],
+      "hint": "Начало ответа: console…",
+      "explanation": "Console output — вывод консоли. Copy the console output.",
+      "vocabularyTerm": "console output",
+      "vocabularyMeaning": "вывод консоли",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ shows two errors. (В консоли две ошибки. Начните с c.)",
+        "hint": "Начало ответа: console…",
+        "explanation": "Console output — вывод консоли. The console output shows two errors."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.console-output"
+    },
+    {
+      "id": "b2.bug-report.freeze",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The app may ___. (Приложение может зависать. Начните с f.)",
+      "answers": [
+        "freeze"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fre…",
+      "explanation": "Freeze — зависать. The app may freeze.",
+      "vocabularyTerm": "freeze",
+      "vocabularyMeaning": "зависать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Screens ___ at times. (Экраны иногда зависают. Начните с f.)",
+        "hint": "Начало ответа: fre…",
+        "explanation": "Freeze — зависать. Screens freeze at times."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.freeze.2"
+    },
+    {
+      "id": "b2.bug-report.fail-silently",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The save may ___. (Сохранение может молча не сработать. Начните с f.)",
+      "answers": [
+        "fail silently"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fail…",
+      "explanation": "Fail silently — молча не срабатывать. The save may fail silently.",
+      "vocabularyTerm": "fail silently",
+      "vocabularyMeaning": "молча не срабатывать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Some scripts ___. (Некоторые скрипты молча падают. Начните с f.)",
+        "hint": "Начало ответа: fail…",
+        "explanation": "Fail silently — молча не срабатывать. Some scripts fail silently."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.fail-silently"
+    },
+    {
+      "id": "b2.bug-report.trigger-a-fault",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A long name can ___. (Длинное имя может вызвать сбой. Начните с t.)",
+      "answers": [
+        "trigger a fault"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trigger…",
+      "explanation": "Trigger a fault — вызывать сбой. A long name can trigger a fault.",
+      "vocabularyTerm": "trigger a fault",
+      "vocabularyMeaning": "вызывать сбой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What can ___? (Что может вызвать сбой?. Начните с t.)",
+        "hint": "Начало ответа: trigger…",
+        "explanation": "Trigger a fault — вызывать сбой. What can trigger a fault?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.trigger-a-fault"
+    },
+    {
+      "id": "b2.bug-report.affected-users",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Count the ___. (Посчитайте затронутых. Начните с a.)",
+      "answers": [
+        "affected users"
+      ],
+      "options": [],
+      "hint": "Начало ответа: affected…",
+      "explanation": "Affected users — затронутые пользователи. Count the affected users.",
+      "vocabularyTerm": "affected users",
+      "vocabularyMeaning": "затронутые пользователи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Inform ___. (Сообщите затронутым. Начните с a.)",
+        "hint": "Начало ответа: affected…",
+        "explanation": "Affected users — затронутые пользователи. Inform affected users."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.affected-users"
+    },
+    {
+      "id": "b2.bug-report.priority-level",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Set the ___. (Установите приоритет. Начните с p.)",
+      "answers": [
+        "priority level"
+      ],
+      "options": [],
+      "hint": "Начало ответа: priority…",
+      "explanation": "Priority level — уровень приоритета. Set the priority level.",
+      "vocabularyTerm": "priority level",
+      "vocabularyMeaning": "уровень приоритета",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is low. (Приоритет низкий. Начните с p.)",
+        "hint": "Начало ответа: priority…",
+        "explanation": "Priority level — уровень приоритета. The priority level is low."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.priority-level"
+    },
+    {
+      "id": "b2.bug-report.assign-a-ticket",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ to me. (Назначьте заявку на меня. Начните с a.)",
+      "answers": [
+        "assign a ticket"
+      ],
+      "options": [],
+      "hint": "Начало ответа: assign…",
+      "explanation": "Assign a ticket — назначить заявку. Please assign a ticket to me.",
+      "vocabularyTerm": "assign a ticket",
+      "vocabularyMeaning": "назначить заявку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___? (Кто назначит?. Начните с a.)",
+        "hint": "Начало ответа: assign…",
+        "explanation": "Assign a ticket — назначить заявку. Who will assign a ticket?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.assign-a-ticket"
+    },
+    {
+      "id": "b2.bug-report.close-a-ticket",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You may ___. (Можно закрыть заявку. Начните с c.)",
+      "answers": [
+        "close a ticket"
+      ],
+      "options": [],
+      "hint": "Начало ответа: close…",
+      "explanation": "Close a ticket — закрыть заявку. You may close a ticket.",
+      "vocabularyTerm": "close a ticket",
+      "vocabularyMeaning": "закрыть заявку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ yet. (Пока не закрывайте. Начните с c.)",
+        "hint": "Начало ответа: close…",
+        "explanation": "Close a ticket — закрыть заявку. Do not close a ticket yet."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.close-a-ticket"
+    },
+    {
+      "id": "b2.bug-report.reopen",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had to ___ it. (Пришлось открыть снова. Начните с r.)",
+      "answers": [
+        "reopen"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reo…",
+      "explanation": "Reopen — открыть заново. We had to reopen it.",
+      "vocabularyTerm": "reopen",
+      "vocabularyMeaning": "открыть заново",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the case. (Откройте дело заново. Начните с r.)",
+        "hint": "Начало ответа: reo…",
+        "explanation": "Reopen — открыть заново. Please reopen the case."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.reopen"
+    },
+    {
+      "id": "b2.bug-report.hotfix",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We shipped a ___. (Выпустили срочный фикс. Начните с h.)",
+      "answers": [
+        "hotfix"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hot…",
+      "explanation": "Hotfix — срочное исправление. We shipped a hotfix.",
+      "vocabularyTerm": "hotfix",
+      "vocabularyMeaning": "срочное исправление",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is live. (Фикс выложен. Начните с h.)",
+        "hint": "Начало ответа: hot…",
+        "explanation": "Hotfix — срочное исправление. The hotfix is live."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.hotfix"
+    },
+    {
+      "id": "b2.bug-report.release-notes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read the ___. (Прочитайте примечания. Начните с r.)",
+      "answers": [
+        "release notes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: release…",
+      "explanation": "Release notes — примечания к выпуску. Read the release notes.",
+      "vocabularyTerm": "release notes",
+      "vocabularyMeaning": "примечания к выпуску",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add it to ___. (Добавьте в примечания. Начните с r.)",
+        "hint": "Начало ответа: release…",
+        "explanation": "Release notes — примечания к выпуску. Add it to release notes."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.release-notes"
+    },
+    {
+      "id": "b2.bug-report.user-report",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We got a ___. (Поступило сообщение пользователя. Начните с u.)",
+      "answers": [
+        "user report"
+      ],
+      "options": [],
+      "hint": "Начало ответа: user…",
+      "explanation": "User report — сообщение пользователя. We got a user report.",
+      "vocabularyTerm": "user report",
+      "vocabularyMeaning": "сообщение пользователя",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This ___ is vague. (Сообщение расплывчатое. Начните с u.)",
+        "hint": "Начало ответа: user…",
+        "explanation": "User report — сообщение пользователя. This user report is vague."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.user-report"
+    },
+    {
+      "id": "b2.bug-report.consistently",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It fails ___. (Падает каждый раз. Начните с c.)",
+      "answers": [
+        "consistently"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cons…",
+      "explanation": "Consistently — стабильно, каждый раз. It fails consistently.",
+      "vocabularyTerm": "consistently",
+      "vocabularyMeaning": "стабильно, каждый раз",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ repeat it? (Получается повторять стабильно?. Начните с c.)",
+        "hint": "Начало ответа: cons…",
+        "explanation": "Consistently — стабильно, каждый раз. Can you consistently repeat it?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.consistently"
+    },
+    {
+      "id": "b2.bug-report.rarely",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It happens ___. (Это бывает редко. Начните с r.)",
+      "answers": [
+        "rarely"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rar…",
+      "explanation": "Rarely — редко. It happens rarely.",
+      "vocabularyTerm": "rarely",
+      "vocabularyMeaning": "редко",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ___ see it. (Мы редко это видим. Начните с r.)",
+        "hint": "Начало ответа: rar…",
+        "explanation": "Rarely — редко. We rarely see it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.rarely"
+    },
+    {
+      "id": "b2.bug-report.since-the-update",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it has been slow. (После обновления тормозит. Начните с s.)",
+      "answers": [
+        "since the update"
+      ],
+      "options": [],
+      "hint": "Начало ответа: since…",
+      "explanation": "Since the update — после обновления. since the update, it has been slow.",
+      "vocabularyTerm": "since the update",
+      "vocabularyMeaning": "после обновления",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It broke ___. (Сломалось после обновления. Начните с s.)",
+        "hint": "Начало ответа: since…",
+        "explanation": "Since the update — после обновления. It broke since the update."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.since-the-update"
+    },
+    {
+      "id": "b2.bug-report.fix-in-progress",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ is planned. (Исправление запланировано. Начните с f.)",
+      "answers": [
+        "fix in progress"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fix…",
+      "explanation": "Fix in progress — исправление в работе. A fix in progress is planned.",
+      "vocabularyTerm": "fix in progress",
+      "vocabularyMeaning": "исправление в работе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ takes a day. (Работа над исправлением займёт день. Начните с f.)",
+        "hint": "Начало ответа: fix…",
+        "explanation": "Fix in progress — исправление в работе. The fix in progress takes a day."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.fix-in-progress"
     }
   ],
   "descriptors": [],
   "modelPhrase": "The export reaches 100%, but the CSV file does not appear.",
   "theme": "tech",
   "canDo": [
-    "описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки."
+    "описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки.",
+    "Вспоминать и применять выражения: reproduce, intermittent, environment.",
+    "Вспоминать и применять выражения: actual behaviour, severity, screenshot.",
+    "Вспоминать и применять выражения: crash report, log file, freeze up.",
+    "Вспоминать и применять выражения: defect, stack trace, error message.",
+    "Вспоминать и применять выражения: trigger a fault, affected users, priority level.",
+    "Вспоминать и применять выражения: release notes, user report, consistently."
   ],
   "status": "reviewed"
 }

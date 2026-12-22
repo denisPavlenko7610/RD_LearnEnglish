@@ -128,13 +128,886 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.code-review-feedback.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Thanks for pointing this ___.",
+      "answers": [
+        "out"
+      ],
+      "options": [
+        "out",
+        "off",
+        "up",
+        "on"
+      ],
+      "hint": "Указать.",
+      "explanation": "Point out.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.code-review-feedback.refactor",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will not ___ the whole module. (Мы не будем переделывать весь модуль. Начните с r.)",
+      "answers": [
+        "refactor"
+      ],
+      "options": [],
+      "hint": "Начало ответа: refa…",
+      "explanation": "Refactor — переделать код без смены поведения. We will not refactor the whole module.",
+      "vocabularyTerm": "refactor",
+      "vocabularyMeaning": "переделать код без смены поведения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Could you ___ this function? (Можете переписать эту функцию?. Начните с r.)",
+        "hint": "Начало ответа: refa…",
+        "explanation": "Refactor — переделать код без смены поведения. Could you refactor this function?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.refactor"
+    },
+    {
+      "id": "b2.code-review-feedback.edge-case",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did you test this ___? (Вы проверили этот крайний случай?. Начните с e.)",
+      "answers": [
+        "edge case"
+      ],
+      "options": [],
+      "hint": "Начало ответа: edge…",
+      "explanation": "Edge case — крайний случай. Did you test this edge case?",
+      "vocabularyTerm": "edge case",
+      "vocabularyMeaning": "крайний случай",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "An empty list is an ___. (Пустой список — крайний случай. Начните с e.)",
+        "hint": "Начало ответа: edge…",
+        "explanation": "Edge case — крайний случай. An empty list is an edge case."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.edge-case"
+    },
+    {
+      "id": "b2.code-review-feedback.readability",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This change improves ___. (Это изменение улучшает читаемость. Начните с r.)",
+      "answers": [
+        "readability"
+      ],
+      "options": [],
+      "hint": "Начало ответа: read…",
+      "explanation": "Readability — читаемость. This change improves readability.",
+      "vocabularyTerm": "readability",
+      "vocabularyMeaning": "читаемость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The reviewer asked about ___. (Рецензент спросил о читаемости. Начните с r.)",
+        "hint": "Начало ответа: read…",
+        "explanation": "Readability — читаемость. The reviewer asked about readability."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.readability"
+    },
+    {
+      "id": "b2.code-review-feedback.pull-request",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I opened a ___. (Я открыл запрос на слияние. Начните с p.)",
+      "answers": [
+        "pull request"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pull…",
+      "explanation": "Pull request — запрос на слияние. I opened a pull request.",
+      "vocabularyTerm": "pull request",
+      "vocabularyMeaning": "запрос на слияние",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please review my ___. (Посмотрите, пожалуйста, мой запрос на слияние. Начните с p.)",
+        "hint": "Начало ответа: pull…",
+        "explanation": "Pull request — запрос на слияние. Please review my pull request."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.pull-request"
+    },
+    {
+      "id": "b2.code-review-feedback.reviewer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ asked a question. (Рецензент задал вопрос. Начните с r.)",
+      "answers": [
+        "reviewer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: revi…",
+      "explanation": "Reviewer — рецензент, проверяющий. The reviewer asked a question.",
+      "vocabularyTerm": "reviewer",
+      "vocabularyMeaning": "рецензент, проверяющий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who is the ___? (Кто проверяет?. Начните с r.)",
+        "hint": "Начало ответа: revi…",
+        "explanation": "Reviewer — рецензент, проверяющий. Who is the reviewer?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.reviewer"
+    },
+    {
+      "id": "b2.code-review-feedback.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Я добавлю проверку для этого случая».",
+      "answers": [
+        "I will add a check for this case."
+      ],
+      "options": [],
+      "hint": "Начните с I will add.",
+      "explanation": "Небольшой конкретный шаг.",
+      "tokens": [
+        "I",
+        "will",
+        "add",
+        "a",
+        "check",
+        "for",
+        "this",
+        "case."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.code-review-feedback.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will add a message ___ an empty list.",
+      "answers": [
+        "for"
+      ],
+      "options": [
+        "at",
+        "for",
+        "to",
+        "of"
+      ],
+      "hint": "Для случая.",
+      "explanation": "For an empty list.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.code-review-feedback.nitpick",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is only a ___. (Это лишь мелкая придирка. Начните с n.)",
+      "answers": [
+        "nitpick"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nitp…",
+      "explanation": "Nitpick — мелкая придирка. This is only a nitpick.",
+      "vocabularyTerm": "nitpick",
+      "vocabularyMeaning": "мелкая придирка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I left a ___ about naming. (Я оставил мелкое замечание по именованию. Начните с n.)",
+        "hint": "Начало ответа: nitp…",
+        "explanation": "Nitpick — мелкая придирка. I left a nitpick about naming."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.nitpick"
+    },
+    {
+      "id": "b2.code-review-feedback.unit-test",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will add a ___. (Я добавлю модульный тест. Начните с u.)",
+      "answers": [
+        "unit test"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unit…",
+      "explanation": "Unit test — модульный тест. I will add a unit test.",
+      "vocabularyTerm": "unit test",
+      "vocabularyMeaning": "модульный тест",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ fails now. (Модульный тест сейчас не проходит. Начните с u.)",
+        "hint": "Начало ответа: unit…",
+        "explanation": "Unit test — модульный тест. The unit test fails now."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.unit-test"
+    },
+    {
+      "id": "b2.code-review-feedback.side-effect-of-the-change",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is there a ___? (Есть побочный эффект изменения?. Начните с s.)",
+      "answers": [
+        "side effect of the change"
+      ],
+      "options": [],
+      "hint": "Начало ответа: side…",
+      "explanation": "Side effect of the change — побочный эффект изменения. Is there a side effect of the change?",
+      "vocabularyTerm": "side effect of the change",
+      "vocabularyMeaning": "побочный эффект изменения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A slower start was a ___. (Медленный запуск стал побочным эффектом. Начните с s.)",
+        "hint": "Начало ответа: side…",
+        "explanation": "Side effect of the change — побочный эффект изменения. A slower start was a side effect of the change."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.side-effect-of-the-change"
+    },
+    {
+      "id": "b2.code-review-feedback.valid-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is a ___. (Это справедливое замечание. Начните с v.)",
+      "answers": [
+        "valid point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: valid…",
+      "explanation": "Valid point — справедливое замечание. That is a valid point.",
+      "vocabularyTerm": "valid point",
+      "vocabularyMeaning": "справедливое замечание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You raise a ___. (Вы подняли важный вопрос. Начните с v.)",
+        "hint": "Начало ответа: valid…",
+        "explanation": "Valid point — справедливое замечание. You raise a valid point."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.valid-point"
+    },
+    {
+      "id": "b2.code-review-feedback.naming",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is unclear here. (Именование здесь непонятно. Начните с n.)",
+      "answers": [
+        "naming"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nam…",
+      "explanation": "Naming — именование. The naming is unclear here.",
+      "vocabularyTerm": "naming",
+      "vocabularyMeaning": "именование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Good ___ helps readers. (Хорошие имена помогают читателям. Начните с n.)",
+        "hint": "Начало ответа: nam…",
+        "explanation": "Naming — именование. Good naming helps readers."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.naming"
+    },
+    {
+      "id": "b2.code-review-feedback.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I will add a test for check this case. Исправьте фразу.",
+      "answers": [
+        "I will add a test to check this case",
+        "I’ll add a test to check this case"
+      ],
+      "options": [],
+      "hint": "Цель выражается to + глагол.",
+      "explanation": "A test to check.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.code-review-feedback.13",
+      "prompt": "Переведите на английский",
+      "context": "Спасибо, что указали на это.",
+      "answers": [
+        "Thank you for pointing this out",
+        "Thanks for pointing this out",
+        "Thank you for pointing it out",
+        "Thanks for pointing it out"
+      ],
+      "options": [],
+      "hint": "Thank you for + -ing.",
+      "explanation": "Thanks for pointing this out.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.code-review-feedback.null-value",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The code does not handle a ___. (Код не обрабатывает пустое значение. Начните с n.)",
+      "answers": [
+        "null value"
+      ],
+      "options": [],
+      "hint": "Начало ответа: null…",
+      "explanation": "Null value — пустое значение. The code does not handle a null value.",
+      "vocabularyTerm": "null value",
+      "vocabularyMeaning": "пустое значение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check for a ___ first. (Сначала проверьте на пустое значение. Начните с n.)",
+        "hint": "Начало ответа: null…",
+        "explanation": "Null value — пустое значение. Check for a null value first."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.null-value"
+    },
+    {
+      "id": "b2.code-review-feedback.leave-as-is",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I suggest we ___. (Предлагаю оставить как есть. Начните с l.)",
+      "answers": [
+        "leave as is"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave…",
+      "explanation": "Leave as is — оставить как есть. I suggest we leave as is.",
+      "vocabularyTerm": "leave as is",
+      "vocabularyMeaning": "оставить как есть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "For now, ___. (Пока оставьте как есть. Начните с l.)",
+        "hint": "Начало ответа: leave…",
+        "explanation": "Leave as is — оставить как есть. For now, leave as is."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.leave-as-is"
+    },
+    {
+      "id": "b2.code-review-feedback.backwards-compatible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is the change ___? (Изменение обратно совместимо?. Начните с b.)",
+      "answers": [
+        "backwards compatible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: backwards…",
+      "explanation": "Backwards compatible — обратно совместимый. Is the change backwards compatible?",
+      "vocabularyTerm": "backwards compatible",
+      "vocabularyMeaning": "обратно совместимый",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We kept the API ___. (Мы сохранили обратную совместимость API. Начните с b.)",
+        "hint": "Начало ответа: backwards…",
+        "explanation": "Backwards compatible — обратно совместимый. We kept the API backwards compatible."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.backwards-compatible"
+    },
+    {
+      "id": "b2.code-review-feedback.error-handling",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is missing. (Обработка ошибок отсутствует. Начните с e.)",
+      "answers": [
+        "error handling"
+      ],
+      "options": [],
+      "hint": "Начало ответа: error…",
+      "explanation": "Error handling — обработка ошибок. The error handling is missing.",
+      "vocabularyTerm": "error handling",
+      "vocabularyMeaning": "обработка ошибок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Good ___ helps users. (Хорошая обработка ошибок помогает пользователям. Начните с e.)",
+        "hint": "Начало ответа: error…",
+        "explanation": "Error handling — обработка ошибок. Good error handling helps users."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.error-handling"
+    },
+    {
+      "id": "b2.code-review-feedback.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Comment: “The function crashes if the list is empty.” Reply: “Good catch. I will return early and add a unit test for this case.”\n\nWhat will be added for this case? Answer with a short phrase.",
+      "answers": [
+        "a unit test",
+        "unit test"
+      ],
+      "options": [],
+      "hint": "Найдите add.",
+      "explanation": "A unit test.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.code-review-feedback.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Рецензент пишет: «Если файл не найден, приложение падает». Ответьте 2–3 предложениями. Рубрика: подтверждение, конкретное изменение и проверка.",
+      "answers": [
+        "Thanks, you are right. I will show a clear message when the file is missing and add a test for that case."
+      ],
+      "options": [],
+      "hint": "Начните с Thanks, you are right.",
+      "explanation": "Замечание принято, изменение и проверка названы.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.code-review-feedback.code-base",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is large. (Кодовая база большая. Начните с c.)",
+      "answers": [
+        "code base"
+      ],
+      "options": [],
+      "hint": "Начало ответа: code…",
+      "explanation": "Code base — кодовая база. The code base is large.",
+      "vocabularyTerm": "code base",
+      "vocabularyMeaning": "кодовая база",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It affects the whole ___. (Это затрагивает весь код. Начните с c.)",
+        "hint": "Начало ответа: code…",
+        "explanation": "Code base — кодовая база. It affects the whole code base."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.code-base"
+    },
+    {
+      "id": "b2.code-review-feedback.branch-name",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use a clear ___. (Дайте ветке понятное имя. Начните с b.)",
+      "answers": [
+        "branch name"
+      ],
+      "options": [],
+      "hint": "Начало ответа: branch…",
+      "explanation": "Branch name — имя ветки. Use a clear branch name.",
+      "vocabularyTerm": "branch name",
+      "vocabularyMeaning": "имя ветки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is wrong. (Имя ветки неверное. Начните с b.)",
+        "hint": "Начало ответа: branch…",
+        "explanation": "Branch name — имя ветки. The branch name is wrong."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.branch-name"
+    },
+    {
+      "id": "b2.code-review-feedback.commit-message",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Write a short ___. (Напишите краткое сообщение. Начните с c.)",
+      "answers": [
+        "commit message"
+      ],
+      "options": [],
+      "hint": "Начало ответа: commit…",
+      "explanation": "Commit message — сообщение коммита. Write a short commit message.",
+      "vocabularyTerm": "commit message",
+      "vocabularyMeaning": "сообщение коммита",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is empty. (Сообщение пустое. Начните с c.)",
+        "hint": "Начало ответа: commit…",
+        "explanation": "Commit message — сообщение коммита. The commit message is empty."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.commit-message"
+    },
+    {
+      "id": "b2.code-review-feedback.merge-conflict",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We hit a ___. (Возник конфликт слияния. Начните с m.)",
+      "answers": [
+        "merge conflict"
+      ],
+      "options": [],
+      "hint": "Начало ответа: merge…",
+      "explanation": "Merge conflict — конфликт слияния. We hit a merge conflict.",
+      "vocabularyTerm": "merge conflict",
+      "vocabularyMeaning": "конфликт слияния",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Fix the ___. (Исправьте конфликт. Начните с m.)",
+        "hint": "Начало ответа: merge…",
+        "explanation": "Merge conflict — конфликт слияния. Fix the merge conflict."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.merge-conflict"
+    },
+    {
+      "id": "b2.code-review-feedback.duplicate-code",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is ___. (Это дубль кода. Начните с d.)",
+      "answers": [
+        "duplicate code"
+      ],
+      "options": [],
+      "hint": "Начало ответа: duplicate…",
+      "explanation": "Duplicate code — дублированный код. This is duplicate code.",
+      "vocabularyTerm": "duplicate code",
+      "vocabularyMeaning": "дублированный код",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Remove the ___. (Уберите дублирование. Начните с d.)",
+        "hint": "Начало ответа: duplicate…",
+        "explanation": "Duplicate code — дублированный код. Remove the duplicate code."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.duplicate-code"
+    },
+    {
+      "id": "b2.code-review-feedback.magic-number",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Avoid a ___. (Избегайте непонятных чисел. Начните с m.)",
+      "answers": [
+        "magic number"
+      ],
+      "options": [],
+      "hint": "Начало ответа: magic…",
+      "explanation": "Magic number — «волшебное» число. Avoid a magic number.",
+      "vocabularyTerm": "magic number",
+      "vocabularyMeaning": "«волшебное» число",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Name that ___. (Дайте имя числу. Начните с m.)",
+        "hint": "Начало ответа: magic…",
+        "explanation": "Magic number — «волшебное» число. Name that magic number."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.magic-number"
+    },
+    {
+      "id": "b2.code-review-feedback.return-early",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___. (Можно выйти пораньше. Начните с r.)",
+      "answers": [
+        "return early"
+      ],
+      "options": [],
+      "hint": "Начало ответа: return…",
+      "explanation": "Return early — ранний выход из функции. We can return early.",
+      "vocabularyTerm": "return early",
+      "vocabularyMeaning": "ранний выход из функции",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Prefer to ___. (Лучше ранний возврат. Начните с r.)",
+        "hint": "Начало ответа: return…",
+        "explanation": "Return early — ранний выход из функции. Prefer to return early."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.return-early"
+    },
+    {
+      "id": "b2.code-review-feedback.variable-name",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is unclear. (Имя переменной неясное. Начните с v.)",
+      "answers": [
+        "variable name"
+      ],
+      "options": [],
+      "hint": "Начало ответа: variable…",
+      "explanation": "Variable name — имя переменной. The variable name is unclear.",
+      "vocabularyTerm": "variable name",
+      "vocabularyMeaning": "имя переменной",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Change the ___. (Измените имя. Начните с v.)",
+        "hint": "Начало ответа: variable…",
+        "explanation": "Variable name — имя переменной. Change the variable name."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.variable-name"
+    },
+    {
+      "id": "b2.code-review-feedback.test-coverage",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is low. (Покрытие низкое. Начните с t.)",
+      "answers": [
+        "test coverage"
+      ],
+      "options": [],
+      "hint": "Начало ответа: test…",
+      "explanation": "Test coverage — покрытие тестами. The test coverage is low.",
+      "vocabularyTerm": "test coverage",
+      "vocabularyMeaning": "покрытие тестами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Improve ___. (Улучшите покрытие. Начните с t.)",
+        "hint": "Начало ответа: test…",
+        "explanation": "Test coverage — покрытие тестами. Improve test coverage."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.test-coverage"
+    },
+    {
+      "id": "b2.code-review-feedback.style-guide",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Follow the ___. (Следуйте руководству по стилю. Начните с s.)",
+      "answers": [
+        "style guide"
+      ],
+      "options": [],
+      "hint": "Начало ответа: style…",
+      "explanation": "Style guide — руководство по стилю. Follow the style guide.",
+      "vocabularyTerm": "style guide",
+      "vocabularyMeaning": "руководство по стилю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ says so. (Так сказано в правилах. Начните с s.)",
+        "hint": "Начало ответа: style…",
+        "explanation": "Style guide — руководство по стилю. The style guide says so."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.style-guide"
+    },
+    {
+      "id": "b2.code-review-feedback.approve-with-comments",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___. (Одобрю с замечаниями. Начните с a.)",
+      "answers": [
+        "approve with comments"
+      ],
+      "options": [],
+      "hint": "Начало ответа: approve…",
+      "explanation": "Approve with comments — одобрить с замечаниями. I will approve with comments.",
+      "vocabularyTerm": "approve with comments",
+      "vocabularyMeaning": "одобрить с замечаниями",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___? (Одобрите с замечаниями?. Начните с a.)",
+        "hint": "Начало ответа: approve…",
+        "explanation": "Approve with comments — одобрить с замечаниями. Can you approve with comments?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.approve-with-comments"
+    },
+    {
+      "id": "b2.code-review-feedback.request-changes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have to ___. (Придётся запросить правки. Начните с r.)",
+      "answers": [
+        "request changes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: request…",
+      "explanation": "Request changes — запросить правки. I have to request changes.",
+      "vocabularyTerm": "request changes",
+      "vocabularyMeaning": "запросить правки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ for style only. (Не требуйте правок из-за стиля. Начните с r.)",
+        "hint": "Начало ответа: request…",
+        "explanation": "Request changes — запросить правки. Do not request changes for style only."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.request-changes"
+    },
+    {
+      "id": "b2.code-review-feedback.follow-up-change",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will add a ___. (Сделаю отдельную правку. Начните с f.)",
+      "answers": [
+        "follow-up change"
+      ],
+      "options": [],
+      "hint": "Начало ответа: follow-up…",
+      "explanation": "Follow-up change — последующее изменение. I will add a follow-up change.",
+      "vocabularyTerm": "follow-up change",
+      "vocabularyMeaning": "последующее изменение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Open a ___. (Заведите отдельное изменение. Начните с f.)",
+        "hint": "Начало ответа: follow-up…",
+        "explanation": "Follow-up change — последующее изменение. Open a follow-up change."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.follow-up-change"
+    },
+    {
+      "id": "b2.code-review-feedback.clean-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ this file. (Приберём этот файл. Начните с c.)",
+      "answers": [
+        "clean up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: clean…",
+      "explanation": "Clean up — прибрать (код). Let us clean up this file.",
+      "vocabularyTerm": "clean up",
+      "vocabularyMeaning": "прибрать (код)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "I will ___ later. (Приведу в порядок позже. Начните с c.)",
+        "hint": "Начало ответа: clean…",
+        "explanation": "Clean up — прибрать (код). I will clean up later."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.clean-up.2"
+    },
+    {
+      "id": "b2.code-review-feedback.hard-code",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ paths. (Не прописывайте пути в коде. Начните с h.)",
+      "answers": [
+        "hard-code"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hard…",
+      "explanation": "Hard-code — жёстко прописывать. Do not hard-code paths.",
+      "vocabularyTerm": "hard-code",
+      "vocabularyMeaning": "жёстко прописывать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Never ___ keys. (Никогда не вшивайте ключи. Начните с h.)",
+        "hint": "Начало ответа: hard…",
+        "explanation": "Hard-code — жёстко прописывать. Never hard-code keys."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.hard-code"
+    },
+    {
+      "id": "b2.code-review-feedback.spot-a-bug",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A reviewer may ___. (Рецензент может заметить баг. Начните с s.)",
+      "answers": [
+        "spot a bug"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spot…",
+      "explanation": "Spot a bug — заметить ошибку. A reviewer may spot a bug.",
+      "vocabularyTerm": "spot a bug",
+      "vocabularyMeaning": "заметить ошибку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Вы заметили ошибку?. Начните с s.)",
+        "hint": "Начало ответа: spot…",
+        "explanation": "Spot a bug — заметить ошибку. Did you spot a bug?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.spot-a-bug"
+    },
+    {
+      "id": "b2.code-review-feedback.rename",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ this. (Переименуйте это. Начните с r.)",
+      "answers": [
+        "rename"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ren…",
+      "explanation": "Rename — переименовать. Please rename this.",
+      "vocabularyTerm": "rename",
+      "vocabularyMeaning": "переименовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ the method. (Я переименую метод. Начните с r.)",
+        "hint": "Начало ответа: ren…",
+        "explanation": "Rename — переименовать. I will rename the method."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.rename"
+    },
+    {
+      "id": "b2.code-review-feedback.split-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ this function. (Разделите функцию. Начните с s.)",
+      "answers": [
+        "split up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: split…",
+      "explanation": "Split up — разделить на части. split up this function.",
+      "vocabularyTerm": "split up",
+      "vocabularyMeaning": "разделить на части",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We should ___ the file. (Стоит разбить файл. Начните с s.)",
+        "hint": "Начало ответа: split…",
+        "explanation": "Split up — разделить на части. We should split up the file."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.split-up.2"
+    },
+    {
+      "id": "b2.code-review-feedback.leave-a-comment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___. (Оставлю комментарий. Начните с l.)",
+      "answers": [
+        "leave a comment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave…",
+      "explanation": "Leave a comment — оставить комментарий. I will leave a comment.",
+      "vocabularyTerm": "leave a comment",
+      "vocabularyMeaning": "оставить комментарий",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___. (Оставьте комментарий. Начните с l.)",
+        "hint": "Начало ответа: leave…",
+        "explanation": "Leave a comment — оставить комментарий. Please leave a comment."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.leave-a-comment"
+    },
+    {
+      "id": "b2.code-review-feedback.nice-improvement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is a ___. (Это хорошее улучшение. Начните с n.)",
+      "answers": [
+        "nice improvement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nice…",
+      "explanation": "Nice improvement — хорошее улучшение. That is a nice improvement.",
+      "vocabularyTerm": "nice improvement",
+      "vocabularyMeaning": "хорошее улучшение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What a ___! (Отличная доработка. Начните с n.)",
+        "hint": "Начало ответа: nice…",
+        "explanation": "Nice improvement — хорошее улучшение. What a nice improvement!"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.nice-improvement"
     }
   ],
   "descriptors": [],
   "modelPhrase": "Could we validate the date field before sending the request?",
   "theme": "tech",
   "canDo": [
-    "ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку."
+    "ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку.",
+    "Вспоминать и применять выражения: refactor, edge case, readability.",
+    "Вспоминать и применять выражения: nitpick, unit test, side effect of the change.",
+    "Вспоминать и применять выражения: null value, leave as is, backwards compatible.",
+    "Вспоминать и применять выражения: code base, branch name, commit message.",
+    "Вспоминать и применять выражения: variable name, test coverage, style guide.",
+    "Вспоминать и применять выражения: hard-code, spot a bug, rename."
   ],
   "status": "reviewed"
 }

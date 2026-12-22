@@ -2,7 +2,7 @@
 
 ## Навигация
 
-The four main sections are Today, Practice, My Words, and Progress. The top bar exposes four navigation tabs: Today and Practice switch between separate areas of the home screen, while My Words and Progress open their own screens. Today keeps starting or continuing a lesson in view; the route goal, plan composition, time budget, and progress summary are behind the “План и прогресс” button. The topic catalog, levels, ladders, filters, and special tracks appear only in Practice. Settings remains a separate icon; navigation must not interrupt an active response or unsaved input. Settings offers focus and color themes; audio buttons stay beside exercises and appear only when a provider is available. There is no language switch while Russian is the only UI resource. Do not create a scene for each card; keep UI Toolkit and the current App scene.
+The three main navigation sections are Today, Practice, and Progress. A left side rail exposes three navigation tabs (the rail keeps Settings at its bottom and hides the tabs during a lesson): Today and Practice switch between separate areas of the home screen, while Progress opens its own screen. My Words is an optional utility opened from Practice, not a main navigation section; the core learning flow never requires adding or importing personal entries. Today keeps starting or continuing a lesson in view; the route goal, plan composition, time budget, and progress summary are behind the “План и прогресс” button. The topic catalog, levels, ladders, filters, and special tracks appear only in Practice. Settings remains a separate icon; navigation must not interrupt an active response or unsaved input. Settings offers focus and color themes; audio buttons stay beside exercises and appear only when a provider is available. There is no language switch while Russian is the only UI resource. Do not create a scene for each card; keep UI Toolkit and the current App scene.
 
 | Экран | Основное действие | Дополнительное |
 |---|---|---|
@@ -11,8 +11,7 @@ The four main sections are Today, Practice, My Words, and Progress. The top bar 
 | Упражнение | Ответить / послушать | Подсказка, пропустить, выйти |
 | Миссия | Ответить NPC | Образец, повтор аудио, self-check |
 | Результат | Завершить | Темы и шаги, только подтверждённые can-do, один совет; новый конечный план ещё на 5 минут |
-| Практика | Browse topics or start manual practice | Catalog, levels, filters, review, lessons, stories, speaking, work |
-| Мои слова | Найти / добавить фразу | Произношение, контекст, любимое, повторить |
+| Практика | Browse topics or start manual practice | Catalog, levels, filters, review, lessons, stories, speaking, work; optional personal vocabulary |
 | Прогресс | Посмотреть статус навыков и недельный обзор | Отложенное воспроизведение, перенос и необходимость повтора показаны отдельно; цель минут необязательна |
 | Настройки | Выбрать фокус практики | General/work/listening/speaking; цветовая тема; optional Android-only daily-word toggle. Фокус мягко меняет порядок новых элементов Today, без строгой недельной квоты и без изменения сохранённого маршрута |
 
@@ -40,19 +39,19 @@ Practice opens Words in Pictures in the Dictionary. The picture view shows a sin
 
 ## Personal Vocabulary
 
-My Words supports search across the English phrase, meaning, example, and note; add, edit, and favorite actions. Adding from the catalog or current exercise prefills only the known term and meaning, which the learner can edit; entries with the same term but different meanings remain separate. Examples and notes are optional. The Listen button appears next to English terms in the Dictionary and My Words when an installed offline English voice is available. A new request interrupts the current pronunciation. Leaving the list or pausing the app stops playback. Each entry has a manual “Review” action in the shared exercise UI; it does not start a separate trainer and returns to the list when finished.
+My Words is an optional Practice utility; learners can ignore it without setup or import. It supports search across the English phrase, meaning, example, and note; add, edit, and favorite actions. Adding from the catalog or current exercise prefills only the known term and meaning, which the learner can edit; entries with the same term but different meanings remain separate. Examples and notes are optional. The Listen button appears next to English terms in the Dictionary and My Words when an installed offline English voice is available. A new request interrupts the current pronunciation. Leaving the list or pausing the app stops playback. Each entry has a manual “Review” action in the shared exercise UI; it does not start a separate trainer and returns to the list when finished.
 
 Deletion requires explicit confirmation and removes the entry by stable ID without changing the bundled catalog, skills, or learning progress. An unknown or damaged save remains untouched and makes the section read-only; a failed write can be retried without reapplying the mutation.
 
 Personal entries may appear in a finite Today/ReviewOnly plan as identified personal-vocabulary steps. Recall uses only the learner-entered term/meaning and any available example/note; an unlisted answer goes to neutral self-check and does not create an attempt. A personal response does not confirm can-do or Transfer, and editing/deleting an entry never changes bundled content.
 
-The My Words screen offers export to a read-only, versioned JSON field with an explicit copy action, and import from pasted JSON. Import first shows a preview of the merge and replace outcomes, including duplicate senses, retained context variants, ID remapping and entries removed by replacement. Merge and replace are separate confirmation actions; both create and verify a local backup before saving. The screen states that transfer stays on-device, does not include learning progress, and is not cloud sync. Invalid data, a stale preview or a blocked dictionary keeps the active entries unchanged and explains that no import was applied.
+When a learner chooses to use My Words, the screen offers export to a read-only, versioned JSON field with an explicit copy action, and import from pasted JSON. Import first shows a preview of the merge and replace outcomes, including duplicate senses, retained context variants, ID remapping and entries removed by replacement. Merge and replace are separate confirmation actions; both create and verify a local backup before saving. The screen states that transfer stays on-device, does not include learning progress, and is not cloud sync. Invalid data, a stale preview or a blocked dictionary keeps the active entries unchanged and explains that no import was applied.
 
 ## Wireframes (логические, не проверенные скриншоты)
 
 ```text
 ┌───────────────────────────────────────────────────┐
-│ English Everyday  Сегодня Практика Мои слова Прогресс ⚙ │
+│ English Everyday  Сегодня · Практика · Прогресс · ⚙   │
 │                                                   │
 │ Добро пожаловать                                 │
 │ Сегодня: рассказать о ходе работы                 │
@@ -84,6 +83,12 @@ The My Words screen offers export to a read-only, versioned JSON field with an e
 
 After the placement guide, the learner can open optional diagnostics: a separate independent-writing field with an example-comparison button, a speaking self-report, and a listening control only when a designated recording exists. Unavailable audio shows a clear skip state, never blocks continuation, and never credits listening. The result states that the default Today plan may begin below the suggested band when higher-level units are draft; “Choose a level manually” opens Practice and scrolls to the authored level tabs, where the learner can select any level. “Skip probes” returns to the result. Diagnostics do not save typed responses or present speaking as an assessed skill.
 
+## Layout and devices
+
+Practice has two steps in one screen: the catalog (track filters, subject cards and the utility links below them) and the chosen topic (level tabs, preview, start, pager and ladder) with “К темам” back to the catalog. In a lesson, Continue, save status and save retry stay in a bottom dock outside the scrolling exercise; a plan session shows a step progress bar. Progress keeps the course card and weekly review visible and folds the level and theme breakdown into one collapsed section. The pilot notice and tagline live in Settings.
+
+On a touch device the panel uses a 960×540 reference resolution and at least 56px buttons. Widths below 1100 panel units use the compact rail, heights below 600 the short spacing. The device safe area is applied as padding of the panel root. Physical touch sizes and safe areas are not yet verified on a device.
+
 ## Визуальная система
 
 Сохранить пять тем. Один нейтральный фон, карточки и один accent на тему; семантические цвета дополнить иконкой/текстом. Не использовать яркий красный на весь экран при ошибке. Шрифтовая иерархия: заголовок 24–30, основной текст 16–20, английская реплика 20–26 logical px; фактически проверять масштаб DPI и PanelSettings. Достаточные зоны касания, контраст, читаемые английские апострофы и кириллица. Анимации 120–220 мс по желанию, без задержки ввода. Кнопки disabled имеют объяснение причины, не просто исчезают.
@@ -106,7 +111,7 @@ After the placement guide, the learner can open optional diagnostics: a separate
 
 ## Состояния
 
-Loading, Ready, Empty, Answered, Saving, SaveError, Paused, Completed, AudioUnavailable, MicDenied, ContentUnavailable. Для каждого есть текст и понятное действие. Пустой личный словарь предлагает добавить одну фразу. После 14 полных дней без сохранённой оцениваемой попытки предложить 5 минут по умолчанию; остальные варианты и старт без лимита остаются доступны. Разрешения микрофона запрашивать только при первом Record, без принуждения. Не хранить запись без явного действия пользователя.
+Loading, Ready, Empty, Answered, Saving, SaveError, Paused, Completed, AudioUnavailable, MicDenied, ContentUnavailable. Для каждого есть текст и понятное действие. Пустой личный список сообщает, что он необязателен и его можно оставить пустым. После 14 полных дней без сохранённой оцениваемой попытки предложить 5 минут по умолчанию; остальные варианты и старт без лимита остаются доступны. Разрешения микрофона запрашивать только при первом Record, без принуждения. Не хранить запись без явного действия пользователя.
 
 ## Проверка интерфейса
 

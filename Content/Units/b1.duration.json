@@ -490,6 +490,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.duration.employer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ offers training. (Мой работодатель предлагает обучение. Начните с e.)",
+      "answers": [
+        "employer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: empl…",
+      "explanation": "Employer — работодатель. My employer offers training.",
+      "vocabularyTerm": "employer",
+      "vocabularyMeaning": "работодатель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who is your ___? (Кто ваш работодатель?. Начните с e.)",
+        "hint": "Начало ответа: empl…",
+        "explanation": "Employer — работодатель. Who is your employer?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.employer"
+    },
+    {
+      "id": "b1.duration.employee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Every ___ gets a laptop. (Каждый сотрудник получает ноутбук. Начните с e.)",
+      "answers": [
+        "employee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: empl…",
+      "explanation": "Employee — сотрудник. Every employee gets a laptop.",
+      "vocabularyTerm": "employee",
+      "vocabularyMeaning": "сотрудник",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She is a new ___. (Она новый сотрудник. Начните с e.)",
+        "hint": "Начало ответа: empl…",
+        "explanation": "Employee — сотрудник. She is a new employee."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.employee"
+    },
+    {
+      "id": "b1.duration.salary",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is paid monthly. (Зарплату платят раз в месяц. Начните с s.)",
+      "answers": [
+        "salary"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sal…",
+      "explanation": "Salary — зарплата. The salary is paid monthly.",
+      "vocabularyTerm": "salary",
+      "vocabularyMeaning": "зарплата",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is the ___ fair? (Зарплата справедливая?. Начните с s.)",
+        "hint": "Начало ответа: sal…",
+        "explanation": "Salary — зарплата. Is the salary fair?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.salary"
+    },
+    {
+      "id": "b1.duration.career",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She built her ___ in nursing. (Она построила карьеру в сестринском деле. Начните с c.)",
+      "answers": [
+        "career"
+      ],
+      "options": [],
+      "hint": "Начало ответа: car…",
+      "explanation": "Career — карьера. She built her career in nursing.",
+      "vocabularyTerm": "career",
+      "vocabularyMeaning": "карьера",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to change my ___. (Я хочу сменить профессию. Начните с c.)",
+        "hint": "Начало ответа: car…",
+        "explanation": "Career — карьера. I want to change my career."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.career"
+    },
+    {
+      "id": "b1.duration.resign",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He decided to ___. (Он решил уволиться. Начните с r.)",
+      "answers": [
+        "resign"
+      ],
+      "options": [],
+      "hint": "Начало ответа: res…",
+      "explanation": "Resign — уволиться по собственному желанию. He decided to resign.",
+      "vocabularyTerm": "resign",
+      "vocabularyMeaning": "уволиться по собственному желанию",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Why did you ___? (Почему вы уволились?. Начните с r.)",
+        "hint": "Начало ответа: res…",
+        "explanation": "Resign — уволиться по собственному желанию. Why did you resign?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.resign"
+    },
+    {
+      "id": "b1.duration.full-time-job",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am looking for a ___. (Я ищу работу на полный день. Начните с f.)",
+      "answers": [
+        "full-time job"
+      ],
+      "options": [],
+      "hint": "Начало ответа: full-time…",
+      "explanation": "Full-time job — работа на полный день. I am looking for a full-time job.",
+      "vocabularyTerm": "full-time job",
+      "vocabularyMeaning": "работа на полный день",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is hard to study with a ___. (Трудно учиться при полной занятости. Начните с f.)",
+        "hint": "Начало ответа: full-time…",
+        "explanation": "Full-time job — работа на полный день. It is hard to study with a full-time job."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.full-time-job"
+    },
+    {
+      "id": "b1.duration.placement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did a ___ at a clinic. (Я проходил практику в клинике. Начните с p.)",
+      "answers": [
+        "placement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: plac…",
+      "explanation": "Placement — производственная практика. I did a placement at a clinic.",
+      "vocabularyTerm": "placement",
+      "vocabularyMeaning": "производственная практика",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ lasts six weeks. (Практика длится шесть недель. Начните с p.)",
+        "hint": "Начало ответа: plac…",
+        "explanation": "Placement — производственная практика. The placement lasts six weeks."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.placement"
+    },
+    {
+      "id": "b1.duration.probation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am still on ___. (У меня ещё испытательный срок. Начните с p.)",
+      "answers": [
+        "probation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prob…",
+      "explanation": "Probation — испытательный срок. I am still on probation.",
+      "vocabularyTerm": "probation",
+      "vocabularyMeaning": "испытательный срок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ ends in June. (Мой испытательный срок кончается в июне. Начните с p.)",
+        "hint": "Начало ответа: prob…",
+        "explanation": "Probation — испытательный срок. My probation ends in June."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.probation"
+    },
+    {
+      "id": "b1.duration.department",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ do you work in? (В каком отделе вы работаете?. Начните с d.)",
+      "answers": [
+        "department"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depa…",
+      "explanation": "Department — отдел. Which department do you work in?",
+      "vocabularyTerm": "department",
+      "vocabularyMeaning": "отдел",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The sales ___ is busy. (Отдел продаж загружен. Начните с d.)",
+        "hint": "Начало ответа: depa…",
+        "explanation": "Department — отдел. The sales department is busy."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.department.2"
+    },
+    {
+      "id": "b1.duration.job-title",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is your ___? (Как называется ваша должность?. Начните с j.)",
+      "answers": [
+        "job title"
+      ],
+      "options": [],
+      "hint": "Начало ответа: job…",
+      "explanation": "Job title — название должности. What is your job title?",
+      "vocabularyTerm": "job title",
+      "vocabularyMeaning": "название должности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add your ___ to the email. (Добавьте должность в письмо. Начните с j.)",
+        "hint": "Начало ответа: job…",
+        "explanation": "Job title — название должности. Add your job title to the email."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.job-title"
+    },
+    {
+      "id": "b1.duration.responsible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ for orders. (Я отвечаю за заказы. Начните с r.)",
+      "answers": [
+        "responsible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resp…",
+      "explanation": "Responsible — ответственный. I am responsible for orders.",
+      "vocabularyTerm": "responsible",
+      "vocabularyMeaning": "ответственный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who is ___ here? (Кто здесь отвечает?. Начните с r.)",
+        "hint": "Начало ответа: resp…",
+        "explanation": "Responsible — ответственный. Who is responsible here?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.responsible"
+    },
+    {
+      "id": "b1.duration.start-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ was 3 May. (Я вышел на работу 3 мая. Начните с s.)",
+      "answers": [
+        "start date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: start…",
+      "explanation": "Start date — дата начала работы. My start date was 3 May.",
+      "vocabularyTerm": "start date",
+      "vocabularyMeaning": "дата начала работы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Confirm your ___. (Подтвердите дату начала. Начните с s.)",
+        "hint": "Начало ответа: start…",
+        "explanation": "Start date — дата начала работы. Confirm your start date."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.start-date"
+    },
+    {
+      "id": "b1.duration.work-shifts",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Nurses often ___. (Медсёстры часто работают по сменам. Начните с w.)",
+      "answers": [
+        "work shifts"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work shifts — работать по сменам. Nurses often work shifts.",
+      "vocabularyTerm": "work shifts",
+      "vocabularyMeaning": "работать по сменам",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I do not want to ___. (Я не хочу работать по сменам. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work shifts — работать по сменам. I do not want to work shifts."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.work-shifts"
+    },
+    {
+      "id": "b1.duration.take-a-gap-year",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Some students ___. (Некоторые студенты берут год перерыва. Начните с t.)",
+      "answers": [
+        "take a gap year"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take a gap year — взять год перерыва. Some students take a gap year.",
+      "vocabularyTerm": "take a gap year",
+      "vocabularyMeaning": "взять год перерыва",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I plan to ___ next year. (Планирую сделать годовой перерыв. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take a gap year — взять год перерыва. I plan to take a gap year next year."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.take-a-gap-year"
+    },
+    {
+      "id": "b1.duration.colleagues",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ are friendly. (Мои коллеги дружелюбны. Начните с c.)",
+      "answers": [
+        "colleagues"
+      ],
+      "options": [],
+      "hint": "Начало ответа: coll…",
+      "explanation": "Colleagues — коллеги. My colleagues are friendly.",
+      "vocabularyTerm": "colleagues",
+      "vocabularyMeaning": "коллеги",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Ask your ___ for help. (Попросите коллег о помощи. Начните с c.)",
+        "hint": "Начало ответа: coll…",
+        "explanation": "Colleagues — коллеги. Ask your colleagues for help."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.colleagues"
+    },
+    {
+      "id": "b1.duration.be-promoted",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hope to ___ soon. (Надеюсь скоро получить повышение. Начните с b.)",
+      "answers": [
+        "be promoted"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be pr…",
+      "explanation": "Be promoted — получить повышение. I hope to be promoted soon.",
+      "vocabularyTerm": "be promoted",
+      "vocabularyMeaning": "получить повышение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "When will she ___? (Когда её повысят?. Начните с b.)",
+        "hint": "Начало ответа: be pr…",
+        "explanation": "Be promoted — получить повышение. When will she be promoted?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.be-promoted"
+    },
+    {
+      "id": "b1.duration.earn-a-living",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "How do you ___? (Чем вы зарабатываете на жизнь?. Начните с e.)",
+      "answers": [
+        "earn a living"
+      ],
+      "options": [],
+      "hint": "Начало ответа: earn…",
+      "explanation": "Earn a living — зарабатывать на жизнь. How do you earn a living?",
+      "vocabularyTerm": "earn a living",
+      "vocabularyMeaning": "зарабатывать на жизнь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He started to ___ as a driver. (Он начал зарабатывать водителем. Начните с e.)",
+        "hint": "Начало ответа: earn…",
+        "explanation": "Earn a living — зарабатывать на жизнь. He started to earn a living as a driver."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.earn-a-living"
+    },
+    {
+      "id": "b1.duration.duration",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ of the course? (Какова продолжительность курса?. Начните с d.)",
+      "answers": [
+        "duration"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dura…",
+      "explanation": "Duration — продолжительность. What is the duration of the course?",
+      "vocabularyTerm": "duration",
+      "vocabularyMeaning": "продолжительность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is two years. (Длительность — два года. Начните с d.)",
+        "hint": "Начало ответа: dura…",
+        "explanation": "Duration — продолжительность. The duration is two years."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.duration"
+    },
+    {
+      "id": "b1.duration.up-until",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I lived there ___ 2020. (Я жил там до 2020 года. Начните с u.)",
+      "answers": [
+        "up until"
+      ],
+      "options": [],
+      "hint": "Начало ответа: up un…",
+      "explanation": "Up until — вплоть до. I lived there up until 2020.",
+      "vocabularyTerm": "up until",
+      "vocabularyMeaning": "вплоть до",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ now, all is fine. (До сих пор всё хорошо. Начните с u.)",
+        "hint": "Начало ответа: up un…",
+        "explanation": "Up until — вплоть до. up until now, all is fine."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.up-until"
+    },
+    {
+      "id": "b1.duration.continuously",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It has rained ___ since dawn. (Дождь идёт непрерывно с рассвета. Начните с c.)",
+      "answers": [
+        "continuously"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cont…",
+      "explanation": "Continuously — непрерывно. It has rained continuously since dawn.",
+      "vocabularyTerm": "continuously",
+      "vocabularyMeaning": "непрерывно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The server ran ___. (Сервер работал без перерывов. Начните с c.)",
+        "hint": "Начало ответа: cont…",
+        "explanation": "Continuously — непрерывно. The server ran continuously."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.continuously"
     }
   ],
   "cluster": "Projects and workplace",

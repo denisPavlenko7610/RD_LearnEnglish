@@ -164,7 +164,7 @@ def check_localization(project_root=ROOT):
         for path in runtime_root.rglob('*.cs')
     }
     generated_keys = {'subject_' + theme for theme in THEME_BY_UNIT.values()}
-    settings_source = sources.get('Assets/_Project/Runtime/Core/AppSettings.cs', '')
+    settings_source = sources.get('Assets/_Project/Runtime/Core/Profiles/AppSettings.cs', '')
     for class_name in ('StudyFocus', 'AppThemes'):
         class_match = re.search(
             r'public static class ' + class_name + r'\s*\{(?P<body>.*?)\n\t\}',
@@ -184,7 +184,7 @@ def check_localization(project_root=ROOT):
         if class_name == 'StudyFocus':
             generated_keys.update('focus' + value[0].upper() + value[1:] for value in values)
         else:
-            view_source = sources.get('Assets/_Project/Runtime/UI/EverydayView.cs', '')
+            view_source = sources.get('Assets/_Project/Runtime/UI/Views/EverydayView.cs', '')
             prefix_match = re.search(r'private const string ThemeCardPrefix\s*=\s*"([^"]+)"', view_source)
             if prefix_match is not None:
                 generated_keys.update(
@@ -193,7 +193,7 @@ def check_localization(project_root=ROOT):
                     for suffix in ('Name', 'Note')
                 )
 
-    view_source = sources.get('Assets/_Project/Runtime/UI/EverydayView.cs', '')
+    view_source = sources.get('Assets/_Project/Runtime/UI/Views/EverydayView.cs', '')
     navigation_match = re.search(r'string\[\]\s+targets\s*=\s*\{([^}]+)\}', view_source)
     navigation_constants = dict(re.findall(r'private const string\s+(\w+)\s*=\s*"([^"]+)"', view_source))
     if navigation_match is not None:
@@ -801,6 +801,8 @@ def validate(curriculum=None):
             largest = max(Counter(u['theme'] for u in units).values())
             assert ladder_rows >= largest, f'Theme ladder has {ladder_rows} rows for a theme of {largest} units'
     for path in (ROOT / 'Assets/_Project').rglob('*'):
+        if any(part.startswith('.') for part in path.relative_to(ROOT).parts):
+            continue
         if path.suffix != '.meta' and not (path.is_file() and path.name.endswith('.gen.csproj')):
             assert Path(str(path) + '.meta').exists(), f'Missing meta: {path}'
     guids = []

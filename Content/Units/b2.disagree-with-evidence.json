@@ -131,13 +131,887 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.disagree-with-evidence.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I understand the deadline; ___, we only tested one case.",
+      "answers": [
+        "however"
+      ],
+      "options": [
+        "unless",
+        "so that",
+        "however",
+        "because"
+      ],
+      "hint": "Противопоставление.",
+      "explanation": "However.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.disagree-with-evidence.be-sceptical-about",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ this claim. (Я сомневаюсь в этом утверждении. Начните с b.)",
+      "answers": [
+        "be sceptical about"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be sc…",
+      "explanation": "Be sceptical about — сомневаться в. I be sceptical about this claim.",
+      "vocabularyTerm": "be sceptical about",
+      "vocabularyMeaning": "сомневаться в",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Some staff ___ the plan. (Некоторые сотрудники сомневаются в плане. Начните с b.)",
+        "hint": "Начало ответа: be sc…",
+        "explanation": "Be sceptical about — сомневаться в. Some staff be sceptical about the plan."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.be-sceptical-about"
+    },
+    {
+      "id": "b2.disagree-with-evidence.premature",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___ to decide now. (Решать сейчас преждевременно. Начните с p.)",
+      "answers": [
+        "premature"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prem…",
+      "explanation": "Premature — преждевременный. It is premature to decide now.",
+      "vocabularyTerm": "premature",
+      "vocabularyMeaning": "преждевременный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That conclusion seems ___. (Этот вывод кажется преждевременным. Начните с p.)",
+        "hint": "Начало ответа: prem…",
+        "explanation": "Premature — преждевременный. That conclusion seems premature."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.premature"
+    },
+    {
+      "id": "b2.disagree-with-evidence.rest-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The argument seems to ___ one test. (Довод, кажется, держится на одном тесте. Начните с r.)",
+      "answers": [
+        "rest on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rest…",
+      "explanation": "Rest on — основываться на. The argument seems to rest on one test.",
+      "vocabularyTerm": "rest on",
+      "vocabularyMeaning": "основываться на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "What does your view ___? (На чём основано ваше мнение?. Начните с r.)",
+        "hint": "Начало ответа: rest…",
+        "explanation": "Rest on — основываться на. What does your view rest on?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.rest-on"
+    },
+    {
+      "id": "b2.disagree-with-evidence.challenge-an-assumption",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I would like to ___. (Хочу поставить под сомнение одно допущение. Начните с c.)",
+      "answers": [
+        "challenge an assumption"
+      ],
+      "options": [],
+      "hint": "Начало ответа: challenge…",
+      "explanation": "Challenge an assumption — поставить под сомнение допущение. I would like to challenge an assumption.",
+      "vocabularyTerm": "challenge an assumption",
+      "vocabularyMeaning": "поставить под сомнение допущение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is fine to ___. (Подвергать допущения сомнению нормально. Начните с c.)",
+        "hint": "Начало ответа: challenge…",
+        "explanation": "Challenge an assumption — поставить под сомнение допущение. It is fine to challenge an assumption."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.challenge-an-assumption"
+    },
+    {
+      "id": "b2.disagree-with-evidence.counterexample",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Here is one ___. (Вот один контрпример. Начните с c.)",
+      "answers": [
+        "counterexample"
+      ],
+      "options": [],
+      "hint": "Начало ответа: coun…",
+      "explanation": "Counterexample — контрпример. Here is one counterexample.",
+      "vocabularyTerm": "counterexample",
+      "vocabularyMeaning": "контрпример",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A single ___ changes the picture. (Один контрпример меняет картину. Начните с c.)",
+        "hint": "Начало ответа: coun…",
+        "explanation": "Counterexample — контрпример. A single counterexample changes the picture."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.counterexample"
+    },
+    {
+      "id": "b2.disagree-with-evidence.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Отсутствие проверки — не доказательство».",
+      "answers": [
+        "No testing does not mean an error."
+      ],
+      "options": [],
+      "hint": "Начните с No testing.",
+      "explanation": "Проверка отделена от вывода.",
+      "tokens": [
+        "No",
+        "testing",
+        "does",
+        "not",
+        "mean",
+        "an",
+        "error."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.disagree-with-evidence.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The lack of reports does not ___ that there is no fault.",
+      "answers": [
+        "mean"
+      ],
+      "options": [
+        "means",
+        "meaning",
+        "meant",
+        "mean"
+      ],
+      "hint": "После does not — начальная форма.",
+      "explanation": "Does not mean.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.disagree-with-evidence.with-the-greatest-respect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, the data does not show that. (При всём уважении, данные этого не показывают. Начните с w.)",
+      "answers": [
+        "with the greatest respect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: with…",
+      "explanation": "With the greatest respect — при всём уважении (формально). with the greatest respect, the data does not show that.",
+      "vocabularyTerm": "with the greatest respect",
+      "vocabularyMeaning": "при всём уважении (формально)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, I disagree. (При всём уважении, не согласен. Начните с w.)",
+        "hint": "Начало ответа: with…",
+        "explanation": "With the greatest respect — при всём уважении (формально). with the greatest respect, I disagree."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.with-the-greatest-respect"
+    },
+    {
+      "id": "b2.disagree-with-evidence.limited",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The evidence is ___. (Данные ограниченны. Начните с l.)",
+      "answers": [
+        "limited"
+      ],
+      "options": [],
+      "hint": "Начало ответа: limi…",
+      "explanation": "Limited — ограниченный. The evidence is limited.",
+      "vocabularyTerm": "limited",
+      "vocabularyMeaning": "ограниченный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We have only ___ results. (Результатов у нас немного. Начните с l.)",
+        "hint": "Начало ответа: limi…",
+        "explanation": "Limited — ограниченный. We have only limited results."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.limited"
+    },
+    {
+      "id": "b2.disagree-with-evidence.a-fair-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is ___. (Это справедливо. Начните с a.)",
+      "answers": [
+        "a fair point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a fa…",
+      "explanation": "A fair point — справедливое замечание. That is a fair point.",
+      "vocabularyTerm": "a fair point",
+      "vocabularyMeaning": "справедливое замечание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You make ___. (Вы высказали справедливый довод. Начните с a.)",
+        "hint": "Начало ответа: a fa…",
+        "explanation": "A fair point — справедливое замечание. You make a fair point."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.a-fair-point"
+    },
+    {
+      "id": "b2.disagree-with-evidence.take-issue-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ that figure. (Я не согласен с этой цифрой. Начните с t.)",
+      "answers": [
+        "take issue with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take issue with — не согласиться с. I take issue with that figure.",
+      "vocabularyTerm": "take issue with",
+      "vocabularyMeaning": "не согласиться с",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Some may ___ the timing. (Кто-то может не согласиться со сроками. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take issue with — не согласиться с. Some may take issue with the timing."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.take-issue-with"
+    },
+    {
+      "id": "b2.disagree-with-evidence.pilot-study",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ could answer this. (Пробное исследование ответило бы на это. Начните с p.)",
+      "answers": [
+        "pilot study"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pilot…",
+      "explanation": "Pilot study — пробное исследование. A pilot study could answer this.",
+      "vocabularyTerm": "pilot study",
+      "vocabularyMeaning": "пробное исследование",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ran a ___. (Мы провели пробное исследование. Начните с p.)",
+        "hint": "Начало ответа: pilot…",
+        "explanation": "Pilot study — пробное исследование. We ran a pilot study."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.pilot-study"
+    },
+    {
+      "id": "b2.disagree-with-evidence.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I am not agree that the evidence is enough. Исправьте фразу.",
+      "answers": [
+        "I do not agree that the evidence is enough",
+        "I don’t agree that the evidence is enough"
+      ],
+      "options": [],
+      "hint": "Agree — глагол.",
+      "explanation": "Do not agree.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.disagree-with-evidence.13",
+      "prompt": "Переведите на английский",
+      "context": "Данных пока недостаточно для вывода.",
+      "answers": [
+        "There is not enough evidence to reach a conclusion yet",
+        "There isn’t enough evidence to reach a conclusion yet",
+        "There is not enough data to reach a conclusion yet",
+        "There isn’t enough data to reach a conclusion yet",
+        "There is not enough evidence yet to draw a conclusion",
+        "There isn’t enough evidence yet to draw a conclusion"
+      ],
+      "options": [],
+      "hint": "Not enough … to.",
+      "explanation": "There is not enough evidence to reach a conclusion yet.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.disagree-with-evidence.not-the-same-as",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "No report is ___ no problem. (Отсутствие отчётов — не то же, что отсутствие проблемы. Начните с n.)",
+      "answers": [
+        "not the same as"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not the same as — не то же самое, что. No report is not the same as no problem.",
+      "vocabularyTerm": "not the same as",
+      "vocabularyMeaning": "не то же самое, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A guess is ___ a fact. (Догадка — не то же, что факт. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not the same as — не то же самое, что. A guess is not the same as a fact."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.not-the-same-as"
+    },
+    {
+      "id": "b2.disagree-with-evidence.grounds-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "These are not ___ a change. (Это не основания для изменения. Начните с g.)",
+      "answers": [
+        "grounds for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: grounds…",
+      "explanation": "Grounds for — основания для. These are not grounds for a change.",
+      "vocabularyTerm": "grounds for",
+      "vocabularyMeaning": "основания для",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there ___ concern? (Есть ли основания для тревоги?. Начните с g.)",
+        "hint": "Начало ответа: grounds…",
+        "explanation": "Grounds for — основания для. Is there grounds for concern?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.grounds-for"
+    },
+    {
+      "id": "b2.disagree-with-evidence.substantiate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ that claim? (Можете подтвердить это данными?. Начните с s.)",
+      "answers": [
+        "substantiate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: subs…",
+      "explanation": "Substantiate — обосновать (данными). Can you substantiate that claim?",
+      "vocabularyTerm": "substantiate",
+      "vocabularyMeaning": "обосновать (данными)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The report will ___ our view. (Отчёт подтвердит нашу позицию. Начните с s.)",
+        "hint": "Начало ответа: subs…",
+        "explanation": "Substantiate — обосновать (данными). The report will substantiate our view."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.substantiate.2"
+    },
+    {
+      "id": "b2.disagree-with-evidence.acknowledge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ the deadline is tight. (Признаю, срок поджимает. Начните с a.)",
+      "answers": [
+        "acknowledge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ackn…",
+      "explanation": "Acknowledge — признать. I acknowledge the deadline is tight.",
+      "vocabularyTerm": "acknowledge",
+      "vocabularyMeaning": "признать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the other view. (Признайте и другую точку зрения. Начните с a.)",
+        "hint": "Начало ответа: ackn…",
+        "explanation": "Acknowledge — признать. Please acknowledge the other view."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.acknowledge"
+    },
+    {
+      "id": "b2.disagree-with-evidence.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Comment: I see why the new layout looks faster. However, only three people tested it, so we do not know if it works for everyone.\n\nHow many people tested it? Answer with a number or a word.",
+      "answers": [
+        "three",
+        "3"
+      ],
+      "options": [],
+      "hint": "Найдите tested.",
+      "explanation": "Three people tested it.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.disagree-with-evidence.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега предлагает убрать проверку, потому что за неделю не было ошибок. Напишите 2–3 предложения вежливого несогласия. Рубрика: признайте мысль, назовите ограничение данных и предложите тест.",
+      "answers": [
+        "I see why that looks tempting; however, one week of data is limited. Could we run a short pilot before we remove the check?"
+      ],
+      "options": [],
+      "hint": "Начните с I see why…",
+      "explanation": "Признание, ограничение, проверяемый шаг.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.disagree-with-evidence.overstate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the risk. (Не преувеличивайте риск. Начните с o.)",
+      "answers": [
+        "overstate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overstate — преувеличивать. Do not overstate the risk.",
+      "vocabularyTerm": "overstate",
+      "vocabularyMeaning": "преувеличивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I think they ___ it. (Думаю, они преувеличивают. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overstate — преувеличивать. I think they overstate it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.overstate"
+    },
+    {
+      "id": "b2.disagree-with-evidence.understate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They ___ the cost. (Они преуменьшают расходы. Начните с u.)",
+      "answers": [
+        "understate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unde…",
+      "explanation": "Understate — преуменьшать. They understate the cost.",
+      "vocabularyTerm": "understate",
+      "vocabularyMeaning": "преуменьшать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ it. (Не преуменьшайте. Начните с u.)",
+        "hint": "Начало ответа: unde…",
+        "explanation": "Understate — преуменьшать. Do not understate it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.understate"
+    },
+    {
+      "id": "b2.disagree-with-evidence.misleading",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The chart is ___. (График вводит в заблуждение. Начните с m.)",
+      "answers": [
+        "misleading"
+      ],
+      "options": [],
+      "hint": "Начало ответа: misl…",
+      "explanation": "Misleading — вводящий в заблуждение. The chart is misleading.",
+      "vocabularyTerm": "misleading",
+      "vocabularyMeaning": "вводящий в заблуждение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "That is ___. (Это вводит в заблуждение. Начните с m.)",
+        "hint": "Начало ответа: misl…",
+        "explanation": "Misleading — вводящий в заблуждение. That is misleading."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.misleading"
+    },
+    {
+      "id": "b2.disagree-with-evidence.selective",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The data is ___. (Данные подобраны выборочно. Начните с s.)",
+      "answers": [
+        "selective"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sele…",
+      "explanation": "Selective — избирательный. The data is selective.",
+      "vocabularyTerm": "selective",
+      "vocabularyMeaning": "избирательный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ reading. (Избирательное прочтение. Начните с s.)",
+        "hint": "Начало ответа: sele…",
+        "explanation": "Selective — избирательный. A selective reading."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.selective"
+    },
+    {
+      "id": "b2.disagree-with-evidence.reliable-source",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Cite a ___. (Ссылайтесь на надёжный источник. Начните с r.)",
+      "answers": [
+        "reliable source"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reliable…",
+      "explanation": "Reliable source — надёжный источник. Cite a reliable source.",
+      "vocabularyTerm": "reliable source",
+      "vocabularyMeaning": "надёжный источник",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it a ___? (Это надёжный источник?. Начните с r.)",
+        "hint": "Начало ответа: reliable…",
+        "explanation": "Reliable source — надёжный источник. Is it a reliable source?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.reliable-source"
+    },
+    {
+      "id": "b2.disagree-with-evidence.cite",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the study. (Сошлитесь на исследование. Начните с c.)",
+      "answers": [
+        "cite"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ci…",
+      "explanation": "Cite — ссылаться на. Please cite the study.",
+      "vocabularyTerm": "cite",
+      "vocabularyMeaning": "ссылаться на",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who did you ___? (На кого вы сослались?. Начните с c.)",
+        "hint": "Начало ответа: ci…",
+        "explanation": "Cite — ссылаться на. Who did you cite?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.cite"
+    },
+    {
+      "id": "b2.disagree-with-evidence.disprove",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One case can ___ it. (Один случай может это опровергнуть. Начните с d.)",
+      "answers": [
+        "disprove"
+      ],
+      "options": [],
+      "hint": "Начало ответа: disp…",
+      "explanation": "Disprove — опровергнуть. One case can disprove it.",
+      "vocabularyTerm": "disprove",
+      "vocabularyMeaning": "опровергнуть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ the claim? (Можете опровергнуть?. Начните с d.)",
+        "hint": "Начало ответа: disp…",
+        "explanation": "Disprove — опровергнуть. Can you disprove the claim?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.disprove"
+    },
+    {
+      "id": "b2.disagree-with-evidence.it-does-not-follow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ that it is broken. (Из этого не следует, что сломано. Начните с i.)",
+      "answers": [
+        "it does not follow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: it do…",
+      "explanation": "It does not follow — из этого не следует. it does not follow that it is broken.",
+      "vocabularyTerm": "it does not follow",
+      "vocabularyMeaning": "из этого не следует",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ that we should stop. (Не значит, что пора остановиться. Начните с i.)",
+        "hint": "Начало ответа: it do…",
+        "explanation": "It does not follow — из этого не следует. it does not follow that we should stop."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.it-does-not-follow"
+    },
+    {
+      "id": "b2.disagree-with-evidence.on-what-basis",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ do you say that? (На чём вы основываетесь?. Начните с o.)",
+      "answers": [
+        "on what basis"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on wh…",
+      "explanation": "On what basis — на каком основании. on what basis do you say that?",
+      "vocabularyTerm": "on what basis",
+      "vocabularyMeaning": "на каком основании",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ was it chosen? (По какому принципу это выбрано?. Начните с o.)",
+        "hint": "Начало ответа: on wh…",
+        "explanation": "On what basis — на каком основании. on what basis was it chosen?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.on-what-basis"
+    },
+    {
+      "id": "b2.disagree-with-evidence.not-necessarily-so",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___. (Не обязательно. Начните с n.)",
+      "answers": [
+        "not necessarily so"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not necessarily so — не обязательно так. not necessarily so.",
+      "vocabularyTerm": "not necessarily so",
+      "vocabularyMeaning": "не обязательно так",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That is ___. (Это не обязательно так. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not necessarily so — не обязательно так. That is not necessarily so."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.not-necessarily-so"
+    },
+    {
+      "id": "b2.disagree-with-evidence.see-the-flaw",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___. (Я вижу изъян. Начните с s.)",
+      "answers": [
+        "see the flaw"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see…",
+      "explanation": "See the flaw — заметить изъян. I see the flaw.",
+      "vocabularyTerm": "see the flaw",
+      "vocabularyMeaning": "заметить изъян",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___? (Видите слабое место?. Начните с s.)",
+        "hint": "Начало ответа: see…",
+        "explanation": "See the flaw — заметить изъян. Do you see the flaw?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.see-the-flaw"
+    },
+    {
+      "id": "b2.disagree-with-evidence.hold-up-to-scrutiny",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The claim may not ___. (Утверждение может не выдержать проверку. Начните с h.)",
+      "answers": [
+        "hold up to scrutiny"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hold…",
+      "explanation": "Hold up to scrutiny — выдерживать проверку. The claim may not hold up to scrutiny.",
+      "vocabularyTerm": "hold up to scrutiny",
+      "vocabularyMeaning": "выдерживать проверку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Will it ___? (Выдержит проверку?. Начните с h.)",
+        "hint": "Начало ответа: hold…",
+        "explanation": "Hold up to scrutiny — выдерживать проверку. Will it hold up to scrutiny?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.hold-up-to-scrutiny"
+    },
+    {
+      "id": "b2.disagree-with-evidence.generalise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ from one case. (Не обобщайте по одному случаю. Начните с g.)",
+      "answers": [
+        "generalise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: gene…",
+      "explanation": "Generalise — обобщать. Do not generalise from one case.",
+      "vocabularyTerm": "generalise",
+      "vocabularyMeaning": "обобщать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We tend to ___. (Мы склонны обобщать. Начните с g.)",
+        "hint": "Начало ответа: gene…",
+        "explanation": "Generalise — обобщать. We tend to generalise."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.generalise"
+    },
+    {
+      "id": "b2.disagree-with-evidence.exception",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is an ___. (Это исключение. Начните с e.)",
+      "answers": [
+        "exception"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exce…",
+      "explanation": "Exception — исключение. That is an exception.",
+      "vocabularyTerm": "exception",
+      "vocabularyMeaning": "исключение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "There is one ___. (Есть одно исключение. Начните с e.)",
+        "hint": "Начало ответа: exce…",
+        "explanation": "Exception — исключение. There is one exception."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.exception"
+    },
+    {
+      "id": "b2.disagree-with-evidence.valid-comparison",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is that a ___? (Это корректное сравнение?. Начните с v.)",
+      "answers": [
+        "valid comparison"
+      ],
+      "options": [],
+      "hint": "Начало ответа: valid…",
+      "explanation": "Valid comparison — корректное сравнение. Is that a valid comparison?",
+      "vocabularyTerm": "valid comparison",
+      "vocabularyMeaning": "корректное сравнение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is not a ___. (Это некорректное сравнение. Начните с v.)",
+        "hint": "Начало ответа: valid…",
+        "explanation": "Valid comparison — корректное сравнение. It is not a valid comparison."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.valid-comparison"
+    },
+    {
+      "id": "b2.disagree-with-evidence.concrete-example",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Give a ___. (Приведите конкретный пример. Начните с c.)",
+      "answers": [
+        "concrete example"
+      ],
+      "options": [],
+      "hint": "Начало ответа: concrete…",
+      "explanation": "Concrete example — конкретный пример. Give a concrete example.",
+      "vocabularyTerm": "concrete example",
+      "vocabularyMeaning": "конкретный пример",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I need a ___. (Нужен конкретный пример. Начните с c.)",
+        "hint": "Начало ответа: concrete…",
+        "explanation": "Concrete example — конкретный пример. I need a concrete example."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.concrete-example"
+    },
+    {
+      "id": "b2.disagree-with-evidence.keep-an-open-mind",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Давайте оставаться открытыми. Начните с k.)",
+      "answers": [
+        "keep an open mind"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep an open mind — оставаться открытым. Let us keep an open mind.",
+      "vocabularyTerm": "keep an open mind",
+      "vocabularyMeaning": "оставаться открытым",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Try to ___. (Не спешите с выводами. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep an open mind — оставаться открытым. Try to keep an open mind."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-an-open-mind"
+    },
+    {
+      "id": "b2.disagree-with-evidence.reconsider",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Would you ___? (Не пересмотрите?. Начните с r.)",
+      "answers": [
+        "reconsider"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reco…",
+      "explanation": "Reconsider — пересмотреть. Would you reconsider?",
+      "vocabularyTerm": "reconsider",
+      "vocabularyMeaning": "пересмотреть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We may ___. (Можем пересмотреть. Начните с r.)",
+        "hint": "Начало ответа: reco…",
+        "explanation": "Reconsider — пересмотреть. We may reconsider."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.reconsider"
+    },
+    {
+      "id": "b2.disagree-with-evidence.persuaded",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am not ___. (Я не убеждён. Начните с p.)",
+      "answers": [
+        "persuaded"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pers…",
+      "explanation": "Persuaded — убеждённый. I am not persuaded.",
+      "vocabularyTerm": "persuaded",
+      "vocabularyMeaning": "убеждённый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Are you ___? (Вас убедили?. Начните с p.)",
+        "hint": "Начало ответа: pers…",
+        "explanation": "Persuaded — убеждённый. Are you persuaded?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.persuaded"
+    },
+    {
+      "id": "b2.disagree-with-evidence.stand-corrected",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___. (Признаю, что ошибся. Начните с s.)",
+      "answers": [
+        "stand corrected"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stand…",
+      "explanation": "Stand corrected — признать, что был неправ. I stand corrected.",
+      "vocabularyTerm": "stand corrected",
+      "vocabularyMeaning": "признать, что был неправ",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "If so, I ___. (Если так, я был неправ. Начните с s.)",
+        "hint": "Начало ответа: stand…",
+        "explanation": "Stand corrected — признать, что был неправ. If so, I stand corrected."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.stand-corrected"
     }
   ],
   "descriptors": [],
   "modelPhrase": "I understand the deadline; we have only tested it internally.",
   "theme": "work",
   "canDo": [
-    "вежливо выразить несогласие, сославшись на ограниченные данные и предложив проверяемый следующий шаг."
+    "вежливо выразить несогласие, сославшись на ограниченные данные и предложив проверяемый следующий шаг.",
+    "Вспоминать и применять выражения: be sceptical about, premature, rest on.",
+    "Вспоминать и применять выражения: with the greatest respect, limited, a fair point.",
+    "Вспоминать и применять выражения: not the same as, grounds for, substantiate.",
+    "Вспоминать и применять выражения: overstate, understate, misleading.",
+    "Вспоминать и применять выражения: it does not follow, on what basis, not necessarily so.",
+    "Вспоминать и применять выражения: valid comparison, concrete example, keep an open mind."
   ],
   "status": "reviewed"
 }

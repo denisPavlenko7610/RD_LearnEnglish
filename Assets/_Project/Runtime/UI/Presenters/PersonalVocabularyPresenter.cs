@@ -122,7 +122,6 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.personalDeleteConfirmation, false);
 			_view.L(EverydayUi.personalVocabularyStatus).text = string.Empty;
 			RenderPersonalVocabulary();
-			_view.NavigationPresenter.SetMainNavigationSelection(EverydayView.MainNavWords);
 		}
 
 		internal void OpenPersonalEntryFromVocabulary(VocabularyPresenter.VocabularyRow row) =>

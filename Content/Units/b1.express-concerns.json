@@ -131,13 +131,890 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.express-concerns.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am concerned ___ there may not be enough seats.",
+      "answers": [
+        "that"
+      ],
+      "options": [
+        "about that",
+        "of",
+        "that",
+        "what"
+      ],
+      "hint": "Concerned + придаточное.",
+      "explanation": "I am concerned that…",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.express-concerns.worried-about",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ the weather. (Меня беспокоит погода. Начните с w.)",
+      "answers": [
+        "worried about"
+      ],
+      "options": [],
+      "hint": "Начало ответа: worried…",
+      "explanation": "Worried about — обеспокоенный, переживающий из-за. I am worried about the weather.",
+      "vocabularyTerm": "worried about",
+      "vocabularyMeaning": "обеспокоенный, переживающий из-за",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ the deadline? (Вы переживаете из-за срока?. Начните с w.)",
+        "hint": "Начало ответа: worried…",
+        "explanation": "Worried about — обеспокоенный, переживающий из-за. Are you worried about the deadline?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.worried-about"
+    },
+    {
+      "id": "b1.express-concerns.hesitant",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ to book before we know the number. (Я не уверен, что стоит бронировать, пока не знаем число. Начните с h.)",
+      "answers": [
+        "hesitant"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hesi…",
+      "explanation": "Hesitant — сомневающийся, нерешительный. I am hesitant to book before we know the number.",
+      "vocabularyTerm": "hesitant",
+      "vocabularyMeaning": "сомневающийся, нерешительный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She sounded ___. (В её голосе слышалось сомнение. Начните с h.)",
+        "hint": "Начало ответа: hesi…",
+        "explanation": "Hesitant — сомневающийся, нерешительный. She sounded hesitant."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.hesitant"
+    },
+    {
+      "id": "b1.express-concerns.drawback-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The main ___ this plan is cost. (Главный минус этого плана — стоимость. Начните с d.)",
+      "answers": [
+        "drawback of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: drawback…",
+      "explanation": "Drawback of — минус чего-либо. The main drawback of this plan is cost.",
+      "vocabularyTerm": "drawback of",
+      "vocabularyMeaning": "минус чего-либо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there a ___ waiting? (Есть ли минус в ожидании?. Начните с d.)",
+        "hint": "Начало ответа: drawback…",
+        "explanation": "Drawback of — минус чего-либо. Is there a drawback of waiting?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.drawback-of"
+    },
+    {
+      "id": "b1.express-concerns.take-into-account",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should ___ the traffic. (Нужно учитывать пробки. Начните с t.)",
+      "answers": [
+        "take into account"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take into account — учитывать. We should take into account the traffic.",
+      "vocabularyTerm": "take into account",
+      "vocabularyMeaning": "учитывать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___ the holiday? (Вы учли праздник?. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take into account — учитывать. Did you take into account the holiday?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.take-into-account.2"
+    },
+    {
+      "id": "b1.express-concerns.run-out-of-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We might ___ before the event. (Мы можем не успеть до мероприятия. Начните с r.)",
+      "answers": [
+        "run out of time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run…",
+      "explanation": "Run out of time — не успеть, когда время кончается. We might run out of time before the event.",
+      "vocabularyTerm": "run out of time",
+      "vocabularyMeaning": "не успеть, когда время кончается",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ on the first task. (Не тратьте всё время на первую задачу. Начните с r.)",
+        "hint": "Начало ответа: run…",
+        "explanation": "Run out of time — не успеть, когда время кончается. Do not run out of time on the first task."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.run-out-of-time"
+    },
+    {
+      "id": "b1.express-concerns.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Можем проверить, подойдёт ли комната?»",
+      "answers": [
+        "Could we check whether the room is suitable?"
+      ],
+      "options": [],
+      "hint": "Начните с Could we check.",
+      "explanation": "Check whether — проверить, ли…",
+      "tokens": [
+        "Could",
+        "we",
+        "check",
+        "whether",
+        "the",
+        "room",
+        "is",
+        "suitable?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.express-concerns.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There may not be ___ time.",
+      "answers": [
+        "enough"
+      ],
+      "options": [
+        "too",
+        "many",
+        "few",
+        "enough"
+      ],
+      "hint": "Время неисчисляемое, «достаточно».",
+      "explanation": "Enough time — достаточно времени.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.express-concerns.concern",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My main ___ is safety. (Моё главное опасение — безопасность. Начните с c.)",
+      "answers": [
+        "concern"
+      ],
+      "options": [],
+      "hint": "Начало ответа: conc…",
+      "explanation": "Concern — опасение; касаться. My main concern is safety.",
+      "vocabularyTerm": "concern",
+      "vocabularyMeaning": "опасение; касаться",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Thank you for raising this ___. (Спасибо, что подняли этот вопрос. Начните с c.)",
+        "hint": "Начало ответа: conc…",
+        "explanation": "Concern — опасение; касаться. Thank you for raising this concern."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.concern"
+    },
+    {
+      "id": "b1.express-concerns.potential-problem",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I see one ___. (Я вижу одну возможную проблему. Начните с p.)",
+      "answers": [
+        "potential problem"
+      ],
+      "options": [],
+      "hint": "Начало ответа: potential…",
+      "explanation": "Potential problem — возможная проблема. I see one potential problem.",
+      "vocabularyTerm": "potential problem",
+      "vocabularyMeaning": "возможная проблема",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there a ___ with the venue? (Есть ли возможная проблема с площадкой?. Начните с p.)",
+        "hint": "Начало ответа: potential…",
+        "explanation": "Potential problem — возможная проблема. Is there a potential problem with the venue?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.potential-problem"
+    },
+    {
+      "id": "b1.express-concerns.just-in-case",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Bring an extra chair, ___. (Возьмите запасной стул на всякий случай. Начните с j.)",
+      "answers": [
+        "just in case"
+      ],
+      "options": [],
+      "hint": "Начало ответа: just…",
+      "explanation": "Just in case — на всякий случай. Bring an extra chair, just in case.",
+      "vocabularyTerm": "just in case",
+      "vocabularyMeaning": "на всякий случай",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Keep a copy ___. (Сохраните копию на всякий случай. Начните с j.)",
+        "hint": "Начало ответа: just…",
+        "explanation": "Just in case — на всякий случай. Keep a copy just in case."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.just-in-case.2"
+    },
+    {
+      "id": "b1.express-concerns.uncertain",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The number of guests is ___. (Число гостей пока неясно. Начните с u.)",
+      "answers": [
+        "uncertain"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unce…",
+      "explanation": "Uncertain — неуверенный, неясный. The number of guests is uncertain.",
+      "vocabularyTerm": "uncertain",
+      "vocabularyMeaning": "неуверенный, неясный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We are ___ about the price. (Мы не уверены насчёт цены. Начните с u.)",
+        "hint": "Начало ответа: unce…",
+        "explanation": "Uncertain — неуверенный, неясный. We are uncertain about the price."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.uncertain"
+    },
+    {
+      "id": "b1.express-concerns.confirm-the-facts",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ first. (Давайте сначала проверим факты. Начните с c.)",
+      "answers": [
+        "confirm the facts"
+      ],
+      "options": [],
+      "hint": "Начало ответа: confirm…",
+      "explanation": "Confirm the facts — проверить факты. Let us confirm the facts first.",
+      "vocabularyTerm": "confirm the facts",
+      "vocabularyMeaning": "проверить факты",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need to ___ before deciding. (Перед решением нужно проверить факты. Начните с c.)",
+        "hint": "Начало ответа: confirm…",
+        "explanation": "Confirm the facts — проверить факты. We need to confirm the facts before deciding."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.confirm-the-facts"
+    },
+    {
+      "id": "b1.express-concerns.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I concern that it may rain. Исправьте фразу.",
+      "answers": [
+        "I am concerned that it may rain",
+        "I’m concerned that it may rain"
+      ],
+      "options": [],
+      "hint": "Нужно be concerned.",
+      "explanation": "Be concerned that — тревожиться, что.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.express-concerns.13",
+      "prompt": "Переведите на английский",
+      "context": "Меня беспокоит, что автобус может опоздать.",
+      "answers": [
+        "I am concerned that the bus may be late",
+        "I’m concerned that the bus may be late",
+        "I am worried that the bus may be late",
+        "I’m worried that the bus may be late",
+        "I am concerned that the bus might be late",
+        "I’m concerned that the bus might be late",
+        "I am worried that the bus might be late",
+        "I’m worried that the bus might be late"
+      ],
+      "options": [],
+      "hint": "Concerned that + may.",
+      "explanation": "I am concerned that the bus may be late.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.express-concerns.delay-the-decision",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We could ___ until Monday. (Мы могли бы отложить решение до понедельника. Начните с d.)",
+      "answers": [
+        "delay the decision"
+      ],
+      "options": [],
+      "hint": "Начало ответа: delay…",
+      "explanation": "Delay the decision — отложить решение. We could delay the decision until Monday.",
+      "vocabularyTerm": "delay the decision",
+      "vocabularyMeaning": "отложить решение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I do not want to ___. (Я не хочу откладывать решение. Начните с d.)",
+        "hint": "Начало ответа: delay…",
+        "explanation": "Delay the decision — отложить решение. I do not want to delay the decision."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.delay-the-decision"
+    },
+    {
+      "id": "b1.express-concerns.reassuring",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your answer is very ___. (Ваш ответ очень обнадёживает. Начните с r.)",
+      "answers": [
+        "reassuring"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reas…",
+      "explanation": "Reassuring — обнадёживающий. Your answer is very reassuring.",
+      "vocabularyTerm": "reassuring",
+      "vocabularyMeaning": "обнадёживающий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The test gave a ___ result. (Проверка дала обнадёживающий результат. Начните с r.)",
+        "hint": "Начало ответа: reas…",
+        "explanation": "Reassuring — обнадёживающий. The test gave a reassuring result."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.reassuring"
+    },
+    {
+      "id": "b1.express-concerns.be-aware-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the new rules. (Учитывайте, пожалуйста, новые правила. Начните с b.)",
+      "answers": [
+        "be aware of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be aw…",
+      "explanation": "Be aware of — знать о, учитывать. Please be aware of the new rules.",
+      "vocabularyTerm": "be aware of",
+      "vocabularyMeaning": "знать о, учитывать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Were you ___ this? (Вы об этом знали?. Начните с b.)",
+        "hint": "Начало ответа: be aw…",
+        "explanation": "Be aware of — знать о, учитывать. Were you be aware of this?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.be-aware-of"
+    },
+    {
+      "id": "b1.express-concerns.raise-a-concern",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ about the budget. (Хочу высказать опасение по поводу бюджета. Начните с r.)",
+      "answers": [
+        "raise a concern"
+      ],
+      "options": [],
+      "hint": "Начало ответа: raise…",
+      "explanation": "Raise a concern — высказать опасение. I want to raise a concern about the budget.",
+      "vocabularyTerm": "raise a concern",
+      "vocabularyMeaning": "высказать опасение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Feel free to ___ at any time. (Высказывайте опасения в любое время. Начните с r.)",
+        "hint": "Начало ответа: raise…",
+        "explanation": "Raise a concern — высказать опасение. Feel free to raise a concern at any time."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.raise-a-concern"
+    },
+    {
+      "id": "b1.express-concerns.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Note: The venue holds 40 people, and 46 have replied. I suggest we check whether the second room is free before we send the final message.\n\nHow many people have replied? Answer with a number.",
+      "answers": [
+        "46",
+        "forty-six"
+      ],
+      "options": [],
+      "hint": "Найдите have replied.",
+      "explanation": "46 have replied.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.express-concerns.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Группа хочет провести пикник в открытом парке. Напишите 2–3 предложения с тактичным опасением. Рубрика: назовите возможный риск и предложите проверку, не выдавая его за факт.",
+      "answers": [
+        "I am concerned that it may rain on Sunday. Could we check whether there is a covered area nearby?"
+      ],
+      "options": [],
+      "hint": "Начните с I am concerned that…",
+      "explanation": "May отмечает возможность; вопрос предлагает проверку.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.express-concerns.afraid-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ it is too late. (Боюсь, что уже поздно. Начните с a.)",
+      "answers": [
+        "afraid that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: afraid…",
+      "explanation": "Afraid that — боюсь, что. I am afraid that it is too late.",
+      "vocabularyTerm": "afraid that",
+      "vocabularyMeaning": "боюсь, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We are ___ costs will rise. (Боимся, расходы вырастут. Начните с a.)",
+        "hint": "Начало ответа: afraid…",
+        "explanation": "Afraid that — боюсь, что. We are afraid that costs will rise."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.afraid-that"
+    },
+    {
+      "id": "b1.express-concerns.anxious-about",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ the exam. (Я волнуюсь из-за экзамена. Начните с a.)",
+      "answers": [
+        "anxious about"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anxious…",
+      "explanation": "Anxious about — тревожиться о. I am anxious about the exam.",
+      "vocabularyTerm": "anxious about",
+      "vocabularyMeaning": "тревожиться о",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ the move? (Вы переживаете из-за переезда?. Начните с a.)",
+        "hint": "Начало ответа: anxious…",
+        "explanation": "Anxious about — тревожиться о. Are you anxious about the move?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.anxious-about"
+    },
+    {
+      "id": "b1.express-concerns.a-bit-risky",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This seems ___. (Это кажется немного рискованным. Начните с a.)",
+      "answers": [
+        "a bit risky"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a bi…",
+      "explanation": "A bit risky — немного рискованно. This seems a bit risky.",
+      "vocabularyTerm": "a bit risky",
+      "vocabularyMeaning": "немного рискованно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it ___? (Это не рискованно?. Начните с a.)",
+        "hint": "Начало ответа: a bi…",
+        "explanation": "A bit risky — немного рискованно. Is it a bit risky?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.a-bit-risky"
+    },
+    {
+      "id": "b1.express-concerns.downside",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is the price. (Минус — это цена. Начните с d.)",
+      "answers": [
+        "downside"
+      ],
+      "options": [],
+      "hint": "Начало ответа: down…",
+      "explanation": "Downside — минус. The downside is the price.",
+      "vocabularyTerm": "downside",
+      "vocabularyMeaning": "минус",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Every option has a ___. (У любого варианта есть минус. Начните с d.)",
+        "hint": "Начало ответа: down…",
+        "explanation": "Downside — минус. Every option has a downside."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.downside"
+    },
+    {
+      "id": "b1.express-concerns.obstacle",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Money is the main ___. (Главное препятствие — деньги. Начните с o.)",
+      "answers": [
+        "obstacle"
+      ],
+      "options": [],
+      "hint": "Начало ответа: obst…",
+      "explanation": "Obstacle — препятствие. Money is the main obstacle.",
+      "vocabularyTerm": "obstacle",
+      "vocabularyMeaning": "препятствие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We hit an ___. (Мы столкнулись с препятствием. Начните с o.)",
+        "hint": "Начало ответа: obst…",
+        "explanation": "Obstacle — препятствие. We hit an obstacle."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.obstacle"
+    },
+    {
+      "id": "b1.express-concerns.what-if",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ it rains? (А если пойдёт дождь?. Начните с w.)",
+      "answers": [
+        "what if"
+      ],
+      "options": [],
+      "hint": "Начало ответа: what…",
+      "explanation": "What if — а что если. what if it rains?",
+      "vocabularyTerm": "what if",
+      "vocabularyMeaning": "а что если",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ the file is lost? (А что, если файл пропадёт?. Начните с w.)",
+        "hint": "Начало ответа: what…",
+        "explanation": "What if — а что если. what if the file is lost?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.what-if"
+    },
+    {
+      "id": "b1.express-concerns.go-wrong",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What could ___? (Что может пойти не так?. Начните с g.)",
+      "answers": [
+        "go wrong"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go wr…",
+      "explanation": "Go wrong — пойти не так. What could go wrong?",
+      "vocabularyTerm": "go wrong",
+      "vocabularyMeaning": "пойти не так",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Things may ___. (Всё может пойти не так. Начните с g.)",
+        "hint": "Начало ответа: go wr…",
+        "explanation": "Go wrong — пойти не так. Things may go wrong."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.go-wrong.2"
+    },
+    {
+      "id": "b1.express-concerns.second-thoughts",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am having ___. (Меня одолевают сомнения. Начните с s.)",
+      "answers": [
+        "second thoughts"
+      ],
+      "options": [],
+      "hint": "Начало ответа: second…",
+      "explanation": "Second thoughts — сомнения, передумывание. I am having second thoughts.",
+      "vocabularyTerm": "second thoughts",
+      "vocabularyMeaning": "сомнения, передумывание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She had ___ about the trip. (Она засомневалась насчёт поездки. Начните с s.)",
+        "hint": "Начало ответа: second…",
+        "explanation": "Second thoughts — сомнения, передумывание. She had second thoughts about the trip."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.second-thoughts"
+    },
+    {
+      "id": "b1.express-concerns.voice-a-doubt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "May I ___? (Можно высказать сомнение?. Начните с v.)",
+      "answers": [
+        "voice a doubt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: voice…",
+      "explanation": "Voice a doubt — высказать сомнение. May I voice a doubt?",
+      "vocabularyTerm": "voice a doubt",
+      "vocabularyMeaning": "высказать сомнение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He wants to ___. (Он хочет высказать сомнение. Начните с v.)",
+        "hint": "Начало ответа: voice…",
+        "explanation": "Voice a doubt — высказать сомнение. He wants to voice a doubt."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.voice-a-doubt"
+    },
+    {
+      "id": "b1.express-concerns.put-at-ease",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We tried to ___ the client. (Я старался успокоить клиента. Начните с p.)",
+      "answers": [
+        "put at ease"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put at ease — успокоить (кого-то). We tried to put at ease the client.",
+      "vocabularyTerm": "put at ease",
+      "vocabularyMeaning": "успокоить (кого-то)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This news will ___ the team. (Эта новость успокоит команду. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put at ease — успокоить (кого-то). This news will put at ease the team."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.put-at-ease"
+    },
+    {
+      "id": "b1.express-concerns.serious-issue",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Delay is a ___. (Задержка — серьёзная проблема. Начните с s.)",
+      "answers": [
+        "serious issue"
+      ],
+      "options": [],
+      "hint": "Начало ответа: serious…",
+      "explanation": "Serious issue — серьёзная проблема. Delay is a serious issue.",
+      "vocabularyTerm": "serious issue",
+      "vocabularyMeaning": "серьёзная проблема",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We found a ___. (Нашли серьёзную проблему. Начните с s.)",
+        "hint": "Начало ответа: serious…",
+        "explanation": "Serious issue — серьёзная проблема. We found a serious issue."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.serious-issue"
+    },
+    {
+      "id": "b1.express-concerns.be-prepared-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should ___ delays. (Нужно быть готовыми к задержкам. Начните с b.)",
+      "answers": [
+        "be prepared for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be pr…",
+      "explanation": "Be prepared for — быть готовым к. We should be prepared for delays.",
+      "vocabularyTerm": "be prepared for",
+      "vocabularyMeaning": "быть готовым к",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ questions? (Вы готовы к вопросам?. Начните с b.)",
+        "hint": "Начало ответа: be pr…",
+        "explanation": "Be prepared for — быть готовым к. Are you be prepared for questions?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.be-prepared-for"
+    },
+    {
+      "id": "b1.express-concerns.double-risk",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That creates a ___. (Это создаёт двойной риск. Начните с d.)",
+      "answers": [
+        "double risk"
+      ],
+      "options": [],
+      "hint": "Начало ответа: double…",
+      "explanation": "Double risk — двойной риск. That creates a double risk.",
+      "vocabularyTerm": "double risk",
+      "vocabularyMeaning": "двойной риск",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Avoid the ___. (Избегайте двойного риска. Начните с d.)",
+        "hint": "Начало ответа: double…",
+        "explanation": "Double risk — двойной риск. Avoid the double risk."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.double-risk"
+    },
+    {
+      "id": "b1.express-concerns.not-convinced",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___. (Меня это не убеждает. Начните с n.)",
+      "answers": [
+        "not convinced"
+      ],
+      "options": [],
+      "hint": "Начало ответа: not…",
+      "explanation": "Not convinced — не убеждён. I am not convinced.",
+      "vocabularyTerm": "not convinced",
+      "vocabularyMeaning": "не убеждён",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She is ___ by the figures. (Цифры её не убедили. Начните с n.)",
+        "hint": "Начало ответа: not…",
+        "explanation": "Not convinced — не убеждён. She is not convinced by the figures."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.not-convinced"
+    },
+    {
+      "id": "b1.express-concerns.it-worries-me",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ that nobody checked. (Меня тревожит, что никто не проверил. Начните с i.)",
+      "answers": [
+        "it worries me"
+      ],
+      "options": [],
+      "hint": "Начало ответа: it wo…",
+      "explanation": "It worries me — меня это беспокоит. it worries me that nobody checked.",
+      "vocabularyTerm": "it worries me",
+      "vocabularyMeaning": "меня это беспокоит",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ a little. (Это меня немного беспокоит. Начните с i.)",
+        "hint": "Начало ответа: it wo…",
+        "explanation": "It worries me — меня это беспокоит. it worries me a little."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.it-worries-me"
+    },
+    {
+      "id": "b1.express-concerns.overlook",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the cost. (Не упустите расходы. Начните с o.)",
+      "answers": [
+        "overlook"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overlook — упустить из виду. Do not overlook the cost.",
+      "vocabularyTerm": "overlook",
+      "vocabularyMeaning": "упустить из виду",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We may ___ a step. (Можем пропустить шаг. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overlook — упустить из виду. We may overlook a step."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.overlook"
+    },
+    {
+      "id": "b1.express-concerns.safety-net",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___. (Нужна подстраховка. Начните с s.)",
+      "answers": [
+        "safety net"
+      ],
+      "options": [],
+      "hint": "Начало ответа: safety…",
+      "explanation": "Safety net — страховка, подстраховка. We need a safety net.",
+      "vocabularyTerm": "safety net",
+      "vocabularyMeaning": "страховка, подстраховка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A second copy is our ___. (Вторая копия — наша страховка. Начните с s.)",
+        "hint": "Начало ответа: safety…",
+        "explanation": "Safety net — страховка, подстраховка. A second copy is our safety net."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.safety-net"
+    },
+    {
+      "id": "b1.express-concerns.be-cautious",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Будьте осторожны. Начните с b.)",
+      "answers": [
+        "be cautious"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be ca…",
+      "explanation": "Be cautious — быть осторожным. Please be cautious.",
+      "vocabularyTerm": "be cautious",
+      "vocabularyMeaning": "быть осторожным",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We should ___ here. (Тут нужна осторожность. Начните с b.)",
+        "hint": "Начало ответа: be ca…",
+        "explanation": "Be cautious — быть осторожным. We should be cautious here."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.be-cautious"
+    },
+    {
+      "id": "b1.express-concerns.knock-on-effect",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This has a ___. (Это вызывает цепную реакцию. Начните с k.)",
+      "answers": [
+        "knock-on effect"
+      ],
+      "options": [],
+      "hint": "Начало ответа: knock-on…",
+      "explanation": "Knock-on effect — цепная реакция (последствия). This has a knock-on effect.",
+      "vocabularyTerm": "knock-on effect",
+      "vocabularyMeaning": "цепная реакция (последствия)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Delays have a ___. (Задержки тянут за собой другие. Начните с k.)",
+        "hint": "Начало ответа: knock-on…",
+        "explanation": "Knock-on effect — цепная реакция (последствия). Delays have a knock-on effect."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.knock-on-effect"
+    },
+    {
+      "id": "b1.express-concerns.speak-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ if unsure. (Скажите, если сомневаетесь. Начните с s.)",
+      "answers": [
+        "speak up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: speak…",
+      "explanation": "Speak up — высказаться. Please speak up if unsure.",
+      "vocabularyTerm": "speak up",
+      "vocabularyMeaning": "высказаться",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Nobody wanted to ___. (Никто не хотел высказываться. Начните с s.)",
+        "hint": "Начало ответа: speak…",
+        "explanation": "Speak up — высказаться. Nobody wanted to speak up."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.speak-up.2"
     }
   ],
   "descriptors": [],
   "modelPhrase": "I’m concerned that there may not be enough seats for everyone.",
   "theme": "ideas",
   "canDo": [
-    "тактично назвать возможный риск и предложить проверить факт до решения."
+    "тактично назвать возможный риск и предложить проверить факт до решения.",
+    "Вспоминать и применять выражения: worried about, hesitant, drawback of.",
+    "Вспоминать и применять выражения: concern, potential problem, just in case.",
+    "Вспоминать и применять выражения: delay the decision, reassuring, be aware of.",
+    "Вспоминать и применять выражения: afraid that, anxious about, a bit risky.",
+    "Вспоминать и применять выражения: second thoughts, voice a doubt, put at ease.",
+    "Вспоминать и применять выражения: it worries me, overlook, safety net."
   ],
   "status": "reviewed"
 }

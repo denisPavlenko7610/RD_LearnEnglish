@@ -125,6 +125,870 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.summarize-discussion.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Lee will check the room, and Mina ___ the attendee count.",
+      "answers": [
+        "will confirm"
+      ],
+      "options": [
+        "will confirm",
+        "confirming",
+        "to confirm",
+        "confirms to"
+      ],
+      "hint": "Будущее действие.",
+      "explanation": "Will confirm.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.summarize-discussion.consensus-view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was to wait. (Общее мнение — подождать. Начните с c.)",
+      "answers": [
+        "consensus view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: consensus…",
+      "explanation": "Consensus view — общее мнение. The consensus view was to wait.",
+      "vocabularyTerm": "consensus view",
+      "vocabularyMeaning": "общее мнение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We could not find a ___. (Общего мнения найти не удалось. Начните с c.)",
+        "hint": "Начало ответа: consensus…",
+        "explanation": "Consensus view — общее мнение. We could not find a consensus view."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.consensus-view"
+    },
+    {
+      "id": "b2.summarize-discussion.dissent",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There was some ___. (Было некоторое несогласие. Начните с d.)",
+      "answers": [
+        "dissent"
+      ],
+      "options": [],
+      "hint": "Начало ответа: diss…",
+      "explanation": "Dissent — несогласие. There was some dissent.",
+      "vocabularyTerm": "dissent",
+      "vocabularyMeaning": "несогласие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please record any ___. (Зафиксируйте возражения. Начните с d.)",
+        "hint": "Начало ответа: diss…",
+        "explanation": "Dissent — несогласие. Please record any dissent."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.dissent"
+    },
+    {
+      "id": "b2.summarize-discussion.take-away",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My main ___ is to test more. (Мой главный вывод — тестировать больше. Начните с t.)",
+      "answers": [
+        "take-away"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take-away — главный вывод. My main take-away is to test more.",
+      "vocabularyTerm": "take-away",
+      "vocabularyMeaning": "главный вывод",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the ___ from today? (Каков итог сегодняшнего дня?. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take-away — главный вывод. What is the take-away from today?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.take-away"
+    },
+    {
+      "id": "b2.summarize-discussion.recurring-theme",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Cost was a ___. (Тема стоимости повторялась. Начните с r.)",
+      "answers": [
+        "recurring theme"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recurring…",
+      "explanation": "Recurring theme — повторяющаяся тема. Cost was a recurring theme.",
+      "vocabularyTerm": "recurring theme",
+      "vocabularyMeaning": "повторяющаяся тема",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is there a ___ in the comments? (Есть ли в замечаниях общая тема?. Начните с r.)",
+        "hint": "Начало ответа: recurring…",
+        "explanation": "Recurring theme — повторяющаяся тема. Is there a recurring theme in the comments?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.recurring-theme"
+    },
+    {
+      "id": "b2.summarize-discussion.defer",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We agreed to ___ the decision. (Договорились отложить решение. Начните с d.)",
+      "answers": [
+        "defer"
+      ],
+      "options": [],
+      "hint": "Начало ответа: def…",
+      "explanation": "Defer — отложить (решение). We agreed to defer the decision.",
+      "vocabularyTerm": "defer",
+      "vocabularyMeaning": "отложить (решение)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can we ___ this to Monday? (Можно отложить это до понедельника?. Начните с d.)",
+        "hint": "Начало ответа: def…",
+        "explanation": "Defer — отложить (решение). Can we defer this to Monday?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.defer"
+    },
+    {
+      "id": "b2.summarize-discussion.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Мы решили оставить текущий формат».",
+      "answers": [
+        "We agreed to keep the current format."
+      ],
+      "options": [],
+      "hint": "Начните с We agreed.",
+      "explanation": "Agree to + глагол.",
+      "tokens": [
+        "We",
+        "agreed",
+        "to",
+        "keep",
+        "the",
+        "current",
+        "format."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.summarize-discussion.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We agreed ___ the current format.",
+      "answers": [
+        "to keep"
+      ],
+      "options": [
+        "for keep",
+        "to keep",
+        "keeping",
+        "keep"
+      ],
+      "hint": "Agree to.",
+      "explanation": "Agreed to keep.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.summarize-discussion.assign",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who will ___ the tasks? (Кто распределит задачи?. Начните с a.)",
+      "answers": [
+        "assign"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ass…",
+      "explanation": "Assign — назначить, поручить. Who will assign the tasks?",
+      "vocabularyTerm": "assign",
+      "vocabularyMeaning": "назначить, поручить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ this to Mina. (Поручите это Мине. Начните с a.)",
+        "hint": "Начало ответа: ass…",
+        "explanation": "Assign — назначить, поручить. Please assign this to Mina."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.assign"
+    },
+    {
+      "id": "b2.summarize-discussion.unresolved",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Two issues remain ___. (Два вопроса не решены. Начните с u.)",
+      "answers": [
+        "unresolved"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unre…",
+      "explanation": "Unresolved — нерешённый. Two issues remain unresolved.",
+      "vocabularyTerm": "unresolved",
+      "vocabularyMeaning": "нерешённый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Note every ___ point. (Отметьте каждый нерешённый пункт. Начните с u.)",
+        "hint": "Начало ответа: unre…",
+        "explanation": "Unresolved — нерешённый. Note every unresolved point."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.unresolved"
+    },
+    {
+      "id": "b2.summarize-discussion.to-recap",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we will keep the format. (Вкратце: формат остаётся. Начните с t.)",
+      "answers": [
+        "to recap"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to re…",
+      "explanation": "To recap — ещё раз вкратце. to recap, we will keep the format.",
+      "vocabularyTerm": "to recap",
+      "vocabularyMeaning": "ещё раз вкратце",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___: Lee checks the room. (Итого: Ли проверяет комнату. Начните с t.)",
+        "hint": "Начало ответа: to re…",
+        "explanation": "To recap — ещё раз вкратце. to recap: Lee checks the room."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.to-recap"
+    },
+    {
+      "id": "b2.summarize-discussion.note-down",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ the decisions. (Я запишу решения. Начните с n.)",
+      "answers": [
+        "note down"
+      ],
+      "options": [],
+      "hint": "Начало ответа: note…",
+      "explanation": "Note down — записать. I will note down the decisions.",
+      "vocabularyTerm": "note down",
+      "vocabularyMeaning": "записать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Please ___ the deadline. (Запишите срок. Начните с n.)",
+        "hint": "Начало ответа: note…",
+        "explanation": "Note down — записать. Please note down the deadline."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.note-down"
+    },
+    {
+      "id": "b2.summarize-discussion.circle-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ to this later. (Можем вернуться к этому позже. Начните с c.)",
+      "answers": [
+        "circle back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: circle…",
+      "explanation": "Circle back — вернуться (к теме). We can circle back to this later.",
+      "vocabularyTerm": "circle back",
+      "vocabularyMeaning": "вернуться (к теме)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Let us ___ next week. (Вернёмся на следующей неделе. Начните с c.)",
+        "hint": "Начало ответа: circle…",
+        "explanation": "Circle back — вернуться (к теме). Let us circle back next week."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "phrasal.circle-back"
+    },
+    {
+      "id": "b2.summarize-discussion.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We agreed for keeping the date. Исправьте фразу.",
+      "answers": [
+        "We agreed to keep the date"
+      ],
+      "options": [],
+      "hint": "Agree to.",
+      "explanation": "Agreed to keep.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.summarize-discussion.13",
+      "prompt": "Переведите на английский",
+      "context": "Решение отложили до следующей недели.",
+      "answers": [
+        "The decision was postponed until next week",
+        "The decision was deferred until next week",
+        "The decision has been postponed until next week",
+        "The decision has been deferred until next week"
+      ],
+      "options": [],
+      "hint": "Passive.",
+      "explanation": "The decision was deferred until next week.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.summarize-discussion.attendee",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ receives the notes. (Каждый участник получает заметки. Начните с a.)",
+      "answers": [
+        "attendee"
+      ],
+      "options": [],
+      "hint": "Начало ответа: atte…",
+      "explanation": "Attendee — участник (встречи). Each attendee receives the notes.",
+      "vocabularyTerm": "attendee",
+      "vocabularyMeaning": "участник (встречи)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "One ___ joined late. (Один участник присоединился позже. Начните с a.)",
+        "hint": "Начало ответа: atte…",
+        "explanation": "Attendee — участник (встречи). One attendee joined late."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.attendee"
+    },
+    {
+      "id": "b2.summarize-discussion.key-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was the budget. (Ключевым моментом был бюджет. Начните с k.)",
+      "answers": [
+        "key point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: key…",
+      "explanation": "Key point — ключевой момент. The key point was the budget.",
+      "vocabularyTerm": "key point",
+      "vocabularyMeaning": "ключевой момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Summarise each ___. (Изложите каждый ключевой момент. Начните с k.)",
+        "hint": "Начало ответа: key…",
+        "explanation": "Key point — ключевой момент. Summarise each key point."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.key-point"
+    },
+    {
+      "id": "b2.summarize-discussion.follow-up-action",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is one ___. (Есть одно дальнейшее действие. Начните с f.)",
+      "answers": [
+        "follow-up action"
+      ],
+      "options": [],
+      "hint": "Начало ответа: follow-up…",
+      "explanation": "Follow-up action — дальнейшее действие. There is one follow-up action.",
+      "vocabularyTerm": "follow-up action",
+      "vocabularyMeaning": "дальнейшее действие",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Each ___ needs a date. (У каждого действия должна быть дата. Начните с f.)",
+        "hint": "Начало ответа: follow-up…",
+        "explanation": "Follow-up action — дальнейшее действие. Each follow-up action needs a date."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.follow-up-action"
+    },
+    {
+      "id": "b2.summarize-discussion.discrepancies",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We noted some ___. (Мы заметили расхождения. Начните с d.)",
+      "answers": [
+        "discrepancies"
+      ],
+      "options": [],
+      "hint": "Начало ответа: disc…",
+      "explanation": "Discrepancies — расхождения. We noted some discrepancies.",
+      "vocabularyTerm": "discrepancies",
+      "vocabularyMeaning": "расхождения",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please check the ___. (Проверьте расхождения. Начните с d.)",
+        "hint": "Начало ответа: disc…",
+        "explanation": "Discrepancies — расхождения. Please check the discrepancies."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.discrepancies"
+    },
+    {
+      "id": "b2.summarize-discussion.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Minutes: The team kept the current format. Lee will check the room. The attendee count is still unresolved, and Mina will confirm it by Thursday.\n\nWho will confirm the attendee count? Answer with one word.",
+      "answers": [
+        "Mina"
+      ],
+      "options": [],
+      "hint": "Найдите will confirm.",
+      "explanation": "Mina will confirm it.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.summarize-discussion.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите резюме обсуждения в 2–3 предложениях. Рубрика: решение, ответственный и срок; без новых обещаний.",
+      "answers": [
+        "We agreed to keep the current format. Lee will check the room, and Mina will confirm the count by Thursday."
+      ],
+      "options": [],
+      "hint": "Начните с We agreed to…",
+      "explanation": "Решение и действия с ответственными.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.summarize-discussion.overview",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Here is an ___. (Вот обзор. Начните с o.)",
+      "answers": [
+        "overview"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overview — обзор. Here is an overview.",
+      "vocabularyTerm": "overview",
+      "vocabularyMeaning": "обзор",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Give a short ___. (Дайте краткий обзор. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overview — обзор. Give a short overview."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.overview"
+    },
+    {
+      "id": "b2.summarize-discussion.in-summary",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we agree. (Подводя итог: мы согласны. Начните с i.)",
+      "answers": [
+        "in summary"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in su…",
+      "explanation": "In summary — подводя итог. in summary, we agree.",
+      "vocabularyTerm": "in summary",
+      "vocabularyMeaning": "подводя итог",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___: costs rose. (Итак: расходы выросли. Начните с i.)",
+        "hint": "Начало ответа: in su…",
+        "explanation": "In summary — подводя итог. in summary: costs rose."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-summary"
+    },
+    {
+      "id": "b2.summarize-discussion.main-argument",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was cost. (Главный довод — расходы. Начните с m.)",
+      "answers": [
+        "main argument"
+      ],
+      "options": [],
+      "hint": "Начало ответа: main…",
+      "explanation": "Main argument — главный довод. The main argument was cost.",
+      "vocabularyTerm": "main argument",
+      "vocabularyMeaning": "главный довод",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "State the ___. (Назовите главный довод. Начните с m.)",
+        "hint": "Начало ответа: main…",
+        "explanation": "Main argument — главный довод. State the main argument."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.main-argument"
+    },
+    {
+      "id": "b2.summarize-discussion.counter-argument",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There was one ___. (Был один контраргумент. Начните с c.)",
+      "answers": [
+        "counter-argument"
+      ],
+      "options": [],
+      "hint": "Начало ответа: coun…",
+      "explanation": "Counter-argument — контраргумент. There was one counter-argument.",
+      "vocabularyTerm": "counter-argument",
+      "vocabularyMeaning": "контраргумент",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Note the ___. (Отметьте контраргумент. Начните с c.)",
+        "hint": "Начало ответа: coun…",
+        "explanation": "Counter-argument — контраргумент. Note the counter-argument."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.counter-argument"
+    },
+    {
+      "id": "b2.summarize-discussion.point-of-agreement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We found one ___. (Нашли одну точку согласия. Начните с p.)",
+      "answers": [
+        "point of agreement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: point…",
+      "explanation": "Point of agreement — точка согласия. We found one point of agreement.",
+      "vocabularyTerm": "point of agreement",
+      "vocabularyMeaning": "точка согласия",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "List each ___. (Перечислите пункты согласия. Начните с p.)",
+        "hint": "Начало ответа: point…",
+        "explanation": "Point of agreement — точка согласия. List each point of agreement."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.point-of-agreement"
+    },
+    {
+      "id": "b2.summarize-discussion.point-of-disagreement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The fee is a ___. (Плата — точка разногласий. Начните с p.)",
+      "answers": [
+        "point of disagreement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: point…",
+      "explanation": "Point of disagreement — точка разногласий. The fee is a point of disagreement.",
+      "vocabularyTerm": "point of disagreement",
+      "vocabularyMeaning": "точка разногласий",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Name the ___. (Назовите разногласие. Начните с p.)",
+        "hint": "Начало ответа: point…",
+        "explanation": "Point of disagreement — точка разногласий. Name the point of disagreement."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.point-of-disagreement"
+    },
+    {
+      "id": "b2.summarize-discussion.move-on-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ costs. (Перейдём к расходам. Начните с m.)",
+      "answers": [
+        "move on to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: move…",
+      "explanation": "Move on to — перейти к. Let us move on to costs.",
+      "vocabularyTerm": "move on to",
+      "vocabularyMeaning": "перейти к",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the next item. (Переходим к следующему пункту. Начните с m.)",
+        "hint": "Начало ответа: move…",
+        "explanation": "Move on to — перейти к. We move on to the next item."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.move-on-to"
+    },
+    {
+      "id": "b2.summarize-discussion.touch-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We did not ___ safety. (Мы не затронули безопасность. Начните с t.)",
+      "answers": [
+        "touch on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: touch…",
+      "explanation": "Touch on — коснуться (темы). We did not touch on safety.",
+      "vocabularyTerm": "touch on",
+      "vocabularyMeaning": "коснуться (темы)",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "He will ___ it. (Он этого коснётся. Начните с t.)",
+        "hint": "Начало ответа: touch…",
+        "explanation": "Touch on — коснуться (темы). He will touch on it."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.touch-on"
+    },
+    {
+      "id": "b2.summarize-discussion.dwell-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ details. (Не застревайте на деталях. Начните с d.)",
+      "answers": [
+        "dwell on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dwell…",
+      "explanation": "Dwell on — задерживаться на. Do not dwell on details.",
+      "vocabularyTerm": "dwell on",
+      "vocabularyMeaning": "задерживаться на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We need not ___ it. (Не стоит на этом останавливаться. Начните с d.)",
+        "hint": "Начало ответа: dwell…",
+        "explanation": "Dwell on — задерживаться на. We need not dwell on it."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.dwell-on"
+    },
+    {
+      "id": "b2.summarize-discussion.sum-total",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is three tasks. (Итог — три задачи. Начните с s.)",
+      "answers": [
+        "sum total"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sum…",
+      "explanation": "Sum total — общий итог. The sum total is three tasks.",
+      "vocabularyTerm": "sum total",
+      "vocabularyMeaning": "общий итог",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What is the ___? (Каков общий итог?. Начните с s.)",
+        "hint": "Начало ответа: sum…",
+        "explanation": "Sum total — общий итог. What is the sum total?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.sum-total"
+    },
+    {
+      "id": "b2.summarize-discussion.split-opinions",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There were ___. (Мнения разделились. Начните с s.)",
+      "answers": [
+        "split opinions"
+      ],
+      "options": [],
+      "hint": "Начало ответа: split…",
+      "explanation": "Split opinions — расхождение мнений. There were split opinions.",
+      "vocabularyTerm": "split opinions",
+      "vocabularyMeaning": "расхождение мнений",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The idea got ___. (Идея вызвала разные мнения. Начните с s.)",
+        "hint": "Начало ответа: split…",
+        "explanation": "Split opinions — расхождение мнений. The idea got split opinions."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.split-opinions"
+    },
+    {
+      "id": "b2.summarize-discussion.general-view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was positive. (Общее мнение положительное. Начните с g.)",
+      "answers": [
+        "general view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: general…",
+      "explanation": "General view — общее мнение. The general view was positive.",
+      "vocabularyTerm": "general view",
+      "vocabularyMeaning": "общее мнение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Report the ___. (Передайте общее мнение. Начните с g.)",
+        "hint": "Начало ответа: general…",
+        "explanation": "General view — общее мнение. Report the general view."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.general-view"
+    },
+    {
+      "id": "b2.summarize-discussion.minority-view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One ___ was noted. (Отмечено мнение меньшинства. Начните с m.)",
+      "answers": [
+        "minority view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: minority…",
+      "explanation": "Minority view — мнение меньшинства. One minority view was noted.",
+      "vocabularyTerm": "minority view",
+      "vocabularyMeaning": "мнение меньшинства",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Record the ___. (Запишите мнение меньшинства. Начните с m.)",
+        "hint": "Начало ответа: minority…",
+        "explanation": "Minority view — мнение меньшинства. Record the minority view."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.minority-view"
+    },
+    {
+      "id": "b2.summarize-discussion.open-item",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "One ___ remains. (Остался один пункт. Начните с o.)",
+      "answers": [
+        "open item"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open item — незакрытый пункт. One open item remains.",
+      "vocabularyTerm": "open item",
+      "vocabularyMeaning": "незакрытый пункт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Carry the ___ over. (Перенесите пункт. Начните с o.)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open item — незакрытый пункт. Carry the open item over."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.open-item"
+    },
+    {
+      "id": "b2.summarize-discussion.wrap-up-remarks",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Her ___ were short. (Заключение было кратким. Начните с w.)",
+      "answers": [
+        "wrap-up remarks"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wrap-up…",
+      "explanation": "Wrap-up remarks — заключительные слова. Her wrap-up remarks were short.",
+      "vocabularyTerm": "wrap-up remarks",
+      "vocabularyMeaning": "заключительные слова",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Add some ___. (Добавьте заключение. Начните с w.)",
+        "hint": "Начало ответа: wrap-up…",
+        "explanation": "Wrap-up remarks — заключительные слова. Add some wrap-up remarks."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.wrap-up-remarks"
+    },
+    {
+      "id": "b2.summarize-discussion.capture",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the ideas. (Зафиксируйте идеи. Начните с c.)",
+      "answers": [
+        "capture"
+      ],
+      "options": [],
+      "hint": "Начало ответа: capt…",
+      "explanation": "Capture — зафиксировать. Please capture the ideas.",
+      "vocabularyTerm": "capture",
+      "vocabularyMeaning": "зафиксировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We did not ___ it. (Мы это не записали. Начните с c.)",
+        "hint": "Начало ответа: capt…",
+        "explanation": "Capture — зафиксировать. We did not capture it."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.capture"
+    },
+    {
+      "id": "b2.summarize-discussion.condense",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ this? (Можете сократить?. Начните с c.)",
+      "answers": [
+        "condense"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cond…",
+      "explanation": "Condense — сжать, сократить. Can you condense this?",
+      "vocabularyTerm": "condense",
+      "vocabularyMeaning": "сжать, сократить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We ___ it to one page. (Сжимаем до страницы. Начните с c.)",
+        "hint": "Начало ответа: cond…",
+        "explanation": "Condense — сжать, сократить. We condense it to one page."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.condense"
+    },
+    {
+      "id": "b2.summarize-discussion.highlight-the-gap",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___. (Укажу на пробел. Начните с h.)",
+      "answers": [
+        "highlight the gap"
+      ],
+      "options": [],
+      "hint": "Начало ответа: highlight…",
+      "explanation": "Highlight the gap — указать на пробел. I want to highlight the gap.",
+      "vocabularyTerm": "highlight the gap",
+      "vocabularyMeaning": "указать на пробел",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The notes ___. (Заметки показывают пробел. Начните с h.)",
+        "hint": "Начало ответа: highlight…",
+        "explanation": "Highlight the gap — указать на пробел. The notes highlight the gap."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.highlight-the-gap"
+    },
+    {
+      "id": "b2.summarize-discussion.in-broad-terms",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, they agree. (В целом они согласны. Начните с i.)",
+      "answers": [
+        "in broad terms"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in br…",
+      "explanation": "In broad terms — в общих чертах. in broad terms, they agree.",
+      "vocabularyTerm": "in broad terms",
+      "vocabularyMeaning": "в общих чертах",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tell me ___. (Расскажите в общих чертах. Начните с i.)",
+        "hint": "Начало ответа: in br…",
+        "explanation": "In broad terms — в общих чертах. Tell me in broad terms."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-broad-terms"
+    },
+    {
+      "id": "b2.summarize-discussion.to-sum-it-all-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we continue. (Итого: продолжаем. Начните с t.)",
+      "answers": [
+        "to sum it all up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to su…",
+      "explanation": "To sum it all up — если всё подытожить. to sum it all up, we continue.",
+      "vocabularyTerm": "to sum it all up",
+      "vocabularyMeaning": "если всё подытожить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___: it works. (Всё вместе: это работает. Начните с t.)",
+        "hint": "Начало ответа: to su…",
+        "explanation": "To sum it all up — если всё подытожить. to sum it all up: it works."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.to-sum-it-all-up"
     }
   ],
   "descriptors": [
@@ -133,7 +997,13 @@
   "modelPhrase": "We agreed to keep the format. Lee will check the room by Thursday.",
   "theme": "work",
   "canDo": [
-    "подвести итог обсуждения, указав решение, ответственных и сроки."
+    "подвести итог обсуждения, указав решение, ответственных и сроки.",
+    "Вспоминать и применять выражения: consensus view, dissent, take-away.",
+    "Вспоминать и применять выражения: assign, unresolved, to recap.",
+    "Вспоминать и применять выражения: attendee, key point, follow-up action.",
+    "Вспоминать и применять выражения: overview, in summary, main argument.",
+    "Вспоминать и применять выражения: touch on, dwell on, sum total.",
+    "Вспоминать и применять выражения: wrap-up remarks, capture, condense."
   ],
   "status": "reviewed"
 }

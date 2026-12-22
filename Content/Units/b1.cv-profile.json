@@ -128,13 +128,884 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.cv-profile.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have experience ___ weekly reports.",
+      "answers": [
+        "preparing"
+      ],
+      "options": [
+        "prepare",
+        "to prepare",
+        "prepared",
+        "preparing"
+      ],
+      "hint": "Experience + -ing.",
+      "explanation": "Have experience doing something — иметь опыт.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.cv-profile.qualification",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you have a ___ in accounting? (У вас есть квалификация в бухгалтерии?. Начните с q.)",
+      "answers": [
+        "qualification"
+      ],
+      "options": [],
+      "hint": "Начало ответа: qual…",
+      "explanation": "Qualification — квалификация, диплом. Do you have a qualification in accounting?",
+      "vocabularyTerm": "qualification",
+      "vocabularyMeaning": "квалификация, диплом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ is useful for the job. (Эта квалификация полезна для работы. Начните с q.)",
+        "hint": "Начало ответа: qual…",
+        "explanation": "Qualification — квалификация, диплом. This qualification is useful for the job."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.qualification"
+    },
+    {
+      "id": "b1.cv-profile.responsibility",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My main ___ is customer support. (Моя главная обязанность — поддержка клиентов. Начните с r.)",
+      "answers": [
+        "responsibility"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resp…",
+      "explanation": "Responsibility — обязанность, ответственность. My main responsibility is customer support.",
+      "vocabularyTerm": "responsibility",
+      "vocabularyMeaning": "обязанность, ответственность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Each role has a clear ___. (У каждой роли есть чёткая обязанность. Начните с r.)",
+        "hint": "Начало ответа: resp…",
+        "explanation": "Responsibility — обязанность, ответственность. Each role has a clear responsibility."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.responsibility"
+    },
+    {
+      "id": "b1.cv-profile.skill-set",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Your ___ matches the role well. (Ваш набор навыков хорошо подходит для этой роли. Начните с s.)",
+      "answers": [
+        "skill set"
+      ],
+      "options": [],
+      "hint": "Начало ответа: skill…",
+      "explanation": "Skill set — набор навыков. Your skill set matches the role well.",
+      "vocabularyTerm": "skill set",
+      "vocabularyMeaning": "набор навыков",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He has a broad ___. (У него широкий набор навыков. Начните с s.)",
+        "hint": "Начало ответа: skill…",
+        "explanation": "Skill set — набор навыков. He has a broad skill set."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.skill-set"
+    },
+    {
+      "id": "b1.cv-profile.applicant",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ receives a reply. (Каждый кандидат получает ответ. Начните с a.)",
+      "answers": [
+        "applicant"
+      ],
+      "options": [],
+      "hint": "Начало ответа: appl…",
+      "explanation": "Applicant — кандидат, соискатель. Each applicant receives a reply.",
+      "vocabularyTerm": "applicant",
+      "vocabularyMeaning": "кандидат, соискатель",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ sent a short CV. (Кандидат прислал краткое резюме. Начните с a.)",
+        "hint": "Начало ответа: appl…",
+        "explanation": "Applicant — кандидат, соискатель. The applicant sent a short CV."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.applicant"
+    },
+    {
+      "id": "b1.cv-profile.vacancy",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ in our team. (В нашей команде есть вакансия. Начните с v.)",
+      "answers": [
+        "vacancy"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vaca…",
+      "explanation": "Vacancy — вакансия. There is a vacancy in our team.",
+      "vocabularyTerm": "vacancy",
+      "vocabularyMeaning": "вакансия",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I saw the ___ online. (Я увидел вакансию в интернете. Начните с v.)",
+        "hint": "Начало ответа: vaca…",
+        "explanation": "Vacancy — вакансия. I saw the vacancy online."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.vacancy"
+    },
+    {
+      "id": "b1.cv-profile.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Я отвечаю за составление расписания».",
+      "answers": [
+        "I am responsible for preparing schedules."
+      ],
+      "options": [],
+      "hint": "Начните с I am responsible.",
+      "explanation": "Responsible for + -ing.",
+      "tokens": [
+        "I",
+        "am",
+        "responsible",
+        "for",
+        "preparing",
+        "schedules."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.cv-profile.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am confident ___ spreadsheets.",
+      "answers": [
+        "with"
+      ],
+      "options": [
+        "at with",
+        "in with",
+        "with",
+        "of"
+      ],
+      "hint": "Confident + предлог.",
+      "explanation": "Confident with — уверенно владеть.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.cv-profile.reference-letter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My old manager wrote a ___. (Мой бывший руководитель написал рекомендацию. Начните с r.)",
+      "answers": [
+        "reference letter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: reference…",
+      "explanation": "Reference letter — рекомендательное письмо. My old manager wrote a reference letter.",
+      "vocabularyTerm": "reference letter",
+      "vocabularyMeaning": "рекомендательное письмо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "They asked for a ___. (Они попросили рекомендательное письмо. Начните с r.)",
+        "hint": "Начало ответа: reference…",
+        "explanation": "Reference letter — рекомендательное письмо. They asked for a reference letter."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.reference-letter"
+    },
+    {
+      "id": "b1.cv-profile.fluent-in",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She is ___ Spanish. (Она свободно владеет испанским. Начните с f.)",
+      "answers": [
+        "fluent in"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fluent…",
+      "explanation": "Fluent in — свободно владеющий (языком). She is fluent in Spanish.",
+      "vocabularyTerm": "fluent in",
+      "vocabularyMeaning": "свободно владеющий (языком)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ English? (Вы свободно владеете английским?. Начните с f.)",
+        "hint": "Начало ответа: fluent…",
+        "explanation": "Fluent in — свободно владеющий (языком). Are you fluent in English?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.fluent-in"
+    },
+    {
+      "id": "b1.cv-profile.proficient",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ with spreadsheets. (Я уверенно работаю с таблицами. Начните с p.)",
+      "answers": [
+        "proficient"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prof…",
+      "explanation": "Proficient — умелый, уверенно владеющий. I am proficient with spreadsheets.",
+      "vocabularyTerm": "proficient",
+      "vocabularyMeaning": "умелый, уверенно владеющий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He is ___ in several tools. (Он хорошо владеет несколькими инструментами. Начните с p.)",
+        "hint": "Начало ответа: prof…",
+        "explanation": "Proficient — умелый, уверенно владеющий. He is proficient in several tools."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.proficient"
+    },
+    {
+      "id": "b1.cv-profile.achievement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Describe one recent ___. (Опишите одно недавнее достижение. Начните с a.)",
+      "answers": [
+        "achievement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: achi…",
+      "explanation": "Achievement — достижение. Describe one recent achievement.",
+      "vocabularyTerm": "achievement",
+      "vocabularyMeaning": "достижение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This was my biggest ___. (Это было моё главное достижение. Начните с a.)",
+        "hint": "Начало ответа: achi…",
+        "explanation": "Achievement — достижение. This was my biggest achievement."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.achievement"
+    },
+    {
+      "id": "b1.cv-profile.hard-working",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He is a ___ team member. (Он трудолюбивый член команды. Начните с h.)",
+      "answers": [
+        "hard-working"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hard…",
+      "explanation": "Hard-working — трудолюбивый. He is a hard-working team member.",
+      "vocabularyTerm": "hard-working",
+      "vocabularyMeaning": "трудолюбивый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Employers like ___ people. (Работодатели ценят трудолюбивых людей. Начните с h.)",
+        "hint": "Начало ответа: hard…",
+        "explanation": "Hard-working — трудолюбивый. Employers like hard-working people."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.hard-working"
+    },
+    {
+      "id": "b1.cv-profile.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I am responsible of the reports. Исправьте фразу.",
+      "answers": [
+        "I am responsible for the reports",
+        "I’m responsible for the reports"
+      ],
+      "options": [],
+      "hint": "Responsible + for.",
+      "explanation": "Responsible for — отвечать за.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.cv-profile.13",
+      "prompt": "Переведите на английский",
+      "context": "У меня есть опыт работы с клиентами.",
+      "answers": [
+        "I have experience working with clients",
+        "I have experience of working with clients",
+        "I have experience working with customers",
+        "I have experience of working with customers"
+      ],
+      "options": [],
+      "hint": "I have experience + -ing.",
+      "explanation": "I have experience working with clients.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.cv-profile.punctual",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please be ___ for the interview. (Пожалуйста, будьте пунктуальны на собеседовании. Начните с p.)",
+      "answers": [
+        "punctual"
+      ],
+      "options": [],
+      "hint": "Начало ответа: punc…",
+      "explanation": "Punctual — пунктуальный. Please be punctual for the interview.",
+      "vocabularyTerm": "punctual",
+      "vocabularyMeaning": "пунктуальный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am always ___. (Я всегда пунктуален. Начните с p.)",
+        "hint": "Начало ответа: punc…",
+        "explanation": "Punctual — пунктуальный. I am always punctual."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.punctual"
+    },
+    {
+      "id": "b1.cv-profile.cover-letter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Attach a ___ to your application. (Приложите к заявке сопроводительное письмо. Начните с c.)",
+      "answers": [
+        "cover letter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cover…",
+      "explanation": "Cover letter — сопроводительное письмо. Attach a cover letter to your application.",
+      "vocabularyTerm": "cover letter",
+      "vocabularyMeaning": "сопроводительное письмо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A short ___ is usually enough. (Обычно достаточно краткого сопроводительного письма. Начните с c.)",
+        "hint": "Начало ответа: cover…",
+        "explanation": "Cover letter — сопроводительное письмо. A short cover letter is usually enough."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.cover-letter"
+    },
+    {
+      "id": "b1.cv-profile.apply-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ this position. (Я хочу подать заявку на эту должность. Начните с a.)",
+      "answers": [
+        "apply for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: apply…",
+      "explanation": "Apply for — подавать заявку на. I want to apply for this position.",
+      "vocabularyTerm": "apply for",
+      "vocabularyMeaning": "подавать заявку на",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Did you ___ the grant? (Ты подал заявку на грант?. Начните с a.)",
+        "hint": "Начало ответа: apply…",
+        "explanation": "Apply for — подавать заявку на. Did you apply for the grant?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.apply-for"
+    },
+    {
+      "id": "b1.cv-profile.join-a-company",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hope to ___ like yours. (Надеюсь устроиться в компанию вроде вашей. Начните с j.)",
+      "answers": [
+        "join a company"
+      ],
+      "options": [],
+      "hint": "Начало ответа: join…",
+      "explanation": "Join a company — устроиться в компанию. I hope to join a company like yours.",
+      "vocabularyTerm": "join a company",
+      "vocabularyMeaning": "устроиться в компанию",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She decided to ___ last spring. (Прошлой весной она решила пойти в эту компанию. Начните с j.)",
+        "hint": "Начало ответа: join…",
+        "explanation": "Join a company — устроиться в компанию. She decided to join a company last spring."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.join-a-company"
+    },
+    {
+      "id": "b1.cv-profile.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Profile: Office assistant with three years of experience. Organised meetings and prepared weekly reports. Speaks English and German.\n\nHow many languages are listed? Answer with one word.",
+      "answers": [
+        "two",
+        "2"
+      ],
+      "options": [],
+      "hint": "Найдите Speaks.",
+      "explanation": "Speaks English and German — два языка.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.cv-profile.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите краткий профиль для CV (2–3 предложения). Рубрика: релевантная обязанность, навык и без вымышленных квалификаций.",
+      "answers": [
+        "I have experience preparing weekly reports. I am confident with spreadsheets and enjoy working in a team."
+      ],
+      "options": [],
+      "hint": "Начните с I have experience…",
+      "explanation": "Только подтверждаемые обязанности и навыки.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.cv-profile.profile-section",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Write a short ___. (Напишите краткий раздел о себе. Начните с p.)",
+      "answers": [
+        "profile section"
+      ],
+      "options": [],
+      "hint": "Начало ответа: profile…",
+      "explanation": "Profile section — раздел «о себе». Write a short profile section.",
+      "vocabularyTerm": "profile section",
+      "vocabularyMeaning": "раздел «о себе»",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is too long. (Раздел слишком длинный. Начните с p.)",
+        "hint": "Начало ответа: profile…",
+        "explanation": "Profile section — раздел «о себе». The profile section is too long."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.profile-section"
+    },
+    {
+      "id": "b1.cv-profile.employment-history",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "List your ___. (Перечислите опыт работы. Начните с e.)",
+      "answers": [
+        "employment history"
+      ],
+      "options": [],
+      "hint": "Начало ответа: employment…",
+      "explanation": "Employment history — опыт работы. List your employment history.",
+      "vocabularyTerm": "employment history",
+      "vocabularyMeaning": "опыт работы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My ___ is short. (Мой стаж небольшой. Начните с e.)",
+        "hint": "Начало ответа: employment…",
+        "explanation": "Employment history — опыт работы. My employment history is short."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.employment-history"
+    },
+    {
+      "id": "b1.cv-profile.degree",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have a ___ in maths. (У меня диплом математика. Начните с d.)",
+      "answers": [
+        "degree"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deg…",
+      "explanation": "Degree — учёная степень, диплом. I have a degree in maths.",
+      "vocabularyTerm": "degree",
+      "vocabularyMeaning": "учёная степень, диплом",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is a ___ required? (Диплом обязателен?. Начните с d.)",
+        "hint": "Начало ответа: deg…",
+        "explanation": "Degree — учёная степень, диплом. Is a degree required?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.degree"
+    },
+    {
+      "id": "b1.cv-profile.certificate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She has a first aid ___. (У неё сертификат первой помощи. Начните с c.)",
+      "answers": [
+        "certificate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cert…",
+      "explanation": "Certificate — сертификат. She has a first aid certificate.",
+      "vocabularyTerm": "certificate",
+      "vocabularyMeaning": "сертификат",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Attach the ___. (Приложите сертификат. Начните с c.)",
+        "hint": "Начало ответа: cert…",
+        "explanation": "Certificate — сертификат. Attach the certificate."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.certificate"
+    },
+    {
+      "id": "b1.cv-profile.strengths",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What are your ___? (Ваши сильные стороны?. Начните с s.)",
+      "answers": [
+        "strengths"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stre…",
+      "explanation": "Strengths — сильные стороны. What are your strengths?",
+      "vocabularyTerm": "strengths",
+      "vocabularyMeaning": "сильные стороны",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "List three ___. (Назовите три сильные стороны. Начните с s.)",
+        "hint": "Начало ответа: stre…",
+        "explanation": "Strengths — сильные стороны. List three strengths."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.strengths"
+    },
+    {
+      "id": "b1.cv-profile.weakness",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Name one ___. (Назовите один недостаток. Начните с w.)",
+      "answers": [
+        "weakness"
+      ],
+      "options": [],
+      "hint": "Начало ответа: weak…",
+      "explanation": "Weakness — слабая сторона. Name one weakness.",
+      "vocabularyTerm": "weakness",
+      "vocabularyMeaning": "слабая сторона",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Honesty about a ___ helps. (Честность о слабости помогает. Начните с w.)",
+        "hint": "Начало ответа: weak…",
+        "explanation": "Weakness — слабая сторона. Honesty about a weakness helps."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.weakness"
+    },
+    {
+      "id": "b1.cv-profile.teamwork",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I value ___. (Я ценю командную работу. Начните с t.)",
+      "answers": [
+        "teamwork"
+      ],
+      "options": [],
+      "hint": "Начало ответа: team…",
+      "explanation": "Teamwork — работа в команде. I value teamwork.",
+      "vocabularyTerm": "teamwork",
+      "vocabularyMeaning": "работа в команде",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The job needs ___. (Работа требует командности. Начните с t.)",
+        "hint": "Начало ответа: team…",
+        "explanation": "Teamwork — работа в команде. The job needs teamwork."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.teamwork"
+    },
+    {
+      "id": "b1.cv-profile.detail-oriented",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am very ___. (Я очень внимателен к деталям. Начните с d.)",
+      "answers": [
+        "detail-oriented"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deta…",
+      "explanation": "Detail-oriented — внимательный к деталям. I am very detail-oriented.",
+      "vocabularyTerm": "detail-oriented",
+      "vocabularyMeaning": "внимательный к деталям",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need a ___ person. (Нужен внимательный человек. Начните с d.)",
+        "hint": "Начало ответа: deta…",
+        "explanation": "Detail-oriented — внимательный к деталям. We need a detail-oriented person."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.detail-oriented"
+    },
+    {
+      "id": "b1.cv-profile.self-motivated",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She is ___. (Она сама себя мотивирует. Начните с s.)",
+      "answers": [
+        "self-motivated"
+      ],
+      "options": [],
+      "hint": "Начало ответа: self…",
+      "explanation": "Self-motivated — самомотивированный. She is self-motivated.",
+      "vocabularyTerm": "self-motivated",
+      "vocabularyMeaning": "самомотивированный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am a ___ learner. (Я учусь по собственной инициативе. Начните с s.)",
+        "hint": "Начало ответа: self…",
+        "explanation": "Self-motivated — самомотивированный. I am a self-motivated learner."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.self-motivated"
+    },
+    {
+      "id": "b1.cv-profile.interview",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have an ___ tomorrow. (Завтра у меня собеседование. Начните с i.)",
+      "answers": [
+        "interview"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Interview — собеседование. I have an interview tomorrow.",
+      "vocabularyTerm": "interview",
+      "vocabularyMeaning": "собеседование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ went well. (Собеседование прошло хорошо. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Interview — собеседование. The interview went well."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.interview"
+    },
+    {
+      "id": "b1.cv-profile.shortlisted",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I was ___ for the job. (Меня отобрали в шорт-лист. Начните с s.)",
+      "answers": [
+        "shortlisted"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shor…",
+      "explanation": "Shortlisted — отобранный в короткий список. I was shortlisted for the job.",
+      "vocabularyTerm": "shortlisted",
+      "vocabularyMeaning": "отобранный в короткий список",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Only three people were ___. (Отобрали только троих. Начните с s.)",
+        "hint": "Начало ответа: shor…",
+        "explanation": "Shortlisted — отобранный в короткий список. Only three people were shortlisted."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.shortlisted"
+    },
+    {
+      "id": "b1.cv-profile.personal-statement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Write a ___. (Напишите личное заявление. Начните с p.)",
+      "answers": [
+        "personal statement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: personal…",
+      "explanation": "Personal statement — личное заявление о себе. Write a personal statement.",
+      "vocabularyTerm": "personal statement",
+      "vocabularyMeaning": "личное заявление о себе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My ___ is short. (Моё заявление короткое. Начните с p.)",
+        "hint": "Начало ответа: personal…",
+        "explanation": "Personal statement — личное заявление о себе. My personal statement is short."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.personal-statement"
+    },
+    {
+      "id": "b1.cv-profile.hire",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We plan to ___ two people. (Планируем нанять двоих. Начните с h.)",
+      "answers": [
+        "hire"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hi…",
+      "explanation": "Hire — нанимать. We plan to hire two people.",
+      "vocabularyTerm": "hire",
+      "vocabularyMeaning": "нанимать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did they ___ him? (Его наняли?. Начните с h.)",
+        "hint": "Начало ответа: hi…",
+        "explanation": "Hire — нанимать. Did they hire him?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.hire"
+    },
+    {
+      "id": "b1.cv-profile.recruiter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A ___ contacted me. (Со мной связался рекрутер. Начните с r.)",
+      "answers": [
+        "recruiter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recr…",
+      "explanation": "Recruiter — рекрутер. A recruiter contacted me.",
+      "vocabularyTerm": "recruiter",
+      "vocabularyMeaning": "рекрутер",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Ask the ___. (Спросите рекрутера. Начните с r.)",
+        "hint": "Начало ответа: recr…",
+        "explanation": "Recruiter — рекрутер. Ask the recruiter."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.recruiter"
+    },
+    {
+      "id": "b1.cv-profile.portfolio",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Send your ___. (Пришлите портфолио. Начните с p.)",
+      "answers": [
+        "portfolio"
+      ],
+      "options": [],
+      "hint": "Начало ответа: port…",
+      "explanation": "Portfolio — портфолио. Send your portfolio.",
+      "vocabularyTerm": "portfolio",
+      "vocabularyMeaning": "портфолио",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is online. (Моё портфолио в сети. Начните с p.)",
+        "hint": "Начало ответа: port…",
+        "explanation": "Portfolio — портфолио. My portfolio is online."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.portfolio"
+    },
+    {
+      "id": "b1.cv-profile.language-level",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "State your ___. (Укажите уровень языка. Начните с l.)",
+      "answers": [
+        "language level"
+      ],
+      "options": [],
+      "hint": "Начало ответа: language…",
+      "explanation": "Language level — уровень владения языком. State your language level.",
+      "vocabularyTerm": "language level",
+      "vocabularyMeaning": "уровень владения языком",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "My ___ is B1. (Мой уровень B1. Начните с l.)",
+        "hint": "Начало ответа: language…",
+        "explanation": "Language level — уровень владения языком. My language level is B1."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.language-level"
+    },
+    {
+      "id": "b1.cv-profile.work-history-gap",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Explain any ___. (Объясните перерывы в стаже. Начните с w.)",
+      "answers": [
+        "work history gap"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work history gap — перерыв в стаже. Explain any work history gap.",
+      "vocabularyTerm": "work history gap",
+      "vocabularyMeaning": "перерыв в стаже",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ is normal. (Перерыв нормален. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work history gap — перерыв в стаже. A work history gap is normal."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.work-history-gap"
+    },
+    {
+      "id": "b1.cv-profile.bring-to-the-role",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What can you ___? (Что вы привнесёте в эту работу?. Начните с b.)",
+      "answers": [
+        "bring to the role"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bring…",
+      "explanation": "Bring to the role — привнести в работу. What can you bring to the role?",
+      "vocabularyTerm": "bring to the role",
+      "vocabularyMeaning": "привнести в работу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I ___ patience. (Я приношу в работу терпение. Начните с b.)",
+        "hint": "Начало ответа: bring…",
+        "explanation": "Bring to the role — привнести в работу. I bring to the role patience."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.bring-to-the-role"
+    },
+    {
+      "id": "b1.cv-profile.keen-to-learn",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___. (Я хочу учиться. Начните с k.)",
+      "answers": [
+        "keen to learn"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keen…",
+      "explanation": "Keen to learn — охотно учиться. I am keen to learn.",
+      "vocabularyTerm": "keen to learn",
+      "vocabularyMeaning": "охотно учиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We like people who are ___. (Нам нравятся любознательные. Начните с k.)",
+        "hint": "Начало ответа: keen…",
+        "explanation": "Keen to learn — охотно учиться. We like people who are keen to learn."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keen-to-learn"
+    },
+    {
+      "id": "b1.cv-profile.recent-example",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Give a ___. (Приведите недавний пример. Начните с r.)",
+      "answers": [
+        "recent example"
+      ],
+      "options": [],
+      "hint": "Начало ответа: recent…",
+      "explanation": "Recent example — недавний пример. Give a recent example.",
+      "vocabularyTerm": "recent example",
+      "vocabularyMeaning": "недавний пример",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I have a ___ of my work. (У меня есть свежий пример работы. Начните с r.)",
+        "hint": "Начало ответа: recent…",
+        "explanation": "Recent example — недавний пример. I have a recent example of my work."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.recent-example"
     }
   ],
   "descriptors": [],
   "modelPhrase": "I have experience preparing weekly reports.",
   "theme": "work",
   "canDo": [
-    "кратко описать проверяемые навыки и релевантные обязанности в профиле CV."
+    "кратко описать проверяемые навыки и релевантные обязанности в профиле CV.",
+    "Вспоминать и применять выражения: qualification, responsibility, skill set.",
+    "Вспоминать и применять выражения: reference letter, fluent in, proficient.",
+    "Вспоминать и применять выражения: punctual, cover letter, apply for.",
+    "Вспоминать и применять выражения: profile section, employment history, degree.",
+    "Вспоминать и применять выражения: detail-oriented, self-motivated, interview.",
+    "Вспоминать и применять выражения: portfolio, language level, work history gap."
   ],
   "status": "reviewed"
 }

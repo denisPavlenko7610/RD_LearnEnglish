@@ -500,6 +500,446 @@
       "transfer": true,
       "lesson": 4,
       "stage": "use"
+    },
+    {
+      "id": "b1.word-deadlines.schedule",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___ for May. (Посмотрите график на май. Начните с s.)",
+      "answers": [
+        "schedule"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sche…",
+      "explanation": "Schedule — график, расписание. Check the schedule for May.",
+      "vocabularyTerm": "schedule",
+      "vocabularyMeaning": "график, расписание",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ has changed. (Расписание изменилось. Начните с s.)",
+        "hint": "Начало ответа: sche…",
+        "explanation": "Schedule — график, расписание. The schedule has changed."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.schedule.2"
+    },
+    {
+      "id": "b1.word-deadlines.calendar",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add it to your ___. (Добавьте это в календарь. Начните с c.)",
+      "answers": [
+        "calendar"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cale…",
+      "explanation": "Calendar — календарь. Add it to your calendar.",
+      "vocabularyTerm": "calendar",
+      "vocabularyMeaning": "календарь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ is full. (Мой календарь заполнен. Начните с c.)",
+        "hint": "Начало ответа: cale…",
+        "explanation": "Calendar — календарь. My calendar is full."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.calendar.2"
+    },
+    {
+      "id": "b1.word-deadlines.fortnight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will be away for a ___. (Меня не будет две недели. Начните с f.)",
+      "answers": [
+        "fortnight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fort…",
+      "explanation": "Fortnight — две недели. I will be away for a fortnight.",
+      "vocabularyTerm": "fortnight",
+      "vocabularyMeaning": "две недели",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We meet once a ___. (Мы встречаемся раз в две недели. Начните с f.)",
+        "hint": "Начало ответа: fort…",
+        "explanation": "Fortnight — две недели. We meet once a fortnight."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.fortnight"
+    },
+    {
+      "id": "b1.word-deadlines.quarter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sales rose last ___. (В прошлом квартале продажи выросли. Начните с q.)",
+      "answers": [
+        "quarter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: quar…",
+      "explanation": "Quarter — квартал. Sales rose last quarter.",
+      "vocabularyTerm": "quarter",
+      "vocabularyMeaning": "квартал",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We plan per ___. (Мы планируем по кварталам. Начните с q.)",
+        "hint": "Начало ответа: quar…",
+        "explanation": "Quarter — квартал. We plan per quarter."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.quarter"
+    },
+    {
+      "id": "b1.word-deadlines.overnight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The file can be done ___. (Файл сделают за ночь. Начните с o.)",
+      "answers": [
+        "overnight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overnight — за ночь. The file can be done overnight.",
+      "vocabularyTerm": "overnight",
+      "vocabularyMeaning": "за ночь",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Parcels travel ___. (Посылки идут ночью. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overnight — за ночь. Parcels travel overnight."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.overnight"
+    },
+    {
+      "id": "b1.word-deadlines.instant",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need an ___ reply. (Нужен мгновенный ответ. Начните с i.)",
+      "answers": [
+        "instant"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inst…",
+      "explanation": "Instant — мгновенный. We need an instant reply.",
+      "vocabularyTerm": "instant",
+      "vocabularyMeaning": "мгновенный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The effect was ___. (Эффект был мгновенным. Начните с i.)",
+        "hint": "Начало ответа: inst…",
+        "explanation": "Instant — мгновенный. The effect was instant."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.instant"
+    },
+    {
+      "id": "b1.word-deadlines.immediately",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please call me ___. (Позвоните мне немедленно. Начните с i.)",
+      "answers": [
+        "immediately"
+      ],
+      "options": [],
+      "hint": "Начало ответа: imme…",
+      "explanation": "Immediately — немедленно. Please call me immediately.",
+      "vocabularyTerm": "immediately",
+      "vocabularyMeaning": "немедленно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Reply ___ if it is urgent. (Отвечайте сразу, если срочно. Начните с i.)",
+        "hint": "Начало ответа: imme…",
+        "explanation": "Immediately — немедленно. Reply immediately if it is urgent."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.immediately"
+    },
+    {
+      "id": "b1.word-deadlines.delayed-until",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The launch is ___ June. (Запуск отложен до июня. Начните с d.)",
+      "answers": [
+        "delayed until"
+      ],
+      "options": [],
+      "hint": "Начало ответа: delayed…",
+      "explanation": "Delayed until — отложено до. The launch is delayed until June.",
+      "vocabularyTerm": "delayed until",
+      "vocabularyMeaning": "отложено до",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Our meeting is ___ Friday. (Встреча отложена до пятницы. Начните с d.)",
+        "hint": "Начало ответа: delayed…",
+        "explanation": "Delayed until — отложено до. Our meeting is delayed until Friday."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.delayed-until"
+    },
+    {
+      "id": "b1.word-deadlines.due-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The report is ___ Monday. (Отчёт нужен в понедельник. Начните с d.)",
+      "answers": [
+        "due on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: due…",
+      "explanation": "Due on — со сроком на (дату). The report is due on Monday.",
+      "vocabularyTerm": "due on",
+      "vocabularyMeaning": "со сроком на (дату)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Rent is ___ the first. (Аренда к оплате первого числа. Начните с d.)",
+        "hint": "Начало ответа: due…",
+        "explanation": "Due on — со сроком на (дату). Rent is due on the first."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.due-on"
+    },
+    {
+      "id": "b1.word-deadlines.ahead-of-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We finished ___. (Мы закончили досрочно. Начните с a.)",
+      "answers": [
+        "ahead of time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ahead…",
+      "explanation": "Ahead of time — досрочно. We finished ahead of time.",
+      "vocabularyTerm": "ahead of time",
+      "vocabularyMeaning": "досрочно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Pay ___ if you can. (Оплатите заранее, если можете. Начните с a.)",
+        "hint": "Начало ответа: ahead…",
+        "explanation": "Ahead of time — досрочно. Pay ahead of time if you can."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.ahead-of-time"
+    },
+    {
+      "id": "b1.word-deadlines.behind-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The train is ___. (Поезд опаздывает. Начните с b.)",
+      "answers": [
+        "behind time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: behind…",
+      "explanation": "Behind time — с опозданием. The train is behind time.",
+      "vocabularyTerm": "behind time",
+      "vocabularyMeaning": "с опозданием",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We are a bit ___. (Мы немного отстаём. Начните с b.)",
+        "hint": "Начало ответа: behind…",
+        "explanation": "Behind time — с опозданием. We are a bit behind time."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.behind-time"
+    },
+    {
+      "id": "b1.word-deadlines.on-the-dot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Come at nine ___. (Приходите ровно в девять. Начните с o.)",
+      "answers": [
+        "on the dot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the dot — ровно в назначенное время. Come at nine on the dot.",
+      "vocabularyTerm": "on the dot",
+      "vocabularyMeaning": "ровно в назначенное время",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The bus left ___. (Автобус ушёл минута в минуту. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the dot — ровно в назначенное время. The bus left on the dot."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.on-the-dot"
+    },
+    {
+      "id": "b1.word-deadlines.cut-off",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is Friday. (Крайний срок — пятница. Начните с c.)",
+      "answers": [
+        "cut-off"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cut-…",
+      "explanation": "Cut-off — крайний срок подачи. The cut-off is Friday.",
+      "vocabularyTerm": "cut-off",
+      "vocabularyMeaning": "крайний срок подачи",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the ___ for orders? (До какого времени принимают заказы?. Начните с c.)",
+        "hint": "Начало ответа: cut-…",
+        "explanation": "Cut-off — крайний срок подачи. What is the cut-off for orders?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.cut-off"
+    },
+    {
+      "id": "b1.word-deadlines.grace-period",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ of three days. (Есть льготный срок в три дня. Начните с g.)",
+      "answers": [
+        "grace period"
+      ],
+      "options": [],
+      "hint": "Начало ответа: grace…",
+      "explanation": "Grace period — льготный срок. There is a grace period of three days.",
+      "vocabularyTerm": "grace period",
+      "vocabularyMeaning": "льготный срок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ has ended. (Льготный срок закончился. Начните с g.)",
+        "hint": "Начало ответа: grace…",
+        "explanation": "Grace period — льготный срок. The grace period has ended."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.grace-period"
+    },
+    {
+      "id": "b1.word-deadlines.countdown",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ starts now. (Начинается обратный отсчёт. Начните с c.)",
+      "answers": [
+        "countdown"
+      ],
+      "options": [],
+      "hint": "Начало ответа: coun…",
+      "explanation": "Countdown — обратный отсчёт. The countdown starts now.",
+      "vocabularyTerm": "countdown",
+      "vocabularyMeaning": "обратный отсчёт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We have a ___ to the launch. (У нас идёт отсчёт до запуска. Начните с c.)",
+        "hint": "Начало ответа: coun…",
+        "explanation": "Countdown — обратный отсчёт. We have a countdown to the launch."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.countdown"
+    },
+    {
+      "id": "b1.word-deadlines.set-a-time-limit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We should ___. (Нужно установить лимит времени. Начните с s.)",
+      "answers": [
+        "set a time limit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set a time limit — установить временное ограничение. We should set a time limit.",
+      "vocabularyTerm": "set a time limit",
+      "vocabularyMeaning": "установить временное ограничение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Вы установили лимит?. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set a time limit — установить временное ограничение. Did you set a time limit?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.set-a-time-limit"
+    },
+    {
+      "id": "b1.word-deadlines.a-week-from-now",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Come back ___. (Вернитесь через неделю. Начните с a.)",
+      "answers": [
+        "a week from now"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a we…",
+      "explanation": "A week from now — через неделю. Come back a week from now.",
+      "vocabularyTerm": "a week from now",
+      "vocabularyMeaning": "через неделю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ we will know. (Через неделю узнаем. Начните с a.)",
+        "hint": "Начало ответа: a we…",
+        "explanation": "A week from now — через неделю. a week from now we will know."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.a-week-from-now"
+    },
+    {
+      "id": "b1.word-deadlines.the-week-after-next",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am free ___. (Я свободен не на следующей, а через неделю. Начните с t.)",
+      "answers": [
+        "the week after next"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The week after next — через одну неделю (не на следующей). I am free the week after next.",
+      "vocabularyTerm": "the week after next",
+      "vocabularyMeaning": "через одну неделю (не на следующей)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let us meet ___. (Встретимся через неделю после следующей. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The week after next — через одну неделю (не на следующей). Let us meet the week after next."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.the-week-after-next"
+    },
+    {
+      "id": "b1.word-deadlines.by-then",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will finish ___. (К тому времени закончу. Начните с b.)",
+      "answers": [
+        "by then"
+      ],
+      "options": [],
+      "hint": "Начало ответа: by th…",
+      "explanation": "By then — к тому времени. I will finish by then.",
+      "vocabularyTerm": "by then",
+      "vocabularyMeaning": "к тому времени",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ it will be dark. (К тому времени стемнеет. Начните с b.)",
+        "hint": "Начало ответа: by th…",
+        "explanation": "By then — к тому времени. by then it will be dark."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.by-then"
+    },
+    {
+      "id": "b1.word-deadlines.so-far-this-week",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ we have had no delays. (Пока на этой неделе задержек не было. Начните с s.)",
+      "answers": [
+        "so far this week"
+      ],
+      "options": [],
+      "hint": "Начало ответа: so fa…",
+      "explanation": "So far this week — пока на этой неделе. so far this week we have had no delays.",
+      "vocabularyTerm": "so far this week",
+      "vocabularyMeaning": "пока на этой неделе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We sent two orders ___. (Пока на этой неделе отправили два заказа. Начните с s.)",
+        "hint": "Начало ответа: so fa…",
+        "explanation": "So far this week — пока на этой неделе. We sent two orders so far this week."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.so-far-this-week"
     }
   ],
   "track": "words",

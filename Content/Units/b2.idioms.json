@@ -67,6 +67,872 @@
       "explanation": "Rule of thumb — ориентир, который не заменяет точные данные.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.idioms.05",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are all on the same ___.",
+      "answers": [
+        "page"
+      ],
+      "options": [
+        "side",
+        "board",
+        "line",
+        "page"
+      ],
+      "hint": "Идиома «одинаково понимать».",
+      "explanation": "On the same page.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.idioms.touch-base",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___ on Friday. (Давайте свяжемся в пятницу. Начните с t.)",
+      "answers": [
+        "touch base"
+      ],
+      "options": [],
+      "hint": "Начало ответа: touch…",
+      "explanation": "Touch base — коротко связаться. Let us touch base on Friday.",
+      "vocabularyTerm": "touch base",
+      "vocabularyMeaning": "коротко связаться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I just wanted to ___. (Я просто хотел отметиться. Начните с t.)",
+        "hint": "Начало ответа: touch…",
+        "explanation": "Touch base — коротко связаться. I just wanted to touch base."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.touch-base"
+    },
+    {
+      "id": "b2.idioms.up-in-the-air",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The date is still ___. (Дата всё ещё не определена. Начните с u.)",
+      "answers": [
+        "up in the air"
+      ],
+      "options": [],
+      "hint": "Начало ответа: up in…",
+      "explanation": "Up in the air — в подвешенном состоянии. The date is still up in the air.",
+      "vocabularyTerm": "up in the air",
+      "vocabularyMeaning": "в подвешенном состоянии",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Our plans are ___. (Наши планы пока неясны. Начните с u.)",
+        "hint": "Начало ответа: up in…",
+        "explanation": "Up in the air — в подвешенном состоянии. Our plans are up in the air."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.up-in-the-air"
+    },
+    {
+      "id": "b2.idioms.cut-corners",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We cannot ___ on safety. (Нельзя экономить на безопасности. Начните с c.)",
+      "answers": [
+        "cut corners"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cut…",
+      "explanation": "Cut corners — халтурить, экономить на качестве. We cannot cut corners on safety.",
+      "vocabularyTerm": "cut corners",
+      "vocabularyMeaning": "халтурить, экономить на качестве",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do not ___ just to finish early. (Не халтурьте ради того, чтобы закончить раньше. Начните с c.)",
+        "hint": "Начало ответа: cut…",
+        "explanation": "Cut corners — халтурить, экономить на качестве. Do not cut corners just to finish early."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.cut-corners"
+    },
+    {
+      "id": "b2.idioms.the-bottom-line",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ is that we need more time. (Главное — нам нужно больше времени. Начните с t.)",
+      "answers": [
+        "the bottom line"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The bottom line — главное, итог. the bottom line is that we need more time.",
+      "vocabularyTerm": "the bottom line",
+      "vocabularyMeaning": "главное, итог",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What is ___? (Что в итоге?. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The bottom line — главное, итог. What is the bottom line?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.the-bottom-line"
+    },
+    {
+      "id": "b2.idioms.get-the-hang-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It takes a week to ___ the system. (Чтобы освоить систему, нужна неделя. Начните с g.)",
+      "answers": [
+        "get the hang of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get the hang of — освоить, наловчиться. It takes a week to get the hang of the system.",
+      "vocabularyTerm": "get the hang of",
+      "vocabularyMeaning": "освоить, наловчиться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You will soon ___ it. (Вы скоро освоитесь. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get the hang of — освоить, наловчиться. You will soon get the hang of it."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.get-the-hang-of"
+    },
+    {
+      "id": "b2.idioms.06",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Давайте убедимся, что мы согласны».",
+      "answers": [
+        "Let us get on the same page.",
+        "Let’s get on the same page."
+      ],
+      "options": [],
+      "hint": "Начните с Let us.",
+      "explanation": "On the same page — одинаково понимать.",
+      "tokens": [
+        "Let",
+        "us",
+        "get",
+        "on",
+        "the",
+        "same",
+        "page."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.idioms.07",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A rule of ___ is to check twice.",
+      "answers": [
+        "thumb"
+      ],
+      "options": [
+        "hand",
+        "head",
+        "finger",
+        "thumb"
+      ],
+      "hint": "Практическое правило.",
+      "explanation": "A rule of thumb.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.idioms.a-tall-order",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Finishing by Monday is ___. (Закончить к понедельнику — трудная задача. Начните с a.)",
+      "answers": [
+        "a tall order"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a ta…",
+      "explanation": "A tall order — трудная задача. Finishing by Monday is a tall order.",
+      "vocabularyTerm": "a tall order",
+      "vocabularyMeaning": "трудная задача",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That sounds like ___. (Звучит как непростая задача. Начните с a.)",
+        "hint": "Начало ответа: a ta…",
+        "explanation": "A tall order — трудная задача. That sounds like a tall order."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.a-tall-order"
+    },
+    {
+      "id": "b2.idioms.back-to-the-drawing-board",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The test failed, so it is ___. (Тест не прошёл, так что начинаем заново. Начните с b.)",
+      "answers": [
+        "back to the drawing board"
+      ],
+      "options": [],
+      "hint": "Начало ответа: back…",
+      "explanation": "Back to the drawing board — начать заново. The test failed, so it is back to the drawing board.",
+      "vocabularyTerm": "back to the drawing board",
+      "vocabularyMeaning": "начать заново",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We went ___. (Мы вернулись к чертежам. Начните с b.)",
+        "hint": "Начало ответа: back…",
+        "explanation": "Back to the drawing board — начать заново. We went back to the drawing board."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.back-to-the-drawing-board"
+    },
+    {
+      "id": "b2.idioms.in-the-loop",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please keep me ___. (Держите меня в курсе. Начните с i.)",
+      "answers": [
+        "in the loop"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in th…",
+      "explanation": "In the loop — в курсе дела. Please keep me in the loop.",
+      "vocabularyTerm": "in the loop",
+      "vocabularyMeaning": "в курсе дела",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is the client ___? (Клиент в курсе?. Начните с i.)",
+        "hint": "Начало ответа: in th…",
+        "explanation": "In the loop — в курсе дела. Is the client in the loop?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-the-loop"
+    },
+    {
+      "id": "b2.idioms.learn-the-ropes",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "New staff need time to ___. (Новым сотрудникам нужно время, чтобы освоиться. Начните с l.)",
+      "answers": [
+        "learn the ropes"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learn…",
+      "explanation": "Learn the ropes — освоиться на новом месте. New staff need time to learn the ropes.",
+      "vocabularyTerm": "learn the ropes",
+      "vocabularyMeaning": "освоиться на новом месте",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A mentor can help you ___. (Наставник поможет освоиться. Начните с l.)",
+        "hint": "Начало ответа: learn…",
+        "explanation": "Learn the ropes — освоиться на новом месте. A mentor can help you learn the ropes."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.learn-the-ropes"
+    },
+    {
+      "id": "b2.idioms.raise-the-bar",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The new design will ___. (Новый дизайн поднимет планку. Начните с r.)",
+      "answers": [
+        "raise the bar"
+      ],
+      "options": [],
+      "hint": "Начало ответа: raise…",
+      "explanation": "Raise the bar — повысить планку. The new design will raise the bar.",
+      "vocabularyTerm": "raise the bar",
+      "vocabularyMeaning": "повысить планку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We want to ___ for quality. (Мы хотим повысить требования к качеству. Начните с r.)",
+        "hint": "Начало ответа: raise…",
+        "explanation": "Raise the bar — повысить планку. We want to raise the bar for quality."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.raise-the-bar"
+    },
+    {
+      "id": "b2.idioms.08",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "As a rule of thumbs, allow extra time. Исправьте фразу.",
+      "answers": [
+        "As a rule of thumb, allow extra time"
+      ],
+      "options": [],
+      "hint": "Thumb в единственном числе.",
+      "explanation": "A rule of thumb.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.idioms.09",
+      "prompt": "Переведите на английский",
+      "context": "Это трудная задача на сегодня.",
+      "answers": [
+        "That is a tall order for today",
+        "That’s a tall order for today",
+        "It is a tall order for today",
+        "It’s a tall order for today"
+      ],
+      "options": [],
+      "hint": "A tall order.",
+      "explanation": "That is a tall order for today.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.idioms.call-it-a-day",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is late. Let us ___. (Уже поздно. Давайте на сегодня закончим. Начните с c.)",
+      "answers": [
+        "call it a day"
+      ],
+      "options": [],
+      "hint": "Начало ответа: call…",
+      "explanation": "Call it a day — закончить на сегодня. It is late. Let us call it a day.",
+      "vocabularyTerm": "call it a day",
+      "vocabularyMeaning": "закончить на сегодня",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can ___ at six. (Можем закончить в шесть. Начните с c.)",
+        "hint": "Начало ответа: call…",
+        "explanation": "Call it a day — закончить на сегодня. We can call it a day at six."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.call-it-a-day"
+    },
+    {
+      "id": "b2.idioms.a-win-win",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This deal is ___. (Эта сделка выгодна всем. Начните с a.)",
+      "answers": [
+        "a win-win"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a wi…",
+      "explanation": "A win-win — выгодно обеим сторонам. This deal is a win-win.",
+      "vocabularyTerm": "a win-win",
+      "vocabularyMeaning": "выгодно обеим сторонам",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Flexible hours can be ___. (Гибкий график может быть выгоден обеим сторонам. Начните с a.)",
+        "hint": "Начало ответа: a wi…",
+        "explanation": "A win-win — выгодно обеим сторонам. Flexible hours can be a win-win."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.a-win-win"
+    },
+    {
+      "id": "b2.idioms.the-last-straw",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The broken printer was ___. (Сломанный принтер стал последней каплей. Начните с t.)",
+      "answers": [
+        "the last straw"
+      ],
+      "options": [],
+      "hint": "Начало ответа: the…",
+      "explanation": "The last straw — последняя капля. The broken printer was the last straw.",
+      "vocabularyTerm": "the last straw",
+      "vocabularyMeaning": "последняя капля",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That was ___ for the client. (Для клиента это стало последней каплей. Начните с t.)",
+        "hint": "Начало ответа: the…",
+        "explanation": "The last straw — последняя капля. That was the last straw for the client."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.the-last-straw"
+    },
+    {
+      "id": "b2.idioms.think-on-your-feet",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The job needs people who can ___. (Нужны люди, которые быстро соображают. Начните с t.)",
+      "answers": [
+        "think on your feet"
+      ],
+      "options": [],
+      "hint": "Начало ответа: think…",
+      "explanation": "Think on your feet — быстро соображать. The job needs people who can think on your feet.",
+      "vocabularyTerm": "think on your feet",
+      "vocabularyMeaning": "быстро соображать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You have to ___ in interviews. (На собеседовании нужно соображать на ходу. Начните с t.)",
+        "hint": "Начало ответа: think…",
+        "explanation": "Think on your feet — быстро соображать. You have to think on your feet in interviews."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.think-on-your-feet"
+    },
+    {
+      "id": "b2.idioms.10",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Email: The venue is still up in the air. Jo will touch base with the manager on Tuesday and keep everyone in the loop.\n\nWhat is not decided yet? Answer with one word.",
+      "answers": [
+        "venue",
+        "the venue"
+      ],
+      "options": [],
+      "hint": "Найдите up in the air.",
+      "explanation": "The venue is still up in the air.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.idioms.11",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите коллеге 2 предложения о статусе проекта. Рубрика: две идиомы урока, нейтральный рабочий регистр.",
+      "answers": [
+        "The date is still up in the air. I will touch base with the client and keep you in the loop."
+      ],
+      "options": [],
+      "hint": "Начните с The date is still…",
+      "explanation": "Идиомы в спокойном рабочем письме.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.idioms.on-the-same-wavelength",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We are ___. (Мы на одной волне. Начните с o.)",
+      "answers": [
+        "on the same wavelength"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the same wavelength — на одной волне. We are on the same wavelength.",
+      "vocabularyTerm": "on the same wavelength",
+      "vocabularyMeaning": "на одной волне",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are they ___? (Они понимают друг друга?. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the same wavelength — на одной волне. Are they on the same wavelength?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.on-the-same-wavelength"
+    },
+    {
+      "id": "b2.idioms.get-the-ball-rolling",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Давайте начнём. Начните с g.)",
+      "answers": [
+        "get the ball rolling"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get the ball rolling — запустить дело. Let us get the ball rolling.",
+      "vocabularyTerm": "get the ball rolling",
+      "vocabularyMeaning": "запустить дело",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___? (Кто начнёт?. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get the ball rolling — запустить дело. Who will get the ball rolling?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.get-the-ball-rolling"
+    },
+    {
+      "id": "b2.idioms.wrap-things-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Давайте заканчивать. Начните с w.)",
+      "answers": [
+        "wrap things up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wrap…",
+      "explanation": "Wrap things up — закончить дела. Let us wrap things up.",
+      "vocabularyTerm": "wrap things up",
+      "vocabularyMeaning": "закончить дела",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___ by six. (Закончу дела к шести. Начните с w.)",
+        "hint": "Начало ответа: wrap…",
+        "explanation": "Wrap things up — закончить дела. I will wrap things up by six."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.wrap-things-up"
+    },
+    {
+      "id": "b2.idioms.a-piece-of-cake",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The test was ___. (Тест был проще простого. Начните с a.)",
+      "answers": [
+        "a piece of cake"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a pi…",
+      "explanation": "A piece of cake — проще простого. The test was a piece of cake.",
+      "vocabularyTerm": "a piece of cake",
+      "vocabularyMeaning": "проще простого",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This is ___. (Это пустяк. Начните с a.)",
+        "hint": "Начало ответа: a pi…",
+        "explanation": "A piece of cake — проще простого. This is a piece of cake."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.a-piece-of-cake"
+    },
+    {
+      "id": "b2.idioms.under-the-weather",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I feel ___. (Мне нездоровится. Начните с u.)",
+      "answers": [
+        "under the weather"
+      ],
+      "options": [],
+      "hint": "Начало ответа: under…",
+      "explanation": "Under the weather — нездоровится. I feel under the weather.",
+      "vocabularyTerm": "under the weather",
+      "vocabularyMeaning": "нездоровится",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She is a bit ___. (Она неважно себя чувствует. Начните с u.)",
+        "hint": "Начало ответа: under…",
+        "explanation": "Under the weather — нездоровится. She is a bit under the weather."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.under-the-weather"
+    },
+    {
+      "id": "b2.idioms.once-in-a-blue-moon",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We meet ___. (Мы видимся крайне редко. Начните с o.)",
+      "answers": [
+        "once in a blue moon"
+      ],
+      "options": [],
+      "hint": "Начало ответа: once…",
+      "explanation": "Once in a blue moon — очень редко. We meet once in a blue moon.",
+      "vocabularyTerm": "once in a blue moon",
+      "vocabularyMeaning": "очень редко",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He calls ___. (Он звонит раз в сто лет. Начните с o.)",
+        "hint": "Начало ответа: once…",
+        "explanation": "Once in a blue moon — очень редко. He calls once in a blue moon."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.once-in-a-blue-moon"
+    },
+    {
+      "id": "b2.idioms.hit-the-ground-running",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "New staff should ___. (Новички должны сразу включаться. Начните с h.)",
+      "answers": [
+        "hit the ground running"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hit…",
+      "explanation": "Hit the ground running — сразу активно взяться. New staff should hit the ground running.",
+      "vocabularyTerm": "hit the ground running",
+      "vocabularyMeaning": "сразу активно взяться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We want to ___. (Хотим сразу взять темп. Начните с h.)",
+        "hint": "Начало ответа: hit…",
+        "explanation": "Hit the ground running — сразу активно взяться. We want to hit the ground running."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.hit-the-ground-running"
+    },
+    {
+      "id": "b2.idioms.think-outside-the-box",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Try to ___. (Мыслите нестандартно. Начните с t.)",
+      "answers": [
+        "think outside the box"
+      ],
+      "options": [],
+      "hint": "Начало ответа: think…",
+      "explanation": "Think outside the box — мыслить нестандартно. Try to think outside the box.",
+      "vocabularyTerm": "think outside the box",
+      "vocabularyMeaning": "мыслить нестандартно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need to ___. (Нужно нестандартное мышление. Начните с t.)",
+        "hint": "Начало ответа: think…",
+        "explanation": "Think outside the box — мыслить нестандартно. We need to think outside the box."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.think-outside-the-box.2"
+    },
+    {
+      "id": "b2.idioms.a-rough-idea",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___. (У меня есть примерное представление. Начните с a.)",
+      "answers": [
+        "a rough idea"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a ro…",
+      "explanation": "A rough idea — примерное представление. I have a rough idea.",
+      "vocabularyTerm": "a rough idea",
+      "vocabularyMeaning": "примерное представление",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Give me ___. (Дайте примерную картину. Начните с a.)",
+        "hint": "Начало ответа: a ro…",
+        "explanation": "A rough idea — примерное представление. Give me a rough idea."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-rough-idea"
+    },
+    {
+      "id": "b2.idioms.by-the-book",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We do it ___. (Делаем строго по правилам. Начните с b.)",
+      "answers": [
+        "by the book"
+      ],
+      "options": [],
+      "hint": "Начало ответа: by th…",
+      "explanation": "By the book — строго по правилам. We do it by the book.",
+      "vocabularyTerm": "by the book",
+      "vocabularyMeaning": "строго по правилам",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She plays ___. (Она действует по правилам. Начните с b.)",
+        "hint": "Начало ответа: by th…",
+        "explanation": "By the book — строго по правилам. She plays by the book."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.by-the-book"
+    },
+    {
+      "id": "b2.idioms.a-long-shot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___. (Шанс невелик. Начните с a.)",
+      "answers": [
+        "a long shot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: a lo…",
+      "explanation": "A long shot — маловероятный шанс. It is a long shot.",
+      "vocabularyTerm": "a long shot",
+      "vocabularyMeaning": "маловероятный шанс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Try it, though it is ___. (Попробуйте, хоть шанс и мал. Начните с a.)",
+        "hint": "Начало ответа: a lo…",
+        "explanation": "A long shot — маловероятный шанс. Try it, though it is a long shot."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.a-long-shot"
+    },
+    {
+      "id": "b2.idioms.miss-the-boat",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___. (Не упустите шанс. Начните с m.)",
+      "answers": [
+        "miss the boat"
+      ],
+      "options": [],
+      "hint": "Начало ответа: miss…",
+      "explanation": "Miss the boat — упустить возможность. Do not miss the boat.",
+      "vocabularyTerm": "miss the boat",
+      "vocabularyMeaning": "упустить возможность",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We may ___. (Мы можем опоздать. Начните с m.)",
+        "hint": "Начало ответа: miss…",
+        "explanation": "Miss the boat — упустить возможность. We may miss the boat."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.miss-the-boat"
+    },
+    {
+      "id": "b2.idioms.pull-your-weight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Everyone must ___. (Каждый должен вносить вклад. Начните с p.)",
+      "answers": [
+        "pull your weight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pull…",
+      "explanation": "Pull your weight — выполнять свою долю. Everyone must pull your weight.",
+      "vocabularyTerm": "pull your weight",
+      "vocabularyMeaning": "выполнять свою долю",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He does not ___. (Он не выкладывается. Начните с p.)",
+        "hint": "Начало ответа: pull…",
+        "explanation": "Pull your weight — выполнять свою долю. He does not pull your weight."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.pull-your-weight"
+    },
+    {
+      "id": "b2.idioms.on-the-back-burner",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The project is ___. (Проект отложен. Начните с o.)",
+      "answers": [
+        "on the back burner"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on th…",
+      "explanation": "On the back burner — отложено на потом. The project is on the back burner.",
+      "vocabularyTerm": "on the back burner",
+      "vocabularyMeaning": "отложено на потом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Put it ___. (Отложите это. Начните с o.)",
+        "hint": "Начало ответа: on th…",
+        "explanation": "On the back burner — отложено на потом. Put it on the back burner."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.on-the-back-burner"
+    },
+    {
+      "id": "b2.idioms.go-the-extra-mile",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She will ___. (Она постарается сверх ожиданий. Начните с g.)",
+      "answers": [
+        "go the extra mile"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go th…",
+      "explanation": "Go the extra mile — постараться сверх нужного. She will go the extra mile.",
+      "vocabularyTerm": "go the extra mile",
+      "vocabularyMeaning": "постараться сверх нужного",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ___ for clients. (Ради клиентов делаем больше нужного. Начните с g.)",
+        "hint": "Начало ответа: go th…",
+        "explanation": "Go the extra mile — постараться сверх нужного. We go the extra mile for clients."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.go-the-extra-mile"
+    },
+    {
+      "id": "b2.idioms.see-eye-to-eye",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We do not ___. (Мы не сходимся во мнениях. Начните с s.)",
+      "answers": [
+        "see eye to eye"
+      ],
+      "options": [],
+      "hint": "Начало ответа: see…",
+      "explanation": "See eye to eye — сходиться во мнениях. We do not see eye to eye.",
+      "vocabularyTerm": "see eye to eye",
+      "vocabularyMeaning": "сходиться во мнениях",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___? (Вы согласны друг с другом?. Начните с s.)",
+        "hint": "Начало ответа: see…",
+        "explanation": "See eye to eye — сходиться во мнениях. Do you see eye to eye?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.see-eye-to-eye"
+    },
+    {
+      "id": "b2.idioms.at-short-notice",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We met ___. (Встретились срочно. Начните с a.)",
+      "answers": [
+        "at short notice"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at sh…",
+      "explanation": "At short notice — без предупреждения заранее. We met at short notice.",
+      "vocabularyTerm": "at short notice",
+      "vocabularyMeaning": "без предупреждения заранее",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you come ___? (Можете прийти без предупреждения?. Начните с a.)",
+        "hint": "Начало ответа: at sh…",
+        "explanation": "At short notice — без предупреждения заранее. Can you come at short notice?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.at-short-notice.2"
+    },
+    {
+      "id": "b2.idioms.keep-an-eye-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the time. (Следите за временем. Начните с k.)",
+      "answers": [
+        "keep an eye on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep an eye on — присматривать за. Please keep an eye on the time.",
+      "vocabularyTerm": "keep an eye on",
+      "vocabularyMeaning": "присматривать за",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___ sales. (Буду следить за продажами. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep an eye on — присматривать за. I will keep an eye on sales."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.keep-an-eye-on.2"
+    },
+    {
+      "id": "b2.idioms.in-a-nutshell",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we are late. (Вкратце: мы опаздываем. Начните с i.)",
+      "answers": [
+        "in a nutshell"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in a…",
+      "explanation": "In a nutshell — вкратце. in a nutshell, we are late.",
+      "vocabularyTerm": "in a nutshell",
+      "vocabularyMeaning": "вкратце",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tell me ___. (Расскажите в двух словах. Начните с i.)",
+        "hint": "Начало ответа: in a…",
+        "explanation": "In a nutshell — вкратце. Tell me in a nutshell."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-a-nutshell"
+    },
+    {
+      "id": "b2.idioms.from-scratch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We rebuilt it ___. (Мы переделали с нуля. Начните с f.)",
+      "answers": [
+        "from scratch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: from…",
+      "explanation": "From scratch — с нуля. We rebuilt it from scratch.",
+      "vocabularyTerm": "from scratch",
+      "vocabularyMeaning": "с нуля",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He learned it ___. (Он учил это с нуля. Начните с f.)",
+        "hint": "Начало ответа: from…",
+        "explanation": "From scratch — с нуля. He learned it from scratch."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.from-scratch"
     }
   ],
   "theme": "ideas",

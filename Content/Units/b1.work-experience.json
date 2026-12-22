@@ -128,13 +128,886 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.work-experience.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ this service since 2023.",
+      "answers": [
+        "have supported"
+      ],
+      "options": [
+        "have supported",
+        "support",
+        "supported",
+        "am supporting"
+      ],
+      "hint": "Опыт до настоящего момента с since.",
+      "explanation": "Present Perfect с since.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.work-experience.supervise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ two new staff members. (Я курирую двух новых сотрудников. Начните с s.)",
+      "answers": [
+        "supervise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: supe…",
+      "explanation": "Supervise — руководить, контролировать. I supervise two new staff members.",
+      "vocabularyTerm": "supervise",
+      "vocabularyMeaning": "руководить, контролировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who will ___ the project? (Кто будет руководить проектом?. Начните с s.)",
+        "hint": "Начало ответа: supe…",
+        "explanation": "Supervise — руководить, контролировать. Who will supervise the project?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.supervise"
+    },
+    {
+      "id": "b1.work-experience.take-part",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not ___ in the trial. (Я не участвовал в испытании. Начните с t.)",
+      "answers": [
+        "take part"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take part — принять участие. I did not take part in the trial.",
+      "vocabularyTerm": "take part",
+      "vocabularyMeaning": "принять участие",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Will you ___ in the workshop? (Вы примете участие в семинаре?. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take part — принять участие. Will you take part in the workshop?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.take-part"
+    },
+    {
+      "id": "b1.work-experience.involve",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The role will ___ some travel. (Эта работа подразумевает поездки. Начните с i.)",
+      "answers": [
+        "involve"
+      ],
+      "options": [],
+      "hint": "Начало ответа: invo…",
+      "explanation": "Involve — включать, подразумевать. The role will involve some travel.",
+      "vocabularyTerm": "involve",
+      "vocabularyMeaning": "включать, подразумевать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Does the task ___ phone calls? (Задача включает телефонные звонки?. Начните с i.)",
+        "hint": "Начало ответа: invo…",
+        "explanation": "Involve — включать, подразумевать. Does the task involve phone calls?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.involve"
+    },
+    {
+      "id": "b1.work-experience.gain-experience",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___ in sales. (Я хочу набраться опыта в продажах. Начните с g.)",
+      "answers": [
+        "gain experience"
+      ],
+      "options": [],
+      "hint": "Начало ответа: gain…",
+      "explanation": "Gain experience — набираться опыта. I want to gain experience in sales.",
+      "vocabularyTerm": "gain experience",
+      "vocabularyMeaning": "набираться опыта",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You can ___ as a volunteer. (Опыт можно получить, работая волонтёром. Начните с g.)",
+        "hint": "Начало ответа: gain…",
+        "explanation": "Gain experience — набираться опыта. You can gain experience as a volunteer."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.gain-experience"
+    },
+    {
+      "id": "b1.work-experience.manage-a-team",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hope to ___ one day. (Надеюсь однажды руководить командой. Начните с m.)",
+      "answers": [
+        "manage a team"
+      ],
+      "options": [],
+      "hint": "Начало ответа: manage…",
+      "explanation": "Manage a team — руководить командой. I hope to manage a team one day.",
+      "vocabularyTerm": "manage a team",
+      "vocabularyMeaning": "руководить командой",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She has to ___ of eight people. (Ей приходится руководить командой из восьми человек. Начните с m.)",
+        "hint": "Начало ответа: manage…",
+        "explanation": "Manage a team — руководить командой. She has to manage a team of eight people."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.manage-a-team"
+    },
+    {
+      "id": "b1.work-experience.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я работал над этим проектом в прошлом году».",
+      "answers": [
+        "I worked on this project last year."
+      ],
+      "options": [],
+      "hint": "Начните с I worked.",
+      "explanation": "Past Simple с last year.",
+      "tokens": [
+        "I",
+        "worked",
+        "on",
+        "this",
+        "project",
+        "last",
+        "year."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.work-experience.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Last spring I ___ on an update.",
+      "answers": [
+        "worked"
+      ],
+      "options": [
+        "am working",
+        "worked",
+        "have worked",
+        "work"
+      ],
+      "hint": "Last spring — завершённое время.",
+      "explanation": "Past Simple для завершённой задачи.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.work-experience.spring",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We started the upgrade last ___. (Мы начали модернизацию прошлой весной. Начните с s.)",
+      "answers": [
+        "spring"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spr…",
+      "explanation": "Spring — весна. We started the upgrade last spring.",
+      "vocabularyTerm": "spring",
+      "vocabularyMeaning": "весна",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Next ___ I will change jobs. (Следующей весной я сменю работу. Начните с s.)",
+        "hint": "Начало ответа: spr…",
+        "explanation": "Spring — весна. Next spring I will change jobs."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.spring"
+    },
+    {
+      "id": "b1.work-experience.role",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What did you do in your last ___? (Чем вы занимались на последней должности?. Начните с r.)",
+      "answers": [
+        "role"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ro…",
+      "explanation": "Role — должность, роль. What did you do in your last role?",
+      "vocabularyTerm": "role",
+      "vocabularyMeaning": "должность, роль",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This ___ suits me well. (Эта роль мне хорошо подходит. Начните с r.)",
+        "hint": "Начало ответа: ro…",
+        "explanation": "Role — должность, роль. This role suits me well."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.role"
+    },
+    {
+      "id": "b1.work-experience.task",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The first ___ was simple. (Первая задача была простой. Начните с t.)",
+      "answers": [
+        "task"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ta…",
+      "explanation": "Task — задача. The first task was simple.",
+      "vocabularyTerm": "task",
+      "vocabularyMeaning": "задача",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ took the longest? (Какая задача заняла больше всего времени?. Начните с t.)",
+        "hint": "Начало ответа: ta…",
+        "explanation": "Task — задача. Which task took the longest?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.task.2"
+    },
+    {
+      "id": "b1.work-experience.set-up-a-system",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I helped to ___ for bookings. (Я помог настроить систему бронирования. Начните с s.)",
+      "answers": [
+        "set up a system"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set up a system — настроить систему. I helped to set up a system for bookings.",
+      "vocabularyTerm": "set up a system",
+      "vocabularyMeaning": "настроить систему",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It took a week to ___. (На настройку системы ушла неделя. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set up a system — настроить систему. It took a week to set up a system."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.set-up-a-system"
+    },
+    {
+      "id": "b1.work-experience.handle",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ customer complaints. (Я занимаюсь жалобами клиентов. Начните с h.)",
+      "answers": [
+        "handle"
+      ],
+      "options": [],
+      "hint": "Начало ответа: han…",
+      "explanation": "Handle — обрабатывать, заниматься. I handle customer complaints.",
+      "vocabularyTerm": "handle",
+      "vocabularyMeaning": "обрабатывать, заниматься",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Can you ___ this request? (Можете заняться этим запросом?. Начните с h.)",
+        "hint": "Начало ответа: han…",
+        "explanation": "Handle — обрабатывать, заниматься. Can you handle this request?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.handle"
+    },
+    {
+      "id": "b1.work-experience.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have led a training course in 2022. Исправьте фразу.",
+      "answers": [
+        "I led a training course in 2022"
+      ],
+      "options": [],
+      "hint": "Указан год — Past Simple.",
+      "explanation": "Завершённое время требует Past Simple.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-experience.13",
+      "prompt": "Переведите на английский",
+      "context": "Я работаю в этой компании три года.",
+      "answers": [
+        "I have worked at this company for three years",
+        "I’ve worked at this company for three years",
+        "I have been working at this company for three years",
+        "I’ve been working at this company for three years",
+        "I have worked for this company for three years",
+        "I’ve worked for this company for three years"
+      ],
+      "options": [],
+      "hint": "Present Perfect с for.",
+      "explanation": "Опыт, который продолжается, — Present Perfect.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-experience.deliver-a-project",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We managed to ___ on time. (Нам удалось сдать проект вовремя. Начните с d.)",
+      "answers": [
+        "deliver a project"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deliver…",
+      "explanation": "Deliver a project — сдать проект. We managed to deliver a project on time.",
+      "vocabularyTerm": "deliver a project",
+      "vocabularyMeaning": "сдать проект",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is hard to ___ without support. (Трудно сдать проект без поддержки. Начните с d.)",
+        "hint": "Начало ответа: deliver…",
+        "explanation": "Deliver a project — сдать проект. It is hard to deliver a project without support."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.deliver-a-project"
+    },
+    {
+      "id": "b1.work-experience.freelance",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did some ___ work last year. (В прошлом году я немного работал внештатно. Начните с f.)",
+      "answers": [
+        "freelance"
+      ],
+      "options": [],
+      "hint": "Начало ответа: free…",
+      "explanation": "Freelance — внештатный; фриланс. I did some freelance work last year.",
+      "vocabularyTerm": "freelance",
+      "vocabularyMeaning": "внештатный; фриланс",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She prefers ___ projects. (Она предпочитает фриланс-проекты. Начните с f.)",
+        "hint": "Начало ответа: free…",
+        "explanation": "Freelance — внештатный; фриланс. She prefers freelance projects."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.freelance"
+    },
+    {
+      "id": "b1.work-experience.internship",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did a summer ___ at a small firm. (Летом я проходил стажировку в небольшой фирме. Начните с i.)",
+      "answers": [
+        "internship"
+      ],
+      "options": [],
+      "hint": "Начало ответа: inte…",
+      "explanation": "Internship — стажировка. I did a summer internship at a small firm.",
+      "vocabularyTerm": "internship",
+      "vocabularyMeaning": "стажировка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "An ___ can lead to a job. (Стажировка может привести к работе. Начните с i.)",
+        "hint": "Начало ответа: inte…",
+        "explanation": "Internship — стажировка. An internship can lead to a job."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.internship"
+    },
+    {
+      "id": "b1.work-experience.working-hours",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ are nine to five. (Мой рабочий день с девяти до пяти. Начните с w.)",
+      "answers": [
+        "working hours"
+      ],
+      "options": [],
+      "hint": "Начало ответа: working…",
+      "explanation": "Working hours — рабочие часы. My working hours are nine to five.",
+      "vocabularyTerm": "working hours",
+      "vocabularyMeaning": "рабочие часы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can we change our ___? (Можем изменить рабочее время?. Начните с w.)",
+        "hint": "Начало ответа: working…",
+        "explanation": "Working hours — рабочие часы. Can we change our working hours?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.working-hours"
+    },
+    {
+      "id": "b1.work-experience.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Profile: Sam has worked in logistics since 2019. In 2022, he led a small team that improved the delivery schedule. He now trains new staff.\n\nWhat did the team improve? Answer with a short phrase.",
+      "answers": [
+        "the delivery schedule",
+        "delivery schedule"
+      ],
+      "options": [],
+      "hint": "Найдите improved.",
+      "explanation": "The team improved the delivery schedule.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-experience.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "На собеседовании вас просят рассказать об опыте. Напишите 2–3 предложения. Рубрика: общий опыт с since/for и один завершённый проект с датой в Past Simple.",
+      "answers": [
+        "I have worked in support since 2021. Last year I set up a new booking system for our team."
+      ],
+      "options": [],
+      "hint": "Начните с I have worked…",
+      "explanation": "Present Perfect для опыта, Past Simple для проекта.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-experience.colleague-support",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My main task is ___. (Моя главная задача — помощь коллегам. Начните с c.)",
+      "answers": [
+        "colleague support"
+      ],
+      "options": [],
+      "hint": "Начало ответа: colleague…",
+      "explanation": "Colleague support — помощь коллегам. My main task is colleague support.",
+      "vocabularyTerm": "colleague support",
+      "vocabularyMeaning": "помощь коллегам",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ takes time. (Помощь коллегам требует времени. Начните с c.)",
+        "hint": "Начало ответа: colleague…",
+        "explanation": "Colleague support — помощь коллегам. colleague support takes time."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.colleague-support"
+    },
+    {
+      "id": "b1.work-experience.run-a-project",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I helped to ___. (Я помогал вести проект. Начните с r.)",
+      "answers": [
+        "run a project"
+      ],
+      "options": [],
+      "hint": "Начало ответа: run…",
+      "explanation": "Run a project — вести проект. I helped to run a project.",
+      "vocabularyTerm": "run a project",
+      "vocabularyMeaning": "вести проект",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She will ___. (Она поведёт проект. Начните с r.)",
+        "hint": "Начало ответа: run…",
+        "explanation": "Run a project — вести проект. She will run a project."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.run-a-project"
+    },
+    {
+      "id": "b1.work-experience.account-manager-duties",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ are wide. (У меня широкие обязанности по клиентам. Начните с a.)",
+      "answers": [
+        "account manager duties"
+      ],
+      "options": [],
+      "hint": "Начало ответа: account…",
+      "explanation": "Account manager duties — обязанности по работе с клиентом. My account manager duties are wide.",
+      "vocabularyTerm": "account manager duties",
+      "vocabularyMeaning": "обязанности по работе с клиентом",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She took over the ___. (Она взяла на себя работу с клиентами. Начните с a.)",
+        "hint": "Начало ответа: account…",
+        "explanation": "Account manager duties — обязанности по работе с клиентом. She took over the account manager duties."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.account-manager-duties"
+    },
+    {
+      "id": "b1.work-experience.train-new-staff",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I often ___. (Я часто обучаю новичков. Начните с t.)",
+      "answers": [
+        "train new staff"
+      ],
+      "options": [],
+      "hint": "Начало ответа: train…",
+      "explanation": "Train new staff — обучать новичков. I often train new staff.",
+      "vocabularyTerm": "train new staff",
+      "vocabularyMeaning": "обучать новичков",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___? (Кто обучит новичков?. Начните с t.)",
+        "hint": "Начало ответа: train…",
+        "explanation": "Train new staff — обучать новичков. Who will train new staff?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.train-new-staff"
+    },
+    {
+      "id": "b1.work-experience.shadow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I will ___ a senior nurse. (Буду наблюдать за старшей медсестрой. Начните с s.)",
+      "answers": [
+        "shadow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sha…",
+      "explanation": "Shadow — наблюдать за работой коллеги. I will shadow a senior nurse.",
+      "vocabularyTerm": "shadow",
+      "vocabularyMeaning": "наблюдать за работой коллеги",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "You can ___ me. (Можете наблюдать за моей работой. Начните с s.)",
+        "hint": "Начало ответа: sha…",
+        "explanation": "Shadow — наблюдать за работой коллеги. You can shadow me."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.shadow.2"
+    },
+    {
+      "id": "b1.work-experience.line-manager",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is helpful. (Мой руководитель помогает. Начните с l.)",
+      "answers": [
+        "line manager"
+      ],
+      "options": [],
+      "hint": "Начало ответа: line…",
+      "explanation": "Line manager — непосредственный руководитель. My line manager is helpful.",
+      "vocabularyTerm": "line manager",
+      "vocabularyMeaning": "непосредственный руководитель",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Ask your ___. (Спросите своего руководителя. Начните с l.)",
+        "hint": "Начало ответа: line…",
+        "explanation": "Line manager — непосредственный руководитель. Ask your line manager."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.line-manager"
+    },
+    {
+      "id": "b1.work-experience.day-to-day-work",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "My ___ is simple. (Моя повседневная работа проста. Начните с d.)",
+      "answers": [
+        "day-to-day work"
+      ],
+      "options": [],
+      "hint": "Начало ответа: day-to-day…",
+      "explanation": "Day-to-day work — повседневная работа. My day-to-day work is simple.",
+      "vocabularyTerm": "day-to-day work",
+      "vocabularyMeaning": "повседневная работа",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tell me about your ___. (Расскажите о повседневной работе. Начните с d.)",
+        "hint": "Начало ответа: day-to-day…",
+        "explanation": "Day-to-day work — повседневная работа. Tell me about your day-to-day work."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.day-to-day-work"
+    },
+    {
+      "id": "b1.work-experience.job-duties",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What are your ___? (Какие у вас обязанности?. Начните с j.)",
+      "answers": [
+        "job duties"
+      ],
+      "options": [],
+      "hint": "Начало ответа: job…",
+      "explanation": "Job duties — должностные обязанности. What are your job duties?",
+      "vocabularyTerm": "job duties",
+      "vocabularyMeaning": "должностные обязанности",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ include calls. (В обязанности входят звонки. Начните с j.)",
+        "hint": "Начало ответа: job…",
+        "explanation": "Job duties — должностные обязанности. The job duties include calls."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.job-duties"
+    },
+    {
+      "id": "b1.work-experience.work-independently",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I can ___. (Я могу работать самостоятельно. Начните с w.)",
+      "answers": [
+        "work independently"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work independently — работать самостоятельно. I can work independently.",
+      "vocabularyTerm": "work independently",
+      "vocabularyMeaning": "работать самостоятельно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___? (Вы работаете самостоятельно?. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work independently — работать самостоятельно. Do you work independently?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.work-independently"
+    },
+    {
+      "id": "b1.work-experience.work-closely-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ sales. (Я тесно работаю с продажами. Начните с w.)",
+      "answers": [
+        "work closely with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work closely with — тесно работать с. I work closely with sales.",
+      "vocabularyTerm": "work closely with",
+      "vocabularyMeaning": "тесно работать с",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We will ___ you. (Мы будем тесно работать с вами. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work closely with — тесно работать с. We will work closely with you."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.work-closely-with"
+    },
+    {
+      "id": "b1.work-experience.improve-a-process",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We managed to ___. (Нам удалось улучшить процесс. Начните с i.)",
+      "answers": [
+        "improve a process"
+      ],
+      "options": [],
+      "hint": "Начало ответа: improve…",
+      "explanation": "Improve a process — улучшить процесс. We managed to improve a process.",
+      "vocabularyTerm": "improve a process",
+      "vocabularyMeaning": "улучшить процесс",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "How can we ___? (Как улучшить процесс?. Начните с i.)",
+        "hint": "Начало ответа: improve…",
+        "explanation": "Improve a process — улучшить процесс. How can we improve a process?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.improve-a-process"
+    },
+    {
+      "id": "b1.work-experience.prepare-reports",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ every week. (Я готовлю отчёты каждую неделю. Начните с p.)",
+      "answers": [
+        "prepare reports"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prepare…",
+      "explanation": "Prepare reports — готовить отчёты. I prepare reports every week.",
+      "vocabularyTerm": "prepare reports",
+      "vocabularyMeaning": "готовить отчёты",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___? (Вы готовите отчёты?. Начните с p.)",
+        "hint": "Начало ответа: prepare…",
+        "explanation": "Prepare reports — готовить отчёты. Do you prepare reports?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.prepare-reports"
+    },
+    {
+      "id": "b1.work-experience.answer-enquiries",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ by email. (Отвечаю на запросы по почте. Начните с a.)",
+      "answers": [
+        "answer enquiries"
+      ],
+      "options": [],
+      "hint": "Начало ответа: answer…",
+      "explanation": "Answer enquiries — отвечать на запросы. I answer enquiries by email.",
+      "vocabularyTerm": "answer enquiries",
+      "vocabularyMeaning": "отвечать на запросы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___? (Кто ответит на запросы?. Начните с a.)",
+        "hint": "Начало ответа: answer…",
+        "explanation": "Answer enquiries — отвечать на запросы. Who will answer enquiries?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.answer-enquiries"
+    },
+    {
+      "id": "b1.work-experience.keep-records",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ carefully. (Мы тщательно ведём учёт. Начните с k.)",
+      "answers": [
+        "keep records"
+      ],
+      "options": [],
+      "hint": "Начало ответа: keep…",
+      "explanation": "Keep records — вести учёт. We keep records carefully.",
+      "vocabularyTerm": "keep records",
+      "vocabularyMeaning": "вести учёт",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___? (Вы ведёте записи?. Начните с k.)",
+        "hint": "Начало ответа: keep…",
+        "explanation": "Keep records — вести учёт. Do you keep records?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.keep-records"
+    },
+    {
+      "id": "b1.work-experience.order-supplies",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ each month. (Каждый месяц заказываю расходники. Начните с o.)",
+      "answers": [
+        "order supplies"
+      ],
+      "options": [],
+      "hint": "Начало ответа: order…",
+      "explanation": "Order supplies — заказывать расходники. I order supplies each month.",
+      "vocabularyTerm": "order supplies",
+      "vocabularyMeaning": "заказывать расходники",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "She will ___. (Она закажет расходники. Начните с o.)",
+        "hint": "Начало ответа: order…",
+        "explanation": "Order supplies — заказывать расходники. She will order supplies."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.order-supplies"
+    },
+    {
+      "id": "b1.work-experience.track-record",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He has a good ___. (У него хорошая репутация. Начните с t.)",
+      "answers": [
+        "track record"
+      ],
+      "options": [],
+      "hint": "Начало ответа: track…",
+      "explanation": "Track record — послужной список. He has a good track record.",
+      "vocabularyTerm": "track record",
+      "vocabularyMeaning": "послужной список",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Show your ___. (Покажите свои результаты. Начните с t.)",
+        "hint": "Начало ответа: track…",
+        "explanation": "Track record — послужной список. Show your track record."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.track-record"
+    },
+    {
+      "id": "b1.work-experience.hands-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ experience. (У меня есть практический опыт. Начните с h.)",
+      "answers": [
+        "hands-on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hand…",
+      "explanation": "Hands-on — практический. I have hands-on experience.",
+      "vocabularyTerm": "hands-on",
+      "vocabularyMeaning": "практический",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It was a very ___ course. (Курс был очень практическим. Начните с h.)",
+        "hint": "Начало ответа: hand…",
+        "explanation": "Hands-on — практический. It was a very hands-on course."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.hands-on"
+    },
+    {
+      "id": "b1.work-experience.learn-on-the-job",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You will ___. (Вы научитесь по ходу работы. Начните с l.)",
+      "answers": [
+        "learn on the job"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learn…",
+      "explanation": "Learn on the job — учиться по ходу работы. You will learn on the job.",
+      "vocabularyTerm": "learn on the job",
+      "vocabularyMeaning": "учиться по ходу работы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I had to ___. (Пришлось учиться на ходу. Начните с l.)",
+        "hint": "Начало ответа: learn…",
+        "explanation": "Learn on the job — учиться по ходу работы. I had to learn on the job."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.learn-on-the-job"
+    },
+    {
+      "id": "b1.work-experience.work-placement-abroad",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did a ___. (Я был на стажировке за границей. Начните с w.)",
+      "answers": [
+        "work placement abroad"
+      ],
+      "options": [],
+      "hint": "Начало ответа: work…",
+      "explanation": "Work placement abroad — стажировка за границей. I did a work placement abroad.",
+      "vocabularyTerm": "work placement abroad",
+      "vocabularyMeaning": "стажировка за границей",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ helps. (Стажировка за рубежом помогает. Начните с w.)",
+        "hint": "Начало ответа: work…",
+        "explanation": "Work placement abroad — стажировка за границей. A work placement abroad helps."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.work-placement-abroad"
+    },
+    {
+      "id": "b1.work-experience.customer-facing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is a ___ job. (Это работа с клиентами. Начните с c.)",
+      "answers": [
+        "customer-facing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cust…",
+      "explanation": "Customer-facing — с общением с клиентами. It is a customer-facing job.",
+      "vocabularyTerm": "customer-facing",
+      "vocabularyMeaning": "с общением с клиентами",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I enjoy ___ work. (Мне нравится работать с людьми. Начните с c.)",
+        "hint": "Начало ответа: cust…",
+        "explanation": "Customer-facing — с общением с клиентами. I enjoy customer-facing work."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.customer-facing"
     }
   ],
   "descriptors": [],
   "modelPhrase": "I have supported the service since 2023.",
   "theme": "work",
   "canDo": [
-    "различить общий профессиональный опыт и один завершённый проект с датой."
+    "различить общий профессиональный опыт и один завершённый проект с датой.",
+    "Вспоминать и применять выражения: supervise, take part, involve.",
+    "Вспоминать и применять выражения: spring, role, task.",
+    "Вспоминать и применять выражения: deliver a project, freelance, internship.",
+    "Вспоминать и применять выражения: colleague support, run a project, account manager duties.",
+    "Вспоминать и применять выражения: job duties, work independently, work closely with.",
+    "Вспоминать и применять выражения: order supplies, track record, hands-on."
   ],
   "status": "reviewed"
 }

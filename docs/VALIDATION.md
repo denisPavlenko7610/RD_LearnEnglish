@@ -2,6 +2,27 @@
 
 ## Current verification
 
+LE-149 practice deepening (2026-12-22): 59 B1/B2 units gained 2,419 cards (2,006 lexical targets, 413 practice
+cards); the course has 5,613 exercises. `Run-Checks.ps1 -Unity` passed 10/10 (EditMode 405/405, PlayMode 55/55) on a
+tree that also held uncommitted UI changes from a parallel session. Size assertions in the content tests now check the
+original cards or a minimum. The content meta check skips hidden folders such as IDE `.idea`. New material is
+structurally validated only: no native or editorial review, no interactive Play, no Player build.
+
+22 December 2026 · Unity `7000.0.0b2` recompiled without errors; four B1 lesson-content checks passed individually and
+the full EditMode suite passed **393/393**. `Tools/Validate-Content.py` passed (145 units / 3,572 exercises; 118
+`validated`, 24 `reviewed`, 3 `draft`); `Tools/Test-ContentValidator.py` passed **43/43**.
+`Tools/Build-Content.py --check` reported `Curriculum.json` up to date; the course and pilot audits passed. PlayMode,
+Player build, device and screenshot checks were not run.
+
+21 December 2026 · LE-158. Unity `7000.0.0b2` recompiled with no compile errors; the focused navigation test passed
+**1/1**, and the full PlayMode `BootFlowTests` passed **53/53** with isolated saves. The checks cover the three main
+navigation tabs, access to optional personal vocabulary from Practice, and blocked navigation while an entry is unsaved.
+`Tools/Validate-Content.py` passed (145 units / 3,320 exercises). `Tools/Test-ContentValidator.py` passed **42/43**; its
+remaining failure is the existing aggregate-source versus checked-in-catalogue byte mismatch also recorded under LE-157.
+No content assets were changed. The Unity Console reported no compile errors or errors after the test run, and no new
+UXML/USS import warnings were reported during recompilation. `git diff --check` passed. No Player build, device check or
+screenshot review was run.
+
 21 December 2026 · LE-157. Unity `7000.0.0b2` recompiled with no compile errors. All **55/55** PlayMode `BootFlowTests`
 passed with isolated saves, including the Today/Practice navigation, details toggle, onboarding shortcut, learning,
 review and save-failure flows. No UXML/USS import warnings were reported; the boot-retry fixture intentionally logged its
@@ -2642,3 +2663,12 @@ context. After the passing PlayMode run, the current Editor console reported zer
 - The review schedule is an explicit heuristic. No longitudinal retention or comparative effectiveness trial of this
   application has been run.
 - A clean-clone standalone validation and upstream shared-module lifecycle-warning review remain release work.
+
+## UI layout rework, 2026-12-22
+
+Side rail navigation, two-step Practice, lesson bottom dock, theme-aware hero, touch scale, safe area, and the empty `_saveDirectoryOverride` in `Boot.unity` with a test for it.
+
+- EditMode: 401/405. The four failures are lesson-content expectations (`CurriculumContentTests` solutions lesson, `ReasonsLessonTests`, `RequirementsLessonTests`, one `SkillSessionPlannerTests` case) against concurrently expanded content.
+- PlayMode: 54/55; `PersonalVocabularySearchFavoriteEditAndDeleteRequireConfirmation` failed once on a missing save file and passed on an isolated rerun.
+- Editor Play at 1280×720 with an isolated save directory: Today, Practice catalog and topic, lesson before and after answering, Progress, Settings, Daylight theme, and a 960×540 touch preview.
+- Not run: any physical Android device, safe area on a notched screen, software keyboard.

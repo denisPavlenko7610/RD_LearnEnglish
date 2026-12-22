@@ -130,13 +130,882 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you clarify whether the chart ___ required?",
+      "answers": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "be",
+        "are",
+        "it is"
+      ],
+      "hint": "Прямой порядок слов в косвенном вопросе.",
+      "explanation": "Whether the chart is required — без инверсии.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.work-requirements.mandatory",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The safety course is ___. (Курс по безопасности обязателен. Начните с m.)",
+      "answers": [
+        "mandatory"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mand…",
+      "explanation": "Mandatory — обязательный. The safety course is mandatory.",
+      "vocabularyTerm": "mandatory",
+      "vocabularyMeaning": "обязательный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is this field ___? (Это поле обязательно?. Начните с m.)",
+        "hint": "Начало ответа: mand…",
+        "explanation": "Mandatory — обязательный. Is this field mandatory?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.mandatory"
+    },
+    {
+      "id": "b1.work-requirements.optional-extra",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The chart is an ___. (График — необязательное дополнение. Начните с o.)",
+      "answers": [
+        "optional extra"
+      ],
+      "options": [],
+      "hint": "Начало ответа: optional…",
+      "explanation": "Optional extra — дополнительная (необязательная) функция. The chart is an optional extra.",
+      "vocabularyTerm": "optional extra",
+      "vocabularyMeaning": "дополнительная (необязательная) функция",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We can add it as an ___. (Можно добавить это как дополнительную функцию. Начните с o.)",
+        "hint": "Начало ответа: optional…",
+        "explanation": "Optional extra — дополнительная (необязательная) функция. We can add it as an optional extra."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.optional-extra"
+    },
+    {
+      "id": "b1.work-requirements.specification",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please check the ___. (Пожалуйста, проверьте спецификацию. Начните с s.)",
+      "answers": [
+        "specification"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spec…",
+      "explanation": "Specification — спецификация, технические требования. Please check the specification.",
+      "vocabularyTerm": "specification",
+      "vocabularyMeaning": "спецификация, технические требования",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ was changed yesterday. (Вчера требования изменили. Начните с s.)",
+        "hint": "Начало ответа: spec…",
+        "explanation": "Specification — спецификация, технические требования. The specification was changed yesterday."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.specification"
+    },
+    {
+      "id": "b1.work-requirements.include",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Should the summary ___ the totals? (Нужно включать итоги в сводку?. Начните с i.)",
+      "answers": [
+        "include"
+      ],
+      "options": [],
+      "hint": "Начало ответа: incl…",
+      "explanation": "Include — включать. Should the summary include the totals?",
+      "vocabularyTerm": "include",
+      "vocabularyMeaning": "включать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The price does not ___ delivery. (Цена не включает доставку. Начните с i.)",
+        "hint": "Начало ответа: incl…",
+        "explanation": "Include — включать. The price does not include delivery."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.include"
+    },
+    {
+      "id": "b1.work-requirements.whether",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do you know ___ the report is ready? (Вы не знаете, готов ли отчёт?. Начните с w.)",
+      "answers": [
+        "whether"
+      ],
+      "options": [],
+      "hint": "Начало ответа: whet…",
+      "explanation": "Whether — ли (в косвенном вопросе). Do you know whether the report is ready?",
+      "vocabularyTerm": "whether",
+      "vocabularyMeaning": "ли (в косвенном вопросе)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I am not sure ___ we need a chart. (Я не уверен, нужен ли нам график. Начните с w.)",
+        "hint": "Начало ответа: whet…",
+        "explanation": "Whether — ли (в косвенном вопросе). I am not sure whether we need a chart."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.whether"
+    },
+    {
+      "id": "b1.work-requirements.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Не могли бы вы подтвердить формат?»",
+      "answers": [
+        "Could you confirm the format?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you.",
+      "explanation": "Could you confirm…? — вежливое уточнение.",
+      "tokens": [
+        "Could",
+        "you",
+        "confirm",
+        "the",
+        "format?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.work-requirements.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do you know when the draft ___?",
+      "answers": [
+        "is due"
+      ],
+      "options": [
+        "is it due",
+        "is due",
+        "due is",
+        "does due"
+      ],
+      "hint": "Косвенный вопрос: подлежащее, потом глагол.",
+      "explanation": "When the draft is due.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.work-requirements.in-full",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please read the request ___. (Прочитайте запрос полностью. Начните с i.)",
+      "answers": [
+        "in full"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in fu…",
+      "explanation": "In full — полностью. Please read the request in full.",
+      "vocabularyTerm": "in full",
+      "vocabularyMeaning": "полностью",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The fee must be paid ___. (Взнос нужно оплатить полностью. Начните с i.)",
+        "hint": "Начало ответа: in fu…",
+        "explanation": "In full — полностью. The fee must be paid in full."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.in-full"
+    },
+    {
+      "id": "b1.work-requirements.layout",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ should be simple. (Макет должен быть простым. Начните с l.)",
+      "answers": [
+        "layout"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lay…",
+      "explanation": "Layout — макет, расположение. The layout should be simple.",
+      "vocabularyTerm": "layout",
+      "vocabularyMeaning": "макет, расположение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do you like the new ___? (Вам нравится новый макет?. Начните с l.)",
+        "hint": "Начало ответа: lay…",
+        "explanation": "Layout — макет, расположение. Do you like the new layout?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.layout"
+    },
+    {
+      "id": "b1.work-requirements.deadline-date",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the exact ___? (Какая точная крайняя дата?. Начните с d.)",
+      "answers": [
+        "deadline date"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deadline…",
+      "explanation": "Deadline date — крайняя дата. What is the exact deadline date?",
+      "vocabularyTerm": "deadline date",
+      "vocabularyMeaning": "крайняя дата",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is printed at the top. (Крайняя дата указана вверху. Начните с d.)",
+        "hint": "Начало ответа: deadline…",
+        "explanation": "Deadline date — крайняя дата. The deadline date is printed at the top."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.deadline-date"
+    },
+    {
+      "id": "b1.work-requirements.draft-version",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please send a ___ first. (Сначала пришлите черновую версию. Начните с d.)",
+      "answers": [
+        "draft version"
+      ],
+      "options": [],
+      "hint": "Начало ответа: draft…",
+      "explanation": "Draft version — черновая версия. Please send a draft version first.",
+      "vocabularyTerm": "draft version",
+      "vocabularyMeaning": "черновая версия",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ has some errors. (В черновой версии есть ошибки. Начните с d.)",
+        "hint": "Начало ответа: draft…",
+        "explanation": "Draft version — черновая версия. The draft version has some errors."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.draft-version"
+    },
+    {
+      "id": "b1.work-requirements.final-version",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "When is the ___ due? (Когда нужна окончательная версия?. Начните с f.)",
+      "answers": [
+        "final version"
+      ],
+      "options": [],
+      "hint": "Начало ответа: final…",
+      "explanation": "Final version — окончательная версия. When is the final version due?",
+      "vocabularyTerm": "final version",
+      "vocabularyMeaning": "окончательная версия",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This is not the ___. (Это не окончательная версия. Начните с f.)",
+        "hint": "Начало ответа: final…",
+        "explanation": "Final version — окончательная версия. This is not the final version."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.final-version"
+    },
+    {
+      "id": "b1.work-requirements.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Can you tell me where is the file? Исправьте фразу.",
+      "answers": [
+        "Can you tell me where the file is"
+      ],
+      "options": [],
+      "hint": "В косвенном вопросе прямой порядок.",
+      "explanation": "Where the file is, а не where is the file.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-requirements.13",
+      "prompt": "Переведите на английский",
+      "context": "Не могли бы вы уточнить, обязателен ли график?",
+      "answers": [
+        "Could you clarify whether the chart is required",
+        "Could you clarify if the chart is required",
+        "Could you clarify whether a chart is required",
+        "Could you clarify if a chart is required"
+      ],
+      "options": [],
+      "hint": "Could you clarify whether…",
+      "explanation": "Whether + подлежащее + глагол.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.work-requirements.check-against",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the list. (Сверьте, пожалуйста, со списком. Начните с c.)",
+      "answers": [
+        "check against"
+      ],
+      "options": [],
+      "hint": "Начало ответа: check…",
+      "explanation": "Check against — сверить с. Please check against the list.",
+      "vocabularyTerm": "check against",
+      "vocabularyMeaning": "сверить с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the order form. (Мы сверяемся с бланком заказа. Начните с c.)",
+        "hint": "Начало ответа: check…",
+        "explanation": "Check against — сверить с. We check against the order form."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.check-against"
+    },
+    {
+      "id": "b1.work-requirements.expected-result",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ of this task? (Какой ожидаемый результат этой задачи?. Начните с e.)",
+      "answers": [
+        "expected result"
+      ],
+      "options": [],
+      "hint": "Начало ответа: expected…",
+      "explanation": "Expected result — ожидаемый результат. What is the expected result of this task?",
+      "vocabularyTerm": "expected result",
+      "vocabularyMeaning": "ожидаемый результат",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is a one-page summary. (Ожидаемый результат — сводка на одну страницу. Начните с e.)",
+        "hint": "Начало ответа: expected…",
+        "explanation": "Expected result — ожидаемый результат. The expected result is a one-page summary."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.expected-result"
+    },
+    {
+      "id": "b1.work-requirements.necessary",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is a signature ___? (Подпись необходима?. Начните с n.)",
+      "answers": [
+        "necessary"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nece…",
+      "explanation": "Necessary — необходимый. Is a signature necessary?",
+      "vocabularyTerm": "necessary",
+      "vocabularyMeaning": "необходимый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It is not ___ to print it. (Печатать это не обязательно. Начните с n.)",
+        "hint": "Начало ответа: nece…",
+        "explanation": "Necessary — необходимый. It is not necessary to print it."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.necessary"
+    },
+    {
+      "id": "b1.work-requirements.minimum",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___ we need? (Что нам нужно как минимум?. Начните с m.)",
+      "answers": [
+        "minimum"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mini…",
+      "explanation": "Minimum — минимум. What is the minimum we need?",
+      "vocabularyTerm": "minimum",
+      "vocabularyMeaning": "минимум",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ length is two pages. (Минимальный объём — две страницы. Начните с m.)",
+        "hint": "Начало ответа: mini…",
+        "explanation": "Minimum — минимум. The minimum length is two pages."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.minimum"
+    },
+    {
+      "id": "b1.work-requirements.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Task: Prepare a sales summary for May. It must include totals by region. A chart would be nice, but it is not required. Send it as a PDF by Friday.\n\nWhat file type should be sent? Answer with one word.",
+      "answers": [
+        "PDF",
+        "a PDF"
+      ],
+      "options": [],
+      "hint": "Найдите Send it as.",
+      "explanation": "Send it as a PDF.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Заказчик прислал расплывчатое задание на отчёт. Напишите 2–3 предложения с уточнениями. Рубрика: косвенный вопрос и вопрос об обязательных требованиях.",
+      "answers": [
+        "Could you clarify whether the report needs a chart? Do you know which months it should cover?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you clarify whether…",
+      "explanation": "Косвенные вопросы сохраняют прямой порядок слов.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.work-requirements.must-have",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Speed is a ___. (Скорость обязательна. Начните с m.)",
+      "answers": [
+        "must-have"
+      ],
+      "options": [],
+      "hint": "Начало ответа: must…",
+      "explanation": "Must-have — обязательное требование. Speed is a must-have.",
+      "vocabularyTerm": "must-have",
+      "vocabularyMeaning": "обязательное требование",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "List each ___. (Перечислите все обязательные требования. Начните с m.)",
+        "hint": "Начало ответа: must…",
+        "explanation": "Must-have — обязательное требование. List each must-have."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.must-have"
+    },
+    {
+      "id": "b1.work-requirements.nice-to-have",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Dark mode is a ___. (Тёмная тема желательна. Начните с n.)",
+      "answers": [
+        "nice-to-have"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nice…",
+      "explanation": "Nice-to-have — желательное, но не обязательное. Dark mode is a nice-to-have.",
+      "vocabularyTerm": "nice-to-have",
+      "vocabularyMeaning": "желательное, но не обязательное",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "This is only a ___. (Это лишь пожелание. Начните с n.)",
+        "hint": "Начало ответа: nice…",
+        "explanation": "Nice-to-have — желательное, но не обязательное. This is only a nice-to-have."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.nice-to-have"
+    },
+    {
+      "id": "b1.work-requirements.criteria",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What are the ___? (Каковы критерии?. Начните с c.)",
+      "answers": [
+        "criteria"
+      ],
+      "options": [],
+      "hint": "Начало ответа: crit…",
+      "explanation": "Criteria — критерии. What are the criteria?",
+      "vocabularyTerm": "criteria",
+      "vocabularyMeaning": "критерии",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check the ___ first. (Сначала проверьте критерии. Начните с c.)",
+        "hint": "Начало ответа: crit…",
+        "explanation": "Criteria — критерии. Check the criteria first."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.criteria"
+    },
+    {
+      "id": "b1.work-requirements.client-request",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had a new ___. (Поступил новый запрос клиента. Начните с c.)",
+      "answers": [
+        "client request"
+      ],
+      "options": [],
+      "hint": "Начало ответа: client…",
+      "explanation": "Client request — запрос клиента. We had a new client request.",
+      "vocabularyTerm": "client request",
+      "vocabularyMeaning": "запрос клиента",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Record every ___. (Фиксируйте все запросы. Начните с c.)",
+        "hint": "Начало ответа: client…",
+        "explanation": "Client request — запрос клиента. Record every client request."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.client-request"
+    },
+    {
+      "id": "b1.work-requirements.page-limit",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Сколько страниц максимум?. Начните с p.)",
+      "answers": [
+        "page limit"
+      ],
+      "options": [],
+      "hint": "Начало ответа: page…",
+      "explanation": "Page limit — ограничение по страницам. What is the page limit?",
+      "vocabularyTerm": "page limit",
+      "vocabularyMeaning": "ограничение по страницам",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We are over the ___. (Мы превысили объём. Начните с p.)",
+        "hint": "Начало ответа: page…",
+        "explanation": "Page limit — ограничение по страницам. We are over the page limit."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.page-limit"
+    },
+    {
+      "id": "b1.work-requirements.file-format",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Which ___ do you need? (Какой формат нужен?. Начните с f.)",
+      "answers": [
+        "file format"
+      ],
+      "options": [],
+      "hint": "Начало ответа: file…",
+      "explanation": "File format — формат файла. Which file format do you need?",
+      "vocabularyTerm": "file format",
+      "vocabularyMeaning": "формат файла",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Change the ___. (Измените формат. Начните с f.)",
+        "hint": "Начало ответа: file…",
+        "explanation": "File format — формат файла. Change the file format."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.file-format"
+    },
+    {
+      "id": "b1.work-requirements.include-a-summary",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Добавьте краткое резюме. Начните с i.)",
+      "answers": [
+        "include a summary"
+      ],
+      "options": [],
+      "hint": "Начало ответа: include…",
+      "explanation": "Include a summary — включить резюме. Please include a summary.",
+      "vocabularyTerm": "include a summary",
+      "vocabularyMeaning": "включить резюме",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___? (Вы добавили резюме?. Начните с i.)",
+        "hint": "Начало ответа: include…",
+        "explanation": "Include a summary — включить резюме. Did you include a summary?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.include-a-summary"
+    },
+    {
+      "id": "b1.work-requirements.meet-the-requirement",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does it ___? (Это соответствует требованию?. Начните с m.)",
+      "answers": [
+        "meet the requirement"
+      ],
+      "options": [],
+      "hint": "Начало ответа: meet…",
+      "explanation": "Meet the requirement — соответствовать требованию. Does it meet the requirement?",
+      "vocabularyTerm": "meet the requirement",
+      "vocabularyMeaning": "соответствовать требованию",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We must ___. (Мы должны соответствовать. Начните с m.)",
+        "hint": "Начало ответа: meet…",
+        "explanation": "Meet the requirement — соответствовать требованию. We must meet the requirement."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.meet-the-requirement"
+    },
+    {
+      "id": "b1.work-requirements.set-out-clearly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The rules are ___. (Правила ясно изложены. Начните с s.)",
+      "answers": [
+        "set out clearly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: set…",
+      "explanation": "Set out clearly — ясно изложить. The rules are set out clearly.",
+      "vocabularyTerm": "set out clearly",
+      "vocabularyMeaning": "ясно изложить",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___ your needs. (Ясно изложите ваши потребности. Начните с s.)",
+        "hint": "Начало ответа: set…",
+        "explanation": "Set out clearly — ясно изложить. Please set out clearly your needs."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.set-out-clearly"
+    },
+    {
+      "id": "b1.work-requirements.alter",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do not ___ the logo. (Не меняйте логотип. Начните с a.)",
+      "answers": [
+        "alter"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alt…",
+      "explanation": "Alter — изменять. Do not alter the logo.",
+      "vocabularyTerm": "alter",
+      "vocabularyMeaning": "изменять",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "May I ___ the date? (Можно изменить дату?. Начните с a.)",
+        "hint": "Начало ответа: alt…",
+        "explanation": "Alter — изменять. May I alter the date?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.alter"
+    },
+    {
+      "id": "b1.work-requirements.add-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can ___ a page. (Можно добавить страницу. Начните с a.)",
+      "answers": [
+        "add on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: add…",
+      "explanation": "Add on — добавить сверх. We can add on a page.",
+      "vocabularyTerm": "add on",
+      "vocabularyMeaning": "добавить сверх",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ extra features. (Не добавляйте лишние функции. Начните с a.)",
+        "hint": "Начало ответа: add…",
+        "explanation": "Add on — добавить сверх. Do not add on extra features."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.add-on"
+    },
+    {
+      "id": "b1.work-requirements.leave-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You may ___ page two. (Вторую страницу можно опустить. Начните с l.)",
+      "answers": [
+        "leave out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: leave…",
+      "explanation": "Leave out — опустить. You may leave out page two.",
+      "vocabularyTerm": "leave out",
+      "vocabularyMeaning": "опустить",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ the totals. (Не пропускайте итоги. Начните с l.)",
+        "hint": "Начало ответа: leave…",
+        "explanation": "Leave out — опустить. Do not leave out the totals."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.leave-out"
+    },
+    {
+      "id": "b1.work-requirements.attach-a-sample",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Приложите образец. Начните с a.)",
+      "answers": [
+        "attach a sample"
+      ],
+      "options": [],
+      "hint": "Начало ответа: attach…",
+      "explanation": "Attach a sample — приложить образец. Please attach a sample.",
+      "vocabularyTerm": "attach a sample",
+      "vocabularyMeaning": "приложить образец",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I will ___. (Я приложу образец. Начните с a.)",
+        "hint": "Начало ответа: attach…",
+        "explanation": "Attach a sample — приложить образец. I will attach a sample."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.attach-a-sample"
+    },
+    {
+      "id": "b1.work-requirements.approve",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The manager must ___ it. (Руководитель должен одобрить. Начните с a.)",
+      "answers": [
+        "approve"
+      ],
+      "options": [],
+      "hint": "Начало ответа: appr…",
+      "explanation": "Approve — одобрить. The manager must approve it.",
+      "vocabularyTerm": "approve",
+      "vocabularyMeaning": "одобрить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did they ___ the draft? (Черновик одобрили?. Начните с a.)",
+        "hint": "Начало ответа: appr…",
+        "explanation": "Approve — одобрить. Did they approve the draft?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.approve.2"
+    },
+    {
+      "id": "b1.work-requirements.amend",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the text. (Исправьте текст. Начните с a.)",
+      "answers": [
+        "amend"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ame…",
+      "explanation": "Amend — внести поправку. Please amend the text.",
+      "vocabularyTerm": "amend",
+      "vocabularyMeaning": "внести поправку",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We may ___ the terms. (Условия могут измениться. Начните с a.)",
+        "hint": "Начало ответа: ame…",
+        "explanation": "Amend — внести поправку. We may amend the terms."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.amend.2"
+    },
+    {
+      "id": "b1.work-requirements.precise-figure",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Give me a ___. (Назовите точную цифру. Начните с p.)",
+      "answers": [
+        "precise figure"
+      ],
+      "options": [],
+      "hint": "Начало ответа: precise…",
+      "explanation": "Precise figure — точная цифра. Give me a precise figure.",
+      "vocabularyTerm": "precise figure",
+      "vocabularyMeaning": "точная цифра",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a ___. (Нужна точная цифра. Начните с p.)",
+        "hint": "Начало ответа: precise…",
+        "explanation": "Precise figure — точная цифра. We need a precise figure."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.precise-figure"
+    },
+    {
+      "id": "b1.work-requirements.in-writing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please confirm ___. (Подтвердите письменно. Начните с i.)",
+      "answers": [
+        "in writing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in wr…",
+      "explanation": "In writing — письменно. Please confirm in writing.",
+      "vocabularyTerm": "in writing",
+      "vocabularyMeaning": "письменно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is it ___? (Это оформлено письменно?. Начните с i.)",
+        "hint": "Начало ответа: in wr…",
+        "explanation": "In writing — письменно. Is it in writing?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.in-writing"
+    },
+    {
+      "id": "b1.work-requirements.main-aim",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Какова главная цель?. Начните с m.)",
+      "answers": [
+        "main aim"
+      ],
+      "options": [],
+      "hint": "Начало ответа: main…",
+      "explanation": "Main aim — главная цель. What is the main aim?",
+      "vocabularyTerm": "main aim",
+      "vocabularyMeaning": "главная цель",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is to save time. (Главная цель — экономить время. Начните с m.)",
+        "hint": "Начало ответа: main…",
+        "explanation": "Main aim — главная цель. The main aim is to save time."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.main-aim"
+    },
+    {
+      "id": "b1.work-requirements.end-user",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Think about the ___. (Подумайте о конечном пользователе. Начните с e.)",
+      "answers": [
+        "end user"
+      ],
+      "options": [],
+      "hint": "Начало ответа: end…",
+      "explanation": "End user — конечный пользователь. Think about the end user.",
+      "vocabularyTerm": "end user",
+      "vocabularyMeaning": "конечный пользователь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is a nurse. (Конечный пользователь — медсестра. Начните с e.)",
+        "hint": "Начало ответа: end…",
+        "explanation": "End user — конечный пользователь. The end user is a nurse."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.end-user"
+    },
+    {
+      "id": "b1.work-requirements.word-count",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "What is the ___? (Сколько слов?. Начните с w.)",
+      "answers": [
+        "word count"
+      ],
+      "options": [],
+      "hint": "Начало ответа: word…",
+      "explanation": "Word count — объём в словах. What is the word count?",
+      "vocabularyTerm": "word count",
+      "vocabularyMeaning": "объём в словах",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Keep the ___ low. (Держите объём небольшим. Начните с w.)",
+        "hint": "Начало ответа: word…",
+        "explanation": "Word count — объём в словах. Keep the word count low."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.word-count"
     }
   ],
   "descriptors": [],
   "modelPhrase": "Could you clarify whether the report needs a chart?",
   "theme": "work",
   "canDo": [
-    "уточнить обязательный результат и критерии приёмки рабочей задачи."
+    "уточнить обязательный результат и критерии приёмки рабочей задачи.",
+    "Вспоминать и применять выражения: mandatory, optional extra, specification.",
+    "Вспоминать и применять выражения: in full, layout, deadline date.",
+    "Вспоминать и применять выражения: check against, expected result, necessary.",
+    "Вспоминать и применять выражения: must-have, nice-to-have, criteria.",
+    "Вспоминать и применять выражения: meet the requirement, set out clearly, alter.",
+    "Вспоминать и применять выражения: amend, precise figure, in writing."
   ],
   "status": "reviewed"
 }

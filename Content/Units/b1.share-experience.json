@@ -6,18 +6,31 @@
   "goal": "Рассказать об общем опыте и назвать конкретную завершённую задачу.",
   "rule": "Для общего опыта без конкретного завершённого времени используйте Present Perfect: have/has + past participle. I've worked with... сообщает об опыте к настоящему моменту; это не обязательно означает, что вы продолжаете это делать. Для отдельной законченной задачи с указанным завершённым временем используйте Past Simple: I worked on... last year. Work with обычно употребляется с инструментом или людьми; work on — с задачей или проектом.\n\nI've worked with Figma on several projects. — Я работал с Figma над несколькими проектами (опыт без точной даты).\nI worked on the booking update last year. — В прошлом году я работал над обновлением бронирования (конкретный завершённый период).",
   "canDo": [
-    "Я могу рассказать об общем рабочем опыте и назвать отдельную завершённую задачу с временем."
+    "Я могу рассказать об общем рабочем опыте и назвать отдельную завершённую задачу с временем.",
+    "Вспоминать и применять выражения: challenge, for the first time, lesson learned.",
+    "Вспоминать и применять выражения: manage to, rewarding, stressful.",
+    "Вспоминать и применять выражения: since then, deal with customers, on my own.",
+    "Вспоминать и применять выражения: experience of, have been to, never before.",
+    "Вспоминать и применять выражения: proud, grateful, learn the hard way.",
+    "Вспоминать и применять выражения: go badly, look back, turning point."
   ],
   "modelPhrase": "I've worked with Figma on several projects.",
   "theme": "work",
-  "status": "validated",
+  "status": "draft",
   "exercises": [
     {
       "id": "b1.share-experience.recognise-experience",
       "prompt": "Выберите фразу о профессиональном опыте без конкретной даты завершённого проекта.",
       "context": "На собеседовании спрашивают: “What tools have you used?” Вы хотите сказать, что работали с Figma в нескольких проектах; даты отдельного проекта не нужны.",
-      "answers": ["I've worked with Figma on several projects."],
-      "options": ["I've worked with Figma on several projects.", "I worked with Figma on one project in 2024.", "I've worked on Figma on several projects.", "I have work with Figma on several projects."],
+      "answers": [
+        "I've worked with Figma on several projects."
+      ],
+      "options": [
+        "I've worked with Figma on several projects.",
+        "I worked with Figma on one project in 2024.",
+        "I've worked on Figma on several projects.",
+        "I have work with Figma on several projects."
+      ],
       "hint": "Покажите накопленный опыт без завершённой даты: have + worked.",
       "explanation": "I've worked with Figma on several projects. сообщает об опыте без указанного завершённого периода; with употребляется с инструментом.",
       "lesson": 1,
@@ -27,8 +40,15 @@
       "id": "b1.share-experience.recognise-dated-project",
       "prompt": "Выберите ответ о конкретном проекте, завершённом в указанном году.",
       "context": "На собеседовании спрашивают, над каким проектом вы работали в 2024 году; этот период закончился.",
-      "answers": ["I worked on the booking update in 2024."],
-      "options": ["I worked on the booking update in 2024.", "I've worked on the booking update in 2024.", "I've worked with the booking update in 2024.", "I work on the booking update in 2024."],
+      "answers": [
+        "I worked on the booking update in 2024."
+      ],
+      "options": [
+        "I worked on the booking update in 2024.",
+        "I've worked on the booking update in 2024.",
+        "I've worked with the booking update in 2024.",
+        "I work on the booking update in 2024."
+      ],
       "hint": "Для законченного периода в 2024 используйте Past Simple без have.",
       "explanation": "I worked on the booking update in 2024. называет завершённую задачу и конкретный прошлый период; on употребляется с задачей.",
       "lesson": 1,
@@ -38,9 +58,19 @@
       "id": "b1.share-experience.build-experience",
       "prompt": "Соберите фразу об опыте работы с Figma в нескольких проектах.",
       "context": "На собеседовании вас спрашивают об инструментах, с которыми вы работали; конкретная дата не важна.",
-      "answers": ["I've worked with Figma on several projects."],
+      "answers": [
+        "I've worked with Figma on several projects."
+      ],
       "options": [],
-      "tokens": ["I've", "worked", "with", "Figma", "on", "several", "projects."],
+      "tokens": [
+        "I've",
+        "worked",
+        "with",
+        "Figma",
+        "on",
+        "several",
+        "projects."
+      ],
       "hint": "Для общего опыта начните с I've worked with...",
       "explanation": "Have + worked обозначает опыт к настоящему моменту, а with подходит для инструмента.",
       "lesson": 1,
@@ -50,9 +80,20 @@
       "id": "b1.share-experience.build-dated-project",
       "prompt": "Соберите фразу о задаче, завершённой в 2024 году.",
       "context": "Вы рассказываете о конкретном обновлении системы бронирования, над которым работали в 2024 году.",
-      "answers": ["I worked on the booking update in 2024."],
+      "answers": [
+        "I worked on the booking update in 2024."
+      ],
       "options": [],
-      "tokens": ["I", "worked", "on", "the", "booking", "update", "in", "2024."],
+      "tokens": [
+        "I",
+        "worked",
+        "on",
+        "the",
+        "booking",
+        "update",
+        "in",
+        "2024."
+      ],
       "hint": "Назовите задачу после worked on и добавьте завершённое время.",
       "explanation": "Past Simple подходит для конкретной задачи в завершённом периоде; on употребляется с проектом или задачей.",
       "lesson": 1,
@@ -62,7 +103,12 @@
       "id": "b1.share-experience.recall-interview",
       "prompt": "Расскажите на английском об опыте работы с командами поддержки в нескольких проектах.",
       "context": "На собеседовании спрашивают, с какими командами вы работали. Назовите общий опыт без точных дат.",
-      "answers": ["I've worked with support teams on several projects.", "I've worked on several projects with support teams.", "I have worked with support teams on several projects.", "I have worked on several projects with support teams."],
+      "answers": [
+        "I've worked with support teams on several projects.",
+        "I've worked on several projects with support teams.",
+        "I have worked with support teams on several projects.",
+        "I have worked on several projects with support teams."
+      ],
       "options": [],
       "hint": "Для общего опыта используйте I've worked; люди идут после with.",
       "explanation": "Оба ответа описывают накопленный опыт без указания завершённой даты. Work with относится к командам, work on — к проектам.",
@@ -73,7 +119,9 @@
       "id": "b1.share-experience.recall-dated-project",
       "prompt": "Назовите по-английски задачу, над которой вы работали в 2024 году.",
       "context": "Вас спрашивают о завершённой задаче в предыдущей должности: вы занимались обновлением функции онлайн-бронирования в 2024 году.",
-      "answers": ["I worked on the online booking feature in 2024."],
+      "answers": [
+        "I worked on the online booking feature in 2024."
+      ],
       "options": [],
       "hint": "После I worked on назовите задачу, затем завершённый год.",
       "explanation": "Past Simple используется для отдельной завершённой задачи в указанном прошлом периоде.",
@@ -84,7 +132,10 @@
       "id": "b1.share-experience.use-interview",
       "prompt": "Ответьте на два вопроса интервью: расскажите об инструментах, с которыми работали, и назовите задачу, завершённую в 2024 году.",
       "context": "Интервьюер спрашивает, с чем вы работали в нескольких проектах, а затем просит назвать конкретную задачу из 2024 года.",
-      "answers": ["I've worked with Figma on several projects. I worked on the booking update in 2024.", "I have worked with Figma on several projects. I worked on the booking update in 2024."],
+      "answers": [
+        "I've worked with Figma on several projects. I worked on the booking update in 2024.",
+        "I have worked with Figma on several projects. I worked on the booking update in 2024."
+      ],
       "options": [],
       "hint": "Для общего опыта используйте I've worked with; для задачи в 2024 — I worked on.",
       "explanation": "Первое предложение сообщает об опыте без завершённой даты, второе — о конкретной задаче в завершённом году.",
@@ -95,12 +146,885 @@
       "id": "b1.share-experience.use-community-event",
       "prompt": "Представьтесь участникам волонтёрской группы: расскажите об опыте мероприятий и назовите завершённую задачу прошлого года.",
       "context": "На встрече местной группы по организации мероприятий вы рассказываете, что участвовали в нескольких событиях и составляли расписание для весенней ярмарки в прошлом году.",
-      "answers": ["I've worked with local volunteers on several events. I worked on the spring fair schedule last year.", "I've worked with volunteers on several community events. I worked on the schedule for last year's spring fair.", "I have worked with local volunteers on several events. I worked on the spring fair schedule last year.", "I have worked with volunteers on several community events. I worked on the schedule for last year's spring fair."],
+      "answers": [
+        "I've worked with local volunteers on several events. I worked on the spring fair schedule last year.",
+        "I've worked with volunteers on several community events. I worked on the schedule for last year's spring fair.",
+        "I have worked with local volunteers on several events. I worked on the spring fair schedule last year.",
+        "I have worked with volunteers on several community events. I worked on the schedule for last year's spring fair."
+      ],
       "options": [],
       "hint": "Общий опыт: I've worked with...; завершённая задача: I worked on... last year.",
       "explanation": "Этот самостоятельный ответ переносит те же временные различия из интервью в волонтёрский контекст. Содержание остаётся точным: опыт с людьми и отдельная задача в завершённый период.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b1.share-experience.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ with several online tools.",
+      "answers": [
+        "worked"
+      ],
+      "options": [
+        "works",
+        "worked",
+        "work",
+        "working"
+      ],
+      "hint": "Present Perfect.",
+      "explanation": "Have + past participle.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.share-experience.challenge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was a real ___. (Это была настоящая трудность. Начните с c.)",
+      "answers": [
+        "challenge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: chal…",
+      "explanation": "Challenge — трудная задача, вызов. It was a real challenge.",
+      "vocabularyTerm": "challenge",
+      "vocabularyMeaning": "трудная задача, вызов",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What was your biggest ___? (Что было самым трудным?. Начните с c.)",
+        "hint": "Начало ответа: chal…",
+        "explanation": "Challenge — трудная задача, вызов. What was your biggest challenge?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.challenge"
+    },
+    {
+      "id": "b1.share-experience.for-the-first-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I led a meeting ___. (Я впервые провёл встречу. Начните с f.)",
+      "answers": [
+        "for the first time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: for…",
+      "explanation": "For the first time — впервые. I led a meeting for the first time.",
+      "vocabularyTerm": "for the first time",
+      "vocabularyMeaning": "впервые",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Have you travelled alone ___? (Вы впервые путешествовали один?. Начните с f.)",
+        "hint": "Начало ответа: for…",
+        "explanation": "For the first time — впервые. Have you travelled alone for the first time?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.for-the-first-time.2"
+    },
+    {
+      "id": "b1.share-experience.lesson-learned",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The main ___ was to plan early. (Главный урок — планировать заранее. Начните с l.)",
+      "answers": [
+        "lesson learned"
+      ],
+      "options": [],
+      "hint": "Начало ответа: lesson…",
+      "explanation": "Lesson learned — извлечённый урок. The main lesson learned was to plan early.",
+      "vocabularyTerm": "lesson learned",
+      "vocabularyMeaning": "извлечённый урок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Share one ___ with the team. (Поделитесь с командой одним уроком. Начните с l.)",
+        "hint": "Начало ответа: lesson…",
+        "explanation": "Lesson learned — извлечённый урок. Share one lesson learned with the team."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.lesson-learned"
+    },
+    {
+      "id": "b1.share-experience.be-familiar-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ this software. (Мне знакома эта программа. Начните с b.)",
+      "answers": [
+        "be familiar with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be fa…",
+      "explanation": "Be familiar with — быть знакомым с. I be familiar with this software.",
+      "vocabularyTerm": "be familiar with",
+      "vocabularyMeaning": "быть знакомым с",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Are you ___ the process? (Вы знакомы с процессом?. Начните с b.)",
+        "hint": "Начало ответа: be fa…",
+        "explanation": "Be familiar with — быть знакомым с. Are you be familiar with the process?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.be-familiar-with"
+    },
+    {
+      "id": "b1.share-experience.overcome",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We had to ___ some problems. (Нам пришлось преодолеть некоторые трудности. Начните с o.)",
+      "answers": [
+        "overcome"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overcome — преодолеть. We had to overcome some problems.",
+      "vocabularyTerm": "overcome",
+      "vocabularyMeaning": "преодолеть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It took time to ___ the delay. (Нужно было время, чтобы нагнать задержку. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overcome — преодолеть. It took time to overcome the delay."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.overcome"
+    },
+    {
+      "id": "b1.share-experience.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Я никогда не работал в команде».",
+      "answers": [
+        "I have never worked in a team."
+      ],
+      "options": [],
+      "hint": "Начните с I have never.",
+      "explanation": "Present Perfect с never.",
+      "tokens": [
+        "I",
+        "have",
+        "never",
+        "worked",
+        "in",
+        "a",
+        "team."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b1.share-experience.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Have you ever ___ a presentation in English?",
+      "answers": [
+        "given"
+      ],
+      "options": [
+        "given",
+        "gave",
+        "give",
+        "giving"
+      ],
+      "hint": "Present Perfect с ever.",
+      "explanation": "Have you ever given…?",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.share-experience.manage-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ finish on time. (Нам удалось закончить вовремя. Начните с m.)",
+      "answers": [
+        "manage to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: manage…",
+      "explanation": "Manage to — суметь, удаться. We manage to finish on time.",
+      "vocabularyTerm": "manage to",
+      "vocabularyMeaning": "суметь, удаться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "How did you ___ fix it? (Как вам удалось это починить?. Начните с m.)",
+        "hint": "Начало ответа: manage…",
+        "explanation": "Manage to — суметь, удаться. How did you manage to fix it?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.manage-to"
+    },
+    {
+      "id": "b1.share-experience.rewarding",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The work was very ___. (Работа приносила большое удовлетворение. Начните с r.)",
+      "answers": [
+        "rewarding"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rewa…",
+      "explanation": "Rewarding — приносящий удовлетворение. The work was very rewarding.",
+      "vocabularyTerm": "rewarding",
+      "vocabularyMeaning": "приносящий удовлетворение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Teaching can be ___. (Преподавание может радовать результатом. Начните с r.)",
+        "hint": "Начало ответа: rewa…",
+        "explanation": "Rewarding — приносящий удовлетворение. Teaching can be rewarding."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.rewarding"
+    },
+    {
+      "id": "b1.share-experience.stressful",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The first week was ___. (Первая неделя была напряжённой. Начните с s.)",
+      "answers": [
+        "stressful"
+      ],
+      "options": [],
+      "hint": "Начало ответа: stre…",
+      "explanation": "Stressful — напряжённый, стрессовый. The first week was stressful.",
+      "vocabularyTerm": "stressful",
+      "vocabularyMeaning": "напряжённый, стрессовый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Is your job ___? (Ваша работа нервная?. Начните с s.)",
+        "hint": "Начало ответа: stre…",
+        "explanation": "Stressful — напряжённый, стрессовый. Is your job stressful?"
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.stressful"
+    },
+    {
+      "id": "b1.share-experience.make-a-mistake",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did ___ at first. (Поначалу я ошибся. Начните с m.)",
+      "answers": [
+        "make a mistake"
+      ],
+      "options": [],
+      "hint": "Начало ответа: make…",
+      "explanation": "Make a mistake — совершить ошибку. I did make a mistake at first.",
+      "vocabularyTerm": "make a mistake",
+      "vocabularyMeaning": "совершить ошибку",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is normal to ___. (Ошибаться нормально. Начните с m.)",
+        "hint": "Начало ответа: make…",
+        "explanation": "Make a mistake — совершить ошибку. It is normal to make a mistake."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.make-a-mistake.2"
+    },
+    {
+      "id": "b1.share-experience.find-your-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It took me a month to ___. (Мне понадобился месяц, чтобы освоиться. Начните с f.)",
+      "answers": [
+        "find your way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: find…",
+      "explanation": "Find your way — освоиться, найти дорогу. It took me a month to find your way.",
+      "vocabularyTerm": "find your way",
+      "vocabularyMeaning": "освоиться, найти дорогу",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "New staff need help to ___. (Новым сотрудникам нужна помощь, чтобы освоиться. Начните с f.)",
+        "hint": "Начало ответа: find…",
+        "explanation": "Find your way — освоиться, найти дорогу. New staff need help to find your way."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.find-your-way"
+    },
+    {
+      "id": "b1.share-experience.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "I have visited Berlin last year. Исправьте фразу.",
+      "answers": [
+        "I visited Berlin last year"
+      ],
+      "options": [],
+      "hint": "Last year — Past Simple.",
+      "explanation": "Завершённое время.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.share-experience.13",
+      "prompt": "Переведите на английский",
+      "context": "Я уже пробовал этот способ.",
+      "answers": [
+        "I have already tried this method",
+        "I’ve already tried this method",
+        "I have tried this method already",
+        "I’ve tried this method already",
+        "I have already tried this way",
+        "I’ve already tried this way"
+      ],
+      "options": [],
+      "hint": "Present Perfect + already.",
+      "explanation": "I have already tried this method.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.share-experience.since-then",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, I have worked in sales. (С тех пор я работаю в продажах. Начните с s.)",
+      "answers": [
+        "since then"
+      ],
+      "options": [],
+      "hint": "Начало ответа: since…",
+      "explanation": "Since then — с тех пор. since then, I have worked in sales.",
+      "vocabularyTerm": "since then",
+      "vocabularyMeaning": "с тех пор",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We met in 2020 and have been friends ___. (Мы познакомились в 2020-м и с тех пор дружим. Начните с s.)",
+        "hint": "Начало ответа: since…",
+        "explanation": "Since then — с тех пор. We met in 2020 and have been friends since then."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.since-then"
+    },
+    {
+      "id": "b1.share-experience.deal-with-customers",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I often ___. (Я часто работаю с клиентами. Начните с d.)",
+      "answers": [
+        "deal with customers"
+      ],
+      "options": [],
+      "hint": "Начало ответа: deal…",
+      "explanation": "Deal with customers — работать с клиентами. I often deal with customers.",
+      "vocabularyTerm": "deal with customers",
+      "vocabularyMeaning": "работать с клиентами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you like to ___? (Вам нравится общаться с клиентами?. Начните с d.)",
+        "hint": "Начало ответа: deal…",
+        "explanation": "Deal with customers — работать с клиентами. Do you like to deal with customers?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.deal-with-customers"
+    },
+    {
+      "id": "b1.share-experience.on-my-own",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I finished the report ___. (Я закончил отчёт самостоятельно. Начните с o.)",
+      "answers": [
+        "on my own"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on my…",
+      "explanation": "On my own — самостоятельно. I finished the report on my own.",
+      "vocabularyTerm": "on my own",
+      "vocabularyMeaning": "самостоятельно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you do it ___? (Сможете сделать это сами?. Начните с o.)",
+        "hint": "Начало ответа: on my…",
+        "explanation": "On my own — самостоятельно. Can you do it on my own?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.on-my-own"
+    },
+    {
+      "id": "b1.share-experience.as-part-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did this ___ a training course. (Я делал это в рамках учебного курса. Начните с a.)",
+      "answers": [
+        "as part of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as pa…",
+      "explanation": "As part of — в рамках, как часть. I did this as part of a training course.",
+      "vocabularyTerm": "as part of",
+      "vocabularyMeaning": "в рамках, как часть",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We travelled ___ a team. (Мы ездили в составе команды. Начните с a.)",
+        "hint": "Начало ответа: as pa…",
+        "explanation": "As part of — в рамках, как часть. We travelled as part of a team."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.as-part-of"
+    },
+    {
+      "id": "b1.share-experience.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Story: I have worked with volunteers for two years. Last autumn I organised a book sale. We collected 300 books and gave the money to the library.\n\nWhat did the group do with the money? Answer with a short phrase.",
+      "answers": [
+        "gave it to the library",
+        "gave the money to the library",
+        "they gave it to the library"
+      ],
+      "options": [],
+      "hint": "Найдите gave.",
+      "explanation": "They gave the money to the library.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-experience.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "На встрече вас просят рассказать об опыте в новом деле. Напишите 2–3 предложения. Рубрика: общий опыт (Present Perfect) и конкретная завершённая задача (Past Simple).",
+      "answers": [
+        "I have worked with customers for two years. Last spring I solved a difficult booking problem on my own."
+      ],
+      "options": [],
+      "hint": "Начните с I have worked with…",
+      "explanation": "Present Perfect для опыта, Past Simple для случая.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b1.share-experience.experience-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I have ___ teaching. (У меня есть опыт преподавания. Начните с e.)",
+      "answers": [
+        "experience of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: experience…",
+      "explanation": "Experience of — опыт чего-то. I have experience of teaching.",
+      "vocabularyTerm": "experience of",
+      "vocabularyMeaning": "опыт чего-то",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "What is your ___ the course? (Какое у вас впечатление от курса?. Начните с e.)",
+        "hint": "Начало ответа: experience…",
+        "explanation": "Experience of — опыт чего-то. What is your experience of the course?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.experience-of"
+    },
+    {
+      "id": "b1.share-experience.have-been-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ Rome twice. (Я был в Риме дважды. Начните с h.)",
+      "answers": [
+        "have been to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have been to — бывать (где-то). I have been to Rome twice.",
+      "vocabularyTerm": "have been to",
+      "vocabularyMeaning": "бывать (где-то)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Have you ever ___ a jazz night? (Бывали на джазовом вечере?. Начните с h.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have been to — бывать (где-то). Have you ever have been to a jazz night?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.have-been-to"
+    },
+    {
+      "id": "b1.share-experience.never-before",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ have I seen it. (Никогда раньше такого не видел. Начните с n.)",
+      "answers": [
+        "never before"
+      ],
+      "options": [],
+      "hint": "Начало ответа: never…",
+      "explanation": "Never before — никогда раньше. never before have I seen it.",
+      "vocabularyTerm": "never before",
+      "vocabularyMeaning": "никогда раньше",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I had ___ cooked for ten. (Я никогда раньше не готовил на десятерых. Начните с n.)",
+        "hint": "Начало ответа: never…",
+        "explanation": "Never before — никогда раньше. I had never before cooked for ten."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.never-before"
+    },
+    {
+      "id": "b1.share-experience.unforgettable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was an ___ day. (Это был незабываемый день. Начните с u.)",
+      "answers": [
+        "unforgettable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unfo…",
+      "explanation": "Unforgettable — незабываемый. It was an unforgettable day.",
+      "vocabularyTerm": "unforgettable",
+      "vocabularyMeaning": "незабываемый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The view was ___. (Вид был незабываемый. Начните с u.)",
+        "hint": "Начало ответа: unfo…",
+        "explanation": "Unforgettable — незабываемый. The view was unforgettable."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.unforgettable"
+    },
+    {
+      "id": "b1.share-experience.exciting",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The trip was ___. (Поездка была захватывающей. Начните с e.)",
+      "answers": [
+        "exciting"
+      ],
+      "options": [],
+      "hint": "Начало ответа: exci…",
+      "explanation": "Exciting — захватывающий. The trip was exciting.",
+      "vocabularyTerm": "exciting",
+      "vocabularyMeaning": "захватывающий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What an ___ idea! (Какая захватывающая мысль!. Начните с e.)",
+        "hint": "Начало ответа: exci…",
+        "explanation": "Exciting — захватывающий. What an exciting idea!"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.exciting"
+    },
+    {
+      "id": "b1.share-experience.embarrassing",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was ___. (Было неловко. Начните с e.)",
+      "answers": [
+        "embarrassing"
+      ],
+      "options": [],
+      "hint": "Начало ответа: emba…",
+      "explanation": "Embarrassing — неловкий. It was embarrassing.",
+      "vocabularyTerm": "embarrassing",
+      "vocabularyMeaning": "неловкий",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I had an ___ moment. (У меня был неловкий момент. Начните с e.)",
+        "hint": "Начало ответа: emba…",
+        "explanation": "Embarrassing — неловкий. I had an embarrassing moment."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.embarrassing"
+    },
+    {
+      "id": "b1.share-experience.nerve-racking",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The test was ___. (Тест был нервным. Начните с n.)",
+      "answers": [
+        "nerve-racking"
+      ],
+      "options": [],
+      "hint": "Начало ответа: nerv…",
+      "explanation": "Nerve-racking — нервный, напряжённый. The test was nerve-racking.",
+      "vocabularyTerm": "nerve-racking",
+      "vocabularyMeaning": "нервный, напряжённый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My first day was ___. (Первый день был напряжённым. Начните с n.)",
+        "hint": "Начало ответа: nerv…",
+        "explanation": "Nerve-racking — нервный, напряжённый. My first day was nerve-racking."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.nerve-racking"
+    },
+    {
+      "id": "b1.share-experience.proud",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ of that. (Я этим горжусь. Начните с p.)",
+      "answers": [
+        "proud"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pro…",
+      "explanation": "Proud — гордый. I am proud of that.",
+      "vocabularyTerm": "proud",
+      "vocabularyMeaning": "гордый",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She felt ___. (Она чувствовала гордость. Начните с p.)",
+        "hint": "Начало ответа: pro…",
+        "explanation": "Proud — гордый. She felt proud."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.proud"
+    },
+    {
+      "id": "b1.share-experience.grateful",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am ___ for the chance. (Благодарен за возможность. Начните с g.)",
+      "answers": [
+        "grateful"
+      ],
+      "options": [],
+      "hint": "Начало ответа: grat…",
+      "explanation": "Grateful — благодарный. I am grateful for the chance.",
+      "vocabularyTerm": "grateful",
+      "vocabularyMeaning": "благодарный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We were ___ for help. (Мы были благодарны за помощь. Начните с g.)",
+        "hint": "Начало ответа: grat…",
+        "explanation": "Grateful — благодарный. We were grateful for help."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.grateful"
+    },
+    {
+      "id": "b1.share-experience.learn-the-hard-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I had to ___. (Пришлось учиться на ошибках. Начните с l.)",
+      "answers": [
+        "learn the hard way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: learn…",
+      "explanation": "Learn the hard way — научиться на горьком опыте. I had to learn the hard way.",
+      "vocabularyTerm": "learn the hard way",
+      "vocabularyMeaning": "научиться на горьком опыте",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Many ___. (Многие учатся на горьком опыте. Начните с l.)",
+        "hint": "Начало ответа: learn…",
+        "explanation": "Learn the hard way — научиться на горьком опыте. Many learn the hard way."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.learn-the-hard-way"
+    },
+    {
+      "id": "b1.share-experience.try-something-new",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I want to ___. (Хочу попробовать новое. Начните с t.)",
+      "answers": [
+        "try something new"
+      ],
+      "options": [],
+      "hint": "Начало ответа: try…",
+      "explanation": "Try something new — попробовать новое. I want to try something new.",
+      "vocabularyTerm": "try something new",
+      "vocabularyMeaning": "попробовать новое",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is fun to ___. (Интересно пробовать новое. Начните с t.)",
+        "hint": "Начало ответа: try…",
+        "explanation": "Try something new — попробовать новое. It is fun to try something new."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.try-something-new.2"
+    },
+    {
+      "id": "b1.share-experience.step-out-of-my-comfort-zone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I had to ___. (Пришлось выйти из зоны комфорта. Начните с s.)",
+      "answers": [
+        "step out of my comfort zone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: step…",
+      "explanation": "Step out of my comfort zone — выйти из зоны комфорта. I had to step out of my comfort zone.",
+      "vocabularyTerm": "step out of my comfort zone",
+      "vocabularyMeaning": "выйти из зоны комфорта",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "I want to ___ more. (Хочу чаще выходить из неё. Начните с s.)",
+        "hint": "Начало ответа: step…",
+        "explanation": "Step out of my comfort zone — выйти из зоны комфорта. I want to step out of my comfort zone more."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.step-out-of-my-comfort-zone"
+    },
+    {
+      "id": "b1.share-experience.have-a-try",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I decided to ___. (Решил разок попробовать. Начните с h.)",
+      "answers": [
+        "have a try"
+      ],
+      "options": [],
+      "hint": "Начало ответа: have…",
+      "explanation": "Have a try — попробовать разок. I decided to have a try.",
+      "vocabularyTerm": "have a try",
+      "vocabularyMeaning": "попробовать разок",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Why not ___? (Почему бы не попробовать?. Начните с h.)",
+        "hint": "Начало ответа: have…",
+        "explanation": "Have a try — попробовать разок. Why not have a try?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.have-a-try"
+    },
+    {
+      "id": "b1.share-experience.turn-out-well",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It may ___. (Возможно, всё выйдет хорошо. Начните с t.)",
+      "answers": [
+        "turn out well"
+      ],
+      "options": [],
+      "hint": "Начало ответа: turn…",
+      "explanation": "Turn out well — удаться. It may turn out well.",
+      "vocabularyTerm": "turn out well",
+      "vocabularyMeaning": "удаться",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did it ___? (Всё удалось?. Начните с t.)",
+        "hint": "Начало ответа: turn…",
+        "explanation": "Turn out well — удаться. Did it turn out well?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.turn-out-well"
+    },
+    {
+      "id": "b1.share-experience.go-badly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The talk did not ___. (Выступление прошло неплохо. Начните с g.)",
+      "answers": [
+        "go badly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: go ba…",
+      "explanation": "Go badly — пройти плохо. The talk did not go badly.",
+      "vocabularyTerm": "go badly",
+      "vocabularyMeaning": "пройти плохо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It could ___. (Может пройти неудачно. Начните с g.)",
+        "hint": "Начало ответа: go ba…",
+        "explanation": "Go badly — пройти плохо. It could go badly."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.go-badly"
+    },
+    {
+      "id": "b1.share-experience.look-back",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "When I ___, I smile. (Оглядываясь, улыбаюсь. Начните с l.)",
+      "answers": [
+        "look back"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look back — оглянуться назад. When I look back, I smile.",
+      "vocabularyTerm": "look back",
+      "vocabularyMeaning": "оглянуться назад",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ on that year. (Мы вспоминаем тот год. Начните с l.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look back — оглянуться назад. We look back on that year."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.look-back"
+    },
+    {
+      "id": "b1.share-experience.turning-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It was a ___ for me. (Это стало переломным моментом. Начните с t.)",
+      "answers": [
+        "turning point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: turning…",
+      "explanation": "Turning point — переломный момент. It was a turning point for me.",
+      "vocabularyTerm": "turning point",
+      "vocabularyMeaning": "переломный момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "That course was a ___. (Курс всё изменил. Начните с t.)",
+        "hint": "Начало ответа: turning…",
+        "explanation": "Turning point — переломный момент. That course was a turning point."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.turning-point"
+    },
+    {
+      "id": "b1.share-experience.gain-insight",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I hope to ___. (Надеюсь лучше понять. Начните с g.)",
+      "answers": [
+        "gain insight"
+      ],
+      "options": [],
+      "hint": "Начало ответа: gain…",
+      "explanation": "Gain insight — получить понимание. I hope to gain insight.",
+      "vocabularyTerm": "gain insight",
+      "vocabularyMeaning": "получить понимание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The trip helped us ___. (Поездка помогла нам разобраться. Начните с g.)",
+        "hint": "Начало ответа: gain…",
+        "explanation": "Gain insight — получить понимание. The trip helped us gain insight."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.gain-insight"
+    },
+    {
+      "id": "b1.share-experience.struggle-with",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ maths. (Мне трудно с математикой. Начните с s.)",
+      "answers": [
+        "struggle with"
+      ],
+      "options": [],
+      "hint": "Начало ответа: struggle…",
+      "explanation": "Struggle with — с трудом справляться с. I struggle with maths.",
+      "vocabularyTerm": "struggle with",
+      "vocabularyMeaning": "с трудом справляться с",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do you ___ listening? (Вам трудно воспринимать на слух?. Начните с s.)",
+        "hint": "Начало ответа: struggle…",
+        "explanation": "Struggle with — с трудом справляться с. Do you struggle with listening?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.struggle-with"
+    },
+    {
+      "id": "b1.share-experience.feel-confident",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Now I ___. (Теперь я уверен в себе. Начните с f.)",
+      "answers": [
+        "feel confident"
+      ],
+      "options": [],
+      "hint": "Начало ответа: feel…",
+      "explanation": "Feel confident — чувствовать уверенность. Now I feel confident.",
+      "vocabularyTerm": "feel confident",
+      "vocabularyMeaning": "чувствовать уверенность",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Do you ___ speaking? (Вам уверенно говорить?. Начните с f.)",
+        "hint": "Начало ответа: feel…",
+        "explanation": "Feel confident — чувствовать уверенность. Do you feel confident speaking?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.feel-confident"
     }
   ]
 }

@@ -128,13 +128,885 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.follow-complex-instructions.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Replace the file only ___ validation passes.",
+      "answers": [
+        "if"
+      ],
+      "options": [
+        "unless",
+        "despite",
+        "until",
+        "if"
+      ],
+      "hint": "Только если.",
+      "explanation": "Only if.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.follow-complex-instructions.provisional-booking",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is a ___. (Это предварительное бронирование. Начните с p.)",
+      "answers": [
+        "provisional booking"
+      ],
+      "options": [],
+      "hint": "Начало ответа: provisional…",
+      "explanation": "Provisional booking — предварительное бронирование. This is a provisional booking.",
+      "vocabularyTerm": "provisional booking",
+      "vocabularyMeaning": "предварительное бронирование",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Cancel the ___ by Friday. (Отмените предварительную бронь до пятницы. Начните с p.)",
+        "hint": "Начало ответа: provisional…",
+        "explanation": "Provisional booking — предварительное бронирование. Cancel the provisional booking by Friday."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.provisional-booking"
+    },
+    {
+      "id": "b2.follow-complex-instructions.precondition",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A backup is a ___. (Резервная копия — предусловие. Начните с p.)",
+      "answers": [
+        "precondition"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prec…",
+      "explanation": "Precondition — предусловие. A backup is a precondition.",
+      "vocabularyTerm": "precondition",
+      "vocabularyMeaning": "предусловие",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Check every ___ first. (Сначала проверьте все предусловия. Начните с p.)",
+        "hint": "Начало ответа: prec…",
+        "explanation": "Precondition — предусловие. Check every precondition first."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.precondition"
+    },
+    {
+      "id": "b2.follow-complex-instructions.branch",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Follow the second ___. (Идите по второй ветке. Начните с b.)",
+      "answers": [
+        "branch"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bra…",
+      "explanation": "Branch — ветка (вариант развития). Follow the second branch.",
+      "vocabularyTerm": "branch",
+      "vocabularyMeaning": "ветка (вариант развития)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Each ___ leads to a different step. (Каждая ветка ведёт к другому шагу. Начните с b.)",
+        "hint": "Начало ответа: bra…",
+        "explanation": "Branch — ветка (вариант развития). Each branch leads to a different step."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.branch"
+    },
+    {
+      "id": "b2.follow-complex-instructions.if-applicable",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Add a discount code, ___. (Добавьте код скидки, если он есть. Начните с i.)",
+      "answers": [
+        "if applicable"
+      ],
+      "options": [],
+      "hint": "Начало ответа: if ap…",
+      "explanation": "If applicable — если применимо. Add a discount code, if applicable.",
+      "vocabularyTerm": "if applicable",
+      "vocabularyMeaning": "если применимо",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Fill in box 5, ___. (Заполните поле 5, если применимо. Начните с i.)",
+        "hint": "Начало ответа: if ap…",
+        "explanation": "If applicable — если применимо. Fill in box 5, if applicable."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.if-applicable"
+    },
+    {
+      "id": "b2.follow-complex-instructions.in-the-event-of",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ an error, stop the upload. (В случае ошибки остановите загрузку. Начните с i.)",
+      "answers": [
+        "in the event of"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in th…",
+      "explanation": "In the event of — в случае. in the event of an error, stop the upload.",
+      "vocabularyTerm": "in the event of",
+      "vocabularyMeaning": "в случае",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ a fire, leave the building. (При пожаре покиньте здание. Начните с i.)",
+        "hint": "Начало ответа: in th…",
+        "explanation": "In the event of — в случае. in the event of a fire, leave the building."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.in-the-event-of"
+    },
+    {
+      "id": "b2.follow-complex-instructions.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Если проверка не пройдена, оставьте старый файл».",
+      "answers": [
+        "If the check fails, keep the old file."
+      ],
+      "options": [],
+      "hint": "Начните с If the check fails.",
+      "explanation": "Условная ветка.",
+      "tokens": [
+        "If",
+        "the",
+        "check",
+        "fails,",
+        "keep",
+        "the",
+        "old",
+        "file."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.follow-complex-instructions.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Keep the old copy ___ the new one is checked.",
+      "answers": [
+        "until"
+      ],
+      "options": [
+        "by",
+        "since",
+        "until",
+        "unless"
+      ],
+      "hint": "Пока не.",
+      "explanation": "Until.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.follow-complex-instructions.skip",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You can ___ step two. (Второй шаг можно пропустить. Начните с s.)",
+      "answers": [
+        "skip"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sk…",
+      "explanation": "Skip — пропустить. You can skip step two.",
+      "vocabularyTerm": "skip",
+      "vocabularyMeaning": "пропустить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ the check. (Не пропускайте проверку. Начните с s.)",
+        "hint": "Начало ответа: sk…",
+        "explanation": "Skip — пропустить. Do not skip the check."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.skip"
+    },
+    {
+      "id": "b2.follow-complex-instructions.repeat-until",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the test passes. (Повторяйте, пока тест не пройдёт. Начните с r.)",
+      "answers": [
+        "repeat until"
+      ],
+      "options": [],
+      "hint": "Начало ответа: repeat…",
+      "explanation": "Repeat until — повторять, пока не. repeat until the test passes.",
+      "vocabularyTerm": "repeat until",
+      "vocabularyMeaning": "повторять, пока не",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Refresh and ___ the page loads. (Обновляйте, пока страница не загрузится. Начните с r.)",
+        "hint": "Начало ответа: repeat…",
+        "explanation": "Repeat until — повторять, пока не. Refresh and repeat until the page loads."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.repeat-until"
+    },
+    {
+      "id": "b2.follow-complex-instructions.respectively",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Files A and B go to Ann and Lee, ___. (Файлы А и Б — Энн и Ли соответственно. Начните с r.)",
+      "answers": [
+        "respectively"
+      ],
+      "options": [],
+      "hint": "Начало ответа: resp…",
+      "explanation": "Respectively — соответственно (по порядку). Files A and B go to Ann and Lee, respectively.",
+      "vocabularyTerm": "respectively",
+      "vocabularyMeaning": "соответственно (по порядку)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Rooms 1 and 2 are for staff and guests, ___. (Комнаты 1 и 2 — для сотрудников и гостей соответственно. Начните с r.)",
+        "hint": "Начало ответа: resp…",
+        "explanation": "Respectively — соответственно (по порядку). Rooms 1 and 2 are for staff and guests, respectively."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.respectively"
+    },
+    {
+      "id": "b2.follow-complex-instructions.be-sure-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ save your work. (Обязательно сохраните работу. Начните с b.)",
+      "answers": [
+        "be sure to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: be su…",
+      "explanation": "Be sure to — обязательно сделать. be sure to save your work.",
+      "vocabularyTerm": "be sure to",
+      "vocabularyMeaning": "обязательно сделать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ check the date. (Обязательно проверьте дату. Начните с b.)",
+        "hint": "Начало ответа: be su…",
+        "explanation": "Be sure to — обязательно сделать. be sure to check the date."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.be-sure-to"
+    },
+    {
+      "id": "b2.follow-complex-instructions.beforehand-check",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do a ___ first. (Сначала сделайте предварительную проверку. Начните с b.)",
+      "answers": [
+        "beforehand check"
+      ],
+      "options": [],
+      "hint": "Начало ответа: beforehand…",
+      "explanation": "Beforehand check — предварительная проверка. Do a beforehand check first.",
+      "vocabularyTerm": "beforehand check",
+      "vocabularyMeaning": "предварительная проверка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ takes five minutes. (Предварительная проверка занимает пять минут. Начните с b.)",
+        "hint": "Начало ответа: beforehand…",
+        "explanation": "Beforehand check — предварительная проверка. The beforehand check takes five minutes."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.beforehand-check"
+    },
+    {
+      "id": "b2.follow-complex-instructions.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "Delete the file only after it will be copied. Исправьте фразу.",
+      "answers": [
+        "Delete the file only after it has been copied",
+        "Delete the file only after it is copied"
+      ],
+      "options": [],
+      "hint": "После after нет will.",
+      "explanation": "After it has been copied.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.follow-complex-instructions.13",
+      "prompt": "Переведите на английский",
+      "context": "Отправляйте только после проверки.",
+      "answers": [
+        "Send it only after checking",
+        "Send it only after the check",
+        "Only send it after checking",
+        "Only send it after the check"
+      ],
+      "options": [],
+      "hint": "Only after.",
+      "explanation": "Send it only after checking.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.follow-complex-instructions.if-in-doubt",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, ask the manager. (Если сомневаетесь, спросите руководителя. Начните с i.)",
+      "answers": [
+        "if in doubt"
+      ],
+      "options": [],
+      "hint": "Начало ответа: if in…",
+      "explanation": "If in doubt — если сомневаетесь. if in doubt, ask the manager.",
+      "vocabularyTerm": "if in doubt",
+      "vocabularyMeaning": "если сомневаетесь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, do not delete it. (При сомнениях не удаляйте. Начните с i.)",
+        "hint": "Начало ответа: if in…",
+        "explanation": "If in doubt — если сомневаетесь. if in doubt, do not delete it."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.if-in-doubt"
+    },
+    {
+      "id": "b2.follow-complex-instructions.one-after-another",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do the tasks ___. (Выполняйте задачи одну за другой. Начните с o.)",
+      "answers": [
+        "one after another"
+      ],
+      "options": [],
+      "hint": "Начало ответа: one…",
+      "explanation": "One after another — один за другим. Do the tasks one after another.",
+      "vocabularyTerm": "one after another",
+      "vocabularyMeaning": "один за другим",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The messages arrived ___. (Сообщения приходили одно за другим. Начните с o.)",
+        "hint": "Начало ответа: one…",
+        "explanation": "One after another — один за другим. The messages arrived one after another."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.one-after-another"
+    },
+    {
+      "id": "b2.follow-complex-instructions.as-instructed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Restart the device ___. (Перезапустите устройство, как указано. Начните с a.)",
+      "answers": [
+        "as instructed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as in…",
+      "explanation": "As instructed — как указано. Restart the device as instructed.",
+      "vocabularyTerm": "as instructed",
+      "vocabularyMeaning": "как указано",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He did ___. (Он сделал, как велено. Начните с a.)",
+        "hint": "Начало ответа: as in…",
+        "explanation": "As instructed — как указано. He did as instructed."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.as-instructed"
+    },
+    {
+      "id": "b2.follow-complex-instructions.at-which-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Wait for the message, ___ you can continue. (Дождитесь сообщения, после чего можно продолжать. Начните с a.)",
+      "answers": [
+        "at which point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at wh…",
+      "explanation": "At which point — после чего, в этот момент. Wait for the message, at which point you can continue.",
+      "vocabularyTerm": "at which point",
+      "vocabularyMeaning": "после чего, в этот момент",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The timer stops, ___ you save. (Таймер остановится, и тогда сохраните. Начните с a.)",
+        "hint": "Начало ответа: at wh…",
+        "explanation": "At which point — после чего, в этот момент. The timer stops, at which point you save."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.at-which-point"
+    },
+    {
+      "id": "b2.follow-complex-instructions.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Instructions: Restart the router. If the light stays red, call support. Otherwise, reconnect your laptop and check the page loads.\n\nWhat do you do if the light stays red? Answer with two words.",
+      "answers": [
+        "call support"
+      ],
+      "options": [],
+      "hint": "Найдите If.",
+      "explanation": "Call support.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.follow-complex-instructions.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллега просит объяснить порядок: скачать файл, проверить, заменить только если всё верно. Напишите 2–3 предложения. Рубрика: порядок, условие и что делать иначе.",
+      "answers": [
+        "Download the file and check it. Replace the old version only if the check passes; otherwise, keep the old file and tell me."
+      ],
+      "options": [],
+      "hint": "Начните с Download the file…",
+      "explanation": "Порядок и условная ветка.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.follow-complex-instructions.in-sequence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do them ___. (Делайте по порядку. Начните с i.)",
+      "answers": [
+        "in sequence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: in se…",
+      "explanation": "In sequence — последовательно. Do them in sequence.",
+      "vocabularyTerm": "in sequence",
+      "vocabularyMeaning": "последовательно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The pages print ___. (Страницы печатаются подряд. Начните с i.)",
+        "hint": "Начало ответа: in se…",
+        "explanation": "In sequence — последовательно. The pages print in sequence."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.in-sequence"
+    },
+    {
+      "id": "b2.follow-complex-instructions.simultaneously",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Press both keys ___. (Нажмите обе клавиши сразу. Начните с s.)",
+      "answers": [
+        "simultaneously"
+      ],
+      "options": [],
+      "hint": "Начало ответа: simu…",
+      "explanation": "Simultaneously — одновременно. Press both keys simultaneously.",
+      "vocabularyTerm": "simultaneously",
+      "vocabularyMeaning": "одновременно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not run them ___. (Не запускайте их одновременно. Начните с s.)",
+        "hint": "Начало ответа: simu…",
+        "explanation": "Simultaneously — одновременно. Do not run them simultaneously."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.simultaneously"
+    },
+    {
+      "id": "b2.follow-complex-instructions.afterwards",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Call us ___. (Позвоните после этого. Начните с a.)",
+      "answers": [
+        "afterwards"
+      ],
+      "options": [],
+      "hint": "Начало ответа: afte…",
+      "explanation": "Afterwards — после этого. Call us afterwards.",
+      "vocabularyTerm": "afterwards",
+      "vocabularyMeaning": "после этого",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___, delete the copy. (Затем удалите копию. Начните с a.)",
+        "hint": "Начало ответа: afte…",
+        "explanation": "Afterwards — после этого. afterwards, delete the copy."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.afterwards"
+    },
+    {
+      "id": "b2.follow-complex-instructions.beforehand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Read it ___. (Прочитайте заранее. Начните с b.)",
+      "answers": [
+        "beforehand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: befo…",
+      "explanation": "Beforehand — заранее. Read it beforehand.",
+      "vocabularyTerm": "beforehand",
+      "vocabularyMeaning": "заранее",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Charge it ___. (Зарядите заранее. Начните с b.)",
+        "hint": "Начало ответа: befo…",
+        "explanation": "Beforehand — заранее. Charge it beforehand."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.beforehand.2"
+    },
+    {
+      "id": "b2.follow-complex-instructions.meanwhile",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, do not close it. (Тем временем не закрывайте. Начните с m.)",
+      "answers": [
+        "meanwhile"
+      ],
+      "options": [],
+      "hint": "Начало ответа: mean…",
+      "explanation": "Meanwhile — тем временем. meanwhile, do not close it.",
+      "vocabularyTerm": "meanwhile",
+      "vocabularyMeaning": "тем временем",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "___, prepare the form. (А пока подготовьте форму. Начните с m.)",
+        "hint": "Начало ответа: mean…",
+        "explanation": "Meanwhile — тем временем. meanwhile, prepare the form."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.meanwhile.2"
+    },
+    {
+      "id": "b2.follow-complex-instructions.once-complete",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, restart it. (После завершения перезапустите. Начните с o.)",
+      "answers": [
+        "once complete"
+      ],
+      "options": [],
+      "hint": "Начало ответа: once…",
+      "explanation": "Once complete — после завершения. once complete, restart it.",
+      "vocabularyTerm": "once complete",
+      "vocabularyMeaning": "после завершения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, send a note. (Когда всё готово, сообщите. Начните с o.)",
+        "hint": "Начало ответа: once…",
+        "explanation": "Once complete — после завершения. once complete, send a note."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.once-complete"
+    },
+    {
+      "id": "b2.follow-complex-instructions.as-long-as",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Stay online ___ it loads. (Оставайтесь в сети, пока грузится. Начните с a.)",
+      "answers": [
+        "as long as"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as lo…",
+      "explanation": "As long as — пока, при условии что. Stay online as long as it loads.",
+      "vocabularyTerm": "as long as",
+      "vocabularyMeaning": "пока, при условии что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "You may go ___ it is saved. (Можно уйти, если сохранено. Начните с a.)",
+        "hint": "Начало ответа: as lo…",
+        "explanation": "As long as — пока, при условии что. You may go as long as it is saved."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.as-long-as.2"
+    },
+    {
+      "id": "b2.follow-complex-instructions.every-other",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Do it ___ day. (Делайте через день. Начните с e.)",
+      "answers": [
+        "every other"
+      ],
+      "options": [],
+      "hint": "Начало ответа: every…",
+      "explanation": "Every other — каждый второй. Do it every other day.",
+      "vocabularyTerm": "every other",
+      "vocabularyMeaning": "каждый второй",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check ___ line. (Проверяйте каждую вторую строку. Начните с e.)",
+        "hint": "Начало ответа: every…",
+        "explanation": "Every other — каждый второй. Check every other line."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.every-other"
+    },
+    {
+      "id": "b2.follow-complex-instructions.at-intervals",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Save ___. (Сохраняйте время от времени. Начните с a.)",
+      "answers": [
+        "at intervals"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at in…",
+      "explanation": "At intervals — с перерывами. Save at intervals.",
+      "vocabularyTerm": "at intervals",
+      "vocabularyMeaning": "с перерывами",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The alarm sounds ___. (Сигнал звучит с перерывами. Начните с a.)",
+        "hint": "Начало ответа: at in…",
+        "explanation": "At intervals — с перерывами. The alarm sounds at intervals."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.at-intervals"
+    },
+    {
+      "id": "b2.follow-complex-instructions.depending-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the result, continue. (В зависимости от результата продолжайте. Начните с d.)",
+      "answers": [
+        "depending on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: depending…",
+      "explanation": "Depending on — в зависимости от. depending on the result, continue.",
+      "vocabularyTerm": "depending on",
+      "vocabularyMeaning": "в зависимости от",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It changes ___ the model. (Зависит от модели. Начните с d.)",
+        "hint": "Начало ответа: depending…",
+        "explanation": "Depending on — в зависимости от. It changes depending on the model."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.depending-on"
+    },
+    {
+      "id": "b2.follow-complex-instructions.except-when",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Leave it on ___ cleaning. (Не выключайте, кроме как при чистке. Начните с e.)",
+      "answers": [
+        "except when"
+      ],
+      "options": [],
+      "hint": "Начало ответа: except…",
+      "explanation": "Except when — кроме случаев, когда. Leave it on except when cleaning.",
+      "vocabularyTerm": "except when",
+      "vocabularyMeaning": "кроме случаев, когда",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Use it ___ it is wet. (Используйте, если не мокро. Начните с e.)",
+        "hint": "Начало ответа: except…",
+        "explanation": "Except when — кроме случаев, когда. Use it except when it is wet."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.except-when"
+    },
+    {
+      "id": "b2.follow-complex-instructions.whichever",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Choose ___ is closer. (Выберите то, что ближе. Начните с w.)",
+      "answers": [
+        "whichever"
+      ],
+      "options": [],
+      "hint": "Начало ответа: whic…",
+      "explanation": "Whichever — какой бы ни. Choose whichever is closer.",
+      "vocabularyTerm": "whichever",
+      "vocabularyMeaning": "какой бы ни",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Use ___ you like. (Берите любой. Начните с w.)",
+        "hint": "Начало ответа: whic…",
+        "explanation": "Whichever — какой бы ни. Use whichever you like."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.whichever"
+    },
+    {
+      "id": "b2.follow-complex-instructions.whenever",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ it beeps, check. (Каждый раз при сигнале проверяйте. Начните с w.)",
+      "answers": [
+        "whenever"
+      ],
+      "options": [],
+      "hint": "Начало ответа: when…",
+      "explanation": "Whenever — всякий раз когда. whenever it beeps, check.",
+      "vocabularyTerm": "whenever",
+      "vocabularyMeaning": "всякий раз когда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Call ___ you need. (Звоните, когда нужно. Начните с w.)",
+        "hint": "Начало ответа: when…",
+        "explanation": "Whenever — всякий раз когда. Call whenever you need."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.whenever"
+    },
+    {
+      "id": "b2.follow-complex-instructions.first-of-all",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, turn it off. (Прежде всего выключите. Начните с f.)",
+      "answers": [
+        "first of all"
+      ],
+      "options": [],
+      "hint": "Начало ответа: first…",
+      "explanation": "First of all — во-первых. first of all, turn it off.",
+      "vocabularyTerm": "first of all",
+      "vocabularyMeaning": "во-первых",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, read this. (Во-первых, прочтите. Начните с f.)",
+        "hint": "Начало ответа: first…",
+        "explanation": "First of all — во-первых. first of all, read this."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.first-of-all.2"
+    },
+    {
+      "id": "b2.follow-complex-instructions.last-of-all",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, lock the door. (В конце заприте дверь. Начните с l.)",
+      "answers": [
+        "last of all"
+      ],
+      "options": [],
+      "hint": "Начало ответа: last…",
+      "explanation": "Last of all — в последнюю очередь. last of all, lock the door.",
+      "vocabularyTerm": "last of all",
+      "vocabularyMeaning": "в последнюю очередь",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___, sign here. (Наконец распишитесь. Начните с l.)",
+        "hint": "Начало ответа: last…",
+        "explanation": "Last of all — в последнюю очередь. last of all, sign here."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.last-of-all"
+    },
+    {
+      "id": "b2.follow-complex-instructions.at-the-same-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, do not touch the cable. (И при этом не трогайте кабель. Начните с a.)",
+      "answers": [
+        "at the same time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: at th…",
+      "explanation": "At the same time — одновременно с этим. at the same time, do not touch the cable.",
+      "vocabularyTerm": "at the same time",
+      "vocabularyMeaning": "одновременно с этим",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you hold both and type ___? (Можете одновременно держать и печатать?. Начните с a.)",
+        "hint": "Начало ответа: at th…",
+        "explanation": "At the same time — одновременно с этим. Can you hold both and type at the same time?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.at-the-same-time"
+    },
+    {
+      "id": "b2.follow-complex-instructions.unless-otherwise-stated",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, use black ink. (Если не сказано иначе, пишите чёрным. Начните с u.)",
+      "answers": [
+        "unless otherwise stated"
+      ],
+      "options": [],
+      "hint": "Начало ответа: unless…",
+      "explanation": "Unless otherwise stated — если не указано иное. unless otherwise stated, use black ink.",
+      "vocabularyTerm": "unless otherwise stated",
+      "vocabularyMeaning": "если не указано иное",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Prices are fixed ___. (Цены фиксированы, если не указано иное. Начните с u.)",
+        "hint": "Начало ответа: unless…",
+        "explanation": "Unless otherwise stated — если не указано иное. Prices are fixed unless otherwise stated."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.unless-otherwise-stated"
+    },
+    {
+      "id": "b2.follow-complex-instructions.read-aloud",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the code. (Прочитайте код вслух. Начните с r.)",
+      "answers": [
+        "read aloud"
+      ],
+      "options": [],
+      "hint": "Начало ответа: read…",
+      "explanation": "Read aloud — прочитать вслух. read aloud the code.",
+      "vocabularyTerm": "read aloud",
+      "vocabularyMeaning": "прочитать вслух",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___. (Прочтите вслух. Начните с r.)",
+        "hint": "Начало ответа: read…",
+        "explanation": "Read aloud — прочитать вслух. Please read aloud."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.read-aloud"
+    },
+    {
+      "id": "b2.follow-complex-instructions.press-and-hold",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the button. (Нажмите и держите кнопку. Начните с p.)",
+      "answers": [
+        "press and hold"
+      ],
+      "options": [],
+      "hint": "Начало ответа: press…",
+      "explanation": "Press and hold — нажать и удерживать. press and hold the button.",
+      "vocabularyTerm": "press and hold",
+      "vocabularyMeaning": "нажать и удерживать",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ for five seconds. (Удерживайте пять секунд. Начните с p.)",
+        "hint": "Начало ответа: press…",
+        "explanation": "Press and hold — нажать и удерживать. press and hold for five seconds."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.press-and-hold"
+    },
+    {
+      "id": "b2.follow-complex-instructions.switch-off-at-the-mains",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ first. (Сначала отключите питание. Начните с s.)",
+      "answers": [
+        "switch off at the mains"
+      ],
+      "options": [],
+      "hint": "Начало ответа: switch…",
+      "explanation": "Switch off at the mains — отключить от сети. switch off at the mains first.",
+      "vocabularyTerm": "switch off at the mains",
+      "vocabularyMeaning": "отключить от сети",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Always ___. (Всегда отключайте от сети. Начните с s.)",
+        "hint": "Начало ответа: switch…",
+        "explanation": "Switch off at the mains — отключить от сети. Always switch off at the mains."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.switch-off-at-the-mains"
     }
   ],
   "descriptors": [],
   "modelPhrase": "Save a copy first; replace the shared file only if validation passes.",
   "theme": "work",
   "canDo": [
-    "пересказать многошаговую инструкцию, сохранив порядок, условия и ограничения."
+    "пересказать многошаговую инструкцию, сохранив порядок, условия и ограничения.",
+    "Вспоминать и применять выражения: provisional booking, precondition, branch.",
+    "Вспоминать и применять выражения: skip, repeat until, respectively.",
+    "Вспоминать и применять выражения: if in doubt, one after another, as instructed.",
+    "Вспоминать и применять выражения: in sequence, simultaneously, afterwards.",
+    "Вспоминать и применять выражения: every other, at intervals, depending on.",
+    "Вспоминать и применять выражения: last of all, at the same time, unless otherwise stated."
   ],
   "status": "reviewed"
 }

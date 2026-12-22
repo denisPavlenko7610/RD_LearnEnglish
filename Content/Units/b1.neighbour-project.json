@@ -221,6 +221,868 @@
       "openResponse": true,
       "lesson": 2,
       "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.15",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We may ___ have enough tools.",
+      "answers": [
+        "not"
+      ],
+      "options": [
+        "no",
+        "none",
+        "nothing",
+        "not"
+      ],
+      "hint": "Отрицание с may.",
+      "explanation": "We may not have — возможно, не будет.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.neighbour-project.shed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The tools are in the ___. (Инструменты в сарае. Начните с s.)",
+      "answers": [
+        "shed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sh…",
+      "explanation": "Shed — сарай, подсобка. The tools are in the shed.",
+      "vocabularyTerm": "shed",
+      "vocabularyMeaning": "сарай, подсобка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We could store soil in the ___. (Землю можно хранить в сарае. Начните с s.)",
+        "hint": "Начало ответа: sh…",
+        "explanation": "Shed — сарай, подсобка. We could store soil in the shed."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.shed"
+    },
+    {
+      "id": "b1.neighbour-project.soil",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ here is dry. (Земля здесь сухая. Начните с s.)",
+      "answers": [
+        "soil"
+      ],
+      "options": [],
+      "hint": "Начало ответа: so…",
+      "explanation": "Soil — почва, земля. The soil here is dry.",
+      "vocabularyTerm": "soil",
+      "vocabularyMeaning": "почва, земля",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need more ___ for the boxes. (Для ящиков нужно больше земли. Начните с s.)",
+        "hint": "Начало ответа: so…",
+        "explanation": "Soil — почва, земля. We need more soil for the boxes."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.soil"
+    },
+    {
+      "id": "b1.neighbour-project.seedling",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Each ___ needs water. (Каждому саженцу нужна вода. Начните с s.)",
+      "answers": [
+        "seedling"
+      ],
+      "options": [],
+      "hint": "Начало ответа: seed…",
+      "explanation": "Seedling — рассада, саженец. Each seedling needs water.",
+      "vocabularyTerm": "seedling",
+      "vocabularyMeaning": "рассада, саженец",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I brought a tomato ___. (Я принёс рассаду помидора. Начните с s.)",
+        "hint": "Начало ответа: seed…",
+        "explanation": "Seedling — рассада, саженец. I brought a tomato seedling."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.seedling"
+    },
+    {
+      "id": "b1.neighbour-project.watering-can",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Where is the ___? (Где лейка?. Начните с w.)",
+      "answers": [
+        "watering can"
+      ],
+      "options": [],
+      "hint": "Начало ответа: watering…",
+      "explanation": "Watering can — лейка. Where is the watering can?",
+      "vocabularyTerm": "watering can",
+      "vocabularyMeaning": "лейка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need a second ___. (Нам нужна вторая лейка. Начните с w.)",
+        "hint": "Начало ответа: watering…",
+        "explanation": "Watering can — лейка. We need a second watering can."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.watering-can"
+    },
+    {
+      "id": "b1.neighbour-project.raised-bed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We built one ___. (Мы сделали одну высокую грядку. Начните с r.)",
+      "answers": [
+        "raised bed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: raised…",
+      "explanation": "Raised bed — высокая грядка. We built one raised bed.",
+      "vocabularyTerm": "raised bed",
+      "vocabularyMeaning": "высокая грядка",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ is easy to reach. (До высокой грядки легко дотянуться. Начните с r.)",
+        "hint": "Начало ответа: raised…",
+        "explanation": "Raised bed — высокая грядка. A raised bed is easy to reach."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.raised-bed"
+    },
+    {
+      "id": "b1.neighbour-project.16",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Скажите: «Нам стоит сначала получить разрешение».",
+      "answers": [
+        "We should get permission first."
+      ],
+      "options": [],
+      "hint": "Начните с We should.",
+      "explanation": "Should + глагол.",
+      "tokens": [
+        "We",
+        "should",
+        "get",
+        "permission",
+        "first."
+      ],
+      "lesson": 3,
+      "stage": "build"
+    },
+    {
+      "id": "b1.neighbour-project.17",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could we check the shed ___?",
+      "answers": [
+        "first"
+      ],
+      "options": [
+        "firstly to",
+        "at first",
+        "before",
+        "first"
+      ],
+      "hint": "Что сделать сначала.",
+      "explanation": "Check the shed first — сначала проверить сарай.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
+      "id": "b1.neighbour-project.rota",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us make a watering ___. (Давайте составим график полива. Начните с r.)",
+      "answers": [
+        "rota"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ro…",
+      "explanation": "Rota — график дежурств. Let us make a watering rota.",
+      "vocabularyTerm": "rota",
+      "vocabularyMeaning": "график дежурств",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Who is on the ___ this week? (Кто дежурит на этой неделе?. Начните с r.)",
+        "hint": "Начало ответа: ro…",
+        "explanation": "Rota — график дежурств. Who is on the rota this week?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.rota"
+    },
+    {
+      "id": "b1.neighbour-project.compost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We can make our own ___. (Мы можем сами делать компост. Начните с c.)",
+      "answers": [
+        "compost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: comp…",
+      "explanation": "Compost — компост. We can make our own compost.",
+      "vocabularyTerm": "compost",
+      "vocabularyMeaning": "компост",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Add ___ to the soil. (Добавьте компост в землю. Начните с c.)",
+        "hint": "Начало ответа: comp…",
+        "explanation": "Compost — компост. Add compost to the soil."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.compost"
+    },
+    {
+      "id": "b1.neighbour-project.fence",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ needs repair. (Забор нужно чинить. Начните с f.)",
+      "answers": [
+        "fence"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fen…",
+      "explanation": "Fence — забор, ограда. The fence needs repair.",
+      "vocabularyTerm": "fence",
+      "vocabularyMeaning": "забор, ограда",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We could paint the ___. (Забор можно покрасить. Начните с f.)",
+        "hint": "Начало ответа: fen…",
+        "explanation": "Fence — забор, ограда. We could paint the fence."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.fence"
+    },
+    {
+      "id": "b1.neighbour-project.volunteer-rota",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please sign the ___. (Запишитесь в график волонтёров. Начните с v.)",
+      "answers": [
+        "volunteer rota"
+      ],
+      "options": [],
+      "hint": "Начало ответа: volunteer…",
+      "explanation": "Volunteer rota — график волонтёров. Please sign the volunteer rota.",
+      "vocabularyTerm": "volunteer rota",
+      "vocabularyMeaning": "график волонтёров",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is on the noticeboard. (График волонтёров на доске объявлений. Начните с v.)",
+        "hint": "Начало ответа: volunteer…",
+        "explanation": "Volunteer rota — график волонтёров. The volunteer rota is on the noticeboard."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.volunteer-rota"
+    },
+    {
+      "id": "b1.neighbour-project.get-permission",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We must ___ first. (Сначала нужно получить разрешение. Начните с g.)",
+      "answers": [
+        "get permission"
+      ],
+      "options": [],
+      "hint": "Начало ответа: get…",
+      "explanation": "Get permission — получить разрешение. We must get permission first.",
+      "vocabularyTerm": "get permission",
+      "vocabularyMeaning": "получить разрешение",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Did you ___ to use the space? (Вы получили разрешение пользоваться местом?. Начните с g.)",
+        "hint": "Начало ответа: get…",
+        "explanation": "Get permission — получить разрешение. Did you get permission to use the space?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.get-permission"
+    },
+    {
+      "id": "b1.neighbour-project.18",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "We might to need more soil. Исправьте фразу.",
+      "answers": [
+        "We might need more soil"
+      ],
+      "options": [],
+      "hint": "После might — глагол без to.",
+      "explanation": "Might + начальная форма.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.neighbour-project.19",
+      "prompt": "Переведите на английский",
+      "context": "Мы могли бы начать в апреле, если будет тепло.",
+      "answers": [
+        "We could start in April if it is warm",
+        "We could start in April if it’s warm",
+        "We could start in April if the weather is warm"
+      ],
+      "options": [],
+      "hint": "Could + if.",
+      "explanation": "We could start in April if it is warm.",
+      "lesson": 4,
+      "stage": "recall"
+    },
+    {
+      "id": "b1.neighbour-project.common-area",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The garden is a ___. (Сад — общая территория. Начните с c.)",
+      "answers": [
+        "common area"
+      ],
+      "options": [],
+      "hint": "Начало ответа: common…",
+      "explanation": "Common area — общая территория. The garden is a common area.",
+      "vocabularyTerm": "common area",
+      "vocabularyMeaning": "общая территория",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Keep the ___ tidy. (Поддерживайте порядок на общей территории. Начните с c.)",
+        "hint": "Начало ответа: common…",
+        "explanation": "Common area — общая территория. Keep the common area tidy."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.common-area"
+    },
+    {
+      "id": "b1.neighbour-project.fallback-plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___. (Нам нужен запасной план. Начните с f.)",
+      "answers": [
+        "fallback plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fallback…",
+      "explanation": "Fallback plan — запасной план. We need a fallback plan.",
+      "vocabularyTerm": "fallback plan",
+      "vocabularyMeaning": "запасной план",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "A ___ helps if it rains. (Запасной план выручает, если дождь. Начните с f.)",
+        "hint": "Начало ответа: fallback…",
+        "explanation": "Fallback plan — запасной план. A fallback plan helps if it rains."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.fallback-plan"
+    },
+    {
+      "id": "b1.neighbour-project.share-the-cost",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can we ___? (Можем разделить расходы?. Начните с s.)",
+      "answers": [
+        "share the cost"
+      ],
+      "options": [],
+      "hint": "Начало ответа: share…",
+      "explanation": "Share the cost — разделить расходы. Can we share the cost?",
+      "vocabularyTerm": "share the cost",
+      "vocabularyMeaning": "разделить расходы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Neighbours ___ of the tools. (Соседи делят расходы на инструменты. Начните с s.)",
+        "hint": "Начало ответа: share…",
+        "explanation": "Share the cost — разделить расходы. Neighbours share the cost of the tools."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.share-the-cost"
+    },
+    {
+      "id": "b1.neighbour-project.look-after",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Who will ___ the plants? (Кто будет ухаживать за растениями?. Начните с l.)",
+      "answers": [
+        "look after"
+      ],
+      "options": [],
+      "hint": "Начало ответа: look…",
+      "explanation": "Look after — ухаживать за, присматривать. Who will look after the plants?",
+      "vocabularyTerm": "look after",
+      "vocabularyMeaning": "ухаживать за, присматривать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ the garden together. (Мы вместе ухаживаем за садом. Начните с l.)",
+        "hint": "Начало ответа: look…",
+        "explanation": "Look after — ухаживать за, присматривать. We look after the garden together."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.look-after.2"
+    },
+    {
+      "id": "b1.neighbour-project.20",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Garden update: We have permission to use the corner of the courtyard. We still need two watering cans and a volunteer rota. The first planting is on 18 April.\n\nWhen is the first planting? Answer with a short phrase.",
+      "answers": [
+        "on 18 April",
+        "18 April"
+      ],
+      "options": [],
+      "hint": "Найдите first planting.",
+      "explanation": "The first planting is on 18 April.",
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.21",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Напишите 2–3 предложения соседям с планом общего сада. Рубрика: опасение, проверка, запасной вариант и время начала.",
+      "answers": [
+        "I am concerned that we may not have enough tools. Could we check the shed first? If not, we could borrow some and start in April."
+      ],
+      "options": [],
+      "hint": "Начните с I am concerned that…",
+      "explanation": "Опасение, проверка и запасной вариант делают план практичным.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "b1.neighbour-project.allotment",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We share an ___. (У нас общий участок. Начните с a.)",
+      "answers": [
+        "allotment"
+      ],
+      "options": [],
+      "hint": "Начало ответа: allo…",
+      "explanation": "Allotment — огородный участок. We share an allotment.",
+      "vocabularyTerm": "allotment",
+      "vocabularyMeaning": "огородный участок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is behind the hall. (Участок за залом. Начните с a.)",
+        "hint": "Начало ответа: allo…",
+        "explanation": "Allotment — огородный участок. The allotment is behind the hall."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.allotment"
+    },
+    {
+      "id": "b1.neighbour-project.dig",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the bed. (Мы перекопаем грядку. Начните с d.)",
+      "answers": [
+        "dig"
+      ],
+      "options": [],
+      "hint": "Начало ответа: di…",
+      "explanation": "Dig — копать. We will dig the bed.",
+      "vocabularyTerm": "dig",
+      "vocabularyMeaning": "копать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not ___ too deep. (Не копайте слишком глубоко. Начните с d.)",
+        "hint": "Начало ответа: di…",
+        "explanation": "Dig — копать. Do not dig too deep."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.dig"
+    },
+    {
+      "id": "b1.neighbour-project.weed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a ___ in the bed. (В грядке сорняк. Начните с w.)",
+      "answers": [
+        "weed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: we…",
+      "explanation": "Weed — сорняк; полоть. There is a weed in the bed.",
+      "vocabularyTerm": "weed",
+      "vocabularyMeaning": "сорняк; полоть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ the path. (Я прополю дорожку. Начните с w.)",
+        "hint": "Начало ответа: we…",
+        "explanation": "Weed — сорняк; полоть. I will weed the path."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.weed"
+    },
+    {
+      "id": "b1.neighbour-project.water-the-plants",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___. (Полейте растения. Начните с w.)",
+      "answers": [
+        "water the plants"
+      ],
+      "options": [],
+      "hint": "Начало ответа: water…",
+      "explanation": "Water the plants — поливать растения. Please water the plants.",
+      "vocabularyTerm": "water the plants",
+      "vocabularyMeaning": "поливать растения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who will ___ today? (Кто сегодня польёт?. Начните с w.)",
+        "hint": "Начало ответа: water…",
+        "explanation": "Water the plants — поливать растения. Who will water the plants today?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.water-the-plants"
+    },
+    {
+      "id": "b1.neighbour-project.plant-out",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___ the tomatoes. (Высадим помидоры. Начните с p.)",
+      "answers": [
+        "plant out"
+      ],
+      "options": [],
+      "hint": "Начало ответа: plant…",
+      "explanation": "Plant out — высаживать. We will plant out the tomatoes.",
+      "vocabularyTerm": "plant out",
+      "vocabularyMeaning": "высаживать",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "___ them in May. (Высадите их в мае. Начните с p.)",
+        "hint": "Начало ответа: plant…",
+        "explanation": "Plant out — высаживать. plant out them in May."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "phrasal.plant-out"
+    },
+    {
+      "id": "b1.neighbour-project.harvest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ was good. (Урожай был хороший. Начните с h.)",
+      "answers": [
+        "harvest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: harv…",
+      "explanation": "Harvest — урожай. The harvest was good.",
+      "vocabularyTerm": "harvest",
+      "vocabularyMeaning": "урожай",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We will ___ in August. (Соберём урожай в августе. Начните с h.)",
+        "hint": "Начало ответа: harv…",
+        "explanation": "Harvest — урожай. We will harvest in August."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.harvest"
+    },
+    {
+      "id": "b1.neighbour-project.gloves",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Wear ___. (Наденьте перчатки. Начните с g.)",
+      "answers": [
+        "gloves"
+      ],
+      "options": [],
+      "hint": "Начало ответа: glo…",
+      "explanation": "Gloves — перчатки. Wear gloves.",
+      "vocabularyTerm": "gloves",
+      "vocabularyMeaning": "перчатки",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "My ___ are torn. (Мои перчатки порвались. Начните с g.)",
+        "hint": "Начало ответа: glo…",
+        "explanation": "Gloves — перчатки. My gloves are torn."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.gloves"
+    },
+    {
+      "id": "b1.neighbour-project.spade",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Pass me the ___. (Передай лопату. Начните с s.)",
+      "answers": [
+        "spade"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spa…",
+      "explanation": "Spade — лопата. Pass me the spade.",
+      "vocabularyTerm": "spade",
+      "vocabularyMeaning": "лопата",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is in the shed. (Лопата в сарае. Начните с s.)",
+        "hint": "Начало ответа: spa…",
+        "explanation": "Spade — лопата. The spade is in the shed."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.spade"
+    },
+    {
+      "id": "b1.neighbour-project.wheelbarrow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use the ___. (Возьмите тачку. Начните с w.)",
+      "answers": [
+        "wheelbarrow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: whee…",
+      "explanation": "Wheelbarrow — тачка. Use the wheelbarrow.",
+      "vocabularyTerm": "wheelbarrow",
+      "vocabularyMeaning": "тачка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is full. (Тачка полная. Начните с w.)",
+        "hint": "Начало ответа: whee…",
+        "explanation": "Wheelbarrow — тачка. The wheelbarrow is full."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.wheelbarrow"
+    },
+    {
+      "id": "b1.neighbour-project.volunteer-day",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Join our ___. (Приходите на день волонтёров. Начните с v.)",
+      "answers": [
+        "volunteer day"
+      ],
+      "options": [],
+      "hint": "Начало ответа: volunteer…",
+      "explanation": "Volunteer day — день волонтёров. Join our volunteer day.",
+      "vocabularyTerm": "volunteer day",
+      "vocabularyMeaning": "день волонтёров",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is on Saturday. (День добровольцев в субботу. Начните с v.)",
+        "hint": "Начало ответа: volunteer…",
+        "explanation": "Volunteer day — день волонтёров. The volunteer day is on Saturday."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.volunteer-day"
+    },
+    {
+      "id": "b1.neighbour-project.share-the-harvest",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We will ___. (Мы поделим урожай. Начните с s.)",
+      "answers": [
+        "share the harvest"
+      ],
+      "options": [],
+      "hint": "Начало ответа: share…",
+      "explanation": "Share the harvest — поделить урожай. We will share the harvest.",
+      "vocabularyTerm": "share the harvest",
+      "vocabularyMeaning": "поделить урожай",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "It is nice to ___. (Приятно делиться урожаем. Начните с s.)",
+        "hint": "Начало ответа: share…",
+        "explanation": "Share the harvest — поделить урожай. It is nice to share the harvest."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.share-the-harvest"
+    },
+    {
+      "id": "b1.neighbour-project.take-turns-watering",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us ___. (Будем поливать по очереди. Начните с t.)",
+      "answers": [
+        "take turns watering"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take turns watering — поливать по очереди. Let us take turns watering.",
+      "vocabularyTerm": "take turns watering",
+      "vocabularyMeaning": "поливать по очереди",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Neighbours ___. (Соседи поливают по очереди. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take turns watering — поливать по очереди. Neighbours take turns watering."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.take-turns-watering"
+    },
+    {
+      "id": "b1.neighbour-project.gate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Close the ___. (Закройте калитку. Начните с g.)",
+      "answers": [
+        "gate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ga…",
+      "explanation": "Gate — калитка. Close the gate.",
+      "vocabularyTerm": "gate",
+      "vocabularyMeaning": "калитка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ is open. (Калитка открыта. Начните с g.)",
+        "hint": "Начало ответа: ga…",
+        "explanation": "Gate — калитка. The gate is open."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.gate.2"
+    },
+    {
+      "id": "b1.neighbour-project.path",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Keep the ___ clear. (Не загромождайте дорожку. Начните с p.)",
+      "answers": [
+        "path"
+      ],
+      "options": [],
+      "hint": "Начало ответа: pa…",
+      "explanation": "Path — дорожка. Keep the path clear.",
+      "vocabularyTerm": "path",
+      "vocabularyMeaning": "дорожка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "A ___ runs to the shed. (Дорожка ведёт к сараю. Начните с p.)",
+        "hint": "Начало ответа: pa…",
+        "explanation": "Path — дорожка. A path runs to the shed."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.path"
+    },
+    {
+      "id": "b1.neighbour-project.herbs",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We grow ___. (Мы выращиваем травы. Начните с h.)",
+      "answers": [
+        "herbs"
+      ],
+      "options": [],
+      "hint": "Начало ответа: her…",
+      "explanation": "Herbs — пряные травы. We grow herbs.",
+      "vocabularyTerm": "herbs",
+      "vocabularyMeaning": "пряные травы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Pick some fresh ___. (Нарвите свежей зелени. Начните с h.)",
+        "hint": "Начало ответа: her…",
+        "explanation": "Herbs — пряные травы. Pick some fresh herbs."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "words.herbs"
+    },
+    {
+      "id": "b1.neighbour-project.shade",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This bed is in the ___. (Эта грядка в тени. Начните с s.)",
+      "answers": [
+        "shade"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sha…",
+      "explanation": "Shade — тень. This bed is in the shade.",
+      "vocabularyTerm": "shade",
+      "vocabularyMeaning": "тень",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Sit in the ___. (Посидите в тени. Начните с s.)",
+        "hint": "Начало ответа: sha…",
+        "explanation": "Shade — тень. Sit in the shade."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "words.shade"
+    },
+    {
+      "id": "b1.neighbour-project.sunny-spot",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Choose a ___. (Выберите солнечное место. Начните с s.)",
+      "answers": [
+        "sunny spot"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sunny…",
+      "explanation": "Sunny spot — солнечное место. Choose a sunny spot.",
+      "vocabularyTerm": "sunny spot",
+      "vocabularyMeaning": "солнечное место",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Tomatoes need a ___. (Помидорам нужно солнце. Начните с s.)",
+        "hint": "Начало ответа: sunny…",
+        "explanation": "Sunny spot — солнечное место. Tomatoes need a sunny spot."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.sunny-spot"
+    },
+    {
+      "id": "b1.neighbour-project.donate",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ a pot? (Можете подарить горшок?. Начните с d.)",
+      "answers": [
+        "donate"
+      ],
+      "options": [],
+      "hint": "Начало ответа: don…",
+      "explanation": "Donate — пожертвовать. Can you donate a pot?",
+      "vocabularyTerm": "donate",
+      "vocabularyMeaning": "пожертвовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They ___ seeds. (Они жертвуют семена. Начните с d.)",
+        "hint": "Начало ответа: don…",
+        "explanation": "Donate — пожертвовать. They donate seeds."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "words.donate"
+    },
+    {
+      "id": "b1.neighbour-project.tool-store",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is locked. (Склад инструментов заперт. Начните с t.)",
+      "answers": [
+        "tool store"
+      ],
+      "options": [],
+      "hint": "Начало ответа: tool…",
+      "explanation": "Tool store — склад инструментов. The tool store is locked.",
+      "vocabularyTerm": "tool store",
+      "vocabularyMeaning": "склад инструментов",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Put it back in the ___. (Верните в склад. Начните с t.)",
+        "hint": "Начало ответа: tool…",
+        "explanation": "Tool store — склад инструментов. Put it back in the tool store."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.tool-store"
+    },
+    {
+      "id": "b1.neighbour-project.notice-for-neighbours",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I wrote a ___. (Я написал объявление соседям. Начните с n.)",
+      "answers": [
+        "notice for neighbours"
+      ],
+      "options": [],
+      "hint": "Начало ответа: notice…",
+      "explanation": "Notice for neighbours — объявление для соседей. I wrote a notice for neighbours.",
+      "vocabularyTerm": "notice for neighbours",
+      "vocabularyMeaning": "объявление для соседей",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Put up a ___. (Повесьте объявление. Начните с n.)",
+        "hint": "Начало ответа: notice…",
+        "explanation": "Notice for neighbours — объявление для соседей. Put up a notice for neighbours."
+      },
+      "lesson": 8,
+      "stage": "recall",
+      "senseId": "expressions.notice-for-neighbours"
     }
   ],
   "descriptors": [],
@@ -228,7 +1090,13 @@
   "theme": "ideas",
   "canDo": [
     "ответить на чужое предложение сообщением, обозначить риск и предложить практический следующий шаг.",
-    "прочитать обновления проекта, написать объявление для группы и договориться о следующем действии."
+    "прочитать обновления проекта, написать объявление для группы и договориться о следующем действии.",
+    "Вспоминать и применять выражения: shed, soil, seedling.",
+    "Вспоминать и применять выражения: rota, compost, fence.",
+    "Вспоминать и применять выражения: common area, fallback plan, share the cost.",
+    "Вспоминать и применять выражения: allotment, dig, weed.",
+    "Вспоминать и применять выражения: spade, wheelbarrow, volunteer day.",
+    "Вспоминать и применять выражения: herbs, shade, sunny spot."
   ],
   "status": "validated"
 }

@@ -130,13 +130,889 @@
       "openResponse": true,
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.lunch-space.09",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The back room is quieter, but it ___ not hold the whole group.",
+      "answers": [
+        "may"
+      ],
+      "options": [
+        "must to",
+        "can to",
+        "should to",
+        "may"
+      ],
+      "hint": "Неопределённость.",
+      "explanation": "May not hold.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.lunch-space.capacity",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The room has a ___ of thirty. (В комнате помещается тридцать человек. Начните с c.)",
+      "answers": [
+        "capacity"
+      ],
+      "options": [],
+      "hint": "Начало ответа: capa…",
+      "explanation": "Capacity — вместимость. The room has a capacity of thirty.",
+      "vocabularyTerm": "capacity",
+      "vocabularyMeaning": "вместимость",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What is the ___ of the hall? (Какая вместимость зала?. Начните с c.)",
+        "hint": "Начало ответа: capa…",
+        "explanation": "Capacity — вместимость. What is the capacity of the hall?"
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.capacity"
+    },
+    {
+      "id": "b2.lunch-space.accessible",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Is the back room ___? (Задняя комната доступна для всех?. Начните с a.)",
+      "answers": [
+        "accessible"
+      ],
+      "options": [],
+      "hint": "Начало ответа: acce…",
+      "explanation": "Accessible — доступный (для всех). Is the back room accessible?",
+      "vocabularyTerm": "accessible",
+      "vocabularyMeaning": "доступный (для всех)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need an ___ entrance. (Нужен доступный вход. Начните с a.)",
+        "hint": "Начало ответа: acce…",
+        "explanation": "Accessible — доступный (для всех). We need an accessible entrance."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.accessible"
+    },
+    {
+      "id": "b2.lunch-space.noise-level",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is high at noon. (В полдень уровень шума высок. Начните с n.)",
+      "answers": [
+        "noise level"
+      ],
+      "options": [],
+      "hint": "Начало ответа: noise…",
+      "explanation": "Noise level — уровень шума. The noise level is high at noon.",
+      "vocabularyTerm": "noise level",
+      "vocabularyMeaning": "уровень шума",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Check the ___ first. (Сначала проверьте уровень шума. Начните с n.)",
+        "hint": "Начало ответа: noise…",
+        "explanation": "Noise level — уровень шума. Check the noise level first."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "expressions.noise-level"
+    },
+    {
+      "id": "b2.lunch-space.overflow",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The hall handles the ___. (Зал принимает тех, кто не поместился. Начните с o.)",
+      "answers": [
+        "overflow"
+      ],
+      "options": [],
+      "hint": "Начало ответа: over…",
+      "explanation": "Overflow — избыток (людей), переполнение. The hall handles the overflow.",
+      "vocabularyTerm": "overflow",
+      "vocabularyMeaning": "избыток (людей), переполнение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need space for the ___. (Нужно место для тех, кто не помещается. Начните с o.)",
+        "hint": "Начало ответа: over…",
+        "explanation": "Overflow — избыток (людей), переполнение. We need space for the overflow."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.overflow"
+    },
+    {
+      "id": "b2.lunch-space.cater-for",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does the room ___ large groups? (Подходит ли комната для больших групп?. Начните с c.)",
+      "answers": [
+        "cater for"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cater…",
+      "explanation": "Cater for — обслуживать, учитывать нужды. Does the room cater for large groups?",
+      "vocabularyTerm": "cater for",
+      "vocabularyMeaning": "обслуживать, учитывать нужды",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "We ___ all diets. (Мы учитываем все диеты. Начните с c.)",
+        "hint": "Начало ответа: cater…",
+        "explanation": "Cater for — обслуживать, учитывать нужды. We cater for all diets."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "phrasal.cater-for"
+    },
+    {
+      "id": "b2.lunch-space.10",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Напишите: «Мы могли бы попробовать обе комнаты неделю».",
+      "answers": [
+        "We could try both rooms for a week."
+      ],
+      "options": [],
+      "hint": "Начните с We could.",
+      "explanation": "Проверяемое решение.",
+      "tokens": [
+        "We",
+        "could",
+        "try",
+        "both",
+        "rooms",
+        "for",
+        "a",
+        "week."
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.lunch-space.11",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The hall is bigger, ___ the back room is quieter.",
+      "answers": [
+        "whereas"
+      ],
+      "options": [
+        "unless",
+        "so that",
+        "whereas",
+        "despite"
+      ],
+      "hint": "Сопоставление.",
+      "explanation": "Whereas.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.lunch-space.ventilation",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is poor here. (Здесь плохая вентиляция. Начните с v.)",
+      "answers": [
+        "ventilation"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vent…",
+      "explanation": "Ventilation — вентиляция. The ventilation is poor here.",
+      "vocabularyTerm": "ventilation",
+      "vocabularyMeaning": "вентиляция",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Good ___ helps at lunch. (Хорошая вентиляция важна в обед. Начните с v.)",
+        "hint": "Начало ответа: vent…",
+        "explanation": "Ventilation — вентиляция. Good ventilation helps at lunch."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.ventilation"
+    },
+    {
+      "id": "b2.lunch-space.seating-plan",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___. (Нужен план рассадки. Начните с s.)",
+      "answers": [
+        "seating plan"
+      ],
+      "options": [],
+      "hint": "Начало ответа: seating…",
+      "explanation": "Seating plan — план рассадки. We need a seating plan.",
+      "vocabularyTerm": "seating plan",
+      "vocabularyMeaning": "план рассадки",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ puts guests near the door. (По плану гости сидят у двери. Начните с s.)",
+        "hint": "Начало ответа: seating…",
+        "explanation": "Seating plan — план рассадки. The seating plan puts guests near the door."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.seating-plan"
+    },
+    {
+      "id": "b2.lunch-space.peak-time",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The canteen is full at ___. (В час пик столовая полна. Начните с p.)",
+      "answers": [
+        "peak time"
+      ],
+      "options": [],
+      "hint": "Начало ответа: peak…",
+      "explanation": "Peak time — час пик. The canteen is full at peak time.",
+      "vocabularyTerm": "peak time",
+      "vocabularyMeaning": "час пик",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Avoid ___ if you can. (По возможности избегайте часа пик. Начните с p.)",
+        "hint": "Начало ответа: peak…",
+        "explanation": "Peak time — час пик. Avoid peak time if you can."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.peak-time"
+    },
+    {
+      "id": "b2.lunch-space.trial-period",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let us try a ___ of two weeks. (Давайте попробуем двухнедельный пробный период. Начните с t.)",
+      "answers": [
+        "trial period"
+      ],
+      "options": [],
+      "hint": "Начало ответа: trial…",
+      "explanation": "Trial period — пробный период. Let us try a trial period of two weeks.",
+      "vocabularyTerm": "trial period",
+      "vocabularyMeaning": "пробный период",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "After the ___, we will decide. (После пробного периода решим. Начните с t.)",
+        "hint": "Начало ответа: trial…",
+        "explanation": "Trial period — пробный период. After the trial period, we will decide."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.trial-period"
+    },
+    {
+      "id": "b2.lunch-space.wheelchair-access",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Does the hall have ___? (Есть ли в зале доступ для кресла-коляски?. Начните с w.)",
+      "answers": [
+        "wheelchair access"
+      ],
+      "options": [],
+      "hint": "Начало ответа: wheelchair…",
+      "explanation": "Wheelchair access — доступ для кресла-коляски. Does the hall have wheelchair access?",
+      "vocabularyTerm": "wheelchair access",
+      "vocabularyMeaning": "доступ для кресла-коляски",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We need ___ too. (Нам нужен и доступ для коляски. Начните с w.)",
+        "hint": "Начало ответа: wheelchair…",
+        "explanation": "Wheelchair access — доступ для кресла-коляски. We need wheelchair access too."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "expressions.wheelchair-access"
+    },
+    {
+      "id": "b2.lunch-space.12",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "The room is quiet, but it might to be too small. Исправьте фразу.",
+      "answers": [
+        "The room is quiet, but it might be too small",
+        "The room is quiet, but it may be too small"
+      ],
+      "options": [],
+      "hint": "После might — без to.",
+      "explanation": "Might be.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.lunch-space.13",
+      "prompt": "Переведите на английский",
+      "context": "Большой зал вместительный, но шумный.",
+      "answers": [
+        "The large hall has more space, but it is noisy",
+        "The big hall is spacious, but noisy",
+        "The large hall is spacious, but noisy",
+        "The big hall has more space, but it is noisy"
+      ],
+      "options": [],
+      "hint": "Spacious / noisy.",
+      "explanation": "The large hall is spacious, but noisy.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.lunch-space.ambient-noise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ makes calls hard. (Фоновый шум мешает звонкам. Начните с a.)",
+      "answers": [
+        "ambient noise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ambient…",
+      "explanation": "Ambient noise — фоновый шум. The ambient noise makes calls hard.",
+      "vocabularyTerm": "ambient noise",
+      "vocabularyMeaning": "фоновый шум",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We measured the ___. (Мы измерили фоновый шум. Начните с a.)",
+        "hint": "Начало ответа: ambient…",
+        "explanation": "Ambient noise — фоновый шум. We measured the ambient noise."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.ambient-noise"
+    },
+    {
+      "id": "b2.lunch-space.spill-over",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "People may ___ into the hall. (Люди могут выйти в зал. Начните с s.)",
+      "answers": [
+        "spill over"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spill…",
+      "explanation": "Spill over — переливаться, выходить за пределы. People may spill over into the hall.",
+      "vocabularyTerm": "spill over",
+      "vocabularyMeaning": "переливаться, выходить за пределы",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "The queue can ___ outside. (Очередь может выйти наружу. Начните с s.)",
+        "hint": "Начало ответа: spill…",
+        "explanation": "Spill over — переливаться, выходить за пределы. The queue can spill over outside."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "phrasal.spill-over"
+    },
+    {
+      "id": "b2.lunch-space.alternatively",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, we could use two rooms. (Либо можно занять две комнаты. Начните с a.)",
+      "answers": [
+        "alternatively"
+      ],
+      "options": [],
+      "hint": "Начало ответа: alte…",
+      "explanation": "Alternatively — в качестве альтернативы. alternatively, we could use two rooms.",
+      "vocabularyTerm": "alternatively",
+      "vocabularyMeaning": "в качестве альтернативы",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Eat early; ___, bring a sandwich. (Поешьте пораньше или принесите бутерброд. Начните с a.)",
+        "hint": "Начало ответа: alte…",
+        "explanation": "Alternatively — в качестве альтернативы. Eat early; alternatively, bring a sandwich."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.alternatively"
+    },
+    {
+      "id": "b2.lunch-space.proportion",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "A large ___ of staff eat at noon. (Большая часть сотрудников обедает в полдень. Начните с p.)",
+      "answers": [
+        "proportion"
+      ],
+      "options": [],
+      "hint": "Начало ответа: prop…",
+      "explanation": "Proportion — доля. A large proportion of staff eat at noon.",
+      "vocabularyTerm": "proportion",
+      "vocabularyMeaning": "доля",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "What ___ need a quiet seat? (Какой доле нужно тихое место?. Начните с p.)",
+        "hint": "Начало ответа: prop…",
+        "explanation": "Proportion — доля. What proportion need a quiet seat?"
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.proportion"
+    },
+    {
+      "id": "b2.lunch-space.14",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Notes: The hall seats sixty, but it is noisy. The back room is quiet and seats twenty. About forty people eat at noon.\n\nWhy can the back room not take everyone at noon? Answer with a short phrase.",
+      "answers": [
+        "it only seats twenty",
+        "it seats only twenty",
+        "it seats twenty",
+        "it is too small",
+        "too small"
+      ],
+      "options": [],
+      "hint": "Сравните числа.",
+      "explanation": "It seats only twenty.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.lunch-space.15",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Коллеги спорят, где обедать: в большом шумном зале или в тихой маленькой комнате. Напишите 2–3 предложения с рекомендацией. Рубрика: критерии, ограничение и пробный период.",
+      "answers": [
+        "The hall has more capacity, whereas the back room is quieter. We could use both for a trial period and then ask everyone."
+      ],
+      "options": [],
+      "hint": "Начните с The hall has…",
+      "explanation": "Критерии, ограничение и проверка.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.lunch-space.canteen",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is full. (Столовая переполнена. Начните с c.)",
+      "answers": [
+        "canteen"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cant…",
+      "explanation": "Canteen — столовая. The canteen is full.",
+      "vocabularyTerm": "canteen",
+      "vocabularyMeaning": "столовая",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We eat in the ___. (Мы едим в столовой. Начните с c.)",
+        "hint": "Начало ответа: cant…",
+        "explanation": "Canteen — столовая. We eat in the canteen."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.canteen"
+    },
+    {
+      "id": "b2.lunch-space.kitchenette",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is a small ___. (Есть маленькая кухонька. Начните с k.)",
+      "answers": [
+        "kitchenette"
+      ],
+      "options": [],
+      "hint": "Начало ответа: kitc…",
+      "explanation": "Kitchenette — кухонный уголок. There is a small kitchenette.",
+      "vocabularyTerm": "kitchenette",
+      "vocabularyMeaning": "кухонный уголок",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Clean the ___. (Уберите кухонный уголок. Начните с k.)",
+        "hint": "Начало ответа: kitc…",
+        "explanation": "Kitchenette — кухонный уголок. Clean the kitchenette."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.kitchenette"
+    },
+    {
+      "id": "b2.lunch-space.microwave",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is busy. (Микроволновка занята. Начните с m.)",
+      "answers": [
+        "microwave"
+      ],
+      "options": [],
+      "hint": "Начало ответа: micr…",
+      "explanation": "Microwave — микроволновка. The microwave is busy.",
+      "vocabularyTerm": "microwave",
+      "vocabularyMeaning": "микроволновка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Use the ___. (Пользуйтесь микроволновкой. Начните с m.)",
+        "hint": "Начало ответа: micr…",
+        "explanation": "Microwave — микроволновка. Use the microwave."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.microwave"
+    },
+    {
+      "id": "b2.lunch-space.fridge-space",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "There is no ___. (Места в холодильнике нет. Начните с f.)",
+      "answers": [
+        "fridge space"
+      ],
+      "options": [],
+      "hint": "Начало ответа: fridge…",
+      "explanation": "Fridge space — место в холодильнике. There is no fridge space.",
+      "vocabularyTerm": "fridge space",
+      "vocabularyMeaning": "место в холодильнике",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Share the ___. (Делите место в холодильнике. Начните с f.)",
+        "hint": "Начало ответа: fridge…",
+        "explanation": "Fridge space — место в холодильнике. Share the fridge space."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.fridge-space"
+    },
+    {
+      "id": "b2.lunch-space.clear-away",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ your plate. (Уберите тарелку. Начните с c.)",
+      "answers": [
+        "clear away"
+      ],
+      "options": [],
+      "hint": "Начало ответа: clear…",
+      "explanation": "Clear away — убрать со стола. Please clear away your plate.",
+      "vocabularyTerm": "clear away",
+      "vocabularyMeaning": "убрать со стола",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "___ after lunch. (Убирайте после обеда. Начните с c.)",
+        "hint": "Начало ответа: clear…",
+        "explanation": "Clear away — убрать со стола. clear away after lunch."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "phrasal.clear-away"
+    },
+    {
+      "id": "b2.lunch-space.leftovers",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Label your ___. (Подпишите остатки. Начните с l.)",
+      "answers": [
+        "leftovers"
+      ],
+      "options": [],
+      "hint": "Начало ответа: left…",
+      "explanation": "Leftovers — остатки еды. Label your leftovers.",
+      "vocabularyTerm": "leftovers",
+      "vocabularyMeaning": "остатки еды",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I eat ___. (Я доедаю вчерашнее. Начните с l.)",
+        "hint": "Начало ответа: left…",
+        "explanation": "Leftovers — остатки еды. I eat leftovers."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.leftovers"
+    },
+    {
+      "id": "b2.lunch-space.staggered-breaks",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Try ___. (Попробуйте перерывы по сменам. Начните с s.)",
+      "answers": [
+        "staggered breaks"
+      ],
+      "options": [],
+      "hint": "Начало ответа: staggered…",
+      "explanation": "Staggered breaks — перерывы по очереди. Try staggered breaks.",
+      "vocabularyTerm": "staggered breaks",
+      "vocabularyMeaning": "перерывы по очереди",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ reduce crowds. (Разные перерывы уменьшают толпу. Начните с s.)",
+        "hint": "Начало ответа: staggered…",
+        "explanation": "Staggered breaks — перерывы по очереди. staggered breaks reduce crowds."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.staggered-breaks"
+    },
+    {
+      "id": "b2.lunch-space.take-turns",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___. (Мы по очереди. Начните с t.)",
+      "answers": [
+        "take turns"
+      ],
+      "options": [],
+      "hint": "Начало ответа: take…",
+      "explanation": "Take turns — по очереди. We take turns.",
+      "vocabularyTerm": "take turns",
+      "vocabularyMeaning": "по очереди",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Please ___. (Соблюдайте очередь. Начните с t.)",
+        "hint": "Начало ответа: take…",
+        "explanation": "Take turns — по очереди. Please take turns."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.take-turns.2"
+    },
+    {
+      "id": "b2.lunch-space.crowded",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The room is ___. (В комнате тесно. Начните с c.)",
+      "answers": [
+        "crowded"
+      ],
+      "options": [],
+      "hint": "Начало ответа: crow…",
+      "explanation": "Crowded — переполненный. The room is crowded.",
+      "vocabularyTerm": "crowded",
+      "vocabularyMeaning": "переполненный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "It gets ___. (Становится людно. Начните с c.)",
+        "hint": "Начало ответа: crow…",
+        "explanation": "Crowded — переполненный. It gets crowded."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.crowded.2"
+    },
+    {
+      "id": "b2.lunch-space.spacious",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The hall is ___. (Зал просторный. Начните с s.)",
+      "answers": [
+        "spacious"
+      ],
+      "options": [],
+      "hint": "Начало ответа: spac…",
+      "explanation": "Spacious — просторный. The hall is spacious.",
+      "vocabularyTerm": "spacious",
+      "vocabularyMeaning": "просторный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We need a ___ room. (Нужна просторная комната. Начните с s.)",
+        "hint": "Начало ответа: spac…",
+        "explanation": "Spacious — просторный. We need a spacious room."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.spacious.2"
+    },
+    {
+      "id": "b2.lunch-space.drawback-of-space",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is clear. (Минус по площади очевиден. Начните с d.)",
+      "answers": [
+        "drawback of space"
+      ],
+      "options": [],
+      "hint": "Начало ответа: drawback…",
+      "explanation": "Drawback of space — нехватка пространства как минус. The drawback of space is clear.",
+      "vocabularyTerm": "drawback of space",
+      "vocabularyMeaning": "нехватка пространства как минус",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Discuss the ___. (Обсудите нехватку места. Начните с d.)",
+        "hint": "Начало ответа: drawback…",
+        "explanation": "Drawback of space — нехватка пространства как минус. Discuss the drawback of space."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.drawback-of-space"
+    },
+    {
+      "id": "b2.lunch-space.shared-table",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Sit at the ___. (Садитесь за общий стол. Начните с s.)",
+      "answers": [
+        "shared table"
+      ],
+      "options": [],
+      "hint": "Начало ответа: shared…",
+      "explanation": "Shared table — общий стол. Sit at the shared table.",
+      "vocabularyTerm": "shared table",
+      "vocabularyMeaning": "общий стол",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is long. (Общий стол длинный. Начните с s.)",
+        "hint": "Начало ответа: shared…",
+        "explanation": "Shared table — общий стол. The shared table is long."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.shared-table"
+    },
+    {
+      "id": "b2.lunch-space.quiet-zone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We need a ___. (Нужна тихая зона. Начните с q.)",
+      "answers": [
+        "quiet zone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: quiet…",
+      "explanation": "Quiet zone — тихая зона. We need a quiet zone.",
+      "vocabularyTerm": "quiet zone",
+      "vocabularyMeaning": "тихая зона",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "This is a ___. (Это тихая зона. Начните с q.)",
+        "hint": "Начало ответа: quiet…",
+        "explanation": "Quiet zone — тихая зона. This is a quiet zone."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.quiet-zone"
+    },
+    {
+      "id": "b2.lunch-space.suggestion-box",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use the ___. (Пользуйтесь ящиком предложений. Начните с s.)",
+      "answers": [
+        "suggestion box"
+      ],
+      "options": [],
+      "hint": "Начало ответа: suggestion…",
+      "explanation": "Suggestion box — ящик для предложений. Use the suggestion box.",
+      "vocabularyTerm": "suggestion box",
+      "vocabularyMeaning": "ящик для предложений",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ is full. (Ящик полон. Начните с s.)",
+        "hint": "Начало ответа: suggestion…",
+        "explanation": "Suggestion box — ящик для предложений. The suggestion box is full."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.suggestion-box"
+    },
+    {
+      "id": "b2.lunch-space.staff-survey",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Run a ___. (Проведите опрос. Начните с s.)",
+      "answers": [
+        "staff survey"
+      ],
+      "options": [],
+      "hint": "Начало ответа: staff…",
+      "explanation": "Staff survey — опрос сотрудников. Run a staff survey.",
+      "vocabularyTerm": "staff survey",
+      "vocabularyMeaning": "опрос сотрудников",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ closes Friday. (Опрос закроется в пятницу. Начните с s.)",
+        "hint": "Начало ответа: staff…",
+        "explanation": "Staff survey — опрос сотрудников. The staff survey closes Friday."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.staff-survey"
+    },
+    {
+      "id": "b2.lunch-space.dietary-needs",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Note ___. (Учитывайте особенности питания. Начните с d.)",
+      "answers": [
+        "dietary needs"
+      ],
+      "options": [],
+      "hint": "Начало ответа: dietary…",
+      "explanation": "Dietary needs — особенности питания. Note dietary needs.",
+      "vocabularyTerm": "dietary needs",
+      "vocabularyMeaning": "особенности питания",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "We ask about ___. (Мы спрашиваем о диете. Начните с d.)",
+        "hint": "Начало ответа: dietary…",
+        "explanation": "Dietary needs — особенности питания. We ask about dietary needs."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.dietary-needs"
+    },
+    {
+      "id": "b2.lunch-space.vending-machine",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The ___ is empty. (Автомат пуст. Начните с v.)",
+      "answers": [
+        "vending machine"
+      ],
+      "options": [],
+      "hint": "Начало ответа: vending…",
+      "explanation": "Vending machine — торговый автомат. The vending machine is empty.",
+      "vocabularyTerm": "vending machine",
+      "vocabularyMeaning": "торговый автомат",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Buy it from the ___. (Купите в автомате. Начните с v.)",
+        "hint": "Начало ответа: vending…",
+        "explanation": "Vending machine — торговый автомат. Buy it from the vending machine."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.vending-machine"
+    },
+    {
+      "id": "b2.lunch-space.open-window",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "An ___ helps. (Открытое окно помогает. Начните с o.)",
+      "answers": [
+        "open window"
+      ],
+      "options": [],
+      "hint": "Начало ответа: open…",
+      "explanation": "Open window — открытое окно. An open window helps.",
+      "vocabularyTerm": "open window",
+      "vocabularyMeaning": "открытое окно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Sit near the ___. (Садитесь у окна. Начните с o.)",
+        "hint": "Начало ответа: open…",
+        "explanation": "Open window — открытое окно. Sit near the open window."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.open-window"
+    },
+    {
+      "id": "b2.lunch-space.opening-hours",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Check the ___. (Проверьте часы работы. Начните с o.)",
+      "answers": [
+        "opening hours"
+      ],
+      "options": [],
+      "hint": "Начало ответа: opening…",
+      "explanation": "Opening hours — часы работы. Check the opening hours.",
+      "vocabularyTerm": "opening hours",
+      "vocabularyMeaning": "часы работы",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The ___ are short. (Время работы короткое. Начните с o.)",
+        "hint": "Начало ответа: opening…",
+        "explanation": "Opening hours — часы работы. The opening hours are short."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.opening-hours.2"
+    },
+    {
+      "id": "b2.lunch-space.queue-up",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We ___ at noon. (В полдень стоим в очереди. Начните с q.)",
+      "answers": [
+        "queue up"
+      ],
+      "options": [],
+      "hint": "Начало ответа: queue…",
+      "explanation": "Queue up — встать в очередь. We queue up at noon.",
+      "vocabularyTerm": "queue up",
+      "vocabularyMeaning": "встать в очередь",
+      "vocabularyKind": "phrasal",
+      "reviewContext": {
+        "context": "Do not ___ early. (Не занимайте очередь заранее. Начните с q.)",
+        "hint": "Начало ответа: queue…",
+        "explanation": "Queue up — встать в очередь. Do not queue up early."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "phrasal.queue-up"
     }
   ],
   "descriptors": [],
   "modelPhrase": "A mixed layout could balance quiet space and capacity.",
   "theme": "ideas",
   "canDo": [
-    "сопоставить вместимость, тишину и удобство и предложить проверяемое размещение группы."
+    "сопоставить вместимость, тишину и удобство и предложить проверяемое размещение группы.",
+    "Вспоминать и применять выражения: capacity, accessible, noise level.",
+    "Вспоминать и применять выражения: ventilation, seating plan, peak time.",
+    "Вспоминать и применять выражения: ambient noise, spill over, alternatively.",
+    "Вспоминать и применять выражения: canteen, kitchenette, microwave.",
+    "Вспоминать и применять выражения: take turns, crowded, spacious.",
+    "Вспоминать и применять выражения: staff survey, dietary needs, vending machine."
   ],
   "status": "validated"
 }

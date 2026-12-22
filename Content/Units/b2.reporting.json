@@ -78,6 +78,873 @@
       "dialogue": "Iris: The installer said the delay was due to a missing part.\n\nTom: Did they say when it would arrive?\n\nIris: They expect it on Thursday, but they haven’t confirmed it.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "b2.reporting.06",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you tell me where the meeting room ___?",
+      "answers": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "is it",
+        "does",
+        "be"
+      ],
+      "hint": "Порядок слов утвердительный.",
+      "explanation": "Where the meeting room is.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.reporting.relay",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Could you ___ this to the team? (Можете передать это команде?. Начните с r.)",
+      "answers": [
+        "relay"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rel…",
+      "explanation": "Relay — передать дальше (сообщение). Could you relay this to the team?",
+      "vocabularyTerm": "relay",
+      "vocabularyMeaning": "передать дальше (сообщение)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I will ___ your concerns. (Я передам ваши опасения. Начните с r.)",
+        "hint": "Начало ответа: rel…",
+        "explanation": "Relay — передать дальше (сообщение). I will relay your concerns."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.relay"
+    },
+    {
+      "id": "b2.reporting.convey",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is hard to ___ tone in an email. (В письме трудно передать тон. Начните с c.)",
+      "answers": [
+        "convey"
+      ],
+      "options": [],
+      "hint": "Начало ответа: con…",
+      "explanation": "Convey — донести (смысл). It is hard to convey tone in an email.",
+      "vocabularyTerm": "convey",
+      "vocabularyMeaning": "донести (смысл)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ our thanks. (Передайте, пожалуйста, нашу благодарность. Начните с c.)",
+        "hint": "Начало ответа: con…",
+        "explanation": "Convey — донести (смысл). Please convey our thanks."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.convey"
+    },
+    {
+      "id": "b2.reporting.paraphrase",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please ___ the main point. (Перескажите главное своими словами. Начните с p.)",
+      "answers": [
+        "paraphrase"
+      ],
+      "options": [],
+      "hint": "Начало ответа: para…",
+      "explanation": "Paraphrase — пересказать своими словами. Please paraphrase the main point.",
+      "vocabularyTerm": "paraphrase",
+      "vocabularyMeaning": "пересказать своими словами",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He tried to ___ the report. (Он пытался пересказать отчёт. Начните с p.)",
+        "hint": "Начало ответа: para…",
+        "explanation": "Paraphrase — пересказать своими словами. He tried to paraphrase the report."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.paraphrase"
+    },
+    {
+      "id": "b2.reporting.gist",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I did not hear everything, but I got the ___. (Я не всё услышал, но суть понял. Начните с g.)",
+      "answers": [
+        "gist"
+      ],
+      "options": [],
+      "hint": "Начало ответа: gi…",
+      "explanation": "Gist — суть. I did not hear everything, but I got the gist.",
+      "vocabularyTerm": "gist",
+      "vocabularyMeaning": "суть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Give me the ___ of the call. (Расскажите суть звонка. Начните с g.)",
+        "hint": "Начало ответа: gi…",
+        "explanation": "Gist — суть. Give me the gist of the call."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.gist"
+    },
+    {
+      "id": "b2.reporting.verbatim",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The quote was copied ___. (Цитату переписали дословно. Начните с v.)",
+      "answers": [
+        "verbatim"
+      ],
+      "options": [],
+      "hint": "Начало ответа: verb…",
+      "explanation": "Verbatim — дословно. The quote was copied verbatim.",
+      "vocabularyTerm": "verbatim",
+      "vocabularyMeaning": "дословно",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not report it ___. (Не передавайте это дословно. Начните с v.)",
+        "hint": "Начало ответа: verb…",
+        "explanation": "Verbatim — дословно. Do not report it verbatim."
+      },
+      "lesson": 2,
+      "stage": "recall",
+      "senseId": "words.verbatim"
+    },
+    {
+      "id": "b2.reporting.07",
+      "prompt": "Соберите английскую фразу из слов.",
+      "context": "Спросите: «Не скажете, когда начинается семинар?»",
+      "answers": [
+        "Could you tell me when the workshop starts?"
+      ],
+      "options": [],
+      "hint": "Начните с Could you tell me.",
+      "explanation": "Прямой порядок в косвенном вопросе.",
+      "tokens": [
+        "Could",
+        "you",
+        "tell",
+        "me",
+        "when",
+        "the",
+        "workshop",
+        "starts?"
+      ],
+      "lesson": 2,
+      "stage": "build"
+    },
+    {
+      "id": "b2.reporting.08",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She asked whether I ___ the file.",
+      "answers": [
+        "had sent"
+      ],
+      "options": [
+        "was send",
+        "had sent",
+        "have I sent",
+        "did I send"
+      ],
+      "hint": "Reported question.",
+      "explanation": "Had sent — сдвиг времени.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
+      "id": "b2.reporting.allege",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Some customers ___ that the fee was hidden. (Некоторые клиенты утверждают, что плата была скрытой. Начните с a.)",
+      "answers": [
+        "allege"
+      ],
+      "options": [],
+      "hint": "Начало ответа: all…",
+      "explanation": "Allege — утверждать (без доказательств). Some customers allege that the fee was hidden.",
+      "vocabularyTerm": "allege",
+      "vocabularyMeaning": "утверждать (без доказательств)",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They ___ that the data was lost. (Они утверждают, что данные потеряны. Начните с a.)",
+        "hint": "Начало ответа: all…",
+        "explanation": "Allege — утверждать (без доказательств). They allege that the data was lost."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.allege"
+    },
+    {
+      "id": "b2.reporting.clarification",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "We asked for ___ on the fee. (Мы попросили разъяснить плату. Начните с c.)",
+      "answers": [
+        "clarification"
+      ],
+      "options": [],
+      "hint": "Начало ответа: clar…",
+      "explanation": "Clarification — разъяснение. We asked for clarification on the fee.",
+      "vocabularyTerm": "clarification",
+      "vocabularyMeaning": "разъяснение",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Thank you for the ___. (Спасибо за разъяснение. Начните с c.)",
+        "hint": "Начало ответа: clar…",
+        "explanation": "Clarification — разъяснение. Thank you for the clarification."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.clarification"
+    },
+    {
+      "id": "b2.reporting.emphasise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "She wanted to ___ the deadline. (Она хотела подчеркнуть срок. Начните с e.)",
+      "answers": [
+        "emphasise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: emph…",
+      "explanation": "Emphasise — подчеркнуть. She wanted to emphasise the deadline.",
+      "vocabularyTerm": "emphasise",
+      "vocabularyMeaning": "подчеркнуть",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I must ___ that this is a draft. (Должен подчеркнуть, что это черновик. Начните с e.)",
+        "hint": "Начало ответа: emph…",
+        "explanation": "Emphasise — подчеркнуть. I must emphasise that this is a draft."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.emphasise"
+    },
+    {
+      "id": "b2.reporting.imply",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Did he ___ that we were late? (Он намекал, что мы опоздали?. Начните с i.)",
+      "answers": [
+        "imply"
+      ],
+      "options": [],
+      "hint": "Начало ответа: imp…",
+      "explanation": "Imply — подразумевать, намекать. Did he imply that we were late?",
+      "vocabularyTerm": "imply",
+      "vocabularyMeaning": "подразумевать, намекать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I do not mean to ___ anything. (Я ничего не хочу этим намекать. Начните с i.)",
+        "hint": "Начало ответа: imp…",
+        "explanation": "Imply — подразумевать, намекать. I do not mean to imply anything."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.imply"
+    },
+    {
+      "id": "b2.reporting.summarise",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Can you ___ the meeting? (Можете кратко изложить встречу?. Начните с s.)",
+      "answers": [
+        "summarise"
+      ],
+      "options": [],
+      "hint": "Начало ответа: summ…",
+      "explanation": "Summarise — обобщить, изложить кратко. Can you summarise the meeting?",
+      "vocabularyTerm": "summarise",
+      "vocabularyMeaning": "обобщить, изложить кратко",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ the findings in five lines. (Изложите выводы в пяти строках. Начните с s.)",
+        "hint": "Начало ответа: summ…",
+        "explanation": "Summarise — обобщить, изложить кратко. Please summarise the findings in five lines."
+      },
+      "lesson": 3,
+      "stage": "recall",
+      "senseId": "words.summarise"
+    },
+    {
+      "id": "b2.reporting.09",
+      "prompt": "Исправьте английскую фразу целиком.",
+      "context": "He asked me where did I work. Исправьте фразу.",
+      "answers": [
+        "He asked me where I worked",
+        "He asked where I worked"
+      ],
+      "options": [],
+      "hint": "Без инверсии.",
+      "explanation": "Where I worked.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.reporting.10",
+      "prompt": "Переведите на английский",
+      "context": "Он сказал, что занят весь день.",
+      "answers": [
+        "He said that he was busy all day",
+        "He said he was busy all day",
+        "He said that he had been busy all day",
+        "He said he had been busy all day"
+      ],
+      "options": [],
+      "hint": "Reported speech.",
+      "explanation": "He said that he was busy all day.",
+      "lesson": 3,
+      "stage": "recall"
+    },
+    {
+      "id": "b2.reporting.point-of-view",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I understand her ___. (Я понимаю её точку зрения. Начните с p.)",
+      "answers": [
+        "point of view"
+      ],
+      "options": [],
+      "hint": "Начало ответа: point…",
+      "explanation": "Point of view — точка зрения. I understand her point of view.",
+      "vocabularyTerm": "point of view",
+      "vocabularyMeaning": "точка зрения",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Report each ___ fairly. (Передавайте каждую точку зрения честно. Начните с p.)",
+        "hint": "Начало ответа: point…",
+        "explanation": "Point of view — точка зрения. Report each point of view fairly."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.point-of-view"
+    },
+    {
+      "id": "b2.reporting.secondhand",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "This is ___ information. (Это информация из вторых рук. Начните с s.)",
+      "answers": [
+        "secondhand"
+      ],
+      "options": [],
+      "hint": "Начало ответа: seco…",
+      "explanation": "Secondhand — полученный из вторых рук. This is secondhand information.",
+      "vocabularyTerm": "secondhand",
+      "vocabularyMeaning": "полученный из вторых рук",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Do not rely on ___ reports. (Не полагайтесь на пересказы. Начните с s.)",
+        "hint": "Начало ответа: seco…",
+        "explanation": "Secondhand — полученный из вторых рук. Do not rely on secondhand reports."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "words.secondhand"
+    },
+    {
+      "id": "b2.reporting.passing-on",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I am just ___ what I heard. (Я просто передаю, что услышал. Начните с p.)",
+      "answers": [
+        "passing on"
+      ],
+      "options": [],
+      "hint": "Начало ответа: passing…",
+      "explanation": "Passing on — передача (чужих слов). I am just passing on what I heard.",
+      "vocabularyTerm": "passing on",
+      "vocabularyMeaning": "передача (чужих слов)",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Thank you for ___ the message. (Спасибо, что передали сообщение. Начните с p.)",
+        "hint": "Начало ответа: passing…",
+        "explanation": "Passing on — передача (чужих слов). Thank you for passing on the message."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.passing-on"
+    },
+    {
+      "id": "b2.reporting.to-the-effect-that",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He said something ___ we should wait. (Он сказал что-то в том смысле, что надо подождать. Начните с t.)",
+      "answers": [
+        "to the effect that"
+      ],
+      "options": [],
+      "hint": "Начало ответа: to th…",
+      "explanation": "To the effect that — в том смысле, что. He said something to the effect that we should wait.",
+      "vocabularyTerm": "to the effect that",
+      "vocabularyMeaning": "в том смысле, что",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "There was a note ___ the office is closed. (Была записка о том, что офис закрыт. Начните с t.)",
+        "hint": "Начало ответа: to th…",
+        "explanation": "To the effect that — в том смысле, что. There was a note to the effect that the office is closed."
+      },
+      "lesson": 4,
+      "stage": "recall",
+      "senseId": "expressions.to-the-effect-that"
+    },
+    {
+      "id": "b2.reporting.11",
+      "prompt": "Прочитайте и ответьте по-английски",
+      "context": "Voice message: “It’s Ana. The supplier can’t deliver on Monday. They suggest Wednesday morning, and there is no extra charge.”\n\nWhen does the supplier suggest delivering? Answer with two words.",
+      "answers": [
+        "Wednesday morning",
+        "on Wednesday morning"
+      ],
+      "options": [],
+      "hint": "Найдите suggest.",
+      "explanation": "The supplier suggests Wednesday morning.",
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.reporting.12",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "Клиент по телефону сказал: «Мы хотим изменить дату и спрашиваем, есть ли доплата». Передайте это руководителю в 2 предложениях. Рубрика: косвенная речь и косвенный вопрос.",
+      "answers": [
+        "The client said that they wanted to change the date. They asked whether there was an extra charge."
+      ],
+      "options": [],
+      "hint": "Начните с The client said that…",
+      "explanation": "Said that и asked whether с прямым порядком слов.",
+      "openResponse": true,
+      "transfer": true,
+      "lesson": 4,
+      "stage": "use"
+    },
+    {
+      "id": "b2.reporting.announce",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They will ___ the change. (Они объявят об изменении. Начните с a.)",
+      "answers": [
+        "announce"
+      ],
+      "options": [],
+      "hint": "Начало ответа: anno…",
+      "explanation": "Announce — объявить. They will announce the change.",
+      "vocabularyTerm": "announce",
+      "vocabularyMeaning": "объявить",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Did she ___ it? (Она это объявила?. Начните с a.)",
+        "hint": "Начало ответа: anno…",
+        "explanation": "Announce — объявить. Did she announce it?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.announce.2"
+    },
+    {
+      "id": "b2.reporting.state",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The notes ___ the date. (В заметках указана дата. Начните с s.)",
+      "answers": [
+        "state"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sta…",
+      "explanation": "State — заявить, указать. The notes state the date.",
+      "vocabularyTerm": "state",
+      "vocabularyMeaning": "заявить, указать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please ___ your reason. (Укажите причину. Начните с s.)",
+        "hint": "Начало ответа: sta…",
+        "explanation": "State — заявить, указать. Please state your reason."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.state"
+    },
+    {
+      "id": "b2.reporting.claim",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Some ___ it is safe. (Некоторые утверждают, что безопасно. Начните с c.)",
+      "answers": [
+        "claim"
+      ],
+      "options": [],
+      "hint": "Начало ответа: cla…",
+      "explanation": "Claim — утверждать. Some claim it is safe.",
+      "vocabularyTerm": "claim",
+      "vocabularyMeaning": "утверждать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He cannot ___ that. (Он не может этого утверждать. Начните с c.)",
+        "hint": "Начало ответа: cla…",
+        "explanation": "Claim — утверждать. He cannot claim that."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.claim"
+    },
+    {
+      "id": "b2.reporting.deny",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "They ___ the report. (Они отрицают сообщение. Начните с d.)",
+      "answers": [
+        "deny"
+      ],
+      "options": [],
+      "hint": "Начало ответа: de…",
+      "explanation": "Deny — отрицать. They deny the report.",
+      "vocabularyTerm": "deny",
+      "vocabularyMeaning": "отрицать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She did not ___ it. (Она не отрицала. Начните с d.)",
+        "hint": "Начало ответа: de…",
+        "explanation": "Deny — отрицать. She did not deny it."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.deny.2"
+    },
+    {
+      "id": "b2.reporting.insist",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "He may ___ on a review. (Он может настаивать на проверке. Начните с i.)",
+      "answers": [
+        "insist"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ins…",
+      "explanation": "Insist — настаивать. He may insist on a review.",
+      "vocabularyTerm": "insist",
+      "vocabularyMeaning": "настаивать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They ___ that it is fine. (Они настаивают, что всё в порядке. Начните с i.)",
+        "hint": "Начало ответа: ins…",
+        "explanation": "Insist — настаивать. They insist that it is fine."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.insist"
+    },
+    {
+      "id": "b2.reporting.urge",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I ___ you to check. (Настоятельно советую проверить. Начните с u.)",
+      "answers": [
+        "urge"
+      ],
+      "options": [],
+      "hint": "Начало ответа: ur…",
+      "explanation": "Urge — настоятельно советовать. I urge you to check.",
+      "vocabularyTerm": "urge",
+      "vocabularyMeaning": "настоятельно советовать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "They ___ caution. (Они призывают к осторожности. Начните с u.)",
+        "hint": "Начало ответа: ur…",
+        "explanation": "Urge — настоятельно советовать. They urge caution."
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "words.urge"
+    },
+    {
+      "id": "b2.reporting.sum-up-the-point",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___. (Позвольте подытожить мысль. Начните с s.)",
+      "answers": [
+        "sum up the point"
+      ],
+      "options": [],
+      "hint": "Начало ответа: sum…",
+      "explanation": "Sum up the point — подытожить мысль. Let me sum up the point.",
+      "vocabularyTerm": "sum up the point",
+      "vocabularyMeaning": "подытожить мысль",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ for them? (Можете подытожить для них?. Начните с s.)",
+        "hint": "Начало ответа: sum…",
+        "explanation": "Sum up the point — подытожить мысль. Can you sum up the point for them?"
+      },
+      "lesson": 5,
+      "stage": "recall",
+      "senseId": "expressions.sum-up-the-point"
+    },
+    {
+      "id": "b2.reporting.on-record",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is ___ that we agreed. (Зафиксировано, что мы договорились. Начните с o.)",
+      "answers": [
+        "on record"
+      ],
+      "options": [],
+      "hint": "Начало ответа: on re…",
+      "explanation": "On record — зафиксировано. It is on record that we agreed.",
+      "vocabularyTerm": "on record",
+      "vocabularyMeaning": "зафиксировано",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Is this ___? (Это где-то записано?. Начните с o.)",
+        "hint": "Начало ответа: on re…",
+        "explanation": "On record — зафиксировано. Is this on record?"
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.on-record"
+    },
+    {
+      "id": "b2.reporting.off-the-record",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___, it was a mistake. (Не для записи: это ошибка. Начните с o.)",
+      "answers": [
+        "off the record"
+      ],
+      "options": [],
+      "hint": "Начало ответа: off…",
+      "explanation": "Off the record — не для записи. off the record, it was a mistake.",
+      "vocabularyTerm": "off the record",
+      "vocabularyMeaning": "не для записи",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "He spoke ___. (Он говорил неофициально. Начните с o.)",
+        "hint": "Начало ответа: off…",
+        "explanation": "Off the record — не для записи. He spoke off the record."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.off-the-record"
+    },
+    {
+      "id": "b2.reporting.according-to",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ the report, sales rose. (По отчёту, продажи выросли. Начните с a.)",
+      "answers": [
+        "according to"
+      ],
+      "options": [],
+      "hint": "Начало ответа: according…",
+      "explanation": "According to — согласно. according to the report, sales rose.",
+      "vocabularyTerm": "according to",
+      "vocabularyMeaning": "согласно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "___ Lee, it is done. (Как сказал Ли, это сделано. Начните с a.)",
+        "hint": "Начало ответа: according…",
+        "explanation": "According to — согласно. according to Lee, it is done."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.according-to.2"
+    },
+    {
+      "id": "b2.reporting.as-stated",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "___ above, fees apply. (Как указано выше, есть сборы. Начните с a.)",
+      "answers": [
+        "as stated"
+      ],
+      "options": [],
+      "hint": "Начало ответа: as st…",
+      "explanation": "As stated — как указано. as stated above, fees apply.",
+      "vocabularyTerm": "as stated",
+      "vocabularyMeaning": "как указано",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "The date is fixed ___. (Дата фиксирована, как указано. Начните с a.)",
+        "hint": "Начало ответа: as st…",
+        "explanation": "As stated — как указано. The date is fixed as stated."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "expressions.as-stated"
+    },
+    {
+      "id": "b2.reporting.reportedly",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "The office is ___ closing. (По сообщениям, офис закрывают. Начните с r.)",
+      "answers": [
+        "reportedly"
+      ],
+      "options": [],
+      "hint": "Начало ответа: repo…",
+      "explanation": "Reportedly — по сообщениям. The office is reportedly closing.",
+      "vocabularyTerm": "reportedly",
+      "vocabularyMeaning": "по сообщениям",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "He has ___ left. (Говорят, он ушёл. Начните с r.)",
+        "hint": "Начало ответа: repo…",
+        "explanation": "Reportedly — по сообщениям. He has reportedly left."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.reportedly"
+    },
+    {
+      "id": "b2.reporting.rumour",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "It is only a ___. (Это лишь слух. Начните с r.)",
+      "answers": [
+        "rumour"
+      ],
+      "options": [],
+      "hint": "Начало ответа: rum…",
+      "explanation": "Rumour — слух. It is only a rumour.",
+      "vocabularyTerm": "rumour",
+      "vocabularyMeaning": "слух",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The ___ was false. (Слух оказался ложным. Начните с r.)",
+        "hint": "Начало ответа: rum…",
+        "explanation": "Rumour — слух. The rumour was false."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.rumour.2"
+    },
+    {
+      "id": "b2.reporting.misquote",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Please do not ___ me. (Не искажайте мои слова. Начните с m.)",
+      "answers": [
+        "misquote"
+      ],
+      "options": [],
+      "hint": "Начало ответа: misq…",
+      "explanation": "Misquote — неверно процитировать. Please do not misquote me.",
+      "vocabularyTerm": "misquote",
+      "vocabularyMeaning": "неверно процитировать",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The paper may ___ her. (Газета может переврать её слова. Начните с m.)",
+        "hint": "Начало ответа: misq…",
+        "explanation": "Misquote — неверно процитировать. The paper may misquote her."
+      },
+      "lesson": 6,
+      "stage": "recall",
+      "senseId": "words.misquote"
+    },
+    {
+      "id": "b2.reporting.attribute-a-remark",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "You should ___ correctly. (Приписывайте слова верно. Начните с a.)",
+      "answers": [
+        "attribute a remark"
+      ],
+      "options": [],
+      "hint": "Начало ответа: attribute…",
+      "explanation": "Attribute a remark — приписать высказывание. You should attribute a remark correctly.",
+      "vocabularyTerm": "attribute a remark",
+      "vocabularyMeaning": "приписать высказывание",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Who did they ___ to? (Кому они это приписали?. Начните с a.)",
+        "hint": "Начало ответа: attribute…",
+        "explanation": "Attribute a remark — приписать высказывание. Who did they attribute a remark to?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.attribute-a-remark"
+    },
+    {
+      "id": "b2.reporting.neutral-tone",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Use a ___. (Используйте нейтральный тон. Начните с n.)",
+      "answers": [
+        "neutral tone"
+      ],
+      "options": [],
+      "hint": "Начало ответа: neutral…",
+      "explanation": "Neutral tone — нейтральный тон. Use a neutral tone.",
+      "vocabularyTerm": "neutral tone",
+      "vocabularyMeaning": "нейтральный тон",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Keep a ___. (Держите нейтральный тон. Начните с n.)",
+        "hint": "Начало ответа: neutral…",
+        "explanation": "Neutral tone — нейтральный тон. Keep a neutral tone."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.neutral-tone"
+    },
+    {
+      "id": "b2.reporting.word-for-word",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "I copied it ___. (Я переписал дословно. Начните с w.)",
+      "answers": [
+        "word for word"
+      ],
+      "options": [],
+      "hint": "Начало ответа: word…",
+      "explanation": "Word for word — дословно. I copied it word for word.",
+      "vocabularyTerm": "word for word",
+      "vocabularyMeaning": "дословно",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Say it ___. (Скажите слово в слово. Начните с w.)",
+        "hint": "Начало ответа: word…",
+        "explanation": "Word for word — дословно. Say it word for word."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.word-for-word.2"
+    },
+    {
+      "id": "b2.reporting.hearsay",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "That is just ___. (Это лишь чужие слова. Начните с h.)",
+      "answers": [
+        "hearsay"
+      ],
+      "options": [],
+      "hint": "Начало ответа: hear…",
+      "explanation": "Hearsay — слухи, чужие слова. That is just hearsay.",
+      "vocabularyTerm": "hearsay",
+      "vocabularyMeaning": "слухи, чужие слова",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We cannot act on ___. (Нельзя действовать по слухам. Начните с h.)",
+        "hint": "Начало ответа: hear…",
+        "explanation": "Hearsay — слухи, чужие слова. We cannot act on hearsay."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "words.hearsay"
+    },
+    {
+      "id": "b2.reporting.bring-someone-up-to-speed",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "Let me ___. (Позвольте ввести вас в курс. Начните с b.)",
+      "answers": [
+        "bring someone up to speed"
+      ],
+      "options": [],
+      "hint": "Начало ответа: bring…",
+      "explanation": "Bring someone up to speed — ввести в курс дела. Let me bring someone up to speed.",
+      "vocabularyTerm": "bring someone up to speed",
+      "vocabularyMeaning": "ввести в курс дела",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Can you ___ me? (Можете ввести меня в курс?. Начните с b.)",
+        "hint": "Начало ответа: bring…",
+        "explanation": "Bring someone up to speed — ввести в курс дела. Can you bring someone up to speed me?"
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.bring-someone-up-to-speed"
+    },
+    {
+      "id": "b2.reporting.put-it-another-way",
+      "prompt": "Введите английское слово или выражение по смыслу.",
+      "context": "To ___, we are late. (Иначе говоря, мы опаздываем. Начните с p.)",
+      "answers": [
+        "put it another way"
+      ],
+      "options": [],
+      "hint": "Начало ответа: put…",
+      "explanation": "Put it another way — сказать иначе. To put it another way, we are late.",
+      "vocabularyTerm": "put it another way",
+      "vocabularyMeaning": "сказать иначе",
+      "vocabularyKind": "expressions",
+      "reviewContext": {
+        "context": "Let me ___. (Скажу иначе. Начните с p.)",
+        "hint": "Начало ответа: put…",
+        "explanation": "Put it another way — сказать иначе. Let me put it another way."
+      },
+      "lesson": 7,
+      "stage": "recall",
+      "senseId": "expressions.put-it-another-way"
     }
   ],
   "cluster": "Mediation and summaries",
