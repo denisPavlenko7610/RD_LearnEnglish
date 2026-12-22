@@ -121,5 +121,27 @@ namespace LearnEnglish.Tests
 			}
 			Assert.That(session.CanDoConfirmed, Is.False);
 		}
+
+		[Test]
+		public void LaterTypedReviewConfirmsCanDoExactlyOnce()
+		{
+			var guidedCard = First.exercises.First(x => x.lesson > 0 && (x.options.Length > 0 || x.HasTokens));
+			var guided = CreateCompletableLessonSession(guidedCard);
+			Assert.That(guided.Session.Submit(guided.Card.answers[0], _now), Is.True);
+			Assert.That(guided.Session.CanDoConfirmed, Is.False);
+			var save = guided.Session.PersistAsync().GetAwaiter();
+			Assert.That(save.IsCompleted, Is.True);
+			var profile = guided.Session.Profile;
+
+			var later = _now.AddDays(2);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			var plan = SessionPlanner.Build(
+				new SessionRequest { source = SessionPlanner.ReviewOnlySource, budget = 5, seed = 1 },
+				_curriculum, profile, later);
+			session.StartPlan(plan, later);
+			Assert.That(session.Submit(session.Current.answers[0], later), Is.True);
+
+			Assert.That(session.CanDoConfirmed, Is.True);
+		}
 	}
 }

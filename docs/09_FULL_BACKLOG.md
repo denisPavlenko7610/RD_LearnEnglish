@@ -1539,3 +1539,38 @@ Open tasks live in [TASKS.md](TASKS.md).
     and **4/4**. The choice and matched-pair checks reproduced missing markers before the fix. See
     [Validation](VALIDATION.md#current-verification).
   - Limits: No full EditMode/PlayMode suite, Player build, physical-device check or screenshot review.
+- [x] **LE-179 - Audit text contrast in all themes.** Enabled text pairings meet the 4.5:1 minimum across all five theme
+  palettes; low-contrast tertiary text and button-label colors were adjusted.
+  - Evidence: Unity `7000.0.0b2` `BodyTextMeetsContrastTargetAcrossAllThemes` passed **1/1**. Measured theme minima were
+    Midnight **5.03:1**, Ocean **5.24:1**, Forest **5.23:1**, Ember **5.24:1**, and Daylight **5.11:1**; zero tested
+    pairings fell below 4.5:1. See [Validation](VALIDATION.md#current-verification).
+  - Limits: No full test suite, Player build, physical-device check or screenshot review. Illustration contrast uses the
+    CSS tint's brightest possible output, not rendered-pixel sampling.
+- [x] **LE-182 - Require a local Unity EditMode gate.** Until the Unity Test Framework runs in CI, the documented local
+  gate is `.\Tools\Run-Checks.ps1 -Unity -SkipPlayMode`.
+  - Evidence: `.github/workflows/content-checks.yml` runs `Tools/Run-Checks.ps1` without `-Unity`; the validation record
+    now specifies the required local command and its Editor/batch-mode behavior. The previous recorded run passed **9/9**,
+    including Unity `7000.0.0b2` EditMode **405/405**. See [Validation](VALIDATION.md#current-verification).
+  - Limits: This session did not run Unity tests because the connected Editor did not answer its status request; CI still
+    does not execute Unity EditMode tests.
+- [x] **LE-218 - Make the content gate green.** The 12 answer-feedback labels use a class query within their owning
+  button; UXML `name` attributes remain globally unique.
+  - Evidence: Both `Tools/Validate-Content.py` and `Tools/Build-Content.py --check` passed; the latter confirmed
+    `Curriculum.json` is up to date. `Tools/Test-ContentValidator.py` passed **44/44**, including a negative XML fixture
+    that rejects a duplicate name. See [Validation](VALIDATION.md#le-218-content-gate).
+  - Limits: Unity compilation and the affected PlayMode fixtures were not run because the connected Editor status request
+    timed out. No Player build or device check.
+- [x] **LE-219 - Long-run learning simulation.** `LongRunPlanTests` runs daily Today sessions with in-memory
+  repositories and fixed seed: 45 days at 5 minutes, 90 days at 10 and at 15 minutes with 20% errors.
+- [x] **LE-220 - Advance the Today route** to the next topic in level order once the route topic has no unseen card.
+- [x] **LE-221 - Keep new Today cards near the learner's level**: they come from the route topic and the topics after it.
+- [x] **LE-222 - Balance new cards against the review load** with the thresholds recorded in the GDD; the user chose course pace over a bounded queue.
+- [x] **LE-223 - Fill the chosen time** when few or no reviews are due.
+- [x] **LE-224 - Let "Repeat" take several cards from one topic** up to its cap.
+- [x] **LE-225 - Make every authored can-do attainable**: the first unassisted typed recall after all cards were attempted
+  confirms it once, including a later review (`confirmedLessons` in the profile).
+- [x] **LE-226 - One minor-typo rule**: an attempt that neither advances nor resets the schedule.
+- [x] **LE-228 - Replace 28 A0 cards that showed their own answer** with a Russian meaning; a validator rule rejects it.
+  - Evidence for LE-219 to LE-226 and LE-228: see [Validation](VALIDATION.md#phase-1-learning-flow-le-219-to-le-228).
+  - The full PlayMode suite passed **79/79**. Limits: no manual live Play, Player build or device check. LE-227 stays open for the changed or
+    deleted entry case.

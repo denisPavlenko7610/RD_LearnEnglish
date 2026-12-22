@@ -13,11 +13,21 @@ namespace LearnEnglish.Core
 		public PlacementProbeItem[] placementProbes;
 		[NonSerialized] public VocabularyReference vocabularyReference;
 		[NonSerialized] private Unit[] _personalUnits = Array.Empty<Unit>();
+		[NonSerialized] private PersonalEntry[] _personalEntries = Array.Empty<PersonalEntry>();
 		[NonSerialized] private string _personalVocabularyVersion;
 		public IEnumerable<Unit> PlanningUnits => units.Concat(_personalUnits ?? Array.Empty<Unit>());
 		public IEnumerable<Exercise> Exercises => PlanningUnits.SelectMany(x => x.exercises);
 		public bool HasPlacement => placement != null && placement.Length > 0;
 		public string PersonalVocabularyVersion => _personalVocabularyVersion ?? string.Empty;
+
+		public string PersonalVocabularyVersionFor(IEnumerable<SessionStep> steps)
+		{
+			var ids = new HashSet<string>(steps
+				.Where(step => !string.IsNullOrEmpty(step?.personalEntryId))
+				.Select(step => step.personalEntryId), StringComparer.Ordinal);
+			return PersonalVocabularyCurriculumBuilder.ContentVersion(
+				(_personalEntries ?? Array.Empty<PersonalEntry>()).Where(entry => ids.Contains(entry.id)).ToArray());
+		}
 
 		public void SetPersonalVocabularyEntries(PersonalEntry[] entries)
 		{
@@ -41,6 +51,7 @@ namespace LearnEnglish.Core
 			}
 
 			_personalUnits = personalUnits;
+			_personalEntries = entries.Select(entry => entry.Copy()).ToArray();
 			_personalVocabularyVersion = PersonalVocabularyCurriculumBuilder.ContentVersion(entries);
 		}
 

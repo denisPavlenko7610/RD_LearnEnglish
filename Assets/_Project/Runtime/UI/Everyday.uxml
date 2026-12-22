@@ -1319,16 +1319,16 @@
                     <ui:VisualElement name="answerControls">
                         <ui:VisualElement name="choices" class="choices">
                             <ui:Button name="option0">
-                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option1">
-                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option2">
-                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option3">
-                                <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                         </ui:VisualElement>
                         <ui:VisualElement name="assembly" class="assembly hidden">
@@ -1350,30 +1350,30 @@
                         <ui:VisualElement name="pairs" class="pairs hidden">
                             <ui:VisualElement class="pair-column">
                                 <ui:Button name="pairLeft0">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                                 <ui:Button name="pairLeft1">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                                 <ui:Button name="pairLeft2">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                                 <ui:Button name="pairLeft3">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                             </ui:VisualElement>
                             <ui:VisualElement class="pair-column">
                                 <ui:Button name="pairRight0">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                                 <ui:Button name="pairRight1">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                                 <ui:Button name="pairRight2">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                                 <ui:Button name="pairRight3">
-                                    <ui:Label name="statusCue" class="answer-feedback-cue hidden"/>
+                                    <ui:Label class="answer-feedback-cue hidden"/>
                                 </ui:Button>
                             </ui:VisualElement>
                         </ui:VisualElement>
@@ -1494,6 +1494,11 @@
                         </ui:VisualElement>
                         <ui:Label name="themeDaylightNote" class="theme-note" picking-mode="Ignore"/>
                     </ui:Button>
+                </ui:VisualElement>
+                <ui:VisualElement name="adsSetting" class="progress-card daily-word-reminder hidden">
+                    <ui:Label name="adsTitle" class="card-title"/>
+                    <ui:Label name="adsNote" class="small"/>
+                    <ui:Button name="adsPrivacy" class="ghost hidden"/>
                 </ui:VisualElement>
                 <ui:Label name="pictureAttributionNote" class="small vocabulary-sources"/>
                 <ui:Foldout name="pictureAttributionLicense" value="false">

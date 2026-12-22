@@ -307,7 +307,7 @@ namespace LearnEnglish.Tests
 				Now
 			);
 
-			var personalStep = plan.steps.Single(step => step.source == SessionPlanner.PersonalVocabularySource);
+			var personalStep = plan.steps.First(step => step.source == SessionPlanner.PersonalVocabularySource);
 			Assert.That(plan.steps.Any(step => step.isSkillStep), Is.True);
 			Assert.That(personalStep.personalEntryId, Is.EqualTo(entry.id));
 			Assert.That(plan.personalVocabularyVersion, Is.EqualTo(curriculum.PersonalVocabularyVersion));
@@ -333,7 +333,7 @@ namespace LearnEnglish.Tests
 				attemptId = "combined-personal-attempt"
 			};
 			checkpoint.Validate(curriculum);
-			Assert.That(checkpoint.plan.steps.Single(step => step.source == SessionPlanner.PersonalVocabularySource)
+			Assert.That(checkpoint.plan.steps.First(step => step.source == SessionPlanner.PersonalVocabularySource)
 				.personalEntryId, Is.EqualTo(entry.id));
 			var restoredDocument = JsonUtility.FromJson<ProfileDocument>(
 				JsonUtility.ToJson(new ProfileDocument { checkpoint = checkpoint })
@@ -341,7 +341,7 @@ namespace LearnEnglish.Tests
 			var restoredCheckpoint = restoredDocument.CheckpointOrNull;
 			Assert.That(restoredCheckpoint, Is.Not.Null);
 			Assert.That(restoredCheckpoint.plan.personalVocabularyVersion, Is.EqualTo(curriculum.PersonalVocabularyVersion));
-			Assert.That(restoredCheckpoint.plan.steps.Single(step => step.source == SessionPlanner.PersonalVocabularySource)
+			Assert.That(restoredCheckpoint.plan.steps.First(step => step.source == SessionPlanner.PersonalVocabularySource)
 				.personalEntryId, Is.EqualTo(entry.id));
 			restoredCheckpoint.Validate(curriculum);
 

@@ -201,8 +201,8 @@ namespace LearnEnglish.PlayTests
 				Press(PairRight(matching, matching.pairs[index].right).name);
 				Assert.That(PairLeft(index).enabledSelf, Is.False);
 				Assert.That(PairLeft(index).ClassListContains("pair-matched"), Is.True);
-				var leftCue = PairLeft(index).Q<Label>("statusCue");
-				var rightCue = PairRight(matching, matching.pairs[index].right).Q<Label>("statusCue");
+				var leftCue = PairLeft(index).Q<Label>(className: "answer-feedback-cue");
+				var rightCue = PairRight(matching, matching.pairs[index].right).Q<Label>(className: "answer-feedback-cue");
 				Assert.That(leftCue, Is.Not.Null, "A matched left pair must expose a text marker.");
 				Assert.That(rightCue, Is.Not.Null, "A matched right pair must expose a text marker.");
 				Assert.That(leftCue.text, Is.EqualTo("✓"));
@@ -235,8 +235,8 @@ namespace LearnEnglish.PlayTests
 			Assert.That(PairLeft(0).ClassListContains("pair-wrong"), Is.True);
 			Assert.That(PairLeft(0).enabledSelf, Is.True);
 			Assert.That(PairLeft(0).ClassListContains("selected"), Is.False);
-			var leftCue = PairLeft(0).Q<Label>("statusCue");
-			var rightCue = wrongRight.Q<Label>("statusCue");
+			var leftCue = PairLeft(0).Q<Label>(className: "answer-feedback-cue");
+			var rightCue = wrongRight.Q<Label>(className: "answer-feedback-cue");
 			Assert.That(leftCue, Is.Not.Null, "An incorrect left pair must expose a text marker.");
 			Assert.That(rightCue, Is.Not.Null, "An incorrect right pair must expose a text marker.");
 			Assert.That(leftCue.text, Is.EqualTo("×"));

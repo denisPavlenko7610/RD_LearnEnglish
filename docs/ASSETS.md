@@ -24,6 +24,17 @@
 - CEFR materials are used as a design reference, not redistributed as a course or used to certify
   proficiency: https://www.coe.int/en/web/common-european-framework-of-reference-for-languages-learning-teaching-assessment-cefr-
 
+## Advertising SDK
+
+Added 2026-12-22, copied from the sibling Career_XP project.
+
+- Google Mobile Ads Unity plugin 11.7.0 (`Assets/GoogleMobileAds`, `Assets/Plugins/Android/googlemobileads-unity.aar`,
+  `GoogleMobileAdsPlugin.androidlib`), Apache License 2.0, see `Assets/GoogleMobileAds/LICENSE`. Source:
+  https://github.com/googleads/googleads-mobile-unity.
+- External Dependency Manager 2.2.0 (`com.unity.external-dependency-manager`), Unity Companion License.
+- The native Google Mobile Ads and User Messaging Platform Android libraries that the plugin resolves at build time are
+  used under the AdMob and Android SDK terms. No Android build has resolved them yet.
+
 ## Words in Pictures
 
 The current offline catalog contains 868 cards across 11 topics, using 787 distinct

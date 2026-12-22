@@ -16,7 +16,7 @@ Transfer is separate evidence: a correct independent answer counts as transfer o
 
 ## Основной цикл
 
-Домой → «Сегодня» (персональный план) → восстановление 2–4 знакомых целей → короткая модель нового языка → несколько разнородных упражнений → ситуация с целью → результат → сохранение и свободное завершение. Занятие конечно, пауза и возврат доступны всегда. Смешанный Today-план на 5/10/15 минут содержит не более 5/10/15 шагов соответственно и вводит не более трёх новых целей; в текущем legacy-каталоге цель представлена unit, поэтому в одной цели могут быть несколько шагов-упражнений. Когда доступны оба пула, due-повторы составляют ориентировочно 40–50% выбранных шагов; если новых целей нет, Today выбирает не более трёх повторов и не пытается очистить долг. Если повторов нет, конечный план ограничивается бюджетом и тремя новыми целями. Среди новых шагов сначала идут unseen-карточки выбранного маршрута в авторском порядке, затем — карточки остальных выбранных целей в детерминированном seeded-порядке; due-повторы сохраняют установленное чередование. Review-only выбирает только приоритетные due-цели: не более 5 при бюджете 5 минут и 8 при 10/15 минутах, без новых целей. В план попадают только упражнения со стабильными ID из доступного каталога. Это верхняя граница плана, не обещание длительности ответа: бюджет занятия учитывает только активное время по монотонным часам и останавливается при паузе приложения; календарные сроки повторения используют UTC независимо от активного времени. Не нужно проходить всю просроченную очередь.
+Домой → «Сегодня» (персональный план) → восстановление 2–4 знакомых целей → короткая модель нового языка → несколько разнородных упражнений → ситуация с целью → результат → сохранение и свободное завершение. Занятие конечно, пауза и возврат доступны всегда. Смешанный Today-план на 5/10/15 минут содержит не более 5/10/15 шагов соответственно и вводит не более трёх новых целей; в текущем legacy-каталоге цель представлена unit, поэтому в одной цели могут быть несколько шагов-упражнений. Today заполняет выбранное число шагов, пока есть доступные карточки. Доля новых карточек зависит от очереди due-повторов: обычно новых до половины плана, а когда очередь превышает утроенное число шагов — до двух пятых. Темп курса важнее размера очереди: при ежедневных занятиях очередь может расти, просроченные повторы идут по приоритету. Если повторов меньше, чем свободных мест, остаток занимают новые; если новых нет, повторы заполняют план. Очистить весь долг приложение не требует и не показывает его как долг. Маршрутная тема — последняя сохранённая; когда в ней не осталось неизученных карточек, Today переходит к следующей теме в порядке курса (по уровням A0–C1, внутри уровня по авторскому порядку). Новые карточки берутся из маршрутной темы, затем из следующих тем по порядку, поэтому без выбора пользователя не приходят темы более чем на уровень выше маршрутной. Личные записи занимают не более одной из трёх целей раньше следующих тем. Фокус меняет порядок тем только внутри уровня. Review-only выбирает приоритетные due-карточки: не более 5 при бюджете 5 минут и 8 при 10/15 минутах, без новых; сначала по одной из каждой темы, затем оставшиеся места занимают следующие по приоритету карточки тех же тем. В план попадают только упражнения со стабильными ID из доступного каталога. Это верхняя граница плана, не обещание длительности ответа: бюджет занятия учитывает только активное время по монотонным часам и останавливается при паузе приложения; календарные сроки повторения используют UTC независимо от активного времени. Не нужно проходить всю просроченную очередь.
 
 Пропуск упражнения не создаёт учебную попытку в профиле и не меняет прогресс или подтверждение can-do. В конечном Today/ReviewOnly checkpoint сохраняет пропуск только как исход шага и новый курсор, атомарно с профилем; он не превращается в учебную попытку. Выход до ответа безопасно закрывает текущую карточку; после ответа, а в плане также после пропуска, выход разрешён только после успешного сохранения. Если запись не удалась, результат остаётся ожидающим повтора сохранения и не теряется при попытке выйти; при принудительном закрытии приложения восстановление начинается с последнего успешно записанного checkpoint, а незаписанный ответ не считается попыткой. Пауза останавливает аудио, запись и активный таймер. Если сохранённый план больше не совместим с версией содержимого или содержит недоступный шаг, приложение не применяет его и не теряет сохранённый профиль: оно предлагает явно отказаться от старого плана и начать новый; пока отказ не записан успешно, старое сохранение остаётся нетронутым. Пустое содержимое показывает отдельное пустое состояние и позволяет вернуться без создания фиктивной попытки.
 
@@ -134,9 +134,13 @@ Course progress is shown consistently on Home, in Practice, inside a lesson, on 
 
 Totals are shown as “X of Y cards” per course, intended content level, theme and topic, with a stacked bar for the three tiers. A topic counts as started when any card is practised, and as fully recalled when every card has been recalled independently; neither is mastery, a CEFR result or course completion. The current route topic is the last saved course unit. Result cards report only tier changes recorded since the session was opened (newly practised, newly recalled, newly delayed) and the current topic's recalled count; when nothing changed, they say so neutrally without penalty. The skill catalog list on the Progress screen remains a separate, smaller view of situation skills.
 
+### Minor typos
+
+A minor typo is neither a success nor a failure: it counts as an attempt, does not raise or reset the review stage, does not confirm can-do or mastery, and leaves an existing review schedule unchanged. A card seen for the first time is scheduled for review the next day.
+
 ### Lesson completion and can-do evidence
 
-Completing the planned attempts in a micro-lesson is not mastery. Show its authored can-do only after the final new card is answered correctly through unassisted typed recall; incorrect, assisted and guided answers may finish the attempts but must not claim the can-do. Session summaries include only confirmed can-do statements. Keep the existing completion card and return option available after the answer is saved.
+Completing the planned attempts in a micro-lesson is not mastery. Its authored can-do is confirmed once, by the first unassisted correct typed recall of any of its cards made after every card of the lesson has been attempted. That can be the last new card or a later review, so a lesson that ends with a choice card can still be confirmed. Incorrect, minor-typo, assisted and guided answers never confirm it. Session summaries include only confirmed can-do statements. Keep the existing completion card and return option available after the answer is saved.
 
 At the end of a finite Today or ReviewOnly plan, the result card reports the plan's step count and distinct topic titles, shows only can-do statements confirmed during the session, and offers one neutral recall tip. It must not present completion or skipped steps as progress or mastery. The learner may finish or choose another five minutes; that choice exits the completed session and builds a fresh Today plan from the current saved profile and route, bounded to five total steps, with capped repair steps using only the remaining capacity, rather than extending the old plan or replaying answer mutations.
 
@@ -186,7 +190,27 @@ Learners may export their personal entries to a versioned JSON document, copy it
 
 Before applying an import, validate the full document and show a preview with separate merge and replace outcomes. Merge deduplicates only entries with the same normalized term and meaning and identical example, note and skill link; it keeps distinct meanings and differing contexts as separate entries. If an imported stable ID belongs to a different sense, assign a new ID so existing review history is not silently attributed to another meaning. Replace is a separate explicit choice and retains every imported sense and context, except for such ID remapping.
 
-Before either mutation, reload the current dictionary, reject a stale preview, and create and verify a detached backup of the existing entries. Invalid or unsupported exports, stale previews and backup failures do not change the active dictionary. A changed personal-vocabulary snapshot makes any checkpoint that references its old content unavailable until the learner explicitly discards that checkpoint; it does not discard the learning profile or the backup. Unsupported or damaged existing vocabulary data stays preserved and read-only.
+Before either mutation, reload the current dictionary, reject a stale preview, and create and verify a detached backup of the existing entries. Invalid or unsupported exports, stale previews and backup failures do not change the active dictionary. A change or deletion of a personal entry used by a checkpoint makes that checkpoint unavailable until the learner explicitly discards that checkpoint; it does not discard the learning profile or the backup. Editing entries the checkpoint does not use keeps it. Unsupported or damaged existing vocabulary data stays preserved and read-only.
+
+## Advertising
+
+Ads pay for a free app without touching the learning flow. The design reference is one interstitial after every lesson;
+Fox English shows at most one per three finished sessions.
+
+| Rule | Value |
+|---|---|
+| Format | One AdMob interstitial. No banners, rewarded ads, app-open ads or self-promotion screens |
+| Place | Only on the return to Home from a finished lesson, plan or mission |
+| New learner | The first 5 finished sessions are ad-free; the ad SDK does not start and no consent form appears before that |
+| Frequency | At most 1 ad per 3 finished sessions, at least 20 minutes apart, at most 2 per UTC day |
+| Sound | Ads start muted |
+| Content | Rated T or lower, never mature; sensitive categories are blocked in AdMob |
+
+Ads never appear before or during a lesson, after an answer or mistake, when the learner continues with another lesson,
+after an early exit, or in stories, dictionary, placement, progress and settings. Hints, lessons and progress are never
+exchanged for ads. Without a network or a loaded ad the app continues at once, with no waiting or placeholder. Saves finish
+before an ad can open. Consent follows Google UMP where it is required, and Settings keeps a way to change it. PC builds have
+no ads.
 
 ## Scope
 

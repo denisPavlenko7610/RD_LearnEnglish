@@ -137,7 +137,9 @@ namespace LearnEnglish.Tests
 			save.GetResult();
 			var progress = session.Profile.items.Single();
 			Assert.That(session.Profile.attempts, Is.EqualTo(1));
-			Assert.That(progress.failed, Is.True);
+			Assert.That(progress.failed, Is.False);
+			Assert.That(progress.stage, Is.Zero);
+			Assert.That(progress.dueTicks, Is.GreaterThan(0));
 			Assert.That(progress.successes, Is.Zero);
 			Assert.That(progress.recalls, Is.Zero);
 		}

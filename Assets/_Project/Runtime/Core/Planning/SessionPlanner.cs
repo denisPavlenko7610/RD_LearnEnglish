@@ -15,7 +15,7 @@ namespace LearnEnglish.Core
 		public const string PersonalVocabularySource = "personal-vocabulary";
 		public const string SkillContentVersion = "legacy-curriculum-v1+skill-catalog-v2";
 		private const int StepsPerMinute = 1;
-		private const int MaxTodayReviews = 3;
+		private const int ReviewBacklogLimit = 3;
 		private const int MaxTodayNewGoals = 3;
 		private const int MaxReviewOnlySteps = 8;
 		private const ulong FnvOffset = 14695981039346656037UL;
@@ -77,30 +77,13 @@ namespace LearnEnglish.Core
 			var random = new DeterministicRandom(request.seed);
 			Shuffle(reviews, ref random);
 			Shuffle(unseen, ref random);
-			if (source == TodaySource && !string.IsNullOrEmpty(request.resumeUnitId))
+			string routeUnitId = source == TodaySource ? request.resumeUnitId : null;
+			if (source == TodaySource && curriculum?.units != null)
 			{
-				var routeUnit = curriculum?.units?.FirstOrDefault(unit => unit != null && unit.id == request.resumeUnitId);
-				var availableRouteIds = new HashSet<string>(available
-					.Where(candidate => candidate.UnitId == request.resumeUnitId)
-					.Select(candidate => candidate.ExerciseId), StringComparer.Ordinal);
-				var routeExercises = routeUnit?.exercises?
-					.Where(exercise => exercise != null && availableRouteIds.Contains(exercise.id) &&
-						!progressById.ContainsKey(exercise.id))
-					.Select(exercise => new Candidate(routeUnit.id, exercise.id))
-					.ToList() ?? new List<Candidate>();
-				if (routeExercises.Count > 0)
-				{
-					var routeExerciseIds = new HashSet<string>(routeExercises.Select(candidate => candidate.ExerciseId), StringComparer.Ordinal);
-					unseen.RemoveAll(candidate => routeExerciseIds.Contains(candidate.ExerciseId));
-					unseen.InsertRange(0, routeExercises);
-				}
-			}
-			if (source == TodaySource && !string.IsNullOrEmpty(request.focus))
-			{
-				unseen = unseen
-					.OrderBy(candidate => candidate.UnitId == request.resumeUnitId ? 0 : 1)
-					.ThenBy(candidate => FocusPriority(request.focus, curriculum, candidate))
-					.ToList();
+				var introduced = new HashSet<string>(progressById.Keys, StringComparer.Ordinal);
+				introduced.UnionWith(request.introducedExerciseIds ?? Array.Empty<string>());
+				routeUnitId = CourseRoute.Resolve(curriculum, introduced, request.resumeUnitId);
+				unseen = OrderNewCards(unseen, curriculum, routeUnitId, request.focus);
 			}
 
 			reviews = reviews
@@ -113,7 +96,7 @@ namespace LearnEnglish.Core
 			List<Candidate> selectedNew;
 			if (source == ReviewOnlySource)
 			{
-				selectedReviews = OnePerGoal(reviews, Math.Min(stepLimit, MaxReviewOnlySteps));
+				selectedReviews = SpreadAcrossGoals(reviews, Math.Min(stepLimit, MaxReviewOnlySteps));
 				selectedNew = new List<Candidate>();
 			}
 			else if (source == ManualPracticeSource)
@@ -129,27 +112,10 @@ namespace LearnEnglish.Core
 			else
 			{
 				var availableNew = LimitToGoals(unseen, MaxTodayNewGoals);
-				if (reviews.Count == 0)
-				{
-					selectedReviews = new List<Candidate>();
-					selectedNew = availableNew.Take(stepLimit).ToList();
-				}
-				else if (availableNew.Count == 0)
-				{
-					int reviewLimit = Math.Min(stepLimit / 2, MaxTodayReviews);
-					selectedReviews = reviews.Take(reviewLimit).ToList();
-					selectedNew = new List<Candidate>();
-				}
-				else
-				{
-					int reviewTarget = stepLimit * 2 / 5;
-					int reviewCount = Math.Min(reviewTarget, Math.Min(reviews.Count, availableNew.Count));
-					int newCount = Math.Min(
-						Math.Min(availableNew.Count, stepLimit - reviewCount),
-						reviewCount + reviewCount / 2);
-					selectedReviews = reviews.Take(reviewCount).ToList();
-					selectedNew = availableNew.Take(newCount).ToList();
-				}
+				int newLimit = reviews.Count > stepLimit * ReviewBacklogLimit ? stepLimit * 2 / 5 : stepLimit / 2;
+				int newCount = Math.Min(availableNew.Count, Math.Max(newLimit, stepLimit - reviews.Count));
+				selectedReviews = reviews.Take(stepLimit - newCount).ToList();
+				selectedNew = availableNew.Take(newCount).ToList();
 			}
 
 			var steps = new List<SessionStep>(selectedReviews.Count + selectedNew.Count);
@@ -164,9 +130,8 @@ namespace LearnEnglish.Core
 			}
 
 			var availableUnitIds = new HashSet<string>(available.Select(x => x.UnitId), StringComparer.Ordinal);
-			string requestedResumeUnitId = source == TodaySource ? request.resumeUnitId : null;
-			string resumeUnitId = availableUnitIds.Contains(requestedResumeUnitId ?? "")
-				? requestedResumeUnitId
+			string resumeUnitId = !string.IsNullOrEmpty(routeUnitId) && curriculum?.units?.Any(unit => unit?.id == routeUnitId) == true
+				? routeUnitId
 				: availableUnitIds.Contains(profile?.lastUnit ?? "") ? profile.lastUnit : "";
 			return new SessionPlan
 			{
@@ -177,9 +142,7 @@ namespace LearnEnglish.Core
 				budget = request.budget,
 				seed = request.seed,
 				steps = steps.ToArray(),
-				personalVocabularyVersion = steps.Any(step => step.source == PersonalVocabularySource)
-					? curriculum.PersonalVocabularyVersion
-					: string.Empty,
+				personalVocabularyVersion = curriculum.PersonalVocabularyVersionFor(steps),
 				maxRepairs = request.maxRepairs,
 				plannedUtc = utcNow.ToString("O", CultureInfo.InvariantCulture),
 				contentVersion = ContentVersion
@@ -196,6 +159,41 @@ namespace LearnEnglish.Core
 				source = string.IsNullOrEmpty(personalEntryId) ? string.Empty : PersonalVocabularySource,
 				personalEntryId = personalEntryId
 			};
+		}
+
+		private static List<Candidate> OrderNewCards(
+			List<Candidate> unseen,
+			Curriculum curriculum,
+			string routeUnitId,
+			string focus
+		)
+		{
+			var units = CourseRoute.Ordered(curriculum).ToDictionary(unit => unit.id, StringComparer.Ordinal);
+			var order = CourseRoute.From(curriculum, routeUnitId)
+				.Select((unit, index) => (unit, index))
+				.ToDictionary(pair => pair.unit.id, pair => pair.index, StringComparer.Ordinal);
+			var positions = units.Values
+				.Where(unit => unit.exercises != null)
+				.SelectMany(unit => unit.exercises.Select((exercise, index) => (exercise, index)))
+				.Where(pair => pair.exercise?.id != null)
+				.GroupBy(pair => pair.exercise.id)
+				.ToDictionary(group => group.Key, group => group.First().index, StringComparer.Ordinal);
+			var course = unseen.Where(candidate => order.ContainsKey(candidate.UnitId))
+				.OrderBy(candidate => candidate.UnitId == routeUnitId ? 0 : 1)
+				.ThenBy(candidate => Array.IndexOf(Curriculum.Levels, units[candidate.UnitId].level))
+				.ThenBy(candidate => string.IsNullOrEmpty(focus) ? 0 : FocusPriority(focus, curriculum, candidate))
+				.ThenBy(candidate => order[candidate.UnitId])
+				.ThenBy(candidate => positions.TryGetValue(candidate.ExerciseId, out int position) ? position : 0)
+				.ToList();
+			var personal = unseen.Where(candidate => !order.ContainsKey(candidate.UnitId)).ToList();
+			if (personal.Count > 0)
+			{
+				var first = personal.Where(candidate => candidate.UnitId == personal[0].UnitId).ToList();
+				int insert = course.TakeWhile(candidate => candidate.UnitId == routeUnitId).Count();
+				course.InsertRange(insert, first);
+				course.AddRange(personal.Where(candidate => candidate.UnitId != personal[0].UnitId));
+			}
+			return course;
 		}
 
 		private static int FocusPriority(string focus, Curriculum curriculum, Candidate candidate)
@@ -268,20 +266,13 @@ namespace LearnEnglish.Core
 			return result;
 		}
 
-		private static List<Candidate> OnePerGoal(IEnumerable<Candidate> candidates, int maxGoals)
+		private static List<Candidate> SpreadAcrossGoals(IReadOnlyList<Candidate> candidates, int maxSteps)
 		{
-			var result = new List<Candidate>();
 			var selectedGoals = new HashSet<string>(StringComparer.Ordinal);
-			foreach (var candidate in candidates)
-			{
-				if (!selectedGoals.Add(candidate.UnitId))
-					continue;
-
-				result.Add(candidate);
-				if (result.Count == maxGoals)
-					break;
-			}
-			return result;
+			var first = candidates.Where(candidate => selectedGoals.Add(candidate.UnitId)).Take(maxSteps).ToList();
+			var rest = candidates.Where(candidate => !first.Contains(candidate)).Take(maxSteps - first.Count);
+			var selected = new HashSet<Candidate>(first.Concat(rest));
+			return candidates.Where(selected.Contains).ToList();
 		}
 
 		private static List<Candidate> AvailableExercises(Curriculum curriculum)

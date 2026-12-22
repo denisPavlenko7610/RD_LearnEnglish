@@ -93,6 +93,28 @@ def check_content_pack(project_root=ROOT):
     return manifest
 
 
+def validate_visible_answers(cards):
+    for card in cards:
+        shown = card.get('transcript', '')
+        if card.get('options') and shown:
+            assert normalize_text(shown) not in [normalize_text(a) for a in card['answers']], \
+                f'Card shows its own answer: {card["id"]}'
+
+
+def validate_can_do_attainable(units):
+    for unit in units:
+        for index, statement in enumerate(unit.get('canDo') or [], 1):
+            cards = [c for c in unit['exercises'] if c.get('lesson') == index]
+            assert not statement or any(not c.get('pairs') and not c.get('openResponse') for c in cards), \
+                f'Can-do cannot be confirmed by typed recall: {unit["id"]} lesson {index}'
+
+
+def validate_ui_names(root, source):
+    names = [element.attrib['name'] for element in root.iter() if 'name' in element.attrib]
+    assert len(names) == len(set(names)), f'Duplicate UI name: {source}'
+    return names
+
+
 def validate_localization_keys(strings, source_texts, generated_keys=()):
     references = {}
     lookup_pattern = re.compile(
@@ -815,13 +837,14 @@ def validate(curriculum=None):
             assert all(c.get(k, '').strip() for k in ('id', 'prompt', 'context', 'hint', 'explanation'))
             validate_phrasal_order(c)
     validate_answer_alternatives(cards)
+    validate_visible_answers(cards)
+    validate_can_do_attainable(units)
     strings = check_localization()
     assert all('vocabularyPos_' + r['pos'] in strings for r in reference)
     assert not any('[[' in r['meaning'] or ']]' in r['meaning'] for r in reference), 'Wiki markup in vocabulary gloss'
     for path in (ROOT / 'Assets/_Project/Runtime/UI').glob('*.uxml'):
         tree = ET.parse(path)
-        names = [e.attrib['name'] for e in tree.iter() if 'name' in e.attrib]
-        assert len(names) == len(set(names)), f'Duplicate UI name: {path}'
+        names = validate_ui_names(tree, path)
         assert not any('style' in e.attrib for e in tree.iter()), 'Inline styles are forbidden'
         ladder_rows = sum(1 for name in names if re.fullmatch(r'ladderRow\d\d', name))
         if ladder_rows:

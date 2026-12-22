@@ -34,7 +34,8 @@ namespace LearnEnglish.Core
 			DateTime utcNow,
 			bool typedRecall = true,
 			bool review = false,
-			bool updateResumeUnit = true
+			bool updateResumeUnit = true,
+			bool minorTypo = false
 		)
 		{
 			var next = profile.Copy();
@@ -51,7 +52,12 @@ namespace LearnEnglish.Core
 				next.items.Add(item);
 			}
 			item.lastAttempt = next.attempts;
-			if (!correct)
+			if (minorTypo)
+			{
+				if (item.dueTicks == 0)
+					item.dueTicks = utcNow.AddDays(ReviewInterval(0)).Ticks;
+			}
+			else if (!correct)
 			{
 				item.failed = true;
 				item.stage = 0;

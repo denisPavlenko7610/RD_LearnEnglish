@@ -108,6 +108,7 @@ namespace LearnEnglish
 			{
 				version = detached.version, attempts = detached.attempts, lastUnit = detached.lastUnit,
 				items = detached.items, recentReviews = detached.recentReviews,
+				confirmedLessons = detached.confirmedLessons,
 				checkpoint = checkpoint?.Copy()
 			};
 			await LocalProfileDiagnostics.SaveAsync(
@@ -126,6 +127,7 @@ namespace LearnEnglish
 		public string lastUnit;
 		public List<ExerciseProgress> items;
 		public List<bool> recentReviews;
+		public List<string> confirmedLessons;
 		public SessionCheckpoint checkpoint;
 		public SessionCheckpoint CheckpointOrNull
 		{
@@ -138,7 +140,8 @@ namespace LearnEnglish
 
 		public Profile ToProfile() => new()
 		{
-			version = version, attempts = attempts, lastUnit = lastUnit, items = items, recentReviews = recentReviews
+			version = version, attempts = attempts, lastUnit = lastUnit, items = items, recentReviews = recentReviews,
+			confirmedLessons = confirmedLessons ?? new List<string>()
 		};
 
 		public ProfileSaveState ToSaveState() => new()

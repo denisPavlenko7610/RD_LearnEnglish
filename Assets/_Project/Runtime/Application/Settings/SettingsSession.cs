@@ -19,6 +19,7 @@ namespace LearnEnglish
 		public int WeeklyGoalMinutes => _settings.weeklyGoalMinutes;
 		public bool Welcomed => _settings.welcomed;
 		public bool DailyWordReminderEnabled => _settings.dailyWordReminderEnabled;
+		public bool AdsStarted => _settings.ads.AdsStarted;
 		public bool HasPendingSave => _dirty || _saving;
 		public bool IsReadOnly => _repository.WritesBlocked;
 
@@ -136,6 +137,20 @@ namespace LearnEnglish
 		{
 			if (_settings.difficulty.RemoveAll(x => x.theme == theme && x.level == level) > 0)
 				_dirty = true;
+		}
+
+		public bool IsAdDue(DateTime utcNow) => _settings.ads.IsAdDue(utcNow);
+
+		public void RecordFinishedSession()
+		{
+			_settings.ads.RecordFinishedSession();
+			_dirty = true;
+		}
+
+		public void RecordAd(DateTime utcNow)
+		{
+			_settings.ads.RecordAd(utcNow);
+			_dirty = true;
 		}
 
 		public bool MarkWelcomed()

@@ -38,6 +38,7 @@ namespace LearnEnglish
 		private string _fallbackBootRetry;
 
 		private IWordSpeech _wordSpeech;
+		private IInterstitialAds _ads;
 
 		private void Awake()
 		{
@@ -227,6 +228,7 @@ namespace LearnEnglish
 				var view = scene.GetRootGameObjects().SelectMany(x => x.GetComponentsInChildren<EverydayView>(true))
 					.Single();
 				_wordSpeech ??= SystemWordSpeech.Create();
+				_ads ??= PlatformAds.Create();
 				view.Construct(
 					curriculum,
 					pictureVocabularyCatalog,
@@ -256,7 +258,8 @@ namespace LearnEnglish
 							_strings.Get("dailyWordChannelDescription")
 						)
 					),
-					_wordSpeech
+					_wordSpeech,
+					_ads
 				);
 				_document.enabled = false;
 			}
@@ -432,6 +435,7 @@ namespace LearnEnglish
 		private void OnDestroy()
 		{
 			(_wordSpeech as IDisposable)?.Dispose();
+			(_ads as IDisposable)?.Dispose();
 			if (_retry != null)
 				_retry.clicked -= Initialize;
 		}

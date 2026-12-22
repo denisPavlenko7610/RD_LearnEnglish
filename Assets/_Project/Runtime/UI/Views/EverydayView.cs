@@ -23,7 +23,7 @@ namespace LearnEnglish
 		internal const string PhrasalTheme = "topic-phrasal";
 		internal const string ChoiceCorrect = "choice-correct";
 		internal const string ChoiceWrong = "choice-wrong";
-		internal const string FeedbackCueName = "statusCue";
+		internal const string FeedbackCueClass = "answer-feedback-cue";
 		internal const string CorrectFeedbackCue = "✓";
 		internal const string IncorrectFeedbackCue = "×";
 		internal const string ThemeCardPrefix = "theme";
@@ -56,6 +56,8 @@ namespace LearnEnglish
 		internal SkillCatalogIndex SkillCatalog { get; set; }
 		private LessonDefinition[] _skillLessons = Array.Empty<LessonDefinition>();
 		private LocalizationService _strings;
+		private IInterstitialAds _ads;
+		private AdSession _adSession;
 		internal LessonSession Session { get; set; }
 		internal SettingsSession SettingsSession { get; set; }
 		internal DailyWordReminderSession DailyWordReminderSession { get; set; }
@@ -137,7 +139,8 @@ namespace LearnEnglish
 			StoryProgressSession storyProgress = null,
 			WeeklyReviewSession weeklyReview = null,
 			DailyWordReminderSession dailyWordReminder = null,
-			IWordSpeech wordSpeech = null
+			IWordSpeech wordSpeech = null,
+			IInterstitialAds ads = null
 		)
 		{
 			if (Session != null)
@@ -344,7 +347,33 @@ namespace LearnEnglish
 			StoriesPresenter.StoryProgressSession = storyProgress;
 			StoriesPresenter.BindStoryUi();
 			ProgressPresenter.BindProgressUi();
+			BindAds(ads);
 			ShowHome();
+		}
+
+		private void BindAds(IInterstitialAds ads)
+		{
+			_ads = ads;
+			Show("adsSetting", _ads != null);
+			if (_ads == null)
+				return;
+
+			L("adsTitle").text = T("adsTitle");
+			L("adsNote").text = T("adsNote");
+			B("adsPrivacy").text = T("adsPrivacy");
+			B("adsPrivacy").clicked += _ads.ShowPrivacyOptions;
+			_ads.PrivacyOptionsChanged += RenderAdPrivacy;
+			RenderAdPrivacy();
+			_adSession = new AdSession(_ads, SettingsSession, Clock, () => SettingsPresenter.SaveSettings(false));
+			_adSession.Start();
+		}
+
+		private void RenderAdPrivacy() => Show("adsPrivacy", _ads.PrivacyOptionsRequired);
+
+		internal void ShowHomeAfterFinishedSession()
+		{
+			ShowHome();
+			_adSession?.FinishSession();
 		}
 
 		internal VisualElement E(EverydayUi id) => Root.Q(id.ToString());
@@ -1281,7 +1310,8 @@ namespace LearnEnglish
 				.Distinct(StringComparer.Ordinal)
 				.Count();
 
-			L(EverydayUi.todayGoal).text = T("todayGoal", routeUnit.title, routeUnit.goal);
+			var plannedUnit = Curriculum.units.FirstOrDefault(unit => unit.id == plan.resumeUnitId) ?? routeUnit;
+			L(EverydayUi.todayGoal).text = T("todayGoal", plannedUnit.title, plannedUnit.goal);
 			string composition = T(
 				"todayComposition",
 				plan.steps.Length,
@@ -1616,6 +1646,8 @@ namespace LearnEnglish
 		{
 			VocabularyPresenter.StopWordSpeech();
 			RehearsalPresenter.ReleaseRecording();
+			if (_ads != null)
+				_ads.PrivacyOptionsChanged -= RenderAdPrivacy;
 			Root?.UnregisterCallback<PointerDownEvent>(OnPracticePointerDown, TrickleDown.TrickleDown);
 			Root?.UnregisterCallback<KeyDownEvent>(OnPracticeKeyDown, TrickleDown.TrickleDown);
 			Root?.UnregisterCallback<WheelEvent>(OnPracticeWheel, TrickleDown.TrickleDown);

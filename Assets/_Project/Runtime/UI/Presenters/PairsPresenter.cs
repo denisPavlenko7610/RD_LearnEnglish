@@ -141,7 +141,7 @@ namespace LearnEnglish
 
 		private static void SetFeedbackCue(Button button, string text)
 		{
-			var cue = button.Q<Label>(EverydayView.FeedbackCueName);
+			var cue = button.Q<Label>(className: EverydayView.FeedbackCueClass);
 			cue.text = text;
 			cue.EnableInClassList(EverydayView.Hidden, string.IsNullOrEmpty(text));
 		}

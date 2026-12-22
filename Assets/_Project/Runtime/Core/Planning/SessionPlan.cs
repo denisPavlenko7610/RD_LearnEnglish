@@ -16,6 +16,7 @@ namespace LearnEnglish.Core
 		public string exerciseId;
 		public int maxRepairs;
 		public string[] excludedExerciseIds = Array.Empty<string>();
+		public string[] introducedExerciseIds = Array.Empty<string>();
 	}
 
 	[Serializable]
@@ -134,7 +135,7 @@ namespace LearnEnglish.Core
 				throw new ArgumentException($"Session checkpoint plan content version '{plan.contentVersion}' is unsupported.");
 			bool hasPersonalStep = plan.steps.Any(step => step?.source == SessionPlanner.PersonalVocabularySource);
 			if (hasPersonalStep != !string.IsNullOrEmpty(plan.personalVocabularyVersion) ||
-				(hasPersonalStep && plan.personalVocabularyVersion != curriculum.PersonalVocabularyVersion))
+				(hasPersonalStep && plan.personalVocabularyVersion != curriculum.PersonalVocabularyVersionFor(plan.steps)))
 				throw new ArgumentException("Session checkpoint personal vocabulary version is unavailable or changed.");
 			if (contentVersion != plan.contentVersion)
 				throw new ArgumentException($"Session checkpoint content version '{contentVersion}' does not match its plan.");
@@ -244,8 +245,7 @@ namespace LearnEnglish.Core
 					string canDo = unit.canDo != null && exercise.lesson > 0 && exercise.lesson <= unit.canDo.Length
 						? unit.canDo[exercise.lesson - 1]
 						: null;
-					if (!outcome.lessonFinished || exercise.options.Length > 0 || exercise.HasTokens || exercise.HasPairs ||
-						outcome.canDo != canDo)
+					if (outcome.canDo != canDo)
 						throw new ArgumentException("Session checkpoint contains unsupported can-do evidence.");
 				}
 				else if (!string.IsNullOrEmpty(outcome.canDo))

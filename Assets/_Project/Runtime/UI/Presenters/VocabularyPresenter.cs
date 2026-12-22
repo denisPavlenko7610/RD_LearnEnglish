@@ -476,6 +476,7 @@ namespace LearnEnglish
 					return;
 				}
 
+				bool finished = _view.LessonDone && _view.Session.State != LessonSessionState.Empty;
 				if (_view.Session.PlanCompleted && _view.Session.LastCheckpoint != null)
 				{
 					bool checkpointCleared = false;
@@ -506,10 +507,10 @@ namespace LearnEnglish
 					_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary = false;
 					_view.PersonalVocabularyPresenter.OpenPersonalVocabulary();
 				}
+				else if (finished)
+					_view.ShowHomeAfterFinishedSession();
 				else
-				{
 					_view.ShowHome();
-				}
 			}
 			catch (Exception error)
 			{

@@ -501,6 +501,7 @@ namespace LearnEnglish
 			if (_view.Busy || MissionSession == null || MissionSession.State == MissionSessionState.Running)
 				return;
 
+			bool finished = MissionSession.State == MissionSessionState.Completed;
 			bool missionClosed = false;
 			await _view.RunBusyAsync(
 				() => MissionSession.ClearCheckpointAsync(),
@@ -553,6 +554,8 @@ namespace LearnEnglish
 				_view.RenderTodayPreview();
 				_view.StartTopic(SessionPlanner.TodaySource, 2, 5, false);
 			}
+			else if (finished)
+				_view.ShowHomeAfterFinishedSession();
 			else
 				_view.ShowHome();
 		}

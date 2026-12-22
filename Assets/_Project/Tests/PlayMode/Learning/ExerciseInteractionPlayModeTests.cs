@@ -116,8 +116,8 @@ namespace LearnEnglish.PlayTests
 			var wrongChoice = Root.Q<Button>("option" + wrongIndex);
 			Press(wrongChoice.name);
 
-			var correctCue = correctChoice.Q<Label>("statusCue");
-			var wrongCue = wrongChoice.Q<Label>("statusCue");
+			var correctCue = correctChoice.Q<Label>(className: "answer-feedback-cue");
+			var wrongCue = wrongChoice.Q<Label>(className: "answer-feedback-cue");
 			Assert.That(correctCue, Is.Not.Null, "The correct choice must expose a text marker.");
 			Assert.That(wrongCue, Is.Not.Null, "The selected incorrect choice must expose a text marker.");
 			Assert.That(correctCue.text, Is.EqualTo("✓"));

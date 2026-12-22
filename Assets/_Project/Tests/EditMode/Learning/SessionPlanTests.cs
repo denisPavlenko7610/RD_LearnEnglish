@@ -249,9 +249,9 @@ namespace LearnEnglish.Tests
 			Assert.That(plan.resumeUnitId, Is.EqualTo("other.unit"));
 		}
 
-		[TestCase(5, 2, 3)]
-		[TestCase(10, 4, 6)]
-		[TestCase(15, 6, 9)]
+		[TestCase(5, 3, 2)]
+		[TestCase(10, 5, 5)]
+		[TestCase(15, 8, 7)]
 		public void TodayPlannerUsesTheRequestedBudgetAndLimitsNewGoals(int budget, int expectedReviews, int expectedNew)
 		{
 			var reviewUnits = UnitsWithExercises("review", 1, 20);
@@ -267,7 +267,6 @@ namespace LearnEnglish.Tests
 			int newGoalCount = plan.steps.Where(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal))
 				.Select(x => x.unitId).Distinct().Count();
 			Assert.That(newGoalCount, Is.InRange(1, 3));
-			Assert.That((double)expectedReviews / plan.steps.Length, Is.InRange(0.4, 0.5));
 		}
 
 		[Test]
@@ -395,12 +394,11 @@ namespace LearnEnglish.Tests
 			int reviewCount = plan.steps.Count(x => x.exerciseId.StartsWith("review.", StringComparison.Ordinal));
 			int newCount = plan.steps.Count(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal));
 			Assert.That(plan.steps, Has.Length.EqualTo(15));
-			Assert.That(reviewCount, Is.EqualTo(6));
-			Assert.That(newCount, Is.EqualTo(9));
+			Assert.That(reviewCount, Is.EqualTo(9));
+			Assert.That(newCount, Is.EqualTo(6));
 			int newGoalCount = plan.steps.Where(x => x.exerciseId.StartsWith("new.", StringComparison.Ordinal))
 				.Select(x => x.unitId).Distinct().Count();
 			Assert.That(newGoalCount, Is.InRange(1, 3));
-			Assert.That((double)reviewCount / plan.steps.Length, Is.InRange(0.4, 0.5));
 		}
 
 		[TestCase(5, 5)]
@@ -457,11 +455,44 @@ namespace LearnEnglish.Tests
 			var profile = hasReviews ? ProfileWithDueExercises(exercises.Select(x => x.id)) : new Profile();
 			var plan = SessionPlanner.Build(Request(15, 23), CurriculumWith(exercises), profile, Now);
 
-			Assert.That(plan.steps, Has.Length.LessThanOrEqualTo(hasReviews ? 3 : 15));
+			Assert.That(plan.steps, Has.Length.EqualTo(15));
 			Assert.That(plan.steps.Select(x => x.unitId).Distinct().Count(), Is.LessThanOrEqualTo(3));
 		}
 
 		private static readonly DateTime Now = new(2026, 12, 8, 12, 0, 0, DateTimeKind.Utc);
+
+		[TestCase(0)]
+		[TestCase(1)]
+		[TestCase(5)]
+		[TestCase(40)]
+		public void TodayPlanStaysFullForAnyNumberOfDueReviews(int due)
+		{
+			var reviewUnits = UnitsWithExercises("review", 1, due == 0 ? 1 : due);
+			var newUnits = UnitsWithExercises("new", 3, 10);
+			var curriculum = CurriculumWithUnits(reviewUnits.Concat(newUnits).ToArray());
+			var dueIds = due == 0
+				? Array.Empty<string>()
+				: reviewUnits.SelectMany(x => x.exercises).Select(x => x.id).ToArray();
+
+			var plan = SessionPlanner.Build(Request(10, 5), curriculum, ProfileWithDueExercises(dueIds), Now);
+
+			Assert.That(plan.steps, Has.Length.EqualTo(10));
+		}
+
+		[TestCase(5, 5)]
+		[TestCase(10, 8)]
+		public void ReviewOnlyFillsTheCapFromOneTopic(int budget, int cap)
+		{
+			var unit = UnitsWithExercises("review", 1, 20);
+
+			var plan = SessionPlanner.Build(
+				Request(budget, 3, SessionPlanner.ReviewOnlySource),
+				CurriculumWithUnits(unit),
+				ProfileWithDueExercises(unit[0].exercises.Select(x => x.id)),
+				Now);
+
+			Assert.That(plan.steps, Has.Length.EqualTo(cap));
+		}
 
 		private static SessionRequest Request(int budget, int seed, string source = SessionPlanner.TodaySource) => new()
 		{

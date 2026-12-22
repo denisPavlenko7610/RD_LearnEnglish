@@ -13,6 +13,7 @@ namespace LearnEnglish.Core
 		public string lastUnit = "";
 		public List<ExerciseProgress> items = new();
 		public List<bool> recentReviews = new();
+		public List<string> confirmedLessons = new();
 
 		public void Validate(Curriculum curriculum)
 		{
@@ -20,6 +21,9 @@ namespace LearnEnglish.Core
 				attempts < 0 ||
 				items == null ||
 				recentReviews == null ||
+				confirmedLessons == null ||
+				confirmedLessons.Any(string.IsNullOrWhiteSpace) ||
+				confirmedLessons.Distinct().Count() != confirmedLessons.Count ||
 				recentReviews.Count > Math.Min(attempts, LearningPolicy.ReviewWindow - 1) ||
 				lastUnit == null ||
 				(lastUnit.Length > 0 && string.IsNullOrWhiteSpace(lastUnit)))
@@ -57,6 +61,7 @@ namespace LearnEnglish.Core
 			attempts = attempts,
 			lastUnit = lastUnit,
 			recentReviews = new List<bool>(recentReviews),
+			confirmedLessons = new List<string>(confirmedLessons),
 			items = items.Select(x => x.Copy()).ToList()
 		};
 	}

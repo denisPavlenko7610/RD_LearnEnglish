@@ -6,9 +6,10 @@
 | Default language | ru-RU |
 | Type, price | App, free |
 | Category | Education |
-| Ads | None |
+| Ads | Yes: Google AdMob interstitial after a finished session |
+| Advertising ID | Yes: advertising or marketing |
 | App access | All functionality is available without sign-in |
-| Data safety | No data collected or shared |
+| Data safety | Collected and shared by the Google Mobile Ads SDK, encrypted in transit: approximate location, app interactions, diagnostics, device or other IDs |
 | Target audience | 18 and over |
 | Content rating | Reference or education; no violence, sexual content, gambling, user interaction or location sharing |
 | Government, financial, health, news | None |

@@ -124,8 +124,13 @@ namespace LearnEnglish.Tests
 			var staleCheckpoint = session.LastCheckpoint;
 			Assert.That(session.HasPersonalVocabularyCheckpoint, Is.True);
 
+			var unrelated = CreatePersonalEntry("personal-other", "other", "not in the plan");
+			session.UpdatePersonalVocabularyEntries(new[] { entry, unrelated });
+			Assert.That(session.CheckpointUnavailable, Is.False);
+			staleCheckpoint.Validate(_curriculum);
+
 			entry.example = "The meeting starts at nine.";
-			session.UpdatePersonalVocabularyEntries(new[] { entry });
+			session.UpdatePersonalVocabularyEntries(new[] { entry, unrelated });
 
 			Assert.That(session.CheckpointUnavailable, Is.True);
 			Assert.That(session.LastCheckpoint, Is.Null);

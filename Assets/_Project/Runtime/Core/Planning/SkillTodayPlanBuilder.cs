@@ -25,6 +25,15 @@ namespace LearnEnglish.Core
 			if (request.source != SessionPlanner.TodaySource && request.source != SessionPlanner.ReviewOnlySource)
 				throw new ArgumentException("Skill Today plan source must be Today or ReviewOnly.", nameof(request));
 
+			var introducedMapped = IntroducedMappedExerciseIds(catalog, lessons, skillProfile);
+			if (request.source == SessionPlanner.TodaySource && !string.IsNullOrEmpty(request.resumeUnitId))
+			{
+				var introduced = new HashSet<string>(introducedMapped, StringComparer.Ordinal);
+				introduced.UnionWith(legacyProfile?.items?.Select(item => item.id) ?? Enumerable.Empty<string>());
+				request = CopyRequest(request);
+				request.resumeUnitId = CourseRoute.Resolve(curriculum, introduced, request.resumeUnitId);
+			}
+
 			LessonDefinition[] eligibleSkillLessons = request.source == SessionPlanner.TodaySource &&
 				!string.IsNullOrEmpty(request.resumeUnitId)
 				? lessons.Where(lesson => lesson.unitId == request.resumeUnitId).ToArray()
@@ -39,6 +48,7 @@ namespace LearnEnglish.Core
 				.Concat(request.excludedExerciseIds ?? Array.Empty<string>())
 				.Distinct(StringComparer.Ordinal)
 				.ToArray();
+			legacyRequest.introducedExerciseIds = introducedMapped;
 			legacyRequest.maxRepairs = Math.Max(0, request.maxRepairs - skillRepairs);
 			var legacyPlan = SessionPlanner.Build(legacyRequest, curriculum, legacyProfile, utcNow);
 
@@ -94,9 +104,7 @@ namespace LearnEnglish.Core
 				budget = request.budget,
 				seed = request.seed,
 				steps = steps.ToArray(),
-				personalVocabularyVersion = steps.Any(step => step.source == SessionPlanner.PersonalVocabularySource)
-					? curriculum.PersonalVocabularyVersion
-					: string.Empty,
+				personalVocabularyVersion = curriculum.PersonalVocabularyVersionFor(steps),
 				maxRepairs = request.source == SessionPlanner.TodaySource ? request.maxRepairs : 0,
 				plannedUtc = utcNow.ToString("O", CultureInfo.InvariantCulture),
 				contentVersion = steps.Any(step => step.isSkillStep)
@@ -104,6 +112,20 @@ namespace LearnEnglish.Core
 					: SessionPlanner.ContentVersion
 			};
 			return plan;
+		}
+
+		private static string[] IntroducedMappedExerciseIds(
+			SkillCatalogIndex catalog,
+			LessonDefinition[] lessons,
+			SkillProfile skillProfile
+		)
+		{
+			var known = new HashSet<string>(
+				skillProfile?.skills?.Select(progress => progress.skillId) ?? Enumerable.Empty<string>(),
+				StringComparer.Ordinal);
+			return catalog.LegacyMappedExerciseIds
+				.Where(id => known.Contains(catalog.FindSkillForExercise(id)?.id ?? ""))
+				.ToArray();
 		}
 
 		private static SessionRequest CopyRequest(SessionRequest request) => new()

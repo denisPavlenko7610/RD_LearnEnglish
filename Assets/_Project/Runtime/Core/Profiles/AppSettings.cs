@@ -119,6 +119,7 @@ namespace LearnEnglish.Core
 		public bool welcomed;
 		public bool dailyWordReminderEnabled;
 		public List<DifficultyAnswer> difficulty = new();
+		public AdHistory ads = new();
 
 		public void Validate()
 		{
@@ -136,6 +137,8 @@ namespace LearnEnglish.Core
 					) || learningUtc.Kind != DateTimeKind.Utc)))
 				throw new ArgumentException("Invalid study settings.");
 
+			ads?.Validate();
+
 			if (difficulty == null)
 				return;
 
@@ -152,6 +155,7 @@ namespace LearnEnglish.Core
 			copy.difficulty = difficulty == null
 				? new List<DifficultyAnswer>()
 				: difficulty.Select(x => x.Copy()).ToList();
+			copy.ads = ads == null ? new AdHistory() : ads.Copy();
 			return copy;
 		}
 	}

@@ -2,6 +2,76 @@
 
 ## Current verification
 
+### Phase 1 learning flow (LE-219 to LE-228)
+
+Unity `7000.0.0b2` compiled without errors; the full EditMode suite passed **424/424**. Content validation, the rebuilt
+catalogue, `Test-ContentValidator.py` (**46/46**), `Audit-Course.py` and `Audit-PilotGate.py` passed.
+
+| Simulation | Route after the run | Cards seen | Largest / final backlog | Short plans |
+|---|---|---:|---:|---:|
+| 5 minutes, 45 days, all correct | `a0.family` | 93 | 72 / 73 | 0 |
+| 10 minutes, 90 days, all correct | `a1.bus-stop` | 374 | 320 / 325 | 0 |
+| 15 minutes, 90 days, 20% errors | `a1.room-viewing` | 550 | 503 / 511 | 0 |
+
+These numbers use the faster pace the user chose: up to two fifths of a plan stays new even with a large review queue,
+about four new cards a day at 10 minutes. The queue therefore keeps growing with daily use and late reviews are taken in
+priority order. The first setting (at most one fifth) gave 186 cards and a backlog of 36 in the 10-minute run. Neither is
+learner-validated. After the change the full EditMode suite passed **424/424** and PlayMode **79/79**.
+
+Not run: manual live Play, Player build, device checks.
+
+### LE-218 content gate
+
+Before the fix, `Tools/Validate-Content.py` and `Tools/Build-Content.py --check` both failed on the 12 repeated
+`statusCue` names in `Everyday.uxml`. The cues now use the `answer-feedback-cue` class, queried within their owning button;
+the validator still rejects duplicate UXML `name` attributes globally. After the fix, both content commands passed and
+`Tools/Build-Content.py --check` confirmed that `Curriculum.json` is up to date. `Tools/Test-ContentValidator.py` passed
+**44/44**, including an XML negative fixture with an accidental duplicate name. No Unity compilation or PlayMode tests
+were run because the connected Editor status request timed out; no Player build or device check was run.
+
+### Second full audit (LE-218 to LE-266)
+
+Audit only: no product code or content changed.
+
+| Check | Result |
+|---|---|
+| `Tools/Validate-Content.py` | **FAIL**: duplicate UI name `statusCue` in `Everyday.uxml` (LE-218); the daily-word checks pass |
+| `Tools/Build-Content.py --check` | **FAIL**: same assertion |
+| `Tools/Test-ContentValidator.py`, `Tools/Test-PilotGateAudit.py` | **43/43** and **6/6** passed |
+| `Tools/Audit-Course.py`, `Tools/Audit-PilotGate.py` | Passed |
+| Today simulation in the Unity `7000.0.0b2` Editor, 41 daily sessions, in-memory profile | 10 minutes, all correct: route stayed at `a0.hello`, 250 cards seen, 232 due. 15 minutes, 80% correct: same route, 371 seen, 357 due. Both drew A1-B2 cards during the first week |
+
+The simulation did not include personal words or completed missions and recorded no mapped-skill evidence, so it measures
+the unmapped-card path only. Course counts in the tasks come from scripts and need triage. Design findings come from the
+UXML, USS and existing store captures. Not run: EditMode and PlayMode suites, live Play, new captures, Player builds and
+device checks; another session was using the Editor.
+
+### Required local Unity EditMode gate
+
+The current [content-checks workflow](../.github/workflows/content-checks.yml) invokes `Tools/Run-Checks.ps1` without
+`-Unity`, so Unity tests do not run in CI. Until CI runs the Unity Test Framework, require
+`.\Tools\Run-Checks.ps1 -Unity -SkipPlayMode` locally before merging. This executes the repository checks and Unity EditMode
+suite while intentionally omitting PlayMode; `Tools/Run-Checks.ps1` uses the ready Editor or falls back to Unity batch
+mode. A prior recorded run on 22 December 2026 passed **9/9**, including EditMode **405/405**. No Unity suite was run for
+this documentation update because the connected Editor did not answer its status request.
+
+### LE-179 measured theme contrast
+
+Unity `7000.0.0b2` `script recompile` reported `up_to_date`; PlayMode `BodyTextMeetsContrastTargetAcrossAllThemes` passed
+**1/1**. The palette audit applied WCAG relative-luminance calculations to core text roles on four surfaces, semantic and
+accent text on translucent backgrounds, button labels, and text over the maximum output of each illustration tint.
+
+| Theme | Minimum ratio | Lowest tested pairing |
+|---|---:|---|
+| Midnight | 5.03:1 | `--on-accent` on `--accent` |
+| Ocean | 5.24:1 | `--text-3` on `--surface-3` |
+| Forest | 5.23:1 | `--text-3` on `--surface-3` |
+| Ember | 5.24:1 | `--text-3` on `--surface-3` |
+| Daylight | 5.11:1 | `--accent-text` on `--accent-soft` over `--surface-3` |
+
+No tested pairing fell below **4.5:1**. The illustration check uses the CSS tint as a conservative brightest-pixel bound,
+not rendered screenshot sampling. No full test suite, Player build, device verification or screenshot review was run.
+
 ### LE-178 color-independent answer feedback
 
 Unity `7000.0.0b2` recompiled with no errors. Before the fix, `ChoiceFeedbackUsesTextMarkers` and
@@ -2886,3 +2956,11 @@ Side rail navigation, two-step Practice, lesson bottom dock, theme-aware hero, t
 - PlayMode: 54/55; `PersonalVocabularySearchFavoriteEditAndDeleteRequireConfirmation` failed once on a missing save file and passed on an isolated rerun.
 - Editor Play at 1280×720 with an isolated save directory: Today, Practice catalog and topic, lesson before and after answering, Progress, Settings, Daylight theme, and a 960×540 touch preview.
 - Not run: any physical Android device, safe area on a notched screen, software keyboard.
+
+## Advertising integration, 2026-12-22
+
+- EditMode: 414/414, including the five `AdPolicyTests`. PlayMode: 79/79. `Validate-Content.py` passed.
+- Play Console: Ads, Advertising ID, Data safety and the store listing (AI label on the icon and feature graphic) are
+  saved and not sent for review. AdMob: app, capped interstitial unit, content rating and GDPR message are configured.
+- Not run: Android build, Gradle dependency resolution, merged manifest check, any ad or consent form on a device. The
+  Editor and PC builds create no ad service.

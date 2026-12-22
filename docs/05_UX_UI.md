@@ -90,7 +90,7 @@ On a touch device the panel uses a 960×540 reference resolution and at least 56
 
 ## Visual system
 
-Keep five themes. Use one neutral background, cards and one accent per theme; pair semantic colors with an icon or text. Choice feedback uses `✓` for the correct option and `×` for a selected incorrect option; matching uses `✓` for a found pair and a brief `×` for a mismatch. These cues remain distinct without color. Do not cover the screen in bright red when an answer is wrong. Typography hierarchy: headings 24–30, body text 16–20 and English dialogue 20–26 logical px; verify actual DPI scaling and `PanelSettings`. Provide adequate touch targets and contrast, and ensure English apostrophes and Cyrillic are legible. Optional animations may last 120–220 ms but must not delay input. Explain why disabled buttons are unavailable instead of simply hiding them.
+Keep five themes. Use one neutral background, cards and one accent per theme; pair semantic colors with an icon or text. Enabled body text and control labels must meet a measured contrast ratio of at least 4.5:1 in every theme. Choice feedback uses `✓` for the correct option and `×` for a selected incorrect option; matching uses `✓` for a found pair and a brief `×` for a mismatch. These cues remain distinct without color. Do not cover the screen in bright red when an answer is wrong. Typography hierarchy: headings 24–30, body text 16–20 and English dialogue 20–26 logical px; verify actual DPI scaling and `PanelSettings`. Provide adequate touch targets and contrast, and ensure English apostrophes and Cyrillic are legible. Optional animations may last 120–220 ms but must not delay input. Explain why disabled buttons are unavailable instead of simply hiding them.
 
 ## Interaction rules
 

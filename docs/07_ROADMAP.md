@@ -21,6 +21,25 @@ scope decisions. [Validation](VALIDATION.md) records executed checks and current
 - Editorial review is optional. Participant trials and physical-device checks are outside the current work queue.
   [Validation](VALIDATION.md) records which checks have actually run.
 
+## Delivery plan
+
+Phases follow risk: first what makes learning wrong, then daily use, then breadth. Phase 1 is implemented except the rest of LE-227;
+[Tasks](TASKS.md) holds the details and acceptance of each item.
+
+| Phase | Goal | Tasks | Exit condition |
+|---|---|---|---|
+| 1. Reliable learning flow | Today moves through the course at the right level with a bearable review load | LE-218 to LE-228 | Content gate is green; the 90-day simulation meets the documented route, level and backlog rules |
+| 2. Daily use | The first minute, a lesson and its end are clear on PC and touch | LE-180, LE-229 to LE-244 | Every screen is captured at 1280x720, 960x540 and 600x720 with no clipped controls; focused PlayMode tests pass |
+| 3. Visual design | One coherent, readable look | LE-245 to LE-249 | Tokens documented and used; contrast stays at 4.5:1 or higher in all themes |
+| 4. Honest exercises | Cards test recall and explain mistakes | LE-186, LE-188 to LE-198, LE-201, LE-204 to LE-206, LE-254, LE-258 to LE-261 | Validator rules cover each fixed defect class |
+| 5. Course breadth | Balanced A1-B2 reading, writing and topics | LE-199, LE-200, LE-202, LE-203, LE-255 to LE-257, LE-262, LE-263 | The outcome matrix is updated from evidence; listening and speaking remain gaps |
+| 6. Structure and speed | Safe changes and measured performance | LE-181, LE-183 to LE-185, LE-208 to LE-215, LE-250 to LE-253 | Behavior tests are unchanged; before and after measurements are recorded |
+| 7. Release | A truthful store release | LE-207, LE-216, LE-264 to LE-266 | Store, privacy and in-app statements match the released build |
+
+Phase 1 comes first. Phases 2 and 4 can then run in parallel, because they touch different files. Phase 3 follows the
+layout changes of phase 2, new content in phase 5 follows the rules set in phase 4, and LE-184 and LE-185 are best done
+between phases rather than during them. LE-264 blocks any release that contains ads.
+
 ## Technical acceptance
 
 Compile on the target Unity version, run the affected content and Unity tests, and verify the applicable Player build

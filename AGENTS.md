@@ -16,7 +16,9 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - Use practical, neutral adult topics: daily life, work, technology, travel and hobbies. Exclude sexual content, LGBT
   relationship/identity themes, political campaigning and religious persuasion from authored lessons. Never use
   disparaging descriptions of people.
-- No lives, energy, ads, purchases, compulsory streaks, punishment for absence, mascots or collectible economies. Hints
+- Ads follow the "Advertising" section of `docs/02_GDD.md`: one capped interstitial after a finished session, nothing
+  else.
+- No lives, energy, purchases, compulsory streaks, punishment for absence, mascots or collectible economies. Hints
   are unlimited and voluntary; assisted answers are never independent mastery.
 - CEFR labels describe intended content difficulty, never certify proficiency. Do not call a sample corpus a complete B2
   or C1 course. Listening and speaking require separate content and validation.

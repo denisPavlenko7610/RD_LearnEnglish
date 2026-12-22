@@ -2,6 +2,7 @@ import copy
 import importlib.util
 import json
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from runpy import run_path
 
@@ -91,6 +92,24 @@ class ContentValidatorFixtureTests(unittest.TestCase):
     def test_invalid_json_reports_fixture_source(self):
         with self.assertRaisesRegex(ValueError, 'invalid-fixture.json'):
             VALIDATOR.parse_json('{', 'invalid-fixture.json')
+
+    def test_ui_rejects_duplicate_name(self):
+        fixture = ET.fromstring('<UXML><Button name="duplicate"/><Label name="duplicate"/></UXML>')
+
+        with self.assertRaisesRegex(AssertionError, 'Duplicate UI name: duplicate-fixture.uxml'):
+            VALIDATOR.validate_ui_names(fixture, 'duplicate-fixture.uxml')
+
+    def test_choice_card_cannot_show_its_own_answer(self):
+        card = {'id': 'sample.01', 'transcript': 'Tea, please.', 'options': ['Tea, please.'], 'answers': ['Tea, please']}
+
+        with self.assertRaisesRegex(AssertionError, 'Card shows its own answer'):
+            VALIDATOR.validate_visible_answers([card])
+
+    def test_can_do_requires_a_typed_card(self):
+        unit = {'id': 'sample', 'canDo': ['x'], 'exercises': [{'lesson': 1, 'pairs': [{}]}]}
+
+        with self.assertRaisesRegex(AssertionError, 'cannot be confirmed'):
+            VALIDATOR.validate_can_do_attainable([unit])
 
     def test_content_pack_rejects_invalid_locale(self):
         manifest = copy.deepcopy(self.manifest)

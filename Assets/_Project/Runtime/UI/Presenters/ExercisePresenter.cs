@@ -97,7 +97,7 @@ namespace LearnEnglish
 				_view.Show(id, index < _view.Options.Length);
 				_view.B(id).EnableInClassList(EverydayView.ChoiceCorrect, false);
 				_view.B(id).EnableInClassList(EverydayView.ChoiceWrong, false);
-				var cue = _view.B(id).Q<Label>(EverydayView.FeedbackCueName);
+				var cue = _view.B(id).Q<Label>(className: EverydayView.FeedbackCueClass);
 				cue.text = string.Empty;
 				cue.EnableInClassList(EverydayView.Hidden, true);
 				if (index < _view.Options.Length)
@@ -371,7 +371,7 @@ namespace LearnEnglish
 				var choice = _view.B(id);
 				choice.EnableInClassList(EverydayView.ChoiceCorrect, correct);
 				choice.EnableInClassList(EverydayView.ChoiceWrong, selectedIncorrect);
-				var cue = choice.Q<Label>(EverydayView.FeedbackCueName);
+				var cue = choice.Q<Label>(className: EverydayView.FeedbackCueClass);
 				cue.text = correct
 					? EverydayView.CorrectFeedbackCue
 					: selectedIncorrect ? EverydayView.IncorrectFeedbackCue : string.Empty;

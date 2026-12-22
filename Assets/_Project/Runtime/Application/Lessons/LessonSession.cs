@@ -143,9 +143,11 @@ namespace LearnEnglish
 
 		public void UpdatePersonalVocabularyEntries(PersonalEntry[] entries)
 		{
-			string previousVersion = _curriculum.PersonalVocabularyVersion;
+			var checkpointSteps = _checkpoints.LastCheckpoint?.plan?.steps ?? Array.Empty<SessionStep>();
+			string previousVersion = _curriculum.PersonalVocabularyVersionFor(checkpointSteps);
 			_curriculum.SetPersonalVocabularyEntries(entries);
-			if (previousVersion == _curriculum.PersonalVocabularyVersion || !HasPersonalVocabularyCheckpoint)
+			if (!HasPersonalVocabularyCheckpoint ||
+				previousVersion == _curriculum.PersonalVocabularyVersionFor(checkpointSteps))
 				return;
 
 			_checkpoints.MarkUnavailable();
@@ -368,7 +370,7 @@ namespace LearnEnglish
 				throw new ArgumentException("Session plan steps are required.", nameof(plan));
 			bool hasPersonalStep = plan.steps.Any(step => step?.source == SessionPlanner.PersonalVocabularySource);
 			if (hasPersonalStep != !string.IsNullOrEmpty(plan.personalVocabularyVersion) ||
-				(hasPersonalStep && plan.personalVocabularyVersion != _curriculum.PersonalVocabularyVersion))
+				(hasPersonalStep && plan.personalVocabularyVersion != _curriculum.PersonalVocabularyVersionFor(plan.steps)))
 				throw new ArgumentException("Session plan personal vocabulary version is unavailable or changed.", nameof(plan));
 			plan.mission?.Validate();
 			if (plan.mission != null && plan.EstimatedSeconds > plan.budget * 60)
@@ -549,8 +551,9 @@ namespace LearnEnglish
 				bool completesAuthoredLesson = !CurrentIsPersonalVocabulary && CompletesLesson();
 				LessonFinished = !_isVocabularyPractice &&
 					(completesAuthoredLesson || (_isManualPractice && _manualIndex == _manualExercises.Length - 1));
-				CanDoConfirmed = !_isVocabularyPractice && !CurrentIsPersonalVocabulary &&
-					completesAuthoredLesson && Correct && !Assisted && typedRecall;
+				string lessonKey = !_isVocabularyPractice && !CurrentIsPersonalVocabulary && Correct && !Assisted &&
+					typedRecall ? ConfirmableLessonKey() : null;
+				CanDoConfirmed = lessonKey != null;
 				_pending = LearningPolicy.Record(
 					Profile,
 					CurrentExerciseUnit.id,
@@ -560,8 +563,11 @@ namespace LearnEnglish
 					utcNow,
 					typedRecall,
 					_currentIsReview,
-					_isMainPractice && !_currentIsReview && (_plan == null || CurrentExerciseUnit == Unit)
+					_isMainPractice && !_currentIsReview && (_plan == null || CurrentExerciseUnit == Unit),
+					evaluation.Outcome == AnswerOutcome.MinorTypo
 				);
+				if (lessonKey != null)
+					_pending.confirmedLessons.Add(lessonKey);
 				_pending.Validate(_curriculum);
 			}
 			if (_isMainPractice)
@@ -1197,6 +1203,18 @@ namespace LearnEnglish
 			CurrentExerciseUnit.exercises
 				.Where(x => x.lesson == Current.lesson && x.id != Current.id)
 				.All(x => Profile.items.Any(p => p.id == x.id));
+
+		private string ConfirmableLessonKey()
+		{
+			if (Current.lesson <= 0)
+				return null;
+
+			string key = CurrentExerciseUnit.id + "/" + Current.lesson;
+			bool allAttempted = CurrentExerciseUnit.exercises
+				.Where(x => x.lesson == Current.lesson && x.id != Current.id)
+				.All(x => Profile.items.Any(p => p.id == x.id));
+			return allAttempted && !Profile.confirmedLessons.Contains(key) ? key : null;
+		}
 
 		private void SetReviewContext(ExerciseProgress evidence)
 		{
