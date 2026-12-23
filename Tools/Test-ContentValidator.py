@@ -314,6 +314,20 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Empty or ambiguous response'):
             VALIDATOR.validate_mission_content(missions, copy.deepcopy(self.skills))
 
+    def test_choice_cues_punctuation_and_format_runs_are_rejected(self):
+        word = {'id': 'word', 'vocabularyTerm': 'leak', 'options': ['leak', 'fuse', 'drain'],
+                'context': 'There is a ___. (Протечка.)', 'prompt': 'Выберите подходящий вариант'}
+        VALIDATOR.validate_choice_cues([word])
+        VALIDATOR.validate_doubled_punctuation([word])
+        with self.assertRaisesRegex(AssertionError, 'gives the answer away'):
+            VALIDATOR.validate_choice_cues([{**word, 'context': 'There is a ___. (Протечка. Начните с l.)'}])
+        with self.assertRaisesRegex(AssertionError, 'Doubled punctuation'):
+            VALIDATOR.validate_doubled_punctuation([{**word, 'context': 'Is it a ___? (Это протечка?.)'}])
+        unit = {'level': 'B1', 'exercises': [word] * 3}
+        VALIDATOR.validate_format_variety([unit])
+        with self.assertRaisesRegex(AssertionError, 'one prompt in a row'):
+            VALIDATOR.validate_format_variety([{**unit, 'exercises': [word] * 4}])
+
     def test_mission_rejects_cycle(self):
         missions = copy.deepcopy(self.missions)
         mission = missions['entries'][0]['mission']

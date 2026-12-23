@@ -19,26 +19,29 @@ namespace LearnEnglish.PlayTests
 	public sealed class SettingsThemePlayModeTests : BootFlowTestBase
 	{
 		private static readonly string[] PaletteSurfaceNames = { "--bg", "--surface", "--surface-2", "--surface-3" };
-		private static readonly string[] ThemeNames = { "midnight", "ocean", "forest", "ember", "daylight" };
+		private static readonly string[] ThemeNames =
+		{
+			"sunrise", "meadow", "sky", "lavender", "daylight", "dusk", "midnight", "ocean", "forest", "ember"
+		};
 
 		[UnityTest]
-		public IEnumerator DarkThemeIsDefaultSwitchesLiveAndSurvivesRestart()
+		public IEnumerator WarmThemeIsDefaultSwitchesLiveAndSurvivesRestart()
 		{
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
 
 			var app = Root.Q("appRoot");
-			Assert.That(app.ClassListContains("theme-midnight"), Is.True);
+			Assert.That(app.ClassListContains("theme-sunrise"), Is.True);
 			Press("settingsButton");
 			Assert.That(Shown("settingsScreen"), Is.True);
 			Assert.That(Shown("homeScreen"), Is.False);
-			Assert.That(Root.Q<Button>("themeMidnight").ClassListContains("selected"), Is.True);
+			Assert.That(Root.Q<Button>("themeSunrise").ClassListContains("selected"), Is.True);
 			Press("themeDaylight");
 			Assert.That(app.ClassListContains("theme-daylight"), Is.True);
-			Assert.That(app.ClassListContains("theme-midnight"), Is.False);
+			Assert.That(app.ClassListContains("theme-sunrise"), Is.False);
 			Assert.That(Root.Q<Button>("themeDaylight").ClassListContains("selected"), Is.True);
-			Assert.That(Root.Q<Button>("themeMidnight").ClassListContains("selected"), Is.False);
+			Assert.That(Root.Q<Button>("themeSunrise").ClassListContains("selected"), Is.False);
 			yield return WaitFor(() => !string.IsNullOrEmpty(Root.Q<Label>("settingsStatus").text));
 
 			string path = Path.Combine(_directory, "settings-v1.json");

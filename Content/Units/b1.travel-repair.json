@@ -109,7 +109,7 @@
     {
       "id": "b1.travel-repair.alternative-route",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there an ___ to the airport? (Есть ли другой маршрут до аэропорта?. Начните с a.)",
+      "context": "Is there an ___ to the airport? (Есть ли другой маршрут до аэропорта? Начните с a.)",
       "answers": [
         "alternative route"
       ],
@@ -130,12 +130,17 @@
     },
     {
       "id": "b1.travel-repair.roadworks",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There are ___ on the main road. (На главной дороге идут дорожные работы. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There are ___ on the main road. (На главной дороге идут дорожные работы.)",
       "answers": [
         "roadworks"
       ],
-      "options": [],
+      "options": [
+        "roadworks",
+        "hold-up",
+        "voucher",
+        "rebook"
+      ],
       "hint": "Начало ответа: road…",
       "explanation": "Roadworks — дорожные работы. There are roadworks on the main road.",
       "vocabularyTerm": "roadworks",
@@ -147,7 +152,7 @@
         "explanation": "Roadworks — дорожные работы. The bus is late because of roadworks."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.roadworks"
     },
     {
@@ -174,12 +179,17 @@
     },
     {
       "id": "b1.travel-repair.rebook",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ my ticket for tomorrow? (Можно перебронировать билет на завтра?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ my ticket for tomorrow? (Можно перебронировать билет на завтра?)",
       "answers": [
         "rebook"
       ],
-      "options": [],
+      "options": [
+        "rebook",
+        "hold-up",
+        "voucher",
+        "queue"
+      ],
       "hint": "Начало ответа: reb…",
       "explanation": "Rebook — перебронировать. Can I rebook my ticket for tomorrow?",
       "vocabularyTerm": "rebook",
@@ -191,13 +201,13 @@
         "explanation": "Rebook — перебронировать. You can rebook online for free."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rebook"
     },
     {
       "id": "b1.travel-repair.compensation",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I claim ___ for the delay? (Могу я потребовать компенсацию за задержку?. Начните с c.)",
+      "context": "Can I claim ___ for the delay? (Могу я потребовать компенсацию за задержку? Начните с c.)",
       "answers": [
         "compensation"
       ],
@@ -258,13 +268,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.travel-repair.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вам важно доехать сегодня. Что спросить у сотрудника?",
+      "answers": [
+        "Is there another way to get there tonight?"
+      ],
+      "options": [
+        "Is there another way to get there tonight?",
+        "Why do your trains always break down?",
+        "Can I buy a ticket for the 18:40?"
+      ],
+      "hint": "Вопрос должен помочь доехать.",
+      "explanation": "Another way tonight сразу ведёт к решению. Жалоба не поможет, а рейс 18:40 отменён.",
+      "dialogue": "Announcement: The 18:40 to Leeds has been cancelled.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.travel-repair.voucher",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They gave us a meal ___. (Нам дали талон на питание. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They gave us a meal ___. (Нам дали талон на питание.)",
       "answers": [
         "voucher"
       ],
-      "options": [],
+      "options": [
+        "voucher",
+        "rebook",
+        "hold-up",
+        "destination"
+      ],
       "hint": "Начало ответа: vouc…",
       "explanation": "Voucher — ваучер, талон. They gave us a meal voucher.",
       "vocabularyTerm": "voucher",
@@ -276,7 +309,7 @@
         "explanation": "Voucher — ваучер, талон. You can use the voucher at any café in the station."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.voucher"
     },
     {
@@ -303,12 +336,17 @@
     },
     {
       "id": "b1.travel-repair.stranded",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We were ___ at the airport for six hours. (Мы застряли в аэропорту на шесть часов. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We were ___ at the airport for six hours. (Мы застряли в аэропорту на шесть часов.)",
       "answers": [
         "stranded"
       ],
-      "options": [],
+      "options": [
+        "stranded",
+        "rebook",
+        "hold-up",
+        "voucher"
+      ],
       "hint": "Начало ответа: stra…",
       "explanation": "Stranded — застрявший (без возможности уехать). We were stranded at the airport for six hours.",
       "vocabularyTerm": "stranded",
@@ -320,7 +358,7 @@
         "explanation": "Stranded — застрявший (без возможности уехать). Hundreds of passengers are stranded at the station."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stranded"
     },
     {
@@ -337,7 +375,7 @@
       "vocabularyMeaning": "автобус-шаттл",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Where does the ___ leave from? (Откуда отправляется шаттл?. Начните с s.)",
+        "context": "Where does the ___ leave from? (Откуда отправляется шаттл? Начните с s.)",
         "hint": "Начало ответа: shuttle…",
         "explanation": "Shuttle bus — автобус-шаттл. Where does the shuttle bus leave from?"
       },
@@ -347,24 +385,29 @@
     },
     {
       "id": "b1.travel-repair.transfer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The hotel offers a free airport ___. (Отель предлагает бесплатный трансфер из аэропорта. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The hotel offers a free airport ___. (Отель предлагает бесплатный трансфер из аэропорта.)",
       "answers": [
         "transfer"
       ],
-      "options": [],
+      "options": [
+        "transfer",
+        "arrival",
+        "compensation",
+        "luggage"
+      ],
       "hint": "Начало ответа: tran…",
       "explanation": "Transfer — трансфер; переезд. The hotel offers a free airport transfer.",
       "vocabularyTerm": "transfer",
       "vocabularyMeaning": "трансфер; переезд",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "How long is the ___ to the city? (Сколько длится переезд до города?. Начните с t.)",
+        "context": "How long is the ___ to the city? (Сколько длится переезд до города? Начните с t.)",
         "hint": "Начало ответа: tran…",
         "explanation": "Transfer — трансфер; переезд. How long is the transfer to the city?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.transfer"
     },
     {
@@ -398,12 +441,17 @@
     },
     {
       "id": "b1.travel-repair.information-desk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Ask at the ___ about the next train. (Спросите о следующем поезде в справочной. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Ask at the ___ about the next train. (Спросите о следующем поезде в справочной.)",
       "answers": [
         "information desk"
       ],
-      "options": [],
+      "options": [
+        "information desk",
+        "departure time",
+        "ticket office",
+        "alternative route"
+      ],
       "hint": "Начало ответа: information…",
       "explanation": "Information desk — справочная, стойка информации. Ask at the information desk about the next train.",
       "vocabularyTerm": "information desk",
@@ -415,13 +463,13 @@
         "explanation": "Information desk — справочная, стойка информации. The information desk is next to the ticket office."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.information-desk"
     },
     {
       "id": "b1.travel-repair.make-it",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Will we ___ to the concert on time? (Успеем ли мы на концерт вовремя?. Начните с m.)",
+      "context": "Will we ___ to the concert on time? (Успеем ли мы на концерт вовремя? Начните с m.)",
       "answers": [
         "make it"
       ],
@@ -442,12 +490,17 @@
     },
     {
       "id": "b1.travel-repair.travel-insurance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Does your ___ cover delays? (Ваша страховка покрывает задержки?. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Does your ___ cover delays? (Ваша страховка покрывает задержки?)",
       "answers": [
         "travel insurance"
       ],
-      "options": [],
+      "options": [
+        "travel insurance",
+        "information desk",
+        "take a detour",
+        "alternative route"
+      ],
       "hint": "Начало ответа: travel…",
       "explanation": "Travel insurance — туристическая страховка. Does your travel insurance cover delays?",
       "vocabularyTerm": "travel insurance",
@@ -459,7 +512,7 @@
         "explanation": "Travel insurance — туристическая страховка. Always buy travel insurance before a long trip."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.travel-insurance"
     },
     {
@@ -515,12 +568,17 @@
     },
     {
       "id": "b1.travel-repair.departure-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Check the ___. (Проверьте время отправления. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Check the ___. (Проверьте время отправления.)",
       "answers": [
         "departure time"
       ],
-      "options": [],
+      "options": [
+        "departure time",
+        "check-in desk",
+        "ticket office",
+        "make it"
+      ],
       "hint": "Начало ответа: departure…",
       "explanation": "Departure time — время отправления. Check the departure time.",
       "vocabularyTerm": "departure time",
@@ -532,7 +590,7 @@
         "explanation": "Departure time — время отправления. The departure time has changed."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.departure-time"
     },
     {
@@ -559,12 +617,17 @@
     },
     {
       "id": "b1.travel-repair.luggage",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ is lost. (Мой багаж потерян. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is lost. (Мой багаж потерян.)",
       "answers": [
         "luggage"
       ],
-      "options": [],
+      "options": [
+        "luggage",
+        "reservation",
+        "queue",
+        "connection"
+      ],
       "hint": "Начало ответа: lugg…",
       "explanation": "Luggage — багаж. My luggage is lost.",
       "vocabularyTerm": "luggage",
@@ -576,13 +639,13 @@
         "explanation": "Luggage — багаж. Do not leave your luggage."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.luggage.2"
     },
     {
       "id": "b1.travel-repair.platform",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Which ___ is it? (Какая платформа?. Начните с p.)",
+      "context": "Which ___ is it? (Какая платформа? Начните с p.)",
       "answers": [
         "platform"
       ],
@@ -603,12 +666,17 @@
     },
     {
       "id": "b1.travel-repair.boarding",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ starts at ten. (Посадка начинается в десять. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ starts at ten. (Посадка начинается в десять.)",
       "answers": [
         "boarding"
       ],
-      "options": [],
+      "options": [
+        "boarding",
+        "hold-up",
+        "rebook",
+        "voucher"
+      ],
       "hint": "Начало ответа: boar…",
       "explanation": "Boarding — посадка. boarding starts at ten.",
       "vocabularyTerm": "boarding",
@@ -620,7 +688,7 @@
         "explanation": "Boarding — посадка. Wait for boarding."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.boarding"
     },
     {
@@ -646,9 +714,40 @@
       "senseId": "words.connection.2"
     },
     {
+      "id": "b1.travel-repair.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «дорожные работы»?",
+      "answers": [
+        "roadworks"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: roadworks — дорожные работы; diversion — объезд; rebook — перебронировать; compensation — компенсация.",
+      "pairs": [
+        {
+          "left": "roadworks",
+          "right": "дорожные работы"
+        },
+        {
+          "left": "diversion",
+          "right": "объезд"
+        },
+        {
+          "left": "rebook",
+          "right": "перебронировать"
+        },
+        {
+          "left": "compensation",
+          "right": "компенсация"
+        }
+      ],
+      "lesson": 5,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.travel-repair.ticket-office",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Where is the ___? (Где касса?. Начните с t.)",
+      "context": "Where is the ___? (Где касса? Начните с t.)",
       "answers": [
         "ticket office"
       ],
@@ -669,12 +768,17 @@
     },
     {
       "id": "b1.travel-repair.timetable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Look at the ___. (Посмотрите расписание. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Look at the ___. (Посмотрите расписание.)",
       "answers": [
         "timetable"
       ],
-      "options": [],
+      "options": [
+        "timetable",
+        "diversion",
+        "strike",
+        "transfer"
+      ],
       "hint": "Начало ответа: time…",
       "explanation": "Timetable — расписание. Look at the timetable.",
       "vocabularyTerm": "timetable",
@@ -686,7 +790,7 @@
         "explanation": "Timetable — расписание. The timetable is online."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.timetable.2"
     },
     {
@@ -713,12 +817,17 @@
     },
     {
       "id": "b1.travel-repair.check-in-desk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Go to the ___. (Идите на регистрацию. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Go to the ___. (Идите на регистрацию.)",
       "answers": [
         "check-in desk"
       ],
-      "options": [],
+      "options": [
+        "check-in desk",
+        "departure time",
+        "make it",
+        "travel insurance"
+      ],
       "hint": "Начало ответа: check-in…",
       "explanation": "Check-in desk — стойка регистрации. Go to the check-in desk.",
       "vocabularyTerm": "check-in desk",
@@ -730,7 +839,7 @@
         "explanation": "Check-in desk — стойка регистрации. The check-in desk is open."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.check-in-desk"
     },
     {
@@ -757,24 +866,28 @@
     },
     {
       "id": "b1.travel-repair.get-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ at the next stop. (Выходите на следующей остановке. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ at the next stop. (Выходите на следующей остановке.)",
       "answers": [
         "get off"
       ],
-      "options": [],
+      "options": [
+        "get off",
+        "set off",
+        "head back"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get off — выйти (из транспорта). get off at the next stop.",
       "vocabularyTerm": "get off",
       "vocabularyMeaning": "выйти (из транспорта)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Where do I ___? (Где мне выходить?. Начните с g.)",
+        "context": "Where do I ___? (Где мне выходить? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get off — выйти (из транспорта). Where do I get off?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.get-off.2"
     },
     {
@@ -791,7 +904,7 @@
       "vocabularyMeaning": "отправиться в путь",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "What time did you ___? (Во сколько вы выехали?. Начните с s.)",
+        "context": "What time did you ___? (Во сколько вы выехали? Начните с s.)",
         "hint": "Начало ответа: set…",
         "explanation": "Set off — отправиться в путь. What time did you set off?"
       },
@@ -813,7 +926,7 @@
       "vocabularyMeaning": "зарегистрироваться онлайн",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Ты прошёл регистрацию онлайн?. Начните с c.)",
+        "context": "Did you ___? (Ты прошёл регистрацию онлайн? Начните с c.)",
         "hint": "Начало ответа: check…",
         "explanation": "Check in online — зарегистрироваться онлайн. Did you check in online?"
       },
@@ -823,24 +936,29 @@
     },
     {
       "id": "b1.travel-repair.hold-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Sorry about the ___. (Извините за задержку. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Sorry about the ___. (Извините за задержку.)",
       "answers": [
         "hold-up"
       ],
-      "options": [],
+      "options": [
+        "hold-up",
+        "rebook",
+        "voucher",
+        "announcement"
+      ],
       "hint": "Начало ответа: hold…",
       "explanation": "Hold-up — задержка. Sorry about the hold-up.",
       "vocabularyTerm": "hold-up",
       "vocabularyMeaning": "задержка",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What caused the ___? (Из-за чего задержка?. Начните с h.)",
+        "context": "What caused the ___? (Из-за чего задержка? Начните с h.)",
         "hint": "Начало ответа: hold…",
         "explanation": "Hold-up — задержка. What caused the hold-up?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.hold-up"
     },
     {
@@ -867,12 +985,17 @@
     },
     {
       "id": "b1.travel-repair.assistance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do you need ___? (Вам нужна помощь?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do you need ___? (Вам нужна помощь?)",
       "answers": [
         "assistance"
       ],
-      "options": [],
+      "options": [
+        "assistance",
+        "compensation",
+        "strike",
+        "arrival"
+      ],
       "hint": "Начало ответа: assi…",
       "explanation": "Assistance — помощь. Do you need assistance?",
       "vocabularyTerm": "assistance",
@@ -884,7 +1007,7 @@
         "explanation": "Assistance — помощь. Ask staff for assistance."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.assistance"
     },
     {
@@ -911,12 +1034,17 @@
     },
     {
       "id": "b1.travel-repair.destination",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is your ___? (Куда вы направляетесь?. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___? (Куда вы направляетесь?)",
       "answers": [
         "destination"
       ],
-      "options": [],
+      "options": [
+        "destination",
+        "announcement",
+        "reservation",
+        "timetable"
+      ],
       "hint": "Начало ответа: dest…",
       "explanation": "Destination — место назначения. What is your destination?",
       "vocabularyTerm": "destination",
@@ -928,7 +1056,7 @@
         "explanation": "Destination — место назначения. We reached our destination."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.destination"
     },
     {

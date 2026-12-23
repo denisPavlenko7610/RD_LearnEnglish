@@ -64,6 +64,7 @@ namespace LearnEnglish
 		referenceText,
 		feedback,
 		feedbackTitle,
+		givenAnswer,
 		expectedAnswer,
 		selfReportButton,
 		selfReportStatus,

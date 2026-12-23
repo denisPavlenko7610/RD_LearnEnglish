@@ -129,24 +129,29 @@
     },
     {
       "id": "b1.daily-standup.blocker",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My only ___ is the missing password. (Единственное, что мне мешает, — нет пароля. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My only ___ is the missing password. (Единственное, что мне мешает, — нет пароля.)",
       "answers": [
         "blocker"
       ],
-      "options": [],
+      "options": [
+        "blocker",
+        "dependency",
+        "stand-up",
+        "deploy"
+      ],
       "hint": "Начало ответа: bloc…",
       "explanation": "Blocker — препятствие, блокер. My only blocker is the missing password.",
       "vocabularyTerm": "blocker",
       "vocabularyMeaning": "препятствие, блокер",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is there a ___ we can remove? (Есть препятствие, которое мы можем убрать?. Начните с b.)",
+        "context": "Is there a ___ we can remove? (Есть препятствие, которое мы можем убрать? Начните с b.)",
         "hint": "Начало ответа: bloc…",
         "explanation": "Blocker — препятствие, блокер. Is there a blocker we can remove?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.blocker"
     },
     {
@@ -163,7 +168,7 @@
       "vocabularyMeaning": "по плану, в графике",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are we still ___? (Мы всё ещё укладываемся в план?. Начните с o.)",
+        "context": "Are we still ___? (Мы всё ещё укладываемся в план? Начните с o.)",
         "hint": "Начало ответа: on tr…",
         "explanation": "On track — по плану, в графике. Are we still on track?"
       },
@@ -173,12 +178,17 @@
     },
     {
       "id": "b1.daily-standup.wrap-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ the report this morning. (Я закончу отчёт сегодня утром. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ the report this morning. (Я закончу отчёт сегодня утром.)",
       "answers": [
         "wrap up"
       ],
-      "options": [],
+      "options": [
+        "wrap up",
+        "slow down",
+        "carry over",
+        "roll out"
+      ],
       "hint": "Начало ответа: wrap…",
       "explanation": "Wrap up — завершить. I will wrap up the report this morning.",
       "vocabularyTerm": "wrap up",
@@ -190,7 +200,7 @@
         "explanation": "Wrap up — завершить. Let us wrap up the meeting in five minutes."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.wrap-up"
     },
     {
@@ -217,12 +227,17 @@
     },
     {
       "id": "b1.daily-standup.hand-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ the task to Nina. (Я передам задачу Нине. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ the task to Nina. (Я передам задачу Нине.)",
       "answers": [
         "hand over"
       ],
-      "options": [],
+      "options": [
+        "hand over",
+        "roll out",
+        "slow down",
+        "wrap up"
+      ],
       "hint": "Начало ответа: hand…",
       "explanation": "Hand over — передать (работу, дела). I will hand over the task to Nina.",
       "vocabularyTerm": "hand over",
@@ -234,7 +249,7 @@
         "explanation": "Hand over — передать (работу, дела). Please hand over the keys before you leave."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hand-over"
     },
     {
@@ -278,13 +293,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.daily-standup.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «препятствие, блокер»?",
+      "answers": [
+        "blocker"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: blocker — препятствие, блокер; on track — по плану, в графике; wrap up — завершить; hand over — передать (работу, дела).",
+      "pairs": [
+        {
+          "left": "blocker",
+          "right": "препятствие, блокер"
+        },
+        {
+          "left": "on track",
+          "right": "по плану, в графике"
+        },
+        {
+          "left": "wrap up",
+          "right": "завершить"
+        },
+        {
+          "left": "hand over",
+          "right": "передать (работу, дела)"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.daily-standup.merge",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have to ___ the two documents. (Мне нужно объединить два документа. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have to ___ the two documents. (Мне нужно объединить два документа.)",
       "answers": [
         "merge"
       ],
-      "options": [],
+      "options": [
+        "merge",
+        "estimate",
+        "ship",
+        "handle"
+      ],
       "hint": "Начало ответа: mer…",
       "explanation": "Merge — объединить. I have to merge the two documents.",
       "vocabularyTerm": "merge",
@@ -296,7 +347,7 @@
         "explanation": "Merge — объединить. We will merge the changes tomorrow."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.merge"
     },
     {
@@ -323,12 +374,17 @@
     },
     {
       "id": "b1.daily-standup.stand-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We have a ___ every morning at nine. (У нас планёрка каждое утро в девять. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have a ___ every morning at nine. (У нас планёрка каждое утро в девять.)",
       "answers": [
         "stand-up"
       ],
-      "options": [],
+      "options": [
+        "stand-up",
+        "blocker",
+        "deploy",
+        "dependency"
+      ],
       "hint": "Начало ответа: stan…",
       "explanation": "Stand-up — короткая планёрка. We have a stand-up every morning at nine.",
       "vocabularyTerm": "stand-up",
@@ -340,7 +396,7 @@
         "explanation": "Stand-up — короткая планёрка. The stand-up should take ten minutes."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stand-up"
     },
     {
@@ -367,12 +423,17 @@
     },
     {
       "id": "b1.daily-standup.pair-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ to finish the testing? (Можем объединиться в пару, чтобы закончить тестирование?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ to finish the testing? (Можем объединиться в пару, чтобы закончить тестирование?)",
       "answers": [
         "pair up"
       ],
-      "options": [],
+      "options": [
+        "pair up",
+        "slow down",
+        "roll out",
+        "carry over"
+      ],
       "hint": "Начало ответа: pair…",
       "explanation": "Pair up — объединиться в пару. Can we pair up to finish the testing?",
       "vocabularyTerm": "pair up",
@@ -384,7 +445,7 @@
         "explanation": "Pair up — объединиться в пару. New staff pair up with a mentor."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pair-up"
     },
     {
@@ -418,12 +479,17 @@
     },
     {
       "id": "b1.daily-standup.to-do-list",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Three items are left on my ___. (В моём списке дел осталось три пункта. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Three items are left on my ___. (В моём списке дел осталось три пункта.)",
       "answers": [
         "to-do list"
       ],
-      "options": [],
+      "options": [
+        "to-do list",
+        "yesterday's work",
+        "on track",
+        "progress update"
+      ],
       "hint": "Начало ответа: to-do…",
       "explanation": "To-do list — список дел. Three items are left on my to-do list.",
       "vocabularyTerm": "to-do list",
@@ -435,7 +501,7 @@
         "explanation": "To-do list — список дел. I write a to-do list every morning."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.to-do-list"
     },
     {
@@ -452,7 +518,7 @@
       "vocabularyMeaning": "отнимающий много времени",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is this task ___? (Эта задача долгая?. Начните с t.)",
+        "context": "Is this task ___? (Эта задача долгая? Начните с t.)",
         "hint": "Начало ответа: time…",
         "explanation": "Time-consuming — отнимающий много времени. Is this task time-consuming?"
       },
@@ -462,12 +528,17 @@
     },
     {
       "id": "b1.daily-standup.roll-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ the update on Monday. (Мы выпустим обновление в понедельник. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ the update on Monday. (Мы выпустим обновление в понедельник.)",
       "answers": [
         "roll out"
       ],
-      "options": [],
+      "options": [
+        "roll out",
+        "pick up",
+        "tick off",
+        "help with"
+      ],
       "hint": "Начало ответа: roll…",
       "explanation": "Roll out — выпустить, развернуть. We will roll out the update on Monday.",
       "vocabularyTerm": "roll out",
@@ -479,7 +550,7 @@
         "explanation": "Roll out — выпустить, развернуть. They plan to roll out the new app in stages."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.roll-out"
     },
     {
@@ -537,12 +608,17 @@
     },
     {
       "id": "b1.daily-standup.yesterdays-work",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will report on ___. (Расскажу о вчерашней работе. Начните с y.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will report on ___. (Расскажу о вчерашней работе.)",
       "answers": [
         "yesterday's work"
       ],
-      "options": [],
+      "options": [
+        "yesterday's work",
+        "on track",
+        "ahead of plan",
+        "nearly done"
+      ],
       "hint": "Начало ответа: yesterday's…",
       "explanation": "Yesterday's work — вчерашняя работа. I will report on yesterday's work.",
       "vocabularyTerm": "yesterday's work",
@@ -554,7 +630,7 @@
         "explanation": "Yesterday's work — вчерашняя работа. yesterday's work is done."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.yesterdays-work"
     },
     {
@@ -571,7 +647,7 @@
       "vocabularyMeaning": "текущая задача",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is your ___? (Какая у вас задача?. Начните с c.)",
+        "context": "What is your ___? (Какая у вас задача? Начните с c.)",
         "hint": "Начало ответа: current…",
         "explanation": "Current task — текущая задача. What is your current task?"
       },
@@ -581,12 +657,17 @@
     },
     {
       "id": "b1.daily-standup.progress-update",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will give a ___. (Дам сводку о прогрессе. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will give a ___. (Дам сводку о прогрессе.)",
       "answers": [
         "progress update"
       ],
-      "options": [],
+      "options": [
+        "progress update",
+        "yesterday's work",
+        "ticket queue",
+        "to-do list"
+      ],
       "hint": "Начало ответа: progress…",
       "explanation": "Progress update — сводка о прогрессе. I will give a progress update.",
       "vocabularyTerm": "progress update",
@@ -598,7 +679,7 @@
         "explanation": "Progress update — сводка о прогрессе. The progress update takes one minute."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.progress-update"
     },
     {
@@ -625,12 +706,17 @@
     },
     {
       "id": "b1.daily-standup.review-comments",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am fixing the ___. (Исправляю замечания. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am fixing the ___. (Исправляю замечания.)",
       "answers": [
         "review comments"
       ],
-      "options": [],
+      "options": [
+        "review comments",
+        "give grounds",
+        "job duties",
+        "in stages"
+      ],
       "hint": "Начало ответа: review…",
       "explanation": "Review comments — замечания рецензента. I am fixing the review comments.",
       "vocabularyTerm": "review comments",
@@ -642,7 +728,7 @@
         "explanation": "Review comments — замечания рецензента. There are two review comments left."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.review-comments"
     },
     {
@@ -691,12 +777,17 @@
     },
     {
       "id": "b1.daily-standup.unblock",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can someone ___ me? (Кто-нибудь поможет разблокироваться?. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can someone ___ me? (Кто-нибудь поможет разблокироваться?)",
       "answers": [
         "unblock"
       ],
-      "options": [],
+      "options": [
+        "unblock",
+        "stand-up",
+        "deploy",
+        "dependency"
+      ],
       "hint": "Начало ответа: unbl…",
       "explanation": "Unblock — снять препятствие. Can someone unblock me?",
       "vocabularyTerm": "unblock",
@@ -708,7 +799,7 @@
         "explanation": "Unblock — снять препятствие. The new key will unblock us."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unblock"
     },
     {
@@ -735,12 +826,17 @@
     },
     {
       "id": "b1.daily-standup.test-run",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ passed. (Пробный прогон прошёл. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ passed. (Пробный прогон прошёл.)",
       "answers": [
         "test run"
       ],
-      "options": [],
+      "options": [
+        "test run",
+        "ticket queue",
+        "ahead of plan",
+        "morning check"
+      ],
       "hint": "Начало ответа: test…",
       "explanation": "Test run — пробный прогон. The test run passed.",
       "vocabularyTerm": "test run",
@@ -752,7 +848,7 @@
         "explanation": "Test run — пробный прогон. We need one more test run."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.test-run"
     },
     {
@@ -779,24 +875,29 @@
     },
     {
       "id": "b1.daily-standup.ship",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ the update today. (Выпускаем обновление сегодня. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ the update today. (Выпускаем обновление сегодня.)",
       "answers": [
         "ship"
       ],
-      "options": [],
+      "options": [
+        "ship",
+        "bug",
+        "sprint",
+        "estimate"
+      ],
       "hint": "Начало ответа: sh…",
       "explanation": "Ship — выпустить (продукт). We ship the update today.",
       "vocabularyTerm": "ship",
       "vocabularyMeaning": "выпустить (продукт)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "When will we ___? (Когда выпускаем?. Начните с s.)",
+        "context": "When will we ___? (Когда выпускаем? Начните с s.)",
         "hint": "Начало ответа: sh…",
         "explanation": "Ship — выпустить (продукт). When will we ship?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.ship"
     },
     {
@@ -824,7 +925,7 @@
     {
       "id": "b1.daily-standup.estimate",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the time? (Оцените время?. Начните с e.)",
+      "context": "Can you ___ the time? (Оцените время? Начните с e.)",
       "answers": [
         "estimate"
       ],
@@ -845,12 +946,17 @@
     },
     {
       "id": "b1.daily-standup.ahead-of-plan",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We are ___. (Мы опережаем план. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are ___. (Мы опережаем план.)",
       "answers": [
         "ahead of plan"
       ],
-      "options": [],
+      "options": [
+        "ahead of plan",
+        "yesterday's work",
+        "current task",
+        "to-do list"
+      ],
       "hint": "Начало ответа: ahead…",
       "explanation": "Ahead of plan — с опережением плана. We are ahead of plan.",
       "vocabularyTerm": "ahead of plan",
@@ -862,7 +968,7 @@
         "explanation": "Ahead of plan — с опережением плана. The team is ahead of plan."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.ahead-of-plan"
     },
     {
@@ -889,12 +995,17 @@
     },
     {
       "id": "b1.daily-standup.help-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ the tests? (Помочь с тестами?. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ the tests? (Помочь с тестами?)",
       "answers": [
         "help with"
       ],
-      "options": [],
+      "options": [
+        "help with",
+        "pair up",
+        "carry over",
+        "pick up"
+      ],
       "hint": "Начало ответа: help…",
       "explanation": "Help with — помочь с. Can I help with the tests?",
       "vocabularyTerm": "help with",
@@ -906,7 +1017,7 @@
         "explanation": "Help with — помочь с. Ask me to help with it."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.help-with"
     },
     {
@@ -933,12 +1044,17 @@
     },
     {
       "id": "b1.daily-standup.hold-up-in-testing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There was a ___. (Была задержка на тестах. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There was a ___. (Была задержка на тестах.)",
       "answers": [
         "hold-up in testing"
       ],
-      "options": [],
+      "options": [
+        "hold-up in testing",
+        "chair a meeting",
+        "check understanding",
+        "next meeting"
+      ],
       "hint": "Начало ответа: hold-up…",
       "explanation": "Hold-up in testing — задержка на тестировании. There was a hold-up in testing.",
       "vocabularyTerm": "hold-up in testing",
@@ -950,7 +1066,7 @@
         "explanation": "Hold-up in testing — задержка на тестировании. The hold-up in testing is resolved."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.hold-up-in-testing"
     },
     {

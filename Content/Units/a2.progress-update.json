@@ -42,28 +42,6 @@
       "stage": "recognise"
     },
     {
-      "id": "a2.progress-update.draft",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have written the first ___. (Я написал первый черновик. Начните с d.)",
-      "answers": [
-        "draft"
-      ],
-      "options": [],
-      "hint": "Начало ответа: dr…",
-      "explanation": "Draft — черновик.",
-      "vocabularyTerm": "draft",
-      "vocabularyMeaning": "черновик",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "Please read the ___ and tell me. (Пожалуйста, прочитайте черновик и скажите мне. Начните с d.)",
-        "hint": "Начало ответа: dr…",
-        "explanation": "Draft — черновик."
-      },
-      "lesson": 1,
-      "stage": "recall",
-      "senseId": "words.draft"
-    },
-    {
       "id": "a2.progress-update.progress",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "How is the ___? (Как продвигается работа? Начните с p.)",
@@ -86,13 +64,45 @@
       "senseId": "words.progress"
     },
     {
+      "id": "a2.progress-update.draft",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have written the first ___. (Я написал первый черновик.)",
+      "answers": [
+        "draft"
+      ],
+      "options": [
+        "draft",
+        "progress",
+        "feedback",
+        "task"
+      ],
+      "hint": "Начало ответа: dr…",
+      "explanation": "Draft — черновик.",
+      "vocabularyTerm": "draft",
+      "vocabularyMeaning": "черновик",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Please read the ___ and tell me. (Пожалуйста, прочитайте черновик и скажите мне. Начните с d.)",
+        "hint": "Начало ответа: dr…",
+        "explanation": "Draft — черновик."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.draft"
+    },
+    {
       "id": "a2.progress-update.task",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This ___ is easy. (Эта задача лёгкая. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This ___ is easy. (Эта задача лёгкая.)",
       "answers": [
         "task"
       ],
-      "options": [],
+      "options": [
+        "task",
+        "progress",
+        "review",
+        "draft"
+      ],
       "hint": "Начало ответа: ta…",
       "explanation": "Task — задача, рабочее задание.",
       "vocabularyTerm": "task",
@@ -104,7 +114,7 @@
         "explanation": "Task — задача, рабочее задание."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.task"
     },
     {
@@ -131,12 +141,17 @@
     },
     {
       "id": "a2.progress-update.review",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ my draft? (Можете проверить мой черновик? Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ my draft? (Можете проверить мой черновик?)",
       "answers": [
         "review"
       ],
-      "options": [],
+      "options": [
+        "review",
+        "test",
+        "progress",
+        "task"
+      ],
       "hint": "Начало ответа: rev…",
       "explanation": "Review — просматривать, проверять.",
       "vocabularyTerm": "review",
@@ -148,7 +163,7 @@
         "explanation": "Review — просматривать, проверять."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.review"
     },
     {
@@ -175,12 +190,17 @@
     },
     {
       "id": "a2.progress-update.approve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The manager must ___ the plan. (Руководитель должен утвердить план. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The manager must ___ the plan. (Руководитель должен утвердить план.)",
       "answers": [
         "approve"
       ],
-      "options": [],
+      "options": [
+        "approve",
+        "complete",
+        "test",
+        "progress"
+      ],
       "hint": "Начало ответа: app…",
       "explanation": "Approve — одобрять, утверждать.",
       "vocabularyTerm": "approve",
@@ -192,7 +212,7 @@
         "explanation": "Approve — одобрять, утверждать."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.approve"
     },
     {
@@ -219,12 +239,17 @@
     },
     {
       "id": "a2.progress-update.behind-schedule",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We are ___ because of the delay. (Мы отстаём от графика из-за задержки. Два слова. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are ___ because of the delay. (Мы отстаём от графика из-за задержки.)",
       "answers": [
         "behind schedule"
       ],
-      "options": [],
+      "options": [
+        "behind schedule",
+        "half done",
+        "make progress",
+        "ready for review"
+      ],
       "hint": "Начало ответа: behind…",
       "explanation": "Behind schedule — с отставанием от графика.",
       "vocabularyTerm": "behind schedule",
@@ -236,7 +261,7 @@
         "explanation": "Behind schedule — с отставанием от графика."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.behind-schedule"
     },
     {
@@ -263,12 +288,17 @@
     },
     {
       "id": "a2.progress-update.next-step",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___? (Какой следующий шаг? Два слова. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___? (Какой следующий шаг?)",
       "answers": [
         "next step"
       ],
-      "options": [],
+      "options": [
+        "next step",
+        "behind schedule",
+        "ready for review",
+        "send for approval"
+      ],
       "hint": "Начало ответа: next…",
       "explanation": "Next step — следующий шаг.",
       "vocabularyTerm": "next step",
@@ -280,7 +310,7 @@
         "explanation": "Next step — следующий шаг."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.next-step"
     },
     {
@@ -362,6 +392,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.progress-update.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «с отставанием от графика»?",
+      "answers": [
+        "behind schedule"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: behind schedule — с отставанием от графика; half done — сделано наполовину; next step — следующий шаг; test — тестировать, тест.",
+      "pairs": [
+        {
+          "left": "behind schedule",
+          "right": "с отставанием от графика"
+        },
+        {
+          "left": "half done",
+          "right": "сделано наполовину"
+        },
+        {
+          "left": "next step",
+          "right": "следующий шаг"
+        },
+        {
+          "left": "test",
+          "right": "тестировать, тест"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.progress-update.06",
@@ -536,6 +597,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.progress-update.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Готово всё, кроме графиков. Что ответить честно?",
+      "answers": [
+        "Almost. I still need to add the charts."
+      ],
+      "options": [
+        "Almost. I still need to add the charts.",
+        "Yes, it was ready yesterday.",
+        "No, I haven’t started it yet."
+      ],
+      "hint": "Назовите, что осталось.",
+      "explanation": "Almost и still need to показывают, сколько сделано и что впереди. Два других ответа не соответствуют фактам.",
+      "dialogue": "Manager: Is the report ready?",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.progress-update.17",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Checklist\nWrite draft — done\nSend for review — done\nFix comments — not yet\nSubmit — not yet\n\nHow many tasks are done? Write the number in digits.",
@@ -657,12 +736,17 @@
     },
     {
       "id": "a2.progress-update.checklist",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Tick each item on the ___ when it is done. (контрольный список)",
       "answers": [
         "checklist"
       ],
-      "options": [],
+      "options": [
+        "checklist",
+        "workload",
+        "voicemail",
+        "task"
+      ],
       "hint": "Начало ответа: chec…",
       "explanation": "Checklist — контрольный список. Tick each item on the checklist when it is done.",
       "vocabularyTerm": "checklist",
@@ -674,7 +758,7 @@
         "explanation": "Checklist — контрольный список. Use the checklist to make sure everything is ready."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.checklist"
     },
     {
@@ -701,12 +785,17 @@
     },
     {
       "id": "a2.progress-update.remaining",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We have two ___ tasks. (оставшийся)",
       "answers": [
         "remaining"
       ],
-      "options": [],
+      "options": [
+        "remaining",
+        "pending",
+        "complete",
+        "optional"
+      ],
       "hint": "Начало ответа: rema…",
       "explanation": "Remaining — оставшийся. We have two remaining tasks.",
       "vocabularyTerm": "remaining",
@@ -718,7 +807,7 @@
         "explanation": "Remaining — оставшийся. Please check the remaining pages before Friday."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.remaining"
     },
     {
@@ -745,12 +834,17 @@
     },
     {
       "id": "a2.progress-update.finished",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Is the report ___ yet? (законченный, готовый)",
       "answers": [
         "finished"
       ],
-      "options": [],
+      "options": [
+        "finished",
+        "required",
+        "workload",
+        "checklist"
+      ],
       "hint": "Начало ответа: fini…",
       "explanation": "Finished — законченный, готовый. Is the report finished yet?",
       "vocabularyTerm": "finished",
@@ -762,7 +856,7 @@
         "explanation": "Finished — законченный, готовый. Send me the finished version, please."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.finished"
     },
     {
@@ -789,12 +883,17 @@
     },
     {
       "id": "a2.progress-update.progress-report",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I sent a short ___ to my manager. (отчёт о ходе работы)",
       "answers": [
         "progress report"
       ],
-      "options": [],
+      "options": [
+        "progress report",
+        "due date",
+        "status update",
+        "contact number"
+      ],
       "hint": "Начало ответа: progres…",
       "explanation": "Progress report — отчёт о ходе работы. I sent a short progress report to my manager.",
       "vocabularyTerm": "progress report",
@@ -806,7 +905,7 @@
         "explanation": "Progress report — отчёт о ходе работы. The progress report says the first stage is complete."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.progress-report"
     },
     {
@@ -833,12 +932,17 @@
     },
     {
       "id": "a2.progress-update.ahead-of-schedule",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We completed the checks two days ___. (с опережением графика)",
       "answers": [
         "ahead of schedule"
       ],
-      "options": [],
+      "options": [
+        "ahead of schedule",
+        "ready for review",
+        "make progress",
+        "send for approval"
+      ],
       "hint": "Начало ответа: ahead of…",
       "explanation": "Ahead of schedule — с опережением графика. We completed the checks two days ahead of schedule.",
       "vocabularyTerm": "ahead of schedule",
@@ -850,7 +954,7 @@
         "explanation": "Ahead of schedule — с опережением графика. If we keep this speed, we will finish ahead of schedule."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.ahead-of-schedule"
     },
     {
@@ -877,12 +981,17 @@
     },
     {
       "id": "a2.progress-update.send-for-approval",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I marked the draft “___” for my colleague. (отправить на утверждение, пометка о шаге)",
       "answers": [
         "send for approval"
       ],
-      "options": [],
+      "options": [
+        "send for approval",
+        "ready for review",
+        "behind schedule",
+        "half done"
+      ],
       "hint": "Начало ответа: send for…",
       "explanation": "Send for approval — отправить на утверждение, пометка о шаге. I marked the draft “send for approval” for my colleague.",
       "vocabularyTerm": "send for approval",
@@ -894,7 +1003,7 @@
         "explanation": "Send for approval — отправить на утверждение, пометка о шаге. The last step on the checklist says “send for approval”."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.send-for-approval"
     },
     {

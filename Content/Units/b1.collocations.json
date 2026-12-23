@@ -106,25 +106,48 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.collocations.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Сэм хочет решить сейчас. Что он скажет?",
+      "answers": [
+        "Let’s make a decision before lunch."
+      ],
+      "options": [
+        "Let’s make a decision before lunch.",
+        "Let’s do a decision before lunch.",
+        "Let’s make a suggestion to wait."
+      ],
+      "hint": "С decision сочетается make.",
+      "explanation": "Make a decision — устойчивое сочетание. Do a decision так не говорят, а третья реплика предлагает ждать.",
+      "dialogue": "Ben: Should we take the flat or wait? The owner wants an answer today.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.collocations.make-a-suggestion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ about the schedule? (Можно внести предложение по расписанию?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ about the schedule? (Можно внести предложение по расписанию?)",
       "answers": [
         "make a suggestion"
       ],
-      "options": [],
+      "options": [
+        "make a suggestion",
+        "save time",
+        "lose interest",
+        "draw attention to"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make a suggestion — внести предложение. Can I make a suggestion about the schedule?",
       "vocabularyTerm": "make a suggestion",
       "vocabularyMeaning": "внести предложение",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Would anyone like to ___? (Кто-нибудь хочет что-то предложить?. Начните с m.)",
+        "context": "Would anyone like to ___? (Кто-нибудь хочет что-то предложить? Начните с m.)",
         "hint": "Начало ответа: make…",
         "explanation": "Make a suggestion — внести предложение. Would anyone like to make a suggestion?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-a-suggestion"
     },
     {
@@ -151,12 +174,17 @@
     },
     {
       "id": "b1.collocations.meet-expectations",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did the new system ___? (Новая система оправдала ожидания?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Did the new system ___? (Новая система оправдала ожидания?)",
       "answers": [
         "meet expectations"
       ],
-      "options": [],
+      "options": [
+        "meet expectations",
+        "break the news",
+        "give grounds",
+        "order supplies"
+      ],
       "hint": "Начало ответа: meet…",
       "explanation": "Meet expectations — оправдать ожидания. Did the new system meet expectations?",
       "vocabularyTerm": "meet expectations",
@@ -168,7 +196,7 @@
         "explanation": "Meet expectations — оправдать ожидания. The results did not meet expectations."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.meet-expectations"
     },
     {
@@ -195,12 +223,17 @@
     },
     {
       "id": "b1.collocations.do-your-best",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Just ___; nobody expects perfection. (Просто сделай всё, что можешь; никто не ждёт идеала. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Just ___; nobody expects perfection. (Просто сделай всё, что можешь; никто не ждёт идеала.)",
       "answers": [
         "do your best"
       ],
-      "options": [],
+      "options": [
+        "do your best",
+        "take action",
+        "lose interest",
+        "break a record"
+      ],
       "hint": "Начало ответа: do yo…",
       "explanation": "Do your best — сделать всё возможное. Just do your best; nobody expects perfection.",
       "vocabularyTerm": "do your best",
@@ -212,7 +245,7 @@
         "explanation": "Do your best — сделать всё возможное. Please do your best to finish the task today."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.do-your-best"
     },
     {
@@ -255,13 +288,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.collocations.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «приложить усилия»?",
+      "answers": [
+        "make an effort"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: make an effort — приложить усилия; meet expectations — оправдать ожидания; do research — проводить исследование, изучать вопрос; do your best — сделать всё возможное.",
+      "pairs": [
+        {
+          "left": "make an effort",
+          "right": "приложить усилия"
+        },
+        {
+          "left": "meet expectations",
+          "right": "оправдать ожидания"
+        },
+        {
+          "left": "do research",
+          "right": "проводить исследование, изучать вопрос"
+        },
+        {
+          "left": "do your best",
+          "right": "сделать всё возможное"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.collocations.set-a-goal",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ for the next three months. (Давайте поставим цель на ближайшие три месяца. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ for the next three months. (Давайте поставим цель на ближайшие три месяца.)",
       "answers": [
         "set a goal"
       ],
-      "options": [],
+      "options": [
+        "set a goal",
+        "make an excuse for",
+        "make a mistake at work",
+        "solve a problem"
+      ],
       "hint": "Начало ответа: set…",
       "explanation": "Set a goal — поставить цель. Let us set a goal for the next three months.",
       "vocabularyTerm": "set a goal",
@@ -273,13 +342,13 @@
         "explanation": "Set a goal — поставить цель. It helps to set a goal that you can measure."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.set-a-goal"
     },
     {
       "id": "b1.collocations.give-feedback",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ on my presentation? (Можете дать отзыв о моей презентации?. Начните с g.)",
+      "context": "Could you ___ on my presentation? (Можете дать отзыв о моей презентации? Начните с g.)",
       "answers": [
         "give feedback"
       ],
@@ -300,24 +369,29 @@
     },
     {
       "id": "b1.collocations.raise-a-question",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I would like to ___ about the budget. (Я хотел бы поднять вопрос о бюджете. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like to ___ about the budget. (Я хотел бы поднять вопрос о бюджете.)",
       "answers": [
         "raise a question"
       ],
-      "options": [],
+      "options": [
+        "raise a question",
+        "have a discussion",
+        "pay a compliment",
+        "make an excuse for"
+      ],
       "hint": "Начало ответа: raise…",
       "explanation": "Raise a question — поднять вопрос. I would like to raise a question about the budget.",
       "vocabularyTerm": "raise a question",
       "vocabularyMeaning": "поднять вопрос",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did anyone ___ during the call? (Кто-нибудь поднимал вопросы во время звонка?. Начните с r.)",
+        "context": "Did anyone ___ during the call? (Кто-нибудь поднимал вопросы во время звонка? Начните с r.)",
         "hint": "Начало ответа: raise…",
         "explanation": "Raise a question — поднять вопрос. Did anyone raise a question during the call?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.raise-a-question"
     },
     {
@@ -344,12 +418,17 @@
     },
     {
       "id": "b1.collocations.draw-attention-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I want to ___ one small error. (Я хочу обратить внимание на одну небольшую ошибку. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want to ___ one small error. (Я хочу обратить внимание на одну небольшую ошибку.)",
       "answers": [
         "draw attention to"
       ],
-      "options": [],
+      "options": [
+        "draw attention to",
+        "make a phone call home",
+        "make an excuse for",
+        "do damage"
+      ],
       "hint": "Начало ответа: draw…",
       "explanation": "Draw attention to — обратить внимание на. I want to draw attention to one small error.",
       "vocabularyTerm": "draw attention to",
@@ -361,7 +440,7 @@
         "explanation": "Draw attention to — обратить внимание на. The report should draw attention to the main risks."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.draw-attention-to"
     },
     {
@@ -394,12 +473,17 @@
     },
     {
       "id": "b1.collocations.keep-a-record",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ of all expenses. (Пожалуйста, ведите учёт всех расходов. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ of all expenses. (Пожалуйста, ведите учёт всех расходов.)",
       "answers": [
         "keep a record"
       ],
-      "options": [],
+      "options": [
+        "keep a record",
+        "take part actively",
+        "have a go",
+        "make an effort"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep a record — вести учёт, записи. Please keep a record of all expenses.",
       "vocabularyTerm": "keep a record",
@@ -411,7 +495,7 @@
         "explanation": "Keep a record — вести учёт, записи. We keep a record of every support request."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-a-record"
     },
     {
@@ -438,12 +522,17 @@
     },
     {
       "id": "b1.collocations.run-a-meeting",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who will ___ on Monday? (Кто будет вести встречу в понедельник?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Who will ___ on Monday? (Кто будет вести встречу в понедельник?)",
       "answers": [
         "run a meeting"
       ],
-      "options": [],
+      "options": [
+        "run a meeting",
+        "catch the meaning",
+        "in writing",
+        "check understanding"
+      ],
       "hint": "Начало ответа: run…",
       "explanation": "Run a meeting — вести встречу. Who will run a meeting on Monday?",
       "vocabularyTerm": "run a meeting",
@@ -455,7 +544,7 @@
         "explanation": "Run a meeting — вести встречу. She knows how to run a meeting efficiently."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.run-a-meeting"
     },
     {
@@ -513,12 +602,17 @@
     },
     {
       "id": "b1.collocations.make-a-mistake-at-work",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is easy to ___. (Легко ошибиться на работе. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is easy to ___. (Легко ошибиться на работе.)",
       "answers": [
         "make a mistake at work"
       ],
-      "options": [],
+      "options": [
+        "make a mistake at work",
+        "have a go",
+        "take a chance",
+        "draw attention to"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make a mistake at work — ошибиться на работе. It is easy to make a mistake at work.",
       "vocabularyTerm": "make a mistake at work",
@@ -530,7 +624,7 @@
         "explanation": "Make a mistake at work — ошибиться на работе. I did not want to make a mistake at work."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-a-mistake-at-work"
     },
     {
@@ -557,24 +651,29 @@
     },
     {
       "id": "b1.collocations.make-a-phone-call-home",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I need to ___. (Мне нужно позвонить домой. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need to ___. (Мне нужно позвонить домой.)",
       "answers": [
         "make a phone call home"
       ],
-      "options": [],
+      "options": [
+        "make a phone call home",
+        "do your best",
+        "do research",
+        "give advice"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make a phone call home — позвонить домой. I need to make a phone call home.",
       "vocabularyTerm": "make a phone call home",
       "vocabularyMeaning": "позвонить домой",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can I ___ from here? (Можно отсюда позвонить домой?. Начните с m.)",
+        "context": "Can I ___ from here? (Можно отсюда позвонить домой? Начните с m.)",
         "hint": "Начало ответа: make…",
         "explanation": "Make a phone call home — позвонить домой. Can I make a phone call home from here?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-a-phone-call-home"
     },
     {
@@ -601,12 +700,17 @@
     },
     {
       "id": "b1.collocations.do-a-favour",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ for me? (Сделай мне одолжение, пожалуйста. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ for me? (Сделай мне одолжение, пожалуйста.)",
       "answers": [
         "do a favour"
       ],
-      "options": [],
+      "options": [
+        "do a favour",
+        "do business",
+        "gain confidence",
+        "do research"
+      ],
       "hint": "Начало ответа: do a…",
       "explanation": "Do a favour — сделать одолжение. Could you do a favour for me?",
       "vocabularyTerm": "do a favour",
@@ -618,7 +722,7 @@
         "explanation": "Do a favour — сделать одолжение. I will gladly do a favour for you."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.do-a-favour"
     },
     {
@@ -667,12 +771,17 @@
     },
     {
       "id": "b1.collocations.take-part-actively",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ in the talk. (Активно участвуйте в разговоре. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ in the talk. (Активно участвуйте в разговоре.)",
       "answers": [
         "take part actively"
       ],
-      "options": [],
+      "options": [
+        "take part actively",
+        "make a mistake at work",
+        "do research",
+        "make a suggestion"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take part actively — активно участвовать. Please take part actively in the talk.",
       "vocabularyTerm": "take part actively",
@@ -684,7 +793,7 @@
         "explanation": "Take part actively — активно участвовать. Students take part actively in class."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-part-actively"
     },
     {
@@ -711,12 +820,17 @@
     },
     {
       "id": "b1.collocations.have-a-go",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___? (Можно попробовать?. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___? (Можно попробовать?)",
       "answers": [
         "have a go"
       ],
-      "options": [],
+      "options": [
+        "have a go",
+        "do a favour",
+        "take a chance",
+        "draw attention to"
+      ],
       "hint": "Начало ответа: have…",
       "explanation": "Have a go — попробовать. Can I have a go?",
       "vocabularyTerm": "have a go",
@@ -728,7 +842,7 @@
         "explanation": "Have a go — попробовать. You should have a go at cooking."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.have-a-go"
     },
     {
@@ -745,7 +859,7 @@
       "vocabularyMeaning": "уловить смысл",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you ___ here? (Уловили смысл?. Начните с c.)",
+        "context": "Can you ___ here? (Уловили смысл? Начните с c.)",
         "hint": "Начало ответа: catch…",
         "explanation": "Catch the meaning — уловить смысл. Can you catch the meaning here?"
       },
@@ -755,12 +869,17 @@
     },
     {
       "id": "b1.collocations.keep-a-promise-to-someone",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___. (Я сдержу обещание. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___. (Я сдержу обещание.)",
       "answers": [
         "keep a promise to someone"
       ],
-      "options": [],
+      "options": [
+        "keep a promise to someone",
+        "gain confidence",
+        "do a favour",
+        "do damage"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep a promise to someone — сдержать обещание кому-то. I will keep a promise to someone.",
       "vocabularyTerm": "keep a promise to someone",
@@ -772,13 +891,13 @@
         "explanation": "Keep a promise to someone — сдержать обещание кому-то. Please keep a promise to someone."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-a-promise-to-someone"
     },
     {
       "id": "b1.collocations.give-advice",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ on this? (Можете дать совет по этому?. Начните с g.)",
+      "context": "Can you ___ on this? (Можете дать совет по этому? Начните с g.)",
       "answers": [
         "give advice"
       ],
@@ -821,12 +940,17 @@
     },
     {
       "id": "b1.collocations.break-a-record",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Our team may ___. (Наша команда может побить рекорд. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our team may ___. (Наша команда может побить рекорд.)",
       "answers": [
         "break a record"
       ],
-      "options": [],
+      "options": [
+        "break a record",
+        "make a phone call home",
+        "take a chance",
+        "gain confidence"
+      ],
       "hint": "Начало ответа: break…",
       "explanation": "Break a record — побить рекорд. Our team may break a record.",
       "vocabularyTerm": "break a record",
@@ -838,13 +962,13 @@
         "explanation": "Break a record — побить рекорд. Sales could break a record this year."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.break-a-record"
     },
     {
       "id": "b1.collocations.break-the-news",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who will ___? (Кто сообщит новость?. Начните с b.)",
+      "context": "Who will ___? (Кто сообщит новость? Начните с b.)",
       "answers": [
         "break the news"
       ],
@@ -865,24 +989,29 @@
     },
     {
       "id": "b1.collocations.come-to-a-conclusion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ quickly. (Мы быстро пришли к выводу. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ quickly. (Мы быстро пришли к выводу.)",
       "answers": [
         "come to a conclusion"
       ],
-      "options": [],
+      "options": [
+        "come to a conclusion",
+        "make an excuse for",
+        "have a discussion",
+        "save time"
+      ],
       "hint": "Начало ответа: come…",
       "explanation": "Come to a conclusion — прийти к выводу. We come to a conclusion quickly.",
       "vocabularyTerm": "come to a conclusion",
       "vocabularyMeaning": "прийти к выводу",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы пришли к выводу?. Начните с c.)",
+        "context": "Did you ___? (Вы пришли к выводу? Начните с c.)",
         "hint": "Начало ответа: come…",
         "explanation": "Come to a conclusion — прийти к выводу. Did you come to a conclusion?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.come-to-a-conclusion"
     },
     {
@@ -909,12 +1038,17 @@
     },
     {
       "id": "b1.collocations.lose-interest",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not let them ___. (Не дайте им потерять интерес. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not let them ___. (Не дайте им потерять интерес.)",
       "answers": [
         "lose interest"
       ],
-      "options": [],
+      "options": [
+        "lose interest",
+        "give advice",
+        "take part actively",
+        "make an effort"
+      ],
       "hint": "Начало ответа: lose…",
       "explanation": "Lose interest — потерять интерес. Do not let them lose interest.",
       "vocabularyTerm": "lose interest",
@@ -926,7 +1060,7 @@
         "explanation": "Lose interest — потерять интерес. I began to lose interest."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.lose-interest"
     },
     {

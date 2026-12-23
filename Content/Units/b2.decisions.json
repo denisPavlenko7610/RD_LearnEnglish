@@ -98,13 +98,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.decisions.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Как взвесить это, не решая за Анну?",
+      "answers": [
+        "Once you add the windows, is it still cheaper?"
+      ],
+      "options": [
+        "Once you add the windows, is it still cheaper?",
+        "You should obviously take the cheaper one.",
+        "Windows are never worth the money."
+      ],
+      "hint": "Помогите сравнить полную цену.",
+      "explanation": "Вопрос о полной стоимости помогает сравнить варианты. Obviously и never закрывают обсуждение без доводов.",
+      "dialogue": "Anna: The cheaper flat needs new windows. The other one doesn’t.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.decisions.trade-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We may have to ___ speed for accuracy. (Возможно, придётся пожертвовать скоростью ради точности. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We may have to ___ speed for accuracy. (Возможно, придётся пожертвовать скоростью ради точности.)",
       "answers": [
         "trade off"
       ],
-      "options": [],
+      "options": [
+        "trade off",
+        "go back on",
+        "opt for",
+        "weigh up"
+      ],
       "hint": "Начало ответа: trade…",
       "explanation": "Trade off — пожертвовать одним ради другого. We may have to trade off speed for accuracy.",
       "vocabularyTerm": "trade off",
@@ -116,7 +139,7 @@
         "explanation": "Trade off — пожертвовать одним ради другого. Do not trade off safety for a lower price."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.trade-off"
     },
     {
@@ -143,30 +166,35 @@
     },
     {
       "id": "b2.decisions.outweigh",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The benefits ___ the costs. (Польза перевешивает затраты. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The benefits ___ the costs. (Польза перевешивает затраты.)",
       "answers": [
         "outweigh"
       ],
-      "options": [],
+      "options": [
+        "outweigh",
+        "shortlist",
+        "assume",
+        "infer"
+      ],
       "hint": "Начало ответа: outw…",
       "explanation": "Outweigh — перевешивать. The benefits outweigh the costs.",
       "vocabularyTerm": "outweigh",
       "vocabularyMeaning": "перевешивать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Do the risks ___ the advantages? (Перевешивают ли риски преимущества?. Начните с o.)",
+        "context": "Do the risks ___ the advantages? (Перевешивают ли риски преимущества? Начните с o.)",
         "hint": "Начало ответа: outw…",
         "explanation": "Outweigh — перевешивать. Do the risks outweigh the advantages?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.outweigh"
     },
     {
       "id": "b2.decisions.viable",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this plan ___ in the long term? (Осуществим ли этот план в долгосрочной перспективе?. Начните с v.)",
+      "context": "Is this plan ___ in the long term? (Осуществим ли этот план в долгосрочной перспективе? Начните с v.)",
       "answers": [
         "viable"
       ],
@@ -187,24 +215,29 @@
     },
     {
       "id": "b2.decisions.criterion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Price is not the only ___. (Цена — не единственный критерий. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Price is not the only ___. (Цена — не единственный критерий.)",
       "answers": [
         "criterion"
       ],
-      "options": [],
+      "options": [
+        "criterion",
+        "judgement",
+        "viable",
+        "defensible"
+      ],
       "hint": "Начало ответа: crit…",
       "explanation": "Criterion — критерий. Price is not the only criterion.",
       "vocabularyTerm": "criterion",
       "vocabularyMeaning": "критерий",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Which ___ matters most? (Какой критерий самый важный?. Начните с c.)",
+        "context": "Which ___ matters most? (Какой критерий самый важный? Начните с c.)",
         "hint": "Начало ответа: crit…",
         "explanation": "Criterion — критерий. Which criterion matters most?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.criterion"
     },
     {
@@ -247,13 +280,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.decisions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «взвесить»?",
+      "answers": [
+        "weigh up"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: weigh up — взвесить; outweigh — перевешивать; viable — жизнеспособный, осуществимый; criterion — критерий.",
+      "pairs": [
+        {
+          "left": "weigh up",
+          "right": "взвесить"
+        },
+        {
+          "left": "outweigh",
+          "right": "перевешивать"
+        },
+        {
+          "left": "viable",
+          "right": "жизнеспособный, осуществимый"
+        },
+        {
+          "left": "criterion",
+          "right": "критерий"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.decisions.shortlist",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We made a ___ of three suppliers. (Мы составили короткий список из трёх поставщиков. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We made a ___ of three suppliers. (Мы составили короткий список из трёх поставщиков.)",
       "answers": [
         "shortlist"
       ],
-      "options": [],
+      "options": [
+        "shortlist",
+        "priority",
+        "foresee",
+        "speculate"
+      ],
       "hint": "Начало ответа: shor…",
       "explanation": "Shortlist — короткий список; отобрать. We made a shortlist of three suppliers.",
       "vocabularyTerm": "shortlist",
@@ -265,7 +334,7 @@
         "explanation": "Shortlist — короткий список; отобрать. Let us shortlist two candidates."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.shortlist"
     },
     {
@@ -282,7 +351,7 @@
       "vocabularyMeaning": "склоняться к",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Which option do you ___? (К какому варианту вы склоняетесь?. Начните с l.)",
+        "context": "Which option do you ___? (К какому варианту вы склоняетесь? Начните с l.)",
         "hint": "Начало ответа: lean…",
         "explanation": "Lean towards — склоняться к. Which option do you lean towards?"
       },
@@ -292,12 +361,17 @@
     },
     {
       "id": "b2.decisions.come-down-on-the-side-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ caution. (Я склоняюсь в пользу осторожности. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ caution. (Я склоняюсь в пользу осторожности.)",
       "answers": [
         "come down on the side of"
       ],
-      "options": [],
+      "options": [
+        "come down on the side of",
+        "alternative route",
+        "deciding factor",
+        "must be kept"
+      ],
       "hint": "Начало ответа: come…",
       "explanation": "Come down on the side of — склониться в пользу. I come down on the side of caution.",
       "vocabularyTerm": "come down on the side of",
@@ -309,7 +383,7 @@
         "explanation": "Come down on the side of — склониться в пользу. Most members come down on the side of delay."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.come-down-on-the-side-of"
     },
     {
@@ -336,12 +410,17 @@
     },
     {
       "id": "b2.decisions.sticking-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The cost is the main ___. (Главный камень преткновения — стоимость. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The cost is the main ___. (Главный камень преткновения — стоимость.)",
       "answers": [
         "sticking point"
       ],
-      "options": [],
+      "options": [
+        "sticking point",
+        "must be kept",
+        "sit on the fence",
+        "make a call"
+      ],
       "hint": "Начало ответа: sticking…",
       "explanation": "Sticking point — камень преткновения. The cost is the main sticking point.",
       "vocabularyTerm": "sticking point",
@@ -353,7 +432,7 @@
         "explanation": "Sticking point — камень преткновения. We hit a sticking point over dates."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.sticking-point"
     },
     {
@@ -390,12 +469,17 @@
     },
     {
       "id": "b2.decisions.nevertheless",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is risky; ___, we will try. (Это рискованно, тем не менее мы попробуем. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is risky; ___, we will try. (Это рискованно, тем не менее мы попробуем.)",
       "answers": [
         "nevertheless"
       ],
-      "options": [],
+      "options": [
+        "nevertheless",
+        "ultimately",
+        "alternatively",
+        "consequently"
+      ],
       "hint": "Начало ответа: neve…",
       "explanation": "Nevertheless — тем не менее. It is risky; nevertheless, we will try.",
       "vocabularyTerm": "nevertheless",
@@ -407,7 +491,7 @@
         "explanation": "Nevertheless — тем не менее. The budget is small. nevertheless, the team delivered."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.nevertheless"
     },
     {
@@ -434,24 +518,29 @@
     },
     {
       "id": "b2.decisions.deciding-factor",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Cost was the ___. (Решающим фактором стала цена. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Cost was the ___. (Решающим фактором стала цена.)",
       "answers": [
         "deciding factor"
       ],
-      "options": [],
+      "options": [
+        "deciding factor",
+        "provisional decision",
+        "alternative route",
+        "rule in favour of"
+      ],
       "hint": "Начало ответа: deciding…",
       "explanation": "Deciding factor — решающий фактор. Cost was the deciding factor.",
       "vocabularyTerm": "deciding factor",
       "vocabularyMeaning": "решающий фактор",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What was the ___ for you? (Что стало для вас решающим?. Начните с d.)",
+        "context": "What was the ___ for you? (Что стало для вас решающим? Начните с d.)",
         "hint": "Начало ответа: deciding…",
         "explanation": "Deciding factor — решающий фактор. What was the deciding factor for you?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.deciding-factor"
     },
     {
@@ -507,12 +596,17 @@
     },
     {
       "id": "b2.decisions.deliberate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The team will ___ tomorrow. (Команда обсудит завтра. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The team will ___ tomorrow. (Команда обсудит завтра.)",
       "answers": [
         "deliberate"
       ],
-      "options": [],
+      "options": [
+        "deliberate",
+        "plausible",
+        "apparent",
+        "accurate"
+      ],
       "hint": "Начало ответа: deli…",
       "explanation": "Deliberate — тщательно обсуждать. The team will deliberate tomorrow.",
       "vocabularyTerm": "deliberate",
@@ -524,7 +618,7 @@
         "explanation": "Deliberate — тщательно обсуждать. Let us deliberate before we vote."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.deliberate"
     },
     {
@@ -551,12 +645,17 @@
     },
     {
       "id": "b2.decisions.priority",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Safety is our ___. (Безопасность — приоритет. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Safety is our ___. (Безопасность — приоритет.)",
       "answers": [
         "priority"
       ],
-      "options": [],
+      "options": [
+        "priority",
+        "shortlist",
+        "representative",
+        "evidence"
+      ],
       "hint": "Начало ответа: prio…",
       "explanation": "Priority — приоритет. Safety is our priority.",
       "vocabularyTerm": "priority",
@@ -568,7 +667,7 @@
         "explanation": "Priority — приоритет. Set each priority."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.priority.2"
     },
     {
@@ -585,7 +684,7 @@
       "vocabularyMeaning": "альтернативный путь",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there an ___? (Есть другой путь?. Начните с a.)",
+        "context": "Is there an ___? (Есть другой путь? Начните с a.)",
         "hint": "Начало ответа: alternative…",
         "explanation": "Alternative route — альтернативный путь. Is there an alternative route?"
       },
@@ -595,12 +694,17 @@
     },
     {
       "id": "b2.decisions.ultimately",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, the client decides. (В конечном счёте решает клиент. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, the client decides. (В конечном счёте решает клиент.)",
       "answers": [
         "ultimately"
       ],
-      "options": [],
+      "options": [
+        "ultimately",
+        "nevertheless",
+        "presumably",
+        "alternatively"
+      ],
       "hint": "Начало ответа: ulti…",
       "explanation": "Ultimately — в конечном счёте. ultimately, the client decides.",
       "vocabularyTerm": "ultimately",
@@ -612,7 +716,7 @@
         "explanation": "Ultimately — в конечном счёте. It is ultimately your call."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.ultimately"
     },
     {
@@ -629,7 +733,7 @@
       "vocabularyMeaning": "выбрать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Why did they ___ it? (Почему они это выбрали?. Начните с o.)",
+        "context": "Why did they ___ it? (Почему они это выбрали? Начните с o.)",
         "hint": "Начало ответа: opt…",
         "explanation": "Opt for — выбрать. Why did they opt for it?"
       },
@@ -651,7 +755,7 @@
       "vocabularyMeaning": "остановиться на",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ a name? (Вы определились с названием?. Начните с s.)",
+        "context": "Did you ___ a name? (Вы определились с названием? Начните с s.)",
         "hint": "Начало ответа: settle…",
         "explanation": "Settle on — остановиться на. Did you settle on a name?"
       },
@@ -661,12 +765,17 @@
     },
     {
       "id": "b2.decisions.rule-in-favour-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They may ___ the tenant. (Они могут решить в пользу жильца. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They may ___ the tenant. (Они могут решить в пользу жильца.)",
       "answers": [
         "rule in favour of"
       ],
-      "options": [],
+      "options": [
+        "rule in favour of",
+        "deciding factor",
+        "provisional decision",
+        "sticking point"
+      ],
       "hint": "Начало ответа: rule…",
       "explanation": "Rule in favour of — решить в пользу. They may rule in favour of the tenant.",
       "vocabularyTerm": "rule in favour of",
@@ -678,7 +787,7 @@
         "explanation": "Rule in favour of — решить в пользу. The panel will rule in favour of us."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.rule-in-favour-of"
     },
     {
@@ -705,12 +814,17 @@
     },
     {
       "id": "b2.decisions.hinge-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The plan may ___ one fact. (План может зависеть от одного факта. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The plan may ___ one fact. (План может зависеть от одного факта.)",
       "answers": [
         "hinge on"
       ],
-      "options": [],
+      "options": [
+        "hinge on",
+        "stand by",
+        "weigh up",
+        "opt for"
+      ],
       "hint": "Начало ответа: hinge…",
       "explanation": "Hinge on — зависеть всецело от. The plan may hinge on one fact.",
       "vocabularyTerm": "hinge on",
@@ -722,7 +836,7 @@
         "explanation": "Hinge on — зависеть всецело от. Everything will hinge on the budget."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hinge-on"
     },
     {
@@ -749,12 +863,17 @@
     },
     {
       "id": "b2.decisions.worth-weighing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The cost is ___. (Стоимость стоит взвесить. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The cost is ___. (Стоимость стоит взвесить.)",
       "answers": [
         "worth weighing"
       ],
-      "options": [],
+      "options": [
+        "worth weighing",
+        "for the time being",
+        "hit the ground running",
+        "get the ball rolling"
+      ],
       "hint": "Начало ответа: worth…",
       "explanation": "Worth weighing — стоит взвесить. The cost is worth weighing.",
       "vocabularyTerm": "worth weighing",
@@ -766,7 +885,7 @@
         "explanation": "Worth weighing — стоит взвесить. Both sides are worth weighing."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.worth-weighing"
     },
     {
@@ -815,12 +934,17 @@
     },
     {
       "id": "b2.decisions.second-guess",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not ___ yourself. (Не переигрывайте решения. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not ___ yourself. (Не переигрывайте решения.)",
       "answers": [
         "second-guess"
       ],
-      "options": [],
+      "options": [
+        "second-guess",
+        "criterion",
+        "defensible",
+        "judgement"
+      ],
       "hint": "Начало ответа: seco…",
       "explanation": "Second-guess — сомневаться в решении. Do not second-guess yourself.",
       "vocabularyTerm": "second-guess",
@@ -832,7 +956,7 @@
         "explanation": "Second-guess — сомневаться в решении. We tend to second-guess it."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.second-guess"
     },
     {
@@ -849,7 +973,7 @@
       "vocabularyMeaning": "обоснованный, защищаемый",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is this ___? (Это можно отстоять?. Начните с d.)",
+        "context": "Is this ___? (Это можно отстоять? Начните с d.)",
         "hint": "Начало ответа: defe…",
         "explanation": "Defensible — обоснованный, защищаемый. Is this defensible?"
       },
@@ -859,12 +983,17 @@
     },
     {
       "id": "b2.decisions.stand-by",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ our choice. (Мы останемся при своём решении. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ our choice. (Мы останемся при своём решении.)",
       "answers": [
         "stand by"
       ],
-      "options": [],
+      "options": [
+        "stand by",
+        "trade off",
+        "go back on",
+        "weigh up"
+      ],
       "hint": "Начало ответа: stand…",
       "explanation": "Stand by — держаться (решения). We will stand by our choice.",
       "vocabularyTerm": "stand by",
@@ -876,7 +1005,7 @@
         "explanation": "Stand by — держаться (решения). I stand by what I said."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.stand-by"
     },
     {
@@ -893,7 +1022,7 @@
       "vocabularyMeaning": "отказаться от обещания",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did they ___ the deal? (Они отступили от сделки?. Начните с g.)",
+        "context": "Did they ___ the deal? (Они отступили от сделки? Начните с g.)",
         "hint": "Начало ответа: go ba…",
         "explanation": "Go back on — отказаться от обещания. Did they go back on the deal?"
       },
@@ -903,12 +1032,17 @@
     },
     {
       "id": "b2.decisions.a-matter-of-choice",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is ___. (Это дело выбора. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is ___. (Это дело выбора.)",
       "answers": [
         "a matter of choice"
       ],
-      "options": [],
+      "options": [
+        "a matter of choice",
+        "on balance",
+        "make a call",
+        "sit on the fence"
+      ],
       "hint": "Начало ответа: a ma…",
       "explanation": "A matter of choice — дело выбора. It is a matter of choice.",
       "vocabularyTerm": "a matter of choice",
@@ -920,7 +1054,7 @@
         "explanation": "A matter of choice — дело выбора. Which one is a matter of choice."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-matter-of-choice"
     },
     {

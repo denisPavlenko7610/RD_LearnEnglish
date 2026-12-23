@@ -46,12 +46,17 @@
     },
     {
       "id": "b1.troubleshooting.error-message",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ appeared after the update. (После обновления появилось сообщение об ошибке.)",
       "answers": [
         "error message"
       ],
-      "options": [],
+      "options": [
+        "error message",
+        "service interruption",
+        "support request",
+        "version history"
+      ],
       "hint": "Начало ответа: error…",
       "explanation": "Error message — текст, который сообщает о проблеме в программе или устройстве.",
       "vocabularyTerm": "error message",
@@ -63,7 +68,7 @@
         "explanation": "Error message — текст, который сообщает о проблеме в программе или устройстве."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.error-message"
     },
     {
@@ -90,12 +95,17 @@
     },
     {
       "id": "b1.troubleshooting.connection-timeout",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The upload stopped after a ___. (Загрузка остановилась после превышения времени ожидания соединения.)",
       "answers": [
         "connection timeout"
       ],
-      "options": [],
+      "options": [
+        "connection timeout",
+        "restore a file",
+        "diagnostic check",
+        "reproduce the fault"
+      ],
       "hint": "Начало ответа: connectio…",
       "explanation": "Connection timeout — ситуация, когда соединение не устанавливается за отведённое время.",
       "vocabularyTerm": "connection timeout",
@@ -107,7 +117,7 @@
         "explanation": "Connection timeout — ситуация, когда соединение не устанавливается за отведённое время."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.connection-timeout"
     },
     {
@@ -134,12 +144,17 @@
     },
     {
       "id": "b1.troubleshooting.diagnostic-check",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The technician ran a ___ before changing any settings. (Техник провёл диагностическую проверку до изменения настроек.)",
       "answers": [
         "diagnostic check"
       ],
-      "options": [],
+      "options": [
+        "diagnostic check",
+        "restore a file",
+        "temporary workaround",
+        "reproduce the fault"
+      ],
       "hint": "Начало ответа: diagnost…",
       "explanation": "Diagnostic check — проверка, помогающая определить источник неполадки.",
       "vocabularyTerm": "diagnostic check",
@@ -151,7 +166,7 @@
         "explanation": "Diagnostic check — проверка, помогающая определить источник неполадки."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.diagnostic-check"
     },
     {
@@ -178,12 +193,17 @@
     },
     {
       "id": "b1.troubleshooting.temporary-workaround",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Using the desktop version is a ___ until the mobile issue is fixed. (Использование настольной версии — временный обходной способ, пока проблему в мобильной версии не исправят.)",
       "answers": [
         "temporary workaround"
       ],
-      "options": [],
+      "options": [
+        "temporary workaround",
+        "diagnostic check",
+        "service interruption",
+        "support request"
+      ],
       "hint": "Начало ответа: temporary…",
       "explanation": "Temporary workaround — временный способ продолжить работу, не устраняя основную причину.",
       "vocabularyTerm": "temporary workaround",
@@ -195,8 +215,26 @@
         "explanation": "Temporary workaround — временный способ продолжить работу, не устраняя основную причину."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.temporary-workaround"
+    },
+    {
+      "id": "b1.troubleshooting.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Что ответить, чтобы не проверять одно и то же дважды?",
+      "answers": [
+        "I’ve restarted it and checked the cable."
+      ],
+      "options": [
+        "I’ve restarted it and checked the cable.",
+        "It stopped working for no reason.",
+        "I need it fixed as soon as possible."
+      ],
+      "hint": "Спрашивают о ваших действиях.",
+      "explanation": "Перечисление уже сделанных проверок экономит время. Срочность и жалоба не отвечают на вопрос.",
+      "dialogue": "Support: What have you tried so far?",
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b1.troubleshooting.restore-a-file",
@@ -222,12 +260,17 @@
     },
     {
       "id": "b1.troubleshooting.support-request",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Include the error code in your ___. (Укажите код ошибки в обращении в службу поддержки.)",
       "answers": [
         "support request"
       ],
-      "options": [],
+      "options": [
+        "support request",
+        "connection timeout",
+        "diagnostic check",
+        "version history"
+      ],
       "hint": "Начало ответа: support…",
       "explanation": "Support request — сообщение в службу поддержки с описанием проблемы и нужной помощью.",
       "vocabularyTerm": "support request",
@@ -239,7 +282,7 @@
         "explanation": "Support request — сообщение в службу поддержки с описанием проблемы и нужной помощью."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.support-request"
     },
     {
@@ -263,6 +306,37 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.version-history"
+    },
+    {
+      "id": "b1.troubleshooting.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «временный обходной способ»?",
+      "answers": [
+        "temporary workaround"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: temporary workaround — временный обходной способ; restore a file — восстановить файл; support request — обращение в службу поддержки; version history — история версий.",
+      "pairs": [
+        {
+          "left": "temporary workaround",
+          "right": "временный обходной способ"
+        },
+        {
+          "left": "restore a file",
+          "right": "восстановить файл"
+        },
+        {
+          "left": "support request",
+          "right": "обращение в службу поддержки"
+        },
+        {
+          "left": "version history",
+          "right": "история версий"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b1.troubleshooting.03",

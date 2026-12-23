@@ -92,13 +92,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.phrasal-actions.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Анна предлагает помощь со сборкой. Что она скажет?",
+      "answers": [
+        "Let’s put it together after lunch."
+      ],
+      "options": [
+        "Let’s put it together after lunch.",
+        "Let’s take it apart after lunch.",
+        "Let’s put together it after lunch."
+      ],
+      "hint": "Собрать — put together; местоимение ставят внутрь.",
+      "explanation": "Put it together — «собрать его», it стоит между частями глагола. Take apart означает «разобрать».",
+      "dialogue": "Tom: The bookcase is still in pieces on the floor.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.phrasal-actions.clear-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need to ___ the garage. (Нам нужно разобрать гараж. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need to ___ the garage. (Нам нужно разобрать гараж.)",
       "answers": [
         "clear out"
       ],
-      "options": [],
+      "options": [
+        "clear out",
+        "soak up",
+        "dust off",
+        "stack up"
+      ],
       "hint": "Начало ответа: clear…",
       "explanation": "Clear out — освободить, разобрать (от лишнего). We need to clear out the garage.",
       "vocabularyTerm": "clear out",
@@ -110,7 +133,7 @@
         "explanation": "Clear out — освободить, разобрать (от лишнего). Let us clear out the old clothes this weekend."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.clear-out"
     },
     {
@@ -127,7 +150,7 @@
       "vocabularyMeaning": "собрать (мебель, конструкцию)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you help me ___ this desk? (Поможешь собрать этот стол?. Начните с p.)",
+        "context": "Can you help me ___ this desk? (Поможешь собрать этот стол? Начните с p.)",
         "hint": "Начало ответа: put…",
         "explanation": "Put together — собрать (мебель, конструкцию). Can you help me put together this desk?"
       },
@@ -137,12 +160,17 @@
     },
     {
       "id": "b1.phrasal-actions.take-apart",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had to ___ the bed to move it. (Чтобы перенести кровать, пришлось её разобрать. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had to ___ the bed to move it. (Чтобы перенести кровать, пришлось её разобрать.)",
       "answers": [
         "take apart"
       ],
-      "options": [],
+      "options": [
+        "take apart",
+        "wipe off",
+        "leave on",
+        "pick up after"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take apart — разобрать на части. We had to take apart the bed to move it.",
       "vocabularyTerm": "take apart",
@@ -154,13 +182,13 @@
         "explanation": "Take apart — разобрать на части. Do not take apart the machine yourself."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.take-apart"
     },
     {
       "id": "b1.phrasal-actions.mop-up",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the water on the floor? (Можешь вытереть воду с пола?. Начните с m.)",
+      "context": "Can you ___ the water on the floor? (Можешь вытереть воду с пола? Начните с m.)",
       "answers": [
         "mop up"
       ],
@@ -181,12 +209,17 @@
     },
     {
       "id": "b1.phrasal-actions.air-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Open the windows to ___ the room. (Откройте окна, чтобы проветрить комнату. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Open the windows to ___ the room. (Откройте окна, чтобы проветрить комнату.)",
       "answers": [
         "air out"
       ],
-      "options": [],
+      "options": [
+        "air out",
+        "set out",
+        "pack away",
+        "knock over"
+      ],
       "hint": "Начало ответа: air…",
       "explanation": "Air out — проветрить. Open the windows to air out the room.",
       "vocabularyTerm": "air out",
@@ -198,7 +231,7 @@
         "explanation": "Air out — проветрить. Let us air out the flat after cooking."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.air-out"
     },
     {
@@ -239,13 +272,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.phrasal-actions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «собрать (мебель, конструкцию)»?",
+      "answers": [
+        "put together"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: put together — собрать (мебель, конструкцию); take apart — разобрать на части; mop up — вытереть (разлитое); air out — проветрить.",
+      "pairs": [
+        {
+          "left": "put together",
+          "right": "собрать (мебель, конструкцию)"
+        },
+        {
+          "left": "take apart",
+          "right": "разобрать на части"
+        },
+        {
+          "left": "mop up",
+          "right": "вытереть (разлитое)"
+        },
+        {
+          "left": "air out",
+          "right": "проветрить"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.phrasal-actions.pull-down",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ the blinds? The sun is too bright. (Можешь опустить жалюзи? Солнце слишком яркое. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ the blinds? The sun is too bright. (Можешь опустить жалюзи? Солнце слишком яркое.)",
       "answers": [
         "pull down"
       ],
-      "options": [],
+      "options": [
+        "pull down",
+        "wipe off",
+        "clear out",
+        "leave on"
+      ],
       "hint": "Начало ответа: pull…",
       "explanation": "Pull down — опустить (жалюзи, штору). Could you pull down the blinds? The sun is too bright.",
       "vocabularyTerm": "pull down",
@@ -257,7 +326,7 @@
         "explanation": "Pull down — опустить (жалюзи, штору). Please pull down the blinds before you leave."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pull-down"
     },
     {
@@ -274,7 +343,7 @@
       "vocabularyMeaning": "перевернуть",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you ___ the pancake now? (Можешь перевернуть блин?. Начните с t.)",
+        "context": "Can you ___ the pancake now? (Можешь перевернуть блин? Начните с t.)",
         "hint": "Начало ответа: turn…",
         "explanation": "Turn over — перевернуть. Can you turn over the pancake now?"
       },
@@ -284,12 +353,17 @@
     },
     {
       "id": "b1.phrasal-actions.wipe-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the dust from the shelf? (Можешь стереть пыль с полки?. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the dust from the shelf? (Можешь стереть пыль с полки?)",
       "answers": [
         "wipe off"
       ],
-      "options": [],
+      "options": [
+        "wipe off",
+        "put out",
+        "cut up",
+        "air out"
+      ],
       "hint": "Начало ответа: wipe…",
       "explanation": "Wipe off — стереть, вытереть. Can you wipe off the dust from the shelf?",
       "vocabularyTerm": "wipe off",
@@ -301,7 +375,7 @@
         "explanation": "Wipe off — стереть, вытереть. Please wipe off the marks before they dry."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.wipe-off"
     },
     {
@@ -318,7 +392,7 @@
       "vocabularyMeaning": "оставить включённым",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can I ___ the heating overnight? (Можно оставить отопление на ночь?. Начните с l.)",
+        "context": "Can I ___ the heating overnight? (Можно оставить отопление на ночь? Начните с l.)",
         "hint": "Начало ответа: leave…",
         "explanation": "Leave on — оставить включённым. Can I leave on the heating overnight?"
       },
@@ -328,12 +402,17 @@
     },
     {
       "id": "b1.phrasal-actions.pack-away",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ the winter clothes. (Давай уберём зимнюю одежду. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ the winter clothes. (Давай уберём зимнюю одежду.)",
       "answers": [
         "pack away"
       ],
-      "options": [],
+      "options": [
+        "pack away",
+        "leave on",
+        "pick up after",
+        "put out"
+      ],
       "hint": "Начало ответа: pack…",
       "explanation": "Pack away — убрать, сложить на хранение. Let us pack away the winter clothes.",
       "vocabularyTerm": "pack away",
@@ -345,7 +424,7 @@
         "explanation": "Pack away — убрать, сложить на хранение. Please pack away the toys after playing."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pack-away"
     },
     {
@@ -379,12 +458,17 @@
     },
     {
       "id": "b1.phrasal-actions.top-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the coffee machine with water. (Долей, пожалуйста, воду в кофемашину. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the coffee machine with water. (Долей, пожалуйста, воду в кофемашину.)",
       "answers": [
         "top up"
       ],
-      "options": [],
+      "options": [
+        "top up",
+        "heat through",
+        "take apart",
+        "rake up"
+      ],
       "hint": "Начало ответа: top…",
       "explanation": "Top up — пополнить, долить. Please top up the coffee machine with water.",
       "vocabularyTerm": "top up",
@@ -396,7 +480,7 @@
         "explanation": "Top up — пополнить, долить. I need to top up my phone credit."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.top-up"
     },
     {
@@ -423,30 +507,35 @@
     },
     {
       "id": "b1.phrasal-actions.put-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the candles before bed. (Перед сном потуши, пожалуйста, свечи. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the candles before bed. (Перед сном потуши, пожалуйста, свечи.)",
       "answers": [
         "put out"
       ],
-      "options": [],
+      "options": [
+        "put out",
+        "hose down",
+        "screw on",
+        "rake up"
+      ],
       "hint": "Начало ответа: put…",
       "explanation": "Put out — потушить. Please put out the candles before bed.",
       "vocabularyTerm": "put out",
       "vocabularyMeaning": "потушить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ the fire in the garden? (Ты потушил костёр в саду?. Начните с p.)",
+        "context": "Did you ___ the fire in the garden? (Ты потушил костёр в саду? Начните с p.)",
         "hint": "Начало ответа: put…",
         "explanation": "Put out — потушить. Did you put out the fire in the garden?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.put-out"
     },
     {
       "id": "b1.phrasal-actions.cut-up",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the vegetables for the salad? (Можешь нарезать овощи для салата?. Начните с c.)",
+      "context": "Can you ___ the vegetables for the salad? (Можешь нарезать овощи для салата? Начните с c.)",
       "answers": [
         "cut up"
       ],
@@ -497,12 +586,17 @@
     },
     {
       "id": "b1.phrasal-actions.unplug",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the kettle. (Отключи чайник от розетки. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the kettle. (Отключи чайник от розетки.)",
       "answers": [
         "unplug"
       ],
-      "options": [],
+      "options": [
+        "unplug",
+        "drain",
+        "tap",
+        "leak"
+      ],
       "hint": "Начало ответа: unp…",
       "explanation": "Unplug — выдернуть из розетки. Please unplug the kettle.",
       "vocabularyTerm": "unplug",
@@ -514,7 +608,7 @@
         "explanation": "Unplug — выдернуть из розетки. Do not forget to unplug the iron."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unplug.2"
     },
     {
@@ -541,12 +635,17 @@
     },
     {
       "id": "b1.phrasal-actions.scrub-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the dirt? (Можешь отдраить грязь?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the dirt? (Можешь отдраить грязь?)",
       "answers": [
         "scrub off"
       ],
-      "options": [],
+      "options": [
+        "scrub off",
+        "stack up",
+        "air out",
+        "dust off"
+      ],
       "hint": "Начало ответа: scrub…",
       "explanation": "Scrub off — отдраить. Can you scrub off the dirt?",
       "vocabularyTerm": "scrub off",
@@ -558,7 +657,7 @@
         "explanation": "Scrub off — отдраить. I need to scrub off this mark."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.scrub-off"
     },
     {
@@ -585,12 +684,17 @@
     },
     {
       "id": "b1.phrasal-actions.rake-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the leaves? (Можешь сгрести листья?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the leaves? (Можешь сгрести листья?)",
       "answers": [
         "rake up"
       ],
-      "options": [],
+      "options": [
+        "rake up",
+        "clear out",
+        "pull down",
+        "tie back"
+      ],
       "hint": "Начало ответа: rake…",
       "explanation": "Rake up — сгрести. Can you rake up the leaves?",
       "vocabularyTerm": "rake up",
@@ -602,7 +706,7 @@
         "explanation": "Rake up — сгрести. We rake up the grass."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.rake-up"
     },
     {
@@ -651,12 +755,17 @@
     },
     {
       "id": "b1.phrasal-actions.stack-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the boxes? (Можешь сложить коробки стопкой?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the boxes? (Можешь сложить коробки стопкой?)",
       "answers": [
         "stack up"
       ],
-      "options": [],
+      "options": [
+        "stack up",
+        "spread out",
+        "wipe off",
+        "rake up"
+      ],
       "hint": "Начало ответа: stack…",
       "explanation": "Stack up — сложить стопкой. Can you stack up the boxes?",
       "vocabularyTerm": "stack up",
@@ -668,7 +777,7 @@
         "explanation": "Stack up — сложить стопкой. Plates stack up quickly."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.stack-up"
     },
     {
@@ -695,12 +804,17 @@
     },
     {
       "id": "b1.phrasal-actions.boil-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The milk may ___. (Молоко может выкипеть. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The milk may ___. (Молоко может выкипеть.)",
       "answers": [
         "boil over"
       ],
-      "options": [],
+      "options": [
+        "boil over",
+        "mop up",
+        "clear out",
+        "heat through"
+      ],
       "hint": "Начало ответа: boil…",
       "explanation": "Boil over — выкипеть. The milk may boil over.",
       "vocabularyTerm": "boil over",
@@ -712,7 +826,7 @@
         "explanation": "Boil over — выкипеть. Watch the soup; it can boil over."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.boil-over"
     },
     {
@@ -739,30 +853,35 @@
     },
     {
       "id": "b1.phrasal-actions.screw-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the lid. (Закрути крышку. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the lid. (Закрути крышку.)",
       "answers": [
         "screw on"
       ],
-      "options": [],
+      "options": [
+        "screw on",
+        "pull down",
+        "spread out",
+        "mop up"
+      ],
       "hint": "Начало ответа: screw…",
       "explanation": "Screw on — закрутить (крышку). Please screw on the lid.",
       "vocabularyTerm": "screw on",
       "vocabularyMeaning": "закрутить (крышку)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ the cap? (Ты закрутил колпачок?. Начните с s.)",
+        "context": "Did you ___ the cap? (Ты закрутил колпачок? Начните с s.)",
         "hint": "Начало ответа: screw…",
         "explanation": "Screw on — закрутить (крышку). Did you screw on the cap?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.screw-on"
     },
     {
       "id": "b1.phrasal-actions.unscrew",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the jar? (Можешь открыть банку?. Начните с u.)",
+      "context": "Can you ___ the jar? (Можешь открыть банку? Начните с u.)",
       "answers": [
         "unscrew"
       ],
@@ -805,12 +924,17 @@
     },
     {
       "id": "b1.phrasal-actions.tie-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ your hair. (Подвяжи волосы. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ your hair. (Подвяжи волосы.)",
       "answers": [
         "tie back"
       ],
-      "options": [],
+      "options": [
+        "tie back",
+        "air out",
+        "pick up after",
+        "spread out"
+      ],
       "hint": "Начало ответа: tie…",
       "explanation": "Tie back — подвязать. tie back your hair.",
       "vocabularyTerm": "tie back",
@@ -822,7 +946,7 @@
         "explanation": "Tie back — подвязать. We tie back the curtains."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.tie-back"
     },
     {
@@ -849,12 +973,17 @@
     },
     {
       "id": "b1.phrasal-actions.set-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the cups. (Расставь чашки. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the cups. (Расставь чашки.)",
       "answers": [
         "set out"
       ],
-      "options": [],
+      "options": [
+        "set out",
+        "dig up",
+        "do up",
+        "screw on"
+      ],
       "hint": "Начало ответа: set…",
       "explanation": "Set out — расставить, выложить. Please set out the cups.",
       "vocabularyTerm": "set out",
@@ -866,7 +995,7 @@
         "explanation": "Set out — расставить, выложить. We set out the chairs for guests."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.set-out"
     },
     {
@@ -893,12 +1022,17 @@
     },
     {
       "id": "b1.phrasal-actions.knock-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not ___ the vase. (Не опрокинь вазу. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not ___ the vase. (Не опрокинь вазу.)",
       "answers": [
         "knock over"
       ],
-      "options": [],
+      "options": [
+        "knock over",
+        "wipe off",
+        "soak up",
+        "heat through"
+      ],
       "hint": "Начало ответа: knock…",
       "explanation": "Knock over — опрокинуть. Do not knock over the vase.",
       "vocabularyTerm": "knock over",
@@ -910,7 +1044,7 @@
         "explanation": "Knock over — опрокинуть. The cat may knock over the glass."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.knock-over"
     },
     {

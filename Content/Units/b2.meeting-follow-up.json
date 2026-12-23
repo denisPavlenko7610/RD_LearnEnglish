@@ -147,13 +147,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.meeting-follow-up.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Это обсудили, но не решили. Как записать точно?",
+      "answers": [
+        "We discussed it, but nothing was agreed."
+      ],
+      "options": [
+        "We discussed it, but nothing was agreed.",
+        "We agreed to hire a gardener.",
+        "We refused to hire a gardener."
+      ],
+      "hint": "Не приписывайте решение, которого не было.",
+      "explanation": "Nothing was agreed отделяет обсуждение от решения. И «наняли», и «отказались» были бы выдуманным итогом.",
+      "dialogue": "Chair: Did we decide to hire a gardener?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.meeting-follow-up.ratify",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The board must ___ the plan. (Совет должен утвердить план. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The board must ___ the plan. (Совет должен утвердить план.)",
       "answers": [
         "ratify"
       ],
-      "options": [],
+      "options": [
+        "ratify",
+        "adjourn",
+        "chairperson",
+        "tentatively"
+      ],
       "hint": "Начало ответа: rat…",
       "explanation": "Ratify — официально утвердить. The board must ratify the plan.",
       "vocabularyTerm": "ratify",
@@ -165,7 +188,7 @@
         "explanation": "Ratify — официально утвердить. They did not ratify the change."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.ratify"
     },
     {
@@ -192,24 +215,29 @@
     },
     {
       "id": "b2.meeting-follow-up.proposal",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is not approved yet. (Предложение пока не одобрено. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is not approved yet. (Предложение пока не одобрено.)",
       "answers": [
         "proposal"
       ],
-      "options": [],
+      "options": [
+        "proposal",
+        "majority",
+        "agenda",
+        "urge"
+      ],
       "hint": "Начало ответа: prop…",
       "explanation": "Proposal — предложение (официальное). The proposal is not approved yet.",
       "vocabularyTerm": "proposal",
       "vocabularyMeaning": "предложение (официальное)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who wrote the ___? (Кто написал предложение?. Начните с p.)",
+        "context": "Who wrote the ___? (Кто написал предложение? Начните с p.)",
         "hint": "Начало ответа: prop…",
         "explanation": "Proposal — предложение (официальное). Who wrote the proposal?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.proposal"
     },
     {
@@ -236,12 +264,17 @@
     },
     {
       "id": "b2.meeting-follow-up.carry-forward",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ this item. (Этот пункт перенесём на следующий раз. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ this item. (Этот пункт перенесём на следующий раз.)",
       "answers": [
         "carry forward"
       ],
-      "options": [],
+      "options": [
+        "carry forward",
+        "volunteer for",
+        "hold up",
+        "draw on"
+      ],
       "hint": "Начало ответа: carry…",
       "explanation": "Carry forward — перенести на следующий раз. We will carry forward this item.",
       "vocabularyTerm": "carry forward",
@@ -253,7 +286,7 @@
         "explanation": "Carry forward — перенести на следующий раз. Please carry forward the unfinished tasks."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.carry-forward"
     },
     {
@@ -296,13 +329,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.meeting-follow-up.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «пункт, вынесенный на обсуждение»?",
+      "answers": [
+        "tabled item"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: tabled item — пункт, вынесенный на обсуждение; proposal — предложение (официальное); agreed action — согласованное действие; carry forward — перенести на следующий раз.",
+      "pairs": [
+        {
+          "left": "tabled item",
+          "right": "пункт, вынесенный на обсуждение"
+        },
+        {
+          "left": "proposal",
+          "right": "предложение (официальное)"
+        },
+        {
+          "left": "agreed action",
+          "right": "согласованное действие"
+        },
+        {
+          "left": "carry forward",
+          "right": "перенести на следующий раз"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.meeting-follow-up.under-discussion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The venue is still ___. (Площадка всё ещё обсуждается. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The venue is still ___. (Площадка всё ещё обсуждается.)",
       "answers": [
         "under discussion"
       ],
-      "options": [],
+      "options": [
+        "under discussion",
+        "address an issue",
+        "put to a vote",
+        "agreed action"
+      ],
       "hint": "Начало ответа: under…",
       "explanation": "Under discussion — на обсуждении. The venue is still under discussion.",
       "vocabularyTerm": "under discussion",
@@ -314,7 +383,7 @@
         "explanation": "Under discussion — на обсуждении. The budget is under discussion."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.under-discussion"
     },
     {
@@ -341,12 +410,17 @@
     },
     {
       "id": "b2.meeting-follow-up.unanimous",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The vote was ___. (Голосование было единогласным. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The vote was ___. (Голосование было единогласным.)",
       "answers": [
         "unanimous"
       ],
-      "options": [],
+      "options": [
+        "unanimous",
+        "minutes",
+        "terms",
+        "discrepancies"
+      ],
       "hint": "Начало ответа: unan…",
       "explanation": "Unanimous — единогласный. The vote was unanimous.",
       "vocabularyTerm": "unanimous",
@@ -358,7 +432,7 @@
         "explanation": "Unanimous — единогласный. We reached a unanimous decision."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unanimous"
     },
     {
@@ -385,12 +459,17 @@
     },
     {
       "id": "b2.meeting-follow-up.abstain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Two people chose to ___. (Двое предпочли воздержаться. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Two people chose to ___. (Двое предпочли воздержаться.)",
       "answers": [
         "abstain"
       ],
-      "options": [],
+      "options": [
+        "abstain",
+        "chairperson",
+        "minute-taker",
+        "adjourn"
+      ],
       "hint": "Начало ответа: abst…",
       "explanation": "Abstain — воздержаться (при голосовании). Two people chose to abstain.",
       "vocabularyTerm": "abstain",
@@ -402,7 +481,7 @@
         "explanation": "Abstain — воздержаться (при голосовании). You may abstain from the vote."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.abstain"
     },
     {
@@ -438,24 +517,29 @@
     },
     {
       "id": "b2.meeting-follow-up.address-an-issue",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ next week. (Займёмся этим вопросом на следующей неделе. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ next week. (Займёмся этим вопросом на следующей неделе.)",
       "answers": [
         "address an issue"
       ],
-      "options": [],
+      "options": [
+        "address an issue",
+        "agreed action",
+        "for the record",
+        "give notice"
+      ],
       "hint": "Начало ответа: address…",
       "explanation": "Address an issue — заняться вопросом. We will address an issue next week.",
       "vocabularyTerm": "address an issue",
       "vocabularyMeaning": "заняться вопросом",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто займётся вопросом?. Начните с a.)",
+        "context": "Who will ___? (Кто займётся вопросом? Начните с a.)",
         "hint": "Начало ответа: address…",
         "explanation": "Address an issue — заняться вопросом. Who will address an issue?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.address-an-issue"
     },
     {
@@ -482,12 +566,17 @@
     },
     {
       "id": "b2.meeting-follow-up.tentatively",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ set the date. (Мы предварительно назначили дату. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ set the date. (Мы предварительно назначили дату.)",
       "answers": [
         "tentatively"
       ],
-      "options": [],
+      "options": [
+        "tentatively",
+        "chairperson",
+        "adjourn",
+        "minute-taker"
+      ],
       "hint": "Начало ответа: tent…",
       "explanation": "Tentatively — предварительно, условно. We tentatively set the date.",
       "vocabularyTerm": "tentatively",
@@ -499,7 +588,7 @@
         "explanation": "Tentatively — предварительно, условно. It is tentatively planned for May."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tentatively"
     },
     {
@@ -516,7 +605,7 @@
       "vocabularyMeaning": "отвечать за",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___ the budget? (Кто будет отвечать за бюджет?. Начните с b.)",
+        "context": "Who will ___ the budget? (Кто будет отвечать за бюджет? Начните с b.)",
         "hint": "Начало ответа: be re…",
         "explanation": "Be responsible for — отвечать за. Who will be responsible for the budget?"
       },
@@ -557,12 +646,17 @@
     },
     {
       "id": "b2.meeting-follow-up.chairperson",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ closed early. (Председатель закрыл раньше. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ closed early. (Председатель закрыл раньше.)",
       "answers": [
         "chairperson"
       ],
-      "options": [],
+      "options": [
+        "chairperson",
+        "abstain",
+        "quorum",
+        "adjourn"
+      ],
       "hint": "Начало ответа: chai…",
       "explanation": "Chairperson — председатель. The chairperson closed early.",
       "vocabularyTerm": "chairperson",
@@ -574,13 +668,13 @@
         "explanation": "Chairperson — председатель. Ask the chairperson."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.chairperson"
     },
     {
       "id": "b2.meeting-follow-up.minute-taker",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who is the ___? (Кто ведёт протокол?. Начните с m.)",
+      "context": "Who is the ___? (Кто ведёт протокол? Начните с m.)",
       "answers": [
         "minute-taker"
       ],
@@ -601,12 +695,17 @@
     },
     {
       "id": "b2.meeting-follow-up.quorum",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had no ___. (Кворума не было. Начните с q.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had no ___. (Кворума не было.)",
       "answers": [
         "quorum"
       ],
-      "options": [],
+      "options": [
+        "quorum",
+        "adjourn",
+        "chairperson",
+        "tentatively"
+      ],
       "hint": "Начало ответа: quo…",
       "explanation": "Quorum — кворум. We had no quorum.",
       "vocabularyTerm": "quorum",
@@ -618,7 +717,7 @@
         "explanation": "Quorum — кворум. A quorum is needed."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.quorum"
     },
     {
@@ -635,7 +734,7 @@
       "vocabularyMeaning": "прервать заседание",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can we ___? (Можно сделать перерыв?. Начните с a.)",
+        "context": "Can we ___? (Можно сделать перерыв? Начните с a.)",
         "hint": "Начало ответа: adjo…",
         "explanation": "Adjourn — прервать заседание. Can we adjourn?"
       },
@@ -645,12 +744,17 @@
     },
     {
       "id": "b2.meeting-follow-up.motion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She put forward a ___. (Она внесла предложение. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She put forward a ___. (Она внесла предложение.)",
       "answers": [
         "motion"
       ],
-      "options": [],
+      "options": [
+        "motion",
+        "majority",
+        "load",
+        "concession"
+      ],
       "hint": "Начало ответа: mot…",
       "explanation": "Motion — предложение на голосование. She put forward a motion.",
       "vocabularyTerm": "motion",
@@ -662,7 +766,7 @@
         "explanation": "Motion — предложение на голосование. The motion passed."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.motion"
     },
     {
@@ -679,7 +783,7 @@
       "vocabularyMeaning": "поддержать идею",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто поддержит?. Начните с s.)",
+        "context": "Who will ___? (Кто поддержит? Начните с s.)",
         "hint": "Начало ответа: second…",
         "explanation": "Second the idea — поддержать идею. Who will second the idea?"
       },
@@ -711,12 +815,17 @@
     },
     {
       "id": "b2.meeting-follow-up.progress-report",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Send a ___. (Пришлите отчёт. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Send a ___. (Пришлите отчёт.)",
       "answers": [
         "progress report"
       ],
-      "options": [],
+      "options": [
+        "progress report",
+        "put to a vote",
+        "for the record",
+        "pending approval"
+      ],
       "hint": "Начало ответа: progress…",
       "explanation": "Progress report — отчёт о ходе работ. Send a progress report.",
       "vocabularyTerm": "progress report",
@@ -728,7 +837,7 @@
         "explanation": "Progress report — отчёт о ходе работ. The progress report is due."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.progress-report"
     },
     {
@@ -755,12 +864,17 @@
     },
     {
       "id": "b2.meeting-follow-up.circulate-the-notes",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___. (Разошлю заметки. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___. (Разошлю заметки.)",
       "answers": [
         "circulate the notes"
       ],
-      "options": [],
+      "options": [
+        "circulate the notes",
+        "next steps",
+        "approve the minutes",
+        "send apologies"
+      ],
       "hint": "Начало ответа: circulate…",
       "explanation": "Circulate the notes — разослать заметки. I will circulate the notes.",
       "vocabularyTerm": "circulate the notes",
@@ -772,7 +886,7 @@
         "explanation": "Circulate the notes — разослать заметки. Please circulate the notes."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.circulate-the-notes"
     },
     {
@@ -789,7 +903,7 @@
       "vocabularyMeaning": "перенести на более ранний",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ it? (Можно перенести вперёд?. Начните с b.)",
+        "context": "Can we ___ it? (Можно перенести вперёд? Начните с b.)",
         "hint": "Начало ответа: bring…",
         "explanation": "Bring forward — перенести на более ранний. Can we bring forward it?"
       },
@@ -799,12 +913,17 @@
     },
     {
       "id": "b2.meeting-follow-up.hold-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ the item. (Отложим пункт. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ the item. (Отложим пункт.)",
       "answers": [
         "hold over"
       ],
-      "options": [],
+      "options": [
+        "hold over",
+        "volunteer for",
+        "pull off",
+        "wind up"
+      ],
       "hint": "Начало ответа: hold…",
       "explanation": "Hold over — отложить до следующего раза. We will hold over the item.",
       "vocabularyTerm": "hold over",
@@ -816,7 +935,7 @@
         "explanation": "Hold over — отложить до следующего раза. hold over it for now."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hold-over"
     },
     {
@@ -855,7 +974,7 @@
       "vocabularyMeaning": "передать извинения за отсутствие",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did she ___? (Она предупредила об отсутствии?. Начните с s.)",
+        "context": "Did she ___? (Она предупредила об отсутствии? Начните с s.)",
         "hint": "Начало ответа: send…",
         "explanation": "Send apologies — передать извинения за отсутствие. Did she send apologies?"
       },
@@ -865,24 +984,29 @@
     },
     {
       "id": "b2.meeting-follow-up.matters-arising",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Next, ___. (Далее вопросы по прошлому протоколу. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Next, ___. (Далее вопросы по прошлому протоколу.)",
       "answers": [
         "matters arising"
       ],
-      "options": [],
+      "options": [
+        "matters arising",
+        "look forward to hearing",
+        "key finding",
+        "early warning"
+      ],
       "hint": "Начало ответа: matters…",
       "explanation": "Matters arising — вопросы по протоколу. Next, matters arising.",
       "vocabularyTerm": "matters arising",
       "vocabularyMeaning": "вопросы по протоколу",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Any ___? (Есть вопросы по протоколу?. Начните с m.)",
+        "context": "Any ___? (Есть вопросы по протоколу? Начните с m.)",
         "hint": "Начало ответа: matters…",
         "explanation": "Matters arising — вопросы по протоколу. Any matters arising?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.matters-arising"
     },
     {
@@ -899,7 +1023,7 @@
       "vocabularyMeaning": "разное",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there ___? (Есть вопросы из разного?. Начните с a.)",
+        "context": "Is there ___? (Есть вопросы из разного? Начните с a.)",
         "hint": "Начало ответа: any…",
         "explanation": "Any other business — разное. Is there any other business?"
       },
@@ -909,12 +1033,17 @@
     },
     {
       "id": "b2.meeting-follow-up.approve-the-minutes",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___. (Утверждаем протокол. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___. (Утверждаем протокол.)",
       "answers": [
         "approve the minutes"
       ],
-      "options": [],
+      "options": [
+        "approve the minutes",
+        "next steps",
+        "circulate the notes",
+        "send apologies"
+      ],
       "hint": "Начало ответа: approve…",
       "explanation": "Approve the minutes — утвердить протокол. We approve the minutes.",
       "vocabularyTerm": "approve the minutes",
@@ -926,7 +1055,7 @@
         "explanation": "Approve the minutes — утвердить протокол. Please approve the minutes."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.approve-the-minutes"
     },
     {
@@ -943,7 +1072,7 @@
       "vocabularyMeaning": "следующие шаги",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What are the ___? (Каковы следующие шаги?. Начните с n.)",
+        "context": "What are the ___? (Каковы следующие шаги? Начните с n.)",
         "hint": "Начало ответа: next…",
         "explanation": "Next steps — следующие шаги. What are the next steps?"
       },
@@ -953,12 +1082,17 @@
     },
     {
       "id": "b2.meeting-follow-up.working-group",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A ___ will look at it. (Этим займётся рабочая группа. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A ___ will look at it. (Этим займётся рабочая группа.)",
       "answers": [
         "working group"
       ],
-      "options": [],
+      "options": [
+        "working group",
+        "second the idea",
+        "progress report",
+        "give notice"
+      ],
       "hint": "Начало ответа: working…",
       "explanation": "Working group — рабочая группа. A working group will look at it.",
       "vocabularyTerm": "working group",
@@ -970,7 +1104,7 @@
         "explanation": "Working group — рабочая группа. Join the working group."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.working-group"
     },
     {
@@ -987,7 +1121,7 @@
       "vocabularyMeaning": "вызваться на",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Who will ___ it? (Кто возьмётся?. Начните с v.)",
+        "context": "Who will ___ it? (Кто возьмётся? Начните с v.)",
         "hint": "Начало ответа: volunteer…",
         "explanation": "Volunteer for — вызваться на. Who will volunteer for it?"
       },

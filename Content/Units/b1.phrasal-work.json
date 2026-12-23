@@ -107,12 +107,17 @@
     },
     {
       "id": "b1.phrasal-work.deal-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who will ___ the customer complaint? (Кто займётся жалобой клиента?. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Who will ___ the customer complaint? (Кто займётся жалобой клиента?)",
       "answers": [
         "deal with"
       ],
-      "options": [],
+      "options": [
+        "deal with",
+        "set aside",
+        "turn around",
+        "put forward"
+      ],
       "hint": "Начало ответа: deal…",
       "explanation": "Deal with — заниматься, разбираться с. Who will deal with the customer complaint?",
       "vocabularyTerm": "deal with",
@@ -124,7 +129,7 @@
         "explanation": "Deal with — заниматься, разбираться с. I can deal with this request tomorrow."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.deal-with"
     },
     {
@@ -141,7 +146,7 @@
       "vocabularyMeaning": "составить (план, список)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Could you ___ a list of tasks? (Можете составить список задач?. Начните с d.)",
+        "context": "Could you ___ a list of tasks? (Можете составить список задач? Начните с d.)",
         "hint": "Начало ответа: draw…",
         "explanation": "Draw up — составить (план, список). Could you draw up a list of tasks?"
       },
@@ -151,24 +156,29 @@
     },
     {
       "id": "b1.phrasal-work.move-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ to the next item. (Перейдём к следующему пункту. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ to the next item. (Перейдём к следующему пункту.)",
       "answers": [
         "move on"
       ],
-      "options": [],
+      "options": [
+        "move on",
+        "run into",
+        "turn around",
+        "keep up with"
+      ],
       "hint": "Начало ответа: move…",
       "explanation": "Move on — перейти (к следующему). Let us move on to the next item.",
       "vocabularyTerm": "move on",
       "vocabularyMeaning": "перейти (к следующему)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ to the budget now? (Можем теперь перейти к бюджету?. Начните с m.)",
+        "context": "Can we ___ to the budget now? (Можем теперь перейти к бюджету? Начните с m.)",
         "hint": "Начало ответа: move…",
         "explanation": "Move on — перейти (к следующему). Can we move on to the budget now?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.move-on"
     },
     {
@@ -195,12 +205,17 @@
     },
     {
       "id": "b1.phrasal-work.take-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the project while I am away? (Можешь взять проект на себя, пока меня нет?. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the project while I am away? (Можешь взять проект на себя, пока меня нет?)",
       "answers": [
         "take over"
       ],
-      "options": [],
+      "options": [
+        "take over",
+        "work out",
+        "fall behind",
+        "cut back"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take over — взять на себя (чужую работу). Can you take over the project while I am away?",
       "vocabularyTerm": "take over",
@@ -212,7 +227,7 @@
         "explanation": "Take over — взять на себя (чужую работу). Ben will take over the team next month."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.take-over"
     },
     {
@@ -255,13 +270,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.phrasal-work.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «составить (план, список)»?",
+      "answers": [
+        "draw up"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: draw up — составить (план, список); move on — перейти (к следующему); send out — разослать; take over — взять на себя (чужую работу).",
+      "pairs": [
+        {
+          "left": "draw up",
+          "right": "составить (план, список)"
+        },
+        {
+          "left": "move on",
+          "right": "перейти (к следующему)"
+        },
+        {
+          "left": "send out",
+          "right": "разослать"
+        },
+        {
+          "left": "take over",
+          "right": "взять на себя (чужую работу)"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.phrasal-work.point-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ any errors in the draft? (Можете указать на ошибки в черновике?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ any errors in the draft? (Можете указать на ошибки в черновике?)",
       "answers": [
         "point out"
       ],
-      "options": [],
+      "options": [
+        "point out",
+        "fall behind",
+        "send out",
+        "catch up on"
+      ],
       "hint": "Начало ответа: point…",
       "explanation": "Point out — указать (на что-то). Could you point out any errors in the draft?",
       "vocabularyTerm": "point out",
@@ -273,7 +324,7 @@
         "explanation": "Point out — указать (на что-то). I want to point out one important risk."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.point-out"
     },
     {
@@ -300,12 +351,17 @@
     },
     {
       "id": "b1.phrasal-work.catch-up-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I need to ___ my emails. (Мне нужно разобрать накопившиеся письма. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need to ___ my emails. (Мне нужно разобрать накопившиеся письма.)",
       "answers": [
         "catch up on"
       ],
-      "options": [],
+      "options": [
+        "catch up on",
+        "put up with",
+        "fall out",
+        "put forward"
+      ],
       "hint": "Начало ответа: catch…",
       "explanation": "Catch up on — наверстать. I need to catch up on my emails.",
       "vocabularyTerm": "catch up on",
@@ -317,7 +373,7 @@
         "explanation": "Catch up on — наверстать. Let us catch up on the news after lunch."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.catch-up-on"
     },
     {
@@ -334,7 +390,7 @@
       "vocabularyMeaning": "успевать за, не отставать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you ___ the new requests? (Ты успеваешь обрабатывать новые запросы?. Начните с k.)",
+        "context": "Can you ___ the new requests? (Ты успеваешь обрабатывать новые запросы? Начните с k.)",
         "hint": "Начало ответа: keep…",
         "explanation": "Keep up with — успевать за, не отставать. Can you keep up with the new requests?"
       },
@@ -344,12 +400,17 @@
     },
     {
       "id": "b1.phrasal-work.set-aside",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ an hour for training. (Выделите, пожалуйста, час на обучение. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ an hour for training. (Выделите, пожалуйста, час на обучение.)",
       "answers": [
         "set aside"
       ],
-      "options": [],
+      "options": [
+        "set aside",
+        "figure out",
+        "point out",
+        "fall behind"
+      ],
       "hint": "Начало ответа: set…",
       "explanation": "Set aside — выделить, отложить (время, деньги). Please set aside an hour for training.",
       "vocabularyTerm": "set aside",
@@ -361,7 +422,7 @@
         "explanation": "Set aside — выделить, отложить (время, деньги). We should set aside some money for repairs."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.set-aside"
     },
     {
@@ -395,12 +456,17 @@
     },
     {
       "id": "b1.phrasal-work.figure-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I cannot ___ why the printer is so slow. (Не могу понять, почему принтер так медленно работает. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I cannot ___ why the printer is so slow. (Не могу понять, почему принтер так медленно работает.)",
       "answers": [
         "figure out"
       ],
-      "options": [],
+      "options": [
+        "figure out",
+        "run into",
+        "move on",
+        "call in"
+      ],
       "hint": "Начало ответа: figure…",
       "explanation": "Figure out — понять, разобраться. I cannot figure out why the printer is so slow.",
       "vocabularyTerm": "figure out",
@@ -412,7 +478,7 @@
         "explanation": "Figure out — понять, разобраться. We need to figure out a solution."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.figure-out"
     },
     {
@@ -429,7 +495,7 @@
       "vocabularyMeaning": "столкнуться (с проблемой)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ any issues? (Вы столкнулись с какими-нибудь трудностями?. Начните с r.)",
+        "context": "Did you ___ any issues? (Вы столкнулись с какими-нибудь трудностями? Начните с r.)",
         "hint": "Начало ответа: run…",
         "explanation": "Run into — столкнуться (с проблемой). Did you run into any issues?"
       },
@@ -439,12 +505,17 @@
     },
     {
       "id": "b1.phrasal-work.put-forward",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Would you like to ___ an idea? (Хотите предложить идею?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Would you like to ___ an idea? (Хотите предложить идею?)",
       "answers": [
         "put forward"
       ],
-      "options": [],
+      "options": [
+        "put forward",
+        "wind down",
+        "take over",
+        "check in with"
+      ],
       "hint": "Начало ответа: put…",
       "explanation": "Put forward — выдвинуть, предложить. Would you like to put forward an idea?",
       "vocabularyTerm": "put forward",
@@ -456,7 +527,7 @@
         "explanation": "Put forward — выдвинуть, предложить. Anyone can put forward a suggestion."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.put-forward"
     },
     {
@@ -512,12 +583,17 @@
     },
     {
       "id": "b1.phrasal-work.take-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I can ___ one more task. (Могу взять ещё задачу. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can ___ one more task. (Могу взять ещё задачу.)",
       "answers": [
         "take on"
       ],
-      "options": [],
+      "options": [
+        "take on",
+        "send in",
+        "catch up on",
+        "send out"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take on — взять на себя (задачу). I can take on one more task.",
       "vocabularyTerm": "take on",
@@ -529,7 +605,7 @@
         "explanation": "Take on — взять на себя (задачу). We will take on two new staff."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.take-on"
     },
     {
@@ -546,7 +622,7 @@
       "vocabularyMeaning": "продолжать заниматься",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Do you ___ your manager? (Вы ладите с руководителем?. Начните с g.)",
+        "context": "Do you ___ your manager? (Вы ладите с руководителем? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get on with — продолжать заниматься. Do you get on with your manager?"
       },
@@ -556,12 +632,17 @@
     },
     {
       "id": "b1.phrasal-work.put-in-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ a day off. (Я подам заявку на выходной. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ a day off. (Я подам заявку на выходной.)",
       "answers": [
         "put in for"
       ],
-      "options": [],
+      "options": [
+        "put in for",
+        "move on",
+        "take on",
+        "fall out"
+      ],
       "hint": "Начало ответа: put…",
       "explanation": "Put in for — подать заявку на. I will put in for a day off.",
       "vocabularyTerm": "put in for",
@@ -573,13 +654,13 @@
         "explanation": "Put in for — подать заявку на. He wants to put in for a raise."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.put-in-for"
     },
     {
       "id": "b1.phrasal-work.fill-in-for",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ me on Monday? (Подмените меня в понедельник?. Начните с f.)",
+      "context": "Can you ___ me on Monday? (Подмените меня в понедельник? Начните с f.)",
       "answers": [
         "fill in for"
       ],
@@ -600,24 +681,29 @@
     },
     {
       "id": "b1.phrasal-work.call-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ sick today. (Позвоню и скажу, что болею. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ sick today. (Позвоню и скажу, что болею.)",
       "answers": [
         "call in"
       ],
-      "options": [],
+      "options": [
+        "call in",
+        "back down",
+        "run into",
+        "move on"
+      ],
       "hint": "Начало ответа: call…",
       "explanation": "Call in — позвонить и сообщить. I will call in sick today.",
       "vocabularyTerm": "call in",
       "vocabularyMeaning": "позвонить и сообщить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did he ___? (Он звонил на работу?. Начните с c.)",
+        "context": "Did he ___? (Он звонил на работу? Начните с c.)",
         "hint": "Начало ответа: call…",
         "explanation": "Call in — позвонить и сообщить. Did he call in?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.call-in"
     },
     {
@@ -634,7 +720,7 @@
       "vocabularyMeaning": "закончить работу (разг.)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "When do you ___? (Когда вы заканчиваете?. Начните с k.)",
+        "context": "When do you ___? (Когда вы заканчиваете? Начните с k.)",
         "hint": "Начало ответа: knock…",
         "explanation": "Knock off — закончить работу (разг.). When do you knock off?"
       },
@@ -666,12 +752,17 @@
     },
     {
       "id": "b1.phrasal-work.work-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the cost? (Можем посчитать стоимость?. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ the cost? (Можем посчитать стоимость?)",
       "answers": [
         "work out"
       ],
-      "options": [],
+      "options": [
+        "work out",
+        "turn around",
+        "fall out",
+        "put in for"
+      ],
       "hint": "Начало ответа: work…",
       "explanation": "Work out — разработать, вычислить. Can we work out the cost?",
       "vocabularyTerm": "work out",
@@ -683,7 +774,7 @@
         "explanation": "Work out — разработать, вычислить. We need to work out a plan."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.work-out.2"
     },
     {
@@ -700,7 +791,7 @@
       "vocabularyMeaning": "мириться с",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "How do you ___ it? (Как ты это выносишь?. Начните с p.)",
+        "context": "How do you ___ it? (Как ты это выносишь? Начните с p.)",
         "hint": "Начало ответа: put…",
         "explanation": "Put up with — мириться с. How do you put up with it?"
       },
@@ -710,12 +801,17 @@
     },
     {
       "id": "b1.phrasal-work.cut-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We must ___ on overtime. (Нужно сократить переработки. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We must ___ on overtime. (Нужно сократить переработки.)",
       "answers": [
         "cut back"
       ],
-      "options": [],
+      "options": [
+        "cut back",
+        "knock off",
+        "send out",
+        "call in"
+      ],
       "hint": "Начало ответа: cut…",
       "explanation": "Cut back — сократить. We must cut back on overtime.",
       "vocabularyTerm": "cut back",
@@ -727,7 +823,7 @@
         "explanation": "Cut back — сократить. They plan to cut back costs."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.cut-back"
     },
     {
@@ -744,7 +840,7 @@
       "vocabularyMeaning": "составить бюджет",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто составит бюджет?. Начните с d.)",
+        "context": "Who will ___? (Кто составит бюджет? Начните с d.)",
         "hint": "Начало ответа: draw…",
         "explanation": "Draw up a budget — составить бюджет. Who will draw up a budget?"
       },
@@ -754,24 +850,29 @@
     },
     {
       "id": "b1.phrasal-work.follow-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ by email. (Я напишу позже и проверю. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ by email. (Я напишу позже и проверю.)",
       "answers": [
         "follow up"
       ],
-      "options": [],
+      "options": [
+        "follow up",
+        "keep up with",
+        "log off",
+        "stand in for"
+      ],
       "hint": "Начало ответа: follow…",
       "explanation": "Follow up — проверить, что дальше. I will follow up by email.",
       "vocabularyTerm": "follow up",
       "vocabularyMeaning": "проверить, что дальше",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___? (Вы связались повторно?. Начните с f.)",
+        "context": "Did you ___? (Вы связались повторно? Начните с f.)",
         "hint": "Начало ответа: follow…",
         "explanation": "Follow up — проверить, что дальше. Did you follow up?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.follow-up"
     },
     {
@@ -810,7 +911,7 @@
       "vocabularyMeaning": "отправить (в организацию)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ the report? (Ты отправил отчёт?. Начните с s.)",
+        "context": "Did you ___ the report? (Ты отправил отчёт? Начните с s.)",
         "hint": "Начало ответа: send…",
         "explanation": "Send in — отправить (в организацию). Did you send in the report?"
       },
@@ -820,12 +921,17 @@
     },
     {
       "id": "b1.phrasal-work.log-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ when you leave. (Выходите из системы перед уходом. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ when you leave. (Выходите из системы перед уходом.)",
       "answers": [
         "log off"
       ],
-      "options": [],
+      "options": [
+        "log off",
+        "catch up on",
+        "point out",
+        "work out"
+      ],
       "hint": "Начало ответа: log…",
       "explanation": "Log off — выйти из системы. Please log off when you leave.",
       "vocabularyTerm": "log off",
@@ -837,7 +943,7 @@
         "explanation": "Log off — выйти из системы. I always log off at night."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.log-off"
     },
     {
@@ -864,24 +970,29 @@
     },
     {
       "id": "b1.phrasal-work.fall-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Try not to ___ with colleagues. (Старайтесь не ссориться с коллегами. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Try not to ___ with colleagues. (Старайтесь не ссориться с коллегами.)",
       "answers": [
         "fall out"
       ],
-      "options": [],
+      "options": [
+        "fall out",
+        "run into",
+        "clock in",
+        "figure out"
+      ],
       "hint": "Начало ответа: fall…",
       "explanation": "Fall out — поссориться. Try not to fall out with colleagues.",
       "vocabularyTerm": "fall out",
       "vocabularyMeaning": "поссориться",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did they ___? (Они поссорились?. Начните с f.)",
+        "context": "Did they ___? (Они поссорились? Начните с f.)",
         "hint": "Начало ответа: fall…",
         "explanation": "Fall out — поссориться. Did they fall out?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.fall-out"
     },
     {
@@ -898,7 +1009,7 @@
       "vocabularyMeaning": "замещать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Who can ___ you? (Кто может тебя заместить?. Начните с s.)",
+        "context": "Who can ___ you? (Кто может тебя заместить? Начните с s.)",
         "hint": "Начало ответа: stand…",
         "explanation": "Stand in for — замещать. Who can stand in for you?"
       },
@@ -908,12 +1019,17 @@
     },
     {
       "id": "b1.phrasal-work.wind-down",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ after six. (После шести мы сворачиваемся. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ after six. (После шести мы сворачиваемся.)",
       "answers": [
         "wind down"
       ],
-      "options": [],
+      "options": [
+        "wind down",
+        "break off",
+        "put up with",
+        "send in"
+      ],
       "hint": "Начало ответа: wind…",
       "explanation": "Wind down — сворачивать, заканчивать. We wind down after six.",
       "vocabularyTerm": "wind down",
@@ -925,7 +1041,7 @@
         "explanation": "Wind down — сворачивать, заканчивать. Projects wind down in December."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.wind-down"
     },
     {
@@ -942,7 +1058,7 @@
       "vocabularyMeaning": "исправить ситуацию",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ this project? (Можем вытянуть проект?. Начните с t.)",
+        "context": "Can we ___ this project? (Можем вытянуть проект? Начните с t.)",
         "hint": "Начало ответа: turn…",
         "explanation": "Turn around — исправить ситуацию. Can we turn around this project?"
       },

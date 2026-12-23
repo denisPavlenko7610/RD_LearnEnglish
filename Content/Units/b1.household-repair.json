@@ -153,13 +153,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.household-repair.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "После визита мастера стало лучше, но не совсем. Что ответить?",
+      "answers": [
+        "Yes, but much less than before."
+      ],
+      "options": [
+        "Yes, but much less than before.",
+        "No, it has never leaked.",
+        "Yes, it’s worse than ever."
+      ],
+      "hint": "Стало лучше, но проблема осталась.",
+      "explanation": "Much less than before честно показывает и улучшение, и остаток проблемы.",
+      "dialogue": "Landlady: Is the tap still leaking?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.household-repair.leak",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___ under the sink. (Под раковиной протечка. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ under the sink. (Под раковиной протечка.)",
       "answers": [
         "leak"
       ],
-      "options": [],
+      "options": [
+        "leak",
+        "landlady",
+        "radiator",
+        "fuse"
+      ],
       "hint": "Начало ответа: le…",
       "explanation": "Leak — протечка; протекать. There is a leak under the sink.",
       "vocabularyTerm": "leak",
@@ -171,7 +194,7 @@
         "explanation": "Leak — протечка; протекать. The roof started to leak."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.leak"
     },
     {
@@ -198,12 +221,17 @@
     },
     {
       "id": "b1.household-repair.electrician",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ checked the wiring. (Электрик проверил проводку. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ checked the wiring. (Электрик проверил проводку.)",
       "answers": [
         "electrician"
       ],
-      "options": [],
+      "options": [
+        "electrician",
+        "drain",
+        "leak",
+        "tap"
+      ],
       "hint": "Начало ответа: elec…",
       "explanation": "Electrician — электрик. The electrician checked the wiring.",
       "vocabularyTerm": "electrician",
@@ -215,7 +243,7 @@
         "explanation": "Electrician — электрик. We need an electrician for this."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.electrician"
     },
     {
@@ -242,12 +270,17 @@
     },
     {
       "id": "b1.household-repair.drain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The kitchen ___ is blocked. (Слив на кухне засорился. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The kitchen ___ is blocked. (Слив на кухне засорился.)",
       "answers": [
         "drain"
       ],
-      "options": [],
+      "options": [
+        "drain",
+        "electrician",
+        "fuse",
+        "plumber"
+      ],
       "hint": "Начало ответа: dra…",
       "explanation": "Drain — слив, водосток. The kitchen drain is blocked.",
       "vocabularyTerm": "drain",
@@ -259,7 +292,7 @@
         "explanation": "Drain — слив, водосток. Water goes down the drain very slowly."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.drain"
     },
     {
@@ -301,13 +334,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.household-repair.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «сантехник»?",
+      "answers": [
+        "plumber"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: plumber — сантехник; electrician — электрик; radiator — батарея отопления; drain — слив, водосток.",
+      "pairs": [
+        {
+          "left": "plumber",
+          "right": "сантехник"
+        },
+        {
+          "left": "electrician",
+          "right": "электрик"
+        },
+        {
+          "left": "radiator",
+          "right": "батарея отопления"
+        },
+        {
+          "left": "drain",
+          "right": "слив, водосток"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.household-repair.blocked",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The toilet is ___. (Туалет засорён. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The toilet is ___. (Туалет засорён.)",
       "answers": [
         "blocked"
       ],
-      "options": [],
+      "options": [
+        "blocked",
+        "boiler",
+        "mould",
+        "tenant"
+      ],
       "hint": "Начало ответа: bloc…",
       "explanation": "Blocked — засорённый. The toilet is blocked.",
       "vocabularyTerm": "blocked",
@@ -319,13 +388,13 @@
         "explanation": "Blocked — засорённый. The blocked pipe caused the flood."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.blocked"
     },
     {
       "id": "b1.household-repair.break-down",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did the boiler ___ again? (Котёл опять сломался?. Начните с b.)",
+      "context": "Did the boiler ___ again? (Котёл опять сломался? Начните с b.)",
       "answers": [
         "break down"
       ],
@@ -346,12 +415,17 @@
     },
     {
       "id": "b1.household-repair.landlady",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I sent a message to my ___. (Я написал хозяйке квартиры. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I sent a message to my ___. (Я написал хозяйке квартиры.)",
       "answers": [
         "landlady"
       ],
-      "options": [],
+      "options": [
+        "landlady",
+        "leak",
+        "tap",
+        "plumber"
+      ],
       "hint": "Начало ответа: land…",
       "explanation": "Landlady — хозяйка квартиры. I sent a message to my landlady.",
       "vocabularyTerm": "landlady",
@@ -363,7 +437,7 @@
         "explanation": "Landlady — хозяйка квартиры. The landlady promised to help."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.landlady"
     },
     {
@@ -390,12 +464,17 @@
     },
     {
       "id": "b1.household-repair.dripping",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I could hear a ___ tap all night. (Всю ночь я слышал капающий кран. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I could hear a ___ tap all night. (Всю ночь я слышал капающий кран.)",
       "answers": [
         "dripping"
       ],
-      "options": [],
+      "options": [
+        "dripping",
+        "wiring",
+        "ceiling",
+        "heating"
+      ],
       "hint": "Начало ответа: drip…",
       "explanation": "Dripping — капающий. I could hear a dripping tap all night.",
       "vocabularyTerm": "dripping",
@@ -407,7 +486,7 @@
         "explanation": "Dripping — капающий. The dripping sound comes from the bathroom."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.dripping"
     },
     {
@@ -442,12 +521,17 @@
     },
     {
       "id": "b1.household-repair.mould",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is ___ on the bathroom wall. (На стене ванной плесень. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is ___ on the bathroom wall. (На стене ванной плесень.)",
       "answers": [
         "mould"
       ],
-      "options": [],
+      "options": [
+        "mould",
+        "tenant",
+        "socket",
+        "boiler"
+      ],
       "hint": "Начало ответа: mou…",
       "explanation": "Mould — плесень. There is mould on the bathroom wall.",
       "vocabularyTerm": "mould",
@@ -459,7 +543,7 @@
         "explanation": "Mould — плесень. Fresh air helps prevent mould."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.mould"
     },
     {
@@ -486,12 +570,17 @@
     },
     {
       "id": "b1.household-repair.spare-key",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The neighbour has a ___. (У соседа есть запасной ключ. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The neighbour has a ___. (У соседа есть запасной ключ.)",
       "answers": [
         "spare key"
       ],
-      "options": [],
+      "options": [
+        "spare key",
+        "water supply",
+        "door handle",
+        "cost estimate"
+      ],
       "hint": "Начало ответа: spare…",
       "explanation": "Spare key — запасной ключ. The neighbour has a spare key.",
       "vocabularyTerm": "spare key",
@@ -503,7 +592,7 @@
         "explanation": "Spare key — запасной ключ. Leave the spare key with reception."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.spare-key"
     },
     {
@@ -520,7 +609,7 @@
       "vocabularyMeaning": "отключить электричество в щитке",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you know how to ___? (Знаете, как отключить электричество?. Начните с s.)",
+        "context": "Do you know how to ___? (Знаете, как отключить электричество? Начните с s.)",
         "hint": "Начало ответа: switch…",
         "explanation": "Switch off the mains — отключить электричество в щитке. Do you know how to switch off the mains?"
       },
@@ -562,12 +651,17 @@
     },
     {
       "id": "b1.household-repair.tap",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is dripping. (Кран капает. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is dripping. (Кран капает.)",
       "answers": [
         "tap"
       ],
-      "options": [],
+      "options": [
+        "tap",
+        "fuse",
+        "leak",
+        "landlady"
+      ],
       "hint": "Начало ответа: ta…",
       "explanation": "Tap — кран. The tap is dripping.",
       "vocabularyTerm": "tap",
@@ -579,7 +673,7 @@
         "explanation": "Tap — кран. Turn off the tap."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tap"
     },
     {
@@ -606,24 +700,29 @@
     },
     {
       "id": "b1.household-repair.heating",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is off. (Отопление выключено. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is off. (Отопление выключено.)",
       "answers": [
         "heating"
       ],
-      "options": [],
+      "options": [
+        "heating",
+        "ceiling",
+        "dripping",
+        "overflowing"
+      ],
       "hint": "Начало ответа: heat…",
       "explanation": "Heating — отопление. The heating is off.",
       "vocabularyTerm": "heating",
       "vocabularyMeaning": "отопление",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is the ___ on? (Отопление включено?. Начните с h.)",
+        "context": "Is the ___ on? (Отопление включено? Начните с h.)",
         "hint": "Начало ответа: heat…",
         "explanation": "Heating — отопление. Is the heating on?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.heating"
     },
     {
@@ -650,12 +749,17 @@
     },
     {
       "id": "b1.household-repair.wiring",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is old. (Проводка старая. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is old. (Проводка старая.)",
       "answers": [
         "wiring"
       ],
-      "options": [],
+      "options": [
+        "wiring",
+        "overflowing",
+        "dripping",
+        "heating"
+      ],
       "hint": "Начало ответа: wir…",
       "explanation": "Wiring — проводка. The wiring is old.",
       "vocabularyTerm": "wiring",
@@ -667,7 +771,7 @@
         "explanation": "Wiring — проводка. Check the wiring."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.wiring"
     },
     {
@@ -716,12 +820,17 @@
     },
     {
       "id": "b1.household-repair.black-spots",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There are ___ on the tiles. (На плитке чёрные пятна. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There are ___ on the tiles. (На плитке чёрные пятна.)",
       "answers": [
         "black spots"
       ],
-      "options": [],
+      "options": [
+        "black spots",
+        "switch off the mains",
+        "repair visit",
+        "water supply"
+      ],
       "hint": "Начало ответа: black…",
       "explanation": "Black spots — чёрные пятна. There are black spots on the tiles.",
       "vocabularyTerm": "black spots",
@@ -733,7 +842,7 @@
         "explanation": "Black spots — чёрные пятна. Clean the black spots with a cloth."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.black-spots"
     },
     {
@@ -760,24 +869,29 @@
     },
     {
       "id": "b1.household-repair.fix-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ the flat. (Приведём квартиру в порядок. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ the flat. (Приведём квартиру в порядок.)",
       "answers": [
         "fix up"
       ],
-      "options": [],
+      "options": [
+        "fix up",
+        "break down",
+        "shut off",
+        "call out"
+      ],
       "hint": "Начало ответа: fix…",
       "explanation": "Fix up — починить, привести в порядок. We will fix up the flat.",
       "vocabularyTerm": "fix up",
       "vocabularyMeaning": "починить, привести в порядок",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you ___ this door? (Можете починить дверь?. Начните с f.)",
+        "context": "Can you ___ this door? (Можете починить дверь? Начните с f.)",
         "hint": "Начало ответа: fix…",
         "explanation": "Fix up — починить, привести в порядок. Can you fix up this door?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.fix-up"
     },
     {
@@ -804,12 +918,17 @@
     },
     {
       "id": "b1.household-repair.door-handle",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is broken. (Дверная ручка сломана. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is broken. (Дверная ручка сломана.)",
       "answers": [
         "door handle"
       ],
-      "options": [],
+      "options": [
+        "door handle",
+        "power cut",
+        "water supply",
+        "spare key"
+      ],
       "hint": "Начало ответа: door…",
       "explanation": "Door handle — дверная ручка. The door handle is broken.",
       "vocabularyTerm": "door handle",
@@ -821,7 +940,7 @@
         "explanation": "Door handle — дверная ручка. Turn the door handle gently."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.door-handle"
     },
     {
@@ -870,24 +989,29 @@
     },
     {
       "id": "b1.household-repair.tenant",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ reported it. (Квартирант сообщил об этом. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ reported it. (Квартирант сообщил об этом.)",
       "answers": [
         "tenant"
       ],
-      "options": [],
+      "options": [
+        "tenant",
+        "socket",
+        "boiler",
+        "mould"
+      ],
       "hint": "Начало ответа: ten…",
       "explanation": "Tenant — квартиросъёмщик. The tenant reported it.",
       "vocabularyTerm": "tenant",
       "vocabularyMeaning": "квартиросъёмщик",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is the ___ at home? (Квартирант дома?. Начните с t.)",
+        "context": "Is the ___ at home? (Квартирант дома? Начните с t.)",
         "hint": "Начало ответа: ten…",
         "explanation": "Tenant — квартиросъёмщик. Is the tenant at home?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tenant.2"
     },
     {
@@ -914,24 +1038,29 @@
     },
     {
       "id": "b1.household-repair.replace-a-part",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need to ___. (Нужно заменить деталь. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need to ___. (Нужно заменить деталь.)",
       "answers": [
         "replace a part"
       ],
-      "options": [],
+      "options": [
+        "replace a part",
+        "water supply",
+        "cost estimate",
+        "spare key"
+      ],
       "hint": "Начало ответа: replace…",
       "explanation": "Replace a part — заменить деталь. We need to replace a part.",
       "vocabularyTerm": "replace a part",
       "vocabularyMeaning": "заменить деталь",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you ___? (Можете заменить деталь?. Начните с r.)",
+        "context": "Can you ___? (Можете заменить деталь? Начните с r.)",
         "hint": "Начало ответа: replace…",
         "explanation": "Replace a part — заменить деталь. Can you replace a part?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.replace-a-part"
     },
     {
@@ -958,12 +1087,17 @@
     },
     {
       "id": "b1.household-repair.power-cut",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There was a ___. (Отключили свет. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There was a ___. (Отключили свет.)",
       "answers": [
         "power cut"
       ],
-      "options": [],
+      "options": [
+        "power cut",
+        "cost estimate",
+        "water supply",
+        "replace a part"
+      ],
       "hint": "Начало ответа: power…",
       "explanation": "Power cut — отключение электричества. There was a power cut.",
       "vocabularyTerm": "power cut",
@@ -975,7 +1109,7 @@
         "explanation": "Power cut — отключение электричества. The power cut lasted an hour."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.power-cut.2"
     },
     {

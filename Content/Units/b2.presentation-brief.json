@@ -47,12 +47,17 @@
     },
     {
       "id": "b2.presentation-brief.presentation-outline",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ gives each section a clear purpose. (В плане презентации каждому разделу отведена чёткая цель.)",
       "answers": [
         "presentation outline"
       ],
-      "options": [],
+      "options": [
+        "presentation outline",
+        "supporting evidence",
+        "transition phrase",
+        "audience question"
+      ],
       "hint": "Начало ответа: presentati…",
       "explanation": "Presentation outline — план разделов и основных мыслей выступления.",
       "vocabularyTerm": "presentation outline",
@@ -64,7 +69,7 @@
         "explanation": "Presentation outline — план разделов и основных мыслей выступления."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.presentation-outline"
     },
     {
@@ -91,12 +96,17 @@
     },
     {
       "id": "b2.presentation-brief.key-finding",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The survey’s ___ was that response times varied by region. (Основной вывод опроса состоял в том, что время ответа различалось по регионам.)",
       "answers": [
         "key finding"
       ],
-      "options": [],
+      "options": [
+        "key finding",
+        "early warning",
+        "subject heading",
+        "matters arising"
+      ],
       "hint": "Начало ответа: key f…",
       "explanation": "Key finding — наиболее важный результат анализа или исследования.",
       "vocabularyTerm": "key finding",
@@ -108,7 +118,7 @@
         "explanation": "Key finding — наиболее важный результат анализа или исследования."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.key-finding"
     },
     {
@@ -135,12 +145,17 @@
     },
     {
       "id": "b2.presentation-brief.slide-deck",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please send the ___ to the team before the rehearsal. (Отправьте набор слайдов команде до репетиции.)",
       "answers": [
         "slide deck"
       ],
-      "options": [],
+      "options": [
+        "slide deck",
+        "opening statement",
+        "presentation outline",
+        "follow-up question"
+      ],
       "hint": "Начало ответа: slide…",
       "explanation": "Slide deck — комплект слайдов, используемых во время презентации.",
       "vocabularyTerm": "slide deck",
@@ -152,7 +167,7 @@
         "explanation": "Slide deck — комплект слайдов, используемых во время презентации."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.slide-deck"
     },
     {
@@ -179,12 +194,17 @@
     },
     {
       "id": "b2.presentation-brief.audience-question",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Leave a moment at the end for an ___. (Оставьте в конце время для вопроса аудитории.)",
       "answers": [
         "audience question"
       ],
-      "options": [],
+      "options": [
+        "audience question",
+        "opening statement",
+        "in sequence",
+        "on the minus side"
+      ],
       "hint": "Начало ответа: audience…",
       "explanation": "Audience question — вопрос, который слушатель задаёт выступающему.",
       "vocabularyTerm": "audience question",
@@ -196,8 +216,26 @@
         "explanation": "Audience question — вопрос, который слушатель задаёт выступающему."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.audience-question"
+    },
+    {
+      "id": "b2.presentation-brief.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "У вас нет этих данных. Как ответить уверенно и честно?",
+      "answers": [
+        "Not yet. I’ll send you the figures on Friday."
+      ],
+      "options": [
+        "Not yet. I’ll send you the figures on Friday.",
+        "I think so, but please don’t check.",
+        "That’s not an interesting question."
+      ],
+      "hint": "Признайте пробел и пообещайте конкретное.",
+      "explanation": "Честное not yet и срок сохраняют доверие. Второй ответ вводит в заблуждение, третий обижает слушателя.",
+      "dialogue": "Audience member: Does this include the winter months?",
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b2.presentation-brief.transition-phrase",
@@ -223,12 +261,17 @@
     },
     {
       "id": "b2.presentation-brief.counterargument",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A fair ___ recognises a reasonable concern before responding. (В корректном контраргументе признают обоснованное сомнение, прежде чем ответить на него.)",
       "answers": [
         "counterargument"
       ],
-      "options": [],
+      "options": [
+        "counterargument",
+        "vulnerable",
+        "overstate",
+        "quorum"
+      ],
       "hint": "Начало ответа: counter…",
       "explanation": "Counterargument — довод против предлагаемой позиции, который нужно рассмотреть.",
       "vocabularyTerm": "counterargument",
@@ -240,7 +283,7 @@
         "explanation": "Counterargument — довод против предлагаемой позиции, который нужно рассмотреть."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.counterargument"
     },
     {
@@ -264,6 +307,37 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.follow-up-question"
+    },
+    {
+      "id": "b2.presentation-brief.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «ограничение по времени»?",
+      "answers": [
+        "time limit"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: time limit — ограничение по времени; transition phrase — переходное выражение; counterargument — контраргумент; follow-up question — уточняющий вопрос.",
+      "pairs": [
+        {
+          "left": "time limit",
+          "right": "ограничение по времени"
+        },
+        {
+          "left": "transition phrase",
+          "right": "переходное выражение"
+        },
+        {
+          "left": "counterargument",
+          "right": "контраргумент"
+        },
+        {
+          "left": "follow-up question",
+          "right": "уточняющий вопрос"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b2.presentation-brief.03",

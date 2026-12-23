@@ -19,6 +19,9 @@ namespace LearnEnglish
 		public int WeeklyGoalMinutes => _settings.weeklyGoalMinutes;
 		public bool Welcomed => _settings.welcomed;
 		public bool DailyWordReminderEnabled => _settings.dailyWordReminderEnabled;
+		public bool SoundsEnabled => _settings.soundsEnabled;
+		public bool MotionEnabled => _settings.motionEnabled;
+		public int Postcards => _settings.weeklyTheme.postcards;
 		public bool AdsStarted => _settings.ads.AdsStarted;
 		public bool HasPendingSave => _dirty || _saving;
 		public bool IsReadOnly => _repository.WritesBlocked;
@@ -35,6 +38,15 @@ namespace LearnEnglish
 			{
 				_settings.focus = StudyFocus.Reading;
 				_dirty = true;
+			}
+			if (!_settings.warmThemeOffered)
+			{
+				_settings.warmThemeOffered = true;
+				if (_settings.theme == AppThemes.Midnight)
+				{
+					_settings.theme = AppThemes.Sunrise;
+					_dirty = true;
+				}
 			}
 		}
 
@@ -83,6 +95,37 @@ namespace LearnEnglish
 				return false;
 
 			_settings.dailyWordReminderEnabled = enabled;
+			_dirty = true;
+			return true;
+		}
+
+		public bool SelectSounds(bool enabled)
+		{
+			if (_settings.soundsEnabled == enabled)
+				return false;
+
+			_settings.soundsEnabled = enabled;
+			_dirty = true;
+			return true;
+		}
+
+		public bool SelectMotion(bool enabled)
+		{
+			if (_settings.motionEnabled == enabled)
+				return false;
+
+			_settings.motionEnabled = enabled;
+			_dirty = true;
+			return true;
+		}
+
+		public int WeeklyThemeLessons(DateTime utcNow) => _settings.weeklyTheme.LessonsIn(utcNow);
+
+		public bool RecordWeeklyThemeLesson(string theme, string lessonId, DateTime utcNow)
+		{
+			if (!_settings.weeklyTheme.Record(theme, lessonId, utcNow))
+				return false;
+
 			_dirty = true;
 			return true;
 		}

@@ -109,12 +109,17 @@
     },
     {
       "id": "b1.project-brief.scope",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the website part of the ___? (Сайт входит в объём работ?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the website part of the ___? (Сайт входит в объём работ?)",
       "answers": [
         "scope"
       ],
-      "options": [],
+      "options": [
+        "scope",
+        "resource",
+        "assumption",
+        "requirement"
+      ],
       "hint": "Начало ответа: sco…",
       "explanation": "Scope — рамки, объём работы. Is the website part of the scope?",
       "vocabularyTerm": "scope",
@@ -126,13 +131,13 @@
         "explanation": "Scope — рамки, объём работы. Let us agree on the scope before we start."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.scope"
     },
     {
       "id": "b1.project-brief.requirement",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the main ___ for this report? (Какое главное требование к этому отчёту?. Начните с r.)",
+      "context": "What is the main ___ for this report? (Какое главное требование к этому отчёту? Начните с r.)",
       "answers": [
         "requirement"
       ],
@@ -153,12 +158,17 @@
     },
     {
       "id": "b1.project-brief.exclude",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Should we ___ last year’s data? (Нужно исключить данные прошлого года?. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Should we ___ last year’s data? (Нужно исключить данные прошлого года?)",
       "answers": [
         "exclude"
       ],
-      "options": [],
+      "options": [
+        "exclude",
+        "brief",
+        "sketch",
+        "feature"
+      ],
       "hint": "Начало ответа: excl…",
       "explanation": "Exclude — исключить. Should we exclude last year’s data?",
       "vocabularyTerm": "exclude",
@@ -170,7 +180,7 @@
         "explanation": "Exclude — исключить. Please exclude personal details from the list."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.exclude"
     },
     {
@@ -197,12 +207,17 @@
     },
     {
       "id": "b1.project-brief.deliverable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The first ___ is a short report. (Первый результат к сдаче — краткий отчёт. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The first ___ is a short report. (Первый результат к сдаче — краткий отчёт.)",
       "answers": [
         "deliverable"
       ],
-      "options": [],
+      "options": [
+        "deliverable",
+        "timeframe",
+        "prototype",
+        "sign-off"
+      ],
       "hint": "Начало ответа: deli…",
       "explanation": "Deliverable — результат работы (к сдаче). The first deliverable is a short report.",
       "vocabularyTerm": "deliverable",
@@ -214,7 +229,7 @@
         "explanation": "Deliverable — результат работы (к сдаче). Each deliverable has its own deadline."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.deliverable"
     },
     {
@@ -256,13 +271,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.project-brief.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «требование»?",
+      "answers": [
+        "requirement"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: requirement — требование; exclude — исключить; brief — бриф, краткое задание; deliverable — результат работы (к сдаче).",
+      "pairs": [
+        {
+          "left": "requirement",
+          "right": "требование"
+        },
+        {
+          "left": "exclude",
+          "right": "исключить"
+        },
+        {
+          "left": "brief",
+          "right": "бриф, краткое задание"
+        },
+        {
+          "left": "deliverable",
+          "right": "результат работы (к сдаче)"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.project-brief.clarify",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ what you mean by “short”? (Можете уточнить, что вы имеете в виду под «коротким»?. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ what you mean by “short”? (Можете уточнить, что вы имеете в виду под «коротким»?)",
       "answers": [
         "clarify"
       ],
-      "options": [],
+      "options": [
+        "clarify",
+        "sketch",
+        "feature",
+        "exclude"
+      ],
       "hint": "Начало ответа: clar…",
       "explanation": "Clarify — уточнить, прояснить. Could you clarify what you mean by “short”?",
       "vocabularyTerm": "clarify",
@@ -274,13 +325,13 @@
         "explanation": "Clarify — уточнить, прояснить. I would like to clarify one detail."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.clarify"
     },
     {
       "id": "b1.project-brief.rough-idea",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you give me a ___ of the budget? (Можете дать примерное представление о бюджете?. Начните с r.)",
+      "context": "Can you give me a ___ of the budget? (Можете дать примерное представление о бюджете? Начните с r.)",
       "answers": [
         "rough idea"
       ],
@@ -301,12 +352,17 @@
     },
     {
       "id": "b1.project-brief.in-detail",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you explain the task ___? (Можете подробно объяснить задачу?. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you explain the task ___? (Можете подробно объяснить задачу?)",
       "answers": [
         "in detail"
       ],
-      "options": [],
+      "options": [
+        "in detail",
+        "rough idea",
+        "target audience",
+        "out of scope"
+      ],
       "hint": "Начало ответа: in de…",
       "explanation": "In detail — подробно. Could you explain the task in detail?",
       "vocabularyTerm": "in detail",
@@ -318,13 +374,13 @@
         "explanation": "In detail — подробно. We will discuss the design in detail tomorrow."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-detail"
     },
     {
       "id": "b1.project-brief.priority",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is our top ___ this week? (Что у нас главный приоритет на этой неделе?. Начните с p.)",
+      "context": "What is our top ___ this week? (Что у нас главный приоритет на этой неделе? Начните с p.)",
       "answers": [
         "priority"
       ],
@@ -345,12 +401,17 @@
     },
     {
       "id": "b1.project-brief.assumption",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ is that the client wants a printed copy. (Я исхожу из того, что клиенту нужна печатная копия. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is that the client wants a printed copy. (Я исхожу из того, что клиенту нужна печатная копия.)",
       "answers": [
         "assumption"
       ],
-      "options": [],
+      "options": [
+        "assumption",
+        "feature",
+        "resource",
+        "objective"
+      ],
       "hint": "Начало ответа: assu…",
       "explanation": "Assumption — допущение, предположение. My assumption is that the client wants a printed copy.",
       "vocabularyTerm": "assumption",
@@ -362,7 +423,7 @@
         "explanation": "Assumption — допущение, предположение. Let us check this assumption with the team."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.assumption"
     },
     {
@@ -395,12 +456,17 @@
     },
     {
       "id": "b1.project-brief.target-audience",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who is the ___ for this guide? (Кто целевая аудитория этого руководства?. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Who is the ___ for this guide? (Кто целевая аудитория этого руководства?)",
       "answers": [
         "target audience"
       ],
-      "options": [],
+      "options": [
+        "target audience",
+        "in detail",
+        "break down the task",
+        "feedback loop"
+      ],
       "hint": "Начало ответа: target…",
       "explanation": "Target audience — целевая аудитория. Who is the target audience for this guide?",
       "vocabularyTerm": "target audience",
@@ -412,7 +478,7 @@
         "explanation": "Target audience — целевая аудитория. The target audience is new employees."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.target-audience"
     },
     {
@@ -429,7 +495,7 @@
       "vocabularyMeaning": "ограничение",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is there any budget ___? (Есть ли ограничения по бюджету?. Начните с c.)",
+        "context": "Is there any budget ___? (Есть ли ограничения по бюджету? Начните с c.)",
         "hint": "Начало ответа: cons…",
         "explanation": "Constraint — ограничение. Is there any budget constraint?"
       },
@@ -439,30 +505,35 @@
     },
     {
       "id": "b1.project-brief.template",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please use the company ___ for the report. (Используйте, пожалуйста, корпоративный шаблон отчёта. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please use the company ___ for the report. (Используйте, пожалуйста, корпоративный шаблон отчёта.)",
       "answers": [
         "template"
       ],
-      "options": [],
+      "options": [
+        "template",
+        "prototype",
+        "kick-off",
+        "workflow"
+      ],
       "hint": "Начало ответа: temp…",
       "explanation": "Template — шаблон. Please use the company template for the report.",
       "vocabularyTerm": "template",
       "vocabularyMeaning": "шаблон",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is there a ___ for this kind of request? (Есть ли шаблон для такого запроса?. Начните с t.)",
+        "context": "Is there a ___ for this kind of request? (Есть ли шаблон для такого запроса? Начните с t.)",
         "hint": "Начало ответа: temp…",
         "explanation": "Template — шаблон. Is there a template for this kind of request?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.template"
     },
     {
       "id": "b1.project-brief.go-ahead",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ with the first draft? (Можем приступать к первому черновику?. Начните с g.)",
+      "context": "Can we ___ with the first draft? (Можем приступать к первому черновику? Начните с g.)",
       "answers": [
         "go ahead"
       ],
@@ -512,12 +583,17 @@
     },
     {
       "id": "b1.project-brief.goal",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the main ___? (Какая главная цель?. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the main ___? (Какая главная цель?)",
       "answers": [
         "goal"
       ],
-      "options": [],
+      "options": [
+        "goal",
+        "resource",
+        "assumption",
+        "priority"
+      ],
       "hint": "Начало ответа: go…",
       "explanation": "Goal — цель. What is the main goal?",
       "vocabularyTerm": "goal",
@@ -529,7 +605,7 @@
         "explanation": "Goal — цель. Our goal is to save time."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.goal"
     },
     {
@@ -556,30 +632,35 @@
     },
     {
       "id": "b1.project-brief.resource",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Time is a key ___. (Время — важный ресурс. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Time is a key ___. (Время — важный ресурс.)",
       "answers": [
         "resource"
       ],
-      "options": [],
+      "options": [
+        "resource",
+        "requirement",
+        "goal",
+        "priority"
+      ],
       "hint": "Начало ответа: reso…",
       "explanation": "Resource — ресурс. Time is a key resource.",
       "vocabularyTerm": "resource",
       "vocabularyMeaning": "ресурс",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Do we have this ___? (Есть ли у нас этот ресурс?. Начните с r.)",
+        "context": "Do we have this ___? (Есть ли у нас этот ресурс? Начните с r.)",
         "hint": "Начало ответа: reso…",
         "explanation": "Resource — ресурс. Do we have this resource?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.resource"
     },
     {
       "id": "b1.project-brief.budget",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___? (Какой бюджет?. Начните с b.)",
+      "context": "What is the ___? (Какой бюджет? Начните с b.)",
       "answers": [
         "budget"
       ],
@@ -600,12 +681,17 @@
     },
     {
       "id": "b1.project-brief.timeframe",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___? (Какие временные рамки?. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___? (Какие временные рамки?)",
       "answers": [
         "timeframe"
       ],
-      "options": [],
+      "options": [
+        "timeframe",
+        "sign-off",
+        "template",
+        "prototype"
+      ],
       "hint": "Начало ответа: time…",
       "explanation": "Timeframe — временные рамки. What is the timeframe?",
       "vocabularyTerm": "timeframe",
@@ -617,7 +703,7 @@
         "explanation": "Timeframe — временные рамки. The timeframe is short."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.timeframe"
     },
     {
@@ -645,7 +731,7 @@
     {
       "id": "b1.project-brief.feature",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Which ___ is essential? (Какая функция обязательна?. Начните с f.)",
+      "context": "Which ___ is essential? (Какая функция обязательна? Начните с f.)",
       "answers": [
         "feature"
       ],
@@ -666,12 +752,17 @@
     },
     {
       "id": "b1.project-brief.feedback-loop",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need a ___. (Нужен цикл обратной связи. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need a ___. (Нужен цикл обратной связи.)",
       "answers": [
         "feedback loop"
       ],
-      "options": [],
+      "options": [
+        "feedback loop",
+        "target audience",
+        "draft a plan",
+        "break down the task"
+      ],
       "hint": "Начало ответа: feedback…",
       "explanation": "Feedback loop — цикл обратной связи. We need a feedback loop.",
       "vocabularyTerm": "feedback loop",
@@ -683,13 +774,13 @@
         "explanation": "Feedback loop — цикл обратной связи. A short feedback loop helps."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.feedback-loop"
     },
     {
       "id": "b1.project-brief.sketch",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you send a ___? (Пришлёте набросок?. Начните с s.)",
+      "context": "Can you send a ___? (Пришлёте набросок? Начните с s.)",
       "answers": [
         "sketch"
       ],
@@ -710,12 +801,17 @@
     },
     {
       "id": "b1.project-brief.prototype",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We built a ___. (Мы сделали прототип. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We built a ___. (Мы сделали прототип.)",
       "answers": [
         "prototype"
       ],
-      "options": [],
+      "options": [
+        "prototype",
+        "handover",
+        "sign-off",
+        "kick-off"
+      ],
       "hint": "Начало ответа: prot…",
       "explanation": "Prototype — прототип. We built a prototype.",
       "vocabularyTerm": "prototype",
@@ -727,7 +823,7 @@
         "explanation": "Prototype — прототип. The prototype is not final."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.prototype"
     },
     {
@@ -754,24 +850,29 @@
     },
     {
       "id": "b1.project-brief.kick-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is on Monday. (Стартовая встреча в понедельник. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is on Monday. (Стартовая встреча в понедельник.)",
       "answers": [
         "kick-off"
       ],
-      "options": [],
+      "options": [
+        "kick-off",
+        "deliverable",
+        "template",
+        "sign-off"
+      ],
       "hint": "Начало ответа: kick…",
       "explanation": "Kick-off — стартовая встреча. The kick-off is on Monday.",
       "vocabularyTerm": "kick-off",
       "vocabularyMeaning": "стартовая встреча",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who will attend the ___? (Кто придёт на старт проекта?. Начните с k.)",
+        "context": "Who will attend the ___? (Кто придёт на старт проекта? Начните с k.)",
         "hint": "Начало ответа: kick…",
         "explanation": "Kick-off — стартовая встреча. Who will attend the kick-off?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.kick-off"
     },
     {
@@ -820,12 +921,17 @@
     },
     {
       "id": "b1.project-brief.user-needs",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Start with ___. (Начните с потребностей пользователей. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Start with ___. (Начните с потребностей пользователей.)",
       "answers": [
         "user needs"
       ],
-      "options": [],
+      "options": [
+        "user needs",
+        "deal with customers",
+        "address this",
+        "meet expectations"
+      ],
       "hint": "Начало ответа: user…",
       "explanation": "User needs — потребности пользователей. Start with user needs.",
       "vocabularyTerm": "user needs",
@@ -837,13 +943,13 @@
         "explanation": "User needs — потребности пользователей. We study user needs."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.user-needs"
     },
     {
       "id": "b1.project-brief.expectations",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What are your ___? (Каковы ваши ожидания?. Начните с e.)",
+      "context": "What are your ___? (Каковы ваши ожидания? Начните с e.)",
       "answers": [
         "expectations"
       ],
@@ -864,12 +970,17 @@
     },
     {
       "id": "b1.project-brief.break-down-the-task",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Разобьём задачу. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Разобьём задачу.)",
       "answers": [
         "break down the task"
       ],
-      "options": [],
+      "options": [
+        "break down the task",
+        "rough idea",
+        "in detail",
+        "draft a plan"
+      ],
       "hint": "Начало ответа: break…",
       "explanation": "Break down the task — разбить задачу на части. Let us break down the task.",
       "vocabularyTerm": "break down the task",
@@ -881,13 +992,13 @@
         "explanation": "Break down the task — разбить задачу на части. It helps to break down the task."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.break-down-the-task"
     },
     {
       "id": "b1.project-brief.draft-a-plan",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___? (Можете набросать план?. Начните с d.)",
+      "context": "Can you ___? (Можете набросать план? Начните с d.)",
       "answers": [
         "draft a plan"
       ],
@@ -908,12 +1019,17 @@
     },
     {
       "id": "b1.project-brief.out-of-scope",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "That request is ___. (Этот запрос вне рамок. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "That request is ___. (Этот запрос вне рамок.)",
       "answers": [
         "out of scope"
       ],
-      "options": [],
+      "options": [
+        "out of scope",
+        "break down the task",
+        "feedback loop",
+        "draft a plan"
+      ],
       "hint": "Начало ответа: out…",
       "explanation": "Out of scope — вне рамок проекта. That request is out of scope.",
       "vocabularyTerm": "out of scope",
@@ -925,7 +1041,7 @@
         "explanation": "Out of scope — вне рамок проекта. Mark it as out of scope."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.out-of-scope"
     },
     {

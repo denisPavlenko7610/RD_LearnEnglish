@@ -97,24 +97,29 @@
     },
     {
       "id": "b2.phrasal-followup.get-to-the-bottom-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We must ___ this fault. (Нужно докопаться до причины этой неисправности. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We must ___ this fault. (Нужно докопаться до причины этой неисправности.)",
       "answers": [
         "get to the bottom of"
       ],
-      "options": [],
+      "options": [
+        "get to the bottom of",
+        "keep tabs on",
+        "log a ticket",
+        "pick up where we left off"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get to the bottom of — докопаться до причины. We must get to the bottom of this fault.",
       "vocabularyTerm": "get to the bottom of",
       "vocabularyMeaning": "докопаться до причины",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you ___ the complaint? (Можете разобраться в сути жалобы?. Начните с g.)",
+        "context": "Can you ___ the complaint? (Можете разобраться в сути жалобы? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get to the bottom of — докопаться до причины. Can you get to the bottom of the complaint?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-to-the-bottom-of"
     },
     {
@@ -141,12 +146,17 @@
     },
     {
       "id": "b2.phrasal-followup.escalate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We may need to ___ the issue. (Возможно, придётся передать вопрос выше. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We may need to ___ the issue. (Возможно, придётся передать вопрос выше.)",
       "answers": [
         "escalate"
       ],
-      "options": [],
+      "options": [
+        "escalate",
+        "user-friendly",
+        "defer",
+        "double-check"
+      ],
       "hint": "Начало ответа: esca…",
       "explanation": "Escalate — передать на более высокий уровень. We may need to escalate the issue.",
       "vocabularyTerm": "escalate",
@@ -158,7 +168,7 @@
         "explanation": "Escalate — передать на более высокий уровень. Please escalate urgent cases."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.escalate"
     },
     {
@@ -185,12 +195,17 @@
     },
     {
       "id": "b2.phrasal-followup.log-a-ticket",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ in the system. (Оформите заявку в системе. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ in the system. (Оформите заявку в системе.)",
       "answers": [
         "log a ticket"
       ],
-      "options": [],
+      "options": [
+        "log a ticket",
+        "pick up where we left off",
+        "loose end",
+        "follow-up call"
+      ],
       "hint": "Начало ответа: log…",
       "explanation": "Log a ticket — оформить заявку. Please log a ticket in the system.",
       "vocabularyTerm": "log a ticket",
@@ -202,7 +217,7 @@
         "explanation": "Log a ticket — оформить заявку. I will log a ticket for this error."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.log-a-ticket"
     },
     {
@@ -247,13 +262,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.phrasal-followup.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «довести до конца (детали)»?",
+      "answers": [
+        "tie up"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: tie up — довести до конца (детали); escalate — передать на более высокий уровень; chase — настойчиво добиваться (ответа); log a ticket — оформить заявку.",
+      "pairs": [
+        {
+          "left": "tie up",
+          "right": "довести до конца (детали)"
+        },
+        {
+          "left": "escalate",
+          "right": "передать на более высокий уровень"
+        },
+        {
+          "left": "chase",
+          "right": "настойчиво добиваться (ответа)"
+        },
+        {
+          "left": "log a ticket",
+          "right": "оформить заявку"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.phrasal-followup.resolve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We hope to ___ it today. (Надеемся решить это сегодня. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We hope to ___ it today. (Надеемся решить это сегодня.)",
       "answers": [
         "resolve"
       ],
-      "options": [],
+      "options": [
+        "resolve",
+        "investigate",
+        "insist",
+        "tip"
+      ],
       "hint": "Начало ответа: reso…",
       "explanation": "Resolve — решить, устранить. We hope to resolve it today.",
       "vocabularyTerm": "resolve",
@@ -265,7 +316,7 @@
         "explanation": "Resolve — решить, устранить. The team managed to resolve the dispute."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.resolve"
     },
     {
@@ -292,12 +343,17 @@
     },
     {
       "id": "b2.phrasal-followup.root-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need to ___ the source of errors. (Нужно выявить источник ошибок. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need to ___ the source of errors. (Нужно выявить источник ошибок.)",
       "answers": [
         "root out"
       ],
-      "options": [],
+      "options": [
+        "root out",
+        "pass on",
+        "hold up",
+        "narrow down"
+      ],
       "hint": "Начало ответа: root…",
       "explanation": "Root out — выявить и устранить. We need to root out the source of errors.",
       "vocabularyTerm": "root out",
@@ -309,7 +365,7 @@
         "explanation": "Root out — выявить и устранить. They tried to root out waste."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.root-out"
     },
     {
@@ -326,7 +382,7 @@
       "vocabularyMeaning": "расследовать, изучить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who will ___ the delay? (Кто разберётся в задержке?. Начните с i.)",
+        "context": "Who will ___ the delay? (Кто разберётся в задержке? Начните с i.)",
         "hint": "Начало ответа: inve…",
         "explanation": "Investigate — расследовать, изучить. Who will investigate the delay?"
       },
@@ -336,12 +392,17 @@
     },
     {
       "id": "b2.phrasal-followup.flag-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ any risks. (Отмечайте любые риски. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ any risks. (Отмечайте любые риски.)",
       "answers": [
         "flag up"
       ],
-      "options": [],
+      "options": [
+        "flag up",
+        "root out",
+        "narrow down",
+        "pin down"
+      ],
       "hint": "Начало ответа: flag…",
       "explanation": "Flag up — отметить, обратить внимание. Please flag up any risks.",
       "vocabularyTerm": "flag up",
@@ -353,7 +414,7 @@
         "explanation": "Flag up — отметить, обратить внимание. I want to flag up one issue."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.flag-up"
     },
     {
@@ -386,24 +447,29 @@
     },
     {
       "id": "b2.phrasal-followup.action",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ the request tomorrow. (Мы обработаем запрос завтра. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ the request tomorrow. (Мы обработаем запрос завтра.)",
       "answers": [
         "action"
       ],
-      "options": [],
+      "options": [
+        "action",
+        "chase",
+        "refusal",
+        "concession"
+      ],
       "hint": "Начало ответа: act…",
       "explanation": "Action — выполнить, обработать. We will action the request tomorrow.",
       "vocabularyTerm": "action",
       "vocabularyMeaning": "выполнить, обработать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ this today? (Можете выполнить это сегодня?. Начните с a.)",
+        "context": "Can you ___ this today? (Можете выполнить это сегодня? Начните с a.)",
         "hint": "Начало ответа: act…",
         "explanation": "Action — выполнить, обработать. Can you action this today?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.action"
     },
     {
@@ -430,12 +496,17 @@
     },
     {
       "id": "b2.phrasal-followup.pick-up-where-we-left-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "On Monday we will ___. (В понедельник продолжим с того же места. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "On Monday we will ___. (В понедельник продолжим с того же места.)",
       "answers": [
         "pick up where we left off"
       ],
-      "options": [],
+      "options": [
+        "pick up where we left off",
+        "log a ticket",
+        "wrap up the matter",
+        "loose end"
+      ],
       "hint": "Начало ответа: pick…",
       "explanation": "Pick up where we left off — продолжить с того же места. On Monday we will pick up where we left off.",
       "vocabularyTerm": "pick up where we left off",
@@ -447,7 +518,7 @@
         "explanation": "Pick up where we left off — продолжить с того же места. Let us pick up where we left off."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.pick-up-where-we-left-off"
     },
     {
@@ -503,24 +574,29 @@
     },
     {
       "id": "b2.phrasal-followup.follow-through",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We must ___ on this. (Нужно довести это до конца. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We must ___ on this. (Нужно довести это до конца.)",
       "answers": [
         "follow through"
       ],
-      "options": [],
+      "options": [
+        "follow through",
+        "root out",
+        "step in",
+        "zero in on"
+      ],
       "hint": "Начало ответа: follow…",
       "explanation": "Follow through — довести до конца. We must follow through on this.",
       "vocabularyTerm": "follow through",
       "vocabularyMeaning": "довести до конца",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did they ___? (Они довели до конца?. Начните с f.)",
+        "context": "Did they ___? (Они довели до конца? Начните с f.)",
         "hint": "Начало ответа: follow…",
         "explanation": "Follow through — довести до конца. Did they follow through?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.follow-through.2"
     },
     {
@@ -547,12 +623,17 @@
     },
     {
       "id": "b2.phrasal-followup.run-through",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ the list. (Пробежимся по списку. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ the list. (Пробежимся по списку.)",
       "answers": [
         "run through"
       ],
-      "options": [],
+      "options": [
+        "run through",
+        "square away",
+        "narrow down",
+        "pin down"
+      ],
       "hint": "Начало ответа: run…",
       "explanation": "Run through — быстро пройтись по. Let us run through the list.",
       "vocabularyTerm": "run through",
@@ -564,13 +645,13 @@
         "explanation": "Run through — быстро пройтись по. I will run through the plan."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.run-through.2"
     },
     {
       "id": "b2.phrasal-followup.sort-out",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ this bill? (Можете разобраться со счётом?. Начните с s.)",
+      "context": "Can you ___ this bill? (Можете разобраться со счётом? Начните с s.)",
       "answers": [
         "sort out"
       ],
@@ -591,12 +672,17 @@
     },
     {
       "id": "b2.phrasal-followup.drag-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The case may ___. (Дело может затянуться. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The case may ___. (Дело может затянуться.)",
       "answers": [
         "drag on"
       ],
-      "options": [],
+      "options": [
+        "drag on",
+        "square away",
+        "sort out",
+        "get back to"
+      ],
       "hint": "Начало ответа: drag…",
       "explanation": "Drag on — тянуться. The case may drag on.",
       "vocabularyTerm": "drag on",
@@ -608,7 +694,7 @@
         "explanation": "Drag on — тянуться. Meetings drag on."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.drag-on"
     },
     {
@@ -647,7 +733,7 @@
       "vocabularyMeaning": "передать (задачу)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Who will ___ to nights? (Кто передаст ночной смене?. Начните с h.)",
+        "context": "Who will ___ to nights? (Кто передаст ночной смене? Начните с h.)",
         "hint": "Начало ответа: hand…",
         "explanation": "Hand over — передать (задачу). Who will hand over to nights?"
       },
@@ -657,12 +743,17 @@
     },
     {
       "id": "b2.phrasal-followup.pass-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the news. (Передайте новости. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the news. (Передайте новости.)",
       "answers": [
         "pass on"
       ],
-      "options": [],
+      "options": [
+        "pass on",
+        "fob off",
+        "root out",
+        "drill down"
+      ],
       "hint": "Начало ответа: pass…",
       "explanation": "Pass on — передать дальше. Please pass on the news.",
       "vocabularyTerm": "pass on",
@@ -674,7 +765,7 @@
         "explanation": "Pass on — передать дальше. I will pass on your question."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pass-on.2"
     },
     {
@@ -691,7 +782,7 @@
       "vocabularyMeaning": "вернуться с ответом",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did he ___ you? (Он вам перезвонил?. Начните с g.)",
+        "context": "Did he ___ you? (Он вам перезвонил? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get back to — вернуться с ответом. Did he get back to you?"
       },
@@ -701,24 +792,29 @@
     },
     {
       "id": "b2.phrasal-followup.hold-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Bad data may ___ the report. (Плохие данные задержат отчёт. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Bad data may ___ the report. (Плохие данные задержат отчёт.)",
       "answers": [
         "hold up"
       ],
-      "options": [],
+      "options": [
+        "hold up",
+        "crop up",
+        "pin down",
+        "drill down"
+      ],
       "hint": "Начало ответа: hold…",
       "explanation": "Hold up — задерживать. Bad data may hold up the report.",
       "vocabularyTerm": "hold up",
       "vocabularyMeaning": "задерживать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "What could ___ us? (Что может нас задержать?. Начните с h.)",
+        "context": "What could ___ us? (Что может нас задержать? Начните с h.)",
         "hint": "Начало ответа: hold…",
         "explanation": "Hold up — задерживать. What could hold up us?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hold-up.2"
     },
     {
@@ -745,12 +841,17 @@
     },
     {
       "id": "b2.phrasal-followup.narrow-down",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ the causes. (Можно сузить круг причин. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ the causes. (Можно сузить круг причин.)",
       "answers": [
         "narrow down"
       ],
-      "options": [],
+      "options": [
+        "narrow down",
+        "zero in on",
+        "phone round",
+        "follow through"
+      ],
       "hint": "Начало ответа: narrow…",
       "explanation": "Narrow down — сузить. We can narrow down the causes.",
       "vocabularyTerm": "narrow down",
@@ -762,7 +863,7 @@
         "explanation": "Narrow down — сузить. narrow down the list first."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.narrow-down.2"
     },
     {
@@ -811,12 +912,17 @@
     },
     {
       "id": "b2.phrasal-followup.bounce-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The email may ___. (Письмо может вернуться. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The email may ___. (Письмо может вернуться.)",
       "answers": [
         "bounce back"
       ],
-      "options": [],
+      "options": [
+        "bounce back",
+        "hold up",
+        "square away",
+        "step in"
+      ],
       "hint": "Начало ответа: bounce…",
       "explanation": "Bounce back — вернуться (о письме). The email may bounce back.",
       "vocabularyTerm": "bounce back",
@@ -828,7 +934,7 @@
         "explanation": "Bounce back — вернуться (о письме). Messages bounce back from old addresses."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.bounce-back.2"
     },
     {
@@ -855,24 +961,29 @@
     },
     {
       "id": "b2.phrasal-followup.phone-round",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ for a plumber. (Обзвоню сантехников. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ for a plumber. (Обзвоню сантехников.)",
       "answers": [
         "phone round"
       ],
-      "options": [],
+      "options": [
+        "phone round",
+        "flag up",
+        "pass on",
+        "square away"
+      ],
       "hint": "Начало ответа: phone…",
       "explanation": "Phone round — обзвонить. I will phone round for a plumber.",
       "vocabularyTerm": "phone round",
       "vocabularyMeaning": "обзвонить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you ___ the venues? (Обзвоните площадки?. Начните с p.)",
+        "context": "Can you ___ the venues? (Обзвоните площадки? Начните с p.)",
         "hint": "Начало ответа: phone…",
         "explanation": "Phone round — обзвонить. Can you phone round the venues?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.phone-round"
     },
     {
@@ -899,24 +1010,29 @@
     },
     {
       "id": "b2.phrasal-followup.step-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A manager may ___. (Может вмешаться руководитель. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A manager may ___. (Может вмешаться руководитель.)",
       "answers": [
         "step in"
       ],
-      "options": [],
+      "options": [
+        "step in",
+        "crop up",
+        "get back to",
+        "sort out"
+      ],
       "hint": "Начало ответа: step…",
       "explanation": "Step in — вмешаться. A manager may step in.",
       "vocabularyTerm": "step in",
       "vocabularyMeaning": "вмешаться",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Should we ___? (Нам стоит вмешаться?. Начните с s.)",
+        "context": "Should we ___? (Нам стоит вмешаться? Начните с s.)",
         "hint": "Начало ответа: step…",
         "explanation": "Step in — вмешаться. Should we step in?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.step-in.2"
     },
     {

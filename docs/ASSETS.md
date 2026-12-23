@@ -18,7 +18,25 @@
 - `AppIcon.png` and the graphics in `Store/` were drawn for this project on 22 December 2026 with a local Pillow
   script; lettering in the store graphics uses Segoe UI from Windows. `Store/screenshots` are Unity Editor captures with
   an isolated empty save.
-- Unity's runtime font is used by the UI.
+- `Art/Fox`, `Art/Themes` and `Art/Scenes` were drawn as code for this project on 23 December 2026 without external
+  artwork. The words in the scenes use Exo 2.
+- `Art/Characters/Nora*`, `Rin*` and `Jun*` come from "Image and audio pack for VNDev training" by Klast Halc
+  (https://klast-halc.itch.io/vndev-pack), CC0 1.0, no generative AI according to the page. Cropped and resized; Rin is the
+  same layered sprite with recoloured hair, eyes and cardigan.
+- `Art/Characters/Sam*` ("VN Character: SAM Shopkeeper Casual", https://linxuelian.itch.io/charres-modn-sam-shopkeeper) and
+  `Aravind*` ("AVD Modern Casual Hoodie", https://linxuelian.itch.io/charres-modn-avd-moderncasual) are by LinXueLian,
+  CC BY 4.0, no generative AI according to the pages. Cropped and resized. Attribution is shown in Settings and must stay.
+- Rejected on 23 December 2026: ready-made foxes (pixel art or a children's cartoon look), "Free Japanese Backgrounds"
+  (AI-assisted, old-Japan theme) and Noraneko Games sprites (their terms forbid any pairing with AI).
+- `Art/Icons` holds copies of Tabler icons already recorded under "Words in Pictures", with the same MIT license.
+- `Art/Fonts/Inter-*.ttf` (weights 430 and 620) and `Exo2-*.ttf` (Bold 700, ExtraBold Italic 800) are static instances of the
+  variable fonts from https://github.com/google/fonts, SIL Open Font License 1.1, texts in `Inter-OFL.txt` and
+  `Exo2-OFL.txt`. Inter contains the IPA letters used by the course.
+- `Audio/*.ogg` come from Kenney's CC0 packs, commercial use allowed without attribution: "Interface Sounds"
+  (https://opengameart.org/content/interface-sounds) for `Tap` (drop_001), `Correct1` and `Correct2` (confirmation_001, 003),
+  `Wrong` (question_004) and `Hint` (pluck_002); "85 Short Music Jingles"
+  (https://opengameart.org/content/85-short-music-jingles) for `LessonDone` (PIZZA10) and `Reward` (STEEL07). License text:
+  `Audio/Kenney-License.txt`.
 - Shared Runtime/Editor sources from `UnityTemplates` are linked, not copied. Keep the upstream notices and licenses;
   source units are listed in `UnityTemplates.txt`.
 - CEFR materials are used as a design reference, not redistributed as a course or used to certify

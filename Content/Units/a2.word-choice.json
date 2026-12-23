@@ -76,12 +76,17 @@
     },
     {
       "id": "a2.word-choice.worth",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This old bike is not ___ fifty pounds. (Этот старый велосипед не стоит пятидесяти фунтов. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This old bike is not ___ fifty pounds. (Этот старый велосипед не стоит пятидесяти фунтов.)",
       "answers": [
         "worth"
       ],
-      "options": [],
+      "options": [
+        "worth",
+        "second-hand",
+        "reasonable",
+        "waste"
+      ],
       "hint": "Начало ответа: wo…",
       "explanation": "Be worth — стоить, быть достойным: it is worth fifty pounds, it is worth visiting.",
       "vocabularyTerm": "worth",
@@ -93,7 +98,7 @@
         "explanation": "Be worth — стоить, быть достойным: it is worth fifty pounds, it is worth visiting."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.worth"
     },
     {
@@ -120,12 +125,17 @@
     },
     {
       "id": "a2.word-choice.bargain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "At that price the coat is a ___. (По такой цене пальто — выгодная покупка. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "At that price the coat is a ___. (По такой цене пальто — выгодная покупка.)",
       "answers": [
         "bargain"
       ],
-      "options": [],
+      "options": [
+        "bargain",
+        "discount",
+        "fee",
+        "budget"
+      ],
       "hint": "Начало ответа: bar…",
       "explanation": "Bargain — вещь, которую вы купили дёшево по сравнению с её ценностью.",
       "vocabularyTerm": "bargain",
@@ -137,7 +147,7 @@
         "explanation": "Bargain — вещь, которую вы купили дёшево по сравнению с её ценностью."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.bargain"
     },
     {
@@ -164,12 +174,17 @@
     },
     {
       "id": "a2.word-choice.spend",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ too much money on coffee. (Я трачу слишком много денег на кофе. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ too much money on coffee. (Я трачу слишком много денег на кофе.)",
       "answers": [
         "spend"
       ],
-      "options": [],
+      "options": [
+        "spend",
+        "bargain",
+        "tip",
+        "afford"
+      ],
       "hint": "Начало ответа: sp…",
       "explanation": "Spend — тратить деньги или время: spend money on, spend time with.",
       "vocabularyTerm": "spend",
@@ -181,7 +196,7 @@
         "explanation": "Spend — тратить деньги или время: spend money on, spend time with."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.spend"
     },
     {
@@ -208,12 +223,17 @@
     },
     {
       "id": "a2.word-choice.charge",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The hotel will ___ you ten pounds for breakfast. (Отель возьмёт с вас десять фунтов за завтрак. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The hotel will ___ you ten pounds for breakfast. (Отель возьмёт с вас десять фунтов за завтрак.)",
       "answers": [
         "charge"
       ],
-      "options": [],
+      "options": [
+        "charge",
+        "bargain",
+        "spend",
+        "fee"
+      ],
       "hint": "Начало ответа: cha…",
       "explanation": "Charge — брать плату: they charge ten pounds. Платит клиент, а charge делает продавец.",
       "vocabularyTerm": "charge",
@@ -225,7 +245,7 @@
         "explanation": "Charge — брать плату: they charge ten pounds. Платит клиент, а charge делает продавец."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.charge"
     },
     {
@@ -252,12 +272,17 @@
     },
     {
       "id": "a2.word-choice.value-for-money",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The hotel is cheap and it is good ___. (Отель недорогой, и он стоит своих денег. Три слова. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The hotel is cheap and it is good ___. (Отель недорогой, и он стоит своих денег.)",
       "answers": [
         "value for money"
       ],
-      "options": [],
+      "options": [
+        "value for money",
+        "special offer",
+        "pay in cash",
+        "pay by card"
+      ],
       "hint": "Начало ответа: value f…",
       "explanation": "Value for money — выгодное соотношение цены и качества: good value for money.",
       "vocabularyTerm": "value for money",
@@ -269,7 +294,7 @@
         "explanation": "Value for money — выгодное соотношение цены и качества: good value for money."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.value-for-money"
     },
     {
@@ -296,12 +321,17 @@
     },
     {
       "id": "a2.word-choice.save-money",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I take the bus to ___. (Я езжу на автобусе, чтобы экономить деньги. Два слова с save.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I take the bus to ___. (Я езжу на автобусе, чтобы экономить деньги.)",
       "answers": [
         "save money"
       ],
-      "options": [],
+      "options": [
+        "save money",
+        "pay in cash",
+        "stick to a budget",
+        "cost less"
+      ],
       "hint": "Начало ответа: save…",
       "explanation": "Save money — экономить или откладывать деньги.",
       "vocabularyTerm": "save money",
@@ -313,7 +343,7 @@
         "explanation": "Save money — экономить или откладывать деньги."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.save-money"
     },
     {
@@ -340,12 +370,17 @@
     },
     {
       "id": "a2.word-choice.tip",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do I need to leave a ___ in the café? (Нужно ли оставлять чаевые в кафе? Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do I need to leave a ___ in the café? (Нужно ли оставлять чаевые в кафе?)",
       "answers": [
         "tip"
       ],
-      "options": [],
+      "options": [
+        "tip",
+        "charge",
+        "waste",
+        "fee"
+      ],
       "hint": "Начало ответа: ti…",
       "explanation": "Tip — чаевые: leave a tip.",
       "vocabularyTerm": "tip",
@@ -357,7 +392,7 @@
         "explanation": "Tip — чаевые: leave a tip."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tip"
     },
     {
@@ -488,12 +523,17 @@
     },
     {
       "id": "a2.word-choice.budget",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Our ___ for the trip is £300. (бюджет, допустимая сумма расходов)",
       "answers": [
         "budget"
       ],
-      "options": [],
+      "options": [
+        "budget",
+        "tip",
+        "bargain",
+        "worth"
+      ],
       "hint": "Начало ответа: bud…",
       "explanation": "Budget — бюджет, допустимая сумма расходов. Our budget for the trip is £300.",
       "vocabularyTerm": "budget",
@@ -505,7 +545,7 @@
         "explanation": "Budget — бюджет, допустимая сумма расходов. This room is too expensive for my budget."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.budget"
     },
     {
@@ -532,12 +572,17 @@
     },
     {
       "id": "a2.word-choice.overpriced",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I think this small bag is ___ at £80. (с завышенной ценой)",
       "answers": [
         "overpriced"
       ],
-      "options": [],
+      "options": [
+        "overpriced",
+        "damaged",
+        "defect",
+        "discount"
+      ],
       "hint": "Начало ответа: overp…",
       "explanation": "Overpriced — с завышенной ценой. I think this small bag is overpriced at £80.",
       "vocabularyTerm": "overpriced",
@@ -549,7 +594,7 @@
         "explanation": "Overpriced — с завышенной ценой. The room looked nice, but it was overpriced."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.overpriced"
     },
     {
@@ -576,12 +621,17 @@
     },
     {
       "id": "a2.word-choice.sale-price",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ is £40 this week. (цена со скидкой)",
       "answers": [
         "sale price"
       ],
-      "options": [],
+      "options": [
+        "sale price",
+        "extra charge",
+        "store credit",
+        "refund policy"
+      ],
       "hint": "Начало ответа: sale…",
       "explanation": "Sale price — цена со скидкой. The sale price is £40 this week.",
       "vocabularyTerm": "sale price",
@@ -593,7 +643,7 @@
         "explanation": "Sale price — цена со скидкой. The tag shows the old price and the sale price."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.sale-price"
     },
     {
@@ -642,12 +692,17 @@
     },
     {
       "id": "a2.word-choice.compare-prices",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I always ___ before I buy a phone. (сравнить цены)",
       "answers": [
         "compare prices"
       ],
-      "options": [],
+      "options": [
+        "compare prices",
+        "within 14 days",
+        "cost less",
+        "stick to a budget"
+      ],
       "hint": "Начало ответа: compare…",
       "explanation": "Compare prices — сравнить цены. I always compare prices before I buy a phone.",
       "vocabularyTerm": "compare prices",
@@ -659,7 +714,7 @@
         "explanation": "Compare prices — сравнить цены. We went online to compare prices for the same hotel."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.compare-prices"
     },
     {
@@ -686,12 +741,17 @@
     },
     {
       "id": "a2.word-choice.pay-in-cash",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The card reader is broken. Can you ___? (заплатить наличными)",
       "answers": [
         "pay in cash"
       ],
-      "options": [],
+      "options": [
+        "pay in cash",
+        "pay by card",
+        "cost less",
+        "special offer"
+      ],
       "hint": "Начало ответа: pay i…",
       "explanation": "Pay in cash — заплатить наличными. The card reader is broken. Can you pay in cash?",
       "vocabularyTerm": "pay in cash",
@@ -703,7 +763,7 @@
         "explanation": "Pay in cash — заплатить наличными. I usually pay in cash at the market."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.pay-in-cash"
     },
     {
@@ -804,6 +864,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.word-choice.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Анне лампа нравится, но цена кажется завышенной. Что она скажет?",
+      "answers": [
+        "It’s nice, but it isn’t worth that much."
+      ],
+      "options": [
+        "It’s nice, but it isn’t worth that much.",
+        "It’s nice, but it doesn’t cost that much.",
+        "It’s nice, and the price is very low."
+      ],
+      "hint": "Worth — «стоит этих денег».",
+      "explanation": "Isn’t worth that much — вещь не стоит таких денег. Цена уже названа, поэтому doesn’t cost и low противоречат Лео.",
+      "dialogue": "Leo: That lamp costs two hundred pounds!",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.word-choice.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "How should customers in the garden pay? Use two words.",
@@ -872,6 +950,37 @@
       "explanation": "Can I pay in cash? — вопрос о способе оплаты.",
       "lesson": 6,
       "stage": "use"
+    },
+    {
+      "id": "a2.word-choice.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «брать плату»?",
+      "answers": [
+        "charge"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: charge — брать плату; fee — плата, взнос; value for money — соотношение цены и качества; special offer — специальное предложение.",
+      "pairs": [
+        {
+          "left": "charge",
+          "right": "брать плату"
+        },
+        {
+          "left": "fee",
+          "right": "плата, взнос"
+        },
+        {
+          "left": "value for money",
+          "right": "соотношение цены и качества"
+        },
+        {
+          "left": "special offer",
+          "right": "специальное предложение"
+        }
+      ],
+      "lesson": 6,
+      "stage": "recognise"
     },
     {
       "id": "a2.word-choice.21",

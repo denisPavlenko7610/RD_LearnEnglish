@@ -47,12 +47,17 @@
     },
     {
       "id": "b1.learning-progress.course-outline",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ shows which topics we will cover each week. (В плане курса указано, какие темы мы будем проходить каждую неделю.)",
       "answers": [
         "course outline"
       ],
-      "options": [],
+      "options": [
+        "course outline",
+        "learning strategy",
+        "learning objective",
+        "entry requirement"
+      ],
       "hint": "Начало ответа: course…",
       "explanation": "Course outline — краткий план тем и занятий курса.",
       "vocabularyTerm": "course outline",
@@ -64,7 +69,7 @@
         "explanation": "Course outline — краткий план тем и занятий курса."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.course-outline"
     },
     {
@@ -91,12 +96,17 @@
     },
     {
       "id": "b1.learning-progress.entry-requirement",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A short placement check is the only ___. (Короткая проверка уровня — единственное условие для поступления на курс.)",
       "answers": [
         "entry requirement"
       ],
-      "options": [],
+      "options": [
+        "entry requirement",
+        "study group",
+        "course outline",
+        "learning objective"
+      ],
       "hint": "Начало ответа: entry re…",
       "explanation": "Entry requirement — условие, которому нужно соответствовать, чтобы начать курс.",
       "vocabularyTerm": "entry requirement",
@@ -108,7 +118,7 @@
         "explanation": "Entry requirement — условие, которому нужно соответствовать, чтобы начать курс."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.entry-requirement"
     },
     {
@@ -135,12 +145,17 @@
     },
     {
       "id": "b1.learning-progress.study-group",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Our ___ meets online every Wednesday. (Наша учебная группа встречается онлайн каждую среду.)",
       "answers": [
         "study group"
       ],
-      "options": [],
+      "options": [
+        "study group",
+        "assignment deadline",
+        "course outline",
+        "learning objective"
+      ],
       "hint": "Начало ответа: study…",
       "explanation": "Study group — несколько учащихся, которые вместе повторяют материал.",
       "vocabularyTerm": "study group",
@@ -152,7 +167,7 @@
         "explanation": "Study group — несколько учащихся, которые вместе повторяют материал."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.study-group"
     },
     {
@@ -179,12 +194,17 @@
     },
     {
       "id": "b1.learning-progress.catch-up-on-a-lesson",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I used the recording to ___ after missing Tuesday’s class. (Я воспользовался записью, чтобы наверстать пропущенное занятие во вторник.)",
       "answers": [
         "catch up on a lesson"
       ],
-      "options": [],
+      "options": [
+        "catch up on a lesson",
+        "keep up with the course",
+        "move forward with",
+        "carry over"
+      ],
       "hint": "Начало ответа: catch up o…",
       "explanation": "Catch up on a lesson — изучить материал пропущенного занятия.",
       "vocabularyTerm": "catch up on a lesson",
@@ -196,7 +216,7 @@
         "explanation": "Catch up on a lesson — изучить материал пропущенного занятия."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.catch-up-on-a-lesson"
     },
     {
@@ -223,12 +243,17 @@
     },
     {
       "id": "b1.learning-progress.learning-strategy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A weekly review is one useful ___. (Еженедельное повторение — одна из полезных учебных стратегий.)",
       "answers": [
         "learning strategy"
       ],
-      "options": [],
+      "options": [
+        "learning strategy",
+        "feedback session",
+        "assignment deadline",
+        "entry requirement"
+      ],
       "hint": "Начало ответа: learning…",
       "explanation": "Learning strategy — способ, который помогает организовать обучение и закреплять материал.",
       "vocabularyTerm": "learning strategy",
@@ -240,7 +265,7 @@
         "explanation": "Learning strategy — способ, который помогает организовать обучение и закреплять материал."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.learning-strategy"
     },
     {
@@ -264,6 +289,37 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.revise-your-notes"
+    },
+    {
+      "id": "b1.learning-progress.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «наверстать пропущенное занятие»?",
+      "answers": [
+        "catch up on a lesson"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: catch up on a lesson — наверстать пропущенное занятие; keep up with the course — не отставать от курса; learning strategy — учебная стратегия; revise your notes — повторить свои записи.",
+      "pairs": [
+        {
+          "left": "catch up on a lesson",
+          "right": "наверстать пропущенное занятие"
+        },
+        {
+          "left": "keep up with the course",
+          "right": "не отставать от курса"
+        },
+        {
+          "left": "learning strategy",
+          "right": "учебная стратегия"
+        },
+        {
+          "left": "revise your notes",
+          "right": "повторить свои записи"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b1.learning-progress.03",

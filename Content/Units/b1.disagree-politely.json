@@ -176,13 +176,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.disagree-politely.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вы не хотите в палатку. Как не согласиться мягко?",
+      "answers": [
+        "It was fun, but I’d like a real bed this time."
+      ],
+      "options": [
+        "It was fun, but I’d like a real bed this time.",
+        "That’s nonsense. Nobody loves camping.",
+        "Yes, let’s do exactly the same again."
+      ],
+      "hint": "Признайте хорошее, затем скажите о своём желании.",
+      "explanation": "It was fun, but… признаёт чужое мнение и мягко вводит своё. Nonsense звучит резко, третий ответ — согласие.",
+      "dialogue": "Sam: Everybody loves camping. Let’s do that again!",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.disagree-politely.see-your-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___, but I am not sure. (Я понимаю вашу мысль, но не уверен. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___, but I am not sure. (Я понимаю вашу мысль, но не уверен.)",
       "answers": [
         "see your point"
       ],
-      "options": [],
+      "options": [
+        "see your point",
+        "on the whole",
+        "see the other side",
+        "common ground"
+      ],
       "hint": "Начало ответа: see…",
       "explanation": "See your point — понимать вашу мысль. I see your point, but I am not sure.",
       "vocabularyTerm": "see your point",
@@ -194,7 +217,7 @@
         "explanation": "See your point — понимать вашу мысль. I can see your point about the cost."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.see-your-point"
     },
     {
@@ -221,12 +244,17 @@
     },
     {
       "id": "b1.disagree-politely.not-quite",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "That is ___ right. (Это не совсем верно. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "That is ___ right. (Это не совсем верно.)",
       "answers": [
         "not quite"
       ],
-      "options": [],
+      "options": [
+        "not quite",
+        "open to",
+        "see the other side",
+        "with respect"
+      ],
       "hint": "Начало ответа: not…",
       "explanation": "Not quite — не совсем. That is not quite right.",
       "vocabularyTerm": "not quite",
@@ -238,7 +266,7 @@
         "explanation": "Not quite — не совсем. I not quite agree."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.not-quite"
     },
     {
@@ -265,12 +293,17 @@
     },
     {
       "id": "b1.disagree-politely.actually",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, the meeting is on Friday. (На самом деле встреча в пятницу. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, the meeting is on Friday. (На самом деле встреча в пятницу.)",
       "answers": [
         "actually"
       ],
-      "options": [],
+      "options": [
+        "actually",
+        "politely",
+        "partly",
+        "therefore"
+      ],
       "hint": "Начало ответа: actu…",
       "explanation": "Actually — на самом деле. actually, the meeting is on Friday.",
       "vocabularyTerm": "actually",
@@ -282,7 +315,7 @@
         "explanation": "Actually — на самом деле. I actually think it is fine."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.actually"
     },
     {
@@ -327,13 +360,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.disagree-politely.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «смотреть иначе»?",
+      "answers": [
+        "see it differently"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: see it differently — смотреть иначе; not quite — не совсем; with respect — при всём уважении; actually — на самом деле.",
+      "pairs": [
+        {
+          "left": "see it differently",
+          "right": "смотреть иначе"
+        },
+        {
+          "left": "not quite",
+          "right": "не совсем"
+        },
+        {
+          "left": "with respect",
+          "right": "при всём уважении"
+        },
+        {
+          "left": "actually",
+          "right": "на самом деле"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.disagree-politely.on-the-other-hand",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is cheap. ___, it is slow. (Это дёшево. С другой стороны, медленно. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is cheap. ___, it is slow. (Это дёшево. С другой стороны, медленно.)",
       "answers": [
         "on the other hand"
       ],
-      "options": [],
+      "options": [
+        "on the other hand",
+        "see it differently",
+        "see your point",
+        "to be honest"
+      ],
       "hint": "Начало ответа: on th…",
       "explanation": "On the other hand — с другой стороны. It is cheap. on the other hand, it is slow.",
       "vocabularyTerm": "on the other hand",
@@ -345,7 +414,7 @@
         "explanation": "On the other hand — с другой стороны. on the other hand, waiting has some risks."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-the-other-hand"
     },
     {
@@ -372,12 +441,17 @@
     },
     {
       "id": "b1.disagree-politely.partly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ agree. (Отчасти согласен. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ agree. (Отчасти согласен.)",
       "answers": [
         "partly"
       ],
-      "options": [],
+      "options": [
+        "partly",
+        "politely",
+        "actually",
+        "since"
+      ],
       "hint": "Начало ответа: par…",
       "explanation": "Partly — отчасти. I partly agree.",
       "vocabularyTerm": "partly",
@@ -389,7 +463,7 @@
         "explanation": "Partly — отчасти. That is partly true."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.partly"
     },
     {
@@ -416,12 +490,17 @@
     },
     {
       "id": "b1.disagree-politely.counter",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ that with an example? (Можно возразить на это примером?. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ that with an example? (Можно возразить на это примером?)",
       "answers": [
         "counter"
       ],
-      "options": [],
+      "options": [
+        "counter",
+        "interrupt",
+        "consider",
+        "scope"
+      ],
       "hint": "Начало ответа: coun…",
       "explanation": "Counter — возразить, противопоставить. Can I counter that with an example?",
       "vocabularyTerm": "counter",
@@ -433,7 +512,7 @@
         "explanation": "Counter — возразить, противопоставить. He tried to counter my point."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.counter"
     },
     {
@@ -468,24 +547,29 @@
     },
     {
       "id": "b1.disagree-politely.open-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am ___ other ideas. (Я открыт к другим идеям. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___ other ideas. (Я открыт к другим идеям.)",
       "answers": [
         "open to"
       ],
-      "options": [],
+      "options": [
+        "open to",
+        "on the whole",
+        "fair enough",
+        "with respect"
+      ],
       "hint": "Начало ответа: open…",
       "explanation": "Open to — открытый к. I am open to other ideas.",
       "vocabularyTerm": "open to",
       "vocabularyMeaning": "открытый к",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are you ___ a change? (Вы готовы к изменениям?. Начните с o.)",
+        "context": "Are you ___ a change? (Вы готовы к изменениям? Начните с o.)",
         "hint": "Начало ответа: open…",
         "explanation": "Open to — открытый к. Are you open to a change?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.open-to"
     },
     {
@@ -512,12 +596,17 @@
     },
     {
       "id": "b1.disagree-politely.respectfully",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please disagree ___. (Возражайте, пожалуйста, уважительно. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please disagree ___. (Возражайте, пожалуйста, уважительно.)",
       "answers": [
         "respectfully"
       ],
-      "options": [],
+      "options": [
+        "respectfully",
+        "misjudge",
+        "sceptical",
+        "portfolio"
+      ],
       "hint": "Начало ответа: resp…",
       "explanation": "Respectfully — уважительно. Please disagree respectfully.",
       "vocabularyTerm": "respectfully",
@@ -529,13 +618,13 @@
         "explanation": "Respectfully — уважительно. He respectfully declined."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.respectfully"
     },
     {
       "id": "b1.disagree-politely.consider",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Have you ___ the train? (Вы рассматривали поезд?. Начните с c.)",
+      "context": "Have you ___ the train? (Вы рассматривали поезд? Начните с c.)",
       "answers": [
         "consider"
       ],
@@ -607,12 +696,16 @@
     },
     {
       "id": "b1.disagree-politely.i-am-not-so-sure",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ about that. (Не так уж я в этом уверен. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ about that. (Не так уж я в этом уверен.)",
       "answers": [
         "I am not so sure"
       ],
-      "options": [],
+      "options": [
+        "I am not so sure",
+        "I beg to differ",
+        "I take your point"
+      ],
       "hint": "Начало ответа: I am…",
       "explanation": "I am not so sure — я не так уверен. I am not so sure about that.",
       "vocabularyTerm": "I am not so sure",
@@ -624,7 +717,7 @@
         "explanation": "I am not so sure — я не так уверен. I am not so sure it will help."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.i-am-not-so-sure"
     },
     {
@@ -651,12 +744,17 @@
     },
     {
       "id": "b1.disagree-politely.with-all-due-respect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, that is not right. (При всём уважении, это не так. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, that is not right. (При всём уважении, это не так.)",
       "answers": [
         "with all due respect"
       ],
-      "options": [],
+      "options": [
+        "with all due respect",
+        "agree to differ",
+        "common ground",
+        "that may be true"
+      ],
       "hint": "Начало ответа: with…",
       "explanation": "With all due respect — при всём уважении. with all due respect, that is not right.",
       "vocabularyTerm": "with all due respect",
@@ -668,7 +766,7 @@
         "explanation": "With all due respect — при всём уважении. with all due respect, I cannot agree."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.with-all-due-respect"
     },
     {
@@ -695,12 +793,16 @@
     },
     {
       "id": "b1.disagree-politely.i-beg-to-differ",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___. (Позволю себе не согласиться. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___. (Позволю себе не согласиться.)",
       "answers": [
         "I beg to differ"
       ],
-      "options": [],
+      "options": [
+        "I beg to differ",
+        "I am not so sure",
+        "I take your point"
+      ],
       "hint": "Начало ответа: I be…",
       "explanation": "I beg to differ — позволю себе не согласиться. I beg to differ.",
       "vocabularyTerm": "I beg to differ",
@@ -712,7 +814,7 @@
         "explanation": "I beg to differ — позволю себе не согласиться. On this point, I beg to differ."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.i-beg-to-differ"
     },
     {
@@ -739,12 +841,17 @@
     },
     {
       "id": "b1.disagree-politely.see-the-other-side",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Try to ___. (Попробуйте увидеть другую сторону. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Try to ___. (Попробуйте увидеть другую сторону.)",
       "answers": [
         "see the other side"
       ],
-      "options": [],
+      "options": [
+        "see the other side",
+        "on the whole",
+        "up to a point",
+        "tend to agree"
+      ],
       "hint": "Начало ответа: see…",
       "explanation": "See the other side — увидеть другую сторону. Try to see the other side.",
       "vocabularyTerm": "see the other side",
@@ -756,7 +863,7 @@
         "explanation": "See the other side — увидеть другую сторону. I can see the other side."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.see-the-other-side"
     },
     {
@@ -783,12 +890,17 @@
     },
     {
       "id": "b1.disagree-politely.agree-to-differ",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Останемся при своих мнениях. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Останемся при своих мнениях.)",
       "answers": [
         "agree to differ"
       ],
-      "options": [],
+      "options": [
+        "agree to differ",
+        "open to",
+        "see it differently",
+        "on the other hand"
+      ],
       "hint": "Начало ответа: agree…",
       "explanation": "Agree to differ — остаться при своём. Let us agree to differ.",
       "vocabularyTerm": "agree to differ",
@@ -800,7 +912,7 @@
         "explanation": "Agree to differ — остаться при своём. We decided to agree to differ."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.agree-to-differ"
     },
     {
@@ -817,7 +929,7 @@
       "vocabularyMeaning": "открытый к другим мнениям",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are you ___? (Вы готовы выслушать другие взгляды?. Начните с o.)",
+        "context": "Are you ___? (Вы готовы выслушать другие взгляды? Начните с o.)",
         "hint": "Начало ответа: open…",
         "explanation": "Open to other views — открытый к другим мнениям. Are you open to other views?"
       },
@@ -827,12 +939,17 @@
     },
     {
       "id": "b1.disagree-politely.heated",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The talk got ___. (Разговор стал горячим. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The talk got ___. (Разговор стал горячим.)",
       "answers": [
         "heated"
       ],
-      "options": [],
+      "options": [
+        "heated",
+        "shortlisted",
+        "detail-oriented",
+        "self-motivated"
+      ],
       "hint": "Начало ответа: hea…",
       "explanation": "Heated — горячий (спор). The talk got heated.",
       "vocabularyTerm": "heated",
@@ -844,7 +961,7 @@
         "explanation": "Heated — горячий (спор). Avoid a heated argument."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.heated"
     },
     {
@@ -893,12 +1010,17 @@
     },
     {
       "id": "b1.disagree-politely.fair-enough",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, we will try it. (Что ж, попробуем. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, we will try it. (Что ж, попробуем.)",
       "answers": [
         "fair enough"
       ],
-      "options": [],
+      "options": [
+        "fair enough",
+        "up to a point",
+        "with all due respect",
+        "see your point"
+      ],
       "hint": "Начало ответа: fair…",
       "explanation": "Fair enough — что ж, справедливо. fair enough, we will try it.",
       "vocabularyTerm": "fair enough",
@@ -910,7 +1032,7 @@
         "explanation": "Fair enough — что ж, справедливо. fair enough. You know best."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.fair-enough"
     },
     {
@@ -937,12 +1059,17 @@
     },
     {
       "id": "b1.disagree-politely.up-to-a-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I agree ___. (Согласен отчасти. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I agree ___. (Согласен отчасти.)",
       "answers": [
         "up to a point"
       ],
-      "options": [],
+      "options": [
+        "up to a point",
+        "on the whole",
+        "suggest instead",
+        "on the other hand"
+      ],
       "hint": "Начало ответа: up to…",
       "explanation": "Up to a point — до некоторой степени. I agree up to a point.",
       "vocabularyTerm": "up to a point",
@@ -954,7 +1081,7 @@
         "explanation": "Up to a point — до некоторой степени. That is true up to a point."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.up-to-a-point"
     },
     {
@@ -981,24 +1108,29 @@
     },
     {
       "id": "b1.disagree-politely.suggest-instead",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "May I ___ a test? (Можно вместо этого предложить тест?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "May I ___ a test? (Можно вместо этого предложить тест?)",
       "answers": [
         "suggest instead"
       ],
-      "options": [],
+      "options": [
+        "suggest instead",
+        "fair enough",
+        "on the other hand",
+        "not quite"
+      ],
       "hint": "Начало ответа: suggest…",
       "explanation": "Suggest instead — предложить взамен. May I suggest instead a test?",
       "vocabularyTerm": "suggest instead",
       "vocabularyMeaning": "предложить взамен",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What would you ___? (Что вы предложите взамен?. Начните с s.)",
+        "context": "What would you ___? (Что вы предложите взамен? Начните с s.)",
         "hint": "Начало ответа: suggest…",
         "explanation": "Suggest instead — предложить взамен. What would you suggest instead?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.suggest-instead"
     },
     {

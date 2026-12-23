@@ -109,25 +109,48 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.project-risk.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Предложите запасной план.",
+      "answers": [
+        "Let’s ask a second one to stay on standby."
+      ],
+      "options": [
+        "Let’s ask a second one to stay on standby.",
+        "Let’s hope that never happens.",
+        "Let’s tell the guests there’s no food."
+      ],
+      "hint": "Нужны действия до того, как риск сработает.",
+      "explanation": "On standby — наготове; это снижает последствия. Надежда — не план, а гостям сообщать пока не о чем.",
+      "dialogue": "Maya: If the restaurant cancels, we have no food for eighty guests.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.project-risk.contingency-plan",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Every launch needs a ___. (Каждому запуску нужен план на случай проблем. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Every launch needs a ___. (Каждому запуску нужен план на случай проблем.)",
       "answers": [
         "contingency plan"
       ],
-      "options": [],
+      "options": [
+        "contingency plan",
+        "fallback option",
+        "stress test",
+        "dependency risk"
+      ],
       "hint": "Начало ответа: contingency…",
       "explanation": "Contingency plan — план на случай проблем. Every launch needs a contingency plan.",
       "vocabularyTerm": "contingency plan",
       "vocabularyMeaning": "план на случай проблем",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is our ___ if the server fails? (Какой у нас план, если сервер откажет?. Начните с c.)",
+        "context": "What is our ___ if the server fails? (Какой у нас план, если сервер откажет? Начните с c.)",
         "hint": "Начало ответа: contingency…",
         "explanation": "Contingency plan — план на случай проблем. What is our contingency plan if the server fails?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.contingency-plan"
     },
     {
@@ -144,7 +167,7 @@
       "vocabularyMeaning": "вероятность",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "How do you judge the ___? (Как вы оцениваете вероятность?. Начните с l.)",
+        "context": "How do you judge the ___? (Как вы оцениваете вероятность? Начните с l.)",
         "hint": "Начало ответа: like…",
         "explanation": "Likelihood — вероятность. How do you judge the likelihood?"
       },
@@ -154,12 +177,17 @@
     },
     {
       "id": "b2.project-risk.impact",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___ on users? (Как это повлияет на пользователей?. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ on users? (Как это повлияет на пользователей?)",
       "answers": [
         "impact"
       ],
-      "options": [],
+      "options": [
+        "impact",
+        "likelihood",
+        "setback",
+        "safeguard"
+      ],
       "hint": "Начало ответа: imp…",
       "explanation": "Impact — влияние, последствия. What is the impact on users?",
       "vocabularyTerm": "impact",
@@ -171,7 +199,7 @@
         "explanation": "Impact — влияние, последствия. The impact could be serious."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.impact"
     },
     {
@@ -198,12 +226,17 @@
     },
     {
       "id": "b2.project-risk.setback",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had a small ___ last week. (На прошлой неделе у нас случилась небольшая неудача. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had a small ___ last week. (На прошлой неделе у нас случилась небольшая неудача.)",
       "answers": [
         "setback"
       ],
-      "options": [],
+      "options": [
+        "setback",
+        "probability",
+        "impact",
+        "safeguard"
+      ],
       "hint": "Начало ответа: setb…",
       "explanation": "Setback — задержка, неудача. We had a small setback last week.",
       "vocabularyTerm": "setback",
@@ -215,7 +248,7 @@
         "explanation": "Setback — задержка, неудача. Every project has a setback or two."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.setback"
     },
     {
@@ -258,25 +291,61 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.project-risk.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «вероятность»?",
+      "answers": [
+        "likelihood"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: likelihood — вероятность; impact — влияние, последствия; mitigation — меры снижения риска; setback — задержка, неудача.",
+      "pairs": [
+        {
+          "left": "likelihood",
+          "right": "вероятность"
+        },
+        {
+          "left": "impact",
+          "right": "влияние, последствия"
+        },
+        {
+          "left": "mitigation",
+          "right": "меры снижения риска"
+        },
+        {
+          "left": "setback",
+          "right": "задержка, неудача"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.project-risk.tolerable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A short delay is ___. (Короткая задержка приемлема. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A short delay is ___. (Короткая задержка приемлема.)",
       "answers": [
         "tolerable"
       ],
-      "options": [],
+      "options": [
+        "tolerable",
+        "exposure",
+        "vulnerable",
+        "foreseeable"
+      ],
       "hint": "Начало ответа: tole…",
       "explanation": "Tolerable — приемлемый, терпимый. A short delay is tolerable.",
       "vocabularyTerm": "tolerable",
       "vocabularyMeaning": "приемлемый, терпимый",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is that level of risk ___? (Такой уровень риска приемлем?. Начните с t.)",
+        "context": "Is that level of risk ___? (Такой уровень риска приемлем? Начните с t.)",
         "hint": "Начало ответа: tole…",
         "explanation": "Tolerable — приемлемый, терпимый. Is that level of risk tolerable?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tolerable"
     },
     {
@@ -303,12 +372,17 @@
     },
     {
       "id": "b2.project-risk.worst-case",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "In the ___, we lose one day. (В худшем случае мы потеряем день. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "In the ___, we lose one day. (В худшем случае мы потеряем день.)",
       "answers": [
         "worst case"
       ],
-      "options": [],
+      "options": [
+        "worst case",
+        "fallback option",
+        "dependency risk",
+        "reduce exposure"
+      ],
       "hint": "Начало ответа: worst…",
       "explanation": "Worst case — худший случай. In the worst case, we lose one day.",
       "vocabularyTerm": "worst case",
@@ -320,7 +394,7 @@
         "explanation": "Worst case — худший случай. Plan for the worst case."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.worst-case"
     },
     {
@@ -347,12 +421,17 @@
     },
     {
       "id": "b2.project-risk.dependency-risk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The delivery is a ___. (Поставка — риск из-за зависимости. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The delivery is a ___. (Поставка — риск из-за зависимости.)",
       "answers": [
         "dependency risk"
       ],
-      "options": [],
+      "options": [
+        "dependency risk",
+        "chain of command",
+        "severity level",
+        "worst case"
+      ],
       "hint": "Начало ответа: dependency…",
       "explanation": "Dependency risk — риск из-за зависимости. The delivery is a dependency risk.",
       "vocabularyTerm": "dependency risk",
@@ -364,7 +443,7 @@
         "explanation": "Dependency risk — риск из-за зависимости. List every dependency risk."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.dependency-risk"
     },
     {
@@ -401,24 +480,29 @@
     },
     {
       "id": "b2.project-risk.residual-risk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Some ___ remains after testing. (После тестирования остаётся некоторый риск. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Some ___ remains after testing. (После тестирования остаётся некоторый риск.)",
       "answers": [
         "residual risk"
       ],
-      "options": [],
+      "options": [
+        "residual risk",
+        "revise the plan",
+        "escalation path",
+        "monitor closely"
+      ],
       "hint": "Начало ответа: residual…",
       "explanation": "Residual risk — остаточный риск. Some residual risk remains after testing.",
       "vocabularyTerm": "residual risk",
       "vocabularyMeaning": "остаточный риск",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who accepts the ___? (Кто принимает остаточный риск?. Начните с r.)",
+        "context": "Who accepts the ___? (Кто принимает остаточный риск? Начните с r.)",
         "hint": "Начало ответа: residual…",
         "explanation": "Residual risk — остаточный риск. Who accepts the residual risk?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.residual-risk"
     },
     {
@@ -445,12 +529,17 @@
     },
     {
       "id": "b2.project-risk.caveat",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is one ___. (Есть одна оговорка. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is one ___. (Есть одна оговорка.)",
       "answers": [
         "caveat"
       ],
-      "options": [],
+      "options": [
+        "caveat",
+        "foreseeable",
+        "tolerable",
+        "vulnerable"
+      ],
       "hint": "Начало ответа: cav…",
       "explanation": "Caveat — оговорка. There is one caveat.",
       "vocabularyTerm": "caveat",
@@ -462,7 +551,7 @@
         "explanation": "Caveat — оговорка. I would add a caveat about cost."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.caveat"
     },
     {
@@ -519,12 +608,17 @@
     },
     {
       "id": "b2.project-risk.risk-register",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Add it to the ___. (Добавьте в реестр рисков. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Add it to the ___. (Добавьте в реестр рисков.)",
       "answers": [
         "risk register"
       ],
-      "options": [],
+      "options": [
+        "risk register",
+        "revise the plan",
+        "reduce exposure",
+        "worst case"
+      ],
       "hint": "Начало ответа: risk…",
       "explanation": "Risk register — реестр рисков. Add it to the risk register.",
       "vocabularyTerm": "risk register",
@@ -536,7 +630,7 @@
         "explanation": "Risk register — реестр рисков. The risk register is out of date."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.risk-register"
     },
     {
@@ -563,12 +657,17 @@
     },
     {
       "id": "b2.project-risk.exposure",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Our ___ is high. (Мы сильно подвержены риску. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our ___ is high. (Мы сильно подвержены риску.)",
       "answers": [
         "exposure"
       ],
-      "options": [],
+      "options": [
+        "exposure",
+        "caveat",
+        "precaution",
+        "mitigation"
+      ],
       "hint": "Начало ответа: expo…",
       "explanation": "Exposure — подверженность риску. Our exposure is high.",
       "vocabularyTerm": "exposure",
@@ -580,13 +679,13 @@
         "explanation": "Exposure — подверженность риску. Reduce the exposure."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.exposure"
     },
     {
       "id": "b2.project-risk.trigger-event",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___? (Что будет сигналом?. Начните с t.)",
+      "context": "What is the ___? (Что будет сигналом? Начните с t.)",
       "answers": [
         "trigger event"
       ],
@@ -607,12 +706,17 @@
     },
     {
       "id": "b2.project-risk.early-warning",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is an ___. (Это ранний сигнал. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is an ___. (Это ранний сигнал.)",
       "answers": [
         "early warning"
       ],
-      "options": [],
+      "options": [
+        "early warning",
+        "acceptable risk",
+        "escalation path",
+        "acknowledge receipt"
+      ],
       "hint": "Начало ответа: early…",
       "explanation": "Early warning — раннее предупреждение. This is an early warning.",
       "vocabularyTerm": "early warning",
@@ -624,13 +728,13 @@
         "explanation": "Early warning — раннее предупреждение. We need early warning."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.early-warning"
     },
     {
       "id": "b2.project-risk.risk-owner",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who is the ___? (Кто отвечает за риск?. Начните с r.)",
+      "context": "Who is the ___? (Кто отвечает за риск? Начните с r.)",
       "answers": [
         "risk owner"
       ],
@@ -673,12 +777,17 @@
     },
     {
       "id": "b2.project-risk.safeguard",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A backup is a ___. (Копия — это защита. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A backup is a ___. (Копия — это защита.)",
       "answers": [
         "safeguard"
       ],
-      "options": [],
+      "options": [
+        "safeguard",
+        "probability",
+        "setback",
+        "skip"
+      ],
       "hint": "Начало ответа: safe…",
       "explanation": "Safeguard — защитная мера. A backup is a safeguard.",
       "vocabularyTerm": "safeguard",
@@ -690,7 +799,7 @@
         "explanation": "Safeguard — защитная мера. Add a safeguard."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.safeguard"
     },
     {
@@ -717,12 +826,17 @@
     },
     {
       "id": "b2.project-risk.scope-creep",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Watch for ___. (Следите за разрастанием объёма. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Watch for ___. (Следите за разрастанием объёма.)",
       "answers": [
         "scope creep"
       ],
-      "options": [],
+      "options": [
+        "scope creep",
+        "acceptable risk",
+        "severity level",
+        "reduce exposure"
+      ],
       "hint": "Начало ответа: scope…",
       "explanation": "Scope creep — расползание объёма. Watch for scope creep.",
       "vocabularyTerm": "scope creep",
@@ -734,7 +848,7 @@
         "explanation": "Scope creep — расползание объёма. scope creep hurts plans."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.scope-creep"
     },
     {
@@ -761,24 +875,29 @@
     },
     {
       "id": "b2.project-risk.vulnerable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The system is ___. (Система уязвима. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The system is ___. (Система уязвима.)",
       "answers": [
         "vulnerable"
       ],
-      "options": [],
+      "options": [
+        "vulnerable",
+        "foreseeable",
+        "overrun",
+        "mitigation"
+      ],
       "hint": "Начало ответа: vuln…",
       "explanation": "Vulnerable — уязвимый. The system is vulnerable.",
       "vocabularyTerm": "vulnerable",
       "vocabularyMeaning": "уязвимый",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Which part is ___? (Какая часть уязвима?. Начните с v.)",
+        "context": "Which part is ___? (Какая часть уязвима? Начните с v.)",
         "hint": "Начало ответа: vuln…",
         "explanation": "Vulnerable — уязвимый. Which part is vulnerable?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.vulnerable"
     },
     {
@@ -827,12 +946,17 @@
     },
     {
       "id": "b2.project-risk.chain-of-command",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Follow the ___. (Соблюдайте порядок подчинения. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Follow the ___. (Соблюдайте порядок подчинения.)",
       "answers": [
         "chain of command"
       ],
-      "options": [],
+      "options": [
+        "chain of command",
+        "knock-on delay",
+        "worst case",
+        "risk register"
+      ],
       "hint": "Начало ответа: chain…",
       "explanation": "Chain of command — порядок подчинения и сообщения. Follow the chain of command.",
       "vocabularyTerm": "chain of command",
@@ -844,7 +968,7 @@
         "explanation": "Chain of command — порядок подчинения и сообщения. The chain of command is clear."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.chain-of-command"
     },
     {
@@ -871,12 +995,17 @@
     },
     {
       "id": "b2.project-risk.acceptable-risk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this an ___? (Это приемлемый риск?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this an ___? (Это приемлемый риск?)",
       "answers": [
         "acceptable risk"
       ],
-      "options": [],
+      "options": [
+        "acceptable risk",
+        "escalation path",
+        "easy to filter",
+        "except when"
+      ],
       "hint": "Начало ответа: acceptable…",
       "explanation": "Acceptable risk — приемлемый риск. Is this an acceptable risk?",
       "vocabularyTerm": "acceptable risk",
@@ -888,7 +1017,7 @@
         "explanation": "Acceptable risk — приемлемый риск. We call it acceptable risk."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.acceptable-risk"
     },
     {
@@ -905,7 +1034,7 @@
       "vocabularyMeaning": "снизить подверженность",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "How can we ___? (Как снизить уязвимость?. Начните с r.)",
+        "context": "How can we ___? (Как снизить уязвимость? Начните с r.)",
         "hint": "Начало ответа: reduce…",
         "explanation": "Reduce exposure — снизить подверженность. How can we reduce exposure?"
       },
@@ -915,12 +1044,17 @@
     },
     {
       "id": "b2.project-risk.monitor-closely",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___. (Будем внимательно следить. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___. (Будем внимательно следить.)",
       "answers": [
         "monitor closely"
       ],
-      "options": [],
+      "options": [
+        "monitor closely",
+        "revise the plan",
+        "scope creep",
+        "escalation path"
+      ],
       "hint": "Начало ответа: monitor…",
       "explanation": "Monitor closely — внимательно следить. We will monitor closely.",
       "vocabularyTerm": "monitor closely",
@@ -932,7 +1066,7 @@
         "explanation": "Monitor closely — внимательно следить. Please monitor closely."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.monitor-closely"
     },
     {

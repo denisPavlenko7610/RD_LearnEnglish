@@ -111,7 +111,9 @@ namespace LearnEnglish
 			}
 		}
 		public bool UsesChoices => !_forceTypedRecall && Current != null && Current.options.Length > 0 &&
-			(IsCurrentSkillStep ? CurrentSkillStep.mode == ExerciseMode.Recognition : NeedsScaffolding);
+			(IsCurrentSkillStep
+				? CurrentSkillStep.mode == ExerciseMode.Recognition
+				: NeedsScaffolding || Current.IsDialogue);
 		public bool UsesAssembly => !_forceTypedRecall && Current != null && Current.HasTokens &&
 			(IsCurrentSkillStep ? CurrentSkillStep.mode == ExerciseMode.Assembly : NeedsScaffolding);
 		public bool UsesPairs => !_forceTypedRecall && Current != null && Current.HasPairs &&

@@ -42,28 +42,6 @@
       "stage": "recognise"
     },
     {
-      "id": "a2.choosing-flat.area",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is a nice ___ with many shops. (Это приятный район с множеством магазинов. Начните с a.)",
-      "answers": [
-        "area"
-      ],
-      "options": [],
-      "hint": "Начало ответа: ar…",
-      "explanation": "Area — район, местность.",
-      "vocabularyTerm": "area",
-      "vocabularyMeaning": "район, местность",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "Which ___ do you live in? (В каком районе вы живёте? Начните с a.)",
-        "hint": "Начало ответа: ar…",
-        "explanation": "Area — район, местность."
-      },
-      "lesson": 1,
-      "stage": "recall",
-      "senseId": "words.area"
-    },
-    {
       "id": "a2.choosing-flat.quiet",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The street is very ___ at night. (Ночью улица очень тихая. Начните с q.)",
@@ -86,13 +64,45 @@
       "senseId": "words.quiet"
     },
     {
+      "id": "a2.choosing-flat.area",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is a nice ___ with many shops. (Это приятный район с множеством магазинов.)",
+      "answers": [
+        "area"
+      ],
+      "options": [
+        "area",
+        "landlord",
+        "quiet",
+        "view"
+      ],
+      "hint": "Начало ответа: ar…",
+      "explanation": "Area — район, местность.",
+      "vocabularyTerm": "area",
+      "vocabularyMeaning": "район, местность",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "Which ___ do you live in? (В каком районе вы живёте? Начните с a.)",
+        "hint": "Начало ответа: ar…",
+        "explanation": "Area — район, местность."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.area"
+    },
+    {
       "id": "a2.choosing-flat.noisy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The flat is ___ because of the traffic. (Квартира шумная из-за движения. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The flat is ___ because of the traffic. (Квартира шумная из-за движения.)",
       "answers": [
         "noisy"
       ],
-      "options": [],
+      "options": [
+        "noisy",
+        "comfortable",
+        "modern",
+        "quiet"
+      ],
       "hint": "Начало ответа: no…",
       "explanation": "Noisy — шумный.",
       "vocabularyTerm": "noisy",
@@ -104,7 +114,7 @@
         "explanation": "Noisy — шумный."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.noisy"
     },
     {
@@ -131,12 +141,17 @@
     },
     {
       "id": "a2.choosing-flat.modern",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The kitchen is ___ and clean. (Кухня современная и чистая. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The kitchen is ___ and clean. (Кухня современная и чистая.)",
       "answers": [
         "modern"
       ],
-      "options": [],
+      "options": [
+        "modern",
+        "comfortable",
+        "quiet",
+        "noisy"
+      ],
       "hint": "Начало ответа: mod…",
       "explanation": "Modern — современный.",
       "vocabularyTerm": "modern",
@@ -148,7 +163,7 @@
         "explanation": "Modern — современный."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.modern"
     },
     {
@@ -175,12 +190,17 @@
     },
     {
       "id": "a2.choosing-flat.view",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The flat has a nice ___ of the park. (Из квартиры красивый вид на парк. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The flat has a nice ___ of the park. (Из квартиры красивый вид на парк.)",
       "answers": [
         "view"
       ],
-      "options": [],
+      "options": [
+        "view",
+        "landlord",
+        "deposit",
+        "area"
+      ],
       "hint": "Начало ответа: vi…",
       "explanation": "View — вид из окна или места.",
       "vocabularyTerm": "view",
@@ -192,7 +212,7 @@
         "explanation": "View — вид из окна или места."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.view"
     },
     {
@@ -219,12 +239,17 @@
     },
     {
       "id": "a2.choosing-flat.deposit",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You must pay a ___ of 500 pounds. (Нужно заплатить залог 500 фунтов. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You must pay a ___ of 500 pounds. (Нужно заплатить залог 500 фунтов.)",
       "answers": [
         "deposit"
       ],
-      "options": [],
+      "options": [
+        "deposit",
+        "quiet",
+        "landlord",
+        "view"
+      ],
       "hint": "Начало ответа: dep…",
       "explanation": "Deposit — залог, депозит.",
       "vocabularyTerm": "deposit",
@@ -236,7 +261,7 @@
         "explanation": "Deposit — залог, депозит."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.deposit"
     },
     {
@@ -263,12 +288,17 @@
     },
     {
       "id": "a2.choosing-flat.close-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The flat is ___ the station. (Квартира недалеко от вокзала. Два слова. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The flat is ___ the station. (Квартира недалеко от вокзала.)",
       "answers": [
         "close to"
       ],
-      "options": [],
+      "options": [
+        "close to",
+        "within walking distance",
+        "grab a bite",
+        "walk the dog"
+      ],
       "hint": "Начало ответа: clos…",
       "explanation": "Close to — близко к.",
       "vocabularyTerm": "close to",
@@ -280,7 +310,7 @@
         "explanation": "Close to — близко к."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.close-to"
     },
     {
@@ -362,6 +392,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.choosing-flat.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «залог»?",
+      "answers": [
+        "deposit"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: deposit — залог; bills — коммунальные счета; close to — близко к; viewing — осмотр жилья.",
+      "pairs": [
+        {
+          "left": "deposit",
+          "right": "залог"
+        },
+        {
+          "left": "bills",
+          "right": "коммунальные счета"
+        },
+        {
+          "left": "close to",
+          "right": "близко к"
+        },
+        {
+          "left": "viewing",
+          "right": "осмотр жилья"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.choosing-flat.06",
@@ -538,6 +599,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.choosing-flat.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вам важнее короткая дорога. Что вы скажете?",
+      "answers": [
+        "The second one suits me better, then."
+      ],
+      "options": [
+        "The second one suits me better, then.",
+        "The first one is the closest, then.",
+        "I’d like the bigger one, then."
+      ],
+      "hint": "Вторая квартира ближе к станции.",
+      "explanation": "The second one suits me better — вывод из сравнения. Первая квартира больше, но дальше.",
+      "dialogue": "Agent: The first flat is bigger, but the second one is much closer to the station.",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.choosing-flat.17",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Viewing notes: The kitchen is more modern than in my old flat. The bedroom is smaller, but the view is nicer. The landlord says the deposit is one month’s rent.\n\nWhat is the deposit? Write three words.",
@@ -657,12 +736,17 @@
     },
     {
       "id": "a2.choosing-flat.housing-costs",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Our ___ went up after we moved. (расходы на жильё)",
       "answers": [
         "housing costs"
       ],
-      "options": [],
+      "options": [
+        "housing costs",
+        "rental agreement",
+        "natural light",
+        "storage space"
+      ],
       "hint": "Начало ответа: housin…",
       "explanation": "Housing costs — расходы на жильё. Our housing costs went up after we moved.",
       "vocabularyTerm": "housing costs",
@@ -674,7 +758,7 @@
         "explanation": "Housing costs — расходы на жильё. Compare the housing costs before you choose a flat."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.housing-costs"
     },
     {
@@ -701,12 +785,17 @@
     },
     {
       "id": "a2.choosing-flat.floor-plan",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The advert includes a ___ with room sizes. (план этажа или помещения)",
       "answers": [
         "floor plan"
       ],
-      "options": [],
+      "options": [
+        "floor plan",
+        "rental agreement",
+        "storage space",
+        "natural light"
+      ],
       "hint": "Начало ответа: floor…",
       "explanation": "Floor plan — план этажа или помещения. The advert includes a floor plan with room sizes.",
       "vocabularyTerm": "floor plan",
@@ -718,7 +807,7 @@
         "explanation": "Floor plan — план этажа или помещения. The floor plan shows a door from the kitchen to the hall."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.floor-plan"
     },
     {
@@ -745,12 +834,17 @@
     },
     {
       "id": "a2.choosing-flat.tenant",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ pays the rent on the first of each month. (арендатор, жилец)",
       "answers": [
         "tenant"
       ],
-      "options": [],
+      "options": [
+        "tenant",
+        "stairwell",
+        "neighbourhood",
+        "oversleep"
+      ],
       "hint": "Начало ответа: ten…",
       "explanation": "Tenant — арендатор, жилец. The tenant pays the rent on the first of each month.",
       "vocabularyTerm": "tenant",
@@ -762,7 +856,7 @@
         "explanation": "Tenant — арендатор, жилец. The owner is looking for a new tenant."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tenant"
     },
     {
@@ -789,12 +883,17 @@
     },
     {
       "id": "a2.choosing-flat.stairwell",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We could hear footsteps in the ___. (лестничная клетка)",
       "answers": [
         "stairwell"
       ],
-      "options": [],
+      "options": [
+        "stairwell",
+        "tenant",
+        "neighbourhood",
+        "oversleep"
+      ],
       "hint": "Начало ответа: stai…",
       "explanation": "Stairwell — лестничная клетка. We could hear footsteps in the stairwell.",
       "vocabularyTerm": "stairwell",
@@ -806,7 +905,7 @@
         "explanation": "Stairwell — лестничная клетка. There is a light above each landing in the stairwell."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stairwell"
     },
     {
@@ -834,12 +933,17 @@
     },
     {
       "id": "a2.choosing-flat.natural-light",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The large windows give the kitchen plenty of ___. (естественный свет)",
       "answers": [
         "natural light"
       ],
-      "options": [],
+      "options": [
+        "natural light",
+        "top floor",
+        "storage space",
+        "floor plan"
+      ],
       "hint": "Начало ответа: natura…",
       "explanation": "Natural light — естественный свет. The large windows give the kitchen plenty of natural light.",
       "vocabularyTerm": "natural light",
@@ -851,7 +955,7 @@
         "explanation": "Natural light — естественный свет. I want a place with enough natural light to grow plants."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.natural-light"
     },
     {
@@ -878,12 +982,17 @@
     },
     {
       "id": "a2.choosing-flat.within-walking-distance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The station is ___ of the flat. (в пешей доступности)",
       "answers": [
         "within walking distance"
       ],
-      "options": [],
+      "options": [
+        "within walking distance",
+        "close to",
+        "have a shower",
+        "walk the dog"
+      ],
       "hint": "Начало ответа: within walk…",
       "explanation": "Within walking distance — в пешей доступности. The station is within walking distance of the flat.",
       "vocabularyTerm": "within walking distance",
@@ -895,7 +1004,7 @@
         "explanation": "Within walking distance — в пешей доступности. We want a place with shops within walking distance."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.within-walking-distance"
     },
     {

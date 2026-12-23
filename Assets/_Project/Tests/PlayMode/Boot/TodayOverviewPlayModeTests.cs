@@ -26,6 +26,11 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("todaySection"), Is.True);
 			Assert.That(Shown("practiceSection"), Is.False);
 			AssertTodayOverviewVisible();
+			yield return null;
+			Assert.That(Root.Q<ScrollView>("homeScreen").scrollOffset.y, Is.Zero);
+			var home = Root.Q<ScrollView>("homeScreen").contentViewport.worldBound;
+			foreach (string name in new[] { "welcomeTitle", "welcomeZero", "welcomeFind" })
+				Assert.That(home.Contains(Root.Q(name).worldBound.center), Is.True, name);
 			Assert.That(Root.Q<Label>("todayGoal").text, Is.Not.Empty);
 			Assert.That(Root.Q<Label>("todayComposition").text, Is.Not.Empty);
 			Press("time5");
@@ -72,11 +77,12 @@ namespace LearnEnglish.PlayTests
 			AssertTodayOverviewVisible();
 
 			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.True);
-			StringAssert.Contains(routeUnit.goal, Root.Q<Label>("todayGoal").text);
+			Assert.That(Root.Q<Label>("headline").text, Is.EqualTo(routeUnit.title));
+			Assert.That(Root.Q<Label>("subtitle").text, Is.EqualTo(routeUnit.goal));
 			int newGoalCount = expectedPlan.steps.Select(step => step.unitId).Distinct().Count();
 			Assert.That(
 				Root.Q<Label>("todayComposition").text,
-				Is.EqualTo($"План: {expectedPlan.steps.Length} шагов · повторений: 0 · новых целей: {newGoalCount} · сценарный диалог"));
+				Is.EqualTo($"План: {expectedPlan.steps.Length} шагов · повторений: 0 · новых целей: {newGoalCount}"));
 			Assert.That(Root.Q<Button>("continueButton").text, Is.EqualTo("Начать занятие"));
 			Assert.That(Shown("practiceSection"), Is.False);
 			Assert.That(Shown("todayOverview"), Is.True);
@@ -96,7 +102,7 @@ namespace LearnEnglish.PlayTests
 			Press("time5");
 			Assert.That(
 				Root.Q<Label>("todayComposition").text,
-				Is.EqualTo($"План: {lightPlan.steps.Length} шагов · повторений: 0 · новых целей: {lightPlan.steps.Select(step => step.unitId).Distinct().Count()} · сценарный диалог"));
+				Is.EqualTo($"План: {lightPlan.steps.Length} шагов · повторений: 0 · новых целей: {lightPlan.steps.Select(step => step.unitId).Distinct().Count()}"));
 			Assert.That(profile.attempts, Is.Zero);
 			Press("time10");
 

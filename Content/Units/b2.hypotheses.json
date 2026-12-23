@@ -84,13 +84,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.hypotheses.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Как сказать, что стоило сделать иначе?",
+      "answers": [
+        "We should have asked how many people were coming."
+      ],
+      "options": [
+        "We should have asked how many people were coming.",
+        "We should ask how many people are coming.",
+        "We must have asked how many people were coming."
+      ],
+      "hint": "Сожаление о прошлом: should have + V3.",
+      "explanation": "Should have asked — следовало, но не сделали. Should ask — совет на будущее, must have asked — вывод о том, что уже произошло.",
+      "dialogue": "Leo: The picnic was a disaster. The food was gone by noon.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.hypotheses.hindsight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "With ___, we should have tested earlier. (Задним числом понятно, что проверить надо было раньше. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "With ___, we should have tested earlier. (Задним числом понятно, что проверить надо было раньше.)",
       "answers": [
         "hindsight"
       ],
-      "options": [],
+      "options": [
+        "hindsight",
+        "oversight",
+        "doubtless",
+        "conceivably"
+      ],
       "hint": "Начало ответа: hind…",
       "explanation": "Hindsight — взгляд задним числом. With hindsight, we should have tested earlier.",
       "vocabularyTerm": "hindsight",
@@ -102,7 +125,7 @@
         "explanation": "Hindsight — взгляд задним числом. It is easy to judge with hindsight."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.hindsight"
     },
     {
@@ -119,7 +142,7 @@
       "vocabularyMeaning": "предвидеть",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did you ___ any delays? (Вы предвидели задержки?. Начните с f.)",
+        "context": "Did you ___ any delays? (Вы предвидели задержки? Начните с f.)",
         "hint": "Начало ответа: fore…",
         "explanation": "Foresee — предвидеть. Did you foresee any delays?"
       },
@@ -129,12 +152,17 @@
     },
     {
       "id": "b2.hypotheses.oversight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The error was a simple ___. (Ошибка была простым недосмотром. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The error was a simple ___. (Ошибка была простым недосмотром.)",
       "answers": [
         "oversight"
       ],
-      "options": [],
+      "options": [
+        "oversight",
+        "avoidable",
+        "hindsight",
+        "doubtless"
+      ],
       "hint": "Начало ответа: over…",
       "explanation": "Oversight — недосмотр, упущение. The error was a simple oversight.",
       "vocabularyTerm": "oversight",
@@ -146,7 +174,7 @@
         "explanation": "Oversight — недосмотр, упущение. Due to an oversight, the file was not sent."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.oversight"
     },
     {
@@ -173,12 +201,17 @@
     },
     {
       "id": "b2.hypotheses.presumably",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She has not replied, so ___ she is away. (Ответа нет, значит, она, видимо, в отъезде. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She has not replied, so ___ she is away. (Ответа нет, значит, она, видимо, в отъезде.)",
       "answers": [
         "presumably"
       ],
-      "options": [],
+      "options": [
+        "presumably",
+        "nevertheless",
+        "alternatively",
+        "consequently"
+      ],
       "hint": "Начало ответа: pres…",
       "explanation": "Presumably — предположительно, видимо. She has not replied, so presumably she is away.",
       "vocabularyTerm": "presumably",
@@ -190,7 +223,7 @@
         "explanation": "Presumably — предположительно, видимо. presumably, the update caused it."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.presumably"
     },
     {
@@ -233,13 +266,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.hypotheses.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «предвидеть»?",
+      "answers": [
+        "foresee"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: foresee — предвидеть; oversight — недосмотр, упущение; speculate — строить догадки; presumably — предположительно, видимо.",
+      "pairs": [
+        {
+          "left": "foresee",
+          "right": "предвидеть"
+        },
+        {
+          "left": "oversight",
+          "right": "недосмотр, упущение"
+        },
+        {
+          "left": "speculate",
+          "right": "строить догадки"
+        },
+        {
+          "left": "presumably",
+          "right": "предположительно, видимо"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.hypotheses.root-cause",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We still need to find the ___. (Основную причину ещё нужно найти. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We still need to find the ___. (Основную причину ещё нужно найти.)",
       "answers": [
         "root cause"
       ],
-      "options": [],
+      "options": [
+        "root cause",
+        "were it not for",
+        "rule of thumb",
+        "work on the assumption"
+      ],
       "hint": "Начало ответа: root…",
       "explanation": "Root cause — основная причина. We still need to find the root cause.",
       "vocabularyTerm": "root cause",
@@ -251,7 +320,7 @@
         "explanation": "Root cause — основная причина. The root cause was a missing setting."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.root-cause"
     },
     {
@@ -278,12 +347,17 @@
     },
     {
       "id": "b2.hypotheses.rule-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We cannot yet ___ a hardware fault. (Пока нельзя подтвердить неисправность оборудования. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We cannot yet ___ a hardware fault. (Пока нельзя подтвердить неисправность оборудования.)",
       "answers": [
         "rule in"
       ],
-      "options": [],
+      "options": [
+        "rule in",
+        "lead to",
+        "coincide with",
+        "settle on"
+      ],
       "hint": "Начало ответа: rule…",
       "explanation": "Rule in — не исключать (как вариант). We cannot yet rule in a hardware fault.",
       "vocabularyTerm": "rule in",
@@ -295,7 +369,7 @@
         "explanation": "Rule in — не исключать (как вариант). The test did not rule in any single cause."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.rule-in"
     },
     {
@@ -322,12 +396,17 @@
     },
     {
       "id": "b2.hypotheses.avoidable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The delay was completely ___. (Задержки можно было полностью избежать. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The delay was completely ___. (Задержки можно было полностью избежать.)",
       "answers": [
         "avoidable"
       ],
-      "options": [],
+      "options": [
+        "avoidable",
+        "oversight",
+        "doubtless",
+        "hindsight"
+      ],
       "hint": "Начало ответа: avoi…",
       "explanation": "Avoidable — такой, которого можно было избежать. The delay was completely avoidable.",
       "vocabularyTerm": "avoidable",
@@ -339,7 +418,7 @@
         "explanation": "Avoidable — такой, которого можно было избежать. Most of these errors are avoidable."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.avoidable"
     },
     {
@@ -377,12 +456,17 @@
     },
     {
       "id": "b2.hypotheses.lesson-to-draw",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The main ___ is to test early. (Главный вывод — тестировать рано. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The main ___ is to test early. (Главный вывод — тестировать рано.)",
       "answers": [
         "lesson to draw"
       ],
-      "options": [],
+      "options": [
+        "lesson to draw",
+        "could have been",
+        "might not have",
+        "in retrospect"
+      ],
       "hint": "Начало ответа: lesson…",
       "explanation": "Lesson to draw — вывод, который стоит извлечь. The main lesson to draw is to test early.",
       "vocabularyTerm": "lesson to draw",
@@ -394,13 +478,13 @@
         "explanation": "Lesson to draw — вывод, который стоит извлечь. There is a useful lesson to draw here."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.lesson-to-draw"
     },
     {
       "id": "b2.hypotheses.go-wrong",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What could ___ with this plan? (Что может пойти не так с этим планом?. Начните с g.)",
+      "context": "What could ___ with this plan? (Что может пойти не так с этим планом? Начните с g.)",
       "answers": [
         "go wrong"
       ],
@@ -421,24 +505,29 @@
     },
     {
       "id": "b2.hypotheses.prevent",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A checklist would ___ this. (Список проверки это бы предотвратил. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A checklist would ___ this. (Список проверки это бы предотвратил.)",
       "answers": [
         "prevent"
       ],
-      "options": [],
+      "options": [
+        "prevent",
+        "foresee",
+        "speculate",
+        "pursue"
+      ],
       "hint": "Начало ответа: prev…",
       "explanation": "Prevent — предотвратить. A checklist would prevent this.",
       "vocabularyTerm": "prevent",
       "vocabularyMeaning": "предотвратить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "How can we ___ it next time? (Как предотвратить это в следующий раз?. Начните с p.)",
+        "context": "How can we ___ it next time? (Как предотвратить это в следующий раз? Начните с p.)",
         "hint": "Начало ответа: prev…",
         "explanation": "Prevent — предотвратить. How can we prevent it next time?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.prevent"
     },
     {
@@ -455,7 +544,7 @@
       "vocabularyMeaning": "приводить к",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did the change ___ the failure? (Привело ли изменение к сбою?. Начните с l.)",
+        "context": "Did the change ___ the failure? (Привело ли изменение к сбою? Начните с l.)",
         "hint": "Начало ответа: lead…",
         "explanation": "Lead to — приводить к. Did the change lead to the failure?"
       },
@@ -495,12 +584,17 @@
     },
     {
       "id": "b2.hypotheses.assumption",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "That is only an ___. (Это лишь допущение. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "That is only an ___. (Это лишь допущение.)",
       "answers": [
         "assumption"
       ],
-      "options": [],
+      "options": [
+        "assumption",
+        "observation",
+        "overlap",
+        "avoidable"
+      ],
       "hint": "Начало ответа: assu…",
       "explanation": "Assumption — допущение. That is only an assumption.",
       "vocabularyTerm": "assumption",
@@ -512,7 +606,7 @@
         "explanation": "Assumption — допущение. Test each assumption."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.assumption.2"
     },
     {
@@ -529,7 +623,7 @@
       "vocabularyMeaning": "теория",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Do you have a ___? (У вас есть теория?. Начните с t.)",
+        "context": "Do you have a ___? (У вас есть теория? Начните с t.)",
         "hint": "Начало ответа: the…",
         "explanation": "Theory — теория. Do you have a theory?"
       },
@@ -539,12 +633,17 @@
     },
     {
       "id": "b2.hypotheses.conceivably",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It could ___ happen. (Это, в принципе, может случиться. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It could ___ happen. (Это, в принципе, может случиться.)",
       "answers": [
         "conceivably"
       ],
-      "options": [],
+      "options": [
+        "conceivably",
+        "hindsight",
+        "doubtless",
+        "oversight"
+      ],
       "hint": "Начало ответа: conc…",
       "explanation": "Conceivably — предположительно, возможно. It could conceivably happen.",
       "vocabularyTerm": "conceivably",
@@ -556,7 +655,7 @@
         "explanation": "Conceivably — предположительно, возможно. conceivably, the cable was loose."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.conceivably"
     },
     {
@@ -583,12 +682,17 @@
     },
     {
       "id": "b2.hypotheses.must-have-been",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The door ___ open. (Дверь, должно быть, была открыта. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The door ___ open. (Дверь, должно быть, была открыта.)",
       "answers": [
         "must have been"
       ],
-      "options": [],
+      "options": [
+        "must have been",
+        "go wrong",
+        "likely cause",
+        "on the face of it"
+      ],
       "hint": "Начало ответа: must…",
       "explanation": "Must have been — должно быть, было. The door must have been open.",
       "vocabularyTerm": "must have been",
@@ -600,7 +704,7 @@
         "explanation": "Must have been — должно быть, было. It must have been the wind."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.must-have-been"
     },
     {
@@ -649,12 +753,17 @@
     },
     {
       "id": "b2.hypotheses.might-not-have",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She ___ seen the email. (Она могла не видеть письмо. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She ___ seen the email. (Она могла не видеть письмо.)",
       "answers": [
         "might not have"
       ],
-      "options": [],
+      "options": [
+        "might not have",
+        "go wrong",
+        "work on the assumption",
+        "beyond doubt"
+      ],
       "hint": "Начало ответа: might…",
       "explanation": "Might not have — возможно, не. She might not have seen the email.",
       "vocabularyTerm": "might not have",
@@ -666,7 +775,7 @@
         "explanation": "Might not have — возможно, не. We might not have known."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.might-not-have"
     },
     {
@@ -693,12 +802,17 @@
     },
     {
       "id": "b2.hypotheses.on-reflection",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, I was wrong. (Поразмыслив, понимаю, что ошибся. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, I was wrong. (Поразмыслив, понимаю, что ошибся.)",
       "answers": [
         "on reflection"
       ],
-      "options": [],
+      "options": [
+        "on reflection",
+        "might not have",
+        "contributing factor",
+        "had we known"
+      ],
       "hint": "Начало ответа: on re…",
       "explanation": "On reflection — поразмыслив. on reflection, I was wrong.",
       "vocabularyTerm": "on reflection",
@@ -710,7 +824,7 @@
         "explanation": "On reflection — поразмыслив. on reflection, the plan was sound."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-reflection"
     },
     {
@@ -737,12 +851,17 @@
     },
     {
       "id": "b2.hypotheses.were-it-not-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ the backup, we would be lost. (Если бы не копия, мы бы пропали. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ the backup, we would be lost. (Если бы не копия, мы бы пропали.)",
       "answers": [
         "were it not for"
       ],
-      "options": [],
+      "options": [
+        "were it not for",
+        "most probably",
+        "beyond doubt",
+        "rule of thumb"
+      ],
       "hint": "Начало ответа: were…",
       "explanation": "Were it not for — если бы не. were it not for the backup, we would be lost.",
       "vocabularyTerm": "were it not for",
@@ -754,7 +873,7 @@
         "explanation": "Were it not for — если бы не. were it not for your help, we would fail."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.were-it-not-for"
     },
     {
@@ -803,12 +922,17 @@
     },
     {
       "id": "b2.hypotheses.unforeseen",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There were ___ delays. (Были непредвиденные задержки. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There were ___ delays. (Были непредвиденные задержки.)",
       "answers": [
         "unforeseen"
       ],
-      "options": [],
+      "options": [
+        "unforeseen",
+        "prior",
+        "accurate",
+        "deliberate"
+      ],
       "hint": "Начало ответа: unfo…",
       "explanation": "Unforeseen — непредвиденный. There were unforeseen delays.",
       "vocabularyTerm": "unforeseen",
@@ -820,7 +944,7 @@
         "explanation": "Unforeseen — непредвиденный. An unforeseen problem arose."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unforeseen"
     },
     {
@@ -847,12 +971,17 @@
     },
     {
       "id": "b2.hypotheses.likely-cause",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is heat. (Вероятная причина — перегрев. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is heat. (Вероятная причина — перегрев.)",
       "answers": [
         "likely cause"
       ],
-      "options": [],
+      "options": [
+        "likely cause",
+        "could have been",
+        "on the face of it",
+        "rule of thumb"
+      ],
       "hint": "Начало ответа: likely…",
       "explanation": "Likely cause — вероятная причина. The likely cause is heat.",
       "vocabularyTerm": "likely cause",
@@ -864,7 +993,7 @@
         "explanation": "Likely cause — вероятная причина. Find the likely cause."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.likely-cause"
     },
     {
@@ -891,12 +1020,17 @@
     },
     {
       "id": "b2.hypotheses.on-the-face-of-it",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, it looks fine. (На первый взгляд всё нормально. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, it looks fine. (На первый взгляд всё нормально.)",
       "answers": [
         "on the face of it"
       ],
-      "options": [],
+      "options": [
+        "on the face of it",
+        "go wrong",
+        "lesson to draw",
+        "contributing factor"
+      ],
       "hint": "Начало ответа: on th…",
       "explanation": "On the face of it — на первый взгляд. on the face of it, it looks fine.",
       "vocabularyTerm": "on the face of it",
@@ -908,7 +1042,7 @@
         "explanation": "On the face of it — на первый взгляд. on the face of it, the two cases differ."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-the-face-of-it"
     },
     {

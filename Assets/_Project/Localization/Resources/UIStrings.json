@@ -49,10 +49,6 @@
       "text": "Начать занятие"
     },
     {
-      "key": "todayGoal",
-      "text": "Сегодня: {0} — {1}"
-    },
-    {
       "key": "todayComposition",
       "text": "План: {0} шагов · повторений: {1} · новых целей: {2}"
     },
@@ -637,6 +633,26 @@
       "text": "С подсказкой · самостоятельное закрепление ещё впереди"
     },
     {
+      "key": "givenAnswer",
+      "text": "Ваш ответ: {0}"
+    },
+    {
+      "key": "lessonNoteDone",
+      "text": "Урок {0} из {1} темы «{2}» пройден."
+    },
+    {
+      "key": "lessonNoteCanDo",
+      "text": "По памяти получилось: {0}."
+    },
+    {
+      "key": "todayEyebrow",
+      "text": "СЕГОДНЯ · {0}"
+    },
+    {
+      "key": "todayPlanTitle",
+      "text": "План занятия"
+    },
+    {
       "key": "expected",
       "text": "Вариант ответа: {0}"
     },
@@ -889,6 +905,10 @@
       "text": "Уже встречалось · теперь попробуйте без вариантов ответа"
     },
     {
+      "key": "recallWordPrompt",
+      "text": "Вспомните и введите по-английски. Первая буква: {0}"
+    },
+    {
       "key": "recallPrompt",
       "text": "Вспомните ответ и введите по-английски без вариантов"
     },
@@ -1082,7 +1102,7 @@
     },
     {
       "key": "themeMidnightNote",
-      "text": "Тёмная · индиго"
+      "text": "Тёмная · синий"
     },
     {
       "key": "themeOceanName",
@@ -1098,7 +1118,7 @@
     },
     {
       "key": "themeForestNote",
-      "text": "Тёмная · зелень"
+      "text": "Тёмная · зелёный"
     },
     {
       "key": "themeEmberName",
@@ -1106,15 +1126,15 @@
     },
     {
       "key": "themeEmberNote",
-      "text": "Тёмная · янтарь"
+      "text": "Тёмная · охра"
     },
     {
       "key": "themeDaylightName",
-      "text": "День"
+      "text": "Графит"
     },
     {
       "key": "themeDaylightNote",
-      "text": "Светлая · фиолетовый"
+      "text": "Светлая · нейтральная"
     },
     {
       "key": "vocabularyButton",
@@ -2059,6 +2079,326 @@
     {
       "key": "adsPrivacy",
       "text": "Настройки согласия на рекламу"
+    },
+    {
+      "key": "themeSunriseName",
+      "text": "Бумага"
+    },
+    {
+      "key": "themeSunriseNote",
+      "text": "Светлая · терракота"
+    },
+    {
+      "key": "feelTitle",
+      "text": "Звуки и движение"
+    },
+    {
+      "key": "artCredits",
+      "text": "Персонажи: Klast Halc (CC0, изменены) и LinXueLian (linxuelian.itch.io, CC BY 4.0, кадрированы). Звуки: Kenney (CC0)."
+    },
+    {
+      "key": "feelNote",
+      "text": "Звуки отмечают ответы и вехи. Без анимаций подсказки остаются текстом."
+    },
+    {
+      "key": "soundsLabel",
+      "text": "Звуки"
+    },
+    {
+      "key": "motionLabel",
+      "text": "Анимации"
+    },
+    {
+      "key": "foxHintTooltip",
+      "text": "Подсказка"
+    },
+    {
+      "key": "foxHomeTooltip",
+      "text": "Совет"
+    },
+    {
+      "key": "foxGreetFirst",
+      "text": "Здравствуйте. Объясню задание и подскажу, если понадобится."
+    },
+    {
+      "key": "foxGreetReturn",
+      "text": "С возвращением. Начнём с короткого занятия."
+    },
+    {
+      "key": "foxGreetReview",
+      "text": "К повторению: {0}. Начнём с них."
+    },
+    {
+      "key": "foxGreetMorning",
+      "text": "Доброе утро. Есть несколько минут на английский?"
+    },
+    {
+      "key": "foxGreetDay",
+      "text": "Здравствуйте. Продолжим с того же места?"
+    },
+    {
+      "key": "foxGreetNight",
+      "text": "Добрый вечер. Хватит и короткого занятия."
+    },
+    {
+      "key": "foxFact0",
+      "text": "Вспомнить самому полезнее, чем перечитать. Даже если не сразу."
+    },
+    {
+      "key": "foxFact1",
+      "text": "Произнесите фразу вслух: так её проще вспомнить в разговоре."
+    },
+    {
+      "key": "foxFact2",
+      "text": "Ошибка показывает, что повторить. Это тоже шаг вперёд."
+    },
+    {
+      "key": "foxTipPairs",
+      "text": "Начните с пар, в которых уверены. Остальные найдутся легче."
+    },
+    {
+      "key": "foxTipAssembly",
+      "text": "Сначала найдите, кто и что делает. Лишние слова могут остаться."
+    },
+    {
+      "key": "foxTipReading",
+      "text": "Сначала прочитайте вопрос, потом ищите ответ в тексте."
+    },
+    {
+      "key": "foxTipScene",
+      "text": "Представьте себя на месте героя. Какой ответ ему поможет?"
+    },
+    {
+      "key": "foxTipDialogue",
+      "text": "Прочитайте весь диалог: подсказка часто в соседней реплике."
+    },
+    {
+      "key": "foxTipChoice",
+      "text": "Сначала уберите явно лишнее, потом сравните оставшиеся варианты по смыслу."
+    },
+    {
+      "key": "foxTipOpen",
+      "text": "Пишите просто. Важнее ответить на все пункты, чем написать длинно."
+    },
+    {
+      "key": "foxTipTyped",
+      "text": "Вспомните фразу целиком, потом впишите нужное."
+    },
+    {
+      "key": "foxOfferHelp",
+      "text": "Нужна помощь? Нажмите на меня, и я подскажу."
+    },
+    {
+      "key": "foxRule",
+      "text": "Посмотрите на пример, а правило потом закрепится в заданиях."
+    },
+    {
+      "key": "foxHint",
+      "text": "Подсказка открыта. Попробуйте ещё раз."
+    },
+    {
+      "key": "foxSkipped",
+      "text": "Хорошо, вернёмся к этому позже."
+    },
+    {
+      "key": "foxCorrect0",
+      "text": "Верно."
+    },
+    {
+      "key": "foxCorrect1",
+      "text": "Да, именно так."
+    },
+    {
+      "key": "foxCorrect2",
+      "text": "Точно. Так и говорят."
+    },
+    {
+      "key": "foxCorrectAssisted",
+      "text": "Верно. В следующий раз попробуем без подсказки."
+    },
+    {
+      "key": "foxWrong0",
+      "text": "Почти. Сравните два ответа."
+    },
+    {
+      "key": "foxWrong1",
+      "text": "Объяснение рядом, карточка ещё вернётся."
+    },
+    {
+      "key": "foxWrong2",
+      "text": "Прочитайте верный вариант вслух."
+    },
+    {
+      "key": "foxTypo",
+      "text": "Смысл верный, проверьте написание."
+    },
+    {
+      "key": "foxSelfCheck",
+      "text": "Сравните свой ответ с примерами. Подойдёт и другой верный вариант."
+    },
+    {
+      "key": "milestonesTitle",
+      "text": "Вехи"
+    },
+    {
+      "key": "milestonesNote",
+      "text": "Отмечают то, что вы уже сделали. Не пропадают и ничего не закрывают."
+    },
+    {
+      "key": "milestoneEarned",
+      "text": "Новая веха"
+    },
+    {
+      "key": "milestoneDone",
+      "text": "Достигнуто"
+    },
+    {
+      "key": "milestoneValue",
+      "text": "{0} из {1}"
+    },
+    {
+      "key": "nextMilestone",
+      "text": "Следующая веха: {0} · {1} из {2}"
+    },
+    {
+      "key": "postcardCount",
+      "text": "Темы недели: {0}"
+    },
+    {
+      "key": "postcardEarned",
+      "text": "Тема недели пройдена"
+    },
+    {
+      "key": "postcardEarnedNote",
+      "text": "{0}: три урока завершены."
+    },
+    {
+      "key": "weekTitle",
+      "text": "Тема недели: {0}"
+    },
+    {
+      "key": "weekNote",
+      "text": "Три разных урока за неделю. Готово: {0} из {1}"
+    },
+    {
+      "key": "weekDone",
+      "text": "Три урока пройдены. Тему можно продолжить."
+    },
+    {
+      "key": "weekOpen",
+      "text": "Открыть тему"
+    },
+    {
+      "key": "milestoneFirstStep",
+      "text": "Первый верный ответ"
+    },
+    {
+      "key": "milestoneRecall10",
+      "text": "10 ответов по памяти"
+    },
+    {
+      "key": "milestoneRecall100",
+      "text": "100 ответов по памяти"
+    },
+    {
+      "key": "milestoneRecall500",
+      "text": "500 ответов по памяти"
+    },
+    {
+      "key": "milestoneMemory5",
+      "text": "5 карточек вспомнились позже"
+    },
+    {
+      "key": "milestoneMemory50",
+      "text": "50 карточек вспомнились позже"
+    },
+    {
+      "key": "milestoneMemory250",
+      "text": "250 карточек вспомнились позже"
+    },
+    {
+      "key": "milestoneSkill1",
+      "text": "Первое подтверждённое умение"
+    },
+    {
+      "key": "milestoneSkill10",
+      "text": "10 подтверждённых умений"
+    },
+    {
+      "key": "milestoneSkill40",
+      "text": "40 подтверждённых умений"
+    },
+    {
+      "key": "milestoneTopic1",
+      "text": "Первая пройденная тема"
+    },
+    {
+      "key": "milestoneTopic10",
+      "text": "10 пройденных тем"
+    },
+    {
+      "key": "themeMeadowName",
+      "text": "Шалфей"
+    },
+    {
+      "key": "themeMeadowNote",
+      "text": "Светлая · зелёный"
+    },
+    {
+      "key": "themeSkyName",
+      "text": "Туман"
+    },
+    {
+      "key": "themeSkyNote",
+      "text": "Светлая · синий"
+    },
+    {
+      "key": "themeLavenderName",
+      "text": "Вереск"
+    },
+    {
+      "key": "themeLavenderNote",
+      "text": "Светлая · сиреневый"
+    },
+    {
+      "key": "themeDuskName",
+      "text": "Сумерки"
+    },
+    {
+      "key": "themeDuskNote",
+      "text": "Тёмная · медь"
+    },
+    {
+      "key": "themeButton",
+      "text": "Оформление"
+    },
+    {
+      "key": "themesTitle",
+      "text": "Оформление"
+    },
+    {
+      "key": "practiceBannerTitle",
+      "text": "Практика"
+    },
+    {
+      "key": "practiceBannerNote",
+      "text": "Все темы открыты, порядок свободный."
+    },
+    {
+      "key": "foxGuideSettings",
+      "text": "Тема меняется сразу."
+    },
+    {
+      "key": "foxGuideProgress",
+      "text": "Здесь видно, что уже держится в памяти."
+    },
+    {
+      "key": "foxGuidePractice",
+      "text": "Начните с темы, которая пригодится скорее."
+    },
+    {
+      "key": "foxGuideReading",
+      "text": "Читайте в своём темпе."
     }
   ]
 }

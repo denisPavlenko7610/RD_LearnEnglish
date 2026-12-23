@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "b1.everyday-words.avoid",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Try to ___ travelling during rush hour. (Старайтесь избегать поездок в час пик. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Try to ___ travelling during rush hour. (Старайтесь избегать поездок в час пик.)",
       "answers": [
         "avoid"
       ],
-      "options": [],
+      "options": [
+        "avoid",
+        "ignore",
+        "expect",
+        "achieve"
+      ],
       "hint": "Начало ответа: av…",
       "explanation": "После avoid перед действием нужна форма с -ing.",
       "vocabularyTerm": "avoid",
@@ -24,7 +29,7 @@
         "explanation": "После avoid перед действием нужна форма с -ing."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.avoid"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "b1.everyday-words.improve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We want to ___ the service. (Хотим улучшить сервис. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We want to ___ the service. (Хотим улучшить сервис.)",
       "answers": [
         "improve"
       ],
-      "options": [],
+      "options": [
+        "improve",
+        "suggest",
+        "decrease",
+        "limit"
+      ],
       "hint": "Начало ответа: imp…",
       "explanation": "Improve означает сделать что-то лучше или стать лучше.",
       "vocabularyTerm": "improve",
@@ -68,7 +78,7 @@
         "explanation": "Improve означает сделать что-то лучше или стать лучше."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.improve"
     },
     {
@@ -135,24 +145,29 @@
     },
     {
       "id": "b1.everyday-words.require",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The job will ___ some training. (Эта работа потребует обучения. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The job will ___ some training. (Эта работа потребует обучения.)",
       "answers": [
         "require"
       ],
-      "options": [],
+      "options": [
+        "require",
+        "matter",
+        "suggest",
+        "allow"
+      ],
       "hint": "Начало ответа: requ…",
       "explanation": "Require — требовать. The job will require some training.",
       "vocabularyTerm": "require",
       "vocabularyMeaning": "требовать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Does this form ___ a signature? (Для этой формы нужна подпись?. Начните с r.)",
+        "context": "Does this form ___ a signature? (Для этой формы нужна подпись? Начните с r.)",
         "hint": "Начало ответа: requ…",
         "explanation": "Require — требовать. Does this form require a signature?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.require"
     },
     {
@@ -169,7 +184,7 @@
       "vocabularyMeaning": "сократить, уменьшить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can we ___ the number of steps? (Можем сократить число шагов?. Начните с r.)",
+        "context": "Can we ___ the number of steps? (Можем сократить число шагов? Начните с r.)",
         "hint": "Начало ответа: red…",
         "explanation": "Reduce — сократить, уменьшить. Can we reduce the number of steps?"
       },
@@ -179,12 +194,17 @@
     },
     {
       "id": "b1.everyday-words.measure",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How will we ___ success? (Как мы будем оценивать успех?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How will we ___ success? (Как мы будем оценивать успех?)",
       "answers": [
         "measure"
       ],
-      "options": [],
+      "options": [
+        "measure",
+        "outcome",
+        "support",
+        "purpose"
+      ],
       "hint": "Начало ответа: meas…",
       "explanation": "Measure — измерить, оценить. How will we measure success?",
       "vocabularyTerm": "measure",
@@ -196,13 +216,13 @@
         "explanation": "Measure — измерить, оценить. Please measure the room before buying a table."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.measure"
     },
     {
       "id": "b1.everyday-words.effective",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this method ___? (Этот метод эффективен?. Начните с e.)",
+      "context": "Is this method ___? (Этот метод эффективен? Начните с e.)",
       "answers": [
         "effective"
       ],
@@ -223,24 +243,29 @@
     },
     {
       "id": "b1.everyday-words.essential",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Good sleep is ___ for learning. (Хороший сон необходим для учёбы. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Good sleep is ___ for learning. (Хороший сон необходим для учёбы.)",
       "answers": [
         "essential"
       ],
-      "options": [],
+      "options": [
+        "essential",
+        "quality",
+        "unlikely",
+        "effective"
+      ],
       "hint": "Начало ответа: esse…",
       "explanation": "Essential — необходимый, крайне важный. Good sleep is essential for learning.",
       "vocabularyTerm": "essential",
       "vocabularyMeaning": "необходимый, крайне важный",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is a car ___ in this town? (В этом городе обязательно нужна машина?. Начните с e.)",
+        "context": "Is a car ___ in this town? (В этом городе обязательно нужна машина? Начните с e.)",
         "hint": "Начало ответа: esse…",
         "explanation": "Essential — необходимый, крайне важный. Is a car essential in this town?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.essential"
     },
     {
@@ -282,13 +307,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.everyday-words.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «сократить, уменьшить»?",
+      "answers": [
+        "reduce"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: reduce — сократить, уменьшить; measure — измерить, оценить; effective — эффективный; essential — необходимый, крайне важный.",
+      "pairs": [
+        {
+          "left": "reduce",
+          "right": "сократить, уменьшить"
+        },
+        {
+          "left": "measure",
+          "right": "измерить, оценить"
+        },
+        {
+          "left": "effective",
+          "right": "эффективный"
+        },
+        {
+          "left": "essential",
+          "right": "необходимый, крайне важный"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.everyday-words.unlikely",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Rain is ___ tomorrow. (Завтра дождь маловероятен. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Rain is ___ tomorrow. (Завтра дождь маловероятен.)",
       "answers": [
         "unlikely"
       ],
-      "options": [],
+      "options": [
+        "unlikely",
+        "quality",
+        "essential",
+        "effective"
+      ],
       "hint": "Начало ответа: unli…",
       "explanation": "Unlikely — маловероятный. Rain is unlikely tomorrow.",
       "vocabularyTerm": "unlikely",
@@ -300,7 +361,7 @@
         "explanation": "Unlikely — маловероятный. He is unlikely to change his mind."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unlikely"
     },
     {
@@ -317,7 +378,7 @@
       "vocabularyMeaning": "оценить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "How do you ___ a new supplier? (Как вы оцениваете нового поставщика?. Начните с e.)",
+        "context": "How do you ___ a new supplier? (Как вы оцениваете нового поставщика? Начните с e.)",
         "hint": "Начало ответа: eval…",
         "explanation": "Evaluate — оценить. How do you evaluate a new supplier?"
       },
@@ -327,12 +388,17 @@
     },
     {
       "id": "b1.everyday-words.outcome",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We are happy with the ___. (Мы довольны результатом. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are happy with the ___. (Мы довольны результатом.)",
       "answers": [
         "outcome"
       ],
-      "options": [],
+      "options": [
+        "outcome",
+        "method",
+        "support",
+        "advice"
+      ],
       "hint": "Начало ответа: outc…",
       "explanation": "Outcome — результат, исход. We are happy with the outcome.",
       "vocabularyTerm": "outcome",
@@ -344,13 +410,13 @@
         "explanation": "Outcome — результат, исход. Nobody knows the outcome yet."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.outcome"
     },
     {
       "id": "b1.everyday-words.limit",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there a ___ on the number of guests? (Есть ли ограничение на число гостей?. Начните с l.)",
+      "context": "Is there a ___ on the number of guests? (Есть ли ограничение на число гостей? Начните с l.)",
       "answers": [
         "limit"
       ],
@@ -371,12 +437,17 @@
     },
     {
       "id": "b1.everyday-words.risk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there any ___ in waiting? (Есть ли риск в том, чтобы подождать?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there any ___ in waiting? (Есть ли риск в том, чтобы подождать?)",
       "answers": [
         "risk"
       ],
-      "options": [],
+      "options": [
+        "risk",
+        "advice",
+        "value",
+        "expect"
+      ],
       "hint": "Начало ответа: ri…",
       "explanation": "Risk — риск; рисковать. Is there any risk in waiting?",
       "vocabularyTerm": "risk",
@@ -388,7 +459,7 @@
         "explanation": "Risk — риск; рисковать. We cannot risk losing the client."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.risk"
     },
     {
@@ -424,12 +495,17 @@
     },
     {
       "id": "b1.everyday-words.purpose",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___ of this meeting? (Какова цель этой встречи?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ of this meeting? (Какова цель этой встречи?)",
       "answers": [
         "purpose"
       ],
-      "options": [],
+      "options": [
+        "purpose",
+        "support",
+        "limit",
+        "quality"
+      ],
       "hint": "Начало ответа: purp…",
       "explanation": "Purpose — цель, назначение. What is the purpose of this meeting?",
       "vocabularyTerm": "purpose",
@@ -441,7 +517,7 @@
         "explanation": "Purpose — цель, назначение. The purpose of the form is to collect feedback."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.purpose"
     },
     {
@@ -468,12 +544,17 @@
     },
     {
       "id": "b1.everyday-words.affect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Will the change ___ our customers? (Повлияет ли изменение на наших клиентов?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Will the change ___ our customers? (Повлияет ли изменение на наших клиентов?)",
       "answers": [
         "affect"
       ],
-      "options": [],
+      "options": [
+        "affect",
+        "reduce",
+        "improve",
+        "support"
+      ],
       "hint": "Начало ответа: aff…",
       "explanation": "Affect — повлиять на. Will the change affect our customers?",
       "vocabularyTerm": "affect",
@@ -485,13 +566,13 @@
         "explanation": "Affect — повлиять на. Bad weather can affect the schedule."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.affect"
     },
     {
       "id": "b1.everyday-words.justify",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the extra cost? (Можете обосновать дополнительные расходы?. Начните с j.)",
+      "context": "Can you ___ the extra cost? (Можете обосновать дополнительные расходы? Начните с j.)",
       "answers": [
         "justify"
       ],
@@ -541,12 +622,17 @@
     },
     {
       "id": "b1.everyday-words.achieve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ our goal. (Мы можем достичь цели. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ our goal. (Мы можем достичь цели.)",
       "answers": [
         "achieve"
       ],
-      "options": [],
+      "options": [
+        "achieve",
+        "limit",
+        "avoid",
+        "value"
+      ],
       "hint": "Начало ответа: achi…",
       "explanation": "Achieve — достичь. We can achieve our goal.",
       "vocabularyTerm": "achieve",
@@ -558,7 +644,7 @@
         "explanation": "Achieve — достичь. It is hard to achieve this."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.achieve.2"
     },
     {
@@ -575,7 +661,7 @@
       "vocabularyMeaning": "позволять",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Does it ___ changes? (Это допускает изменения?. Начните с a.)",
+        "context": "Does it ___ changes? (Это допускает изменения? Начните с a.)",
         "hint": "Начало ответа: all…",
         "explanation": "Allow — позволять. Does it allow changes?"
       },
@@ -585,24 +671,29 @@
     },
     {
       "id": "b1.everyday-words.prevent-delays",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This helps ___. (Это помогает избежать задержек. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This helps ___. (Это помогает избежать задержек.)",
       "answers": [
         "prevent delays"
       ],
-      "options": [],
+      "options": [
+        "prevent delays",
+        "confirm the facts",
+        "second thoughts",
+        "water the plants"
+      ],
       "hint": "Начало ответа: prevent…",
       "explanation": "Prevent delays — предотвратить задержки. This helps prevent delays.",
       "vocabularyTerm": "prevent delays",
       "vocabularyMeaning": "предотвратить задержки",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "How can we ___? (Как предотвратить задержки?. Начните с p.)",
+        "context": "How can we ___? (Как предотвратить задержки? Начните с p.)",
         "hint": "Начало ответа: prevent…",
         "explanation": "Prevent delays — предотвратить задержки. How can we prevent delays?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.prevent-delays"
     },
     {
@@ -629,12 +720,17 @@
     },
     {
       "id": "b1.everyday-words.decrease",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Costs will ___. (Расходы уменьшатся. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Costs will ___. (Расходы уменьшатся.)",
       "answers": [
         "decrease"
       ],
-      "options": [],
+      "options": [
+        "decrease",
+        "method",
+        "improve",
+        "matter"
+      ],
       "hint": "Начало ответа: decr…",
       "explanation": "Decrease — уменьшить(ся). Costs will decrease.",
       "vocabularyTerm": "decrease",
@@ -646,7 +742,7 @@
         "explanation": "Decrease — уменьшить(ся). Numbers decrease in winter."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.decrease"
     },
     {
@@ -663,7 +759,7 @@
       "vocabularyMeaning": "требовать расходов",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Does it ___? (Это требует затрат?. Начните с i.)",
+        "context": "Does it ___? (Это требует затрат? Начните с i.)",
         "hint": "Начало ответа: involve…",
         "explanation": "Involve cost — требовать расходов. Does it involve cost?"
       },
@@ -685,7 +781,7 @@
       "vocabularyMeaning": "предпочитать подождать",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___? (Вы предпочли бы подождать?. Начните с p.)",
+        "context": "Do you ___? (Вы предпочли бы подождать? Начните с p.)",
         "hint": "Начало ответа: prefer…",
         "explanation": "Prefer to wait — предпочитать подождать. Do you prefer to wait?"
       },
@@ -695,24 +791,29 @@
     },
     {
       "id": "b1.everyday-words.decide-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ leave early. (Мы решаем уехать пораньше. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ leave early. (Мы решаем уехать пораньше.)",
       "answers": [
         "decide to"
       ],
-      "options": [],
+      "options": [
+        "decide to",
+        "support the idea",
+        "feature of",
+        "involve cost"
+      ],
       "hint": "Начало ответа: decide…",
       "explanation": "Decide to — решить (что-то сделать). We decide to leave early.",
       "vocabularyTerm": "decide to",
       "vocabularyMeaning": "решить (что-то сделать)",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___ stay? (Вы решили остаться?. Начните с d.)",
+        "context": "Did you ___ stay? (Вы решили остаться? Начните с d.)",
         "hint": "Начало ответа: decide…",
         "explanation": "Decide to — решить (что-то сделать). Did you decide to stay?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.decide-to"
     },
     {
@@ -739,24 +840,29 @@
     },
     {
       "id": "b1.everyday-words.expect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ a reply soon. (Жду скорого ответа. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ a reply soon. (Жду скорого ответа.)",
       "answers": [
         "expect"
       ],
-      "options": [],
+      "options": [
+        "expect",
+        "justify",
+        "affect",
+        "support"
+      ],
       "hint": "Начало ответа: exp…",
       "explanation": "Expect — ожидать. I expect a reply soon.",
       "vocabularyTerm": "expect",
       "vocabularyMeaning": "ожидать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What do you ___? (Чего вы ожидаете?. Начните с e.)",
+        "context": "What do you ___? (Чего вы ожидаете? Начните с e.)",
         "hint": "Начало ответа: exp…",
         "explanation": "Expect — ожидать. What do you expect?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.expect.2"
     },
     {
@@ -773,7 +879,7 @@
       "vocabularyMeaning": "поддержать идею",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто поддержит идею?. Начните с s.)",
+        "context": "Who will ___? (Кто поддержит идею? Начните с s.)",
         "hint": "Начало ответа: support…",
         "explanation": "Support the idea — поддержать идею. Who will support the idea?"
       },
@@ -783,12 +889,17 @@
     },
     {
       "id": "b1.everyday-words.value",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ your opinion. (Мы ценим ваше мнение. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ your opinion. (Мы ценим ваше мнение.)",
       "answers": [
         "value"
       ],
-      "options": [],
+      "options": [
+        "value",
+        "quality",
+        "outcome",
+        "decrease"
+      ],
       "hint": "Начало ответа: val…",
       "explanation": "Value — ценить. We value your opinion.",
       "vocabularyTerm": "value",
@@ -800,7 +911,7 @@
         "explanation": "Value — ценить. I value quiet time."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.value"
     },
     {
@@ -849,12 +960,17 @@
     },
     {
       "id": "b1.everyday-words.quality",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is high. (Качество высокое. Начните с q.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is high. (Качество высокое.)",
       "answers": [
         "quality"
       ],
-      "options": [],
+      "options": [
+        "quality",
+        "method",
+        "limit",
+        "decrease"
+      ],
       "hint": "Начало ответа: qual…",
       "explanation": "Quality — качество. The quality is high.",
       "vocabularyTerm": "quality",
@@ -866,7 +982,7 @@
         "explanation": "Quality — качество. Check the quality."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.quality"
     },
     {
@@ -893,12 +1009,17 @@
     },
     {
       "id": "b1.everyday-words.method",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This ___ is simple. (Этот метод прост. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This ___ is simple. (Этот метод прост.)",
       "answers": [
         "method"
       ],
-      "options": [],
+      "options": [
+        "method",
+        "increase",
+        "measure",
+        "quality"
+      ],
       "hint": "Начало ответа: met…",
       "explanation": "Method — метод. This method is simple.",
       "vocabularyTerm": "method",
@@ -910,7 +1031,7 @@
         "explanation": "Method — метод. Try a new method."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.method"
     },
     {
@@ -927,7 +1048,7 @@
       "vocabularyMeaning": "особенность",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is a ___ the plan? (Какая особенность плана?. Начните с f.)",
+        "context": "What is a ___ the plan? (Какая особенность плана? Начните с f.)",
         "hint": "Начало ответа: feature…",
         "explanation": "Feature of — особенность. What is a feature of the plan?"
       },
@@ -937,12 +1058,17 @@
     },
     {
       "id": "b1.everyday-words.matter",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Does it ___? (Это важно?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Does it ___? (Это важно?)",
       "answers": [
         "matter"
       ],
-      "options": [],
+      "options": [
+        "matter",
+        "increase",
+        "decrease",
+        "justify"
+      ],
       "hint": "Начало ответа: mat…",
       "explanation": "Matter — иметь значение. Does it matter?",
       "vocabularyTerm": "matter",
@@ -954,7 +1080,7 @@
         "explanation": "Matter — иметь значение. Price does not matter."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.matter"
     },
     {

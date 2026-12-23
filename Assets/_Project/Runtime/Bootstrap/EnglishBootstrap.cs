@@ -25,6 +25,7 @@ namespace LearnEnglish
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
 		[SerializeField] private SceneCatalog _scenes;
+		[SerializeField] private SoundBank _soundBank;
 		[SerializeField] private string _saveDirectoryOverride;
 		private LocalizationService _strings;
 		private bool _initializing;
@@ -39,6 +40,7 @@ namespace LearnEnglish
 
 		private IWordSpeech _wordSpeech;
 		private IInterstitialAds _ads;
+		private BankSoundEffects _sounds;
 
 		private void Awake()
 		{
@@ -229,6 +231,8 @@ namespace LearnEnglish
 					.Single();
 				_wordSpeech ??= SystemWordSpeech.Create();
 				_ads ??= PlatformAds.Create();
+				if (_soundBank)
+					_sounds ??= new BankSoundEffects(_soundBank, transform);
 				view.Construct(
 					curriculum,
 					pictureVocabularyCatalog,
@@ -259,7 +263,8 @@ namespace LearnEnglish
 						)
 					),
 					_wordSpeech,
-					_ads
+					_ads,
+					_sounds
 				);
 				_document.enabled = false;
 			}
@@ -436,6 +441,7 @@ namespace LearnEnglish
 		{
 			(_wordSpeech as IDisposable)?.Dispose();
 			(_ads as IDisposable)?.Dispose();
+			_sounds?.Dispose();
 			if (_retry != null)
 				_retry.clicked -= Initialize;
 		}

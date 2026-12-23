@@ -44,6 +44,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator MissionChatKeepsOnlyAuthoredSelfCheckAndRetriesExitCheckpointSafely()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text),
 				"home before authored clinic mission"
@@ -119,6 +120,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator MissionAsyncFailureLogsFullExceptionAndPreservesRunningMission()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 
@@ -145,6 +147,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator MissionChatCanReachCompletedResultWithoutConfirmingMastery()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 

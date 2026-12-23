@@ -94,12 +94,17 @@
     },
     {
       "id": "a2.conversation.catch",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Sorry, I did not ___ that. (Простите, я не расслышал. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Sorry, I did not ___ that. (Простите, я не расслышал.)",
       "answers": [
         "catch"
       ],
-      "options": [],
+      "options": [
+        "catch",
+        "pronounce",
+        "detail",
+        "misunderstand"
+      ],
       "hint": "Начало ответа: ca…",
       "explanation": "Catch — расслышать, уловить: I didn’t catch your name.",
       "vocabularyTerm": "catch",
@@ -111,7 +116,7 @@
         "explanation": "Catch — расслышать, уловить: I didn’t catch your name."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.catch"
     },
     {
@@ -160,12 +165,17 @@
     },
     {
       "id": "a2.conversation.clear",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is that ___? (Вам понятно? Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is that ___? (Вам понятно?)",
       "answers": [
         "clear"
       ],
-      "options": [],
+      "options": [
+        "clear",
+        "pronounce",
+        "repeat",
+        "catch"
+      ],
       "hint": "Начало ответа: cl…",
       "explanation": "Clear — ясный, понятный.",
       "vocabularyTerm": "clear",
@@ -177,7 +187,7 @@
         "explanation": "Clear — ясный, понятный."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.clear"
     },
     {
@@ -204,12 +214,17 @@
     },
     {
       "id": "a2.conversation.in-other-words",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is too expensive. ___, we cannot buy it. (Это слишком дорого. Другими словами, мы не можем это купить. Три слова. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is too expensive. ___, we cannot buy it. (Это слишком дорого. Другими словами, мы не можем это купить.)",
       "answers": [
         "in other words"
       ],
-      "options": [],
+      "options": [
+        "in other words",
+        "say that again",
+        "for example",
+        "am I right"
+      ],
       "hint": "Начало ответа: in othe…",
       "explanation": "In other words — другими словами, то есть.",
       "vocabularyTerm": "in other words",
@@ -221,7 +236,7 @@
         "explanation": "In other words — другими словами, то есть."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-other-words"
     },
     {
@@ -245,6 +260,24 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.for-example"
+    },
+    {
+      "id": "a2.conversation.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вы поняли всё, кроме номера окна. Что спросить?",
+      "answers": [
+        "Sorry, which desk did you say?"
+      ],
+      "options": [
+        "Sorry, which desk did you say?",
+        "Sorry, what did you say about everything?",
+        "Sorry, when do I need to fill it in?"
+      ],
+      "hint": "Спросите только о том, чего не расслышали.",
+      "explanation": "Which desk уточняет одну деталь. Второй вопрос слишком общий, третий — о времени, а его вы поняли.",
+      "dialogue": "Clerk: You need to fill in form 14B at desk nine by noon.",
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "a2.conversation.i-see",
@@ -292,12 +325,17 @@
     },
     {
       "id": "a2.conversation.misunderstand",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am sorry, I think I ___ you. (Простите, кажется, я вас неправильно понял. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am sorry, I think I ___ you. (Простите, кажется, я вас неправильно понял.)",
       "answers": [
         "misunderstand"
       ],
-      "options": [],
+      "options": [
+        "misunderstand",
+        "repeat",
+        "pronounce",
+        "explain"
+      ],
       "hint": "Начало ответа: misund…",
       "explanation": "Misunderstand — неправильно понять. Прошедшее время: misunderstood.",
       "vocabularyTerm": "misunderstand",
@@ -309,7 +347,7 @@
         "explanation": "Misunderstand — неправильно понять. Прошедшее время: misunderstood."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.misunderstand"
     },
     {
@@ -336,12 +374,17 @@
     },
     {
       "id": "a2.conversation.what-do-you-mean",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ by “soon”? (Что вы имеете в виду под «скоро»? Четыре слова. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ by “soon”? (Что вы имеете в виду под «скоро»? Четыре слова.)",
       "answers": [
         "what do you mean"
       ],
-      "options": [],
+      "options": [
+        "what do you mean",
+        "for example",
+        "one at a time",
+        "am I right"
+      ],
       "hint": "Начало ответа: what do…",
       "explanation": "What do you mean? — Что вы имеете в виду? Вопрос, чтобы уточнить смысл.",
       "vocabularyTerm": "what do you mean",
@@ -353,7 +396,7 @@
         "explanation": "What do you mean? — Что вы имеете в виду? Вопрос, чтобы уточнить смысл."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.what-do-you-mean"
     },
     {
@@ -430,6 +473,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.conversation.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «другими словами»?",
+      "answers": [
+        "in other words"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: in other words — другими словами; for example — например; I see — понятно, ясно; exactly — именно, точно.",
+      "pairs": [
+        {
+          "left": "in other words",
+          "right": "другими словами"
+        },
+        {
+          "left": "for example",
+          "right": "например"
+        },
+        {
+          "left": "I see",
+          "right": "понятно, ясно"
+        },
+        {
+          "left": "exactly",
+          "right": "именно, точно"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.conversation.09",
@@ -667,12 +741,17 @@
     },
     {
       "id": "a2.conversation.meaning",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "What is the ___ of this word? (значение слова или фразы)",
       "answers": [
         "meaning"
       ],
-      "options": [],
+      "options": [
+        "meaning",
+        "detail",
+        "example",
+        "spell"
+      ],
       "hint": "Начало ответа: mea…",
       "explanation": "Meaning — значение слова или фразы. What is the meaning of this word?",
       "vocabularyTerm": "meaning",
@@ -684,7 +763,7 @@
         "explanation": "Meaning — значение слова или фразы. I used the rest of the sentence to guess the meaning."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.meaning"
     },
     {
@@ -711,12 +790,17 @@
     },
     {
       "id": "a2.conversation.spell",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please ___ your name for me. (произнести или написать по буквам)",
       "answers": [
         "spell"
       ],
-      "options": [],
+      "options": [
+        "spell",
+        "repeat",
+        "clear",
+        "catch"
+      ],
       "hint": "Начало ответа: sp…",
       "explanation": "Spell — произнести или написать по буквам. Please spell your name for me.",
       "vocabularyTerm": "spell",
@@ -728,7 +812,7 @@
         "explanation": "Spell — произнести или написать по буквам. I am not sure how to spell the street name."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.spell"
     },
     {
@@ -755,12 +839,17 @@
     },
     {
       "id": "a2.conversation.main-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I understood the ___, but I missed the details. (главная мысль)",
       "answers": [
         "main point"
       ],
-      "options": [],
+      "options": [
+        "main point",
+        "backup copy",
+        "chat box",
+        "background noise"
+      ],
       "hint": "Начало ответа: main…",
       "explanation": "Main point — главная мысль. I understood the main point, but I missed the details.",
       "vocabularyTerm": "main point",
@@ -772,7 +861,7 @@
         "explanation": "Main point — главная мысль. Can you give me the main point in one sentence?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.main-point"
     },
     {
@@ -799,12 +888,17 @@
     },
     {
       "id": "a2.conversation.start-again",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I missed the beginning. Could you ___? (начать заново)",
       "answers": [
         "start again"
       ],
-      "options": [],
+      "options": [
+        "start again",
+        "what does it stand for",
+        "one at a time",
+        "for example"
+      ],
       "hint": "Начало ответа: start…",
       "explanation": "Start again — начать заново. I missed the beginning. Could you start again?",
       "vocabularyTerm": "start again",
@@ -816,7 +910,7 @@
         "explanation": "Start again — начать заново. If the instructions are confusing, we can start again."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.start-again"
     },
     {
@@ -843,12 +937,17 @@
     },
     {
       "id": "a2.conversation.am-i-right",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The last bus is at nine, ___? (я прав, я правильно понял)",
       "answers": [
         "am I right"
       ],
-      "options": [],
+      "options": [
+        "am I right",
+        "start again",
+        "let me think",
+        "make sense"
+      ],
       "hint": "Начало ответа: am I…",
       "explanation": "Am I right — я прав, я правильно понял. The last bus is at nine, am I right?",
       "vocabularyTerm": "am I right",
@@ -860,7 +959,7 @@
         "explanation": "Am I right — я прав, я правильно понял. You need two copies, am I right?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.am-i-right"
     },
     {
@@ -909,12 +1008,17 @@
     },
     {
       "id": "a2.conversation.one-at-a-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please speak ___ so I can follow. (по одному за раз)",
       "answers": [
         "one at a time"
       ],
-      "options": [],
+      "options": [
+        "one at a time",
+        "start again",
+        "what do you mean",
+        "for example"
+      ],
       "hint": "Начало ответа: one at…",
       "explanation": "One at a time — по одному за раз. Please speak one at a time so I can follow.",
       "vocabularyTerm": "one at a time",
@@ -926,7 +1030,7 @@
         "explanation": "One at a time — по одному за раз. Ask your questions one at a time."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.one-at-a-time"
     },
     {

@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "a2.travel-changes.delay",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a forty-minute ___ on this route. (Задержка. На d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a forty-minute ___ on this route. (Задержка.)",
       "answers": [
         "delay"
       ],
-      "options": [],
+      "options": [
+        "delay",
+        "coach",
+        "entrance",
+        "platform"
+      ],
       "hint": "Начало ответа: de…",
       "explanation": "A delay — задержка. A forty-minute delay означает задержку на сорок минут.",
       "vocabularyTerm": "delay",
@@ -24,7 +29,7 @@
         "explanation": "A delay — задержка. A forty-minute delay означает задержку на сорок минут."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.delay"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "a2.travel-changes.platform",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The train leaves from ___ three. (С платформы. На pl.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The train leaves from ___ three. (С платформы.)",
       "answers": [
         "platform"
       ],
-      "options": [],
+      "options": [
+        "platform",
+        "delay",
+        "coach",
+        "entrance"
+      ],
       "hint": "Начало ответа: plat…",
       "explanation": "Platform — платформа, где садятся в поезд.",
       "vocabularyTerm": "platform",
@@ -68,7 +78,7 @@
         "explanation": "Platform — платформа, где садятся в поезд."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.platform"
     },
     {
@@ -95,12 +105,17 @@
     },
     {
       "id": "a2.travel-changes.return-ticket",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A ___ to York, please. I’m coming back tonight. (Туда и обратно. Используйте return.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A ___ to York, please. I’m coming back tonight. (Туда и обратно.)",
       "answers": [
         "return ticket"
       ],
-      "options": [],
+      "options": [
+        "return ticket",
+        "next available train",
+        "departure board",
+        "railway line"
+      ],
       "hint": "Начало ответа: return…",
       "explanation": "Return ticket — британское название билета туда и обратно.",
       "vocabularyTerm": "return ticket",
@@ -112,7 +127,7 @@
         "explanation": "Return ticket — британское название билета туда и обратно."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.return-ticket"
     },
     {
@@ -139,12 +154,17 @@
     },
     {
       "id": "a2.travel-changes.departure-board",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Look at the ___ to see if the 9:15 train is late. (Табло отправлений, два слова на d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Look at the ___ to see if the 9:15 train is late. (Табло отправлений)",
       "answers": [
         "departure board"
       ],
-      "options": [],
+      "options": [
+        "departure board",
+        "railway line",
+        "ticket office",
+        "route map"
+      ],
       "hint": "Начало ответа: departu…",
       "explanation": "Departure board — табло отправлений. Arrival board показывает прибытия.",
       "vocabularyTerm": "departure board",
@@ -156,7 +176,7 @@
         "explanation": "Departure board — табло отправлений. Arrival board показывает прибытия."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.departure-board"
     },
     {
@@ -183,12 +203,17 @@
     },
     {
       "id": "a2.travel-changes.track-number",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "In New York, check the ___ for your train on the screen. (Номер пути, два слова на t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "In New York, check the ___ for your train on the screen. (Номер пути)",
       "answers": [
         "track number"
       ],
-      "options": [],
+      "options": [
+        "track number",
+        "waiting area",
+        "ticket barrier",
+        "departure board"
+      ],
       "hint": "Начало ответа: track…",
       "explanation": "Track number — номер пути. В США на табло часто пишут Track 3, в Великобритании — Platform 3.",
       "vocabularyTerm": "track number",
@@ -200,7 +225,7 @@
         "explanation": "Track number — номер пути. В США на табло часто пишут Track 3, в Великобритании — Platform 3."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.track-number"
     },
     {
@@ -227,12 +252,17 @@
     },
     {
       "id": "a2.travel-changes.waiting-area",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Stay in the ___ until the gate opens. (Зона ожидания, два слова на w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Stay in the ___ until the gate opens. (Зона ожидания)",
       "answers": [
         "waiting area"
       ],
-      "options": [],
+      "options": [
+        "waiting area",
+        "route map",
+        "off-peak ticket",
+        "final stop"
+      ],
       "hint": "Начало ответа: waitin…",
       "explanation": "Waiting area — зона ожидания, которая может быть частью большого помещения.",
       "vocabularyTerm": "waiting area",
@@ -244,7 +274,7 @@
         "explanation": "Waiting area — зона ожидания, которая может быть частью большого помещения."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.waiting-area"
     },
     {
@@ -271,12 +301,17 @@
     },
     {
       "id": "a2.travel-changes.rail-pass",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will take several trains this week, so I bought a ___. (Железнодорожный проездной, два слова на r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will take several trains this week, so I bought a ___. (Железнодорожный проездной)",
       "answers": [
         "rail pass"
       ],
-      "options": [],
+      "options": [
+        "rail pass",
+        "next available train",
+        "through ticket",
+        "track number"
+      ],
       "hint": "Начало ответа: rail…",
       "explanation": "Rail pass — проездной, который действует на нескольких поездках или маршрутах.",
       "vocabularyTerm": "rail pass",
@@ -288,7 +323,7 @@
         "explanation": "Rail pass — проездной, который действует на нескольких поездках или маршрутах."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rail-pass"
     },
     {
@@ -430,12 +465,17 @@
     },
     {
       "id": "a2.travel-changes.off-peak-ticket",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ is cheaper but cannot be used before 9:30. (билет для поездки вне часов пик)",
       "answers": [
         "off-peak ticket"
       ],
-      "options": [],
+      "options": [
+        "off-peak ticket",
+        "waiting area",
+        "final stop",
+        "route map"
+      ],
       "hint": "Начало ответа: off-pea…",
       "explanation": "Off-peak ticket — билет для поездки вне часов пик. The off-peak ticket is cheaper but cannot be used before 9:30.",
       "vocabularyTerm": "off-peak ticket",
@@ -447,7 +487,7 @@
         "explanation": "Off-peak ticket — билет для поездки вне часов пик. We left after rush hour with an off-peak ticket."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.off-peak-ticket"
     },
     {
@@ -474,12 +514,17 @@
     },
     {
       "id": "a2.travel-changes.next-available-train",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "You can use your ticket on the ___. (ближайший поезд, на который можно сесть)",
       "answers": [
         "next available train"
       ],
-      "options": [],
+      "options": [
+        "next available train",
+        "waiting area",
+        "rail pass",
+        "departure board"
+      ],
       "hint": "Начало ответа: next avail…",
       "explanation": "Next available train — ближайший поезд, на который можно сесть. You can use your ticket on the next available train.",
       "vocabularyTerm": "next available train",
@@ -491,7 +536,7 @@
         "explanation": "Next available train — ближайший поезд, на который можно сесть. The next available train is at six, so we will wait here."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.next-available-train"
     },
     {
@@ -518,12 +563,17 @@
     },
     {
       "id": "a2.travel-changes.ticket-barrier",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Scan your ticket at the ___. (турникет для проверки билетов)",
       "answers": [
         "ticket barrier"
       ],
-      "options": [],
+      "options": [
+        "ticket barrier",
+        "railway line",
+        "final stop",
+        "next available train"
+      ],
       "hint": "Начало ответа: ticket…",
       "explanation": "Ticket barrier — турникет для проверки билетов. Scan your ticket at the ticket barrier.",
       "vocabularyTerm": "ticket barrier",
@@ -535,7 +585,7 @@
         "explanation": "Ticket barrier — турникет для проверки билетов. The ticket barrier was closed, so I asked a member of staff."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.ticket-barrier"
     },
     {
@@ -562,12 +612,17 @@
     },
     {
       "id": "a2.travel-changes.railway-line",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ will be closed for repairs this weekend. (железнодорожная линия)",
       "answers": [
         "railway line"
       ],
-      "options": [],
+      "options": [
+        "railway line",
+        "ticket office",
+        "waiting area",
+        "next available train"
+      ],
       "hint": "Начало ответа: railwa…",
       "explanation": "Railway line — железнодорожная линия. The railway line will be closed for repairs this weekend.",
       "vocabularyTerm": "railway line",
@@ -579,7 +634,7 @@
         "explanation": "Railway line — железнодорожная линия. The village is on the railway line between York and Leeds."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.railway-line"
     },
     {
@@ -606,12 +661,17 @@
     },
     {
       "id": "a2.travel-changes.change-trains",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We have to ___ at York. (пересесть с одного поезда на другой)",
       "answers": [
         "change trains"
       ],
-      "options": [],
+      "options": [
+        "change trains",
+        "get on the wrong bus",
+        "leave from",
+        "boarding pass"
+      ],
       "hint": "Начало ответа: change…",
       "explanation": "Change trains — пересесть с одного поезда на другой. We have to change trains at York.",
       "vocabularyTerm": "change trains",
@@ -623,7 +683,7 @@
         "explanation": "Change trains — пересесть с одного поезда на другой. Where do I change trains for Brighton?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.change-trains"
     },
     {
@@ -650,12 +710,17 @@
     },
     {
       "id": "a2.travel-changes.leave-from",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Does the coach ___ the main entrance? (отправляться откуда-то)",
       "answers": [
         "leave from"
       ],
-      "options": [],
+      "options": [
+        "leave from",
+        "take up space",
+        "lost property",
+        "connecting flight"
+      ],
       "hint": "Начало ответа: leave…",
       "explanation": "Leave from — отправляться откуда-то. Does the coach leave from the main entrance?",
       "vocabularyTerm": "leave from",
@@ -667,7 +732,7 @@
         "explanation": "Leave from — отправляться откуда-то. The replacement buses leave from the car park."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.leave-from"
     },
     {
@@ -798,6 +863,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.travel-changes.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вы только что слышали про автобус взамен. Что подскажете?",
+      "answers": [
+        "There’s a replacement bus outside the main entrance."
+      ],
+      "options": [
+        "There’s a replacement bus outside the main entrance.",
+        "The 9:15 is leaving from platform two.",
+        "I bought a return ticket for the 9:15."
+      ],
+      "hint": "Поезд отменён, но доехать можно.",
+      "explanation": "Replacement bus — автобус вместо поезда. Отменённый поезд не отправится, а ваш билет попутчику не поможет.",
+      "dialogue": "Traveller: The board says the 9:15 is cancelled!",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.travel-changes.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Seat notice: Seats 10–14 are reserved from Leeds. You can sit in seat 12 before Leeds, but move when the passenger arrives.\n\nIs seat 12 available before Leeds? Write yes or no.",
@@ -865,6 +948,37 @@
       "explanation": "My seat is 12A сообщает номер места, а не платформы.",
       "lesson": 7,
       "stage": "use"
+    },
+    {
+      "id": "a2.travel-changes.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «номер пути»?",
+      "answers": [
+        "track number"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: track number — номер пути; final stop — конечная остановка; waiting area — зона ожидания; connecting train — поезд для пересадки.",
+      "pairs": [
+        {
+          "left": "track number",
+          "right": "номер пути"
+        },
+        {
+          "left": "final stop",
+          "right": "конечная остановка"
+        },
+        {
+          "left": "waiting area",
+          "right": "зона ожидания"
+        },
+        {
+          "left": "connecting train",
+          "right": "поезд для пересадки"
+        }
+      ],
+      "lesson": 7,
+      "stage": "recognise"
     },
     {
       "id": "a2.travel-changes.21",

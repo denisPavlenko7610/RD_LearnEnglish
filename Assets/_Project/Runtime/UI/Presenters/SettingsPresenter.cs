@@ -50,6 +50,13 @@ namespace LearnEnglish
 			_view.Root.Q<ScrollView>(nameof(EverydayUi.settingsScreen)).scrollOffset = Vector2.zero;
 		}
 
+		internal void OpenThemes()
+		{
+			if (!_view.SettingsOpen)
+				ToggleSettings();
+			_view.Root.Q<ScrollView>(nameof(EverydayUi.settingsScreen)).scrollOffset = Vector2.zero;
+		}
+
 		internal void CloseSettings()
 		{
 			_view.SettingsOpen = false;
@@ -79,6 +86,36 @@ namespace LearnEnglish
 				RenderFocus();
 
 			SaveSettings();
+		}
+
+		internal void BindFeel()
+		{
+			_view.L("feelTitle").text = _view.T("feelTitle");
+			_view.L("themesTitle").text = _view.T("themesTitle");
+			foreach (string key in new[] { "practiceBannerTitle", "practiceBannerNote" })
+				_view.L(key).text = _view.T(key);
+			_view.L("feelNote").text = _view.T("feelNote");
+			_view.L("artCredits").text = _view.T("artCredits");
+			var sounds = _view.Root.Q<Toggle>("soundsToggle");
+			sounds.label = _view.T("soundsLabel");
+			sounds.SetValueWithoutNotify(_view.SettingsSession.SoundsEnabled);
+			sounds.RegisterValueChangedCallback(evt =>
+			{
+				if (_view.SettingsSession.SelectSounds(evt.newValue))
+					SaveSettings();
+				_view.EffectsPresenter.Play(SoundEffect.Correct);
+			});
+			var motion = _view.Root.Q<Toggle>("motionToggle");
+			motion.label = _view.T("motionLabel");
+			motion.SetValueWithoutNotify(_view.SettingsSession.MotionEnabled);
+			motion.RegisterValueChangedCallback(evt =>
+			{
+				if (!_view.SettingsSession.SelectMotion(evt.newValue))
+					return;
+
+				_view.CompanionPresenter.ApplyMotion();
+				SaveSettings();
+			});
 		}
 
 		internal void ShowDailyWordReminder(bool visible)

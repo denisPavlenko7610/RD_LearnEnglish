@@ -89,12 +89,17 @@
     },
     {
       "id": "a2.return-item.exchange",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ this for a larger size? (Можно обменять это на размер побольше? Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ this for a larger size? (Можно обменять это на размер побольше?)",
       "answers": [
         "exchange"
       ],
-      "options": [],
+      "options": [
+        "exchange",
+        "hole",
+        "warranty",
+        "scratch"
+      ],
       "hint": "Начало ответа: exch…",
       "explanation": "Exchange — обменять. Exchange X for Y.",
       "vocabularyTerm": "exchange",
@@ -106,7 +111,7 @@
         "explanation": "Exchange — обменять. Exchange X for Y."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.exchange"
     },
     {
@@ -155,12 +160,17 @@
     },
     {
       "id": "a2.return-item.faulty",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The headphones are ___. (Наушники неисправны. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The headphones are ___. (Наушники неисправны.)",
       "answers": [
         "faulty"
       ],
-      "options": [],
+      "options": [
+        "faulty",
+        "wrong",
+        "loose",
+        "fit"
+      ],
       "hint": "Начало ответа: fau…",
       "explanation": "Faulty — неисправный, бракованный.",
       "vocabularyTerm": "faulty",
@@ -172,7 +182,7 @@
         "explanation": "Faulty — неисправный, бракованный."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.faulty"
     },
     {
@@ -199,12 +209,17 @@
     },
     {
       "id": "a2.return-item.warranty",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The phone has a two-year ___. (На телефон дана двухлетняя гарантия. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The phone has a two-year ___. (На телефон дана двухлетняя гарантия.)",
       "answers": [
         "warranty"
       ],
-      "options": [],
+      "options": [
+        "warranty",
+        "refund",
+        "scratch",
+        "exchange"
+      ],
       "hint": "Начало ответа: warr…",
       "explanation": "Warranty — гарантия.",
       "vocabularyTerm": "warranty",
@@ -216,7 +231,7 @@
         "explanation": "Warranty — гарантия."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.warranty"
     },
     {
@@ -243,12 +258,17 @@
     },
     {
       "id": "a2.return-item.stain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___ on the shirt. (На рубашке пятно. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ on the shirt. (На рубашке пятно.)",
       "answers": [
         "stain"
       ],
-      "options": [],
+      "options": [
+        "stain",
+        "replacement",
+        "refund",
+        "scratch"
+      ],
       "hint": "Начало ответа: st…",
       "explanation": "Stain — пятно.",
       "vocabularyTerm": "stain",
@@ -260,7 +280,7 @@
         "explanation": "Stain — пятно."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stain"
     },
     {
@@ -287,12 +307,17 @@
     },
     {
       "id": "a2.return-item.wrong",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I think this is the ___ size. (Я думаю, это не тот размер. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I think this is the ___ size. (Я думаю, это не тот размер.)",
       "answers": [
         "wrong"
       ],
-      "options": [],
+      "options": [
+        "wrong",
+        "tight",
+        "faulty",
+        "worth"
+      ],
       "hint": "Начало ответа: wr…",
       "explanation": "Wrong — неправильный, не тот.",
       "vocabularyTerm": "wrong",
@@ -304,7 +329,7 @@
         "explanation": "Wrong — неправильный, не тот."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.wrong"
     },
     {
@@ -332,12 +357,17 @@
     },
     {
       "id": "a2.return-item.money-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I want my ___, please. (Я хочу получить свои деньги обратно. Два слова. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want my ___, please. (Я хочу получить свои деньги обратно.)",
       "answers": [
         "money back"
       ],
-      "options": [],
+      "options": [
+        "money back",
+        "return by post",
+        "in good condition",
+        "stick to a budget"
+      ],
       "hint": "Начало ответа: money…",
       "explanation": "Money back — деньги обратно.",
       "vocabularyTerm": "money back",
@@ -349,8 +379,39 @@
         "explanation": "Money back — деньги обратно."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.money-back"
+    },
+    {
+      "id": "a2.return-item.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «гарантия»?",
+      "answers": [
+        "warranty"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: warranty — гарантия; hole — дырка; stain — пятно; fit — подходить по размеру.",
+      "pairs": [
+        {
+          "left": "warranty",
+          "right": "гарантия"
+        },
+        {
+          "left": "hole",
+          "right": "дырка"
+        },
+        {
+          "left": "stain",
+          "right": "пятно"
+        },
+        {
+          "left": "fit",
+          "right": "подходить по размеру"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.return-item.06",
@@ -426,6 +487,24 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.return-item.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Чайник новый, но протекает. Что сказать?",
+      "answers": [
+        "It leaks when I fill it with water."
+      ],
+      "options": [
+        "It leaks when I fill it with water.",
+        "I don’t need two kettles.",
+        "It works very well, thank you."
+      ],
+      "hint": "Назовите, что именно происходит.",
+      "explanation": "It leaks when… описывает неисправность. Лишний чайник — это другая причина возврата.",
+      "dialogue": "Assistant: What’s wrong with the kettle?",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.return-item.10",
@@ -668,12 +747,17 @@
     },
     {
       "id": "a2.return-item.proof-of-purchase",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Bring a receipt or other ___. (документ, подтверждающий покупку)",
       "answers": [
         "proof of purchase"
       ],
-      "options": [],
+      "options": [
+        "proof of purchase",
+        "refund policy",
+        "extra charge",
+        "total cost"
+      ],
       "hint": "Начало ответа: proof of…",
       "explanation": "Proof of purchase — документ, подтверждающий покупку. Bring a receipt or other proof of purchase.",
       "vocabularyTerm": "proof of purchase",
@@ -685,7 +769,7 @@
         "explanation": "Proof of purchase — документ, подтверждающий покупку. The shop asked me to show proof of purchase for the lamp."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.proof-of-purchase"
     },
     {
@@ -712,12 +796,17 @@
     },
     {
       "id": "a2.return-item.label",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The washing instructions are on the ___. (ярлык или этикетка)",
       "answers": [
         "label"
       ],
-      "options": [],
+      "options": [
+        "label",
+        "refund",
+        "warranty",
+        "exchange"
+      ],
       "hint": "Начало ответа: la…",
       "explanation": "Label — ярлык или этикетка. The washing instructions are on the label.",
       "vocabularyTerm": "label",
@@ -729,7 +818,7 @@
         "explanation": "Label — ярлык или этикетка. I checked the label for the size."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.label"
     },
     {
@@ -756,12 +845,17 @@
     },
     {
       "id": "a2.return-item.tight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The sleeves are too ___ for me. (тесный, плотно сидящий)",
       "answers": [
         "tight"
       ],
-      "options": [],
+      "options": [
+        "tight",
+        "fit",
+        "wrong",
+        "faulty"
+      ],
       "hint": "Начало ответа: ti…",
       "explanation": "Tight — тесный, плотно сидящий. The sleeves are too tight for me.",
       "vocabularyTerm": "tight",
@@ -773,7 +867,7 @@
         "explanation": "Tight — тесный, плотно сидящий. These boots feel tight at the toes."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tight"
     },
     {
@@ -800,12 +894,17 @@
     },
     {
       "id": "a2.return-item.defect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The shop replaced the lamp because of a ___. (дефект, производственный недостаток)",
       "answers": [
         "defect"
       ],
-      "options": [],
+      "options": [
+        "defect",
+        "faulty",
+        "replacement",
+        "tight"
+      ],
       "hint": "Начало ответа: def…",
       "explanation": "Defect — дефект, производственный недостаток. The shop replaced the lamp because of a defect.",
       "vocabularyTerm": "defect",
@@ -817,7 +916,7 @@
         "explanation": "Defect — дефект, производственный недостаток. The defect stops the lid from closing."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.defect"
     },
     {
@@ -844,12 +943,17 @@
     },
     {
       "id": "a2.return-item.refund-policy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Check the ___ before sending the item back. (правила возврата денег)",
       "answers": [
         "refund policy"
       ],
-      "options": [],
+      "options": [
+        "refund policy",
+        "proof of purchase",
+        "total cost",
+        "sale price"
+      ],
       "hint": "Начало ответа: refund…",
       "explanation": "Refund policy — правила возврата денег. Check the refund policy before sending the item back.",
       "vocabularyTerm": "refund policy",
@@ -861,7 +965,7 @@
         "explanation": "Refund policy — правила возврата денег. The refund policy says you have thirty days."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.refund-policy"
     },
     {
@@ -888,12 +992,17 @@
     },
     {
       "id": "a2.return-item.ask-for-a-refund",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "If the lamp is broken, I will ___. (попросить вернуть деньги)",
       "answers": [
         "ask for a refund"
       ],
-      "options": [],
+      "options": [
+        "ask for a refund",
+        "in good condition",
+        "pay by card",
+        "pay for"
+      ],
       "hint": "Начало ответа: ask for…",
       "explanation": "Ask for a refund — попросить вернуть деньги. If the lamp is broken, I will ask for a refund.",
       "vocabularyTerm": "ask for a refund",
@@ -905,7 +1014,7 @@
         "explanation": "Ask for a refund — попросить вернуть деньги. You can ask for a refund at the customer service desk."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.ask-for-a-refund"
     },
     {

@@ -172,13 +172,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.clarify-requirements.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Слово friendly можно понять по-разному. Что спросить?",
+      "answers": [
+        "Do you mean the colours or the wording?"
+      ],
+      "options": [
+        "Do you mean the colours or the wording?",
+        "Do you want the page to be unfriendly?",
+        "Why didn’t you like my page?"
+      ],
+      "hint": "Предложите конкретные варианты.",
+      "explanation": "Вопрос с двумя вариантами быстро уточняет расплывчатое слово. Второй вопрос бессмыслен, третий звучит обиженно.",
+      "dialogue": "Client: Please make the page a bit more friendly.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.clarify-requirements.ambiguous",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The instruction is ___; it can mean two things. (Инструкция неоднозначна: её можно понять двумя способами. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The instruction is ___; it can mean two things. (Инструкция неоднозначна: её можно понять двумя способами.)",
       "answers": [
         "ambiguous"
       ],
-      "options": [],
+      "options": [
+        "ambiguous",
+        "colleagues",
+        "strengths",
+        "expectations"
+      ],
       "hint": "Начало ответа: ambi…",
       "explanation": "Ambiguous — неоднозначный. The instruction is ambiguous; it can mean two things.",
       "vocabularyTerm": "ambiguous",
@@ -190,13 +213,13 @@
         "explanation": "Ambiguous — неоднозначный. Please rewrite the ambiguous sentence."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.ambiguous"
     },
     {
       "id": "b1.clarify-requirements.specify",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ the file format? (Можете точно указать формат файла?. Начните с s.)",
+      "context": "Could you ___ the file format? (Можете точно указать формат файла? Начните с s.)",
       "answers": [
         "specify"
       ],
@@ -217,12 +240,17 @@
     },
     {
       "id": "b1.clarify-requirements.vague",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The request is too ___ to start work. (Запрос слишком расплывчатый, чтобы начать работу. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The request is too ___ to start work. (Запрос слишком расплывчатый, чтобы начать работу.)",
       "answers": [
         "vague"
       ],
-      "options": [],
+      "options": [
+        "vague",
+        "precise",
+        "objective",
+        "unforgettable"
+      ],
       "hint": "Начало ответа: vag…",
       "explanation": "Vague — расплывчатый. The request is too vague to start work.",
       "vocabularyTerm": "vague",
@@ -234,13 +262,13 @@
         "explanation": "Vague — расплывчатый. His answer was vague."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.vague"
     },
     {
       "id": "b1.clarify-requirements.definition",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is your ___ of “urgent”? (Что для вас значит «срочно»?. Начните с d.)",
+      "context": "What is your ___ of “urgent”? (Что для вас значит «срочно»? Начните с d.)",
       "answers": [
         "definition"
       ],
@@ -261,12 +289,17 @@
     },
     {
       "id": "b1.clarify-requirements.misunderstanding",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us avoid any ___. (Давайте избежим недоразумений. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us avoid any ___. (Давайте избежим недоразумений.)",
       "answers": [
         "misunderstanding"
       ],
-      "options": [],
+      "options": [
+        "misunderstanding",
+        "spring",
+        "wording",
+        "definition"
+      ],
       "hint": "Начало ответа: misu…",
       "explanation": "Misunderstanding — недоразумение. Let us avoid any misunderstanding.",
       "vocabularyTerm": "misunderstanding",
@@ -278,7 +311,7 @@
         "explanation": "Misunderstanding — недоразумение. The delay was caused by a misunderstanding."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.misunderstanding"
     },
     {
@@ -320,13 +353,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.clarify-requirements.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «указать точно»?",
+      "answers": [
+        "specify"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: specify — указать точно; vague — расплывчатый; definition — определение; misunderstanding — недоразумение.",
+      "pairs": [
+        {
+          "left": "specify",
+          "right": "указать точно"
+        },
+        {
+          "left": "vague",
+          "right": "расплывчатый"
+        },
+        {
+          "left": "definition",
+          "right": "определение"
+        },
+        {
+          "left": "misunderstanding",
+          "right": "недоразумение"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.clarify-requirements.make-clear",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ which version you need. (Пожалуйста, чётко скажите, какая версия вам нужна. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ which version you need. (Пожалуйста, чётко скажите, какая версия вам нужна.)",
       "answers": [
         "make clear"
       ],
-      "options": [],
+      "options": [
+        "make clear",
+        "what exactly",
+        "correct me",
+        "follow you"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make clear — ясно дать понять, прояснить. Please make clear which version you need.",
       "vocabularyTerm": "make clear",
@@ -338,13 +407,13 @@
         "explanation": "Make clear — ясно дать понять, прояснить. The manager did not make clear who was responsible."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-clear"
     },
     {
       "id": "b1.clarify-requirements.for-instance",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do you mean a document, ___, a short report? (Вы имеете в виду документ, например, краткий отчёт?. Начните с f.)",
+      "context": "Do you mean a document, ___, a short report? (Вы имеете в виду документ, например, краткий отчёт? Начните с f.)",
       "answers": [
         "for instance"
       ],
@@ -365,12 +434,17 @@
     },
     {
       "id": "b1.clarify-requirements.acceptance-criteria",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What are the ___ for this task? (Каковы критерии приёмки этой задачи?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What are the ___ for this task? (Каковы критерии приёмки этой задачи?)",
       "answers": [
         "acceptance criteria"
       ],
-      "options": [],
+      "options": [
+        "acceptance criteria",
+        "follow you",
+        "level of detail",
+        "what exactly"
+      ],
       "hint": "Начало ответа: acceptance…",
       "explanation": "Acceptance criteria — критерии приёмки. What are the acceptance criteria for this task?",
       "vocabularyTerm": "acceptance criteria",
@@ -382,13 +456,13 @@
         "explanation": "Acceptance criteria — критерии приёмки. The acceptance criteria say the page must load in two seconds."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.acceptance-criteria"
     },
     {
       "id": "b1.clarify-requirements.interpret",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How should we ___ this comment? (Как нам понимать этот комментарий?. Начните с i.)",
+      "context": "How should we ___ this comment? (Как нам понимать этот комментарий? Начните с i.)",
       "answers": [
         "interpret"
       ],
@@ -409,12 +483,17 @@
     },
     {
       "id": "b1.clarify-requirements.rephrase",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ the question? (Можете перефразировать вопрос?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ the question? (Можете перефразировать вопрос?)",
       "answers": [
         "rephrase"
       ],
-      "options": [],
+      "options": [
+        "rephrase",
+        "double-check",
+        "internship",
+        "mandatory"
+      ],
       "hint": "Начало ответа: reph…",
       "explanation": "Rephrase — перефразировать. Could you rephrase the question?",
       "vocabularyTerm": "rephrase",
@@ -426,7 +505,7 @@
         "explanation": "Rephrase — перефразировать. Let me rephrase that more simply."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rephrase"
     },
     {
@@ -464,12 +543,17 @@
     },
     {
       "id": "b1.clarify-requirements.spell-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ what you expect from us? (Можете подробно объяснить, чего вы от нас ждёте?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ what you expect from us? (Можете подробно объяснить, чего вы от нас ждёте?)",
       "answers": [
         "spell out"
       ],
-      "options": [],
+      "options": [
+        "spell out",
+        "nail down",
+        "take over",
+        "copy in"
+      ],
       "hint": "Начало ответа: spell…",
       "explanation": "Spell out — подробно разъяснить. Could you spell out what you expect from us?",
       "vocabularyTerm": "spell out",
@@ -481,7 +565,7 @@
         "explanation": "Spell out — подробно разъяснить. The contract should spell out every step."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.spell-out"
     },
     {
@@ -508,12 +592,17 @@
     },
     {
       "id": "b1.clarify-requirements.level-of-detail",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What ___ do you need in the report? (Насколько подробным должен быть отчёт?. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What ___ do you need in the report? (Насколько подробным должен быть отчёт?)",
       "answers": [
         "level of detail"
       ],
-      "options": [],
+      "options": [
+        "level of detail",
+        "for instance",
+        "make clear",
+        "mean the same"
+      ],
       "hint": "Начало ответа: level…",
       "explanation": "Level of detail — степень детализации. What level of detail do you need in the report?",
       "vocabularyTerm": "level of detail",
@@ -525,7 +614,7 @@
         "explanation": "Level of detail — степень детализации. This level of detail is fine for a first draft."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.level-of-detail"
     },
     {
@@ -542,7 +631,7 @@
       "vocabularyMeaning": "окончательно согласовать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ the exact date? (Можем окончательно согласовать точную дату?. Начните с n.)",
+        "context": "Can we ___ the exact date? (Можем окончательно согласовать точную дату? Начните с n.)",
         "hint": "Начало ответа: nail…",
         "explanation": "Nail down — окончательно согласовать. Can we nail down the exact date?"
       },
@@ -581,30 +670,35 @@
     },
     {
       "id": "b1.clarify-requirements.precise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I need a ___ number. (Мне нужно точное число. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need a ___ number. (Мне нужно точное число.)",
       "answers": [
         "precise"
       ],
-      "options": [],
+      "options": [
+        "precise",
+        "vague",
+        "responsible",
+        "minimum"
+      ],
       "hint": "Начало ответа: prec…",
       "explanation": "Precise — точный. I need a precise number.",
       "vocabularyTerm": "precise",
       "vocabularyMeaning": "точный",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you be more ___? (Можете уточнить?. Начните с p.)",
+        "context": "Can you be more ___? (Можете уточнить? Начните с p.)",
         "hint": "Начало ответа: prec…",
         "explanation": "Precise — точный. Can you be more precise?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.precise"
     },
     {
       "id": "b1.clarify-requirements.exact",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___ size? (Какой точный размер?. Начните с e.)",
+      "context": "What is the ___ size? (Какой точный размер? Начните с e.)",
       "answers": [
         "exact"
       ],
@@ -625,12 +719,17 @@
     },
     {
       "id": "b1.clarify-requirements.detail",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there one more ___? (Есть ещё деталь?. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there one more ___? (Есть ещё деталь?)",
       "answers": [
         "detail"
       ],
-      "options": [],
+      "options": [
+        "detail",
+        "intention",
+        "definition",
+        "role"
+      ],
       "hint": "Начало ответа: det…",
       "explanation": "Detail — деталь. Is there one more detail?",
       "vocabularyTerm": "detail",
@@ -642,7 +741,7 @@
         "explanation": "Detail — деталь. Every detail matters."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.detail.2"
     },
     {
@@ -669,12 +768,17 @@
     },
     {
       "id": "b1.clarify-requirements.confused",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am ___ about the dates. (Я запутался в датах. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___ about the dates. (Я запутался в датах.)",
       "answers": [
         "confused"
       ],
-      "options": [],
+      "options": [
+        "confused",
+        "precise",
+        "unclear",
+        "detail-oriented"
+      ],
       "hint": "Начало ответа: conf…",
       "explanation": "Confused — запутавшийся. I am confused about the dates.",
       "vocabularyTerm": "confused",
@@ -686,7 +790,7 @@
         "explanation": "Confused — запутавшийся. Some users are confused."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.confused"
     },
     {
@@ -735,12 +839,17 @@
     },
     {
       "id": "b1.clarify-requirements.if-i-understand-correctly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, you need two copies. (Если я правильно понимаю, нужно две копии. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, you need two copies. (Если я правильно понимаю, нужно две копии.)",
       "answers": [
         "if I understand correctly"
       ],
-      "options": [],
+      "options": [
+        "if I understand correctly",
+        "ask a follow-up",
+        "example of",
+        "make clear"
+      ],
       "hint": "Начало ответа: if I…",
       "explanation": "If I understand correctly — если я правильно понимаю. if I understand correctly, you need two copies.",
       "vocabularyTerm": "if I understand correctly",
@@ -752,13 +861,13 @@
         "explanation": "If I understand correctly — если я правильно понимаю. if I understand correctly, the date is fixed."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.if-i-understand-correctly"
     },
     {
       "id": "b1.clarify-requirements.which-one",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ do you mean? (Какой вы имеете в виду?. Начните с w.)",
+      "context": "___ do you mean? (Какой вы имеете в виду? Начните с w.)",
       "answers": [
         "which one"
       ],
@@ -779,12 +888,17 @@
     },
     {
       "id": "b1.clarify-requirements.what-exactly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ should I do? (Что именно мне сделать?. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ should I do? (Что именно мне сделать?)",
       "answers": [
         "what exactly"
       ],
-      "options": [],
+      "options": [
+        "what exactly",
+        "for instance",
+        "ask a follow-up",
+        "final answer"
+      ],
       "hint": "Начало ответа: what…",
       "explanation": "What exactly — что именно. what exactly should I do?",
       "vocabularyTerm": "what exactly",
@@ -796,13 +910,13 @@
         "explanation": "What exactly — что именно. Tell me what exactly you need."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.what-exactly"
     },
     {
       "id": "b1.clarify-requirements.go-over-again",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the list? (Можем ещё раз пройтись по списку?. Начните с g.)",
+      "context": "Can we ___ the list? (Можем ещё раз пройтись по списку? Начните с g.)",
       "answers": [
         "go over again"
       ],
@@ -823,12 +937,17 @@
     },
     {
       "id": "b1.clarify-requirements.example-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you give an ___ the format? (Дайте пример формата. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you give an ___ the format? (Дайте пример формата.)",
       "answers": [
         "example of"
       ],
-      "options": [],
+      "options": [
+        "example of",
+        "acceptance criteria",
+        "if I understand correctly",
+        "in what way"
+      ],
       "hint": "Начало ответа: example…",
       "explanation": "Example of — пример. Can you give an example of the format?",
       "vocabularyTerm": "example of",
@@ -840,13 +959,13 @@
         "explanation": "Example of — пример. This is an example of a good report."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.example-of"
     },
     {
       "id": "b1.clarify-requirements.in-what-way",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ is it different? (Чем это отличается?. Начните с i.)",
+      "context": "___ is it different? (Чем это отличается? Начните с i.)",
       "answers": [
         "in what way"
       ],
@@ -857,7 +976,7 @@
       "vocabularyMeaning": "каким образом",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "___ should it change? (Как это должно измениться?. Начните с i.)",
+        "context": "___ should it change? (Как это должно измениться? Начните с i.)",
         "hint": "Начало ответа: in wh…",
         "explanation": "In what way — каким образом. in what way should it change?"
       },
@@ -868,7 +987,7 @@
     {
       "id": "b1.clarify-requirements.mean-the-same",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do the two words ___? (Эти два слова значат одно?. Начните с m.)",
+      "context": "Do the two words ___? (Эти два слова значат одно? Начните с m.)",
       "answers": [
         "mean the same"
       ],
@@ -889,12 +1008,17 @@
     },
     {
       "id": "b1.clarify-requirements.follow-you",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Sorry, I do not ___. (Извините, не понимаю вас. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Sorry, I do not ___. (Извините, не понимаю вас.)",
       "answers": [
         "follow you"
       ],
-      "options": [],
+      "options": [
+        "follow you",
+        "make sure of",
+        "make clear",
+        "what exactly"
+      ],
       "hint": "Начало ответа: follow…",
       "explanation": "Follow you — понимать вас. Sorry, I do not follow you.",
       "vocabularyTerm": "follow you",
@@ -906,13 +1030,13 @@
         "explanation": "Follow you — понимать вас. I follow you now."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.follow-you"
     },
     {
       "id": "b1.clarify-requirements.ask-a-follow-up",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "May I ___? (Можно уточнить?. Начните с a.)",
+      "context": "May I ___? (Можно уточнить? Начните с a.)",
       "answers": [
         "ask a follow-up"
       ],
@@ -933,12 +1057,17 @@
     },
     {
       "id": "b1.clarify-requirements.make-sure-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I want to ___ the time. (Хочу убедиться во времени. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want to ___ the time. (Хочу убедиться во времени.)",
       "answers": [
         "make sure of"
       ],
-      "options": [],
+      "options": [
+        "make sure of",
+        "if I understand correctly",
+        "final answer",
+        "level of detail"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make sure of — убедиться в. I want to make sure of the time.",
       "vocabularyTerm": "make sure of",
@@ -950,13 +1079,13 @@
         "explanation": "Make sure of — убедиться в. Please make sure of the name."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-sure-of"
     },
     {
       "id": "b1.clarify-requirements.final-answer",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is that your ___? (Это ваш окончательный ответ?. Начните с f.)",
+      "context": "Is that your ___? (Это ваш окончательный ответ? Начните с f.)",
       "answers": [
         "final answer"
       ],
@@ -977,12 +1106,17 @@
     },
     {
       "id": "b1.clarify-requirements.wording",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is confusing. (Формулировка сбивает с толку. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is confusing. (Формулировка сбивает с толку.)",
       "answers": [
         "wording"
       ],
-      "options": [],
+      "options": [
+        "wording",
+        "time-consuming",
+        "rewarding",
+        "customer-facing"
+      ],
       "hint": "Начало ответа: word…",
       "explanation": "Wording — формулировка. The wording is confusing.",
       "vocabularyTerm": "wording",
@@ -994,13 +1128,13 @@
         "explanation": "Wording — формулировка. Change the wording."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.wording"
     },
     {
       "id": "b1.clarify-requirements.intention",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___ of this rule? (Каков замысел этого правила?. Начните с i.)",
+      "context": "What is the ___ of this rule? (Каков замысел этого правила? Начните с i.)",
       "answers": [
         "intention"
       ],

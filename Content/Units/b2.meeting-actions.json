@@ -48,12 +48,17 @@
     },
     {
       "id": "b2.meeting-actions.agenda",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The team added two items to the ___. (Команда добавила два пункта в повестку встречи.)",
       "answers": [
         "agenda"
       ],
-      "options": [],
+      "options": [
+        "agenda",
+        "compromise",
+        "component",
+        "impact"
+      ],
       "hint": "Начало ответа: age…",
       "explanation": "Agenda — список вопросов, которые планируют обсудить.",
       "vocabularyTerm": "agenda",
@@ -65,7 +70,7 @@
         "explanation": "Agenda — список вопросов, которые планируют обсудить."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.agenda"
     },
     {
@@ -92,12 +97,17 @@
     },
     {
       "id": "b2.meeting-actions.action-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Each ___ should have an owner and a date. (У каждого пункта о следующем действии должны быть ответственный и срок.)",
       "answers": [
         "action point"
       ],
-      "options": [],
+      "options": [
+        "action point",
+        "highlight the gap",
+        "trade a favour",
+        "under discussion"
+      ],
       "hint": "Начало ответа: action…",
       "explanation": "Action point — конкретная задача, о которой договорились на встрече.",
       "vocabularyTerm": "action point",
@@ -109,7 +119,7 @@
         "explanation": "Action point — конкретная задача, о которой договорились на встрече."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.action-point"
     },
     {
@@ -136,12 +146,17 @@
     },
     {
       "id": "b2.meeting-actions.stakeholder",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We should ask each ___ how the change will affect their work. (Стоит спросить каждую заинтересованную сторону о влиянии изменений.)",
       "answers": [
         "stakeholder"
       ],
-      "options": [],
+      "options": [
+        "stakeholder",
+        "allocate",
+        "facilitator",
+        "mitigation"
+      ],
       "hint": "Начало ответа: stake…",
       "explanation": "Stakeholder — человек или организация, на которых влияет решение.",
       "vocabularyTerm": "stakeholder",
@@ -153,7 +168,7 @@
         "explanation": "Stakeholder — человек или организация, на которых влияет решение."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stakeholder"
     },
     {
@@ -180,12 +195,17 @@
     },
     {
       "id": "b2.meeting-actions.compromise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "They found a ___ that kept the launch date and reduced the cost. (Они нашли компромисс, сохранив дату запуска и снизив расходы.)",
       "answers": [
         "compromise"
       ],
-      "options": [],
+      "options": [
+        "compromise",
+        "circulate",
+        "setback",
+        "majority"
+      ],
       "hint": "Начало ответа: compr…",
       "explanation": "Compromise — решение, учитывающее разные интересы сторон.",
       "vocabularyTerm": "compromise",
@@ -197,8 +217,26 @@
         "explanation": "Compromise — решение, учитывающее разные интересы сторон."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.compromise"
+    },
+    {
+      "id": "b2.meeting-actions.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Чего не хватает, чтобы дело сдвинулось?",
+      "answers": [
+        "Who’s buying the paint, and by when?"
+      ],
+      "options": [
+        "Who’s buying the paint, and by when?",
+        "Do we all agree about the kitchen?",
+        "Was the kitchen painted before?"
+      ],
+      "hint": "Решение есть, нет ответственного и срока.",
+      "explanation": "Who и by when превращают согласие в действие. Второй вопрос уже решён, третий уводит в сторону.",
+      "dialogue": "Chair: So we all agree the kitchen needs painting. Anything else?",
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b2.meeting-actions.allocate",
@@ -224,12 +262,17 @@
     },
     {
       "id": "b2.meeting-actions.circulate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please ___ the revised agenda before noon. (Разошлите обновлённую повестку до полудня.)",
       "answers": [
         "circulate"
       ],
-      "options": [],
+      "options": [
+        "circulate",
+        "compromise",
+        "acknowledge",
+        "allege"
+      ],
       "hint": "Начало ответа: circ…",
       "explanation": "Circulate — распространить документ среди группы.",
       "vocabularyTerm": "circulate",
@@ -241,7 +284,7 @@
         "explanation": "Circulate — распространить документ среди группы."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.circulate"
     },
     {
@@ -265,6 +308,37 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.trade-off"
+    },
+    {
+      "id": "b2.meeting-actions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «общее согласие»?",
+      "answers": [
+        "consensus"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: consensus — общее согласие; allocate — распределять; circulate — разослать участникам; trade-off — компромисс между преимуществами и затратами.",
+      "pairs": [
+        {
+          "left": "consensus",
+          "right": "общее согласие"
+        },
+        {
+          "left": "allocate",
+          "right": "распределять"
+        },
+        {
+          "left": "circulate",
+          "right": "разослать участникам"
+        },
+        {
+          "left": "trade-off",
+          "right": "компромисс между преимуществами и затратами"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b2.meeting-actions.03",

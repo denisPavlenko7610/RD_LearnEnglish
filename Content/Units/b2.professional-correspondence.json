@@ -48,12 +48,17 @@
     },
     {
       "id": "b2.professional-correspondence.acknowledge-receipt",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please ___ of the revised proposal by email. (Подтвердите получение обновлённого предложения по электронной почте.)",
       "answers": [
         "acknowledge receipt"
       ],
-      "options": [],
+      "options": [
+        "acknowledge receipt",
+        "formal request",
+        "subject line",
+        "alternative arrangement"
+      ],
       "hint": "Начало ответа: acknowled…",
       "explanation": "Acknowledge receipt — письменно сообщить, что документ получен.",
       "vocabularyTerm": "acknowledge receipt",
@@ -65,7 +70,7 @@
         "explanation": "Acknowledge receipt — письменно сообщить, что документ получен."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.acknowledge-receipt"
     },
     {
@@ -92,12 +97,17 @@
     },
     {
       "id": "b2.professional-correspondence.point-of-contact",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Who will be our ___ during the installation? (Кто будет нашим контактным лицом во время установки?)",
       "answers": [
         "point of contact"
       ],
-      "options": [],
+      "options": [
+        "point of contact",
+        "acknowledge receipt",
+        "revised estimate",
+        "alternative arrangement"
+      ],
       "hint": "Начало ответа: point of…",
       "explanation": "Point of contact — человек, к которому обращаются по конкретному вопросу.",
       "vocabularyTerm": "point of contact",
@@ -109,7 +119,7 @@
         "explanation": "Point of contact — человек, к которому обращаются по конкретному вопросу."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.point-of-contact"
     },
     {
@@ -136,12 +146,17 @@
     },
     {
       "id": "b2.professional-correspondence.proposed-timetable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ allows two days for testing. (Предлагаемый график отводит на проверку два дня.)",
       "answers": [
         "proposed timetable"
       ],
-      "options": [],
+      "options": [
+        "proposed timetable",
+        "subject line",
+        "response deadline",
+        "alternative arrangement"
+      ],
       "hint": "Начало ответа: proposed…",
       "explanation": "Proposed timetable — предложенная последовательность этапов и сроков.",
       "vocabularyTerm": "proposed timetable",
@@ -153,7 +168,7 @@
         "explanation": "Proposed timetable — предложенная последовательность этапов и сроков."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.proposed-timetable"
     },
     {
@@ -180,12 +195,17 @@
     },
     {
       "id": "b2.professional-correspondence.alternative-arrangement",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A later start is an ___ if the first date is unavailable. (Более позднее начало — альтернативный вариант, если первая дата недоступна.)",
       "answers": [
         "alternative arrangement"
       ],
-      "options": [],
+      "options": [
+        "alternative arrangement",
+        "acknowledge receipt",
+        "in sequence",
+        "according to"
+      ],
       "hint": "Начало ответа: alternative…",
       "explanation": "Alternative arrangement — другой практический вариант, согласованный сторонами.",
       "vocabularyTerm": "alternative arrangement",
@@ -197,8 +217,26 @@
         "explanation": "Alternative arrangement — другой практический вариант, согласованный сторонами."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.alternative-arrangement"
+    },
+    {
+      "id": "b2.professional-correspondence.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Напишите спокойный и деловой ответ.",
+      "answers": [
+        "Could you confirm the new delivery date in writing?"
+      ],
+      "options": [
+        "Could you confirm the new delivery date in writing?",
+        "This is a disgrace, and you know it.",
+        "No problem at all. Any month is fine."
+      ],
+      "hint": "Нужны точность и вежливость.",
+      "explanation": "Просьба подтвердить дату защищает ваши интересы без ссоры. Второй ответ груб, третий снимает с поставщика всякий срок.",
+      "dialogue": "Supplier: We regret that your order will be a week late.",
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b2.professional-correspondence.formal-request",
@@ -224,12 +262,17 @@
     },
     {
       "id": "b2.professional-correspondence.response-deadline",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ gives the team time to review both options. (Срок ответа даёт команде время рассмотреть оба варианта.)",
       "answers": [
         "response deadline"
       ],
-      "options": [],
+      "options": [
+        "response deadline",
+        "revised estimate",
+        "proposed timetable",
+        "written confirmation"
+      ],
       "hint": "Начало ответа: response…",
       "explanation": "Response deadline — дата или время, к которому ожидается ответ.",
       "vocabularyTerm": "response deadline",
@@ -241,7 +284,7 @@
         "explanation": "Response deadline — дата или время, к которому ожидается ответ."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.response-deadline"
     },
     {
@@ -265,6 +308,37 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.written-confirmation"
+    },
+    {
+      "id": "b2.professional-correspondence.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «альтернативный вариант договорённости»?",
+      "answers": [
+        "alternative arrangement"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: alternative arrangement — альтернативный вариант договорённости; formal request — официальная просьба; response deadline — срок ответа; written confirmation — письменное подтверждение.",
+      "pairs": [
+        {
+          "left": "alternative arrangement",
+          "right": "альтернативный вариант договорённости"
+        },
+        {
+          "left": "formal request",
+          "right": "официальная просьба"
+        },
+        {
+          "left": "response deadline",
+          "right": "срок ответа"
+        },
+        {
+          "left": "written confirmation",
+          "right": "письменное подтверждение"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b2.professional-correspondence.03",

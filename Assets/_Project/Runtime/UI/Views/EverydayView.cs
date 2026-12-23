@@ -37,6 +37,9 @@ namespace LearnEnglish
 		internal const string LadderTitleClass = "ladder-title";
 		internal const string LadderTagClass = "ladder-tag";
 		internal const string LadderEvidenceClass = "ladder-evidence";
+		internal CompanionPresenter CompanionPresenter { get; private set; }
+		internal EffectsPresenter EffectsPresenter { get; private set; }
+		internal PartnerPresenter PartnerPresenter { get; private set; }
 		internal ExercisePresenter ExercisePresenter { get; private set; }
 		internal MissionPresenter MissionPresenter { get; private set; }
 		internal NavigationPresenter NavigationPresenter { get; private set; }
@@ -47,6 +50,7 @@ namespace LearnEnglish
 		internal PracticePresenter PracticePresenter { get; private set; }
 		internal ProgressPresenter ProgressPresenter { get; private set; }
 		internal RehearsalPresenter RehearsalPresenter { get; private set; }
+		internal RewardPresenter RewardPresenter { get; private set; }
 		internal SettingsPresenter SettingsPresenter { get; private set; }
 		internal StoriesPresenter StoriesPresenter { get; private set; }
 		internal VocabularyPresenter VocabularyPresenter { get; private set; }
@@ -66,6 +70,7 @@ namespace LearnEnglish
 		internal bool SettingsOpen { get; set; }
 		internal string HomeNavigationTarget { get; set; } = MainNavToday;
 		internal string SelectedNavigationTarget { get; set; } = MainNavToday;
+		private string _shownGuide;
 		private bool _lightReturnSuggested;
 		internal VisualElement Root { get; set; }
 		internal int SelectedUnitIndex { get; set; }
@@ -101,6 +106,9 @@ namespace LearnEnglish
 			if (ExercisePresenter != null)
 				return;
 
+			CompanionPresenter = new CompanionPresenter(this);
+			EffectsPresenter = new EffectsPresenter(this);
+			PartnerPresenter = new PartnerPresenter(this);
 			ExercisePresenter = new ExercisePresenter(this);
 			MissionPresenter = new MissionPresenter(this);
 			NavigationPresenter = new NavigationPresenter(this);
@@ -111,6 +119,7 @@ namespace LearnEnglish
 			PracticePresenter = new PracticePresenter(this);
 			ProgressPresenter = new ProgressPresenter(this);
 			RehearsalPresenter = new RehearsalPresenter(this);
+			RewardPresenter = new RewardPresenter(this);
 			SettingsPresenter = new SettingsPresenter(this);
 			StoriesPresenter = new StoriesPresenter(this);
 			VocabularyPresenter = new VocabularyPresenter(this);
@@ -140,7 +149,8 @@ namespace LearnEnglish
 			WeeklyReviewSession weeklyReview = null,
 			DailyWordReminderSession dailyWordReminder = null,
 			IWordSpeech wordSpeech = null,
-			IInterstitialAds ads = null
+			IInterstitialAds ads = null,
+			ISoundEffects sounds = null
 		)
 		{
 			if (Session != null)
@@ -215,6 +225,8 @@ namespace LearnEnglish
 				})
 				B(id).text = T(id.ToString());
 			B(EverydayUi.settingsButton).clicked += SettingsPresenter.ToggleSettings;
+			B("themeButton").Q<Label>().text = T("themeButton");
+			B("themeButton").clicked += SettingsPresenter.OpenThemes;
 			B(EverydayUi.settingsDone).clicked += SettingsPresenter.CloseSettings;
 			NavigationPresenter.BindMainNavigation();
 			B("practiceBack").text = T("practiceBack");
@@ -229,6 +241,7 @@ namespace LearnEnglish
 			SettingsPresenter.ShowDailyWordReminder(DailyWordReminderSession?.IsSupported == true);
 			dailyWordReminderToggle.RegisterValueChangedCallback(evt =>
 				SettingsPresenter.SetDailyWordReminder(evt.newValue));
+			SettingsPresenter.BindFeel();
 			foreach (string focus in StudyFocus.All)
 			{
 				string captured = focus;
@@ -348,6 +361,11 @@ namespace LearnEnglish
 			StoriesPresenter.BindStoryUi();
 			ProgressPresenter.BindProgressUi();
 			BindAds(ads);
+			EffectsPresenter.Sounds = sounds;
+			EffectsPresenter.Bind();
+			CompanionPresenter.Bind();
+			PartnerPresenter.Bind();
+			RewardPresenter.Bind();
 			ShowHome();
 		}
 
@@ -403,12 +421,31 @@ namespace LearnEnglish
 			UpdateLessonDock();
 		}
 
-		private void UpdateLessonDock()
+		internal void UpdateLessonDock()
 		{
 			bool visible = !E(EverydayUi.lessonScreen).ClassListContains(Hidden) &&
 				!E(EverydayUi.exerciseBody).ClassListContains(Hidden) &&
 				E("missionPanel").ClassListContains(Hidden);
 			E("lessonDock").EnableInClassList(Hidden, !visible);
+			bool lesson = !E(EverydayUi.lessonScreen).ClassListContains(Hidden);
+			string guide = GuideKey();
+			E("lessonCompanion").EnableInClassList(Hidden, lesson
+				? !E("missionPanel").ClassListContains(Hidden) || !E("lessonDone").ClassListContains(Hidden)
+				: guide == null);
+			if (!lesson && guide != null && guide != _shownGuide)
+				CompanionPresenter.ShowGuide(guide);
+			_shownGuide = lesson ? null : guide;
+		}
+
+		private string GuideKey()
+		{
+			if (!E(EverydayUi.settingsScreen).ClassListContains(Hidden))
+				return "foxGuideSettings";
+			if (!E("progressScreen").ClassListContains(Hidden))
+				return "foxGuideProgress";
+			if (!E(EverydayUi.homeScreen).ClassListContains(Hidden))
+				return E("practiceSection").ClassListContains(Hidden) ? null : "foxGuidePractice";
+			return "foxGuideReading";
 		}
 
 		internal void FocusAndReveal(VisualElement element)
@@ -525,12 +562,14 @@ namespace LearnEnglish
 			Show(EverydayUi.settingsScreen, false);
 			B(EverydayUi.settingsButton).EnableInClassList(Selected, false);
 			ProgressPresenter.RenderHomeProgress();
+			RewardPresenter.RenderHome();
 			int pending = Session.PendingCount(Clock.UtcNow);
 			L(EverydayUi.reviewCount).text = T("reviewCount", pending);
 			Show(EverydayUi.reviewButton, pending > 0);
 			Show(EverydayUi.welcomeCard, ShouldWelcome());
 			RenderCheckpointRecovery();
 			RenderTime();
+			CompanionPresenter.Greet(pending, _lightReturnSuggested);
 			PracticePresenter.RenderTopic();
 			SettingsPresenter.RefreshDailyWordReminder();
 			NavigationPresenter.SetMainNavigationSelection(HomeNavigationTarget);
@@ -825,6 +864,7 @@ namespace LearnEnglish
 			L(EverydayUi.modelPhrase).text = unit.modelPhrase;
 			Show(EverydayUi.lessonIntro, true);
 			Show(EverydayUi.exerciseBody, false);
+			CompanionPresenter.ShowRule();
 			FocusAndReveal(B(EverydayUi.beginButton));
 		}
 
@@ -837,7 +877,8 @@ namespace LearnEnglish
 			IntroOpen = false;
 			Show(EverydayUi.lessonIntro, false);
 			Show(EverydayUi.exerciseBody, true);
-			var exercise = Session.Current;
+			EffectsPresenter.Enter(E(EverydayUi.exerciseBody));
+			CompanionPresenter.ShowTask();
 			FocusCurrentResponse();
 		}
 
@@ -883,8 +924,7 @@ namespace LearnEnglish
 			else if (Session?.Answered == true)
 				FocusAndReveal(B(EverydayUi.advanceButton));
 			else if (LessonDone)
-				FocusAndReveal(E(EverydayUi.doneContinue).ClassListContains(Hidden) ? B(EverydayUi.doneHome)
-					: B(EverydayUi.doneContinue));
+				FocusPrimaryDoneAction();
 			else if (IntroOpen)
 				FocusAndReveal(B(EverydayUi.beginButton));
 			else
@@ -929,6 +969,9 @@ namespace LearnEnglish
 						!Session.HasPendingSave)
 						RecordLearningActivity();
 
+					if (!Session.HasPendingSave)
+						RewardPresenter.AnnounceNewMilestones();
+
 					string saveStatusKey = Session.Skipped
 						? "skipNoProgress"
 						: Session.SelfReportSaved
@@ -965,7 +1008,19 @@ namespace LearnEnglish
 			var previousUnit = Curriculum.UnitFor(previous.id);
 			bool finished = Session.LessonFinished;
 			bool canDoConfirmed = Session.CanDoConfirmed;
-			if (finished)
+			string completionNote = null;
+			if (finished && !Session.CurrentIsPersonalVocabulary)
+				RewardPresenter.RecordFinishedLesson(previousUnit, previous.lesson);
+			if (finished && Session.Source == SessionPlanner.TodaySource && !Budget.Reached)
+			{
+				Session.CompleteLesson();
+				string canDo = ConfirmedCanDo(previousUnit, previous, canDoConfirmed);
+				Budget.LessonDone(canDo);
+				completionNote = T("lessonNoteDone", previous.lesson, previousUnit.LessonCount, previousUnit.title);
+				if (canDo != null)
+					completionNote += " " + T("lessonNoteCanDo", canDo);
+			}
+			else if (finished)
 			{
 				Session.CompleteLesson();
 				ShowLessonDone(previousUnit, previous, canDoConfirmed);
@@ -997,7 +1052,14 @@ namespace LearnEnglish
 			}
 
 			ShowCurrent(previousUnit);
+			L("lessonNote").text = completionNote ?? string.Empty;
+			Show("lessonNote", completionNote != null);
 		}
+
+		private static string ConfirmedCanDo(Unit unit, Exercise exercise, bool confirmed) =>
+			confirmed && unit.canDo != null && exercise.lesson <= unit.canDo.Length
+				? unit.canDo[exercise.lesson - 1]
+				: null;
 
 		private void ShowCurrent(Unit previousUnit)
 		{
@@ -1013,9 +1075,7 @@ namespace LearnEnglish
 			_doneUnit = unit;
 			_doneExercise = exercise;
 			int lesson = exercise.lesson;
-			string canDo = canDoConfirmed && unit.canDo != null && lesson <= unit.canDo.Length
-				? unit.canDo[lesson - 1]
-				: null;
+			string canDo = ConfirmedCanDo(unit, exercise, canDoConfirmed);
 			if (Session.Source == SessionPlanner.TodaySource)
 				Budget.LessonDone(canDo);
 			_closing = Session.Source == SessionPlanner.TodaySource && Budget.Reached;
@@ -1064,7 +1124,16 @@ namespace LearnEnglish
 			B(EverydayUi.doneHome).EnableInClassList("grow", _closing || personalPractice);
 			Show(EverydayUi.lessonDone, true);
 			Show(EverydayUi.exerciseBody, false);
-			FocusAndReveal(B(personalPractice ? EverydayUi.doneHome : EverydayUi.doneContinue));
+			CompanionPresenter.Celebrate();
+			FocusPrimaryDoneAction();
+		}
+
+		private void FocusPrimaryDoneAction()
+		{
+			var home = B(EverydayUi.doneHome);
+			FocusAndReveal(home.ClassListContains("primary") || E(EverydayUi.doneContinue).ClassListContains(Hidden)
+				? home
+				: B(EverydayUi.doneContinue));
 		}
 
 		private void ShowBudgetReached(Unit unit)
@@ -1099,7 +1168,8 @@ namespace LearnEnglish
 			Show(EverydayUi.lessonIntro, false);
 			Show(EverydayUi.lessonDone, true);
 			Show(EverydayUi.exerciseBody, false);
-			FocusAndReveal(B(EverydayUi.doneContinue));
+			CompanionPresenter.Celebrate();
+			FocusPrimaryDoneAction();
 		}
 
 		private void ShowPlanDone(Unit unit)
@@ -1152,7 +1222,8 @@ namespace LearnEnglish
 			Show(EverydayUi.lessonIntro, false);
 			Show(EverydayUi.lessonDone, true);
 			Show(EverydayUi.exerciseBody, false);
-			FocusAndReveal(B(EverydayUi.doneContinue));
+			CompanionPresenter.Celebrate();
+			FocusPrimaryDoneAction();
 		}
 
 		private void ShowEmptySession()
@@ -1311,7 +1382,10 @@ namespace LearnEnglish
 				.Count();
 
 			var plannedUnit = Curriculum.units.FirstOrDefault(unit => unit.id == plan.resumeUnitId) ?? routeUnit;
-			L(EverydayUi.todayGoal).text = T("todayGoal", plannedUnit.title, plannedUnit.goal);
+			L(EverydayUi.eyebrow).text = T("todayEyebrow", PracticePresenter.LevelLabel(plannedUnit.level));
+			L(EverydayUi.headline).text = plannedUnit.title;
+			L(EverydayUi.subtitle).text = plannedUnit.goal;
+			L(EverydayUi.todayGoal).text = T("todayPlanTitle");
 			string composition = T(
 				"todayComposition",
 				plan.steps.Length,

@@ -150,13 +150,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.neighbour-surprise-day.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Сюрприз под угрозой. Что сделает Том?",
+      "answers": [
+        "I’ll chat to him while you hide it."
+      ],
+      "options": [
+        "I’ll chat to him while you hide it.",
+        "I’ll ask him to carry the cake.",
+        "I’ll tell him what we’re planning."
+      ],
+      "hint": "Нужно выиграть время.",
+      "explanation": "Отвлечь соседа, пока торт прячут, — единственный ответ, который сохраняет сюрприз.",
+      "dialogue": "Anna: Mr Hill is coming down the stairs, and the cake is on the table!",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.neighbour-surprise-day.occasion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is it a special ___? (Это особый повод?. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is it a special ___? (Это особый повод?)",
       "answers": [
         "occasion"
       ],
-      "options": [],
+      "options": [
+        "occasion",
+        "respect",
+        "whisper",
+        "cheer"
+      ],
       "hint": "Начало ответа: occa…",
       "explanation": "Occasion — повод, событие. Is it a special occasion?",
       "vocabularyTerm": "occasion",
@@ -168,7 +191,7 @@
         "explanation": "Occasion — повод, событие. We cook this for every occasion."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.occasion"
     },
     {
@@ -185,7 +208,7 @@
       "vocabularyMeaning": "украшение",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you bring one small ___? (Принесёте одно маленькое украшение?. Начните с d.)",
+        "context": "Can you bring one small ___? (Принесёте одно маленькое украшение? Начните с d.)",
         "hint": "Начало ответа: deco…",
         "explanation": "Decoration — украшение. Can you bring one small decoration?"
       },
@@ -195,24 +218,29 @@
     },
     {
       "id": "b1.neighbour-surprise-day.organiser",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ sends the plan to everyone. (Организатор отправляет план всем. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ sends the plan to everyone. (Организатор отправляет план всем.)",
       "answers": [
         "organiser"
       ],
-      "options": [],
+      "options": [
+        "organiser",
+        "playlist",
+        "homemade",
+        "present"
+      ],
       "hint": "Начало ответа: orga…",
       "explanation": "Organiser — организатор. The organiser sends the plan to everyone.",
       "vocabularyTerm": "organiser",
       "vocabularyMeaning": "организатор",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who is the ___? (Кто организатор?. Начните с o.)",
+        "context": "Who is the ___? (Кто организатор? Начните с o.)",
         "hint": "Начало ответа: orga…",
         "explanation": "Organiser — организатор. Who is the organiser?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.organiser"
     },
     {
@@ -239,12 +267,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.give-a-lift",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ to Mrs Lee? (Можете подвезти миссис Ли?. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ to Mrs Lee? (Можете подвезти миссис Ли?)",
       "answers": [
         "give a lift"
       ],
-      "options": [],
+      "options": [
+        "give a lift",
+        "keep an eye on",
+        "lay the table",
+        "in secret"
+      ],
       "hint": "Начало ответа: give…",
       "explanation": "Give a lift — подвезти. Can you give a lift to Mrs Lee?",
       "vocabularyTerm": "give a lift",
@@ -256,7 +289,7 @@
         "explanation": "Give a lift — подвезти. I will give a lift if it rains."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.give-a-lift"
     },
     {
@@ -300,13 +333,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.neighbour-surprise-day.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «украшение»?",
+      "answers": [
+        "decoration"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: decoration — украшение; organiser — организатор; keep it quiet — держать в тайне, не шуметь; give a lift — подвезти.",
+      "pairs": [
+        {
+          "left": "decoration",
+          "right": "украшение"
+        },
+        {
+          "left": "organiser",
+          "right": "организатор"
+        },
+        {
+          "left": "keep it quiet",
+          "right": "держать в тайне, не шуметь"
+        },
+        {
+          "left": "give a lift",
+          "right": "подвезти"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.neighbour-surprise-day.chip-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Everyone can ___ for the cake. (Все могут скинуться на торт. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Everyone can ___ for the cake. (Все могут скинуться на торт.)",
       "answers": [
         "chip in"
       ],
-      "options": [],
+      "options": [
+        "chip in",
+        "turn up",
+        "sneak in",
+        "give away"
+      ],
       "hint": "Начало ответа: chip…",
       "explanation": "Chip in — скинуться, внести долю. Everyone can chip in for the cake.",
       "vocabularyTerm": "chip in",
@@ -318,7 +387,7 @@
         "explanation": "Chip in — скинуться, внести долю. We all agreed to chip in."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.chip-in"
     },
     {
@@ -345,12 +414,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.homemade",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will bring ___ soup. (Мы принесём домашний суп. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will bring ___ soup. (Мы принесём домашний суп.)",
       "answers": [
         "homemade"
       ],
-      "options": [],
+      "options": [
+        "homemade",
+        "playlist",
+        "organiser",
+        "occasion"
+      ],
       "hint": "Начало ответа: home…",
       "explanation": "Homemade — домашнего приготовления. We will bring homemade soup.",
       "vocabularyTerm": "homemade",
@@ -362,7 +436,7 @@
         "explanation": "Homemade — домашнего приготовления. The homemade bread was great."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.homemade"
     },
     {
@@ -389,12 +463,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.lay-the-table",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you help me ___? (Поможешь накрыть на стол?. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you help me ___? (Поможешь накрыть на стол?)",
       "answers": [
         "lay the table"
       ],
-      "options": [],
+      "options": [
+        "lay the table",
+        "turn up on time",
+        "guest list",
+        "show appreciation"
+      ],
       "hint": "Начало ответа: lay…",
       "explanation": "Lay the table — накрыть на стол. Can you help me lay the table?",
       "vocabularyTerm": "lay the table",
@@ -406,7 +485,7 @@
         "explanation": "Lay the table — накрыть на стол. We will lay the table at five."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.lay-the-table"
     },
     {
@@ -441,30 +520,35 @@
     },
     {
       "id": "b1.neighbour-surprise-day.turn-up-on-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ so he is not waiting. (Приходите вовремя, чтобы он не ждал. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ so he is not waiting. (Приходите вовремя, чтобы он не ждал.)",
       "answers": [
         "turn up on time"
       ],
-      "options": [],
+      "options": [
+        "turn up on time",
+        "show appreciation",
+        "guest list",
+        "give a lift"
+      ],
       "hint": "Начало ответа: turn…",
       "explanation": "Turn up on time — прийти вовремя. Please turn up on time so he is not waiting.",
       "vocabularyTerm": "turn up on time",
       "vocabularyMeaning": "прийти вовремя",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did everyone ___? (Все пришли вовремя?. Начните с t.)",
+        "context": "Did everyone ___? (Все пришли вовремя? Начните с t.)",
         "hint": "Начало ответа: turn…",
         "explanation": "Turn up on time — прийти вовремя. Did everyone turn up on time?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.turn-up-on-time"
     },
     {
       "id": "b1.neighbour-surprise-day.keep-an-eye-on",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ the food? (Присмотрите за едой?. Начните с k.)",
+      "context": "Could you ___ the food? (Присмотрите за едой? Начните с k.)",
       "answers": [
         "keep an eye on"
       ],
@@ -485,12 +569,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.respect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We should ___ his wishes. (Нужно уважать его желания. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We should ___ his wishes. (Нужно уважать его желания.)",
       "answers": [
         "respect"
       ],
-      "options": [],
+      "options": [
+        "respect",
+        "cheer",
+        "whisper",
+        "greet"
+      ],
       "hint": "Начало ответа: resp…",
       "explanation": "Respect — уважать. We should respect his wishes.",
       "vocabularyTerm": "respect",
@@ -502,7 +591,7 @@
         "explanation": "Respect — уважать. Please respect the quiet hours."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.respect"
     },
     {
@@ -519,7 +608,7 @@
       "vocabularyMeaning": "почётный гость",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who is the ___ tonight? (Кто сегодня главный гость?. Начните с g.)",
+        "context": "Who is the ___ tonight? (Кто сегодня главный гость? Начните с g.)",
         "hint": "Начало ответа: guest…",
         "explanation": "Guest of honour — почётный гость. Who is the guest of honour tonight?"
       },
@@ -559,12 +648,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.celebration",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is on Sunday. (Празднование в воскресенье. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is on Sunday. (Празднование в воскресенье.)",
       "answers": [
         "celebration"
       ],
-      "options": [],
+      "options": [
+        "celebration",
+        "occasion",
+        "surprise",
+        "candle"
+      ],
       "hint": "Начало ответа: cele…",
       "explanation": "Celebration — празднование. The celebration is on Sunday.",
       "vocabularyTerm": "celebration",
@@ -576,7 +670,7 @@
         "explanation": "Celebration — празднование. We planned a small celebration."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.celebration.2"
     },
     {
@@ -593,7 +687,7 @@
       "vocabularyMeaning": "список гостей",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is he on the ___? (Он в списке гостей?. Начните с g.)",
+        "context": "Is he on the ___? (Он в списке гостей? Начните с g.)",
         "hint": "Начало ответа: guest…",
         "explanation": "Guest list — список гостей. Is he on the guest list?"
       },
@@ -603,12 +697,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.surprise-party",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is a ___. (Это вечеринка-сюрприз. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is a ___. (Это вечеринка-сюрприз.)",
       "answers": [
         "surprise party"
       ],
-      "options": [],
+      "options": [
+        "surprise party",
+        "guest of honour",
+        "lay the table",
+        "show appreciation"
+      ],
       "hint": "Начало ответа: surprise…",
       "explanation": "Surprise party — вечеринка-сюрприз. It is a surprise party.",
       "vocabularyTerm": "surprise party",
@@ -620,7 +719,7 @@
         "explanation": "Surprise party — вечеринка-сюрприз. We planned a surprise party for Ana."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.surprise-party"
     },
     {
@@ -637,7 +736,7 @@
       "vocabularyMeaning": "подарок",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Where is the ___? (Где подарок?. Начните с p.)",
+        "context": "Where is the ___? (Где подарок? Начните с p.)",
         "hint": "Начало ответа: pres…",
         "explanation": "Present — подарок. Where is the present?"
       },
@@ -648,7 +747,7 @@
     {
       "id": "b1.neighbour-surprise-day.gift-wrap",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can the shop ___ it? (Магазин упакует это?. Начните с g.)",
+      "context": "Can the shop ___ it? (Магазин упакует это? Начните с g.)",
       "answers": [
         "gift wrap"
       ],
@@ -669,12 +768,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.balloon",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ burst. (Шарик лопнул. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ burst. (Шарик лопнул.)",
       "answers": [
         "balloon"
       ],
-      "options": [],
+      "options": [
+        "balloon",
+        "respect",
+        "occasion",
+        "candle"
+      ],
       "hint": "Начало ответа: ball…",
       "explanation": "Balloon — воздушный шар. The balloon burst.",
       "vocabularyTerm": "balloon",
@@ -686,7 +790,7 @@
         "explanation": "Balloon — воздушный шар. We need a red balloon."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.balloon"
     },
     {
@@ -713,12 +817,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.snacks",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Bring some ___. (Принесите закуски. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Bring some ___. (Принесите закуски.)",
       "answers": [
         "snacks"
       ],
-      "options": [],
+      "options": [
+        "snacks",
+        "drinks",
+        "organiser",
+        "playlist"
+      ],
       "hint": "Начало ответа: sna…",
       "explanation": "Snacks — закуски. Bring some snacks.",
       "vocabularyTerm": "snacks",
@@ -730,7 +839,7 @@
         "explanation": "Snacks — закуски. The snacks are on the table."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.snacks"
     },
     {
@@ -757,12 +866,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.playlist",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I made a ___. (Я составил плейлист. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I made a ___. (Я составил плейлист.)",
       "answers": [
         "playlist"
       ],
-      "options": [],
+      "options": [
+        "playlist",
+        "homemade",
+        "respect",
+        "whisper"
+      ],
       "hint": "Начало ответа: play…",
       "explanation": "Playlist — плейлист. I made a playlist.",
       "vocabularyTerm": "playlist",
@@ -774,7 +888,7 @@
         "explanation": "Playlist — плейлист. Play the party playlist."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.playlist"
     },
     {
@@ -801,12 +915,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.sneak-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ through the back. (Проберёмся через заднюю дверь. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ through the back. (Проберёмся через заднюю дверь.)",
       "answers": [
         "sneak in"
       ],
-      "options": [],
+      "options": [
+        "sneak in",
+        "give away",
+        "turn up",
+        "chip in"
+      ],
       "hint": "Начало ответа: sneak…",
       "explanation": "Sneak in — проскользнуть незаметно. We will sneak in through the back.",
       "vocabularyTerm": "sneak in",
@@ -818,7 +937,7 @@
         "explanation": "Sneak in — проскользнуть незаметно. Try to sneak in quietly."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.sneak-in"
     },
     {
@@ -867,12 +986,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.in-secret",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We met ___. (Мы встречались тайно. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We met ___. (Мы встречались тайно.)",
       "answers": [
         "in secret"
       ],
-      "options": [],
+      "options": [
+        "in secret",
+        "keep an eye on",
+        "keep it quiet",
+        "give a lift"
+      ],
       "hint": "Начало ответа: in se…",
       "explanation": "In secret — тайно. We met in secret.",
       "vocabularyTerm": "in secret",
@@ -884,13 +1008,13 @@
         "explanation": "In secret — тайно. The cake was bought in secret."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-secret"
     },
     {
       "id": "b1.neighbour-surprise-day.greet",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who will ___ her? (Кто её встретит?. Начните с g.)",
+      "context": "Who will ___ her? (Кто её встретит? Начните с g.)",
       "answers": [
         "greet"
       ],
@@ -911,12 +1035,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.serve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ the cake. (Давайте подадим торт. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ the cake. (Давайте подадим торт.)",
       "answers": [
         "serve"
       ],
-      "options": [],
+      "options": [
+        "serve",
+        "occasion",
+        "greet",
+        "respect"
+      ],
       "hint": "Начало ответа: ser…",
       "explanation": "Serve — подавать (еду). Let us serve the cake.",
       "vocabularyTerm": "serve",
@@ -928,7 +1057,7 @@
         "explanation": "Serve — подавать (еду). I will serve the tea."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.serve"
     },
     {
@@ -955,12 +1084,17 @@
     },
     {
       "id": "b1.neighbour-surprise-day.cheer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Everyone will ___. (Все закричат от радости. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Everyone will ___. (Все закричат от радости.)",
       "answers": [
         "cheer"
       ],
-      "options": [],
+      "options": [
+        "cheer",
+        "present",
+        "whisper",
+        "surprise"
+      ],
       "hint": "Начало ответа: che…",
       "explanation": "Cheer — радостно кричать. Everyone will cheer.",
       "vocabularyTerm": "cheer",
@@ -972,7 +1106,7 @@
         "explanation": "Cheer — радостно кричать. The crowd began to cheer."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.cheer"
     },
     {

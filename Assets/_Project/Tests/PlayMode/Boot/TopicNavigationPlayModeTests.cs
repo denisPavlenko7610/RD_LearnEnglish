@@ -136,7 +136,7 @@ namespace LearnEnglish.PlayTests
 					Assert.That(rows[index].Q<Label>(className: "ladder-title").text, Is.EqualTo(units[index].title));
 					Press(rows[index]);
 					Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(units[index].title));
-					Assert.That(Root.Q<Label>("todayGoal").text, Does.Contain(routeUnit.title));
+					Assert.That(Root.Q<Label>("headline").text, Is.EqualTo(routeUnit.title));
 				}
 
 				Press(subjectButton);

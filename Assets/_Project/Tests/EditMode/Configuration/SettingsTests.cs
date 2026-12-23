@@ -16,12 +16,12 @@ namespace LearnEnglish.Tests
 			Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
 
 		[Test]
-		public void DefaultThemeIsDarkAndOnlyKnownThemesAreValid()
+		public void DefaultThemeIsWarmAndOnlyKnownThemesAreValid()
 		{
 			var settings = new AppSettings();
-			Assert.That(settings.theme, Is.EqualTo(AppThemes.Midnight));
+			Assert.That(settings.theme, Is.EqualTo(AppThemes.Sunrise));
 			Assert.DoesNotThrow(() => settings.Validate());
-			Assert.That(AppThemes.All, Has.Length.EqualTo(5));
+			Assert.That(AppThemes.All, Has.Length.EqualTo(10));
 			Assert.That(AppThemes.ClassName(AppThemes.Ocean), Is.EqualTo("theme-ocean"));
 			foreach (string theme in AppThemes.All)
 				Assert.DoesNotThrow(() => new AppSettings { theme = theme }.Validate());
@@ -225,7 +225,7 @@ namespace LearnEnglish.Tests
 		}
 
 		[UnityTest]
-		public IEnumerator ThemeRoundTripsAndMissingFileStartsWithDarkDefault()
+		public IEnumerator ThemeRoundTripsAndMissingFileStartsWithWarmDefault()
 		{
 			string directory = NewDirectory();
 			var first = new SettingsRepository(new SaveStore(directory));
@@ -233,7 +233,7 @@ namespace LearnEnglish.Tests
 			while (!load.IsCompleted)
 				yield return null;
 
-			Assert.That(load.GetResult().theme, Is.EqualTo(AppThemes.Midnight));
+			Assert.That(load.GetResult().theme, Is.EqualTo(AppThemes.Sunrise));
 			var save = first.SaveAsync(new AppSettings { theme = AppThemes.Daylight }).GetAwaiter();
 			while (!save.IsCompleted)
 				yield return null;
@@ -262,13 +262,36 @@ namespace LearnEnglish.Tests
 			while (!load.IsCompleted)
 				yield return null;
 
-			Assert.That(load.GetResult().theme, Is.EqualTo(AppThemes.Midnight));
+			Assert.That(load.GetResult().theme, Is.EqualTo(AppThemes.Sunrise));
 			var save = repository.SaveAsync(new AppSettings { theme = AppThemes.Ocean }).GetAwaiter();
 			while (!save.IsCompleted)
 				yield return null;
 
 			Assert.Throws<InvalidOperationException>(() => save.GetResult());
 			Assert.That(File.ReadAllText(path), Is.EqualTo(unsupported));
+		}
+
+		[Test]
+		public void MidnightSettingsMoveToTheWarmThemeOnceAndAnExplicitReturnIsKept()
+		{
+			var stored = new AppSettings { theme = AppThemes.Midnight };
+			var session = new SettingsSession(new MemorySettings(), stored);
+			Assert.That(session.Theme, Is.EqualTo(AppThemes.Sunrise));
+
+			var chosen = new AppSettings { theme = AppThemes.Midnight, warmThemeOffered = true };
+			Assert.That(new SettingsSession(new MemorySettings(), chosen).Theme, Is.EqualTo(AppThemes.Midnight));
+			var other = new AppSettings { theme = AppThemes.Ocean };
+			Assert.That(new SettingsSession(new MemorySettings(), other).Theme, Is.EqualTo(AppThemes.Ocean));
+		}
+
+		[Test]
+		public void SettingsWithoutFeelFieldsKeepSoundsAndMotionOn()
+		{
+			var settings = JsonUtility.FromJson<AppSettings>("{\"version\":1,\"theme\":\"ocean\"}");
+
+			Assert.That(settings.soundsEnabled, Is.True);
+			Assert.That(settings.motionEnabled, Is.True);
+			Assert.That(settings.Copy().weeklyTheme.postcards, Is.Zero);
 		}
 
 		private sealed class MemorySettings : ISettingsRepository

@@ -151,6 +151,8 @@ namespace LearnEnglish
 				if (summary.Units == 0)
 					continue;
 
+				card.Q(className: "subject-bar-fill").style.width =
+					Length.Percent(summary.Total == 0 ? 0f : 100f * summary.Recalled / summary.Total);
 				string first = LevelLabel(_view.Curriculum.units[summary.FirstUnit].level);
 				string last = LevelLabel(_view.Curriculum.units[summary.LastUnit].level);
 				card.Q<Label>(className: EverydayView.SubjectRungClass).text =

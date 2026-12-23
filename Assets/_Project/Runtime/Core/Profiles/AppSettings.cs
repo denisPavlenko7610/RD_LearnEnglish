@@ -12,10 +12,18 @@ namespace LearnEnglish.Core
 		public const string Forest = "forest";
 		public const string Ember = "ember";
 		public const string Daylight = "daylight";
-		public const string Default = Midnight;
+		public const string Sunrise = "sunrise";
+		public const string Meadow = "meadow";
+		public const string Sky = "sky";
+		public const string Lavender = "lavender";
+		public const string Dusk = "dusk";
+		public const string Default = Sunrise;
 		public const string ClassPrefix = "theme-";
 
-		public static string[] All => new[] { Midnight, Ocean, Forest, Ember, Daylight };
+		public static string[] All => new[]
+		{
+			Sunrise, Meadow, Sky, Lavender, Daylight, Dusk, Midnight, Ocean, Forest, Ember
+		};
 
 		public static bool IsKnown(string id) => id != null && Array.IndexOf(All, id) >= 0;
 
@@ -120,6 +128,10 @@ namespace LearnEnglish.Core
 		public bool dailyWordReminderEnabled;
 		public List<DifficultyAnswer> difficulty = new();
 		public AdHistory ads = new();
+		public bool warmThemeOffered;
+		public bool soundsEnabled = true;
+		public bool motionEnabled = true;
+		public WeeklyThemeProgress weeklyTheme = new();
 
 		public void Validate()
 		{
@@ -138,6 +150,7 @@ namespace LearnEnglish.Core
 				throw new ArgumentException("Invalid study settings.");
 
 			ads?.Validate();
+			weeklyTheme?.Validate();
 
 			if (difficulty == null)
 				return;
@@ -156,6 +169,7 @@ namespace LearnEnglish.Core
 				? new List<DifficultyAnswer>()
 				: difficulty.Select(x => x.Copy()).ToList();
 			copy.ads = ads == null ? new AdHistory() : ads.Copy();
+			copy.weeklyTheme = weeklyTheme == null ? new WeeklyThemeProgress() : weeklyTheme.Copy();
 			return copy;
 		}
 	}

@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "b1.everyday-expressions.make-a-decision",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need to ___ by Friday. (Нужно принять решение. Используйте decision.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need to ___ by Friday. (Нужно принять решение.)",
       "answers": [
         "make a decision"
       ],
-      "options": [],
+      "options": [
+        "make a decision",
+        "on its way",
+        "take a break",
+        "the moment that"
+      ],
       "hint": "Начало ответа: make a…",
       "explanation": "В английском decision сочетается с make.",
       "vocabularyTerm": "make a decision",
@@ -24,7 +29,7 @@
         "explanation": "В английском decision сочетается с make."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-a-decision"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "b1.everyday-expressions.take-a-break",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let’s ___ before we finish the report. (Сделаем перерыв. Используйте a break и take.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let’s ___ before we finish the report. (Сделаем перерыв.)",
       "answers": [
         "take a break"
       ],
-      "options": [],
+      "options": [
+        "take a break",
+        "action plan",
+        "meet a deadline",
+        "up to date"
+      ],
       "hint": "Начало ответа: take a…",
       "explanation": "Take a break — сделать короткий перерыв.",
       "vocabularyTerm": "take a break",
@@ -68,7 +78,7 @@
         "explanation": "Take a break — сделать короткий перерыв."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-break"
     },
     {
@@ -135,24 +145,29 @@
     },
     {
       "id": "b1.everyday-expressions.set-a-deadline",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ for the first draft. (Давайте установим срок для первого черновика. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ for the first draft. (Давайте установим срок для первого черновика.)",
       "answers": [
         "set a deadline"
       ],
-      "options": [],
+      "options": [
+        "set a deadline",
+        "lend a hand",
+        "keep in mind",
+        "up to date"
+      ],
       "hint": "Начало ответа: set…",
       "explanation": "Set a deadline — установить срок. Let us set a deadline for the first draft.",
       "vocabularyTerm": "set a deadline",
       "vocabularyMeaning": "установить срок",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___ for the project? (Кто установит срок по проекту?. Начните с s.)",
+        "context": "Who will ___ for the project? (Кто установит срок по проекту? Начните с s.)",
         "hint": "Начало ответа: set…",
         "explanation": "Set a deadline — установить срок. Who will set a deadline for the project?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.set-a-deadline"
     },
     {
@@ -179,12 +194,17 @@
     },
     {
       "id": "b1.everyday-expressions.in-charge-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who is ___ the budget? (Кто отвечает за бюджет?. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Who is ___ the budget? (Кто отвечает за бюджет?)",
       "answers": [
         "in charge of"
       ],
-      "options": [],
+      "options": [
+        "in charge of",
+        "right away",
+        "make a decision together",
+        "on schedule"
+      ],
       "hint": "Начало ответа: in ch…",
       "explanation": "In charge of — ответственный за. Who is in charge of the budget?",
       "vocabularyTerm": "in charge of",
@@ -196,13 +216,13 @@
         "explanation": "In charge of — ответственный за. Mina is in charge of the new office."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-charge-of"
     },
     {
       "id": "b1.everyday-expressions.get-started",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Shall we ___? (Начнём?. Начните с g.)",
+      "context": "Shall we ___? (Начнём? Начните с g.)",
       "answers": [
         "get started"
       ],
@@ -223,12 +243,17 @@
     },
     {
       "id": "b1.everyday-expressions.keep-track-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This app helps me ___ my tasks. (Это приложение помогает мне отслеживать задачи. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This app helps me ___ my tasks. (Это приложение помогает мне отслеживать задачи.)",
       "answers": [
         "keep track of"
       ],
-      "options": [],
+      "options": [
+        "keep track of",
+        "at most",
+        "give an update",
+        "action plan"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep track of — отслеживать. This app helps me keep track of my tasks.",
       "vocabularyTerm": "keep track of",
@@ -240,7 +265,7 @@
         "explanation": "Keep track of — отслеживать. It is hard to keep track of all the changes."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-track-of"
     },
     {
@@ -285,13 +310,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.everyday-expressions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «план действий»?",
+      "answers": [
+        "action plan"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: action plan — план действий; in charge of — ответственный за; get started — начать; keep track of — отслеживать.",
+      "pairs": [
+        {
+          "left": "action plan",
+          "right": "план действий"
+        },
+        {
+          "left": "in charge of",
+          "right": "ответственный за"
+        },
+        {
+          "left": "get started",
+          "right": "начать"
+        },
+        {
+          "left": "keep track of",
+          "right": "отслеживать"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.everyday-expressions.as-planned",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The launch went ___. (Запуск прошёл по плану. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The launch went ___. (Запуск прошёл по плану.)",
       "answers": [
         "as planned"
       ],
-      "options": [],
+      "options": [
+        "as planned",
+        "get started",
+        "be promoted",
+        "as agreed"
+      ],
       "hint": "Начало ответа: as pl…",
       "explanation": "As planned — по плану. The launch went as planned.",
       "vocabularyTerm": "as planned",
@@ -303,13 +364,13 @@
         "explanation": "As planned — по плану. We will meet on Friday as planned."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.as-planned"
     },
     {
       "id": "b1.everyday-expressions.lend-a-hand",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ with the boxes? (Поможешь с коробками?. Начните с l.)",
+      "context": "Can you ___ with the boxes? (Поможешь с коробками? Начните с l.)",
       "answers": [
         "lend a hand"
       ],
@@ -330,24 +391,29 @@
     },
     {
       "id": "b1.everyday-expressions.work-from-home",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ on Fridays. (По пятницам я работаю из дома. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ on Fridays. (По пятницам я работаю из дома.)",
       "answers": [
         "work from home"
       ],
-      "options": [],
+      "options": [
+        "work from home",
+        "as a result",
+        "at the end of the day",
+        "set a deadline"
+      ],
       "hint": "Начало ответа: work…",
       "explanation": "Work from home — работать из дома. I work from home on Fridays.",
       "vocabularyTerm": "work from home",
       "vocabularyMeaning": "работать из дома",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can I ___ next week? (Можно мне на следующей неделе поработать из дома?. Начните с w.)",
+        "context": "Can I ___ next week? (Можно мне на следующей неделе поработать из дома? Начните с w.)",
         "hint": "Начало ответа: work…",
         "explanation": "Work from home — работать из дома. Can I work from home next week?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.work-from-home"
     },
     {
@@ -374,12 +440,17 @@
     },
     {
       "id": "b1.everyday-expressions.as-a-result",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The bus was late. ___, I missed the meeting. (Автобус опоздал. В результате я пропустил встречу. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bus was late. ___, I missed the meeting. (Автобус опоздал. В результате я пропустил встречу.)",
       "answers": [
         "as a result"
       ],
-      "options": [],
+      "options": [
+        "as a result",
+        "over budget",
+        "on behalf of the team",
+        "in total"
+      ],
       "hint": "Начало ответа: as a…",
       "explanation": "As a result — в результате. The bus was late. as a result, I missed the meeting.",
       "vocabularyTerm": "as a result",
@@ -391,7 +462,7 @@
         "explanation": "As a result — в результате. We changed the process and, as a result, saved time."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.as-a-result"
     },
     {
@@ -423,12 +494,17 @@
     },
     {
       "id": "b1.everyday-expressions.take-turns",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ to lead the meeting. (Мы по очереди ведём встречу. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ to lead the meeting. (Мы по очереди ведём встречу.)",
       "answers": [
         "take turns"
       ],
-      "options": [],
+      "options": [
+        "take turns",
+        "as soon as",
+        "job duties",
+        "user needs"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take turns — делать по очереди. We take turns to lead the meeting.",
       "vocabularyTerm": "take turns",
@@ -440,7 +516,7 @@
         "explanation": "Take turns — делать по очереди. Let us take turns answering the phone."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-turns"
     },
     {
@@ -467,12 +543,17 @@
     },
     {
       "id": "b1.everyday-expressions.up-to-date",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the schedule ___? (Расписание актуально?. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the schedule ___? (Расписание актуально?)",
       "answers": [
         "up to date"
       ],
-      "options": [],
+      "options": [
+        "up to date",
+        "as a result",
+        "set a deadline",
+        "at most"
+      ],
       "hint": "Начало ответа: up to…",
       "explanation": "Up to date — актуальный, в курсе. Is the schedule up to date?",
       "vocabularyTerm": "up to date",
@@ -484,13 +565,13 @@
         "explanation": "Up to date — актуальный, в курсе. Please keep the team up to date."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.up-to-date"
     },
     {
       "id": "b1.everyday-expressions.in-person",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we meet ___? (Можем встретиться лично?. Начните с i.)",
+      "context": "Can we meet ___? (Можем встретиться лично? Начните с i.)",
       "answers": [
         "in person"
       ],
@@ -540,12 +621,17 @@
     },
     {
       "id": "b1.everyday-expressions.make-a-decision-together",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Давайте решим вместе. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Давайте решим вместе.)",
       "answers": [
         "make a decision together"
       ],
-      "options": [],
+      "options": [
+        "make a decision together",
+        "keep track of",
+        "as a result",
+        "work from home"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make a decision together — решить вместе. Let us make a decision together.",
       "vocabularyTerm": "make a decision together",
@@ -557,7 +643,7 @@
         "explanation": "Make a decision together — решить вместе. We should make a decision together."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-a-decision-together"
     },
     {
@@ -584,12 +670,17 @@
     },
     {
       "id": "b1.everyday-expressions.keep-in-mind",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the time. (Помните о времени. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the time. (Помните о времени.)",
       "answers": [
         "keep in mind"
       ],
-      "options": [],
+      "options": [
+        "keep in mind",
+        "give an update",
+        "action plan",
+        "at the end of the day"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep in mind — помнить. Please keep in mind the time.",
       "vocabularyTerm": "keep in mind",
@@ -601,13 +692,13 @@
         "explanation": "Keep in mind — помнить. keep in mind that it is free."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-in-mind"
     },
     {
       "id": "b1.everyday-expressions.give-an-update",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___? (Можете сообщить новости?. Начните с g.)",
+      "context": "Can you ___? (Можете сообщить новости? Начните с g.)",
       "answers": [
         "give an update"
       ],
@@ -628,12 +719,17 @@
     },
     {
       "id": "b1.everyday-expressions.take-a-note",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let me ___. (Дайте записать. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let me ___. (Дайте записать.)",
       "answers": [
         "take a note"
       ],
-      "options": [],
+      "options": [
+        "take a note",
+        "for now",
+        "give an update",
+        "as a result"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take a note — записать. Let me take a note.",
       "vocabularyTerm": "take a note",
@@ -645,7 +741,7 @@
         "explanation": "Take a note — записать. Please take a note of this."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-note"
     },
     {
@@ -694,12 +790,17 @@
     },
     {
       "id": "b1.everyday-expressions.over-budget",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The project is ___. (Проект вышел за бюджет. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The project is ___. (Проект вышел за бюджет.)",
       "answers": [
         "over budget"
       ],
-      "options": [],
+      "options": [
+        "over budget",
+        "up to date",
+        "keep in mind",
+        "at most"
+      ],
       "hint": "Начало ответа: over…",
       "explanation": "Over budget — превышение бюджета. The project is over budget.",
       "vocabularyTerm": "over budget",
@@ -711,7 +812,7 @@
         "explanation": "Over budget — превышение бюджета. We cannot go over budget."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.over-budget"
     },
     {
@@ -738,12 +839,17 @@
     },
     {
       "id": "b1.everyday-expressions.on-behalf-of-the-team",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, thank you. (От имени команды спасибо. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, thank you. (От имени команды спасибо.)",
       "answers": [
         "on behalf of the team"
       ],
-      "options": [],
+      "options": [
+        "on behalf of the team",
+        "the moment that",
+        "in total",
+        "in charge of"
+      ],
       "hint": "Начало ответа: on be…",
       "explanation": "On behalf of the team — от имени команды. on behalf of the team, thank you.",
       "vocabularyTerm": "on behalf of the team",
@@ -755,7 +861,7 @@
         "explanation": "On behalf of the team — от имени команды. I write on behalf of the team."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-behalf-of-the-team"
     },
     {
@@ -782,12 +888,17 @@
     },
     {
       "id": "b1.everyday-expressions.look-ahead",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Посмотрим вперёд. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Посмотрим вперёд.)",
       "answers": [
         "look ahead"
       ],
-      "options": [],
+      "options": [
+        "look ahead",
+        "work on",
+        "show around",
+        "allow for"
+      ],
       "hint": "Начало ответа: look…",
       "explanation": "Look ahead — смотреть вперёд. Let us look ahead.",
       "vocabularyTerm": "look ahead",
@@ -799,7 +910,7 @@
         "explanation": "Look ahead — смотреть вперёд. We need to look ahead."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.look-ahead"
     },
     {
@@ -848,12 +959,17 @@
     },
     {
       "id": "b1.everyday-expressions.the-moment-that",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Call me ___ you arrive. (Позвони, как только приедешь. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Call me ___ you arrive. (Позвони, как только приедешь.)",
       "answers": [
         "the moment that"
       ],
-      "options": [],
+      "options": [
+        "the moment that",
+        "work from home",
+        "lend a hand",
+        "make a decision"
+      ],
       "hint": "Начало ответа: the…",
       "explanation": "The moment that — как только. Call me the moment that you arrive.",
       "vocabularyTerm": "the moment that",
@@ -865,7 +981,7 @@
         "explanation": "The moment that — как только. I will send it the moment that it is ready."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.the-moment-that"
     },
     {
@@ -892,12 +1008,17 @@
     },
     {
       "id": "b1.everyday-expressions.for-now",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us stop ___. (Пока остановимся. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us stop ___. (Пока остановимся.)",
       "answers": [
         "for now"
       ],
-      "options": [],
+      "options": [
+        "for now",
+        "keep track of",
+        "in total",
+        "take a note"
+      ],
       "hint": "Начало ответа: for…",
       "explanation": "For now — пока что. Let us stop for now.",
       "vocabularyTerm": "for now",
@@ -909,7 +1030,7 @@
         "explanation": "For now — пока что. for now, keep the old plan."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.for-now.2"
     },
     {
@@ -936,12 +1057,17 @@
     },
     {
       "id": "b1.everyday-expressions.at-least",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need ___ two days. (Нужно минимум два дня. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need ___ two days. (Нужно минимум два дня.)",
       "answers": [
         "at least"
       ],
-      "options": [],
+      "options": [
+        "at least",
+        "take a note",
+        "meet a deadline",
+        "keep in mind"
+      ],
       "hint": "Начало ответа: at le…",
       "explanation": "At least — как минимум. We need at least two days.",
       "vocabularyTerm": "at least",
@@ -953,7 +1079,7 @@
         "explanation": "At least — как минимум. Bring at least one copy."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.at-least.2"
     },
     {

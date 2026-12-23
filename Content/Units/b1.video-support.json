@@ -69,12 +69,17 @@
     },
     {
       "id": "b1.video-support.personal-data",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Do not enter your ___ on a public page. (Не вводите персональные данные на открытой странице.)",
       "answers": [
         "personal data"
       ],
-      "options": [],
+      "options": [
+        "personal data",
+        "meeting passcode",
+        "two-step verification",
+        "report a message"
+      ],
       "hint": "Начало ответа: person…",
       "explanation": "Personal data — сведения, по которым можно определить человека.",
       "vocabularyTerm": "personal data",
@@ -86,7 +91,7 @@
         "explanation": "Personal data — сведения, по которым можно определить человека."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.personal-data"
     },
     {
@@ -113,12 +118,17 @@
     },
     {
       "id": "b1.video-support.privacy-notice",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Read the ___ to see how the app uses your information. (Прочитайте уведомление о конфиденциальности, чтобы узнать, как приложение использует ваши данные.)",
       "answers": [
         "privacy notice"
       ],
-      "options": [],
+      "options": [
+        "privacy notice",
+        "meeting passcode",
+        "public Wi-Fi",
+        "report a message"
+      ],
       "hint": "Начало ответа: privacy…",
       "explanation": "Privacy notice — текст о сборе и использовании личной информации.",
       "vocabularyTerm": "privacy notice",
@@ -130,7 +140,7 @@
         "explanation": "Privacy notice — текст о сборе и использовании личной информации."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.privacy-notice"
     },
     {
@@ -179,12 +189,17 @@
     },
     {
       "id": "b1.video-support.data-breach",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The company informed its users about a ___ last week. (На прошлой неделе компания сообщила пользователям об утечке данных.)",
       "answers": [
         "data breach"
       ],
-      "options": [],
+      "options": [
+        "data breach",
+        "public Wi-Fi",
+        "privacy notice",
+        "meeting passcode"
+      ],
       "hint": "Начало ответа: data…",
       "explanation": "Data breach — случай, когда защищённые данные становятся доступны без разрешения.",
       "vocabularyTerm": "data breach",
@@ -196,7 +211,7 @@
         "explanation": "Data breach — случай, когда защищённые данные становятся доступны без разрешения."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.data-breach"
     },
     {
@@ -223,12 +238,17 @@
     },
     {
       "id": "b1.video-support.report-a-message",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "If a stranger sends a suspicious link, ___ and block the sender. (Если незнакомец прислал подозрительную ссылку, пожалуйтесь на сообщение и заблокируйте отправителя.)",
       "answers": [
         "report a message"
       ],
-      "options": [],
+      "options": [
+        "report a message",
+        "privacy notice",
+        "meeting passcode",
+        "data breach"
+      ],
       "hint": "Начало ответа: report a…",
       "explanation": "Report a message — сообщить сервису о сообщении, которое кажется небезопасным.",
       "vocabularyTerm": "report a message",
@@ -240,7 +260,7 @@
         "explanation": "Report a message — сообщить сервису о сообщении, которое кажется небезопасным."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.report-a-message"
     },
     {
@@ -264,6 +284,37 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.meeting-passcode"
+    },
+    {
+      "id": "b1.video-support.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «утечка данных»?",
+      "answers": [
+        "data breach"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: data breach — утечка данных; share your location — делиться своим местоположением; report a message — пожаловаться на сообщение; meeting passcode — код доступа к встрече.",
+      "pairs": [
+        {
+          "left": "data breach",
+          "right": "утечка данных"
+        },
+        {
+          "left": "share your location",
+          "right": "делиться своим местоположением"
+        },
+        {
+          "left": "report a message",
+          "right": "пожаловаться на сообщение"
+        },
+        {
+          "left": "meeting passcode",
+          "right": "код доступа к встрече"
+        }
+      ],
+      "lesson": 2,
+      "stage": "recognise"
     },
     {
       "id": "b1.video-support.03",

@@ -108,25 +108,48 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.negotiation.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Предложите обмен уступками.",
+      "answers": [
+        "If I signed for two years, could you include parking?"
+      ],
+      "options": [
+        "If I signed for two years, could you include parking?",
+        "Then I’m not going to pay it at all.",
+        "I understand. The rent should be higher."
+      ],
+      "hint": "Встречное условие: If I…, could you…?",
+      "explanation": "Уступка (долгий договор) в обмен на парковку даёт обоим выгоду. Угроза закрывает переговоры, а третья реплика вам невыгодна.",
+      "dialogue": "Landlord: I can’t lower the rent.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.negotiation.counter-offer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They made a ___. (Они сделали встречное предложение. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They made a ___. (Они сделали встречное предложение.)",
       "answers": [
         "counter-offer"
       ],
-      "options": [],
+      "options": [
+        "counter-offer",
+        "win-win",
+        "non-negotiable",
+        "renegotiate"
+      ],
       "hint": "Начало ответа: coun…",
       "explanation": "Counter-offer — встречное предложение. They made a counter-offer.",
       "vocabularyTerm": "counter-offer",
       "vocabularyMeaning": "встречное предложение",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Would you consider a ___? (Рассмотрите встречное предложение?. Начните с c.)",
+        "context": "Would you consider a ___? (Рассмотрите встречное предложение? Начните с c.)",
         "hint": "Начало ответа: coun…",
         "explanation": "Counter-offer — встречное предложение. Would you consider a counter-offer?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.counter-offer"
     },
     {
@@ -153,12 +176,17 @@
     },
     {
       "id": "b2.negotiation.terms",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Are these ___ acceptable? (Эти условия приемлемы?. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Are these ___ acceptable? (Эти условия приемлемы?)",
       "answers": [
         "terms"
       ],
-      "options": [],
+      "options": [
+        "terms",
+        "minutes",
+        "discrepancies",
+        "unanimous"
+      ],
       "hint": "Начало ответа: ter…",
       "explanation": "Terms — условия (договора). Are these terms acceptable?",
       "vocabularyTerm": "terms",
@@ -170,7 +198,7 @@
         "explanation": "Terms — условия (договора). The terms changed last week."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.terms"
     },
     {
@@ -197,12 +225,17 @@
     },
     {
       "id": "b2.negotiation.bargaining-position",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Our ___ is weak. (Наша переговорная позиция слаба. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our ___ is weak. (Наша переговорная позиция слаба.)",
       "answers": [
         "bargaining position"
       ],
-      "options": [],
+      "options": [
+        "bargaining position",
+        "opening offer",
+        "bottom price",
+        "in return"
+      ],
       "hint": "Начало ответа: bargaining…",
       "explanation": "Bargaining position — переговорная позиция. Our bargaining position is weak.",
       "vocabularyTerm": "bargaining position",
@@ -214,7 +247,7 @@
         "explanation": "Bargaining position — переговорная позиция. Data improves your bargaining position."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.bargaining-position"
     },
     {
@@ -261,13 +294,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.negotiation.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «уступка»?",
+      "answers": [
+        "concession"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: concession — уступка; terms — условия (договора); leverage — рычаг влияния; bargaining position — переговорная позиция.",
+      "pairs": [
+        {
+          "left": "concession",
+          "right": "уступка"
+        },
+        {
+          "left": "terms",
+          "right": "условия (договора)"
+        },
+        {
+          "left": "leverage",
+          "right": "рычаг влияния"
+        },
+        {
+          "left": "bargaining position",
+          "right": "переговорная позиция"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.negotiation.meet-halfway",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ on the price? (Можем найти середину по цене?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ on the price? (Можем найти середину по цене?)",
       "answers": [
         "meet halfway"
       ],
-      "options": [],
+      "options": [
+        "meet halfway",
+        "in return",
+        "make an exception",
+        "stand firm"
+      ],
       "hint": "Начало ответа: meet…",
       "explanation": "Meet halfway — пойти навстречу, найти середину. Can we meet halfway on the price?",
       "vocabularyTerm": "meet halfway",
@@ -279,7 +348,7 @@
         "explanation": "Meet halfway — пойти навстречу, найти середину. They agreed to meet halfway."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.meet-halfway"
     },
     {
@@ -306,24 +375,29 @@
     },
     {
       "id": "b2.negotiation.hold-out-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They may ___ a better price. (Они могут настаивать на лучшей цене. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They may ___ a better price. (Они могут настаивать на лучшей цене.)",
       "answers": [
         "hold out for"
       ],
-      "options": [],
+      "options": [
+        "hold out for",
+        "sign off on",
+        "walk away",
+        "lock in"
+      ],
       "hint": "Начало ответа: hold…",
       "explanation": "Hold out for — настаивать на, ждать лучшего. They may hold out for a better price.",
       "vocabularyTerm": "hold out for",
       "vocabularyMeaning": "настаивать на, ждать лучшего",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Should we ___ more time? (Стоит ли добиваться большего срока?. Начните с h.)",
+        "context": "Should we ___ more time? (Стоит ли добиваться большего срока? Начните с h.)",
         "hint": "Начало ответа: hold…",
         "explanation": "Hold out for — настаивать на, ждать лучшего. Should we hold out for more time?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hold-out-for"
     },
     {
@@ -340,7 +414,7 @@
       "vocabularyMeaning": "сделать предложение заманчивее",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What could ___? (Что сделает сделку привлекательнее?. Начните с s.)",
+        "context": "What could ___? (Что сделает сделку привлекательнее? Начните с s.)",
         "hint": "Начало ответа: sweeten…",
         "explanation": "Sweeten the deal — сделать предложение заманчивее. What could sweeten the deal?"
       },
@@ -350,24 +424,29 @@
     },
     {
       "id": "b2.negotiation.deadlock",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Talks reached a ___. (Переговоры зашли в тупик. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Talks reached a ___. (Переговоры зашли в тупик.)",
       "answers": [
         "deadlock"
       ],
-      "options": [],
+      "options": [
+        "deadlock",
+        "win-win",
+        "counter-offer",
+        "renegotiate"
+      ],
       "hint": "Начало ответа: dead…",
       "explanation": "Deadlock — тупик. Talks reached a deadlock.",
       "vocabularyTerm": "deadlock",
       "vocabularyMeaning": "тупик",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "How can we break the ___? (Как выйти из тупика?. Начните с d.)",
+        "context": "How can we break the ___? (Как выйти из тупика? Начните с d.)",
         "hint": "Начало ответа: dead…",
         "explanation": "Deadlock — тупик. How can we break the deadlock?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.deadlock"
     },
     {
@@ -402,12 +481,17 @@
     },
     {
       "id": "b2.negotiation.non-negotiable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Safety is ___. (Безопасность не обсуждается. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Safety is ___. (Безопасность не обсуждается.)",
       "answers": [
         "non-negotiable"
       ],
-      "options": [],
+      "options": [
+        "non-negotiable",
+        "ultimatum",
+        "leverage",
+        "renegotiate"
+      ],
       "hint": "Начало ответа: non-…",
       "explanation": "Non-negotiable — не подлежащий обсуждению. Safety is non-negotiable.",
       "vocabularyTerm": "non-negotiable",
@@ -419,7 +503,7 @@
         "explanation": "Non-negotiable — не подлежащий обсуждению. The delivery date is non-negotiable."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.non-negotiable"
     },
     {
@@ -446,12 +530,17 @@
     },
     {
       "id": "b2.negotiation.draw-up-a-contract",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A lawyer will ___. (Юрист составит договор. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A lawyer will ___. (Юрист составит договор.)",
       "answers": [
         "draw up a contract"
       ],
-      "options": [],
+      "options": [
+        "draw up a contract",
+        "trade-in value",
+        "give ground",
+        "good faith"
+      ],
       "hint": "Начало ответа: draw…",
       "explanation": "Draw up a contract — составить договор. A lawyer will draw up a contract.",
       "vocabularyTerm": "draw up a contract",
@@ -463,7 +552,7 @@
         "explanation": "Draw up a contract — составить договор. We will draw up a contract next week."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.draw-up-a-contract"
     },
     {
@@ -520,12 +609,17 @@
     },
     {
       "id": "b2.negotiation.proposal-on-the-table",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___? (Что сейчас предлагается?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___? (Что сейчас предлагается?)",
       "answers": [
         "proposal on the table"
       ],
-      "options": [],
+      "options": [
+        "proposal on the table",
+        "draw up a contract",
+        "bargaining position",
+        "give ground"
+      ],
       "hint": "Начало ответа: proposal…",
       "explanation": "Proposal on the table — предложение на обсуждении. What is the proposal on the table?",
       "vocabularyTerm": "proposal on the table",
@@ -537,7 +631,7 @@
         "explanation": "Proposal on the table — предложение на обсуждении. The proposal on the table is new."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.proposal-on-the-table"
     },
     {
@@ -564,12 +658,17 @@
     },
     {
       "id": "b2.negotiation.final-terms",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "These are the ___. (Это окончательные условия. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "These are the ___. (Это окончательные условия.)",
       "answers": [
         "final terms"
       ],
-      "options": [],
+      "options": [
+        "final terms",
+        "save changes",
+        "approve the minutes",
+        "on what basis"
+      ],
       "hint": "Начало ответа: final…",
       "explanation": "Final terms — окончательные условия. These are the final terms.",
       "vocabularyTerm": "final terms",
@@ -581,7 +680,7 @@
         "explanation": "Final terms — окончательные условия. We await the final terms."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.final-terms"
     },
     {
@@ -608,12 +707,17 @@
     },
     {
       "id": "b2.negotiation.stand-firm",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They will ___. (Они будут стоять на своём. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They will ___. (Они будут стоять на своём.)",
       "answers": [
         "stand firm"
       ],
-      "options": [],
+      "options": [
+        "stand firm",
+        "proposal on the table",
+        "bottom price",
+        "draft agreement"
+      ],
       "hint": "Начало ответа: stand…",
       "explanation": "Stand firm — твёрдо стоять. They will stand firm.",
       "vocabularyTerm": "stand firm",
@@ -625,13 +729,13 @@
         "explanation": "Stand firm — твёрдо стоять. I must stand firm here."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.stand-firm"
     },
     {
       "id": "b2.negotiation.renegotiate",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the fee? (Можно пересмотреть ставку?. Начните с r.)",
+      "context": "Can we ___ the fee? (Можно пересмотреть ставку? Начните с r.)",
       "answers": [
         "renegotiate"
       ],
@@ -674,12 +778,17 @@
     },
     {
       "id": "b2.negotiation.win-win",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is a ___ deal. (Это выгодно обоим. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is a ___ deal. (Это выгодно обоим.)",
       "answers": [
         "win-win"
       ],
-      "options": [],
+      "options": [
+        "win-win",
+        "deadlock",
+        "non-negotiable",
+        "counter-offer"
+      ],
       "hint": "Начало ответа: win-…",
       "explanation": "Win-win — выгодный обеим сторонам. It is a win-win deal.",
       "vocabularyTerm": "win-win",
@@ -691,13 +800,13 @@
         "explanation": "Win-win — выгодный обеим сторонам. Seek a win-win result."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.win-win"
     },
     {
       "id": "b2.negotiation.bottom-price",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is your ___? (Какая минимальная цена?. Начните с b.)",
+      "context": "What is your ___? (Какая минимальная цена? Начните с b.)",
       "answers": [
         "bottom price"
       ],
@@ -718,12 +827,17 @@
     },
     {
       "id": "b2.negotiation.concede-a-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___. (Уступлю в одном. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___. (Уступлю в одном.)",
       "answers": [
         "concede a point"
       ],
-      "options": [],
+      "options": [
+        "concede a point",
+        "in return",
+        "stand firm",
+        "draw up a contract"
+      ],
       "hint": "Начало ответа: concede…",
       "explanation": "Concede a point — уступить в одном пункте. I will concede a point.",
       "vocabularyTerm": "concede a point",
@@ -735,7 +849,7 @@
         "explanation": "Concede a point — уступить в одном пункте. They concede a point on delivery."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.concede-a-point"
     },
     {
@@ -762,24 +876,29 @@
     },
     {
       "id": "b2.negotiation.sign-off-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She must ___ it. (Она должна это утвердить. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She must ___ it. (Она должна это утвердить.)",
       "answers": [
         "sign off on"
       ],
-      "options": [],
+      "options": [
+        "sign off on",
+        "walk away",
+        "lock in",
+        "hold out for"
+      ],
       "hint": "Начало ответа: sign…",
       "explanation": "Sign off on — официально утвердить. She must sign off on it.",
       "vocabularyTerm": "sign off on",
       "vocabularyMeaning": "официально утвердить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Will you ___ the price? (Вы утвердите цену?. Начните с s.)",
+        "context": "Will you ___ the price? (Вы утвердите цену? Начните с s.)",
         "hint": "Начало ответа: sign…",
         "explanation": "Sign off on — официально утвердить. Will you sign off on the price?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.sign-off-on"
     },
     {
@@ -828,12 +947,17 @@
     },
     {
       "id": "b2.negotiation.good-faith",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We act in ___. (Мы действуем добросовестно. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We act in ___. (Мы действуем добросовестно.)",
       "answers": [
         "good faith"
       ],
-      "options": [],
+      "options": [
+        "good faith",
+        "strike a deal",
+        "draw up a contract",
+        "concede a point"
+      ],
       "hint": "Начало ответа: good…",
       "explanation": "Good faith — добросовестность. We act in good faith.",
       "vocabularyTerm": "good faith",
@@ -845,13 +969,13 @@
         "explanation": "Good faith — добросовестность. I rely on your good faith."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.good-faith"
     },
     {
       "id": "b2.negotiation.make-an-exception",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___? (Можете сделать исключение?. Начните с m.)",
+      "context": "Can you ___? (Можете сделать исключение? Начните с m.)",
       "answers": [
         "make an exception"
       ],
@@ -872,12 +996,17 @@
     },
     {
       "id": "b2.negotiation.lock-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ the rate. (Можно зафиксировать ставку. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ the rate. (Можно зафиксировать ставку.)",
       "answers": [
         "lock in"
       ],
-      "options": [],
+      "options": [
+        "lock in",
+        "hold out for",
+        "back out",
+        "sign off on"
+      ],
       "hint": "Начало ответа: lock…",
       "explanation": "Lock in — зафиксировать (цену). We can lock in the rate.",
       "vocabularyTerm": "lock in",
@@ -889,7 +1018,7 @@
         "explanation": "Lock in — зафиксировать (цену). lock in the price now."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.lock-in"
     },
     {
@@ -906,7 +1035,7 @@
       "vocabularyMeaning": "заключить сделку",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did they ___? (Они договорились?. Начните с s.)",
+        "context": "Did they ___? (Они договорились? Начните с s.)",
         "hint": "Начало ответа: strike…",
         "explanation": "Strike a deal — заключить сделку. Did they strike a deal?"
       },
@@ -916,12 +1045,17 @@
     },
     {
       "id": "b2.negotiation.in-return",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What do we get ___? (Что мы получим взамен?. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What do we get ___? (Что мы получим взамен?)",
       "answers": [
         "in return"
       ],
-      "options": [],
+      "options": [
+        "in return",
+        "draft agreement",
+        "strike a deal",
+        "bargaining position"
+      ],
       "hint": "Начало ответа: in re…",
       "explanation": "In return — взамен. What do we get in return?",
       "vocabularyTerm": "in return",
@@ -933,7 +1067,7 @@
         "explanation": "In return — взамен. We offer help in return."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-return"
     },
     {

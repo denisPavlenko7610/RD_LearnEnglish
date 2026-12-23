@@ -2,6 +2,24 @@
 
 ## Current verification
 
+### New look, fox and varied exercises (LE-268 to LE-299)
+
+Checked on 23 December 2026 in Unity `7000.0.0b2`, driven through the editor's own MCP and command server; includes the
+anime restyle (LE-300).
+
+- EditMode passed **440/440**. PlayMode passed **83/83** after the last style change.
+- `Validate-Content.py`, `Build-Content.py --check`, `Audit-Course.py`, `Audit-PilotGate.py` and
+  `Test-ContentValidator.py` (**47/47**) passed.
+- Viewed with an isolated save: Today, Settings, a lesson card, and a dialogue card before and after the
+  answer at 1280x720; Today, Settings and a dialogue card at 600x720; a dialogue card at 960x540. The mission panel was
+  viewed with injected state only; its real flow is covered by PlayMode tests.
+- The 600x720 check found Today's plan and progress columns collapsed to zero height in compact layout. Fixed.
+- One boot attempt logged a caught `NullReferenceException` in `EnglishBootstrap.Initialize` while the test runner was
+  starting. It did not fail a test and was not reproduced; the cause is not established.
+- The editor reported revoked Unity Personal and Asset Store licences during the session. Tests ran after the dialog closed.
+- Not checked: the lesson result screen by eye, Player build, physical devices, animation battery and memory cost, sound balance by ear, screen readers and
+  native review of the generated choices.
+
 ### Phase 1 learning flow (LE-219 to LE-228)
 
 Unity `7000.0.0b2` compiled without errors; the full EditMode suite passed **424/424**. Content validation, the rebuilt

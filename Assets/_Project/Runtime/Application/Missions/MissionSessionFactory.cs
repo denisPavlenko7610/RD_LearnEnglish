@@ -55,7 +55,8 @@ namespace LearnEnglish
 			for (int offset = 0; offset < _content.entries.Length; offset++)
 			{
 				var entry = _content.entries[(firstEntry + offset) % _content.entries.Length];
-				if (!_content.IsEligibleForToday(entry))
+				if (!_content.IsEligibleForToday(entry) ||
+					!MissionLevelPolicy.Suits(plan, FindMissionLevel(entry.mission.id), _curriculum))
 					continue;
 
 				if (MissionSessionPlanBuilder.TryAttach(

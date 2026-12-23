@@ -96,12 +96,17 @@
     },
     {
       "id": "b1.word-deadlines.close-of-business",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please send the figures before ___ today. (Пришлите цифры до конца рабочего дня. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please send the figures before ___ today. (Пришлите цифры до конца рабочего дня.)",
       "answers": [
         "close of business"
       ],
-      "options": [],
+      "options": [
+        "close of business",
+        "set a time limit",
+        "so far this week",
+        "on the dot"
+      ],
       "hint": "Начало ответа: close…",
       "explanation": "Close of business — конец рабочего дня. Please send the figures before close of business today.",
       "vocabularyTerm": "close of business",
@@ -113,13 +118,13 @@
         "explanation": "Close of business — конец рабочего дня. The office stops taking orders at close of business."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.close-of-business"
     },
     {
       "id": "b1.word-deadlines.extension",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ask for an ___ until Monday? (Можно попросить продлить срок до понедельника?. Начните с e.)",
+      "context": "Can I ask for an ___ until Monday? (Можно попросить продлить срок до понедельника? Начните с e.)",
       "answers": [
         "extension"
       ],
@@ -140,24 +145,29 @@
     },
     {
       "id": "b1.word-deadlines.postpone",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had to ___ the launch until May. (Нам пришлось отложить запуск до мая. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had to ___ the launch until May. (Нам пришлось отложить запуск до мая.)",
       "answers": [
         "postpone"
       ],
-      "options": [],
+      "options": [
+        "postpone",
+        "rush",
+        "schedule",
+        "estimate"
+      ],
       "hint": "Начало ответа: post…",
       "explanation": "Postpone — отложить, перенести на потом. We had to postpone the launch until May.",
       "vocabularyTerm": "postpone",
       "vocabularyMeaning": "отложить, перенести на потом",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can we ___ the call by an hour? (Можно перенести звонок на час позже?. Начните с p.)",
+        "context": "Can we ___ the call by an hour? (Можно перенести звонок на час позже? Начните с p.)",
         "hint": "Начало ответа: post…",
         "explanation": "Postpone — отложить, перенести на потом. Can we postpone the call by an hour?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.postpone"
     },
     {
@@ -184,12 +194,17 @@
     },
     {
       "id": "b1.word-deadlines.in-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Will the parts arrive ___ for the repair? (Детали успеют прийти к ремонту?. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Will the parts arrive ___ for the repair? (Детали успеют прийти к ремонту?)",
       "answers": [
         "in time"
       ],
-      "options": [],
+      "options": [
+        "in time",
+        "a week from now",
+        "grace period",
+        "close of business"
+      ],
       "hint": "Начало ответа: in ti…",
       "explanation": "In time — вовремя, заблаговременно. Will the parts arrive in time for the repair?",
       "vocabularyTerm": "in time",
@@ -201,7 +216,7 @@
         "explanation": "In time — вовремя, заблаговременно. We finished just in time for the meeting."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-time"
     },
     {
@@ -243,13 +258,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.word-deadlines.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «продление (срока)»?",
+      "answers": [
+        "extension"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: extension — продление (срока); postpone — отложить, перенести на потом; overdue — просроченный; in time — вовремя, заблаговременно.",
+      "pairs": [
+        {
+          "left": "extension",
+          "right": "продление (срока)"
+        },
+        {
+          "left": "postpone",
+          "right": "отложить, перенести на потом"
+        },
+        {
+          "left": "overdue",
+          "right": "просроченный"
+        },
+        {
+          "left": "in time",
+          "right": "вовремя, заблаговременно"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.word-deadlines.last-minute",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had a few ___ changes. (У нас было несколько изменений в последний момент. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had a few ___ changes. (У нас было несколько изменений в последний момент.)",
       "answers": [
         "last-minute"
       ],
-      "options": [],
+      "options": [
+        "last-minute",
+        "instant",
+        "overnight",
+        "brief"
+      ],
       "hint": "Начало ответа: last…",
       "explanation": "Last-minute — в последний момент. We had a few last-minute changes.",
       "vocabularyTerm": "last-minute",
@@ -261,13 +312,13 @@
         "explanation": "Last-minute — в последний момент. I do not like last-minute requests."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.last-minute"
     },
     {
       "id": "b1.word-deadlines.time-zone",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Which ___ is the deadline in? (В каком часовом поясе указан срок?. Начните с t.)",
+      "context": "Which ___ is the deadline in? (В каком часовом поясе указан срок? Начните с t.)",
       "answers": [
         "time zone"
       ],
@@ -288,12 +339,17 @@
     },
     {
       "id": "b1.word-deadlines.milestone",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The first ___ is due at the end of March. (Первый ключевой этап нужно пройти к концу марта. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The first ___ is due at the end of March. (Первый ключевой этап нужно пройти к концу марта.)",
       "answers": [
         "milestone"
       ],
-      "options": [],
+      "options": [
+        "milestone",
+        "cut-off",
+        "overdue",
+        "countdown"
+      ],
       "hint": "Начало ответа: mile…",
       "explanation": "Milestone — ключевой этап. The first milestone is due at the end of March.",
       "vocabularyTerm": "milestone",
@@ -305,13 +361,13 @@
         "explanation": "Milestone — ключевой этап. We reached an important milestone today."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.milestone"
     },
     {
       "id": "b1.word-deadlines.turnaround-time",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the usual ___ for a translation? (Какой обычный срок выполнения перевода?. Начните с t.)",
+      "context": "What is the usual ___ for a translation? (Какой обычный срок выполнения перевода? Начните с t.)",
       "answers": [
         "turnaround time"
       ],
@@ -332,12 +388,17 @@
     },
     {
       "id": "b1.word-deadlines.rush",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is no ___; Friday is fine. (Спешить некуда, пятница подойдёт. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is no ___; Friday is fine. (Спешить некуда, пятница подойдёт.)",
       "answers": [
         "rush"
       ],
-      "options": [],
+      "options": [
+        "rush",
+        "postpone",
+        "schedule",
+        "quarter"
+      ],
       "hint": "Начало ответа: ru…",
       "explanation": "Rush — спешить; спешка. There is no rush; Friday is fine.",
       "vocabularyTerm": "rush",
@@ -349,7 +410,7 @@
         "explanation": "Rush — спешить; спешка. Do not rush the final check."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rush"
     },
     {
@@ -384,12 +445,17 @@
     },
     {
       "id": "b1.word-deadlines.backlog",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We have a ___ of orders after the holiday. (После праздников у нас накопились заказы. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have a ___ of orders after the holiday. (После праздников у нас накопились заказы.)",
       "answers": [
         "backlog"
       ],
-      "options": [],
+      "options": [
+        "backlog",
+        "milestone",
+        "cut-off",
+        "countdown"
+      ],
       "hint": "Начало ответа: back…",
       "explanation": "Backlog — накопившиеся задачи. We have a backlog of orders after the holiday.",
       "vocabularyTerm": "backlog",
@@ -401,7 +467,7 @@
         "explanation": "Backlog — накопившиеся задачи. The team cleared the backlog in two days."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.backlog"
     },
     {
@@ -428,12 +494,17 @@
     },
     {
       "id": "b1.word-deadlines.run-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The meeting may ___ by ten minutes. (Встреча может затянуться на десять минут. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The meeting may ___ by ten minutes. (Встреча может затянуться на десять минут.)",
       "answers": [
         "run over"
       ],
-      "options": [],
+      "options": [
+        "run over",
+        "look into",
+        "pair up",
+        "stick to"
+      ],
       "hint": "Начало ответа: run…",
       "explanation": "Run over — затянуться (по времени). The meeting may run over by ten minutes.",
       "vocabularyTerm": "run over",
@@ -445,7 +516,7 @@
         "explanation": "Run over — затянуться (по времени). Please do not let the call run over."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.run-over"
     },
     {
@@ -503,12 +574,17 @@
     },
     {
       "id": "b1.word-deadlines.schedule",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Check the ___ for May. (Посмотрите график на май. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Check the ___ for May. (Посмотрите график на май.)",
       "answers": [
         "schedule"
       ],
-      "options": [],
+      "options": [
+        "schedule",
+        "postpone",
+        "extension",
+        "rush"
+      ],
       "hint": "Начало ответа: sche…",
       "explanation": "Schedule — график, расписание. Check the schedule for May.",
       "vocabularyTerm": "schedule",
@@ -520,7 +596,7 @@
         "explanation": "Schedule — график, расписание. The schedule has changed."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.schedule.2"
     },
     {
@@ -547,12 +623,17 @@
     },
     {
       "id": "b1.word-deadlines.fortnight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will be away for a ___. (Меня не будет две недели. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will be away for a ___. (Меня не будет две недели.)",
       "answers": [
         "fortnight"
       ],
-      "options": [],
+      "options": [
+        "fortnight",
+        "schedule",
+        "quarter",
+        "calendar"
+      ],
       "hint": "Начало ответа: fort…",
       "explanation": "Fortnight — две недели. I will be away for a fortnight.",
       "vocabularyTerm": "fortnight",
@@ -564,7 +645,7 @@
         "explanation": "Fortnight — две недели. We meet once a fortnight."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.fortnight"
     },
     {
@@ -591,12 +672,17 @@
     },
     {
       "id": "b1.word-deadlines.overnight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The file can be done ___. (Файл сделают за ночь. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The file can be done ___. (Файл сделают за ночь.)",
       "answers": [
         "overnight"
       ],
-      "options": [],
+      "options": [
+        "overnight",
+        "instant",
+        "last-minute",
+        "immediately"
+      ],
       "hint": "Начало ответа: over…",
       "explanation": "Overnight — за ночь. The file can be done overnight.",
       "vocabularyTerm": "overnight",
@@ -608,7 +694,7 @@
         "explanation": "Overnight — за ночь. Parcels travel overnight."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.overnight"
     },
     {
@@ -657,12 +743,17 @@
     },
     {
       "id": "b1.word-deadlines.delayed-until",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The launch is ___ June. (Запуск отложен до июня. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The launch is ___ June. (Запуск отложен до июня.)",
       "answers": [
         "delayed until"
       ],
-      "options": [],
+      "options": [
+        "delayed until",
+        "grace period",
+        "ahead of time",
+        "the week after next"
+      ],
       "hint": "Начало ответа: delayed…",
       "explanation": "Delayed until — отложено до. The launch is delayed until June.",
       "vocabularyTerm": "delayed until",
@@ -674,7 +765,7 @@
         "explanation": "Delayed until — отложено до. Our meeting is delayed until Friday."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.delayed-until"
     },
     {
@@ -701,12 +792,17 @@
     },
     {
       "id": "b1.word-deadlines.ahead-of-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We finished ___. (Мы закончили досрочно. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We finished ___. (Мы закончили досрочно.)",
       "answers": [
         "ahead of time"
       ],
-      "options": [],
+      "options": [
+        "ahead of time",
+        "by then",
+        "the week after next",
+        "close of business"
+      ],
       "hint": "Начало ответа: ahead…",
       "explanation": "Ahead of time — досрочно. We finished ahead of time.",
       "vocabularyTerm": "ahead of time",
@@ -718,7 +814,7 @@
         "explanation": "Ahead of time — досрочно. Pay ahead of time if you can."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.ahead-of-time"
     },
     {
@@ -745,12 +841,17 @@
     },
     {
       "id": "b1.word-deadlines.on-the-dot",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Come at nine ___. (Приходите ровно в девять. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Come at nine ___. (Приходите ровно в девять.)",
       "answers": [
         "on the dot"
       ],
-      "options": [],
+      "options": [
+        "on the dot",
+        "a week from now",
+        "set a time limit",
+        "time zone"
+      ],
       "hint": "Начало ответа: on th…",
       "explanation": "On the dot — ровно в назначенное время. Come at nine on the dot.",
       "vocabularyTerm": "on the dot",
@@ -762,7 +863,7 @@
         "explanation": "On the dot — ровно в назначенное время. The bus left on the dot."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-the-dot"
     },
     {
@@ -779,7 +880,7 @@
       "vocabularyMeaning": "крайний срок подачи",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What is the ___ for orders? (До какого времени принимают заказы?. Начните с c.)",
+        "context": "What is the ___ for orders? (До какого времени принимают заказы? Начните с c.)",
         "hint": "Начало ответа: cut-…",
         "explanation": "Cut-off — крайний срок подачи. What is the cut-off for orders?"
       },
@@ -811,12 +912,17 @@
     },
     {
       "id": "b1.word-deadlines.countdown",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ starts now. (Начинается обратный отсчёт. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ starts now. (Начинается обратный отсчёт.)",
       "answers": [
         "countdown"
       ],
-      "options": [],
+      "options": [
+        "countdown",
+        "milestone",
+        "cut-off",
+        "overdue"
+      ],
       "hint": "Начало ответа: coun…",
       "explanation": "Countdown — обратный отсчёт. The countdown starts now.",
       "vocabularyTerm": "countdown",
@@ -828,7 +934,7 @@
         "explanation": "Countdown — обратный отсчёт. We have a countdown to the launch."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.countdown"
     },
     {
@@ -845,7 +951,7 @@
       "vocabularyMeaning": "установить временное ограничение",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы установили лимит?. Начните с s.)",
+        "context": "Did you ___? (Вы установили лимит? Начните с s.)",
         "hint": "Начало ответа: set…",
         "explanation": "Set a time limit — установить временное ограничение. Did you set a time limit?"
       },
@@ -855,12 +961,17 @@
     },
     {
       "id": "b1.word-deadlines.a-week-from-now",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Come back ___. (Вернитесь через неделю. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Come back ___. (Вернитесь через неделю.)",
       "answers": [
         "a week from now"
       ],
-      "options": [],
+      "options": [
+        "a week from now",
+        "time zone",
+        "on the dot",
+        "by then"
+      ],
       "hint": "Начало ответа: a we…",
       "explanation": "A week from now — через неделю. Come back a week from now.",
       "vocabularyTerm": "a week from now",
@@ -872,7 +983,7 @@
         "explanation": "A week from now — через неделю. a week from now we will know."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-week-from-now"
     },
     {
@@ -899,12 +1010,17 @@
     },
     {
       "id": "b1.word-deadlines.by-then",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will finish ___. (К тому времени закончу. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will finish ___. (К тому времени закончу.)",
       "answers": [
         "by then"
       ],
-      "options": [],
+      "options": [
+        "by then",
+        "delayed until",
+        "turnaround time",
+        "so far this week"
+      ],
       "hint": "Начало ответа: by th…",
       "explanation": "By then — к тому времени. I will finish by then.",
       "vocabularyTerm": "by then",
@@ -916,7 +1032,7 @@
         "explanation": "By then — к тому времени. by then it will be dark."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.by-then"
     },
     {

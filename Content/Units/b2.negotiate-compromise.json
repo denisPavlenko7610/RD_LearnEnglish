@@ -147,13 +147,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.negotiate-compromise.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Предложите компромисс.",
+      "answers": [
+        "You could have it until two, and I’ll take over then."
+      ],
+      "options": [
+        "You could have it until two, and I’ll take over then.",
+        "I asked first, so it’s mine all day.",
+        "Fine, nobody will use it on Saturday."
+      ],
+      "hint": "Обе стороны должны что-то получить.",
+      "explanation": "Разделить день — компромисс. Во второй реплике выигрывает один, в третьей проигрывают оба.",
+      "dialogue": "Neighbour: I need the shared garden on Saturday, and so do you.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.negotiate-compromise.interim-solution",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can use an ___. (Можно использовать временное решение. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can use an ___. (Можно использовать временное решение.)",
       "answers": [
         "interim solution"
       ],
-      "options": [],
+      "options": [
+        "interim solution",
+        "in principle",
+        "in exchange for",
+        "as a gesture"
+      ],
       "hint": "Начало ответа: interim…",
       "explanation": "Interim solution — временное решение. We can use an interim solution.",
       "vocabularyTerm": "interim solution",
@@ -165,7 +188,7 @@
         "explanation": "Interim solution — временное решение. The interim solution lasts until June."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.interim-solution"
     },
     {
@@ -192,12 +215,17 @@
     },
     {
       "id": "b2.negotiate-compromise.conditional-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The discount is ___ a larger order. (Скидка возможна при более крупном заказе. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The discount is ___ a larger order. (Скидка возможна при более крупном заказе.)",
       "answers": [
         "conditional on"
       ],
-      "options": [],
+      "options": [
+        "conditional on",
+        "interim solution",
+        "split the difference",
+        "trade a favour"
+      ],
       "hint": "Начало ответа: conditional…",
       "explanation": "Conditional on — при условии, зависящий от. The discount is conditional on a larger order.",
       "vocabularyTerm": "conditional on",
@@ -209,7 +237,7 @@
         "explanation": "Conditional on — при условии, зависящий от. Approval is conditional on the test results."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.conditional-on"
     },
     {
@@ -226,7 +254,7 @@
       "vocabularyMeaning": "взять обязательство",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Will you ___ a monthly review? (Согласны на ежемесячный обзор?. Начните с c.)",
+        "context": "Will you ___ a monthly review? (Согласны на ежемесячный обзор? Начните с c.)",
         "hint": "Начало ответа: commit…",
         "explanation": "Commit to — взять обязательство. Will you commit to a monthly review?"
       },
@@ -236,24 +264,29 @@
     },
     {
       "id": "b2.negotiate-compromise.accommodate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will try to ___ your request. (Постараемся пойти навстречу вашей просьбе. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will try to ___ your request. (Постараемся пойти навстречу вашей просьбе.)",
       "answers": [
         "accommodate"
       ],
-      "options": [],
+      "options": [
+        "accommodate",
+        "revisit",
+        "provisionally",
+        "loosen"
+      ],
       "hint": "Начало ответа: acco…",
       "explanation": "Accommodate — пойти навстречу, учесть. We will try to accommodate your request.",
       "vocabularyTerm": "accommodate",
       "vocabularyMeaning": "пойти навстречу, учесть",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can the schedule ___ this change? (Вместит ли график это изменение?. Начните с a.)",
+        "context": "Can the schedule ___ this change? (Вместит ли график это изменение? Начните с a.)",
         "hint": "Начало ответа: acco…",
         "explanation": "Accommodate — пойти навстречу, учесть. Can the schedule accommodate this change?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.accommodate"
     },
     {
@@ -298,13 +331,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.negotiate-compromise.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «предварительно»?",
+      "answers": [
+        "provisionally"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: provisionally — предварительно; conditional on — при условии, зависящий от; commit to — взять обязательство; accommodate — пойти навстречу, учесть.",
+      "pairs": [
+        {
+          "left": "provisionally",
+          "right": "предварительно"
+        },
+        {
+          "left": "conditional on",
+          "right": "при условии, зависящий от"
+        },
+        {
+          "left": "commit to",
+          "right": "взять обязательство"
+        },
+        {
+          "left": "accommodate",
+          "right": "пойти навстречу, учесть"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.negotiate-compromise.mutually",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need a ___ acceptable date. (Нужна взаимно приемлемая дата. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need a ___ acceptable date. (Нужна взаимно приемлемая дата.)",
       "answers": [
         "mutually"
       ],
-      "options": [],
+      "options": [
+        "mutually",
+        "gradually",
+        "beforehand",
+        "whenever"
+      ],
       "hint": "Начало ответа: mutu…",
       "explanation": "Mutually — взаимно. We need a mutually acceptable date.",
       "vocabularyTerm": "mutually",
@@ -316,7 +385,7 @@
         "explanation": "Mutually — взаимно. This is mutually useful."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.mutually"
     },
     {
@@ -343,12 +412,17 @@
     },
     {
       "id": "b2.negotiate-compromise.gradually",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can increase it ___. (Можно повышать постепенно. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can increase it ___. (Можно повышать постепенно.)",
       "answers": [
         "gradually"
       ],
-      "options": [],
+      "options": [
+        "gradually",
+        "mutually",
+        "simultaneously",
+        "beforehand"
+      ],
       "hint": "Начало ответа: grad…",
       "explanation": "Gradually — постепенно. We can increase it gradually.",
       "vocabularyTerm": "gradually",
@@ -360,7 +434,7 @@
         "explanation": "Gradually — постепенно. The work will gradually move to the new team."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.gradually"
     },
     {
@@ -387,12 +461,17 @@
     },
     {
       "id": "b2.negotiate-compromise.stage",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We are still at an early ___. (Мы пока на раннем этапе. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are still at an early ___. (Мы пока на раннем этапе.)",
       "answers": [
         "stage"
       ],
-      "options": [],
+      "options": [
+        "stage",
+        "grant",
+        "refusal",
+        "tip"
+      ],
       "hint": "Начало ответа: sta…",
       "explanation": "Stage — этап. We are still at an early stage.",
       "vocabularyTerm": "stage",
@@ -404,7 +483,7 @@
         "explanation": "Stage — этап. Each stage ends with a check."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stage"
     },
     {
@@ -441,24 +520,29 @@
     },
     {
       "id": "b2.negotiate-compromise.outcome-you-can-live-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is an ___. (Это результат, с которым можно жить. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is an ___. (Это результат, с которым можно жить.)",
       "answers": [
         "outcome you can live with"
       ],
-      "options": [],
+      "options": [
+        "outcome you can live with",
+        "in principle",
+        "interim solution",
+        "in exchange for"
+      ],
       "hint": "Начало ответа: outcome…",
       "explanation": "Outcome you can live with — приемлемый для вас результат. This is an outcome you can live with.",
       "vocabularyTerm": "outcome you can live with",
       "vocabularyMeaning": "приемлемый для вас результат",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is this an ___? (Такой результат вам подходит?. Начните с o.)",
+        "context": "Is this an ___? (Такой результат вам подходит? Начните с o.)",
         "hint": "Начало ответа: outcome…",
         "explanation": "Outcome you can live with — приемлемый для вас результат. Is this an outcome you can live with?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.outcome-you-can-live-with"
     },
     {
@@ -485,12 +569,17 @@
     },
     {
       "id": "b2.negotiate-compromise.hold-you-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You said Friday. I will ___ that. (Вы сказали пятницу. Ловлю вас на слове. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You said Friday. I will ___ that. (Вы сказали пятницу. Ловлю вас на слове.)",
       "answers": [
         "hold you to"
       ],
-      "options": [],
+      "options": [
+        "hold you to",
+        "go halfway",
+        "reasonable request",
+        "meet a condition"
+      ],
       "hint": "Начало ответа: hold…",
       "explanation": "Hold you to — ловить на слове. You said Friday. I will hold you to that.",
       "vocabularyTerm": "hold you to",
@@ -502,7 +591,7 @@
         "explanation": "Hold you to — ловить на слове. We will hold you to your promise."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.hold-you-to"
     },
     {
@@ -559,24 +648,29 @@
     },
     {
       "id": "b2.negotiate-compromise.middle-ground",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us find ___. (Найдём середину. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us find ___. (Найдём середину.)",
       "answers": [
         "middle ground"
       ],
-      "options": [],
+      "options": [
+        "middle ground",
+        "split the difference",
+        "go halfway",
+        "trade a favour"
+      ],
       "hint": "Начало ответа: middle…",
       "explanation": "Middle ground — золотая середина. Let us find middle ground.",
       "vocabularyTerm": "middle ground",
       "vocabularyMeaning": "золотая середина",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there any ___? (Есть ли компромисс?. Начните с m.)",
+        "context": "Is there any ___? (Есть ли компромисс? Начните с m.)",
         "hint": "Начало ответа: middle…",
         "explanation": "Middle ground — золотая середина. Is there any middle ground?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.middle-ground.2"
     },
     {
@@ -593,7 +687,7 @@
       "vocabularyMeaning": "разделить разницу пополам",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Shall we ___? (Поделим пополам?. Начните с s.)",
+        "context": "Shall we ___? (Поделим пополам? Начните с s.)",
         "hint": "Начало ответа: split…",
         "explanation": "Split the difference — разделить разницу пополам. Shall we split the difference?"
       },
@@ -603,12 +697,17 @@
     },
     {
       "id": "b2.negotiate-compromise.part-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I do not want to ___ it. (Не хочу с этим расставаться. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I do not want to ___ it. (Не хочу с этим расставаться.)",
       "answers": [
         "part with"
       ],
-      "options": [],
+      "options": [
+        "part with",
+        "commit to",
+        "move on to",
+        "wind up"
+      ],
       "hint": "Начало ответа: part…",
       "explanation": "Part with — расстаться с. I do not want to part with it.",
       "vocabularyTerm": "part with",
@@ -620,13 +719,13 @@
         "explanation": "Part with — расстаться с. We may part with a feature."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.part-with"
     },
     {
       "id": "b2.negotiate-compromise.loosen",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the rules? (Можно смягчить правила?. Начните с l.)",
+      "context": "Can you ___ the rules? (Можно смягчить правила? Начните с l.)",
       "answers": [
         "loosen"
       ],
@@ -647,12 +746,17 @@
     },
     {
       "id": "b2.negotiate-compromise.tighten",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They may ___ the rules. (Они могут ужесточить правила. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They may ___ the rules. (Они могут ужесточить правила.)",
       "answers": [
         "tighten"
       ],
-      "options": [],
+      "options": [
+        "tighten",
+        "grant",
+        "load",
+        "branch"
+      ],
       "hint": "Начало ответа: tigh…",
       "explanation": "Tighten — ужесточить. They may tighten the rules.",
       "vocabularyTerm": "tighten",
@@ -664,7 +768,7 @@
         "explanation": "Tighten — ужесточить. Do not tighten the date."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.tighten"
     },
     {
@@ -703,7 +807,7 @@
       "vocabularyMeaning": "выполнить условие",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did they ___? (Они выполнили условие?. Начните с m.)",
+        "context": "Did they ___? (Они выполнили условие? Начните с m.)",
         "hint": "Начало ответа: meet…",
         "explanation": "Meet a condition — выполнить условие. Did they meet a condition?"
       },
@@ -713,12 +817,17 @@
     },
     {
       "id": "b2.negotiate-compromise.tentative-plan",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is a ___. (Это предварительный план. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is a ___. (Это предварительный план.)",
       "answers": [
         "tentative plan"
       ],
-      "options": [],
+      "options": [
+        "tentative plan",
+        "dig your heels in",
+        "fall short of",
+        "middle ground"
+      ],
       "hint": "Начало ответа: tentative…",
       "explanation": "Tentative plan — предварительный план. This is a tentative plan.",
       "vocabularyTerm": "tentative plan",
@@ -730,7 +839,7 @@
         "explanation": "Tentative plan — предварительный план. Share the tentative plan."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.tentative-plan"
     },
     {
@@ -757,12 +866,17 @@
     },
     {
       "id": "b2.negotiate-compromise.agree-in-principle",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___. (В принципе согласны. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___. (В принципе согласны.)",
       "answers": [
         "agree in principle"
       ],
-      "options": [],
+      "options": [
+        "agree in principle",
+        "interim solution",
+        "meet a condition",
+        "fall short of"
+      ],
       "hint": "Начало ответа: agree…",
       "explanation": "Agree in principle — согласиться в принципе. We agree in principle.",
       "vocabularyTerm": "agree in principle",
@@ -774,7 +888,7 @@
         "explanation": "Agree in principle — согласиться в принципе. They may agree in principle."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.agree-in-principle"
     },
     {
@@ -801,12 +915,17 @@
     },
     {
       "id": "b2.negotiate-compromise.fall-short-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It will ___ our goal. (Это не дотянет до цели. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It will ___ our goal. (Это не дотянет до цели.)",
       "answers": [
         "fall short of"
       ],
-      "options": [],
+      "options": [
+        "fall short of",
+        "in exchange for",
+        "willingness to adapt",
+        "go halfway"
+      ],
       "hint": "Начало ответа: fall…",
       "explanation": "Fall short of — не дотягивать до. It will fall short of our goal.",
       "vocabularyTerm": "fall short of",
@@ -818,7 +937,7 @@
         "explanation": "Fall short of — не дотягивать до. Offers fall short of what we need."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.fall-short-of"
     },
     {
@@ -835,7 +954,7 @@
       "vocabularyMeaning": "пойти навстречу наполовину",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Will you ___? (Пойдёте наполовину?. Начните с g.)",
+        "context": "Will you ___? (Пойдёте наполовину? Начните с g.)",
         "hint": "Начало ответа: go ha…",
         "explanation": "Go halfway — пойти навстречу наполовину. Will you go halfway?"
       },
@@ -867,24 +986,29 @@
     },
     {
       "id": "b2.negotiate-compromise.grant",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ a discount. (Можем дать скидку. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ a discount. (Можем дать скидку.)",
       "answers": [
         "grant"
       ],
-      "options": [],
+      "options": [
+        "grant",
+        "stage",
+        "refusal",
+        "tighten"
+      ],
       "hint": "Начало ответа: gra…",
       "explanation": "Grant — предоставить. We can grant a discount.",
       "vocabularyTerm": "grant",
       "vocabularyMeaning": "предоставить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did they ___ it? (Они это предоставили?. Начните с g.)",
+        "context": "Did they ___ it? (Они это предоставили? Начните с g.)",
         "hint": "Начало ответа: gra…",
         "explanation": "Grant — предоставить. Did they grant it?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.grant"
     },
     {
@@ -911,12 +1035,17 @@
     },
     {
       "id": "b2.negotiate-compromise.willingness-to-adapt",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Your ___ helped. (Ваша гибкость помогла. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Your ___ helped. (Ваша гибкость помогла.)",
       "answers": [
         "willingness to adapt"
       ],
-      "options": [],
+      "options": [
+        "willingness to adapt",
+        "conditional on",
+        "hold you to",
+        "outcome you can live with"
+      ],
       "hint": "Начало ответа: willingness…",
       "explanation": "Willingness to adapt — готовность подстраиваться. Your willingness to adapt helped.",
       "vocabularyTerm": "willingness to adapt",
@@ -928,7 +1057,7 @@
         "explanation": "Willingness to adapt — готовность подстраиваться. We value willingness to adapt."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.willingness-to-adapt"
     },
     {
@@ -955,12 +1084,17 @@
     },
     {
       "id": "b2.negotiate-compromise.reasonable-request",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "That is a ___. (Это разумная просьба. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "That is a ___. (Это разумная просьба.)",
       "answers": [
         "reasonable request"
       ],
-      "options": [],
+      "options": [
+        "reasonable request",
+        "review later",
+        "middle ground",
+        "partial agreement"
+      ],
       "hint": "Начало ответа: reasonable…",
       "explanation": "Reasonable request — разумная просьба. That is a reasonable request.",
       "vocabularyTerm": "reasonable request",
@@ -972,7 +1106,7 @@
         "explanation": "Reasonable request — разумная просьба. I made a reasonable request."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.reasonable-request"
     },
     {
@@ -989,7 +1123,7 @@
       "vocabularyMeaning": "последнее слово",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who gets the ___? (За кем последнее слово?. Начните с f.)",
+        "context": "Who gets the ___? (За кем последнее слово? Начните с f.)",
         "hint": "Начало ответа: final…",
         "explanation": "Final say — последнее слово. Who gets the final say?"
       },

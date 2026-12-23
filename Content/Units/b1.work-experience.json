@@ -149,24 +149,29 @@
     },
     {
       "id": "b1.work-experience.supervise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ two new staff members. (Я курирую двух новых сотрудников. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ two new staff members. (Я курирую двух новых сотрудников.)",
       "answers": [
         "supervise"
       ],
-      "options": [],
+      "options": [
+        "supervise",
+        "handle",
+        "involve",
+        "inform"
+      ],
       "hint": "Начало ответа: supe…",
       "explanation": "Supervise — руководить, контролировать. I supervise two new staff members.",
       "vocabularyTerm": "supervise",
       "vocabularyMeaning": "руководить, контролировать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who will ___ the project? (Кто будет руководить проектом?. Начните с s.)",
+        "context": "Who will ___ the project? (Кто будет руководить проектом? Начните с s.)",
         "hint": "Начало ответа: supe…",
         "explanation": "Supervise — руководить, контролировать. Who will supervise the project?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.supervise"
     },
     {
@@ -183,7 +188,7 @@
       "vocabularyMeaning": "принять участие",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Will you ___ in the workshop? (Вы примете участие в семинаре?. Начните с t.)",
+        "context": "Will you ___ in the workshop? (Вы примете участие в семинаре? Начните с t.)",
         "hint": "Начало ответа: take…",
         "explanation": "Take part — принять участие. Will you take part in the workshop?"
       },
@@ -193,24 +198,29 @@
     },
     {
       "id": "b1.work-experience.involve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The role will ___ some travel. (Эта работа подразумевает поездки. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The role will ___ some travel. (Эта работа подразумевает поездки.)",
       "answers": [
         "involve"
       ],
-      "options": [],
+      "options": [
+        "involve",
+        "handle",
+        "supervise",
+        "interpret"
+      ],
       "hint": "Начало ответа: invo…",
       "explanation": "Involve — включать, подразумевать. The role will involve some travel.",
       "vocabularyTerm": "involve",
       "vocabularyMeaning": "включать, подразумевать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Does the task ___ phone calls? (Задача включает телефонные звонки?. Начните с i.)",
+        "context": "Does the task ___ phone calls? (Задача включает телефонные звонки? Начните с i.)",
         "hint": "Начало ответа: invo…",
         "explanation": "Involve — включать, подразумевать. Does the task involve phone calls?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.involve"
     },
     {
@@ -237,12 +247,17 @@
     },
     {
       "id": "b1.work-experience.manage-a-team",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I hope to ___ one day. (Надеюсь однажды руководить командой. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I hope to ___ one day. (Надеюсь однажды руководить командой.)",
       "answers": [
         "manage a team"
       ],
-      "options": [],
+      "options": [
+        "manage a team",
+        "learn on the job",
+        "deliver a project",
+        "train new staff"
+      ],
       "hint": "Начало ответа: manage…",
       "explanation": "Manage a team — руководить командой. I hope to manage a team one day.",
       "vocabularyTerm": "manage a team",
@@ -254,7 +269,7 @@
         "explanation": "Manage a team — руководить командой. She has to manage a team of eight people."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.manage-a-team"
     },
     {
@@ -298,13 +313,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.work-experience.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «принять участие»?",
+      "answers": [
+        "take part"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: take part — принять участие; involve — включать, подразумевать; gain experience — набираться опыта; manage a team — руководить командой.",
+      "pairs": [
+        {
+          "left": "take part",
+          "right": "принять участие"
+        },
+        {
+          "left": "involve",
+          "right": "включать, подразумевать"
+        },
+        {
+          "left": "gain experience",
+          "right": "набираться опыта"
+        },
+        {
+          "left": "manage a team",
+          "right": "руководить командой"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.work-experience.spring",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We started the upgrade last ___. (Мы начали модернизацию прошлой весной. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We started the upgrade last ___. (Мы начали модернизацию прошлой весной.)",
       "answers": [
         "spring"
       ],
-      "options": [],
+      "options": [
+        "spring",
+        "misunderstanding",
+        "customer-facing",
+        "time-consuming"
+      ],
       "hint": "Начало ответа: spr…",
       "explanation": "Spring — весна. We started the upgrade last spring.",
       "vocabularyTerm": "spring",
@@ -316,13 +367,13 @@
         "explanation": "Spring — весна. Next spring I will change jobs."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.spring"
     },
     {
       "id": "b1.work-experience.role",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What did you do in your last ___? (Чем вы занимались на последней должности?. Начните с r.)",
+      "context": "What did you do in your last ___? (Чем вы занимались на последней должности? Начните с r.)",
       "answers": [
         "role"
       ],
@@ -343,24 +394,29 @@
     },
     {
       "id": "b1.work-experience.task",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The first ___ was simple. (Первая задача была простой. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The first ___ was simple. (Первая задача была простой.)",
       "answers": [
         "task"
       ],
-      "options": [],
+      "options": [
+        "task",
+        "handle",
+        "shadow",
+        "role"
+      ],
       "hint": "Начало ответа: ta…",
       "explanation": "Task — задача. The first task was simple.",
       "vocabularyTerm": "task",
       "vocabularyMeaning": "задача",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Which ___ took the longest? (Какая задача заняла больше всего времени?. Начните с t.)",
+        "context": "Which ___ took the longest? (Какая задача заняла больше всего времени? Начните с t.)",
         "hint": "Начало ответа: ta…",
         "explanation": "Task — задача. Which task took the longest?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.task.2"
     },
     {
@@ -387,24 +443,29 @@
     },
     {
       "id": "b1.work-experience.handle",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ customer complaints. (Я занимаюсь жалобами клиентов. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ customer complaints. (Я занимаюсь жалобами клиентов.)",
       "answers": [
         "handle"
       ],
-      "options": [],
+      "options": [
+        "handle",
+        "supervise",
+        "task",
+        "role"
+      ],
       "hint": "Начало ответа: han…",
       "explanation": "Handle — обрабатывать, заниматься. I handle customer complaints.",
       "vocabularyTerm": "handle",
       "vocabularyMeaning": "обрабатывать, заниматься",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ this request? (Можете заняться этим запросом?. Начните с h.)",
+        "context": "Can you ___ this request? (Можете заняться этим запросом? Начните с h.)",
         "hint": "Начало ответа: han…",
         "explanation": "Handle — обрабатывать, заниматься. Can you handle this request?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.handle"
     },
     {
@@ -440,12 +501,17 @@
     },
     {
       "id": "b1.work-experience.deliver-a-project",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We managed to ___ on time. (Нам удалось сдать проект вовремя. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We managed to ___ on time. (Нам удалось сдать проект вовремя.)",
       "answers": [
         "deliver a project"
       ],
-      "options": [],
+      "options": [
+        "deliver a project",
+        "colleague support",
+        "line manager",
+        "work independently"
+      ],
       "hint": "Начало ответа: deliver…",
       "explanation": "Deliver a project — сдать проект. We managed to deliver a project on time.",
       "vocabularyTerm": "deliver a project",
@@ -457,7 +523,7 @@
         "explanation": "Deliver a project — сдать проект. It is hard to deliver a project without support."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.deliver-a-project"
     },
     {
@@ -484,12 +550,17 @@
     },
     {
       "id": "b1.work-experience.internship",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I did a summer ___ at a small firm. (Летом я проходил стажировку в небольшой фирме. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I did a summer ___ at a small firm. (Летом я проходил стажировку в небольшой фирме.)",
       "answers": [
         "internship"
       ],
-      "options": [],
+      "options": [
+        "internship",
+        "freelance",
+        "hands-on",
+        "workload"
+      ],
       "hint": "Начало ответа: inte…",
       "explanation": "Internship — стажировка. I did a summer internship at a small firm.",
       "vocabularyTerm": "internship",
@@ -501,7 +572,7 @@
         "explanation": "Internship — стажировка. An internship can lead to a job."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.internship"
     },
     {
@@ -518,7 +589,7 @@
       "vocabularyMeaning": "рабочие часы",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can we change our ___? (Можем изменить рабочее время?. Начните с w.)",
+        "context": "Can we change our ___? (Можем изменить рабочее время? Начните с w.)",
         "hint": "Начало ответа: working…",
         "explanation": "Working hours — рабочие часы. Can we change our working hours?"
       },
@@ -558,12 +629,17 @@
     },
     {
       "id": "b1.work-experience.colleague-support",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My main task is ___. (Моя главная задача — помощь коллегам. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My main task is ___. (Моя главная задача — помощь коллегам.)",
       "answers": [
         "colleague support"
       ],
-      "options": [],
+      "options": [
+        "colleague support",
+        "gain experience",
+        "run a project",
+        "train new staff"
+      ],
       "hint": "Начало ответа: colleague…",
       "explanation": "Colleague support — помощь коллегам. My main task is colleague support.",
       "vocabularyTerm": "colleague support",
@@ -575,7 +651,7 @@
         "explanation": "Colleague support — помощь коллегам. colleague support takes time."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.colleague-support"
     },
     {
@@ -602,12 +678,17 @@
     },
     {
       "id": "b1.work-experience.account-manager-duties",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ are wide. (У меня широкие обязанности по клиентам. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ are wide. (У меня широкие обязанности по клиентам.)",
       "answers": [
         "account manager duties"
       ],
-      "options": [],
+      "options": [
+        "account manager duties",
+        "keep records",
+        "working hours",
+        "order supplies"
+      ],
       "hint": "Начало ответа: account…",
       "explanation": "Account manager duties — обязанности по работе с клиентом. My account manager duties are wide.",
       "vocabularyTerm": "account manager duties",
@@ -619,7 +700,7 @@
         "explanation": "Account manager duties — обязанности по работе с клиентом. She took over the account manager duties."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.account-manager-duties"
     },
     {
@@ -636,7 +717,7 @@
       "vocabularyMeaning": "обучать новичков",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто обучит новичков?. Начните с t.)",
+        "context": "Who will ___? (Кто обучит новичков? Начните с t.)",
         "hint": "Начало ответа: train…",
         "explanation": "Train new staff — обучать новичков. Who will train new staff?"
       },
@@ -646,12 +727,17 @@
     },
     {
       "id": "b1.work-experience.shadow",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ a senior nurse. (Буду наблюдать за старшей медсестрой. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ a senior nurse. (Буду наблюдать за старшей медсестрой.)",
       "answers": [
         "shadow"
       ],
-      "options": [],
+      "options": [
+        "shadow",
+        "task",
+        "role",
+        "involve"
+      ],
       "hint": "Начало ответа: sha…",
       "explanation": "Shadow — наблюдать за работой коллеги. I will shadow a senior nurse.",
       "vocabularyTerm": "shadow",
@@ -663,7 +749,7 @@
         "explanation": "Shadow — наблюдать за работой коллеги. You can shadow me."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.shadow.2"
     },
     {
@@ -712,12 +798,17 @@
     },
     {
       "id": "b1.work-experience.job-duties",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What are your ___? (Какие у вас обязанности?. Начните с j.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What are your ___? (Какие у вас обязанности?)",
       "answers": [
         "job duties"
       ],
-      "options": [],
+      "options": [
+        "job duties",
+        "order supplies",
+        "answer enquiries",
+        "working hours"
+      ],
       "hint": "Начало ответа: job…",
       "explanation": "Job duties — должностные обязанности. What are your job duties?",
       "vocabularyTerm": "job duties",
@@ -729,7 +820,7 @@
         "explanation": "Job duties — должностные обязанности. The job duties include calls."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.job-duties"
     },
     {
@@ -746,7 +837,7 @@
       "vocabularyMeaning": "работать самостоятельно",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___? (Вы работаете самостоятельно?. Начните с w.)",
+        "context": "Do you ___? (Вы работаете самостоятельно? Начните с w.)",
         "hint": "Начало ответа: work…",
         "explanation": "Work independently — работать самостоятельно. Do you work independently?"
       },
@@ -756,12 +847,17 @@
     },
     {
       "id": "b1.work-experience.work-closely-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ sales. (Я тесно работаю с продажами. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ sales. (Я тесно работаю с продажами.)",
       "answers": [
         "work closely with"
       ],
-      "options": [],
+      "options": [
+        "work closely with",
+        "run a project",
+        "track record",
+        "gain experience"
+      ],
       "hint": "Начало ответа: work…",
       "explanation": "Work closely with — тесно работать с. I work closely with sales.",
       "vocabularyTerm": "work closely with",
@@ -773,7 +869,7 @@
         "explanation": "Work closely with — тесно работать с. We will work closely with you."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.work-closely-with"
     },
     {
@@ -790,7 +886,7 @@
       "vocabularyMeaning": "улучшить процесс",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "How can we ___? (Как улучшить процесс?. Начните с i.)",
+        "context": "How can we ___? (Как улучшить процесс? Начните с i.)",
         "hint": "Начало ответа: improve…",
         "explanation": "Improve a process — улучшить процесс. How can we improve a process?"
       },
@@ -800,24 +896,29 @@
     },
     {
       "id": "b1.work-experience.prepare-reports",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ every week. (Я готовлю отчёты каждую неделю. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ every week. (Я готовлю отчёты каждую неделю.)",
       "answers": [
         "prepare reports"
       ],
-      "options": [],
+      "options": [
+        "prepare reports",
+        "working hours",
+        "job duties",
+        "order supplies"
+      ],
       "hint": "Начало ответа: prepare…",
       "explanation": "Prepare reports — готовить отчёты. I prepare reports every week.",
       "vocabularyTerm": "prepare reports",
       "vocabularyMeaning": "готовить отчёты",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___? (Вы готовите отчёты?. Начните с p.)",
+        "context": "Do you ___? (Вы готовите отчёты? Начните с p.)",
         "hint": "Начало ответа: prepare…",
         "explanation": "Prepare reports — готовить отчёты. Do you prepare reports?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.prepare-reports"
     },
     {
@@ -834,7 +935,7 @@
       "vocabularyMeaning": "отвечать на запросы",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто ответит на запросы?. Начните с a.)",
+        "context": "Who will ___? (Кто ответит на запросы? Начните с a.)",
         "hint": "Начало ответа: answer…",
         "explanation": "Answer enquiries — отвечать на запросы. Who will answer enquiries?"
       },
@@ -856,7 +957,7 @@
       "vocabularyMeaning": "вести учёт",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___? (Вы ведёте записи?. Начните с k.)",
+        "context": "Do you ___? (Вы ведёте записи? Начните с k.)",
         "hint": "Начало ответа: keep…",
         "explanation": "Keep records — вести учёт. Do you keep records?"
       },
@@ -866,12 +967,17 @@
     },
     {
       "id": "b1.work-experience.order-supplies",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ each month. (Каждый месяц заказываю расходники. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ each month. (Каждый месяц заказываю расходники.)",
       "answers": [
         "order supplies"
       ],
-      "options": [],
+      "options": [
+        "order supplies",
+        "answer enquiries",
+        "job duties",
+        "prepare reports"
+      ],
       "hint": "Начало ответа: order…",
       "explanation": "Order supplies — заказывать расходники. I order supplies each month.",
       "vocabularyTerm": "order supplies",
@@ -883,7 +989,7 @@
         "explanation": "Order supplies — заказывать расходники. She will order supplies."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.order-supplies"
     },
     {
@@ -910,12 +1016,17 @@
     },
     {
       "id": "b1.work-experience.hands-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have ___ experience. (У меня есть практический опыт. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ experience. (У меня есть практический опыт.)",
       "answers": [
         "hands-on"
       ],
-      "options": [],
+      "options": [
+        "hands-on",
+        "freelance",
+        "internship",
+        "sceptical"
+      ],
       "hint": "Начало ответа: hand…",
       "explanation": "Hands-on — практический. I have hands-on experience.",
       "vocabularyTerm": "hands-on",
@@ -927,7 +1038,7 @@
         "explanation": "Hands-on — практический. It was a very hands-on course."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.hands-on"
     },
     {
@@ -954,12 +1065,17 @@
     },
     {
       "id": "b1.work-experience.work-placement-abroad",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I did a ___. (Я был на стажировке за границей. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I did a ___. (Я был на стажировке за границей.)",
       "answers": [
         "work placement abroad"
       ],
-      "options": [],
+      "options": [
+        "work placement abroad",
+        "take part",
+        "track record",
+        "colleague support"
+      ],
       "hint": "Начало ответа: work…",
       "explanation": "Work placement abroad — стажировка за границей. I did a work placement abroad.",
       "vocabularyTerm": "work placement abroad",
@@ -971,7 +1087,7 @@
         "explanation": "Work placement abroad — стажировка за границей. A work placement abroad helps."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.work-placement-abroad"
     },
     {

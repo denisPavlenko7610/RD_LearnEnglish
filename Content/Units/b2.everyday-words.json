@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "b2.everyday-words.assume",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can’t ___ that everyone has seen the update. (Нельзя считать это само собой разумеющимся. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can’t ___ that everyone has seen the update. (Нельзя считать это само собой разумеющимся.)",
       "answers": [
         "assume"
       ],
-      "options": [],
+      "options": [
+        "assume",
+        "pursue",
+        "maintain",
+        "enhance"
+      ],
       "hint": "Начало ответа: ass…",
       "explanation": "Assume — считать что-либо верным без достаточной проверки.",
       "vocabularyTerm": "assume",
@@ -24,7 +29,7 @@
         "explanation": "Assume — считать что-либо верным без достаточной проверки."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.assume"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "b2.everyday-words.maintain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How can we ___ the same quality with fewer staff? (Как поддерживать прежнее качество? Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How can we ___ the same quality with fewer staff? (Как поддерживать прежнее качество?)",
       "answers": [
         "maintain"
       ],
-      "options": [],
+      "options": [
+        "maintain",
+        "yield",
+        "assess",
+        "adapt"
+      ],
       "hint": "Начало ответа: main…",
       "explanation": "Maintain — сохранять уже достигнутое состояние или уровень.",
       "vocabularyTerm": "maintain",
@@ -68,7 +78,7 @@
         "explanation": "Maintain — сохранять уже достигнутое состояние или уровень."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.maintain"
     },
     {
@@ -135,12 +145,17 @@
     },
     {
       "id": "b2.everyday-words.take-for-granted",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We often ___ a stable connection. (Мы часто считаем стабильную связь чем-то само собой разумеющимся. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We often ___ a stable connection. (Мы часто считаем стабильную связь чем-то само собой разумеющимся.)",
       "answers": [
         "take for granted"
       ],
-      "options": [],
+      "options": [
+        "take for granted",
+        "all things considered",
+        "should have checked",
+        "priority list"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take for granted — считать само собой разумеющимся. We often take for granted a stable connection.",
       "vocabularyTerm": "take for granted",
@@ -152,7 +167,7 @@
         "explanation": "Take for granted — считать само собой разумеющимся. Do not take for granted their support."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-for-granted"
     },
     {
@@ -179,24 +194,29 @@
     },
     {
       "id": "b2.everyday-words.significant",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We saw a ___ change. (Мы увидели значительное изменение. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We saw a ___ change. (Мы увидели значительное изменение.)",
       "answers": [
         "significant"
       ],
-      "options": [],
+      "options": [
+        "significant",
+        "robust",
+        "prior",
+        "sufficient"
+      ],
       "hint": "Начало ответа: sign…",
       "explanation": "Significant — значительный. We saw a significant change.",
       "vocabularyTerm": "significant",
       "vocabularyMeaning": "значительный",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is the difference ___? (Различие существенное?. Начните с s.)",
+        "context": "Is the difference ___? (Различие существенное? Начните с s.)",
         "hint": "Начало ответа: sign…",
         "explanation": "Significant — значительный. Is the difference significant?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.significant"
     },
     {
@@ -223,12 +243,17 @@
     },
     {
       "id": "b2.everyday-words.priority-list",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Speed is low on our ___. (Скорость в нашем списке приоритетов внизу. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Speed is low on our ___. (Скорость в нашем списке приоритетов внизу.)",
       "answers": [
         "priority list"
       ],
-      "options": [],
+      "options": [
+        "priority list",
+        "alternative solution",
+        "a range of",
+        "in essence"
+      ],
       "hint": "Начало ответа: priority…",
       "explanation": "Priority list — список приоритетов. Speed is low on our priority list.",
       "vocabularyTerm": "priority list",
@@ -240,7 +265,7 @@
         "explanation": "Priority list — список приоритетов. Let us update the priority list."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.priority-list"
     },
     {
@@ -284,13 +309,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.everyday-words.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «ограничение, недостаток»?",
+      "answers": [
+        "limitation"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: limitation — ограничение, недостаток; significant — значительный; substantial — существенный (объём); priority list — список приоритетов.",
+      "pairs": [
+        {
+          "left": "limitation",
+          "right": "ограничение, недостаток"
+        },
+        {
+          "left": "significant",
+          "right": "значительный"
+        },
+        {
+          "left": "substantial",
+          "right": "существенный (объём)"
+        },
+        {
+          "left": "priority list",
+          "right": "список приоритетов"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.everyday-words.consequently",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The test failed; ___, we delayed the launch. (Тест не прошёл, поэтому запуск отложили. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The test failed; ___, we delayed the launch. (Тест не прошёл, поэтому запуск отложили.)",
       "answers": [
         "consequently"
       ],
-      "options": [],
+      "options": [
+        "consequently",
+        "alternatively",
+        "nevertheless",
+        "presumably"
+      ],
       "hint": "Начало ответа: cons…",
       "explanation": "Consequently — следовательно. The test failed; consequently, we delayed the launch.",
       "vocabularyTerm": "consequently",
@@ -302,7 +363,7 @@
         "explanation": "Consequently — следовательно. Costs rose and, consequently, prices went up."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.consequently"
     },
     {
@@ -329,24 +390,29 @@
     },
     {
       "id": "b2.everyday-words.robust",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need a ___ process. (Нужен устойчивый процесс. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need a ___ process. (Нужен устойчивый процесс.)",
       "answers": [
         "robust"
       ],
-      "options": [],
+      "options": [
+        "robust",
+        "preliminary",
+        "significant",
+        "substantial"
+      ],
       "hint": "Начало ответа: rob…",
       "explanation": "Robust — устойчивый, надёжный. We need a robust process.",
       "vocabularyTerm": "robust",
       "vocabularyMeaning": "устойчивый, надёжный",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is the system ___ enough? (Система достаточно надёжна?. Начните с r.)",
+        "context": "Is the system ___ enough? (Система достаточно надёжна? Начните с r.)",
         "hint": "Начало ответа: rob…",
         "explanation": "Robust — устойчивый, надёжный. Is the system robust enough?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.robust"
     },
     {
@@ -363,7 +429,7 @@
       "vocabularyMeaning": "достаточный, приемлемый",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is this level of detail ___? (Такой детализации достаточно?. Начните с a.)",
+        "context": "Is this level of detail ___? (Такой детализации достаточно? Начните с a.)",
         "hint": "Начало ответа: adeq…",
         "explanation": "Adequate — достаточный, приемлемый. Is this level of detail adequate?"
       },
@@ -373,24 +439,29 @@
     },
     {
       "id": "b2.everyday-words.alternative-solution",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We found an ___. (Мы нашли другое решение. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We found an ___. (Мы нашли другое решение.)",
       "answers": [
         "alternative solution"
       ],
-      "options": [],
+      "options": [
+        "alternative solution",
+        "a range of",
+        "in essence",
+        "a long shot"
+      ],
       "hint": "Начало ответа: alternative…",
       "explanation": "Alternative solution — альтернативное решение. We found an alternative solution.",
       "vocabularyTerm": "alternative solution",
       "vocabularyMeaning": "альтернативное решение",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you offer an ___? (Можете предложить другое решение?. Начните с a.)",
+        "context": "Can you offer an ___? (Можете предложить другое решение? Начните с a.)",
         "hint": "Начало ответа: alternative…",
         "explanation": "Alternative solution — альтернативное решение. Can you offer an alternative solution?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.alternative-solution"
     },
     {
@@ -424,12 +495,17 @@
     },
     {
       "id": "b2.everyday-words.underestimate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not ___ the training time. (Не недооценивайте время обучения. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not ___ the training time. (Не недооценивайте время обучения.)",
       "answers": [
         "underestimate"
       ],
-      "options": [],
+      "options": [
+        "underestimate",
+        "pursue",
+        "acquire",
+        "yield"
+      ],
       "hint": "Начало ответа: unde…",
       "explanation": "Underestimate — недооценить. Do not underestimate the training time.",
       "vocabularyTerm": "underestimate",
@@ -441,7 +517,7 @@
         "explanation": "Underestimate — недооценить. We tend to underestimate costs."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.underestimate"
     },
     {
@@ -458,7 +534,7 @@
       "vocabularyMeaning": "переоценить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did we ___ the benefit? (Мы переоценили пользу?. Начните с o.)",
+        "context": "Did we ___ the benefit? (Мы переоценили пользу? Начните с o.)",
         "hint": "Начало ответа: over…",
         "explanation": "Overestimate — переоценить. Did we overestimate the benefit?"
       },
@@ -468,12 +544,17 @@
     },
     {
       "id": "b2.everyday-words.relevance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is the ___ of this figure? (Какое значение имеет эта цифра?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is the ___ of this figure? (Какое значение имеет эта цифра?)",
       "answers": [
         "relevance"
       ],
-      "options": [],
+      "options": [
+        "relevance",
+        "prevalent",
+        "defensible",
+        "avoidable"
+      ],
       "hint": "Начало ответа: rele…",
       "explanation": "Relevance — актуальность, связь с темой. What is the relevance of this figure?",
       "vocabularyTerm": "relevance",
@@ -485,7 +566,7 @@
         "explanation": "Relevance — актуальность, связь с темой. Check the relevance of each point."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.relevance"
     },
     {
@@ -542,12 +623,17 @@
     },
     {
       "id": "b2.everyday-words.acquire",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ new skills. (Мы приобретаем новые навыки. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ new skills. (Мы приобретаем новые навыки.)",
       "answers": [
         "acquire"
       ],
-      "options": [],
+      "options": [
+        "acquire",
+        "pursue",
+        "sustain",
+        "assume"
+      ],
       "hint": "Начало ответа: acqu…",
       "explanation": "Acquire — приобретать. We acquire new skills.",
       "vocabularyTerm": "acquire",
@@ -559,7 +645,7 @@
         "explanation": "Acquire — приобретать. It is hard to acquire trust."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.acquire"
     },
     {
@@ -576,7 +662,7 @@
       "vocabularyMeaning": "приспосабливать(ся)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ the plan? (Можете адаптировать план?. Начните с a.)",
+        "context": "Can you ___ the plan? (Можете адаптировать план? Начните с a.)",
         "hint": "Начало ответа: ada…",
         "explanation": "Adapt — приспосабливать(ся). Can you adapt the plan?"
       },
@@ -586,24 +672,29 @@
     },
     {
       "id": "b2.everyday-words.anticipate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ a rise. (Мы предвидим рост. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ a rise. (Мы предвидим рост.)",
       "answers": [
         "anticipate"
       ],
-      "options": [],
+      "options": [
+        "anticipate",
+        "overestimate",
+        "pursue",
+        "enhance"
+      ],
       "hint": "Начало ответа: anti…",
       "explanation": "Anticipate — предвидеть. We anticipate a rise.",
       "vocabularyTerm": "anticipate",
       "vocabularyMeaning": "предвидеть",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did you ___ this? (Вы это предвидели?. Начните с a.)",
+        "context": "Did you ___ this? (Вы это предвидели? Начните с a.)",
         "hint": "Начало ответа: anti…",
         "explanation": "Anticipate — предвидеть. Did you anticipate this?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.anticipate"
     },
     {
@@ -630,12 +721,17 @@
     },
     {
       "id": "b2.everyday-words.enhance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Good light can ___ mood. (Хороший свет улучшает настроение. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Good light can ___ mood. (Хороший свет улучшает настроение.)",
       "answers": [
         "enhance"
       ],
-      "options": [],
+      "options": [
+        "enhance",
+        "adapt",
+        "acquire",
+        "emerge"
+      ],
       "hint": "Начало ответа: enha…",
       "explanation": "Enhance — улучшать, усиливать. Good light can enhance mood.",
       "vocabularyTerm": "enhance",
@@ -647,7 +743,7 @@
         "explanation": "Enhance — улучшать, усиливать. We aim to enhance the service."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.enhance"
     },
     {
@@ -664,7 +760,7 @@
       "vocabularyMeaning": "стремиться, добиваться",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Why ___ it? (Зачем за этим гнаться?. Начните с p.)",
+        "context": "Why ___ it? (Зачем за этим гнаться? Начните с p.)",
         "hint": "Начало ответа: pur…",
         "explanation": "Pursue — стремиться, добиваться. Why pursue it?"
       },
@@ -675,7 +771,7 @@
     {
       "id": "b2.everyday-words.sustain",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ this pace? (Можем держать такой темп?. Начните с s.)",
+      "context": "Can we ___ this pace? (Можем держать такой темп? Начните с s.)",
       "answers": [
         "sustain"
       ],
@@ -696,12 +792,17 @@
     },
     {
       "id": "b2.everyday-words.yield",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The test may ___ clues. (Тест может дать подсказки. Начните с y.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The test may ___ clues. (Тест может дать подсказки.)",
       "answers": [
         "yield"
       ],
-      "options": [],
+      "options": [
+        "yield",
+        "adapt",
+        "enhance",
+        "assume"
+      ],
       "hint": "Начало ответа: yie…",
       "explanation": "Yield — давать (результат). The test may yield clues.",
       "vocabularyTerm": "yield",
@@ -713,13 +814,13 @@
         "explanation": "Yield — давать (результат). Small steps yield results."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.yield"
     },
     {
       "id": "b2.everyday-words.accurate",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the figure ___? (Цифра точна?. Начните с a.)",
+      "context": "Is the figure ___? (Цифра точна? Начните с a.)",
       "answers": [
         "accurate"
       ],
@@ -740,24 +841,29 @@
     },
     {
       "id": "b2.everyday-words.sufficient",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The time is not ___. (Времени недостаточно. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The time is not ___. (Времени недостаточно.)",
       "answers": [
         "sufficient"
       ],
-      "options": [],
+      "options": [
+        "sufficient",
+        "preliminary",
+        "robust",
+        "prior"
+      ],
       "hint": "Начало ответа: suff…",
       "explanation": "Sufficient — достаточный. The time is not sufficient.",
       "vocabularyTerm": "sufficient",
       "vocabularyMeaning": "достаточный",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is one day ___? (Одного дня достаточно?. Начните с s.)",
+        "context": "Is one day ___? (Одного дня достаточно? Начните с s.)",
         "hint": "Начало ответа: suff…",
         "explanation": "Sufficient — достаточный. Is one day sufficient?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.sufficient"
     },
     {
@@ -784,12 +890,17 @@
     },
     {
       "id": "b2.everyday-words.crucial",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Timing is ___. (Время решает всё. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Timing is ___. (Время решает всё.)",
       "answers": [
         "crucial"
       ],
-      "options": [],
+      "options": [
+        "crucial",
+        "reliable",
+        "adequate",
+        "accurate"
+      ],
       "hint": "Начало ответа: cruc…",
       "explanation": "Crucial — решающий. Timing is crucial.",
       "vocabularyTerm": "crucial",
@@ -801,13 +912,13 @@
         "explanation": "Crucial — решающий. This step is crucial."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.crucial"
     },
     {
       "id": "b2.everyday-words.feasible-option",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is it a ___? (Это реальный вариант?. Начните с f.)",
+      "context": "Is it a ___? (Это реальный вариант? Начните с f.)",
       "answers": [
         "feasible option"
       ],
@@ -850,12 +961,17 @@
     },
     {
       "id": "b2.everyday-words.prior",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I had no ___ experience. (Опыта раньше не было. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I had no ___ experience. (Опыта раньше не было.)",
       "answers": [
         "prior"
       ],
-      "options": [],
+      "options": [
+        "prior",
+        "crucial",
+        "adequate",
+        "substantial"
+      ],
       "hint": "Начало ответа: pri…",
       "explanation": "Prior — предшествующий. I had no prior experience.",
       "vocabularyTerm": "prior",
@@ -867,7 +983,7 @@
         "explanation": "Prior — предшествующий. prior notice is needed."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.prior"
     },
     {
@@ -894,12 +1010,17 @@
     },
     {
       "id": "b2.everyday-words.demanding",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is a ___ job. (Это трудная работа. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is a ___ job. (Это трудная работа.)",
       "answers": [
         "demanding"
       ],
-      "options": [],
+      "options": [
+        "demanding",
+        "sufficient",
+        "crucial",
+        "prior"
+      ],
       "hint": "Начало ответа: dema…",
       "explanation": "Demanding — требовательный, трудный. It is a demanding job.",
       "vocabularyTerm": "demanding",
@@ -911,7 +1032,7 @@
         "explanation": "Demanding — требовательный, трудный. The course is demanding."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.demanding"
     },
     {
@@ -938,12 +1059,17 @@
     },
     {
       "id": "b2.everyday-words.overlap",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The two tasks ___. (Две задачи пересекаются. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The two tasks ___. (Две задачи пересекаются.)",
       "answers": [
         "overlap"
       ],
-      "options": [],
+      "options": [
+        "overlap",
+        "consideration",
+        "evidence",
+        "limitation"
+      ],
       "hint": "Начало ответа: over…",
       "explanation": "Overlap — совпадать частично. The two tasks overlap.",
       "vocabularyTerm": "overlap",
@@ -955,7 +1081,7 @@
         "explanation": "Overlap — совпадать частично. Our hours overlap."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.overlap"
     },
     {

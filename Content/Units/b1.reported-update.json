@@ -107,13 +107,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.reported-update.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Врач сказал: «Вам нужно больше отдыхать». Как передать?",
+      "answers": [
+        "He said I needed more rest."
+      ],
+      "options": [
+        "He said I needed more rest.",
+        "He said me I need more rest.",
+        "He told that I needed more rest."
+      ],
+      "hint": "Say что-то; tell кому-то.",
+      "explanation": "He said (that) I needed… верно. После told нужен адресат: told me, а said me не говорят.",
+      "dialogue": "Anna: What did the doctor say?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.reported-update.mention",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did she ___ the new price? (Она упоминала новую цену?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Did she ___ the new price? (Она упоминала новую цену?)",
       "answers": [
         "mention"
       ],
-      "options": [],
+      "options": [
+        "mention",
+        "deny",
+        "reply",
+        "promise"
+      ],
       "hint": "Начало ответа: ment…",
       "explanation": "Mention — упомянуть. Did she mention the new price?",
       "vocabularyTerm": "mention",
@@ -125,7 +148,7 @@
         "explanation": "Mention — упомянуть. He did not mention any problems."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.mention"
     },
     {
@@ -152,12 +175,17 @@
     },
     {
       "id": "b1.reported-update.pass-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ the message to Leo? (Можете передать сообщение Лео?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ the message to Leo? (Можете передать сообщение Лео?)",
       "answers": [
         "pass on"
       ],
-      "options": [],
+      "options": [
+        "pass on",
+        "call back",
+        "hear from",
+        "add on"
+      ],
       "hint": "Начало ответа: pass…",
       "explanation": "Pass on — передать (сообщение). Could you pass on the message to Leo?",
       "vocabularyTerm": "pass on",
@@ -169,7 +197,7 @@
         "explanation": "Pass on — передать (сообщение). I will pass on your thanks to the team."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pass-on"
     },
     {
@@ -186,7 +214,7 @@
       "vocabularyMeaning": "жаловаться",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did anyone ___ about the delay? (Кто-нибудь жаловался на задержку?. Начните с c.)",
+        "context": "Did anyone ___ about the delay? (Кто-нибудь жаловался на задержку? Начните с c.)",
         "hint": "Начало ответа: comp…",
         "explanation": "Complain — жаловаться. Did anyone complain about the delay?"
       },
@@ -196,12 +224,17 @@
     },
     {
       "id": "b1.reported-update.admit",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "He had to ___ that he forgot the file. (Ему пришлось признать, что он забыл файл. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "He had to ___ that he forgot the file. (Ему пришлось признать, что он забыл файл.)",
       "answers": [
         "admit"
       ],
-      "options": [],
+      "options": [
+        "admit",
+        "request",
+        "deny",
+        "reassure"
+      ],
       "hint": "Начало ответа: adm…",
       "explanation": "Admit — признать. He had to admit that he forgot the file.",
       "vocabularyTerm": "admit",
@@ -213,7 +246,7 @@
         "explanation": "Admit — признать. She was happy to admit her mistake."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.admit"
     },
     {
@@ -258,13 +291,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.reported-update.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «по словам, согласно»?",
+      "answers": [
+        "according to"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: according to — по словам, согласно; pass on — передать (сообщение); complain — жаловаться; admit — признать.",
+      "pairs": [
+        {
+          "left": "according to",
+          "right": "по словам, согласно"
+        },
+        {
+          "left": "pass on",
+          "right": "передать (сообщение)"
+        },
+        {
+          "left": "complain",
+          "right": "жаловаться"
+        },
+        {
+          "left": "admit",
+          "right": "признать"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.reported-update.deny",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did the supplier ___ the delay? (Поставщик отрицал задержку?. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Did the supplier ___ the delay? (Поставщик отрицал задержку?)",
       "answers": [
         "deny"
       ],
-      "options": [],
+      "options": [
+        "deny",
+        "complain",
+        "explain",
+        "quote"
+      ],
       "hint": "Начало ответа: de…",
       "explanation": "Deny — отрицать. Did the supplier deny the delay?",
       "vocabularyTerm": "deny",
@@ -276,7 +345,7 @@
         "explanation": "Deny — отрицать. Nobody can deny that the plan worked."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.deny"
     },
     {
@@ -293,7 +362,7 @@
       "vocabularyMeaning": "объявить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who is going to ___ the winner? (Кто объявит победителя?. Начните с a.)",
+        "context": "Who is going to ___ the winner? (Кто объявит победителя? Начните с a.)",
         "hint": "Начало ответа: anno…",
         "explanation": "Announce — объявить. Who is going to announce the winner?"
       },
@@ -303,12 +372,17 @@
     },
     {
       "id": "b1.reported-update.warn",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She tried to ___ us about the traffic. (Она пыталась предупредить нас о пробках. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She tried to ___ us about the traffic. (Она пыталась предупредить нас о пробках.)",
       "answers": [
         "warn"
       ],
-      "options": [],
+      "options": [
+        "warn",
+        "advise",
+        "quote",
+        "admit"
+      ],
       "hint": "Начало ответа: wa…",
       "explanation": "Warn — предупредить. She tried to warn us about the traffic.",
       "vocabularyTerm": "warn",
@@ -320,7 +394,7 @@
         "explanation": "Warn — предупредить. Please warn the team about the change."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.warn"
     },
     {
@@ -337,7 +411,7 @@
       "vocabularyMeaning": "успокоить, заверить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ the new staff that the test is easy? (Можете заверить новых сотрудников, что тест простой?. Начните с r.)",
+        "context": "Can you ___ the new staff that the test is easy? (Можете заверить новых сотрудников, что тест простой? Начните с r.)",
         "hint": "Начало ответа: reas…",
         "explanation": "Reassure — успокоить, заверить. Can you reassure the new staff that the test is easy?"
       },
@@ -347,12 +421,17 @@
     },
     {
       "id": "b1.reported-update.rumour",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___ that the office will move. (Ходит слух, что офис переедет. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ that the office will move. (Ходит слух, что офис переедет.)",
       "answers": [
         "rumour"
       ],
-      "options": [],
+      "options": [
+        "rumour",
+        "double-check",
+        "mix-up",
+        "freelance"
+      ],
       "hint": "Начало ответа: rum…",
       "explanation": "Rumour — слух. There is a rumour that the office will move.",
       "vocabularyTerm": "rumour",
@@ -364,7 +443,7 @@
         "explanation": "Rumour — слух. Do not believe every rumour you hear."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rumour"
     },
     {
@@ -399,12 +478,17 @@
     },
     {
       "id": "b1.reported-update.word-for-word",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please repeat the message ___. (Пожалуйста, повторите сообщение дословно. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please repeat the message ___. (Пожалуйста, повторите сообщение дословно.)",
       "answers": [
         "word for word"
       ],
-      "options": [],
+      "options": [
+        "word for word",
+        "tell the truth",
+        "according to",
+        "get in touch"
+      ],
       "hint": "Начало ответа: word…",
       "explanation": "Word for word — дословно. Please repeat the message word for word.",
       "vocabularyTerm": "word for word",
@@ -416,7 +500,7 @@
         "explanation": "Word for word — дословно. I cannot remember what she said word for word."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.word-for-word"
     },
     {
@@ -443,12 +527,17 @@
     },
     {
       "id": "b1.reported-update.get-the-message",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did everyone ___ about the new hours? (Все поняли сообщение о новом графике?. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Did everyone ___ about the new hours? (Все поняли сообщение о новом графике?)",
       "answers": [
         "get the message"
       ],
-      "options": [],
+      "options": [
+        "get the message",
+        "spread the word",
+        "send word",
+        "get in touch"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get the message — понять (сообщение, намёк). Did everyone get the message about the new hours?",
       "vocabularyTerm": "get the message",
@@ -460,7 +549,7 @@
         "explanation": "Get the message — понять (сообщение, намёк). I hope they get the message this time."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-the-message"
     },
     {
@@ -477,7 +566,7 @@
       "vocabularyMeaning": "распространить информацию",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you help us ___ about the new class? (Поможете рассказать людям о новом занятии?. Начните с s.)",
+        "context": "Can you help us ___ about the new class? (Поможете рассказать людям о новом занятии? Начните с s.)",
         "hint": "Начало ответа: spread…",
         "explanation": "Spread the word — распространить информацию. Can you help us spread the word about the new class?"
       },
@@ -517,24 +606,29 @@
     },
     {
       "id": "b1.reported-update.reply",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I did not get a ___. (Я не получил ответа. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I did not get a ___. (Я не получил ответа.)",
       "answers": [
         "reply"
       ],
-      "options": [],
+      "options": [
+        "reply",
+        "mention",
+        "remind",
+        "warn"
+      ],
       "hint": "Начало ответа: rep…",
       "explanation": "Reply — ответ; ответить. I did not get a reply.",
       "vocabularyTerm": "reply",
       "vocabularyMeaning": "ответ; ответить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did they ___? (Они ответили?. Начните с r.)",
+        "context": "Did they ___? (Они ответили? Начните с r.)",
         "hint": "Начало ответа: rep…",
         "explanation": "Reply — ответ; ответить. Did they reply?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reply.2"
     },
     {
@@ -561,12 +655,17 @@
     },
     {
       "id": "b1.reported-update.explain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the delay? (Объясните задержку?. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the delay? (Объясните задержку?)",
       "answers": [
         "explain"
       ],
-      "options": [],
+      "options": [
+        "explain",
+        "mention",
+        "inform",
+        "complain"
+      ],
       "hint": "Начало ответа: expl…",
       "explanation": "Explain — объяснить. Can you explain the delay?",
       "vocabularyTerm": "explain",
@@ -578,7 +677,7 @@
         "explanation": "Explain — объяснить. She tried to explain it."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.explain.2"
     },
     {
@@ -605,12 +704,17 @@
     },
     {
       "id": "b1.reported-update.suggest-meeting",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They ___ on Friday. (Они предлагают встретиться в пятницу. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They ___ on Friday. (Они предлагают встретиться в пятницу.)",
       "answers": [
         "suggest meeting"
       ],
-      "options": [],
+      "options": [
+        "suggest meeting",
+        "earn a living",
+        "hold-up in testing",
+        "catch the meaning"
+      ],
       "hint": "Начало ответа: suggest…",
       "explanation": "Suggest meeting — предложить встретиться. They suggest meeting on Friday.",
       "vocabularyTerm": "suggest meeting",
@@ -622,7 +726,7 @@
         "explanation": "Suggest meeting — предложить встретиться. I want to suggest meeting."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.suggest-meeting"
     },
     {
@@ -661,7 +765,7 @@
       "vocabularyMeaning": "напомнить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Did you ___ him? (Ты ему напомнил?. Начните с r.)",
+        "context": "Did you ___ him? (Ты ему напомнил? Начните с r.)",
         "hint": "Начало ответа: rem…",
         "explanation": "Remind — напомнить. Did you remind him?"
       },
@@ -671,12 +775,17 @@
     },
     {
       "id": "b1.reported-update.advise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ you to wait. (Советую подождать. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ you to wait. (Советую подождать.)",
       "answers": [
         "advise"
       ],
-      "options": [],
+      "options": [
+        "advise",
+        "repeat",
+        "warn",
+        "remind"
+      ],
       "hint": "Начало ответа: adv…",
       "explanation": "Advise — советовать. I advise you to wait.",
       "vocabularyTerm": "advise",
@@ -688,7 +797,7 @@
         "explanation": "Advise — советовать. They advise against it."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.advise"
     },
     {
@@ -715,12 +824,17 @@
     },
     {
       "id": "b1.reported-update.tell-the-truth",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___. (Говорите правду. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___. (Говорите правду.)",
       "answers": [
         "tell the truth"
       ],
-      "options": [],
+      "options": [
+        "tell the truth",
+        "spread the word",
+        "according to",
+        "get in touch"
+      ],
       "hint": "Начало ответа: tell…",
       "explanation": "Tell the truth — говорить правду. Please tell the truth.",
       "vocabularyTerm": "tell the truth",
@@ -732,7 +846,7 @@
         "explanation": "Tell the truth — говорить правду. He did not tell the truth."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.tell-the-truth"
     },
     {
@@ -759,24 +873,29 @@
     },
     {
       "id": "b1.reported-update.hear-from",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I did not ___ them. (Я не получил от них вестей. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I did not ___ them. (Я не получил от них вестей.)",
       "answers": [
         "hear from"
       ],
-      "options": [],
+      "options": [
+        "hear from",
+        "pass on",
+        "call back",
+        "put up with"
+      ],
       "hint": "Начало ответа: hear…",
       "explanation": "Hear from — получить весточку от. I did not hear from them.",
       "vocabularyTerm": "hear from",
       "vocabularyMeaning": "получить весточку от",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "When did you last ___ her? (Когда она в последний раз писала?. Начните с h.)",
+        "context": "When did you last ___ her? (Когда она в последний раз писала? Начните с h.)",
         "hint": "Начало ответа: hear…",
         "explanation": "Hear from — получить весточку от. When did you last hear from her?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hear-from"
     },
     {
@@ -825,24 +944,29 @@
     },
     {
       "id": "b1.reported-update.send-word",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ when you arrive. (Дай знать, когда доедешь. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ when you arrive. (Дай знать, когда доедешь.)",
       "answers": [
         "send word"
       ],
-      "options": [],
+      "options": [
+        "send word",
+        "get in touch",
+        "speak on behalf",
+        "get the message"
+      ],
       "hint": "Начало ответа: send…",
       "explanation": "Send word — передать весточку. send word when you arrive.",
       "vocabularyTerm": "send word",
       "vocabularyMeaning": "передать весточку",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did she ___ to the team? (Она передала весточку команде?. Начните с s.)",
+        "context": "Did she ___ to the team? (Она передала весточку команде? Начните с s.)",
         "hint": "Начало ответа: send…",
         "explanation": "Send word — передать весточку. Did she send word to the team?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.send-word"
     },
     {
@@ -859,7 +983,7 @@
       "vocabularyMeaning": "говорить от имени",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___ of us? (Кто скажет от нашего имени?. Начните с s.)",
+        "context": "Who will ___ of us? (Кто скажет от нашего имени? Начните с s.)",
         "hint": "Начало ответа: speak…",
         "explanation": "Speak on behalf — говорить от имени. Who will speak on behalf of us?"
       },
@@ -869,12 +993,17 @@
     },
     {
       "id": "b1.reported-update.quote",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ you? (Можно вас процитировать?. Начните с q.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ you? (Можно вас процитировать?)",
       "answers": [
         "quote"
       ],
-      "options": [],
+      "options": [
+        "quote",
+        "deny",
+        "request",
+        "admit"
+      ],
       "hint": "Начало ответа: quo…",
       "explanation": "Quote — процитировать. Can I quote you?",
       "vocabularyTerm": "quote",
@@ -886,7 +1015,7 @@
         "explanation": "Quote — процитировать. He likes to quote the report."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.quote"
     },
     {
@@ -913,24 +1042,29 @@
     },
     {
       "id": "b1.reported-update.forward-a-message",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ to Sam. (Перешлите сообщение Сэму. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ to Sam. (Перешлите сообщение Сэму.)",
       "answers": [
         "forward a message"
       ],
-      "options": [],
+      "options": [
+        "forward a message",
+        "word for word",
+        "get in touch",
+        "keep it short"
+      ],
       "hint": "Начало ответа: forward…",
       "explanation": "Forward a message — переслать сообщение. Please forward a message to Sam.",
       "vocabularyTerm": "forward a message",
       "vocabularyMeaning": "переслать сообщение",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы переслали сообщение?. Начните с f.)",
+        "context": "Did you ___? (Вы переслали сообщение? Начните с f.)",
         "hint": "Начало ответа: forward…",
         "explanation": "Forward a message — переслать сообщение. Did you forward a message?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.forward-a-message"
     },
     {

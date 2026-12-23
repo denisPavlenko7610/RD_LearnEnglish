@@ -97,12 +97,17 @@
     },
     {
       "id": "a2.word-use.say",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ that again. (Пожалуйста, скажите это ещё раз. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ that again. (Пожалуйста, скажите это ещё раз.)",
       "answers": [
         "say"
       ],
-      "options": [],
+      "options": [
+        "say",
+        "tell",
+        "speak",
+        "talk"
+      ],
       "hint": "Начало ответа: sa…",
       "explanation": "Say — произнести слова: say hello, say thank you. Кому говорят, обычно не называют.",
       "vocabularyTerm": "say",
@@ -114,7 +119,7 @@
         "explanation": "Say — произнести слова: say hello, say thank you. Кому говорят, обычно не называют."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.say"
     },
     {
@@ -163,13 +168,18 @@
     },
     {
       "id": "a2.word-use.take-a-photo",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ of you? (Можно вас сфотографировать? Три слова с take.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ of you? (Можно вас сфотографировать?)",
       "answers": [
         "take a photo",
         "take a picture"
       ],
-      "options": [],
+      "options": [
+        "take a photo",
+        "make a phone call",
+        "do some exercise",
+        "do me a favour"
+      ],
       "hint": "Начало ответа: take a…",
       "explanation": "Take a photo — сфотографировать. Можно сказать и take a picture.",
       "vocabularyTerm": "take a photo",
@@ -181,7 +191,7 @@
         "explanation": "Take a photo — сфотографировать. Можно сказать и take a picture."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-photo"
     },
     {
@@ -209,12 +219,17 @@
     },
     {
       "id": "a2.word-use.pay-attention",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ to the signs on the road. (Пожалуйста, обращайте внимание на знаки на дороге. Два слова с pay.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ to the signs on the road. (Пожалуйста, обращайте внимание на знаки на дороге.)",
       "answers": [
         "pay attention"
       ],
-      "options": [],
+      "options": [
+        "pay attention",
+        "catch a cold",
+        "say goodbye",
+        "do some exercise"
+      ],
       "hint": "Начало ответа: pay at…",
       "explanation": "Pay attention to — обращать внимание на что-то. После attention идёт to.",
       "vocabularyTerm": "pay attention",
@@ -226,7 +241,7 @@
         "explanation": "Pay attention to — обращать внимание на что-то. После attention идёт to."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.pay-attention"
     },
     {
@@ -253,13 +268,18 @@
     },
     {
       "id": "a2.word-use.do-me-a-favour",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___? I need a lift to the station. (Можешь сделать мне одолжение? Мне нужно подвезти до вокзала. Четыре слова с do.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___? I need a lift to the station. (Можешь сделать мне одолжение? Мне нужно подвезти до вокзала.)",
       "answers": [
         "do me a favour",
         "do me a favor"
       ],
-      "options": [],
+      "options": [
+        "do me a favour",
+        "keep a promise",
+        "have a look",
+        "spend time"
+      ],
       "hint": "Начало ответа: do me a…",
       "explanation": "Do someone a favour — сделать кому-то одолжение. Американское написание: favor.",
       "vocabularyTerm": "do me a favour",
@@ -271,7 +291,7 @@
         "explanation": "Do someone a favour — сделать кому-то одолжение. Американское написание: favor."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.do-me-a-favour"
     },
     {
@@ -299,12 +319,17 @@
     },
     {
       "id": "a2.word-use.spend-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I like to ___ with my family at the weekend. (Я люблю проводить время с семьёй на выходных. Два слова с spend.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I like to ___ with my family at the weekend. (Я люблю проводить время с семьёй на выходных.)",
       "answers": [
         "spend time"
       ],
-      "options": [],
+      "options": [
+        "spend time",
+        "have a look",
+        "make a mistake",
+        "do me a favour"
+      ],
       "hint": "Начало ответа: spend…",
       "explanation": "Spend time — проводить время. Spend также значит «тратить деньги».",
       "vocabularyTerm": "spend time",
@@ -316,7 +341,7 @@
         "explanation": "Spend time — проводить время. Spend также значит «тратить деньги»."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.spend-time"
     },
     {
@@ -343,12 +368,17 @@
     },
     {
       "id": "a2.word-use.catch-a-cold",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Wear a coat, or you will ___. (Надень пальто, иначе простудишься. Три слова с catch.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Wear a coat, or you will ___. (Надень пальто, иначе простудишься.)",
       "answers": [
         "catch a cold"
       ],
-      "options": [],
+      "options": [
+        "catch a cold",
+        "keep a promise",
+        "take a photo",
+        "have a chat"
+      ],
       "hint": "Начало ответа: catch…",
       "explanation": "Catch a cold — простудиться. Глагол catch здесь значит «подхватить».",
       "vocabularyTerm": "catch a cold",
@@ -360,7 +390,7 @@
         "explanation": "Catch a cold — простудиться. Глагол catch здесь значит «подхватить»."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.catch-a-cold"
     },
     {
@@ -480,12 +510,17 @@
     },
     {
       "id": "a2.word-use.do-the-dishes",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I will ___ after dinner. (вымыть посуду)",
       "answers": [
         "do the dishes"
       ],
-      "options": [],
+      "options": [
+        "do the dishes",
+        "take notes",
+        "take a photo",
+        "do me a favour"
+      ],
       "hint": "Начало ответа: do the…",
       "explanation": "Do the dishes — вымыть посуду. I will do the dishes after dinner.",
       "vocabularyTerm": "do the dishes",
@@ -497,7 +532,7 @@
         "explanation": "Do the dishes — вымыть посуду. We take turns to do the dishes in our flat."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.do-the-dishes"
     },
     {
@@ -524,12 +559,17 @@
     },
     {
       "id": "a2.word-use.take-notes",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I always ___ during a lesson. (делать записи)",
       "answers": [
         "take notes"
       ],
-      "options": [],
+      "options": [
+        "take notes",
+        "do the dishes",
+        "have a chat",
+        "have a look"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take notes — делать записи. I always take notes during a lesson.",
       "vocabularyTerm": "take notes",
@@ -541,7 +581,7 @@
         "explanation": "Take notes — делать записи. Please take notes while the guide explains the rules."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-notes"
     },
     {
@@ -568,12 +608,17 @@
     },
     {
       "id": "a2.word-use.tell-a-joke",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Ben likes to ___ at the end of dinner. (рассказать шутку)",
       "answers": [
         "tell a joke"
       ],
-      "options": [],
+      "options": [
+        "tell a joke",
+        "take a seat",
+        "catch a cold",
+        "spend time"
+      ],
       "hint": "Начало ответа: tell…",
       "explanation": "Tell a joke — рассказать шутку. Ben likes to tell a joke at the end of dinner.",
       "vocabularyTerm": "tell a joke",
@@ -585,7 +630,7 @@
         "explanation": "Tell a joke — рассказать шутку. Can you tell a joke to make us laugh?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.tell-a-joke"
     },
     {
@@ -612,12 +657,17 @@
     },
     {
       "id": "a2.word-use.do-some-exercise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I try to ___ before work. (немного позаниматься физическими упражнениями)",
       "answers": [
         "do some exercise"
       ],
-      "options": [],
+      "options": [
+        "do some exercise",
+        "take part in",
+        "make a phone call",
+        "have a rest"
+      ],
       "hint": "Начало ответа: do some…",
       "explanation": "Do some exercise — немного позаниматься физическими упражнениями. I try to do some exercise before work.",
       "vocabularyTerm": "do some exercise",
@@ -629,7 +679,7 @@
         "explanation": "Do some exercise — немного позаниматься физическими упражнениями. Let's do some exercise in the park this afternoon."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.do-some-exercise"
     },
     {
@@ -656,12 +706,17 @@
     },
     {
       "id": "a2.word-use.take-a-seat",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please ___ while I get the form. (присесть)",
       "answers": [
         "take a seat"
       ],
-      "options": [],
+      "options": [
+        "take a seat",
+        "make a phone call",
+        "keep a promise",
+        "pay a visit"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take a seat — присесть. Please take a seat while I get the form.",
       "vocabularyTerm": "take a seat",
@@ -673,7 +728,7 @@
         "explanation": "Take a seat — присесть. You can take a seat by the window."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-seat"
     },
     {
@@ -700,12 +755,17 @@
     },
     {
       "id": "a2.word-use.pay-a-visit",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Let's ___ to Aunt May this weekend. (нанести визит)",
       "answers": [
         "pay a visit"
       ],
-      "options": [],
+      "options": [
+        "pay a visit",
+        "catch a cold",
+        "make a list",
+        "keep a promise"
+      ],
       "hint": "Начало ответа: pay a…",
       "explanation": "Pay a visit — нанести визит. Let's pay a visit to Aunt May this weekend.",
       "vocabularyTerm": "pay a visit",
@@ -717,7 +777,7 @@
         "explanation": "Pay a visit — нанести визит. She went north to pay a visit to her old teacher."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.pay-a-visit"
     },
     {
@@ -812,6 +872,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.word-use.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Майя готова выручить. Что она скажет?",
+      "answers": [
+        "I can lend you mine."
+      ],
+      "options": [
+        "I can lend you mine.",
+        "I can borrow you mine.",
+        "You can lend me yours."
+      ],
+      "hint": "Lend — дать на время, borrow — взять на время.",
+      "explanation": "Майя даёт зонт, поэтому lend. Borrow означает «взять», а в третьей реплике зонт просят у Сэма.",
+      "dialogue": "Sam: It’s raining, and I left my umbrella at work.",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.word-use.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Please do the shopping after work. I made a list and left it by the kettle. We already have rice.\n\nWhere is the list? Use three words.",
@@ -878,6 +956,38 @@
       "explanation": "Make a phone call — позвонить. Do с a phone call не употребляется.",
       "lesson": 6,
       "stage": "use"
+    },
+    {
+      "id": "a2.word-use.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «взглянуть»?",
+      "answers": [
+        "have a look",
+        "take a look"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: have a look — взглянуть; pay attention — обращать внимание; do me a favour — сделать мне одолжение; make a phone call — позвонить.",
+      "pairs": [
+        {
+          "left": "have a look",
+          "right": "взглянуть"
+        },
+        {
+          "left": "pay attention",
+          "right": "обращать внимание"
+        },
+        {
+          "left": "do me a favour",
+          "right": "сделать мне одолжение"
+        },
+        {
+          "left": "make a phone call",
+          "right": "позвонить"
+        }
+      ],
+      "lesson": 7,
+      "stage": "recognise"
     },
     {
       "id": "a2.word-use.21",

@@ -148,12 +148,17 @@
     },
     {
       "id": "b1.negotiate-deadline.workload",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ is very heavy this week. (На этой неделе у меня большая нагрузка. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is very heavy this week. (На этой неделе у меня большая нагрузка.)",
       "answers": [
         "workload"
       ],
-      "options": [],
+      "options": [
+        "workload",
+        "timeline",
+        "doable",
+        "notify"
+      ],
       "hint": "Начало ответа: work…",
       "explanation": "Workload — объём работы, нагрузка. My workload is very heavy this week.",
       "vocabularyTerm": "workload",
@@ -165,7 +170,7 @@
         "explanation": "Workload — объём работы, нагрузка. We need to balance the workload."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.workload.2"
     },
     {
@@ -192,30 +197,35 @@
     },
     {
       "id": "b1.negotiate-deadline.interim-update",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will send an ___ on Monday. (В понедельник пришлю промежуточную сводку. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will send an ___ on Monday. (В понедельник пришлю промежуточную сводку.)",
       "answers": [
         "interim update"
       ],
-      "options": [],
+      "options": [
+        "interim update",
+        "ask for more time",
+        "extra hand",
+        "agree a new date"
+      ],
       "hint": "Начало ответа: interim…",
       "explanation": "Interim update — промежуточный отчёт о ходе. I will send an interim update on Monday.",
       "vocabularyTerm": "interim update",
       "vocabularyMeaning": "промежуточный отчёт о ходе",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Could we agree on an ___? (Можем договориться о промежуточной сводке?. Начните с i.)",
+        "context": "Could we agree on an ___? (Можем договориться о промежуточной сводке? Начните с i.)",
         "hint": "Начало ответа: interim…",
         "explanation": "Interim update — промежуточный отчёт о ходе. Could we agree on an interim update?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.interim-update"
     },
     {
       "id": "b1.negotiate-deadline.partial-delivery",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is a ___ acceptable? (Частичная сдача подходит?. Начните с p.)",
+      "context": "Is a ___ acceptable? (Частичная сдача подходит? Начните с p.)",
       "answers": [
         "partial delivery"
       ],
@@ -236,12 +246,17 @@
     },
     {
       "id": "b1.negotiate-deadline.buffer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need a ___ of two days. (Нужен запас в два дня. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need a ___ of two days. (Нужен запас в два дня.)",
       "answers": [
         "buffer"
       ],
-      "options": [],
+      "options": [
+        "buffer",
+        "compromise",
+        "slip",
+        "vacancy"
+      ],
       "hint": "Начало ответа: buf…",
       "explanation": "Buffer — запас (времени). We need a buffer of two days.",
       "vocabularyTerm": "buffer",
@@ -253,7 +268,7 @@
         "explanation": "Buffer — запас (времени). Always leave a buffer for testing."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.buffer"
     },
     {
@@ -297,13 +312,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.negotiate-deadline.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «нереалистичный»?",
+      "answers": [
+        "unrealistic"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: unrealistic — нереалистичный; interim update — промежуточный отчёт о ходе; partial delivery — частичная сдача; buffer — запас (времени).",
+      "pairs": [
+        {
+          "left": "unrealistic",
+          "right": "нереалистичный"
+        },
+        {
+          "left": "interim update",
+          "right": "промежуточный отчёт о ходе"
+        },
+        {
+          "left": "partial delivery",
+          "right": "частичная сдача"
+        },
+        {
+          "left": "buffer",
+          "right": "запас (времени)"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.negotiate-deadline.be-short-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ staff this week. (На этой неделе нам не хватает людей. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ staff this week. (На этой неделе нам не хватает людей.)",
       "answers": [
         "be short of"
       ],
-      "options": [],
+      "options": [
+        "be short of",
+        "agree a new date",
+        "be flexible",
+        "interim update"
+      ],
       "hint": "Начало ответа: be sh…",
       "explanation": "Be short of — не хватать, испытывать нехватку. We be short of staff this week.",
       "vocabularyTerm": "be short of",
@@ -315,13 +366,13 @@
         "explanation": "Be short of — не хватать, испытывать нехватку. I be short of time at the moment."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.be-short-of"
     },
     {
       "id": "b1.negotiate-deadline.compromise",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we find a ___? (Можем найти компромисс?. Начните с c.)",
+      "context": "Can we find a ___? (Можем найти компромисс? Начните с c.)",
       "answers": [
         "compromise"
       ],
@@ -342,12 +393,17 @@
     },
     {
       "id": "b1.negotiate-deadline.timeline",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please share the ___. (Поделитесь, пожалуйста, графиком. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please share the ___. (Поделитесь, пожалуйста, графиком.)",
       "answers": [
         "timeline"
       ],
-      "options": [],
+      "options": [
+        "timeline",
+        "workload",
+        "doable",
+        "feasible"
+      ],
       "hint": "Начало ответа: time…",
       "explanation": "Timeline — график, сроки. Please share the timeline.",
       "vocabularyTerm": "timeline",
@@ -359,7 +415,7 @@
         "explanation": "Timeline — график, сроки. The timeline is too tight."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.timeline"
     },
     {
@@ -386,12 +442,17 @@
     },
     {
       "id": "b1.negotiate-deadline.be-flexible",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ about the date? (Можете быть гибким в отношении даты?. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ about the date? (Можете быть гибким в отношении даты?)",
       "answers": [
         "be flexible"
       ],
-      "options": [],
+      "options": [
+        "be flexible",
+        "shift the date",
+        "by the end of the week",
+        "more leeway"
+      ],
       "hint": "Начало ответа: be fl…",
       "explanation": "Be flexible — быть гибким. Can you be flexible about the date?",
       "vocabularyTerm": "be flexible",
@@ -403,7 +464,7 @@
         "explanation": "Be flexible — быть гибким. We try to be flexible with clients."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.be-flexible"
     },
     {
@@ -444,12 +505,17 @@
     },
     {
       "id": "b1.negotiate-deadline.a-tight-schedule",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We are working to ___. (Мы работаем в плотном графике. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are working to ___. (Мы работаем в плотном графике.)",
       "answers": [
         "a tight schedule"
       ],
-      "options": [],
+      "options": [
+        "a tight schedule",
+        "firm date",
+        "crunch time",
+        "extra hand"
+      ],
       "hint": "Начало ответа: a ti…",
       "explanation": "A tight schedule — плотный график. We are working to a tight schedule.",
       "vocabularyTerm": "a tight schedule",
@@ -461,7 +527,7 @@
         "explanation": "A tight schedule — плотный график. This is a tight schedule for one person."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-tight-schedule"
     },
     {
@@ -488,12 +554,17 @@
     },
     {
       "id": "b1.negotiate-deadline.keep-someone-informed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ about progress. (Буду держать вас в курсе прогресса. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ about progress. (Буду держать вас в курсе прогресса.)",
       "answers": [
         "keep someone informed"
       ],
-      "options": [],
+      "options": [
+        "keep someone informed",
+        "as agreed",
+        "lesson learned",
+        "get started"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep someone informed — держать в курсе. I will keep someone informed about progress.",
       "vocabularyTerm": "keep someone informed",
@@ -505,7 +576,7 @@
         "explanation": "Keep someone informed — держать в курсе. Please keep someone informed about any delays."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-someone-informed"
     },
     {
@@ -522,7 +593,7 @@
       "vocabularyMeaning": "к концу недели",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you reply ___? (Сможете ответить к концу недели?. Начните с b.)",
+        "context": "Can you reply ___? (Сможете ответить к концу недели? Начните с b.)",
         "hint": "Начало ответа: by th…",
         "explanation": "By the end of the week — к концу недели. Can you reply by the end of the week?"
       },
@@ -562,24 +633,29 @@
     },
     {
       "id": "b1.negotiate-deadline.more-leeway",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We need ___. (Нам нужен запас по срокам. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We need ___. (Нам нужен запас по срокам.)",
       "answers": [
         "more leeway"
       ],
-      "options": [],
+      "options": [
+        "more leeway",
+        "firm date",
+        "shift the date",
+        "crunch time"
+      ],
       "hint": "Начало ответа: more…",
       "explanation": "More leeway — больше свободы по срокам. We need more leeway.",
       "vocabularyTerm": "more leeway",
       "vocabularyMeaning": "больше свободы по срокам",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you give us ___? (Можете дать нам послабление?. Начните с m.)",
+        "context": "Can you give us ___? (Можете дать нам послабление? Начните с m.)",
         "hint": "Начало ответа: more…",
         "explanation": "More leeway — больше свободы по срокам. Can you give us more leeway?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.more-leeway"
     },
     {
@@ -606,12 +682,17 @@
     },
     {
       "id": "b1.negotiate-deadline.doable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this ___ by Friday? (Это успеть к пятнице?. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this ___ by Friday? (Это успеть к пятнице?)",
       "answers": [
         "doable"
       ],
-      "options": [],
+      "options": [
+        "doable",
+        "timeline",
+        "workload",
+        "probation"
+      ],
       "hint": "Начало ответа: doa…",
       "explanation": "Doable — выполнимый (разг.). Is this doable by Friday?",
       "vocabularyTerm": "doable",
@@ -623,13 +704,13 @@
         "explanation": "Doable — выполнимый (разг.). I think it is doable."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.doable"
     },
     {
       "id": "b1.negotiate-deadline.shift-the-date",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___? (Можно сдвинуть дату?. Начните с s.)",
+      "context": "Can we ___? (Можно сдвинуть дату? Начните с s.)",
       "answers": [
         "shift the date"
       ],
@@ -650,12 +731,17 @@
     },
     {
       "id": "b1.negotiate-deadline.pressing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is a ___ matter. (Это неотложный вопрос. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is a ___ matter. (Это неотложный вопрос.)",
       "answers": [
         "pressing"
       ],
-      "options": [],
+      "options": [
+        "pressing",
+        "nerve-racking",
+        "rewarding",
+        "wording"
+      ],
       "hint": "Начало ответа: pres…",
       "explanation": "Pressing — неотложный. This is a pressing matter.",
       "vocabularyTerm": "pressing",
@@ -667,7 +753,7 @@
         "explanation": "Pressing — неотложный. Nothing is more pressing."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.pressing"
     },
     {
@@ -684,7 +770,7 @@
       "vocabularyMeaning": "первоочередная задача",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is the ___? (Что в приоритете?. Начните с t.)",
+        "context": "What is the ___? (Что в приоритете? Начните с t.)",
         "hint": "Начало ответа: top…",
         "explanation": "Top priority — первоочередная задача. What is the top priority?"
       },
@@ -695,7 +781,7 @@
     {
       "id": "b1.negotiate-deadline.capacity-to-help",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do you have the ___? (Есть возможность помочь?. Начните с c.)",
+      "context": "Do you have the ___? (Есть возможность помочь? Начните с c.)",
       "answers": [
         "capacity to help"
       ],
@@ -716,12 +802,17 @@
     },
     {
       "id": "b1.negotiate-deadline.in-stages",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can deliver ___. (Можем сдавать поэтапно. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can deliver ___. (Можем сдавать поэтапно.)",
       "answers": [
         "in stages"
       ],
-      "options": [],
+      "options": [
+        "in stages",
+        "late nights",
+        "put in extra hours",
+        "review comments"
+      ],
       "hint": "Начало ответа: in st…",
       "explanation": "In stages — поэтапно. We can deliver in stages.",
       "vocabularyTerm": "in stages",
@@ -733,7 +824,7 @@
         "explanation": "In stages — поэтапно. Pay in stages."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-stages"
     },
     {
@@ -760,12 +851,17 @@
     },
     {
       "id": "b1.negotiate-deadline.crunch-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is ___. (Горячая пора. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is ___. (Горячая пора.)",
       "answers": [
         "crunch time"
       ],
-      "options": [],
+      "options": [
+        "crunch time",
+        "be short of",
+        "drop a feature",
+        "lower the bar"
+      ],
       "hint": "Начало ответа: crunch…",
       "explanation": "Crunch time — горячая пора. It is crunch time.",
       "vocabularyTerm": "crunch time",
@@ -777,7 +873,7 @@
         "explanation": "Crunch time — горячая пора. crunch time starts in May."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.crunch-time"
     },
     {
@@ -804,12 +900,17 @@
     },
     {
       "id": "b1.negotiate-deadline.hand-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ the draft. (Сдам черновик. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ the draft. (Сдам черновик.)",
       "answers": [
         "hand in"
       ],
-      "options": [],
+      "options": [
+        "hand in",
+        "allow for",
+        "hurry through",
+        "reach out to"
+      ],
       "hint": "Начало ответа: hand…",
       "explanation": "Hand in — сдать (работу). I will hand in the draft.",
       "vocabularyTerm": "hand in",
@@ -821,7 +922,7 @@
         "explanation": "Hand in — сдать (работу). When must we hand in the report?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hand-in.2"
     },
     {
@@ -870,24 +971,29 @@
     },
     {
       "id": "b1.negotiate-deadline.drop-a-feature",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We could ___. (Можно убрать одну функцию. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We could ___. (Можно убрать одну функцию.)",
       "answers": [
         "drop a feature"
       ],
-      "options": [],
+      "options": [
+        "drop a feature",
+        "be short of",
+        "partial delivery",
+        "ask for more time"
+      ],
       "hint": "Начало ответа: drop…",
       "explanation": "Drop a feature — убрать функцию. We could drop a feature.",
       "vocabularyTerm": "drop a feature",
       "vocabularyMeaning": "убрать функцию",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Would you ___? (Вы уберёте функцию?. Начните с d.)",
+        "context": "Would you ___? (Вы уберёте функцию? Начните с d.)",
         "hint": "Начало ответа: drop…",
         "explanation": "Drop a feature — убрать функцию. Would you drop a feature?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.drop-a-feature"
     },
     {
@@ -914,12 +1020,17 @@
     },
     {
       "id": "b1.negotiate-deadline.keep-you-posted",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___. (Буду держать в курсе. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___. (Буду держать в курсе.)",
       "answers": [
         "keep you posted"
       ],
-      "options": [],
+      "options": [
+        "keep you posted",
+        "as agreed",
+        "as planned",
+        "lesson learned"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep you posted — держать в курсе. I will keep you posted.",
       "vocabularyTerm": "keep you posted",
@@ -931,7 +1042,7 @@
         "explanation": "Keep you posted — держать в курсе. Please keep you posted us."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-you-posted.2"
     },
     {
@@ -958,30 +1069,35 @@
     },
     {
       "id": "b1.negotiate-deadline.allow-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We must ___ delays. (Нужно учитывать задержки. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We must ___ delays. (Нужно учитывать задержки.)",
       "answers": [
         "allow for"
       ],
-      "options": [],
+      "options": [
+        "allow for",
+        "hand in",
+        "hurry through",
+        "show around"
+      ],
       "hint": "Начало ответа: allow…",
       "explanation": "Allow for — учитывать, закладывать. We must allow for delays.",
       "vocabularyTerm": "allow for",
       "vocabularyMeaning": "учитывать, закладывать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ holidays? (Вы учли праздники?. Начните с a.)",
+        "context": "Did you ___ holidays? (Вы учли праздники? Начните с a.)",
         "hint": "Начало ответа: allow…",
         "explanation": "Allow for — учитывать, закладывать. Did you allow for holidays?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.allow-for"
     },
     {
       "id": "b1.negotiate-deadline.firm-date",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is that a ___? (Это твёрдый срок?. Начните с f.)",
+      "context": "Is that a ___? (Это твёрдый срок? Начните с f.)",
       "answers": [
         "firm date"
       ],

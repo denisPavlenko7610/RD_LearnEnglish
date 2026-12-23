@@ -46,10 +46,11 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void EveryA1UnitHasOneMatchingCardBuiltFromItsOwnVocabulary()
+		public void EveryUnitWithVocabularyFromA1ToB2HasOneMatchingCardBuiltFromItsOwnWords()
 		{
 			_curriculum.Validate();
-			foreach (var unit in _curriculum.units.Where(x => x.level == "A1"))
+			foreach (var unit in _curriculum.units.Where(x => x.level == "A1" || IsVariedLevel(x.level) &&
+				x.exercises.Any(card => !string.IsNullOrEmpty(card.vocabularyTerm))))
 			{
 				var matching = unit.exercises.Single(x => x.HasPairs);
 				Assert.That(matching.stage, Is.EqualTo(LessonStage.Recognise), unit.id);
@@ -66,6 +67,39 @@ namespace LearnEnglish.Tests
 			Assert.Throws<System.ArgumentException>(() => _curriculum.Validate());
 			first.pairs = kept;
 			_curriculum.Validate();
+		}
+
+		private static bool IsVariedLevel(string level) => level is "A2" or "B1" or "B2";
+
+		[Test]
+		public void VariedLevelsNeverShowMoreThanThreeCardsWithOnePromptInARow()
+		{
+			foreach (var unit in _curriculum.units.Where(x => IsVariedLevel(x.level)))
+				for (int i = 3; i < unit.exercises.Length; i++)
+					Assert.That(unit.exercises.Skip(i - 3).Take(4).Select(x => x.prompt).Distinct().Count(),
+						Is.GreaterThan(1), unit.exercises[i].id);
+		}
+
+		[Test]
+		public void SituationalReplyStaysAChoiceWhenItReturnsForReview()
+		{
+			var scene = _curriculum.Exercises.First(x => x.IsDialogue && x.options.Length > 0 && x.id.EndsWith(".scene"));
+			var unit = _curriculum.UnitFor(scene.id);
+			var profile = new Profile();
+			foreach (var card in unit.exercises.Where(x => x != scene))
+				profile = LearningPolicy.Record(profile, unit.id, card, true, false, _now, false);
+			profile = LearningPolicy.Record(profile, unit.id, scene, true, false, _now.AddDays(-3), false);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			session.StartPlan(
+				SessionPlanner.Build(
+					new SessionRequest { source = SessionPlanner.ReviewOnlySource, budget = 5, resumeUnitId = unit.id },
+					_curriculum, profile, _now),
+				_now);
+
+			Assert.That(session.Current, Is.SameAs(scene));
+			Assert.That(session.UsesChoices, Is.True);
+			Assert.That(session.Submit(scene.answers[0], _now), Is.True);
+			Assert.That(session.Correct, Is.True);
 		}
 
 		[Test]

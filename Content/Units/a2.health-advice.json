@@ -42,28 +42,6 @@
       "stage": "recognise"
     },
     {
-      "id": "a2.health-advice.healthy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Fruit and vegetables are ___. (Фрукты и овощи полезны. Начните с h.)",
-      "answers": [
-        "healthy"
-      ],
-      "options": [],
-      "hint": "Начало ответа: hea…",
-      "explanation": "Healthy — здоровый, полезный.",
-      "vocabularyTerm": "healthy",
-      "vocabularyMeaning": "здоровый, полезный",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "I want to be more ___. (Я хочу быть здоровее. Начните с h.)",
-        "hint": "Начало ответа: hea…",
-        "explanation": "Healthy — здоровый, полезный."
-      },
-      "lesson": 1,
-      "stage": "recall",
-      "senseId": "words.healthy"
-    },
-    {
       "id": "a2.health-advice.sleep",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I need more ___. (Мне нужно больше сна. Начните с s.)",
@@ -86,13 +64,45 @@
       "senseId": "words.sleep"
     },
     {
+      "id": "a2.health-advice.healthy",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Fruit and vegetables are ___. (Фрукты и овощи полезны.)",
+      "answers": [
+        "healthy"
+      ],
+      "options": [
+        "healthy",
+        "later",
+        "convenient",
+        "patient"
+      ],
+      "hint": "Начало ответа: hea…",
+      "explanation": "Healthy — здоровый, полезный.",
+      "vocabularyTerm": "healthy",
+      "vocabularyMeaning": "здоровый, полезный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "I want to be more ___. (Я хочу быть здоровее. Начните с h.)",
+        "hint": "Начало ответа: hea…",
+        "explanation": "Healthy — здоровый, полезный."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.healthy"
+    },
+    {
       "id": "a2.health-advice.diet",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A good ___ includes fruit. (Хорошее питание включает фрукты. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A good ___ includes fruit. (Хорошее питание включает фрукты.)",
       "answers": [
         "diet"
       ],
-      "options": [],
+      "options": [
+        "diet",
+        "portion",
+        "stress",
+        "flu"
+      ],
       "hint": "Начало ответа: di…",
       "explanation": "Diet — питание, диета.",
       "vocabularyTerm": "diet",
@@ -104,7 +114,7 @@
         "explanation": "Diet — питание, диета."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.diet"
     },
     {
@@ -131,12 +141,17 @@
     },
     {
       "id": "a2.health-advice.advice",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ask for your ___? (Можно попросить у вас совета? Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ask for your ___? (Можно попросить у вас совета?)",
       "answers": [
         "advice"
       ],
-      "options": [],
+      "options": [
+        "advice",
+        "diet",
+        "flu",
+        "stress"
+      ],
       "hint": "Начало ответа: adv…",
       "explanation": "Advice — совет. Слово несчитаемое: some advice, а не an advice.",
       "vocabularyTerm": "advice",
@@ -148,7 +163,7 @@
         "explanation": "Advice — совет. Слово несчитаемое: some advice, а не an advice."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.advice"
     },
     {
@@ -175,12 +190,17 @@
     },
     {
       "id": "a2.health-advice.recover",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It takes a week to ___. (Нужна неделя, чтобы выздороветь. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It takes a week to ___. (Нужна неделя, чтобы выздороветь.)",
       "answers": [
         "recover"
       ],
-      "options": [],
+      "options": [
+        "recover",
+        "stress",
+        "sleep",
+        "stretch"
+      ],
       "hint": "Начало ответа: rec…",
       "explanation": "Recover — поправляться, восстанавливаться.",
       "vocabularyTerm": "recover",
@@ -192,7 +212,7 @@
         "explanation": "Recover — поправляться, восстанавливаться."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.recover"
     },
     {
@@ -219,12 +239,17 @@
     },
     {
       "id": "a2.health-advice.take-care",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Goodbye, and ___! (До свидания, берегите себя! Два слова. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Goodbye, and ___! (До свидания, берегите себя!)",
       "answers": [
         "take care"
       ],
-      "options": [],
+      "options": [
+        "take care",
+        "get enough sleep",
+        "a good idea",
+        "get some rest"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take care — беречь себя, позаботиться.",
       "vocabularyTerm": "take care",
@@ -236,7 +261,7 @@
         "explanation": "Take care — беречь себя, позаботиться."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-care"
     },
     {
@@ -263,12 +288,17 @@
     },
     {
       "id": "a2.health-advice.get-some-rest",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You should ___ tonight. (Вам стоит отдохнуть сегодня вечером. Три слова. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You should ___ tonight. (Вам стоит отдохнуть сегодня вечером.)",
       "answers": [
         "get some rest"
       ],
-      "options": [],
+      "options": [
+        "get some rest",
+        "eat regularly",
+        "a good idea",
+        "get enough sleep"
+      ],
       "hint": "Начало ответа: get so…",
       "explanation": "Get some rest — отдохнуть.",
       "vocabularyTerm": "get some rest",
@@ -280,7 +310,7 @@
         "explanation": "Get some rest — отдохнуть."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-some-rest"
     },
     {
@@ -531,6 +561,37 @@
       "stage": "use"
     },
     {
+      "id": "a2.health-advice.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «беречь себя»?",
+      "answers": [
+        "take care"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: take care — беречь себя; plenty of — много, в достатке; get some rest — отдохнуть; a good idea — хорошая идея.",
+      "pairs": [
+        {
+          "left": "take care",
+          "right": "беречь себя"
+        },
+        {
+          "left": "plenty of",
+          "right": "много, в достатке"
+        },
+        {
+          "left": "get some rest",
+          "right": "отдохнуть"
+        },
+        {
+          "left": "a good idea",
+          "right": "хорошая идея"
+        }
+      ],
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.health-advice.17",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Health tips\n1. Sleep seven to eight hours.\n2. Walk for thirty minutes a day.\n3. Do not eat too much sugar.\n\nHow long should you walk every day? Write the number in digits.",
@@ -649,12 +710,17 @@
     },
     {
       "id": "a2.health-advice.energy-level",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "My ___ is lowest after lunch. (уровень энергии, бодрости)",
       "answers": [
         "energy level"
       ],
-      "options": [],
+      "options": [
+        "energy level",
+        "balanced diet",
+        "sleep routine",
+        "service counter"
+      ],
       "hint": "Начало ответа: energy…",
       "explanation": "Energy level — уровень энергии, бодрости. My energy level is lowest after lunch.",
       "vocabularyTerm": "energy level",
@@ -666,7 +732,7 @@
         "explanation": "Energy level — уровень энергии, бодрости. I kept a note of my energy level at different times of day."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.energy-level"
     },
     {
@@ -693,12 +759,17 @@
     },
     {
       "id": "a2.health-advice.sugary-drinks",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I usually choose water rather than ___. (напитки с большим количеством сахара)",
       "answers": [
         "sugary drinks"
       ],
-      "options": [],
+      "options": [
+        "sugary drinks",
+        "test results",
+        "opening times",
+        "energy level"
+      ],
       "hint": "Начало ответа: sugary…",
       "explanation": "Sugary drinks — напитки с большим количеством сахара. I usually choose water rather than sugary drinks.",
       "vocabularyTerm": "sugary drinks",
@@ -710,7 +781,7 @@
         "explanation": "Sugary drinks — напитки с большим количеством сахара. The café has unsweetened tea as well as sugary drinks."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.sugary-drinks"
     },
     {
@@ -737,12 +808,17 @@
     },
     {
       "id": "a2.health-advice.sleep-routine",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I am trying to get back to my usual ___. (привычный режим сна)",
       "answers": [
         "sleep routine"
       ],
-      "options": [],
+      "options": [
+        "sleep routine",
+        "energy level",
+        "balanced diet",
+        "parcel locker"
+      ],
       "hint": "Начало ответа: sleep…",
       "explanation": "Sleep routine — привычный режим сна. I am trying to get back to my usual sleep routine.",
       "vocabularyTerm": "sleep routine",
@@ -754,7 +830,7 @@
         "explanation": "Sleep routine — привычный режим сна. My sleep routine often changes when I travel."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.sleep-routine"
     },
     {
@@ -781,12 +857,17 @@
     },
     {
       "id": "a2.health-advice.stretch",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I like to ___ after sitting for a long time. (потянуться, размять мышцы)",
       "answers": [
         "stretch"
       ],
-      "options": [],
+      "options": [
+        "stretch",
+        "stress",
+        "sleep",
+        "recover"
+      ],
       "hint": "Начало ответа: str…",
       "explanation": "Stretch — потянуться, размять мышцы. I like to stretch after sitting for a long time.",
       "vocabularyTerm": "stretch",
@@ -798,7 +879,7 @@
         "explanation": "Stretch — потянуться, размять мышцы. Take a moment to stretch before you stand up."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stretch"
     },
     {
@@ -825,12 +906,17 @@
     },
     {
       "id": "a2.health-advice.take-it-easy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "After the long trip, I want to ___ for a day. (поберечь себя, снизить нагрузку)",
       "answers": [
         "take it easy"
       ],
-      "options": [],
+      "options": [
+        "take it easy",
+        "get some rest",
+        "a good idea",
+        "go for a swim"
+      ],
       "hint": "Начало ответа: take i…",
       "explanation": "Take it easy — поберечь себя, снизить нагрузку. After the long trip, I want to take it easy for a day.",
       "vocabularyTerm": "take it easy",
@@ -842,7 +928,7 @@
         "explanation": "Take it easy — поберечь себя, снизить нагрузку. You look tired. Why not take it easy this evening?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-it-easy"
     },
     {
@@ -869,12 +955,17 @@
     },
     {
       "id": "a2.health-advice.go-for-a-swim",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Would you like to ___ after work? (сходить поплавать)",
       "answers": [
         "go for a swim"
       ],
-      "options": [],
+      "options": [
+        "go for a swim",
+        "get enough sleep",
+        "eat regularly",
+        "take it easy"
+      ],
       "hint": "Начало ответа: go for…",
       "explanation": "Go for a swim — сходить поплавать. Would you like to go for a swim after work?",
       "vocabularyTerm": "go for a swim",
@@ -886,7 +977,7 @@
         "explanation": "Go for a swim — сходить поплавать. I usually go for a swim on Saturday mornings."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.go-for-a-swim"
     },
     {

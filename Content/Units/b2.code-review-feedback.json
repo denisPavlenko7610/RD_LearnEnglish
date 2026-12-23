@@ -149,30 +149,35 @@
     },
     {
       "id": "b2.code-review-feedback.refactor",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will not ___ the whole module. (Мы не будем переделывать весь модуль. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will not ___ the whole module. (Мы не будем переделывать весь модуль.)",
       "answers": [
         "refactor"
       ],
-      "options": [],
+      "options": [
+        "refactor",
+        "readability",
+        "rename",
+        "hard-code"
+      ],
       "hint": "Начало ответа: refa…",
       "explanation": "Refactor — переделать код без смены поведения. We will not refactor the whole module.",
       "vocabularyTerm": "refactor",
       "vocabularyMeaning": "переделать код без смены поведения",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Could you ___ this function? (Можете переписать эту функцию?. Начните с r.)",
+        "context": "Could you ___ this function? (Можете переписать эту функцию? Начните с r.)",
         "hint": "Начало ответа: refa…",
         "explanation": "Refactor — переделать код без смены поведения. Could you refactor this function?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.refactor"
     },
     {
       "id": "b2.code-review-feedback.edge-case",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did you test this ___? (Вы проверили этот крайний случай?. Начните с e.)",
+      "context": "Did you test this ___? (Вы проверили этот крайний случай? Начните с e.)",
       "answers": [
         "edge case"
       ],
@@ -193,12 +198,17 @@
     },
     {
       "id": "b2.code-review-feedback.readability",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This change improves ___. (Это изменение улучшает читаемость. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This change improves ___. (Это изменение улучшает читаемость.)",
       "answers": [
         "readability"
       ],
-      "options": [],
+      "options": [
+        "readability",
+        "nitpick",
+        "rename",
+        "hard-code"
+      ],
       "hint": "Начало ответа: read…",
       "explanation": "Readability — читаемость. This change improves readability.",
       "vocabularyTerm": "readability",
@@ -210,7 +220,7 @@
         "explanation": "Readability — читаемость. The reviewer asked about readability."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.readability"
     },
     {
@@ -237,24 +247,29 @@
     },
     {
       "id": "b2.code-review-feedback.reviewer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ asked a question. (Рецензент задал вопрос. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ asked a question. (Рецензент задал вопрос.)",
       "answers": [
         "reviewer"
       ],
-      "options": [],
+      "options": [
+        "reviewer",
+        "refactor",
+        "nitpick",
+        "hard-code"
+      ],
       "hint": "Начало ответа: revi…",
       "explanation": "Reviewer — рецензент, проверяющий. The reviewer asked a question.",
       "vocabularyTerm": "reviewer",
       "vocabularyMeaning": "рецензент, проверяющий",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who is the ___? (Кто проверяет?. Начните с r.)",
+        "context": "Who is the ___? (Кто проверяет? Начните с r.)",
         "hint": "Начало ответа: revi…",
         "explanation": "Reviewer — рецензент, проверяющий. Who is the reviewer?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reviewer"
     },
     {
@@ -299,13 +314,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.code-review-feedback.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «крайний случай»?",
+      "answers": [
+        "edge case"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: edge case — крайний случай; readability — читаемость; pull request — запрос на слияние; reviewer — рецензент, проверяющий.",
+      "pairs": [
+        {
+          "left": "edge case",
+          "right": "крайний случай"
+        },
+        {
+          "left": "readability",
+          "right": "читаемость"
+        },
+        {
+          "left": "pull request",
+          "right": "запрос на слияние"
+        },
+        {
+          "left": "reviewer",
+          "right": "рецензент, проверяющий"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.code-review-feedback.nitpick",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is only a ___. (Это лишь мелкая придирка. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is only a ___. (Это лишь мелкая придирка.)",
       "answers": [
         "nitpick"
       ],
-      "options": [],
+      "options": [
+        "nitpick",
+        "reviewer",
+        "hard-code",
+        "rename"
+      ],
       "hint": "Начало ответа: nitp…",
       "explanation": "Nitpick — мелкая придирка. This is only a nitpick.",
       "vocabularyTerm": "nitpick",
@@ -317,7 +368,7 @@
         "explanation": "Nitpick — мелкая придирка. I left a nitpick about naming."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.nitpick"
     },
     {
@@ -344,12 +395,17 @@
     },
     {
       "id": "b2.code-review-feedback.side-effect-of-the-change",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there a ___? (Есть побочный эффект изменения?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there a ___? (Есть побочный эффект изменения?)",
       "answers": [
         "side effect of the change"
       ],
-      "options": [],
+      "options": [
+        "side effect of the change",
+        "variable name",
+        "duplicate code",
+        "return early"
+      ],
       "hint": "Начало ответа: side…",
       "explanation": "Side effect of the change — побочный эффект изменения. Is there a side effect of the change?",
       "vocabularyTerm": "side effect of the change",
@@ -361,7 +417,7 @@
         "explanation": "Side effect of the change — побочный эффект изменения. A slower start was a side effect of the change."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.side-effect-of-the-change"
     },
     {
@@ -388,12 +444,17 @@
     },
     {
       "id": "b2.code-review-feedback.naming",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is unclear here. (Именование здесь непонятно. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is unclear here. (Именование здесь непонятно.)",
       "answers": [
         "naming"
       ],
-      "options": [],
+      "options": [
+        "naming",
+        "readability",
+        "hard-code",
+        "reviewer"
+      ],
       "hint": "Начало ответа: nam…",
       "explanation": "Naming — именование. The naming is unclear here.",
       "vocabularyTerm": "naming",
@@ -405,7 +466,7 @@
         "explanation": "Naming — именование. Good naming helps readers."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.naming"
     },
     {
@@ -440,12 +501,17 @@
     },
     {
       "id": "b2.code-review-feedback.null-value",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The code does not handle a ___. (Код не обрабатывает пустое значение. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The code does not handle a ___. (Код не обрабатывает пустое значение.)",
       "answers": [
         "null value"
       ],
-      "options": [],
+      "options": [
+        "null value",
+        "valid point",
+        "spot a bug",
+        "code base"
+      ],
       "hint": "Начало ответа: null…",
       "explanation": "Null value — пустое значение. The code does not handle a null value.",
       "vocabularyTerm": "null value",
@@ -457,7 +523,7 @@
         "explanation": "Null value — пустое значение. Check for a null value first."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.null-value"
     },
     {
@@ -484,12 +550,17 @@
     },
     {
       "id": "b2.code-review-feedback.backwards-compatible",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the change ___? (Изменение обратно совместимо?. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the change ___? (Изменение обратно совместимо?)",
       "answers": [
         "backwards compatible"
       ],
-      "options": [],
+      "options": [
+        "backwards compatible",
+        "null value",
+        "leave a comment",
+        "variable name"
+      ],
       "hint": "Начало ответа: backwards…",
       "explanation": "Backwards compatible — обратно совместимый. Is the change backwards compatible?",
       "vocabularyTerm": "backwards compatible",
@@ -501,7 +572,7 @@
         "explanation": "Backwards compatible — обратно совместимый. We kept the API backwards compatible."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.backwards-compatible"
     },
     {
@@ -558,12 +629,17 @@
     },
     {
       "id": "b2.code-review-feedback.code-base",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is large. (Кодовая база большая. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is large. (Кодовая база большая.)",
       "answers": [
         "code base"
       ],
-      "options": [],
+      "options": [
+        "code base",
+        "edge case",
+        "side effect of the change",
+        "valid point"
+      ],
       "hint": "Начало ответа: code…",
       "explanation": "Code base — кодовая база. The code base is large.",
       "vocabularyTerm": "code base",
@@ -575,7 +651,7 @@
         "explanation": "Code base — кодовая база. It affects the whole code base."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.code-base"
     },
     {
@@ -602,12 +678,17 @@
     },
     {
       "id": "b2.code-review-feedback.commit-message",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Write a short ___. (Напишите краткое сообщение. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Write a short ___. (Напишите краткое сообщение.)",
       "answers": [
         "commit message"
       ],
-      "options": [],
+      "options": [
+        "commit message",
+        "return early",
+        "test coverage",
+        "edge case"
+      ],
       "hint": "Начало ответа: commit…",
       "explanation": "Commit message — сообщение коммита. Write a short commit message.",
       "vocabularyTerm": "commit message",
@@ -619,7 +700,7 @@
         "explanation": "Commit message — сообщение коммита. The commit message is empty."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.commit-message"
     },
     {
@@ -646,12 +727,17 @@
     },
     {
       "id": "b2.code-review-feedback.duplicate-code",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is ___. (Это дубль кода. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is ___. (Это дубль кода.)",
       "answers": [
         "duplicate code"
       ],
-      "options": [],
+      "options": [
+        "duplicate code",
+        "side effect of the change",
+        "pull request",
+        "edge case"
+      ],
       "hint": "Начало ответа: duplicate…",
       "explanation": "Duplicate code — дублированный код. This is duplicate code.",
       "vocabularyTerm": "duplicate code",
@@ -663,7 +749,7 @@
         "explanation": "Duplicate code — дублированный код. Remove the duplicate code."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.duplicate-code"
     },
     {
@@ -712,12 +798,17 @@
     },
     {
       "id": "b2.code-review-feedback.variable-name",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is unclear. (Имя переменной неясное. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is unclear. (Имя переменной неясное.)",
       "answers": [
         "variable name"
       ],
-      "options": [],
+      "options": [
+        "variable name",
+        "valid point",
+        "follow-up change",
+        "test coverage"
+      ],
       "hint": "Начало ответа: variable…",
       "explanation": "Variable name — имя переменной. The variable name is unclear.",
       "vocabularyTerm": "variable name",
@@ -729,7 +820,7 @@
         "explanation": "Variable name — имя переменной. Change the variable name."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.variable-name"
     },
     {
@@ -756,12 +847,17 @@
     },
     {
       "id": "b2.code-review-feedback.style-guide",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Follow the ___. (Следуйте руководству по стилю. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Follow the ___. (Следуйте руководству по стилю.)",
       "answers": [
         "style guide"
       ],
-      "options": [],
+      "options": [
+        "style guide",
+        "spot a bug",
+        "leave a comment",
+        "backwards compatible"
+      ],
       "hint": "Начало ответа: style…",
       "explanation": "Style guide — руководство по стилю. Follow the style guide.",
       "vocabularyTerm": "style guide",
@@ -773,7 +869,7 @@
         "explanation": "Style guide — руководство по стилю. The style guide says so."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.style-guide"
     },
     {
@@ -790,7 +886,7 @@
       "vocabularyMeaning": "одобрить с замечаниями",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you ___? (Одобрите с замечаниями?. Начните с a.)",
+        "context": "Can you ___? (Одобрите с замечаниями? Начните с a.)",
         "hint": "Начало ответа: approve…",
         "explanation": "Approve with comments — одобрить с замечаниями. Can you approve with comments?"
       },
@@ -800,12 +896,17 @@
     },
     {
       "id": "b2.code-review-feedback.request-changes",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have to ___. (Придётся запросить правки. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have to ___. (Придётся запросить правки.)",
       "answers": [
         "request changes"
       ],
-      "options": [],
+      "options": [
+        "request changes",
+        "leave as is",
+        "approve with comments",
+        "affected users"
+      ],
       "hint": "Начало ответа: request…",
       "explanation": "Request changes — запросить правки. I have to request changes.",
       "vocabularyTerm": "request changes",
@@ -817,7 +918,7 @@
         "explanation": "Request changes — запросить правки. Do not request changes for style only."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.request-changes"
     },
     {
@@ -866,12 +967,17 @@
     },
     {
       "id": "b2.code-review-feedback.hard-code",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not ___ paths. (Не прописывайте пути в коде. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not ___ paths. (Не прописывайте пути в коде.)",
       "answers": [
         "hard-code"
       ],
-      "options": [],
+      "options": [
+        "hard-code",
+        "rename",
+        "readability",
+        "refactor"
+      ],
       "hint": "Начало ответа: hard…",
       "explanation": "Hard-code — жёстко прописывать. Do not hard-code paths.",
       "vocabularyTerm": "hard-code",
@@ -883,7 +989,7 @@
         "explanation": "Hard-code — жёстко прописывать. Never hard-code keys."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.hard-code"
     },
     {
@@ -900,7 +1006,7 @@
       "vocabularyMeaning": "заметить ошибку",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы заметили ошибку?. Начните с s.)",
+        "context": "Did you ___? (Вы заметили ошибку? Начните с s.)",
         "hint": "Начало ответа: spot…",
         "explanation": "Spot a bug — заметить ошибку. Did you spot a bug?"
       },
@@ -910,12 +1016,17 @@
     },
     {
       "id": "b2.code-review-feedback.rename",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ this. (Переименуйте это. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ this. (Переименуйте это.)",
       "answers": [
         "rename"
       ],
-      "options": [],
+      "options": [
+        "rename",
+        "reviewer",
+        "nitpick",
+        "refactor"
+      ],
       "hint": "Начало ответа: ren…",
       "explanation": "Rename — переименовать. Please rename this.",
       "vocabularyTerm": "rename",
@@ -927,7 +1038,7 @@
         "explanation": "Rename — переименовать. I will rename the method."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rename"
     },
     {
@@ -954,12 +1065,17 @@
     },
     {
       "id": "b2.code-review-feedback.leave-a-comment",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___. (Оставлю комментарий. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___. (Оставлю комментарий.)",
       "answers": [
         "leave a comment"
       ],
-      "options": [],
+      "options": [
+        "leave a comment",
+        "duplicate code",
+        "return early",
+        "style guide"
+      ],
       "hint": "Начало ответа: leave…",
       "explanation": "Leave a comment — оставить комментарий. I will leave a comment.",
       "vocabularyTerm": "leave a comment",
@@ -971,7 +1087,7 @@
         "explanation": "Leave a comment — оставить комментарий. Please leave a comment."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.leave-a-comment"
     },
     {

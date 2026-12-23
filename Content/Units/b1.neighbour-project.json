@@ -193,6 +193,24 @@
       "stage": "use"
     },
     {
+      "id": "b1.neighbour-project.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вы можете помочь, но не каждый день. Что сказать?",
+      "answers": [
+        "I can do it on weekdays, but not at weekends."
+      ],
+      "options": [
+        "I can do it on weekdays, but not at weekends.",
+        "I can do it, but I’d rather not say when.",
+        "Seedlings don’t need any water."
+      ],
+      "hint": "Назовите, когда вы можете, а когда нет.",
+      "explanation": "Чёткая граница помогает найти второго помощника. Второй ответ неясен, третий неверен.",
+      "dialogue": "Leo: Someone has to water the seedlings while I’m away.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.neighbour-project.13",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Alex writes in the garden chat: “Could we plant on Thursday morning?” Reply in two or three sentences: acknowledge the idea, explain that the compost arrives Friday, and suggest preparing the beds on Thursday before confirming planting.",
@@ -242,12 +260,17 @@
     },
     {
       "id": "b1.neighbour-project.shed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The tools are in the ___. (Инструменты в сарае. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The tools are in the ___. (Инструменты в сарае.)",
       "answers": [
         "shed"
       ],
-      "options": [],
+      "options": [
+        "shed",
+        "weed",
+        "path",
+        "soil"
+      ],
       "hint": "Начало ответа: sh…",
       "explanation": "Shed — сарай, подсобка. The tools are in the shed.",
       "vocabularyTerm": "shed",
@@ -259,7 +282,7 @@
         "explanation": "Shed — сарай, подсобка. We could store soil in the shed."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.shed"
     },
     {
@@ -286,12 +309,17 @@
     },
     {
       "id": "b1.neighbour-project.seedling",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Each ___ needs water. (Каждому саженцу нужна вода. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Each ___ needs water. (Каждому саженцу нужна вода.)",
       "answers": [
         "seedling"
       ],
-      "options": [],
+      "options": [
+        "seedling",
+        "reassuring",
+        "soil",
+        "supposing"
+      ],
       "hint": "Начало ответа: seed…",
       "explanation": "Seedling — рассада, саженец. Each seedling needs water.",
       "vocabularyTerm": "seedling",
@@ -303,13 +331,13 @@
         "explanation": "Seedling — рассада, саженец. I brought a tomato seedling."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.seedling"
     },
     {
       "id": "b1.neighbour-project.watering-can",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Where is the ___? (Где лейка?. Начните с w.)",
+      "context": "Where is the ___? (Где лейка? Начните с w.)",
       "answers": [
         "watering can"
       ],
@@ -330,12 +358,17 @@
     },
     {
       "id": "b1.neighbour-project.raised-bed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We built one ___. (Мы сделали одну высокую грядку. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We built one ___. (Мы сделали одну высокую грядку.)",
       "answers": [
         "raised bed"
       ],
-      "options": [],
+      "options": [
+        "raised bed",
+        "not convinced",
+        "share the cost",
+        "volunteer rota"
+      ],
       "hint": "Начало ответа: raised…",
       "explanation": "Raised bed — высокая грядка. We built one raised bed.",
       "vocabularyTerm": "raised bed",
@@ -347,7 +380,7 @@
         "explanation": "Raised bed — высокая грядка. A raised bed is easy to reach."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.raised-bed"
     },
     {
@@ -389,25 +422,61 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.neighbour-project.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «почва, земля»?",
+      "answers": [
+        "soil"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: soil — почва, земля; seedling — рассада, саженец; watering can — лейка; raised bed — высокая грядка.",
+      "pairs": [
+        {
+          "left": "soil",
+          "right": "почва, земля"
+        },
+        {
+          "left": "seedling",
+          "right": "рассада, саженец"
+        },
+        {
+          "left": "watering can",
+          "right": "лейка"
+        },
+        {
+          "left": "raised bed",
+          "right": "высокая грядка"
+        }
+      ],
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.neighbour-project.rota",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us make a watering ___. (Давайте составим график полива. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us make a watering ___. (Давайте составим график полива.)",
       "answers": [
         "rota"
       ],
-      "options": [],
+      "options": [
+        "rota",
+        "wheelbarrow",
+        "compost",
+        "allotment"
+      ],
       "hint": "Начало ответа: ro…",
       "explanation": "Rota — график дежурств. Let us make a watering rota.",
       "vocabularyTerm": "rota",
       "vocabularyMeaning": "график дежурств",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who is on the ___ this week? (Кто дежурит на этой неделе?. Начните с r.)",
+        "context": "Who is on the ___ this week? (Кто дежурит на этой неделе? Начните с r.)",
         "hint": "Начало ответа: ro…",
         "explanation": "Rota — график дежурств. Who is on the rota this week?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rota"
     },
     {
@@ -434,12 +503,17 @@
     },
     {
       "id": "b1.neighbour-project.fence",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ needs repair. (Забор нужно чинить. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ needs repair. (Забор нужно чинить.)",
       "answers": [
         "fence"
       ],
-      "options": [],
+      "options": [
+        "fence",
+        "gate",
+        "path",
+        "harvest"
+      ],
       "hint": "Начало ответа: fen…",
       "explanation": "Fence — забор, ограда. The fence needs repair.",
       "vocabularyTerm": "fence",
@@ -451,7 +525,7 @@
         "explanation": "Fence — забор, ограда. We could paint the fence."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.fence"
     },
     {
@@ -478,24 +552,29 @@
     },
     {
       "id": "b1.neighbour-project.get-permission",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We must ___ first. (Сначала нужно получить разрешение. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We must ___ first. (Сначала нужно получить разрешение.)",
       "answers": [
         "get permission"
       ],
-      "options": [],
+      "options": [
+        "get permission",
+        "fallback plan",
+        "tool store",
+        "share the harvest"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get permission — получить разрешение. We must get permission first.",
       "vocabularyTerm": "get permission",
       "vocabularyMeaning": "получить разрешение",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___ to use the space? (Вы получили разрешение пользоваться местом?. Начните с g.)",
+        "context": "Did you ___ to use the space? (Вы получили разрешение пользоваться местом? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get permission — получить разрешение. Did you get permission to use the space?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-permission"
     },
     {
@@ -528,12 +607,17 @@
     },
     {
       "id": "b1.neighbour-project.common-area",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The garden is a ___. (Сад — общая территория. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The garden is a ___. (Сад — общая территория.)",
       "answers": [
         "common area"
       ],
-      "options": [],
+      "options": [
+        "common area",
+        "tool store",
+        "volunteer day",
+        "get permission"
+      ],
       "hint": "Начало ответа: common…",
       "explanation": "Common area — общая территория. The garden is a common area.",
       "vocabularyTerm": "common area",
@@ -545,7 +629,7 @@
         "explanation": "Common area — общая территория. Keep the common area tidy."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.common-area"
     },
     {
@@ -572,12 +656,17 @@
     },
     {
       "id": "b1.neighbour-project.share-the-cost",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___? (Можем разделить расходы?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___? (Можем разделить расходы?)",
       "answers": [
         "share the cost"
       ],
-      "options": [],
+      "options": [
+        "share the cost",
+        "volunteer day",
+        "sunny spot",
+        "watering can"
+      ],
       "hint": "Начало ответа: share…",
       "explanation": "Share the cost — разделить расходы. Can we share the cost?",
       "vocabularyTerm": "share the cost",
@@ -589,13 +678,13 @@
         "explanation": "Share the cost — разделить расходы. Neighbours share the cost of the tools."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.share-the-cost"
     },
     {
       "id": "b1.neighbour-project.look-after",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who will ___ the plants? (Кто будет ухаживать за растениями?. Начните с l.)",
+      "context": "Who will ___ the plants? (Кто будет ухаживать за растениями? Начните с l.)",
       "answers": [
         "look after"
       ],
@@ -646,12 +735,17 @@
     },
     {
       "id": "b1.neighbour-project.allotment",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We share an ___. (У нас общий участок. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We share an ___. (У нас общий участок.)",
       "answers": [
         "allotment"
       ],
-      "options": [],
+      "options": [
+        "allotment",
+        "imagine",
+        "effective",
+        "unlikely"
+      ],
       "hint": "Начало ответа: allo…",
       "explanation": "Allotment — огородный участок. We share an allotment.",
       "vocabularyTerm": "allotment",
@@ -663,7 +757,7 @@
         "explanation": "Allotment — огородный участок. The allotment is behind the hall."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.allotment"
     },
     {
@@ -690,12 +784,17 @@
     },
     {
       "id": "b1.neighbour-project.weed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___ in the bed. (В грядке сорняк. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ in the bed. (В грядке сорняк.)",
       "answers": [
         "weed"
       ],
-      "options": [],
+      "options": [
+        "weed",
+        "shed",
+        "path",
+        "soil"
+      ],
       "hint": "Начало ответа: we…",
       "explanation": "Weed — сорняк; полоть. There is a weed in the bed.",
       "vocabularyTerm": "weed",
@@ -707,7 +806,7 @@
         "explanation": "Weed — сорняк; полоть. I will weed the path."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.weed"
     },
     {
@@ -724,7 +823,7 @@
       "vocabularyMeaning": "поливать растения",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___ today? (Кто сегодня польёт?. Начните с w.)",
+        "context": "Who will ___ today? (Кто сегодня польёт? Начните с w.)",
         "hint": "Начало ответа: water…",
         "explanation": "Water the plants — поливать растения. Who will water the plants today?"
       },
@@ -734,12 +833,17 @@
     },
     {
       "id": "b1.neighbour-project.plant-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will ___ the tomatoes. (Высадим помидоры. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will ___ the tomatoes. (Высадим помидоры.)",
       "answers": [
         "plant out"
       ],
-      "options": [],
+      "options": [
+        "plant out",
+        "look after",
+        "prepare for",
+        "hope for"
+      ],
       "hint": "Начало ответа: plant…",
       "explanation": "Plant out — высаживать. We will plant out the tomatoes.",
       "vocabularyTerm": "plant out",
@@ -751,7 +855,7 @@
         "explanation": "Plant out — высаживать. plant out them in May."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.plant-out"
     },
     {
@@ -800,12 +904,17 @@
     },
     {
       "id": "b1.neighbour-project.spade",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Pass me the ___. (Передай лопату. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Pass me the ___. (Передай лопату.)",
       "answers": [
         "spade"
       ],
-      "options": [],
+      "options": [
+        "spade",
+        "allotment",
+        "rota",
+        "wheelbarrow"
+      ],
       "hint": "Начало ответа: spa…",
       "explanation": "Spade — лопата. Pass me the spade.",
       "vocabularyTerm": "spade",
@@ -817,7 +926,7 @@
         "explanation": "Spade — лопата. The spade is in the shed."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.spade"
     },
     {
@@ -844,12 +953,17 @@
     },
     {
       "id": "b1.neighbour-project.volunteer-day",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Join our ___. (Приходите на день волонтёров. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Join our ___. (Приходите на день волонтёров.)",
       "answers": [
         "volunteer day"
       ],
-      "options": [],
+      "options": [
+        "volunteer day",
+        "common area",
+        "share the cost",
+        "tool store"
+      ],
       "hint": "Начало ответа: volunteer…",
       "explanation": "Volunteer day — день волонтёров. Join our volunteer day.",
       "vocabularyTerm": "volunteer day",
@@ -861,7 +975,7 @@
         "explanation": "Volunteer day — день волонтёров. The volunteer day is on Saturday."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.volunteer-day"
     },
     {
@@ -888,12 +1002,17 @@
     },
     {
       "id": "b1.neighbour-project.take-turns-watering",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Будем поливать по очереди. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Будем поливать по очереди.)",
       "answers": [
         "take turns watering"
       ],
-      "options": [],
+      "options": [
+        "take turns watering",
+        "for one thing",
+        "worth noting",
+        "volunteer day"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take turns watering — поливать по очереди. Let us take turns watering.",
       "vocabularyTerm": "take turns watering",
@@ -905,7 +1024,7 @@
         "explanation": "Take turns watering — поливать по очереди. Neighbours take turns watering."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-turns-watering"
     },
     {
@@ -954,12 +1073,17 @@
     },
     {
       "id": "b1.neighbour-project.herbs",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We grow ___. (Мы выращиваем травы. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We grow ___. (Мы выращиваем травы.)",
       "answers": [
         "herbs"
       ],
-      "options": [],
+      "options": [
+        "herbs",
+        "gloves",
+        "consequences",
+        "statistics"
+      ],
       "hint": "Начало ответа: her…",
       "explanation": "Herbs — пряные травы. We grow herbs.",
       "vocabularyTerm": "herbs",
@@ -971,7 +1095,7 @@
         "explanation": "Herbs — пряные травы. Pick some fresh herbs."
       },
       "lesson": 8,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.herbs"
     },
     {
@@ -998,12 +1122,17 @@
     },
     {
       "id": "b1.neighbour-project.sunny-spot",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Choose a ___. (Выберите солнечное место. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Choose a ___. (Выберите солнечное место.)",
       "answers": [
         "sunny spot"
       ],
-      "options": [],
+      "options": [
+        "sunny spot",
+        "watering can",
+        "volunteer day",
+        "common area"
+      ],
       "hint": "Начало ответа: sunny…",
       "explanation": "Sunny spot — солнечное место. Choose a sunny spot.",
       "vocabularyTerm": "sunny spot",
@@ -1015,13 +1144,13 @@
         "explanation": "Sunny spot — солнечное место. Tomatoes need a sunny spot."
       },
       "lesson": 8,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.sunny-spot"
     },
     {
       "id": "b1.neighbour-project.donate",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ a pot? (Можете подарить горшок?. Начните с d.)",
+      "context": "Can you ___ a pot? (Можете подарить горшок? Начните с d.)",
       "answers": [
         "donate"
       ],
@@ -1042,12 +1171,17 @@
     },
     {
       "id": "b1.neighbour-project.tool-store",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is locked. (Склад инструментов заперт. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is locked. (Склад инструментов заперт.)",
       "answers": [
         "tool store"
       ],
-      "options": [],
+      "options": [
+        "tool store",
+        "share the cost",
+        "volunteer rota",
+        "get permission"
+      ],
       "hint": "Начало ответа: tool…",
       "explanation": "Tool store — склад инструментов. The tool store is locked.",
       "vocabularyTerm": "tool store",
@@ -1059,7 +1193,7 @@
         "explanation": "Tool store — склад инструментов. Put it back in the tool store."
       },
       "lesson": 8,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.tool-store"
     },
     {

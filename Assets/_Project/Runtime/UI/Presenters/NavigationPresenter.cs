@@ -1,3 +1,4 @@
+using UnityEngine;
 using UnityEngine.UIElements;
 
 namespace LearnEnglish
@@ -74,10 +75,10 @@ namespace LearnEnglish
 			bool showToday = _view.HomeNavigationTarget == EverydayView.MainNavToday;
 			_view.E("todaySection").EnableInClassList(EverydayView.Hidden, !showToday);
 			_view.E("practiceSection").EnableInClassList(EverydayView.Hidden, showToday);
+			_view.UpdateLessonDock();
 
 			var home = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));
-			string targetName = showToday ? "todaySection" : "practiceSection";
-			home.schedule.Execute(() => home.ScrollTo(_view.E(targetName)));
+			home.scrollOffset = Vector2.zero;
 		}
 
 		private bool CanNavigateMainNavigation()

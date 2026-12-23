@@ -316,6 +316,7 @@ namespace LearnEnglish
 		private void RenderProgress()
 		{
 			var courseProgress = BuildCourseProgress();
+			_view.RewardPresenter.RenderProgress();
 			RenderCourseProgress(courseProgress);
 			RenderCourseRoadmap(courseProgress);
 			RenderWeeklyReview();

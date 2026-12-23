@@ -184,7 +184,9 @@ public class BootFlowTestBase
 			for (int offset = 0; offset < missionContent.entries.Length; offset++)
 			{
 				var entry = missionContent.entries[(firstEntry + offset) % missionContent.entries.Length];
-				if (!missionContent.IsEligibleForToday(entry))
+				string missionLevel = index.FindLesson(index.FindVariant(entry.transferVariantId).lessonId).level;
+				if (!missionContent.IsEligibleForToday(entry) ||
+					!MissionLevelPolicy.Suits(plan, missionLevel, curriculum))
 					continue;
 
 				if (MissionSessionPlanBuilder.TryAttach(
@@ -216,6 +218,15 @@ public class BootFlowTestBase
 		);
 		Assert.That(start, Is.Not.Null);
 		start.Invoke(view, new object[] { SessionPlanner.TodaySource, 2, 0, true });
+	}
+
+	protected void WriteRouteProfile(string unitId)
+	{
+		Directory.CreateDirectory(_directory);
+		File.WriteAllText(
+			Path.Combine(_directory, ProfileRepository.Slot + ".json"),
+			JsonUtility.ToJson(new Profile { lastUnit = unitId })
+		);
 	}
 
 	protected IEnumerator AdvanceToMission()

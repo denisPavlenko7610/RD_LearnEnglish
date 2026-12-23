@@ -17,6 +17,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator MissionKeyboardRestoresResponseFocusAndGuardsEnterAndEscape()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 

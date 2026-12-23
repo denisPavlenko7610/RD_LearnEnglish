@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="fox" picking-mode="Ignore">
+        <ui:VisualElement class="fox-layer fox-tail" picking-mode="Ignore"/>
+        <ui:VisualElement class="fox-layer fox-body" picking-mode="Ignore"/>
+        <ui:VisualElement class="fox-layer fox-head" picking-mode="Ignore">
+            <ui:VisualElement class="fox-layer fox-ear-left" picking-mode="Ignore"/>
+            <ui:VisualElement class="fox-layer fox-ear-right" picking-mode="Ignore"/>
+            <ui:VisualElement class="fox-layer fox-face" picking-mode="Ignore"/>
+            <ui:VisualElement class="fox-layer fox-eyes" picking-mode="Ignore"/>
+            <ui:VisualElement class="fox-layer fox-mouth" picking-mode="Ignore"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement class="fox-layer fox-leaf" picking-mode="Ignore"/>
+    <ui:VisualElement class="fox-butterfly" picking-mode="Ignore"/>
+</ui:UXML>

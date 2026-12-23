@@ -148,6 +148,24 @@
       "stage": "use"
     },
     {
+      "id": "b2.weigh-trade-offs.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Стол нужен вам только для пикников. Что скажете?",
+      "answers": [
+        "For a picnic, light matters more than steady."
+      ],
+      "options": [
+        "For a picnic, light matters more than steady.",
+        "A table that moves is useless for anyone.",
+        "It’s light, so it must be steady."
+      ],
+      "hint": "Оцените свойство с точки зрения задачи.",
+      "explanation": "Важность недостатка зависит от задачи. Useless for anyone — чрезмерное обобщение, а третья реплика спорит с фактом.",
+      "dialogue": "Leo: The folding table is light, but it isn’t very steady.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.weigh-trade-offs.10",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "What can the team conclude now, and what should it check before choosing a format?",
@@ -212,12 +230,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.cumbersome",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The old form is ___. (Старая форма неудобна. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The old form is ___. (Старая форма неудобна.)",
       "answers": [
         "cumbersome"
       ],
-      "options": [],
+      "options": [
+        "cumbersome",
+        "sleek",
+        "user-friendly",
+        "lightweight"
+      ],
       "hint": "Начало ответа: cumb…",
       "explanation": "Cumbersome — громоздкий, неудобный. The old form is cumbersome.",
       "vocabularyTerm": "cumbersome",
@@ -229,7 +252,7 @@
         "explanation": "Cumbersome — громоздкий, неудобный. A printed list can be cumbersome."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.cumbersome"
     },
     {
@@ -256,12 +279,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.user-friendly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the layout ___? (Макет удобен?. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the layout ___? (Макет удобен?)",
       "answers": [
         "user-friendly"
       ],
-      "options": [],
+      "options": [
+        "user-friendly",
+        "overkill",
+        "cumbersome",
+        "customise"
+      ],
       "hint": "Начало ответа: user…",
       "explanation": "User-friendly — удобный для пользователя. Is the layout user-friendly?",
       "vocabularyTerm": "user-friendly",
@@ -273,7 +301,7 @@
         "explanation": "User-friendly — удобный для пользователя. The new menu is more user-friendly."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.user-friendly"
     },
     {
@@ -300,12 +328,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.a-fair-compromise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This looks like ___. (Это похоже на разумный компромисс. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This looks like ___. (Это похоже на разумный компромисс.)",
       "answers": [
         "a fair compromise"
       ],
-      "options": [],
+      "options": [
+        "a fair compromise",
+        "drawback to note",
+        "raw data",
+        "good enough"
+      ],
       "hint": "Начало ответа: a fa…",
       "explanation": "A fair compromise — разумный компромисс. This looks like a fair compromise.",
       "vocabularyTerm": "a fair compromise",
@@ -317,7 +350,7 @@
         "explanation": "A fair compromise — разумный компромисс. We need a fair compromise."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-fair-compromise"
     },
     {
@@ -360,13 +393,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.weigh-trade-offs.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «универсальный»?",
+      "answers": [
+        "versatile"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: versatile — универсальный; user-friendly — удобный для пользователя; at the expense of — в ущерб; a fair compromise — разумный компромисс.",
+      "pairs": [
+        {
+          "left": "versatile",
+          "right": "универсальный"
+        },
+        {
+          "left": "user-friendly",
+          "right": "удобный для пользователя"
+        },
+        {
+          "left": "at the expense of",
+          "right": "в ущерб"
+        },
+        {
+          "left": "a fair compromise",
+          "right": "разумный компромисс"
+        }
+      ],
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.weigh-trade-offs.easy-to-filter",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A table is ___. (Таблицу удобно фильтровать. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A table is ___. (Таблицу удобно фильтровать.)",
       "answers": [
         "easy to filter"
       ],
-      "options": [],
+      "options": [
+        "easy to filter",
+        "in favour of",
+        "at the expense of",
+        "up-front cost"
+      ],
       "hint": "Начало ответа: easy…",
       "explanation": "Easy to filter — удобно фильтровать. A table is easy to filter.",
       "vocabularyTerm": "easy to filter",
@@ -378,7 +447,7 @@
         "explanation": "Easy to filter — удобно фильтровать. The raw file is not easy to filter."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.easy-to-filter"
     },
     {
@@ -405,12 +474,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.in-favour-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am ___ the simpler option. (Я за более простой вариант. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___ the simpler option. (Я за более простой вариант.)",
       "answers": [
         "in favour of"
       ],
-      "options": [],
+      "options": [
+        "in favour of",
+        "pick one over",
+        "raw data",
+        "learning curve"
+      ],
       "hint": "Начало ответа: in fa…",
       "explanation": "In favour of — в пользу. I am in favour of the simpler option.",
       "vocabularyTerm": "in favour of",
@@ -422,7 +496,7 @@
         "explanation": "In favour of — в пользу. The vote was in favour of the change."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-favour-of"
     },
     {
@@ -449,24 +523,29 @@
     },
     {
       "id": "b2.weigh-trade-offs.maintenance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This option needs less ___. (Этот вариант требует меньше поддержки. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This option needs less ___. (Этот вариант требует меньше поддержки.)",
       "answers": [
         "maintenance"
       ],
-      "options": [],
+      "options": [
+        "maintenance",
+        "portable",
+        "accessibility",
+        "durable"
+      ],
       "hint": "Начало ответа: main…",
       "explanation": "Maintenance — обслуживание, поддержка. This option needs less maintenance.",
       "vocabularyTerm": "maintenance",
       "vocabularyMeaning": "обслуживание, поддержка",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Who will do the ___? (Кто будет заниматься поддержкой?. Начните с m.)",
+        "context": "Who will do the ___? (Кто будет заниматься поддержкой? Начните с m.)",
         "hint": "Начало ответа: main…",
         "explanation": "Maintenance — обслуживание, поддержка. Who will do the maintenance?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.maintenance"
     },
     {
@@ -500,24 +579,29 @@
     },
     {
       "id": "b2.weigh-trade-offs.suited-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This format is ___ busy readers. (Этот формат подходит занятым читателям. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This format is ___ busy readers. (Этот формат подходит занятым читателям.)",
       "answers": [
         "suited to"
       ],
-      "options": [],
+      "options": [
+        "suited to",
+        "on the minus side",
+        "raw data",
+        "at a glance"
+      ],
       "hint": "Начало ответа: suited…",
       "explanation": "Suited to — подходящий для. This format is suited to busy readers.",
       "vocabularyTerm": "suited to",
       "vocabularyMeaning": "подходящий для",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is it ___ your team? (Подходит ли это вашей команде?. Начните с s.)",
+        "context": "Is it ___ your team? (Подходит ли это вашей команде? Начните с s.)",
         "hint": "Начало ответа: suited…",
         "explanation": "Suited to — подходящий для. Is it suited to your team?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.suited-to"
     },
     {
@@ -544,12 +628,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.portable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A PDF is very ___. (PDF легко переносить. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A PDF is very ___. (PDF легко переносить.)",
       "answers": [
         "portable"
       ],
-      "options": [],
+      "options": [
+        "portable",
+        "costly",
+        "versatile",
+        "accessibility"
+      ],
       "hint": "Начало ответа: port…",
       "explanation": "Portable — переносимый. A PDF is very portable.",
       "vocabularyTerm": "portable",
@@ -561,7 +650,7 @@
         "explanation": "Portable — переносимый. We need a portable device."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.portable"
     },
     {
@@ -618,24 +707,29 @@
     },
     {
       "id": "b2.weigh-trade-offs.intuitive",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The menu is ___. (Меню интуитивное. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The menu is ___. (Меню интуитивное.)",
       "answers": [
         "intuitive"
       ],
-      "options": [],
+      "options": [
+        "intuitive",
+        "versatile",
+        "bulky",
+        "durable"
+      ],
       "hint": "Начало ответа: intu…",
       "explanation": "Intuitive — интуитивно понятный. The menu is intuitive.",
       "vocabularyTerm": "intuitive",
       "vocabularyMeaning": "интуитивно понятный",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is it ___? (Это понятно без инструкции?. Начните с i.)",
+        "context": "Is it ___? (Это понятно без инструкции? Начните с i.)",
         "hint": "Начало ответа: intu…",
         "explanation": "Intuitive — интуитивно понятный. Is it intuitive?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.intuitive"
     },
     {
@@ -662,12 +756,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.sleek",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The design is ___. (Дизайн изящный. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The design is ___. (Дизайн изящный.)",
       "answers": [
         "sleek"
       ],
-      "options": [],
+      "options": [
+        "sleek",
+        "customise",
+        "lightweight",
+        "cumbersome"
+      ],
       "hint": "Начало ответа: sle…",
       "explanation": "Sleek — изящный, обтекаемый. The design is sleek.",
       "vocabularyTerm": "sleek",
@@ -679,7 +778,7 @@
         "explanation": "Sleek — изящный, обтекаемый. It looks sleek but heavy."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.sleek"
     },
     {
@@ -706,12 +805,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.efficient",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The new way is ___. (Новый способ эффективен. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The new way is ___. (Новый способ эффективен.)",
       "answers": [
         "efficient"
       ],
-      "options": [],
+      "options": [
+        "efficient",
+        "bulky",
+        "durable",
+        "costly"
+      ],
       "hint": "Начало ответа: effi…",
       "explanation": "Efficient — эффективный. The new way is efficient.",
       "vocabularyTerm": "efficient",
@@ -723,7 +827,7 @@
         "explanation": "Efficient — эффективный. Be more efficient."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.efficient"
     },
     {
@@ -772,12 +876,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.customise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You can ___ it. (Можно настроить под себя. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You can ___ it. (Можно настроить под себя.)",
       "answers": [
         "customise"
       ],
-      "options": [],
+      "options": [
+        "customise",
+        "cumbersome",
+        "user-friendly",
+        "sleek"
+      ],
       "hint": "Начало ответа: cust…",
       "explanation": "Customise — настраивать под себя. You can customise it.",
       "vocabularyTerm": "customise",
@@ -789,7 +898,7 @@
         "explanation": "Customise — настраивать под себя. Do not customise everything."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.customise"
     },
     {
@@ -816,12 +925,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.up-front-cost",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is high. (Начальные расходы высоки. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is high. (Начальные расходы высоки.)",
       "answers": [
         "up-front cost"
       ],
-      "options": [],
+      "options": [
+        "up-front cost",
+        "suited to",
+        "on the minus side",
+        "pick one over"
+      ],
       "hint": "Начало ответа: up-front…",
       "explanation": "Up-front cost — первоначальные расходы. The up-front cost is high.",
       "vocabularyTerm": "up-front cost",
@@ -833,7 +947,7 @@
         "explanation": "Up-front cost — первоначальные расходы. Compare the up-front cost."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.up-front-cost"
     },
     {
@@ -860,24 +974,29 @@
     },
     {
       "id": "b2.weigh-trade-offs.value-for-money",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It offers ___. (Хорошее соотношение цены и качества. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It offers ___. (Хорошее соотношение цены и качества.)",
       "answers": [
         "value for money"
       ],
-      "options": [],
+      "options": [
+        "value for money",
+        "deal breaker",
+        "learning curve",
+        "at a glance"
+      ],
       "hint": "Начало ответа: value…",
       "explanation": "Value for money — соотношение цены и качества. It offers value for money.",
       "vocabularyTerm": "value for money",
       "vocabularyMeaning": "соотношение цены и качества",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is it good ___? (Это выгодно?. Начните с v.)",
+        "context": "Is it good ___? (Это выгодно? Начните с v.)",
         "hint": "Начало ответа: value…",
         "explanation": "Value for money — соотношение цены и качества. Is it good value for money?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.value-for-money.2"
     },
     {
@@ -926,24 +1045,29 @@
     },
     {
       "id": "b2.weigh-trade-offs.drawback-to-note",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The one ___ is price. (Единственный минус — цена. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The one ___ is price. (Единственный минус — цена.)",
       "answers": [
         "drawback to note"
       ],
-      "options": [],
+      "options": [
+        "drawback to note",
+        "value for money",
+        "a fair compromise",
+        "learning curve"
+      ],
       "hint": "Начало ответа: drawback…",
       "explanation": "Drawback to note — недостаток, который стоит отметить. The one drawback to note is price.",
       "vocabularyTerm": "drawback to note",
       "vocabularyMeaning": "недостаток, который стоит отметить",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there a ___? (Есть ли недостаток?. Начните с d.)",
+        "context": "Is there a ___? (Есть ли недостаток? Начните с d.)",
         "hint": "Начало ответа: drawback…",
         "explanation": "Drawback to note — недостаток, который стоит отметить. Is there a drawback to note?"
       },
       "lesson": 8,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.drawback-to-note"
     },
     {
@@ -970,12 +1094,17 @@
     },
     {
       "id": "b2.weigh-trade-offs.on-the-minus-side",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, it costs more. (Из минусов: дороже. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, it costs more. (Из минусов: дороже.)",
       "answers": [
         "on the minus side"
       ],
-      "options": [],
+      "options": [
+        "on the minus side",
+        "raw data",
+        "pick one over",
+        "suited to"
+      ],
       "hint": "Начало ответа: on th…",
       "explanation": "On the minus side — из минусов. on the minus side, it costs more.",
       "vocabularyTerm": "on the minus side",
@@ -987,7 +1116,7 @@
         "explanation": "On the minus side — из минусов. on the minus side, it is heavy."
       },
       "lesson": 8,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-the-minus-side"
     },
     {
@@ -1004,7 +1133,7 @@
       "vocabularyMeaning": "предпочесть одно другому",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Why ___ this? (Почему это, а не другое?. Начните с p.)",
+        "context": "Why ___ this? (Почему это, а не другое? Начните с p.)",
         "hint": "Начало ответа: pick…",
         "explanation": "Pick one over — предпочесть одно другому. Why pick one over this?"
       },
@@ -1014,24 +1143,29 @@
     },
     {
       "id": "b2.weigh-trade-offs.good-enough",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is ___. (Этого достаточно. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is ___. (Этого достаточно.)",
       "answers": [
         "good enough"
       ],
-      "options": [],
+      "options": [
+        "good enough",
+        "pick one over",
+        "running cost",
+        "easy to filter"
+      ],
       "hint": "Начало ответа: good…",
       "explanation": "Good enough — достаточно хорош. This is good enough.",
       "vocabularyTerm": "good enough",
       "vocabularyMeaning": "достаточно хорош",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is it ___ for us? (Нам это подойдёт?. Начните с g.)",
+        "context": "Is it ___ for us? (Нам это подойдёт? Начните с g.)",
         "hint": "Начало ответа: good…",
         "explanation": "Good enough — достаточно хорош. Is it good enough for us?"
       },
       "lesson": 8,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.good-enough"
     },
     {

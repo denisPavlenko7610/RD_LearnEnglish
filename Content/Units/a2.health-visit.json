@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "a2.health-visit.appointment",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I’d like to make an ___ with a doctor. (Записаться. На app.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I’d like to make an ___ with a doctor. (Записаться.)",
       "answers": [
         "appointment"
       ],
-      "options": [],
+      "options": [
+        "appointment",
+        "advice",
+        "earlier",
+        "amend"
+      ],
       "hint": "Начало ответа: appoi…",
       "explanation": "Make an appointment — записаться на приём или назначить встречу.",
       "vocabularyTerm": "appointment",
@@ -24,7 +29,7 @@
         "explanation": "Make an appointment — записаться на приём или назначить встречу."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.appointment"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "a2.health-visit.cough",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I’ve had a ___ for three days. (Кашель. На c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I’ve had a ___ for three days. (Кашель.)",
       "answers": [
         "cough"
       ],
-      "options": [],
+      "options": [
+        "cough",
+        "thermometer",
+        "temperature",
+        "clinic"
+      ],
       "hint": "Начало ответа: co…",
       "explanation": "A cough — кашель. Have a cough — кашлять, иметь кашель.",
       "vocabularyTerm": "cough",
@@ -68,7 +78,7 @@
         "explanation": "A cough — кашель. Have a cough — кашлять, иметь кашель."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.cough"
     },
     {
@@ -95,12 +105,17 @@
     },
     {
       "id": "a2.health-visit.symptom",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is a sore throat a common ___? (Симптом. На sy.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is a sore throat a common ___? (Симптом.)",
       "answers": [
         "symptom"
       ],
-      "options": [],
+      "options": [
+        "symptom",
+        "cough",
+        "thermometer",
+        "temperature"
+      ],
       "hint": "Начало ответа: sym…",
       "explanation": "A symptom — признак состояния, который замечает пациент, например боль или кашель.",
       "vocabularyTerm": "symptom",
@@ -112,7 +127,7 @@
         "explanation": "A symptom — признак состояния, который замечает пациент, например боль или кашель."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.symptom"
     },
     {
@@ -139,12 +154,17 @@
     },
     {
       "id": "a2.health-visit.receptionist",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Tell the ___ your name when you arrive at the clinic. (Администратор, на r.)",
       "answers": [
         "receptionist"
       ],
-      "options": [],
+      "options": [
+        "receptionist",
+        "temperature",
+        "thermometer",
+        "toothache"
+      ],
       "hint": "Начало ответа: recept…",
       "explanation": "Receptionist — человек на стойке, reception — стойка или зона приёма.",
       "vocabularyTerm": "receptionist",
@@ -156,7 +176,7 @@
         "explanation": "Receptionist — человек на стойке, reception — стойка или зона приёма."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.receptionist"
     },
     {
@@ -183,12 +203,17 @@
     },
     {
       "id": "a2.health-visit.medical-history",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The doctor asked about my ___ before the examination. (История болезней, два слова на m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The doctor asked about my ___ before the examination. (История болезней)",
       "answers": [
         "medical history"
       ],
-      "options": [],
+      "options": [
+        "medical history",
+        "side effect",
+        "stomach ache",
+        "reception desk"
+      ],
       "hint": "Начало ответа: medical…",
       "explanation": "Medical history — сведения о перенесённых заболеваниях и лечении.",
       "vocabularyTerm": "medical history",
@@ -200,7 +225,7 @@
         "explanation": "Medical history — сведения о перенесённых заболеваниях и лечении."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.medical-history"
     },
     {
@@ -228,12 +253,17 @@
     },
     {
       "id": "a2.health-visit.painkiller",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I asked the pharmacist whether this ___ could help with my headache. (Обезболивающее, на p.)",
       "answers": [
         "painkiller"
       ],
-      "options": [],
+      "options": [
+        "painkiller",
+        "follow-up",
+        "check-up",
+        "dizziness"
+      ],
       "hint": "Начало ответа: paink…",
       "explanation": "Painkiller — лекарство, которое уменьшает боль.",
       "vocabularyTerm": "painkiller",
@@ -245,7 +275,7 @@
         "explanation": "Painkiller — лекарство, которое уменьшает боль."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.painkiller"
     },
     {
@@ -272,12 +302,17 @@
     },
     {
       "id": "a2.health-visit.follow-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The nurse booked a ___ for next week so we can discuss the test results. (Повторный приём, на f.)",
       "answers": [
         "follow-up"
       ],
-      "options": [],
+      "options": [
+        "follow-up",
+        "check-up",
+        "dizziness",
+        "painkiller"
+      ],
       "hint": "Начало ответа: foll…",
       "explanation": "Follow-up — повторный приём в этом контексте. Как глагол follow up пишется без дефиса.",
       "vocabularyTerm": "follow-up",
@@ -289,7 +324,7 @@
         "explanation": "Follow-up — повторный приём в этом контексте. Как глагол follow up пишется без дефиса."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.follow-up"
     },
     {
@@ -430,12 +465,17 @@
     },
     {
       "id": "a2.health-visit.clinic",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I called the ___ to book a visit. (клиника, амбулаторный центр)",
       "answers": [
         "clinic"
       ],
-      "options": [],
+      "options": [
+        "clinic",
+        "fever",
+        "prescription",
+        "thermometer"
+      ],
       "hint": "Начало ответа: cli…",
       "explanation": "Clinic — клиника, амбулаторный центр. I called the clinic to book a visit.",
       "vocabularyTerm": "clinic",
@@ -447,7 +487,7 @@
         "explanation": "Clinic — клиника, амбулаторный центр. The clinic is opposite the pharmacy."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.clinic"
     },
     {
@@ -474,12 +514,17 @@
     },
     {
       "id": "a2.health-visit.patient",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The doctor will see the next ___ now. (пациент)",
       "answers": [
         "patient"
       ],
-      "options": [],
+      "options": [
+        "patient",
+        "prescription",
+        "toothache",
+        "symptom"
+      ],
       "hint": "Начало ответа: pat…",
       "explanation": "Patient — пациент. The doctor will see the next patient now.",
       "vocabularyTerm": "patient",
@@ -491,7 +536,7 @@
         "explanation": "Patient — пациент. A nurse showed the patient to a room."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.patient"
     },
     {
@@ -518,12 +563,17 @@
     },
     {
       "id": "a2.health-visit.thermometer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Where is the ___? I want to check my temperature. (термометр)",
       "answers": [
         "thermometer"
       ],
-      "options": [],
+      "options": [
+        "thermometer",
+        "fever",
+        "cough",
+        "receptionist"
+      ],
       "hint": "Начало ответа: therm…",
       "explanation": "Thermometer — термометр. Where is the thermometer? I want to check my temperature.",
       "vocabularyTerm": "thermometer",
@@ -535,7 +585,7 @@
         "explanation": "Thermometer — термометр. The digital thermometer says 37.2."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.thermometer"
     },
     {
@@ -562,12 +612,17 @@
     },
     {
       "id": "a2.health-visit.toothache",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I called the dentist because of a ___. (зубная боль)",
       "answers": [
         "toothache"
       ],
-      "options": [],
+      "options": [
+        "toothache",
+        "prescription",
+        "temperature",
+        "thermometer"
+      ],
       "hint": "Начало ответа: toot…",
       "explanation": "Toothache — зубная боль. I called the dentist because of a toothache.",
       "vocabularyTerm": "toothache",
@@ -579,7 +634,7 @@
         "explanation": "Toothache — зубная боль. My toothache gets worse when I drink something cold."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.toothache"
     },
     {
@@ -607,12 +662,17 @@
     },
     {
       "id": "a2.health-visit.swelling",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "There is some ___ around my ankle. (отёк)",
       "answers": [
         "swelling"
       ],
-      "options": [],
+      "options": [
+        "swelling",
+        "missing",
+        "follow-up",
+        "booking"
+      ],
       "hint": "Начало ответа: swel…",
       "explanation": "Swelling — отёк. There is some swelling around my ankle.",
       "vocabularyTerm": "swelling",
@@ -624,7 +684,7 @@
         "explanation": "Swelling — отёк. The doctor asked whether the swelling had got worse."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.swelling"
     },
     {
@@ -651,12 +711,17 @@
     },
     {
       "id": "a2.health-visit.see-a-doctor",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I need to ___ about this cough. (обратиться к врачу)",
       "answers": [
         "see a doctor"
       ],
-      "options": [],
+      "options": [
+        "see a doctor",
+        "could you help me",
+        "put me through to",
+        "is it possible"
+      ],
       "hint": "Начало ответа: see a…",
       "explanation": "See a doctor — обратиться к врачу. I need to see a doctor about this cough.",
       "vocabularyTerm": "see a doctor",
@@ -668,7 +733,7 @@
         "explanation": "See a doctor — обратиться к врачу. Is it possible to see a doctor this afternoon?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.see-a-doctor"
     },
     {
@@ -803,6 +868,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.health-visit.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Кашель держится неделю, но вам не хуже. Что ответить?",
+      "answers": [
+        "Not really, but I’ve had this cough for a week."
+      ],
+      "options": [
+        "Not really, but I’ve had this cough for a week.",
+        "Yes, I had a cough last year.",
+        "No, I feel perfectly well today."
+      ],
+      "hint": "Ответьте на вопрос о срочности и назовите симптом.",
+      "explanation": "I’ve had this cough for a week — симптом длится до сих пор. Прошлогодний кашель и «я здоров» запись не объясняют.",
+      "dialogue": "Receptionist: Is it urgent?",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.health-visit.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Which day should you call? Use one word.",
@@ -869,6 +952,37 @@
       "explanation": "Where can I wait? — вопрос о месте ожидания.",
       "lesson": 7,
       "stage": "use"
+    },
+    {
+      "id": "a2.health-visit.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «история перенесённых заболеваний»?",
+      "answers": [
+        "medical history"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: medical history — история перенесённых заболеваний; check-up — профилактический осмотр; painkiller — обезболивающее; side effect — побочный эффект.",
+      "pairs": [
+        {
+          "left": "medical history",
+          "right": "история перенесённых заболеваний"
+        },
+        {
+          "left": "check-up",
+          "right": "профилактический осмотр"
+        },
+        {
+          "left": "painkiller",
+          "right": "обезболивающее"
+        },
+        {
+          "left": "side effect",
+          "right": "побочный эффект"
+        }
+      ],
+      "lesson": 7,
+      "stage": "recognise"
     },
     {
       "id": "a2.health-visit.21",

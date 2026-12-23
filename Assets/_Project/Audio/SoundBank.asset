@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeca624d705d95d42a821a77be990b20, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: LearnEnglish.Bootstrap::LearnEnglish.SoundBank
+  _tap: {fileID: 11400000, guid: 6fc06463404d2804587c51ecb59db94a, type: 2}
+  _correct: {fileID: 11400000, guid: dec3615daf363f94f9503ee701f5a867, type: 2}
+  _wrong: {fileID: 11400000, guid: b6f30d2b428bd6548a004890e2f89e1b, type: 2}
+  _hint: {fileID: 11400000, guid: 5f6c03b0c4128fc469b4ee161ed63df0, type: 2}
+  _lessonDone: {fileID: 11400000, guid: 1ac0a42ff042edc47892556bf5922661, type: 2}
+  _reward: {fileID: 11400000, guid: d8ab2cfb49fb1724ba63a18759bced6d, type: 2}

@@ -101,6 +101,37 @@ def validate_visible_answers(cards):
                 f'Card shows its own answer: {card["id"]}'
 
 
+VARIED_LEVELS = ('A2', 'B1', 'B2')
+MAX_SAME_PROMPT_RUN = 3
+CHOICE_LETTER_CUE = re.compile(r'(?:Начните с|Используйте) [A-Za-z]')
+DOUBLED_PUNCTUATION = re.compile(r'[?!]\.(?=\)|\s|$)')
+
+
+def validate_choice_cues(cards):
+    for card in cards:
+        assert not (card.get('vocabularyTerm') and card['options'] and CHOICE_LETTER_CUE.search(card['context'])), \
+            f'Vocabulary choice gives the answer away: {card["id"]}'
+
+
+def validate_doubled_punctuation(cards):
+    for card in cards:
+        review = card.get('reviewContext') or {}
+        texts = [card.get(key, '') for key in ('context', 'hint', 'explanation', 'dialogue')] + list(review.values())
+        assert not any(DOUBLED_PUNCTUATION.search(text or '') for text in texts), f'Doubled punctuation: {card["id"]}'
+
+
+def validate_format_variety(units):
+    for unit in units:
+        if unit['level'] not in VARIED_LEVELS:
+            continue
+        run = 0
+        previous = None
+        for card in unit['exercises']:
+            run = run + 1 if card['prompt'] == previous else 1
+            previous = card['prompt']
+            assert run <= MAX_SAME_PROMPT_RUN, f'Too many cards with one prompt in a row: {card["id"]}'
+
+
 def validate_can_do_attainable(units):
     for unit in units:
         for index, statement in enumerate(unit.get('canDo') or [], 1):
@@ -785,23 +816,23 @@ def validate(curriculum=None):
     assert len({(level, c['vocabularyTerm']) for level, c in vocabulary}) == len(vocabulary)
     for level, card in vocabulary:
         assert card['answers'][0] == card['vocabularyTerm']
-        assert bool(card['options']) == (level == 'A1'), f'Lexical choices only at A1: {card["id"]}'
-        assert level != 'A1' or len(card['options']) >= 3, f'Too few lexical options: {card["id"]}'
+        assert card['options'] or level != 'A1', f'A1 vocabulary starts with a choice: {card["id"]}'
+        assert not card['options'] or len(card['options']) >= 3, f'Too few lexical options: {card["id"]}'
         assert card['options'][:1] in ([], [card['vocabularyTerm']])
         assert card['context'].count('___') == 1 and card['vocabularyMeaning']
-    assert all(not c.get('pairs') for u in units if u['level'] != 'A1' for c in u['exercises']), 'Matching pairs are A1 only'
     for u in units:
-        if u['level'] != 'A1':
-            continue
-        closing = max(c['lesson'] for c in u['exercises'])
         terms = {x['vocabularyTerm']: x['vocabularyMeaning'] for x in u['exercises'] if x.get('vocabularyTerm')}
         matching = [c for c in u['exercises'] if c.get('pairs')]
-        assert len(matching) == 1, f'A1 unit needs one matching card: {u["id"]}'
+        needs_matching = u['level'] == 'A1' or u['level'] in VARIED_LEVELS and len(terms) >= 4
+        assert len(matching) == int(needs_matching), f'Unit needs exactly one matching card for its vocabulary: {u["id"]}'
         for c in matching:
             assert 3 <= len(c['pairs']) <= 4 and not c['options'] and not c.get('tokens') and c['stage'] == 'recognise'
             assert all(terms.get(p['left']) == p['right'] for p in c['pairs']), f'Pair outside the unit: {c["id"]}'
             assert c['pairs'][0]['left'] in c['answers'], f'Typed repeat must ask the first pair: {c["id"]}'
             assert len({p['left'] for p in c['pairs']}) == len(c['pairs']) == len({p['right'] for p in c['pairs']})
+        if u['level'] != 'A1':
+            continue
+        closing = max(c['lesson'] for c in u['exercises'])
         for c in u['exercises']:
             if c.get('tokens'):
                 assert 1 <= len(c.get('distractors', [])) <= 2, f'A1 assembly needs one or two distractor tiles: {c["id"]}'
@@ -838,6 +869,9 @@ def validate(curriculum=None):
             validate_phrasal_order(c)
     validate_answer_alternatives(cards)
     validate_visible_answers(cards)
+    validate_choice_cues(cards)
+    validate_doubled_punctuation(cards)
+    validate_format_variety(units)
     validate_can_do_attainable(units)
     strings = check_localization()
     assert all('vocabularyPos_' + r['pos'] in strings for r in reference)

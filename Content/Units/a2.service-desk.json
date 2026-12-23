@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "a2.service-desk.is-it-possible",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ to change the date? (Можно ли изменить дату? Начните с Is.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ to change the date? (Можно ли изменить дату?)",
       "answers": [
         "is it possible"
       ],
-      "options": [],
+      "options": [
+        "is it possible",
+        "thank you for your patience",
+        "put me through to",
+        "check with"
+      ],
       "hint": "Начало ответа: is it p…",
       "explanation": "Is it possible to …? — вежливый вопрос о том, допускается ли действие.",
       "vocabularyTerm": "is it possible",
@@ -24,7 +29,7 @@
         "explanation": "Is it possible to …? — вежливый вопрос о том, допускается ли действие."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.is-it-possible"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "a2.service-desk.i-am-not-sure",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "___ which form to fill in. (Я не уверен. Полная форма с am.)",
       "answers": [
         "i am not sure"
       ],
-      "options": [],
+      "options": [
+        "i am not sure",
+        "would you mind",
+        "check with",
+        "thank you for your patience"
+      ],
       "hint": "Начало ответа: i am n…",
       "explanation": "I am not sure + косвенный вопрос сообщает о сомнении.",
       "vocabularyTerm": "i am not sure",
@@ -68,7 +78,7 @@
         "explanation": "I am not sure + косвенный вопрос сообщает о сомнении."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.i-am-not-sure"
     },
     {
@@ -95,12 +105,17 @@
     },
     {
       "id": "a2.service-desk.in-advance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do we need to pay ___? (Заранее. Два слова с advance.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do we need to pay ___? (Заранее.)",
       "answers": [
         "in advance"
       ],
-      "options": [],
+      "options": [
+        "in advance",
+        "hold the line",
+        "check with",
+        "as soon as possible"
+      ],
       "hint": "Начало ответа: in ad…",
       "explanation": "In advance — до события, заранее.",
       "vocabularyTerm": "in advance",
@@ -112,7 +127,7 @@
         "explanation": "In advance — до события, заранее."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-advance"
     },
     {
@@ -139,12 +154,17 @@
     },
     {
       "id": "a2.service-desk.confirm-in-writing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ that the new time is 3 p.m.? (Подтвердить письменно, три слова на c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ that the new time is 3 p.m.? (Подтвердить письменно)",
       "answers": [
         "confirm in writing"
       ],
-      "options": [],
+      "options": [
+        "confirm in writing",
+        "first thing",
+        "in advance",
+        "as soon as possible"
+      ],
       "hint": "Начало ответа: confirm i…",
       "explanation": "Confirm in writing — подтвердить письменно, например по электронной почте.",
       "vocabularyTerm": "confirm in writing",
@@ -156,7 +176,7 @@
         "explanation": "Confirm in writing — подтвердить письменно, например по электронной почте."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.confirm-in-writing"
     },
     {
@@ -183,12 +203,17 @@
     },
     {
       "id": "a2.service-desk.customer-service",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Contact ___ if your order does not arrive. (Служба поддержки, два слова на c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Contact ___ if your order does not arrive. (Служба поддержки)",
       "answers": [
         "customer service"
       ],
-      "options": [],
+      "options": [
+        "customer service",
+        "reference number",
+        "delivery address",
+        "side effect"
+      ],
       "hint": "Начало ответа: customer…",
       "explanation": "Customer service — служба поддержки или обслуживание клиентов, в зависимости от контекста.",
       "vocabularyTerm": "customer service",
@@ -200,7 +225,7 @@
         "explanation": "Customer service — служба поддержки или обслуживание клиентов, в зависимости от контекста."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.customer-service"
     },
     {
@@ -227,12 +252,17 @@
     },
     {
       "id": "a2.service-desk.within-two-days",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will reply ___. (В течение двух дней, три слова на w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will reply ___. (В течение двух дней)",
       "answers": [
         "within two days"
       ],
-      "options": [],
+      "options": [
+        "within two days",
+        "thank you for letting me know",
+        "is it possible",
+        "i am not sure"
+      ],
       "hint": "Начало ответа: within…",
       "explanation": "Within two days — в любой момент до истечения двух дней.",
       "vocabularyTerm": "within two days",
@@ -244,7 +274,7 @@
         "explanation": "Within two days — в любой момент до истечения двух дней."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.within-two-days"
     },
     {
@@ -271,12 +301,17 @@
     },
     {
       "id": "a2.service-desk.would-you-mind",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ repeating the last number? (Вы не против повторить, три слова на w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ repeating the last number? (Вы не против повторить)",
       "answers": [
         "would you mind"
       ],
-      "options": [],
+      "options": [
+        "would you mind",
+        "hold the line",
+        "i am not sure",
+        "at the latest"
+      ],
       "hint": "Начало ответа: would y…",
       "explanation": "Would you mind + глагол с -ing — вежливая просьба.",
       "vocabularyTerm": "would you mind",
@@ -288,7 +323,7 @@
         "explanation": "Would you mind + глагол с -ing — вежливая просьба."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.would-you-mind"
     },
     {
@@ -434,12 +469,17 @@
     },
     {
       "id": "a2.service-desk.complaint",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I would like to make a ___ about the service. (жалоба)",
       "answers": [
         "complaint"
       ],
-      "options": [],
+      "options": [
+        "complaint",
+        "response",
+        "request",
+        "department"
+      ],
       "hint": "Начало ответа: comp…",
       "explanation": "Complaint — жалоба. I would like to make a complaint about the service.",
       "vocabularyTerm": "complaint",
@@ -451,7 +491,7 @@
         "explanation": "Complaint — жалоба. The manager replied to my complaint."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.complaint"
     },
     {
@@ -478,12 +518,17 @@
     },
     {
       "id": "a2.service-desk.service-counter",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Ask for help at the ___. (стойка обслуживания)",
       "answers": [
         "service counter"
       ],
-      "options": [],
+      "options": [
+        "service counter",
+        "reference number",
+        "stomach ache",
+        "balanced diet"
+      ],
       "hint": "Начало ответа: service…",
       "explanation": "Service counter — стойка обслуживания. Ask for help at the service counter.",
       "vocabularyTerm": "service counter",
@@ -495,7 +540,7 @@
         "explanation": "Service counter — стойка обслуживания. The service counter is next to the entrance."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.service-counter"
     },
     {
@@ -522,12 +567,17 @@
     },
     {
       "id": "a2.service-desk.department",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Which ___ deals with online orders? (отдел организации)",
       "answers": [
         "department"
       ],
-      "options": [],
+      "options": [
+        "department",
+        "complaint",
+        "response",
+        "request"
+      ],
       "hint": "Начало ответа: depar…",
       "explanation": "Department — отдел организации. Which department deals with online orders?",
       "vocabularyTerm": "department",
@@ -539,7 +589,7 @@
         "explanation": "Department — отдел организации. The agent transferred my call to the wrong department."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.department"
     },
     {
@@ -566,12 +616,17 @@
     },
     {
       "id": "a2.service-desk.put-me-through-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ the person who handles bookings? (соедините меня по телефону с)",
       "answers": [
         "put me through to"
       ],
-      "options": [],
+      "options": [
+        "put me through to",
+        "i am not sure",
+        "is it possible",
+        "thank you for letting me know"
+      ],
       "hint": "Начало ответа: put me t…",
       "explanation": "Put me through to — соедините меня по телефону с. Could you put me through to the person who handles bookings?",
       "vocabularyTerm": "put me through to",
@@ -583,7 +638,7 @@
         "explanation": "Put me through to — соедините меня по телефону с. Please put me through to the service department."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.put-me-through-to"
     },
     {
@@ -610,12 +665,17 @@
     },
     {
       "id": "a2.service-desk.thank-you-for-letting-me-know",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The room has changed? ___! (спасибо, что сообщили)",
       "answers": [
         "thank you for letting me know"
       ],
-      "options": [],
+      "options": [
+        "thank you for letting me know",
+        "as soon as possible",
+        "check with",
+        "could you help me"
+      ],
       "hint": "Начало ответа: thank you for…",
       "explanation": "Thank you for letting me know — спасибо, что сообщили. The room has changed? thank you for letting me know!",
       "vocabularyTerm": "thank you for letting me know",
@@ -627,7 +687,7 @@
         "explanation": "Thank you for letting me know — спасибо, что сообщили. Thank you for letting me know about the delay. I will come later."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.thank-you-for-letting-me-know"
     },
     {
@@ -654,12 +714,17 @@
     },
     {
       "id": "a2.service-desk.make-a-complaint",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Where can I ___ about a delivery? (подать жалобу)",
       "answers": [
         "make a complaint"
       ],
-      "options": [],
+      "options": [
+        "make a complaint",
+        "thank you for your patience",
+        "as soon as possible",
+        "could you help me"
+      ],
       "hint": "Начало ответа: make a c…",
       "explanation": "Make a complaint — подать жалобу. Where can I make a complaint about a delivery?",
       "vocabularyTerm": "make a complaint",
@@ -671,7 +736,7 @@
         "explanation": "Make a complaint — подать жалобу. We decided to make a complaint after the second delay."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-a-complaint"
     },
     {
@@ -801,6 +866,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.service-desk.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вы хотите узнать про другой день. Как вежливо спросить?",
+      "answers": [
+        "Is it possible to join on another day?"
+      ],
+      "options": [
+        "Is it possible to join on another day?",
+        "Why is it always full on Mondays?",
+        "Let me know when Monday is over."
+      ],
+      "hint": "Is it possible to… — вежливая просьба.",
+      "explanation": "Is it possible to join on another day? ведёт к решению. Второй вопрос похож на жалобу, третья реплика не по делу.",
+      "dialogue": "Clerk: The course is full on Mondays.",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.service-desk.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Which extension handles lost cards? Write the number.",
@@ -866,6 +949,37 @@
       "explanation": "If the room becomes free передаёт условие, при котором нужно сообщить.",
       "lesson": 7,
       "stage": "use"
+    },
+    {
+      "id": "a2.service-desk.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «служба поддержки клиентов»?",
+      "answers": [
+        "customer service"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: customer service — служба поддержки клиентов; get back to — ответить позже, снова связаться с; within two days — в течение двух дней; as soon as possible — как можно скорее.",
+      "pairs": [
+        {
+          "left": "customer service",
+          "right": "служба поддержки клиентов"
+        },
+        {
+          "left": "get back to",
+          "right": "ответить позже, снова связаться с"
+        },
+        {
+          "left": "within two days",
+          "right": "в течение двух дней"
+        },
+        {
+          "left": "as soon as possible",
+          "right": "как можно скорее"
+        }
+      ],
+      "lesson": 7,
+      "stage": "recognise"
     },
     {
       "id": "a2.service-desk.21",

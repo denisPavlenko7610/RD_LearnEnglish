@@ -88,12 +88,17 @@
     },
     {
       "id": "a2.plans.plan",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is your ___ for the weekend? (Какие у вас планы на выходные? Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What is your ___ for the weekend? (Какие у вас планы на выходные?)",
       "answers": [
         "plan"
       ],
-      "options": [],
+      "options": [
+        "plan",
+        "prepare",
+        "deadline",
+        "confirm"
+      ],
       "hint": "Начало ответа: pl…",
       "explanation": "Plan — план. Make a plan — составить план.",
       "vocabularyTerm": "plan",
@@ -105,7 +110,7 @@
         "explanation": "Plan — план. Make a plan — составить план."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.plan"
     },
     {
@@ -154,12 +159,17 @@
     },
     {
       "id": "a2.plans.confirm",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the time by email. (Пожалуйста, подтвердите время по почте. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the time by email. (Пожалуйста, подтвердите время по почте.)",
       "answers": [
         "confirm"
       ],
-      "options": [],
+      "options": [
+        "confirm",
+        "arrange",
+        "cancel",
+        "prepare"
+      ],
       "hint": "Начало ответа: con…",
       "explanation": "Confirm — подтверждать.",
       "vocabularyTerm": "confirm",
@@ -171,7 +181,7 @@
         "explanation": "Confirm — подтверждать."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.confirm"
     },
     {
@@ -198,12 +208,17 @@
     },
     {
       "id": "a2.plans.in-two-weeks",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The course starts ___. (Курс начинается через две недели. Три слова. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The course starts ___. (Курс начинается через две недели.)",
       "answers": [
         "in two weeks"
       ],
-      "options": [],
+      "options": [
+        "in two weeks",
+        "have plans",
+        "on second thoughts",
+        "it depends"
+      ],
       "hint": "Начало ответа: in two…",
       "explanation": "In two weeks — через две недели. In + период — «через».",
       "vocabularyTerm": "in two weeks",
@@ -215,7 +230,7 @@
         "explanation": "In two weeks — через две недели. In + период — «через»."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-two-weeks"
     },
     {
@@ -242,12 +257,17 @@
     },
     {
       "id": "a2.plans.next-friday",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The meeting is ___. (Встреча в следующую пятницу. Два слова. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The meeting is ___. (Встреча в следующую пятницу.)",
       "answers": [
         "next Friday"
       ],
-      "options": [],
+      "options": [
+        "next Friday",
+        "leave early",
+        "later this week",
+        "keep the afternoon free"
+      ],
       "hint": "Начало ответа: next…",
       "explanation": "Next Friday — в следующую пятницу. Предлог не нужен.",
       "vocabularyTerm": "next Friday",
@@ -259,7 +279,7 @@
         "explanation": "Next Friday — в следующую пятницу. Предлог не нужен."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.next-friday"
     },
     {
@@ -284,6 +304,24 @@
       "lesson": 2,
       "stage": "recall",
       "senseId": "expressions.sounds-good"
+    },
+    {
+      "id": "a2.plans.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "У Сэма уже куплены билеты. Что он ответит?",
+      "answers": [
+        "Sorry, I’m going to a concert with Leo."
+      ],
+      "options": [
+        "Sorry, I’m going to a concert with Leo.",
+        "Sorry, I went to a concert with Leo.",
+        "Yes, I have two tickets for Leo."
+      ],
+      "hint": "Билеты куплены, вечер занят.",
+      "explanation": "I’m going to a concert — уже назначенный план. Went говорит о прошлом, а yes не подходит: вечер занят.",
+      "dialogue": "Maya: Are you free on Friday evening?",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.plans.i-d-love-to",
@@ -333,12 +371,17 @@
     },
     {
       "id": "a2.plans.maybe",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ we can meet on Saturday. (Может быть, мы встретимся в субботу. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ we can meet on Saturday. (Может быть, мы встретимся в субботу.)",
       "answers": [
         "maybe"
       ],
-      "options": [],
+      "options": [
+        "maybe",
+        "organise",
+        "provisional",
+        "prepare"
+      ],
       "hint": "Начало ответа: ma…",
       "explanation": "Maybe — может быть.",
       "vocabularyTerm": "maybe",
@@ -350,7 +393,7 @@
         "explanation": "Maybe — может быть."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.maybe"
     },
     {
@@ -428,6 +471,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.plans.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «через две недели»?",
+      "answers": [
+        "in two weeks"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: in two weeks — через две недели; tomorrow morning — завтра утром; next Friday — в следующую пятницу; sounds good — звучит хорошо.",
+      "pairs": [
+        {
+          "left": "in two weeks",
+          "right": "через две недели"
+        },
+        {
+          "left": "tomorrow morning",
+          "right": "завтра утром"
+        },
+        {
+          "left": "next Friday",
+          "right": "в следующую пятницу"
+        },
+        {
+          "left": "sounds good",
+          "right": "звучит хорошо"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.plans.09",
@@ -707,6 +781,33 @@
       "senseId": "words.deadline"
     },
     {
+      "id": "a2.plans.provisional",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have a ___ date for the visit. (предварительный, ещё не окончательный)",
+      "answers": [
+        "provisional"
+      ],
+      "options": [
+        "provisional",
+        "potluck",
+        "deadline",
+        "prepare"
+      ],
+      "hint": "Начало ответа: provi…",
+      "explanation": "Provisional — предварительный, ещё не окончательный. We have a provisional date for the visit.",
+      "vocabularyTerm": "provisional",
+      "vocabularyMeaning": "предварительный, ещё не окончательный",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "The dates are ___ until the venue confirms. (предварительный, ещё не окончательный)",
+        "hint": "Начало ответа: provi…",
+        "explanation": "Provisional — предварительный, ещё не окончательный. The dates are provisional until the venue confirms."
+      },
+      "lesson": 6,
+      "stage": "recognise",
+      "senseId": "words.provisional"
+    },
+    {
       "id": "a2.plans.available-date",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Friday is the first ___ for a tour. (свободная дата)",
@@ -727,28 +828,6 @@
       "lesson": 6,
       "stage": "recall",
       "senseId": "words.available-date"
-    },
-    {
-      "id": "a2.plans.provisional",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We have a ___ date for the visit. (предварительный, ещё не окончательный)",
-      "answers": [
-        "provisional"
-      ],
-      "options": [],
-      "hint": "Начало ответа: provi…",
-      "explanation": "Provisional — предварительный, ещё не окончательный. We have a provisional date for the visit.",
-      "vocabularyTerm": "provisional",
-      "vocabularyMeaning": "предварительный, ещё не окончательный",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "The dates are ___ until the venue confirms. (предварительный, ещё не окончательный)",
-        "hint": "Начало ответа: provi…",
-        "explanation": "Provisional — предварительный, ещё не окончательный. The dates are provisional until the venue confirms."
-      },
-      "lesson": 6,
-      "stage": "recall",
-      "senseId": "words.provisional"
     },
     {
       "id": "a2.plans.organise",
@@ -775,12 +854,17 @@
     },
     {
       "id": "a2.plans.schedule",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The new ___ gives us a free afternoon. (расписание, график)",
       "answers": [
         "schedule"
       ],
-      "options": [],
+      "options": [
+        "schedule",
+        "prepare",
+        "confirm",
+        "deadline"
+      ],
       "hint": "Начало ответа: sche…",
       "explanation": "Schedule — расписание, график. The new schedule gives us a free afternoon.",
       "vocabularyTerm": "schedule",
@@ -792,7 +876,7 @@
         "explanation": "Schedule — расписание, график. Check the schedule for the time of the next meeting."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.schedule"
     },
     {
@@ -841,12 +925,17 @@
     },
     {
       "id": "a2.plans.keep-the-afternoon-free",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Please ___ for the workshop. (оставить вторую половину дня свободной)",
       "answers": [
         "keep the afternoon free"
       ],
-      "options": [],
+      "options": [
+        "keep the afternoon free",
+        "next Friday",
+        "leave early",
+        "later this week"
+      ],
       "hint": "Начало ответа: keep the af…",
       "explanation": "Keep the afternoon free — оставить вторую половину дня свободной. Please keep the afternoon free for the workshop.",
       "vocabularyTerm": "keep the afternoon free",
@@ -858,7 +947,7 @@
         "explanation": "Keep the afternoon free — оставить вторую половину дня свободной. I can keep the afternoon free if we need to meet."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-the-afternoon-free"
     },
     {
@@ -885,12 +974,17 @@
     },
     {
       "id": "a2.plans.have-plans",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Do you ___ for Sunday? (иметь планы, уже быть занятым)",
       "answers": [
         "have plans"
       ],
-      "options": [],
+      "options": [
+        "have plans",
+        "in two weeks",
+        "by all means",
+        "on second thoughts"
+      ],
       "hint": "Начало ответа: have…",
       "explanation": "Have plans — иметь планы, уже быть занятым. Do you have plans for Sunday?",
       "vocabularyTerm": "have plans",
@@ -902,7 +996,7 @@
         "explanation": "Have plans — иметь планы, уже быть занятым. We already have plans for tonight."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.have-plans"
     },
     {

@@ -91,12 +91,17 @@
     },
     {
       "id": "a2.change-booking.reschedule",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I need to ___ my appointment. (Мне нужно перенести встречу. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need to ___ my appointment. (Мне нужно перенести встречу.)",
       "answers": [
         "reschedule"
       ],
-      "options": [],
+      "options": [
+        "reschedule",
+        "earlier",
+        "painkiller",
+        "recipient"
+      ],
       "hint": "Начало ответа: resch…",
       "explanation": "Reschedule — перенести на другое время.",
       "vocabularyTerm": "reschedule",
@@ -108,7 +113,7 @@
         "explanation": "Reschedule — перенести на другое время."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reschedule"
     },
     {
@@ -157,12 +162,17 @@
     },
     {
       "id": "a2.change-booking.earlier",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there an ___ time? (Есть время пораньше? Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there an ___ time? (Есть время пораньше?)",
       "answers": [
         "earlier"
       ],
-      "options": [],
+      "options": [
+        "earlier",
+        "amend",
+        "instead",
+        "advice"
+      ],
       "hint": "Начало ответа: ear…",
       "explanation": "Earlier — раньше. Later — позже.",
       "vocabularyTerm": "earlier",
@@ -174,7 +184,7 @@
         "explanation": "Earlier — раньше. Later — позже."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.earlier"
     },
     {
@@ -201,12 +211,17 @@
     },
     {
       "id": "a2.change-booking.instead",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I cannot come on Monday. How about Tuesday ___? (Я не могу в понедельник. Как насчёт вторника вместо этого? Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I cannot come on Monday. How about Tuesday ___? (Я не могу в понедельник. Как насчёт вторника вместо этого?)",
       "answers": [
         "instead"
       ],
-      "options": [],
+      "options": [
+        "instead",
+        "later",
+        "still",
+        "reschedule"
+      ],
       "hint": "Начало ответа: ins…",
       "explanation": "Instead — вместо этого.",
       "vocabularyTerm": "instead",
@@ -218,7 +233,7 @@
         "explanation": "Instead — вместо этого."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.instead"
     },
     {
@@ -245,12 +260,17 @@
     },
     {
       "id": "a2.change-booking.change",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ my appointment? (Могу я изменить время приёма? Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ my appointment? (Могу я изменить время приёма?)",
       "answers": [
         "change"
       ],
-      "options": [],
+      "options": [
+        "change",
+        "complaint",
+        "delivery",
+        "recover"
+      ],
       "hint": "Начало ответа: cha…",
       "explanation": "Change — менять, изменять.",
       "vocabularyTerm": "change",
@@ -262,7 +282,7 @@
         "explanation": "Change — менять, изменять."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.change"
     },
     {
@@ -290,12 +310,17 @@
     },
     {
       "id": "a2.change-booking.in-the-afternoon",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am free ___. (Днём я свободен. Три слова. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am free ___. (Днём я свободен.)",
       "answers": [
         "in the afternoon"
       ],
-      "options": [],
+      "options": [
+        "in the afternoon",
+        "make it earlier",
+        "that works for me",
+        "suit you"
+      ],
       "hint": "Начало ответа: in the a…",
       "explanation": "In the afternoon — днём, после обеда.",
       "vocabularyTerm": "in the afternoon",
@@ -307,7 +332,7 @@
         "explanation": "In the afternoon — днём, после обеда."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-the-afternoon"
     },
     {
@@ -334,12 +359,17 @@
     },
     {
       "id": "a2.change-booking.at-short-notice",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am sorry to cancel ___. (Простите, что отменяю в последний момент. Три слова. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am sorry to cancel ___. (Простите, что отменяю в последний момент.)",
       "answers": [
         "at short notice"
       ],
-      "options": [],
+      "options": [
+        "at short notice",
+        "suit you",
+        "that works for me",
+        "keep the original time"
+      ],
       "hint": "Начало ответа: at shor…",
       "explanation": "At short notice — в последний момент, с коротким предупреждением.",
       "vocabularyTerm": "at short notice",
@@ -351,8 +381,39 @@
         "explanation": "At short notice — в последний момент, с коротким предупреждением."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.at-short-notice"
+    },
+    {
+      "id": "a2.change-booking.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «вместо этого»?",
+      "answers": [
+        "instead"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: instead — вместо этого; booking — бронирование; change — менять, изменять; that works for me — мне подходит.",
+      "pairs": [
+        {
+          "left": "instead",
+          "right": "вместо этого"
+        },
+        {
+          "left": "booking",
+          "right": "бронирование"
+        },
+        {
+          "left": "change",
+          "right": "менять, изменять"
+        },
+        {
+          "left": "that works for me",
+          "right": "мне подходит"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.change-booking.06",
@@ -427,6 +488,24 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.change-booking.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вам подойдёт любой другой день недели. Что ответить?",
+      "answers": [
+        "Any other day this week is fine."
+      ],
+      "options": [
+        "Any other day this week is fine.",
+        "Then I’ll come on Tuesday.",
+        "I was free last week."
+      ],
+      "hint": "Вторник занят; покажите гибкость.",
+      "explanation": "Any other day this week is fine помогает быстро выбрать время. Вторник уже занят.",
+      "dialogue": "Receptionist: I’m afraid we have nothing free on Tuesday.",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.change-booking.10",
@@ -672,12 +751,17 @@
     },
     {
       "id": "a2.change-booking.booking-confirmation",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I got a ___ by email last night. (подтверждение брони)",
       "answers": [
         "booking confirmation"
       ],
-      "options": [],
+      "options": [
+        "booking confirmation",
+        "free slot",
+        "same day",
+        "cancellation fee"
+      ],
       "hint": "Начало ответа: booking co…",
       "explanation": "Booking confirmation — подтверждение брони. I got a booking confirmation by email last night.",
       "vocabularyTerm": "booking confirmation",
@@ -689,7 +773,7 @@
         "explanation": "Booking confirmation — подтверждение брони. Bring your booking confirmation to show the new time."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.booking-confirmation"
     },
     {
@@ -716,12 +800,17 @@
     },
     {
       "id": "a2.change-booking.amend",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ my booking? (внести изменение)",
       "answers": [
         "amend"
       ],
-      "options": [],
+      "options": [
+        "amend",
+        "earlier",
+        "follow-up",
+        "recipient"
+      ],
       "hint": "Начало ответа: am…",
       "explanation": "Amend — внести изменение. Could you amend my booking?",
       "vocabularyTerm": "amend",
@@ -733,7 +822,7 @@
         "explanation": "Amend — внести изменение. You can amend the reservation online."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.amend"
     },
     {
@@ -760,12 +849,17 @@
     },
     {
       "id": "a2.change-booking.fully-booked",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Saturday is ___. Can you come on Sunday? (все места заняты)",
       "answers": [
         "fully booked"
       ],
-      "options": [],
+      "options": [
+        "fully booked",
+        "booking confirmation",
+        "free slot",
+        "cancellation fee"
+      ],
       "hint": "Начало ответа: fully…",
       "explanation": "Fully booked — все места заняты. Saturday is fully booked. Can you come on Sunday?",
       "vocabularyTerm": "fully booked",
@@ -777,7 +871,7 @@
         "explanation": "Fully booked — все места заняты. The morning tour is fully booked, but there are two places at noon."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.fully-booked"
     },
     {
@@ -804,12 +898,17 @@
     },
     {
       "id": "a2.change-booking.waiting-list",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Can I join the ___ for Saturday's tour? (список ожидающих свободного места)",
       "answers": [
         "waiting list"
       ],
-      "options": [],
+      "options": [
+        "waiting list",
+        "booking date",
+        "cancellation fee",
+        "same day"
+      ],
       "hint": "Начало ответа: waitin…",
       "explanation": "Waiting list — список ожидающих свободного места. Can I join the waiting list for Saturday's tour?",
       "vocabularyTerm": "waiting list",
@@ -821,7 +920,7 @@
         "explanation": "Waiting list — список ожидающих свободного места. A place opened up, so the clinic called someone on the waiting list."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.waiting-list"
     },
     {
@@ -848,12 +947,17 @@
     },
     {
       "id": "a2.change-booking.move-it-to-friday",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Thursday is difficult for me. Could we ___? (перенести это на пятницу)",
       "answers": [
         "move it to Friday"
       ],
-      "options": [],
+      "options": [
+        "move it to Friday",
+        "in the afternoon",
+        "put me on the list",
+        "keep the original time"
+      ],
       "hint": "Начало ответа: move it…",
       "explanation": "Move it to Friday — перенести это на пятницу. Thursday is difficult for me. Could we move it to Friday?",
       "vocabularyTerm": "move it to Friday",
@@ -865,7 +969,7 @@
         "explanation": "Move it to Friday — перенести это на пятницу. If you cannot make Tuesday, let's move it to Friday."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.move-it-to-friday"
     },
     {
@@ -892,12 +996,17 @@
     },
     {
       "id": "a2.change-booking.keep-the-original-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Nothing else is free, so let's ___. (оставить прежнее время)",
       "answers": [
         "keep the original time"
       ],
-      "options": [],
+      "options": [
+        "keep the original time",
+        "at short notice",
+        "put me on the list",
+        "move it to Friday"
+      ],
       "hint": "Начало ответа: keep the or…",
       "explanation": "Keep the original time — оставить прежнее время. Nothing else is free, so let's keep the original time.",
       "vocabularyTerm": "keep the original time",
@@ -909,7 +1018,7 @@
         "explanation": "Keep the original time — оставить прежнее время. I'd prefer to keep the original time if both of you can still come."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-the-original-time"
     },
     {

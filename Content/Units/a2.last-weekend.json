@@ -42,28 +42,6 @@
       "stage": "recognise"
     },
     {
-      "id": "a2.last-weekend.trip",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How was your ___? (Как прошла ваша поездка? Начните с t.)",
-      "answers": [
-        "trip"
-      ],
-      "options": [],
-      "hint": "Начало ответа: tr…",
-      "explanation": "Trip — поездка. Go on a trip — отправиться в поездку.",
-      "vocabularyTerm": "trip",
-      "vocabularyMeaning": "поездка",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "We went on a short ___ to the coast. (Мы съездили на короткую поездку на побережье. Начните с t.)",
-        "hint": "Начало ответа: tr…",
-        "explanation": "Trip — поездка. Go on a trip — отправиться в поездку."
-      },
-      "lesson": 1,
-      "stage": "recall",
-      "senseId": "words.trip"
-    },
-    {
       "id": "a2.last-weekend.beach",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We walked on the ___. (Мы гуляли по пляжу. Начните с b.)",
@@ -86,13 +64,45 @@
       "senseId": "words.beach"
     },
     {
+      "id": "a2.last-weekend.trip",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How was your ___? (Как прошла ваша поездка?)",
+      "answers": [
+        "trip"
+      ],
+      "options": [
+        "trip",
+        "exhibition",
+        "scenery",
+        "photo"
+      ],
+      "hint": "Начало ответа: tr…",
+      "explanation": "Trip — поездка. Go on a trip — отправиться в поездку.",
+      "vocabularyTerm": "trip",
+      "vocabularyMeaning": "поездка",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "We went on a short ___ to the coast. (Мы съездили на короткую поездку на побережье. Начните с t.)",
+        "hint": "Начало ответа: tr…",
+        "explanation": "Trip — поездка. Go on a trip — отправиться в поездку."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.trip"
+    },
+    {
       "id": "a2.last-weekend.photo",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you take a ___ of us, please? (Можете сфотографировать нас? Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you take a ___ of us, please? (Можете сфотографировать нас?)",
       "answers": [
         "photo"
       ],
-      "options": [],
+      "options": [
+        "photo",
+        "beach",
+        "scenery",
+        "souvenir"
+      ],
       "hint": "Начало ответа: ph…",
       "explanation": "Photo — фотография. Take a photo — сфотографировать.",
       "vocabularyTerm": "photo",
@@ -104,7 +114,7 @@
         "explanation": "Photo — фотография. Take a photo — сфотографировать."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.photo"
     },
     {
@@ -131,12 +141,17 @@
     },
     {
       "id": "a2.last-weekend.enjoy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Did you ___ the trip? (Вам понравилась поездка? Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Did you ___ the trip? (Вам понравилась поездка?)",
       "answers": [
         "enjoy"
       ],
-      "options": [],
+      "options": [
+        "enjoy",
+        "knock",
+        "lose",
+        "flash"
+      ],
       "hint": "Начало ответа: en…",
       "explanation": "Enjoy — получать удовольствие. После enjoy глагол получает -ing.",
       "vocabularyTerm": "enjoy",
@@ -148,7 +163,7 @@
         "explanation": "Enjoy — получать удовольствие. После enjoy глагол получает -ing."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.enjoy"
     },
     {
@@ -175,13 +190,18 @@
     },
     {
       "id": "a2.last-weekend.first-of-all",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, we visited the old town. (Прежде всего мы посетили старый город. Три слова. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, we visited the old town. (Прежде всего мы посетили старый город.)",
       "answers": [
         "first of all",
         "first"
       ],
-      "options": [],
+      "options": [
+        "first of all",
+        "have a picnic",
+        "have a look around",
+        "a day out"
+      ],
       "hint": "Начало ответа: first…",
       "explanation": "First of all — прежде всего, сначала. В рассказе часто достаточно сказать first.",
       "vocabularyTerm": "first of all",
@@ -193,7 +213,7 @@
         "explanation": "First of all — прежде всего, сначала. В рассказе часто достаточно сказать first."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.first-of-all"
     },
     {
@@ -220,12 +240,17 @@
     },
     {
       "id": "a2.last-weekend.after-that",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had lunch. ___ we visited a museum. (Мы пообедали. После этого мы посетили музей. Два слова. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had lunch. ___ we visited a museum. (Мы пообедали. После этого мы посетили музей.)",
       "answers": [
         "after that"
       ],
-      "options": [],
+      "options": [
+        "after that",
+        "take a walk",
+        "on the way",
+        "have a look around"
+      ],
       "hint": "Начало ответа: after…",
       "explanation": "After that — после этого.",
       "vocabularyTerm": "after that",
@@ -237,7 +262,7 @@
         "explanation": "After that — после этого."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.after-that"
     },
     {
@@ -264,12 +289,17 @@
     },
     {
       "id": "a2.last-weekend.on-the-way",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ home, we bought a souvenir. (По дороге домой мы купили сувенир. Три слова. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ home, we bought a souvenir. (По дороге домой мы купили сувенир.)",
       "answers": [
         "on the way"
       ],
-      "options": [],
+      "options": [
+        "on the way",
+        "stay overnight",
+        "have a look around",
+        "first of all"
+      ],
       "hint": "Начало ответа: on th…",
       "explanation": "On the way — по дороге. On the way home — по дороге домой.",
       "vocabularyTerm": "on the way",
@@ -281,7 +311,7 @@
         "explanation": "On the way — по дороге. On the way home — по дороге домой."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-the-way"
     },
     {
@@ -362,6 +392,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.last-weekend.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «после этого»?",
+      "answers": [
+        "after that"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: after that — после этого; finally — наконец; on the way — по дороге; go sightseeing — осматривать достопримечательности.",
+      "pairs": [
+        {
+          "left": "after that",
+          "right": "после этого"
+        },
+        {
+          "left": "finally",
+          "right": "наконец"
+        },
+        {
+          "left": "on the way",
+          "right": "по дороге"
+        },
+        {
+          "left": "go sightseeing",
+          "right": "осматривать достопримечательности"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.last-weekend.06",
@@ -532,6 +593,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.last-weekend.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Что ответит Анна, если отдых удался, несмотря на погоду?",
+      "answers": [
+        "It rained a lot, but we enjoyed it."
+      ],
+      "options": [
+        "It rained a lot, but we enjoyed it.",
+        "It was sunny, but we stayed at home.",
+        "We enjoyed it because we never went."
+      ],
+      "hint": "Нужны две мысли: погода подвела, но отдых понравился.",
+      "explanation": "But соединяет плохую погоду и хорошие впечатления. В двух других репликах Анна на пляже не была.",
+      "dialogue": "Leo: How was the beach?",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.last-weekend.17",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Message: Sorry I did not call. I was on the beach all day and my phone was in my bag. I am back on Friday. Ben\n\nWhere was Ben all day? Write three words.",
@@ -651,12 +730,17 @@
     },
     {
       "id": "a2.last-weekend.exhibition",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We went to a photo ___ at the library. (выставка)",
       "answers": [
         "exhibition"
       ],
-      "options": [],
+      "options": [
+        "exhibition",
+        "beach",
+        "souvenir",
+        "trip"
+      ],
       "hint": "Начало ответа: exhib…",
       "explanation": "Exhibition — выставка. We went to a photo exhibition at the library.",
       "vocabularyTerm": "exhibition",
@@ -668,7 +752,7 @@
         "explanation": "Exhibition — выставка. The museum opened a new exhibition about trains."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.exhibition"
     },
     {
@@ -695,12 +779,17 @@
     },
     {
       "id": "a2.last-weekend.guidebook",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ has a map of the old town. (путеводитель)",
       "answers": [
         "guidebook"
       ],
-      "options": [],
+      "options": [
+        "guidebook",
+        "beach",
+        "photo",
+        "scenery"
+      ],
       "hint": "Начало ответа: guid…",
       "explanation": "Guidebook — путеводитель. The guidebook has a map of the old town.",
       "vocabularyTerm": "guidebook",
@@ -712,7 +801,7 @@
         "explanation": "Guidebook — путеводитель. We used a guidebook to choose a short walk."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.guidebook"
     },
     {
@@ -739,12 +828,17 @@
     },
     {
       "id": "a2.last-weekend.crowded",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The market was too ___ to walk through quickly. (переполненный людьми)",
       "answers": [
         "crowded"
       ],
-      "options": [],
+      "options": [
+        "crowded",
+        "wonderful",
+        "peaceful",
+        "loud"
+      ],
       "hint": "Начало ответа: cro…",
       "explanation": "Crowded — переполненный людьми. The market was too crowded to walk through quickly.",
       "vocabularyTerm": "crowded",
@@ -756,7 +850,7 @@
         "explanation": "Crowded — переполненный людьми. The museum was crowded on the free day."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.crowded"
     },
     {
@@ -783,12 +877,17 @@
     },
     {
       "id": "a2.last-weekend.outdoors",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We spent most of Sunday ___. (на открытом воздухе)",
       "answers": [
         "outdoors"
       ],
-      "options": [],
+      "options": [
+        "outdoors",
+        "indoors",
+        "then",
+        "footsteps"
+      ],
       "hint": "Начало ответа: outd…",
       "explanation": "Outdoors — на открытом воздухе. We spent most of Sunday outdoors.",
       "vocabularyTerm": "outdoors",
@@ -800,7 +899,7 @@
         "explanation": "Outdoors — на открытом воздухе. The band played outdoors in the park."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.outdoors"
     },
     {
@@ -827,12 +926,17 @@
     },
     {
       "id": "a2.last-weekend.take-a-walk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We decided to ___ around the lake. (прогуляться пешком)",
       "answers": [
         "take a walk"
       ],
-      "options": [],
+      "options": [
+        "take a walk",
+        "after that",
+        "have a look around",
+        "first of all"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take a walk — прогуляться пешком. We decided to take a walk around the lake.",
       "vocabularyTerm": "take a walk",
@@ -844,7 +948,7 @@
         "explanation": "Take a walk — прогуляться пешком. Do you want to take a walk after lunch?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-walk"
     },
     {
@@ -871,12 +975,17 @@
     },
     {
       "id": "a2.last-weekend.have-a-picnic",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We found a place to ___ by the river. (устроить пикник)",
       "answers": [
         "have a picnic"
       ],
-      "options": [],
+      "options": [
+        "have a picnic",
+        "on the way",
+        "first of all",
+        "take a walk"
+      ],
       "hint": "Начало ответа: have a…",
       "explanation": "Have a picnic — устроить пикник. We found a place to have a picnic by the river.",
       "vocabularyTerm": "have a picnic",
@@ -888,7 +997,7 @@
         "explanation": "Have a picnic — устроить пикник. Let's have a picnic in the park on Saturday."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.have-a-picnic"
     },
     {

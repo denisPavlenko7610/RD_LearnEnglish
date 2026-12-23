@@ -7,12 +7,17 @@
   "exercises": [
     {
       "id": "a2.everyday-words.arrive",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What time will the train ___? (Во сколько поезд прибудет? Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What time will the train ___? (Во сколько поезд прибудет?)",
       "answers": [
         "arrive"
       ],
-      "options": [],
+      "options": [
+        "arrive",
+        "choose",
+        "manage",
+        "refuse"
+      ],
       "hint": "Начало ответа: arr…",
       "explanation": "Arrive — прибыть. Для небольшого пункта назначения используем at.",
       "vocabularyTerm": "arrive",
@@ -24,7 +29,7 @@
         "explanation": "Arrive — прибыть. Для небольшого пункта назначения используем at."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.arrive"
     },
     {
@@ -51,12 +56,17 @@
     },
     {
       "id": "a2.everyday-words.available",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this room ___ tonight? (Свободен ли номер сегодня? Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this room ___ tonight? (Свободен ли номер сегодня?)",
       "answers": [
         "available"
       ],
-      "options": [],
+      "options": [
+        "available",
+        "spare",
+        "waterproof",
+        "recognise"
+      ],
       "hint": "Начало ответа: avai…",
       "explanation": "Available описывает доступную вещь или человека, который сейчас может встретиться.",
       "vocabularyTerm": "available",
@@ -68,7 +78,7 @@
         "explanation": "Available описывает доступную вещь или человека, который сейчас может встретиться."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.available"
     },
     {
@@ -95,12 +105,17 @@
     },
     {
       "id": "a2.everyday-words.enough",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We have ___ chairs for six people. (Стульев достаточно. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We have ___ chairs for six people. (Стульев достаточно.)",
       "answers": [
         "enough"
       ],
-      "options": [],
+      "options": [
+        "enough",
+        "recognise",
+        "lightweight",
+        "adapter"
+      ],
       "hint": "Начало ответа: eno…",
       "explanation": "Enough ставится перед существительным и означает достаточное количество.",
       "vocabularyTerm": "enough",
@@ -112,7 +127,7 @@
         "explanation": "Enough ставится перед существительным и означает достаточное количество."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.enough"
     },
     {
@@ -139,12 +154,17 @@
     },
     {
       "id": "a2.everyday-words.prefer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ tea to coffee. (Я предпочитаю чай кофе. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ tea to coffee. (Я предпочитаю чай кофе.)",
       "answers": [
         "prefer"
       ],
-      "options": [],
+      "options": [
+        "prefer",
+        "promise",
+        "repair",
+        "offer"
+      ],
       "hint": "Начало ответа: pre…",
       "explanation": "Prefer — предпочитать. Для русскоязычных: после prefer используют to: prefer tea to coffee.",
       "vocabularyTerm": "prefer",
@@ -156,7 +176,7 @@
         "explanation": "Prefer — предпочитать. Для русскоязычных: после prefer используют to: prefer tea to coffee."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.prefer"
     },
     {
@@ -183,12 +203,17 @@
     },
     {
       "id": "a2.everyday-words.reserve",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I would like to ___ a table for four. (Я хотел бы заказать столик на четверых. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would like to ___ a table for four. (Я хотел бы заказать столик на четверых.)",
       "answers": [
         "reserve"
       ],
-      "options": [],
+      "options": [
+        "reserve",
+        "borrow",
+        "allow",
+        "notice"
+      ],
       "hint": "Начало ответа: res…",
       "explanation": "Reserve — заранее закрепить место, столик, номер. Близкое слово: book.",
       "vocabularyTerm": "reserve",
@@ -200,7 +225,7 @@
         "explanation": "Reserve — заранее закрепить место, столик, номер. Близкое слово: book."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reserve"
     },
     {
@@ -227,12 +252,17 @@
     },
     {
       "id": "a2.everyday-words.refuse",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The shop will ___ to take the shoes back. (Магазин откажется принять туфли обратно. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The shop will ___ to take the shoes back. (Магазин откажется принять туфли обратно.)",
       "answers": [
         "refuse"
       ],
-      "options": [],
+      "options": [
+        "refuse",
+        "continue",
+        "recommend",
+        "allow"
+      ],
       "hint": "Начало ответа: ref…",
       "explanation": "Refuse — отказаться. После refuse обычно стоит to и глагол.",
       "vocabularyTerm": "refuse",
@@ -244,7 +274,7 @@
         "explanation": "Refuse — отказаться. После refuse обычно стоит to и глагол."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.refuse"
     },
     {
@@ -271,12 +301,17 @@
     },
     {
       "id": "a2.everyday-words.increase",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The price will ___ in January. (Цена вырастет в январе. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The price will ___ in January. (Цена вырастет в январе.)",
       "answers": [
         "increase"
       ],
-      "options": [],
+      "options": [
+        "increase",
+        "refuse",
+        "seem",
+        "receive"
+      ],
       "hint": "Начало ответа: incr…",
       "explanation": "Increase — расти или повышать. Противоположное по смыслу слово: decrease.",
       "vocabularyTerm": "increase",
@@ -288,7 +323,7 @@
         "explanation": "Increase — расти или повышать. Противоположное по смыслу слово: decrease."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.increase"
     },
     {
@@ -436,12 +471,17 @@
     },
     {
       "id": "a2.everyday-words.allow",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Does the library ___ visitors to bring water? (разрешать)",
       "answers": [
         "allow"
       ],
-      "options": [],
+      "options": [
+        "allow",
+        "reserve",
+        "arrive",
+        "depend"
+      ],
       "hint": "Начало ответа: al…",
       "explanation": "Allow — разрешать. Does the library allow visitors to bring water?",
       "vocabularyTerm": "allow",
@@ -453,7 +493,7 @@
         "explanation": "Allow — разрешать. They do not allow bikes inside the hall."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.allow"
     },
     {
@@ -480,12 +520,17 @@
     },
     {
       "id": "a2.everyday-words.belong",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Does this bag ___ to you? (принадлежать)",
       "answers": [
         "belong"
       ],
-      "options": [],
+      "options": [
+        "belong",
+        "expect",
+        "continue",
+        "offer"
+      ],
       "hint": "Начало ответа: bel…",
       "explanation": "Belong — принадлежать. Does this bag belong to you?",
       "vocabularyTerm": "belong",
@@ -497,7 +542,7 @@
         "explanation": "Belong — принадлежать. These keys belong to my neighbour."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.belong"
     },
     {
@@ -524,12 +569,17 @@
     },
     {
       "id": "a2.everyday-words.expect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I ___ the bus to arrive at eight. (ожидать, рассчитывать)",
       "answers": [
         "expect"
       ],
-      "options": [],
+      "options": [
+        "expect",
+        "consider",
+        "reserve",
+        "manage"
+      ],
       "hint": "Начало ответа: exp…",
       "explanation": "Expect — ожидать, рассчитывать. I expect the bus to arrive at eight.",
       "vocabularyTerm": "expect",
@@ -541,7 +591,7 @@
         "explanation": "Expect — ожидать, рассчитывать. Do you expect many guests this evening?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.expect"
     },
     {
@@ -568,12 +618,17 @@
     },
     {
       "id": "a2.everyday-words.offer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We can ___ you a room upstairs. (предлагать)",
       "answers": [
         "offer"
       ],
-      "options": [],
+      "options": [
+        "offer",
+        "depend",
+        "increase",
+        "arrive"
+      ],
       "hint": "Начало ответа: of…",
       "explanation": "Offer — предлагать. We can offer you a room upstairs.",
       "vocabularyTerm": "offer",
@@ -585,7 +640,7 @@
         "explanation": "Offer — предлагать. Did they offer to help with the move?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.offer"
     },
     {
@@ -612,13 +667,18 @@
     },
     {
       "id": "a2.everyday-words.recognise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I did not ___ her with short hair. (узнать по внешности или звуку)",
       "answers": [
         "recognise",
         "recognize"
       ],
-      "options": [],
+      "options": [
+        "recognise",
+        "lightweight",
+        "charger",
+        "adapter"
+      ],
       "hint": "Начало ответа: reco…",
       "explanation": "Recognise — узнать по внешности или звуку. I did not recognise her with short hair.",
       "vocabularyTerm": "recognise",
@@ -630,7 +690,7 @@
         "explanation": "Recognise — узнать по внешности или звуку. Did you recognise my voice straight away?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.recognise"
     },
     {
@@ -657,12 +717,17 @@
     },
     {
       "id": "a2.everyday-words.recommend",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Can you ___ a quiet café near the station? (порекомендовать)",
       "answers": [
         "recommend"
       ],
-      "options": [],
+      "options": [
+        "recommend",
+        "belong",
+        "expect",
+        "refuse"
+      ],
       "hint": "Начало ответа: reco…",
       "explanation": "Recommend — порекомендовать. Can you recommend a quiet café near the station?",
       "vocabularyTerm": "recommend",
@@ -674,7 +739,7 @@
         "explanation": "Recommend — порекомендовать. I would recommend the shorter route for your first visit."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.recommend"
     },
     {
@@ -811,6 +876,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.everyday-words.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Том согласен, но дрель нужна ему в понедельник. Что он скажет?",
+      "answers": [
+        "Sure, but please return it on Sunday."
+      ],
+      "options": [
+        "Sure, but please return it on Sunday.",
+        "Sure, but please borrow it on Monday.",
+        "Sorry, I need it on Sunday morning."
+      ],
+      "hint": "Дрель должна вернуться до понедельника.",
+      "explanation": "Return — вернуть. Borrow — взять на время, поэтому второй ответ просит о другом, а третий — отказ.",
+      "dialogue": "Sam: Can I borrow your drill at the weekend?",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.everyday-words.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "A friend lent me a blue toolbox. There is also a green one in my hall, but that one belongs to my aunt.\n\nWhich toolbox belongs to my aunt? Write its colour.",
@@ -876,6 +959,37 @@
       "explanation": "Recommend this route — рекомендовать этот маршрут.",
       "lesson": 7,
       "stage": "use"
+    },
+    {
+      "id": "a2.everyday-words.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «забронировать»?",
+      "answers": [
+        "reserve"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: reserve — забронировать; notice — заметить; refuse — отказаться; continue — продолжать.",
+      "pairs": [
+        {
+          "left": "reserve",
+          "right": "забронировать"
+        },
+        {
+          "left": "notice",
+          "right": "заметить"
+        },
+        {
+          "left": "refuse",
+          "right": "отказаться"
+        },
+        {
+          "left": "continue",
+          "right": "продолжать"
+        }
+      ],
+      "lesson": 7,
+      "stage": "recognise"
     },
     {
       "id": "a2.everyday-words.21",

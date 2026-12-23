@@ -179,13 +179,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.explain-reasons.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Дорогу закрыли. Как объяснить перемену планов?",
+      "answers": [
+        "The road was closed, so we stayed at home."
+      ],
+      "options": [
+        "The road was closed, so we stayed at home.",
+        "We stayed at home, so the road was closed.",
+        "The road was closed, although we stayed at home."
+      ],
+      "hint": "Сначала причина, потом so и результат.",
+      "explanation": "So вводит результат. Во второй реплике причина и следствие перепутаны, although вводит уступку.",
+      "dialogue": "Maya: I thought you were driving to the coast today.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.explain-reasons.due-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The class is cancelled ___ snow. (Занятие отменили из-за снега. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The class is cancelled ___ snow. (Занятие отменили из-за снега.)",
       "answers": [
         "due to"
       ],
-      "options": [],
+      "options": [
+        "due to",
+        "because of",
+        "instead of",
+        "make sense"
+      ],
       "hint": "Начало ответа: due…",
       "explanation": "Due to — из-за. The class is cancelled due to snow.",
       "vocabularyTerm": "due to",
@@ -197,7 +220,7 @@
         "explanation": "Due to — из-за. The delay was due to a fault."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.due-to"
     },
     {
@@ -224,12 +247,17 @@
     },
     {
       "id": "b1.explain-reasons.that-is-why",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It was too loud. ___ we left. (Было слишком шумно. Вот почему мы ушли. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It was too loud. ___ we left. (Было слишком шумно. Вот почему мы ушли.)",
       "answers": [
         "that is why"
       ],
-      "options": [],
+      "options": [
+        "that is why",
+        "leads to",
+        "instead of",
+        "change of plan"
+      ],
       "hint": "Начало ответа: that…",
       "explanation": "That is why — вот почему. It was too loud. that is why we left.",
       "vocabularyTerm": "that is why",
@@ -241,7 +269,7 @@
         "explanation": "That is why — вот почему. I missed the train; that is why I am late."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.that-is-why"
     },
     {
@@ -268,12 +296,17 @@
     },
     {
       "id": "b1.explain-reasons.despite",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We walked ___ the rain. (Мы шли несмотря на дождь. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We walked ___ the rain. (Мы шли несмотря на дождь.)",
       "answers": [
         "despite"
       ],
-      "options": [],
+      "options": [
+        "despite",
+        "since",
+        "mix-up",
+        "double-check"
+      ],
       "hint": "Начало ответа: desp…",
       "explanation": "Despite — несмотря на. We walked despite the rain.",
       "vocabularyTerm": "despite",
@@ -285,7 +318,7 @@
         "explanation": "Despite — несмотря на. despite the price, I bought it."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.despite"
     },
     {
@@ -330,13 +363,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.explain-reasons.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «из-за»?",
+      "answers": [
+        "due to"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: due to — из-за; therefore — поэтому, следовательно; that is why — вот почему; despite — несмотря на.",
+      "pairs": [
+        {
+          "left": "due to",
+          "right": "из-за"
+        },
+        {
+          "left": "therefore",
+          "right": "поэтому, следовательно"
+        },
+        {
+          "left": "that is why",
+          "right": "вот почему"
+        },
+        {
+          "left": "despite",
+          "right": "несмотря на"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.explain-reasons.cause",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What was the ___ of the delay? (Что стало причиной задержки?. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "What was the ___ of the delay? (Что стало причиной задержки?)",
       "answers": [
         "cause"
       ],
-      "options": [],
+      "options": [
+        "cause",
+        "blame",
+        "explanation",
+        "effect"
+      ],
       "hint": "Начало ответа: cau…",
       "explanation": "Cause — причина; вызывать. What was the cause of the delay?",
       "vocabularyTerm": "cause",
@@ -348,7 +417,7 @@
         "explanation": "Cause — причина; вызывать. Cold weather can cause problems."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.cause"
     },
     {
@@ -375,12 +444,17 @@
     },
     {
       "id": "b1.explain-reasons.change-of-plan",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___. (Планы изменились. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___. (Планы изменились.)",
       "answers": [
         "change of plan"
       ],
-      "options": [],
+      "options": [
+        "change of plan",
+        "because of",
+        "so that",
+        "thanks to"
+      ],
       "hint": "Начало ответа: change…",
       "explanation": "Change of plan — изменение планов. There is a change of plan.",
       "vocabularyTerm": "change of plan",
@@ -392,7 +466,7 @@
         "explanation": "Change of plan — изменение планов. Sorry for the sudden change of plan."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.change-of-plan"
     },
     {
@@ -409,7 +483,7 @@
       "vocabularyMeaning": "объяснение",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is there a simple ___? (Есть ли простое объяснение?. Начните с e.)",
+        "context": "Is there a simple ___? (Есть ли простое объяснение? Начните с e.)",
         "hint": "Начало ответа: expl…",
         "explanation": "Explanation — объяснение. Is there a simple explanation?"
       },
@@ -419,12 +493,17 @@
     },
     {
       "id": "b1.explain-reasons.make-sense",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Your reason does ___. (Ваша причина понятна. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Your reason does ___. (Ваша причина понятна.)",
       "answers": [
         "make sense"
       ],
-      "options": [],
+      "options": [
+        "make sense",
+        "so that",
+        "in order to",
+        "even though"
+      ],
       "hint": "Начало ответа: make…",
       "explanation": "Make sense — иметь смысл, быть понятным. Your reason does make sense.",
       "vocabularyTerm": "make sense",
@@ -436,7 +515,7 @@
         "explanation": "Make sense — иметь смысл, быть понятным. It did not make sense to wait."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-sense.2"
     },
     {
@@ -468,12 +547,17 @@
     },
     {
       "id": "b1.explain-reasons.on-purpose",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I did not do it ___. (Я сделал это не нарочно. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I did not do it ___. (Я сделал это не нарочно.)",
       "answers": [
         "on purpose"
       ],
-      "options": [],
+      "options": [
+        "on purpose",
+        "due to",
+        "make sense",
+        "for this reason"
+      ],
       "hint": "Начало ответа: on pu…",
       "explanation": "On purpose — нарочно, специально. I did not do it on purpose.",
       "vocabularyTerm": "on purpose",
@@ -485,7 +569,7 @@
         "explanation": "On purpose — нарочно, специально. She left early on purpose."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-purpose"
     },
     {
@@ -512,12 +596,17 @@
     },
     {
       "id": "b1.explain-reasons.instead-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We took a taxi ___ waiting. (Мы взяли такси вместо того, чтобы ждать. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We took a taxi ___ waiting. (Мы взяли такси вместо того, чтобы ждать.)",
       "answers": [
         "instead of"
       ],
-      "options": [],
+      "options": [
+        "instead of",
+        "owing to",
+        "because of",
+        "leads to"
+      ],
       "hint": "Начало ответа: instead…",
       "explanation": "Instead of — вместо. We took a taxi instead of waiting.",
       "vocabularyTerm": "instead of",
@@ -529,13 +618,13 @@
         "explanation": "Instead of — вместо. Choose tea instead of coffee."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.instead-of"
     },
     {
       "id": "b1.explain-reasons.change-your-mind",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What made you ___? (Что заставило вас передумать?. Начните с c.)",
+      "context": "What made you ___? (Что заставило вас передумать? Начните с c.)",
       "answers": [
         "change your mind"
       ],
@@ -588,12 +677,17 @@
     },
     {
       "id": "b1.explain-reasons.because-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We left ___ the rain. (Мы ушли из-за дождя. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We left ___ the rain. (Мы ушли из-за дождя.)",
       "answers": [
         "because of"
       ],
-      "options": [],
+      "options": [
+        "because of",
+        "on purpose",
+        "so that",
+        "no wonder"
+      ],
       "hint": "Начало ответа: because…",
       "explanation": "Because of — из-за. We left because of the rain.",
       "vocabularyTerm": "because of",
@@ -605,7 +699,7 @@
         "explanation": "Because of — из-за. It closed because of repairs."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.because-of"
     },
     {
@@ -632,12 +726,17 @@
     },
     {
       "id": "b1.explain-reasons.since",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ you are here, help me. (Раз уж вы здесь, помогите. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ you are here, help me. (Раз уж вы здесь, помогите.)",
       "answers": [
         "since"
       ],
-      "options": [],
+      "options": [
+        "since",
+        "deliberately",
+        "despite",
+        "unexpectedly"
+      ],
       "hint": "Начало ответа: sin…",
       "explanation": "Since — поскольку. since you are here, help me.",
       "vocabularyTerm": "since",
@@ -649,7 +748,7 @@
         "explanation": "Since — поскольку. since it is late, we will stop."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.since"
     },
     {
@@ -676,12 +775,17 @@
     },
     {
       "id": "b1.explain-reasons.consequently",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The bus was late; ___, I missed the call. (Автобус опоздал, и я пропустил звонок. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The bus was late; ___, I missed the call. (Автобус опоздал, и я пропустил звонок.)",
       "answers": [
         "consequently"
       ],
-      "options": [],
+      "options": [
+        "consequently",
+        "since",
+        "unexpectedly",
+        "deliberately"
+      ],
       "hint": "Начало ответа: cons…",
       "explanation": "Consequently — следовательно. The bus was late; consequently, I missed the call.",
       "vocabularyTerm": "consequently",
@@ -693,7 +797,7 @@
         "explanation": "Consequently — следовательно. consequently, prices rose."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.consequently.2"
     },
     {
@@ -742,12 +846,17 @@
     },
     {
       "id": "b1.explain-reasons.the-reason-why",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "That is ___ I called. (Вот почему я позвонил. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "That is ___ I called. (Вот почему я позвонил.)",
       "answers": [
         "the reason why"
       ],
-      "options": [],
+      "options": [
+        "the reason why",
+        "change your mind",
+        "on purpose",
+        "owing to"
+      ],
       "hint": "Начало ответа: the…",
       "explanation": "The reason why — причина, по которой. That is the reason why I called.",
       "vocabularyTerm": "the reason why",
@@ -759,7 +868,7 @@
         "explanation": "The reason why — причина, по которой. I do not know the reason why."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.the-reason-why"
     },
     {
@@ -786,12 +895,17 @@
     },
     {
       "id": "b1.explain-reasons.leads-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Stress ___ mistakes. (Стресс приводит к ошибкам. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Stress ___ mistakes. (Стресс приводит к ошибкам.)",
       "answers": [
         "leads to"
       ],
-      "options": [],
+      "options": [
+        "leads to",
+        "in order to",
+        "instead of",
+        "on purpose"
+      ],
       "hint": "Начало ответа: leads…",
       "explanation": "Leads to — приводит к. Stress leads to mistakes.",
       "vocabularyTerm": "leads to",
@@ -803,7 +917,7 @@
         "explanation": "Leads to — приводит к. This leads to delays."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.leads-to"
     },
     {
@@ -830,12 +944,17 @@
     },
     {
       "id": "b1.explain-reasons.circumstances",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Under the ___, we will wait. (В этих обстоятельствах подождём. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Under the ___, we will wait. (В этих обстоятельствах подождём.)",
       "answers": [
         "circumstances"
       ],
-      "options": [],
+      "options": [
+        "circumstances",
+        "stakeholders",
+        "colleagues",
+        "expectations"
+      ],
       "hint": "Начало ответа: circ…",
       "explanation": "Circumstances — обстоятельства. Under the circumstances, we will wait.",
       "vocabularyTerm": "circumstances",
@@ -847,7 +966,7 @@
         "explanation": "Circumstances — обстоятельства. The circumstances have changed."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.circumstances"
     },
     {
@@ -896,12 +1015,17 @@
     },
     {
       "id": "b1.explain-reasons.mix-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There was a ___ with dates. (Вышла путаница с датами. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There was a ___ with dates. (Вышла путаница с датами.)",
       "answers": [
         "mix-up"
       ],
-      "options": [],
+      "options": [
+        "mix-up",
+        "must-have",
+        "reshuffle",
+        "recruiter"
+      ],
       "hint": "Начало ответа: mix…",
       "explanation": "Mix-up — путаница. There was a mix-up with dates.",
       "vocabularyTerm": "mix-up",
@@ -913,7 +1037,7 @@
         "explanation": "Mix-up — путаница. Sorry for the mix-up."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.mix-up"
     },
     {
@@ -940,24 +1064,29 @@
     },
     {
       "id": "b1.explain-reasons.deliberately",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "He did not do it ___. (Он сделал это не намеренно. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "He did not do it ___. (Он сделал это не намеренно.)",
       "answers": [
         "deliberately"
       ],
-      "options": [],
+      "options": [
+        "deliberately",
+        "consequently",
+        "since",
+        "unexpectedly"
+      ],
       "hint": "Начало ответа: deli…",
       "explanation": "Deliberately — намеренно. He did not do it deliberately.",
       "vocabularyTerm": "deliberately",
       "vocabularyMeaning": "намеренно",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Was it ___ hidden? (Это спрятали специально?. Начните с d.)",
+        "context": "Was it ___ hidden? (Это спрятали специально? Начните с d.)",
         "hint": "Начало ответа: deli…",
         "explanation": "Deliberately — намеренно. Was it deliberately hidden?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.deliberately"
     },
     {
@@ -984,12 +1113,17 @@
     },
     {
       "id": "b1.explain-reasons.account-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the gap? (Можете объяснить разрыв?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ the gap? (Можете объяснить разрыв?)",
       "answers": [
         "account for"
       ],
-      "options": [],
+      "options": [
+        "account for",
+        "result in",
+        "chase up",
+        "think over"
+      ],
       "hint": "Начало ответа: account…",
       "explanation": "Account for — объяснять (чем-то). Can you account for the gap?",
       "vocabularyTerm": "account for",
@@ -1001,13 +1135,13 @@
         "explanation": "Account for — объяснять (чем-то). This may account for the delay."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.account-for"
     },
     {
       "id": "b1.explain-reasons.give-grounds",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ for the change? (Можете обосновать изменение?. Начните с g.)",
+      "context": "Can you ___ for the change? (Можете обосновать изменение? Начните с g.)",
       "answers": [
         "give grounds"
       ],

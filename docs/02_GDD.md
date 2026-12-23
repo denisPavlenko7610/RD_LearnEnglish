@@ -66,7 +66,61 @@ My Words is an optional utility opened from Practice, not a core section in the 
 
 После ошибки сохранять подходящую опору упражнения: выбор, конструктор или сопоставление. Не переключать пользователя на ввод только потому, что карточка уже предъявлялась. Правильный ответ без подсказки в опорном формате переводит следующее предъявление к самостоятельному recall; ошибка или assisted answer не продвигают формат.
 
+### Exercise variety
+
+A topic should feel like using English, not filling in the same form. These rules apply from A2 to B2:
+
+- **Meet, then recall.** About half of the vocabulary cards in each lesson start as a choice of three or four words and
+  return as typed recall. The choice is recognition evidence only. A choice card never shows a first-letter cue; when the
+  same card returns as typed recall, the instruction names the first letter.
+- **Consolidate.** Every topic with vocabulary has one matching card built from its own words, placed after they appear.
+- **Use it in a situation.** A situational reply shows one line of a small everyday scene and asks which answer works.
+  All options are grammatical unless the topic teaches that form; the wrong ones fail on fact, tone or purpose, and the
+  explanation says why. It stays a choice on review, because an equally good free answer cannot be scored exactly. It
+  is therefore never recall or can-do evidence.
+- **Change the activity.** At most three cards in a row use the same instruction.
+- Distractors come from the same topic or theme, match the word type where possible and never fit the shown meaning.
+
+Interest comes first from people, problems and choices, and then from the companion below. Do not add points, timers or
+streaks to create it.
+
+### Companion and celebration
+
+The product owner asked on 23 December 2026 for a warmer look, a fox companion, events, rewards, sounds and effects.
+This replaces the earlier ban on mascots. The same day the owner rejected a childish look and chose modern anime.
+
+- **Visual style.** Modern anime for adults with race-livery graphics: diagonals, halftone, a night city and one large
+  English word per theme. Decoration stays in the hero, banners and portraits; task text always has a calm solid surface.
+  Characters are original adults in everyday city clothes, expressive but never sexualised.
+- **Dialogue partners.** Five characters (Nora, Rin, Jun, Sam, Aravind) stand in for the people in dialogues. A dialogue
+  card and a mission show the partner's portrait and name; the expression changes after the answer. The portrait is
+  chosen from the speaker's name, so the same speaker always looks the same. It gives no clue to the answer.
+- **Fox.** One fox greets the learner on Today, sits beside the task in a lesson, explains how to approach the
+  current format and reacts to the answer. After a mistake it is calm and helpful, never sad or disappointed. Pressing
+  it opens the next voluntary hint, with the same assisted-answer rule as the hint button. It never gives away an answer
+  by itself and never sends messages about absence.
+- **Milestones.** Twelve milestones are calculated from saved evidence: first correct card, independent recall (10, 100,
+  500), delayed recall (5, 50, 250), confirmed can-do statements (1, 10, 40) and completed topics (1, 10). They are
+  never lost, bought or needed to open content, and do not certify a level.
+- **Theme of the week.** One of the ten subjects is suggested each week. Three different finished lessons on it earn a
+  completed theme. Missing a week costs nothing and is never mentioned.
+- **Dialogue level.** A Today dialogue is never harder than the hardest card of the same plan, so a beginner does not
+  meet an A2 conversation after the first greeting lesson.
+- **Celebration.** A finished lesson, a milestone and a completed theme get a short sound and a calm card movement, without
+  confetti. Effects never block input or delay the next action.
+- **Idle life.** While nothing is asked of it, the fox looks around, listens, yawns, stretches, naps, watches a butterfly,
+  catches a leaf or sweeps its tail. Beside a task it uses only the quiet activities with longer pauses. It never covers a
+  control or text.
+- **Themes.** Ten looks, each with its own livery scene and accent: Sunrise (default), Meadow, Sky, Lavender, Daylight, Dusk, Midnight,
+  Ocean, Forest and Ember. A profile that used Midnight, the old default, moves to Sunrise once; a later choice is kept.
+- **Control.** Settings has separate switches for sounds and for motion. Without motion the fox keeps its poses and text.
+
 ### Answer feedback cues
+
+After a wrong typed or assembled answer, show the learner's answer above the closest authored answer and underline the
+words that differ in both. When nothing matches, show both without marking. A self-check shows the learner's answer above
+the authored examples. This changes only the display, never the result.
+
 
 After a choice is submitted, show `✓` on the correct option and `×` on the selected incorrect option. In matching, mark each found pair with `✓` and show `×` briefly on a mismatch. These text markers supplement semantic colors and distinguish states without relying on color.
 

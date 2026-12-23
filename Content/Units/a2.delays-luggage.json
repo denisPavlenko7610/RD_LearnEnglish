@@ -42,28 +42,6 @@
       "stage": "recognise"
     },
     {
-      "id": "a2.delays-luggage.flight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ leaves at six. (Мой рейс вылетает в шесть. Начните с f.)",
-      "answers": [
-        "flight"
-      ],
-      "options": [],
-      "hint": "Начало ответа: fli…",
-      "explanation": "Flight — рейс, перелёт.",
-      "vocabularyTerm": "flight",
-      "vocabularyMeaning": "рейс, перелёт",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "How long is the ___? (Сколько длится перелёт? Начните с f.)",
-        "hint": "Начало ответа: fli…",
-        "explanation": "Flight — рейс, перелёт."
-      },
-      "lesson": 1,
-      "stage": "recall",
-      "senseId": "words.flight"
-    },
-    {
       "id": "a2.delays-luggage.delayed",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The train is ___ by twenty minutes. (Поезд задержан на двадцать минут. Начните с d.)",
@@ -86,13 +64,45 @@
       "senseId": "words.delayed"
     },
     {
+      "id": "a2.delays-luggage.flight",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ leaves at six. (Мой рейс вылетает в шесть.)",
+      "answers": [
+        "flight"
+      ],
+      "options": [
+        "flight",
+        "airline",
+        "announcement",
+        "gate"
+      ],
+      "hint": "Начало ответа: fli…",
+      "explanation": "Flight — рейс, перелёт.",
+      "vocabularyTerm": "flight",
+      "vocabularyMeaning": "рейс, перелёт",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "How long is the ___? (Сколько длится перелёт? Начните с f.)",
+        "hint": "Начало ответа: fli…",
+        "explanation": "Flight — рейс, перелёт."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.flight"
+    },
+    {
       "id": "a2.delays-luggage.gate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please go to ___ 12. (Пожалуйста, пройдите к выходу 12. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please go to ___ 12. (Пожалуйста, пройдите к выходу 12.)",
       "answers": [
         "gate"
       ],
-      "options": [],
+      "options": [
+        "gate",
+        "departure",
+        "airline",
+        "terminal"
+      ],
       "hint": "Начало ответа: ga…",
       "explanation": "Gate — выход на посадку.",
       "vocabularyTerm": "gate",
@@ -104,7 +114,7 @@
         "explanation": "Gate — выход на посадку."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.gate"
     },
     {
@@ -131,12 +141,17 @@
     },
     {
       "id": "a2.delays-luggage.departure",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ time is 10:30. (Время вылета 10:30. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ time is 10:30. (Время вылета 10:30.)",
       "answers": [
         "departure"
       ],
-      "options": [],
+      "options": [
+        "departure",
+        "flight",
+        "announcement",
+        "terminal"
+      ],
       "hint": "Начало ответа: depa…",
       "explanation": "Departure — отправление, вылет. Arrival — прибытие.",
       "vocabularyTerm": "departure",
@@ -148,7 +163,7 @@
         "explanation": "Departure — отправление, вылет. Arrival — прибытие."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.departure"
     },
     {
@@ -175,12 +190,17 @@
     },
     {
       "id": "a2.delays-luggage.connecting-flight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I missed my ___. (Я опоздал на стыковочный рейс. Два слова. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I missed my ___. (Я опоздал на стыковочный рейс.)",
       "answers": [
         "connecting flight"
       ],
-      "options": [],
+      "options": [
+        "connecting flight",
+        "report a missing bag",
+        "baggage claim",
+        "boarding pass"
+      ],
       "hint": "Начало ответа: connecti…",
       "explanation": "Connecting flight — стыковочный рейс.",
       "vocabularyTerm": "connecting flight",
@@ -192,7 +212,7 @@
         "explanation": "Connecting flight — стыковочный рейс."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.connecting-flight"
     },
     {
@@ -219,12 +239,17 @@
     },
     {
       "id": "a2.delays-luggage.lost-property",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Go to the ___ office. (Обратитесь в бюро находок. Два слова. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Go to the ___ office. (Обратитесь в бюро находок.)",
       "answers": [
         "lost property"
       ],
-      "options": [],
+      "options": [
+        "lost property",
+        "miss a connection",
+        "go through security",
+        "report a missing bag"
+      ],
       "hint": "Начало ответа: lost p…",
       "explanation": "Lost property — бюро находок, потерянные вещи.",
       "vocabularyTerm": "lost property",
@@ -236,7 +261,7 @@
         "explanation": "Lost property — бюро находок, потерянные вещи."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.lost-property"
     },
     {
@@ -263,12 +288,17 @@
     },
     {
       "id": "a2.delays-luggage.terminal",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The flight leaves from ___ 2. (Рейс вылетает из терминала 2. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The flight leaves from ___ 2. (Рейс вылетает из терминала 2.)",
       "answers": [
         "terminal"
       ],
-      "options": [],
+      "options": [
+        "terminal",
+        "airline",
+        "gate",
+        "land"
+      ],
       "hint": "Начало ответа: term…",
       "explanation": "Terminal — терминал аэропорта.",
       "vocabularyTerm": "terminal",
@@ -280,7 +310,7 @@
         "explanation": "Terminal — терминал аэропорта."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.terminal"
     },
     {
@@ -359,6 +389,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.delays-luggage.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «бюро находок»?",
+      "answers": [
+        "lost property"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: lost property — бюро находок; miss a flight — опоздать на рейс; terminal — терминал; land — приземляться.",
+      "pairs": [
+        {
+          "left": "lost property",
+          "right": "бюро находок"
+        },
+        {
+          "left": "miss a flight",
+          "right": "опоздать на рейс"
+        },
+        {
+          "left": "terminal",
+          "right": "терминал"
+        },
+        {
+          "left": "land",
+          "right": "приземляться"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.delays-luggage.06",
@@ -534,6 +595,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.delays-luggage.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Как описать пропавший чемодан?",
+      "answers": [
+        "It’s a small green one with a broken wheel."
+      ],
+      "options": [
+        "It’s a small green one with a broken wheel.",
+        "It’s on the plane to Rome, I think.",
+        "I packed it very quickly this morning."
+      ],
+      "hint": "Просят внешний вид, а не историю поездки.",
+      "explanation": "Размер, цвет и примета помогают найти чемодан. Другие ответы не описывают, как он выглядит.",
+      "dialogue": "Airport desk: Can you describe your suitcase?",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.delays-luggage.17",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Lost property form\nName: Ali Reza\nItem: black suitcase\nLast seen: baggage claim 3\nPhone: 07700 900111\n\nWhere was the suitcase last seen? Write three words.",
@@ -654,12 +733,17 @@
     },
     {
       "id": "a2.delays-luggage.airline",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Which ___ operates this flight? (авиакомпания)",
       "answers": [
         "airline"
       ],
-      "options": [],
+      "options": [
+        "airline",
+        "announcement",
+        "terminal",
+        "departure"
+      ],
       "hint": "Начало ответа: air…",
       "explanation": "Airline — авиакомпания. Which airline operates this flight?",
       "vocabularyTerm": "airline",
@@ -671,7 +755,7 @@
         "explanation": "Airline — авиакомпания. The airline sent me a text about the delay."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.airline"
     },
     {
@@ -698,12 +782,17 @@
     },
     {
       "id": "a2.delays-luggage.checked-bag",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "My jacket is in my ___. (сумка, сданная в багаж)",
       "answers": [
         "checked bag"
       ],
-      "options": [],
+      "options": [
+        "checked bag",
+        "claim form",
+        "departure lounge",
+        "final call"
+      ],
       "hint": "Начало ответа: check…",
       "explanation": "Checked bag — сумка, сданная в багаж. My jacket is in my checked bag.",
       "vocabularyTerm": "checked bag",
@@ -715,7 +804,7 @@
         "explanation": "Checked bag — сумка, сданная в багаж. You can take one checked bag of up to twenty kilos."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.checked-bag"
     },
     {
@@ -742,12 +831,17 @@
     },
     {
       "id": "a2.delays-luggage.claim-form",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The agent gave me a ___ for the missing bag. (бланк заявления о возмещении или розыске)",
       "answers": [
         "claim form"
       ],
-      "options": [],
+      "options": [
+        "claim form",
+        "final call",
+        "cabin bag",
+        "departure lounge"
+      ],
       "hint": "Начало ответа: claim…",
       "explanation": "Claim form — бланк заявления о возмещении или розыске. The agent gave me a claim form for the missing bag.",
       "vocabularyTerm": "claim form",
@@ -759,7 +853,7 @@
         "explanation": "Claim form — бланк заявления о возмещении или розыске. Please give the date of the flight on the claim form."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.claim-form"
     },
     {
@@ -786,12 +880,17 @@
     },
     {
       "id": "a2.delays-luggage.final-call",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "They are making the ___ for our flight. (последнее объявление о посадке)",
       "answers": [
         "final call"
       ],
-      "options": [],
+      "options": [
+        "final call",
+        "overnight delay",
+        "claim form",
+        "departure lounge"
+      ],
       "hint": "Начало ответа: final…",
       "explanation": "Final call — последнее объявление о посадке. They are making the final call for our flight.",
       "vocabularyTerm": "final call",
@@ -803,7 +902,7 @@
         "explanation": "Final call — последнее объявление о посадке. We arrived at the gate just after the final call."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.final-call"
     },
     {
@@ -830,12 +929,17 @@
     },
     {
       "id": "a2.delays-luggage.report-a-missing-bag",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Where can I ___? (заявить о пропаже сумки)",
       "answers": [
         "report a missing bag"
       ],
-      "options": [],
+      "options": [
+        "report a missing bag",
+        "lost property",
+        "baggage claim",
+        "board the plane"
+      ],
       "hint": "Начало ответа: report a m…",
       "explanation": "Report a missing bag — заявить о пропаже сумки. Where can I report a missing bag?",
       "vocabularyTerm": "report a missing bag",
@@ -847,7 +951,7 @@
         "explanation": "Report a missing bag — заявить о пропаже сумки. I went to the airline desk to report a missing bag."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.report-a-missing-bag"
     },
     {
@@ -874,12 +978,17 @@
     },
     {
       "id": "a2.delays-luggage.go-through-security",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We need to ___ before we reach the gate. (пройти досмотр)",
       "answers": [
         "go through security"
       ],
-      "options": [],
+      "options": [
+        "go through security",
+        "board the plane",
+        "miss a connection",
+        "boarding pass"
+      ],
       "hint": "Начало ответа: go throug…",
       "explanation": "Go through security — пройти досмотр. We need to go through security before we reach the gate.",
       "vocabularyTerm": "go through security",
@@ -891,7 +1000,7 @@
         "explanation": "Go through security — пройти досмотр. Allow extra time to go through security at busy airports."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.go-through-security"
     },
     {

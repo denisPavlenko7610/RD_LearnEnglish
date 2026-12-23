@@ -88,12 +88,17 @@
     },
     {
       "id": "a2.during-outage.connection",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My internet ___ is slow. (Моё интернет-соединение медленное. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My internet ___ is slow. (Моё интернет-соединение медленное.)",
       "answers": [
         "connection"
       ],
-      "options": [],
+      "options": [
+        "connection",
+        "crash",
+        "signal",
+        "screen"
+      ],
       "hint": "Начало ответа: conne…",
       "explanation": "Connection — соединение, связь.",
       "vocabularyTerm": "connection",
@@ -105,7 +110,7 @@
         "explanation": "Connection — соединение, связь."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.connection"
     },
     {
@@ -154,12 +159,17 @@
     },
     {
       "id": "a2.during-outage.battery",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My phone ___ is dead. (У моего телефона села батарея. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My phone ___ is dead. (У моего телефона села батарея.)",
       "answers": [
         "battery"
       ],
-      "options": [],
+      "options": [
+        "battery",
+        "drop",
+        "crash",
+        "screen"
+      ],
       "hint": "Начало ответа: bat…",
       "explanation": "Battery — батарея, аккумулятор.",
       "vocabularyTerm": "battery",
@@ -171,7 +181,7 @@
         "explanation": "Battery — батарея, аккумулятор."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.battery"
     },
     {
@@ -198,12 +208,17 @@
     },
     {
       "id": "a2.during-outage.restart",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the computer. (Пожалуйста, перезагрузите компьютер. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the computer. (Пожалуйста, перезагрузите компьютер.)",
       "answers": [
         "restart"
       ],
-      "options": [],
+      "options": [
+        "restart",
+        "offline",
+        "router",
+        "outage"
+      ],
       "hint": "Начало ответа: res…",
       "explanation": "Restart — перезапустить, перезагрузить.",
       "vocabularyTerm": "restart",
@@ -215,7 +230,7 @@
         "explanation": "Restart — перезапустить, перезагрузить."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.restart"
     },
     {
@@ -243,12 +258,17 @@
     },
     {
       "id": "a2.during-outage.crash",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The app can ___ if you open too many files. (Приложение может вылететь, если открыть много файлов. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The app can ___ if you open too many files. (Приложение может вылететь, если открыть много файлов.)",
       "answers": [
         "crash"
       ],
-      "options": [],
+      "options": [
+        "crash",
+        "connection",
+        "battery",
+        "save"
+      ],
       "hint": "Начало ответа: cr…",
       "explanation": "Crash — аварийно завершиться, вылететь.",
       "vocabularyTerm": "crash",
@@ -260,7 +280,7 @@
         "explanation": "Crash — аварийно завершиться, вылететь."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.crash"
     },
     {
@@ -287,12 +307,17 @@
     },
     {
       "id": "a2.during-outage.save",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the file before you close it. (Пожалуйста, сохраните файл перед закрытием. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the file before you close it. (Пожалуйста, сохраните файл перед закрытием.)",
       "answers": [
         "save"
       ],
-      "options": [],
+      "options": [
+        "save",
+        "screen",
+        "drop",
+        "signal"
+      ],
       "hint": "Начало ответа: sa…",
       "explanation": "Save — сохранять.",
       "vocabularyTerm": "save",
@@ -304,7 +329,7 @@
         "explanation": "Save — сохранять."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.save"
     },
     {
@@ -331,12 +356,17 @@
     },
     {
       "id": "a2.during-outage.work-again",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I hope it will ___ soon. (Надеюсь, скоро снова заработает. Два слова. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I hope it will ___ soon. (Надеюсь, скоро снова заработает.)",
       "answers": [
         "work again"
       ],
-      "options": [],
+      "options": [
+        "work again",
+        "power cut",
+        "save a copy",
+        "lose signal"
+      ],
       "hint": "Начало ответа: work…",
       "explanation": "Work again — снова заработать.",
       "vocabularyTerm": "work again",
@@ -348,8 +378,39 @@
         "explanation": "Work again — снова заработать."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.work-again"
+    },
+    {
+      "id": "a2.during-outage.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «перезагружать»?",
+      "answers": [
+        "restart"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: restart — перезагружать; power cut — отключение электричества; crash — вылетать, аварийно завершаться; drop — обрываться.",
+      "pairs": [
+        {
+          "left": "restart",
+          "right": "перезагружать"
+        },
+        {
+          "left": "power cut",
+          "right": "отключение электричества"
+        },
+        {
+          "left": "crash",
+          "right": "вылетать, аварийно завершаться"
+        },
+        {
+          "left": "drop",
+          "right": "обрываться"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.during-outage.06",
@@ -426,6 +487,24 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.during-outage.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "У вас пропал интернет, когда вы говорили. Как объяснить?",
+      "answers": [
+        "I was talking when my connection dropped."
+      ],
+      "options": [
+        "I was talking when my connection dropped.",
+        "I dropped the call because I was bored.",
+        "My connection was dropping when I will talk."
+      ],
+      "hint": "Длительное действие прервало короткое событие.",
+      "explanation": "Was talking — фон, dropped — событие, которое его прервало. В третьей реплике времена не сочетаются.",
+      "dialogue": "Colleague: You disappeared in the middle of the call!",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.during-outage.10",
@@ -662,12 +741,17 @@
     },
     {
       "id": "a2.during-outage.outage",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "There was an internet ___ yesterday. (временное отключение услуги)",
       "answers": [
         "outage"
       ],
-      "options": [],
+      "options": [
+        "outage",
+        "router",
+        "reconnect",
+        "restart"
+      ],
       "hint": "Начало ответа: out…",
       "explanation": "Outage — временное отключение услуги. There was an internet outage yesterday.",
       "vocabularyTerm": "outage",
@@ -679,7 +763,7 @@
         "explanation": "Outage — временное отключение услуги. The provider posted a message about the outage."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.outage"
     },
     {
@@ -706,12 +790,17 @@
     },
     {
       "id": "a2.during-outage.power-socket",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Plug the charger into the ___ by the door. (розетка)",
       "answers": [
         "power socket"
       ],
-      "options": [],
+      "options": [
+        "power socket",
+        "extension lead",
+        "backup copy",
+        "online again"
+      ],
       "hint": "Начало ответа: power…",
       "explanation": "Power socket — розетка. Plug the charger into the power socket by the door.",
       "vocabularyTerm": "power socket",
@@ -723,7 +812,7 @@
         "explanation": "Power socket — розетка. Is there a spare power socket near your desk?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.power-socket"
     },
     {
@@ -751,12 +840,17 @@
     },
     {
       "id": "a2.during-outage.backup-copy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Make a ___ before you change the file. (резервная копия)",
       "answers": [
         "backup copy"
       ],
-      "options": [],
+      "options": [
+        "backup copy",
+        "power socket",
+        "drop-down list",
+        "chat box"
+      ],
       "hint": "Начало ответа: backu…",
       "explanation": "Backup copy — резервная копия. Make a backup copy before you change the file.",
       "vocabularyTerm": "backup copy",
@@ -768,7 +862,7 @@
         "explanation": "Backup copy — резервная копия. I got the document back from a backup copy."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.backup-copy"
     },
     {
@@ -795,12 +889,17 @@
     },
     {
       "id": "a2.during-outage.online-again",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Tell me when the router is ___. (снова в сети)",
       "answers": [
         "online again"
       ],
-      "options": [],
+      "options": [
+        "online again",
+        "extension lead",
+        "backup copy",
+        "power socket"
+      ],
       "hint": "Начало ответа: online…",
       "explanation": "Online again — снова в сети. Tell me when the router is online again.",
       "vocabularyTerm": "online again",
@@ -812,7 +911,7 @@
         "explanation": "Online again — снова в сети. We were online again ten minutes after restarting the computer."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.online-again"
     },
     {
@@ -839,12 +938,17 @@
     },
     {
       "id": "a2.during-outage.reconnect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Can you ___ to the network? (снова подключить или подключиться)",
       "answers": [
         "reconnect"
       ],
-      "options": [],
+      "options": [
+        "reconnect",
+        "restart",
+        "outage",
+        "router"
+      ],
       "hint": "Начало ответа: reco…",
       "explanation": "Reconnect — снова подключить или подключиться. Can you reconnect to the network?",
       "vocabularyTerm": "reconnect",
@@ -856,7 +960,7 @@
         "explanation": "Reconnect — снова подключить или подключиться. Please reconnect the cable you removed."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reconnect"
     },
     {
@@ -883,12 +987,17 @@
     },
     {
       "id": "a2.during-outage.come-back-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "What time did the lights ___? (снова включиться о свете или питании)",
       "answers": [
         "come back on"
       ],
-      "options": [],
+      "options": [
+        "come back on",
+        "lose power",
+        "lose signal",
+        "save a copy"
+      ],
       "hint": "Начало ответа: come b…",
       "explanation": "Come back on — снова включиться о свете или питании. What time did the lights come back on?",
       "vocabularyTerm": "come back on",
@@ -900,7 +1009,7 @@
         "explanation": "Come back on — снова включиться о свете или питании. We waited for the electricity to come back on."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.come-back-on"
     },
     {

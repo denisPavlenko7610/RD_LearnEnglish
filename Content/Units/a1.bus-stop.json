@@ -159,7 +159,7 @@
     {
       "id": "a1.bus-stop.seat",
       "prompt": "Выберите подходящий вариант",
-      "context": "Excuse me, is this ___ free? (Это место свободно? Начните с s.)",
+      "context": "Excuse me, is this ___ free? (Это место свободно?)",
       "answers": [
         "seat"
       ],
@@ -186,7 +186,7 @@
     {
       "id": "a1.bus-stop.timetable",
       "prompt": "Выберите подходящий вариант",
-      "context": "Where can I see the bus ___? (Где посмотреть расписание автобусов? Начните с t.)",
+      "context": "Where can I see the bus ___? (Где посмотреть расписание автобусов?)",
       "answers": [
         "timetable"
       ],
@@ -213,7 +213,7 @@
     {
       "id": "a1.bus-stop.fare",
       "prompt": "Выберите подходящий вариант",
-      "context": "What is the ___ to the airport? (Сколько стоит проезд до аэропорта? Начните с f.)",
+      "context": "What is the ___ to the airport? (Сколько стоит проезд до аэропорта?)",
       "answers": [
         "fare"
       ],
@@ -240,7 +240,7 @@
     {
       "id": "a1.bus-stop.passenger",
       "prompt": "Выберите подходящий вариант",
-      "context": "Every ___ must show a ticket. (Каждый пассажир должен показать билет. Начните с p.)",
+      "context": "Every ___ must show a ticket. (Каждый пассажир должен показать билет.)",
       "answers": [
         "passenger"
       ],
@@ -298,7 +298,7 @@
     {
       "id": "a1.bus-stop.late",
       "prompt": "Выберите подходящий вариант",
-      "context": "The bus is ten minutes ___ today. (Сегодня автобус опаздывает на десять минут. Начните с l.)",
+      "context": "The bus is ten minutes ___ today. (Сегодня автобус опаздывает на десять минут.)",
       "answers": [
         "late"
       ],
@@ -325,7 +325,7 @@
     {
       "id": "a1.bus-stop.pay",
       "prompt": "Выберите подходящий вариант",
-      "context": "Can I ___ by card on the bus? (Можно заплатить картой в автобусе? Начните с p.)",
+      "context": "Can I ___ by card on the bus? (Можно заплатить картой в автобусе?)",
       "answers": [
         "pay"
       ],
@@ -352,7 +352,7 @@
     {
       "id": "a1.bus-stop.ticket-machine",
       "prompt": "Выберите подходящий вариант",
-      "context": "I bought my ticket at the ___. (Я купил билет в автомате. Два слова. Начните с t.)",
+      "context": "I bought my ticket at the ___. (Я купил билет в автомате.)",
       "answers": [
         "ticket machine"
       ],
@@ -379,7 +379,7 @@
     {
       "id": "a1.bus-stop.single-ticket",
       "prompt": "Выберите подходящий вариант",
-      "context": "I only need a ___ to the market. I will walk back. (Мне нужен билет в один конец. Два слова. Начните с s.)",
+      "context": "I only need a ___ to the market. I will walk back. (Мне нужен билет в один конец.)",
       "answers": [
         "single ticket",
         "one-way ticket"
@@ -407,7 +407,7 @@
     {
       "id": "a1.bus-stop.wait-for",
       "prompt": "Выберите подходящий вариант",
-      "context": "I usually ___ the bus at this stop. (Я обычно жду автобус на этой остановке. Два слова. Начните с w.)",
+      "context": "I usually ___ the bus at this stop. (Я обычно жду автобус на этой остановке.)",
       "answers": [
         "wait for"
       ],
@@ -434,7 +434,7 @@
     {
       "id": "a1.bus-stop.every-ten-minutes",
       "prompt": "Выберите подходящий вариант",
-      "context": "A bus comes ___. (Автобус приходит каждые десять минут. Три слова. Начните с e.)",
+      "context": "A bus comes ___. (Автобус приходит каждые десять минут.)",
       "answers": [
         "every ten minutes",
         "every 10 minutes"
@@ -462,7 +462,7 @@
     {
       "id": "a1.bus-stop.city-centre",
       "prompt": "Выберите подходящий вариант",
-      "context": "I work in the ___, near the station. (Я работаю в центре города рядом с вокзалом. Два слова. Начните с c.)",
+      "context": "I work in the ___, near the station. (Я работаю в центре города рядом с вокзалом.)",
       "answers": [
         "city centre",
         "city center"

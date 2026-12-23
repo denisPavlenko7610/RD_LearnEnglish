@@ -68,11 +68,10 @@ namespace LearnEnglish.PlayTests
 			Press("checkButton");
 			yield return WaitFor(() => Shown("advanceButton"), "first plan answer feedback");
 			Press("advanceButton");
-			Assert.That(Shown("lessonDone"), Is.True);
-			Assert.That(Shown("doneCanDo"), Is.True);
-			StringAssert.Contains(candidate.Unit.canDo[candidate.Card.lesson - 1], Root.Q<Label>("doneCanDo").text);
-			Press("doneContinue");
-			yield return WaitFor(() => Shown("lessonIntro") || Shown("exerciseBody"), "continuation lesson opens");
+			Assert.That(Shown("lessonDone"), Is.False);
+			Assert.That(Shown("lessonNote"), Is.True);
+			StringAssert.Contains(candidate.Unit.canDo[candidate.Card.lesson - 1], Root.Q<Label>("lessonNote").text);
+			Assert.That(Shown("lessonIntro") || Shown("exerciseBody"), Is.True);
 			if (Shown("lessonIntro"))
 				Press("beginButton");
 

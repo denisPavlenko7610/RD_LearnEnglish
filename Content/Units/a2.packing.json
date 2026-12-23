@@ -89,12 +89,17 @@
     },
     {
       "id": "a2.packing.luggage",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have too much ___. (У меня слишком много багажа. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have too much ___. (У меня слишком много багажа.)",
       "answers": [
         "luggage"
       ],
-      "options": [],
+      "options": [
+        "luggage",
+        "backpack",
+        "suitcase",
+        "passport"
+      ],
       "hint": "Начало ответа: lug…",
       "explanation": "Luggage — багаж. Слово несчитаемое: some luggage, a piece of luggage.",
       "vocabularyTerm": "luggage",
@@ -106,7 +111,7 @@
         "explanation": "Luggage — багаж. Слово несчитаемое: some luggage, a piece of luggage."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.luggage"
     },
     {
@@ -155,12 +160,17 @@
     },
     {
       "id": "a2.packing.charger",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not forget your phone ___. (Не забудьте зарядное устройство для телефона. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not forget your phone ___. (Не забудьте зарядное устройство для телефона.)",
       "answers": [
         "charger"
       ],
-      "options": [],
+      "options": [
+        "charger",
+        "adapter",
+        "lightweight",
+        "recognise"
+      ],
       "hint": "Начало ответа: cha…",
       "explanation": "Charger — зарядное устройство.",
       "vocabularyTerm": "charger",
@@ -172,7 +182,7 @@
         "explanation": "Charger — зарядное устройство."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.charger"
     },
     {
@@ -199,12 +209,17 @@
     },
     {
       "id": "a2.packing.pack",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I need to ___ tonight. (Мне нужно собрать вещи сегодня вечером. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need to ___ tonight. (Мне нужно собрать вещи сегодня вечером.)",
       "answers": [
         "pack"
       ],
-      "options": [],
+      "options": [
+        "pack",
+        "spare",
+        "weigh",
+        "fold"
+      ],
       "hint": "Начало ответа: pa…",
       "explanation": "Pack — собирать вещи, укладывать.",
       "vocabularyTerm": "pack",
@@ -216,7 +231,7 @@
         "explanation": "Pack — собирать вещи, укладывать."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.pack"
     },
     {
@@ -243,12 +258,17 @@
     },
     {
       "id": "a2.packing.spare",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Take a ___ battery. (Возьмите запасную батарею. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Take a ___ battery. (Возьмите запасную батарею.)",
       "answers": [
         "spare"
       ],
-      "options": [],
+      "options": [
+        "spare",
+        "weigh",
+        "waterproof",
+        "pack"
+      ],
       "hint": "Начало ответа: sp…",
       "explanation": "Spare — запасной.",
       "vocabularyTerm": "spare",
@@ -260,7 +280,7 @@
         "explanation": "Spare — запасной."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.spare"
     },
     {
@@ -287,12 +307,17 @@
     },
     {
       "id": "a2.packing.a-little",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have ___ time. (У меня есть немного времени. Два слова. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ time. (У меня есть немного времени.)",
       "answers": [
         "a little"
       ],
-      "options": [],
+      "options": [
+        "a little",
+        "too much",
+        "take up space",
+        "pack light"
+      ],
       "hint": "Начало ответа: a li…",
       "explanation": "A little — немного (с неисчисляемыми).",
       "vocabularyTerm": "a little",
@@ -304,7 +329,7 @@
         "explanation": "A little — немного (с неисчисляемыми)."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-little"
     },
     {
@@ -331,12 +356,17 @@
     },
     {
       "id": "a2.packing.too-much",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have ___ luggage. (У меня слишком много багажа. Два слова. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ luggage. (У меня слишком много багажа.)",
       "answers": [
         "too much"
       ],
-      "options": [],
+      "options": [
+        "too much",
+        "a little",
+        "a few",
+        "take up space"
+      ],
       "hint": "Начало ответа: too…",
       "explanation": "Too much — слишком много (с несчитаемыми).",
       "vocabularyTerm": "too much",
@@ -348,8 +378,39 @@
         "explanation": "Too much — слишком много (с несчитаемыми)."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.too-much"
+    },
+    {
+      "id": "a2.packing.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «собирать вещи»?",
+      "answers": [
+        "pack"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: pack — собирать вещи; bring — принести, взять с собой; spare — запасной; a few — несколько.",
+      "pairs": [
+        {
+          "left": "pack",
+          "right": "собирать вещи"
+        },
+        {
+          "left": "bring",
+          "right": "принести, взять с собой"
+        },
+        {
+          "left": "spare",
+          "right": "запасной"
+        },
+        {
+          "left": "a few",
+          "right": "несколько"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.packing.06",
@@ -423,6 +484,24 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.packing.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Майя замечает третью пару ботинок. Что она скажет?",
+      "answers": [
+        "You’ve packed too many shoes."
+      ],
+      "options": [
+        "You’ve packed too many shoes.",
+        "You haven’t packed enough shoes.",
+        "We need a few more shoes."
+      ],
+      "hint": "Сумка слишком тяжёлая: чего-то слишком много.",
+      "explanation": "Too many shoes указывает на лишнее. Not enough и a few more сделают сумку ещё тяжелее.",
+      "dialogue": "Sam: The bag is over the limit. What can we leave at home?",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.packing.10",
@@ -656,12 +735,17 @@
     },
     {
       "id": "a2.packing.toiletries",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Pack your ___ in a small bag. (предметы личной гигиены)",
       "answers": [
         "toiletries"
       ],
-      "options": [],
+      "options": [
+        "toiletries",
+        "charger",
+        "adapter",
+        "lightweight"
+      ],
       "hint": "Начало ответа: toile…",
       "explanation": "Toiletries — предметы личной гигиены. Pack your toiletries in a small bag.",
       "vocabularyTerm": "toiletries",
@@ -673,7 +757,7 @@
         "explanation": "Toiletries — предметы личной гигиены. I bought some toiletries, including soap and toothpaste."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.toiletries"
     },
     {
@@ -700,12 +784,17 @@
     },
     {
       "id": "a2.packing.water-bottle",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Fill your ___ before the walk. (бутылка для воды)",
       "answers": [
         "water bottle"
       ],
-      "options": [],
+      "options": [
+        "water bottle",
+        "luggage tag",
+        "packing list",
+        "hand luggage"
+      ],
       "hint": "Начало ответа: water…",
       "explanation": "Water bottle — бутылка для воды. Fill your water bottle before the walk.",
       "vocabularyTerm": "water bottle",
@@ -717,7 +806,7 @@
         "explanation": "Water bottle — бутылка для воды. I left my water bottle in the side pocket."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.water-bottle"
     },
     {
@@ -744,12 +833,17 @@
     },
     {
       "id": "a2.packing.luggage-tag",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Write your phone number on your ___. (багажная бирка)",
       "answers": [
         "luggage tag"
       ],
-      "options": [],
+      "options": [
+        "luggage tag",
+        "water bottle",
+        "packing list",
+        "overnight delay"
+      ],
       "hint": "Начало ответа: lugga…",
       "explanation": "Luggage tag — багажная бирка. Write your phone number on your luggage tag.",
       "vocabularyTerm": "luggage tag",
@@ -761,7 +855,7 @@
         "explanation": "Luggage tag — багажная бирка. The luggage tag makes it easy to spot my bag."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.luggage-tag"
     },
     {
@@ -788,12 +882,17 @@
     },
     {
       "id": "a2.packing.lightweight",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Take a ___ jacket you can fold up. (лёгкий по весу)",
       "answers": [
         "lightweight"
       ],
-      "options": [],
+      "options": [
+        "lightweight",
+        "charger",
+        "recognise",
+        "weigh"
+      ],
       "hint": "Начало ответа: light…",
       "explanation": "Lightweight — лёгкий по весу. Take a lightweight jacket you can fold up.",
       "vocabularyTerm": "lightweight",
@@ -805,7 +904,7 @@
         "explanation": "Lightweight — лёгкий по весу. I want a lightweight bag for day trips."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.lightweight"
     },
     {
@@ -832,12 +931,17 @@
     },
     {
       "id": "a2.packing.fold",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "___ your shirts before putting them in the bag. (сложить, согнуть)",
       "answers": [
         "fold"
       ],
-      "options": [],
+      "options": [
+        "fold",
+        "passport",
+        "spare",
+        "pack"
+      ],
       "hint": "Начало ответа: fo…",
       "explanation": "Fold — сложить, согнуть. Fold your shirts before putting them in the bag.",
       "vocabularyTerm": "fold",
@@ -849,7 +953,7 @@
         "explanation": "Fold — сложить, согнуть. Can you fold this map so it fits in the pocket?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.fold"
     },
     {
@@ -876,12 +980,17 @@
     },
     {
       "id": "a2.packing.pack-light",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We will walk a lot, so try to ___. (взять минимум вещей)",
       "answers": [
         "pack light"
       ],
-      "options": [],
+      "options": [
+        "pack light",
+        "too many",
+        "a few",
+        "a little"
+      ],
       "hint": "Начало ответа: pack…",
       "explanation": "Pack light — взять минимум вещей. We will walk a lot, so try to pack light.",
       "vocabularyTerm": "pack light",
@@ -893,7 +1002,7 @@
         "explanation": "Pack light — взять минимум вещей. I always pack light for a weekend trip."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.pack-light"
     },
     {

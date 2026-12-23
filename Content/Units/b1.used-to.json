@@ -107,13 +107,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.used-to.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Раньше Том ездил на машине. Что он скажет?",
+      "answers": [
+        "I know. I used to drive to work."
+      ],
+      "options": [
+        "I know. I used to drive to work.",
+        "I know. I’m used to drive to work.",
+        "I know. I use to driving to work."
+      ],
+      "hint": "Привычка, которая осталась в прошлом.",
+      "explanation": "Used to drive — раньше делал, теперь нет. Be used to означает «привыкнуть» и требует -ing.",
+      "dialogue": "Leo: You ride your bike everywhere now!",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.used-to.in-the-past",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, I used to play the piano. (Раньше я играл на пианино. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, I used to play the piano. (Раньше я играл на пианино.)",
       "answers": [
         "in the past"
       ],
-      "options": [],
+      "options": [
+        "in the past",
+        "keen on",
+        "move house",
+        "get used to"
+      ],
       "hint": "Начало ответа: in th…",
       "explanation": "In the past — в прошлом, раньше. in the past, I used to play the piano.",
       "vocabularyTerm": "in the past",
@@ -125,7 +148,7 @@
         "explanation": "In the past — в прошлом, раньше. Prices were lower in the past."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-the-past"
     },
     {
@@ -152,12 +175,17 @@
     },
     {
       "id": "b1.used-to.grow-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Where did you ___? (Где вы выросли?. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Where did you ___? (Где вы выросли?)",
       "answers": [
         "grow up"
       ],
-      "options": [],
+      "options": [
+        "grow up",
+        "get into",
+        "give up",
+        "move on from"
+      ],
       "hint": "Начало ответа: grow…",
       "explanation": "Grow up — вырасти. Where did you grow up?",
       "vocabularyTerm": "grow up",
@@ -169,7 +197,7 @@
         "explanation": "Grow up — вырасти. I want my children to grow up near nature."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.grow-up"
     },
     {
@@ -186,7 +214,7 @@
       "vocabularyMeaning": "начать заниматься (хобби)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "When did you ___ painting? (Когда вы начали заниматься живописью?. Начните с t.)",
+        "context": "When did you ___ painting? (Когда вы начали заниматься живописью? Начните с t.)",
         "hint": "Начало ответа: take…",
         "explanation": "Take up — начать заниматься (хобби). When did you take up painting?"
       },
@@ -196,12 +224,17 @@
     },
     {
       "id": "b1.used-to.get-into",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How did you ___ photography? (Как вы увлеклись фотографией?. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How did you ___ photography? (Как вы увлеклись фотографией?)",
       "answers": [
         "get into"
       ],
-      "options": [],
+      "options": [
+        "get into",
+        "hang out",
+        "grow up",
+        "move on from"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get into — увлечься. How did you get into photography?",
       "vocabularyTerm": "get into",
@@ -213,7 +246,7 @@
         "explanation": "Get into — увлечься. Many people get into gardening later in life."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.get-into"
     },
     {
@@ -256,13 +289,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.used-to.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «детство»?",
+      "answers": [
+        "childhood"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: childhood — детство; grow up — вырасти; take up — начать заниматься (хобби); get into — увлечься.",
+      "pairs": [
+        {
+          "left": "childhood",
+          "right": "детство"
+        },
+        {
+          "left": "grow up",
+          "right": "вырасти"
+        },
+        {
+          "left": "take up",
+          "right": "начать заниматься (хобби)"
+        },
+        {
+          "left": "get into",
+          "right": "увлечься"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.used-to.keen-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am not very ___ sport. (Я не особо увлекаюсь спортом. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am not very ___ sport. (Я не особо увлекаюсь спортом.)",
       "answers": [
         "keen on"
       ],
-      "options": [],
+      "options": [
+        "keen on",
+        "back then",
+        "get used to",
+        "give it up"
+      ],
       "hint": "Начало ответа: keen…",
       "explanation": "Keen on — увлечённый, неравнодушный к. I am not very keen on sport.",
       "vocabularyTerm": "keen on",
@@ -274,13 +343,13 @@
         "explanation": "Keen on — увлечённый, неравнодушный к. She has always been keen on cooking."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keen-on"
     },
     {
       "id": "b1.used-to.these-days",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What do you do in your free time ___? (Чем вы сейчас занимаетесь в свободное время?. Начните с t.)",
+      "context": "What do you do in your free time ___? (Чем вы сейчас занимаетесь в свободное время? Начните с t.)",
       "answers": [
         "these days"
       ],
@@ -301,12 +370,17 @@
     },
     {
       "id": "b1.used-to.hang-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Where do you usually ___ with friends? (Где вы обычно проводите время с друзьями?. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Where do you usually ___ with friends? (Где вы обычно проводите время с друзьями?)",
       "answers": [
         "hang out"
       ],
-      "options": [],
+      "options": [
+        "hang out",
+        "grow up",
+        "get into",
+        "take up"
+      ],
       "hint": "Начало ответа: hang…",
       "explanation": "Hang out — проводить время (с друзьями). Where do you usually hang out with friends?",
       "vocabularyTerm": "hang out",
@@ -318,7 +392,7 @@
         "explanation": "Hang out — проводить время (с друзьями). We used to hang out at the park."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hang-out"
     },
     {
@@ -335,7 +409,7 @@
       "vocabularyMeaning": "вспоминать (прошлое)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "When you ___ that trip, what do you remember? (Когда вы вспоминаете ту поездку, что приходит на ум?. Начните с l.)",
+        "context": "When you ___ that trip, what do you remember? (Когда вы вспоминаете ту поездку, что приходит на ум? Начните с l.)",
         "hint": "Начало ответа: look…",
         "explanation": "Look back on — вспоминать (прошлое). When you look back on that trip, what do you remember?"
       },
@@ -345,12 +419,17 @@
     },
     {
       "id": "b1.used-to.nostalgic",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Old photos make me feel ___. (Старые фотографии вызывают у меня ностальгию. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Old photos make me feel ___. (Старые фотографии вызывают у меня ностальгию.)",
       "answers": [
         "nostalgic"
       ],
-      "options": [],
+      "options": [
+        "nostalgic",
+        "pastime",
+        "neighbourhood",
+        "remember"
+      ],
       "hint": "Начало ответа: nost…",
       "explanation": "Nostalgic — ностальгический. Old photos make me feel nostalgic.",
       "vocabularyTerm": "nostalgic",
@@ -362,7 +441,7 @@
         "explanation": "Nostalgic — ностальгический. This song always makes him nostalgic."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.nostalgic"
     },
     {
@@ -394,12 +473,17 @@
     },
     {
       "id": "b1.used-to.habit",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Reading before bed is a good ___. (Читать перед сном — хорошая привычка. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Reading before bed is a good ___. (Читать перед сном — хорошая привычка.)",
       "answers": [
         "habit"
       ],
-      "options": [],
+      "options": [
+        "habit",
+        "memory",
+        "childhood",
+        "hometown"
+      ],
       "hint": "Начало ответа: hab…",
       "explanation": "Habit — привычка. Reading before bed is a good habit.",
       "vocabularyTerm": "habit",
@@ -411,7 +495,7 @@
         "explanation": "Habit — привычка. I want to break this habit."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.habit"
     },
     {
@@ -438,12 +522,17 @@
     },
     {
       "id": "b1.used-to.no-longer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ play football. (Я больше не играю в футбол. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ play football. (Я больше не играю в футбол.)",
       "answers": [
         "no longer"
       ],
-      "options": [],
+      "options": [
+        "no longer",
+        "in the past",
+        "pick up a skill",
+        "become a habit"
+      ],
       "hint": "Начало ответа: no lo…",
       "explanation": "No longer — больше не. I no longer play football.",
       "vocabularyTerm": "no longer",
@@ -455,7 +544,7 @@
         "explanation": "No longer — больше не. The café is no longer open on Sundays."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.no-longer"
     },
     {
@@ -512,12 +601,17 @@
     },
     {
       "id": "b1.used-to.youth",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "In my ___, I travelled a lot. (В молодости я много путешествовал. Начните с y.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "In my ___, I travelled a lot. (В молодости я много путешествовал.)",
       "answers": [
         "youth"
       ],
-      "options": [],
+      "options": [
+        "youth",
+        "hometown",
+        "memory",
+        "habit"
+      ],
       "hint": "Начало ответа: you…",
       "explanation": "Youth — молодость. In my youth, I travelled a lot.",
       "vocabularyTerm": "youth",
@@ -529,7 +623,7 @@
         "explanation": "Youth — молодость. He spent his youth abroad."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.youth"
     },
     {
@@ -556,12 +650,17 @@
     },
     {
       "id": "b1.used-to.remember",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do you ___ our old flat? (Помнишь нашу старую квартиру?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do you ___ our old flat? (Помнишь нашу старую квартиру?)",
       "answers": [
         "remember"
       ],
-      "options": [],
+      "options": [
+        "remember",
+        "nostalgic",
+        "neighbourhood",
+        "pastime"
+      ],
       "hint": "Начало ответа: reme…",
       "explanation": "Remember — помнить. Do you remember our old flat?",
       "vocabularyTerm": "remember",
@@ -573,7 +672,7 @@
         "explanation": "Remember — помнить. I still remember him."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.remember.2"
     },
     {
@@ -600,12 +699,17 @@
     },
     {
       "id": "b1.used-to.neighbourhood",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Our ___ has changed. (Наш район изменился. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our ___ has changed. (Наш район изменился.)",
       "answers": [
         "neighbourhood"
       ],
-      "options": [],
+      "options": [
+        "neighbourhood",
+        "nostalgic",
+        "pastime",
+        "remember"
+      ],
       "hint": "Начало ответа: neig…",
       "explanation": "Neighbourhood — район. Our neighbourhood has changed.",
       "vocabularyTerm": "neighbourhood",
@@ -617,7 +721,7 @@
         "explanation": "Neighbourhood — район. It was a quiet neighbourhood."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.neighbourhood.2"
     },
     {
@@ -634,7 +738,7 @@
       "vocabularyMeaning": "переехать",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "When did you ___? (Когда вы переехали?. Начните с m.)",
+        "context": "When did you ___? (Когда вы переехали? Начните с m.)",
         "hint": "Начало ответа: move…",
         "explanation": "Move house — переехать. When did you move house?"
       },
@@ -666,12 +770,17 @@
     },
     {
       "id": "b1.used-to.routine",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I had a strict ___. (У меня был строгий распорядок. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I had a strict ___. (У меня был строгий распорядок.)",
       "answers": [
         "routine"
       ],
-      "options": [],
+      "options": [
+        "routine",
+        "youth",
+        "childhood",
+        "hometown"
+      ],
       "hint": "Начало ответа: rout…",
       "explanation": "Routine — распорядок. I had a strict routine.",
       "vocabularyTerm": "routine",
@@ -683,7 +792,7 @@
         "explanation": "Routine — распорядок. My routine is different now."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.routine"
     },
     {
@@ -710,24 +819,29 @@
     },
     {
       "id": "b1.used-to.carry-on-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ my hobby. (Я продолжаю заниматься хобби. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ my hobby. (Я продолжаю заниматься хобби.)",
       "answers": [
         "carry on with"
       ],
-      "options": [],
+      "options": [
+        "carry on with",
+        "grow up",
+        "get into",
+        "hang out"
+      ],
       "hint": "Начало ответа: carry…",
       "explanation": "Carry on with — продолжать заниматься. I carry on with my hobby.",
       "vocabularyTerm": "carry on with",
       "vocabularyMeaning": "продолжать заниматься",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Will you ___ it? (Будешь этим дальше?. Начните с c.)",
+        "context": "Will you ___ it? (Будешь этим дальше? Начните с c.)",
         "hint": "Начало ответа: carry…",
         "explanation": "Carry on with — продолжать заниматься. Will you carry on with it?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.carry-on-with"
     },
     {
@@ -754,12 +868,17 @@
     },
     {
       "id": "b1.used-to.grow-out-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Children ___ some habits. (Дети перерастают некоторые привычки. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Children ___ some habits. (Дети перерастают некоторые привычки.)",
       "answers": [
         "grow out of"
       ],
-      "options": [],
+      "options": [
+        "grow out of",
+        "move on from",
+        "hang out",
+        "carry on with"
+      ],
       "hint": "Начало ответа: grow…",
       "explanation": "Grow out of — вырасти из (привычки). Children grow out of some habits.",
       "vocabularyTerm": "grow out of",
@@ -771,7 +890,7 @@
         "explanation": "Grow out of — вырасти из (привычки). I did not grow out of it."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.grow-out-of"
     },
     {
@@ -820,12 +939,17 @@
     },
     {
       "id": "b1.used-to.become-a-habit",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Reading will ___. (Чтение станет привычкой. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Reading will ___. (Чтение станет привычкой.)",
       "answers": [
         "become a habit"
       ],
-      "options": [],
+      "options": [
+        "become a habit",
+        "move house",
+        "back then",
+        "pick up a skill"
+      ],
       "hint": "Начало ответа: become…",
       "explanation": "Become a habit — стать привычкой. Reading will become a habit.",
       "vocabularyTerm": "become a habit",
@@ -837,7 +961,7 @@
         "explanation": "Become a habit — стать привычкой. It did not become a habit."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.become-a-habit"
     },
     {
@@ -864,12 +988,17 @@
     },
     {
       "id": "b1.used-to.back-then",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, there was no internet. (Тогда интернета не было. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, there was no internet. (Тогда интернета не было.)",
       "answers": [
         "back then"
       ],
-      "options": [],
+      "options": [
+        "back then",
+        "pick up a skill",
+        "move house",
+        "no longer"
+      ],
       "hint": "Начало ответа: back…",
       "explanation": "Back then — тогда, в то время. back then, there was no internet.",
       "vocabularyTerm": "back then",
@@ -881,7 +1010,7 @@
         "explanation": "Back then — тогда, в то время. I was shy back then."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.back-then"
     },
     {
@@ -908,12 +1037,17 @@
     },
     {
       "id": "b1.used-to.all-the-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I used to cycle ___. (Раньше я всё время ездил на велосипеде. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I used to cycle ___. (Раньше я всё время ездил на велосипеде.)",
       "answers": [
         "all the time"
       ],
-      "options": [],
+      "options": [
+        "all the time",
+        "pick up a skill",
+        "become a habit",
+        "keen on"
+      ],
       "hint": "Начало ответа: all…",
       "explanation": "All the time — всё время. I used to cycle all the time.",
       "vocabularyTerm": "all the time",
@@ -925,7 +1059,7 @@
         "explanation": "All the time — всё время. She talks about it all the time."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.all-the-time"
     },
     {

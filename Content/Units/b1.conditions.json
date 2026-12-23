@@ -84,13 +84,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.conditions.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Майя предлагает простой запасной вариант. Что она скажет?",
+      "answers": [
+        "If it rains, we’ll visit the museum instead."
+      ],
+      "options": [
+        "If it rains, we’ll visit the museum instead.",
+        "If it rained, we would have visited the museum.",
+        "Unless it rains, we’ll visit the museum instead."
+      ],
+      "hint": "Дождь вполне возможен: реальное условие.",
+      "explanation": "If it rains, we’ll… — реальный план на случай дождя. Unless it rains значит «если дождя не будет», а would have говорит о прошлом.",
+      "dialogue": "Leo: What if it rains on the day of the hike?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.conditions.in-case",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Take an umbrella ___ it rains. (Возьмите зонт на случай дождя. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Take an umbrella ___ it rains. (Возьмите зонт на случай дождя.)",
       "answers": [
         "in case"
       ],
-      "options": [],
+      "options": [
+        "in case",
+        "come true",
+        "afford to",
+        "take a risk"
+      ],
       "hint": "Начало ответа: in ca…",
       "explanation": "In case — на случай, если. Take an umbrella in case it rains.",
       "vocabularyTerm": "in case",
@@ -102,7 +125,7 @@
         "explanation": "In case — на случай, если. Save a copy in case the laptop crashes."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-case"
     },
     {
@@ -129,12 +152,17 @@
     },
     {
       "id": "b1.conditions.otherwise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Leave now; ___, you will miss the bus. (Выходите сейчас, иначе опоздаете на автобус. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Leave now; ___, you will miss the bus. (Выходите сейчас, иначе опоздаете на автобус.)",
       "answers": [
         "otherwise"
       ],
-      "options": [],
+      "options": [
+        "otherwise",
+        "mainly",
+        "moreover",
+        "honestly"
+      ],
       "hint": "Начало ответа: othe…",
       "explanation": "Otherwise — иначе, в противном случае. Leave now; otherwise, you will miss the bus.",
       "vocabularyTerm": "otherwise",
@@ -146,13 +174,13 @@
         "explanation": "Otherwise — иначе, в противном случае. Write it down; otherwise, you may forget it."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.otherwise"
     },
     {
       "id": "b1.conditions.alternative",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "If the train is full, is there an ___? (Если поезд заполнен, есть ли другой вариант?. Начните с a.)",
+      "context": "If the train is full, is there an ___? (Если поезд заполнен, есть ли другой вариант? Начните с a.)",
       "answers": [
         "alternative"
       ],
@@ -173,12 +201,17 @@
     },
     {
       "id": "b1.conditions.possibility",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there any ___ of a refund? (Есть ли возможность вернуть деньги?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there any ___ of a refund? (Есть ли возможность вернуть деньги?)",
       "answers": [
         "possibility"
       ],
-      "options": [],
+      "options": [
+        "possibility",
+        "alternative",
+        "regret",
+        "consequence"
+      ],
       "hint": "Начало ответа: poss…",
       "explanation": "Possibility — возможность. Is there any possibility of a refund?",
       "vocabularyTerm": "possibility",
@@ -190,7 +223,7 @@
         "explanation": "Possibility — возможность. We should consider every possibility."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.possibility"
     },
     {
@@ -234,13 +267,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.conditions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «при условии, что»?",
+      "answers": [
+        "as long as"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: as long as — при условии, что; otherwise — иначе, в противном случае; alternative — альтернатива, другой вариант; possibility — возможность.",
+      "pairs": [
+        {
+          "left": "as long as",
+          "right": "при условии, что"
+        },
+        {
+          "left": "otherwise",
+          "right": "иначе, в противном случае"
+        },
+        {
+          "left": "alternative",
+          "right": "альтернатива, другой вариант"
+        },
+        {
+          "left": "possibility",
+          "right": "возможность"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.conditions.rely-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the bus if it snows? (Можно ли рассчитывать на автобус, если пойдёт снег?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ the bus if it snows? (Можно ли рассчитывать на автобус, если пойдёт снег?)",
       "answers": [
         "rely on"
       ],
-      "options": [],
+      "options": [
+        "rely on",
+        "dream of",
+        "hope for",
+        "miss out"
+      ],
       "hint": "Начало ответа: rely…",
       "explanation": "Rely on — полагаться, рассчитывать на. Can we rely on the bus if it snows?",
       "vocabularyTerm": "rely on",
@@ -252,7 +321,7 @@
         "explanation": "Rely on — полагаться, рассчитывать на. You can rely on me to bring the food."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.rely-on"
     },
     {
@@ -279,12 +348,17 @@
     },
     {
       "id": "b1.conditions.take-a-risk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I would not ___ with such an important file. (Я бы не стал рисковать таким важным файлом. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I would not ___ with such an important file. (Я бы не стал рисковать таким важным файлом.)",
       "answers": [
         "take a risk"
       ],
-      "options": [],
+      "options": [
+        "take a risk",
+        "ahead of the event",
+        "backup idea",
+        "be in trouble"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take a risk — рискнуть. I would not take a risk with such an important file.",
       "vocabularyTerm": "take a risk",
@@ -296,13 +370,13 @@
         "explanation": "Take a risk — рискнуть. If you never take a risk, you may miss good chances."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-risk"
     },
     {
       "id": "b1.conditions.imagine",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ you could live anywhere. Where would you go? (Представьте, что можете жить где угодно. Куда бы вы поехали?. Начните с i.)",
+      "context": "___ you could live anywhere. Where would you go? (Представьте, что можете жить где угодно. Куда бы вы поехали? Начните с i.)",
       "answers": [
         "imagine"
       ],
@@ -313,7 +387,7 @@
       "vocabularyMeaning": "представить",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ working only four days a week? (Можете представить, что работаете только четыре дня в неделю?. Начните с i.)",
+        "context": "Can you ___ working only four days a week? (Можете представить, что работаете только четыре дня в неделю? Начните с i.)",
         "hint": "Начало ответа: imag…",
         "explanation": "Imagine — представить. Can you imagine working only four days a week?"
       },
@@ -323,12 +397,17 @@
     },
     {
       "id": "b1.conditions.realistic",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this plan ___ if we only have a week? (Реалистичен ли этот план, если у нас всего неделя?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this plan ___ if we only have a week? (Реалистичен ли этот план, если у нас всего неделя?)",
       "answers": [
         "realistic"
       ],
-      "options": [],
+      "options": [
+        "realistic",
+        "alternative",
+        "effective",
+        "overall"
+      ],
       "hint": "Начало ответа: real…",
       "explanation": "Realistic — реалистичный. Is this plan realistic if we only have a week?",
       "vocabularyTerm": "realistic",
@@ -340,7 +419,7 @@
         "explanation": "Realistic — реалистичный. Let us set a realistic goal for the month."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.realistic"
     },
     {
@@ -375,12 +454,17 @@
     },
     {
       "id": "b1.conditions.unless",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will start at nine ___ the room is busy. (Начнём в девять, если комната не будет занята. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will start at nine ___ the room is busy. (Начнём в девять, если комната не будет занята.)",
       "answers": [
         "unless"
       ],
-      "options": [],
+      "options": [
+        "unless",
+        "downside",
+        "first-hand",
+        "allotment"
+      ],
       "hint": "Начало ответа: unl…",
       "explanation": "Unless — если не. We will start at nine unless the room is busy.",
       "vocabularyTerm": "unless",
@@ -392,13 +476,13 @@
         "explanation": "Unless — если не. I will not call unless there is a problem."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unless"
     },
     {
       "id": "b1.conditions.consequence",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "If we ignore the problem, what will the ___ be? (Если проигнорировать проблему, каким будет последствие?. Начните с c.)",
+      "context": "If we ignore the problem, what will the ___ be? (Если проигнорировать проблему, каким будет последствие? Начните с c.)",
       "answers": [
         "consequence"
       ],
@@ -419,12 +503,17 @@
     },
     {
       "id": "b1.conditions.in-that-case",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The shop is closed? ___, we will go tomorrow. (Магазин закрыт? В таком случае пойдём завтра. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The shop is closed? ___, we will go tomorrow. (Магазин закрыт? В таком случае пойдём завтра.)",
       "answers": [
         "in that case"
       ],
-      "options": [],
+      "options": [
+        "in that case",
+        "in the short term",
+        "afford to",
+        "take a risk"
+      ],
       "hint": "Начало ответа: in th…",
       "explanation": "In that case — в таком случае. The shop is closed? in that case, we will go tomorrow.",
       "vocabularyTerm": "in that case",
@@ -436,7 +525,7 @@
         "explanation": "In that case — в таком случае. The meeting is cancelled? in that case, I will work from home."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-that-case"
     },
     {
@@ -453,7 +542,7 @@
       "vocabularyMeaning": "сбыться",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you think this idea could ___? (Думаете, эта идея может осуществиться?. Начните с c.)",
+        "context": "Do you think this idea could ___? (Думаете, эта идея может осуществиться? Начните с c.)",
         "hint": "Начало ответа: come…",
         "explanation": "Come true — сбыться. Do you think this idea could come true?"
       },
@@ -492,12 +581,17 @@
     },
     {
       "id": "b1.conditions.in-the-long-run",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, it will save money. (В долгосрочной перспективе это сэкономит деньги. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, it will save money. (В долгосрочной перспективе это сэкономит деньги.)",
       "answers": [
         "in the long run"
       ],
-      "options": [],
+      "options": [
+        "in the long run",
+        "afford to",
+        "make a choice",
+        "be in trouble"
+      ],
       "hint": "Начало ответа: in th…",
       "explanation": "In the long run — в долгосрочной перспективе. in the long run, it will save money.",
       "vocabularyTerm": "in the long run",
@@ -509,7 +603,7 @@
         "explanation": "In the long run — в долгосрочной перспективе. It is worth it in the long run."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-the-long-run"
     },
     {
@@ -536,12 +630,17 @@
     },
     {
       "id": "b1.conditions.worth-it",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is it really ___? (Оно того стоит?. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is it really ___? (Оно того стоит?)",
       "answers": [
         "worth it"
       ],
-      "options": [],
+      "options": [
+        "worth it",
+        "backup idea",
+        "in the short term",
+        "likelihood of rain"
+      ],
       "hint": "Начало ответа: worth…",
       "explanation": "Worth it — оно того стоит. Is it really worth it?",
       "vocabularyTerm": "worth it",
@@ -553,7 +652,7 @@
         "explanation": "Worth it — оно того стоит. The wait was worth it."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.worth-it"
     },
     {
@@ -570,7 +669,7 @@
       "vocabularyMeaning": "быть в беде",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are you going to ___? (Ты попадёшь в неприятности?. Начните с b.)",
+        "context": "Are you going to ___? (Ты попадёшь в неприятности? Начните с b.)",
         "hint": "Начало ответа: be in…",
         "explanation": "Be in trouble — быть в беде. Are you going to be in trouble?"
       },
@@ -580,12 +679,17 @@
     },
     {
       "id": "b1.conditions.miss-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You will ___ if you wait. (Упустишь, если будешь ждать. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You will ___ if you wait. (Упустишь, если будешь ждать.)",
       "answers": [
         "miss out"
       ],
-      "options": [],
+      "options": [
+        "miss out",
+        "rely on",
+        "prepare for",
+        "dream of"
+      ],
       "hint": "Начало ответа: miss…",
       "explanation": "Miss out — упустить (возможность). You will miss out if you wait.",
       "vocabularyTerm": "miss out",
@@ -597,7 +701,7 @@
         "explanation": "Miss out — упустить (возможность). I do not want to miss out."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.miss-out"
     },
     {
@@ -646,12 +750,17 @@
     },
     {
       "id": "b1.conditions.hope-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ good weather. (Надеемся на хорошую погоду. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ good weather. (Надеемся на хорошую погоду.)",
       "answers": [
         "hope for"
       ],
-      "options": [],
+      "options": [
+        "hope for",
+        "dream of",
+        "rely on",
+        "miss out"
+      ],
       "hint": "Начало ответа: hope…",
       "explanation": "Hope for — надеяться на. We hope for good weather.",
       "vocabularyTerm": "hope for",
@@ -663,7 +772,7 @@
         "explanation": "Hope for — надеяться на. You cannot just hope for luck."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.hope-for"
     },
     {
@@ -690,12 +799,17 @@
     },
     {
       "id": "b1.conditions.ahead-of-the-event",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not worry ___. (Не волнуйтесь заранее. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not worry ___. (Не волнуйтесь заранее.)",
       "answers": [
         "ahead of the event"
       ],
-      "options": [],
+      "options": [
+        "ahead of the event",
+        "backup idea",
+        "worth it",
+        "take a risk"
+      ],
       "hint": "Начало ответа: ahead…",
       "explanation": "Ahead of the event — заранее, до события. Do not worry ahead of the event.",
       "vocabularyTerm": "ahead of the event",
@@ -707,7 +821,7 @@
         "explanation": "Ahead of the event — заранее, до события. We checked the room ahead of the event."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.ahead-of-the-event"
     },
     {
@@ -734,12 +848,17 @@
     },
     {
       "id": "b1.conditions.likelihood-of-rain",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is high. (Вероятность дождя высока. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is high. (Вероятность дождя высока.)",
       "answers": [
         "likelihood of rain"
       ],
-      "options": [],
+      "options": [
+        "likelihood of rain",
+        "in that case",
+        "backup idea",
+        "on condition that"
+      ],
       "hint": "Начало ответа: likelihood…",
       "explanation": "Likelihood of rain — вероятность дождя. The likelihood of rain is high.",
       "vocabularyTerm": "likelihood of rain",
@@ -751,13 +870,13 @@
         "explanation": "Likelihood of rain — вероятность дождя. Check the likelihood of rain."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.likelihood-of-rain"
     },
     {
       "id": "b1.conditions.backup-idea",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do we have a ___? (Есть запасная идея?. Начните с b.)",
+      "context": "Do we have a ___? (Есть запасная идея? Начните с b.)",
       "answers": [
         "backup idea"
       ],
@@ -800,24 +919,29 @@
     },
     {
       "id": "b1.conditions.dream-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ living abroad. (Я мечтаю жить за границей. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ living abroad. (Я мечтаю жить за границей.)",
       "answers": [
         "dream of"
       ],
-      "options": [],
+      "options": [
+        "dream of",
+        "miss out",
+        "hope for",
+        "rely on"
+      ],
       "hint": "Начало ответа: dream…",
       "explanation": "Dream of — мечтать о. I dream of living abroad.",
       "vocabularyTerm": "dream of",
       "vocabularyMeaning": "мечтать о",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Do you ___ a small house? (Вы мечтаете о домике?. Начните с d.)",
+        "context": "Do you ___ a small house? (Вы мечтаете о домике? Начните с d.)",
         "hint": "Начало ответа: dream…",
         "explanation": "Dream of — мечтать о. Do you dream of a small house?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.dream-of"
     },
     {
@@ -844,24 +968,29 @@
     },
     {
       "id": "b1.conditions.afford-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I cannot ___ wait. (Я не могу позволить себе ждать. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I cannot ___ wait. (Я не могу позволить себе ждать.)",
       "answers": [
         "afford to"
       ],
-      "options": [],
+      "options": [
+        "afford to",
+        "likelihood of rain",
+        "in the short term",
+        "ahead of the event"
+      ],
       "hint": "Начало ответа: afford…",
       "explanation": "Afford to — позволить себе. I cannot afford to wait.",
       "vocabularyTerm": "afford to",
       "vocabularyMeaning": "позволить себе",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can we ___ rent it? (Можем ли мы это арендовать?. Начните с a.)",
+        "context": "Can we ___ rent it? (Можем ли мы это арендовать? Начните с a.)",
         "hint": "Начало ответа: afford…",
         "explanation": "Afford to — позволить себе. Can we afford to rent it?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.afford-to"
     },
     {
@@ -888,24 +1017,29 @@
     },
     {
       "id": "b1.conditions.supposing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ it rains, what then? (Предположим, пойдёт дождь, что тогда?. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ it rains, what then? (Предположим, пойдёт дождь, что тогда?)",
       "answers": [
         "supposing"
       ],
-      "options": [],
+      "options": [
+        "supposing",
+        "reassuring",
+        "seedling",
+        "hesitant"
+      ],
       "hint": "Начало ответа: supp…",
       "explanation": "Supposing — предположим, что. supposing it rains, what then?",
       "vocabularyTerm": "supposing",
       "vocabularyMeaning": "предположим, что",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "___ you won, what would you buy? (Допустим, ты выиграл. Что купишь?. Начните с s.)",
+        "context": "___ you won, what would you buy? (Допустим, ты выиграл. Что купишь? Начните с s.)",
         "hint": "Начало ответа: supp…",
         "explanation": "Supposing — предположим, что. supposing you won, what would you buy?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.supposing"
     },
     {

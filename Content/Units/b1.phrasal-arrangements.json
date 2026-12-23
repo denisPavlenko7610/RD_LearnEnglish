@@ -94,13 +94,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.phrasal-arrangements.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Встречу переносят на более поздний день. Что ответить?",
+      "answers": [
+        "Fine, let’s push it back to Thursday."
+      ],
+      "options": [
+        "Fine, let’s push it back to Thursday.",
+        "Fine, let’s bring it forward to Thursday.",
+        "Fine, let’s call it off on Thursday."
+      ],
+      "hint": "Четверг позже понедельника.",
+      "explanation": "Push back — перенести на более поздний срок. Bring forward — на более ранний, call off — отменить.",
+      "dialogue": "Maya: The plumber can’t come on Monday. He’s free on Thursday.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.phrasal-arrangements.bring-forward",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the meeting to Tuesday? (Можем перенести встречу пораньше, на вторник?. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ the meeting to Tuesday? (Можем перенести встречу пораньше, на вторник?)",
       "answers": [
         "bring forward"
       ],
-      "options": [],
+      "options": [
+        "bring forward",
+        "slot in",
+        "back out",
+        "show around"
+      ],
       "hint": "Начало ответа: bring…",
       "explanation": "Bring forward — перенести на более ранний срок. Can we bring forward the meeting to Tuesday?",
       "vocabularyTerm": "bring forward",
@@ -112,7 +135,7 @@
         "explanation": "Bring forward — перенести на более ранний срок. They decided to bring forward the launch date."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.bring-forward"
     },
     {
@@ -129,7 +152,7 @@
       "vocabularyMeaning": "перенести на более поздний срок",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ the review to next week? (Можно перенести обзор на следующую неделю?. Начните с p.)",
+        "context": "Can we ___ the review to next week? (Можно перенести обзор на следующую неделю? Начните с p.)",
         "hint": "Начало ответа: push…",
         "explanation": "Push back — перенести на более поздний срок. Can we push back the review to next week?"
       },
@@ -139,12 +162,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.fit-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ a short call today? (Найдёте сегодня время на короткий звонок?. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ a short call today? (Найдёте сегодня время на короткий звонок?)",
       "answers": [
         "fit in"
       ],
-      "options": [],
+      "options": [
+        "fit in",
+        "bring forward",
+        "stick to",
+        "sign in"
+      ],
       "hint": "Начало ответа: fit…",
       "explanation": "Fit in — найти время, втиснуть. Can you fit in a short call today?",
       "vocabularyTerm": "fit in",
@@ -156,13 +184,13 @@
         "explanation": "Fit in — найти время, втиснуть. I cannot fit in another meeting this week."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.fit-in"
     },
     {
       "id": "b1.phrasal-arrangements.free-up",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ some time on Friday? (Можете освободить немного времени в пятницу?. Начните с f.)",
+      "context": "Can you ___ some time on Friday? (Можете освободить немного времени в пятницу? Начните с f.)",
       "answers": [
         "free up"
       ],
@@ -183,12 +211,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.book-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ a call with you for Monday? (Можно записать звонок с вами на понедельник?. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ a call with you for Monday? (Можно записать звонок с вами на понедельник?)",
       "answers": [
         "book in"
       ],
-      "options": [],
+      "options": [
+        "book in",
+        "stay over",
+        "push back",
+        "slot in"
+      ],
       "hint": "Начало ответа: book…",
       "explanation": "Book in — записать (на определённое время). Can I book in a call with you for Monday?",
       "vocabularyTerm": "book in",
@@ -200,7 +233,7 @@
         "explanation": "Book in — записать (на определённое время). The receptionist will book in your visit."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.book-in"
     },
     {
@@ -244,12 +277,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.double-book",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Check the calendar so you do not ___ the room. (Проверьте календарь, чтобы не забронировать комнату дважды. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Check the calendar so you do not ___ the room. (Проверьте календарь, чтобы не забронировать комнату дважды.)",
       "answers": [
         "double-book"
       ],
-      "options": [],
+      "options": [
+        "double-book",
+        "clash",
+        "reshuffle",
+        "attendee"
+      ],
       "hint": "Начало ответа: doub…",
       "explanation": "Double-book — назначить две встречи на одно время. Check the calendar so you do not double-book the room.",
       "vocabularyTerm": "double-book",
@@ -261,7 +299,7 @@
         "explanation": "Double-book — назначить две встречи на одно время. It is easy to double-book when you use two calendars."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.double-book"
     },
     {
@@ -278,7 +316,7 @@
       "vocabularyMeaning": "совпадать (по времени), накладываться",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Does the training ___ with your holiday? (Обучение совпадает с вашим отпуском?. Начните с c.)",
+        "context": "Does the training ___ with your holiday? (Обучение совпадает с вашим отпуском? Начните с c.)",
         "hint": "Начало ответа: cla…",
         "explanation": "Clash — совпадать (по времени), накладываться. Does the training clash with your holiday?"
       },
@@ -288,30 +326,35 @@
     },
     {
       "id": "b1.phrasal-arrangements.run-through",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ the agenda before the call. (Давайте пробежимся по повестке до звонка. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ the agenda before the call. (Давайте пробежимся по повестке до звонка.)",
       "answers": [
         "run through"
       ],
-      "options": [],
+      "options": [
+        "run through",
+        "stay over",
+        "move back",
+        "meet up"
+      ],
       "hint": "Начало ответа: run…",
       "explanation": "Run through — кратко пройтись, повторить. Let us run through the agenda before the call.",
       "vocabularyTerm": "run through",
       "vocabularyMeaning": "кратко пройтись, повторить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ the plan once more? (Можем ещё раз пройтись по плану?. Начните с r.)",
+        "context": "Can we ___ the plan once more? (Можем ещё раз пройтись по плану? Начните с r.)",
         "hint": "Начало ответа: run…",
         "explanation": "Run through — кратко пройтись, повторить. Can we run through the plan once more?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.run-through"
     },
     {
       "id": "b1.phrasal-arrangements.meet-up",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Shall we ___ after work? (Встретимся после работы?. Начните с m.)",
+      "context": "Shall we ___ after work? (Встретимся после работы? Начните с m.)",
       "answers": [
         "meet up"
       ],
@@ -332,12 +375,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.get-together",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ next week to plan the event. (Давайте соберёмся на следующей неделе и спланируем мероприятие. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ next week to plan the event. (Давайте соберёмся на следующей неделе и спланируем мероприятие.)",
       "answers": [
         "get together"
       ],
-      "options": [],
+      "options": [
+        "get together",
+        "stick to",
+        "pop by",
+        "pencil in"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get together — собраться. Let us get together next week to plan the event.",
       "vocabularyTerm": "get together",
@@ -349,7 +397,7 @@
         "explanation": "Get together — собраться. The team will get together at the end of the month."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.get-together"
     },
     {
@@ -383,24 +431,29 @@
     },
     {
       "id": "b1.phrasal-arrangements.slot-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I can ___ your request on Thursday. (Я могу поставить ваш запрос на четверг. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I can ___ your request on Thursday. (Я могу поставить ваш запрос на четверг.)",
       "answers": [
         "slot in"
       ],
-      "options": [],
+      "options": [
+        "slot in",
+        "meet up",
+        "drop in",
+        "back out"
+      ],
       "hint": "Начало ответа: slot…",
       "explanation": "Slot in — вставить в расписание. I can slot in your request on Thursday.",
       "vocabularyTerm": "slot in",
       "vocabularyMeaning": "вставить в расписание",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Could you ___ a short break? (Можете вставить короткий перерыв?. Начните с s.)",
+        "context": "Could you ___ a short break? (Можете вставить короткий перерыв? Начните с s.)",
         "hint": "Начало ответа: slot…",
         "explanation": "Slot in — вставить в расписание. Could you slot in a short break?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.slot-in"
     },
     {
@@ -417,7 +470,7 @@
       "vocabularyMeaning": "отказаться (от договорённости)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Why did the supplier ___? (Почему поставщик отказался?. Начните с b.)",
+        "context": "Why did the supplier ___? (Почему поставщик отказался? Начните с b.)",
         "hint": "Начало ответа: back…",
         "explanation": "Back out — отказаться (от договорённости). Why did the supplier back out?"
       },
@@ -427,12 +480,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.rearrange",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the visit for next week? (Можем перенести визит на следующую неделю?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ the visit for next week? (Можем перенести визит на следующую неделю?)",
       "answers": [
         "rearrange"
       ],
-      "options": [],
+      "options": [
+        "rearrange",
+        "counter",
+        "simplify",
+        "mention"
+      ],
       "hint": "Начало ответа: rear…",
       "explanation": "Rearrange — перенести, изменить время. Can we rearrange the visit for next week?",
       "vocabularyTerm": "rearrange",
@@ -444,7 +502,7 @@
         "explanation": "Rearrange — перенести, изменить время. I had to rearrange my appointments."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.rearrange"
     },
     {
@@ -461,7 +519,7 @@
       "vocabularyMeaning": "придерживаться",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can we ___ the original date? (Можем оставить исходную дату?. Начните с s.)",
+        "context": "Can we ___ the original date? (Можем оставить исходную дату? Начните с s.)",
         "hint": "Начало ответа: stick…",
         "explanation": "Stick to — придерживаться. Can we stick to the original date?"
       },
@@ -502,12 +560,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.set-aside-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ for this. (Выделите на это время. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ for this. (Выделите на это время.)",
       "answers": [
         "set aside time"
       ],
-      "options": [],
+      "options": [
+        "set aside time",
+        "book a table",
+        "check availability",
+        "hold the date"
+      ],
       "hint": "Начало ответа: set…",
       "explanation": "Set aside time — выделить время. Please set aside time for this.",
       "vocabularyTerm": "set aside time",
@@ -519,7 +582,7 @@
         "explanation": "Set aside time — выделить время. I will set aside time to prepare."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.set-aside-time"
     },
     {
@@ -546,24 +609,29 @@
     },
     {
       "id": "b1.phrasal-arrangements.pencil-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ a call for Tuesday. (Предварительно запишу звонок на вторник. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ a call for Tuesday. (Предварительно запишу звонок на вторник.)",
       "answers": [
         "pencil in"
       ],
-      "options": [],
+      "options": [
+        "pencil in",
+        "mark down",
+        "get together",
+        "pop by"
+      ],
       "hint": "Начало ответа: pencil…",
       "explanation": "Pencil in — предварительно записать. I will pencil in a call for Tuesday.",
       "vocabularyTerm": "pencil in",
       "vocabularyMeaning": "предварительно записать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you ___ a meeting? (Можете пока записать встречу?. Начните с p.)",
+        "context": "Can you ___ a meeting? (Можете пока записать встречу? Начните с p.)",
         "hint": "Начало ответа: pencil…",
         "explanation": "Pencil in — предварительно записать. Can you pencil in a meeting?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pencil-in"
     },
     {
@@ -580,7 +648,7 @@
       "vocabularyMeaning": "перенести на более ранний",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did they ___ the date? (Они сдвинули дату вперёд?. Начните с m.)",
+        "context": "Did they ___ the date? (Они сдвинули дату вперёд? Начните с m.)",
         "hint": "Начало ответа: move…",
         "explanation": "Move up — перенести на более ранний. Did they move up the date?"
       },
@@ -590,12 +658,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.move-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ the start. (Давайте сдвинем начало. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ the start. (Давайте сдвинем начало.)",
       "answers": [
         "move back"
       ],
-      "options": [],
+      "options": [
+        "move back",
+        "book in",
+        "stick to",
+        "stay over"
+      ],
       "hint": "Начало ответа: move…",
       "explanation": "Move back — перенести на более поздний. Let us move back the start.",
       "vocabularyTerm": "move back",
@@ -607,7 +680,7 @@
         "explanation": "Move back — перенести на более поздний. We may need to move back the show."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.move-back"
     },
     {
@@ -656,12 +729,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.pop-by",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ at five? (Можно заскочить в пять?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___ at five? (Можно заскочить в пять?)",
       "answers": [
         "pop by"
       ],
-      "options": [],
+      "options": [
+        "pop by",
+        "stick to",
+        "meet up",
+        "move back"
+      ],
       "hint": "Начало ответа: pop…",
       "explanation": "Pop by — заскочить. Can I pop by at five?",
       "vocabularyTerm": "pop by",
@@ -673,7 +751,7 @@
         "explanation": "Pop by — заскочить. pop by if you have time."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pop-by"
     },
     {
@@ -700,12 +778,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.show-around",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let me ___ the new staff. (Позвольте показать всё новеньким. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let me ___ the new staff. (Позвольте показать всё новеньким.)",
       "answers": [
         "show around"
       ],
-      "options": [],
+      "options": [
+        "show around",
+        "sign in",
+        "run through",
+        "slot in"
+      ],
       "hint": "Начало ответа: show…",
       "explanation": "Show around — показать (место). Let me show around the new staff.",
       "vocabularyTerm": "show around",
@@ -717,7 +800,7 @@
         "explanation": "Show around — показать (место). She will show around the visitors."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.show-around"
     },
     {
@@ -744,12 +827,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.keep-the-date",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___. (Сохраните дату. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___. (Сохраните дату.)",
       "answers": [
         "keep the date"
       ],
-      "options": [],
+      "options": [
+        "keep the date",
+        "set aside time",
+        "confirm attendance",
+        "check availability"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep the date — оставить дату. Please keep the date.",
       "vocabularyTerm": "keep the date",
@@ -761,7 +849,7 @@
         "explanation": "Keep the date — оставить дату. We will keep the date free."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-the-date"
     },
     {
@@ -778,13 +866,44 @@
       "vocabularyMeaning": "забронировать столик",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы забронировали столик?. Начните с b.)",
+        "context": "Did you ___? (Вы забронировали столик? Начните с b.)",
         "hint": "Начало ответа: book…",
         "explanation": "Book a table — забронировать столик. Did you book a table?"
       },
       "lesson": 6,
       "stage": "recall",
       "senseId": "expressions.book-a-table"
+    },
+    {
+      "id": "b1.phrasal-arrangements.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «остаться на ночь»?",
+      "answers": [
+        "stay over"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: stay over — остаться на ночь; drop in — заглянуть без записи; move back — перенести на более поздний; back out — отказаться (от договорённости).",
+      "pairs": [
+        {
+          "left": "stay over",
+          "right": "остаться на ночь"
+        },
+        {
+          "left": "drop in",
+          "right": "заглянуть без записи"
+        },
+        {
+          "left": "move back",
+          "right": "перенести на более поздний"
+        },
+        {
+          "left": "back out",
+          "right": "отказаться (от договорённости)"
+        }
+      ],
+      "lesson": 6,
+      "stage": "recognise"
     },
     {
       "id": "b1.phrasal-arrangements.make-arrangements",
@@ -810,12 +929,17 @@
     },
     {
       "id": "b1.phrasal-arrangements.double-check-the-time",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___. (Перепроверьте время. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___. (Перепроверьте время.)",
       "answers": [
         "double check the time"
       ],
-      "options": [],
+      "options": [
+        "double check the time",
+        "book a table",
+        "hold the date",
+        "confirm attendance"
+      ],
       "hint": "Начало ответа: double…",
       "explanation": "Double check the time — перепроверить время. Please double check the time.",
       "vocabularyTerm": "double check the time",
@@ -827,7 +951,7 @@
         "explanation": "Double check the time — перепроверить время. I want to double check the time."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.double-check-the-time"
     },
     {
@@ -844,7 +968,7 @@
       "vocabularyMeaning": "проверить свободные даты",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you ___ online? (Можете проверить наличие онлайн?. Начните с c.)",
+        "context": "Can you ___ online? (Можете проверить наличие онлайн? Начните с c.)",
         "hint": "Начало ответа: check…",
         "explanation": "Check availability — проверить свободные даты. Can you check availability online?"
       },
@@ -854,24 +978,29 @@
     },
     {
       "id": "b1.phrasal-arrangements.line-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ two visits. (Мы запланировали два визита. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ two visits. (Мы запланировали два визита.)",
       "answers": [
         "line up"
       ],
-      "options": [],
+      "options": [
+        "line up",
+        "push back",
+        "fit in",
+        "back out"
+      ],
       "hint": "Начало ответа: line…",
       "explanation": "Line up — организовать, запланировать. We line up two visits.",
       "vocabularyTerm": "line up",
       "vocabularyMeaning": "организовать, запланировать",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Can you ___ a meeting? (Можете назначить встречу?. Начните с l.)",
+        "context": "Can you ___ a meeting? (Можете назначить встречу? Начните с l.)",
         "hint": "Начало ответа: line…",
         "explanation": "Line up — организовать, запланировать. Can you line up a meeting?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.line-up"
     },
     {
@@ -898,24 +1027,29 @@
     },
     {
       "id": "b1.phrasal-arrangements.reshuffle",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had to ___ the rota. (Пришлось переставить график дежурств. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had to ___ the rota. (Пришлось переставить график дежурств.)",
       "answers": [
         "reshuffle"
       ],
-      "options": [],
+      "options": [
+        "reshuffle",
+        "double-book",
+        "clash",
+        "automate"
+      ],
       "hint": "Начало ответа: resh…",
       "explanation": "Reshuffle — переставить (в расписании). We had to reshuffle the rota.",
       "vocabularyTerm": "reshuffle",
       "vocabularyMeaning": "переставить (в расписании)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ my day off? (Можете перенести мой выходной?. Начните с r.)",
+        "context": "Can you ___ my day off? (Можете перенести мой выходной? Начните с r.)",
         "hint": "Начало ответа: resh…",
         "explanation": "Reshuffle — переставить (в расписании). Can you reshuffle my day off?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reshuffle"
     },
     {
@@ -932,7 +1066,7 @@
       "vocabularyMeaning": "подтвердить участие",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did she ___? (Она подтвердила участие?. Начните с c.)",
+        "context": "Did she ___? (Она подтвердила участие? Начните с c.)",
         "hint": "Начало ответа: confirm…",
         "explanation": "Confirm attendance — подтвердить участие. Did she confirm attendance?"
       },

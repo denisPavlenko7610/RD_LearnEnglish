@@ -65,12 +65,17 @@
     },
     {
       "id": "a2.past.yesterday",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I worked at home ___. (Вчера я работал дома. Начните с y.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I worked at home ___. (Вчера я работал дома.)",
       "answers": [
         "yesterday"
       ],
-      "options": [],
+      "options": [
+        "yesterday",
+        "unfortunately",
+        "accidentally",
+        "ago"
+      ],
       "hint": "Начало ответа: yest…",
       "explanation": "Yesterday — вчера. Со словом yesterday используется Past Simple.",
       "vocabularyTerm": "yesterday",
@@ -82,7 +87,7 @@
         "explanation": "Yesterday — вчера. Со словом yesterday используется Past Simple."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.yesterday"
     },
     {
@@ -109,12 +114,17 @@
     },
     {
       "id": "a2.past.last-week",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I started my new job ___. (На прошлой неделе я начал новую работу. Два слова. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I started my new job ___. (На прошлой неделе я начал новую работу.)",
       "answers": [
         "last week"
       ],
-      "options": [],
+      "options": [
+        "last week",
+        "make an excuse",
+        "a long time ago",
+        "run to catch"
+      ],
       "hint": "Начало ответа: last…",
       "explanation": "Last week — на прошлой неделе. Предлог не нужен.",
       "vocabularyTerm": "last week",
@@ -126,7 +136,7 @@
         "explanation": "Last week — на прошлой неделе. Предлог не нужен."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.last-week"
     },
     {
@@ -153,12 +163,17 @@
     },
     {
       "id": "a2.past.miss-the-bus",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Hurry up, or we will ___. (Поторопитесь, или мы опоздаем на автобус. Три слова. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Hurry up, or we will ___. (Поторопитесь, или мы опоздаем на автобус.)",
       "answers": [
         "miss the bus"
       ],
-      "options": [],
+      "options": [
+        "miss the bus",
+        "forget your keys",
+        "for years",
+        "over the years"
+      ],
       "hint": "Начало ответа: miss t…",
       "explanation": "Miss the bus — не успеть на автобус.",
       "vocabularyTerm": "miss the bus",
@@ -170,7 +185,7 @@
         "explanation": "Miss the bus — не успеть на автобус."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.miss-the-bus"
     },
     {
@@ -197,12 +212,17 @@
     },
     {
       "id": "a2.past.take-a-taxi",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It was late, so we decided to ___. (Было поздно, поэтому мы решили поехать на такси. Три слова. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It was late, so we decided to ___. (Было поздно, поэтому мы решили поехать на такси.)",
       "answers": [
         "take a taxi"
       ],
-      "options": [],
+      "options": [
+        "take a taxi",
+        "get lost",
+        "stay at home",
+        "a long time ago"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take a taxi — поехать на такси.",
       "vocabularyTerm": "take a taxi",
@@ -214,7 +234,7 @@
         "explanation": "Take a taxi — поехать на такси."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-a-taxi"
     },
     {
@@ -241,12 +261,17 @@
     },
     {
       "id": "a2.past.decide",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I cannot ___. Tea or coffee? (Я не могу решить. Чай или кофе? Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I cannot ___. Tea or coffee? (Я не могу решить. Чай или кофе?)",
       "answers": [
         "decide"
       ],
-      "options": [],
+      "options": [
+        "decide",
+        "forget",
+        "lose",
+        "visit"
+      ],
       "hint": "Начало ответа: dec…",
       "explanation": "Decide — решать. Decide to go — решить пойти.",
       "vocabularyTerm": "decide",
@@ -258,7 +283,7 @@
         "explanation": "Decide — решать. Decide to go — решить пойти."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.decide"
     },
     {
@@ -285,12 +310,17 @@
     },
     {
       "id": "a2.past.lose",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Be careful, do not ___ your ticket. (Осторожно, не потеряйте билет. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Be careful, do not ___ your ticket. (Осторожно, не потеряйте билет.)",
       "answers": [
         "lose"
       ],
-      "options": [],
+      "options": [
+        "lose",
+        "forget",
+        "invite",
+        "decide"
+      ],
       "hint": "Начало ответа: lo…",
       "explanation": "Lose — терять. Прошедшее время: lost.",
       "vocabularyTerm": "lose",
@@ -302,7 +332,7 @@
         "explanation": "Lose — терять. Прошедшее время: lost."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.lose"
     },
     {
@@ -364,6 +394,37 @@
       "stage": "recall"
     },
     {
+      "id": "a2.past.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «поехать на такси»?",
+      "answers": [
+        "take a taxi"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: take a taxi — поехать на такси; visit — навещать, посещать; decide — решать; forget — забывать.",
+      "pairs": [
+        {
+          "left": "take a taxi",
+          "right": "поехать на такси"
+        },
+        {
+          "left": "visit",
+          "right": "навещать, посещать"
+        },
+        {
+          "left": "decide",
+          "right": "решать"
+        },
+        {
+          "left": "forget",
+          "right": "забывать"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.past.07",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We ___ a great film last Friday. (Мы посмотрели отличный фильм в прошлую пятницу. Используйте see.)",
@@ -402,6 +463,24 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.past.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Что ответит Майя?",
+      "answers": [
+        "I missed the last bus and walked home."
+      ],
+      "options": [
+        "I missed the last bus and walked home.",
+        "I am missing the last bus now.",
+        "I will miss the last bus tomorrow."
+      ],
+      "hint": "Сэм спрашивает о вчерашнем вечере.",
+      "explanation": "Last night — законченное время в прошлом, поэтому missed и walked. Am missing говорит о настоящем, will miss — о будущем.",
+      "dialogue": "Sam: You look tired. What happened last night?",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.past.09",
@@ -654,12 +733,17 @@
     },
     {
       "id": "a2.past.unfortunately",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "___, the last train had already left. (к сожалению)",
       "answers": [
         "unfortunately"
       ],
-      "options": [],
+      "options": [
+        "unfortunately",
+        "accidentally",
+        "fortunately",
+        "ago"
+      ],
       "hint": "Начало ответа: unfort…",
       "explanation": "Unfortunately — к сожалению. Unfortunately, the last train had already left.",
       "vocabularyTerm": "unfortunately",
@@ -671,7 +755,7 @@
         "explanation": "Unfortunately — к сожалению. I wanted to call, but unfortunately my phone was dead."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.unfortunately"
     },
     {
@@ -698,12 +782,17 @@
     },
     {
       "id": "a2.past.last-month",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We moved here ___. (в прошлом месяце)",
       "answers": [
         "last month"
       ],
-      "options": [],
+      "options": [
+        "last month",
+        "get lost",
+        "take a taxi",
+        "a long time ago"
+      ],
       "hint": "Начало ответа: last…",
       "explanation": "Last month — в прошлом месяце. We moved here last month.",
       "vocabularyTerm": "last month",
@@ -715,7 +804,7 @@
         "explanation": "Last month — в прошлом месяце. The museum was closed last month for repairs."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.last-month"
     },
     {
@@ -742,12 +831,17 @@
     },
     {
       "id": "a2.past.a-long-time-ago",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "That photo was taken ___, when I was a child. (давным-давно)",
       "answers": [
         "a long time ago"
       ],
-      "options": [],
+      "options": [
+        "a long time ago",
+        "the day before yesterday",
+        "run to catch",
+        "last week"
+      ],
       "hint": "Начало ответа: a long…",
       "explanation": "A long time ago — давным-давно. That photo was taken a long time ago, when I was a child.",
       "vocabularyTerm": "a long time ago",
@@ -759,7 +853,7 @@
         "explanation": "A long time ago — давным-давно. The old bridge fell down a long time ago."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-long-time-ago"
     },
     {
@@ -786,12 +880,17 @@
     },
     {
       "id": "a2.past.forget-your-keys",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Did you ___ when you left the flat? (забыть свои ключи)",
       "answers": [
         "forget your keys"
       ],
-      "options": [],
+      "options": [
+        "forget your keys",
+        "miss the bus",
+        "over the years",
+        "for years"
+      ],
       "hint": "Начало ответа: forget y…",
       "explanation": "Forget your keys — забыть свои ключи. Did you forget your keys when you left the flat?",
       "vocabularyTerm": "forget your keys",
@@ -803,7 +902,7 @@
         "explanation": "Forget your keys — забыть свои ключи. It is easy to forget your keys when you are late."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.forget-your-keys"
     },
     {
@@ -830,12 +929,17 @@
     },
     {
       "id": "a2.past.run-to-catch",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I had to ___ the last train. (побежать, чтобы успеть на транспорт)",
       "answers": [
         "run to catch"
       ],
-      "options": [],
+      "options": [
+        "run to catch",
+        "make an excuse",
+        "last night",
+        "get home late"
+      ],
       "hint": "Начало ответа: run to…",
       "explanation": "Run to catch — побежать, чтобы успеть на транспорт. I had to run to catch the last train.",
       "vocabularyTerm": "run to catch",
@@ -847,7 +951,7 @@
         "explanation": "Run to catch — побежать, чтобы успеть на транспорт. We watched Ben run to catch the bus."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.run-to-catch"
     },
     {
@@ -874,12 +978,17 @@
     },
     {
       "id": "a2.past.get-home-late",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Did you ___ after the concert? (вернуться домой поздно)",
       "answers": [
         "get home late"
       ],
-      "options": [],
+      "options": [
+        "get home late",
+        "the day before yesterday",
+        "last month",
+        "change your mind"
+      ],
       "hint": "Начало ответа: get ho…",
       "explanation": "Get home late — вернуться домой поздно. Did you get home late after the concert?",
       "vocabularyTerm": "get home late",
@@ -891,7 +1000,7 @@
         "explanation": "Get home late — вернуться домой поздно. We often get home late when the last train is delayed."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-home-late"
     },
     {

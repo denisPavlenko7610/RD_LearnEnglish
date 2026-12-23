@@ -83,6 +83,43 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator WrongTypedAnswerIsShownBesideTheAuthoredOneWithMarkedDifferences()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var unit = curriculum.units.Single(x => x.id == "a2.word-use");
+			var translation = unit.exercises.Single(x => x.id == "a2.word-use.03");
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateMember(view, "SelectedUnitIndex", Array.FindIndex(curriculum.units, x => x.id == unit.id));
+			Press("startButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			var session = GetPrivateMember<LessonSession>(view, "Session");
+			for (int step = 0; session.Current.id != translation.id && step < unit.exercises.Length; step++)
+			{
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+			}
+			Assert.That(session.Current.id, Is.EqualTo(translation.id));
+			string[] words = translation.answers[0].Split(' ');
+			string wrong = "<i>wrong</i>";
+			Root.Q<TextField>("answerInput").value = string.Join(" ", words.Take(words.Length - 1).Append(wrong));
+			Press("checkButton");
+
+			Assert.That(Shown("givenAnswer"), Is.True);
+			string given = Root.Q<Label>("givenAnswer").text;
+			Assert.That(given, Does.Contain("<b><u>"));
+			Assert.That(given, Does.Not.Contain(wrong));
+			Assert.That(Root.Q<Label>("expectedAnswer").text, Does.Contain("<b><u>" + words[^1] + "</u></b>"));
+			yield return WaitFor(() => !GetPrivateMember<bool>(view, "Busy"));
+		}
+
+		[UnityTest]
 		public IEnumerator ChoiceFeedbackUsesTextMarkers()
 		{
 			var curriculum = JsonUtility.FromJson<Curriculum>(

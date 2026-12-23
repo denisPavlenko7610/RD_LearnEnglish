@@ -151,25 +151,48 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.return-refund.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вам нужны деньги, а не другой товар. Как вежливо сказать?",
+      "answers": [
+        "I’d prefer a refund, if that’s possible."
+      ],
+      "options": [
+        "I’d prefer a refund, if that’s possible.",
+        "Give me my money back now.",
+        "I’d prefer a different colour, please."
+      ],
+      "hint": "I’d prefer + существительное.",
+      "explanation": "I’d prefer a refund, if that’s possible — твёрдо и вежливо. Другой цвет — это снова обмен.",
+      "dialogue": "Assistant: We can offer you an exchange.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.return-refund.money-back-guarantee",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This kettle has a ___. (На этот чайник действует гарантия возврата денег. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This kettle has a ___. (На этот чайник действует гарантия возврата денег.)",
       "answers": [
         "money-back guarantee"
       ],
-      "options": [],
+      "options": [
+        "money-back guarantee",
+        "working order",
+        "replacement item",
+        "complaint form"
+      ],
       "hint": "Начало ответа: money-back…",
       "explanation": "Money-back guarantee — гарантия возврата денег. This kettle has a money-back guarantee.",
       "vocabularyTerm": "money-back guarantee",
       "vocabularyMeaning": "гарантия возврата денег",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Does the shop offer a ___? (Магазин даёт гарантию возврата денег?. Начните с m.)",
+        "context": "Does the shop offer a ___? (Магазин даёт гарантию возврата денег? Начните с m.)",
         "hint": "Начало ответа: money-back…",
         "explanation": "Money-back guarantee — гарантия возврата денег. Does the shop offer a money-back guarantee?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.money-back-guarantee"
     },
     {
@@ -196,12 +219,17 @@
     },
     {
       "id": "b1.return-refund.under-warranty",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the washing machine still ___? (Стиральная машина ещё на гарантии?. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the washing machine still ___? (Стиральная машина ещё на гарантии?)",
       "answers": [
         "under warranty"
       ],
-      "options": [],
+      "options": [
+        "under warranty",
+        "customer service",
+        "get your money back",
+        "original receipt"
+      ],
       "hint": "Начало ответа: under…",
       "explanation": "Under warranty — на гарантии. Is the washing machine still under warranty?",
       "vocabularyTerm": "under warranty",
@@ -213,7 +241,7 @@
         "explanation": "Under warranty — на гарантии. The repair is free because it is under warranty."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.under-warranty"
     },
     {
@@ -240,24 +268,29 @@
     },
     {
       "id": "b1.return-refund.proof",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You need ___ of payment. (Нужно подтверждение оплаты. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You need ___ of payment. (Нужно подтверждение оплаты.)",
       "answers": [
         "proof"
       ],
-      "options": [],
+      "options": [
+        "proof",
+        "manufacturer",
+        "swap",
+        "scratch"
+      ],
       "hint": "Начало ответа: pro…",
       "explanation": "Proof — доказательство, подтверждение. You need proof of payment.",
       "vocabularyTerm": "proof",
       "vocabularyMeaning": "доказательство, подтверждение",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is a bank statement enough ___? (Выписки из банка достаточно?. Начните с p.)",
+        "context": "Is a bank statement enough ___? (Выписки из банка достаточно? Начните с p.)",
         "hint": "Начало ответа: pro…",
         "explanation": "Proof — доказательство, подтверждение. Is a bank statement enough proof?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.proof"
     },
     {
@@ -299,13 +332,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.return-refund.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «повреждение»?",
+      "answers": [
+        "damage"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: damage — повреждение; under warranty — на гарантии; manufacturer — производитель; proof — доказательство, подтверждение.",
+      "pairs": [
+        {
+          "left": "damage",
+          "right": "повреждение"
+        },
+        {
+          "left": "under warranty",
+          "right": "на гарантии"
+        },
+        {
+          "left": "manufacturer",
+          "right": "производитель"
+        },
+        {
+          "left": "proof",
+          "right": "доказательство, подтверждение"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.return-refund.issue-a-refund",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ within five days. (Мы можем вернуть деньги в течение пяти дней. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ within five days. (Мы можем вернуть деньги в течение пяти дней.)",
       "answers": [
         "issue a refund"
       ],
-      "options": [],
+      "options": [
+        "issue a refund",
+        "wrong size",
+        "customer service",
+        "replacement item"
+      ],
       "hint": "Начало ответа: issue…",
       "explanation": "Issue a refund — оформить возврат денег. We can issue a refund within five days.",
       "vocabularyTerm": "issue a refund",
@@ -317,13 +386,13 @@
         "explanation": "Issue a refund — оформить возврат денег. The store refused to issue a refund."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.issue-a-refund"
     },
     {
       "id": "b1.return-refund.swap",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___ this for a larger size? (Можно обменять на размер побольше?. Начните с s.)",
+      "context": "Can I ___ this for a larger size? (Можно обменять на размер побольше? Начните с s.)",
       "answers": [
         "swap"
       ],
@@ -344,24 +413,29 @@
     },
     {
       "id": "b1.return-refund.return-policy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please read the ___ first. (Сначала прочитайте правила возврата. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please read the ___ first. (Сначала прочитайте правила возврата.)",
       "answers": [
         "return policy"
       ],
-      "options": [],
+      "options": [
+        "return policy",
+        "credit note",
+        "customer service",
+        "valid for"
+      ],
       "hint": "Начало ответа: return…",
       "explanation": "Return policy — правила возврата. Please read the return policy first.",
       "vocabularyTerm": "return policy",
       "vocabularyMeaning": "правила возврата",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is your ___ for sale items? (Какие правила возврата для товаров по скидке?. Начните с r.)",
+        "context": "What is your ___ for sale items? (Какие правила возврата для товаров по скидке? Начните с r.)",
         "hint": "Начало ответа: return…",
         "explanation": "Return policy — правила возврата. What is your return policy for sale items?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.return-policy"
     },
     {
@@ -388,12 +462,17 @@
     },
     {
       "id": "b1.return-refund.original-receipt",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Keep the ___ in case you need it. (Сохраните оригинал чека на всякий случай. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Keep the ___ in case you need it. (Сохраните оригинал чека на всякий случай.)",
       "answers": [
         "original receipt"
       ],
-      "options": [],
+      "options": [
+        "original receipt",
+        "at no extra cost",
+        "missing part",
+        "faulty item"
+      ],
       "hint": "Начало ответа: original…",
       "explanation": "Original receipt — оригинал чека. Keep the original receipt in case you need it.",
       "vocabularyTerm": "original receipt",
@@ -405,7 +484,7 @@
         "explanation": "Original receipt — оригинал чека. I lost the original receipt."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.original-receipt"
     },
     {
@@ -439,24 +518,29 @@
     },
     {
       "id": "b1.return-refund.at-no-extra-cost",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We will send a new part ___. (Мы пришлём новую деталь без доплаты. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We will send a new part ___. (Мы пришлём новую деталь без доплаты.)",
       "answers": [
         "at no extra cost"
       ],
-      "options": [],
+      "options": [
+        "at no extra cost",
+        "complaint form",
+        "customer service",
+        "original receipt"
+      ],
       "hint": "Начало ответа: at no…",
       "explanation": "At no extra cost — без доплаты. We will send a new part at no extra cost.",
       "vocabularyTerm": "at no extra cost",
       "vocabularyMeaning": "без доплаты",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you collect it ___? (Можете забрать это без доплаты?. Начните с a.)",
+        "context": "Can you collect it ___? (Можете забрать это без доплаты? Начните с a.)",
         "hint": "Начало ответа: at no…",
         "explanation": "At no extra cost — без доплаты. Can you collect it at no extra cost?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.at-no-extra-cost"
     },
     {
@@ -483,24 +567,29 @@
     },
     {
       "id": "b1.return-refund.get-your-money-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You can ___ if it does not work. (Если не работает, можно вернуть деньги. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You can ___ if it does not work. (Если не работает, можно вернуть деньги.)",
       "answers": [
         "get your money back"
       ],
-      "options": [],
+      "options": [
+        "get your money back",
+        "working order",
+        "issue a refund",
+        "original receipt"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get your money back — вернуть свои деньги. You can get your money back if it does not work.",
       "vocabularyTerm": "get your money back",
       "vocabularyMeaning": "вернуть свои деньги",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Тебе вернули деньги?. Начните с g.)",
+        "context": "Did you ___? (Тебе вернули деньги? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get your money back — вернуть свои деньги. Did you get your money back?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-your-money-back"
     },
     {
@@ -557,12 +646,17 @@
     },
     {
       "id": "b1.return-refund.receipt-copy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have a ___. (У меня есть копия чека. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a ___. (У меня есть копия чека.)",
       "answers": [
         "receipt copy"
       ],
-      "options": [],
+      "options": [
+        "receipt copy",
+        "terms of sale",
+        "customer service",
+        "get your money back"
+      ],
       "hint": "Начало ответа: receipt…",
       "explanation": "Receipt copy — копия чека. I have a receipt copy.",
       "vocabularyTerm": "receipt copy",
@@ -574,7 +668,7 @@
         "explanation": "Receipt copy — копия чека. Attach a receipt copy."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.receipt-copy"
     },
     {
@@ -601,12 +695,17 @@
     },
     {
       "id": "b1.return-refund.exchange-it",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I ___? (Можно это обменять?. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I ___? (Можно это обменять?)",
       "answers": [
         "exchange it"
       ],
-      "options": [],
+      "options": [
+        "exchange it",
+        "working order",
+        "customer service",
+        "get your money back"
+      ],
       "hint": "Начало ответа: exchange…",
       "explanation": "Exchange it — обменять это. Can I exchange it?",
       "vocabularyTerm": "exchange it",
@@ -618,7 +717,7 @@
         "explanation": "Exchange it — обменять это. They will not exchange it."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.exchange-it"
     },
     {
@@ -645,12 +744,17 @@
     },
     {
       "id": "b1.return-refund.credit-note",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "They offered a ___. (Мне предложили кредит-ноту. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "They offered a ___. (Мне предложили кредит-ноту.)",
       "answers": [
         "credit note"
       ],
-      "options": [],
+      "options": [
+        "credit note",
+        "faulty item",
+        "get your money back",
+        "missing part"
+      ],
       "hint": "Начало ответа: credit…",
       "explanation": "Credit note — кредит-нота (на покупку). They offered a credit note.",
       "vocabularyTerm": "credit note",
@@ -662,7 +766,7 @@
         "explanation": "Credit note — кредит-нота (на покупку). A credit note is valid for a year."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.credit-note"
     },
     {
@@ -701,7 +805,7 @@
       "vocabularyMeaning": "жаловаться на",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ it? (Вы пожаловались на это?. Начните с c.)",
+        "context": "Did you ___ it? (Вы пожаловались на это? Начните с c.)",
         "hint": "Начало ответа: complain…",
         "explanation": "Complain about — жаловаться на. Did you complain about it?"
       },
@@ -711,12 +815,17 @@
     },
     {
       "id": "b1.return-refund.wrong-size",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is the ___. (Это не тот размер. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is the ___. (Это не тот размер.)",
       "answers": [
         "wrong size"
       ],
-      "options": [],
+      "options": [
+        "wrong size",
+        "missing part",
+        "credit note",
+        "issue a refund"
+      ],
       "hint": "Начало ответа: wrong…",
       "explanation": "Wrong size — не тот размер. This is the wrong size.",
       "vocabularyTerm": "wrong size",
@@ -728,7 +837,7 @@
         "explanation": "Wrong size — не тот размер. I got the wrong size."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.wrong-size"
     },
     {
@@ -755,30 +864,35 @@
     },
     {
       "id": "b1.return-refund.working-order",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The item was in ___. (Товар был исправен. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The item was in ___. (Товар был исправен.)",
       "answers": [
         "working order"
       ],
-      "options": [],
+      "options": [
+        "working order",
+        "return policy",
+        "original receipt",
+        "missing part"
+      ],
       "hint": "Начало ответа: working…",
       "explanation": "Working order — исправное состояние. The item was in working order.",
       "vocabularyTerm": "working order",
       "vocabularyMeaning": "исправное состояние",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is it in good ___? (Он в исправности?. Начните с w.)",
+        "context": "Is it in good ___? (Он в исправности? Начните с w.)",
         "hint": "Начало ответа: working…",
         "explanation": "Working order — исправное состояние. Is it in good working order?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.working-order"
     },
     {
       "id": "b1.return-refund.order-number",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "What is your ___? (Какой номер заказа?. Начните с o.)",
+      "context": "What is your ___? (Какой номер заказа? Начните с o.)",
       "answers": [
         "order number"
       ],
@@ -799,12 +913,17 @@
     },
     {
       "id": "b1.return-refund.delivery-charge",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there a ___? (Есть плата за доставку?. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is there a ___? (Есть плата за доставку?)",
       "answers": [
         "delivery charge"
       ],
-      "options": [],
+      "options": [
+        "delivery charge",
+        "process a return",
+        "receipt copy",
+        "terms of sale"
+      ],
       "hint": "Начало ответа: delivery…",
       "explanation": "Delivery charge — плата за доставку. Is there a delivery charge?",
       "vocabularyTerm": "delivery charge",
@@ -816,7 +935,7 @@
         "explanation": "Delivery charge — плата за доставку. The delivery charge is not refunded."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.delivery-charge"
     },
     {
@@ -855,7 +974,7 @@
       "vocabularyMeaning": "оформить возврат",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "How do I ___? (Как оформить возврат?. Начните с p.)",
+        "context": "How do I ___? (Как оформить возврат? Начните с p.)",
         "hint": "Начало ответа: process…",
         "explanation": "Process a return — оформить возврат. How do I process a return?"
       },
@@ -865,12 +984,17 @@
     },
     {
       "id": "b1.return-refund.in-stock",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is it ___? (Это есть в наличии?. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is it ___? (Это есть в наличии?)",
       "answers": [
         "in stock"
       ],
-      "options": [],
+      "options": [
+        "in stock",
+        "receipt copy",
+        "valid for",
+        "under warranty"
+      ],
       "hint": "Начало ответа: in st…",
       "explanation": "In stock — в наличии. Is it in stock?",
       "vocabularyTerm": "in stock",
@@ -882,7 +1006,7 @@
         "explanation": "In stock — в наличии. The blue one is not in stock."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-stock"
     },
     {
@@ -909,12 +1033,17 @@
     },
     {
       "id": "b1.return-refund.full-refund",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I want a ___. (Я хочу полный возврат. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want a ___. (Я хочу полный возврат.)",
       "answers": [
         "full refund"
       ],
-      "options": [],
+      "options": [
+        "full refund",
+        "credit note",
+        "faulty item",
+        "complaint form"
+      ],
       "hint": "Начало ответа: full…",
       "explanation": "Full refund — полный возврат денег. I want a full refund.",
       "vocabularyTerm": "full refund",
@@ -926,7 +1055,7 @@
         "explanation": "Full refund — полный возврат денег. You can get a full refund."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.full-refund"
     },
     {
@@ -953,12 +1082,17 @@
     },
     {
       "id": "b1.return-refund.scratch",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___ on the screen. (На экране царапина. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ on the screen. (На экране царапина.)",
       "answers": [
         "scratch"
       ],
-      "options": [],
+      "options": [
+        "scratch",
+        "swap",
+        "damage",
+        "proof"
+      ],
       "hint": "Начало ответа: scra…",
       "explanation": "Scratch — царапина. There is a scratch on the screen.",
       "vocabularyTerm": "scratch",
@@ -970,7 +1104,7 @@
         "explanation": "Scratch — царапина. The box has a scratch."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.scratch.2"
     },
     {

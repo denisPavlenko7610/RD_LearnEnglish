@@ -111,6 +111,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("doneContinue"), Is.True);
 			Assert.That(Root.Q<Button>("doneContinue").text, Is.EqualTo("Ещё 5 минут"));
 			Assert.That(Root.Q<Button>("doneHome").text, Is.EqualTo("Завершить"));
+			Assert.That(Root.focusController.focusedElement, Is.SameAs(Root.Q<Button>("doneHome")));
 			string savePath = Path.Combine(_directory, "adult-english-v1.json");
 			var savedState = JsonUtility.FromJson<ProfileDocument>(ReadSave(savePath));
 			Assert.That(savedState.attempts, Is.EqualTo(profile.attempts));

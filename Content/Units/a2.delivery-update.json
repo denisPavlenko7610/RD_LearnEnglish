@@ -89,12 +89,17 @@
     },
     {
       "id": "a2.delivery-update.parcel",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ has not arrived yet. (Моя посылка ещё не пришла. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ has not arrived yet. (Моя посылка ещё не пришла.)",
       "answers": [
         "parcel"
       ],
-      "options": [],
+      "options": [
+        "parcel",
+        "track",
+        "delivery",
+        "toothache"
+      ],
       "hint": "Начало ответа: par…",
       "explanation": "Parcel — посылка.",
       "vocabularyTerm": "parcel",
@@ -106,7 +111,7 @@
         "explanation": "Parcel — посылка."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.parcel"
     },
     {
@@ -155,12 +160,17 @@
     },
     {
       "id": "a2.delivery-update.courier",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ called me an hour ago. (Курьер позвонил мне час назад. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ called me an hour ago. (Курьер позвонил мне час назад.)",
       "answers": [
         "courier"
       ],
-      "options": [],
+      "options": [
+        "courier",
+        "sender",
+        "recipient",
+        "depot"
+      ],
       "hint": "Начало ответа: cou…",
       "explanation": "Courier — курьер.",
       "vocabularyTerm": "courier",
@@ -172,7 +182,7 @@
         "explanation": "Courier — курьер."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.courier"
     },
     {
@@ -199,12 +209,17 @@
     },
     {
       "id": "a2.delivery-update.tracking-number",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can I have the ___, please? (Можно номер для отслеживания? Два слова. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can I have the ___, please? (Можно номер для отслеживания?)",
       "answers": [
         "tracking number"
       ],
-      "options": [],
+      "options": [
+        "tracking number",
+        "out for delivery",
+        "leave at the door",
+        "deliver in person"
+      ],
       "hint": "Начало ответа: trackin…",
       "explanation": "Tracking number — номер для отслеживания посылки.",
       "vocabularyTerm": "tracking number",
@@ -216,7 +231,7 @@
         "explanation": "Tracking number — номер для отслеживания посылки."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.tracking-number"
     },
     {
@@ -243,12 +258,17 @@
     },
     {
       "id": "a2.delivery-update.collect",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You can ___ the parcel tomorrow. (Вы можете забрать посылку завтра. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You can ___ the parcel tomorrow. (Вы можете забрать посылку завтра.)",
       "answers": [
         "collect"
       ],
-      "options": [],
+      "options": [
+        "collect",
+        "track",
+        "deliver",
+        "sleep"
+      ],
       "hint": "Начало ответа: col…",
       "explanation": "Collect — забирать.",
       "vocabularyTerm": "collect",
@@ -260,7 +280,7 @@
         "explanation": "Collect — забирать."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.collect"
     },
     {
@@ -287,12 +307,17 @@
     },
     {
       "id": "a2.delivery-update.on-its-way",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Your parcel is ___. (Ваша посылка в пути. Три слова. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Your parcel is ___. (Ваша посылка в пути.)",
       "answers": [
         "on its way"
       ],
-      "options": [],
+      "options": [
+        "on its way",
+        "deliver in person",
+        "leave at the door",
+        "out for delivery"
+      ],
       "hint": "Начало ответа: on it…",
       "explanation": "On its way — в пути, уже едет.",
       "vocabularyTerm": "on its way",
@@ -304,7 +329,7 @@
         "explanation": "On its way — в пути, уже едет."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-its-way"
     },
     {
@@ -331,12 +356,16 @@
     },
     {
       "id": "a2.delivery-update.sign-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "You need to ___ the parcel. (Вам нужно расписаться за посылку. Два слова. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "You need to ___ the parcel. (Вам нужно расписаться за посылку.)",
       "answers": [
         "sign for"
       ],
-      "options": [],
+      "options": [
+        "sign for",
+        "get back to",
+        "cut down on"
+      ],
       "hint": "Начало ответа: sign…",
       "explanation": "Sign for — расписаться при получении.",
       "vocabularyTerm": "sign for",
@@ -348,8 +377,39 @@
         "explanation": "Sign for — расписаться при получении."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.sign-for"
+    },
+    {
+      "id": "a2.delivery-update.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «номер для отслеживания»?",
+      "answers": [
+        "tracking number"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: tracking number — номер для отслеживания; depot — склад, пункт выдачи; collect — забирать; still — всё ещё.",
+      "pairs": [
+        {
+          "left": "tracking number",
+          "right": "номер для отслеживания"
+        },
+        {
+          "left": "depot",
+          "right": "склад, пункт выдачи"
+        },
+        {
+          "left": "collect",
+          "right": "забирать"
+        },
+        {
+          "left": "still",
+          "right": "всё ещё"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.delivery-update.06",
@@ -424,6 +484,24 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.delivery-update.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Вы хотите узнать, привезут ли её сегодня. Что спросить?",
+      "answers": [
+        "Will it be delivered today?"
+      ],
+      "options": [
+        "Will it be delivered today?",
+        "Was it delivered yesterday?",
+        "Where did you send it from?"
+      ],
+      "hint": "Посылка ещё на складе, спрашивайте о будущем.",
+      "explanation": "Will it be delivered today? — вопрос о доставке в будущем. Посылка на складе, значит, вчера её не доставили.",
+      "dialogue": "Courier service: Your parcel is at the local depot.",
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.delivery-update.10",
@@ -653,12 +731,17 @@
     },
     {
       "id": "a2.delivery-update.sender",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ wrote the wrong address on the parcel. (отправитель)",
       "answers": [
         "sender"
       ],
-      "options": [],
+      "options": [
+        "sender",
+        "courier",
+        "recipient",
+        "depot"
+      ],
       "hint": "Начало ответа: sen…",
       "explanation": "Sender — отправитель. The sender wrote the wrong address on the parcel.",
       "vocabularyTerm": "sender",
@@ -670,7 +753,7 @@
         "explanation": "Sender — отправитель. The label gives the name of the sender."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.sender"
     },
     {
@@ -697,12 +780,17 @@
     },
     {
       "id": "a2.delivery-update.delivery-address",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Is this your correct ___? (адрес доставки)",
       "answers": [
         "delivery address"
       ],
-      "options": [],
+      "options": [
+        "delivery address",
+        "safe place",
+        "parcel locker",
+        "estimated arrival"
+      ],
       "hint": "Начало ответа: delivery…",
       "explanation": "Delivery address — адрес доставки. Is this your correct delivery address?",
       "vocabularyTerm": "delivery address",
@@ -714,7 +802,7 @@
         "explanation": "Delivery address — адрес доставки. I changed the delivery address to my office."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.delivery-address"
     },
     {
@@ -741,12 +829,17 @@
     },
     {
       "id": "a2.delivery-update.estimated-arrival",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "The ___ is now 4:30 p.m. (предполагаемое время прибытия)",
       "answers": [
         "estimated arrival"
       ],
-      "options": [],
+      "options": [
+        "estimated arrival",
+        "delivery note",
+        "parcel locker",
+        "safe place"
+      ],
       "hint": "Начало ответа: estimate…",
       "explanation": "Estimated arrival — предполагаемое время прибытия. The estimated arrival is now 4:30 p.m.",
       "vocabularyTerm": "estimated arrival",
@@ -758,7 +851,7 @@
         "explanation": "Estimated arrival — предполагаемое время прибытия. The app changed the estimated arrival to tomorrow morning."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.estimated-arrival"
     },
     {
@@ -785,12 +878,17 @@
     },
     {
       "id": "a2.delivery-update.delivery-note",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Check the items on the ___ before you sign. (накладная, сопроводительный лист доставки)",
       "answers": [
         "delivery note"
       ],
-      "options": [],
+      "options": [
+        "delivery note",
+        "safe place",
+        "parcel locker",
+        "estimated arrival"
+      ],
       "hint": "Начало ответа: delive…",
       "explanation": "Delivery note — накладная, сопроводительный лист доставки. Check the items on the delivery note before you sign.",
       "vocabularyTerm": "delivery note",
@@ -802,7 +900,7 @@
         "explanation": "Delivery note — накладная, сопроводительный лист доставки. The driver left a delivery note with the boxes."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.delivery-note"
     },
     {
@@ -829,12 +927,17 @@
     },
     {
       "id": "a2.delivery-update.resend",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ the delivery code? (отправить повторно)",
       "answers": [
         "resend"
       ],
-      "options": [],
+      "options": [
+        "resend",
+        "depot",
+        "courier",
+        "recipient"
+      ],
       "hint": "Начало ответа: res…",
       "explanation": "Resend — отправить повторно. Could you resend the delivery code?",
       "vocabularyTerm": "resend",
@@ -846,7 +949,7 @@
         "explanation": "Resend — отправить повторно. The shop agreed to resend the order."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.resend"
     },
     {
@@ -873,12 +976,17 @@
     },
     {
       "id": "a2.delivery-update.leave-at-the-door",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Choose “___” if you do not want the driver to ring. (оставить у двери)",
       "answers": [
         "leave at the door"
       ],
-      "options": [],
+      "options": [
+        "leave at the door",
+        "deliver in person",
+        "on its way",
+        "tracking number"
+      ],
       "hint": "Начало ответа: leave at…",
       "explanation": "Leave at the door — оставить у двери. Choose “leave at the door” if you do not want the driver to ring.",
       "vocabularyTerm": "leave at the door",
@@ -890,7 +998,7 @@
         "explanation": "Leave at the door — оставить у двери. I wrote “leave at the door” in the delivery instructions."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.leave-at-the-door"
     },
     {

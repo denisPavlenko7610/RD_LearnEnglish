@@ -175,31 +175,54 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.propose-solutions.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Предложите решение, не навязывая его.",
+      "answers": [
+        "How about putting a list on the door?"
+      ],
+      "options": [
+        "How about putting a list on the door?",
+        "You must write a list right now.",
+        "There was a list here years ago."
+      ],
+      "hint": "Мягкое предложение: How about + -ing.",
+      "explanation": "How about putting… приглашает обсудить идею. Must звучит как приказ, а третья реплика ничего не предлагает.",
+      "dialogue": "Neighbour: Nobody knows whose turn it is to clean the stairs.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.propose-solutions.option",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Another ___ is to meet online. (Другой вариант — встретиться онлайн. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Another ___ is to meet online. (Другой вариант — встретиться онлайн.)",
       "answers": [
         "option"
       ],
-      "options": [],
+      "options": [
+        "option",
+        "drawback",
+        "approach",
+        "benefit"
+      ],
       "hint": "Начало ответа: opt…",
       "explanation": "Option — вариант. Another option is to meet online.",
       "vocabularyTerm": "option",
       "vocabularyMeaning": "вариант",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Which ___ do you prefer? (Какой вариант вы предпочитаете?. Начните с o.)",
+        "context": "Which ___ do you prefer? (Какой вариант вы предпочитаете? Начните с o.)",
         "hint": "Начало ответа: opt…",
         "explanation": "Option — вариант. Which option do you prefer?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.option"
     },
     {
       "id": "b1.propose-solutions.feasible",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this plan ___ with our budget? (Осуществим ли этот план при нашем бюджете?. Начните с f.)",
+      "context": "Is this plan ___ with our budget? (Осуществим ли этот план при нашем бюджете? Начните с f.)",
       "answers": [
         "feasible"
       ],
@@ -220,12 +243,17 @@
     },
     {
       "id": "b1.propose-solutions.brainstorm",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ some ideas. (Давайте устроим мозговой штурм. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ some ideas. (Давайте устроим мозговой штурм.)",
       "answers": [
         "brainstorm"
       ],
-      "options": [],
+      "options": [
+        "brainstorm",
+        "benefit",
+        "option",
+        "approach"
+      ],
       "hint": "Начало ответа: brai…",
       "explanation": "Brainstorm — устроить мозговой штурм. Let us brainstorm some ideas.",
       "vocabularyTerm": "brainstorm",
@@ -237,7 +265,7 @@
         "explanation": "Brainstorm — устроить мозговой штурм. We can brainstorm solutions after lunch."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.brainstorm"
     },
     {
@@ -254,7 +282,7 @@
       "vocabularyMeaning": "плюсы и минусы",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What are the ___ of working from home? (Каковы плюсы и минусы работы из дома?. Начните с p.)",
+        "context": "What are the ___ of working from home? (Каковы плюсы и минусы работы из дома? Начните с p.)",
         "hint": "Начало ответа: pros…",
         "explanation": "Pros and cons — плюсы и минусы. What are the pros and cons of working from home?"
       },
@@ -264,12 +292,17 @@
     },
     {
       "id": "b1.propose-solutions.trial-run",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We could do a ___ next week. (Можно провести пробный запуск на следующей неделе. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We could do a ___ next week. (Можно провести пробный запуск на следующей неделе.)",
       "answers": [
         "trial run"
       ],
-      "options": [],
+      "options": [
+        "trial run",
+        "share the load",
+        "plan ahead",
+        "quick win"
+      ],
       "hint": "Начало ответа: trial…",
       "explanation": "Trial run — пробный запуск. We could do a trial run next week.",
       "vocabularyTerm": "trial run",
@@ -281,7 +314,7 @@
         "explanation": "Trial run — пробный запуск. The trial run showed two small problems."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.trial-run"
     },
     {
@@ -326,13 +359,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.propose-solutions.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «осуществимый»?",
+      "answers": [
+        "feasible"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: feasible — осуществимый; brainstorm — устроить мозговой штурм; pros and cons — плюсы и минусы; trial run — пробный запуск.",
+      "pairs": [
+        {
+          "left": "feasible",
+          "right": "осуществимый"
+        },
+        {
+          "left": "brainstorm",
+          "right": "устроить мозговой штурм"
+        },
+        {
+          "left": "pros and cons",
+          "right": "плюсы и минусы"
+        },
+        {
+          "left": "trial run",
+          "right": "пробный запуск"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.propose-solutions.middle-ground",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we find some ___? (Можем найти золотую середину?. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we find some ___? (Можем найти золотую середину?)",
       "answers": [
         "middle ground"
       ],
-      "options": [],
+      "options": [
+        "middle ground",
+        "start small",
+        "give it a try",
+        "plan ahead"
+      ],
       "hint": "Начало ответа: middle…",
       "explanation": "Middle ground — компромисс, золотая середина. Can we find some middle ground?",
       "vocabularyTerm": "middle ground",
@@ -344,7 +413,7 @@
         "explanation": "Middle ground — компромисс, золотая середина. Two office days a week is a good middle ground."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.middle-ground"
     },
     {
@@ -361,7 +430,7 @@
       "vocabularyMeaning": "польза, преимущество",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What is the ___ for customers? (Какая от этого польза клиентам?. Начните с b.)",
+        "context": "What is the ___ for customers? (Какая от этого польза клиентам? Начните с b.)",
         "hint": "Начало ответа: bene…",
         "explanation": "Benefit — польза, преимущество. What is the benefit for customers?"
       },
@@ -371,30 +440,35 @@
     },
     {
       "id": "b1.propose-solutions.drawback",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The only ___ is the price. (Единственный недостаток — цена. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The only ___ is the price. (Единственный недостаток — цена.)",
       "answers": [
         "drawback"
       ],
-      "options": [],
+      "options": [
+        "drawback",
+        "option",
+        "suggestion",
+        "approach"
+      ],
       "hint": "Начало ответа: draw…",
       "explanation": "Drawback — недостаток. The only drawback is the price.",
       "vocabularyTerm": "drawback",
       "vocabularyMeaning": "недостаток",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is there any ___ to this idea? (У этой идеи есть недостатки?. Начните с d.)",
+        "context": "Is there any ___ to this idea? (У этой идеи есть недостатки? Начните с d.)",
         "hint": "Начало ответа: draw…",
         "explanation": "Drawback — недостаток. Is there any drawback to this idea?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.drawback"
     },
     {
       "id": "b1.propose-solutions.give-it-a-try",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Why not ___? (Почему бы не попробовать?. Начните с g.)",
+      "context": "Why not ___? (Почему бы не попробовать? Начните с g.)",
       "answers": [
         "give it a try"
       ],
@@ -415,12 +489,17 @@
     },
     {
       "id": "b1.propose-solutions.cost-effective",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this the most ___ solution? (Это самое выгодное решение?. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this the most ___ solution? (Это самое выгодное решение?)",
       "answers": [
         "cost-effective"
       ],
-      "options": [],
+      "options": [
+        "cost-effective",
+        "formal",
+        "informal",
+        "urgent"
+      ],
       "hint": "Начало ответа: cost…",
       "explanation": "Cost-effective — экономически выгодный. Is this the most cost-effective solution?",
       "vocabularyTerm": "cost-effective",
@@ -432,7 +511,7 @@
         "explanation": "Cost-effective — экономически выгодный. Buying in bulk is more cost-effective."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.cost-effective"
     },
     {
@@ -464,12 +543,17 @@
     },
     {
       "id": "b1.propose-solutions.put-into-practice",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "When can we ___ the new idea? (Когда мы сможем применить новую идею на практике?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "When can we ___ the new idea? (Когда мы сможем применить новую идею на практике?)",
       "answers": [
         "put into practice"
       ],
-      "options": [],
+      "options": [
+        "put into practice",
+        "think outside the box",
+        "alternative way",
+        "open for discussion"
+      ],
       "hint": "Начало ответа: put…",
       "explanation": "Put into practice — применить на практике. When can we put into practice the new idea?",
       "vocabularyTerm": "put into practice",
@@ -481,7 +565,7 @@
         "explanation": "Put into practice — применить на практике. It is time to put into practice what we learned."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.put-into-practice"
     },
     {
@@ -508,12 +592,17 @@
     },
     {
       "id": "b1.propose-solutions.approach",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We could try a different ___. (Можно попробовать другой подход. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We could try a different ___. (Можно попробовать другой подход.)",
       "answers": [
         "approach"
       ],
-      "options": [],
+      "options": [
+        "approach",
+        "suggestion",
+        "drawback",
+        "benefit"
+      ],
       "hint": "Начало ответа: appr…",
       "explanation": "Approach — подход. We could try a different approach.",
       "vocabularyTerm": "approach",
@@ -525,7 +614,7 @@
         "explanation": "Approach — подход. This approach worked well last year."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.approach"
     },
     {
@@ -581,12 +670,17 @@
     },
     {
       "id": "b1.propose-solutions.proposal-idea",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have a ___. (У меня есть идея предложения. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have a ___. (У меня есть идея предложения.)",
       "answers": [
         "proposal idea"
       ],
-      "options": [],
+      "options": [
+        "proposal idea",
+        "quick win",
+        "split the work",
+        "give it a try"
+      ],
       "hint": "Начало ответа: proposal…",
       "explanation": "Proposal idea — идея предложения. I have a proposal idea.",
       "vocabularyTerm": "proposal idea",
@@ -598,13 +692,13 @@
         "explanation": "Proposal idea — идея предложения. Share your proposal idea."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.proposal-idea"
     },
     {
       "id": "b1.propose-solutions.alternative-idea",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do you have an ___? (Есть другая идея?. Начните с a.)",
+      "context": "Do you have an ___? (Есть другая идея? Начните с a.)",
       "answers": [
         "alternative idea"
       ],
@@ -625,12 +719,17 @@
     },
     {
       "id": "b1.propose-solutions.split-the-work",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We could ___. (Можно разделить работу. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We could ___. (Можно разделить работу.)",
       "answers": [
         "split the work"
       ],
-      "options": [],
+      "options": [
+        "split the work",
+        "put into practice",
+        "think outside the box",
+        "quick win"
+      ],
       "hint": "Начало ответа: split…",
       "explanation": "Split the work — разделить работу. We could split the work.",
       "vocabularyTerm": "split the work",
@@ -642,7 +741,7 @@
         "explanation": "Split the work — разделить работу. Let us split the work."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.split-the-work"
     },
     {
@@ -669,30 +768,35 @@
     },
     {
       "id": "b1.propose-solutions.move-forward-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ the plan. (Можно действовать по плану. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ the plan. (Можно действовать по плану.)",
       "answers": [
         "move forward with"
       ],
-      "options": [],
+      "options": [
+        "move forward with",
+        "try out",
+        "work on",
+        "take on"
+      ],
       "hint": "Начало ответа: move…",
       "explanation": "Move forward with — двигаться дальше с. We can move forward with the plan.",
       "vocabularyTerm": "move forward with",
       "vocabularyMeaning": "двигаться дальше с",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Shall we ___ this? (Будем двигаться с этим?. Начните с m.)",
+        "context": "Shall we ___ this? (Будем двигаться с этим? Начните с m.)",
         "hint": "Начало ответа: move…",
         "explanation": "Move forward with — двигаться дальше с. Shall we move forward with this?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.move-forward-with"
     },
     {
       "id": "b1.propose-solutions.solve-this",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How can we ___? (Как нам это решить?. Начните с s.)",
+      "context": "How can we ___? (Как нам это решить? Начните с s.)",
       "answers": [
         "solve this"
       ],
@@ -735,12 +839,17 @@
     },
     {
       "id": "b1.propose-solutions.simplify",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ the form. (Форму можно упростить. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ the form. (Форму можно упростить.)",
       "answers": [
         "simplify"
       ],
-      "options": [],
+      "options": [
+        "simplify",
+        "combine",
+        "benefit",
+        "remind"
+      ],
       "hint": "Начало ответа: simp…",
       "explanation": "Simplify — упростить. We can simplify the form.",
       "vocabularyTerm": "simplify",
@@ -752,13 +861,13 @@
         "explanation": "Simplify — упростить. Let us simplify the steps."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.simplify"
     },
     {
       "id": "b1.propose-solutions.automate",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could we ___ this? (Можно это автоматизировать?. Начните с a.)",
+      "context": "Could we ___ this? (Можно это автоматизировать? Начните с a.)",
       "answers": [
         "automate"
       ],
@@ -779,12 +888,17 @@
     },
     {
       "id": "b1.propose-solutions.share-the-load",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Разделим нагрузку. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Разделим нагрузку.)",
       "answers": [
         "share the load"
       ],
-      "options": [],
+      "options": [
+        "share the load",
+        "middle ground",
+        "weigh the idea",
+        "proposal idea"
+      ],
       "hint": "Начало ответа: share…",
       "explanation": "Share the load — разделить нагрузку. Let us share the load.",
       "vocabularyTerm": "share the load",
@@ -796,7 +910,7 @@
         "explanation": "Share the load — разделить нагрузку. New staff can share the load."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.share-the-load"
     },
     {
@@ -823,12 +937,17 @@
     },
     {
       "id": "b1.propose-solutions.worth-trying",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The idea is ___. (Идея стоит того, чтобы попробовать. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The idea is ___. (Идея стоит того, чтобы попробовать.)",
       "answers": [
         "worth trying"
       ],
-      "options": [],
+      "options": [
+        "worth trying",
+        "run a meeting",
+        "catch the meaning",
+        "spell out in writing"
+      ],
       "hint": "Начало ответа: worth…",
       "explanation": "Worth trying — стоит попробовать. The idea is worth trying.",
       "vocabularyTerm": "worth trying",
@@ -840,7 +959,7 @@
         "explanation": "Worth trying — стоит попробовать. It might be worth trying."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.worth-trying"
     },
     {
@@ -868,7 +987,7 @@
     {
       "id": "b1.propose-solutions.alternative-way",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is there an ___? (Есть другой способ?. Начните с a.)",
+      "context": "Is there an ___? (Есть другой способ? Начните с a.)",
       "answers": [
         "alternative way"
       ],
@@ -889,12 +1008,17 @@
     },
     {
       "id": "b1.propose-solutions.plan-ahead",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It helps to ___. (Полезно планировать заранее. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It helps to ___. (Полезно планировать заранее.)",
       "answers": [
         "plan ahead"
       ],
-      "options": [],
+      "options": [
+        "plan ahead",
+        "put into practice",
+        "middle ground",
+        "weigh the idea"
+      ],
       "hint": "Начало ответа: plan…",
       "explanation": "Plan ahead — планировать заранее. It helps to plan ahead.",
       "vocabularyTerm": "plan ahead",
@@ -906,7 +1030,7 @@
         "explanation": "Plan ahead — планировать заранее. We should plan ahead."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.plan-ahead"
     },
     {
@@ -933,12 +1057,17 @@
     },
     {
       "id": "b1.propose-solutions.address-this",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How should we ___? (Как нам этим заняться?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "How should we ___? (Как нам этим заняться?)",
       "answers": [
         "address this"
       ],
-      "options": [],
+      "options": [
+        "address this",
+        "pros and cons",
+        "take it in turns",
+        "answer enquiries"
+      ],
       "hint": "Начало ответа: address…",
       "explanation": "Address this — заняться этим. How should we address this?",
       "vocabularyTerm": "address this",
@@ -950,7 +1079,7 @@
         "explanation": "Address this — заняться этим. I can address this tomorrow."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.address-this"
     },
     {
@@ -977,12 +1106,17 @@
     },
     {
       "id": "b1.propose-solutions.take-it-in-turns",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ to present. (Будем представлять по очереди. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ to present. (Будем представлять по очереди.)",
       "answers": [
         "take it in turns"
       ],
-      "options": [],
+      "options": [
+        "take it in turns",
+        "pros and cons",
+        "address this",
+        "solve this"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take it in turns — по очереди. Let us take it in turns to present.",
       "vocabularyTerm": "take it in turns",
@@ -994,7 +1128,7 @@
         "explanation": "Take it in turns — по очереди. We can take it in turns."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.take-it-in-turns"
     },
     {

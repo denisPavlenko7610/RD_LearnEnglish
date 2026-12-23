@@ -17,6 +17,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator MissionOffersOptionalModelWithoutBlockingTextPractice()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 
@@ -54,6 +55,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator MissionRecordingIsDiscardedWhenLeavingTheMission()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 
@@ -77,6 +79,7 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator ApplicationPauseDiscardsMissionRecordingWithoutChangingTheCheckpoint()
 		{
+			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 

@@ -92,13 +92,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.word-evidence.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Как мягко указать на слабость вывода?",
+      "answers": [
+        "One person isn’t much evidence, though."
+      ],
+      "options": [
+        "One person isn’t much evidence, though.",
+        "That proves green tea works.",
+        "Your neighbour must be wrong about it."
+      ],
+      "hint": "Один случай — не доказательство.",
+      "explanation": "Isn’t much evidence указывает на малую выборку и не спорит с фактом. Proves повторяет ошибку, обвинение не относится к делу.",
+      "dialogue": "Sam: My neighbour drinks green tea, and he’s never ill. So it works!",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.word-evidence.findings",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ surprised the team. (Результаты удивили команду. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ surprised the team. (Результаты удивили команду.)",
       "answers": [
         "findings"
       ],
-      "options": [],
+      "options": [
+        "findings",
+        "hypothesis",
+        "bias",
+        "overcautious"
+      ],
       "hint": "Начало ответа: find…",
       "explanation": "Findings — результаты (исследования). The findings surprised the team.",
       "vocabularyTerm": "findings",
@@ -110,7 +133,7 @@
         "explanation": "Findings — результаты (исследования). Please share your findings."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.findings"
     },
     {
@@ -137,12 +160,17 @@
     },
     {
       "id": "b2.word-evidence.correlation",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A ___ does not prove a cause. (Взаимосвязь не доказывает причину. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A ___ does not prove a cause. (Взаимосвязь не доказывает причину.)",
       "answers": [
         "correlation"
       ],
-      "options": [],
+      "options": [
+        "correlation",
+        "variable",
+        "baseline",
+        "replicate"
+      ],
       "hint": "Начало ответа: corr…",
       "explanation": "Correlation — взаимосвязь. A correlation does not prove a cause.",
       "vocabularyTerm": "correlation",
@@ -154,7 +182,7 @@
         "explanation": "Correlation — взаимосвязь. There is a correlation between sleep and focus."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.correlation"
     },
     {
@@ -171,7 +199,7 @@
       "vocabularyMeaning": "объём выборки",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What was the ___? (Какой был объём выборки?. Начните с s.)",
+        "context": "What was the ___? (Какой был объём выборки? Начните с s.)",
         "hint": "Начало ответа: sample…",
         "explanation": "Sample size — объём выборки. What was the sample size?"
       },
@@ -181,12 +209,17 @@
     },
     {
       "id": "b2.word-evidence.credible",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this source ___? (Этому источнику можно доверять?. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this source ___? (Этому источнику можно доверять?)",
       "answers": [
         "credible"
       ],
-      "options": [],
+      "options": [
+        "credible",
+        "speculative",
+        "significant",
+        "preliminary"
+      ],
       "hint": "Начало ответа: cred…",
       "explanation": "Credible — заслуживающий доверия. Is this source credible?",
       "vocabularyTerm": "credible",
@@ -198,7 +231,7 @@
         "explanation": "Credible — заслуживающий доверия. We need more credible data."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.credible"
     },
     {
@@ -240,25 +273,61 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.word-evidence.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «гипотеза»?",
+      "answers": [
+        "hypothesis"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: hypothesis — гипотеза; correlation — взаимосвязь; sample size — объём выборки; credible — заслуживающий доверия.",
+      "pairs": [
+        {
+          "left": "hypothesis",
+          "right": "гипотеза"
+        },
+        {
+          "left": "correlation",
+          "right": "взаимосвязь"
+        },
+        {
+          "left": "sample size",
+          "right": "объём выборки"
+        },
+        {
+          "left": "credible",
+          "right": "заслуживающий доверия"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.word-evidence.corroborate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "A second report may ___ the claim. (Второй отчёт может подтвердить это. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "A second report may ___ the claim. (Второй отчёт может подтвердить это.)",
       "answers": [
         "corroborate"
       ],
-      "options": [],
+      "options": [
+        "corroborate",
+        "anecdotal",
+        "anomaly",
+        "unproven"
+      ],
       "hint": "Начало ответа: corr…",
       "explanation": "Corroborate — подтвердить (другими данными). A second report may corroborate the claim.",
       "vocabularyTerm": "corroborate",
       "vocabularyMeaning": "подтвердить (другими данными)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can anyone ___ the story? (Кто-нибудь может подтвердить этот рассказ?. Начните с c.)",
+        "context": "Can anyone ___ the story? (Кто-нибудь может подтвердить этот рассказ? Начните с c.)",
         "hint": "Начало ответа: corr…",
         "explanation": "Corroborate — подтвердить (другими данными). Can anyone corroborate the story?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.corroborate"
     },
     {
@@ -285,12 +354,17 @@
     },
     {
       "id": "b2.word-evidence.tentative-conclusion",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This is a ___. (Это предварительный вывод. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This is a ___. (Это предварительный вывод.)",
       "answers": [
         "tentative conclusion"
       ],
-      "options": [],
+      "options": [
+        "tentative conclusion",
+        "beyond the scope",
+        "solid evidence",
+        "peer review"
+      ],
       "hint": "Начало ответа: tentative…",
       "explanation": "Tentative conclusion — предварительный вывод. This is a tentative conclusion.",
       "vocabularyTerm": "tentative conclusion",
@@ -302,7 +376,7 @@
         "explanation": "Tentative conclusion — предварительный вывод. We can offer only a tentative conclusion."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.tentative-conclusion"
     },
     {
@@ -329,12 +403,17 @@
     },
     {
       "id": "b2.word-evidence.data-set",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ has many gaps. (В наборе данных много пропусков. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ has many gaps. (В наборе данных много пропусков.)",
       "answers": [
         "data set"
       ],
-      "options": [],
+      "options": [
+        "data set",
+        "under review",
+        "peer review",
+        "margin of error"
+      ],
       "hint": "Начало ответа: data…",
       "explanation": "Data set — набор данных. The data set has many gaps.",
       "vocabularyTerm": "data set",
@@ -346,7 +425,7 @@
         "explanation": "Data set — набор данных. We cleaned the data set first."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.data-set"
     },
     {
@@ -384,12 +463,17 @@
     },
     {
       "id": "b2.word-evidence.bias",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The survey may show ___. (Опрос может быть искажён. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The survey may show ___. (Опрос может быть искажён.)",
       "answers": [
         "bias"
       ],
-      "options": [],
+      "options": [
+        "bias",
+        "findings",
+        "hypothesis",
+        "overcautious"
+      ],
       "hint": "Начало ответа: bi…",
       "explanation": "Bias — искажение, предвзятость. The survey may show bias.",
       "vocabularyTerm": "bias",
@@ -401,7 +485,7 @@
         "explanation": "Bias — искажение, предвзятость. We tried to reduce bias."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.bias"
     },
     {
@@ -428,12 +512,17 @@
     },
     {
       "id": "b2.word-evidence.anecdotal",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "That is only ___ evidence. (Это лишь отдельные случаи, а не доказательство. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "That is only ___ evidence. (Это лишь отдельные случаи, а не доказательство.)",
       "answers": [
         "anecdotal"
       ],
-      "options": [],
+      "options": [
+        "anecdotal",
+        "baseline",
+        "variable",
+        "unproven"
+      ],
       "hint": "Начало ответа: anec…",
       "explanation": "Anecdotal — основанный на отдельных случаях. That is only anecdotal evidence.",
       "vocabularyTerm": "anecdotal",
@@ -445,7 +534,7 @@
         "explanation": "Anecdotal — основанный на отдельных случаях. The claim is based on anecdotal reports."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.anecdotal"
     },
     {
@@ -502,12 +591,17 @@
     },
     {
       "id": "b2.word-evidence.evidence-base",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Our ___ is small. (Доказательная база мала. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Our ___ is small. (Доказательная база мала.)",
       "answers": [
         "evidence base"
       ],
-      "options": [],
+      "options": [
+        "evidence base",
+        "data set",
+        "under review",
+        "peer review"
+      ],
       "hint": "Начало ответа: evidence…",
       "explanation": "Evidence base — доказательная база. Our evidence base is small.",
       "vocabularyTerm": "evidence base",
@@ -519,7 +613,7 @@
         "explanation": "Evidence base — доказательная база. Build a stronger evidence base."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.evidence-base"
     },
     {
@@ -546,12 +640,17 @@
     },
     {
       "id": "b2.word-evidence.variable",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Price is one ___. (Цена — один из факторов. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Price is one ___. (Цена — один из факторов.)",
       "answers": [
         "variable"
       ],
-      "options": [],
+      "options": [
+        "variable",
+        "anomaly",
+        "baseline",
+        "outlier"
+      ],
       "hint": "Начало ответа: vari…",
       "explanation": "Variable — переменная, фактор. Price is one variable.",
       "vocabularyTerm": "variable",
@@ -563,7 +662,7 @@
         "explanation": "Variable — переменная, фактор. Change one variable at a time."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.variable"
     },
     {
@@ -590,12 +689,17 @@
     },
     {
       "id": "b2.word-evidence.anomaly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "This result is an ___. (Этот результат — аномалия. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "This result is an ___. (Этот результат — аномалия.)",
       "answers": [
         "anomaly"
       ],
-      "options": [],
+      "options": [
+        "anomaly",
+        "inconclusive",
+        "unproven",
+        "anecdotal"
+      ],
       "hint": "Начало ответа: anom…",
       "explanation": "Anomaly — аномалия. This result is an anomaly.",
       "vocabularyTerm": "anomaly",
@@ -607,7 +711,7 @@
         "explanation": "Anomaly — аномалия. We found one anomaly."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.anomaly"
     },
     {
@@ -646,7 +750,7 @@
       "vocabularyMeaning": "смещённая выборка",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is it a ___? (Выборка смещена?. Начните с s.)",
+        "context": "Is it a ___? (Выборка смещена? Начните с s.)",
         "hint": "Начало ответа: skewed…",
         "explanation": "Skewed sample — смещённая выборка. Is it a skewed sample?"
       },
@@ -656,12 +760,17 @@
     },
     {
       "id": "b2.word-evidence.replicate",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can we ___ the test? (Можно повторить тест?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can we ___ the test? (Можно повторить тест?)",
       "answers": [
         "replicate"
       ],
-      "options": [],
+      "options": [
+        "replicate",
+        "baseline",
+        "outlier",
+        "correlation"
+      ],
       "hint": "Начало ответа: repl…",
       "explanation": "Replicate — повторить (результат). Can we replicate the test?",
       "vocabularyTerm": "replicate",
@@ -673,7 +782,7 @@
         "explanation": "Replicate — повторить (результат). Others could not replicate it."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.replicate"
     },
     {
@@ -700,12 +809,17 @@
     },
     {
       "id": "b2.word-evidence.source-figures",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Send me the ___. (Пришлите исходные цифры. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Send me the ___. (Пришлите исходные цифры.)",
       "answers": [
         "source figures"
       ],
-      "options": [],
+      "options": [
+        "source figures",
+        "draw conclusions",
+        "actions speak louder than words",
+        "on the face of things"
+      ],
       "hint": "Начало ответа: source…",
       "explanation": "Source figures — исходные цифры. Send me the source figures.",
       "vocabularyTerm": "source figures",
@@ -717,7 +831,7 @@
         "explanation": "Source figures — исходные цифры. The source figures are unclear."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.source-figures"
     },
     {
@@ -744,12 +858,17 @@
     },
     {
       "id": "b2.word-evidence.representative",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is the sample ___? (Выборка репрезентативна?. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is the sample ___? (Выборка репрезентативна?)",
       "answers": [
         "representative"
       ],
-      "options": [],
+      "options": [
+        "representative",
+        "trend",
+        "trigger",
+        "observation"
+      ],
       "hint": "Начало ответа: repr…",
       "explanation": "Representative — репрезентативный. Is the sample representative?",
       "vocabularyTerm": "representative",
@@ -761,7 +880,7 @@
         "explanation": "Representative — репрезентативный. It is not a representative group."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.representative"
     },
     {
@@ -800,7 +919,7 @@
       "vocabularyMeaning": "веские доказательства",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there ___? (Есть веские доказательства?. Начните с s.)",
+        "context": "Is there ___? (Есть веские доказательства? Начните с s.)",
         "hint": "Начало ответа: solid…",
         "explanation": "Solid evidence — веские доказательства. Is there solid evidence?"
       },
@@ -810,12 +929,17 @@
     },
     {
       "id": "b2.word-evidence.skew",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "One case can ___ the average. (Один случай искажает среднее. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "One case can ___ the average. (Один случай искажает среднее.)",
       "answers": [
         "skew"
       ],
-      "options": [],
+      "options": [
+        "skew",
+        "variable",
+        "outlier",
+        "corroborate"
+      ],
       "hint": "Начало ответа: sk…",
       "explanation": "Skew — искажать. One case can skew the average.",
       "vocabularyTerm": "skew",
@@ -827,7 +951,7 @@
         "explanation": "Skew — искажать. This may skew the results."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.skew"
     },
     {
@@ -854,12 +978,17 @@
     },
     {
       "id": "b2.word-evidence.draw-conclusions",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is early to ___. (Рано делать выводы. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is early to ___. (Рано делать выводы.)",
       "answers": [
         "draw conclusions"
       ],
-      "options": [],
+      "options": [
+        "draw conclusions",
+        "source figures",
+        "on the face of things",
+        "pros outweigh the cons"
+      ],
       "hint": "Начало ответа: draw…",
       "explanation": "Draw conclusions — делать выводы. It is early to draw conclusions.",
       "vocabularyTerm": "draw conclusions",
@@ -871,7 +1000,7 @@
         "explanation": "Draw conclusions — делать выводы. We can draw conclusions later."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.draw-conclusions"
     },
     {
@@ -898,12 +1027,17 @@
     },
     {
       "id": "b2.word-evidence.under-review",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The report is ___. (Отчёт на рассмотрении. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The report is ___. (Отчёт на рассмотрении.)",
       "answers": [
         "under review"
       ],
-      "options": [],
+      "options": [
+        "under review",
+        "sample size",
+        "lack of data",
+        "solid evidence"
+      ],
       "hint": "Начало ответа: under…",
       "explanation": "Under review — на рассмотрении. The report is under review.",
       "vocabularyTerm": "under review",
@@ -915,7 +1049,7 @@
         "explanation": "Under review — на рассмотрении. The policy is under review."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.under-review"
     },
     {

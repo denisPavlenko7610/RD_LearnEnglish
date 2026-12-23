@@ -30,7 +30,7 @@ namespace LearnEnglish.Tests
 			{
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed));
 				Assert.That(unit.exercises, Has.Length.GreaterThanOrEqualTo(8));
-				var original = unit.exercises.Take(8).ToArray();
+				var original = unit.exercises.Where(exercise => !exercise.id.EndsWith(".scene")).Take(8).ToArray();
 				Assert.That(unit.canDo, Has.Length.GreaterThanOrEqualTo(1));
 			}
 
@@ -105,7 +105,7 @@ namespace LearnEnglish.Tests
 			{
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed), unit.id);
 				Assert.That(unit.exercises, Has.Length.GreaterThanOrEqualTo(8), unit.id);
-				var original = unit.exercises.Take(8).ToArray();
+				var original = unit.exercises.Where(exercise => !exercise.id.EndsWith(".scene")).Take(8).ToArray();
 				Assert.That(unit.canDo, Has.Length.GreaterThanOrEqualTo(1), unit.id);
 				Assert.That(original.Any(exercise => exercise.prompt.StartsWith("Прочитайте", StringComparison.Ordinal)), Is.True, unit.id);
 				Assert.That(original.Any(exercise => exercise.HasTranscript), Is.True, unit.id);
@@ -198,7 +198,7 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.status, Is.EqualTo(UnitStatus.Reviewed), unit.id);
 				int expectedExerciseCount = unit.id == "b2.write-clear-email" ? 10 : 8;
 				Assert.That(unit.exercises, Has.Length.GreaterThanOrEqualTo(expectedExerciseCount), unit.id);
-				var original = unit.exercises.Take(expectedExerciseCount).ToArray();
+				var original = unit.exercises.Where(exercise => !exercise.id.EndsWith(".scene")).Take(expectedExerciseCount).ToArray();
 				Assert.That(unit.canDo, Has.Length.GreaterThanOrEqualTo(1), unit.id);
 				Assert.That(original.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
 				Assert.That(original.Any(exercise => exercise.HasTranscript), Is.False, unit.id);
@@ -292,7 +292,7 @@ namespace LearnEnglish.Tests
 				Assert.That(unit.level, Is.EqualTo("B2"), unit.id);
 				bool hasExtendedCoverage = unit.id == "b2.weigh-trade-offs";
 				Assert.That(unit.exercises, Has.Length.GreaterThanOrEqualTo(hasExtendedCoverage ? 12 : 8), unit.id);
-				var original = unit.exercises.Take(hasExtendedCoverage ? 12 : 8).ToArray();
+				var original = unit.exercises.Where(exercise => !exercise.id.EndsWith(".scene")).Take(hasExtendedCoverage ? 12 : 8).ToArray();
 				Assert.That(unit.canDo, Has.Length.GreaterThanOrEqualTo(hasExtendedCoverage ? 2 : 1), unit.id);
 				Assert.That(original.Any(exercise => !string.IsNullOrEmpty(exercise.vocabularyTerm)), Is.False, unit.id);
 				var writtenTasks = original.Where(exercise => exercise.openResponse).ToArray();

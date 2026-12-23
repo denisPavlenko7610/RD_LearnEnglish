@@ -178,24 +178,29 @@
     },
     {
       "id": "b1.share-experience.challenge",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It was a real ___. (Это была настоящая трудность. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It was a real ___. (Это была настоящая трудность.)",
       "answers": [
         "challenge"
       ],
-      "options": [],
+      "options": [
+        "challenge",
+        "drawback",
+        "duration",
+        "weakness"
+      ],
       "hint": "Начало ответа: chal…",
       "explanation": "Challenge — трудная задача, вызов. It was a real challenge.",
       "vocabularyTerm": "challenge",
       "vocabularyMeaning": "трудная задача, вызов",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What was your biggest ___? (Что было самым трудным?. Начните с c.)",
+        "context": "What was your biggest ___? (Что было самым трудным? Начните с c.)",
         "hint": "Начало ответа: chal…",
         "explanation": "Challenge — трудная задача, вызов. What was your biggest challenge?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.challenge"
     },
     {
@@ -212,7 +217,7 @@
       "vocabularyMeaning": "впервые",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Have you travelled alone ___? (Вы впервые путешествовали один?. Начните с f.)",
+        "context": "Have you travelled alone ___? (Вы впервые путешествовали один? Начните с f.)",
         "hint": "Начало ответа: for…",
         "explanation": "For the first time — впервые. Have you travelled alone for the first time?"
       },
@@ -222,12 +227,17 @@
     },
     {
       "id": "b1.share-experience.lesson-learned",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The main ___ was to plan early. (Главный урок — планировать заранее. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The main ___ was to plan early. (Главный урок — планировать заранее.)",
       "answers": [
         "lesson learned"
       ],
-      "options": [],
+      "options": [
+        "lesson learned",
+        "get started",
+        "as agreed",
+        "as planned"
+      ],
       "hint": "Начало ответа: lesson…",
       "explanation": "Lesson learned — извлечённый урок. The main lesson learned was to plan early.",
       "vocabularyTerm": "lesson learned",
@@ -239,7 +249,7 @@
         "explanation": "Lesson learned — извлечённый урок. Share one lesson learned with the team."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.lesson-learned"
     },
     {
@@ -256,7 +266,7 @@
       "vocabularyMeaning": "быть знакомым с",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are you ___ the process? (Вы знакомы с процессом?. Начните с b.)",
+        "context": "Are you ___ the process? (Вы знакомы с процессом? Начните с b.)",
         "hint": "Начало ответа: be fa…",
         "explanation": "Be familiar with — быть знакомым с. Are you be familiar with the process?"
       },
@@ -266,12 +276,17 @@
     },
     {
       "id": "b1.share-experience.overcome",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We had to ___ some problems. (Нам пришлось преодолеть некоторые трудности. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We had to ___ some problems. (Нам пришлось преодолеть некоторые трудности.)",
       "answers": [
         "overcome"
       ],
-      "options": [],
+      "options": [
+        "overcome",
+        "shift",
+        "interpret",
+        "remind"
+      ],
       "hint": "Начало ответа: over…",
       "explanation": "Overcome — преодолеть. We had to overcome some problems.",
       "vocabularyTerm": "overcome",
@@ -283,7 +298,7 @@
         "explanation": "Overcome — преодолеть. It took time to overcome the delay."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.overcome"
     },
     {
@@ -327,25 +342,61 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.share-experience.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «впервые»?",
+      "answers": [
+        "for the first time"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: for the first time — впервые; lesson learned — извлечённый урок; be familiar with — быть знакомым с; overcome — преодолеть.",
+      "pairs": [
+        {
+          "left": "for the first time",
+          "right": "впервые"
+        },
+        {
+          "left": "lesson learned",
+          "right": "извлечённый урок"
+        },
+        {
+          "left": "be familiar with",
+          "right": "быть знакомым с"
+        },
+        {
+          "left": "overcome",
+          "right": "преодолеть"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.share-experience.manage-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ finish on time. (Нам удалось закончить вовремя. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ finish on time. (Нам удалось закончить вовремя.)",
       "answers": [
         "manage to"
       ],
-      "options": [],
+      "options": [
+        "manage to",
+        "go badly",
+        "gain insight",
+        "step out of my comfort zone"
+      ],
       "hint": "Начало ответа: manage…",
       "explanation": "Manage to — суметь, удаться. We manage to finish on time.",
       "vocabularyTerm": "manage to",
       "vocabularyMeaning": "суметь, удаться",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "How did you ___ fix it? (Как вам удалось это починить?. Начните с m.)",
+        "context": "How did you ___ fix it? (Как вам удалось это починить? Начните с m.)",
         "hint": "Начало ответа: manage…",
         "explanation": "Manage to — суметь, удаться. How did you manage to fix it?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.manage-to"
     },
     {
@@ -372,24 +423,29 @@
     },
     {
       "id": "b1.share-experience.stressful",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The first week was ___. (Первая неделя была напряжённой. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The first week was ___. (Первая неделя была напряжённой.)",
       "answers": [
         "stressful"
       ],
-      "options": [],
+      "options": [
+        "stressful",
+        "grateful",
+        "unforgettable",
+        "proud"
+      ],
       "hint": "Начало ответа: stre…",
       "explanation": "Stressful — напряжённый, стрессовый. The first week was stressful.",
       "vocabularyTerm": "stressful",
       "vocabularyMeaning": "напряжённый, стрессовый",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Is your job ___? (Ваша работа нервная?. Начните с s.)",
+        "context": "Is your job ___? (Ваша работа нервная? Начните с s.)",
         "hint": "Начало ответа: stre…",
         "explanation": "Stressful — напряжённый, стрессовый. Is your job stressful?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.stressful"
     },
     {
@@ -416,12 +472,17 @@
     },
     {
       "id": "b1.share-experience.find-your-way",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It took me a month to ___. (Мне понадобился месяц, чтобы освоиться. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It took me a month to ___. (Мне понадобился месяц, чтобы освоиться.)",
       "answers": [
         "find your way"
       ],
-      "options": [],
+      "options": [
+        "find your way",
+        "turn out well",
+        "turning point",
+        "as part of"
+      ],
       "hint": "Начало ответа: find…",
       "explanation": "Find your way — освоиться, найти дорогу. It took me a month to find your way.",
       "vocabularyTerm": "find your way",
@@ -433,7 +494,7 @@
         "explanation": "Find your way — освоиться, найти дорогу. New staff need help to find your way."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.find-your-way"
     },
     {
@@ -469,12 +530,17 @@
     },
     {
       "id": "b1.share-experience.since-then",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, I have worked in sales. (С тех пор я работаю в продажах. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, I have worked in sales. (С тех пор я работаю в продажах.)",
       "answers": [
         "since then"
       ],
-      "options": [],
+      "options": [
+        "since then",
+        "try something new",
+        "gain insight",
+        "feel confident"
+      ],
       "hint": "Начало ответа: since…",
       "explanation": "Since then — с тех пор. since then, I have worked in sales.",
       "vocabularyTerm": "since then",
@@ -486,7 +552,7 @@
         "explanation": "Since then — с тех пор. We met in 2020 and have been friends since then."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.since-then"
     },
     {
@@ -503,7 +569,7 @@
       "vocabularyMeaning": "работать с клиентами",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you like to ___? (Вам нравится общаться с клиентами?. Начните с d.)",
+        "context": "Do you like to ___? (Вам нравится общаться с клиентами? Начните с d.)",
         "hint": "Начало ответа: deal…",
         "explanation": "Deal with customers — работать с клиентами. Do you like to deal with customers?"
       },
@@ -513,24 +579,29 @@
     },
     {
       "id": "b1.share-experience.on-my-own",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I finished the report ___. (Я закончил отчёт самостоятельно. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I finished the report ___. (Я закончил отчёт самостоятельно.)",
       "answers": [
         "on my own"
       ],
-      "options": [],
+      "options": [
+        "on my own",
+        "feel confident",
+        "since then",
+        "experience of"
+      ],
       "hint": "Начало ответа: on my…",
       "explanation": "On my own — самостоятельно. I finished the report on my own.",
       "vocabularyTerm": "on my own",
       "vocabularyMeaning": "самостоятельно",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you do it ___? (Сможете сделать это сами?. Начните с o.)",
+        "context": "Can you do it ___? (Сможете сделать это сами? Начните с o.)",
         "hint": "Начало ответа: on my…",
         "explanation": "On my own — самостоятельно. Can you do it on my own?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-my-own"
     },
     {
@@ -588,24 +659,29 @@
     },
     {
       "id": "b1.share-experience.experience-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have ___ teaching. (У меня есть опыт преподавания. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have ___ teaching. (У меня есть опыт преподавания.)",
       "answers": [
         "experience of"
       ],
-      "options": [],
+      "options": [
+        "experience of",
+        "on my own",
+        "feel confident",
+        "as part of"
+      ],
       "hint": "Начало ответа: experience…",
       "explanation": "Experience of — опыт чего-то. I have experience of teaching.",
       "vocabularyTerm": "experience of",
       "vocabularyMeaning": "опыт чего-то",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is your ___ the course? (Какое у вас впечатление от курса?. Начните с e.)",
+        "context": "What is your ___ the course? (Какое у вас впечатление от курса? Начните с e.)",
         "hint": "Начало ответа: experience…",
         "explanation": "Experience of — опыт чего-то. What is your experience of the course?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.experience-of"
     },
     {
@@ -622,7 +698,7 @@
       "vocabularyMeaning": "бывать (где-то)",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Have you ever ___ a jazz night? (Бывали на джазовом вечере?. Начните с h.)",
+        "context": "Have you ever ___ a jazz night? (Бывали на джазовом вечере? Начните с h.)",
         "hint": "Начало ответа: have…",
         "explanation": "Have been to — бывать (где-то). Have you ever have been to a jazz night?"
       },
@@ -632,12 +708,17 @@
     },
     {
       "id": "b1.share-experience.never-before",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ have I seen it. (Никогда раньше такого не видел. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ have I seen it. (Никогда раньше такого не видел.)",
       "answers": [
         "never before"
       ],
-      "options": [],
+      "options": [
+        "never before",
+        "on my own",
+        "find your way",
+        "turning point"
+      ],
       "hint": "Начало ответа: never…",
       "explanation": "Never before — никогда раньше. never before have I seen it.",
       "vocabularyTerm": "never before",
@@ -649,7 +730,7 @@
         "explanation": "Never before — никогда раньше. I had never before cooked for ten."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.never-before"
     },
     {
@@ -676,24 +757,29 @@
     },
     {
       "id": "b1.share-experience.exciting",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The trip was ___. (Поездка была захватывающей. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The trip was ___. (Поездка была захватывающей.)",
       "answers": [
         "exciting"
       ],
-      "options": [],
+      "options": [
+        "exciting",
+        "hard-working",
+        "outstanding",
+        "nerve-racking"
+      ],
       "hint": "Начало ответа: exci…",
       "explanation": "Exciting — захватывающий. The trip was exciting.",
       "vocabularyTerm": "exciting",
       "vocabularyMeaning": "захватывающий",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What an ___ idea! (Какая захватывающая мысль!. Начните с e.)",
+        "context": "What an ___ idea! (Какая захватывающая мысль! Начните с e.)",
         "hint": "Начало ответа: exci…",
         "explanation": "Exciting — захватывающий. What an exciting idea!"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.exciting"
     },
     {
@@ -742,12 +828,17 @@
     },
     {
       "id": "b1.share-experience.proud",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am ___ of that. (Я этим горжусь. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am ___ of that. (Я этим горжусь.)",
       "answers": [
         "proud"
       ],
-      "options": [],
+      "options": [
+        "proud",
+        "unforgettable",
+        "grateful",
+        "stressful"
+      ],
       "hint": "Начало ответа: pro…",
       "explanation": "Proud — гордый. I am proud of that.",
       "vocabularyTerm": "proud",
@@ -759,7 +850,7 @@
         "explanation": "Proud — гордый. She felt proud."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.proud"
     },
     {
@@ -786,12 +877,17 @@
     },
     {
       "id": "b1.share-experience.learn-the-hard-way",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I had to ___. (Пришлось учиться на ошибках. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I had to ___. (Пришлось учиться на ошибках.)",
       "answers": [
         "learn the hard way"
       ],
-      "options": [],
+      "options": [
+        "learn the hard way",
+        "as part of",
+        "go badly",
+        "for the first time"
+      ],
       "hint": "Начало ответа: learn…",
       "explanation": "Learn the hard way — научиться на горьком опыте. I had to learn the hard way.",
       "vocabularyTerm": "learn the hard way",
@@ -803,7 +899,7 @@
         "explanation": "Learn the hard way — научиться на горьком опыте. Many learn the hard way."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.learn-the-hard-way"
     },
     {
@@ -830,12 +926,17 @@
     },
     {
       "id": "b1.share-experience.step-out-of-my-comfort-zone",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I had to ___. (Пришлось выйти из зоны комфорта. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I had to ___. (Пришлось выйти из зоны комфорта.)",
       "answers": [
         "step out of my comfort zone"
       ],
-      "options": [],
+      "options": [
+        "step out of my comfort zone",
+        "have a try",
+        "gain insight",
+        "turning point"
+      ],
       "hint": "Начало ответа: step…",
       "explanation": "Step out of my comfort zone — выйти из зоны комфорта. I had to step out of my comfort zone.",
       "vocabularyTerm": "step out of my comfort zone",
@@ -847,7 +948,7 @@
         "explanation": "Step out of my comfort zone — выйти из зоны комфорта. I want to step out of my comfort zone more."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.step-out-of-my-comfort-zone"
     },
     {
@@ -864,7 +965,7 @@
       "vocabularyMeaning": "попробовать разок",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Why not ___? (Почему бы не попробовать?. Начните с h.)",
+        "context": "Why not ___? (Почему бы не попробовать? Начните с h.)",
         "hint": "Начало ответа: have…",
         "explanation": "Have a try — попробовать разок. Why not have a try?"
       },
@@ -886,7 +987,7 @@
       "vocabularyMeaning": "удаться",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did it ___? (Всё удалось?. Начните с t.)",
+        "context": "Did it ___? (Всё удалось? Начните с t.)",
         "hint": "Начало ответа: turn…",
         "explanation": "Turn out well — удаться. Did it turn out well?"
       },
@@ -896,12 +997,17 @@
     },
     {
       "id": "b1.share-experience.go-badly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The talk did not ___. (Выступление прошло неплохо. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The talk did not ___. (Выступление прошло неплохо.)",
       "answers": [
         "go badly"
       ],
-      "options": [],
+      "options": [
+        "go badly",
+        "have been to",
+        "experience of",
+        "find your way"
+      ],
       "hint": "Начало ответа: go ba…",
       "explanation": "Go badly — пройти плохо. The talk did not go badly.",
       "vocabularyTerm": "go badly",
@@ -913,7 +1019,7 @@
         "explanation": "Go badly — пройти плохо. It could go badly."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.go-badly"
     },
     {
@@ -940,12 +1046,17 @@
     },
     {
       "id": "b1.share-experience.turning-point",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It was a ___ for me. (Это стало переломным моментом. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It was a ___ for me. (Это стало переломным моментом.)",
       "answers": [
         "turning point"
       ],
-      "options": [],
+      "options": [
+        "turning point",
+        "never before",
+        "turn out well",
+        "step out of my comfort zone"
+      ],
       "hint": "Начало ответа: turning…",
       "explanation": "Turning point — переломный момент. It was a turning point for me.",
       "vocabularyTerm": "turning point",
@@ -957,7 +1068,7 @@
         "explanation": "Turning point — переломный момент. That course was a turning point."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.turning-point"
     },
     {
@@ -984,24 +1095,29 @@
     },
     {
       "id": "b1.share-experience.struggle-with",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ maths. (Мне трудно с математикой. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ maths. (Мне трудно с математикой.)",
       "answers": [
         "struggle with"
       ],
-      "options": [],
+      "options": [
+        "struggle with",
+        "look back",
+        "run over",
+        "look ahead"
+      ],
       "hint": "Начало ответа: struggle…",
       "explanation": "Struggle with — с трудом справляться с. I struggle with maths.",
       "vocabularyTerm": "struggle with",
       "vocabularyMeaning": "с трудом справляться с",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Do you ___ listening? (Вам трудно воспринимать на слух?. Начните с s.)",
+        "context": "Do you ___ listening? (Вам трудно воспринимать на слух? Начните с s.)",
         "hint": "Начало ответа: struggle…",
         "explanation": "Struggle with — с трудом справляться с. Do you struggle with listening?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.struggle-with"
     },
     {
@@ -1018,7 +1134,7 @@
       "vocabularyMeaning": "чувствовать уверенность",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___ speaking? (Вам уверенно говорить?. Начните с f.)",
+        "context": "Do you ___ speaking? (Вам уверенно говорить? Начните с f.)",
         "hint": "Начало ответа: feel…",
         "explanation": "Feel confident — чувствовать уверенность. Do you feel confident speaking?"
       },

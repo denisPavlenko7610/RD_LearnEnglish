@@ -87,13 +87,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.idioms.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Ничего ещё не решено. Что ответить?",
+      "answers": [
+        "It’s still up in the air, I’m afraid."
+      ],
+      "options": [
+        "It’s still up in the air, I’m afraid.",
+        "It’s back to the drawing board forever.",
+        "We’re cutting corners on that one."
+      ],
+      "hint": "Up in the air — «ещё не решено».",
+      "explanation": "Up in the air точно передаёт неопределённость. Back to the drawing board — начать заново, cut corners — делать кое-как.",
+      "dialogue": "Ben: So, is the trip to Spain happening?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.idioms.touch-base",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___ on Friday. (Давайте свяжемся в пятницу. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___ on Friday. (Давайте свяжемся в пятницу.)",
       "answers": [
         "touch base"
       ],
-      "options": [],
+      "options": [
+        "touch base",
+        "at short notice",
+        "call it a day",
+        "think outside the box"
+      ],
       "hint": "Начало ответа: touch…",
       "explanation": "Touch base — коротко связаться. Let us touch base on Friday.",
       "vocabularyTerm": "touch base",
@@ -105,7 +128,7 @@
         "explanation": "Touch base — коротко связаться. I just wanted to touch base."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.touch-base"
     },
     {
@@ -132,12 +155,17 @@
     },
     {
       "id": "b2.idioms.cut-corners",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We cannot ___ on safety. (Нельзя экономить на безопасности. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We cannot ___ on safety. (Нельзя экономить на безопасности.)",
       "answers": [
         "cut corners"
       ],
-      "options": [],
+      "options": [
+        "cut corners",
+        "learn the ropes",
+        "pros outweigh the cons",
+        "dietary needs"
+      ],
       "hint": "Начало ответа: cut…",
       "explanation": "Cut corners — халтурить, экономить на качестве. We cannot cut corners on safety.",
       "vocabularyTerm": "cut corners",
@@ -149,7 +177,7 @@
         "explanation": "Cut corners — халтурить, экономить на качестве. Do not cut corners just to finish early."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.cut-corners"
     },
     {
@@ -166,7 +194,7 @@
       "vocabularyMeaning": "главное, итог",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is ___? (Что в итоге?. Начните с t.)",
+        "context": "What is ___? (Что в итоге? Начните с t.)",
         "hint": "Начало ответа: the…",
         "explanation": "The bottom line — главное, итог. What is the bottom line?"
       },
@@ -176,12 +204,17 @@
     },
     {
       "id": "b2.idioms.get-the-hang-of",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It takes a week to ___ the system. (Чтобы освоить систему, нужна неделя. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It takes a week to ___ the system. (Чтобы освоить систему, нужна неделя.)",
       "answers": [
         "get the hang of"
       ],
-      "options": [],
+      "options": [
+        "get the hang of",
+        "by the book",
+        "go the extra mile",
+        "think on your feet"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get the hang of — освоить, наловчиться. It takes a week to get the hang of the system.",
       "vocabularyTerm": "get the hang of",
@@ -193,7 +226,7 @@
         "explanation": "Get the hang of — освоить, наловчиться. You will soon get the hang of it."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-the-hang-of"
     },
     {
@@ -238,13 +271,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.idioms.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «в подвешенном состоянии»?",
+      "answers": [
+        "up in the air"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: up in the air — в подвешенном состоянии; cut corners — халтурить, экономить на качестве; the bottom line — главное, итог; get the hang of — освоить, наловчиться.",
+      "pairs": [
+        {
+          "left": "up in the air",
+          "right": "в подвешенном состоянии"
+        },
+        {
+          "left": "cut corners",
+          "right": "халтурить, экономить на качестве"
+        },
+        {
+          "left": "the bottom line",
+          "right": "главное, итог"
+        },
+        {
+          "left": "get the hang of",
+          "right": "освоить, наловчиться"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.idioms.a-tall-order",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Finishing by Monday is ___. (Закончить к понедельнику — трудная задача. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Finishing by Monday is ___. (Закончить к понедельнику — трудная задача.)",
       "answers": [
         "a tall order"
       ],
-      "options": [],
+      "options": [
+        "a tall order",
+        "under the weather",
+        "up in the air",
+        "touch base"
+      ],
       "hint": "Начало ответа: a ta…",
       "explanation": "A tall order — трудная задача. Finishing by Monday is a tall order.",
       "vocabularyTerm": "a tall order",
@@ -256,7 +325,7 @@
         "explanation": "A tall order — трудная задача. That sounds like a tall order."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.a-tall-order"
     },
     {
@@ -283,24 +352,29 @@
     },
     {
       "id": "b2.idioms.in-the-loop",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please keep me ___. (Держите меня в курсе. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please keep me ___. (Держите меня в курсе.)",
       "answers": [
         "in the loop"
       ],
-      "options": [],
+      "options": [
+        "in the loop",
+        "up in the air",
+        "on the back burner",
+        "call it a day"
+      ],
       "hint": "Начало ответа: in th…",
       "explanation": "In the loop — в курсе дела. Please keep me in the loop.",
       "vocabularyTerm": "in the loop",
       "vocabularyMeaning": "в курсе дела",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is the client ___? (Клиент в курсе?. Начните с i.)",
+        "context": "Is the client ___? (Клиент в курсе? Начните с i.)",
         "hint": "Начало ответа: in th…",
         "explanation": "In the loop — в курсе дела. Is the client in the loop?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-the-loop"
     },
     {
@@ -327,12 +401,17 @@
     },
     {
       "id": "b2.idioms.raise-the-bar",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The new design will ___. (Новый дизайн поднимет планку. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The new design will ___. (Новый дизайн поднимет планку.)",
       "answers": [
         "raise the bar"
       ],
-      "options": [],
+      "options": [
+        "raise the bar",
+        "a tall order",
+        "a long shot",
+        "by the book"
+      ],
       "hint": "Начало ответа: raise…",
       "explanation": "Raise the bar — повысить планку. The new design will raise the bar.",
       "vocabularyTerm": "raise the bar",
@@ -344,7 +423,7 @@
         "explanation": "Raise the bar — повысить планку. We want to raise the bar for quality."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.raise-the-bar"
     },
     {
@@ -378,12 +457,17 @@
     },
     {
       "id": "b2.idioms.call-it-a-day",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is late. Let us ___. (Уже поздно. Давайте на сегодня закончим. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is late. Let us ___. (Уже поздно. Давайте на сегодня закончим.)",
       "answers": [
         "call it a day"
       ],
-      "options": [],
+      "options": [
+        "call it a day",
+        "a rough idea",
+        "miss the boat",
+        "go the extra mile"
+      ],
       "hint": "Начало ответа: call…",
       "explanation": "Call it a day — закончить на сегодня. It is late. Let us call it a day.",
       "vocabularyTerm": "call it a day",
@@ -395,7 +479,7 @@
         "explanation": "Call it a day — закончить на сегодня. We can call it a day at six."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.call-it-a-day"
     },
     {
@@ -422,12 +506,17 @@
     },
     {
       "id": "b2.idioms.the-last-straw",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The broken printer was ___. (Сломанный принтер стал последней каплей. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The broken printer was ___. (Сломанный принтер стал последней каплей.)",
       "answers": [
         "the last straw"
       ],
-      "options": [],
+      "options": [
+        "the last straw",
+        "up in the air",
+        "pull your weight",
+        "a tall order"
+      ],
       "hint": "Начало ответа: the…",
       "explanation": "The last straw — последняя капля. The broken printer was the last straw.",
       "vocabularyTerm": "the last straw",
@@ -439,7 +528,7 @@
         "explanation": "The last straw — последняя капля. That was the last straw for the client."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.the-last-straw"
     },
     {
@@ -496,24 +585,29 @@
     },
     {
       "id": "b2.idioms.on-the-same-wavelength",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We are ___. (Мы на одной волне. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We are ___. (Мы на одной волне.)",
       "answers": [
         "on the same wavelength"
       ],
-      "options": [],
+      "options": [
+        "on the same wavelength",
+        "think on your feet",
+        "see eye to eye",
+        "a rough idea"
+      ],
       "hint": "Начало ответа: on th…",
       "explanation": "On the same wavelength — на одной волне. We are on the same wavelength.",
       "vocabularyTerm": "on the same wavelength",
       "vocabularyMeaning": "на одной волне",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are they ___? (Они понимают друг друга?. Начните с o.)",
+        "context": "Are they ___? (Они понимают друг друга? Начните с o.)",
         "hint": "Начало ответа: on th…",
         "explanation": "On the same wavelength — на одной волне. Are they on the same wavelength?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.on-the-same-wavelength"
     },
     {
@@ -530,7 +624,7 @@
       "vocabularyMeaning": "запустить дело",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Who will ___? (Кто начнёт?. Начните с g.)",
+        "context": "Who will ___? (Кто начнёт? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get the ball rolling — запустить дело. Who will get the ball rolling?"
       },
@@ -540,12 +634,17 @@
     },
     {
       "id": "b2.idioms.wrap-things-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Давайте заканчивать. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Давайте заканчивать.)",
       "answers": [
         "wrap things up"
       ],
-      "options": [],
+      "options": [
+        "wrap things up",
+        "touch base",
+        "a long shot",
+        "go the extra mile"
+      ],
       "hint": "Начало ответа: wrap…",
       "explanation": "Wrap things up — закончить дела. Let us wrap things up.",
       "vocabularyTerm": "wrap things up",
@@ -557,7 +656,7 @@
         "explanation": "Wrap things up — закончить дела. I will wrap things up by six."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.wrap-things-up"
     },
     {
@@ -584,12 +683,17 @@
     },
     {
       "id": "b2.idioms.under-the-weather",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I feel ___. (Мне нездоровится. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I feel ___. (Мне нездоровится.)",
       "answers": [
         "under the weather"
       ],
-      "options": [],
+      "options": [
+        "under the weather",
+        "once in a blue moon",
+        "see eye to eye",
+        "the last straw"
+      ],
       "hint": "Начало ответа: under…",
       "explanation": "Under the weather — нездоровится. I feel under the weather.",
       "vocabularyTerm": "under the weather",
@@ -601,7 +705,7 @@
         "explanation": "Under the weather — нездоровится. She is a bit under the weather."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.under-the-weather"
     },
     {
@@ -650,12 +754,17 @@
     },
     {
       "id": "b2.idioms.think-outside-the-box",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Try to ___. (Мыслите нестандартно. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Try to ___. (Мыслите нестандартно.)",
       "answers": [
         "think outside the box"
       ],
-      "options": [],
+      "options": [
+        "think outside the box",
+        "get the hang of",
+        "call it a day",
+        "a piece of cake"
+      ],
       "hint": "Начало ответа: think…",
       "explanation": "Think outside the box — мыслить нестандартно. Try to think outside the box.",
       "vocabularyTerm": "think outside the box",
@@ -667,7 +776,7 @@
         "explanation": "Think outside the box — мыслить нестандартно. We need to think outside the box."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.think-outside-the-box.2"
     },
     {
@@ -694,12 +803,17 @@
     },
     {
       "id": "b2.idioms.by-the-book",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We do it ___. (Делаем строго по правилам. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We do it ___. (Делаем строго по правилам.)",
       "answers": [
         "by the book"
       ],
-      "options": [],
+      "options": [
+        "by the book",
+        "touch base",
+        "the bottom line",
+        "pull your weight"
+      ],
       "hint": "Начало ответа: by th…",
       "explanation": "By the book — строго по правилам. We do it by the book.",
       "vocabularyTerm": "by the book",
@@ -711,7 +825,7 @@
         "explanation": "By the book — строго по правилам. She plays by the book."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.by-the-book"
     },
     {
@@ -738,12 +852,17 @@
     },
     {
       "id": "b2.idioms.miss-the-boat",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not ___. (Не упустите шанс. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not ___. (Не упустите шанс.)",
       "answers": [
         "miss the boat"
       ],
-      "options": [],
+      "options": [
+        "miss the boat",
+        "by the book",
+        "keep an eye on",
+        "wrap things up"
+      ],
       "hint": "Начало ответа: miss…",
       "explanation": "Miss the boat — упустить возможность. Do not miss the boat.",
       "vocabularyTerm": "miss the boat",
@@ -755,7 +874,7 @@
         "explanation": "Miss the boat — упустить возможность. We may miss the boat."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.miss-the-boat"
     },
     {
@@ -804,12 +923,17 @@
     },
     {
       "id": "b2.idioms.go-the-extra-mile",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She will ___. (Она постарается сверх ожиданий. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She will ___. (Она постарается сверх ожиданий.)",
       "answers": [
         "go the extra mile"
       ],
-      "options": [],
+      "options": [
+        "go the extra mile",
+        "touch base",
+        "in a nutshell",
+        "up in the air"
+      ],
       "hint": "Начало ответа: go th…",
       "explanation": "Go the extra mile — постараться сверх нужного. She will go the extra mile.",
       "vocabularyTerm": "go the extra mile",
@@ -821,7 +945,7 @@
         "explanation": "Go the extra mile — постараться сверх нужного. We go the extra mile for clients."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.go-the-extra-mile"
     },
     {
@@ -838,7 +962,7 @@
       "vocabularyMeaning": "сходиться во мнениях",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___? (Вы согласны друг с другом?. Начните с s.)",
+        "context": "Do you ___? (Вы согласны друг с другом? Начните с s.)",
         "hint": "Начало ответа: see…",
         "explanation": "See eye to eye — сходиться во мнениях. Do you see eye to eye?"
       },
@@ -848,24 +972,29 @@
     },
     {
       "id": "b2.idioms.at-short-notice",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We met ___. (Встретились срочно. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We met ___. (Встретились срочно.)",
       "answers": [
         "at short notice"
       ],
-      "options": [],
+      "options": [
+        "at short notice",
+        "a piece of cake",
+        "go the extra mile",
+        "think outside the box"
+      ],
       "hint": "Начало ответа: at sh…",
       "explanation": "At short notice — без предупреждения заранее. We met at short notice.",
       "vocabularyTerm": "at short notice",
       "vocabularyMeaning": "без предупреждения заранее",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Can you come ___? (Можете прийти без предупреждения?. Начните с a.)",
+        "context": "Can you come ___? (Можете прийти без предупреждения? Начните с a.)",
         "hint": "Начало ответа: at sh…",
         "explanation": "At short notice — без предупреждения заранее. Can you come at short notice?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.at-short-notice.2"
     },
     {
@@ -892,12 +1021,17 @@
     },
     {
       "id": "b2.idioms.in-a-nutshell",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, we are late. (Вкратце: мы опаздываем. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, we are late. (Вкратце: мы опаздываем.)",
       "answers": [
         "in a nutshell"
       ],
-      "options": [],
+      "options": [
+        "in a nutshell",
+        "the bottom line",
+        "see eye to eye",
+        "up in the air"
+      ],
       "hint": "Начало ответа: in a…",
       "explanation": "In a nutshell — вкратце. in a nutshell, we are late.",
       "vocabularyTerm": "in a nutshell",
@@ -909,7 +1043,7 @@
         "explanation": "In a nutshell — вкратце. Tell me in a nutshell."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-a-nutshell"
     },
     {

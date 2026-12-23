@@ -26,14 +26,22 @@ namespace LearnEnglish.PlayTests
 			"missionHistory",
 			"settingsScreen"
 		};
-		private static readonly string[] ThemeNames = { "midnight", "ocean", "forest", "ember", "daylight" };
+		private static readonly string[] ThemeNames =
+		{
+			"sunrise", "meadow", "sky", "lavender", "daylight", "dusk", "midnight", "ocean", "forest", "ember"
+		};
 		private static readonly Color[] ThemeAccents =
 		{
-			new Color32(124, 108, 255, 255),
-			new Color32(34, 196, 216, 255),
-			new Color32(70, 196, 124, 255),
-			new Color32(242, 164, 60, 255),
-			new Color32(90, 60, 192, 255)
+			new Color32(193, 39, 26, 255),
+			new Color32(12, 107, 79, 255),
+			new Color32(21, 80, 196, 255),
+			new Color32(122, 40, 184, 255),
+			new Color32(20, 22, 26, 255),
+			new Color32(255, 107, 125, 255),
+			new Color32(79, 216, 255, 255),
+			new Color32(34, 211, 197, 255),
+			new Color32(180, 226, 74, 255),
+			new Color32(255, 122, 47, 255)
 		};
 
 		[UnityTest]

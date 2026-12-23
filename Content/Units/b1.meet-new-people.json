@@ -156,13 +156,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.meet-new-people.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Начните разговор с Лео.",
+      "answers": [
+        "Hi, Leo. What made you join?"
+      ],
+      "options": [
+        "Hi, Leo. What made you join?",
+        "Hi, Leo. Why are you here?",
+        "Hi, Leo. I already know everybody."
+      ],
+      "hint": "Нужен дружелюбный вопрос.",
+      "explanation": "What made you join? звучит с интересом. Why are you here? может прозвучать как претензия, третья реплика закрывает разговор.",
+      "dialogue": "Host: This is Leo. He’s new to the club too.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.meet-new-people.newcomer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Every ___ gets a short tour. (Каждый новичок получает короткую экскурсию. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Every ___ gets a short tour. (Каждый новичок получает короткую экскурсию.)",
       "answers": [
         "newcomer"
       ],
-      "options": [],
+      "options": [
+        "newcomer",
+        "volunteer",
+        "background",
+        "acquaintance"
+      ],
       "hint": "Начало ответа: newc…",
       "explanation": "Newcomer — новичок (в группе). Every newcomer gets a short tour.",
       "vocabularyTerm": "newcomer",
@@ -174,7 +197,7 @@
         "explanation": "Newcomer — новичок (в группе). As a newcomer, I did not know anyone."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.newcomer"
     },
     {
@@ -201,12 +224,17 @@
     },
     {
       "id": "b1.meet-new-people.get-to-know",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is a good way to ___ people. (Это хороший способ познакомиться с людьми. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is a good way to ___ people. (Это хороший способ познакомиться с людьми.)",
       "answers": [
         "get to know"
       ],
-      "options": [],
+      "options": [
+        "get to know",
+        "hobby club",
+        "strike up a chat",
+        "break the ice"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get to know — познакомиться поближе. It is a good way to get to know people.",
       "vocabularyTerm": "get to know",
@@ -218,7 +246,7 @@
         "explanation": "Get to know — познакомиться поближе. I would like to get to know my neighbours."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-to-know"
     },
     {
@@ -235,7 +263,7 @@
       "vocabularyMeaning": "иметь общего",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What do we ___? (Что у нас общего?. Начните с h.)",
+        "context": "What do we ___? (Что у нас общего? Начните с h.)",
         "hint": "Начало ответа: have…",
         "explanation": "Have in common — иметь общего. What do we have in common?"
       },
@@ -245,12 +273,17 @@
     },
     {
       "id": "b1.meet-new-people.small-talk",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I am not very good at ___. (Я не очень умею вести светскую беседу. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I am not very good at ___. (Я не очень умею вести светскую беседу.)",
       "answers": [
         "small talk"
       ],
-      "options": [],
+      "options": [
+        "small talk",
+        "conversation starter",
+        "get to know",
+        "first impression"
+      ],
       "hint": "Начало ответа: small…",
       "explanation": "Small talk — лёгкая светская беседа. I am not very good at small talk.",
       "vocabularyTerm": "small talk",
@@ -262,7 +295,7 @@
         "explanation": "Small talk — лёгкая светская беседа. We made some small talk before the talk."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.small-talk"
     },
     {
@@ -304,13 +337,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.meet-new-people.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «волонтёр; вызваться добровольно»?",
+      "answers": [
+        "volunteer"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: volunteer — волонтёр; вызваться добровольно; get to know — познакомиться поближе; have in common — иметь общего; small talk — лёгкая светская беседа.",
+      "pairs": [
+        {
+          "left": "volunteer",
+          "right": "волонтёр; вызваться добровольно"
+        },
+        {
+          "left": "get to know",
+          "right": "познакомиться поближе"
+        },
+        {
+          "left": "have in common",
+          "right": "иметь общего"
+        },
+        {
+          "left": "small talk",
+          "right": "лёгкая светская беседа"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.meet-new-people.background",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My ___ is in engineering. (По образованию я инженер. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My ___ is in engineering. (По образованию я инженер.)",
       "answers": [
         "background"
       ],
-      "options": [],
+      "options": [
+        "background",
+        "acquaintance",
+        "newcomer",
+        "volunteer"
+      ],
       "hint": "Начало ответа: back…",
       "explanation": "Background — опыт и образование, прошлое. My background is in engineering.",
       "vocabularyTerm": "background",
@@ -322,13 +391,13 @@
         "explanation": "Background — опыт и образование, прошлое. Tell us a bit about your background."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.background"
     },
     {
       "id": "b1.meet-new-people.introduce-yourself",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Would you like to ___? (Хотите представиться?. Начните с i.)",
+      "context": "Would you like to ___? (Хотите представиться? Начните с i.)",
       "answers": [
         "introduce yourself"
       ],
@@ -349,24 +418,29 @@
     },
     {
       "id": "b1.meet-new-people.sign-up-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I want to ___ the walking group. (Я хочу записаться в группу пеших прогулок. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I want to ___ the walking group. (Я хочу записаться в группу пеших прогулок.)",
       "answers": [
         "sign up for"
       ],
-      "options": [],
+      "options": [
+        "sign up for",
+        "get along",
+        "bump into",
+        "look forward to"
+      ],
       "hint": "Начало ответа: sign…",
       "explanation": "Sign up for — записаться на. I want to sign up for the walking group.",
       "vocabularyTerm": "sign up for",
       "vocabularyMeaning": "записаться на",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "How do I ___ the class? (Как записаться на занятие?. Начните с s.)",
+        "context": "How do I ___ the class? (Как записаться на занятие? Начните с s.)",
         "hint": "Начало ответа: sign…",
         "explanation": "Sign up for — записаться на. How do I sign up for the class?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.sign-up-for"
     },
     {
@@ -393,12 +467,17 @@
     },
     {
       "id": "b1.meet-new-people.outgoing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My sister is very ___. (Моя сестра очень общительная. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My sister is very ___. (Моя сестра очень общительная.)",
       "answers": [
         "outgoing"
       ],
-      "options": [],
+      "options": [
+        "outgoing",
+        "welcoming",
+        "organiser",
+        "homemade"
+      ],
       "hint": "Начало ответа: outg…",
       "explanation": "Outgoing — общительный. My sister is very outgoing.",
       "vocabularyTerm": "outgoing",
@@ -410,7 +489,7 @@
         "explanation": "Outgoing — общительный. You do not need to be outgoing to join."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.outgoing"
     },
     {
@@ -444,12 +523,17 @@
     },
     {
       "id": "b1.meet-new-people.shy",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I was ___ at first. (Сначала я стеснялся. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I was ___ at first. (Сначала я стеснялся.)",
       "answers": [
         "shy"
       ],
-      "options": [],
+      "options": [
+        "shy",
+        "friendly",
+        "present",
+        "homemade"
+      ],
       "hint": "Начало ответа: sh…",
       "explanation": "Shy — застенчивый. I was shy at first.",
       "vocabularyTerm": "shy",
@@ -461,13 +545,13 @@
         "explanation": "Shy — застенчивый. Many shy people enjoy small groups."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.shy"
     },
     {
       "id": "b1.meet-new-people.get-involved",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "How can I ___? (Как я могу поучаствовать?. Начните с g.)",
+      "context": "How can I ___? (Как я могу поучаствовать? Начните с g.)",
       "answers": [
         "get involved"
       ],
@@ -488,24 +572,29 @@
     },
     {
       "id": "b1.meet-new-people.mutual-friend",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We met through a ___. (Мы познакомились через общего знакомого. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We met through a ___. (Мы познакомились через общего знакомого.)",
       "answers": [
         "mutual friend"
       ],
-      "options": [],
+      "options": [
+        "mutual friend",
+        "small talk",
+        "first impression",
+        "keep in contact"
+      ],
       "hint": "Начало ответа: mutual…",
       "explanation": "Mutual friend — общий знакомый. We met through a mutual friend.",
       "vocabularyTerm": "mutual friend",
       "vocabularyMeaning": "общий знакомый",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you have a ___? (У вас есть общий знакомый?. Начните с m.)",
+        "context": "Do you have a ___? (У вас есть общий знакомый? Начните с m.)",
         "hint": "Начало ответа: mutual…",
         "explanation": "Mutual friend — общий знакомый. Do you have a mutual friend?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.mutual-friend"
     },
     {
@@ -562,12 +651,17 @@
     },
     {
       "id": "b1.meet-new-people.acquaintance",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "He is just an ___. (Он просто знакомый. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "He is just an ___. (Он просто знакомый.)",
       "answers": [
         "acquaintance"
       ],
-      "options": [],
+      "options": [
+        "acquaintance",
+        "occasion",
+        "organiser",
+        "outgoing"
+      ],
       "hint": "Начало ответа: acqu…",
       "explanation": "Acquaintance — знакомый. He is just an acquaintance.",
       "vocabularyTerm": "acquaintance",
@@ -579,7 +673,7 @@
         "explanation": "Acquaintance — знакомый. I met an old acquaintance."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.acquaintance"
     },
     {
@@ -596,7 +690,7 @@
       "vocabularyMeaning": "кружок по интересам",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there a ___ nearby? (Есть кружок поблизости?. Начните с h.)",
+        "context": "Is there a ___ nearby? (Есть кружок поблизости? Начните с h.)",
         "hint": "Начало ответа: hobby…",
         "explanation": "Hobby club — кружок по интересам. Is there a hobby club nearby?"
       },
@@ -606,12 +700,17 @@
     },
     {
       "id": "b1.meet-new-people.have-someone-over",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We should ___ soon. (Нужно как-нибудь позвать гостей. Начните с h.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We should ___ soon. (Нужно как-нибудь позвать гостей.)",
       "answers": [
         "have someone over"
       ],
-      "options": [],
+      "options": [
+        "have someone over",
+        "regular visitor",
+        "local event",
+        "get to know"
+      ],
       "hint": "Начало ответа: have…",
       "explanation": "Have someone over — принимать у себя гостей. We should have someone over soon.",
       "vocabularyTerm": "have someone over",
@@ -623,7 +722,7 @@
         "explanation": "Have someone over — принимать у себя гостей. I like to have someone over for dinner."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.have-someone-over"
     },
     {
@@ -650,24 +749,29 @@
     },
     {
       "id": "b1.meet-new-people.keep-in-contact",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Let us ___. (Будем на связи. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Let us ___. (Будем на связи.)",
       "answers": [
         "keep in contact"
       ],
-      "options": [],
+      "options": [
+        "keep in contact",
+        "mutual friend",
+        "strike up a chat",
+        "local event"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep in contact — поддерживать связь. Let us keep in contact.",
       "vocabularyTerm": "keep in contact",
       "vocabularyMeaning": "поддерживать связь",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Do you ___ with them? (Вы с ними общаетесь?. Начните с k.)",
+        "context": "Do you ___ with them? (Вы с ними общаетесь? Начните с k.)",
         "hint": "Начало ответа: keep…",
         "explanation": "Keep in contact — поддерживать связь. Do you keep in contact with them?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-in-contact"
     },
     {
@@ -684,7 +788,7 @@
       "vocabularyMeaning": "ладить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Do they ___? (Они ладят?. Начните с g.)",
+        "context": "Do they ___? (Они ладят? Начните с g.)",
         "hint": "Начало ответа: get…",
         "explanation": "Get along — ладить. Do they get along?"
       },
@@ -716,12 +820,17 @@
     },
     {
       "id": "b1.meet-new-people.friendly",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The group is very ___. (Группа очень дружелюбная. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The group is very ___. (Группа очень дружелюбная.)",
       "answers": [
         "friendly"
       ],
-      "options": [],
+      "options": [
+        "friendly",
+        "shy",
+        "present",
+        "organiser"
+      ],
       "hint": "Начало ответа: frie…",
       "explanation": "Friendly — дружелюбный. The group is very friendly.",
       "vocabularyTerm": "friendly",
@@ -733,7 +842,7 @@
         "explanation": "Friendly — дружелюбный. She has a friendly smile."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.friendly"
     },
     {
@@ -760,12 +869,17 @@
     },
     {
       "id": "b1.meet-new-people.strike-up-a-chat",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is easy to ___ here. (Здесь легко завязать разговор. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is easy to ___ here. (Здесь легко завязать разговор.)",
       "answers": [
         "strike up a chat"
       ],
-      "options": [],
+      "options": [
+        "strike up a chat",
+        "community centre",
+        "local event",
+        "have someone over"
+      ],
       "hint": "Начало ответа: strike…",
       "explanation": "Strike up a chat — завязать разговор. It is easy to strike up a chat here.",
       "vocabularyTerm": "strike up a chat",
@@ -777,7 +891,7 @@
         "explanation": "Strike up a chat — завязать разговор. I tried to strike up a chat with her."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.strike-up-a-chat"
     },
     {
@@ -804,12 +918,17 @@
     },
     {
       "id": "b1.meet-new-people.share-interests",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___. (У нас общие интересы. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___. (У нас общие интересы.)",
       "answers": [
         "share interests"
       ],
-      "options": [],
+      "options": [
+        "share interests",
+        "make friends",
+        "exchange numbers",
+        "feel nervous"
+      ],
       "hint": "Начало ответа: share…",
       "explanation": "Share interests — иметь общие интересы. We share interests.",
       "vocabularyTerm": "share interests",
@@ -821,7 +940,7 @@
         "explanation": "Share interests — иметь общие интересы. It helps to share interests."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.share-interests"
     },
     {
@@ -860,7 +979,7 @@
       "vocabularyMeaning": "случайно встретить",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Did you ___ anyone? (Ты кого-нибудь встретил?. Начните с b.)",
+        "context": "Did you ___ anyone? (Ты кого-нибудь встретил? Начните с b.)",
         "hint": "Начало ответа: bump…",
         "explanation": "Bump into — случайно встретить. Did you bump into anyone?"
       },
@@ -870,12 +989,17 @@
     },
     {
       "id": "b1.meet-new-people.welcoming",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The staff were ___. (Персонал был радушным. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The staff were ___. (Персонал был радушным.)",
       "answers": [
         "welcoming"
       ],
-      "options": [],
+      "options": [
+        "welcoming",
+        "outgoing",
+        "playlist",
+        "homemade"
+      ],
       "hint": "Начало ответа: welc…",
       "explanation": "Welcoming — радушный. The staff were welcoming.",
       "vocabularyTerm": "welcoming",
@@ -887,7 +1011,7 @@
         "explanation": "Welcoming — радушный. It is a welcoming place."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.welcoming"
     },
     {
@@ -904,7 +1028,7 @@
       "vocabularyMeaning": "обменяться номерами",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы обменялись номерами?. Начните с e.)",
+        "context": "Did you ___? (Вы обменялись номерами? Начните с e.)",
         "hint": "Начало ответа: exchange…",
         "explanation": "Exchange numbers — обменяться номерами. Did you exchange numbers?"
       },
@@ -914,12 +1038,17 @@
     },
     {
       "id": "b1.meet-new-people.local-event",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I went to a ___. (Я был на местном мероприятии. Начните с l.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I went to a ___. (Я был на местном мероприятии.)",
       "answers": [
         "local event"
       ],
-      "options": [],
+      "options": [
+        "local event",
+        "mutual friend",
+        "feel at home",
+        "get to know"
+      ],
       "hint": "Начало ответа: local…",
       "explanation": "Local event — местное мероприятие. I went to a local event.",
       "vocabularyTerm": "local event",
@@ -931,7 +1060,7 @@
         "explanation": "Local event — местное мероприятие. Check the local event page."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.local-event"
     },
     {
@@ -958,12 +1087,17 @@
     },
     {
       "id": "b1.meet-new-people.regular-visitor",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "She is a ___ here. (Она здесь постоянная посетительница. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "She is a ___ here. (Она здесь постоянная посетительница.)",
       "answers": [
         "regular visitor"
       ],
-      "options": [],
+      "options": [
+        "regular visitor",
+        "feel at home",
+        "have in common",
+        "strike up a chat"
+      ],
       "hint": "Начало ответа: regular…",
       "explanation": "Regular visitor — постоянный посетитель. She is a regular visitor here.",
       "vocabularyTerm": "regular visitor",
@@ -975,7 +1109,7 @@
         "explanation": "Regular visitor — постоянный посетитель. Ask a regular visitor."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.regular-visitor"
     },
     {

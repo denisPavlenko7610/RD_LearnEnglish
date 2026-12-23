@@ -148,12 +148,17 @@
     },
     {
       "id": "b2.write-procedure.prerequisite",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Admin access is a ___. (Права администратора — обязательное условие. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Admin access is a ___. (Права администратора — обязательное условие.)",
       "answers": [
         "prerequisite"
       ],
-      "options": [],
+      "options": [
+        "prerequisite",
+        "double-check",
+        "verify",
+        "configure"
+      ],
       "hint": "Начало ответа: prer…",
       "explanation": "Prerequisite — обязательное предварительное условие. Admin access is a prerequisite.",
       "vocabularyTerm": "prerequisite",
@@ -165,7 +170,7 @@
         "explanation": "Prerequisite — обязательное предварительное условие. List every prerequisite first."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.prerequisite"
     },
     {
@@ -192,12 +197,17 @@
     },
     {
       "id": "b2.write-procedure.verify",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the total. (Проверьте итог. Начните с v.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the total. (Проверьте итог.)",
       "answers": [
         "verify"
       ],
-      "options": [],
+      "options": [
+        "verify",
+        "overwrite",
+        "prerequisite",
+        "checklist"
+      ],
       "hint": "Начало ответа: ver…",
       "explanation": "Verify — проверить (правильность). Please verify the total.",
       "vocabularyTerm": "verify",
@@ -209,7 +219,7 @@
         "explanation": "Verify — проверить (правильность). verify the month before sending."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.verify"
     },
     {
@@ -236,12 +246,17 @@
     },
     {
       "id": "b2.write-procedure.archive",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ the old reports. (Заархивируйте старые отчёты. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ the old reports. (Заархивируйте старые отчёты.)",
       "answers": [
         "archive"
       ],
-      "options": [],
+      "options": [
+        "archive",
+        "configure",
+        "checklist",
+        "verify"
+      ],
       "hint": "Начало ответа: arch…",
       "explanation": "Archive — архивировать. Please archive the old reports.",
       "vocabularyTerm": "archive",
@@ -253,7 +268,7 @@
         "explanation": "Archive — архивировать. We archive files after a year."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.archive"
     },
     {
@@ -297,13 +312,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.write-procedure.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «последовательность»?",
+      "answers": [
+        "sequence"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: sequence — последовательность; verify — проверить (правильность); overwrite — перезаписать; archive — архивировать.",
+      "pairs": [
+        {
+          "left": "sequence",
+          "right": "последовательность"
+        },
+        {
+          "left": "verify",
+          "right": "проверить (правильность)"
+        },
+        {
+          "left": "overwrite",
+          "right": "перезаписать"
+        },
+        {
+          "left": "archive",
+          "right": "архивировать"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.write-procedure.proceed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Do not ___ if the check fails. (Не продолжайте, если проверка не пройдена. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Do not ___ if the check fails. (Не продолжайте, если проверка не пройдена.)",
       "answers": [
         "proceed"
       ],
-      "options": [],
+      "options": [
+        "proceed",
+        "enclosed",
+        "unresolved",
+        "tip"
+      ],
       "hint": "Начало ответа: proc…",
       "explanation": "Proceed — продолжить (выполнять). Do not proceed if the check fails.",
       "vocabularyTerm": "proceed",
@@ -315,7 +366,7 @@
         "explanation": "Proceed — продолжить (выполнять). Click OK to proceed."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.proceed"
     },
     {
@@ -332,7 +383,7 @@
       "vocabularyMeaning": "по порядку",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Are the files ___? (Файлы идут по порядку?. Начните с i.)",
+        "context": "Are the files ___? (Файлы идут по порядку? Начните с i.)",
         "hint": "Начало ответа: in or…",
         "explanation": "In order — по порядку. Are the files in order?"
       },
@@ -342,12 +393,17 @@
     },
     {
       "id": "b2.write-procedure.step-by-step",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Follow the guide ___. (Следуйте руководству шаг за шагом. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Follow the guide ___. (Следуйте руководству шаг за шагом.)",
       "answers": [
         "step by step"
       ],
-      "options": [],
+      "options": [
+        "step by step",
+        "permission level",
+        "select an option",
+        "output file"
+      ],
       "hint": "Начало ответа: step…",
       "explanation": "Step by step — шаг за шагом. Follow the guide step by step.",
       "vocabularyTerm": "step by step",
@@ -359,7 +415,7 @@
         "explanation": "Step by step — шаг за шагом. We will explain it step by step."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.step-by-step"
     },
     {
@@ -386,12 +442,17 @@
     },
     {
       "id": "b2.write-procedure.permission-level",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Your ___ is too low. (Ваш уровень доступа слишком низкий. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Your ___ is too low. (Ваш уровень доступа слишком низкий.)",
       "answers": [
         "permission level"
       ],
-      "options": [],
+      "options": [
+        "permission level",
+        "responsible person",
+        "warning note",
+        "output file"
+      ],
       "hint": "Начало ответа: permission…",
       "explanation": "Permission level — уровень доступа. Your permission level is too low.",
       "vocabularyTerm": "permission level",
@@ -403,7 +464,7 @@
         "explanation": "Permission level — уровень доступа. Check your permission level."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.permission-level"
     },
     {
@@ -442,12 +503,17 @@
     },
     {
       "id": "b2.write-procedure.output-file",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is saved here. (Выходной файл сохраняется здесь. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is saved here. (Выходной файл сохраняется здесь.)",
       "answers": [
         "output file"
       ],
-      "options": [],
+      "options": [
+        "output file",
+        "run a backup",
+        "keep a record",
+        "select an option"
+      ],
       "hint": "Начало ответа: output…",
       "explanation": "Output file — выходной файл. The output file is saved here.",
       "vocabularyTerm": "output file",
@@ -459,7 +525,7 @@
         "explanation": "Output file — выходной файл. Open the output file to check it."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.output-file"
     },
     {
@@ -486,12 +552,17 @@
     },
     {
       "id": "b2.write-procedure.submit",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Then ___ the form. (Затем отправьте форму. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Then ___ the form. (Затем отправьте форму.)",
       "answers": [
         "submit"
       ],
-      "options": [],
+      "options": [
+        "submit",
+        "tip",
+        "state",
+        "isolate"
+      ],
       "hint": "Начало ответа: sub…",
       "explanation": "Submit — отправить на рассмотрение. Then submit the form.",
       "vocabularyTerm": "submit",
@@ -503,7 +574,7 @@
         "explanation": "Submit — отправить на рассмотрение. Do not submit the report twice."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.submit"
     },
     {
@@ -560,12 +631,17 @@
     },
     {
       "id": "b2.write-procedure.checklist",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Use a ___. (Пользуйтесь чек-листом. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Use a ___. (Пользуйтесь чек-листом.)",
       "answers": [
         "checklist"
       ],
-      "options": [],
+      "options": [
+        "checklist",
+        "double-check",
+        "configure",
+        "prerequisite"
+      ],
       "hint": "Начало ответа: chec…",
       "explanation": "Checklist — контрольный список. Use a checklist.",
       "vocabularyTerm": "checklist",
@@ -577,7 +653,7 @@
         "explanation": "Checklist — контрольный список. The checklist has ten items."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.checklist.2"
     },
     {
@@ -604,12 +680,17 @@
     },
     {
       "id": "b2.write-procedure.installation",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ takes an hour. (Установка занимает час. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ takes an hour. (Установка занимает час.)",
       "answers": [
         "installation"
       ],
-      "options": [],
+      "options": [
+        "installation",
+        "double-check",
+        "prerequisite",
+        "verify"
+      ],
       "hint": "Начало ответа: inst…",
       "explanation": "Installation — установка. The installation takes an hour.",
       "vocabularyTerm": "installation",
@@ -621,7 +702,7 @@
         "explanation": "Installation — установка. Start the installation."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.installation"
     },
     {
@@ -638,7 +719,7 @@
       "vocabularyMeaning": "настроить (конфигурацию)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can you ___ it? (Можете настроить?. Начните с c.)",
+        "context": "Can you ___ it? (Можете настроить? Начните с c.)",
         "hint": "Начало ответа: conf…",
         "explanation": "Configure — настроить (конфигурацию). Can you configure it?"
       },
@@ -648,12 +729,17 @@
     },
     {
       "id": "b2.write-procedure.enter-the-details",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___. (Введите данные. Начните с e.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___. (Введите данные.)",
       "answers": [
         "enter the details"
       ],
-      "options": [],
+      "options": [
+        "enter the details",
+        "save changes",
+        "next steps",
+        "split opinions"
+      ],
       "hint": "Начало ответа: enter…",
       "explanation": "Enter the details — ввести данные. Please enter the details.",
       "vocabularyTerm": "enter the details",
@@ -665,7 +751,7 @@
         "explanation": "Enter the details — ввести данные. Then enter the details."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.enter-the-details"
     },
     {
@@ -714,24 +800,29 @@
     },
     {
       "id": "b2.write-procedure.save-changes",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ before you close. (Сохраните изменения перед закрытием. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ before you close. (Сохраните изменения перед закрытием.)",
       "answers": [
         "save changes"
       ],
-      "options": [],
+      "options": [
+        "save changes",
+        "enter the details",
+        "as long as",
+        "not the same as"
+      ],
       "hint": "Начало ответа: save…",
       "explanation": "Save changes — сохранить изменения. save changes before you close.",
       "vocabularyTerm": "save changes",
       "vocabularyMeaning": "сохранить изменения",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы сохранили?. Начните с s.)",
+        "context": "Did you ___? (Вы сохранили? Начните с s.)",
         "hint": "Начало ответа: save…",
         "explanation": "Save changes — сохранить изменения. Did you save changes?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.save-changes"
     },
     {
@@ -758,12 +849,17 @@
     },
     {
       "id": "b2.write-procedure.sign-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ when you finish. (Выйдите, когда закончите. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ when you finish. (Выйдите, когда закончите.)",
       "answers": [
         "sign out"
       ],
-      "options": [],
+      "options": [
+        "sign out",
+        "apologise for",
+        "wind up",
+        "fob off"
+      ],
       "hint": "Начало ответа: sign…",
       "explanation": "Sign out — выйти из учётной записи. sign out when you finish.",
       "vocabularyTerm": "sign out",
@@ -775,7 +871,7 @@
         "explanation": "Sign out — выйти из учётной записи. Please sign out."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.sign-out"
     },
     {
@@ -802,12 +898,17 @@
     },
     {
       "id": "b2.write-procedure.warning-note",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Read the ___. (Прочитайте предупреждение. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Read the ___. (Прочитайте предупреждение.)",
       "answers": [
         "warning note"
       ],
-      "options": [],
+      "options": [
+        "warning note",
+        "final step",
+        "step by step",
+        "responsible person"
+      ],
       "hint": "Начало ответа: warning…",
       "explanation": "Warning note — предупреждение. Read the warning note.",
       "vocabularyTerm": "warning note",
@@ -819,7 +920,7 @@
         "explanation": "Warning note — предупреждение. Add a warning note."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.warning-note"
     },
     {
@@ -868,12 +969,17 @@
     },
     {
       "id": "b2.write-procedure.responsible-person",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Name the ___. (Назовите ответственного. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Name the ___. (Назовите ответственного.)",
       "answers": [
         "responsible person"
       ],
-      "options": [],
+      "options": [
+        "responsible person",
+        "keep a record",
+        "attach a file",
+        "permission level"
+      ],
       "hint": "Начало ответа: responsible…",
       "explanation": "Responsible person — ответственное лицо. Name the responsible person.",
       "vocabularyTerm": "responsible person",
@@ -885,7 +991,7 @@
         "explanation": "Responsible person — ответственное лицо. Ask the responsible person."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.responsible-person"
     },
     {
@@ -912,24 +1018,29 @@
     },
     {
       "id": "b2.write-procedure.complete-the-form",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ first. (Сначала заполните форму. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ first. (Сначала заполните форму.)",
       "answers": [
         "complete the form"
       ],
-      "options": [],
+      "options": [
+        "complete the form",
+        "select an option",
+        "restart the device",
+        "run a backup"
+      ],
       "hint": "Начало ответа: complete…",
       "explanation": "Complete the form — заполнить форму. complete the form first.",
       "vocabularyTerm": "complete the form",
       "vocabularyMeaning": "заполнить форму",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Did you ___? (Вы заполнили форму?. Начните с c.)",
+        "context": "Did you ___? (Вы заполнили форму? Начните с c.)",
         "hint": "Начало ответа: complete…",
         "explanation": "Complete the form — заполнить форму. Did you complete the form?"
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.complete-the-form"
     },
     {
@@ -956,12 +1067,17 @@
     },
     {
       "id": "b2.write-procedure.keep-a-record",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___ of each change. (Фиксируйте каждое изменение. Начните с k.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___ of each change. (Фиксируйте каждое изменение.)",
       "answers": [
         "keep a record"
       ],
-      "options": [],
+      "options": [
+        "keep a record",
+        "in order",
+        "attach a file",
+        "run a backup"
+      ],
       "hint": "Начало ответа: keep…",
       "explanation": "Keep a record — вести запись. keep a record of each change.",
       "vocabularyTerm": "keep a record",
@@ -973,7 +1089,7 @@
         "explanation": "Keep a record — вести запись. We keep a record of calls."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.keep-a-record.2"
     },
     {

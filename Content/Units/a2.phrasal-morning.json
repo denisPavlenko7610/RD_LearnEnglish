@@ -77,12 +77,17 @@
     },
     {
       "id": "a2.phrasal-morning.head-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It is eight o’clock. We should ___. (Уже восемь. Нам пора выходить. Два слова с head.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It is eight o’clock. We should ___. (Уже восемь. Нам пора выходить.)",
       "answers": [
         "head out"
       ],
-      "options": [],
+      "options": [
+        "head out",
+        "pack up",
+        "sleep in",
+        "tidy up"
+      ],
       "hint": "Начало ответа: head…",
       "explanation": "Head out — выйти из дома, отправиться куда-то. Звучит разговорно и нейтрально.",
       "vocabularyTerm": "head out",
@@ -94,7 +99,7 @@
         "explanation": "Head out — выйти из дома, отправиться куда-то. Звучит разговорно и нейтрально."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.head-out"
     },
     {
@@ -121,12 +126,17 @@
     },
     {
       "id": "a2.phrasal-morning.get-ready",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I need half an hour to ___ for work. (Мне нужно полчаса, чтобы собраться на работу. Два слова с get.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I need half an hour to ___ for work. (Мне нужно полчаса, чтобы собраться на работу.)",
       "answers": [
         "get ready"
       ],
-      "options": [],
+      "options": [
+        "get ready",
+        "brush your teeth",
+        "walk the dog",
+        "have a shower"
+      ],
       "hint": "Начало ответа: get…",
       "explanation": "Get ready — собраться, приготовиться: get ready for work.",
       "vocabularyTerm": "get ready",
@@ -138,7 +148,7 @@
         "explanation": "Get ready — собраться, приготовиться: get ready for work."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.get-ready"
     },
     {
@@ -165,12 +175,17 @@
     },
     {
       "id": "a2.phrasal-morning.sleep-in",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "On Sundays I ___ until nine. (По воскресеньям я сплю до девяти. Два слова с sleep.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "On Sundays I ___ until nine. (По воскресеньям я сплю до девяти.)",
       "answers": [
         "sleep in"
       ],
-      "options": [],
+      "options": [
+        "sleep in",
+        "warm up",
+        "lock up",
+        "tidy up"
+      ],
       "hint": "Начало ответа: slee…",
       "explanation": "Sleep in — поспать дольше обычного.",
       "vocabularyTerm": "sleep in",
@@ -182,7 +197,7 @@
         "explanation": "Sleep in — поспать дольше обычного."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.sleep-in"
     },
     {
@@ -211,12 +226,17 @@
     },
     {
       "id": "a2.phrasal-morning.make-the-bed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I get up and ___ every morning. (Я встаю и застилаю постель каждое утро. Три слова с make.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I get up and ___ every morning. (Я встаю и застилаю постель каждое утро.)",
       "answers": [
         "make the bed"
       ],
-      "options": [],
+      "options": [
+        "make the bed",
+        "get dressed",
+        "bills included",
+        "set an alarm"
+      ],
       "hint": "Начало ответа: make t…",
       "explanation": "Make the bed — заправить постель. Здесь тоже нужен глагол make.",
       "vocabularyTerm": "make the bed",
@@ -228,7 +248,7 @@
         "explanation": "Make the bed — заправить постель. Здесь тоже нужен глагол make."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.make-the-bed"
     },
     {
@@ -255,13 +275,18 @@
     },
     {
       "id": "a2.phrasal-morning.have-a-shower",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ before work. (Я принимаю душ перед работой. Три слова с have.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ before work. (Я принимаю душ перед работой.)",
       "answers": [
         "have a shower",
         "take a shower"
       ],
-      "options": [],
+      "options": [
+        "have a shower",
+        "walk the dog",
+        "set an alarm",
+        "get ready"
+      ],
       "hint": "Начало ответа: have a…",
       "explanation": "Have a shower — принять душ. Допустим и вариант take a shower.",
       "vocabularyTerm": "have a shower",
@@ -273,7 +298,7 @@
         "explanation": "Have a shower — принять душ. Допустим и вариант take a shower."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.have-a-shower"
     },
     {
@@ -300,12 +325,17 @@
     },
     {
       "id": "a2.phrasal-morning.drop-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I ___ my daughter at school at eight. (Я отвожу дочь в школу в восемь. Два слова с drop.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I ___ my daughter at school at eight. (Я отвожу дочь в школу в восемь.)",
       "answers": [
         "drop off"
       ],
-      "options": [],
+      "options": [
+        "drop off",
+        "turn on",
+        "go back",
+        "lock up"
+      ],
       "hint": "Начало ответа: drop…",
       "explanation": "Drop off — отвезти человека или оставить вещь на месте.",
       "vocabularyTerm": "drop off",
@@ -317,7 +347,7 @@
         "explanation": "Drop off — отвезти человека или оставить вещь на месте."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.drop-off"
     },
     {
@@ -344,12 +374,17 @@
     },
     {
       "id": "a2.phrasal-morning.leave-for",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We ___ the airport at five. (Мы выезжаем в аэропорт в пять. Два слова с leave.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We ___ the airport at five. (Мы выезжаем в аэропорт в пять.)",
       "answers": [
         "leave for"
       ],
-      "options": [],
+      "options": [
+        "leave for",
+        "run late",
+        "get ready",
+        "brush your teeth"
+      ],
       "hint": "Начало ответа: leav…",
       "explanation": "Leave for — отправиться в какое-то место: leave for work, leave for the airport.",
       "vocabularyTerm": "leave for",
@@ -361,7 +396,7 @@
         "explanation": "Leave for — отправиться в какое-то место: leave for work, leave for the airport."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.leave-for"
     },
     {
@@ -495,12 +530,17 @@
     },
     {
       "id": "a2.phrasal-morning.get-out-of-bed",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I could hear the alarm but did not want to ___. (вылезти из постели)",
       "answers": [
         "get out of bed"
       ],
-      "options": [],
+      "options": [
+        "get out of bed",
+        "turn on",
+        "head out",
+        "rinse out"
+      ],
       "hint": "Начало ответа: get out…",
       "explanation": "Get out of bed — вылезти из постели. I could hear the alarm but did not want to get out of bed.",
       "vocabularyTerm": "get out of bed",
@@ -512,7 +552,7 @@
         "explanation": "Get out of bed — вылезти из постели. He felt more awake after he managed to get out of bed."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.get-out-of-bed"
     },
     {
@@ -539,12 +579,17 @@
     },
     {
       "id": "a2.phrasal-morning.rinse-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ the cup after breakfast? (прополоскать изнутри)",
       "answers": [
         "rinse out"
       ],
-      "options": [],
+      "options": [
+        "rinse out",
+        "warm up",
+        "sleep in",
+        "roll up"
+      ],
       "hint": "Начало ответа: rins…",
       "explanation": "Rinse out — прополоскать изнутри. Could you rinse out the cup after breakfast?",
       "vocabularyTerm": "rinse out",
@@ -556,7 +601,7 @@
         "explanation": "Rinse out — прополоскать изнутри. Remember to rinse out your bottle before you fill it."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.rinse-out"
     },
     {
@@ -583,12 +628,17 @@
     },
     {
       "id": "a2.phrasal-morning.pack-up",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "It is time to ___ and go home. (собрать вещи перед уходом)",
       "answers": [
         "pack up"
       ],
-      "options": [],
+      "options": [
+        "pack up",
+        "lock up",
+        "tidy up",
+        "drop off"
+      ],
       "hint": "Начало ответа: pac…",
       "explanation": "Pack up — собрать вещи перед уходом. It is time to pack up and go home.",
       "vocabularyTerm": "pack up",
@@ -600,7 +650,7 @@
         "explanation": "Pack up — собрать вещи перед уходом. We had five minutes to pack up after the lesson."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.pack-up"
     },
     {
@@ -627,12 +677,17 @@
     },
     {
       "id": "a2.phrasal-morning.rush-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I had to ___ before I could finish my coffee. (выбежать в спешке)",
       "answers": [
         "rush out"
       ],
-      "options": [],
+      "options": [
+        "rush out",
+        "turn on",
+        "rinse out",
+        "go back"
+      ],
       "hint": "Начало ответа: rush…",
       "explanation": "Rush out — выбежать в спешке. I had to rush out before I could finish my coffee.",
       "vocabularyTerm": "rush out",
@@ -644,7 +699,7 @@
         "explanation": "Rush out — выбежать в спешке. Did you have to rush out as soon as the taxi arrived?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.rush-out"
     },
     {
@@ -671,12 +726,17 @@
     },
     {
       "id": "a2.phrasal-morning.comb-your-hair",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "There is a mirror if you need to ___. (расчесать волосы)",
       "answers": [
         "comb your hair"
       ],
-      "options": [],
+      "options": [
+        "comb your hair",
+        "get ready",
+        "set an alarm",
+        "run late"
+      ],
       "hint": "Начало ответа: comb yo…",
       "explanation": "Comb your hair — расчесать волосы. There is a mirror if you need to comb your hair.",
       "vocabularyTerm": "comb your hair",
@@ -688,7 +748,7 @@
         "explanation": "Comb your hair — расчесать волосы. You have time to comb your hair before the photo."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.comb-your-hair"
     },
     {
@@ -715,12 +775,17 @@
     },
     {
       "id": "a2.phrasal-morning.walk-the-dog",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I need to ___ before breakfast. (выгулять собаку)",
       "answers": [
         "walk the dog"
       ],
-      "options": [],
+      "options": [
+        "walk the dog",
+        "run late",
+        "comb your hair",
+        "grab a bite"
+      ],
       "hint": "Начало ответа: walk t…",
       "explanation": "Walk the dog — выгулять собаку. I need to walk the dog before breakfast.",
       "vocabularyTerm": "walk the dog",
@@ -732,7 +797,7 @@
         "explanation": "Walk the dog — выгулять собаку. Can you walk the dog after work?"
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.walk-the-dog"
     },
     {
@@ -813,6 +878,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.phrasal-morning.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Анна выключила будильник и снова уснула. Что она скажет?",
+      "answers": [
+        "I turned off the alarm and slept in."
+      ],
+      "options": [
+        "I turned off the alarm and slept in.",
+        "I got up early and headed out.",
+        "I set the alarm and woke up at six."
+      ],
+      "hint": "Sleep in — проспать дольше обычного.",
+      "explanation": "Turned off the alarm and slept in объясняет, почему Анна ещё в кровати. В двух других репликах она встала рано.",
+      "dialogue": "Leo: It’s nine o’clock! Why are you still in bed?",
+      "lesson": 6,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.phrasal-morning.16",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "What did Mark pack? Use two words.",
@@ -881,6 +964,37 @@
       "explanation": "Set an alarm for seven — поставить будильник на семь.",
       "lesson": 6,
       "stage": "use"
+    },
+    {
+      "id": "a2.phrasal-morning.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «заправить постель»?",
+      "answers": [
+        "make the bed"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: make the bed — заправить постель; brush your teeth — чистить зубы; have a shower — принять душ; lock up — запереть всё.",
+      "pairs": [
+        {
+          "left": "make the bed",
+          "right": "заправить постель"
+        },
+        {
+          "left": "brush your teeth",
+          "right": "чистить зубы"
+        },
+        {
+          "left": "have a shower",
+          "right": "принять душ"
+        },
+        {
+          "left": "lock up",
+          "right": "запереть всё"
+        }
+      ],
+      "lesson": 6,
+      "stage": "recognise"
     },
     {
       "id": "a2.phrasal-morning.21",

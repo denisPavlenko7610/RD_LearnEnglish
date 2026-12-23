@@ -82,13 +82,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.messages.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Письма нет, но, возможно, оно не там. Что ответить?",
+      "answers": [
+        "Not yet. Let me check my spam folder."
+      ],
+      "options": [
+        "Not yet. Let me check my spam folder.",
+        "Yes, and I’ve already deleted your keys.",
+        "No, so please never write to me."
+      ],
+      "hint": "Предложите проверить, прежде чем просить прислать снова.",
+      "explanation": "Let me check my spam folder — полезный следующий шаг. Остальные ответы неточны или грубы.",
+      "dialogue": "Colleague: Did you get my email about the keys?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.messages.spam-folder",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Your invitation went to my ___. (Ваше приглашение попало в папку «Спам». Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Your invitation went to my ___. (Ваше приглашение попало в папку «Спам».)",
       "answers": [
         "spam folder"
       ],
-      "options": [],
+      "options": [
+        "spam folder",
+        "at your earliest",
+        "prompt reply",
+        "signature block"
+      ],
       "hint": "Начало ответа: spam…",
       "explanation": "Spam folder — папка «Спам». Your invitation went to my spam folder.",
       "vocabularyTerm": "spam folder",
@@ -100,13 +123,13 @@
         "explanation": "Spam folder — папка «Спам». Check the spam folder if the email does not arrive."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.spam-folder"
     },
     {
       "id": "b1.messages.forward",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ the email to Maria? (Не могли бы вы переслать письмо Марии?. Начните с f.)",
+      "context": "Could you ___ the email to Maria? (Не могли бы вы переслать письмо Марии? Начните с f.)",
       "answers": [
         "forward"
       ],
@@ -127,12 +150,17 @@
     },
     {
       "id": "b1.messages.reply-to-all",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please do not ___ unless everyone needs the answer. (Не отвечайте всем, если ответ нужен не всем. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please do not ___ unless everyone needs the answer. (Не отвечайте всем, если ответ нужен не всем.)",
       "answers": [
         "reply to all"
       ],
-      "options": [],
+      "options": [
+        "reply to all",
+        "spam folder",
+        "recipient list",
+        "drop a line"
+      ],
       "hint": "Начало ответа: reply…",
       "explanation": "Reply to all — ответить всем. Please do not reply to all unless everyone needs the answer.",
       "vocabularyTerm": "reply to all",
@@ -144,7 +172,7 @@
         "explanation": "Reply to all — ответить всем. I clicked reply to all by mistake."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.reply-to-all"
     },
     {
@@ -171,12 +199,17 @@
     },
     {
       "id": "b1.messages.reminder",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will send a ___ the day before the meeting. (Я отправлю напоминание накануне встречи. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will send a ___ the day before the meeting. (Я отправлю напоминание накануне встречи.)",
       "answers": [
         "reminder"
       ],
-      "options": [],
+      "options": [
+        "reminder",
+        "paragraph",
+        "confirmation",
+        "degree"
+      ],
       "hint": "Начало ответа: remi…",
       "explanation": "Reminder — напоминание. I will send a reminder the day before the meeting.",
       "vocabularyTerm": "reminder",
@@ -188,7 +221,7 @@
         "explanation": "Reminder — напоминание. Thanks for the reminder about the invoice."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.reminder"
     },
     {
@@ -231,25 +264,61 @@
       "stage": "recognise"
     },
     {
+      "id": "b1.messages.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «переслать»?",
+      "answers": [
+        "forward"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: forward — переслать; reply to all — ответить всем; mailing list — список рассылки; reminder — напоминание.",
+      "pairs": [
+        {
+          "left": "forward",
+          "right": "переслать"
+        },
+        {
+          "left": "reply to all",
+          "right": "ответить всем"
+        },
+        {
+          "left": "mailing list",
+          "right": "список рассылки"
+        },
+        {
+          "left": "reminder",
+          "right": "напоминание"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b1.messages.respond",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___ by the end of the week. (Пожалуйста, ответьте до конца недели. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___ by the end of the week. (Пожалуйста, ответьте до конца недели.)",
       "answers": [
         "respond"
       ],
-      "options": [],
+      "options": [
+        "respond",
+        "deny",
+        "supervise",
+        "report"
+      ],
       "hint": "Начало ответа: resp…",
       "explanation": "Respond — ответить, отреагировать. Please respond by the end of the week.",
       "vocabularyTerm": "respond",
       "vocabularyMeaning": "ответить, отреагировать",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "How quickly do you ___ to customers? (Как быстро вы отвечаете клиентам?. Начните с r.)",
+        "context": "How quickly do you ___ to customers? (Как быстро вы отвечаете клиентам? Начните с r.)",
         "hint": "Начало ответа: resp…",
         "explanation": "Respond — ответить, отреагировать. How quickly do you respond to customers?"
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.respond"
     },
     {
@@ -276,12 +345,17 @@
     },
     {
       "id": "b1.messages.urgent",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Is this request ___, or can it wait? (Это срочный запрос или он может подождать?. Начните с u.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Is this request ___, or can it wait? (Это срочный запрос или он может подождать?)",
       "answers": [
         "urgent"
       ],
-      "options": [],
+      "options": [
+        "urgent",
+        "informal",
+        "formal",
+        "stressful"
+      ],
       "hint": "Начало ответа: urg…",
       "explanation": "Urgent — срочный. Is this request urgent, or can it wait?",
       "vocabularyTerm": "urgent",
@@ -293,7 +367,7 @@
         "explanation": "Urgent — срочный. Mark the message as urgent only when necessary."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.urgent"
     },
     {
@@ -320,12 +394,17 @@
     },
     {
       "id": "b1.messages.inbox",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I have forty emails in my ___. (У меня во входящих сорок писем. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I have forty emails in my ___. (У меня во входящих сорок писем.)",
       "answers": [
         "inbox"
       ],
-      "options": [],
+      "options": [
+        "inbox",
+        "typo",
+        "proofread",
+        "notify"
+      ],
       "hint": "Начало ответа: inb…",
       "explanation": "Inbox — входящие (папка писем). I have forty emails in my inbox.",
       "vocabularyTerm": "inbox",
@@ -337,7 +416,7 @@
         "explanation": "Inbox — входящие (папка писем). Check your inbox for the invitation."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.inbox"
     },
     {
@@ -371,12 +450,17 @@
     },
     {
       "id": "b1.messages.proofread",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Could you ___ my email before I send it? (Можете вычитать моё письмо перед отправкой?. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Could you ___ my email before I send it? (Можете вычитать моё письмо перед отправкой?)",
       "answers": [
         "proofread"
       ],
-      "options": [],
+      "options": [
+        "proofread",
+        "typo",
+        "notify",
+        "inbox"
+      ],
       "hint": "Начало ответа: proo…",
       "explanation": "Proofread — вычитать (текст). Could you proofread my email before I send it?",
       "vocabularyTerm": "proofread",
@@ -388,7 +472,7 @@
         "explanation": "Proofread — вычитать (текст). Always proofread important messages."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.proofread"
     },
     {
@@ -405,7 +489,7 @@
       "vocabularyMeaning": "относительно, по поводу",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Do you have any questions ___ the invoice? (У вас есть вопросы по счёту?. Начните с r.)",
+        "context": "Do you have any questions ___ the invoice? (У вас есть вопросы по счёту? Начните с r.)",
         "hint": "Начало ответа: rega…",
         "explanation": "Regarding — относительно, по поводу. Do you have any questions regarding the invoice?"
       },
@@ -415,24 +499,29 @@
     },
     {
       "id": "b1.messages.bounce-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Emails to that old address ___. (Письма на старый адрес возвращаются. Начните с b.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Emails to that old address ___. (Письма на старый адрес возвращаются.)",
       "answers": [
         "bounce back"
       ],
-      "options": [],
+      "options": [
+        "bounce back",
+        "send over",
+        "copy in",
+        "reach out to"
+      ],
       "hint": "Начало ответа: bounce…",
       "explanation": "Bounce back — вернуться (о недоставленном письме). Emails to that old address bounce back.",
       "vocabularyTerm": "bounce back",
       "vocabularyMeaning": "вернуться (о недоставленном письме)",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Will my message ___ if the inbox is full? (Вернётся ли моё письмо, если ящик переполнен?. Начните с b.)",
+        "context": "Will my message ___ if the inbox is full? (Вернётся ли моё письмо, если ящик переполнен? Начните с b.)",
         "hint": "Начало ответа: bounce…",
         "explanation": "Bounce back — вернуться (о недоставленном письме). Will my message bounce back if the inbox is full?"
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.bounce-back"
     },
     {
@@ -488,12 +577,17 @@
     },
     {
       "id": "b1.messages.recipient-list",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Check the ___ before sending. (Проверьте список получателей перед отправкой. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Check the ___ before sending. (Проверьте список получателей перед отправкой.)",
       "answers": [
         "recipient list"
       ],
-      "options": [],
+      "options": [
+        "recipient list",
+        "in reply to",
+        "automatic reply",
+        "drop a line"
+      ],
       "hint": "Начало ответа: recipient…",
       "explanation": "Recipient list — список получателей. Check the recipient list before sending.",
       "vocabularyTerm": "recipient list",
@@ -505,7 +599,7 @@
         "explanation": "Recipient list — список получателей. Add Tom to the recipient list."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.recipient-list"
     },
     {
@@ -532,12 +626,17 @@
     },
     {
       "id": "b1.messages.signature-block",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Add your phone to the ___. (Добавьте телефон в подпись. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Add your phone to the ___. (Добавьте телефон в подпись.)",
       "answers": [
         "signature block"
       ],
-      "options": [],
+      "options": [
+        "signature block",
+        "draft folder",
+        "in reply to",
+        "for your information"
+      ],
       "hint": "Начало ответа: signature…",
       "explanation": "Signature block — подпись в конце письма. Add your phone to the signature block.",
       "vocabularyTerm": "signature block",
@@ -549,7 +648,7 @@
         "explanation": "Signature block — подпись в конце письма. My signature block is old."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.signature-block"
     },
     {
@@ -576,12 +675,17 @@
     },
     {
       "id": "b1.messages.as-follows",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The plan is ___. (План следующий. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The plan is ___. (План следующий.)",
       "answers": [
         "as follows"
       ],
-      "options": [],
+      "options": [
+        "as follows",
+        "solve this",
+        "put in extra hours",
+        "account manager duties"
+      ],
       "hint": "Начало ответа: as fo…",
       "explanation": "As follows — следующее. The plan is as follows.",
       "vocabularyTerm": "as follows",
@@ -593,7 +697,7 @@
         "explanation": "As follows — следующее. My details are as follows."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.as-follows"
     },
     {
@@ -642,12 +746,17 @@
     },
     {
       "id": "b1.messages.apology",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please accept my ___. (Примите мои извинения. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please accept my ___. (Примите мои извинения.)",
       "answers": [
         "apology"
       ],
-      "options": [],
+      "options": [
+        "apology",
+        "confirmation",
+        "paragraph",
+        "inquiry"
+      ],
       "hint": "Начало ответа: apol…",
       "explanation": "Apology — извинение. Please accept my apology.",
       "vocabularyTerm": "apology",
@@ -659,7 +768,7 @@
         "explanation": "Apology — извинение. He sent a short apology."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.apology"
     },
     {
@@ -686,12 +795,17 @@
     },
     {
       "id": "b1.messages.inquiry",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Thank you for your ___. (Спасибо за ваш запрос. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Thank you for your ___. (Спасибо за ваш запрос.)",
       "answers": [
         "inquiry"
       ],
-      "options": [],
+      "options": [
+        "inquiry",
+        "reminder",
+        "paragraph",
+        "apology"
+      ],
       "hint": "Начало ответа: inqu…",
       "explanation": "Inquiry — запрос. Thank you for your inquiry.",
       "vocabularyTerm": "inquiry",
@@ -703,7 +817,7 @@
         "explanation": "Inquiry — запрос. We had an inquiry about prices."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.inquiry"
     },
     {
@@ -730,12 +844,17 @@
     },
     {
       "id": "b1.messages.informal",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "An ___ note is fine. (Неофициальная записка подойдёт. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "An ___ note is fine. (Неофициальная записка подойдёт.)",
       "answers": [
         "informal"
       ],
-      "options": [],
+      "options": [
+        "informal",
+        "urgent",
+        "instant",
+        "exact"
+      ],
       "hint": "Начало ответа: info…",
       "explanation": "Informal — неофициальный. An informal note is fine.",
       "vocabularyTerm": "informal",
@@ -747,7 +866,7 @@
         "explanation": "Informal — неофициальный. The meeting was informal."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.informal"
     },
     {
@@ -764,7 +883,7 @@
       "vocabularyMeaning": "поставить в копию",
       "vocabularyKind": "phrasal",
       "reviewContext": {
-        "context": "Why did you ___ everyone? (Зачем ты поставил всех в копию?. Начните с c.)",
+        "context": "Why did you ___ everyone? (Зачем ты поставил всех в копию? Начните с c.)",
         "hint": "Начало ответа: copy…",
         "explanation": "Copy in — поставить в копию. Why did you copy in everyone?"
       },
@@ -775,7 +894,7 @@
     {
       "id": "b1.messages.send-over",
       "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ the file? (Можешь прислать файл?. Начните с s.)",
+      "context": "Can you ___ the file? (Можешь прислать файл? Начните с s.)",
       "answers": [
         "send over"
       ],
@@ -796,12 +915,17 @@
     },
     {
       "id": "b1.messages.reach-out-to",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I will ___ the client. (Я обращусь к клиенту. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I will ___ the client. (Я обращусь к клиенту.)",
       "answers": [
         "reach out to"
       ],
-      "options": [],
+      "options": [
+        "reach out to",
+        "copy in",
+        "send over",
+        "bounce back"
+      ],
       "hint": "Начало ответа: reach…",
       "explanation": "Reach out to — обратиться к. I will reach out to the client.",
       "vocabularyTerm": "reach out to",
@@ -813,7 +937,7 @@
         "explanation": "Reach out to — обратиться к. Please reach out to us anytime."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.reach-out-to"
     },
     {
@@ -840,12 +964,17 @@
     },
     {
       "id": "b1.messages.spell-out-in-writing",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Please ___. (Пожалуйста, изложите письменно. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Please ___. (Пожалуйста, изложите письменно.)",
       "answers": [
         "spell out in writing"
       ],
-      "options": [],
+      "options": [
+        "spell out in writing",
+        "check understanding",
+        "worth trying",
+        "suggest meeting"
+      ],
       "hint": "Начало ответа: spell…",
       "explanation": "Spell out in writing — зафиксировать письменно. Please spell out in writing.",
       "vocabularyTerm": "spell out in writing",
@@ -857,7 +986,7 @@
         "explanation": "Spell out in writing — зафиксировать письменно. It is better to spell out in writing."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.spell-out-in-writing"
     },
     {
@@ -884,12 +1013,17 @@
     },
     {
       "id": "b1.messages.typo",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is a ___ in the date. (В дате опечатка. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is a ___ in the date. (В дате опечатка.)",
       "answers": [
         "typo"
       ],
-      "options": [],
+      "options": [
+        "typo",
+        "notify",
+        "proofread",
+        "stand-up"
+      ],
       "hint": "Начало ответа: ty…",
       "explanation": "Typo — опечатка. There is a typo in the date.",
       "vocabularyTerm": "typo",
@@ -901,7 +1035,7 @@
         "explanation": "Typo — опечатка. Fix the typo."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.typo"
     },
     {

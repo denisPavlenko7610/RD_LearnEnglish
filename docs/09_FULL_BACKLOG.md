@@ -1574,3 +1574,21 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence for LE-219 to LE-226 and LE-228: see [Validation](VALIDATION.md#phase-1-learning-flow-le-219-to-le-228).
   - The full PlayMode suite passed **79/79**. Limits: no manual live Play, Player build or device check. LE-227 stays open for the changed or
     deleted entry case.
+- [x] **LE-191 - Fix doubled punctuation**: 616 cards; a validator rule rejects it.
+- [x] **LE-201, LE-258 - Vary A2-B2 formats**: at most three identical prompts in a row, checked by the validator and a test.
+- [x] **LE-229 - Open Today at the top.** **LE-233 - Compact lesson header.** **LE-237 - Enter finishes the finished plan.**
+- [x] **LE-234 - Show the learner's answer beside the correct one** with marked word differences.
+- [x] **LE-236 - Topic completion inside a Today plan is a short note.**
+- [x] **LE-268 to LE-271 - First slice of varied exercises**: recognition before recall (about 1,381 generated choices),
+  matching at every level, 68 situational replies and the run limit.
+- [x] **LE-286 - Number keys on choices**: a 1 to 4 badge on every option.
+- [x] **LE-294 - New look with ten themes**, illustrated banners and a direct theme button. Restyled by LE-300.
+- [x] **LE-295 - Fox companion**: greetings, format tips, answer reactions, a voluntary hint on press and idle activities.
+- [x] **LE-296 - Milestones and theme of the week**: 12 milestones from saved evidence and a weekly postcard.
+- [x] **LE-297 - Sounds and effects**: seven CC0 clips, card motion and reward toast; switches for sound and motion.
+- [x] **LE-298 - Dialogue level**: a Today dialogue is never harder than the cards of its plan.
+- [x] **LE-299 - Complete a lesson inside a Today plan before advancing.** The short-note path skipped `CompleteLesson`, so
+  "Next" failed after a lesson ended; found by `PlanResultShowsCanDoConfirmedByIndependentTypedRecall`.
+- [x] **LE-300 - Modern anime style for adults**: livery scenes per theme, five dialogue partners with three expressions on
+  dialogue cards and missions, a redrawn fox with eight calm activities, Exo 2 and Inter, neutral cards, no confetti.
+  - Evidence for this group: see [Validation](VALIDATION.md#new-look-fox-and-varied-exercises-le-268-to-le-299).

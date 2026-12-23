@@ -1,20 +1,28 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
     <ui:Style src="Everyday.uss"/>
+    <ui:Template name="Fox" src="Fox.uxml"/>
     <ui:VisualElement name="appRoot" class="app">
         <ui:VisualElement class="rail">
             <ui:VisualElement class="rail-brand">
-                <ui:VisualElement class="brand-mark" picking-mode="Ignore">
-                    <ui:VisualElement class="brand-mark-core" picking-mode="Ignore"/>
-                </ui:VisualElement>
+                <ui:VisualElement class="brand-mark" picking-mode="Ignore"/>
                 <ui:Label name="brand" class="brand"/>
             </ui:VisualElement>
             <ui:VisualElement name="mainNavigation" class="main-navigation">
-                <ui:Button name="mainNavToday" class="navigation-tab"/>
-                <ui:Button name="mainNavPractice" class="navigation-tab"/>
-                <ui:Button name="mainNavProgress" class="navigation-tab"/>
+                <ui:Button name="mainNavToday" class="navigation-tab"><ui:VisualElement class="nav-icon nav-icon-today" picking-mode="Ignore"/></ui:Button>
+                <ui:Button name="mainNavPractice" class="navigation-tab"><ui:VisualElement class="nav-icon nav-icon-practice" picking-mode="Ignore"/></ui:Button>
+                <ui:Button name="mainNavProgress" class="navigation-tab"><ui:VisualElement class="nav-icon nav-icon-progress" picking-mode="Ignore"/></ui:Button>
             </ui:VisualElement>
             <ui:VisualElement class="grow"/>
-            <ui:Button name="settingsButton" class="header-button"/>
+            <ui:VisualElement name="lessonCompanion" class="lesson-companion hidden">
+                <ui:VisualElement name="lessonFoxBubble" class="fox-bubble fox-bubble-rail" picking-mode="Ignore">
+                    <ui:Label name="lessonFoxSay" class="fox-say" picking-mode="Ignore"/>
+                </ui:VisualElement>
+                <ui:Button name="lessonFoxButton" class="fox-button">
+                    <ui:Instance template="Fox" name="lessonFox" class="fox-slot" picking-mode="Ignore"/>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:Button name="themeButton" class="header-button theme-button"><ui:VisualElement class="nav-icon nav-icon-palette" picking-mode="Ignore"/><ui:Label picking-mode="Ignore"/></ui:Button>
+            <ui:Button name="settingsButton" class="header-button settings-button"><ui:VisualElement class="nav-icon nav-icon-settings" picking-mode="Ignore"/></ui:Button>
         </ui:VisualElement>
         <ui:VisualElement class="app-main">
         <ui:ScrollView name="homeScreen" mode="Vertical" focusable="true" tabindex="0">
@@ -23,12 +31,23 @@
                     <ui:VisualElement name="welcomeCard" class="progress-card welcome-card hidden">
                         <ui:Label name="welcomeTitle" class="card-title"/>
                         <ui:Label name="welcomeNote" class="small"/>
-                        <ui:Button name="welcomeZero" class="primary"/>
-                        <ui:Label name="welcomeZeroNote" class="small"/>
-                        <ui:Button name="welcomeFind" class="ghost"/>
-                        <ui:Label name="welcomeFindNote" class="small"/>
-                        <ui:Button name="welcomeChoose" class="ghost"/>
-                        <ui:Label name="welcomeChooseNote" class="small"/>
+                        <ui:VisualElement class="welcome-tiles">
+                        <ui:VisualElement class="welcome-tile">
+                            <ui:VisualElement class="subject-icon welcome-icon-zero"/>
+                            <ui:Label name="welcomeZeroNote" class="small"/>
+                            <ui:Button name="welcomeZero" class="primary"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="welcome-tile">
+                            <ui:VisualElement class="subject-icon welcome-icon-find"/>
+                            <ui:Label name="welcomeFindNote" class="small"/>
+                            <ui:Button name="welcomeFind" class="ghost"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="welcome-tile">
+                            <ui:VisualElement class="subject-icon welcome-icon-choose"/>
+                            <ui:Label name="welcomeChooseNote" class="small"/>
+                            <ui:Button name="welcomeChoose" class="ghost"/>
+                        </ui:VisualElement>
+                        </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement class="intro illustrated-hero">
                         <ui:VisualElement class="hero-copy">
@@ -40,7 +59,15 @@
                                 <ui:Button name="reviewButton" class="ghost hidden"/>
                             </ui:VisualElement>
                         </ui:VisualElement>
-                        <ui:VisualElement class="hero-art" picking-mode="Ignore"/>
+                        <ui:VisualElement name="heroScene" class="hero-scene">
+                            <ui:VisualElement name="homeCharacter" class="hero-character" picking-mode="Ignore"/>
+                            <ui:VisualElement class="fox-bubble fox-bubble-hero" picking-mode="Ignore">
+                                <ui:Label name="homeFoxSay" class="fox-say" picking-mode="Ignore"/>
+                            </ui:VisualElement>
+                            <ui:Button name="homeFoxButton" class="fox-button hero-fox">
+                                <ui:Instance template="Fox" name="homeFox" class="fox-slot" picking-mode="Ignore"/>
+                            </ui:Button>
+                        </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement name="checkpointRecovery" class="progress-card hidden">
                         <ui:Label name="checkpointRecoveryTitle" class="card-title"/>
@@ -64,6 +91,7 @@
                                 <ui:Label name="timeNote" class="small"/>
                             </ui:VisualElement>
                         </ui:VisualElement>
+                        <ui:VisualElement class="today-side-column">
                         <ui:VisualElement class="progress-card today-course-progress">
                             <ui:VisualElement class="row progress-head">
                                 <ui:Label name="progressTitle" class="card-title"/>
@@ -78,11 +106,36 @@
                                 <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
                                 <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
                             </ui:VisualElement>
+                            <ui:VisualElement name="nextMilestone" class="next-milestone">
+                                <ui:VisualElement class="milestone-medal milestone-medal-small"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                                <ui:Label name="nextMilestoneText" class="small next-milestone-text"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="weekCard" class="progress-card week-card">
+                            <ui:VisualElement name="weekIcon" class="subject-icon week-icon"/>
+                            <ui:VisualElement class="week-copy">
+                                <ui:Label name="weekTitle" class="card-title"/>
+                                <ui:Label name="weekNote" class="small"/>
+                                <ui:VisualElement class="row week-stamps">
+                                    <ui:VisualElement class="week-stamp"/>
+                                    <ui:VisualElement class="week-stamp"/>
+                                    <ui:VisualElement class="week-stamp"/>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:Button name="weekOpen" class="ghost week-open"/>
+                        </ui:VisualElement>
                         </ui:VisualElement>
                     </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="practiceSection" class="course hidden">
                     <ui:VisualElement name="practiceCatalog">
+                <ui:VisualElement class="page-banner">
+                    <ui:VisualElement class="page-banner-copy">
+                <ui:Label name="practiceBannerTitle" class="topic-title"/>
+                <ui:Label name="practiceBannerNote" class="topic-goal"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-jun" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
                         <ui:Label name="courseLabel" class="eyebrow"/>
                         <ui:VisualElement class="topic-filters row">
                             <ui:Button name="filterAll"/>
@@ -92,93 +145,103 @@
                         <ui:VisualElement name="subjectTabs" class="subject-grid">
                             <ui:Button name="subjectAll" class="subject-all"/>
                             <ui:Button name="subjectPeople" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-people" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectFood" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-food" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectHome" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-home" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectCity" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-city" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectTime" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-time" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectLeisure" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-leisure" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectWork" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-work" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectHealth" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-health" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectTech" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-tech" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectIdeas" class="subject-card">
-                                <ui:VisualElement class="subject-head" picking-mode="Ignore">
+                                <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-ideas" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
                                 </ui:VisualElement>
                                 <ui:Label class="subject-range" picking-mode="Ignore"/>
                                 <ui:Label class="subject-evidence" picking-mode="Ignore"/>
+                                <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                         </ui:VisualElement>
                         <ui:VisualElement class="row practice-tools">
-                        <ui:Button name="placementButton" class="ghost"/>
-                        <ui:Button name="phrasebookButton" class="ghost"/>
-                        <ui:Button name="vocabularyButton" class="ghost"/>
-                        <ui:Button name="pictureVocabularyButton" class="ghost"/>
-                        <ui:Button name="storiesButton" class="ghost"/>
-                        <ui:Button name="personalVocabularyButton" class="ghost"/>
+                        <ui:Button name="placementButton" class="ghost tool-button"><ui:VisualElement class="nav-icon tool-icon nav-icon-placement" picking-mode="Ignore"/></ui:Button>
+                        <ui:Button name="phrasebookButton" class="ghost tool-button"><ui:VisualElement class="nav-icon tool-icon nav-icon-phrasebook" picking-mode="Ignore"/></ui:Button>
+                        <ui:Button name="vocabularyButton" class="ghost tool-button"><ui:VisualElement class="nav-icon tool-icon nav-icon-practice" picking-mode="Ignore"/></ui:Button>
+                        <ui:Button name="pictureVocabularyButton" class="ghost tool-button"><ui:VisualElement class="nav-icon tool-icon nav-icon-pictures" picking-mode="Ignore"/></ui:Button>
+                        <ui:Button name="storiesButton" class="ghost tool-button"><ui:VisualElement class="nav-icon tool-icon nav-icon-stories" picking-mode="Ignore"/></ui:Button>
+                        <ui:Button name="personalVocabularyButton" class="ghost tool-button"><ui:VisualElement class="nav-icon tool-icon nav-icon-words" picking-mode="Ignore"/></ui:Button>
                         </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement name="practiceTopic" class="hidden">
@@ -745,12 +808,84 @@
         </ui:ScrollView>
         <ui:ScrollView name="progressScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="progress-content">
-                <ui:VisualElement class="row lesson-bar">
-                    <ui:Label name="progressScreenTitle" class="topic-title"/>
-                    <ui:VisualElement class="grow"/>
-                    <ui:Button name="progressBackButton" class="ghost"/>
-                </ui:VisualElement>
+                <ui:VisualElement class="page-banner">
+                    <ui:VisualElement class="page-banner-copy">
+                <ui:Label name="progressScreenTitle" class="topic-title"/>
                 <ui:Label name="progressScreenNote" class="small"/>
+                <ui:Button name="progressBackButton" class="ghost banner-action"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-rin partner-happy" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="milestonesCard" class="progress-card milestones-card">
+                    <ui:VisualElement class="row milestones-head">
+                        <ui:Label name="milestonesTitle" class="card-title"/>
+                        <ui:VisualElement class="grow"/>
+                        <ui:Label name="postcardCount" class="pill"/>
+                    </ui:VisualElement>
+                    <ui:Label name="milestonesNote" class="small"/>
+                    <ui:VisualElement class="milestones-grid">
+                        <ui:VisualElement name="milestoneFirstStep" class="milestone milestone-first">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneRecall10" class="milestone milestone-recall">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneSkill1" class="milestone milestone-skill">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneMemory5" class="milestone milestone-memory">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneTopic1" class="milestone milestone-topic">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneSkill10" class="milestone milestone-skill">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneMemory50" class="milestone milestone-memory">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneRecall100" class="milestone milestone-recall">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneTopic10" class="milestone milestone-topic">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneSkill40" class="milestone milestone-skill">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneMemory250" class="milestone milestone-memory">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="milestoneRecall500" class="milestone milestone-recall">
+                            <ui:VisualElement class="milestone-medal"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
+                            <ui:Label class="milestone-name"/>
+                            <ui:Label class="milestone-value"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
                 <ui:VisualElement name="courseProgressCard" class="progress-card course-progress">
                     <ui:Label name="courseProgressTitle" class="card-title"/>
                     <ui:Label name="courseProgressSummary" class="rule"/>
@@ -1164,13 +1299,12 @@
                 <ui:VisualElement class="row lesson-bar">
                     <ui:Button name="homeButton" class="ghost"/>
                     <ui:VisualElement class="grow"/>
+                    <ui:Label name="lessonStep" class="small lesson-step hidden"/>
                     <ui:Label name="lessonLevel" class="pill"/>
                 </ui:VisualElement>
                 <ui:ProgressBar name="lessonProgress" class="topic-meter lesson-progress hidden"/>
-                <ui:Label name="lessonTopic" class="topic-title"/>
-                <ui:Label name="lessonEvidence" class="evidence-note"/>
-                <ui:Label name="lessonStep" class="small hidden"/>
-                <ui:Label name="lessonTopicProgress" class="small hidden"/>
+                <ui:Label name="lessonNote" class="lesson-note hidden"/>
+                <ui:Label name="lessonTopic" class="lesson-topic"/>
                 <ui:VisualElement name="lessonExitConfirmation" class="reference lesson-exit-confirmation hidden">
                     <ui:Label name="lessonExitTitle" class="feedback-title"/>
                     <ui:Label name="lessonExitNote" class="rule"/>
@@ -1180,9 +1314,17 @@
                     </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="missionPanel" class="reference mission-panel hidden">
-                    <ui:Label name="missionGoal" class="prompt"/>
-                    <ui:Label name="missionRole" class="small"/>
-                    <ui:Label name="missionIntroduction" class="rule"/>
+                    <ui:VisualElement class="mission-header">
+                        <ui:VisualElement class="partner-card partner-card-large" picking-mode="Ignore">
+                            <ui:VisualElement name="missionPortrait" class="partner-portrait"/>
+                            <ui:Label name="missionPartnerName" class="partner-name"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="mission-copy">
+                            <ui:Label name="missionGoal" class="prompt"/>
+                            <ui:Label name="missionRole" class="small"/>
+                            <ui:Label name="missionIntroduction" class="rule"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
                     <ui:ScrollView name="missionHistory" class="mission-history" mode="Vertical" focusable="true" tabindex="0">
                         <ui:VisualElement name="missionMessage0" class="mission-message hidden">
                             <ui:Label name="missionSpeaker0" class="mission-speaker"/>
@@ -1283,7 +1425,8 @@
                     </ui:VisualElement>
                     <ui:Button name="beginButton" class="primary"/>
                 </ui:VisualElement>
-                <ui:VisualElement name="lessonDone" class="reference hidden">
+                <ui:VisualElement name="lessonDone" class="reference lesson-done hidden">
+                    <ui:Instance template="Fox" name="doneFox" class="fox-slot done-fox" picking-mode="Ignore"/>
                     <ui:Label name="doneTitle" class="feedback-title"/>
                     <ui:Label name="doneCanDoTitle" class="eyebrow hidden"/>
                     <ui:Label name="doneCanDo" class="rule hidden"/>
@@ -1308,7 +1451,13 @@
                 </ui:VisualElement>
                 <ui:VisualElement name="exerciseBody">
                     <ui:Label name="prompt" class="prompt"/>
-                    <ui:Label name="dialogueText" class="dialogue-text hidden"/>
+                    <ui:VisualElement class="dialogue-row">
+                        <ui:VisualElement name="dialoguePartner" class="partner-card hidden" picking-mode="Ignore">
+                            <ui:VisualElement name="dialoguePortrait" class="partner-portrait"/>
+                            <ui:Label name="dialoguePartnerName" class="partner-name"/>
+                        </ui:VisualElement>
+                        <ui:Label name="dialogueText" class="dialogue-text hidden"/>
+                    </ui:VisualElement>
                     <ui:Label name="context" class="context"/>
                     <ui:VisualElement class="row personal-vocabulary-exercise-action">
                         <ui:Button name="addExerciseToPersonalVocabulary" class="ghost hidden"/>
@@ -1319,15 +1468,19 @@
                     <ui:VisualElement name="answerControls">
                         <ui:VisualElement name="choices" class="choices">
                             <ui:Button name="option0">
+                                <ui:Label class="option-number" text="1" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option1">
+                                <ui:Label class="option-number" text="2" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option2">
+                                <ui:Label class="option-number" text="3" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option3">
+                                <ui:Label class="option-number" text="4" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                         </ui:VisualElement>
@@ -1393,11 +1546,16 @@
                     </ui:VisualElement>
                     <ui:VisualElement name="feedback" class="feedback hidden">
                         <ui:Label name="feedbackTitle" class="feedback-title"/>
+                        <ui:Label name="givenAnswer" class="feedback-body hidden"/>
                         <ui:Label name="expectedAnswer" class="feedback-body"/>
                         <ui:Button name="selfReportButton" class="ghost hidden"/>
                         <ui:Label name="selfReportStatus" class="small hidden"/>
                         <ui:Label name="explanation" class="feedback-body"/>
                     </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="row lesson-details">
+                    <ui:Label name="lessonEvidence" class="evidence-note"/>
+                    <ui:Label name="lessonTopicProgress" class="small hidden"/>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
@@ -1408,8 +1566,116 @@
         </ui:VisualElement>
         <ui:ScrollView name="settingsScreen" class="hidden" mode="Vertical" focusable="true" tabindex="0">
             <ui:VisualElement class="settings-content">
+                <ui:VisualElement class="page-banner">
+                    <ui:VisualElement class="page-banner-copy">
                 <ui:Label name="settingsTitle" class="topic-title"/>
                 <ui:Label name="settingsSubtitle" class="topic-goal"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-sam" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="themesTitle" class="card-title"/>
+                <ui:VisualElement class="theme-grid">
+                    <ui:Button name="themeSunrise" class="theme-card theme-sunrise">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeSunriseName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeSunriseTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeSunriseNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeMeadow" class="theme-card theme-meadow">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeMeadowName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeMeadowTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeMeadowNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeSky" class="theme-card theme-sky">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeSkyName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeSkyTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeSkyNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeLavender" class="theme-card theme-lavender">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeLavenderName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeLavenderTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeLavenderNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeDaylight" class="theme-card theme-daylight">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeDaylightName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeDaylightTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeDaylightNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeDusk" class="theme-card theme-dusk">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeDuskName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeDuskTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeDuskNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeMidnight" class="theme-card theme-midnight">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeMidnightName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeMidnightTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeMidnightNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeOcean" class="theme-card theme-ocean">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeOceanName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeOceanTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeOceanNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeForest" class="theme-card theme-forest">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeForestName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeForestTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeForestNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="themeEmber" class="theme-card theme-ember">
+                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="theme-scene" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="themeEmberName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="themeEmberTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="themeEmberNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                </ui:VisualElement>
                 <ui:Label name="focusTitle" class="card-title"/>
                 <ui:Label name="focusNote" class="small"/>
                 <ui:VisualElement class="tabs focus-tabs">
@@ -1423,77 +1689,12 @@
                     <ui:Toggle name="dailyWordReminderToggle"/>
                     <ui:Label name="dailyWordReminderNote" class="small"/>
                 </ui:VisualElement>
-                <ui:VisualElement class="theme-grid">
-                    <ui:Button name="themeMidnight" class="theme-card theme-midnight">
-                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
-                            <ui:VisualElement class="theme-mock" picking-mode="Ignore">
-                                <ui:VisualElement class="theme-mock-line" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-line theme-mock-short" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-pill" picking-mode="Ignore"/>
-                            </ui:VisualElement>
-                        </ui:VisualElement>
-                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
-                            <ui:Label name="themeMidnightName" class="theme-name" picking-mode="Ignore"/>
-                            <ui:Label name="themeMidnightTag" class="theme-tag hidden" picking-mode="Ignore"/>
-                        </ui:VisualElement>
-                        <ui:Label name="themeMidnightNote" class="theme-note" picking-mode="Ignore"/>
-                    </ui:Button>
-                    <ui:Button name="themeOcean" class="theme-card theme-ocean">
-                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
-                            <ui:VisualElement class="theme-mock" picking-mode="Ignore">
-                                <ui:VisualElement class="theme-mock-line" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-line theme-mock-short" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-pill" picking-mode="Ignore"/>
-                            </ui:VisualElement>
-                        </ui:VisualElement>
-                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
-                            <ui:Label name="themeOceanName" class="theme-name" picking-mode="Ignore"/>
-                            <ui:Label name="themeOceanTag" class="theme-tag hidden" picking-mode="Ignore"/>
-                        </ui:VisualElement>
-                        <ui:Label name="themeOceanNote" class="theme-note" picking-mode="Ignore"/>
-                    </ui:Button>
-                    <ui:Button name="themeForest" class="theme-card theme-forest">
-                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
-                            <ui:VisualElement class="theme-mock" picking-mode="Ignore">
-                                <ui:VisualElement class="theme-mock-line" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-line theme-mock-short" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-pill" picking-mode="Ignore"/>
-                            </ui:VisualElement>
-                        </ui:VisualElement>
-                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
-                            <ui:Label name="themeForestName" class="theme-name" picking-mode="Ignore"/>
-                            <ui:Label name="themeForestTag" class="theme-tag hidden" picking-mode="Ignore"/>
-                        </ui:VisualElement>
-                        <ui:Label name="themeForestNote" class="theme-note" picking-mode="Ignore"/>
-                    </ui:Button>
-                    <ui:Button name="themeEmber" class="theme-card theme-ember">
-                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
-                            <ui:VisualElement class="theme-mock" picking-mode="Ignore">
-                                <ui:VisualElement class="theme-mock-line" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-line theme-mock-short" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-pill" picking-mode="Ignore"/>
-                            </ui:VisualElement>
-                        </ui:VisualElement>
-                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
-                            <ui:Label name="themeEmberName" class="theme-name" picking-mode="Ignore"/>
-                            <ui:Label name="themeEmberTag" class="theme-tag hidden" picking-mode="Ignore"/>
-                        </ui:VisualElement>
-                        <ui:Label name="themeEmberNote" class="theme-note" picking-mode="Ignore"/>
-                    </ui:Button>
-                    <ui:Button name="themeDaylight" class="theme-card theme-daylight">
-                        <ui:VisualElement class="theme-preview" picking-mode="Ignore">
-                            <ui:VisualElement class="theme-mock" picking-mode="Ignore">
-                                <ui:VisualElement class="theme-mock-line" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-line theme-mock-short" picking-mode="Ignore"/>
-                                <ui:VisualElement class="theme-mock-pill" picking-mode="Ignore"/>
-                            </ui:VisualElement>
-                        </ui:VisualElement>
-                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
-                            <ui:Label name="themeDaylightName" class="theme-name" picking-mode="Ignore"/>
-                            <ui:Label name="themeDaylightTag" class="theme-tag hidden" picking-mode="Ignore"/>
-                        </ui:VisualElement>
-                        <ui:Label name="themeDaylightNote" class="theme-note" picking-mode="Ignore"/>
-                    </ui:Button>
+                <ui:VisualElement name="feelSetting" class="progress-card daily-word-reminder">
+                    <ui:Label name="feelTitle" class="card-title"/>
+                    <ui:Toggle name="soundsToggle"/>
+                    <ui:Toggle name="motionToggle"/>
+                    <ui:Label name="feelNote" class="small"/>
+                    <ui:Label name="artCredits" class="small"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="adsSetting" class="progress-card daily-word-reminder hidden">
                     <ui:Label name="adsTitle" class="card-title"/>
@@ -1510,6 +1711,13 @@
                 <ui:Button name="settingsDone" class="primary"/>
             </ui:VisualElement>
         </ui:ScrollView>
+        </ui:VisualElement>
+        <ui:VisualElement name="rewardToast" class="reward-toast reward-toast-away" picking-mode="Ignore">
+            <ui:VisualElement name="rewardMedal" class="milestone-medal" picking-mode="Ignore"><ui:VisualElement class="milestone-icon" picking-mode="Ignore"/></ui:VisualElement>
+            <ui:VisualElement class="reward-copy" picking-mode="Ignore">
+                <ui:Label name="rewardTitle" class="reward-title" picking-mode="Ignore"/>
+                <ui:Label name="rewardText" class="small" picking-mode="Ignore"/>
+            </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

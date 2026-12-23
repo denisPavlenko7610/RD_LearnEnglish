@@ -18,13 +18,18 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
   disparaging descriptions of people.
 - Ads follow the "Advertising" section of `docs/02_GDD.md`: one capped interstitial after a finished session, nothing
   else.
-- No lives, energy, purchases, compulsory streaks, punishment for absence, mascots or collectible economies. Hints
+- No lives, energy, purchases, compulsory streaks, punishment for absence or collectible economies. Hints
   are unlimited and voluntary; assisted answers are never independent mastery.
 - CEFR labels describe intended content difficulty, never certify proficiency. Do not call a sample corpus a complete B2
   or C1 course. Listening and speaking require separate content and validation.
 
 - One integrated learning flow, no supplementary trainers. Integrate vocabulary, conversation, collocations, phrasal verbs, idioms and occasional proverbs.
-- Progress records recognition, independent recall and delayed recall separately. Pictures are optional instructional context, never rewards.
+- Progress records recognition, independent recall and delayed recall separately. Pictures are optional instructional context.
+- The fox companion, milestones, weekly theme, sounds and effects follow "Companion and celebration" in `docs/02_GDD.md`:
+  they mark real learning evidence, never sell, hurry, shame or take anything away, and can be switched off.
+- Visual style is modern anime with race-livery graphics for adults ("Visual style" in `docs/02_GDD.md`): original adult
+  characters, clean linework, diagonals, halftone and night city. No sexualised poses or clothing, no school uniforms, no
+  retro or childish cartoon look, no lookalikes of known anime or game characters. Follow each author's terms on AI use.
 
 ## Architecture
 
@@ -81,6 +86,23 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## Task records
 
 - Use `docs/TASKS.md` as the task entry point and keep backlog status and acceptance evidence in `docs/09_FULL_BACKLOG.md`.
+
+## Task difficulty labels
+
+- Every open task in `docs/TASKS.md` carries one label: `Junie Lite / Luna`, `Sonnet / Sol`, `Opus / Astra` or `Owner`. The table and rules are in that file.
+- The name after the slash is the GPT counterpart (Luna, Sol, Astra). Always write the full label.
+- Add the label in the same edit that adds a task. When unsure, pick the stronger label.
+- `Junie Lite / Luna` (JetBrains Junie, free Lite model): a complete task with named files (up to 5), exact steps, what not to touch and a
+  console check. No decisions and no Unity Editor work. Anything less complete is `Sonnet / Sol`.
+- `Sonnet / Sol`: a feature that follows an existing pattern, with tests; content with clear criteria. `Opus / Astra`: architecture, saves and migrations,
+  simulation, economy and balance, large refactoring, visual design, gates.
+- `Owner`: only what an agent may not do: money, accounts and secrets, the final publish button, inviting live testers. Opus makes every
+  other decision, including removing unused files that are in Git, and records it in the task as "Decision:".
+- Split mixed tasks: the decision goes to `Opus / Astra`, the mechanical part becomes a `Junie Lite / Luna` task.
+- Take the first open, unblocked task with your own label. A label never overrides task order between stages, dependencies or gates.
+- After two failed checks, or when the task needs a decision or files it does not name, a weaker model stops, reverts its own edits,
+  raises the label by one level and records why. If only a Unity check is left, Junie Lite keeps its edits and sets the label to `Sonnet / Sol`.
+- Never present a check without live testers or a real device as feedback from people or a device run.
 
 ## Task reports
 

@@ -145,13 +145,36 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.summarize-discussion.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Обсуждали дату и зал: дату выбрали, зал — нет.",
+      "answers": [
+        "We’ve fixed the date, but the hall is still open."
+      ],
+      "options": [
+        "We’ve fixed the date, but the hall is still open.",
+        "We’ve fixed the date and the hall.",
+        "We talked about many things for an hour."
+      ],
+      "hint": "Отделите решённое от нерешённого.",
+      "explanation": "Still open означает «ещё не решено». Второй вариант приписывает лишнее решение, третий не передаёт сути.",
+      "dialogue": "Chair: Can someone sum that up in one sentence?",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.summarize-discussion.consensus-view",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ was to wait. (Общее мнение — подождать. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ was to wait. (Общее мнение — подождать.)",
       "answers": [
         "consensus view"
       ],
-      "options": [],
+      "options": [
+        "consensus view",
+        "follow-up action",
+        "to recap",
+        "point of agreement"
+      ],
       "hint": "Начало ответа: consensus…",
       "explanation": "Consensus view — общее мнение. The consensus view was to wait.",
       "vocabularyTerm": "consensus view",
@@ -163,7 +186,7 @@
         "explanation": "Consensus view — общее мнение. We could not find a consensus view."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.consensus-view"
     },
     {
@@ -190,24 +213,29 @@
     },
     {
       "id": "b2.summarize-discussion.take-away",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "My main ___ is to test more. (Мой главный вывод — тестировать больше. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "My main ___ is to test more. (Мой главный вывод — тестировать больше.)",
       "answers": [
         "take-away"
       ],
-      "options": [],
+      "options": [
+        "take-away",
+        "attendee",
+        "overview",
+        "defer"
+      ],
       "hint": "Начало ответа: take…",
       "explanation": "Take-away — главный вывод. My main take-away is to test more.",
       "vocabularyTerm": "take-away",
       "vocabularyMeaning": "главный вывод",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "What is the ___ from today? (Каков итог сегодняшнего дня?. Начните с t.)",
+        "context": "What is the ___ from today? (Каков итог сегодняшнего дня? Начните с t.)",
         "hint": "Начало ответа: take…",
         "explanation": "Take-away — главный вывод. What is the take-away from today?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.take-away"
     },
     {
@@ -224,7 +252,7 @@
       "vocabularyMeaning": "повторяющаяся тема",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "Is there a ___ in the comments? (Есть ли в замечаниях общая тема?. Начните с r.)",
+        "context": "Is there a ___ in the comments? (Есть ли в замечаниях общая тема? Начните с r.)",
         "hint": "Начало ответа: recurring…",
         "explanation": "Recurring theme — повторяющаяся тема. Is there a recurring theme in the comments?"
       },
@@ -234,24 +262,29 @@
     },
     {
       "id": "b2.summarize-discussion.defer",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We agreed to ___ the decision. (Договорились отложить решение. Начните с d.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We agreed to ___ the decision. (Договорились отложить решение.)",
       "answers": [
         "defer"
       ],
-      "options": [],
+      "options": [
+        "defer",
+        "condense",
+        "dissent",
+        "attendee"
+      ],
       "hint": "Начало ответа: def…",
       "explanation": "Defer — отложить (решение). We agreed to defer the decision.",
       "vocabularyTerm": "defer",
       "vocabularyMeaning": "отложить (решение)",
       "vocabularyKind": "words",
       "reviewContext": {
-        "context": "Can we ___ this to Monday? (Можно отложить это до понедельника?. Начните с d.)",
+        "context": "Can we ___ this to Monday? (Можно отложить это до понедельника? Начните с d.)",
         "hint": "Начало ответа: def…",
         "explanation": "Defer — отложить (решение). Can we defer this to Monday?"
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.defer"
     },
     {
@@ -295,13 +328,49 @@
       "stage": "recognise"
     },
     {
+      "id": "b2.summarize-discussion.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «несогласие»?",
+      "answers": [
+        "dissent"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: dissent — несогласие; take-away — главный вывод; recurring theme — повторяющаяся тема; defer — отложить (решение).",
+      "pairs": [
+        {
+          "left": "dissent",
+          "right": "несогласие"
+        },
+        {
+          "left": "take-away",
+          "right": "главный вывод"
+        },
+        {
+          "left": "recurring theme",
+          "right": "повторяющаяся тема"
+        },
+        {
+          "left": "defer",
+          "right": "отложить (решение)"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "b2.summarize-discussion.assign",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Who will ___ the tasks? (Кто распределит задачи?. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Who will ___ the tasks? (Кто распределит задачи?)",
       "answers": [
         "assign"
       ],
-      "options": [],
+      "options": [
+        "assign",
+        "capture",
+        "skip",
+        "allege"
+      ],
       "hint": "Начало ответа: ass…",
       "explanation": "Assign — назначить, поручить. Who will assign the tasks?",
       "vocabularyTerm": "assign",
@@ -313,7 +382,7 @@
         "explanation": "Assign — назначить, поручить. Please assign this to Mina."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.assign"
     },
     {
@@ -340,12 +409,17 @@
     },
     {
       "id": "b2.summarize-discussion.to-recap",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, we will keep the format. (Вкратце: формат остаётся. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, we will keep the format. (Вкратце: формат остаётся.)",
       "answers": [
         "to recap"
       ],
-      "options": [],
+      "options": [
+        "to recap",
+        "point of agreement",
+        "in summary",
+        "consensus view"
+      ],
       "hint": "Начало ответа: to re…",
       "explanation": "To recap — ещё раз вкратце. to recap, we will keep the format.",
       "vocabularyTerm": "to recap",
@@ -357,7 +431,7 @@
         "explanation": "To recap — ещё раз вкратце. to recap: Lee checks the room."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.to-recap"
     },
     {
@@ -384,12 +458,17 @@
     },
     {
       "id": "b2.summarize-discussion.circle-back",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We can ___ to this later. (Можем вернуться к этому позже. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We can ___ to this later. (Можем вернуться к этому позже.)",
       "answers": [
         "circle back"
       ],
-      "options": [],
+      "options": [
+        "circle back",
+        "dwell on",
+        "touch on",
+        "note down"
+      ],
       "hint": "Начало ответа: circle…",
       "explanation": "Circle back — вернуться (к теме). We can circle back to this later.",
       "vocabularyTerm": "circle back",
@@ -401,7 +480,7 @@
         "explanation": "Circle back — вернуться (к теме). Let us circle back next week."
       },
       "lesson": 3,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.circle-back"
     },
     {
@@ -435,12 +514,17 @@
     },
     {
       "id": "b2.summarize-discussion.attendee",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Each ___ receives the notes. (Каждый участник получает заметки. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Each ___ receives the notes. (Каждый участник получает заметки.)",
       "answers": [
         "attendee"
       ],
-      "options": [],
+      "options": [
+        "attendee",
+        "condense",
+        "overview",
+        "defer"
+      ],
       "hint": "Начало ответа: atte…",
       "explanation": "Attendee — участник (встречи). Each attendee receives the notes.",
       "vocabularyTerm": "attendee",
@@ -452,7 +536,7 @@
         "explanation": "Attendee — участник (встречи). One attendee joined late."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.attendee"
     },
     {
@@ -479,12 +563,17 @@
     },
     {
       "id": "b2.summarize-discussion.follow-up-action",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "There is one ___. (Есть одно дальнейшее действие. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "There is one ___. (Есть одно дальнейшее действие.)",
       "answers": [
         "follow-up action"
       ],
-      "options": [],
+      "options": [
+        "follow-up action",
+        "recurring theme",
+        "consensus view",
+        "main argument"
+      ],
       "hint": "Начало ответа: follow-up…",
       "explanation": "Follow-up action — дальнейшее действие. There is one follow-up action.",
       "vocabularyTerm": "follow-up action",
@@ -496,7 +585,7 @@
         "explanation": "Follow-up action — дальнейшее действие. Each follow-up action needs a date."
       },
       "lesson": 4,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.follow-up-action"
     },
     {
@@ -552,12 +641,17 @@
     },
     {
       "id": "b2.summarize-discussion.overview",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Here is an ___. (Вот обзор. Начните с o.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Here is an ___. (Вот обзор.)",
       "answers": [
         "overview"
       ],
-      "options": [],
+      "options": [
+        "overview",
+        "attendee",
+        "enquiry",
+        "understate"
+      ],
       "hint": "Начало ответа: over…",
       "explanation": "Overview — обзор. Here is an overview.",
       "vocabularyTerm": "overview",
@@ -569,7 +663,7 @@
         "explanation": "Overview — обзор. Give a short overview."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.overview"
     },
     {
@@ -596,12 +690,17 @@
     },
     {
       "id": "b2.summarize-discussion.main-argument",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ was cost. (Главный довод — расходы. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ was cost. (Главный довод — расходы.)",
       "answers": [
         "main argument"
       ],
-      "options": [],
+      "options": [
+        "main argument",
+        "consensus view",
+        "highlight the gap",
+        "recurring theme"
+      ],
       "hint": "Начало ответа: main…",
       "explanation": "Main argument — главный довод. The main argument was cost.",
       "vocabularyTerm": "main argument",
@@ -613,7 +712,7 @@
         "explanation": "Main argument — главный довод. State the main argument."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.main-argument"
     },
     {
@@ -640,12 +739,17 @@
     },
     {
       "id": "b2.summarize-discussion.point-of-agreement",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We found one ___. (Нашли одну точку согласия. Начните с p.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We found one ___. (Нашли одну точку согласия.)",
       "answers": [
         "point of agreement"
       ],
-      "options": [],
+      "options": [
+        "point of agreement",
+        "follow-up action",
+        "to sum it all up",
+        "main argument"
+      ],
       "hint": "Начало ответа: point…",
       "explanation": "Point of agreement — точка согласия. We found one point of agreement.",
       "vocabularyTerm": "point of agreement",
@@ -657,7 +761,7 @@
         "explanation": "Point of agreement — точка согласия. List each point of agreement."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.point-of-agreement"
     },
     {
@@ -706,12 +810,17 @@
     },
     {
       "id": "b2.summarize-discussion.touch-on",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "We did not ___ safety. (Мы не затронули безопасность. Начните с t.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "We did not ___ safety. (Мы не затронули безопасность.)",
       "answers": [
         "touch on"
       ],
-      "options": [],
+      "options": [
+        "touch on",
+        "move on to",
+        "dwell on",
+        "circle back"
+      ],
       "hint": "Начало ответа: touch…",
       "explanation": "Touch on — коснуться (темы). We did not touch on safety.",
       "vocabularyTerm": "touch on",
@@ -723,7 +832,7 @@
         "explanation": "Touch on — коснуться (темы). He will touch on it."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.touch-on"
     },
     {
@@ -750,24 +859,29 @@
     },
     {
       "id": "b2.summarize-discussion.sum-total",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ is three tasks. (Итог — три задачи. Начните с s.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ is three tasks. (Итог — три задачи.)",
       "answers": [
         "sum total"
       ],
-      "options": [],
+      "options": [
+        "sum total",
+        "point of disagreement",
+        "main argument",
+        "general view"
+      ],
       "hint": "Начало ответа: sum…",
       "explanation": "Sum total — общий итог. The sum total is three tasks.",
       "vocabularyTerm": "sum total",
       "vocabularyMeaning": "общий итог",
       "vocabularyKind": "expressions",
       "reviewContext": {
-        "context": "What is the ___? (Каков общий итог?. Начните с s.)",
+        "context": "What is the ___? (Каков общий итог? Начните с s.)",
         "hint": "Начало ответа: sum…",
         "explanation": "Sum total — общий итог. What is the sum total?"
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.sum-total"
     },
     {
@@ -794,12 +908,17 @@
     },
     {
       "id": "b2.summarize-discussion.general-view",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The ___ was positive. (Общее мнение положительное. Начните с g.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The ___ was positive. (Общее мнение положительное.)",
       "answers": [
         "general view"
       ],
-      "options": [],
+      "options": [
+        "general view",
+        "highlight the gap",
+        "in summary",
+        "main argument"
+      ],
       "hint": "Начало ответа: general…",
       "explanation": "General view — общее мнение. The general view was positive.",
       "vocabularyTerm": "general view",
@@ -811,7 +930,7 @@
         "explanation": "General view — общее мнение. Report the general view."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.general-view"
     },
     {
@@ -860,12 +979,17 @@
     },
     {
       "id": "b2.summarize-discussion.wrap-up-remarks",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Her ___ were short. (Заключение было кратким. Начните с w.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Her ___ were short. (Заключение было кратким.)",
       "answers": [
         "wrap-up remarks"
       ],
-      "options": [],
+      "options": [
+        "wrap-up remarks",
+        "in broad terms",
+        "split opinions",
+        "work out the details"
+      ],
       "hint": "Начало ответа: wrap-up…",
       "explanation": "Wrap-up remarks — заключительные слова. Her wrap-up remarks were short.",
       "vocabularyTerm": "wrap-up remarks",
@@ -877,7 +1001,7 @@
         "explanation": "Wrap-up remarks — заключительные слова. Add some wrap-up remarks."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.wrap-up-remarks"
     },
     {
@@ -904,12 +1028,17 @@
     },
     {
       "id": "b2.summarize-discussion.condense",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Can you ___ this? (Можете сократить?. Начните с c.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Can you ___ this? (Можете сократить?)",
       "answers": [
         "condense"
       ],
-      "options": [],
+      "options": [
+        "condense",
+        "counter-argument",
+        "take-away",
+        "overview"
+      ],
       "hint": "Начало ответа: cond…",
       "explanation": "Condense — сжать, сократить. Can you condense this?",
       "vocabularyTerm": "condense",
@@ -921,7 +1050,7 @@
         "explanation": "Condense — сжать, сократить. We condense it to one page."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.condense"
     },
     {
@@ -948,12 +1077,17 @@
     },
     {
       "id": "b2.summarize-discussion.in-broad-terms",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "___, they agree. (В целом они согласны. Начните с i.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "___, they agree. (В целом они согласны.)",
       "answers": [
         "in broad terms"
       ],
-      "options": [],
+      "options": [
+        "in broad terms",
+        "wrap-up remarks",
+        "split opinions",
+        "next steps"
+      ],
       "hint": "Начало ответа: in br…",
       "explanation": "In broad terms — в общих чертах. in broad terms, they agree.",
       "vocabularyTerm": "in broad terms",
@@ -965,7 +1099,7 @@
         "explanation": "In broad terms — в общих чертах. Tell me in broad terms."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.in-broad-terms"
     },
     {

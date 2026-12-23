@@ -42,28 +42,6 @@
       "stage": "recognise"
     },
     {
-      "id": "a2.past-continuous.while",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I was cooking ___ he was cleaning. (Я готовил, пока он убирал. Начните с w.)",
-      "answers": [
-        "while"
-      ],
-      "options": [],
-      "hint": "Начало ответа: wh…",
-      "explanation": "While — пока, в то время как. После while обычно Past Continuous.",
-      "vocabularyTerm": "while",
-      "vocabularyMeaning": "пока, в то время как",
-      "vocabularyKind": "words",
-      "reviewContext": {
-        "context": "She called ___ I was driving. (Она позвонила, пока я был за рулём. Начните с w.)",
-        "hint": "Начало ответа: wh…",
-        "explanation": "While — пока, в то время как. После while обычно Past Continuous."
-      },
-      "lesson": 1,
-      "stage": "recall",
-      "senseId": "words.while"
-    },
-    {
       "id": "a2.past-continuous.suddenly",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___ the lights went out. (Вдруг погас свет. Начните с s.)",
@@ -86,13 +64,45 @@
       "senseId": "words.suddenly"
     },
     {
+      "id": "a2.past-continuous.while",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I was cooking ___ he was cleaning. (Я готовил, пока он убирал.)",
+      "answers": [
+        "while"
+      ],
+      "options": [
+        "while",
+        "flash",
+        "fall",
+        "shadow"
+      ],
+      "hint": "Начало ответа: wh…",
+      "explanation": "While — пока, в то время как. После while обычно Past Continuous.",
+      "vocabularyTerm": "while",
+      "vocabularyMeaning": "пока, в то время как",
+      "vocabularyKind": "words",
+      "reviewContext": {
+        "context": "She called ___ I was driving. (Она позвонила, пока я был за рулём. Начните с w.)",
+        "hint": "Начало ответа: wh…",
+        "explanation": "While — пока, в то время как. После while обычно Past Continuous."
+      },
+      "lesson": 1,
+      "stage": "recognise",
+      "senseId": "words.while"
+    },
+    {
       "id": "a2.past-continuous.meanwhile",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I cooked dinner. ___, Tom cleaned the kitchen. (Я готовил ужин. Тем временем Том убирал кухню. Начните с m.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I cooked dinner. ___, Tom cleaned the kitchen. (Я готовил ужин. Тем временем Том убирал кухню.)",
       "answers": [
         "meanwhile"
       ],
-      "options": [],
+      "options": [
+        "meanwhile",
+        "suddenly",
+        "loud",
+        "finally"
+      ],
       "hint": "Начало ответа: mean…",
       "explanation": "Meanwhile — тем временем, пока это происходило.",
       "vocabularyTerm": "meanwhile",
@@ -104,7 +114,7 @@
         "explanation": "Meanwhile — тем временем, пока это происходило."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.meanwhile"
     },
     {
@@ -131,12 +141,17 @@
     },
     {
       "id": "a2.past-continuous.all-day",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "It was raining ___. (Дождь шёл весь день. Два слова. Начните с a.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "It was raining ___. (Дождь шёл весь день.)",
       "answers": [
         "all day"
       ],
-      "options": [],
+      "options": [
+        "all day",
+        "while you were out",
+        "at the time",
+        "at that moment"
+      ],
       "hint": "Начало ответа: all…",
       "explanation": "All day — весь день, предлог не нужен.",
       "vocabularyTerm": "all day",
@@ -148,7 +163,7 @@
         "explanation": "All day — весь день, предлог не нужен."
       },
       "lesson": 1,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.all-day"
     },
     {
@@ -175,12 +190,17 @@
     },
     {
       "id": "a2.past-continuous.noise",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "I heard a strange ___. (Я услышал странный шум. Начните с n.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "I heard a strange ___. (Я услышал странный шум.)",
       "answers": [
         "noise"
       ],
-      "options": [],
+      "options": [
+        "noise",
+        "fall",
+        "flash",
+        "knock"
+      ],
       "hint": "Начало ответа: no…",
       "explanation": "Noise — шум. Слово несчитаемое: a lot of noise.",
       "vocabularyTerm": "noise",
@@ -192,7 +212,7 @@
         "explanation": "Noise — шум. Слово несчитаемое: a lot of noise."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.noise"
     },
     {
@@ -219,12 +239,17 @@
     },
     {
       "id": "a2.past-continuous.ring",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "The phone began to ___. (Телефон начал звонить. Начните с r.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "The phone began to ___. (Телефон начал звонить.)",
       "answers": [
         "ring"
       ],
-      "options": [],
+      "options": [
+        "ring",
+        "flash",
+        "while",
+        "shadow"
+      ],
       "hint": "Начало ответа: ri…",
       "explanation": "Ring — звонить о телефоне или звонке. Прошедшее время: rang.",
       "vocabularyTerm": "ring",
@@ -236,7 +261,7 @@
         "explanation": "Ring — звонить о телефоне или звонке. Прошедшее время: rang."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.ring"
     },
     {
@@ -263,12 +288,17 @@
     },
     {
       "id": "a2.past-continuous.fall",
-      "prompt": "Введите английское слово или выражение по смыслу.",
-      "context": "Be careful, you will ___. (Осторожно, вы упадёте. Начните с f.)",
+      "prompt": "Выберите подходящий вариант",
+      "context": "Be careful, you will ___. (Осторожно, вы упадёте.)",
       "answers": [
         "fall"
       ],
-      "options": [],
+      "options": [
+        "fall",
+        "interrupt",
+        "flash",
+        "noise"
+      ],
       "hint": "Начало ответа: fa…",
       "explanation": "Fall — падать. Прошедшее время: fell.",
       "vocabularyTerm": "fall",
@@ -280,7 +310,7 @@
         "explanation": "Fall — падать. Прошедшее время: fell."
       },
       "lesson": 2,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.fall"
     },
     {
@@ -361,6 +391,37 @@
       ],
       "lesson": 3,
       "stage": "build"
+    },
+    {
+      "id": "a2.past-continuous.pairs",
+      "prompt": "Соедините слова и значения",
+      "context": "Как по-английски: «звонить (о телефоне)»?",
+      "answers": [
+        "ring"
+      ],
+      "options": [],
+      "hint": "Начните с пары, в которой уверены, а похожие слова оставьте напоследок.",
+      "explanation": "Пары: ring — звонить (о телефоне); knock — стучать; fall — падать; at the time — в то время.",
+      "pairs": [
+        {
+          "left": "ring",
+          "right": "звонить (о телефоне)"
+        },
+        {
+          "left": "knock",
+          "right": "стучать"
+        },
+        {
+          "left": "fall",
+          "right": "падать"
+        },
+        {
+          "left": "at the time",
+          "right": "в то время"
+        }
+      ],
+      "lesson": 3,
+      "stage": "recognise"
     },
     {
       "id": "a2.past-continuous.06",
@@ -530,6 +591,24 @@
       "stage": "use"
     },
     {
+      "id": "a2.past-continuous.scene",
+      "prompt": "Выберите подходящую реплику",
+      "context": "Как Том объяснит, чем был занят в тот момент?",
+      "answers": [
+        "Sorry, I was washing the dog."
+      ],
+      "options": [
+        "Sorry, I was washing the dog.",
+        "Sorry, I wash the dog on Sundays.",
+        "Sorry, I’m going to wash the dog."
+      ],
+      "hint": "Бен спрашивает, что происходило в восемь.",
+      "explanation": "Действие в разгаре в момент прошлого — was washing. Wash — привычка, going to wash — план.",
+      "dialogue": "Ben: I called you at eight. Why didn’t you answer?",
+      "lesson": 4,
+      "stage": "recognise"
+    },
+    {
       "id": "a2.past-continuous.17",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Message: Sorry I missed your call. I was driving and I could not answer. I am at home now. Call me back. Tom\n\nWhy did Tom miss the call? Write two words.",
@@ -648,12 +727,17 @@
     },
     {
       "id": "a2.past-continuous.flash",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A bright ___ lit up the garden. (вспышка света)",
       "answers": [
         "flash"
       ],
-      "options": [],
+      "options": [
+        "flash",
+        "fall",
+        "noise",
+        "interrupt"
+      ],
       "hint": "Начало ответа: fl…",
       "explanation": "Flash — вспышка света. A bright flash lit up the garden.",
       "vocabularyTerm": "flash",
@@ -665,7 +749,7 @@
         "explanation": "Flash — вспышка света. I saw a flash from a camera by the door."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.flash"
     },
     {
@@ -692,12 +776,17 @@
     },
     {
       "id": "a2.past-continuous.shadow",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A long ___ was moving across the wall. (тень)",
       "answers": [
         "shadow"
       ],
-      "options": [],
+      "options": [
+        "shadow",
+        "knock",
+        "interrupt",
+        "while"
+      ],
       "hint": "Начало ответа: sha…",
       "explanation": "Shadow — тень. A long shadow was moving across the wall.",
       "vocabularyTerm": "shadow",
@@ -709,7 +798,7 @@
         "explanation": "Shadow — тень. I saw her shadow on the ground before she turned the corner."
       },
       "lesson": 5,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.shadow"
     },
     {
@@ -736,12 +825,17 @@
     },
     {
       "id": "a2.past-continuous.interrupt",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "I did not want to ___ while she was speaking. (перебить, прервать)",
       "answers": [
         "interrupt"
       ],
-      "options": [],
+      "options": [
+        "interrupt",
+        "fall",
+        "shadow",
+        "flash"
+      ],
       "hint": "Начало ответа: inte…",
       "explanation": "Interrupt — перебить, прервать. I did not want to interrupt while she was speaking.",
       "vocabularyTerm": "interrupt",
@@ -753,7 +847,7 @@
         "explanation": "Interrupt — перебить, прервать. A phone call can interrupt a meeting."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "words.interrupt"
     },
     {
@@ -780,12 +874,17 @@
     },
     {
       "id": "a2.past-continuous.all-of-a-sudden",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "We were talking when, ___, the door opened. (совершенно внезапно)",
       "answers": [
         "all of a sudden"
       ],
-      "options": [],
+      "options": [
+        "all of a sudden",
+        "go quiet",
+        "while you were out",
+        "at that moment"
+      ],
       "hint": "Начало ответа: all of…",
       "explanation": "All of a sudden — совершенно внезапно. We were talking when, all of a sudden, the door opened.",
       "vocabularyTerm": "all of a sudden",
@@ -797,7 +896,7 @@
         "explanation": "All of a sudden — совершенно внезапно. All of a sudden, the music stopped."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.all-of-a-sudden"
     },
     {
@@ -824,12 +923,17 @@
     },
     {
       "id": "a2.past-continuous.while-you-were-out",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "A parcel arrived ___. (пока вас не было)",
       "answers": [
         "while you were out"
       ],
-      "options": [],
+      "options": [
+        "while you were out",
+        "at that moment",
+        "go quiet",
+        "all of a sudden"
+      ],
       "hint": "Начало ответа: while you…",
       "explanation": "While you were out — пока вас не было. A parcel arrived while you were out.",
       "vocabularyTerm": "while you were out",
@@ -841,7 +945,7 @@
         "explanation": "While you were out — пока вас не было. Nora called while you were out."
       },
       "lesson": 6,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "expressions.while-you-were-out"
     },
     {
@@ -868,12 +972,16 @@
     },
     {
       "id": "a2.past-continuous.go-off",
-      "prompt": "Введите английское слово или выражение по смыслу.",
+      "prompt": "Выберите подходящий вариант",
       "context": "Did you hear the fire alarm ___? (сработать, зазвонить о сигнале)",
       "answers": [
         "go off"
       ],
-      "options": [],
+      "options": [
+        "go off",
+        "die down",
+        "look around"
+      ],
       "hint": "Начало ответа: go…",
       "explanation": "Go off — сработать, зазвонить о сигнале. Did you hear the fire alarm go off?",
       "vocabularyTerm": "go off",
@@ -885,7 +993,7 @@
         "explanation": "Go off — сработать, зазвонить о сигнале. I heard my alarm go off at six."
       },
       "lesson": 7,
-      "stage": "recall",
+      "stage": "recognise",
       "senseId": "phrasal.go-off"
     },
     {

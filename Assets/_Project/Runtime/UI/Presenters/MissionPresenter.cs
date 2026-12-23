@@ -85,6 +85,7 @@ namespace LearnEnglish
 			_view.L(EverydayUi.lessonLevel).text = string.IsNullOrEmpty(level) ? string.Empty
 				: _view.PracticePresenter.LevelLabel(level);
 			ShowMissionPanel(true);
+			_view.PartnerPresenter.ShowMission(_missionDefinition.role);
 			RenderMission();
 		}
 
@@ -101,6 +102,8 @@ namespace LearnEnglish
 			};
 			var evidence = MissionSession.Evidence;
 			RenderMissionHistory(evidence, MissionSession.CurrentNodeId);
+			if (evidence.Length > 0)
+				_view.PartnerPresenter.React("missionPortrait", evidence[evidence.Length - 1].Outcome);
 			MissionLabel("missionGoal").text = _missionDefinition.goal;
 			MissionLabel("missionRole").text = _missionDefinition.role;
 			MissionLabel("missionIntroduction").text = _missionDefinition.introduction;
@@ -617,6 +620,8 @@ namespace LearnEnglish
 		internal Button MissionButton(string name) => _view.Root.Q<Button>(name);
 		private void ShowMissionPanel(bool visible) =>
 			MissionElement("missionPanel").EnableInClassList(EverydayView.Hidden, !visible);
+		internal bool MissionPanelOpen => !_view.E("missionPanel").ClassListContains(EverydayView.Hidden);
+
 		internal void HideMissionPanel() => ShowMissionPanel(false);
 	}
 }

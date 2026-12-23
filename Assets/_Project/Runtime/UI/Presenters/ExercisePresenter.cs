@@ -39,6 +39,7 @@ namespace LearnEnglish
 			_view.LessonDone = false;
 			_view.ReopenAfterClosing();
 			_view.Show(EverydayUi.lessonDone, false);
+			_view.Show("lessonNote", false);
 			_view.Show(EverydayUi.lessonStep, _view.Session.IsPlanSession || exercise.lesson > 0);
 			if (_view.Session.IsPlanSession)
 				_view.L(EverydayUi.lessonStep).text = _view.T("sessionStep", _view.Session.PlanStepNumber,
@@ -59,6 +60,8 @@ namespace LearnEnglish
 			_view.L(EverydayUi.lessonEvidence).text = _view.T(EvidenceKeyForExercise(exercise.id));
 			_view.L(EverydayUi.prompt).text = _view.Session.AlternateContext != null ? _view.T("contextReviewPrompt") :
 				exercise.HasTokens && !_view.Session.UsesAssembly ? _view.T("assemblyRecall") :
+				exercise.options.Length > 0 && !_view.Session.UsesChoices && !string.IsNullOrEmpty(exercise.vocabularyTerm)
+					? _view.T("recallWordPrompt", exercise.answers[0].Substring(0, 1)) :
 				(exercise.options.Length > 0 && !_view.Session.UsesChoices) || (exercise.HasPairs &&
 				!_view.Session.UsesPairs)
 					? _view.T("recallPrompt") : exercise.prompt;
@@ -71,6 +74,7 @@ namespace LearnEnglish
 				!_view.Session.HasPersonalVocabularySteps);
 			_view.L(EverydayUi.dialogueText).text = exercise.dialogue ?? string.Empty;
 			_view.Show(EverydayUi.dialogueText, exercise.IsDialogue);
+			_view.PartnerPresenter.ShowDialogue(exercise.IsDialogue ? exercise.dialogue : null);
 			_view.Show(EverydayUi.reference, false);
 			_view.Show(EverydayUi.feedback, false);
 			_view.Show(EverydayUi.selfReportButton, false);
@@ -165,6 +169,7 @@ namespace LearnEnglish
 			_view.L(EverydayUi.referenceText).text = text;
 			_view.L(EverydayUi.assistedStatus).text = _view.T("assisted");
 			_view.Show(EverydayUi.reference, true);
+			_view.CompanionPresenter.ShowHint();
 			UpdateHintButton();
 		}
 
@@ -315,6 +320,9 @@ namespace LearnEnglish
 			_view.L(EverydayUi.expectedAnswer).text = outcome == AnswerOutcome.NeedsSelfCheck
 				? _view.T("selfCheckExamples", string.Join("\n", _view.Session.Current.answers))
 				: _view.T("expected", _view.Session.Current.answers[0]);
+			ShowGivenAnswer(picked, outcome);
+			_view.CompanionPresenter.React(outcome);
+			_view.PartnerPresenter.React("dialoguePortrait", outcome);
 			_view.Show(EverydayUi.expectedAnswer, !_view.Session.UsesPairs);
 			_view.L(EverydayUi.explanation).text = _view.Session.AlternateContext?.explanation
 				?? _view.Session.Current.explanation;
@@ -324,6 +332,30 @@ namespace LearnEnglish
 				_view.L(EverydayUi.selfReportStatus).text = _view.T("selfReportSaved");
 			_view.Save();
 		}
+
+		private void ShowGivenAnswer(string given, AnswerOutcome outcome)
+		{
+			bool visible = outcome != AnswerOutcome.Correct && !string.IsNullOrWhiteSpace(given) &&
+				!_view.Session.UsesChoices && !_view.Session.UsesPairs;
+			_view.Show(EverydayUi.givenAnswer, visible);
+			if (!visible)
+				return;
+
+			if (outcome == AnswerOutcome.NeedsSelfCheck)
+			{
+				_view.L(EverydayUi.givenAnswer).text = _view.T("givenAnswer", PlainText(given.Trim()));
+				return;
+			}
+
+			var difference = AnswerDifference.Compare(given, _view.Session.Current.answers);
+			_view.L(EverydayUi.givenAnswer).text = _view.T("givenAnswer", MarkedText(difference.Given));
+			_view.L(EverydayUi.expectedAnswer).text = _view.T("expected", MarkedText(difference.Expected));
+		}
+
+		private static string MarkedText(IEnumerable<AnswerWord> words) => string.Join(" ", words.Select(word =>
+			word.Differs ? "<b><u>" + PlainText(word.Text) + "</u></b>" : PlainText(word.Text)));
+
+		private static string PlainText(string value) => value.Replace('<', '\u2039').Replace('>', '\u203A');
 
 		internal void SkipCurrent()
 		{
@@ -338,7 +370,9 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.selfReportButton, false);
 			_view.Show(EverydayUi.selfReportStatus, false);
 			_view.E(EverydayUi.feedback).EnableInClassList("incorrect", false);
+			_view.Show(EverydayUi.givenAnswer, false);
 			_view.L(EverydayUi.feedbackTitle).text = _view.T("skipped");
+			_view.CompanionPresenter.ShowSkipped();
 			_view.L(EverydayUi.expectedAnswer).text = _view.T("expected", _view.Session.Current.answers[0]);
 			_view.Show(EverydayUi.expectedAnswer, !_view.Session.UsesPairs);
 			_view.L(EverydayUi.explanation).text = _view.Session.AlternateContext?.explanation
@@ -371,6 +405,8 @@ namespace LearnEnglish
 				var choice = _view.B(id);
 				choice.EnableInClassList(EverydayView.ChoiceCorrect, correct);
 				choice.EnableInClassList(EverydayView.ChoiceWrong, selectedIncorrect);
+				if (selectedIncorrect)
+					_view.EffectsPresenter.Shake(choice);
 				var cue = choice.Q<Label>(className: EverydayView.FeedbackCueClass);
 				cue.text = correct
 					? EverydayView.CorrectFeedbackCue
