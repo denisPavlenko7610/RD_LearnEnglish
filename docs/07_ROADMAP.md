@@ -36,6 +36,7 @@ Phases follow risk: first what makes learning wrong, then daily use, then breadt
 | 5. Course breadth | Balanced A1-B2 reading, writing and topics | LE-199, LE-200, LE-202, LE-203, LE-255 to LE-257, LE-262, LE-263 | The outcome matrix is updated from evidence; listening and speaking remain gaps |
 | 6. Structure and speed | Safe changes and measured performance | LE-181, LE-183 to LE-185, LE-208 to LE-215, LE-250 to LE-253 | Behavior tests are unchanged; before and after measurements are recorded |
 | 7. Release | A truthful store release | LE-207, LE-216, LE-264 to LE-266 | Store, privacy and in-app statements match the released build |
+| 8. Languages | The course explains English in 13 more languages | LE-301 to LE-473 | The Chinese pilot passes its gate; each enabled language is complete and captured in every design style |
 
 ### New look and companion
 

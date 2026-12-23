@@ -1,13 +1,21 @@
 :root {
+    --font-text: url("project://database/Assets/_Project/Art/Fonts/Inter-Regular.ttf");
+    --font-strong: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    --font-title: url("project://database/Assets/_Project/Art/Fonts/Exo2-Bold.ttf");
+    --font-display: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
     font-size: 17px;
     height: 100%;
     background-color: #e6ddd0;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-Regular.ttf");
+    -unity-font-definition: var(--font-text);
 }
 
 .app.theme-midnight, .theme-card.theme-midnight {
+    --ink: #070a16;
+    --shadow: #1e6f8c;
     --bg: #0c1020;
     --surface: #161c31;
+    --glass: rgba(22, 28, 49, 0.95);
+    --edge: rgba(255, 255, 255, 0.16);
     --surface-2: #1e2640;
     --surface-3: #28324f;
     --line: #303b5c;
@@ -30,12 +38,18 @@
     --warn-soft: rgba(240, 179, 108, 0.1);
     --art-tint: #161c31;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneMidnight.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityMidnight.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonMidnight.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropMidnight.svg");
 }
 
 .app.theme-ocean, .theme-card.theme-ocean {
+    --ink: #031216;
+    --shadow: #0f6f68;
     --bg: #07191d;
     --surface: #0f262c;
+    --glass: rgba(15, 38, 44, 0.95);
+    --edge: rgba(255, 255, 255, 0.16);
     --surface-2: #163138;
     --surface-3: #203e46;
     --line: #274852;
@@ -58,12 +72,18 @@
     --warn-soft: rgba(240, 179, 108, 0.1);
     --art-tint: #0f262c;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneOcean.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityOcean.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonOcean.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropOcean.svg");
 }
 
 .app.theme-forest, .theme-card.theme-forest {
+    --ink: #090f0a;
+    --shadow: #56701f;
     --bg: #0f1712;
     --surface: #18231c;
+    --glass: rgba(24, 35, 28, 0.95);
+    --edge: rgba(255, 255, 255, 0.16);
     --surface-2: #202e25;
     --surface-3: #2b3b31;
     --line: #33463a;
@@ -86,12 +106,18 @@
     --warn-soft: rgba(240, 179, 108, 0.1);
     --art-tint: #18231c;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneForest.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityForest.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonForest.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropForest.svg");
 }
 
 .app.theme-ember, .theme-card.theme-ember {
+    --ink: #120b08;
+    --shadow: #8c451d;
     --bg: #15110f;
     --surface: #211a17;
+    --glass: rgba(33, 26, 23, 0.95);
+    --edge: rgba(255, 255, 255, 0.16);
     --surface-2: #2b221e;
     --surface-3: #382d28;
     --line: #44362f;
@@ -114,12 +140,18 @@
     --warn-soft: rgba(243, 184, 97, 0.1);
     --art-tint: #211a17;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneEmber.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityEmber.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonEmber.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropEmber.svg");
 }
 
 .app, .theme-card.theme-sunrise {
+    --ink: #1b1f3d;
+    --shadow: #1b1f3d;
     --bg: #e4e0da;
     --surface: #f4f1ec;
+    --glass: rgba(244, 241, 236, 0.95);
+    --edge: rgba(255, 255, 255, 0.75);
     --surface-2: #eae6df;
     --surface-3: #dfdad2;
     --line: #d3ccc2;
@@ -142,12 +174,18 @@
     --warn-soft: rgba(125, 58, 8, 0.1);
     --art-tint: #f4f1ec;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneSunrise.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CitySunrise.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonSunrise.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropSunrise.svg");
 }
 
 .app.theme-meadow, .theme-card.theme-meadow {
+    --ink: #0f3128;
+    --shadow: #0f3128;
     --bg: #d3dfd9;
     --surface: #ebf2ee;
+    --glass: rgba(235, 242, 238, 0.95);
+    --edge: rgba(255, 255, 255, 0.75);
     --surface-2: #dfe9e4;
     --surface-3: #cddbd4;
     --line: #c2d1c9;
@@ -170,12 +208,18 @@
     --warn-soft: rgba(122, 58, 10, 0.1);
     --art-tint: #ebf2ee;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneMeadow.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityMeadow.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonMeadow.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropMeadow.svg");
 }
 
 .app.theme-sky, .theme-card.theme-sky {
+    --ink: #10294d;
+    --shadow: #10294d;
     --bg: #ced9e8;
     --surface: #e9eff7;
+    --glass: rgba(233, 239, 247, 0.95);
+    --edge: rgba(255, 255, 255, 0.75);
     --surface-2: #dce5f0;
     --surface-3: #c9d6e6;
     --line: #bfcddf;
@@ -198,12 +242,18 @@
     --warn-soft: rgba(122, 58, 10, 0.1);
     --art-tint: #e9eff7;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneSky.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CitySky.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonSky.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropSky.svg");
 }
 
 .app.theme-lavender, .theme-card.theme-lavender {
+    --ink: #281a4b;
+    --shadow: #281a4b;
     --bg: #dbd3e8;
     --surface: #f0ebf7;
+    --glass: rgba(240, 235, 247, 0.95);
+    --edge: rgba(255, 255, 255, 0.75);
     --surface-2: #e5def0;
     --surface-3: #d6cce6;
     --line: #cbbfdd;
@@ -226,12 +276,18 @@
     --warn-soft: rgba(122, 54, 10, 0.1);
     --art-tint: #f0ebf7;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneLavender.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityLavender.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonLavender.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropLavender.svg");
 }
 
 .app.theme-dusk, .theme-card.theme-dusk {
+    --ink: #110b1b;
+    --shadow: #8f3a58;
     --bg: #1b1424;
     --surface: #271d33;
+    --glass: rgba(39, 29, 51, 0.95);
+    --edge: rgba(255, 255, 255, 0.16);
     --surface-2: #30253e;
     --surface-3: #392d49;
     --line: #45375a;
@@ -254,12 +310,18 @@
     --warn-soft: rgba(242, 179, 108, 0.1);
     --art-tint: #271d33;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneDusk.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityDusk.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonDusk.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropDusk.svg");
 }
 
 .app.theme-daylight, .theme-card.theme-daylight {
+    --ink: #17171f;
+    --shadow: #17171f;
     --bg: #dfe0e3;
     --surface: #f5f6f7;
+    --glass: rgba(245, 246, 247, 0.95);
+    --edge: rgba(255, 255, 255, 0.75);
     --surface-2: #e9eaed;
     --surface-3: #d9dbdf;
     --line: #d0d2d7;
@@ -282,6 +344,8 @@
     --warn-soft: rgba(122, 58, 10, 0.1);
     --art-tint: #f5f6f7;
     --hero: url("project://database/Assets/_Project/Art/Scenes/SceneDaylight.png");
+    --city: url("project://database/Assets/_Project/Art/Scenes/CityDaylight.png");
+    --neon: url("project://database/Assets/_Project/Art/Scenes/NeonDaylight.png");
     --backdrop: url("project://database/Assets/_Project/Art/Themes/BackdropDaylight.svg");
 }
 
@@ -330,7 +394,7 @@
 .brand {
     font-size: 16px;
     letter-spacing: 0;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 
@@ -356,17 +420,17 @@ Label {
     font-size: 13px;
     letter-spacing: 0;
     color: var(--accent-text);
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .card-title {
     font-size: 19px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .pill {
     font-size: 13px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
     background-color: var(--accent-soft);
     border-radius: 14px;
@@ -427,7 +491,7 @@ Button:disabled {
     border-color: var(--accent);
     min-height: 50px;
     font-size: 17px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .primary:hover, .primary:active {
@@ -443,7 +507,7 @@ Button:disabled {
     min-height: 52px;
     padding: 10px 26px;
     font-size: 17px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     border-radius: 14px;
 }
 
@@ -534,7 +598,7 @@ Button:disabled {
 
 .headline {
     font-size: 36px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     margin-bottom: 12px;
 }
 
@@ -586,7 +650,7 @@ Button:disabled {
 
 .stat-value {
     font-size: 32px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .stat-recall .stat-value {
@@ -648,7 +712,7 @@ Button:disabled {
 .topic-level {
     font-size: 13px;
     color: var(--text);
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     letter-spacing: 0;
     margin-bottom: 8px;
 }
@@ -748,7 +812,7 @@ Button:disabled {
 .tabs Button.selected, .tabs Button.selected:hover {
     background-color: var(--accent);
     color: var(--on-accent);
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .advice-card {
@@ -847,7 +911,7 @@ Button:disabled {
     flex-grow: 1;
     flex-shrink: 1;
     font-size: 17px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     color: var(--text);
 }
 
@@ -858,7 +922,7 @@ Button:disabled {
     background-color: var(--accent-soft);
     color: var(--accent-text);
     font-size: 13px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .subject-range, .subject-evidence {
@@ -903,7 +967,7 @@ Button:disabled {
     width: 64px;
     flex-shrink: 0;
     font-size: 13px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
 }
 
@@ -921,7 +985,7 @@ Button:disabled {
     background-color: var(--accent-soft);
     color: var(--accent-text);
     font-size: 13px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .ladder-evidence {
@@ -1025,13 +1089,13 @@ Button:disabled {
     margin-left: 8px;
     min-width: 20px;
     font-size: 18px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     -unity-text-align: middle-center;
 }
 
 .topic-title {
     font-size: 30px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     margin-bottom: 8px;
 }
 
@@ -1117,7 +1181,7 @@ Button:disabled {
 .mission-speaker {
     color: var(--accent-text);
     font-size: 13px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .mission-text {
@@ -1196,7 +1260,7 @@ Button:disabled {
 
 .vocabulary-term {
     font-size: 18px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     white-space: normal;
 }
 
@@ -1239,7 +1303,7 @@ Button:disabled {
 
 .personal-vocabulary-term {
     font-size: 18px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     white-space: normal;
 }
 
@@ -1296,7 +1360,7 @@ Button:disabled {
 
 .story-gloss-term {
     color: var(--text);
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     margin-right: 16px;
 }
 
@@ -1373,7 +1437,7 @@ Button:disabled {
 
 .context {
     font-size: 26px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     margin: 16px 0 18px;
 }
 
@@ -1400,7 +1464,7 @@ Button:disabled {
     border-color: var(--ok);
     color: var(--ok);
     border-width: 2px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .choices Button.choice-wrong, .choices Button.choice-wrong:disabled {
@@ -1478,7 +1542,7 @@ TextField:focus .unity-text-field__input {
 
 .feedback-title {
     font-size: 19px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     margin-bottom: 8px;
 }
 
@@ -1578,7 +1642,7 @@ TextField:focus .unity-text-field__input {
 
 .theme-name {
     font-size: 18px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     color: var(--text);
 }
 
@@ -1589,7 +1653,7 @@ TextField:focus .unity-text-field__input {
     background-color: var(--accent-soft);
     color: var(--accent-text);
     font-size: 13px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .theme-note {
@@ -2135,7 +2199,7 @@ TextField:focus .unity-text-field__input {
     min-width: 0;
     margin-left: 10px;
     font-size: 16px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
 }
 
 .roadmap-unit-current {
@@ -2718,7 +2782,7 @@ TextField:focus .unity-text-field__input {
 
 .reward-title {
     font-size: 18px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
 }
 
@@ -2937,7 +3001,7 @@ TextField:focus .unity-text-field__input {
     border-radius: 11px;
     -unity-text-align: middle-center;
     font-size: 15px;
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
     background-color: var(--accent-soft);
 }
@@ -3006,12 +3070,12 @@ TextField:focus .unity-text-field__input {
 }
 
 #headline, .topic-title, .reward-title, .brand {
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
+    -unity-font-definition: var(--font-display);
     -unity-font-style: normal;
 }
 
 .prompt, .card-title, .feedback-title, .partner-name {
-    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Exo2-Bold.ttf");
+    -unity-font-definition: var(--font-title);
     -unity-font-style: normal;
 }
 
@@ -3517,4 +3581,1558 @@ TextField:focus .unity-text-field__input {
     position: absolute;
     left: 8px;
     margin: 0;
+}
+
+.look-poster #todaySection .intro {
+    min-height: 430px;
+    overflow: visible;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.look-poster .rail, .look-poster .progress-card, .look-poster .course, .look-poster .lesson-content, .look-poster .settings-content, .look-poster .hero-copy, .look-poster .fox-bubble {
+    background-color: var(--glass);
+    border-color: var(--edge);
+}
+
+.look-poster .progress-card, .look-poster .course, .look-poster .lesson-content, .look-poster .settings-content {
+    border-radius: 20px;
+}
+
+.look-poster .rail {
+    border-right-width: 1px;
+}
+
+.look-poster .rail .header-button {
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.look-poster .navigation-tab.selected, .look-poster .navigation-tab.selected:hover {
+    background-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.look-poster .navigation-tab.selected .nav-icon {
+    -unity-background-image-tint-color: var(--on-accent);
+}
+
+.look-poster .hero-copy {
+    flex-grow: 0;
+    flex-basis: 56%;
+    flex-shrink: 0;
+    padding: 26px 30px;
+    border-width: 1px;
+    border-radius: 24px;
+    justify-content: center;
+}
+
+.look-poster .intro .eyebrow {
+    margin-bottom: 10px;
+    background-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.look-poster #headline {
+    font-size: 46px;
+    margin-bottom: 4px;
+    white-space: normal;
+}
+
+.look-poster .hero-copy .subtitle {
+    margin-bottom: 16px;
+}
+
+.look-poster .hero-plan {
+    margin-bottom: 14px;
+}
+
+.look-poster .hero-copy .card-title {
+    font-size: 16px;
+}
+
+.look-poster .hero-time .tabs {
+    margin: 6px 0 4px 0;
+    flex-wrap: nowrap;
+}
+
+.look-poster .hero-time .tabs Button {
+    flex-shrink: 1;
+    flex-basis: auto;
+    min-width: 0;
+    margin: 0 2px;
+    padding: 7px 8px;
+    font-size: 15px;
+}
+
+.look-poster .hero-actions {
+    margin-top: 14px;
+}
+
+.look-poster .hero-actions .accent {
+    min-height: 60px;
+    padding: 10px 40px;
+    border-radius: 16px;
+    font-size: 21px;
+    -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
+}
+
+.look-poster .hero-scene {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    width: auto;
+    min-width: 0;
+    overflow: visible;
+    background-image: none;
+}
+
+.look-poster .hero-character {
+    top: 0;
+    right: 0;
+    width: 310px;
+    height: 640px;
+}
+
+.look-poster .intro .hero-fox {
+    left: 8px;
+    bottom: -10px;
+    width: 164px;
+    height: 164px;
+}
+
+.look-poster .fox-bubble-hero {
+    left: 14px;
+    bottom: 166px;
+    width: 172px;
+    max-width: none;
+    border-radius: 16px 16px 16px 4px;
+}
+
+.look-poster #todayOverview .today-side-column {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+.look-poster #todayOverview .progress-card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0;
+}
+
+.look-poster #todayOverview .today-course-progress {
+    flex-grow: 1.3;
+    margin-right: 12px;
+}
+
+.compact .look-poster #todaySection .intro {
+    min-height: 400px;
+}
+
+.compact .look-poster .hero-copy {
+    flex-basis: 62%;
+    padding: 20px;
+}
+
+.compact .look-poster #headline {
+    font-size: 34px;
+}
+
+.compact .look-poster .hero-time .tabs {
+    flex-wrap: wrap;
+}
+
+.compact .look-poster .hero-character {
+    right: -10px;
+    width: 236px;
+    height: 488px;
+}
+
+.compact .look-poster .intro .hero-fox {
+    left: 0;
+    width: 118px;
+    height: 118px;
+}
+
+.compact .look-poster .fox-bubble-hero {
+    left: 6px;
+    bottom: 112px;
+    width: 128px;
+}
+
+.short .look-poster #todaySection .intro {
+    min-height: 330px;
+}
+
+.short .look-poster #headline {
+    font-size: 34px;
+}
+
+.look-poster {
+    background-size: cover;
+    background-position: center;
+}
+
+.look-poster #todayOverview .progress-card {
+    background-color: var(--surface);
+}
+
+.look-poster .lesson-dock .status {
+    align-self: flex-start;
+    margin: 0 0 6px 0;
+    padding: 5px 12px;
+    border-radius: 10px;
+    background-color: var(--surface);
+}
+
+.compact .look-poster .fox-bubble-hero {
+    top: auto;
+}
+
+.compact .look-poster #todayOverview .today-side-column {
+    flex-direction: column;
+}
+
+.compact .look-poster #todayOverview .progress-card {
+    flex-basis: auto;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.compact .look-poster #todayOverview .today-course-progress {
+    margin: 0 0 12px 0;
+}
+
+.look-calm {
+    --font-text: url("project://database/Assets/_Project/Art/Fonts/Inter-Regular.ttf");
+    --font-strong: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    --font-title: url("project://database/Assets/_Project/Art/Fonts/Exo2-Bold.ttf");
+    --font-display: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
+    -unity-font-definition: var(--font-text);
+}
+
+.look-city {
+    --font-text: url("project://database/Assets/_Project/Art/Fonts/MPlusRounded-Medium.ttf");
+    --font-strong: url("project://database/Assets/_Project/Art/Fonts/MPlusRounded-Bold.ttf");
+    --font-title: url("project://database/Assets/_Project/Art/Fonts/Rubik-Bold.ttf");
+    --font-display: url("project://database/Assets/_Project/Art/Fonts/Rubik-BlackItalic.ttf");
+    -unity-font-definition: var(--font-text);
+}
+
+.look-manga {
+    --font-text: url("project://database/Assets/_Project/Art/Fonts/FiraSans-Regular.ttf");
+    --font-strong: url("project://database/Assets/_Project/Art/Fonts/FiraSans-SemiBold.ttf");
+    --font-title: url("project://database/Assets/_Project/Art/Fonts/DelaGothicOne-Regular.ttf");
+    --font-display: url("project://database/Assets/_Project/Art/Fonts/DelaGothicOne-Regular.ttf");
+    -unity-font-definition: var(--font-text);
+}
+
+.look-neon {
+    --font-text: url("project://database/Assets/_Project/Art/Fonts/FiraSans-Regular.ttf");
+    --font-strong: url("project://database/Assets/_Project/Art/Fonts/FiraSans-SemiBold.ttf");
+    --font-title: url("project://database/Assets/_Project/Art/Fonts/FiraSans-SemiBold.ttf");
+    --font-display: url("project://database/Assets/_Project/Art/Fonts/Tektur-ExtraBold.ttf");
+    -unity-font-definition: var(--font-text);
+}
+
+.app.look-city {
+    background-image: var(--city);
+}
+
+.app.look-manga {
+    background-color: var(--bg);
+    background-image: url("project://database/Assets/_Project/Art/Themes/PageInk.png");
+    -unity-background-image-tint-color: var(--text);
+}
+
+.app.look-neon {
+    background-color: #05060d;
+    background-image: var(--neon);
+}
+
+.subject-cover {
+    display: none;
+}
+
+.hero-plan, .hero-time {
+    margin-bottom: 12px;
+}
+
+.page-banner-copy .topic-filters {
+    margin: 8px 0 0 0;
+}
+
+.page-banner-copy .topic-filters Button {
+    margin-left: 0;
+}
+
+.look-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 10px -6px 18px;
+}
+
+.look-card {
+    flex-direction: column;
+    align-items: stretch;
+    flex-shrink: 0;
+    width: 18%;
+    min-height: 0;
+    margin: 6px;
+    padding: 10px 10px 14px;
+    border-width: 2px;
+    border-radius: 18px;
+    background-color: var(--surface);
+    border-color: var(--line);
+    color: var(--text);
+    -unity-text-align: upper-left;
+}
+
+.look-card:hover {
+    background-color: var(--surface-2);
+    border-color: var(--accent-line);
+}
+
+.look-card.selected, .look-card.selected:hover {
+    border-color: var(--accent);
+    background-color: var(--surface-2);
+}
+
+.look-preview {
+    height: 128px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: var(--bg);
+    background-image: var(--backdrop);
+    background-size: cover;
+    background-position: center;
+}
+
+.look-card.look-city > .look-preview {
+    background-image: var(--city);
+}
+
+.look-card.look-manga > .look-preview {
+    background-image: url("project://database/Assets/_Project/Art/Themes/PageInk.png");
+    -unity-background-image-tint-color: var(--text);
+    border-width: 2px;
+    border-color: var(--text);
+    border-radius: 2px;
+}
+
+.look-card.look-neon > .look-preview {
+    background-image: var(--neon);
+    border-width: 1px;
+    border-color: var(--accent);
+    border-radius: 2px;
+}
+
+.look-character {
+    position: absolute;
+    right: -6px;
+    bottom: 0;
+    width: 112px;
+    height: 112px;
+    background-size: contain;
+    background-position: bottom;
+}
+
+.look-sample {
+    position: absolute;
+    left: 6px;
+    bottom: 6px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background-color: var(--surface);
+    color: var(--text);
+    font-size: 17px;
+    -unity-font-definition: var(--font-display);
+}
+
+.compact .look-card {
+    width: 47%;
+}
+
+.look-poster .progress-card, .look-poster .course, .look-poster .lesson-content, .look-poster .settings-content, .look-poster .hero-copy, .look-poster .page-banner-copy {
+    border-width: 1px;
+    border-color: var(--edge);
+    border-radius: 20px;
+}
+
+.look-poster .primary, .look-poster .accent {
+    border-radius: 14px;
+    -unity-font-definition: var(--font-title);
+}
+
+.look-poster .page-banner {
+    min-height: 264px;
+    margin-bottom: 0;
+    border-width: 0;
+    border-radius: 0;
+    overflow: visible;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.look-poster .page-banner-copy {
+    flex-grow: 0;
+    flex-basis: 58%;
+    align-self: center;
+    padding: 24px 28px;
+    background-color: var(--glass);
+}
+
+.look-poster .page-banner-copy .topic-title {
+    font-size: 40px;
+    white-space: normal;
+}
+
+.look-poster .page-banner-art {
+    flex-grow: 1;
+    flex-shrink: 1;
+    width: auto;
+    min-width: 0;
+    overflow: visible;
+    background-image: none;
+}
+
+.look-poster .banner-character {
+    position: absolute;
+    right: 20px;
+    bottom: -6px;
+    width: 290px;
+    height: 290px;
+    margin: 0;
+    background-position: bottom;
+}
+
+.look-poster #practiceSection {
+    padding: 0;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.look-poster #courseLabel {
+    display: none;
+}
+
+.look-poster #practiceTopic {
+    padding: 26px 28px;
+    border-width: 1px;
+    border-color: var(--edge);
+    border-radius: 20px;
+    background-color: var(--glass);
+}
+
+.look-poster .topic-filters Button {
+    background-color: var(--surface-2);
+    border-color: var(--line);
+    color: var(--text);
+}
+
+.look-poster .topic-filters Button.selected, .look-poster .topic-filters Button.selected:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.look-poster .subject-grid {
+    margin: 0 -6px;
+}
+
+.look-poster .subject-all {
+    flex-grow: 0;
+    flex-basis: auto;
+    margin: 0 6px 8px;
+    padding: 6px 20px;
+    background-color: var(--surface);
+    border-color: var(--edge);
+    color: var(--text);
+}
+
+.look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.look-poster .subject-grid {
+    justify-content: flex-start;
+}
+
+.look-poster .subject-card, .look-poster .subject-card:hover {
+    flex-grow: 0;
+    flex-basis: auto;
+    width: 18.6%;
+    min-width: 0;
+    margin: 6px 0.7%;
+    padding: 0 0 14px 0;
+    border-width: 2px;
+    border-color: var(--edge);
+    border-radius: 18px;
+    background-color: var(--surface);
+    overflow: hidden;
+    transition-property: translate;
+    transition-duration: 160ms;
+}
+
+.look-poster .subject-card:hover {
+    border-color: var(--accent);
+    translate: 0 -4px;
+}
+
+.look-poster .subject-card.selected, .look-poster .subject-card.selected:hover {
+    border-width: 2px;
+    border-color: var(--accent);
+    background-color: var(--surface);
+}
+
+.look-poster .subject-cover {
+    display: flex;
+    height: 112px;
+    flex-shrink: 0;
+    margin-bottom: 10px;
+    background-size: cover;
+    background-position: center;
+}
+
+.look-poster .subject-card .subject-icon {
+    position: absolute;
+    left: 0;
+    top: -44px;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    border-radius: 12px;
+    background-color: var(--accent);
+    background-size: 22px 22px;
+    -unity-background-image-tint-color: var(--on-accent);
+}
+
+.look-poster .subject-head, .look-poster .subject-range, .look-poster .subject-evidence, .look-poster .subject-bar {
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.look-poster .subject-name {
+    white-space: normal;
+    font-size: 17px;
+    -unity-font-definition: var(--font-title);
+}
+
+.look-poster .subject-range, .look-poster .subject-evidence {
+    white-space: normal;
+}
+
+.look-poster .subject-bar, .look-poster .subject-bar-fill {
+    height: 7px;
+    border-radius: 4px;
+}
+
+.compact .look-poster .subject-card, .compact .look-poster .subject-card:hover {
+    width: 47.6%;
+    flex-basis: auto;
+}
+
+.look-poster .practice-tools {
+    margin-top: 14px;
+    padding: 14px;
+    border-width: 1px;
+    border-color: var(--edge);
+    border-radius: 20px;
+    background-color: var(--glass);
+}
+
+.look-poster .topic-preview {
+    min-height: 220px;
+    padding: 22px;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: var(--city);
+    background-position: center;
+    -unity-background-image-tint-color: #ffffff;
+}
+
+.look-poster .topic-preview .topic-title, .look-poster .topic-preview .topic-goal, .look-poster .topic-preview .eyebrow {
+    max-width: 78%;
+    margin: 0 0 6px 0;
+    padding: 6px 14px;
+    border-radius: 10px;
+    background-color: var(--surface);
+}
+
+.look-poster .milestones-grid .milestone {
+    padding: 16px 8px;
+}
+
+.look-poster .milestones-grid .milestone .milestone-medal {
+    width: 60px;
+    height: 60px;
+    border-width: 3px;
+    border-radius: 30px;
+}
+
+.look-poster .milestones-grid .milestone .milestone-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.look-poster .milestones-grid .milestone.milestone-earned {
+    border-width: 2px;
+    border-color: var(--accent);
+    background-color: var(--accent-soft);
+}
+
+.look-poster .card-title {
+    font-size: 21px;
+}
+
+.look-poster .stat-value {
+    -unity-font-definition: var(--font-display);
+}
+
+.look-poster .course-roadmap-row.current-route {
+    border-width: 2px;
+    border-color: var(--accent);
+}
+
+.look-poster .lesson-content {
+    max-width: 900px;
+}
+
+.look-poster .lesson-dock {
+    max-width: 900px;
+}
+
+.look-poster .lesson-progress {
+    height: 14px;
+}
+
+.look-poster .topic-meter .unity-progress-bar__background, .look-poster .topic-meter .unity-progress-bar__progress {
+    border-radius: 7px;
+}
+
+.look-poster .context {
+    font-size: 32px;
+    -unity-font-definition: var(--font-strong);
+}
+
+.compact .look-poster .context {
+    font-size: 25px;
+}
+
+.look-poster .choices Button {
+    min-height: 72px;
+    padding-left: 72px;
+    border-width: 2px;
+    border-radius: 16px;
+    font-size: 20px;
+}
+
+.look-poster .choices Button:hover {
+    border-color: var(--accent);
+}
+
+.look-poster .option-number {
+    left: 16px;
+    width: 40px;
+    height: 40px;
+    border-width: 0;
+    border-radius: 12px;
+    background-color: var(--accent);
+    color: var(--on-accent);
+    font-size: 19px;
+    -unity-font-definition: var(--font-display);
+}
+
+.look-poster .partner-card {
+    width: 172px;
+    height: 190px;
+    border-width: 2px;
+    border-color: var(--edge);
+    border-radius: 16px;
+}
+
+.look-poster .partner-name {
+    font-size: 15px;
+    padding: 4px 10px;
+}
+
+.compact .look-poster .partner-card {
+    width: 122px;
+    height: 138px;
+}
+
+.look-poster #lessonIntro .feedback-title, .look-poster #lessonDone .feedback-title {
+    font-size: 28px;
+    -unity-font-definition: var(--font-display);
+}
+
+.look-poster #modelPhrase {
+    font-size: 24px;
+    -unity-font-definition: var(--font-strong);
+}
+
+.look-poster .reference, .look-poster .feedback {
+    border-width: 2px;
+    border-left-width: 6px;
+    border-color: var(--accent-line);
+    border-left-color: var(--accent);
+    border-radius: 16px;
+}
+
+.look-poster .feedback {
+    border-color: var(--ok);
+    border-left-color: var(--ok);
+}
+
+.look-poster .feedback.incorrect {
+    border-color: var(--warn);
+    border-left-color: var(--warn);
+}
+
+.look-poster .feedback .feedback-title {
+    font-size: 24px;
+    -unity-font-definition: var(--font-display);
+}
+
+.compact .look-poster .page-banner {
+    min-height: 210px;
+}
+
+.compact .look-poster .page-banner-copy {
+    flex-basis: 66%;
+    padding: 16px 18px;
+}
+
+.compact .look-poster .page-banner-copy .topic-title {
+    font-size: 30px;
+}
+
+.compact .look-poster .banner-character {
+    right: -14px;
+    width: 220px;
+    height: 220px;
+}
+
+.look-poster .theme-scene {
+    background-image: var(--city);
+}
+
+.look-poster .partner-card, .look-poster .topic-preview {
+    background-image: var(--city);
+}
+
+.look-manga .progress-card, .look-manga .course, .look-manga .lesson-content, .look-manga .settings-content, .look-manga .hero-copy, .look-manga .page-banner-copy, .look-manga #practiceTopic, .look-manga .practice-tools, .look-manga .fox-bubble, .look-manga #todayOverview .progress-card {
+    border-width: 3px;
+    border-color: var(--text);
+    border-radius: 4px;
+    background-color: var(--surface);
+}
+
+.look-manga #practiceSection {
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.look-manga .rail {
+    border-right-width: 3px;
+    border-color: var(--text);
+    background-color: var(--surface);
+}
+
+.look-manga .subject-card, .look-manga .subject-card:hover, .look-manga .partner-card, .look-manga .choices Button, .look-manga .milestone, .look-manga .topic-preview, .look-manga .stat, .look-manga .course-roadmap-row {
+    border-width: 2px;
+    border-color: var(--text);
+    border-radius: 3px;
+}
+
+.look-manga .subject-card.selected, .look-manga .subject-card.selected:hover, .look-manga .choices Button:hover, .look-manga .course-roadmap-row.current-route, .look-manga .milestones-grid .milestone.milestone-earned {
+    border-width: 3px;
+    border-color: var(--accent);
+}
+
+.look-manga .choices Button.choice-correct, .look-manga .choices Button.choice-correct:disabled {
+    border-width: 3px;
+    border-color: var(--ok);
+}
+
+.look-manga .choices Button.choice-wrong, .look-manga .choices Button.choice-wrong:disabled {
+    border-width: 3px;
+    border-color: var(--warn);
+}
+
+.look-manga .primary, .look-manga .accent, .look-manga .hero-actions .accent, .look-manga .navigation-tab, .look-manga .option-number, .look-manga .subject-card .subject-icon, .look-manga .tabs, .look-manga .tabs Button, .look-manga .topic-filters Button, .look-manga .subject-all, .look-manga .tool-button {
+    border-radius: 3px;
+}
+
+.look-manga .primary:enabled, .look-manga .accent:enabled {
+    border-width: 2px;
+    border-color: var(--text);
+}
+
+.look-manga .hero-scene, .look-manga .page-banner-art {
+    background-image: url("project://database/Assets/_Project/Art/Themes/Burst.png");
+    -unity-background-image-tint-color: var(--text);
+    background-size: cover;
+    background-position: center;
+}
+
+.look-manga #headline {
+    font-size: 38px;
+}
+
+.compact .look-manga #headline {
+    font-size: 27px;
+}
+
+.look-manga .page-banner-copy .topic-title {
+    font-size: 34px;
+}
+
+.compact .look-manga .page-banner-copy .topic-title {
+    font-size: 25px;
+}
+
+.look-manga .card-title {
+    font-size: 18px;
+}
+
+.look-manga .subject-name {
+    font-size: 15px;
+}
+
+.look-manga .primary {
+    font-size: 15px;
+}
+
+.look-manga .prompt {
+    -unity-font-definition: var(--font-strong);
+}
+
+.look-poster .subject-cover {
+    background-position: right;
+}
+
+.look-poster .subject-all, .look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
+    flex-basis: 100%;
+    margin: 0 0.7% 6px;
+    background-color: var(--surface);
+    border-width: 2px;
+    border-color: var(--edge);
+    color: var(--text);
+}
+
+.look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
+    border-color: var(--accent);
+    color: var(--accent-text);
+}
+
+.look-poster #milestonesCard {
+    margin-top: 0;
+}
+
+.look-poster .settings-content .page-banner {
+    min-height: 220px;
+    margin-bottom: 18px;
+}
+
+.look-poster .settings-content .page-banner-art {
+    margin-left: 14px;
+    border-radius: 16px;
+    overflow: hidden;
+    background-image: var(--city);
+    background-size: cover;
+}
+
+.look-poster .settings-content .banner-character {
+    bottom: 0;
+    width: 214px;
+    height: 214px;
+}
+
+.look-manga .settings-content .page-banner-art {
+    border-width: 3px;
+    border-color: var(--text);
+    border-radius: 4px;
+    background-image: url("project://database/Assets/_Project/Art/Themes/Burst.png");
+}
+
+.hero-time .tabs {
+    flex-wrap: nowrap;
+}
+
+.hero-time .tabs Button {
+    min-width: 0;
+    padding: 7px 5px;
+    font-size: 14px;
+}
+
+.compact .hero-time .tabs {
+    flex-wrap: wrap;
+}
+
+.look-card .theme-caption {
+    flex-wrap: wrap;
+}
+
+.look-card .theme-name {
+    margin-right: 9px;
+    font-size: 16px;
+    -unity-font-definition: var(--font-title);
+}
+
+.look-card .theme-tag {
+    margin-left: 0;
+}
+
+.look-poster .subject-card, .look-poster .subject-card:hover, .look-poster .subject-all, .look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
+    margin-left: 0.6%;
+    margin-right: 0.6%;
+}
+
+.look-poster .subject-grid {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.look-grid {
+    margin-bottom: 18px;
+}
+
+.compact .look-calm .fox-bubble-hero {
+    top: auto;
+}
+
+.look-race {
+    --font-text: url("project://database/Assets/_Project/Art/Fonts/Inter-Regular.ttf");
+    --font-strong: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
+    --font-title: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
+    --font-display: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
+    -unity-font-definition: var(--font-text);
+}
+
+.app.look-race, .look-card.look-race > .look-preview, .look-race .partner-card, .look-race .topic-preview, .look-race .settings-content .page-banner-art, .look-race .theme-scene {
+    background-image: var(--hero);
+}
+
+.look-race .progress-card, .look-race .course, .look-race .lesson-content, .look-race .settings-content, .look-race .hero-copy, .look-race .page-banner-copy, .look-race #practiceTopic, .look-race .practice-tools, .look-race #todayOverview .progress-card {
+    background-color: var(--surface);
+    border-color: var(--shadow);
+    border-width: 2px 6px 7px 2px;
+    border-top-width: 6px;
+    border-top-color: var(--accent);
+    border-radius: 4px 22px 4px 22px;
+}
+
+.look-race .fox-bubble, .look-race .subject-card, .look-race .subject-card:hover, .look-race .partner-card, .look-race .milestone, .look-race .topic-preview, .look-race .tool-button, .look-race .stat, .look-race .choices Button, .look-race .subject-all, .look-race .course-roadmap-row {
+    border-color: var(--shadow);
+    border-width: 2px 5px 5px 2px;
+    border-radius: 3px 14px 3px 14px;
+}
+
+.look-race #practiceSection {
+    border-width: 0;
+}
+
+.look-race .subject-card:hover, .look-race .subject-card.selected, .look-race .subject-card.selected:hover, .look-race .choices Button:hover, .look-race .subject-all.selected, .look-race .subject-all.selected:hover, .look-race .course-roadmap-row.current-route, .look-race .milestones-grid .milestone.milestone-earned {
+    border-color: var(--accent);
+}
+
+.look-race .choices Button.choice-correct, .look-race .choices Button.choice-correct:disabled {
+    border-color: var(--ok);
+}
+
+.look-race .choices Button.choice-wrong, .look-race .choices Button.choice-wrong:disabled {
+    border-color: var(--warn);
+}
+
+.look-race .option-number, .look-race .subject-card .subject-icon, .look-race .tabs, .look-race .tabs Button, .look-race .topic-filters Button {
+    border-radius: 2px 10px 2px 10px;
+}
+
+.look-race .primary, .look-race .accent, .look-race .hero-actions .accent, .look-race .rail .navigation-tab.selected, .look-race .rail .navigation-tab.selected:hover {
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/_Project/Art/Themes/Slab.png");
+    -unity-slice-left: 20;
+    -unity-slice-right: 20;
+    -unity-slice-top: 0;
+    -unity-slice-bottom: 0;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 0;
+}
+
+.look-race .primary, .look-race .rail .navigation-tab.selected, .look-race .rail .navigation-tab.selected:hover {
+    -unity-background-image-tint-color: var(--accent);
+}
+
+.look-race .primary:hover, .look-race .primary:active {
+    -unity-background-image-tint-color: var(--accent-hover);
+}
+
+.look-race .accent {
+    -unity-background-image-tint-color: var(--cta);
+}
+
+.look-race .accent:hover, .look-race .accent:active {
+    -unity-background-image-tint-color: var(--cta-hover);
+}
+
+.look-race .primary:disabled {
+    -unity-background-image-tint-color: var(--surface-3);
+}
+
+.look-race .primary:focus, .look-race .accent:focus {
+    border-color: var(--text);
+}
+
+.look-race .rail {
+    background-color: var(--ink);
+    border-right-width: 5px;
+    border-color: var(--accent);
+}
+
+.look-race .rail .brand, .look-race .rail .navigation-tab, .look-race .rail .header-button {
+    color: #f6f4ff;
+    -unity-font-definition: var(--font-display);
+}
+
+.look-race .rail .navigation-tab:hover, .look-race .rail .header-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.look-race .rail .nav-icon {
+    -unity-background-image-tint-color: #f6f4ff;
+}
+
+.look-race .rail .navigation-tab.selected, .look-race .rail .navigation-tab.selected:hover {
+    color: var(--on-accent);
+}
+
+.look-race .rail .navigation-tab.selected .nav-icon {
+    -unity-background-image-tint-color: var(--on-accent);
+}
+
+.look-race .rail .navigation-tab:focus, .look-race .rail .header-button:focus {
+    border-color: #f6f4ff;
+}
+
+.look-race .progress-card .card-title {
+    padding-left: 10px;
+    border-left-width: 8px;
+    border-color: var(--accent);
+}
+
+.look-race .eyebrow {
+    border-radius: 0 10px 0 10px;
+    -unity-font-definition: var(--font-display);
+}
+
+.look-sample {
+    left: 4px;
+    padding: 2px 6px;
+    font-size: 14px;
+}
+
+.look-card.look-manga .look-sample, .look-card.look-manga .theme-name {
+    font-size: 13px;
+}
+
+.look-card .theme-name {
+    flex-shrink: 0;
+    padding-bottom: 3px;
+}
+
+.look-race .fox-bubble {
+    background-color: var(--surface);
+}
+
+.look-race #todayOverview .card-title {
+    padding-left: 0;
+    border-left-width: 0;
+}
+
+.look-poster .lesson-dock .status.status-empty {
+    display: none;
+}
+
+.compact .look-poster .tool-button {
+    min-height: 68px;
+}
+
+.compact .look-poster .progress-legend-item {
+    max-width: 100%;
+    margin-right: 0;
+}
+
+.compact .look-poster .progress-legend-text {
+    min-width: 0;
+    max-width: 88%;
+}
+
+.look-poster .lesson-content {
+    background-color: var(--surface);
+}
+
+.look-poster .topic-preview #topicLevel {
+    align-self: flex-start;
+    margin: 0 0 6px 0;
+    padding: 4px 12px;
+    border-radius: 8px;
+    background-color: var(--surface);
+}
+
+.look-poster .stat-label {
+    flex-shrink: 0;
+}
+
+.theme-daylight.look-race {
+    --race-red: #c4161f;
+}
+
+.theme-daylight.look-race .primary, .theme-daylight.look-race .rail .navigation-tab.selected, .theme-daylight.look-race .rail .navigation-tab.selected:hover {
+    -unity-background-image-tint-color: var(--race-red);
+}
+
+.theme-daylight.look-race .primary:hover, .theme-daylight.look-race .primary:active {
+    -unity-background-image-tint-color: #a3111b;
+}
+
+.theme-daylight.look-race .primary:disabled {
+    -unity-background-image-tint-color: var(--surface-3);
+}
+
+.theme-daylight.look-race .rail {
+    border-color: var(--race-red);
+}
+
+.look-city .stat-label {
+    letter-spacing: -0.4px;
+}
+
+.look-neon .rail, .look-neon .progress-card, .look-neon .course, .look-neon .lesson-content, .look-neon .settings-content, .look-neon .hero-copy, .look-neon .page-banner-copy, .look-neon #practiceTopic, .look-neon .practice-tools, .look-neon .fox-bubble, .look-neon #todayOverview .progress-card {
+    background-color: var(--surface);
+    border-color: var(--accent-line);
+}
+
+.look-neon .hero-copy, .look-neon .page-banner-copy, .look-neon .lesson-content {
+    border-width: 2px;
+    border-color: var(--accent);
+}
+
+.look-neon .subject-card, .look-neon .partner-card, .look-neon .choices Button, .look-neon .milestone, .look-neon .topic-preview, .look-neon .stat, .look-neon .course-roadmap-row {
+    border-color: var(--line-hi);
+}
+
+.look-neon .subject-card:hover, .look-neon .subject-card.selected, .look-neon .subject-card.selected:hover, .look-neon .choices Button:hover, .look-neon .course-roadmap-row.current-route, .look-neon .milestones-grid .milestone.milestone-earned {
+    border-color: var(--accent);
+}
+
+.look-neon .choices Button.choice-correct, .look-neon .choices Button.choice-correct:disabled {
+    border-color: var(--ok);
+}
+
+.look-neon .choices Button.choice-wrong, .look-neon .choices Button.choice-wrong:disabled {
+    border-color: var(--warn);
+}
+
+.look-neon .topic-preview, .look-neon .partner-card, .look-neon .settings-content .page-banner-art {
+    background-image: var(--neon);
+}
+
+.look-neon #headline {
+    font-size: 40px;
+}
+
+.compact .look-neon #headline {
+    font-size: 30px;
+}
+
+.hero-talk, .hero-talk:hover, .hero-talk:active {
+    position: absolute;
+    left: 14px;
+    top: 10px;
+    width: 176px;
+    min-height: 0;
+    margin: 0;
+    padding: 8px 12px 10px;
+    flex-direction: column;
+    align-items: stretch;
+    border-width: 2px;
+    border-color: var(--accent);
+    border-radius: 14px 14px 4px 14px;
+    background-color: var(--surface);
+    background-image: none;
+    color: var(--text);
+}
+
+.hero-talk:hover {
+    background-color: var(--surface-2);
+}
+
+.hero-talk:focus {
+    border-color: var(--text);
+}
+
+.hero-talk-name {
+    color: var(--accent-text);
+    font-size: 13px;
+    -unity-font-definition: var(--font-strong);
+    -unity-text-align: upper-left;
+}
+
+.hero-talk-text {
+    color: var(--text);
+    font-size: 14px;
+    white-space: normal;
+    -unity-text-align: upper-left;
+    -unity-font-definition: var(--font-text);
+}
+
+.compact .hero-talk, .compact .hero-talk:hover, .compact .hero-talk:active {
+    left: 6px;
+    top: 6px;
+    width: 132px;
+    padding: 6px 8px 8px;
+}
+
+.compact .hero-talk-text {
+    font-size: 12px;
+}
+
+.partner-say {
+    margin: 4px 0 6px 0;
+    white-space: normal;
+    font-size: 16px;
+    color: var(--accent-text);
+    -unity-font-definition: var(--font-strong);
+}
+
+.compact .look-poster .hero-character {
+    top: 104px;
+}
+
+.compact .look-poster .hero-character.hero-kai, .compact .look-poster .hero-character.hero-kai-laugh, .compact .look-poster .hero-character.hero-kai-proud {
+    right: -54px;
+}
+
+.look-card .theme-caption {
+    flex-shrink: 0;
+    min-height: 26px;
+}
+
+.look-card.look-manga .theme-name {
+    min-height: 24px;
+    padding-bottom: 0;
+    -unity-text-align: middle-left;
+}
+
+.mission-message, .mission-speaker, .mission-text {
+    flex-shrink: 0;
+}
+
+.subject-cover-people {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectPeople.png");
+}
+
+.subject-cover-food {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectFood.png");
+}
+
+.subject-cover-home {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectHome.png");
+}
+
+.subject-cover-city {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectCity.png");
+}
+
+.subject-cover-time {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectTime.png");
+}
+
+.subject-cover-leisure {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectLeisure.png");
+}
+
+.subject-cover-work {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectWork.png");
+}
+
+.subject-cover-health {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectHealth.png");
+}
+
+.subject-cover-tech {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectTech.png");
+}
+
+.subject-cover-ideas {
+    background-image: url("project://database/Assets/_Project/Art/Subjects/SubjectIdeas.png");
+}
+
+.partner-nora.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraLaugh.png");
+}
+
+.partner-nora.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraShy.png");
+}
+
+.partner-nora.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraSurprised.png");
+}
+
+.partner-nora.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraThinking.png");
+}
+
+.partner-nora.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraProud.png");
+}
+
+.partner-nora.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraDetermined.png");
+}
+
+.hero-character.hero-nora {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraHero.png");
+}
+
+.hero-character.hero-nora-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraHeroProud.png");
+}
+
+.hero-character.hero-nora-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/NoraHeroLaugh.png");
+}
+
+.partner-rin.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/RinLaugh.png");
+}
+
+.partner-rin.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/RinShy.png");
+}
+
+.partner-rin.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/RinSurprised.png");
+}
+
+.partner-rin.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/RinThinking.png");
+}
+
+.partner-rin.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/RinProud.png");
+}
+
+.partner-rin.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/RinDetermined.png");
+}
+
+.partner-jun.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunLaugh.png");
+}
+
+.partner-jun.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunShy.png");
+}
+
+.partner-jun.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunSurprised.png");
+}
+
+.partner-jun.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunThinking.png");
+}
+
+.partner-jun.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunProud.png");
+}
+
+.partner-jun.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunDetermined.png");
+}
+
+.hero-character.hero-jun {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunHero.png");
+}
+
+.hero-character.hero-jun-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunHeroProud.png");
+}
+
+.hero-character.hero-jun-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/JunHeroLaugh.png");
+}
+
+.partner-sam.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamLaugh.png");
+}
+
+.partner-sam.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamShy.png");
+}
+
+.partner-sam.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamSurprised.png");
+}
+
+.partner-sam.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamThinking.png");
+}
+
+.partner-sam.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamProud.png");
+}
+
+.partner-sam.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamDetermined.png");
+}
+
+.hero-character.hero-sam {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamHero.png");
+}
+
+.hero-character.hero-sam-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamHeroProud.png");
+}
+
+.hero-character.hero-sam-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SamHeroLaugh.png");
+}
+
+.partner-aravind.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindLaugh.png");
+}
+
+.partner-aravind.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindShy.png");
+}
+
+.partner-aravind.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindSurprised.png");
+}
+
+.partner-aravind.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindThinking.png");
+}
+
+.partner-aravind.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindProud.png");
+}
+
+.partner-aravind.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindDetermined.png");
+}
+
+.hero-character.hero-aravind {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindHero.png");
+}
+
+.hero-character.hero-aravind-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindHeroProud.png");
+}
+
+.hero-character.hero-aravind-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/AravindHeroLaugh.png");
+}
+
+.partner-lilia {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaNeutral.png");
+}
+
+.partner-lilia.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaHappy.png");
+}
+
+.partner-lilia.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaWorried.png");
+}
+
+.partner-lilia.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaLaugh.png");
+}
+
+.partner-lilia.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaShy.png");
+}
+
+.partner-lilia.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaSurprised.png");
+}
+
+.partner-lilia.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaThinking.png");
+}
+
+.partner-lilia.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaProud.png");
+}
+
+.partner-lilia.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaDetermined.png");
+}
+
+.hero-character.hero-lilia {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaHero.png");
+}
+
+.hero-character.hero-lilia-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaHeroProud.png");
+}
+
+.hero-character.hero-lilia-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LiliaHeroLaugh.png");
+}
+
+.partner-kai {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiNeutral.png");
+}
+
+.partner-kai.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiHappy.png");
+}
+
+.partner-kai.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiWorried.png");
+}
+
+.partner-kai.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiLaugh.png");
+}
+
+.partner-kai.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiShy.png");
+}
+
+.partner-kai.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiSurprised.png");
+}
+
+.partner-kai.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiThinking.png");
+}
+
+.partner-kai.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiProud.png");
+}
+
+.partner-kai.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiDetermined.png");
+}
+
+.hero-character.hero-kai {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiHero.png");
+}
+
+.hero-character.hero-kai-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiHeroProud.png");
+}
+
+.hero-character.hero-kai-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/KaiHeroLaugh.png");
 }

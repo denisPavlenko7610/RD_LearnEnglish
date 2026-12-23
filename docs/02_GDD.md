@@ -89,10 +89,22 @@ streaks to create it.
 The product owner asked on 23 December 2026 for a warmer look, a fox companion, events, rewards, sounds and effects.
 This replaces the earlier ban on mascots. The same day the owner rejected a childish look and chose modern anime.
 
-- **Visual style.** Modern anime for adults with race-livery graphics: diagonals, halftone, a night city and one large
-  English word per theme. Decoration stays in the hero, banners and portraits; task text always has a calm solid surface.
+- **Visual style.** Modern anime for adults: one painted city sky per theme fills the whole window, with volumetric clouds,
+  light, power lines and diagonal beams in the livery accent. A large character stands in the scene on Today. Task text
+  always has a calm, nearly opaque surface.
   Characters are original adults in everyday city clothes, expressive but never sexualised.
-- **Dialogue partners.** Five characters (Nora, Rin, Jun, Sam, Aravind) stand in for the people in dialogues. A dialogue
+- **Design styles.** The learner chooses one of five styles in Settings, separately from the colour theme: Calm (light
+  cards), Anime city (default), Manga (ink and screentone), Neon (dim neon city behind flat, calm panels) and Race (livery stripes, slanted
+  buttons, hard shadows). A style changes background, frames, fonts and layout, never content or rules. Every colour
+  theme works in every style.
+- **Expressions.** Each character has nine expressions with small anime marks (note, sweat drop, exclamation, question,
+  stars, spark). They vary after correct and incorrect answers and hints; none of them mocks or scolds the learner. The
+  character on Today changes daily.
+- **Character lines.** Each character has their own voice: Nora reads, Rin is dry, Lilia travels, Jun is sleepy, Sam runs a
+  cafe, Aravind is calm, Kai is dramatic. On Today the character says one line and another on each press. After a dialogue
+  answer the partner adds one line to the feedback. Lines are jokes and support: they never contain the answer, hurry,
+  shame or mention a missed day.
+- **Dialogue partners.** Seven characters (Nora, Rin, Lilia, Jun, Sam, Aravind, Kai) stand in for the people in dialogues. A dialogue
   card and a mission show the partner's portrait and name; the expression changes after the answer. The portrait is
   chosen from the speaker's name, so the same speaker always looks the same. It gives no clue to the answer.
 - **Fox.** One fox greets the learner on Today, sits beside the task in a lesson, explains how to approach the
@@ -111,7 +123,7 @@ This replaces the earlier ban on mascots. The same day the owner rejected a chil
 - **Idle life.** While nothing is asked of it, the fox looks around, listens, yawns, stretches, naps, watches a butterfly,
   catches a leaf or sweeps its tail. Beside a task it uses only the quiet activities with longer pauses. It never covers a
   control or text.
-- **Themes.** Ten looks, each with its own livery scene and accent: Sunrise (default), Meadow, Sky, Lavender, Daylight, Dusk, Midnight,
+- **Themes.** Ten colour themes, each with its own livery scene and accent: Sunrise (default), Meadow, Sky, Lavender, Daylight, Dusk, Midnight,
   Ocean, Forest and Ember. A profile that used Midnight, the old default, moves to Sunrise once; a later choice is kept.
 - **Control.** Settings has separate switches for sounds and for motion. Without motion the fox keeps its poses and text.
 

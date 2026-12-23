@@ -247,6 +247,47 @@ namespace LearnEnglish
 			}
 		}
 
+		internal static string LookCardName(string look) =>
+			"look" + char.ToUpperInvariant(look[0]) + look.Substring(1);
+
+		internal void BindLooks()
+		{
+			foreach (string key in new[] { "looksTitle", "looksNote" })
+				_view.L(key).text = _view.T(key);
+			foreach (string look in AppLooks.All)
+			{
+				string captured = look;
+				string card = LookCardName(look);
+				_view.L(card + "Name").text = _view.T(card + "Name");
+				_view.L(card + "Note").text = _view.T(card + "Note");
+				_view.L(card + "Sample").text = _view.T("lookSample");
+				_view.L(card + "Tag").text = _view.T("themeSelected");
+				_view.Root.Q<Button>(card).clicked += () => SelectLook(captured);
+			}
+		}
+
+		internal void SelectLook(string look)
+		{
+			if (_view.SettingsSession.SelectLook(look))
+				ApplyLook();
+
+			SaveSettings();
+		}
+
+		internal void ApplyLook()
+		{
+			var app = _view.E(EverydayUi.appRoot);
+			foreach (string look in AppLooks.All)
+			{
+				bool active = look == _view.SettingsSession.Look;
+				app.EnableInClassList(AppLooks.ClassName(look), active);
+				string card = LookCardName(look);
+				_view.Root.Q<Button>(card).EnableInClassList(EverydayView.Selected, active);
+				_view.Root.Q(card + "Tag").EnableInClassList(EverydayView.Hidden, !active);
+			}
+			app.EnableInClassList(AppLooks.PosterClass, AppLooks.IsPoster(_view.SettingsSession.Look));
+		}
+
 		internal async void SaveSettings(bool announce = true)
 		{
 			await _view.RunBusyAsync(

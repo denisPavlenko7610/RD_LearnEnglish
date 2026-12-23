@@ -19,19 +19,30 @@
   script; lettering in the store graphics uses Segoe UI from Windows. `Store/screenshots` are Unity Editor captures with
   an isolated empty save.
 - `Art/Fox`, `Art/Themes` and `Art/Scenes` were drawn as code for this project on 23 December 2026 without external
-  artwork. The words in the scenes use Exo 2.
+  artwork. `Scene*.png` are the livery scenes (Calm and Race styles); `City*.png` (Anime city), `Neon*.png` (Neon),
+  `Themes/PageInk.png`, `Burst.png` and `Slab.png` were drawn the same day with local Pillow scripts.
+- `Art/Subjects/Subject*.png` are project compositions of `City*.png` and the characters below.
 - `Art/Characters/Nora*`, `Rin*` and `Jun*` come from "Image and audio pack for VNDev training" by Klast Halc
   (https://klast-halc.itch.io/vndev-pack), CC0 1.0, no generative AI according to the page. Cropped and resized; Rin is the
   same layered sprite with recoloured hair, eyes and cardigan.
 - `Art/Characters/Sam*` ("VN Character: SAM Shopkeeper Casual", https://linxuelian.itch.io/charres-modn-sam-shopkeeper) and
   `Aravind*` ("AVD Modern Casual Hoodie", https://linxuelian.itch.io/charres-modn-avd-moderncasual) are by LinXueLian,
   CC BY 4.0, no generative AI according to the pages. Cropped and resized. Attribution is shown in Settings and must stay.
+- Also by LinXueLian under the same terms (no re-upload of the packs): `Lilia*` ("LILIA Modern Shy Girl With Bag",
+  https://linxuelian.itch.io/charres-modn-lilia-bag), `AravindHeroProud` and `AravindHeroLaugh` (Aravind with a lotus,
+  https://linxuelian.itch.io/charres-glb-avd-si), `SamHeroProud` (SAM After Hours outfit) and `Kai*`, assembled from the
+  layers of the customizable sprite HMLF001 (https://linxuelian.itch.io/customchar-hmlf001-malebust): base body,
+  shopkeeper face and shirt, Kawamuru hair, Faraway Gaze eyes, heavy scarf.
+- The mood marks and the cheek blush and open mouths of Nora, Rin and Jun were drawn over the sprites with a local script.
 - Rejected on 23 December 2026: ready-made foxes (pixel art or a children's cartoon look), "Free Japanese Backgrounds"
   (AI-assisted, old-Japan theme) and Noraneko Games sprites (their terms forbid any pairing with AI).
 - `Art/Icons` holds copies of Tabler icons already recorded under "Words in Pictures", with the same MIT license.
 - `Art/Fonts/Inter-*.ttf` (weights 430 and 620) and `Exo2-*.ttf` (Bold 700, ExtraBold Italic 800) are static instances of the
   variable fonts from https://github.com/google/fonts, SIL Open Font License 1.1, texts in `Inter-OFL.txt` and
   `Exo2-OFL.txt`. Inter contains the IPA letters used by the course.
+- `Rubik-*`, `MPlusRounded-*`, `FiraSans-*`, `DelaGothicOne-*` and `Tektur-*` in `Art/Fonts` come from the same
+  repository under the SIL Open Font License 1.1, texts in the matching `*-OFL.txt`. M PLUS Rounded 1c has no license file
+  upstream; its text combines the copyright line from the font with the standard OFL 1.1.
 - `Audio/*.ogg` come from Kenney's CC0 packs, commercial use allowed without attribution: "Interface Sounds"
   (https://opengameart.org/content/interface-sounds) for `Tap` (drop_001), `Correct1` and `Correct2` (confirmation_001, 003),
   `Wrong` (question_004) and `Hint` (pluck_002); "85 Short Music Jingles"

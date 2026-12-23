@@ -18,7 +18,9 @@ Core -> System
 separate presenter type in its own file (lesson exercise, pairs, practice, missions, rehearsal, stories, vocabulary,
 personal vocabulary, vocabulary transfer, placement, progress, settings and main navigation); presenters hold their
 own state and authored element bindings and reach shared state through the view. `EverydayView.RunBusyAsync` runs a
-save that blocks the screen, refreshes the controls and reports failures. Project code has no `partial` types.
+save that blocks the screen, refreshes the controls and reports failures. Project code has no `partial` types. Screen
+hierarchy is authored in UXML; the only exception is the `ListView` on Progress, whose rows are created by
+`ProgressPresenter` at run time.
 `LessonSession` retains the learning state machine and checkpoint restoration; `LessonCheckpointStore` owns the
 repositories, the stored checkpoint and its availability flags. `SessionBudget` tracks active time. Boot resolves
 competing saved checkpoints before opening App.

@@ -152,7 +152,7 @@ namespace LearnEnglish.PlayTests
 			Press("hintButton");
 			Assert.That(Shown("reference"), Is.True);
 			Assert.That(Root.Q<Label>("referenceTitle").text, Is.EqualTo("Подсказка · смысл"));
-			Assert.That(Root.Q<Button>("hintButton").text, Is.EqualTo("Первое слово"));
+			Assert.That(Root.Q<Button>("hintButton").text, Is.EqualTo("Подсказка: первое слово"));
 			Press("hintButton");
 			Assert.That(Root.Q<Label>("referenceTitle").text, Is.EqualTo("Подсказка · первое слово"));
 			Press("hintButton");

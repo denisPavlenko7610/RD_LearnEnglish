@@ -593,9 +593,9 @@
           ],
           "options": [
             "Nice to meet you, Ben.",
-            "Goodbye, Ben.",
-            "Please, Ben.",
-            "Where is Ben?"
+            "Goodbye, Ben. See you soon.",
+            "Please tell me your name, Ben.",
+            "Where is Ben? Is he here?"
           ],
           "hint": "Ответьте так же вежливо.",
           "explanation": "Nice to meet you, Ben. — «Приятно познакомиться, Бен».",
@@ -3631,7 +3631,14 @@
       "modelPhrase": "Hello, I am Anna. Nice to meet you.",
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "сказать, кем вы работаете: I am a software developer.",
+        "назвать профессию: My sister is a teacher at a school.",
+        "спросить о профессии и вежливо познакомиться: What do you do? Nice to meet you.",
+        "спросить, откуда человек: Where are you from?",
+        "представить коллегу: This is my colleague Anna."
+      ]
     },
     {
       "id": "a1.numbers-money",
@@ -5181,7 +5188,14 @@
       "modelPhrase": "Where do you live? I live in London.",
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "спросить, где живёт человек: Where do you live?",
+        "ответить на вопрос о причине: Why are you late? Because the bus is slow.",
+        "задать вопрос о месте работы: Where do you work?",
+        "спросить, когда у вас урок: When is your lesson?",
+        "спросить, где находится офис: Where is your office?"
+      ]
     },
     {
       "id": "a1.routines",
@@ -6026,7 +6040,14 @@
       "modelPhrase": "I start work at nine and finish at five.",
       "cluster": "Routines and time",
       "theme": "time",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "сказать, что вы работаете каждый день: I work every day.",
+        "сказать, когда вы пьёте кофе: I drink coffee in the morning.",
+        "сказать, что вы обедаете в час: I have lunch at one.",
+        "спросить, во сколько вы начинаете работу: What time do you start work?",
+        "ответить, во сколько вы встаёте: I get up at seven."
+      ]
     },
     {
       "id": "a1.services",
@@ -6851,7 +6872,14 @@
       "modelPhrase": "Can I have a coffee and a sandwich, please?",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "вежливо попросить кофе: Can I have a coffee, please?",
+        "назвать еду и напиток в кафе: A sandwich and a glass of juice, please.",
+        "попросить чашку чая и узнать цену: A cup of tea, please. How much is it?",
+        "назвать общую стоимость заказа: A coffee and a sandwich cost seven pounds.",
+        "вежливо попросить воду: Can I have some water, please?"
+      ]
     },
     {
       "id": "a1.bus-stop",
@@ -7633,7 +7661,14 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "спросить, едет ли автобус до нужного места: Does this bus go to the station?",
+        "узнать, свободно ли место в автобусе: Is this seat free?",
+        "узнать, можно ли оплатить проезд картой: Can I pay by card on the bus?",
+        "спросить, какой автобус едет до места: Which bus goes to the market?",
+        "сообщить, во сколько отправляется автобус: The bus leaves at 9:15."
+      ]
     },
     {
       "id": "a1.bus-vocabulary",
@@ -8213,7 +8248,13 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "узнать, можно ли купить билет в автобусе: Can I buy a ticket on the bus?",
+        "выбрать транспорт для поездки: Let’s take a taxi to the airport.",
+        "рассказать о способе передвижения: I go to work by bus.",
+        "спросить о прямом автобусе до вокзала: Is there a direct bus to the station?"
+      ]
     },
     {
       "id": "a1.public-transport-actions",
@@ -11288,7 +11329,14 @@
       "modelPhrase": "What day is it today?",
       "cluster": "Routines and time",
       "theme": "time",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "Назвать день встречи и месяц события: The meeting is on Friday.",
+        "Спросить, свободен ли собеседник вечером: Are you free tonight?",
+        "Спросить, какое сегодня число: What's the date today?",
+        "Сообщить, когда встреча: On Monday.",
+        "Понять день и время занятия: The lesson is on Thursday at six."
+      ]
     },
     {
       "id": "a1.room-viewing",
@@ -12219,11 +12267,11 @@
             "spell"
           ],
           "options": [],
-          "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+          "hint": "После can глагол стоит в начальной форме без to. Найдите действие, описанное в скобках.",
           "explanation": "Spell your surname — назвать фамилию по буквам.",
           "reviewContext": {
             "context": "Please ___ the street name, letter by letter. (По буквам.)",
-            "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+            "hint": "После please нужна просьба-глагол. Вспомните, как называют слово по отдельным буквам.",
             "explanation": "Spell подходит, когда нужны отдельные буквы."
           },
           "lesson": 1,
@@ -12242,7 +12290,7 @@
             "spelling",
             "to spell"
           ],
-          "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+          "hint": "После can используйте глагол в начальной форме без to; ориентируйтесь на выражение letter by letter.",
           "explanation": "Здесь просят назвать Reed по буквам.",
           "dialogue": "You: I’d like to book a table.\n\nHost: Sure. What’s your surname?\n\nYou: Reed.",
           "lesson": 1,
@@ -13042,7 +13090,15 @@
       "modelPhrase": "Can you repeat that, please?",
       "cluster": "Health and services",
       "theme": "health",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "попросить назвать фамилию по буквам: Can you spell your surname?",
+        "попросить говорить медленнее: Could you speak more slowly, please?",
+        "уточнить, как читают знак @ в адресе: My email is anna at mail dot com.",
+        "спросить номер телефона: What's your phone number?",
+        "сообщить день и время записи: Your appointment is on Monday at nine.",
+        "записаться к врачу на среду: I need an appointment for Wednesday."
+      ]
     },
     {
       "id": "a1.health-basics",
@@ -13836,7 +13892,7 @@
             "behind",
             "under"
           ],
-          "hint": "Outside — снаружи, next to — рядом, opposite — напротив. Let’s meet … — простое предложение о встрече.",
+          "hint": "Определите, по какую сторону дороги находятся кафе и банк.",
           "explanation": "Across the road from и opposite описывают места по разные стороны дороги.",
           "lesson": 1,
           "stage": "recognise"
@@ -13896,7 +13952,7 @@
             "meeting",
             "to meet"
           ],
-          "hint": "Outside — снаружи, next to — рядом, opposite — напротив. Let’s meet … — простое предложение о встрече.",
+          "hint": "После Let’s используйте глагол в начальной форме, без to.",
           "explanation": "После Let’s нужна начальная форма meet.",
           "dialogue": "Nina: Where shall we meet?\n\nYou: Let’s meet outside the cinema.\n\nNina: Good idea. See you at six.",
           "lesson": 1,
@@ -14685,7 +14741,15 @@
       "modelPhrase": "Let’s meet outside the cinema at six.",
       "cluster": "Free time",
       "theme": "time",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "предложить место встречи и понять ориентир: Let's meet outside the cinema.",
+        "описать расположение мест и назвать ориентир: The bank is between the café and the shop.",
+        "предложить другое время встречи: How about seven?",
+        "спросить, где встретиться: Where shall we meet?",
+        "назвать место, где вы находитесь: I am opposite the station.",
+        "назначить место встречи у парка: Let's meet at the park."
+      ]
     },
     {
       "id": "a1.weekend-hobbies",
@@ -15554,7 +15618,15 @@
       "modelPhrase": "I like reading and I enjoy cooking at weekends.",
       "cluster": "Free time",
       "theme": "leisure",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "рассказать об увлечении: I like reading.",
+        "рассказать о занятии на выходных: On Sundays I go swimming.",
+        "рассказать об увлечении и умении: She likes cooking. I can play the guitar.",
+        "спросить о занятиях в свободное время: What do you do in your free time?",
+        "предложить занятие на выходных: I go for a walk.",
+        "сообщить об увлечении и умении: Yes, I like cooking. I can swim."
+      ]
     },
     {
       "id": "a1.weather-clothes",
@@ -16879,7 +16951,13 @@
       ],
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "рассказать о повседневных привычках: I often take the bus to work and get up early.",
+        "рассказать о семье и соседях: My family lives in Spain. My neighbour has a dog.",
+        "сказать, чего хотите, и сообщить, что знаете: I want a cup of coffee. I know his name.",
+        "понять, почему Анна не может уйти пораньше: She is busy."
+      ]
     },
     {
       "id": "a1.family-people",
@@ -17662,7 +17740,14 @@
       "modelPhrase": "This is my sister. She is thirty.",
       "cluster": "Home and family",
       "theme": "people",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "назвать родителей, брата и сестру: My parents live in Spain. This is my sister.",
+        "рассказать о детях и супругах: They have two children. My wife works at a hospital.",
+        "спросить о возрасте и описать родственника: How old are you? My brother is very tall.",
+        "сообщить возраст близких и рассказать о брате или сестре: My brother is thirty. I have a sister.",
+        "понять сведения о близких и возрасте: I have two children. She is twenty-five."
+      ]
     },
     {
       "id": "a1.everyday-expressions",
@@ -18216,7 +18301,13 @@
       ],
       "cluster": "Identity and introductions",
       "theme": "people",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "обратиться к незнакомому человеку и поблагодарить: Excuse me. Thank you.",
+        "попросить вежливо и ответить на благодарность: Can I have some water, please? You're welcome.",
+        "извиниться, сказать, что не понимаешь, и попрощаться: Sorry, I don't understand. Have a nice day!",
+        "составить приветствие и пожелание при прощании: Good morning, how are you? Have a nice day!"
+      ]
     },
     {
       "id": "a1.everyday-phrasal",
@@ -18766,7 +18857,13 @@
       ],
       "cluster": "Home and family",
       "theme": "home",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "понять простые указания и попросить войти: Please sit down. Can I come in?",
+        "дать указания о повседневных действиях: Put on your coat. Please switch off the light.",
+        "описать бытовые дела и попросить подождать: After dinner I wash up. Hold on a moment, please.",
+        "рассказать о привычках и понять описание действий: I wake up at seven. We often eat out."
+      ]
     },
     {
       "id": "a1.home-essentials",
@@ -19317,7 +19414,13 @@
       ],
       "cluster": "Home and family",
       "theme": "home",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "попросить включить свет: Turn on the light, please.",
+        "попросить открыть окно: Please open the window.",
+        "сказать, где лежат книги: The books are on the shelf.",
+        "спросить, где мыло: Where is the soap?"
+      ]
     },
     {
       "id": "a1.ordering-food",
@@ -19868,7 +19971,13 @@
       ],
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "попросить напиток вежливо: Can I have a glass of water, please?",
+        "назвать время завтрака: I have breakfast at seven.",
+        "сказать, что вы голодны, и попросить еду: I am hungry. Can I have a sandwich?",
+        "попросить хлеб вежливо: Can I have some bread, please?"
+      ]
     },
     {
       "id": "a1.food-shopping",
@@ -20649,7 +20758,14 @@
       "modelPhrase": "I need some milk and a kilo of apples.",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "спросить о количестве считаемых продуктов: How many apples do you want?",
+        "попросить товар в нужной упаковке: Can I have a bottle of water, please?",
+        "спросить цену и попросить килограмм яблок: How much is a kilo of apples?",
+        "попросить товар вежливо и назвать его цену: The apples are £2 a kilo.",
+        "понять заказ и найти нужные продукты: A kilo of potatoes and some eggs, please."
+      ]
     },
     {
       "id": "a1.getting-around",
@@ -21200,7 +21316,13 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "объяснить поворот и положение места: Turn left at the bank. The shop is on the right.",
+        "дать указания, где повернуть и пройти мимо: Go past the bank and turn right.",
+        "спросить о расстоянии и назвать ориентир: Is the station far? The bank is at the end of the street.",
+        "прочитать маршрут и назвать место поворота: Turn right at the traffic lights."
+      ]
     },
     {
       "id": "a1.workplace",
@@ -21770,11 +21892,11 @@
             "Of course"
           ],
           "options": [],
-          "hint": "Of course — конечно.",
+          "hint": "Дайте положительный и вежливый ответ на просьбу.",
           "explanation": "Yes, of course. Of course — вежливое согласие.",
           "reviewContext": {
             "context": "Менеджер просит: “Can you help me?” Ответьте: «Да, конечно.» Напишите: ___",
-            "hint": "Of course — конечно.",
+            "hint": "Дайте положительный и вежливый ответ на просьбу.",
             "explanation": "Yes, of course. Of course — вежливое согласие."
           },
           "lesson": 4,
@@ -21974,7 +22096,14 @@
       "modelPhrase": "Can you help me with this email, please?",
       "cluster": "Work and study",
       "theme": "work",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "назвать предметы на рабочем месте: My laptop is on my desk.",
+        "попросить коллегу о помощи: Can you help me, please?",
+        "спросить, где переговорная: Where is the meeting room?",
+        "ответить на просьбу вежливо: Yes, of course.",
+        "понять срок отправки отчёта: Send it by three."
+      ]
     },
     {
       "id": "a1.work-messages",
@@ -23529,7 +23658,14 @@
       "modelPhrase": "What does this word mean?",
       "cluster": "Work and study",
       "theme": "work",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "понять указания учителя и назвать слова занятия: Open your book. I have a question.",
+        "назвать страницу и найти незнакомое слово в словаре: I look in the dictionary.",
+        "спросить значение и написание слова: What does it mean? How do you spell it?",
+        "задать вопрос и уточнить домашнее задание: Can I ask a question? The homework is page 12, exercise 3.",
+        "понять задание и уточнить значение слова: Please write five sentences. What does “borrow” mean?"
+      ]
     },
     {
       "id": "a1.rainy-walk",
@@ -30315,7 +30451,16 @@
       "modelPhrase": "I have never been to London.",
       "cluster": "Past experiences",
       "theme": "leisure",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "Сообщить, что уже закончил: I have already finished.",
+        "Сказать, что был в Риме один раз: I have been to Rome once.",
+        "Сказать, что никогда не был в Лондоне: I have never been to London.",
+        "Сообщить, что выполнены три задачи: We have done three tasks.",
+        "Сказать, что никогда не ел суши: No, I have never eaten sushi.",
+        "Рассказать о достижении цели: We worked hard to achieve our goal.",
+        "Запланировать новое занятие на выходные: This weekend I want to try something new."
+      ]
     },
     {
       "id": "a2.word-use",
@@ -36295,9 +36440,9 @@
           ],
           "options": [
             "within walking distance",
-            "close to",
-            "have a shower",
-            "walk the dog"
+            "close to the flat's front entrance",
+            "have a shower before the viewing",
+            "walk the dog around the neighbourhood"
           ],
           "hint": "Начало ответа: within walk…",
           "explanation": "Within walking distance — в пешей доступности. The station is within walking distance of the flat.",
@@ -36369,7 +36514,16 @@
       "modelPhrase": "This flat is cheaper than that one.",
       "cluster": "Home and housing",
       "theme": "home",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "сравнить цену двух квартир: This flat is cheaper than that one.",
+        "описать расположение квартиры: The flat is close to the station.",
+        "сказать, что комната тише другой: This room is quieter than that one.",
+        "сравнить цены квартир: Flat B has one bedroom and a garden. It is £700 a month.",
+        "назвать самую тихую квартиру: The second flat is the quietest of all.",
+        "описать кухню с естественным светом: The large windows give the kitchen plenty of natural light.",
+        "описать расстояние до станции: The station is within walking distance of the flat."
+      ]
     },
     {
       "id": "a2.phrasal-morning",
@@ -39575,7 +39729,16 @@
       "modelPhrase": "Could we move our appointment to Friday?",
       "cluster": "Appointments and services",
       "theme": "health",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "предложить перенести запись на пятницу: Could we move it to Friday?",
+        "согласиться с предложенным временем: That works for me.",
+        "предложить встретиться пораньше в пятницу: Could we meet earlier on Friday?",
+        "подтвердить день и время записи: Friday at ten works for me.",
+        "предложить четверг вместо другой даты: How about Thursday instead?",
+        "узнать, есть ли плата за отмену: Is there a cancellation fee if I cancel today?",
+        "попросить внести себя в список ожидания: Put me on the list."
+      ]
     },
     {
       "id": "a2.return-item",
@@ -40705,11 +40868,11 @@
             "were"
           ],
           "options": [],
-          "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
+          "hint": "Определите подлежащее и вспомните форму be в Past Continuous.",
           "explanation": "С we в Past Continuous используется were.",
           "reviewContext": {
             "context": "They ___ talking when the connection failed.",
-            "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
+            "hint": "Определите подлежащее и вспомните форму be в Past Continuous.",
             "explanation": "С they нужна форма were: were talking."
           },
           "lesson": 1,
@@ -41724,7 +41887,16 @@
       "modelPhrase": "I was talking when the call dropped.",
       "cluster": "Technology help",
       "theme": "tech",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "Описать действие в процессе: I was working.",
+        "Назвать отключение электричества: Power cut",
+        "Описать действие, прерванное звонком: I was talking when the call dropped.",
+        "Рассказать, что мы не работали при отключении света: We weren't working when the lights went out.",
+        "Рассказать, что происходило во время звонка: The call dropped when I was driving.",
+        "Попросить удлинитель: The cable is too short, so I need an extension lead.",
+        "Попросить снова подключиться к сети: Can you reconnect to the network?"
+      ]
     },
     {
       "id": "a2.packing",
@@ -43852,7 +44024,16 @@
       "modelPhrase": "Excuse me, my flight is delayed. What should I do?",
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "сообщить о том, что багаж ещё не прибыл: My luggage hasn't arrived yet.",
+        "уточнить длительность задержки: How long is the delay?",
+        "сообщить о пропаже багажа: My luggage hasn't arrived.",
+        "описать чемодан: It’s a small green one with a broken wheel.",
+        "уточнить место доставки багажа: We will send your luggage to your hotel tomorrow.",
+        "заявить о пропаже сумки: Where can I report a missing bag?",
+        "пройти досмотр перед выходом к рейсу: We need to go through security before we reach the gate."
+      ]
     },
     {
       "id": "a2.technical-help",
@@ -47045,7 +47226,16 @@
       ],
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "узнать время прибытия поезда: What time will the train arrive?",
+        "забронировать столик на четверых: I would like to reserve a table for four.",
+        "исправить сравнение с prefer: I prefer tea to coffee.",
+        "уточнить, разрешает ли библиотека приносить воду: Does the library allow visitors to bring water?",
+        "пообещать быть здесь в десять: Can you promise to be here at ten?",
+        "сказать, что предпочитаете поезд автобусу: I prefer the train to the bus.",
+        "порекомендовать маршрут: I recommend this route."
+      ]
     },
     {
       "id": "a2.everyday-expressions",
@@ -48099,7 +48289,16 @@
       ],
       "cluster": "Plans and arrangements",
       "theme": "time",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "согласиться на встречу в шесть: No problem.",
+        "объяснить, что не понравился фильм: To be honest, I did not like the film.",
+        "исправить фразу с look forward to: I am looking forward to seeing you.",
+        "попросить взять зонт на всякий случай: Take an umbrella just in case.",
+        "попросить подождать немного: I have a little time, so I can wait for a while.",
+        "сказать, что вы встречаетесь время от времени: We meet once in a while.",
+        "сообщить коллеге о найденных ключах: By the way, I found the keys."
+      ]
     },
     {
       "id": "a2.everyday-phrasal",
@@ -48564,7 +48763,7 @@
             "Friday"
           ],
           "options": [],
-          "hint": "Найдите слова by Friday.",
+          "hint": "Найдите в тексте срок сдачи формы.",
           "explanation": "Tom must hand in the form by Friday — Том должен сдать форму до пятницы.",
           "lesson": 4,
           "stage": "use"
@@ -49152,7 +49351,16 @@
       ],
       "cluster": "Travel problems",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "зарегистрироваться в отеле: You can check in after two.",
+        "убрать тарелки на место: Please put away the plates.",
+        "разобраться с проблемой: We need to sort out this problem.",
+        "попросить раздать карты: Can you hand out the maps to everyone?",
+        "предложить ещё раз проверить цифры: Let's go over the figures before we send them.",
+        "сообщить, что плакат повесят у входа: They decided to put it up in the entrance.",
+        "попросить зайти к вам на чай: Can you come over for tea."
+      ]
     },
     {
       "id": "a2.health-visit",
@@ -50205,7 +50413,16 @@
       ],
       "cluster": "Health",
       "theme": "health",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "записаться к врачу на приём: I’d like to make an appointment.",
+        "рассказать врачу об истории болезней: I told the doctor about my medical history.",
+        "попросить о повторном приёме: I need a follow-up.",
+        "уточнить, где проверить температуру: Where is the thermometer?",
+        "объяснить причину звонка стоматологу: I called the dentist because of a toothache.",
+        "попросить поговорить с администратором: I need to speak to the receptionist.",
+        "перенести профилактический осмотр на пятницу: Can I move my check-up to Friday?"
+      ]
     },
     {
       "id": "a2.health-advice",
@@ -50227,7 +50444,7 @@
             "are should",
             "shoulds"
           ],
-          "hint": "После should глагол без to.",
+          "hint": "После модального глагола используйте начальную форму.",
           "explanation": "You should see a doctor. После should глагол стоит в начальной форме.",
           "lesson": 1,
           "stage": "recognise"
@@ -51245,7 +51462,16 @@
       "modelPhrase": "You should rest and drink more water.",
       "cluster": "Health",
       "theme": "health",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "сказать, что фрукты и овощи полезны: Fruit and vegetables are healthy.",
+        "пожелать скорейшего выздоровления: I hope you recover soon.",
+        "посоветовать пить больше чая: You should drink more tea.",
+        "понять, какой совет Том даёт сначала: You should drink more water and take a break.",
+        "понять, где читателю стоит оставаться: You have a cold, so you should stay at home and rest.",
+        "возвращаться к упражнениям постепенно: I am getting back to exercise a little at a time.",
+        "сократить потребление кофе по вечерам: I want to cut down on coffee in the evenings."
+      ]
     },
     {
       "id": "a2.service-desk",
@@ -53084,11 +53310,11 @@
             "fill out"
           ],
           "options": [],
-          "hint": "Fill in и fill out допустимы с form.",
+          "hint": "Вспомните два допустимых варианта для заполнения бланка.",
           "explanation": "Fill in или fill out a form — заполнить бланк.",
           "reviewContext": {
             "context": "You need to ___ a new form if your address changes. (Заполнить, используйте fill.)",
-            "hint": "Fill in и fill out допустимы с form.",
+            "hint": "Вспомните два допустимых варианта для заполнения бланка.",
             "explanation": "Fill in или fill out a form — заполнить бланк. You need to fill in a new form if your address changes. (Заполнить, используйте fill.)"
           },
           "lesson": 5,
@@ -53352,7 +53578,16 @@
       ],
       "cluster": "Work updates and messages",
       "theme": "work",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "заполнить форму перед визитом: Please fill in this form before your visit.",
+        "сказать, что не получается дозвониться: I can’t get through to the doctor’s office.",
+        "попросить поставить подпись внизу: Please write your signature at the bottom.",
+        "уточнить, куда вписать номер телефона: The phone number goes in this field.",
+        "предложить перезвонить через десять минут: Can I call back in ten minutes?",
+        "сообщить, что занятие отменили: They called off the class.",
+        "попросить отправить подписанный бланк обратно: Please send back the signed form."
+      ]
     },
     {
       "id": "a2.travel-changes",

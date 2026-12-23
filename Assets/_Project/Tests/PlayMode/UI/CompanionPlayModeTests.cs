@@ -4,6 +4,7 @@ using System.Linq;
 using System.Reflection;
 using LearnEnglish.Core;
 using NUnit.Framework;
+using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 using UnityEngine.UIElements;
@@ -63,17 +64,61 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Label>("dialoguePartnerName").text, Is.EqualTo("Tom"));
 			Assert.That(Root.Q("dialoguePartner").ClassListContains("hidden"), Is.False);
 			string tom = Portrait(portrait);
-			Assert.That(new[] { "partner-jun", "partner-sam", "partner-aravind" }, Does.Contain(tom));
+			Assert.That(new[] { "partner-jun", "partner-sam", "partner-aravind", "partner-kai" }, Does.Contain(tom));
 			Call(presenter, "React", "dialoguePortrait", AnswerOutcome.Correct);
 			Assert.That(portrait.ClassListContains("partner-happy"), Is.True);
+			Assert.That(Root.Q("feedbackPartnerSay").ClassListContains("hidden"), Is.False);
+			Assert.That(Root.Q<Label>("feedbackPartnerSay").text, Does.StartWith("Tom: "));
 			Call(presenter, "ShowDialogue", "Anna: Good morning!");
-			Assert.That(new[] { "partner-nora", "partner-rin" }, Does.Contain(Portrait(portrait)));
+			Assert.That(new[] { "partner-nora", "partner-rin", "partner-lilia" }, Does.Contain(Portrait(portrait)));
 			Assert.That(portrait.ClassListContains("partner-happy"), Is.False);
 			Call(presenter, "ShowDialogue", new object[] { null });
 			Assert.That(Root.Q("dialoguePartner").ClassListContains("hidden"), Is.True);
+			Call(presenter, "React", "dialoguePortrait", AnswerOutcome.Correct);
+			Assert.That(Root.Q("feedbackPartnerSay").ClassListContains("hidden"), Is.True);
 
 			Call(presenter, "ShowMission", "Robin · интервьюер");
 			Assert.That(Root.Q<Label>("missionPartnerName").text, Is.EqualTo("Robin"));
+			Assert.That(Root.Q<Label>("missionPartnerSay").text, Does.StartWith("Robin: "));
+			Call(presenter, "ShowMission", "Sam · администратор клиники");
+			Assert.That(Portrait(Root.Q("missionPortrait")), Is.EqualTo("partner-sam"));
+			Call(presenter, "ShowMission", "A new member at a community garden");
+			string caption = Root.Q<Label>("missionPartnerName").text;
+			Assert.That(Portrait(Root.Q("missionPortrait")), Is.EqualTo("partner-" + caption.ToLowerInvariant()));
+		}
+
+		[UnityTest]
+		public IEnumerator HomeCharacterSaysAnotherLineOnEachPress()
+		{
+			yield return OpenHome();
+			var said = new System.Collections.Generic.HashSet<string>();
+			for (int press = 0; press < 6; press++)
+			{
+				Press("homeTalkButton");
+				said.Add(Root.Q<Label>("homeTalkText").text);
+			}
+
+			Assert.That(said, Has.Count.EqualTo(6));
+			Assert.That(said, Has.None.StartsWith("talk"));
+			Assert.That(Root.Q<Label>("homeTalkName").text, Is.Not.Empty);
+		}
+
+		[UnityTest]
+		public IEnumerator EveryCharacterHasEveryAuthoredLine()
+		{
+			yield return OpenHome();
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			var strings = JsonUtility.FromJson<StringTable>(Resources.Load<TextAsset>("UIStrings").text);
+			var keys = strings.entries.Select(entry => entry.key).ToHashSet();
+			var lines = view.GetType().Assembly.GetType("LearnEnglish.CharacterLines");
+			var keyOf = lines.GetMethod("Key", BindingFlags.Static | BindingFlags.NonPublic);
+			var countOf = lines.GetMethod("Count", BindingFlags.Static | BindingFlags.NonPublic);
+			string[] everywhere = { "Correct", "Wrong", "Typo", "Mission" };
+			string[] home = { "Home", "Review", "Return", "Morning", "Evening" };
+			foreach (string character in new[] { "Nora", "Rin", "Lilia", "Jun", "Sam", "Aravind", "Kai" })
+			foreach (string moment in character == "Rin" ? everywhere : everywhere.Concat(home))
+			for (int turn = 0; turn < (int)countOf.Invoke(null, new object[] { moment }); turn++)
+				Assert.That(keys, Does.Contain((string)keyOf.Invoke(null, new object[] { character, moment, turn })));
 		}
 
 		[UnityTest]
@@ -102,6 +147,18 @@ namespace LearnEnglish.PlayTests
 
 		private void PressAnswer(string answer) => Press(Root.Query<Button>().Where(button =>
 			button.name != null && button.name.StartsWith("option") && button.text == answer).First().name);
+
+		[System.Serializable]
+		private sealed class StringTable
+		{
+			public StringEntry[] entries;
+		}
+
+		[System.Serializable]
+		private sealed class StringEntry
+		{
+			public string key;
+		}
 
 		private IEnumerator OpenHome()
 		{

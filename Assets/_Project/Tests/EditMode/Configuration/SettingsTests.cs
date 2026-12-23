@@ -32,6 +32,24 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void LookDefaultsToCityAndRejectsUnknownValues()
+		{
+			var legacy = JsonUtility.FromJson<AppSettings>("{\"version\":1,\"theme\":\"ocean\"}");
+			Assert.That(legacy.look, Is.EqualTo(AppLooks.City));
+			foreach (string look in AppLooks.All)
+				Assert.DoesNotThrow(() => new AppSettings { look = look }.Validate());
+
+			Assert.Throws<ArgumentException>(() => new AppSettings { look = "retro" }.Validate());
+			Assert.Throws<ArgumentException>(() => new AppSettings { look = null }.Validate());
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			Assert.That(session.SelectLook(AppLooks.Calm), Is.True);
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.SelectLook(AppLooks.Calm), Is.False);
+			Assert.Throws<ArgumentException>(() => session.SelectLook("retro"));
+			Assert.That(session.Look, Is.EqualTo(AppLooks.Calm));
+		}
+
+		[Test]
 		public void WelcomeIsMarkedOnceAndFilesWithoutItStartUnwelcomed()
 		{
 			Assert.That(new AppSettings().welcomed, Is.False);

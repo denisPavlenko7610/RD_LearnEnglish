@@ -989,9 +989,9 @@
       ],
       "options": [
         "within walking distance",
-        "close to",
-        "have a shower",
-        "walk the dog"
+        "close to the flat's front entrance",
+        "have a shower before the viewing",
+        "walk the dog around the neighbourhood"
       ],
       "hint": "Начало ответа: within walk…",
       "explanation": "Within walking distance — в пешей доступности. The station is within walking distance of the flat.",
@@ -1063,5 +1063,14 @@
   "modelPhrase": "This flat is cheaper than that one.",
   "cluster": "Home and housing",
   "theme": "home",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "сравнить цену двух квартир: This flat is cheaper than that one.",
+    "описать расположение квартиры: The flat is close to the station.",
+    "сказать, что комната тише другой: This room is quieter than that one.",
+    "сравнить цены квартир: Flat B has one bedroom and a garden. It is £700 a month.",
+    "назвать самую тихую квартиру: The second flat is the quietest of all.",
+    "описать кухню с естественным светом: The large windows give the kitchen plenty of natural light.",
+    "описать расстояние до станции: The station is within walking distance of the flat."
+  ]
 }

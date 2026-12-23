@@ -190,7 +190,10 @@ namespace LearnEnglish
 				if (!this)
 					return;
 
-				_document.rootVisualElement.Q(className: "app")?.AddToClassList(AppThemes.ClassName(settings.theme));
+				var appRoot = _document.rootVisualElement.Q(className: "app");
+				appRoot?.AddToClassList(AppThemes.ClassName(settings.theme));
+				appRoot?.AddToClassList(AppLooks.ClassName(settings.look));
+				appRoot?.EnableInClassList(AppLooks.PosterClass, AppLooks.IsPoster(settings.look));
 				_document.rootVisualElement.Q<Label>("bootLoading").text = _strings.Get("bootLoading");
 				var personalVocabulary = await LoadSlotAsync(PersonalVocabularyRepository.Slot, personalVocabularyRepository.LoadAsync());
 				if (!this)

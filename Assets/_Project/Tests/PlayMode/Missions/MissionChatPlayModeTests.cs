@@ -58,9 +58,9 @@ namespace LearnEnglish.PlayTests
 
 			Assert.That(Root.Q<Button>("missionSpeak"), Is.Null);
 			Assert.That(Root.Q<Label>("missionAudioStatus"), Is.Null);
-			Assert.That(Root.Q<Label>("missionRole").text, Is.EqualTo("Сэм · администратор клиники"));
+			Assert.That(Root.Q<Label>("missionRole").text, Is.EqualTo("Sam · администратор клиники"));
 			StringAssert.Contains("Попросите перенести", Root.Q<Label>("missionGoal").text);
-			Assert.That(Root.Q<Label>("missionSpeaker0").text, Is.EqualTo("Сэм · администратор клиники"));
+			Assert.That(Root.Q<Label>("missionSpeaker0").text, Is.EqualTo("Sam · администратор клиники"));
 			StringAssert.Contains("Tuesday at 10 a.m.", Root.Q<Label>("missionText0").text);
 
 			const string unlistedResponse = "Could you change my visit to later?";

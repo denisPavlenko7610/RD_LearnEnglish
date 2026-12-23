@@ -305,8 +305,11 @@ namespace LearnEnglish
 				return;
 
 			_missionAssisted = true;
-			MissionLabel("missionHintText").text = MissionSession.CurrentHint;
-			MissionElement("missionHintText").EnableInClassList(EverydayView.Hidden, false);
+			var hint = MissionLabel("missionHintText");
+			var screen = _view.E("lessonScreen") as ScrollView;
+			hint.RegisterCallbackOnce<GeometryChangedEvent>(_ => screen.schedule.Execute(() => screen.ScrollTo(hint)));
+			hint.text = MissionSession.CurrentHint;
+			hint.EnableInClassList(EverydayView.Hidden, false);
 			MissionLabel("missionSaveStatus").text = _view.T("missionHintDisplayed");
 		}
 

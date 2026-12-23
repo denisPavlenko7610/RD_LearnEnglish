@@ -13,6 +13,7 @@ namespace LearnEnglish
 		private bool _saving;
 
 		public string Theme => _settings.theme;
+		public string Look => _settings.look;
 		public string Focus => StudyFocus.IsKnown(_settings.focus)
 			? StudyFocus.Normalize(_settings.focus)
 			: StudyFocus.General;
@@ -59,6 +60,19 @@ namespace LearnEnglish
 				return false;
 
 			_settings.theme = theme;
+			_dirty = true;
+			return true;
+		}
+
+		public bool SelectLook(string look)
+		{
+			if (!AppLooks.IsKnown(look))
+				throw new ArgumentException("Unknown look.", nameof(look));
+
+			if (_settings.look == look)
+				return false;
+
+			_settings.look = look;
 			_dirty = true;
 			return true;
 		}

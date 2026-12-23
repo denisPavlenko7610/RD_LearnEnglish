@@ -170,6 +170,7 @@ namespace LearnEnglish
 			_view.L(EverydayUi.assistedStatus).text = _view.T("assisted");
 			_view.Show(EverydayUi.reference, true);
 			_view.CompanionPresenter.ShowHint();
+			_view.PartnerPresenter.Ponder("dialoguePortrait");
 			UpdateHintButton();
 		}
 

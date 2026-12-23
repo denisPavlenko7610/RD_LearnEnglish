@@ -566,11 +566,11 @@
         "Of course"
       ],
       "options": [],
-      "hint": "Of course — конечно.",
+      "hint": "Дайте положительный и вежливый ответ на просьбу.",
       "explanation": "Yes, of course. Of course — вежливое согласие.",
       "reviewContext": {
         "context": "Менеджер просит: “Can you help me?” Ответьте: «Да, конечно.» Напишите: ___",
-        "hint": "Of course — конечно.",
+        "hint": "Дайте положительный и вежливый ответ на просьбу.",
         "explanation": "Yes, of course. Of course — вежливое согласие."
       },
       "lesson": 4,
@@ -770,5 +770,12 @@
   "modelPhrase": "Can you help me with this email, please?",
   "cluster": "Work and study",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "назвать предметы на рабочем месте: My laptop is on my desk.",
+    "попросить коллегу о помощи: Can you help me, please?",
+    "спросить, где переговорная: Where is the meeting room?",
+    "ответить на просьбу вежливо: Yes, of course.",
+    "понять срок отправки отчёта: Send it by three."
+  ]
 }

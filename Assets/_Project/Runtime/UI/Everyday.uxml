@@ -54,16 +54,34 @@
                             <ui:Label name="eyebrow" class="eyebrow"/>
                             <ui:Label name="headline" class="headline"/>
                             <ui:Label name="subtitle" class="subtitle"/>
-                            <ui:VisualElement class="row">
+                            <ui:VisualElement class="hero-plan">
+                                <ui:Label name="todayGoal" class="card-title"/>
+                                <ui:Label name="todayComposition" class="small"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="timeCard" class="hero-time">
+                                <ui:Label name="timeTitle" class="card-title"/>
+                                <ui:VisualElement name="timeRow" class="tabs">
+                                    <ui:Button name="time5"/>
+                                    <ui:Button name="time10"/>
+                                    <ui:Button name="time15"/>
+                                    <ui:Button name="timeFree"/>
+                                </ui:VisualElement>
+                                <ui:Label name="timeNote" class="small"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="row hero-actions">
                                 <ui:Button name="continueButton" class="accent"/>
                                 <ui:Button name="reviewButton" class="ghost hidden"/>
                             </ui:VisualElement>
                         </ui:VisualElement>
                         <ui:VisualElement name="heroScene" class="hero-scene">
-                            <ui:VisualElement name="homeCharacter" class="hero-character" picking-mode="Ignore"/>
+                            <ui:VisualElement name="homeCharacter" class="hero-character"/>
                             <ui:VisualElement class="fox-bubble fox-bubble-hero" picking-mode="Ignore">
                                 <ui:Label name="homeFoxSay" class="fox-say" picking-mode="Ignore"/>
                             </ui:VisualElement>
+                            <ui:Button name="homeTalkButton" class="hero-talk">
+                                <ui:Label name="homeTalkName" class="hero-talk-name" picking-mode="Ignore"/>
+                                <ui:Label name="homeTalkText" class="hero-talk-text" picking-mode="Ignore"/>
+                            </ui:Button>
                             <ui:Button name="homeFoxButton" class="fox-button hero-fox">
                                 <ui:Instance template="Fox" name="homeFox" class="fox-slot" picking-mode="Ignore"/>
                             </ui:Button>
@@ -75,22 +93,6 @@
                         <ui:Button name="checkpointDiscard" class="primary"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="todayOverview" class="today-summary">
-                        <ui:VisualElement class="today-plan-column">
-                            <ui:VisualElement class="progress-card today-details-plan">
-                                <ui:Label name="todayGoal" class="card-title"/>
-                                <ui:Label name="todayComposition" class="small"/>
-                            </ui:VisualElement>
-                            <ui:VisualElement name="timeCard" class="progress-card time-card">
-                                <ui:Label name="timeTitle" class="card-title"/>
-                                <ui:VisualElement name="timeRow" class="tabs">
-                                    <ui:Button name="time5"/>
-                                    <ui:Button name="time10"/>
-                                    <ui:Button name="time15"/>
-                                    <ui:Button name="timeFree"/>
-                                </ui:VisualElement>
-                                <ui:Label name="timeNote" class="small"/>
-                            </ui:VisualElement>
-                        </ui:VisualElement>
                         <ui:VisualElement class="today-side-column">
                         <ui:VisualElement class="progress-card today-course-progress">
                             <ui:VisualElement class="row progress-head">
@@ -133,18 +135,19 @@
                     <ui:VisualElement class="page-banner-copy">
                 <ui:Label name="practiceBannerTitle" class="topic-title"/>
                 <ui:Label name="practiceBannerNote" class="topic-goal"/>
-                    </ui:VisualElement>
-                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-jun" picking-mode="Ignore"/></ui:VisualElement>
-                </ui:VisualElement>
-                        <ui:Label name="courseLabel" class="eyebrow"/>
                         <ui:VisualElement class="topic-filters row">
                             <ui:Button name="filterAll"/>
                             <ui:Button name="filterWords"/>
                             <ui:Button name="filterPhrasal"/>
                         </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-jun partner-mood-determined" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
+                        <ui:Label name="courseLabel" class="eyebrow"/>
                         <ui:VisualElement name="subjectTabs" class="subject-grid">
                             <ui:Button name="subjectAll" class="subject-all"/>
                             <ui:Button name="subjectPeople" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-people" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-people" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -154,6 +157,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectFood" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-food" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-food" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -163,6 +167,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectHome" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-home" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-home" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -172,6 +177,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectCity" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-city" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-city" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -181,6 +187,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectTime" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-time" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-time" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -190,6 +197,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectLeisure" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-leisure" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-leisure" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -199,6 +207,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectWork" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-work" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-work" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -208,6 +217,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectHealth" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-health" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-health" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -217,6 +227,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectTech" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-tech" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-tech" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -226,6 +237,7 @@
                                 <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
                             </ui:Button>
                             <ui:Button name="subjectIdeas" class="subject-card">
+                                <ui:VisualElement class="subject-cover subject-cover-ideas" picking-mode="Ignore"/>
                                 <ui:VisualElement class="subject-head" picking-mode="Ignore"><ui:VisualElement class="subject-icon subject-icon-ideas" picking-mode="Ignore"/>
                                     <ui:Label class="subject-name" picking-mode="Ignore"/>
                                     <ui:Label class="subject-rung" picking-mode="Ignore"/>
@@ -814,7 +826,7 @@
                 <ui:Label name="progressScreenNote" class="small"/>
                 <ui:Button name="progressBackButton" class="ghost banner-action"/>
                     </ui:VisualElement>
-                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-rin partner-happy" picking-mode="Ignore"/></ui:VisualElement>
+                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-lilia partner-mood-laugh" picking-mode="Ignore"/></ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="milestonesCard" class="progress-card milestones-card">
                     <ui:VisualElement class="row milestones-head">
@@ -1323,6 +1335,7 @@
                             <ui:Label name="missionGoal" class="prompt"/>
                             <ui:Label name="missionRole" class="small"/>
                             <ui:Label name="missionIntroduction" class="rule"/>
+                            <ui:Label name="missionPartnerSay" class="partner-say"/>
                         </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:ScrollView name="missionHistory" class="mission-history" mode="Vertical" focusable="true" tabindex="0">
@@ -1546,6 +1559,7 @@
                     </ui:VisualElement>
                     <ui:VisualElement name="feedback" class="feedback hidden">
                         <ui:Label name="feedbackTitle" class="feedback-title"/>
+                        <ui:Label name="feedbackPartnerSay" class="partner-say hidden"/>
                         <ui:Label name="givenAnswer" class="feedback-body hidden"/>
                         <ui:Label name="expectedAnswer" class="feedback-body"/>
                         <ui:Button name="selfReportButton" class="ghost hidden"/>
@@ -1571,7 +1585,66 @@
                 <ui:Label name="settingsTitle" class="topic-title"/>
                 <ui:Label name="settingsSubtitle" class="topic-goal"/>
                     </ui:VisualElement>
-                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-sam" picking-mode="Ignore"/></ui:VisualElement>
+                    <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-kai" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="looksTitle" class="card-title"/>
+                <ui:Label name="looksNote" class="small"/>
+                <ui:VisualElement class="look-grid">
+                    <ui:Button name="lookCalm" class="look-card look-calm">
+                        <ui:VisualElement class="look-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="look-character partner-nora" picking-mode="Ignore"/>
+                            <ui:Label name="lookCalmSample" class="look-sample" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="lookCalmName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="lookCalmTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="lookCalmNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="lookCity" class="look-card look-city">
+                        <ui:VisualElement class="look-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="look-character partner-sam partner-mood-laugh" picking-mode="Ignore"/>
+                            <ui:Label name="lookCitySample" class="look-sample" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="lookCityName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="lookCityTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="lookCityNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="lookManga" class="look-card look-manga">
+                        <ui:VisualElement class="look-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="look-character partner-jun partner-mood-surprised" picking-mode="Ignore"/>
+                            <ui:Label name="lookMangaSample" class="look-sample" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="lookMangaName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="lookMangaTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="lookMangaNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="lookNeon" class="look-card look-neon">
+                        <ui:VisualElement class="look-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="look-character partner-lilia partner-mood-proud" picking-mode="Ignore"/>
+                            <ui:Label name="lookNeonSample" class="look-sample" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="lookNeonName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="lookNeonTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="lookNeonNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button name="lookRace" class="look-card look-race">
+                        <ui:VisualElement class="look-preview" picking-mode="Ignore">
+                            <ui:VisualElement class="look-character partner-kai partner-mood-determined" picking-mode="Ignore"/>
+                            <ui:Label name="lookRaceSample" class="look-sample" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="theme-caption" picking-mode="Ignore">
+                            <ui:Label name="lookRaceName" class="theme-name" picking-mode="Ignore"/>
+                            <ui:Label name="lookRaceTag" class="theme-tag hidden" picking-mode="Ignore"/>
+                        </ui:VisualElement>
+                        <ui:Label name="lookRaceNote" class="theme-note" picking-mode="Ignore"/>
+                    </ui:Button>
                 </ui:VisualElement>
                 <ui:Label name="themesTitle" class="card-title"/>
                 <ui:VisualElement class="theme-grid">

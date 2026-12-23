@@ -6,12 +6,13 @@ namespace LearnEnglish
 	internal static class DialogueCast
 	{
 		private const string LearnerName = "You";
+		private const string PortraitPrefix = "partner-";
 		private const int LongestSpeakerName = 24;
-		private static readonly string[] Women = { "partner-nora", "partner-rin" };
-		private static readonly string[] Men = { "partner-jun", "partner-sam", "partner-aravind" };
+		private static readonly string[] Women = { "partner-nora", "partner-rin", "partner-lilia" };
+		private static readonly string[] Men = { "partner-jun", "partner-sam", "partner-aravind", "partner-kai" };
 		private static readonly string[] Everyone =
 		{
-			"partner-nora", "partner-jun", "partner-rin", "partner-sam", "partner-aravind"
+			"partner-nora", "partner-jun", "partner-rin", "partner-sam", "partner-aravind", "partner-lilia", "partner-kai"
 		};
 		private static readonly HashSet<string> WomenNames = new(StringComparer.Ordinal)
 		{
@@ -29,6 +30,10 @@ namespace LearnEnglish
 
 		internal static IReadOnlyList<string> Portraits => Everyone;
 
+		internal static string CharacterOf(string portrait) => string.IsNullOrEmpty(portrait)
+			? null
+			: char.ToUpperInvariant(portrait[PortraitPrefix.Length]) + portrait.Substring(PortraitPrefix.Length + 1);
+
 		internal static string PortraitFor(string speaker)
 		{
 			if (string.IsNullOrEmpty(speaker))
@@ -36,6 +41,10 @@ namespace LearnEnglish
 
 			if (ServiceNames.Contains(speaker))
 				return "partner-sam";
+
+			string ownPortrait = PortraitPrefix + speaker.ToLowerInvariant();
+			if (Array.IndexOf(Everyone, ownPortrait) >= 0)
+				return ownPortrait;
 
 			string[] group = WomenNames.Contains(speaker) ? Women : MenNames.Contains(speaker) ? Men : Everyone;
 			int hash = 0;
@@ -62,6 +71,8 @@ namespace LearnEnglish
 
 			return null;
 		}
+
+		internal static bool IsName(string speaker) => string.IsNullOrEmpty(speaker) || speaker.Length <= LongestSpeakerName;
 
 		internal static string NameInRole(string role)
 		{

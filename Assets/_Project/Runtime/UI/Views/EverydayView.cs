@@ -258,7 +258,13 @@ namespace LearnEnglish
 				L(card + "Tag").text = T("themeSelected");
 				Root.Q<Button>(card).clicked += () => SettingsPresenter.SelectTheme(captured);
 			}
+			SettingsPresenter.BindLooks();
+			Label saveStatus = L(EverydayUi.saveStatus);
+			saveStatus.AddToClassList("status-empty");
+			saveStatus.RegisterValueChangedCallback(change =>
+				saveStatus.EnableInClassList("status-empty", string.IsNullOrEmpty(change.newValue)));
 			SettingsPresenter.ApplyTheme();
+			SettingsPresenter.ApplyLook();
 			SettingsPresenter.RenderFocus();
 			if (SettingsSession.HasPendingSave)
 				SettingsPresenter.SaveSettings(false);
@@ -570,6 +576,7 @@ namespace LearnEnglish
 			RenderCheckpointRecovery();
 			RenderTime();
 			CompanionPresenter.Greet(pending, _lightReturnSuggested);
+			PartnerPresenter.ShowHome(pending, _lightReturnSuggested);
 			PracticePresenter.RenderTopic();
 			SettingsPresenter.RefreshDailyWordReminder();
 			NavigationPresenter.SetMainNavigationSelection(HomeNavigationTarget);

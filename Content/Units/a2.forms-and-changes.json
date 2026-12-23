@@ -784,11 +784,11 @@
         "fill out"
       ],
       "options": [],
-      "hint": "Fill in и fill out допустимы с form.",
+      "hint": "Вспомните два допустимых варианта для заполнения бланка.",
       "explanation": "Fill in или fill out a form — заполнить бланк.",
       "reviewContext": {
         "context": "You need to ___ a new form if your address changes. (Заполнить, используйте fill.)",
-        "hint": "Fill in и fill out допустимы с form.",
+        "hint": "Вспомните два допустимых варианта для заполнения бланка.",
         "explanation": "Fill in или fill out a form — заполнить бланк. You need to fill in a new form if your address changes. (Заполнить, используйте fill.)"
       },
       "lesson": 5,
@@ -1052,5 +1052,14 @@
   ],
   "cluster": "Work updates and messages",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "заполнить форму перед визитом: Please fill in this form before your visit.",
+    "сказать, что не получается дозвониться: I can’t get through to the doctor’s office.",
+    "попросить поставить подпись внизу: Please write your signature at the bottom.",
+    "уточнить, куда вписать номер телефона: The phone number goes in this field.",
+    "предложить перезвонить через десять минут: Can I call back in ten minutes?",
+    "сообщить, что занятие отменили: They called off the class.",
+    "попросить отправить подписанный бланк обратно: Please send back the signed form."
+  ]
 }

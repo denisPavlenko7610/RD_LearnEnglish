@@ -60,6 +60,32 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator LookSwitchesLiveKeepsThemeAndSurvivesRestart()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			var app = Root.Q("appRoot");
+			Assert.That(app.ClassListContains("look-city"), Is.True);
+			Press("settingsButton");
+			foreach (string look in new[] { "Manga", "Neon", "Race", "Calm" })
+			{
+				Press("look" + look);
+				Assert.That(app.ClassListContains("look-" + look.ToLowerInvariant()), Is.True);
+				Assert.That(app.ClassListContains("look-poster"), Is.EqualTo(look != "Calm"));
+				Assert.That(Root.Q<Button>("look" + look).ClassListContains("selected"), Is.True);
+				Assert.That(app.ClassListContains("theme-sunrise"), Is.True);
+			}
+			Assert.That(app.ClassListContains("look-city"), Is.False);
+			string path = Path.Combine(_directory, "settings-v1.json");
+			yield return WaitFor(() => File.Exists(path) && ReadSave(path).Contains("calm"));
+			yield return DestroyOwners();
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			Assert.That(Root.Q("appRoot").ClassListContains("look-calm"), Is.True);
+		}
+
+		[UnityTest]
 		public IEnumerator BodyTextMeetsContrastTargetAcrossAllThemes()
 		{
 			string stylesheetPath = Path.Combine(Application.dataPath, "_Project", "Runtime", "UI", "Everyday.uss");

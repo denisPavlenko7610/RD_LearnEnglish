@@ -54,11 +54,11 @@
         "spell"
       ],
       "options": [],
-      "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+      "hint": "После can глагол стоит в начальной форме без to. Найдите действие, описанное в скобках.",
       "explanation": "Spell your surname — назвать фамилию по буквам.",
       "reviewContext": {
         "context": "Please ___ the street name, letter by letter. (По буквам.)",
-        "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+        "hint": "После please нужна просьба-глагол. Вспомните, как называют слово по отдельным буквам.",
         "explanation": "Spell подходит, когда нужны отдельные буквы."
       },
       "lesson": 1,
@@ -77,7 +77,7 @@
         "spelling",
         "to spell"
       ],
-      "hint": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to.",
+      "hint": "После can используйте глагол в начальной форме без to; ориентируйтесь на выражение letter by letter.",
       "explanation": "Здесь просят назвать Reed по буквам.",
       "dialogue": "You: I’d like to book a table.\n\nHost: Sure. What’s your surname?\n\nYou: Reed.",
       "lesson": 1,
@@ -877,5 +877,13 @@
   "modelPhrase": "Can you repeat that, please?",
   "cluster": "Health and services",
   "theme": "health",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "попросить назвать фамилию по буквам: Can you spell your surname?",
+    "попросить говорить медленнее: Could you speak more slowly, please?",
+    "уточнить, как читают знак @ в адресе: My email is anna at mail dot com.",
+    "спросить номер телефона: What's your phone number?",
+    "сообщить день и время записи: Your appointment is on Monday at nine.",
+    "записаться к врачу на среду: I need an appointment for Wednesday."
+  ]
 }

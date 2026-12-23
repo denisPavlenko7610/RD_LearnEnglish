@@ -30,6 +30,26 @@ namespace LearnEnglish.Core
 		public static string ClassName(string id) => ClassPrefix + id;
 	}
 
+	public static class AppLooks
+	{
+		public const string Calm = "calm";
+		public const string City = "city";
+		public const string Manga = "manga";
+		public const string Neon = "neon";
+		public const string Race = "race";
+		public const string Default = City;
+		public const string ClassPrefix = "look-";
+		public const string PosterClass = "look-poster";
+
+		public static string[] All => new[] { Calm, City, Manga, Neon, Race };
+
+		public static bool IsKnown(string id) => id != null && Array.IndexOf(All, id) >= 0;
+
+		public static bool IsPoster(string id) => id != Calm;
+
+		public static string ClassName(string id) => ClassPrefix + id;
+	}
+
 	[Serializable]
 	public sealed class DifficultyAnswer
 	{
@@ -120,6 +140,7 @@ namespace LearnEnglish.Core
 		public static int[] WeeklyGoalOptions => new[] { 0, 15, 30, 60, 90, 120 };
 		public int version = CurrentVersion;
 		public string theme = AppThemes.Default;
+		public string look = AppLooks.Default;
 		public string focus = StudyFocus.General;
 		public string lastLearningUtc = string.Empty;
 		public int weeklyGoalMinutes;
@@ -135,7 +156,7 @@ namespace LearnEnglish.Core
 
 		public void Validate()
 		{
-			if (version != CurrentVersion || !AppThemes.IsKnown(theme))
+			if (version != CurrentVersion || !AppThemes.IsKnown(theme) || !AppLooks.IsKnown(look))
 				throw new ArgumentException("Unsupported or invalid settings.");
 
 			if (Array.IndexOf(WeeklyGoalOptions, weeklyGoalMinutes) < 0 ||

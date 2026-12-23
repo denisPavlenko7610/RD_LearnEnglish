@@ -48,9 +48,9 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | LE-208, LE-209, LE-215, JL-001–JL-305 |
-| `Sonnet / Sol` | LE-180, LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292 |
-| `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293 |
+| `Junie Lite / Luna` | LE-208, LE-209, JL-043–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | LE-180, LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
 
 ## P1 — Learning flow
@@ -231,11 +231,6 @@ that mostly check screens.
 - [ ] `Sonnet / Sol` **LE-212 - Clean test save directories** through one shared fixture.
 - [ ] `Sonnet / Sol` **LE-213 - Bound personal-vocabulary import backups.**
 - [ ] `Sonnet / Sol` **LE-214 - Log damaged story progress** like the other repositories.
-- [ ] `Junie Lite / Luna` **LE-215 - Record the `ListView` exception.** File: `docs/06_TECH_DESIGN.md`. After the sentence "Project code has no
-  `partial` types." add: "Screen hierarchy is authored in UXML; the only exception is the `ListView` on Progress, whose rows are created
-  by `ProgressPresenter` at run time." Before editing check that `git grep -l ListView -- Assets/_Project/Runtime` lists only
-  `Everyday.uxml` and `ProgressPresenter.cs`; otherwise stop and report. Done when only this sentence is added.
-
 - [ ] `Owner` **LE-216 - Publish on Google Play**: upload keystore, release bundle, device check, privacy policy URL and Play
   Console forms (`Store/play-console.md`).
 
@@ -266,142 +261,48 @@ Each finding was counted by script: the unit has no `canDo`, a hint repeats the 
 
 ### List
 
-- [ ] `Junie Lite / Luna` **JL-001 — `a0.my-name`: answer that stands out by length.**
-  File: `Content/Units/a0.my-name.json` — “Меня зовут…”, 3 lessons.
-  Lengthen the wrong `options` so that the right one is not the only long one: `a0.my-name.10`.
-- [ ] `Junie Lite / Luna` **JL-002 — `a1.bus-stop`: can-do statements.**
-  File: `Content/Units/a1.bus-stop.json` — “Остановка и автобус”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-003 — `a1.bus-vocabulary`: can-do statements.**
-  File: `Content/Units/a1.bus-vocabulary.json` — “Слова для поездки на автобусе”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-004 — `a1.classroom`: can-do statements.**
-  File: `Content/Units/a1.classroom.json` — “Занятие английским”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-005 — `a1.contact-details`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a1.contact-details.json` — “Контакты и запись”, 6 lessons.
-  Add `canDo` with exactly 6 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a1.contact-details.03`, `a1.contact-details.04`.
-- [ ] `Junie Lite / Luna` **JL-006 — `a1.dates-and-days`: can-do statements.**
-  File: `Content/Units/a1.dates-and-days.json` — “Дни, даты и месяцы”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-007 — `a1.everyday-expressions`: can-do statements.**
-  File: `Content/Units/a1.everyday-expressions.json` — “Простые просьбы и вежливые фразы”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-008 — `a1.everyday-phrasal`: can-do statements.**
-  File: `Content/Units/a1.everyday-phrasal.json` — “Фразовые глаголы в быту”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-009 — `a1.everyday-words`: can-do statements.**
-  File: `Content/Units/a1.everyday-words.json` — “Базовые слова на каждый день”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-010 — `a1.family-people`: can-do statements.**
-  File: `Content/Units/a1.family-people.json` — “Семья и люди”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-011 — `a1.food-shopping`: can-do statements.**
-  File: `Content/Units/a1.food-shopping.json` — “Покупка продуктов”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-012 — `a1.getting-around`: can-do statements.**
-  File: `Content/Units/a1.getting-around.json` — “Ориентиры и дорога”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-013 — `a1.health-basics`: can-do statements, hints that give the answer.**
+- [ ] `Sonnet / Sol` **JL-013 — `a1.health-basics`: can-do statements, hints that give the answer.**
   File: `Content/Units/a1.health-basics.json` — “Самочувствие и помощь”, 5 lessons.
   Add `canDo` with exactly 5 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `a1.health-basics.18`.
-- [ ] `Junie Lite / Luna` **JL-014 — `a1.home-essentials`: can-do statements.**
-  File: `Content/Units/a1.home-essentials.json` — “Дом и нужные вещи”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-015 — `a1.introductions`: can-do statements.**
-  File: `Content/Units/a1.introductions.json` — “Знакомство и работа”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-016 — `a1.meet-up`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a1.meet-up.json` — “Где встретимся”, 6 lessons.
-  Add `canDo` with exactly 6 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a1.meet-up.01`, `a1.meet-up.04`.
-- [ ] `Junie Lite / Luna` **JL-017 — `a1.numbers-money`: can-do statements.**
+  Escalated from `Junie Lite / Luna`: two targeted acceptance-check attempts failed due to verifier-command errors. Standard content checks passed, but the specific can-do and hint assertions still need a working check.
+- [ ] `Sonnet / Sol` **JL-017 — `a1.numbers-money`: can-do statements.**
   File: `Content/Units/a1.numbers-money.json` — “Числа, цены и деньги”, 5 lessons.
   Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-018 — `a1.opening-hours`: can-do statements.**
+  Escalated from `Junie Lite / Luna`: two targeted checks failed because PowerShell quoting broke the verifier commands. Standard content checks passed, but the can-do count, length and infinitive assertions still need a working check.
+- [ ] `Sonnet / Sol` **JL-018 — `a1.opening-hours`: can-do statements.**
   File: `Content/Units/a1.opening-hours.json` — “Часы работы”, 6 lessons.
   Add `canDo` with exactly 6 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-019 — `a1.ordering-food`: can-do statements.**
-  File: `Content/Units/a1.ordering-food.json` — “Заказ еды и оплата”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-020 — `a1.public-transport-actions`: can-do statements.**
+  Escalated from `Junie Lite / Luna`: two targeted checks failed (the first used the Windows default encoding; the second had an incorrect infinitive assertion). Standard content checks passed, but the can-do criteria still need a working targeted check.
+- [ ] `Sonnet / Sol` **JL-020 — `a1.public-transport-actions`: can-do statements.**
   File: `Content/Units/a1.public-transport-actions.json` — “Действия в дороге”, 4 lessons.
   Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-021 — `a1.question-words`: can-do statements.**
-  File: `Content/Units/a1.question-words.json` — “Вопросительные слова”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-022 — `a1.room-viewing`: can-do statements.**
+  Escalated from `Junie Lite / Luna`: two targeted-check attempts did not produce reliable acceptance evidence (PowerShell quoting error, then an `AssertionError` without predicate details). Requires a working targeted check before editing the content.
+- [ ] `Sonnet / Sol` **JL-022 — `a1.room-viewing`: can-do statements.**
   File: `Content/Units/a1.room-viewing.json` — “Осмотр квартиры”, 6 lessons.
   Add `canDo` with exactly 6 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-023 — `a1.routines`: can-do statements.**
-  File: `Content/Units/a1.routines.json` — “Обычный рабочий день”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-024 — `a1.services`: can-do statements.**
-  File: `Content/Units/a1.services.json` — “Кафе и простые просьбы”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-025 — `a1.shop-size`: can-do statements.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts (the first was broken by PowerShell quoting; the second raised `AssertionError` without identifying the failed predicate). Standard content build passed, but the can-do acceptance criteria still need reliable targeted evidence.
+- [ ] `Sonnet / Sol` **JL-025 — `a1.shop-size`: can-do statements.**
   File: `Content/Units/a1.shop-size.json` — “Размер одежды”, 6 lessons.
   Add `canDo` with exactly 6 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-026 — `a1.weather-clothes`: can-do statements.**
+  Escalated from `Junie Lite / Luna`: two targeted-check commands failed with Python syntax errors caused by PowerShell quoting, before the acceptance assertions ran. The content checks have not been completed; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` **JL-026 — `a1.weather-clothes`: can-do statements.**
   File: `Content/Units/a1.weather-clothes.json` — “Погода, одежда и цвета”, 5 lessons.
   Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-027 — `a1.weekend-hobbies`: can-do statements.**
-  File: `Content/Units/a1.weekend-hobbies.json` — “Увлечения на выходных”, 6 lessons.
-  Add `canDo` with exactly 6 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-028 — `a1.work-messages`: can-do statements.**
+  Escalated from `Junie Lite / Luna`: two targeted checks failed before reliable acceptance evidence was obtained. The first Python command was mangled by PowerShell quoting; the second check did not normalize punctuation after the infinitive and failed its assertion. Establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` **JL-028 — `a1.work-messages`: can-do statements.**
   File: `Content/Units/a1.work-messages.json` — “Короткие сообщения коллегам”, 5 lessons.
   Add `canDo` with exactly 5 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-029 — `a1.workplace`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a1.workplace.json` — “Рабочее место и помощь”, 5 lessons.
-  Add `canDo` with exactly 5 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a1.workplace.12`.
-- [ ] `Junie Lite / Luna` **JL-030 — `a2.change-booking`: can-do statements.**
-  File: `Content/Units/a2.change-booking.json` — “Перенос записи”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-031 — `a2.choosing-flat`: can-do statements, answer that stands out by length.**
-  File: `Content/Units/a2.choosing-flat.json` — “Выбираем жильё: сравнения”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Lengthen the wrong `options` so that the right one is not the only long one: `a2.choosing-flat.within-walking-distance`.
-- [ ] `Junie Lite / Luna` **JL-032 — `a2.conversation`: can-do statements.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first used an overly strict exact-example assertion for cloze content; the second found a proposed statement beginning with an adverb rather than an infinitive. Rework the statement and establish reliable targeted acceptance evidence before closing the task.
+- [ ] `Sonnet / Sol` **JL-032 — `a2.conversation`: can-do statements.**
   File: `Content/Units/a2.conversation.json` — “Когда вы не расслышали”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-033 — `a2.delays-luggage`: can-do statements.**
-  File: `Content/Units/a2.delays-luggage.json` — “Задержки и потерянный багаж”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-034 — `a2.delivery-update`: can-do statements, hints that give the answer.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first command was mangled by PowerShell quoting; the second raised `AssertionError` without identifying the failed predicate. The content edit was reverted; establish reliable evidence for lesson mapping, infinitive starts and the 110-character limit before closing.
+- [ ] `Sonnet / Sol` **JL-034 — `a2.delivery-update`: can-do statements, hints that give the answer.**
   File: `Content/Units/a2.delivery-update.json` — “Где моя посылка”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `a2.delivery-update.04`.
-- [ ] `Junie Lite / Luna` **JL-035 — `a2.during-outage`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a2.during-outage.json` — “Что случилось во время звонка”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a2.during-outage.03`.
-- [ ] `Junie Lite / Luna` **JL-036 — `a2.everyday-expressions`: can-do statements.**
-  File: `Content/Units/a2.everyday-expressions.json` — “Фразы для планов и встреч”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-037 — `a2.everyday-phrasal`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a2.everyday-phrasal.json` — “Поездка и дела с фразовыми глаголами”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a2.everyday-phrasal.07`.
-- [ ] `Junie Lite / Luna` **JL-038 — `a2.everyday-words`: can-do statements.**
-  File: `Content/Units/a2.everyday-words.json` — “Поездки и повседневные дела”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-039 — `a2.experience`: can-do statements.**
-  File: `Content/Units/a2.experience.json` — “Опыт и результат”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-040 — `a2.forms-and-changes`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a2.forms-and-changes.json` — “Формы, звонки и перенос планов”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a2.forms-and-changes.10`.
-- [ ] `Junie Lite / Luna` **JL-041 — `a2.health-advice`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a2.health-advice.json` — “Советы и здоровье”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a2.health-advice.01`.
-- [ ] `Junie Lite / Luna` **JL-042 — `a2.health-visit`: can-do statements.**
-  File: `Content/Units/a2.health-visit.json` — “Запись к врачу”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first used an incorrect infinitive-suffix predicate; the second did not account for punctuation and failed to match two examples to their lessons. The source edit was reverted; establish reliable targeted evidence before closing.
 - [ ] `Junie Lite / Luna` **JL-043 — `a2.invitations`: can-do statements.**
   File: `Content/Units/a2.invitations.json` — “Приглашения и предложения”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
@@ -1113,6 +1014,343 @@ LE-189 split by unit. In the named file replace only the `hint` values that star
   Done when the count is printed and a test covers one good and one bad exercise.
 - [ ] `Opus / Astra` **LE-293 - Review the new can-do statements.** Read all of them by level for truth and tone; a statement must match what the lesson really asks. Done when every level is read
   and wrong ones are fixed.
+
+## P2 — Languages
+
+The course teaches English and today explains it only in Russian. These tasks add 13 explanation languages: Simplified Chinese
+(`zh-Hans`), Spanish (`es`), Brazilian Portuguese (`pt-BR`), Hindi (`hi`), Arabic (`ar`), Indonesian (`id`), Turkish (`tr`), Japanese
+(`ja`), Korean (`ko`), Vietnamese (`vi`), French (`fr`), German (`de`) and Italian (`it`). Decision of 23 December 2026: English answers,
+options, dialogues and stable ids never change; only the interface, explanations, hints, glosses and character lines are translated.
+
+Volume on 23 December 2026, per language: 758 interface strings; 145 units with 5,774 exercises (A0 147, A1 971, A2 1,513, B1 1,779,
+B2 1,337, C1 27), about 1.6 million characters; 2,160 picture glosses; 7,703 dictionary glosses; 1,000 daily words; missions and stories.
+
+Order: the foundation, then Chinese as the pilot, then the pilot gate, then the other languages in the order below. No language starts
+before the gate. A language is offered in the app only after its last task is done. Never call a machine or agent translation reviewed by a
+native speaker.
+
+### Foundation
+
+- [ ] `Opus / Astra` **LE-301 - Decide how translations are stored.** Update the GDD first: explanation language, what stays English and what a learner sees when a text is missing. Choose the
+  file layout for overlays keyed by unit id, exercise id and field (proposal: `Content/Locales/<lang>/`), loading of one language at a time and how progress survives a
+  language change. Done when the GDD, `06_TECH_DESIGN.md` and the project rule "Russian UI and explanations" agree and one A0 unit works as a sample.
+- [ ] `Opus / Astra` **LE-302 - Sort Russian-dependent exercises.** Some prompts, options, pairs and contexts contain Russian, and some rules compare English with Russian. List them by script, mark each as "translate",
+  "rewrite for the language" or "Russian only", and store the mark in the unit. Depends on LE-301. Done when every exercise with Cyrillic has a mark and the validator checks it.
+- [ ] `Sonnet / Sol` **LE-303 - Load interface strings by language.** Replace the fixed `ru` in `JsonLocalizationProvider` with the languages that have a table, `UIStrings.<lang>.json` beside the current file. A missing
+  key is a validator error, not a silent Russian fallback. Depends on LE-301. Done when EditMode tests cover switching, an unknown language and a damaged table.
+- [ ] `Sonnet / Sol` **LE-304 - Load course overlays by language.** Merge the chosen overlay into units, missions, stories, pictures, dictionary and daily words in `Build-Content.py` and at load. Depends on LE-301 and LE-302. Done
+  when Russian output is byte-identical to today and a test overlay changes explanations but no answer or id.
+- [ ] `Sonnet / Sol` **LE-305 - Choose the language.** First launch proposes the system language and lets the learner change it; Settings gets the same list with names written in their own language. Progress and themes
+  stay. Depends on LE-303. Done when a PlayMode test switches, restarts and finds the same progress.
+- [ ] `Opus / Astra` **LE-306 - Remove Russian from code and word order.** Move remaining Russian text from `Runtime` code and `Boot.uxml` to the table, replace glued sentences with full templates and add plural forms by
+  language (Arabic has six, Chinese one). Done when a script finds no Cyrillic in runtime code and counts read correctly for 0, 1, 2, 5, 11 and 21.
+- [ ] `Sonnet / Sol` **LE-307 - Export and import translation batches.** `Tools/Locale-Export.py` writes batches of at most 50 items with id, field, Russian text, English answer and context; `Tools/Locale-Import.py` checks and merges
+  them, reports progress by language and marks texts whose Russian source changed later. Depends on LE-301. Done when a round trip without edits changes nothing.
+- [ ] `Sonnet / Sol` **LE-308 - Validate translations.** Check missing and extra ids, `{0}` placeholders, `___` gaps, leftover Cyrillic, unchanged English quotes, hints that reveal the answer and texts over 1.5 times the
+  Russian length. Depends on LE-307. Done when one bad example of each kind fails in a tool test.
+- [ ] `Opus / Astra` **LE-309 - Write the translation guide.** `docs/LOCALIZATION.md`: a glossary of about 80 terms (card, topic, hint, recall, milestone and grammar terms), tone, form of address per language, punctuation, neutral adult
+  examples and how to adapt jokes. Done when all 13 languages have their own column or section.
+- [ ] `Sonnet / Sol` **LE-310 - Fonts by language and style.** Add a `lang-*` class on the app root that sets `--font-text`, `--font-strong`, `--font-title` and `--font-display` for every design style, and a tool that subsets
+  a font to the characters used in the content. English and IPA must stay readable in every font. Depends on LE-303. Done when a test finds no missing glyph for each enabled language.
+- [ ] `Sonnet / Sol` **LE-311 - Stress the layout with a pseudo-language.** Add an editor-only table with 40% longer text and one with tall glyphs; capture every screen at 1280x720, 960x540 and 600x720 in all five styles and fix clipped
+  controls. Depends on LE-303 and LE-180. Done when the overflow audit is empty.
+- [ ] `Opus / Astra` **LE-312 - Right-to-left and complex scripts.** Check Arabic joining and Hindi conjuncts in UI Toolkit of Unity 7000.x (Advanced Text Generator, `-unity-text-generator`, `languageDirection`).
+  Mirror the layout for Arabic while English sentences, gaps and the race livery stay left-to-right. Done when a mixed Arabic and English lesson is captured correctly.
+- [ ] `Sonnet / Sol` **LE-313 - Line breaks for Chinese, Japanese and Korean.** Break lines without spaces, keep punctuation off the line start and keep Korean words whole. Check buttons, fox and character bubbles. Depends on LE-310. Done when
+  captures of the longest 20 strings show no bad break.
+- [ ] `Opus / Astra` **LE-314 - Dictionary glosses for new languages.** Check which FreeDict/WikDict English pairs exist for the 13 languages, their quality and share-alike terms, and decide between import and authored glosses
+  per language. Record it in `ASSETS.md`. Done when every language has a source, a license note and a sample of 50 checked entries.
+- [ ] `Sonnet / Sol` **LE-315 - Keep the download small.** Load only the chosen language and fonts, measure the Android and PC build before and after two languages and set a size budget per language. Depends on LE-304 and LE-310. Done when
+  the measurements are in `VALIDATION.md`.
+- [ ] `Sonnet / Sol` **LE-316 - Search, notifications and formats.** Dictionary and My Words search work in the chosen language (Arabic without vowel marks, Chinese without spaces); daily word notifications, dates and numbers follow it.
+  Depends on LE-303. Done when tests cover Chinese, Arabic, Hindi and German.
+
+### Steps for every language task
+
+1. Read `docs/LOCALIZATION.md` (LE-309) and the note of the language. Take one batch of at most 50 items from `Tools/Locale-Export.py --lang <lang>`.
+2. Translate from the Russian text and check the English answer beside it. Rewrite an explanation that compares English with Russian.
+3. Keep ids, `{0}`, `___`, line breaks and English text exactly. A hint must not contain the answer.
+4. Run `python Tools/Locale-Import.py --lang <lang>`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` after each batch.
+5. Do not touch Russian sources, other languages or code. An unclear source text goes into the task as a note, not into the translation.
+6. A `Junie Lite / Luna` card ends when its listed files are complete and the three commands pass. After two failed checks follow the general escalation rule.
+
+### Simplified Chinese (`zh-Hans`)
+
+Language note: Neutral 你; short sentences; explain articles, tenses and plurals, which Chinese does not mark; full-width punctuation, English in Latin letters.
+
+- [ ] `Sonnet / Sol` **LE-317 - Simplified Chinese: fonts.** Candidates from google/fonts, all OFL: text and buttons Noto Sans SC; titles ZCOOL KuaiLe (Anime city) and ZCOOL QingKe HuangYou (Manga, Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-318 - Simplified Chinese: interface.** `UIStrings.zh-Hans.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-319 - Simplified Chinese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-320 - Simplified Chinese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-321 - Simplified Chinese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-322 - Simplified Chinese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-323 - Simplified Chinese: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-324 - Simplified Chinese: picture words.** Files: `Content/Locales/zh-Hans/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-325 - Simplified Chinese: daily words.** Files: `Content/Locales/zh-Hans/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-326 - Simplified Chinese: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-327 - Simplified Chinese: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-328 - Simplified Chinese: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-317 to LE-327. Then enable `zh-Hans` in the language list.
+
+### Pilot gate
+
+- [ ] `Opus / Astra` **LE-329 - Decide after the Chinese pilot.** Compare time, defects, build size and layout problems of LE-328, correct the guide, tools and the steps above and confirm or change the order of the other languages.
+  Done when the decision is written here.
+
+### Spanish (`es`)
+
+Language note: Neutral Latin American Spanish with "tú"; warn about false friends (actually, embarrassed) and the missing subject. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-330 - Spanish: fonts.** Candidates from google/fonts, all OFL: the current fonts; check ¿ ¡ ñ and accents in every style. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-331 - Spanish: interface.** `UIStrings.es.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-332 - Spanish: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-333 - Spanish: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-334 - Spanish: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-335 - Spanish: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-336 - Spanish: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-337 - Spanish: picture words.** Files: `Content/Locales/es/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-338 - Spanish: daily words.** Files: `Content/Locales/es/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-339 - Spanish: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-340 - Spanish: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-341 - Spanish: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-330 to LE-340. Then enable `es` in the language list.
+
+### Brazilian Portuguese (`pt-BR`)
+
+Language note: "Você"; warn about false friends (pretend, push) and prepositions. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-342 - Brazilian Portuguese: fonts.** Candidates from google/fonts, all OFL: the current fonts; check ã õ ç in every style. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-343 - Brazilian Portuguese: interface.** `UIStrings.pt-BR.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-344 - Brazilian Portuguese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-345 - Brazilian Portuguese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-346 - Brazilian Portuguese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-347 - Brazilian Portuguese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-348 - Brazilian Portuguese: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-349 - Brazilian Portuguese: picture words.** Files: `Content/Locales/pt-BR/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-350 - Brazilian Portuguese: daily words.** Files: `Content/Locales/pt-BR/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-351 - Brazilian Portuguese: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-352 - Brazilian Portuguese: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-353 - Brazilian Portuguese: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-342 to LE-352. Then enable `pt-BR` in the language list.
+
+### Hindi (`hi`)
+
+Language note: "आप"; everyday Hindi with common English loans; explain articles and word order. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-354 - Hindi: fonts.** Candidates from google/fonts, all OFL: text Noto Sans Devanagari or Mukta; titles Baloo 2 (Anime city), Modak (Manga), Teko or Rajdhani (Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-355 - Hindi: interface.** `UIStrings.hi.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-356 - Hindi: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-357 - Hindi: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-358 - Hindi: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-359 - Hindi: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-360 - Hindi: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-361 - Hindi: picture words.** Files: `Content/Locales/hi/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-362 - Hindi: daily words.** Files: `Content/Locales/hi/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-363 - Hindi: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-364 - Hindi: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-365 - Hindi: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-354 to LE-364. Then enable `hi` in the language list.
+
+### Arabic (`ar`)
+
+Language note: Modern Standard Arabic, plain and gender-neutral where possible; explain "to be" in the present and capital letters. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-366 - Arabic: fonts.** Candidates from google/fonts, all OFL: text Noto Sans Arabic or Vazirmatn; titles Rubik Arabic (Anime city), Lalezar (Manga), Changa (Neon, Race), Cairo for buttons. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-367 - Arabic: interface.** `UIStrings.ar.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-368 - Arabic: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-369 - Arabic: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-370 - Arabic: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-371 - Arabic: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-372 - Arabic: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-373 - Arabic: picture words.** Files: `Content/Locales/ar/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-374 - Arabic: daily words.** Files: `Content/Locales/ar/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-375 - Arabic: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-376 - Arabic: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-377 - Arabic: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-366 to LE-376. Then enable `ar` in the language list.
+
+### Indonesian (`id`)
+
+Language note: "Kamu"; explain tenses, plurals and he/she, which Indonesian does not mark. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-378 - Indonesian: fonts.** Candidates from google/fonts, all OFL: the current fonts. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-379 - Indonesian: interface.** `UIStrings.id.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-380 - Indonesian: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-381 - Indonesian: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-382 - Indonesian: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-383 - Indonesian: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-384 - Indonesian: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-385 - Indonesian: picture words.** Files: `Content/Locales/id/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-386 - Indonesian: daily words.** Files: `Content/Locales/id/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-387 - Indonesian: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-388 - Indonesian: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-389 - Indonesian: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-378 to LE-388. Then enable `id` in the language list.
+
+### Turkish (`tr`)
+
+Language note: "Sen"; explain word order, articles and prepositions against suffixes. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-390 - Turkish: fonts.** Candidates from google/fonts, all OFL: the current fonts; check İ ı ğ ş and upper case. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-391 - Turkish: interface.** `UIStrings.tr.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-392 - Turkish: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-393 - Turkish: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-394 - Turkish: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-395 - Turkish: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-396 - Turkish: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-397 - Turkish: picture words.** Files: `Content/Locales/tr/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-398 - Turkish: daily words.** Files: `Content/Locales/tr/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-399 - Turkish: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-400 - Turkish: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-401 - Turkish: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-390 to LE-400. Then enable `tr` in the language list.
+
+### Japanese (`ja`)
+
+Language note: です/ます; kanji of everyday level; explain articles, plurals and subjects. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-402 - Japanese: fonts.** Candidates from google/fonts, all OFL: text M PLUS Rounded 1c or Noto Sans JP; titles RocknRoll One (Anime city), Dela Gothic One (Manga), Reggae One (Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-403 - Japanese: interface.** `UIStrings.ja.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-404 - Japanese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-405 - Japanese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-406 - Japanese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-407 - Japanese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-408 - Japanese: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-409 - Japanese: picture words.** Files: `Content/Locales/ja/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-410 - Japanese: daily words.** Files: `Content/Locales/ja/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-411 - Japanese: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-412 - Japanese: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-413 - Japanese: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-402 to LE-412. Then enable `ja` in the language list.
+
+### Korean (`ko`)
+
+Language note: 해요 style; explain articles, prepositions and word order. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-414 - Korean: fonts.** Candidates from google/fonts, all OFL: text Noto Sans KR; titles Jua (Anime city), Black Han Sans (Manga), Do Hyeon (Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-415 - Korean: interface.** `UIStrings.ko.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-416 - Korean: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-417 - Korean: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-418 - Korean: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-419 - Korean: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-420 - Korean: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-421 - Korean: picture words.** Files: `Content/Locales/ko/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-422 - Korean: daily words.** Files: `Content/Locales/ko/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-423 - Korean: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-424 - Korean: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-425 - Korean: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-414 to LE-424. Then enable `ko` in the language list.
+
+### Vietnamese (`vi`)
+
+Language note: "Bạn"; stacked accents must not be clipped; explain tenses and word endings. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-426 - Vietnamese: fonts.** Candidates from google/fonts, all OFL: text Be Vietnam Pro or Inter; titles Dela Gothic One (Manga), Tektur (Neon), Exo 2 (Race) and Nunito instead of Rubik, which has no Vietnamese. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-427 - Vietnamese: interface.** `UIStrings.vi.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-428 - Vietnamese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-429 - Vietnamese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-430 - Vietnamese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-431 - Vietnamese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-432 - Vietnamese: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-433 - Vietnamese: picture words.** Files: `Content/Locales/vi/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-434 - Vietnamese: daily words.** Files: `Content/Locales/vi/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-435 - Vietnamese: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-436 - Vietnamese: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-437 - Vietnamese: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-426 to LE-436. Then enable `vi` in the language list.
+
+### French (`fr`)
+
+Language note: "Vous"; warn about false friends (library, actually) and present perfect against passé composé. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-438 - French: fonts.** Candidates from google/fonts, all OFL: the current fonts; check œ, « » and the narrow space before ; : ! ?. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-439 - French: interface.** `UIStrings.fr.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-440 - French: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-441 - French: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-442 - French: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-443 - French: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-444 - French: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-445 - French: picture words.** Files: `Content/Locales/fr/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-446 - French: daily words.** Files: `Content/Locales/fr/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-447 - French: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-448 - French: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-449 - French: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-438 to LE-448. Then enable `fr` in the language list.
+
+### German (`de`)
+
+Language note: "Du"; warn about false friends (become, gift) and word order. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-450 - German: fonts.** Candidates from google/fonts, all OFL: the current fonts; long compounds need care in buttons. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-451 - German: interface.** `UIStrings.de.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-452 - German: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-453 - German: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-454 - German: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-455 - German: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-456 - German: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-457 - German: picture words.** Files: `Content/Locales/de/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-458 - German: daily words.** Files: `Content/Locales/de/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-459 - German: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-460 - German: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-461 - German: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-450 to LE-460. Then enable `de` in the language list.
+
+### Italian (`it`)
+
+Language note: "Tu"; warn about false friends (parents, argument), articles and the missing subject. Every task here depends on LE-329.
+
+- [ ] `Sonnet / Sol` **LE-462 - Italian: fonts.** Candidates from google/fonts, all OFL: the current fonts. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
+  show no empty boxes or clipped accents.
+- [ ] `Sonnet / Sol` **LE-463 - Italian: interface.** `UIStrings.it.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-464 - Italian: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-465 - Italian: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-466 - Italian: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-467 - Italian: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
+- [ ] `Sonnet / Sol` **LE-468 - Italian: B2 and C1.** 34 units, 1,364 exercises, the same fields. Done when both levels report 100%.
+- [ ] `Junie Lite / Luna` **LE-469 - Italian: picture words.** Files: `Content/Locales/it/Pictures.json` only. Fill `meaning` for all 2,160 entries by the steps above, one or two words each, matching the picture topic. Do not
+  change English terms or image names. Done when the import reports 2,160 of 2,160.
+- [ ] `Junie Lite / Luna` **LE-470 - Italian: daily words.** Files: `Content/Locales/it/DailyWords.json` only. Fill `meaning` for all 1,000 entries by the steps above, at most 60 characters each. Done when the import reports 1,000 of 1,000.
+- [ ] `Sonnet / Sol` **LE-471 - Italian: dictionary, missions and stories.** Dictionary glosses by the decision in LE-314; all mission goals, roles, prompts and hints; story glosses. Done when the import reports no missing item.
+- [ ] `Sonnet / Sol` **LE-472 - Italian: store page.** Title, short and full description, screenshots with the translated app and the privacy text. No claim of a certified level or of native review. Files only; publishing stays with LE-216.
+- [ ] `Opus / Astra` **LE-473 - Italian: final review.** Read 100 random items per level, all A0 texts, hints and character lines; play one lesson per level in the Editor, capture every screen in all five styles and fix what is wrong. Depends on
+  LE-462 to LE-472. Then enable `it` in the language list.
 
 ## References
 

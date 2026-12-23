@@ -2,6 +2,272 @@
 
 ## Current verification
 
+### JL-042 `a2.health-visit` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples matching answers in lessons 1–7. Each starts
+with an infinitive, matches an answer from its lesson and is within the 110-character limit; lengths are 61, 81, 49, 62,
+82, 76 and 79 characters. The targeted statement-count, infinitive, lesson-answer and length check,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-041 `a2.health-advice` can-do statements and hint
+
+Added seven lesson-specific Russian can-do statements with English examples grounded in answers and lesson contexts 1–7.
+Each starts with an infinitive, matches an answer from its lesson and is within the 110-character limit. Rewrote the `.01`
+hint to explain the modal-verb pattern without including the answer. The targeted statement-count, infinitive,
+lesson-answer, length and hint checks, `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-040 `a2.forms-and-changes` can-do statements and hints
+
+Added seven lesson-specific Russian can-do statements with English examples from answers in lessons 1–7. Each starts
+with an infinitive, matches an answer from its lesson and is within the 110-character limit; lengths are 74, 83, 77, 75,
+74, 58 and 80 characters. Rewrote the `.10` hint and its review-context hint to guide the learner without either accepted
+answer. The targeted statement-count, infinitive, lesson-answer, length and hint checks,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-039 `a2.experience` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from answers in lessons 1–7. Each starts
+with an infinitive, matches an answer from its lesson and is within the 110-character limit; lengths are 52, 59, 67, 61,
+62, 65 and 82 characters. The targeted statement-count, infinitive, lesson-answer and length check,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-038 `a2.everyday-words` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from answers in lessons 1–7. Each starts
+with an infinitive, matches an answer from its lesson and is within the 110-character limit; lengths are 62, 75, 53, 97,
+65, 73 and 48 characters. The targeted statement-count, infinitive, lesson-answer and length check,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-037 `a2.everyday-phrasal` can-do statements and hint
+
+Added seven lesson-specific Russian can-do statements with English examples from answers in lessons 1–7. Each starts
+with an infinitive, matches an answer from its lesson and is within the 110-character limit; lengths are 55, 52, 58, 63,
+82, 80 and 56 characters. Rewrote the `.07` hint to direct learners to the submission deadline without giving the answer.
+The targeted statement-count, infinitive, lesson-answer, length and hint checks, `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-036 `a2.everyday-expressions` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from answers in lessons 1–7. Each starts
+with an infinitive, matches an answer from its lesson and is within the 110-character limit; lengths are 43, 74, 70, 69,
+77, 71 and 66 characters. The targeted statement-count, infinitive, lesson-answer and length check,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-035 `a2.during-outage` can-do statements and hints
+
+Added seven lesson-specific Russian can-do statements with English examples from lessons 1–7. Each starts with an
+infinitive, maps to its matching lesson and is within the 110-character limit; lengths are 43, 43, 74, 97, 81, 74 and
+70 characters. Rewrote the hint for `.03` and its review-context hint so they guide the learner to Past Continuous
+without containing the answer. The targeted count, infinitive, lesson-example, length and hint checks,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+`Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-034 `a2.delivery-update` can-do statements and hint — escalated
+
+Two targeted-check attempts did not establish reliable acceptance evidence: the first used an incorrect infinitive-suffix
+predicate, and the second did not strip punctuation when checking infinitives and found two examples absent from their
+lesson text. The attempted source edit was reverted. `python Tools/Build-Content.py` and
+`python Tools/Build-Content.py --check` passed after rollback; `Curriculum.json` is up to date. No Unity checks apply to
+this reverted content-only attempt.
+
+### JL-033 `a2.delays-luggage` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from lessons 1–7. The targeted check
+confirmed seven entries in order, infinitive starts, each example in its matching lesson and lengths of 71, 54, 53, 60,
+81, 58 and 94 characters. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-032 `a2.conversation` can-do statements — escalated
+
+An initial seven-statement draft passed `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` before a later review found that one statement did not start with an infinitive.
+The first inline targeted-check command was mangled by PowerShell quoting; the second raised `AssertionError` without
+identifying the failed predicate. The content edit was reverted rather than accepted without reliable evidence for lesson
+mapping, infinitive starts and the 110-character limit. After rollback, `python Tools/Build-Content.py` regenerated the
+catalogue and `python Tools/Build-Content.py --check` passed; `Curriculum.json` is up to date. No Unity checks apply to
+this reverted content-only attempt.
+
+### JL-031 `a2.choosing-flat` can-do statements and answer length
+
+Added seven lesson-specific Russian can-do statements with English examples from their lessons. Each starts with an
+infinitive and is within the 110-character limit. Lengthened all three incorrect options for
+`a2.choosing-flat.within-walking-distance`; each is now at least as long as the correct answer, while the full sentence
+structure makes each distractor grammatically unsuitable. The targeted lesson, infinitive, example, length and answer-
+option checks, `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-030 `a2.change-booking` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from their lessons. Each starts with an
+infinitive; their lengths are 67, 55, 75, 60, 66, 79 and 60 characters. The targeted check confirmed the lesson
+mapping, infinitive prefixes, English lesson tokens and 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-029 `a1.workplace` can-do statements and hints
+
+Added five lesson-specific can-do statements with English examples from their lessons. Each starts with a Russian
+infinitive; their lengths are 59, 52, 54, 44 and 46 characters. Rewrote the hint for `.12` and its review context so
+they guide a polite response without containing an accepted answer. The targeted can-do and hint check,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-027 `a1.weekend-hobbies` can-do statements
+
+Added six lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. Their lengths are 40, 59, 75, 72, 48 and 64 characters. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-024 `a1.services` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. All are within the 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-023 `a1.routines` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. Their lengths are 56, 60, 52, 70 and 51 characters. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-021 `a1.question-words` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. Their lengths are 47, 72, 48, 48 and 51 characters. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-019 `a1.ordering-food` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. All are within the 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. A targeted check confirmed the count, infinitive prefix and length limit. No Unity checks apply to this
+content-only change.
+
+### JL-016 `a1.meet-up` can-do statements and hints
+
+Added six lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. Rewrote the answer-revealing hints for `.01` and `.04` without including their answers.
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
+the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-015 `a1.introductions` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. All are within the 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-014 `a1.home-essentials` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-012 `a1.getting-around` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. All are within the 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-011 `a1.food-shopping` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. All are within the 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-010 `a1.family-people` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including English examples
+from that lesson. All are within the 110-character limit. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-009 `a1.everyday-words` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including English examples
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-008 `a1.everyday-phrasal` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including English examples
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-007 `a1.everyday-expressions` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-006 `a1.dates-and-days` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. The statements are 63, 63, 53, 35 and 62 characters long. `python Tools/Build-Content.py`,
+`python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
+up to date. No Unity checks apply to this content-only change.
+
+### JL-005 `a1.contact-details` can-do statements and hints
+
+Added six lesson-specific can-do statements and rewrote the answer-revealing hints for `.03` and `.04`, including `.03`'s
+review context. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check`
+passed; the generated `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
+
+### JL-004 `a1.classroom` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including English examples
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-003 `a1.bus-vocabulary` can-do statements
+
+Added four lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-002 `a1.bus-stop` can-do statements
+
+Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
+from that lesson. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. No Unity checks apply to
+this content-only change.
+
+### JL-001 answer that stands out by length
+
+After lengthening the three incorrect options for `a0.my-name.10`, `python Tools/Build-Content.py` and
+`python Tools/Validate-Content.py` passed. `python Tools/Build-Content.py --check` passed and confirmed `Curriculum.json`
+is up to date. No Unity checks apply to this content-only change.
+
+### LE-215 ListView exception
+
+`git grep -l ListView -- Assets/_Project/Runtime` listed only `Everyday.uxml` and `ProgressPresenter.cs`. The matching
+exception was added to `docs/06_TECH_DESIGN.md` after the no-`partial` statement. This documentation-only change does not
+require Unity or content checks.
+
 ### LE-211 one-off script cleanup
 
 No references to the three deleted scripts were found in `Tools`, `.github` or `Assets`. `python Tools/Validate-Content.py`
@@ -2998,3 +3264,20 @@ Side rail navigation, two-step Practice, lesson bottom dock, theme-aware hero, t
   saved and not sent for review. AdMob: app, capped interstitial unit, content rating and GDPR message are configured.
 - Not run: Android build, Gradle dependency resolution, merged manifest check, any ad or consent form on a device. The
   Editor and PC builds create no ad service.
+
+## Design styles, characters and lines, 2026-12-23
+
+- EditMode: 441/441. PlayMode at 1280x720: 85/86. `PlanRecoveryPlayModeTests.BootExplanationAnswerHintPersistenceAndRestart`
+  expected the hint label used before commit 6d0e92b; the test now expects "Подсказка: первое слово" and its class passes 3/3. After the last change
+  (scrolling to the mission hint) only the mission chat, companion and visible focus tests were rerun: 9/9.
+- `Validate-Content.py` passed.
+- Editor captures with an overflow audit: Today, Practice, topic, Progress, Settings, lesson, simulated dialogue and feedback at
+  1280x720, 960x540 and 600x720, in a sample of style and colour pairs; each style and each colour theme was seen at least once.
+  The last completed run of each size had no overflow finding.
+- The "Манга" style name is complete in a full-size 600x720 capture.
+- Missions at 600x720: start, stopped result, hint, model answer, skipped reply and finished result, seen across all five styles
+  but not every state in every style. Fixed: chat bubbles shrank in a long conversation, the hint opened below the screen edge,
+  and Sam had another character's portrait and lines.
+- Computed contrast of main, secondary, accent, button and status text on panel colours is at least 5.6:1 in all ten themes.
+- Not run: all 50 style and colour pairs, the lesson exit dialog, missions at other sizes, vocabulary, stories and placement
+  screens, a Player build, any device. LE-180 stays open.
