@@ -1733,6 +1733,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .progress-summary .stat {
+    flex-basis: 190px;
     min-width: 190px;
 }
 
@@ -1831,6 +1832,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .progress-summary .stat {
+    flex-basis: 140px;
     min-width: 140px;
 }
 
@@ -2240,11 +2242,15 @@ TextField:focus .unity-text-field__input {
     padding-left: 44px;
     min-height: 48px;
     flex-grow: 1;
-    flex-basis: 30%;
+    flex-basis: 45%;
     -unity-text-align: middle-left;
     background-color: var(--surface-2);
     border-color: var(--line);
     color: var(--text);
+}
+
+.compact .tool-button {
+    min-height: 62px;
 }
 
 .tool-icon {

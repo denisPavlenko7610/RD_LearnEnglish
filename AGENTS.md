@@ -7,8 +7,8 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - `docs/02_GDD.md` owns product, curriculum, learning and feedback rules. Update it before changing those rules.
 - `docs/07_ROADMAP.md` distinguishes implemented features from planned scope. `docs/VALIDATION.md` records actual checks
   and limits; `docs/ASSETS.md` records provenance and licenses.
-- Read the large documents by section: `docs/VALIDATION.md` ~127 KB, `docs/09_FULL_BACKLOG.md` ~63 KB,
-  `docs/06_TECH_DESIGN.md` ~41 KB and `docs/02_GDD.md` ~40 KB. Search the heading, stage or feature id and read only
+- Read the large documents by section: `docs/VALIDATION.md` ~294 KB, `docs/09_FULL_BACKLOG.md` ~140 KB,
+  `docs/06_TECH_DESIGN.md` ~51 KB and `docs/02_GDD.md` ~64 KB. Search the heading, stage or feature id and read only
   that range; read a document end to end only when the task changes its structure. Re-read the exact section before
   editing it and never cite a file you only searched.
 - Personal English learning for adults. A1 through B2 is the core path; C1 is an optional extension. Russian UI and

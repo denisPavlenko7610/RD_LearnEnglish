@@ -2,6 +2,17 @@
 
 ## Current verification
 
+### LE-267 document sizes
+
+PowerShell `Get-Item` measured `docs/VALIDATION.md`, `docs/09_FULL_BACKLOG.md`, `docs/06_TECH_DESIGN.md` and
+`docs/02_GDD.md` at 294, 140, 51 and 64 KiB, respectively, rounded to the nearest KiB. The four figures in the root
+`AGENTS.md` now match those measurements within 10%. No code or Unity checks apply to this documentation-only change.
+
+### LE-285 hint button labels
+
+`python Tools/Validate-Content.py` passed after the four hint action labels were prefixed with `Подсказка:`. No Unity
+Editor, Player or device checks were run; the task changes localization text only.
+
 ### New look, fox and varied exercises (LE-268 to LE-299)
 
 Checked on 23 December 2026 in Unity `7000.0.0b2`, driven through the editor's own MCP and command server; includes the

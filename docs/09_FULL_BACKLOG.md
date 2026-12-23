@@ -1591,4 +1591,8 @@ Open tasks live in [TASKS.md](TASKS.md).
   "Next" failed after a lesson ended; found by `PlanResultShowsCanDoConfirmedByIndependentTypedRecall`.
 - [x] **LE-300 - Modern anime style for adults**: livery scenes per theme, five dialogue partners with three expressions on
   dialogue cards and missions, a redrawn fox with eight calm activities, Exo 2 and Inter, neutral cards, no confetti.
-  - Evidence for this group: see [Validation](VALIDATION.md#new-look-fox-and-varied-exercises-le-268-to-le-299).
+- Evidence for this group: see [Validation](VALIDATION.md#new-look-fox-and-varied-exercises-le-268-to-le-299).
+- [x] **LE-285 - Name the hint button plainly.** The four hint action labels now start with `Подсказка:`.
+  - Evidence: `Tools/Validate-Content.py` passed. See [Validation](VALIDATION.md#le-285-hint-button-labels).
+- [x] **LE-267 - Correct document sizes in `AGENTS.md`.** The listed sizes now match the current documents within 10%.
+  - Evidence: measured `docs/VALIDATION.md`, `docs/09_FULL_BACKLOG.md`, `docs/06_TECH_DESIGN.md` and `docs/02_GDD.md` as 294, 140, 51 and 64 KiB (rounded). See [Validation](VALIDATION.md#le-267-document-sizes).

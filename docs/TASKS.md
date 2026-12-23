@@ -48,7 +48,7 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | LE-285, LE-267, LE-208, LE-209, LE-211, LE-215, JL-001–JL-305 |
+| `Junie Lite / Luna` | LE-208, LE-209, LE-211, LE-215, JL-001–JL-305 |
 | `Sonnet / Sol` | LE-180, LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292 |
 | `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293 |
 | `Owner` | LE-216 |
@@ -93,8 +93,6 @@ that mostly check screens.
 - [ ] `Sonnet / Sol` **LE-283 - Tidy Settings.** `[run]` Themes push licences and credits into the middle, the focus note says
   "due-повторы" and "speaking", and Practice stays highlighted together with Settings.
 - [ ] `Sonnet / Sol` **LE-284 - Return a chosen assembly word by tapping it.** `[run]` Only the last word can be removed now.
-- [ ] `Junie Lite / Luna` **LE-285 - Name the hint button plainly.** `[run]` "Смысл" does not say that it is a hint. In `UIStrings.json`
-  prefix `hintButtonMeaning`, `hintButtonFirstWord`, `hintButtonWordBank` and `hintButtonModel` with "Подсказка: ". No keys or code. Check: `python Tools/Validate-Content.py`.
 - [ ] `Sonnet / Sol` **LE-287 - Fix the clipped bottom edge.** `[run]` Long screens end about 10 px above the window edge, which cuts
   through cards.
 - [ ] `Sonnet / Sol` **LE-288 - Describe a topic before it starts**: its activities, lesson count and rough time instead of one tag.
@@ -219,9 +217,6 @@ that mostly check screens.
 
 ## P3 — Cleanup
 
-- [ ] `Junie Lite / Luna` **LE-267 - Correct document sizes in `AGENTS.md`.** `[run]` It gives ~127 KB for `docs/VALIDATION.md`, ~63 KB for
-  `09_FULL_BACKLOG.md`, ~41 KB for `06_TECH_DESIGN.md` and ~40 KB for `02_GDD.md`; on 23 December they were 299, 141, 52 and 61 KB. Measure
-  again and change only those four numbers. Done when they match the files within 10%.
 - [ ] `Junie Lite / Luna` **LE-208 - Remove the unused `RD.Audio` reference.** File:
   `Assets/_Project/Runtime/Infrastructure/LearnEnglish.Infrastructure.asmdef`. Run `git grep -n "RD\.Audio" -- Assets/_Project`; if no
   `.cs` file matches, delete the `"RD.Audio",` line and keep the JSON valid. Remove `RD.Audio` from line 12 of `docs/06_TECH_DESIGN.md`.
