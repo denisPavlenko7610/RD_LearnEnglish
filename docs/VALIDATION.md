@@ -2,6 +2,11 @@
 
 ## Current verification
 
+### LE-211 one-off script cleanup
+
+No references to the three deleted scripts were found in `Tools`, `.github` or `Assets`. `python Tools/Validate-Content.py`
+passed. The required task-record updates also appear in Git status, so it includes more than the three script deletions.
+
 ### LE-267 document sizes
 
 PowerShell `Get-Item` measured `docs/VALIDATION.md`, `docs/09_FULL_BACKLOG.md`, `docs/06_TECH_DESIGN.md` and

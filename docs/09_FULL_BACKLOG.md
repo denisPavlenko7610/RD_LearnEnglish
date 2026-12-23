@@ -1596,3 +1596,6 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: `Tools/Validate-Content.py` passed. See [Validation](VALIDATION.md#le-285-hint-button-labels).
 - [x] **LE-267 - Correct document sizes in `AGENTS.md`.** The listed sizes now match the current documents within 10%.
   - Evidence: measured `docs/VALIDATION.md`, `docs/09_FULL_BACKLOG.md`, `docs/06_TECH_DESIGN.md` and `docs/02_GDD.md` as 294, 140, 51 and 64 KiB (rounded). See [Validation](VALIDATION.md#le-267-document-sizes).
+- [x] **LE-211 - Remove one-off scripts.** Deleted `Tools/Build-V1C-Missions.py`, `Tools/Build-V1D-Missions.py` and
+  `Tools/Convert-AudioToText.py`; no callers remain in `Tools`, `.github` or `Assets`.
+  - Evidence: `python Tools/Validate-Content.py` passed. See [Validation](VALIDATION.md#le-211-one-off-script-cleanup).

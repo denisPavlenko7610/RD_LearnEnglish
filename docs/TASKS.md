@@ -48,7 +48,7 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | LE-208, LE-209, LE-211, LE-215, JL-001–JL-305 |
+| `Junie Lite / Luna` | LE-208, LE-209, LE-215, JL-001–JL-305 |
 | `Sonnet / Sol` | LE-180, LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292 |
 | `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293 |
 | `Owner` | LE-216 |
@@ -228,10 +228,6 @@ that mostly check screens.
   `LearningTests.cs` and its `.meta` with Unity closed. Done when the search finds nothing, `git diff` touches only these files and
   Unity compiles.
 - [ ] `Sonnet / Sol` **LE-210 - Remove unused localization keys** and add a missing/unused key check.
-- [ ] `Junie Lite / Luna` **LE-211 - Remove one-off scripts** `Tools/Build-V1C-Missions.py`, `Tools/Build-V1D-Missions.py` and
-  `Tools/Convert-AudioToText.py`. Decision: delete them, they stay in Git history. First run `git grep -n -e Build-V1C-Missions -e
-  Build-V1D-Missions -e Convert-AudioToText -- Tools .github Assets`; if something calls a script, keep it and report. Done when
-  `python Tools/Validate-Content.py` passes and `git status` shows only the three deletions.
 - [ ] `Sonnet / Sol` **LE-212 - Clean test save directories** through one shared fixture.
 - [ ] `Sonnet / Sol` **LE-213 - Bound personal-vocabulary import backups.**
 - [ ] `Sonnet / Sol` **LE-214 - Log damaged story progress** like the other repositories.
