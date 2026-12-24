@@ -18,7 +18,7 @@
         "too little",
         "much too"
       ],
-      "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+      "hint": "Подумайте, удастся ли унести все сумки за один раз.",
       "explanation": "Bags можно посчитать, поэтому too many.",
       "lesson": 1,
       "stage": "recognise"
@@ -50,11 +50,11 @@
         "much"
       ],
       "options": [],
-      "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+      "hint": "Проверьте, употребляется ли luggage как исчисляемое слово.",
       "explanation": "Luggage — неисчисляемое слово, поэтому too much.",
       "reviewContext": {
         "context": "The bottle is overflowing. There’s too ___ water in it. (Much или many?)",
-        "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+        "hint": "Определите, можно ли посчитать воду по отдельным предметам.",
         "explanation": "Water — неисчисляемое слово, поэтому too much."
       },
       "lesson": 1,
@@ -68,7 +68,7 @@
         "enough"
       ],
       "options": [],
-      "hint": "Enough перед существительным означает «достаточно». Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемым количеством.",
+      "hint": "После are поставьте слово, обозначающее нужное количество.",
       "explanation": "После are слово enough само выражает достаточность.",
       "dialogue": "Al: Do we have enough water?\n\nYou: Yes, two bottles should be fine.\n\nAl: Great. Let’s leave.",
       "lesson": 1,
@@ -1061,5 +1061,14 @@
   "modelPhrase": "We have enough water, but too many bags.",
   "cluster": "Plans and arrangements",
   "theme": "city",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "сообщить, что взяли слишком много сумок: We packed too many bags.",
+    "попросить взять тёплое пальто: Please bring a warm coat.",
+    "сказать, что взяли слишком много обуви: You packed too many shoes.",
+    "объяснить, что не хватает места: We don't have enough room.",
+    "назвать, что Миа оставит дома: Mia will leave two books at home.",
+    "описать непромокаемую сумку: A waterproof bag keeps the papers dry.",
+    "попросить взвесить чемодан: Please weigh the suitcase before we leave."
+  ]
 }

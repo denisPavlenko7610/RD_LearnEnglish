@@ -1750,7 +1750,129 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
     `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
     [Validation](VALIDATION.md#jl-042-a2health-visit-can-do-statements).
+- [x] **JL-043 - `a2.invitations`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-043-a2invitations-can-do-statements).
+- [x] **JL-044 - `a2.last-weekend`: can-do statements, hints that give the answer.** Added one lesson-specific Russian
+  can-do statement with an English example for each of the unit's seven lessons and rewrote the `.first-of-all` hint and
+  review hint without the answer.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer, length and hint checks, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-044-a2last-weekend-can-do-statements-and-hints).
+- [x] **JL-045 - `a2.packing`: can-do statements, hints that give the answer.** Added one lesson-specific Russian can-do
+  statement with an English example for each of the unit's seven lessons and rewrote the `.01`, `.03` and `.04` hints,
+  including the `.03` review hint, without their answers.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer, length and hint checks, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-045-a2packing-can-do-statements-and-hints).
+- [x] **JL-046 - `a2.past-continuous`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-046-a2past-continuous-can-do-statements).
+- [x] **JL-047 - `a2.past`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-047-a2past-can-do-statements).
+- [x] **JL-048 - `a2.phrasal-morning`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-048-a2phrasal-morning-can-do-statements).
+- [x] **JL-049 - `a2.plans`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-049-a2plans-can-do-statements).
+- [x] **JL-050 - `a2.progress-update`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-050-a2progress-update-can-do-statements).
+- [x] **JL-051 - `a2.reschedule-meeting`: hint that gives the answer.** Rewrote the confirmation exercise hint to
+  suggest how to respond without including either accepted answer.
+  - Evidence: the targeted hint/answer check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-051-a2reschedule-meeting-hint).
+- [x] **JL-053 - `a2.service-desk`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-053-a2service-desk-can-do-statements).
+- [x] **JL-054 - `a2.shop-for-items`: hint that gives the answer.** Rewrote `a2.shop-for-items.02` to guide the learner
+  toward the meaning without including the accepted answer.
+  - Evidence: the targeted hint/answer check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-054-a2shop-for-items-hint).
+- [x] **JL-057 - `a2.video-calls`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-057-a2video-calls-can-do-statements).
+- [x] **JL-059 - `a2.word-use`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-059-a2word-use-can-do-statements).
+- [x] **JL-060 - `b1.clarify-requirements`: answer that stands out by length.** Lengthened the three wrong options in
+  `b1.clarify-requirements.if-i-understand-correctly` so the correct answer is not the only long choice.
+  - Evidence: the targeted option-length and catalog-match check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-060-b1clarify-requirements-answer-length).
+- [x] **JL-061 - `b1.collocations`: can-do statements, hints that give the answer, answer that stands out by length.** Added
+  seven lesson-specific can-do statements, rewrote four hints without the accepted answer and lengthened the wrong choices
+  in two exercises so the correct choice is not the only long one.
+  - Evidence: see [Validation](VALIDATION.md#jl-061-b1collocations-can-do-hints-and-answer-length).
+- [x] **JL-062 - `b1.conditions`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-062-b1conditions-can-do-statements).
+- [x] **JL-063 - `b1.cv-profile`: answer that stands out by length.** Lengthened the three wrong options in
+  `b1.cv-profile.01` so the correct answer is not the only long choice.
+  - Evidence: the targeted option-length and generated-catalog check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-063-b1cv-profile-answer-length).
+- [x] **JL-064 - `b1.disagree-politely`: hint that gives the answer.** Rewrote the hint for
+  `b1.disagree-politely.11` to explain the sentence structure without including the accepted answer.
+  - Evidence: the targeted hint/answer and generated-catalog check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-064-b1disagree-politely-hint).
+- [x] **JL-066 - `b1.everyday-expressions`: can-do statements, answer that stands out by length.** Added one
+  lesson-specific Russian can-do statement with an English example for each of the unit's seven lessons and lengthened
+  the three wrong choices in `b1.everyday-expressions.make-a-decision-together`.
+  - Evidence: the targeted can-do, lesson-answer, length and catalog-match checks, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-066-b1everyday-expressions-can-do-and-answer-length).
+- [x] **JL-068 - `b1.everyday-words`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` matches the source. See
+    [Validation](VALIDATION.md#jl-068-b1everyday-words-can-do-statements).
+- [x] **JL-070 - `b1.learning-progress`: can-do statements, answer that stands out by length.** Added one lesson-specific
+  Russian can-do statement with an English example for each of the unit's four lessons and lengthened the wrong choices
+  in `b1.learning-progress.10` and `b1.learning-progress.19`.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer, option-length and generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-070-b1learning-progress-can-do-and-answer-length).
+- [x] **JL-071 - `b1.meet-new-people`: hint that gives the answer.** Rewrote `b1.meet-new-people.02` to guide the learner
+  to describe their attitude toward the topic without including the accepted answer.
+  - Evidence: the targeted hint/answer and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-071-b1meet-new-people-hint).
+- [x] **JL-073 - `b1.negotiate-deadline`: answer that stands out by length.** Lengthened the three wrong choices in
+  `b1.negotiate-deadline.01` so the correct answer is not the only long option; the alternatives remain wrong on tone,
+  practicality or the need for testing.
+  - Evidence: the targeted option-length check confirmed 88, 94 and 92 characters versus 74 for the correct answer;
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-073-b1negotiate-deadline-answer-length).
+- [x] **JL-074 - `b1.neighbour-project`: answer that stands out by length.** Lengthened the three wrong choices in
+  `b1.neighbour-project.01` so that the correct answer is not the only long option; the alternatives make unsupported
+  assumptions, postpone checking or abandon the project.
+  - Evidence: the targeted option-length and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-074-b1neighbour-project-answer-length).
 - [x] **LE-474 - Design styles, more characters and character lines.** Five styles (Calm, Anime city, Manga, Neon, Race) are chosen
   apart from the ten colour themes; Lilia and Kai joined the cast; every character has nine expressions and an own voice.
   - Evidence: see [Validation](VALIDATION.md#design-styles-characters-and-lines-2026-12-23). LE-180 stays open for full captures.
 - Decision, 23 December 2026: 13 explanation languages are planned as LE-301 to LE-473 in [Tasks](TASKS.md). Nothing is translated yet.
+
+- [x] **LE-180 - Narrow 600x720 captures of every screen in every theme** with no clipped controls.
+  - Evidence: see [Validation](VALIDATION.md#narrow-captures-of-every-screen-2026-12-24).

@@ -86,7 +86,7 @@ After the placement guide, the learner can open optional diagnostics: a separate
 
 Practice has two steps on one screen: the catalog (track filters, subject cards and utility links below them) and the selected topic (level tabs, preview, start, pager and ladder), with “К темам” returning to the catalog. In a lesson, Continue, save status and save retry stay in a bottom dock outside the scrolling exercise; a planned session shows a step progress bar. Exit, the step and the level share one header row, the topic is one quiet line, and evidence details follow the exercise. Opening Today or Practice always starts at the top. Today keeps the plan and compact progress summary visible without a disclosure control. Progress keeps the course overview and ordered topic roadmap visible, followed by weekly review and skills; the secondary level/theme breakdown may stay collapsed. The pilot notice and tagline live in Settings.
 
-On a touch device the panel uses a 960×540 reference resolution and at least 56px buttons. Widths below 1100 panel units use the compact rail, heights below 600 the short spacing. The device safe area is applied as padding of the panel root. Physical touch sizes and safe areas are not yet verified on a device.
+On a touch device the panel uses a 960×540 reference resolution and at least 56px buttons. Widths below 1100 panel units use the compact rail, heights below 600 the short spacing. The device safe area is applied as padding of the panel root. In the compact layout welcome choices stack (they stay in a row on short screens), and answer choices and tool buttons take one column when two would be narrower than 240 units. Physical touch sizes and safe areas are not yet verified on a device.
 
 ## Visual system
 

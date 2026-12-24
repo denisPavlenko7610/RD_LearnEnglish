@@ -431,9 +431,9 @@
       ],
       "options": [
         "Prioritise the required work and ask which optional task matters most",
-        "Stop attending without telling anyone",
-        "Submit unfinished work as complete",
-        "Try to finish every task in one evening"
+        "Stop attending the course without telling the tutor or asking how to catch up",
+        "Submit unfinished work as complete so the course record looks up to date",
+        "Try to finish every optional task in one evening instead of checking their priority"
       ],
       "hint": "Keep a realistic workload and clarify priorities.",
       "explanation": "A manageable plan protects the required learning goals and makes it easier to keep up.",
@@ -574,9 +574,9 @@
       ],
       "options": [
         "Complete the required task first and decide whether the workshop supports your goal",
-        "Assume the workshop replaces the assignment",
-        "Ignore the course outline",
-        "Ask someone else to attend for you"
+        "Assume the optional workshop replaces the required assignment without checking the course outline first",
+        "Ignore the course outline and choose whichever activity seems most interesting, even if it is not required",
+        "Ask a classmate to attend the optional workshop for you instead of completing the required assignment"
       ],
       "hint": "Check how the optional activity relates to your current objective.",
       "explanation": "Prioritise required work, then choose optional practice based on your learning objective.",
@@ -663,5 +663,11 @@
   "modelPhrase": "Could you suggest which topic I should revise before the next class?",
   "cluster": "Learning and study",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "Выбрать первый шаг после пропуска: Watch the missed lesson and note one question.",
+    "Не отставать от курса: keep up with the course.",
+    "Описать длительность обучения: I have been studying for three months.",
+    "Сообщить о прогрессе: I have made progress, but I still need to revise my listening notes."
+  ]
 }

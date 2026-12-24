@@ -5136,3 +5136,61 @@ TextField:focus .unity-text-field__input {
 .hero-character.hero-kai-laugh {
     background-image: url("project://database/Assets/_Project/Art/Characters/KaiHeroLaugh.png");
 }
+
+.compact .welcome-tiles {
+    flex-direction: column;
+}
+
+.compact .welcome-tile {
+    flex-basis: auto;
+    min-width: 0;
+}
+
+.compact .choices Button, .compact .tool-button {
+    min-width: 240px;
+}
+
+.compact .look-race .subject-name {
+    font-size: 15px;
+}
+
+.compact .look-poster .intro .hero-fox {
+    bottom: 0;
+}
+
+.compact .ladder-level {
+    width: 36px;
+}
+
+.compact .ladder-row {
+    flex-wrap: wrap;
+}
+
+.compact .ladder-title {
+    flex-basis: 0;
+}
+
+.compact .ladder-evidence {
+    flex-basis: 100%;
+    margin-left: 0;
+    padding-left: 36px;
+}
+
+.compact .look-poster .intro .hero-character {
+    width: 176px;
+}
+
+.compact .look-calm .fox-bubble-hero {
+    left: 6px;
+    right: 6px;
+    max-width: none;
+}
+
+.short .welcome-tiles {
+    flex-direction: row;
+}
+
+.short .welcome-tile {
+    flex-basis: 28%;
+    min-width: 190px;
+}
