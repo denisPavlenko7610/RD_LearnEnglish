@@ -7,8 +7,8 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - `docs/02_GDD.md` owns product, curriculum, learning and feedback rules. Update it before changing those rules.
 - `docs/07_ROADMAP.md` distinguishes implemented features from planned scope. `docs/VALIDATION.md` records actual checks
   and limits; `docs/ASSETS.md` records provenance and licenses.
-- Read the large documents by section: `docs/VALIDATION.md` ~294 KB, `docs/09_FULL_BACKLOG.md` ~140 KB,
-  `docs/06_TECH_DESIGN.md` ~51 KB and `docs/02_GDD.md` ~64 KB. Search the heading, stage or feature id and read only
+- Read the large documents by section: `docs/VALIDATION.md` ~335 KB, `docs/09_FULL_BACKLOG.md` ~171 KB,
+  `docs/06_TECH_DESIGN.md` ~51 KB and `docs/02_GDD.md` ~67 KB. Search the heading, stage or feature id and read only
   that range; read a document end to end only when the task changes its structure. Re-read the exact section before
   editing it and never cite a file you only searched.
 - Personal English learning for adults. A1 through B2 is the core path; C1 is an optional extension. Russian UI and
@@ -22,7 +22,6 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
   are unlimited and voluntary; assisted answers are never independent mastery.
 - CEFR labels describe intended content difficulty, never certify proficiency. Do not call a sample corpus a complete B2
   or C1 course. Listening and speaking require separate content and validation.
-
 - One integrated learning flow, no supplementary trainers. Integrate vocabulary, conversation, collocations, phrasal verbs, idioms and occasional proverbs.
 - Progress records recognition, independent recall and delayed recall separately. Pictures are optional instructional context.
 - The fox companion, milestones, weekly theme, sounds and effects follow "Companion and celebration" in `docs/02_GDD.md`:
@@ -33,9 +32,8 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 ## Architecture
 
-- Inspect sibling HelpReader and UnityTemplates before inventing reusable infrastructure. Link shared Runtime/Editor
-  sources with `../UnityTemplates/Tools/Link-UnityTemplates.ps1` (units in `UnityTemplates.txt`); never copy or fork shared services. Do not edit linked sources for
-  project-specific needs.
+- Inspect sibling HelpReader before inventing reusable infrastructure; for UnityTemplates see "Check UnityTemplates first". Do not edit
+  linked sources for project-specific needs.
 - `Assets/_Project/Runtime`: Core is pure C# without Unity references; Application owns orchestration and ports;
   Infrastructure adapts RD.Save/RD.Localization; UI owns presentation; Bootstrap owns composition and RD.SceneFlow.
   Enforce assembly boundaries.
@@ -71,7 +69,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
   validation.
 - Run git diff --check. Record unrun checks honestly. Never claim course completion, native review, device verification
   or Play coverage without evidence.
-- Do not commit unless requested. Commit messages: one concise English title only; no body, trailers, signatures,
+- Do not commit unless requested. Commit messages: one concise English title only; no body, trailers, signatures or attribution.
 
 ## Asset selection
 
@@ -100,6 +98,11 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
   other decision, including removing unused files that are in Git, and records it in the task as "Decision:".
 - Split mixed tasks: the decision goes to `Opus / Astra`, the mechanical part becomes a `Junie Lite / Luna` task.
 - Take the first open, unblocked task with your own label. A label never overrides task order between stages, dependencies or gates.
+- Name what a task waits for by ID inside its card, one sentence: `Depends on LE-301 and LE-303–LE-305.` Use exact IDs or ranges. The task counter reads only this form
+  (dependency tables with an `ID` column work too), so a blocker described only in prose counts as free.
+- `docs/TASKS.md` starts with hidden `<!-- stage-order: ... -->` lines: `foundation = LE-301–LE-316 → pilot = LE-317–LE-328` means that the next stage waits until every open task of the
+  previous one is closed. Update them in the same edit that adds an ID prefix, a stage or a gate, or changes their order. P1–P3 are
+  priorities, not blockers.
 - After two failed checks, or when the task needs a decision or files it does not name, a weaker model stops, reverts its own edits,
   raises the label by one level and records why. If only a Unity check is left, Junie Lite keeps its edits and sets the label to `Sonnet / Sol`.
 - Never present a check without live testers or a real device as feedback from people or a device run.

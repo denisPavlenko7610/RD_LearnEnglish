@@ -1,5 +1,11 @@
 # Tasks — RD_LearnEnglish
 
+<!-- stage-order: phase 2 = LE-180, LE-229–LE-244, LE-282–LE-290 → phase 3 = LE-245–LE-249 -->
+<!-- stage-order: phase 4 = LE-186, LE-188–LE-198, LE-204–LE-206, LE-254, LE-258–LE-261 → phase 5 = LE-199, LE-200, LE-202, LE-203, LE-255, LE-262 -->
+<!-- stage-order: UI changes = LE-229–LE-233, LE-246–LE-248 → store captures = LE-265 -->
+<!-- stage-order: advertising texts = LE-264 → publishing = LE-216 -->
+<!-- stage-order: language foundation = LE-301–LE-316 → Chinese pilot = LE-317–LE-328 → pilot gate = LE-329 → other languages = LE-330–LE-473 -->
+
 This file is the single queue of open work. [09_FULL_BACKLOG.md](09_FULL_BACKLOG.md) keeps the history of closed tasks
 with their evidence and scope decisions. Do not reuse LE IDs.
 
@@ -48,8 +54,8 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | LE-208, LE-209, JL-043–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
-| `Sonnet / Sol` | LE-180, LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Junie Lite / Luna` | LE-208, LE-209, JL-075–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
 | `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
 
@@ -60,8 +66,6 @@ that mostly check screens.
   Done when only that step is removed and the rest of the plan resumes.
 
 ## P2 — UX and accessibility
-
-- [ ] `Sonnet / Sol` **LE-180 - Narrow 600x720 captures of every screen in every theme** with no clipped controls.
 
 - [ ] `Sonnet / Sol` **LE-230 - Put the main action first on Today.** Show one next step, its duration and Start without scrolling at
   1280x720 and 960x540. Keep the four time choices in one row, shorten the topic heading, move secondary statistics to
@@ -303,111 +307,41 @@ Each finding was counted by script: the unit has no `canDo`, a hint repeats the 
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `a2.delivery-update.04`.
   Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first used an incorrect infinitive-suffix predicate; the second did not account for punctuation and failed to match two examples to their lessons. The source edit was reverted; establish reliable targeted evidence before closing.
-- [ ] `Junie Lite / Luna` **JL-043 — `a2.invitations`: can-do statements.**
-  File: `Content/Units/a2.invitations.json` — “Приглашения и предложения”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-044 — `a2.last-weekend`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a2.last-weekend.json` — “Прошлые выходные”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a2.last-weekend.first-of-all`.
-- [ ] `Junie Lite / Luna` **JL-045 — `a2.packing`: can-do statements, hints that give the answer.**
-  File: `Content/Units/a2.packing.json` — “Собираемся в поездку”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `a2.packing.01`, `a2.packing.03`, `a2.packing.04`.
-- [ ] `Junie Lite / Luna` **JL-046 — `a2.past-continuous`: can-do statements.**
-  File: `Content/Units/a2.past-continuous.json` — “Что вы делали, когда…”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-047 — `a2.past`: can-do statements.**
-  File: `Content/Units/a2.past.json` — “Как прошёл день”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-048 — `a2.phrasal-morning`: can-do statements.**
-  File: `Content/Units/a2.phrasal-morning.json` — “Проснуться, встать и выйти”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-049 — `a2.plans`: can-do statements.**
-  File: `Content/Units/a2.plans.json` — “Планы и договорённости”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-050 — `a2.progress-update`: can-do statements.**
-  File: `Content/Units/a2.progress-update.json` — “Что уже сделано”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-051 — `a2.reschedule-meeting`: hints that give the answer.**
-  File: `Content/Units/a2.reschedule-meeting.json` — “Перенести встречу”, 1 lessons.
-  Rewrite `hint` so that it does not contain the answer: `a2.reschedule-meeting.recall-call-confirmation`.
-- [ ] `Junie Lite / Luna` **JL-052 — `a2.return-item`: can-do statements, hints that give the answer.**
+- [ ] `Sonnet / Sol` **JL-052 — `a2.return-item`: can-do statements, hints that give the answer.**
   File: `Content/Units/a2.return-item.json` — “Обмен и возврат”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `a2.return-item.01`, `a2.return-item.04`.
-- [ ] `Junie Lite / Luna` **JL-053 — `a2.service-desk`: can-do statements.**
-  File: `Content/Units/a2.service-desk.json` — “Договорённости и помощь”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-054 — `a2.shop-for-items`: hints that give the answer.**
-  File: `Content/Units/a2.shop-for-items.json` — “Выбрать подходящую вещь”, 1 lessons.
-  Rewrite `hint` so that it does not contain the answer: `a2.shop-for-items.02`.
-- [ ] `Junie Lite / Luna` **JL-055 — `a2.technical-help`: can-do statements, hints that give the answer.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first required a comma immediately after the infinitive; the second compared verb phrases instead of checking the initial verb. The source edit was reverted; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` **JL-055 — `a2.technical-help`: can-do statements, hints that give the answer.**
   File: `Content/Units/a2.technical-help.json` — “Помощь с приложением”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `a2.technical-help.01`.
-- [ ] `Junie Lite / Luna` **JL-056 — `a2.travel-changes`: can-do statements.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: both inline Python checks failed at parse time because of PowerShell quoting; no assertions ran. The source edit was reverted; establish reliable targeted evidence before closing.
+- [ ] `Sonnet / Sol` **JL-056 — `a2.travel-changes`: can-do statements.**
   File: `Content/Units/a2.travel-changes.json` — “Изменения в дороге”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-057 — `a2.video-calls`: can-do statements.**
-  File: `Content/Units/a2.video-calls.json` — “Видеозвонки и сообщения”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-058 — `a2.word-choice`: can-do statements.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted checks: the statement check rejected entries 2–3, and `Build-Content.py` failed the 110-character can-do limit. The source edit was reverted; shorten the statements and establish reliable lesson-mapping evidence before closing.
+- [ ] `Sonnet / Sol` **JL-058 — `a2.word-choice`: can-do statements.**
   File: `Content/Units/a2.word-choice.json` — “Цена и ценность”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-059 — `a2.word-use`: can-do statements.**
-  File: `Content/Units/a2.word-use.json` — “Слова в полезных сочетаниях”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-060 — `b1.clarify-requirements`: answer that stands out by length.**
-  File: `Content/Units/b1.clarify-requirements.json` — “Уточнить требования”, 7 lessons.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.clarify-requirements.if-i-understand-correctly`.
-- [ ] `Junie Lite / Luna` **JL-061 — `b1.collocations`: can-do statements, hints that give the answer, answer that stands out by length.**
-  File: `Content/Units/b1.collocations.json` — “Естественные словосочетания”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Rewrite `hint` so that it does not contain the answer: `b1.collocations.01`, `b1.collocations.02`, `b1.collocations.06`, `b1.collocations.08`.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.collocations.make-a-phone-call-home`, `b1.collocations.keep-a-promise-to-someone`.
-- [ ] `Junie Lite / Luna` **JL-062 — `b1.conditions`: can-do statements.**
-  File: `Content/Units/b1.conditions.json` — “Реальные и возможные решения”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-063 — `b1.cv-profile`: answer that stands out by length.**
-  File: `Content/Units/b1.cv-profile.json` — “Составить краткий профиль CV”, 7 lessons.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.cv-profile.01`.
-- [ ] `Junie Lite / Luna` **JL-064 — `b1.disagree-politely`: hints that give the answer.**
-  File: `Content/Units/b1.disagree-politely.json` — “Вежливо не согласиться”, 7 lessons.
-  Rewrite `hint` so that it does not contain the answer: `b1.disagree-politely.11`.
-- [ ] `Junie Lite / Luna` **JL-065 — `b1.duration`: can-do statements, hints that give the answer.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: both inline Python checks failed at parse time because of PowerShell quoting; no assertions ran. The source edit was reverted; establish reliable targeted evidence before closing.
+- [ ] `Sonnet / Sol` **JL-065 — `b1.duration`: can-do statements, hints that give the answer.**
   File: `Content/Units/b1.duration.json` — “Опыт работы и длительность”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b1.duration.07`.
-- [ ] `Junie Lite / Luna` **JL-066 — `b1.everyday-expressions`: can-do statements, answer that stands out by length.**
-  File: `Content/Units/b1.everyday-expressions.json` — “Рабочие сочетания”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.everyday-expressions.make-a-decision-together`.
-- [ ] `Junie Lite / Luna` **JL-067 — `b1.everyday-phrasal`: can-do statements.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the inline check failed at PowerShell argument parsing; the following check's infinitive assertion treated the comma after the verb as part of the verb. Both failed before verifying the content; source edits were reverted. Establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` **JL-067 — `b1.everyday-phrasal`: can-do statements.**
   File: `Content/Units/b1.everyday-phrasal.json` — “Фразовые глаголы для задач”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-068 — `b1.everyday-words`: can-do statements.**
-  File: `Content/Units/b1.everyday-words.json` — “Что важно для решения”, 7 lessons.
-  Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-069 — `b1.express-concerns`: answer that stands out by length.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the inline check failed at PowerShell argument parsing; the follow-up script's infinitive predicate accepted `-ть` but rejected the valid `-ти` form `довести`. Source edits were reverted; establish a reliable infinitive check covering both endings before editing the unit.
+- [ ] `Sonnet / Sol` **JL-069 — `b1.express-concerns`: answer that stands out by length.**
   File: `Content/Units/b1.express-concerns.json` — “Тактично обозначить опасение”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b1.express-concerns.01`.
-- [ ] `Junie Lite / Luna` **JL-070 — `b1.learning-progress`: can-do statements, answer that stands out by length.**
-  File: `Content/Units/b1.learning-progress.json` — “Прогресс на учебном курсе”, 4 lessons.
-  Add `canDo` with exactly 4 strings, one per lesson.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.learning-progress.10`, `b1.learning-progress.19`.
-- [ ] `Junie Lite / Luna` **JL-071 — `b1.meet-new-people`: hints that give the answer.**
-  File: `Content/Units/b1.meet-new-people.json` — “Познакомиться в новой группе”, 7 lessons.
-  Rewrite `hint` so that it does not contain the answer: `b1.meet-new-people.02`.
-- [ ] `Junie Lite / Luna` **JL-072 — `b1.messages`: can-do statements.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: both inline Python checks failed at parse time due to PowerShell quoting; no assertions ran and no source edits were made. Establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` **JL-072 — `b1.messages`: can-do statements.**
   File: `Content/Units/b1.messages.json` — “Рабочие сообщения”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-073 — `b1.negotiate-deadline`: answer that stands out by length.**
-  File: `Content/Units/b1.negotiate-deadline.json` — “Договориться о реалистичном сроке”, 7 lessons.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.negotiate-deadline.01`.
-- [ ] `Junie Lite / Luna` **JL-074 — `b1.neighbour-project`: answer that stands out by length.**
-  File: `Content/Units/b1.neighbour-project.json` — “План общего сада”, 8 lessons.
-  Lengthen the wrong `options` so that the right one is not the only long one: `b1.neighbour-project.01`.
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first inline Python command failed at PowerShell argument parsing; the second infinitive predicate accepted only `-ть` and `-ти`, rejecting the valid reflexive infinitive `связаться`. Source edits were reverted; establish a reliable check covering `-ться` before editing the unit.
 - [ ] `Junie Lite / Luna` **JL-075 — `b1.phrasal-actions`: can-do statements, hints that give the answer.**
   File: `Content/Units/b1.phrasal-actions.json` — “Фразовые глаголы: повседневные действия”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
