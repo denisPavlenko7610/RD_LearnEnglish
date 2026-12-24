@@ -79,7 +79,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 - Before writing reusable code (parsing, saves, settings, audio, input, navigation, UI helpers, timers, localization, startup, state machines, stats, wallet, inventory, quests, cameras and so on), look in the sibling `../UnityTemplates` for an existing module or kit. Scan `../UnityTemplates/Assets/UnityTemplates/Documentation/ModulesCatalog.md` (every package in one line with its dependencies), then read the module `README.md`.
 - Reuse or adapt a fitting module. Write own code only when nothing fits, and say why in the task report. Never copy or fork module sources into this project.
-- Link a module by adding its unit to `UnityTemplates.txt` and running `../UnityTemplates/Tools/Link-UnityTemplates.ps1` with Unity closed.
+- Shared modules are local packages (`com.rd.templates.*`, `file:` entries in `Packages/manifest.json`). Add one with `../UnityTemplates/Tools/Templates.ps1 install -Project <game> -Packages <names> -Source Local -Apply`; it also adds the RD dependencies. Package files are the shared UnityTemplates working tree.
 
 ## Task records
 
@@ -118,3 +118,4 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## No side branches
 
 - Commit directly to `master`. Do not create feature or task branches unless the user asks for one.
+- Do not create git worktrees either, unless the user asks for one.

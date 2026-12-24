@@ -44,6 +44,18 @@ namespace LearnEnglish.Tests
 			Assert.That(ten.Earned, Is.True);
 		}
 
+		[TestCase(2026, 1, 4, 23, 59, 59, -1)]
+		[TestCase(2026, 1, 5, 0, 0, 0, 0)]
+		[TestCase(2026, 1, 7, 12, 30, 0, 0)]
+		[TestCase(2026, 1, 11, 23, 59, 59, 0)]
+		[TestCase(2026, 1, 12, 0, 0, 0, 1)]
+		public void WeekOfReturnsExpectedIndexAcrossMondayBoundaries(int year, int month, int day, int hour, int minute, int second, int expectedWeek)
+		{
+			var utcNow = new DateTime(year, month, day, hour, minute, second, DateTimeKind.Utc);
+
+			Assert.That(WeeklyTheme.WeekOf(utcNow), Is.EqualTo(expectedWeek));
+		}
+
 		[Test]
 		public void WeeklyThemeIsStableInsideAWeekAndVisitsEverySubject()
 		{

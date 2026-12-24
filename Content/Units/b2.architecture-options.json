@@ -14,9 +14,9 @@
       ],
       "options": [
         "The shared queue is simpler to monitor; separate queues reduce the impact of a failure.",
-        "Separate queues need no setup.",
-        "The shared queue guarantees there will be no failures.",
-        "Both options have exactly the same operational cost."
+        "Separate queues need no setup because failure isolation and monitoring are handled automatically without extra setup.",
+        "The shared queue guarantees there will be no failures, so separate queues add setup without reducing any operational risk.",
+        "Both options have exactly the same operational cost because setup effort and monitoring work are identical for either design."
       ],
       "hint": "Keep both the benefit and the limitation of each option.",
       "explanation": "A balanced comparison describes trade-offs without claiming a guarantee.",

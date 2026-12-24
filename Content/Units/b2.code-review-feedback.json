@@ -402,9 +402,9 @@
       ],
       "options": [
         "side effect of the change",
-        "variable name",
-        "duplicate code",
-        "return early"
+        "variable name used in the changed code",
+        "block of repeated code in the updated method",
+        "return statement placed before the remaining checks"
       ],
       "hint": "Начало ответа: side…",
       "explanation": "Side effect of the change — побочный эффект изменения. Is there a side effect of the change?",

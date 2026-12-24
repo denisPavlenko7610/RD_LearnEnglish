@@ -382,18 +382,6 @@ namespace LearnEnglish
 			await PersistMissionActionAsync(() => MissionSession.SkipCurrentAsync(_view.Budget.ActiveSeconds));
 		}
 
-		private async void ExitMission()
-		{
-			try
-			{
-				await ExitMissionAsync();
-			}
-			catch (Exception error)
-			{
-				RecoverMissionAsyncFailure(error);
-			}
-		}
-
 		internal async Awaitable ExitMissionAsync()
 		{
 			if (_view.Busy || MissionSession?.State != MissionSessionState.Running)

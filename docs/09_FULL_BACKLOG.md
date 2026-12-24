@@ -1876,3 +1876,326 @@ Open tasks live in [TASKS.md](TASKS.md).
 
 - [x] **LE-180 - Narrow 600x720 captures of every screen in every theme** with no clipped controls.
   - Evidence: see [Validation](VALIDATION.md#narrow-captures-of-every-screen-2026-12-24).
+- [x] **JL-077 - `b1.phrasal-work`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's seven lessons.
+  - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` was rebuilt
+    and checked up to date. `git diff --check` passed. See [Validation](VALIDATION.md#jl-077-b1phrasal-work-can-do-statements).
+- [x] **JL-078 - `b1.project-brief`: can-do statements and hint.** Added seven lesson-specific Russian can-do statements
+  with English examples and rewrote the `.03` hint and review hint without the answer.
+  - Evidence: Manual review confirmed each statement starts with an infinitive and uses an example from its lesson;
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed, and `Curriculum.json` contains the same
+    statements. See [Validation](VALIDATION.md#jl-078-b1project-brief-can-do-statements-and-hint).
+- [x] **JL-079 - `b1.reported-update`: can-do statements and hints.** Added seven lesson-specific Russian can-do statements
+  with English examples and rewrote the `.01`, `.03` (including its review hint) and `.04` hints without the answer.
+  - Evidence: see [Validation](VALIDATION.md#jl-079-b1reported-update-can-do-statements-and-hints).
+- [x] **JL-080 - `b1.share-experience`: answer that stands out by length.** Lengthened the three wrong options in
+  `b1.share-experience.step-out-of-my-comfort-zone`; each remains incorrect by meaning or grammar and is longer than the
+  27-character correct answer.
+  - Evidence: the targeted option-length and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-080-b1share-experience-answer-length).
+- [x] **JL-081 - `b1.share-opinion`: answer that stands out by length.** Lengthened the three wrong options in
+  `b1.share-opinion.01` so each is longer than the 89-character correct answer; the alternatives do not provide both a
+  clear preference and a practical reason.
+  - Evidence: the targeted option-length and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-081-b1share-opinion-answer-length).
+- [x] **JL-082 - `b1.support-a-point`: answer that stands out by length.** Lengthened the three wrong options in
+  `b1.support-a-point.01` to 133, 126 and 136 characters versus 113 for the correct answer; none gives the relevant
+  supporting example requested.
+  - Evidence: the targeted option-length and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-082-b1support-a-point-answer-length).
+- [x] **JL-083 - `b1.travel-repair`: can-do statements and hint.** Added seven lesson-specific Russian can-do statements
+  with English examples and rewrote the `.01` hint without the accepted answer.
+  - Evidence: the targeted statement, lesson-example, hint and generated-catalog checks, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-083-b1travel-repair-can-do-statements-and-hint).
+- [x] **JL-085 - `b1.used-to`: can-do statements and hints.** Added seven lesson-specific Russian can-do statements
+  with English examples. Rewrote the `.01` and `.04` hints without their accepted answers.
+  - Evidence: the targeted statement-count, infinitive, lesson-match, hint/answer and generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-085-b1used-to-can-do-statements-and-hints).
+- [x] **JL-086 - `b1.video-support`: can-do statements.** Added four lesson-specific Russian can-do statements with
+  English examples for the unit's four lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-match, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-086-b1video-support-can-do-statements).
+- [x] **JL-087 - `b1.word-deadlines`: can-do statements.** Added seven lesson-specific Russian can-do statements with
+  English examples for the unit's seven lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-match, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-087-b1word-deadlines-can-do-statements).
+- [x] **JL-088 - `b2.architecture-options`: answer length.** Lengthened the three wrong options in
+  `b2.architecture-options.01` to 117, 122 and 125 characters versus 87 for the correct answer; each remains incorrect
+  about setup, failure guarantees or operational cost.
+  - Evidence: the targeted option-length and source/generated-catalog checks, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-088-b2architecture-options-answer-length).
+- [x] **JL-090 - `b2.code-review-feedback`: answer length.** Lengthened the three wrong choices in
+  `b2.code-review-feedback.side-effect-of-the-change` to 38, 44 and 51 characters versus 25 for the correct answer.
+  - Evidence: the targeted option-length and source/generated-catalog checks, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-090-b2code-review-feedback-answer-length).
+- [x] **JL-091 - `b2.decisions`: can-do statements.** Added seven lesson-specific Russian can-do statements with English
+  examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-example, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-091-b2decisions-can-do-statements).
+- [x] **JL-092 - `b2.disagree-with-evidence`: answer length.** Lengthened the three wrong options in
+  `b2.disagree-with-evidence.01` to 148, 155 and 145 characters versus 123 for the correct answer. They remain wrong by
+  advising against testing, treating missing evidence as proof of failure, or overclaiming what one internal test proves.
+  - Evidence: the targeted option-length and source/generated-catalog checks, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-092-b2disagree-with-evidence-answer-length).
+- [x] **JL-093 - `b2.everyday-expressions`: can-do statements.** Added seven lesson-specific Russian can-do statements
+  with English examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-expression, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-093-b2everyday-expressions-can-do-statements).
+- [x] **JL-094 - `b2.everyday-phrasal`: can-do statements.** Added seven lesson-specific Russian can-do statements
+  with English examples using phrasal verbs from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-phrase, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-094-b2everyday-phrasal-can-do-statements).
+- [x] **JL-095 - `b2.everyday-words`: can-do statements.** Added seven lesson-specific Russian can-do statements with
+  English examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-word, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-095-b2everyday-words-can-do-statements).
+- [x] **JL-096 - `b2.evidence`: can-do statements.** Added seven lesson-specific Russian can-do statements with English
+  examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-example, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-096-b2evidence-can-do-statements).
+- [x] **JL-099 - `b2.lunch-space`: answer length.** Lengthened the three wrong options in `b2.lunch-space.01` to 119, 110
+  and 106 characters versus 97 for the correct answer; each remains wrong about seating capacity or the need to balance
+  both requirements.
+  - Evidence: the targeted option-length and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-099-b2lunch-space-answer-length).
+- [x] **JL-100 - `b2.meeting-actions`: can-do statements and answer length.** Added four lesson-specific Russian can-do
+  statements with English examples. Lengthened the three wrong options in `b2.meeting-actions.10` to 107, 100 and 105
+  characters versus 58 for the correct answer; they still dismiss or shut down the participant's concern.
+  - Evidence: the targeted statement-count, infinitive, lesson-match, length, option-length and source/generated-catalog
+    checks, `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-100-b2meeting-actions-can-do-and-answer-length).
+- [x] **JL-101 - `b2.meeting-follow-up`: answer length.** Lengthened the three wrong options in
+  `b2.meeting-follow-up.01` to 132, 146 and 129 characters versus 112 for the correct answer; they still incorrectly
+  report that the larger venue was approved, booked or that the team's decision and action were cancelled.
+  - Evidence: the targeted option-length and source/generated-catalog checks, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-101-b2meeting-follow-up-answer-length).
+- [x] **JL-103 - `b2.phrasal-followup`: can-do statements.** Added seven lesson-specific Russian can-do statements with
+  English examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-example, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-103-b2phrasal-followup-can-do-statements).
+- [x] **JL-104 - `b2.presentation-brief`: can-do statements.** Added four lesson-specific Russian can-do statements with
+  English examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-example, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-104-b2presentation-brief-can-do-statements).
+- [x] **JL-105 - `b2.professional-correspondence`: can-do statements and answer length.** Added four lesson-specific
+  Russian can-do statements with English examples from their corresponding lessons. Lengthened the wrong options in
+  `.01` to 104, 108 and 91 characters versus 55 for the correct answer, and in `.10` to 112, 107 and 99 characters
+  versus 54; they remain wrong by assuming unapproved decisions, cancelling dates or demanding an indefinite hold.
+  - Evidence: the targeted statement, option-length and source/generated-catalog checks, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-105-b2professional-correspondence-can-do-statements-and-answer-length).
+- [x] **JL-107 - `b2.proverbs`: can-do statements.** Added seven lesson-specific Russian can-do statements with English
+  examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-example, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-107-b2proverbs-can-do-statements).
+- [x] **JL-109 - `b2.summarize-discussion`: answer length.** Lengthened the three wrong options in
+  `b2.summarize-discussion.01` to 124, 124 and 131 characters versus 78 for the correct answer. Each omits or contradicts
+  one required recap fact: the owner, deadline or agreed action.
+  - Evidence: the targeted option-length and meaning checks, source/generated-catalog comparison, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-109-b2summarize-discussion-answer-length).
+- [x] **JL-110 - `b2.word-evidence`: can-do statements.** Added seven lesson-specific Russian can-do statements with
+  English examples from their corresponding lessons.
+  - Evidence: the targeted statement-count, infinitive, lesson-example, length and source/generated-catalog checks,
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-110-b2word-evidence-can-do-statements).
+- [x] **JL-111 - `b2.write-clear-email`: hint and answer length.** Rewrote the `.13` hint without the accepted answer and
+  lengthened the three wrong options in `b2.write-clear-email.at-your-earliest-convenience`; each now clearly describes
+  replying later than requested and is longer than the 28-character correct option.
+  - Evidence: the targeted hint/answer, option-length and source/generated-catalog checks, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-111-b2write-clear-email-hint-and-answer-length).
+- [x] **JL-112 - `b2.write-procedure`: answer length.** Lengthened the three wrong options in `b2.write-procedure.01`
+  to 106, 111 and 127 characters versus 93 for the correct answer. They remain wrong by saving the copy only after the
+  replacement or skipping the final open-and-check step.
+  - Evidence: the targeted option-length and meaning checks, source/generated-catalog comparison, `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-112-b2write-procedure-answer-length).
+- [x] **LE-209 - Remove dead code.** Removed the unused `ExitMission()` wrapper while retaining `ExitMissionAsync()`, and
+  deleted the empty `LearningTests.cs` and its `.meta` file.
+  - Evidence: `git grep -n -E 'ExitMission\b' -- Assets/_Project` returned no matches; the Unity CLI asset refresh returned
+    `success` with `compiling:false`; the scoped code diff and `git diff --check` passed. See
+    [Validation](VALIDATION.md#le-209-remove-dead-code).
+- [x] **JL-114 - `c1.everyday-expressions`: can-do statement.** Added one lesson-specific Russian can-do statement with an
+  English example from the lesson.
+  - Evidence: source review confirmed the single lesson-specific Russian infinitive and English example; content validation
+    enforced the one-per-lesson count and length, and `Build-Content.py --check` confirmed source/catalog parity. The
+    `Build-Content.py` and `Validate-Content.py` checks passed. See
+    [Validation](VALIDATION.md#jl-114-c1everyday-expressions-can-do-statement).
+- [x] **JL-115 - `c1.everyday-phrasal`: can-do statement.** Added one lesson-specific Russian can-do statement with an
+  English example using `phase out` from the lesson.
+  - Evidence: source review confirmed the one-lesson match, Russian infinitive and English example; `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-115-c1everyday-phrasal-can-do-statement).
+- [ ] **JL-116 - `c1.everyday-words`: can-do statement attempt — escalated.** The draft statement was reverted after two
+  targeted-check commands failed during PowerShell argument parsing before assertions ran; JL-116 remains open for
+  `Sonnet / Sol`.
+  - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed on the draft; after reverting
+    it, `Build-Content.py` successfully rebuilt the catalog from sources. No completion is claimed.
+- [x] **JL-117 - `c1.precision`: can-do statement.** Added one lesson-specific Russian can-do statement with an English
+  example from the lesson rule.
+  - Evidence: source review confirmed the single lesson's evidence-calibrated example and infinitive; `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-117-c1precision-can-do-statement).
+- [x] **JL-118 - `c1.synthesis`: can-do statement.** Added one lesson-specific Russian can-do statement with an English
+  contrast example from the lesson rule.
+  - Evidence: source review confirmed the one-lesson match, Russian infinitive, example and length; `Build-Content.py`,
+    `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-118-c1synthesis-can-do-statement).
+- [x] **JL-119 - Tests for `Curriculum`.** Added six focused tests covering null input, unit/exercise ID conflicts,
+  personal vocabulary version selection and empty-step behavior, and personal exercise ID lookup.
+  - Evidence: the Unity `7000.0.0b2` EditMode run passed all 9 tests in `LongRunPlanTests`, including the six new cases.
+    See [Validation](VALIDATION.md#jl-119-curriculum-tests).
+- [x] **JL-120 - Tests for `DailyWordCatalog`.** Added coverage for expanding a compact phrasal entry while preserving
+  existing entries, and for null/empty additions leaving the catalog unchanged.
+  - Evidence: after Unity asset refresh, the `DailyWordTests` EditMode run passed all 11 tests, including both new cases.
+    See [Validation](VALIDATION.md#jl-120-dailywordcatalog-tests).
+- [x] **JL-121 - Tests for `ExerciseVariant`.** Added eight parameterized cases for `IsStableContextId`, covering valid
+  lowercase IDs with allowed separators and boundaries, plus null, empty and invalid identifiers.
+  - Evidence: Unity `7000.0.0b2` EditMode run passed all 14 `ExerciseVariantTests`, including the eight new cases. See
+    [Validation](VALIDATION.md#jl-121-exercisevariant-tests).
+- [x] **JL-122 - Tests for `LegacyCurriculumAdapter`.** Added a focused test verifying `Adapt(null)` throws
+  `ArgumentNullException` with the `curriculum` parameter name.
+  - Evidence: Unity `7000.0.0b2` EditMode run passed the `AdaptRejectsNullCurriculum` test. See
+    [Validation](VALIDATION.md#jl-122-legacycurriculumadapter-tests).
+- [x] **JL-123 - Tests for `PlacementDiagnostic`.** Added constructor coverage for null and non-writing probes being
+  rejected with `ArgumentException`, plus acceptance of a valid writing probe.
+  - Evidence: Unity `7000.0.0b2` EditMode run passed all three `PlacementDiagnosticTests`. See
+    [Validation](VALIDATION.md#jl-123-placementdiagnostic-tests).
+- [x] **JL-124 - Tests for `AnswerEvaluation`.** Added constructor tests for undefined outcomes and unknown evidence
+  kinds, asserting the expected exception types and parameter names.
+  - Evidence: after Unity asset refresh and successful compilation, the focused `AnswerEvaluationTests` EditMode run
+    passed all 15 cases, including both new tests. See [Validation](VALIDATION.md#jl-124-answerevaluation-tests).
+- [x] **JL-125 - Tests for `AnswerMatcher`.** Added focused coverage for `Words` token splitting and normalization,
+  filtering punctuation-only tokens, and null, empty and whitespace-only input.
+  - Evidence: the focused Unity EditMode run passed all five `AnswerMatcherTests` cases. See
+    [Validation](VALIDATION.md#jl-125-answermatcher-tests).
+- [x] **JL-126 - Tests for `CourseProgress`.** Added coverage for `GainsSince(null)`, asserting the
+  `ArgumentNullException` parameter name `baseline`.
+  - Evidence: Unity `7000.0.0b2` recompiled without errors and all eight focused `CourseProgressTests` passed. See
+    [Validation](VALIDATION.md#jl-126-courseprogress-tests).
+- [x] **JL-127 - Tests for `LearningPolicy`.** Added direct parameterized coverage for `ReviewInterval(int stage)` at
+  every stage from 0 through the `ReviewStageCount` boundary.
+  - Evidence: after Unity `7000.0.0b2` recompilation, the focused `LearningPolicyTests` EditMode run passed all 21 cases,
+    including all six new interval cases. See [Validation](VALIDATION.md#jl-127-learningpolicy-tests).
+- [x] **JL-128 - Tests for `ReviewPolicy`.** Added tests for `Apply` rejecting a null attempt and mismatched skill IDs,
+  and `NeedsReview` rejecting null progress and non-UTC time; assertions verify exception parameters and messages.
+  - Evidence: Unity `7000.0.0b2` reported no compilation errors, and all 16 focused `ReviewPolicyTests` EditMode cases
+    passed, including the four new tests. See [Validation](VALIDATION.md#jl-128-reviewpolicy-tests).
+- [x] **JL-129 - Tests for `LearningDiagnostics`.** Added direct `Aggregate` tests for null-profile rejection, grouped
+  mode/outcome counts and duration totals across skills, and an empty profile.
+  - Evidence: Unity `7000.0.0b2` compiled without errors and all three focused `LearningDiagnosticsTests` passed. See
+    [Validation](VALIDATION.md#jl-129-learningdiagnostics-tests).
+- [x] **JL-130 - Tests for `WeeklyReviewDocument`.** Added parameterized `WeekStartUtc` refusal coverage for local and
+  unspecified `DateTime` kinds, checking the `utcNow` parameter and required UTC error message.
+  - Evidence: Unity recompilation reported no errors, and the focused `WeeklyReviewTests` EditMode run passed all 11 cases,
+    including both new invalid-kind cases. See [Validation](VALIDATION.md#jl-130-weeklyreviewdocument-tests).
+- [x] **JL-131 - Tests for `WeeklyPracticeWeek`.** Added rejection tests for unknown strands in `SecondsFor` and
+  `AddSeconds`, plus invalid durations (`NaN`, infinities and negative values); verified rejected calls do not mutate the
+  week and valid activity accumulates for all known strands, including zero seconds.
+  - Evidence: Unity `7000.0.0b2` compiled without errors and all 14 focused `WeeklyPracticeWeekTests` passed. See
+    [Validation](VALIDATION.md#jl-131-weeklypracticeweek-tests).
+- [x] **JL-132 - Tests for `MissionLevelPolicy`.** Added focused `Suits` tests confirming null plans and null curricula
+  throw `ArgumentNullException` with the respective parameter names.
+  - Evidence: Unity compilation completed successfully and both focused `MissionLevelPolicyTests` passed. See
+    [Validation](VALIDATION.md#jl-132-missionlevelpolicy-tests).
+- [x] **JL-133 - Tests for `MissionResponseEvaluation`.** Added coverage for the internal constructor refusing a null
+  `AnswerEvaluation`, asserting the `ArgumentNullException` and `evaluation` parameter.
+  - Evidence: Unity `7000.0.0b2` recompiled without errors and the focused `MissionResponseEvaluationTests` EditMode run
+    passed. See [Validation](VALIDATION.md#jl-133-missionresponseevaluation-tests).
+- [x] **JL-134 - Tests for `MissionRunner`.** Added tests for null mission definitions and missing checkpoint plan IDs
+  (`null`, empty and whitespace), verifying exception types, parameter names and the required message.
+  - Evidence: Unity recompilation completed successfully, and all 11 focused `MissionRunnerTests` passed, including the
+    four new cases. See [Validation](VALIDATION.md#jl-134-missionrunner-tests).
+- [x] **JL-135 - Tests for `MissionSessionPlanBuilder`.** Added focused `TryAttach` coverage for null arguments, every
+  invalid-plan condition, missing or incompatible transfer variants, and successful attachment without mutating the
+  source plan.
+  - Evidence: Unity recompilation completed without errors, and all 29 focused `MissionSessionTests` passed, including
+    the new refusal and success cases. See [Validation](VALIDATION.md#jl-135-missionsessionplanbuilder-tests).
+- [x] **JL-136 - Tests for `PersonalVocabularyCurriculumBuilder`.** Added `ContentVersion` refusal and stability coverage,
+  plus valid and boundary cases for stable unit and exercise IDs. Fixed null-entry handling before ID sorting after the
+  regression test exposed a `NullReferenceException` instead of the specified `ArgumentException`.
+  - Evidence: Unity recompilation completed successfully, and all 11 focused `PersonalVocabularyCurriculumBuilderTests`
+    passed. See [Validation](VALIDATION.md#jl-136-personalvocabularycurriculumbuilder-tests).
+- [x] **JL-137 - Tests for `CourseRoute`.** Added `From` coverage for starting at a requested unit, wrapping around and
+  falling back to the first unit for an unknown ID. Added `Resolve` coverage for selecting the next eligible unit with
+  an unintroduced exercise and its missing-input/no-pending boundaries.
+  - Evidence: Unity recompilation completed successfully, and all five focused `CourseRouteTests` passed. See
+    [Validation](VALIDATION.md#jl-137-courseroute-tests).
+- [x] **JL-138 - Tests for `WeeklyTheme`.** Added parameterized `WeekOf` coverage for the week before the origin,
+  the initial Monday, a date inside the week, the final second of Sunday and the next Monday boundary.
+  - Evidence: Unity recompilation completed successfully, and all 14 focused `CelebrationTests` passed. See
+    [Validation](VALIDATION.md#jl-138-weeklytheme-tests).
+- [x] **JL-139 - Tests for `WeeklyThemeProgress`.** Added parameterized `Record` refusal coverage for null, empty and
+  whitespace lesson IDs; assertions verify the exception details and that progress remains unchanged.
+  - Evidence: Unity recompilation reported no compiler errors, and all three focused `WeeklyThemeProgressTests` cases
+    passed. See [Validation](VALIDATION.md#jl-139-weeklythemeprogress-tests).
+- [x] **JL-140 - Tests for `StudyFocus`.** Added direct `Priority` coverage for matching and non-matching general and work
+  themes, reading mode and transcript, the legacy listening focus, speaking conversations, and null/unknown focus values.
+  - Evidence: after Unity script recompilation, all 28 focused `SettingsTests` passed, including the 12 new priority cases.
+    See [Validation](VALIDATION.md#jl-140-studyfocus-tests).
+- [x] **JL-141 - Tests for `StoryDefinition`.** Added parameterized `IsStableId` coverage for valid lowercase IDs and
+  null, empty, invalid boundary separators, uppercase, whitespace, slash and non-ASCII input.
+  - Evidence: Unity script recompilation completed successfully, and all 23 focused `StoryDefinitionTests` passed. See
+    [Validation](VALIDATION.md#jl-141-storydefinition-tests).
+- [x] **JL-142 - Tests for `LessonCheckpointStore`, part 1.** Added coverage for checkpoint copy/state methods and
+  `SaveSkillProfileAsync` success, clearing and missing-repository refusal, plus refusal to discard an unavailable skill
+  checkpoint through a repository without explicit discard support.
+  - Evidence: after Unity asset refresh and successful recompilation, all eight focused `LessonCheckpointStoreTests`
+    passed. See [Validation](VALIDATION.md#jl-142-lessoncheckpointstore-tests).
+- [x] **JL-143 - Tests for `LessonCheckpointStore`, part 2.** Added coverage for legacy `SaveProfileAsync`, `ClearAsync`
+  with each checkpoint owner and without a skill repository, and successful explicit discard of unavailable checkpoints
+  from both repositories. The tests verify cleared state and detached skill-profile results.
+  - Evidence: after Unity asset refresh and recompilation, all 13 focused `LessonCheckpointStoreTests` passed. See
+    [Validation](VALIDATION.md#jl-143-lessoncheckpointstore-tests).
+- [ ] **JL-144 - Tests for `LessonSession`, part 1 — escalated.** The attempted tests were reverted after repeated focused
+  EditMode failures: the initial checkpoint fixture violated the cursor/outcome invariant, and the corrected fixture's
+  assertion omitted the standard `checkpoint` parameter suffix. JL-144 remains open for `Sonnet / Sol`.
+- [ ] **JL-145 - Tests for `LessonSession`, part 2 — escalated.** The attempted tests were reverted after two focused
+  EditMode runs failed to provide current-source evidence: one fixture tried to start a session while its checkpoint was
+  unavailable, and the next run still discovered that removed test from a stale Unity test assembly. JL-145 remains open
+  for `Sonnet / Sol`; refresh and recompile the test assembly before retrying.
+- [x] **JL-146 - Tests for `SessionBudget`.** Added null-clock constructor coverage and parameterized invalid elapsed-time
+  cases for NaN, both infinities and a negative value. The restore tests also verify the exception parameter and that
+  existing budget state is unchanged.
+  - Evidence: Unity recompilation succeeded and all 11 focused `SessionBudgetTests` passed. See
+    [Validation](VALIDATION.md#jl-146-sessionbudget-tests).
+- [x] **JL-147 - Tests for `MissionSession`, part 1.** Added focused constructor coverage for required null arguments,
+  missing checkpoint owners, unresolved or mismatched skill-profile checkpoints, incomplete exercise checkpoints and
+  plans with uncommitted exercise steps.
+  - Evidence: after Unity asset refresh and successful recompilation, all 43 focused `MissionSessionTests` passed,
+    including all 14 new cases. See [Validation](VALIDATION.md#jl-147-missionsession-constructor-tests).
+- [x] **JL-148 - Tests for `MissionSession`, part 2.** Added coverage for retry without a pending save, checkpoint-clear
+  refusals while saving, after a failed save and while the mission is running, plus valid and mismatched mission/transfer
+  plans.
+  - Evidence: Unity recompilation succeeded and all 66 focused `MissionSessionTests` passed. See
+    [Validation](VALIDATION.md#jl-148-missionsession-tests).
+- [x] **JL-149 - Tests for `MissionSession`, part 3.** Added coverage for `SkipCurrentAsync` accepting zero elapsed time,
+  persisting skipped evidence through the terminal fallback, and rejecting NaN, infinite and negative times without mutation.
+  - Evidence: after Unity recompilation, all 71 focused `MissionSessionTests` passed; the full EditMode suite also passed.
+    See [Validation](VALIDATION.md#jl-149-missionsession-skipcurrentasync-tests).
+- [x] **JL-150 - Tests for `MissionSessionFactory`, part 1.** Added constructor coverage for all six null dependencies
+  and `AttachIfFits(null)`, asserting the corresponding argument names.
+  - Evidence: Unity recompilation succeeded, the focused EditMode run passed all seven `MissionSessionFactoryTests`, and
+    `groundTruth.consoleErrors=0`. See
+    [Validation](VALIDATION.md#jl-150-missionsessionfactory-tests).
+- [x] **JL-151 - Tests for `MissionSessionFactory`, part 2.** Added coverage for `Create`, `FindDefinition`,
+  `FindMissionLevel`, `AttachIfFits` and `ValidateCheckpoint`, including authored success paths and invalid mission data.
+  Fixed `ValidateCheckpoint` ordering so a mission-run checkpoint without a planned mission reports the intended
+  `checkpoint` argument error before general checkpoint validation.
+  - Evidence: Unity recompilation succeeded and all 20 focused `MissionSessionFactoryTests` passed. See
+    [Validation](VALIDATION.md#jl-151-missionsessionfactory-tests).
+- [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
+  Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
+  smaller and short windows hide the time explanation.
+  - Decision: the first-run welcome card stays above the plan; its three entry choices are the next step on a new profile.
+  - Evidence: `TodayFoldPlayModeTests` and the affected PlayMode fixtures passed, EditMode 588/588. See
+    [Validation](VALIDATION.md#le-230-today-main-action).

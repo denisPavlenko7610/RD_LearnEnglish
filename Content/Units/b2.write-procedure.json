@@ -14,9 +14,9 @@
       ],
       "options": [
         "First save a copy of the current file; then replace it and confirm that the new report opens.",
-        "Replace the file and hope the report is correct.",
-        "Save a copy only if the new report fails.",
-        "The report should probably be changed soon."
+        "Replace the current file first; then save a copy of the replacement and confirm that the new report opens.",
+        "Save a copy only after replacing the current file; then open the new report and verify that it loads correctly.",
+        "First save a copy of the current file; then replace it, but do not open the new report to check whether the replacement worked."
       ],
       "hint": "Проверьте, названы ли предварительное условие, действие и итоговая проверка.",
       "explanation": "Инструкция сохраняет копию до замены и требует проверить результат.",

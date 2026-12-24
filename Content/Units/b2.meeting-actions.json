@@ -450,9 +450,9 @@
       ],
       "options": [
         "Could you explain which part of the timeline concerns you?",
-        "That concern is irrelevant",
-        "We will not discuss it",
-        "Everyone else has already agreed"
+        "That concern is irrelevant, so there is no need to explain which part of the proposed timeline worries you.",
+        "We will not discuss the deadline or invite further comments about any part of the proposed timeline.",
+        "Everyone else has already agreed, so we should not spend time discussing your concern about the deadline."
       ],
       "hint": "Ask for the specific reason before dismissing the concern.",
       "explanation": "The open question invites the participant to explain the concern.",
@@ -683,5 +683,11 @@
   "modelPhrase": "Could we agree on who will circulate the minutes?",
   "cluster": "Meetings",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "Назвать пункт повестки: The team added two items to the agenda.",
+    "Назвать компромисс между сроком и ценой: The main trade-off is speed versus cost.",
+    "Уточнить причину возражения: Could you explain which part of the timeline concerns you?",
+    "Назвать ответственного за отзывы: Nia will collect feedback."
+  ]
 }

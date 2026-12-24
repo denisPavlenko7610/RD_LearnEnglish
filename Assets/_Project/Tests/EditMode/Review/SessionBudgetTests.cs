@@ -7,6 +7,37 @@ namespace LearnEnglish.Tests
 	public sealed class SessionBudgetTests
 	{
 		[Test]
+		public void SessionBudgetRejectsNullClock()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() => new SessionBudget(null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("clock"));
+		}
+
+		[TestCase(double.NaN)]
+		[TestCase(double.PositiveInfinity)]
+		[TestCase(double.NegativeInfinity)]
+		[TestCase(-0.5d)]
+		public void SessionBudgetRestoreRejectsInvalidElapsedTimeWithoutChangingState(double activeSeconds)
+		{
+			var budget = new SessionBudget(new FakeClock());
+			budget.Choose(10);
+			budget.LessonDone("Can do A");
+
+			var exception = Assert.Throws<ArgumentOutOfRangeException>(() => budget.Restore(
+				15,
+				activeSeconds,
+				new[] { new SessionStepOutcome { lessonFinished = true, canDoConfirmed = true, canDo = "Can do B" } }
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("activeSeconds"));
+			Assert.That(budget.Minutes, Is.EqualTo(10));
+			Assert.That(budget.ActiveSeconds, Is.Zero);
+			Assert.That(budget.Lessons, Is.EqualTo(1));
+			Assert.That(budget.CanDo, Is.EqualTo(new[] { "Can do A" }));
+		}
+
+		[Test]
 		public void SessionBudgetOffersAStopOnlyAfterTheChosenTimeAndOnlyWhenChosen()
 		{
 			var clock = new FakeClock

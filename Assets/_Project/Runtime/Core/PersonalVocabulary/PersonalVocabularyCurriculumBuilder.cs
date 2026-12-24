@@ -39,13 +39,15 @@ namespace LearnEnglish.Core
 				throw new ArgumentNullException(nameof(entries));
 			if (entries.Length == 0)
 				return string.Empty;
+			foreach (var entry in entries)
+			{
+				if (entry == null)
+					throw new ArgumentException("Personal vocabulary contains a null entry.", nameof(entries));
+			}
 
 			ulong hash = FnvOffset;
 			foreach (var entry in entries.OrderBy(entry => entry.id, StringComparer.Ordinal))
 			{
-				if (entry == null)
-					throw new ArgumentException("Personal vocabulary contains a null entry.", nameof(entries));
-
 				hash = Add(hash, entry.id);
 				hash = Add(hash, entry.term);
 				hash = Add(hash, entry.meaning);

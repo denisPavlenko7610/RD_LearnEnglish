@@ -18,7 +18,7 @@
         "spoke",
         "talked"
       ],
-      "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+      "hint": "Проверьте, указано ли после глагола лицо, которому сообщили новость.",
       "explanation": "После told можно сразу поставить получателя us.",
       "lesson": 1,
       "stage": "recognise"
@@ -51,11 +51,11 @@
         "said"
       ],
       "options": [],
-      "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+      "hint": "Поставьте глагол сообщения в прошедшее время.",
       "explanation": "Прошедшая форма say — said.",
       "reviewContext": {
         "context": "The notice ___ that the lift was closed. (Используйте прошедшую форму say.)",
-        "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+        "hint": "Поставьте глагол сообщения в прошедшее время.",
         "explanation": "The notice said — в объявлении было сказано."
       },
       "lesson": 1,
@@ -69,7 +69,7 @@
         "told"
       ],
       "options": [],
-      "hint": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.",
+      "hint": "Учитывайте, кому адресовано сообщение, и согласуйте форму с этим дополнением.",
       "explanation": "Tell → told. Получатель me стоит сразу после глагола.",
       "dialogue": "You: Did you hear from Nina?\n\nRob: Yes, she told me the parcel was ready.\n\nYou: Great. I’ll collect it after lunch.",
       "lesson": 1,
@@ -1092,5 +1092,14 @@
   ],
   "cluster": "Correspondence",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "Передать, что собеседник кому-то сообщил: Leo told us that the workshop was full.",
+    "Передать сообщение и просьбу коллеги: She told me that she was busy.",
+    "Передать вопрос с прямым порядком слов: Anna asked where the keys were.",
+    "Передать сообщение коллеги и вопрос о встрече: He asked if the meeting could start at two.",
+    "Сообщить команде важную информацию: Please inform the team.",
+    "Дать совет и попросить подождать: I advise you to wait.",
+    "Передать сообщение от имени команды: I can speak on behalf of the team."
+  ]
 }

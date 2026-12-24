@@ -24,6 +24,47 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ApplyRejectsNullAttempt()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() => ReviewPolicy.Apply(null, null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("attempt"));
+		}
+
+		[Test]
+		public void ApplyRejectsAttemptForDifferentSkill()
+		{
+			var progress = new SkillProgress { skillId = SkillId };
+			var attempt = CreateAttempt("different-skill", AttemptOutcome.Correct, EvidenceChannel.Writing, ReviewUtc);
+			attempt.skillId = "sense:issue.resolution";
+
+			var exception = Assert.Throws<ArgumentException>(() => ReviewPolicy.Apply(progress, attempt));
+
+			Assert.That(exception.ParamName, Is.EqualTo("attempt"));
+			Assert.That(exception.Message, Does.StartWith("Attempt evidence skill ID does not match progress."));
+		}
+
+		[Test]
+		public void NeedsReviewRejectsNullProgress()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() => ReviewPolicy.NeedsReview(null, ReviewUtc));
+
+			Assert.That(exception.ParamName, Is.EqualTo("progress"));
+		}
+
+		[Test]
+		public void NeedsReviewRejectsNonUtcTime()
+		{
+			var progress = new SkillProgress { skillId = SkillId };
+			DateTime nonUtc = DateTime.SpecifyKind(ReviewUtc, DateTimeKind.Unspecified);
+
+			var exception = Assert.Throws<ArgumentException>(() => ReviewPolicy.NeedsReview(progress, nonUtc));
+
+			Assert.That(exception.ParamName, Is.EqualTo("utcNow"));
+			Assert.That(exception.Message, Does.StartWith("Review time must be UTC."));
+		}
+
+		[Test]
 		public void DueIndependentSuccessAdvancesEveryStageAndUsesTheNextInterval()
 		{
 			for (int stage = 0; stage <= ReviewPolicy.ReviewStageCount; stage++)

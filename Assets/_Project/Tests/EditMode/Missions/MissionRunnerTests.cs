@@ -7,6 +7,27 @@ namespace LearnEnglish.Tests
 	public sealed class MissionRunnerTests
 	{
 		[Test]
+		public void ConstructorRejectsNullDefinition()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() => new MissionRunner(null, CreateCatalog()));
+
+			Assert.That(exception.ParamName, Is.EqualTo("definition"));
+		}
+
+		[TestCase(null)]
+		[TestCase("")]
+		[TestCase(" ")]
+		public void CreateCheckpointRejectsMissingPlanId(string planId)
+		{
+			var runner = new MissionRunner(CreateMission(), CreateCatalog());
+
+			var exception = Assert.Throws<ArgumentException>(() => runner.CreateCheckpoint(planId));
+
+			Assert.That(exception.ParamName, Is.EqualTo("planId"));
+			Assert.That(exception.Message, Does.StartWith("Mission checkpoint plan ID is required."));
+		}
+
+		[Test]
 		public void AuthoredIntentBranchesReachTheFinaleAndKeepInteractionEvidenceWithoutCanDo()
 		{
 			var runner = new MissionRunner(CreateMission(), CreateCatalog());

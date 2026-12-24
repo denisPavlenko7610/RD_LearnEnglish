@@ -1937,10 +1937,6 @@ TextField:focus .unity-text-field__input {
     margin-bottom: 4px;
 }
 
-#homeCourseBar {
-    margin-bottom: 14px;
-}
-
 .course-progress .progress-stack {
     height: 14px;
     border-radius: 7px;
@@ -2154,15 +2150,6 @@ TextField:focus .unity-text-field__input {
     min-height: 36px;
     margin-left: 8px;
     padding: 6px 12px;
-}
-
-.today-course-progress .progress-stack {
-    height: 8px;
-    margin-top: 8px;
-}
-
-.today-course-progress #homeCourseBar {
-    margin-bottom: 0;
 }
 
 .course-roadmap-list {
@@ -3635,7 +3622,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster #headline {
-    font-size: 46px;
+    font-size: 38px;
     margin-bottom: 4px;
     white-space: normal;
 }
@@ -3741,10 +3728,6 @@ TextField:focus .unity-text-field__input {
     font-size: 34px;
 }
 
-.compact .look-poster .hero-time .tabs {
-    flex-wrap: wrap;
-}
-
 .compact .look-poster .hero-character {
     right: -10px;
     width: 236px;
@@ -3768,7 +3751,42 @@ TextField:focus .unity-text-field__input {
 }
 
 .short .look-poster #headline {
-    font-size: 34px;
+    font-size: 28px;
+}
+
+.short #headline {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.short #subtitle {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.short .hero-copy .eyebrow {
+    margin-bottom: 6px;
+}
+
+.short .look-poster .hero-copy {
+    padding: 14px 20px;
+}
+
+.short #timeNote {
+    display: none;
+}
+
+.short .hero-plan, .short .hero-time {
+    margin-bottom: 6px;
+}
+
+.short .look-poster .hero-actions {
+    margin-top: 4px;
+}
+
+.short .look-poster .hero-actions .accent {
+    min-height: 48px;
+    padding: 6px 32px;
 }
 
 .look-poster {
@@ -4468,10 +4486,6 @@ TextField:focus .unity-text-field__input {
     min-width: 0;
     padding: 7px 5px;
     font-size: 14px;
-}
-
-.compact .hero-time .tabs {
-    flex-wrap: wrap;
 }
 
 .look-card .theme-caption {

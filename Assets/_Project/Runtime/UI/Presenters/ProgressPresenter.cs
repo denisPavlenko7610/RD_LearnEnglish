@@ -186,15 +186,6 @@ namespace LearnEnglish
 		internal void RenderHomeProgress()
 		{
 			var progress = BuildCourseProgress();
-			var course = progress.Course;
-			_view.L("homeCourseProgress").text = _view.T(
-				"homeCourseProgress",
-				course.Recalled,
-				course.Delayed,
-				course.Practised,
-				course.Total
-			);
-			RenderStack(_view.E("homeCourseBar"), course);
 			var routeUnit = _view.Curriculum.units.FirstOrDefault(unit => unit.id == _view.Session.Profile.lastUnit);
 			if (routeUnit == null)
 			{

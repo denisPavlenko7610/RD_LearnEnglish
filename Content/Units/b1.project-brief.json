@@ -52,11 +52,11 @@
         "confirm"
       ],
       "options": [],
-      "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
+      "hint": "Это вводное выражение помогает кратко проверить договорённость.",
       "explanation": "Just to confirm предваряет проверку конкретной договорённости.",
       "reviewContext": {
         "context": "Just to ___, we only need one page. (Начните со значения «подтвердить».)",
-        "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
+        "hint": "Это вводное выражение помогает кратко проверить договорённость.",
         "explanation": "Confirm вводит краткое уточнение о составе работы."
       },
       "lesson": 1,
@@ -1069,5 +1069,14 @@
   ],
   "cluster": "Projects and workplace",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "Уточнять, о какой версии идёт речь: Do you mean the latest version?",
+    "Называть результат к сдаче: The first deliverable is a short report.",
+    "Просить подробное объяснение: Could you explain the task in detail?",
+    "Согласовывать начало работы: Can we go ahead with the first draft?",
+    "Называть ресурс проекта: Time is a key resource.",
+    "Обсуждать прототип: We built a prototype.",
+    "Выяснять потребности пользователей: Start with user needs."
+  ]
 }

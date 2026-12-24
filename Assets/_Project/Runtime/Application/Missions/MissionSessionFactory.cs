@@ -108,11 +108,12 @@ namespace LearnEnglish
 		{
 			if (checkpoint == null)
 				throw new ArgumentNullException(nameof(checkpoint));
+			if (checkpoint.missionCheckpoint != null && checkpoint.plan?.mission == null)
+				throw new ArgumentException("Mission checkpoint has no planned mission.", nameof(checkpoint));
+
 			checkpoint.Validate(_curriculum);
 			if (checkpoint.missionCheckpoint == null && checkpoint.plan.mission == null)
 				return;
-			if (checkpoint.plan.mission == null)
-				throw new ArgumentException("Mission checkpoint has no planned mission.", nameof(checkpoint));
 
 			var entry = _content.FindEntry(checkpoint.plan.mission.missionId);
 			if (entry == null)

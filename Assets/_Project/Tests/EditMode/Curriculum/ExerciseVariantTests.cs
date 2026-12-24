@@ -136,6 +136,24 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => variant.Validate());
 		}
 
+		[TestCase("work.daily_status-2")]
+		[TestCase("a")]
+		public void IsStableContextIdAcceptsLowercaseIdentifiersWithAllowedSeparators(string value)
+		{
+			Assert.That(ExerciseVariant.IsStableContextId(value), Is.True);
+		}
+
+		[TestCase(null)]
+		[TestCase("")]
+		[TestCase(".work")]
+		[TestCase("work-")]
+		[TestCase("Work.daily")]
+		[TestCase("work/daily")]
+		public void IsStableContextIdRejectsEmptyOrInvalidIdentifiers(string value)
+		{
+			Assert.That(ExerciseVariant.IsStableContextId(value), Is.False);
+		}
+
 		private static Curriculum CreateLegacyCurriculum()
 		{
 			Exercise introduction = CreateLegacyExercise("legacy.introduction", 0, null, "Read a greeting.");

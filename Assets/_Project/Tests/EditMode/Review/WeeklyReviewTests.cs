@@ -89,6 +89,18 @@ namespace LearnEnglish.Tests
 			}.Validate());
 		}
 
+		[TestCase(DateTimeKind.Local)]
+		[TestCase(DateTimeKind.Unspecified)]
+		public void WeekStartUtcRejectsNonUtcTime(DateTimeKind kind)
+		{
+			DateTime nonUtc = DateTime.SpecifyKind(new DateTime(2026, 12, 14, 12, 0, 0), kind);
+
+			var exception = Assert.Throws<ArgumentException>(() => WeeklyReviewDocument.WeekStartUtc(nonUtc));
+
+			Assert.That(exception.ParamName, Is.EqualTo("utcNow"));
+			Assert.That(exception.Message, Does.StartWith("Weekly review time must be UTC."));
+		}
+
 		[Test]
 		public void ExerciseFormatsMapToDescriptiveStrandsWithoutMasteryClaims()
 		{

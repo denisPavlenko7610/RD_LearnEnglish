@@ -11,6 +11,99 @@ namespace LearnEnglish.Tests
 	{
 		private static readonly DateTime Start = new(2027, 1, 4, 9, 0, 0, DateTimeKind.Utc);
 
+		[Test]
+		public void SetPersonalVocabularyEntriesRejectsNull()
+		{
+			var curriculum = EmptyCurriculum();
+			var exception = Assert.Throws<ArgumentNullException>(() => curriculum.SetPersonalVocabularyEntries(null));
+			Assert.That(exception.ParamName, Is.EqualTo("entries"));
+		}
+
+		[Test]
+		public void SetPersonalVocabularyEntriesRejectsUnitIdConflicts()
+		{
+			var entry = CreatePersonalEntry("unit-conflict", "issue", "a problem");
+			var curriculum = new Curriculum
+			{
+				units = new[]
+				{
+					new Unit
+					{
+						id = PersonalVocabularyCurriculumBuilder.UnitId(entry.id),
+						exercises = Array.Empty<Exercise>()
+					}
+				}
+			};
+
+			var exception = Assert.Throws<ArgumentException>(() => curriculum.SetPersonalVocabularyEntries(new[] { entry }));
+			Assert.That(exception.Message, Does.Contain("Personal vocabulary unit ID conflicts with the curriculum."));
+		}
+
+		[Test]
+		public void SetPersonalVocabularyEntriesRejectsExerciseIdConflicts()
+		{
+			var entry = CreatePersonalEntry("exercise-conflict", "issue", "a problem");
+			var curriculum = new Curriculum
+			{
+				units = new[]
+				{
+					new Unit
+					{
+						id = "existing-unit",
+						exercises = new[]
+						{
+							new Exercise { id = PersonalVocabularyCurriculumBuilder.ExerciseId(entry.id, true) }
+						}
+					}
+				}
+			};
+
+			var exception = Assert.Throws<ArgumentException>(() => curriculum.SetPersonalVocabularyEntries(new[] { entry }));
+			Assert.That(exception.Message, Does.Contain("Personal vocabulary exercise ID conflicts with the curriculum."));
+		}
+
+		[Test]
+		public void PersonalVocabularyVersionForUsesOnlyReferencedEntries()
+		{
+			var entries = new[]
+			{
+				CreatePersonalEntry("first-entry", "issue", "a problem"),
+				CreatePersonalEntry("second-entry", "schedule", "a plan of times")
+			};
+			var curriculum = EmptyCurriculum();
+			curriculum.SetPersonalVocabularyEntries(entries);
+
+			string version = curriculum.PersonalVocabularyVersionFor(new[]
+			{
+				new SessionStep { personalEntryId = entries[0].id },
+				new SessionStep { personalEntryId = "unknown-entry" },
+				new SessionStep()
+			});
+
+			Assert.That(version, Is.EqualTo(PersonalVocabularyCurriculumBuilder.ContentVersion(new[] { entries[0] })));
+		}
+
+		[Test]
+		public void PersonalVocabularyVersionForReturnsEmptyForNoSteps()
+		{
+			var curriculum = EmptyCurriculum();
+			curriculum.SetPersonalVocabularyEntries(new[] { CreatePersonalEntry("entry", "issue", "a problem") });
+
+			Assert.That(curriculum.PersonalVocabularyVersionFor(Array.Empty<SessionStep>()), Is.Empty);
+		}
+
+		[Test]
+		public void PersonalEntryIdForExerciseFindsPersonalEntryAndReturnsEmptyForUnknownExercise()
+		{
+			var entry = CreatePersonalEntry("entry", "issue", "a problem");
+			var curriculum = EmptyCurriculum();
+			curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			var unit = curriculum.PersonalUnitForEntry(entry.id);
+
+			Assert.That(curriculum.PersonalEntryIdForExercise(unit.exercises[0].id), Is.EqualTo(entry.id));
+			Assert.That(curriculum.PersonalEntryIdForExercise("unknown-exercise"), Is.Empty);
+		}
+
 		[TestCase(5, 0d, 45)]
 		[TestCase(10, 0d, 90)]
 		[TestCase(15, 0.2d, 90)]
@@ -81,6 +174,16 @@ namespace LearnEnglish.Tests
 			Assert.That(confirmed, Is.GreaterThan(0));
 			Assert.That(repository.Profile.items.Count, Is.GreaterThanOrEqualTo(days * (minutes * 2 / 5) * 9 / 10));
 		}
+
+		private static Curriculum EmptyCurriculum() => new() { units = Array.Empty<Unit>() };
+
+		private static PersonalEntry CreatePersonalEntry(string id, string term, string meaning) => new()
+		{
+			id = id,
+			term = term,
+			meaning = meaning,
+			createdUtc = "2026-11-18T12:00:00.0000000Z"
+		};
 
 		private static int Level(Curriculum curriculum, string unitId) =>
 			Array.IndexOf(Curriculum.Levels, curriculum.UnitById(unitId).level);

@@ -90,7 +90,7 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && Shown("checkpointRecovery"));
 
-			StringAssert.Contains($"встречалось {document.items.Count}", Root.Q<Label>("homeCourseProgress").text);
+			StringAssert.Contains($"встречалось: {document.items.Count}", CourseSummary());
 			Assert.That(Root.Q<Button>("continueButton").enabledSelf, Is.False);
 			Assert.That(Root.Q<Label>("checkpointRecoveryNote").text, Does.Contain("Ваш прогресс сохранён"));
 			Press("checkpointDiscard");
@@ -188,9 +188,10 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			string expectedAttempts = (initialProfile.attempts + 2).ToString();
 			yield return WaitFor(
-				() => Shown("homeScreen") && Root.Q<Label>("homeCourseProgress").text.Contains($"встречалось {expectedAttempts}"),
-				"home screen with cumulative attempt count after restart"
+				() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text),
+				"home screen after restart"
 			);
+			StringAssert.Contains($"встречалось: {expectedAttempts}", CourseSummary());
 
 			Assert.That(UnityEngine.Object.FindObjectsByType<EnglishBootstrap>().Length, Is.EqualTo(1));
 			Press("continueButton");

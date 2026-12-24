@@ -102,12 +102,6 @@
                                 <ui:Button name="progressButton" class="ghost"/>
                             </ui:VisualElement>
                             <ui:Label name="homeRouteProgress" class="rule home-route-progress"/>
-                            <ui:Label name="homeCourseProgress" class="small"/>
-                            <ui:VisualElement name="homeCourseBar" class="progress-stack">
-                                <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
-                                <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
-                                <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
-                            </ui:VisualElement>
                             <ui:VisualElement name="nextMilestone" class="next-milestone">
                                 <ui:VisualElement class="milestone-medal milestone-medal-small"><ui:VisualElement class="milestone-icon"/></ui:VisualElement>
                                 <ui:Label name="nextMilestoneText" class="small next-milestone-text"/>

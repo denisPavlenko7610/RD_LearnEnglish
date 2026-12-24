@@ -9,6 +9,17 @@ namespace LearnEnglish.Tests
 {
 	public sealed class LearningPolicyTests : LearningTestBase
 	{
+		[TestCase(0, 1)]
+		[TestCase(1, 3)]
+		[TestCase(2, 7)]
+		[TestCase(3, 14)]
+		[TestCase(4, 30)]
+		[TestCase(LearningPolicy.ReviewStageCount, 30)]
+		public void ReviewIntervalUsesExpectedDaysForEveryStage(int stage, int expectedDays)
+		{
+			Assert.That(LearningPolicy.ReviewInterval(stage), Is.EqualTo(expectedDays));
+		}
+
 		[Test]
 		public void PhrasebookNeedsAnIndependentRecallAndNoPendingMistake()
 		{

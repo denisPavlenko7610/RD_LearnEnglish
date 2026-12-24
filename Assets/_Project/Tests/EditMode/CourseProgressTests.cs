@@ -169,6 +169,15 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void GainsSinceRejectsNullBaseline()
+		{
+			var progress = CourseProgress.Build(CreateCurriculum(), new Profile(), new SkillProfile(), null);
+			var exception = Assert.Throws<ArgumentNullException>(() => progress.GainsSince(null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("baseline"));
+		}
+
+		[Test]
 		public void BuildRequiresCurriculumAndToleratesMissingProfiles()
 		{
 			Assert.Throws<ArgumentNullException>(() => CourseProgress.Build(null, new Profile(), new SkillProfile(), null));

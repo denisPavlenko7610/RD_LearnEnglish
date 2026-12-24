@@ -8,6 +8,27 @@ namespace LearnEnglish.Tests
 {
 	public sealed class StoryDefinitionTests
 	{
+		[TestCase("a", true)]
+		[TestCase("9", true)]
+		[TestCase("story.s01.missing-parcel", true)]
+		[TestCase("story_2-beta.part", true)]
+		[TestCase(null, false)]
+		[TestCase("", false)]
+		[TestCase(".story", false)]
+		[TestCase("_story", false)]
+		[TestCase("-story", false)]
+		[TestCase("story.", false)]
+		[TestCase("story_", false)]
+		[TestCase("story-", false)]
+		[TestCase("Story", false)]
+		[TestCase("story id", false)]
+		[TestCase("story/id", false)]
+		[TestCase("caf\u00e9", false)]
+		public void IsStableIdAcceptsOnlyLowercaseIdsWithAlphanumericBoundaries(string value, bool expected)
+		{
+			Assert.That(StoryDefinition.IsStableId(value), Is.EqualTo(expected));
+		}
+
 		[Test]
 		public void EmptyCatalogIsValidBeforeTheFirstStoryIsAuthored()
 		{

@@ -106,6 +106,33 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => session.ShouldOfferLightReturn(DateTime.Now));
 		}
 
+		[TestCase(StudyFocus.General, "travel", ExerciseMode.TypedRecall, false, false, 0)]
+		[TestCase(StudyFocus.General, "tech", ExerciseMode.TypedRecall, false, false, 1)]
+		[TestCase(StudyFocus.Work, "work", ExerciseMode.TypedRecall, false, false, 0)]
+		[TestCase(StudyFocus.Work, "travel", ExerciseMode.TypedRecall, false, false, 1)]
+		[TestCase(StudyFocus.Reading, "travel", ExerciseMode.Reading, false, false, 0)]
+		[TestCase(StudyFocus.Reading, "travel", ExerciseMode.TypedRecall, true, false, 0)]
+		[TestCase(StudyFocus.Reading, "travel", ExerciseMode.TypedRecall, false, false, 1)]
+		[TestCase(StudyFocus.LegacyListening, "travel", ExerciseMode.TypedRecall, true, false, 0)]
+		[TestCase(StudyFocus.Speaking, "travel", ExerciseMode.TypedRecall, false, true, 0)]
+		[TestCase(StudyFocus.Speaking, "travel", ExerciseMode.TypedRecall, false, false, 1)]
+		[TestCase("unknown", "travel", ExerciseMode.TypedRecall, false, false, 0)]
+		[TestCase(null, "travel", ExerciseMode.TypedRecall, false, false, 0)]
+		public void StudyFocusPriorityMatchesItsContentRules(
+			string focus,
+			string theme,
+			string mode,
+			bool hasTranscript,
+			bool hasConversation,
+			int expected
+		)
+		{
+			Assert.That(
+				StudyFocus.Priority(focus, theme, mode, hasTranscript, hasConversation),
+				Is.EqualTo(expected)
+			);
+		}
+
 		[Test]
 		public void WeeklyGoalIsOptionalAndDoesNotChangeWhenItsTargetIsMissed()
 		{

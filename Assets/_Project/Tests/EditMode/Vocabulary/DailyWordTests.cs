@@ -43,6 +43,43 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ExpandAddsCompactPhrasalEntryAndPreservesExistingEntries()
+		{
+			var existingEntry = new DailyWordEntry { id = "existing-entry" };
+			var catalog = new DailyWordCatalog
+			{
+				entries = new[] { existingEntry },
+				additions = new[] { "A1|p|check in|/tʃek ɪn/|зарегистрироваться" }
+			};
+
+			catalog.Expand();
+
+			Assert.That(catalog.entries, Has.Length.EqualTo(2));
+			Assert.That(catalog.entries[0], Is.SameAs(existingEntry));
+			Assert.That(catalog.entries[1].id, Is.EqualTo("dailyword.a1.check-in"));
+			Assert.That(catalog.entries[1].level, Is.EqualTo(DailyWordLevel.A1));
+			Assert.That(catalog.entries[1].kind, Is.EqualTo(DailyWordKind.PhrasalVerb));
+			Assert.That(catalog.entries[1].term, Is.EqualTo("check in"));
+			Assert.That(catalog.entries[1].transcription, Is.EqualTo("/tʃek ɪn/"));
+			Assert.That(catalog.entries[1].meaning, Is.EqualTo("зарегистрироваться"));
+			Assert.That(catalog.additions, Is.Empty);
+		}
+
+		[Test]
+		public void ExpandLeavesEntriesUnchangedWhenAdditionsAreNullOrEmpty()
+		{
+			var entries = new[] { new DailyWordEntry { id = "existing-entry" } };
+			foreach (string[] additions in new[] { null, Array.Empty<string>() })
+			{
+				var catalog = new DailyWordCatalog { entries = entries, additions = additions };
+				catalog.Expand();
+
+				Assert.That(catalog.entries, Is.SameAs(entries));
+				Assert.That(catalog.additions, Is.SameAs(additions));
+			}
+		}
+
+		[Test]
 		public void RouteLevelComesFromTheLastSavedUnitAndA0UsesA1Content()
 		{
 			var curriculum = new Curriculum

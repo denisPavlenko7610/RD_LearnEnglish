@@ -128,6 +128,14 @@ public class BootFlowTestBase
 		button.SendEvent(submit);
 	}
 
+	protected string CourseSummary()
+	{
+		Press("progressButton");
+		string summary = Root.Q<Label>("courseProgressSummary").text;
+		Press("progressBackButton");
+		return summary;
+	}
+
 	protected void PressVocabularyExercise()
 	{
 		var button = Root.Q("vocabularyRow0").Q<Button>();

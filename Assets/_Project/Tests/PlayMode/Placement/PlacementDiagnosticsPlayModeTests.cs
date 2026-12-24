@@ -47,9 +47,10 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("placementResult"), Is.True);
 			Press("placementManual");
 			Assert.That(Shown("homeScreen"), Is.True);
-			StringAssert.Contains("по памяти 0/", Root.Q<Label>("homeCourseProgress").text);
-			StringAssert.Contains("через время 0", Root.Q<Label>("homeCourseProgress").text);
-			StringAssert.Contains("встречалось 0", Root.Q<Label>("homeCourseProgress").text);
+			string summary = CourseSummary();
+			StringAssert.Contains("По памяти: 0 из ", summary);
+			StringAssert.Contains("через время: 0", summary);
+			StringAssert.Contains("встречалось: 0", summary);
 		}
 
 		[UnityTest]

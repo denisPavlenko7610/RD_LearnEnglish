@@ -54,8 +54,8 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | LE-208, LE-209, JL-077–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
-| `Sonnet / Sol` | LE-230, LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Junie Lite / Luna` | JL-147–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
 | `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
 
@@ -67,9 +67,6 @@ that mostly check screens.
 
 ## P2 — UX and accessibility
 
-- [ ] `Sonnet / Sol` **LE-230 - Put the main action first on Today.** Show one next step, its duration and Start without scrolling at
-  1280x720 and 960x540. Keep the four time choices in one row, shorten the topic heading, move secondary statistics to
-  Progress and stop leading with "0 of 5,613".
 - [ ] `Opus / Astra` **LE-231 - Rework the Practice hub.** Group subjects apart from tools (dictionary, pictures, My Words, stories,
   placement), give each tool an icon and one line of description, remove the orphan full-width card, make "By level" look
   like a control and add topic search in Russian and English.
@@ -221,12 +218,14 @@ that mostly check screens.
 
 ## P3 — Cleanup
 
-- [ ] `Junie Lite / Luna` **LE-208 - Remove the unused `RD.Audio` reference.** File:
+- [ ] `Sonnet / Sol` **LE-208 - Remove the unused `RD.Audio` reference.** File:
   `Assets/_Project/Runtime/Infrastructure/LearnEnglish.Infrastructure.asmdef`. Run `git grep -n "RD\.Audio" -- Assets/_Project`; if no
   `.cs` file matches, delete the `"RD.Audio",` line and keep the JSON valid. Remove `RD.Audio` from line 12 of `docs/06_TECH_DESIGN.md`.
   Do not change `UnityTemplates.txt` or linked folders: Sonnet decides on the link after the compile. Done when the search finds nothing
   and Unity compiles.
-- [ ] `Junie Lite / Luna` **LE-209 - Remove dead code.** Files: `Assets/_Project/Runtime/UI/Presenters/MissionPresenter.cs` and
+  Escalated because `Assets/_Project/Runtime/Bootstrap/BankSoundEffects.cs` and `SoundBank.cs` still use `RD.Audio`; the removal precondition is false.
+  The linked-package decision is reserved for Sonnet.
+- [x] `Junie Lite / Luna` **LE-209 - Remove dead code.** Files: `Assets/_Project/Runtime/UI/Presenters/MissionPresenter.cs` and
   `Assets/_Project/Tests/EditMode/LearningTests.cs` with its `.meta`. Run `git grep -n "ExitMission\b" -- Assets/_Project`; if the only
   match is the `private async void ExitMission()` definition, delete that method and keep `ExitMissionAsync`. Delete the empty
   `LearningTests.cs` and its `.meta` with Unity closed. Done when the search finds nothing, `git diff` touches only these files and
@@ -351,249 +350,260 @@ Each finding was counted by script: the unit has no `canDo`, a hint repeats the 
   File: `Content/Units/b1.phrasal-arrangements.json` — “Назначить, перенести или отменить”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Escalated from `Junie Lite / Luna` after two unsuccessful targeted-check attempts: the first inline command failed because PowerShell stripped nested quotes; the second assertion failed without identifying its predicate. Manual review found several proposed statements began with adverbs rather than infinitives. Unit edits were reverted and the generated catalogue was rebuilt and checked; establish a reliable targeted check before editing the unit.
-- [ ] `Junie Lite / Luna` **JL-077 — `b1.phrasal-work`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-077 — `b1.phrasal-work`: can-do statements.**
   File: `Content/Units/b1.phrasal-work.json` — “Фразовые глаголы: рабочие вопросы”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-078 — `b1.project-brief`: can-do statements, hints that give the answer.**
+- [x] `Junie Lite / Luna` **JL-078 — `b1.project-brief`: can-do statements, hints that give the answer.**
   File: `Content/Units/b1.project-brief.json` — “Уточнение требований”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b1.project-brief.03`.
-- [ ] `Junie Lite / Luna` **JL-079 — `b1.reported-update`: can-do statements, hints that give the answer.**
+- [x] `Junie Lite / Luna` **JL-079 — `b1.reported-update`: can-do statements, hints that give the answer.**
   File: `Content/Units/b1.reported-update.json` — “Передать сообщение коллеги”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b1.reported-update.01`, `b1.reported-update.03`, `b1.reported-update.04`.
-- [ ] `Junie Lite / Luna` **JL-080 — `b1.share-experience`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-080 — `b1.share-experience`: answer that stands out by length.**
   File: `Content/Units/b1.share-experience.json` — “Рассказать об опыте”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b1.share-experience.step-out-of-my-comfort-zone`.
-- [ ] `Junie Lite / Luna` **JL-081 — `b1.share-opinion`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-081 — `b1.share-opinion`: answer that stands out by length.**
   File: `Content/Units/b1.share-opinion.json` — “Выразить мнение и объяснить выбор”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b1.share-opinion.01`.
-- [ ] `Junie Lite / Luna` **JL-082 — `b1.support-a-point`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-082 — `b1.support-a-point`: answer that stands out by length.**
   File: `Content/Units/b1.support-a-point.json` — “Поддержать мнение доводом и примером”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b1.support-a-point.01`.
-- [ ] `Junie Lite / Luna` **JL-083 — `b1.travel-repair`: can-do statements, hints that give the answer.**
+- [x] `Junie Lite / Luna` **JL-083 — `b1.travel-repair`: can-do statements, hints that give the answer.**
   File: `Content/Units/b1.travel-repair.json` — “Когда планы в дороге меняются”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b1.travel-repair.01`.
-- [ ] `Junie Lite / Luna` **JL-084 — `b1.troubleshooting`: can-do statements, answer that stands out by length.**
+- [ ] `Sonnet / Sol` **JL-084 — `b1.troubleshooting`: can-do statements, answer that stands out by length.**
   File: `Content/Units/b1.troubleshooting.json` — “Рабочая техническая неполадка”, 5 lessons.
   Add `canDo` with exactly 5 strings, one per lesson.
   Lengthen the wrong `options` so that the right one is not the only long one: `b1.troubleshooting.19`.
-- [ ] `Junie Lite / Luna` **JL-085 — `b1.used-to`: can-do statements, hints that give the answer.**
+  Escalated from `Junie Lite / Luna` after two failed checks: the initial build rejected draft can-do strings over the 110-character limit, and the later targeted assertion failed without identifying its predicate. Draft unit edits were reverted and `Curriculum.json` rebuilt from sources; JL-084 remains open.
+- [x] `Junie Lite / Luna` **JL-085 — `b1.used-to`: can-do statements, hints that give the answer.**
   File: `Content/Units/b1.used-to.json` — “Что изменилось со временем”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b1.used-to.01`, `b1.used-to.04`.
-- [ ] `Junie Lite / Luna` **JL-086 — `b1.video-support`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-086 — `b1.video-support`: can-do statements.**
   File: `Content/Units/b1.video-support.json` — “Безопасность видеовстреч”, 4 lessons.
   Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-087 — `b1.word-deadlines`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-087 — `b1.word-deadlines`: can-do statements.**
   File: `Content/Units/b1.word-deadlines.json` — “Дедлайны: by, until и within”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-088 — `b2.architecture-options`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-088 — `b2.architecture-options`: answer that stands out by length.**
   File: `Content/Units/b2.architecture-options.json` — “Обсудить архитектурные варианты”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.architecture-options.01`.
-- [ ] `Junie Lite / Luna` **JL-089 — `b2.bug-report`: answer that stands out by length.**
+- [ ] `Sonnet / Sol` **JL-089 — `b2.bug-report`: answer that stands out by length.**
   File: `Content/Units/b2.bug-report.json` — “Составить воспроизводимый bug report”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.bug-report.01`.
-- [ ] `Junie Lite / Luna` **JL-090 — `b2.code-review-feedback`: answer that stands out by length.**
+  Escalated from `Junie Lite / Luna` after two failed content builds: the first rejected an unsupported English word in a distractor, and the second rejected an option over the 160-character limit. Draft unit edits were reverted; JL-089 remains open.
+- [x] `Junie Lite / Luna` **JL-090 — `b2.code-review-feedback`: answer that stands out by length.**
   File: `Content/Units/b2.code-review-feedback.json` — “Ответить на комментарий code review”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.code-review-feedback.side-effect-of-the-change`.
-- [ ] `Junie Lite / Luna` **JL-091 — `b2.decisions`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-091 — `b2.decisions`: can-do statements.**
   File: `Content/Units/b2.decisions.json` — “Сравнение решений”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-092 — `b2.disagree-with-evidence`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-092 — `b2.disagree-with-evidence`: answer that stands out by length.**
   File: `Content/Units/b2.disagree-with-evidence.json` — “Вежливо не согласиться с опорой на данные”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.disagree-with-evidence.01`.
-- [ ] `Junie Lite / Luna` **JL-093 — `b2.everyday-expressions`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-093 — `b2.everyday-expressions`: can-do statements.**
   File: `Content/Units/b2.everyday-expressions.json` — “Аргументы и оговорки”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-094 — `b2.everyday-phrasal`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-094 — `b2.everyday-phrasal`: can-do statements.**
   File: `Content/Units/b2.everyday-phrasal.json` — “Фразовые глаголы в проектах”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-095 — `b2.everyday-words`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-095 — `b2.everyday-words`: can-do statements.**
   File: `Content/Units/b2.everyday-words.json` — “Точные слова для обсуждения решений”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-096 — `b2.evidence`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-096 — `b2.evidence`: can-do statements.**
   File: `Content/Units/b2.evidence.json` — “Причина или совпадение”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-097 — `b2.hypotheses`: can-do statements, hints that give the answer.**
+- [ ] `Sonnet / Sol` **JL-097 — `b2.hypotheses`: can-do statements, hints that give the answer.**
   File: `Content/Units/b2.hypotheses.json` — “Ошибки прошлого и выводы”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b2.hypotheses.02`.
-- [ ] `Junie Lite / Luna` **JL-098 — `b2.idioms`: can-do statements.**
+  Escalated after three targeted-check invocations failed during command quoting before assertions ran. Draft edits were reverted; content build and validation passed; JL-097 remains open.
+- [ ] `Sonnet / Sol` **JL-098 — `b2.idioms`: can-do statements.**
   File: `Content/Units/b2.idioms.json` — “Идиомы без буквального перевода”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-099 — `b2.lunch-space`: answer that stands out by length.**
+  Escalated after two targeted-check invocations failed during PowerShell argument parsing before assertions ran. Draft edits were reverted; content build, validation and catalog check passed; JL-098 remains open.
+- [x] `Junie Lite / Luna` **JL-099 — `b2.lunch-space`: answer that stands out by length.**
   File: `Content/Units/b2.lunch-space.json` — “Обед в двух залах”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.lunch-space.01`.
-- [ ] `Junie Lite / Luna` **JL-100 — `b2.meeting-actions`: can-do statements, answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-100 — `b2.meeting-actions`: can-do statements, answer that stands out by length.**
   File: `Content/Units/b2.meeting-actions.json` — “Встреча: согласовать решение”, 4 lessons.
   Add `canDo` with exactly 4 strings, one per lesson.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.meeting-actions.10`.
-- [ ] `Junie Lite / Luna` **JL-101 — `b2.meeting-follow-up`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-101 — `b2.meeting-follow-up`: answer that stands out by length.**
   File: `Content/Units/b2.meeting-follow-up.json` — “Зафиксировать итог встречи без выдуманных решений”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.meeting-follow-up.01`.
-- [ ] `Junie Lite / Luna` **JL-102 — `b2.negotiation`: can-do statements, hints that give the answer.**
+- [ ] `Sonnet / Sol` **JL-102 — `b2.negotiation`: can-do statements, hints that give the answer.**
   File: `Content/Units/b2.negotiation.json` — “Переговоры о сроках”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b2.negotiation.03`.
-- [ ] `Junie Lite / Luna` **JL-103 — `b2.phrasal-followup`: can-do statements.**
+  Escalated after two targeted checks failed while matching the lesson-1 can-do example to source exercise data. Draft edits were reverted; JL-102 remains open.
+- [x] `Junie Lite / Luna` **JL-103 — `b2.phrasal-followup`: can-do statements.**
   File: `Content/Units/b2.phrasal-followup.json` — “Разобраться и довести до конца”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-104 — `b2.presentation-brief`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-104 — `b2.presentation-brief`: can-do statements.**
   File: `Content/Units/b2.presentation-brief.json` — “Рабочая презентация и вопросы аудитории”, 4 lessons.
   Add `canDo` with exactly 4 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-105 — `b2.professional-correspondence`: can-do statements, answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-105 — `b2.professional-correspondence`: can-do statements, answer that stands out by length.**
   File: `Content/Units/b2.professional-correspondence.json` — “Деловая переписка о сроках”, 4 lessons.
   Add `canDo` with exactly 4 strings, one per lesson.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.professional-correspondence.01`, `b2.professional-correspondence.10`.
-- [ ] `Junie Lite / Luna` **JL-106 — `b2.project-risk`: can-do statements, hints that give the answer.**
+- [ ] `Sonnet / Sol` **JL-106 — `b2.project-risk`: can-do statements, hints that give the answer.**
   File: `Content/Units/b2.project-risk.json` — “Риски и оговорки”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Rewrite `hint` so that it does not contain the answer: `b2.project-risk.01`, `b2.project-risk.03`, `b2.project-risk.04`.
-- [ ] `Junie Lite / Luna` **JL-107 — `b2.proverbs`: can-do statements.**
+  Escalated after two failed targeted-check attempts: one PowerShell command stopped during argument parsing; another rejected the lesson-3 example because its final period was absent from the source answer. Draft edits were reverted; JL-106 remains open.
+- [x] `Junie Lite / Luna` **JL-107 — `b2.proverbs`: can-do statements.**
   File: `Content/Units/b2.proverbs.json` — “Пословицы в живом контексте”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-108 — `b2.reporting`: can-do statements, answer that stands out by length.**
+- [ ] `Sonnet / Sol` **JL-108 — `b2.reporting`: can-do statements, answer that stands out by length.**
   File: `Content/Units/b2.reporting.json` — “Передача информации”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.reporting.bring-someone-up-to-speed`.
-- [ ] `Junie Lite / Luna` **JL-109 — `b2.summarize-discussion`: answer that stands out by length.**
+  Escalated after two failed targeted-check attempts: one command stopped during Python argument parsing; another rejected a valid infinitive followed by a comma because its assertion required a space. Draft edits were reverted; JL-108 remains open.
+- [x] `Junie Lite / Luna` **JL-109 — `b2.summarize-discussion`: answer that stands out by length.**
   File: `Content/Units/b2.summarize-discussion.json` — “Подвести итог обсуждения”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.summarize-discussion.01`.
-- [ ] `Junie Lite / Luna` **JL-110 — `b2.word-evidence`: can-do statements.**
+- [x] `Junie Lite / Luna` **JL-110 — `b2.word-evidence`: can-do statements.**
   File: `Content/Units/b2.word-evidence.json` — “Данные, доказательства и выводы”, 7 lessons.
   Add `canDo` with exactly 7 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-111 — `b2.write-clear-email`: hints that give the answer, answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-111 — `b2.write-clear-email`: hints that give the answer, answer that stands out by length.**
   File: `Content/Units/b2.write-clear-email.json` — “Написать ясное рабочее письмо”, 7 lessons.
   Rewrite `hint` so that it does not contain the answer: `b2.write-clear-email.13`.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.write-clear-email.at-your-earliest-convenience`.
-- [ ] `Junie Lite / Luna` **JL-112 — `b2.write-procedure`: answer that stands out by length.**
+- [x] `Junie Lite / Luna` **JL-112 — `b2.write-procedure`: answer that stands out by length.**
   File: `Content/Units/b2.write-procedure.json` — “Написать ясную рабочую процедуру”, 7 lessons.
   Lengthen the wrong `options` so that the right one is not the only long one: `b2.write-procedure.01`.
-- [ ] `Junie Lite / Luna` **JL-113 — `c1.emphasis`: can-do statements.**
-  File: `Content/Units/c1.emphasis.json` — “Акцент в формальной речи”, 1 lessons.
-  Add `canDo` with exactly 1 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-114 — `c1.everyday-expressions`: can-do statements.**
-  File: `Content/Units/c1.everyday-expressions.json` — “Устойчивые выражения для точной речи”, 1 lessons.
-  Add `canDo` with exactly 1 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-115 — `c1.everyday-phrasal`: can-do statements.**
-  File: `Content/Units/c1.everyday-phrasal.json` — “Точные фразовые глаголы в обсуждении”, 1 lessons.
-  Add `canDo` with exactly 1 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-116 — `c1.everyday-words`: can-do statements.**
+- [ ] `Sonnet / Sol` **JL-113 — `c1.emphasis`: can-do statements.**
+  File: `Content/Units/c1.emphasis.json` — “Акцент в формальной речи”, 1 lesson.
+  Add `canDo` with exactly 1 string, one per lesson.
+  Escalated after two targeted-check commands failed during PowerShell argument parsing before assertions ran. The draft can-do was reverted and the curriculum rebuilt from sources; Sonnet should add one lesson-specific statement and verify it with a quoting-safe check.
+- [x] `Junie Lite / Luna` **JL-114 — `c1.everyday-expressions`: can-do statements.**
+  File: `Content/Units/c1.everyday-expressions.json` — “Устойчивые выражения для точной речи”, 1 lesson.
+  Add `canDo` with exactly 1 string, one per lesson.
+- [x] `Junie Lite / Luna` **JL-115 — `c1.everyday-phrasal`: can-do statements.**
+  File: `Content/Units/c1.everyday-phrasal.json` — “Точные фразовые глаголы в обсуждении”, 1 lesson.
+  Add `canDo` with exactly 1 string, one per lesson.
+- [ ] `Sonnet / Sol` **JL-116 — `c1.everyday-words`: can-do statements.**
   File: `Content/Units/c1.everyday-words.json` — “Точность в сложных обсуждениях”, 1 lessons.
   Add `canDo` with exactly 1 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-117 — `c1.precision`: can-do statements.**
-  File: `Content/Units/c1.precision.json` — “Точность и осторожные выводы”, 1 lessons.
-  Add `canDo` with exactly 1 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-118 — `c1.synthesis`: can-do statements.**
-  File: `Content/Units/c1.synthesis.json` — “Сопоставление источников”, 1 lessons.
-  Add `canDo` with exactly 1 strings, one per lesson.
-- [ ] `Junie Lite / Luna` **JL-119 — Tests for `Curriculum`.**
+  Escalated after two targeted-check commands failed during PowerShell argument parsing before assertions ran. The draft can-do was reverted and the curriculum rebuilt from sources; Sonnet should add one lesson-specific statement and verify it with quoting-safe checks.
+- [x] `Junie Lite / Luna` **JL-117 — `c1.precision`: can-do statements.**
+  File: `Content/Units/c1.precision.json` — “Точность и осторожные выводы”, 1 lesson.
+  Add `canDo` with exactly 1 string, one per lesson.
+- [x] `Junie Lite / Luna` **JL-118 — `c1.synthesis`: can-do statements.**
+  File: `Content/Units/c1.synthesis.json` — “Сопоставление источников”, 1 lesson.
+  Add `canDo` with exactly 1 string, one per lesson.
+- [x] `Junie Lite / Luna` **JL-119 — Tests for `Curriculum`.**
   Code: `Assets/_Project/Runtime/Core/Curriculum/Curriculum.cs`. Tests: `LongRunPlanTests.cs`.
   Refusals: `SetPersonalVocabularyEntries(PersonalEntry[] entries)`: `entries == null` → `ArgumentNullException`; `!unitIds.Add(unit.id)` → `ArgumentException` ("Personal vocabulary unit ID conflicts with the curriculum."); `!exerciseIds.Add(exercise.id)` → `ArgumentException` ("Personal vocabulary exercise ID conflicts with the curriculum.").
   No test calls: `PersonalVocabularyVersionFor(IEnumerable<SessionStep> steps)`, `PersonalEntryIdForExercise(string exerciseId)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-120 — Tests for `DailyWordCatalog`.**
+- [x] `Junie Lite / Luna` **JL-120 — Tests for `DailyWordCatalog`.**
   Code: `Assets/_Project/Runtime/Core/Curriculum/DailyWordCatalog.cs`. Tests: `DailyWordTests.cs`.
   No test calls: `Expand()`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-121 — Tests for `ExerciseVariant`.**
+- [x] `Junie Lite / Luna` **JL-121 — Tests for `ExerciseVariant`.**
   Code: `Assets/_Project/Runtime/Core/Curriculum/ExerciseVariant.cs`. Tests: `ExerciseVariantTests.cs`.
   No test calls: `IsStableContextId(string value)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-122 — Tests for `LegacyCurriculumAdapter`.**
+- [x] `Junie Lite / Luna` **JL-122 — Tests for `LegacyCurriculumAdapter`.**
   Code: `Assets/_Project/Runtime/Core/Curriculum/ExerciseVariant.cs`. Tests: `LegacyCurriculumAdapterTests.cs` (new file).
   Refusals: `Adapt(Curriculum curriculum)`: `curriculum == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-123 — Tests for `PlacementDiagnostic`.**
+- [x] `Junie Lite / Luna` **JL-123 — Tests for `PlacementDiagnostic`.**
   Code: `Assets/_Project/Runtime/Core/Curriculum/Placement.cs`. Tests: `PlacementDiagnosticTests.cs` (new file).
   Refusals: constructor `PlacementDiagnostic(PlacementProbeItem writing)`: `writing == null || writing.skill != PlacementSkills.Writing` → `ArgumentException` ("A writing probe is required.").
-- [ ] `Junie Lite / Luna` **JL-124 — Tests for `AnswerEvaluation`.**
+- [x] `Junie Lite / Luna` **JL-124 — Tests for `AnswerEvaluation`.**
   Code: `Assets/_Project/Runtime/Core/Learning/AnswerEvaluation.cs`. Tests: `AnswerEvaluationTests.cs`.
   Refusals: constructor `AnswerEvaluation(outcome, evidenceKind, canonicalAnswer, matchedAlternative, errorCategory)`: `!Enum.IsDefined(typeof(AnswerOutcome), outcome)` → `ArgumentOutOfRangeException`; `!EvidenceChannel.IsKnown(evidenceKind)` → `ArgumentException` ("Unknown answer evidence kind.").
-- [ ] `Junie Lite / Luna` **JL-125 — Tests for `AnswerMatcher`.**
+- [x] `Junie Lite / Luna` **JL-125 — Tests for `AnswerMatcher`.**
   Code: `Assets/_Project/Runtime/Core/Learning/AnswerMatcher.cs`. Tests: `AnswerMatcherTests.cs` (new file).
   No test calls: `Words(string value)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-126 — Tests for `CourseProgress`.**
+- [x] `Junie Lite / Luna` **JL-126 — Tests for `CourseProgress`.**
   Code: `Assets/_Project/Runtime/Core/Learning/CourseProgress.cs`. Tests: `CourseProgressTests.cs`.
   Refusals: `GainsSince(CourseProgress baseline)`: `baseline == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-127 — Tests for `LearningPolicy`.**
+- [x] `Junie Lite / Luna` **JL-127 — Tests for `LearningPolicy`.**
   Code: `Assets/_Project/Runtime/Core/Learning/LearningPolicy.cs`. Tests: `LearningPolicyTests.cs`.
   No test calls: `ReviewInterval(int stage)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-128 — Tests for `ReviewPolicy`.**
+- [x] `Junie Lite / Luna` **JL-128 — Tests for `ReviewPolicy`.**
   Code: `Assets/_Project/Runtime/Core/Learning/ReviewPolicy.cs`. Tests: `ReviewPolicyTests.cs`.
   Refusals: `Apply(SkillProgress current, AttemptEvidence attempt)`: `attempt == null` → `ArgumentNullException`; `!string.Equals(current.skillId, attempt.skillId, StringComparison.Ordinal)` → `ArgumentException` ("Attempt evidence skill ID does not match progress."). `NeedsReview(SkillProgress progress, DateTime utcNow)`: `progress == null` → `ArgumentNullException`; `utcNow.Kind != DateTimeKind.Utc` → `ArgumentException` ("Review time must be UTC.").
-- [ ] `Junie Lite / Luna` **JL-129 — Tests for `LearningDiagnostics`.**
+- [x] `Junie Lite / Luna` **JL-129 — Tests for `LearningDiagnostics`.**
   Code: `Assets/_Project/Runtime/Core/Learning/SkillProgress.cs`. Tests: `LearningDiagnosticsTests.cs` (new file).
   Refusals: `Aggregate(SkillProfile profile)`: `profile == null` → `ArgumentNullException`.
   No test calls: `Aggregate(SkillProfile profile)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-130 — Tests for `WeeklyReviewDocument`.**
+- [x] `Junie Lite / Luna` **JL-130 — Tests for `WeeklyReviewDocument`.**
   Code: `Assets/_Project/Runtime/Core/Learning/WeeklyReview.cs`. Tests: `WeeklyReviewTests.cs`.
   Refusals: `WeekStartUtc(DateTime utcNow)`: `utcNow.Kind != DateTimeKind.Utc` → `ArgumentException` ("Weekly review time must be UTC.").
-- [ ] `Junie Lite / Luna` **JL-131 — Tests for `WeeklyPracticeWeek`.**
+- [x] `Junie Lite / Luna` **JL-131 — Tests for `WeeklyPracticeWeek`.**
   Code: `Assets/_Project/Runtime/Core/Learning/WeeklyReview.cs`. Tests: `WeeklyPracticeWeekTests.cs` (new file).
   Refusals: `SecondsFor(string strand)`: "Unknown practice strand." → `ArgumentException`. `AddSeconds(string strand, double seconds)`: `!PracticeStrand.IsKnown(strand) || double.IsNaN(seconds) || double.IsInfinity(seconds) || seconds < 0d` → `ArgumentException` ("Invalid weekly practice activity.").
-- [ ] `Junie Lite / Luna` **JL-132 — Tests for `MissionLevelPolicy`.**
+- [x] `Junie Lite / Luna` **JL-132 — Tests for `MissionLevelPolicy`.**
   Code: `Assets/_Project/Runtime/Core/Missions/MissionLevelPolicy.cs`. Tests: `MissionLevelPolicyTests.cs` (new file).
   Refusals: `Suits(SessionPlan plan, string missionLevel, Curriculum curriculum)`: `plan == null` → `ArgumentNullException`; `curriculum == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-133 — Tests for `MissionResponseEvaluation`.**
+- [x] `Junie Lite / Luna` **JL-133 — Tests for `MissionResponseEvaluation`.**
   Code: `Assets/_Project/Runtime/Core/Missions/MissionResponseEvaluator.cs`. Tests: `MissionResponseEvaluationTests.cs` (new file).
   Refusals: constructor `MissionResponseEvaluation(string intentId, AnswerEvaluation evaluation)`: `evaluation == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-134 — Tests for `MissionRunner`.**
+- [x] `Junie Lite / Luna` **JL-134 — Tests for `MissionRunner`.**
   Code: `Assets/_Project/Runtime/Core/Missions/MissionRunner.cs`. Tests: `MissionRunnerTests.cs`.
   Refusals: constructor `MissionRunner(MissionDefinition definition, SkillCatalog catalog)`: `definition == null` → `ArgumentNullException`. `CreateCheckpoint(string planId)`: "Mission checkpoint plan ID is required." → `ArgumentException`.
-- [ ] `Junie Lite / Luna` **JL-135 — Tests for `MissionSessionPlanBuilder`.**
+- [x] `Junie Lite / Luna` **JL-135 — Tests for `MissionSessionPlanBuilder`.**
   Code: `Assets/_Project/Runtime/Core/Missions/MissionSessionPlan.cs`. Tests: `MissionSessionTests.cs`.
   Refusals: `TryAttach(plan, mission, catalog, skillCatalog, transferVariantId, attached)`: `plan == null` → `ArgumentNullException`; `mission == null` → `ArgumentNullException`; `catalog == null` → `ArgumentNullException`; `skillCatalog == null` → `ArgumentNullException`; `string.IsNullOrWhiteSpace(plan.id) || (plan.source != SessionPlanner.TodaySource && plan.source != SessionPlanner.ReviewOnlySource) || …` → `ArgumentException` ("Mission requires a valid Today or ReviewOnly plan without another mission."); `transferVariant == null || transferVariant.isLegacy || transferVariant.mode != ExerciseMode.TypedRecall || …` → `ArgumentException`.
-- [ ] `Junie Lite / Luna` **JL-136 — Tests for `PersonalVocabularyCurriculumBuilder`.**
+- [x] `Junie Lite / Luna` **JL-136 — Tests for `PersonalVocabularyCurriculumBuilder`.**
   Code: `Assets/_Project/Runtime/Core/PersonalVocabulary/PersonalVocabularyCurriculumBuilder.cs`. Tests: `PersonalVocabularyCurriculumBuilderTests.cs` (new file).
   Refusals: `ContentVersion(PersonalEntry[] entries)`: `entries == null` → `ArgumentNullException`; `entry == null` → `ArgumentException` ("Personal vocabulary contains a null entry.").
   No test calls: `UnitId(string entryId)`, `ExerciseId(string entryId, bool meaningToTerm)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-137 — Tests for `CourseRoute`.**
+- [x] `Junie Lite / Luna` **JL-137 — Tests for `CourseRoute`.**
   Code: `Assets/_Project/Runtime/Core/Planning/CourseRoute.cs`. Tests: `CourseRouteTests.cs` (new file).
   No test calls: `From(Curriculum curriculum, string unitId)`, `Resolve(Curriculum curriculum, ICollection<string> introducedExerciseIds, string unitId)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-138 — Tests for `WeeklyTheme`.**
+- [x] `Junie Lite / Luna` **JL-138 — Tests for `WeeklyTheme`.**
   Code: `Assets/_Project/Runtime/Core/Planning/WeeklyTheme.cs`. Tests: `CelebrationTests.cs`.
   No test calls: `WeekOf(DateTime utcNow)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-139 — Tests for `WeeklyThemeProgress`.**
+- [x] `Junie Lite / Luna` **JL-139 — Tests for `WeeklyThemeProgress`.**
   Code: `Assets/_Project/Runtime/Core/Planning/WeeklyTheme.cs`. Tests: `WeeklyThemeProgressTests.cs` (new file).
   Refusals: `Record(string theme, string lessonId, DateTime utcNow)`: `string.IsNullOrWhiteSpace(lessonId)` → `ArgumentException` ("Lesson id is required.").
-- [ ] `Junie Lite / Luna` **JL-140 — Tests for `StudyFocus`.**
+- [x] `Junie Lite / Luna` **JL-140 — Tests for `StudyFocus`.**
   Code: `Assets/_Project/Runtime/Core/Profiles/AppSettings.cs`. Tests: `SettingsTests.cs`.
   No test calls: `Priority(focus, theme, mode, hasTranscript, hasConversation)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-141 — Tests for `StoryDefinition`.**
+- [x] `Junie Lite / Luna` **JL-141 — Tests for `StoryDefinition`.**
   Code: `Assets/_Project/Runtime/Core/Stories/StoryDefinition.cs`. Tests: `StoryDefinitionTests.cs`.
   No test calls: `IsStableId(string value)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-142 — Tests for `LessonCheckpointStore`, part 1.**
+- [x] `Junie Lite / Luna` **JL-142 — Tests for `LessonCheckpointStore`, part 1.**
   Code: `Assets/_Project/Runtime/Application/Lessons/LessonCheckpointStore.cs`. Tests: `LessonCheckpointStoreTests.cs` (new file).
   Refusals: constructor `LessonCheckpointStore(repository, skillRepository, checkpoint, checkpointUnavailable, skillCheckpointUnavailable, checkpointInSkillProfile, checkpointConflict)`: `repository == null` → `ArgumentNullException`. `SaveSkillProfileAsync(SkillProfile snapshot, SessionCheckpoint checkpoint)`: `_skillRepository == null` → `InvalidOperationException` ("A skill profile repository is required."). `DiscardUnavailableAsync(Profile profile, SkillProfile skillProfile)`: `_skillRepository is not ISkillProfileCheckpointRepository checkpointRepository` → `InvalidOperationException` ("Skill checkpoint repository does not support explicit discard.").
   No test calls: `Remember(SessionCheckpoint checkpoint)`, `MarkUnavailable()`, `ForgetCleared()`, `SaveSkillProfileAsync(SkillProfile snapshot, SessionCheckpoint checkpoint)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-143 — Tests for `LessonCheckpointStore`, part 2.**
+- [x] `Junie Lite / Luna` **JL-143 — Tests for `LessonCheckpointStore`, part 2.**
   Code: `Assets/_Project/Runtime/Application/Lessons/LessonCheckpointStore.cs`. Tests: `LessonCheckpointStoreTests.cs`.
   No test calls: `SaveProfileAsync(Profile snapshot, SessionCheckpoint checkpoint)`, `ClearAsync(Profile profile, SkillProfile skillProfile)`, `DiscardUnavailableAsync(Profile profile, SkillProfile skillProfile)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-144 — Tests for `LessonSession`, part 1.**
+- [ ] `Sonnet / Sol` **JL-144 — Tests for `LessonSession`, part 1.**
   Code: `Assets/_Project/Runtime/Application/Lessons/LessonSession.cs`. Tests: `LessonEvaluationFlowTests.cs`.
   Refusals: constructor `LessonSession(curriculum, repository, profile, checkpoint, checkpointUnavailable, skillRepository, skillProfile, skillCatalog, skillCheckpointUnavailable, checkpointInSkillProfile, checkpointConflict)`: `(checkpointUnavailable || skillCheckpointUnavailable) && checkpoint != null` → `ArgumentException` ("An unavailable checkpoint cannot be restored."); `checkpoint?.plan?.steps?.Any(step => step != null && step.isSkillStep) == true && (skillRepository == null || _skillCatalog == null)` → `ArgumentException` ("Skill session checkpoint requires its profile repository and catalog."). `StartVocabulary(string exerciseId, DateTime utcNow)`: `string.IsNullOrEmpty(exercise.vocabularyTerm)` → `ArgumentException` ("Unknown vocabulary exercise."). `ConfirmExternalCheckpointCleared()`: `_checkpoints.Saving || HasPendingSave || State == LessonSessionState.Persisting || State == LessonSessionState.SaveError` → `InvalidOperationException` ("A pending exercise checkpoint cannot be cleared externally."). `PersistAsync(double activeSeconds)`: `_checkpoints.Saving` → `InvalidOperationException` ("A save is already running."); `(_pending == null && _pendingSkillProfile == null && _pendingOutcome == null) || (State != LessonSessionState.Answered && State != …` → `InvalidOperationException` ("There is no answered result to save."). `ClearCheckpointAsync()`: `_checkpoints.Saving || HasPendingSave || State != LessonSessionState.Completed || !_planCompleted` → `InvalidOperationException` ("Only a saved completed plan checkpoint can be cleared.").
-- [ ] `Junie Lite / Luna` **JL-145 — Tests for `LessonSession`, part 2.**
+  Escalated after repeated focused EditMode failures: the initial skill-checkpoint fixture violated the cursor/outcome invariant; after correcting it, the remaining assertion expected the constructor message without the standard parameter suffix. All test edits from the attempt were reverted; task remains open for `Sonnet / Sol`.
+- [ ] `Sonnet / Sol` **JL-145 — Tests for `LessonSession`, part 2.**
   Code: `Assets/_Project/Runtime/Application/Lessons/LessonSession.cs`. Tests: `LessonEvaluationFlowTests.cs`.
   Refusals: `DiscardUnavailableCheckpointAsync()`: `!_checkpoints.CheckpointUnavailable || _checkpoints.Saving || HasPendingSave || State != LessonSessionState.Ready` → `InvalidOperationException` ("Only an unavailable checkpoint can be discarded from the ready state.").
   No test calls: `IsMappedExercise(string exerciseId)`, `SkillProgressForExercise(string exerciseId)`, `HasLearningEvidenceForExercise(string exerciseId)`, `ConfirmExternalCheckpointCleared()`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-146 — Tests for `SessionBudget`.**
+  Escalated after two failed focused EditMode runs: an unavailable-checkpoint session refuses `Start()` before the attempted not-ready discard case can run, and the next test run still discovered that removed case from a stale Unity test assembly. All JL-145 test edits were reverted; a fresh asset refresh/recompile is needed before continuing.
+- [x] `Junie Lite / Luna` **JL-146 — Tests for `SessionBudget`.**
   Code: `Assets/_Project/Runtime/Application/Lessons/SessionBudget.cs`. Tests: `SessionBudgetTests.cs`.
   Refusals: constructor `SessionBudget(IClock clock)`: `clock == null` → `ArgumentNullException`. `Restore(int minutes, double activeSeconds, IEnumerable<SessionStepOutcome> outcomes)`: `double.IsNaN(activeSeconds) || double.IsInfinity(activeSeconds) || activeSeconds < 0d` → `ArgumentOutOfRangeException`.
-- [ ] `Junie Lite / Luna` **JL-147 — Tests for `MissionSession`, part 1.**
+- [x] `Junie Lite / Luna` **JL-147 — Tests for `MissionSession`, part 1.**
   Code: `Assets/_Project/Runtime/Application/Missions/MissionSession.cs`. Tests: `MissionSessionTests.cs`.
   Refusals: constructor `MissionSession(curriculum, definition, catalog, skillCatalog, plan, repository, profile, checkpoint, skillRepository, skillProfile, checkpointInSkillProfile)`: `curriculum == null` → `ArgumentNullException`; `definition == null` → `ArgumentNullException`; `catalog == null` → `ArgumentNullException`; `skillCatalog == null` → `ArgumentNullException`; `plan == null` → `ArgumentNullException`; `_checkpointInSkillProfile && _skillRepository == null` → `ArgumentException` ("A skill-version mission plan requires its skill profile repository."); `_checkpointInSkillProfile && skillProfile == null` → `ArgumentException` ("A skill-version mission plan requires its loaded skill profile."); `!_checkpointInSkillProfile && _repository == null` → `ArgumentException` ("A legacy mission plan requires its v1 profile repository."); `!_checkpointInSkillProfile && _profile == null` → `ArgumentException` ("A legacy mission plan requires its v1 profile."); `_checkpointInSkillProfile && _skillProfile.sessionCheckpoint != null && checkpoint == null` → `ArgumentException` ("A saved skill mission checkpoint must be resumed or explicitly resolved."); `_checkpointInSkillProfile && checkpoint != null && JsonUtility.ToJson(_skillProfile.sessionCheckpoint) != JsonUtility.ToJson(checkpoint)` → `ArgumentException` ("Mission checkpoint does not match the skill profile checkpoint owner."); `checkpoint.plan.id != _plan.id || checkpoint.cursor != _plan.steps.Length` → `ArgumentException` ("Mission session must resume from the completed exercise portion of its plan."); `_plan.steps.Length != 0` → `ArgumentException` ("A mission cannot start before the planned exercise steps are committed.").
-- [ ] `Junie Lite / Luna` **JL-148 — Tests for `MissionSession`, part 2.**
+- [x] `Junie Lite / Luna` **JL-148 — Tests for `MissionSession`, part 2.**
   Code: `Assets/_Project/Runtime/Application/Missions/MissionSession.cs`. Tests: `MissionSessionTests.cs`.
   Refusals: `RetrySaveAsync()`: `_pendingCheckpoint == null` → `InvalidOperationException` ("There is no failed mission checkpoint to retry."). `ClearCheckpointAsync()`: `_saving || _pendingCheckpoint != null` → `InvalidOperationException` ("Save the current mission checkpoint before closing the result."); `_runner.State == MissionRunState.Running` → `InvalidOperationException` ("A running mission cannot clear its checkpoint."). `ValidatePlan(SessionPlan plan, MissionDefinition definition, SkillCatalogIndex skillCatalog)`: `string.IsNullOrWhiteSpace(plan.id) || plan.mission == null || plan.steps == null || plan.mission.missionId != definition.id || …` → `ArgumentException` ("Mission session plan does not match the authored mission."); `transferVariant == null || transferVariant.isLegacy || transferVariant.primarySkillId != plan.mission.transfer.skillId || …` → `ArgumentException` ("Mission transfer plan no longer matches an authored independent variant.").
-- [ ] `Junie Lite / Luna` **JL-149 — Tests for `MissionSession`, part 3.**
+- [x] `Junie Lite / Luna` **JL-149 — Tests for `MissionSession`, part 3.**
   Code: `Assets/_Project/Runtime/Application/Missions/MissionSession.cs`. Tests: `MissionSessionTests.cs`.
-  No test calls: `SkipCurrentAsync(double activeSeconds)`, `ValidatePlan(SessionPlan plan, MissionDefinition definition, SkillCatalogIndex skillCatalog)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-150 — Tests for `MissionSessionFactory`, part 1.**
+  Coverage: `SkipCurrentAsync(double activeSeconds)` accepts zero elapsed time, persists skipped evidence through the terminal fallback, and rejects invalid elapsed times without mutating the session or writing a checkpoint.
+- [x] `Junie Lite / Luna` **JL-150 — Tests for `MissionSessionFactory`, part 1.**
   Code: `Assets/_Project/Runtime/Application/Missions/MissionSessionFactory.cs`. Tests: `MissionSessionFactoryTests.cs` (new file).
-  Refusals: constructor `MissionSessionFactory(curriculum, content, catalog, skillCatalog, repository, skillRepository)`: `curriculum == null` → `ArgumentNullException`; `content == null` → `ArgumentNullException`; `catalog == null` → `ArgumentNullException`; `skillCatalog == null` → `ArgumentNullException`; `repository == null` → `ArgumentNullException`; `skillRepository == null` → `ArgumentNullException`. `AttachIfFits(SessionPlan plan)`: `plan == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-151 — Tests for `MissionSessionFactory`, part 2.**
+  Coverage: the constructor rejects each of its six null dependencies with the matching parameter name; `AttachIfFits(SessionPlan plan)` rejects a null plan with parameter name `plan`.
+- [x] `Junie Lite / Luna` **JL-151 — Tests for `MissionSessionFactory`, part 2.**
   Code: `Assets/_Project/Runtime/Application/Missions/MissionSessionFactory.cs`. Tests: `MissionSessionFactoryTests.cs`.
   Refusals: `Create(plan, profile, skillProfile, checkpoint, checkpointInSkillProfile)`: `plan?.mission == null` → `ArgumentException` ("A mission session requires a planned mission."); `entry == null` → `ArgumentException` ("Session plan references unavailable authored mission "). `ValidateCheckpoint(SessionCheckpoint checkpoint)`: `checkpoint == null` → `ArgumentNullException`; `checkpoint.plan.mission == null` → `ArgumentException` ("Mission checkpoint has no planned mission."); `entry == null` → `ArgumentException` ("Mission checkpoint references unavailable content ").
-  No test calls: `FindDefinition(string missionId)`, `FindMissionLevel(string missionId)`, `AttachIfFits(SessionPlan plan)`, `ValidateCheckpoint(SessionCheckpoint checkpoint)`. Cover the usual result and the boundary.
+  Coverage: `Create` rejection and success paths, `FindDefinition`/`FindMissionLevel` results, `AttachIfFits` attachment and unchanged-plan paths, and `ValidateCheckpoint` valid and refusal cases.
 - [ ] `Junie Lite / Luna` **JL-152 — Tests for `PersonalVocabularySession`, part 1.**
   Code: `Assets/_Project/Runtime/Application/PersonalVocabulary/PersonalVocabularySession.cs`. Tests: `PersonalVocabularySessionTests.cs`.
   Refusals: constructor `PersonalVocabularySession(IPersonalVocabularyRepository repository, PersonalVocabulary vocabulary, IClock clock)`: `repository == null` → `ArgumentNullException`; `clock == null` → `ArgumentNullException`; `vocabulary == null` → `ArgumentNullException`. `DeleteAsync(string id)`: `candidate.entries.RemoveAll(entry => entry.id == id) != 1` → `InvalidOperationException` ("Personal entry does not exist."). `RetryPendingSaveAsync()`: `_pendingSave == null` → `InvalidOperationException` ("There is no personal vocabulary save to retry."). `AcceptVerifiedImport(PersonalVocabulary snapshot)`: `snapshot == null` → `ArgumentNullException`; `_pendingSave != null` → `InvalidOperationException` ("Retry the pending personal vocabulary save first.").

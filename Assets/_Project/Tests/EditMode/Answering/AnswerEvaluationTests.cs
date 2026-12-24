@@ -29,6 +29,27 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ConstructorRejectsUndefinedOutcome()
+		{
+			var exception = Assert.Throws<ArgumentOutOfRangeException>(() =>
+				new AnswerEvaluation((AnswerOutcome)int.MaxValue, EvidenceChannel.Writing)
+			);
+
+			Assert.That(exception.ParamName, Is.EqualTo("outcome"));
+		}
+
+		[Test]
+		public void ConstructorRejectsUnknownEvidenceKind()
+		{
+			var exception = Assert.Throws<ArgumentException>(() =>
+				new AnswerEvaluation(AnswerOutcome.Correct, "Unknown")
+			);
+
+			Assert.That(exception.ParamName, Is.EqualTo("evidenceKind"));
+			Assert.That(exception.Message, Does.StartWith("Unknown answer evidence kind."));
+		}
+
+		[Test]
 		public void ExactEvaluationIsDeterministicAndDoesNotMutateAcceptedAnswers()
 		{
 			string[] acceptedAnswers = { "I'm ready.", "I am ready" };

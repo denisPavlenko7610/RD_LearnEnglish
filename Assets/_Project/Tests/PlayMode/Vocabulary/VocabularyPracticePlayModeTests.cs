@@ -64,7 +64,8 @@ namespace LearnEnglish.PlayTests
 
 			yield return DestroyOwners();
 			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen") && Root.Q<Label>("homeCourseProgress").text.Contains("встречалось 1"));
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			StringAssert.Contains("встречалось: 1", CourseSummary());
 
 			Press("vocabularyButton");
 			Root.Q<TextField>("vocabularySearch").value = "phase out";

@@ -14,9 +14,9 @@
       ],
       "options": [
         "Could you clarify one point about the revised estimate?",
-        "You did not explain this properly",
-        "Send the answer immediately",
-        "This makes no sense"
+        "Could you replace the revised estimate with a final invoice and confirm that we have approved the total?",
+        "Please cancel the revised estimate and send us a delivery schedule instead of clarifying the missing detail.",
+        "We have already accepted the estimate, so there is no need to explain any part of it again."
       ],
       "hint": "Keep the request specific and neutral.",
       "explanation": "A focused question invites clarification without sounding accusatory.",
@@ -450,9 +450,9 @@
       ],
       "options": [
         "Would it be possible to hold both dates until Tuesday?",
-        "We refuse to decide today",
-        "You must keep every date open",
-        "Your options are unacceptable"
+        "We have already chosen the later date, so please release the earlier one before our estimate review is complete.",
+        "Please cancel both dates and close the discussion because our team will not review the supplier's estimate.",
+        "Keep every date open indefinitely, even though we cannot give you a date for completing our review."
       ],
       "hint": "Ask for a specific and reasonable next step.",
       "explanation": "The question makes a clear request without claiming that the supplier has agreed.",
@@ -683,5 +683,11 @@
   "modelPhrase": "Could you confirm who will be our point of contact for the revised timetable?",
   "cluster": "Professional correspondence",
   "theme": "work",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "Запросить уточнение по смете: Could you clarify one point about the revised estimate?",
+    "Попросить подтвердить новую дату письменно: Could you confirm the new delivery date in writing?",
+    "Попросить сохранить обе даты до вторника: Would it be possible to hold both dates until Tuesday?",
+    "Уточнить отдельную статью расходов: Ask whether travel costs can be added as a separate item"
+  ]
 }

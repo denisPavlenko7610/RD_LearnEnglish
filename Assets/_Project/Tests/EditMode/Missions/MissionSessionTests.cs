@@ -110,6 +110,63 @@ namespace LearnEnglish.Tests
 			plannedUtc = "2026-12-10T12:00:00Z"
 		};
 
+		protected static SessionPlan CreateMissionPlan(MissionContent content, int budget, bool includeSkillStep = false)
+		{
+			var plan = CreatePlan(budget);
+			if (includeSkillStep)
+			{
+				plan.contentVersion = SessionPlanner.SkillContentVersion;
+				plan.steps = new[]
+				{
+					new SessionStep
+					{
+						unitId = "test.greetings",
+						exerciseId = "test.greetings.01",
+						estimatedSeconds = 30,
+						isSkillStep = true,
+						skillId = "chunk:reschedule",
+						contextId = "clinic-call",
+						mode = ExerciseMode.TypedRecall,
+						needsIndependentRecall = true
+					}
+				};
+			}
+
+			return MissionSessionPlanBuilder.Attach(
+				plan,
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				content.TransferVariant.id
+			);
+		}
+
+		protected static SessionCheckpoint CreateSkillCheckpoint(SessionPlan plan, int cursor = 1)
+		{
+			return new SessionCheckpoint
+			{
+				plan = plan.Copy(),
+				cursor = cursor,
+				outcomes = cursor == 0
+					? Array.Empty<SessionStepOutcome>()
+					: new[]
+					{
+						new SessionStepOutcome
+						{
+							stepIndex = 0,
+							exerciseId = "test.greetings.01",
+							attemptId = "exercise-attempt-01",
+							correct = true,
+							answerOutcome = AnswerOutcome.Correct.ToString(),
+							isMainPractice = true
+						}
+					},
+				activeSeconds = 30d,
+				contentVersion = plan.contentVersion,
+				attemptId = cursor == 0 ? "mission-attempt-01" : "exercise-attempt-01"
+			};
+		}
+
 		protected static MissionContent CreateContent()
 		{
 			var catalog = new SkillCatalog
@@ -239,6 +296,335 @@ namespace LearnEnglish.Tests
 	public sealed class MissionSessionTests
 		: MissionTestBase
 	{
+		[TestCase("curriculum")]
+		[TestCase("definition")]
+		[TestCase("catalog")]
+		[TestCase("skillCatalog")]
+		[TestCase("plan")]
+		public void MissionSessionRejectsNullRequiredArguments(string argumentName)
+		{
+			var content = CreateContent();
+			var curriculum = TestCurriculum.Create();
+			var definition = content.Mission;
+			var catalog = content.Catalog;
+			var skillCatalog = content.Index;
+			var plan = CreateMissionPlan(content, 10);
+			switch (argumentName)
+			{
+				case "curriculum":
+					curriculum = null;
+					break;
+				case "definition":
+					definition = null;
+					break;
+				case "catalog":
+					catalog = null;
+					break;
+				case "skillCatalog":
+					skillCatalog = null;
+					break;
+				case "plan":
+					plan = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentNullException>(() => new MissionSession(
+				curriculum,
+				definition,
+				catalog,
+				skillCatalog,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				checkpointInSkillProfile: false
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+		}
+
+		[TestCase("skillRepository", "A skill-version mission plan requires its skill profile repository.")]
+		[TestCase("skillProfile", "A skill-version mission plan requires its loaded skill profile.")]
+		[TestCase("repository", "A legacy mission plan requires its v1 profile repository.")]
+		[TestCase("profile", "A legacy mission plan requires its v1 profile.")]
+		public void MissionSessionRejectsMissingCheckpointOwner(string argumentName, string message)
+		{
+			var content = CreateContent();
+			bool skillVersion = argumentName == "skillRepository" || argumentName == "skillProfile";
+			var plan = CreateMissionPlan(content, 10, skillVersion);
+			IProfileRepository repository = new MemoryRepository();
+			Profile profile = new();
+			ISkillProfileRepository skillRepository = new MemorySkillRepository();
+			SkillProfile skillProfile = new();
+			switch (argumentName)
+			{
+				case "skillRepository":
+					skillRepository = null;
+					break;
+				case "skillProfile":
+					skillProfile = null;
+					break;
+				case "repository":
+					repository = null;
+					break;
+				case "profile":
+					profile = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				repository,
+				profile,
+				skillRepository: skillRepository,
+				skillProfile: skillProfile,
+				checkpointInSkillProfile: skillVersion
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+			Assert.That(exception.Message, Does.StartWith(message));
+		}
+
+		[Test]
+		public void MissionSessionRequiresSavedSkillCheckpointToBeResumedOrResolved()
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 10, true);
+			var skillProfile = new SkillProfile { sessionCheckpoint = CreateSkillCheckpoint(plan) };
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				skillRepository: new MemorySkillRepository(),
+				skillProfile: skillProfile
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("skillProfile"));
+			Assert.That(exception.Message, Does.StartWith("A saved skill mission checkpoint must be resumed or explicitly resolved."));
+		}
+
+		[Test]
+		public void MissionSessionRejectsCheckpointOwnedByAnotherSkillProfile()
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 10, true);
+			var checkpoint = CreateSkillCheckpoint(plan);
+			var skillProfile = new SkillProfile { sessionCheckpoint = checkpoint.Copy() };
+			checkpoint.activeSeconds += 1d;
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				checkpoint,
+				new MemorySkillRepository(),
+				skillProfile
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("checkpoint"));
+			Assert.That(exception.Message, Does.StartWith("Mission checkpoint does not match the skill profile checkpoint owner."));
+		}
+
+		[TestCase("planId")]
+		[TestCase("cursor")]
+		public void MissionSessionRejectsCheckpointThatDoesNotFinishPlannedExercises(string mismatch)
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 10, true);
+			var checkpoint = CreateSkillCheckpoint(plan);
+			if (mismatch == "planId")
+				checkpoint.plan.id = "plan.mission.other";
+			else
+			{
+				checkpoint.cursor = 0;
+				checkpoint.outcomes = Array.Empty<SessionStepOutcome>();
+				checkpoint.attemptId = "mission-attempt-01";
+			}
+			var skillProfile = new SkillProfile { sessionCheckpoint = checkpoint.Copy() };
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				checkpoint,
+				new MemorySkillRepository(),
+				skillProfile
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("checkpoint"));
+			Assert.That(exception.Message, Does.StartWith("Mission session must resume from the completed exercise portion of its plan."));
+		}
+
+		[Test]
+		public void MissionSessionRejectsPlanWithUncommittedExerciseSteps()
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 10, true);
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				skillRepository: new MemorySkillRepository(),
+				skillProfile: new SkillProfile()
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("checkpoint"));
+			Assert.That(exception.Message, Does.StartWith("A mission cannot start before the planned exercise steps are committed."));
+		}
+
+		[TestCase("missing-id")]
+		[TestCase("missing-mission")]
+		[TestCase("missing-steps")]
+		[TestCase("mission-id")]
+		[TestCase("mission-context")]
+		[TestCase("mission-duration")]
+		[TestCase("content-version")]
+		[TestCase("source")]
+		[TestCase("budget")]
+		public void MissionSessionRejectsPlanThatDoesNotMatchAuthoredMission(string mismatch)
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 10);
+			switch (mismatch)
+			{
+				case "missing-id":
+					plan.id = " ";
+					break;
+				case "missing-mission":
+					plan.mission = null;
+					break;
+				case "missing-steps":
+					plan.steps = null;
+					break;
+				case "mission-id":
+					plan.mission.missionId = "mission.other";
+					break;
+				case "mission-context":
+					plan.mission.missionContextId = "other.context";
+					break;
+				case "mission-duration":
+					plan.mission.estimatedSeconds++;
+					break;
+				case "content-version":
+					plan.contentVersion = "unsupported";
+					break;
+				case "source":
+					plan.source = SessionPlanner.ManualPracticeSource;
+					break;
+				case "budget":
+					plan.budget = 1;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				checkpointInSkillProfile: false
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("plan"));
+			Assert.That(exception.Message, Does.StartWith("Mission session plan does not match the authored mission."));
+		}
+
+		[TestCase("missing-variant")]
+		[TestCase("legacy-variant")]
+		[TestCase("skill-id")]
+		[TestCase("context")]
+		[TestCase("duration")]
+		[TestCase("variant-primary-skill")]
+		[TestCase("non-recall-mode")]
+		[TestCase("over-budget")]
+		public void MissionSessionRejectsTransferPlanThatNoLongerMatchesAuthoredVariant(string mismatch)
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 5);
+			switch (mismatch)
+			{
+				case "missing-variant":
+					plan.mission.transfer.variantId = "missing.variant";
+					break;
+				case "legacy-variant":
+					content.TransferVariant.isLegacy = true;
+					break;
+				case "skill-id":
+					plan.mission.transfer.skillId = "intent:request_change";
+					break;
+				case "context":
+					plan.mission.transfer.contextId = "home.office";
+					break;
+				case "duration":
+					plan.mission.transfer.estimatedSeconds++;
+					break;
+				case "variant-primary-skill":
+					content.TransferVariant.primarySkillId = "intent:request_change";
+					break;
+				case "non-recall-mode":
+					content.TransferVariant.mode = ExerciseMode.Listening;
+					break;
+				case "over-budget":
+					plan.steps = new[] { new SessionStep { estimatedSeconds = 200 } };
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentException>(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				checkpointInSkillProfile: false
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("plan"));
+			Assert.That(exception.Message, Does.StartWith("Mission transfer plan no longer matches an authored independent variant."));
+		}
+
+		[Test]
+		public void MissionSessionAcceptsPlanThatMatchesAuthoredMissionAndTransfer()
+		{
+			var content = CreateContent();
+			var plan = CreateMissionPlan(content, 10);
+
+			Assert.DoesNotThrow(() => new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				plan,
+				new MemoryRepository(),
+				new Profile(),
+				checkpointInSkillProfile: false
+			));
+		}
+
 		[Test]
 		public void MeetingMissionRecoversFromIncorrectRescheduleAndKeepsScenarioGoalSeparateFromCanDo()
 		{
@@ -740,6 +1126,160 @@ namespace LearnEnglish.Tests
 			));
 		}
 
+		[TestCase("plan")]
+		[TestCase("mission")]
+		[TestCase("catalog")]
+		[TestCase("skillCatalog")]
+		public void MissionPlanTryAttachRejectsNullRequiredArguments(string argumentName)
+		{
+			var content = CreateContent();
+			var plan = CreatePlan(10);
+			var mission = content.Mission;
+			var catalog = content.Catalog;
+			var skillCatalog = content.Index;
+			switch (argumentName)
+			{
+				case "plan":
+					plan = null;
+					break;
+				case "mission":
+					mission = null;
+					break;
+				case "catalog":
+					catalog = null;
+					break;
+				case "skillCatalog":
+					skillCatalog = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentNullException>(() => MissionSessionPlanBuilder.TryAttach(
+				plan,
+				mission,
+				catalog,
+				skillCatalog,
+				content.TransferVariant.id,
+				out _
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+		}
+
+		[TestCase("missing-id")]
+		[TestCase("unsupported-source")]
+		[TestCase("unsupported-budget")]
+		[TestCase("missing-steps")]
+		[TestCase("null-step")]
+		[TestCase("negative-step-duration")]
+		[TestCase("existing-mission")]
+		[TestCase("unsupported-content-version")]
+		public void MissionPlanTryAttachRejectsInvalidSessionPlan(string invalidCase)
+		{
+			var content = CreateContent();
+			var plan = CreatePlan(10);
+			switch (invalidCase)
+			{
+				case "missing-id":
+					plan.id = " ";
+					break;
+				case "unsupported-source":
+					plan.source = SessionPlanner.ManualPracticeSource;
+					break;
+				case "unsupported-budget":
+					plan.budget = 1;
+					break;
+				case "missing-steps":
+					plan.steps = null;
+					break;
+				case "null-step":
+					plan.steps = new SessionStep[] { null };
+					break;
+				case "negative-step-duration":
+					plan.steps = new[] { new SessionStep { estimatedSeconds = -1 } };
+					break;
+				case "existing-mission":
+					plan.mission = new MissionSessionPlan();
+					break;
+				case "unsupported-content-version":
+					plan.contentVersion = "unsupported";
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentException>(() => MissionSessionPlanBuilder.TryAttach(
+				plan,
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				content.TransferVariant.id,
+				out _
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("plan"));
+			Assert.That(exception.Message, Does.StartWith("Mission requires a valid Today or ReviewOnly plan without another mission."));
+		}
+
+		[TestCase("missing-variant")]
+		[TestCase("legacy-variant")]
+		[TestCase("non-recall-mode")]
+		[TestCase("different-primary-skill")]
+		[TestCase("same-context")]
+		public void MissionPlanTryAttachRejectsInvalidTransferVariant(string invalidCase)
+		{
+			var content = CreateContent();
+			var transferVariantId = content.TransferVariant.id;
+			switch (invalidCase)
+			{
+				case "missing-variant":
+					transferVariantId = "missing.variant";
+					break;
+				case "legacy-variant":
+					content.TransferVariant.isLegacy = true;
+					break;
+				case "non-recall-mode":
+					content.TransferVariant.mode = ExerciseMode.Listening;
+					break;
+				case "different-primary-skill":
+					content.TransferVariant.primarySkillId = "chunk:other";
+					break;
+				case "same-context":
+					content.TransferVariant.contextId = content.Mission.contextId;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentException>(() => MissionSessionPlanBuilder.TryAttach(
+				CreatePlan(10),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				transferVariantId,
+				out _
+			));
+
+			Assert.That(exception.ParamName, Is.EqualTo("transferVariantId"));
+			Assert.That(exception.Message, Does.StartWith("Mission transfer must use an authored independent variant for a primary skill in a new context."));
+		}
+
+		[Test]
+		public void MissionPlanTryAttachReturnsAttachedCopyForValidMissionAndTransfer()
+		{
+			var content = CreateContent();
+			var plan = CreatePlan(10);
+
+			Assert.That(MissionSessionPlanBuilder.TryAttach(
+				plan,
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				content.TransferVariant.id,
+				out var attached
+			), Is.True);
+
+			Assert.That(attached, Is.Not.SameAs(plan));
+			Assert.That(attached.mission.missionId, Is.EqualTo(content.Mission.id));
+			Assert.That(attached.mission.transfer.variantId, Is.EqualTo(content.TransferVariant.id));
+			Assert.That(plan.mission, Is.Null);
+		}
+
 		[Test]
 		public void MissionPlanCanBeOmittedWhenMissionAndTransferExceedTheBudget()
 		{
@@ -759,6 +1299,191 @@ namespace LearnEnglish.Tests
 
 			Assert.That(attached.mission, Is.Null);
 			Assert.That(plan.mission, Is.Null);
+		}
+
+		[TestCase(double.NaN)]
+		[TestCase(double.PositiveInfinity)]
+		[TestCase(double.NegativeInfinity)]
+		[TestCase(-0.1d)]
+		public void MissionSessionSkipCurrentRejectsInvalidElapsedTimeWithoutChangingSession(double activeSeconds)
+		{
+			var content = CreateContent();
+			var repository = new MemoryRepository();
+			var session = new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				CreateMissionPlan(content, 10),
+				repository,
+				new Profile(),
+				checkpointInSkillProfile: false
+			);
+
+			var skip = session.SkipCurrentAsync(activeSeconds).GetAwaiter();
+			var exception = Assert.Throws<ArgumentOutOfRangeException>(() => skip.GetResult());
+
+			Assert.That(exception.ParamName, Is.EqualTo("activeSeconds"));
+			Assert.That(session.State, Is.EqualTo(MissionSessionState.Running));
+			Assert.That(session.CurrentNodeId, Is.EqualTo("node-start"));
+			Assert.That(session.Evidence, Is.Empty);
+			Assert.That(session.LastCheckpoint, Is.Null);
+			Assert.That(repository.Writes, Is.Zero);
+		}
+
+		[UnityTest]
+		public IEnumerator MissionSessionSkipCurrentSavesSkippedEvidenceAndCompletesThroughFallback()
+		{
+			var content = CreateContent();
+			var repository = new MemoryRepository();
+			var session = new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				CreateMissionPlan(content, 10),
+				repository,
+				new Profile(),
+				checkpointInSkillProfile: false
+			);
+
+			var skip = session.SkipCurrentAsync(0d).GetAwaiter();
+			while (!skip.IsCompleted)
+				yield return null;
+
+			Assert.That(skip.GetResult(), Is.True);
+			Assert.That(session.State, Is.EqualTo(MissionSessionState.Running));
+			Assert.That(session.CurrentNodeId, Is.EqualTo("node-clarify"));
+			Assert.That(session.Evidence, Has.Length.EqualTo(1));
+			Assert.That(session.Evidence[0].Outcome, Is.EqualTo(AnswerOutcome.Skipped));
+			Assert.That(session.Evidence[0].EvidenceKind, Is.Empty);
+			Assert.That(session.Evidence[0].AttemptId, Is.Not.Empty);
+			Assert.That(repository.Writes, Is.EqualTo(1));
+			Assert.That(repository.Checkpoint.activeSeconds, Is.Zero);
+			Assert.That(repository.Checkpoint.missionCheckpoint.evidence, Has.Length.EqualTo(1));
+			Assert.That(repository.Checkpoint.missionCheckpoint.evidence[0].outcome, Is.EqualTo(AnswerOutcome.Skipped));
+
+			var finish = session.SkipCurrentAsync(12.5d).GetAwaiter();
+			while (!finish.IsCompleted)
+				yield return null;
+
+			Assert.That(finish.GetResult(), Is.True);
+			Assert.That(session.State, Is.EqualTo(MissionSessionState.Completed));
+			Assert.That(session.CurrentNodeId, Is.EqualTo("node-final"));
+			Assert.That(session.Evidence, Has.Length.EqualTo(2));
+			Assert.That(session.Evidence[1].Outcome, Is.EqualTo(AnswerOutcome.Skipped));
+			Assert.That(session.Evidence[1].EvidenceKind, Is.Empty);
+			Assert.That(repository.Writes, Is.EqualTo(2));
+			Assert.That(repository.Checkpoint.activeSeconds, Is.EqualTo(12.5d));
+			Assert.That(repository.Checkpoint.missionCheckpoint.state, Is.EqualTo(MissionRunState.Completed));
+			Assert.That(repository.Checkpoint.missionCheckpoint.evidence, Has.Length.EqualTo(2));
+		}
+
+		[Test]
+		public void RetrySaveRejectsSessionWithoutPendingCheckpoint()
+		{
+			var content = CreateContent();
+			var session = new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				CreateMissionPlan(content, 10),
+				new MemoryRepository(),
+				new Profile(),
+				checkpointInSkillProfile: false
+			);
+
+			var retry = session.RetrySaveAsync().GetAwaiter();
+			var exception = Assert.Throws<InvalidOperationException>(() => retry.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo("There is no failed mission checkpoint to retry."));
+		}
+
+		[Test]
+		public void ClearCheckpointRejectsRunningMission()
+		{
+			var content = CreateContent();
+			var session = new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				CreateMissionPlan(content, 10),
+				new MemoryRepository(),
+				new Profile(),
+				checkpointInSkillProfile: false
+			);
+
+			var clear = session.ClearCheckpointAsync().GetAwaiter();
+			var exception = Assert.Throws<InvalidOperationException>(() => clear.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo("A running mission cannot clear its checkpoint."));
+		}
+
+		[UnityTest]
+		public IEnumerator ClearCheckpointRejectsCheckpointWithPendingFailedSave()
+		{
+			var content = CreateContent();
+			var repository = new MemoryRepository { Fail = true };
+			var session = new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				CreateMissionPlan(content, 10),
+				repository,
+				new Profile(),
+				checkpointInSkillProfile: false
+			);
+			var save = session.SubmitResponseAsync(
+				null,
+				new AnswerEvaluation(AnswerOutcome.Incorrect, EvidenceChannel.Writing),
+				false,
+				12.5d
+			).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			Assert.Throws<IOException>(() => save.GetResult());
+			var clear = session.ClearCheckpointAsync().GetAwaiter();
+			var exception = Assert.Throws<InvalidOperationException>(() => clear.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo("Save the current mission checkpoint before closing the result."));
+			Assert.That(session.HasPendingSave, Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator ClearCheckpointRejectsSaveThatIsStillRunning()
+		{
+			var content = CreateContent();
+			var repository = new MemoryRepository { HoldWrites = true };
+			var session = new MissionSession(
+				TestCurriculum.Create(),
+				content.Mission,
+				content.Catalog,
+				content.Index,
+				CreateMissionPlan(content, 10),
+				repository,
+				new Profile(),
+				checkpointInSkillProfile: false
+			);
+			var save = session.SubmitResponseAsync(
+				null,
+				new AnswerEvaluation(AnswerOutcome.Incorrect, EvidenceChannel.Writing),
+				false,
+				12.5d
+			).GetAwaiter();
+			Assert.That(save.IsCompleted, Is.False);
+
+			var clear = session.ClearCheckpointAsync().GetAwaiter();
+			var exception = Assert.Throws<InvalidOperationException>(() => clear.GetResult());
+			Assert.That(exception.Message, Is.EqualTo("Save the current mission checkpoint before closing the result."));
+
+			repository.CompletePendingWrite();
+			while (!save.IsCompleted)
+				yield return null;
+			save.GetResult();
 		}
 
 		[UnityTest]
