@@ -47,25 +47,7 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator TimeChoiceDefaultsToTenMinutesAndCanChooseALightDayOrFreeTime()
-		{
-			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
-			);
-
-			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.True);
-			Assert.That(Root.Q<Button>("timeFree").ClassListContains("selected"), Is.False);
-			OpenTodayDetails();
-			Press("time5");
-			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.True);
-			StringAssert.Contains("Лёгкий день", Root.Q<Label>("timeNote").text);
-			Press("timeFree");
-			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.False);
-			Assert.That(Root.Q<Button>("timeFree").ClassListContains("selected"), Is.True);
-		}
-
-		[UnityTest]
-		public IEnumerator LightReturnAndFocusCanBeChangedWithoutBlockingTodayStart()
+		public IEnumerator FocusAfterABreakCanBeChangedWithoutBlockingTodayStart()
 		{
 			var settings = new AppSettings
 			{
@@ -79,8 +61,6 @@ namespace LearnEnglish.PlayTests
 			yield return WaitFor(() => Shown("homeScreen") &&
 				!string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 
-			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.True);
-			StringAssert.Contains("После перерыва", Root.Q<Label>("timeNote").text);
 			Assert.That(Root.Q<Button>("continueButton").enabledSelf, Is.True);
 			Press("settingsButton");
 			Assert.That(Root.Q<Button>("focusGeneral").ClassListContains("selected"), Is.True);
@@ -92,10 +72,6 @@ namespace LearnEnglish.PlayTests
 			var savedSettings = JsonUtility.FromJson<AppSettings>(ReadSave(settingsPath));
 			Assert.That(savedSettings.focus, Is.EqualTo(StudyFocus.Work));
 			Assert.That(savedSettings.lastLearningUtc, Is.EqualTo(settings.lastLearningUtc));
-			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.True);
-			OpenTodayDetails();
-			Press("time10");
-			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.True);
 			Assert.That(Root.Q<Button>("continueButton").enabledSelf, Is.True);
 			Press("continueButton");
 			Assert.That(Shown("lessonIntro"), Is.True);

@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Следовать многошаговой инструкции",
   "goal": "Пересказать многошаговую инструкцию, сохранив порядок, условия и ограничения.",
-  "rule": "В длинной инструкции отделяйте обязательный порядок действий от условных веток. Связки only after, only if, until и otherwise показывают, когда действие разрешено и что делать при другом результате. Не добавляйте шаги, которых нет в запросе.\n\nReplace the shared file only if validation passes; otherwise, keep the original and report the error.",
+  "rule": "В длинной инструкции отделяйте обязательный порядок действий от условных веток. Связки only after, only if, until и otherwise показывают, когда действие разрешено и что делать при другом результате. Не добавляйте шаги, которых нет в запросе.\n\nReplace the shared file only if validation passes; otherwise, keep the original and report the error. — Заменяйте общий файл только после успешной проверки; иначе оставьте оригинал и сообщите об ошибке.",
   "pattern": "… only if / only after …; otherwise, …",
   "mistake": "otherwise не заменяет if: условие задайте через only if, а другой исход — через otherwise.",
+  "focus": ["only if", "otherwise"],
+  "wrong": "Replace it otherwise validation passes.",
+  "right": "Replace it only if validation passes.",
   "exercises": [
     {
       "id": "b2.follow-complex-instructions.01",

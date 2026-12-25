@@ -6,6 +6,9 @@
   "rule": "В кратком профиле назовите релевантную обязанность и навык, которыми можете подтвердить опыт. Не добавляйте вымышленные квалификации.\n\nI have experience preparing weekly reports. — У меня есть опыт подготовки еженедельных отчётов.",
   "pattern": "I have experience + -ing …",
   "mistake": "experience в значении «опыт» неисчисляемое: не говорите «an experience» или «experiences».",
+  "focus": ["experience"],
+  "wrong": "I have an experience in testing.",
+  "right": "I have experience in testing.",
   "exercises": [
     {
       "id": "b1.cv-profile.01",

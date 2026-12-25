@@ -55,23 +55,13 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | JL-147–JL-160, JL-170–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
-| `Sonnet / Sol` | LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-169, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
-| `Opus / Astra` | LE-479, LE-487, LE-488, LE-501, LE-502, LE-503, LE-509, LE-511, LE-512, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
+| `Junie Lite / Luna` | JL-147–JL-160, JL-183–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | LE-516, LE-517, LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-174, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Opus / Astra` | LE-479, LE-487, LE-488, LE-501, LE-502, LE-503, LE-509, LE-511, LE-512, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
 
 ## P2 — UX and accessibility
 
-- [ ] `Sonnet / Sol` **LE-235 - Structure the rule card**: pattern, English examples, Russian explanation and a common mistake as
-  separate authored labels instead of one block of text. Long rules stay scrollable.
-- [ ] `Sonnet / Sol` **LE-239 - Handle Android Back and exit.** Back closes the top layer, then returns to the previous screen, then
-  leaves the app from Home, never losing a saved answer. Reuse `NavigationPresenter.GoBack()`, which already steps back for Escape. Cover the mapping with input tests; device behavior belongs to
-  LE-216.
-- [ ] `Sonnet / Sol` **LE-240 - Configure answer fields for touch keyboards.** Disable autocorrection and suggestions where Unity
-  allows it, choose the keyboard type, and keep the prompt and Check above the keyboard. Test with a simulated keyboard
-  area and record what only a device can show.
-- [ ] `Sonnet / Sol` **LE-241 - Stop the session budget when the window loses focus.** `[read]` It stops only on application pause, so
-  Alt+Tab on PC uses up the chosen time, against the active-time rule in the GDD.
 - [ ] `Sonnet / Sol` **LE-242 - Offer voice recording only on request.** Do not show two disabled recording buttons on the first A0
   card; open the recorder from one optional action with a short explanation.
 - [ ] `Sonnet / Sol` **LE-243 - Rewrite technical interface wording** in plain Russian, for example "история учебных свидетельств",
@@ -94,10 +84,12 @@ that mostly check screens.
   different places and with different people. Topics without vocabulary come first: they have the fewest formats.
 - [ ] `Sonnet / Sol` **LE-273 - Read all 1,381 generated vocabulary choices.** `[data]` The distractors were selected by script and 340
   were read. Fix any that also fit the sentence or that no learner would pick, starting with phrasal verbs.
-- [ ] `Opus / Astra` **LE-274 - Give topics a small shared plot.** Use the recurring characters (Maya, Sam, Leo, Anna, Tom, Ben), so the
-  scenes and dialogues of one topic follow one problem from start to finish. Pilot on six topics before the rest.
-- [ ] `Opus / Astra` **LE-275 - Mix formats across a Today plan.** The run limit holds inside a topic, not after reviews are added. Allow
-  at most two cards of one format in a row and end on a card the learner has recalled before. Keep due reviews first.
+- [ ] `Sonnet / Sol` `Medium` **LE-516 - Extend the shared plot to 40 A1 and A2 topics.** Follow the pilot of LE-274 (GDD, "One topic, one small
+  plot"). These topics already have six scenes and end in a dialogue. Write one question per topic, rewrite only `context`, `hint`,
+  `explanation`, `dialogue` and `transcript` of its scenes, and add the topic to `PLOTS` in `Tools/TopicPlots.py`. IDs, answers, options and
+  lessons stay. Do not repeat a pilot plot. Batches of at most 50 cards, each followed by the validator.
+- [ ] `Sonnet / Sol` `Medium` **LE-517 - Give B1 and B2 topics a shared plot.** Same rule, with adult problems for the level, in topics that have
+  at least six scenes. The other A1 and A2 topics join when they reach that number. Depends on LE-272 and LE-516.
 - [ ] `Opus / Astra` **LE-276 - Find the mistake.** Tap the wrong word in a sentence, then choose or type the fix. Reuse the word tiles.
   Record the two steps as one attempt.
 - [ ] `Opus / Astra` **LE-277 - Put a conversation in order.** Arrange three to five authored lines. Works by click, touch and keyboard.
@@ -112,7 +104,7 @@ that mostly check screens.
 ## P2 — Story topics
 
 The product owner asked on 25 December 2026 for separate topics, such as food, with a full story that the characters tell and the learner
-studies through. They then chose the learner as the hero and unusual adventures instead of everyday sketches. LE-274 (a shared plot) and LE-257 (deeper stories) should reuse this format once it is chosen. The pilot season is done; on the owner's request the other seasons wait until it has been played.
+studies through. They then chose the learner as the hero and unusual adventures instead of everyday sketches. LE-257 (deeper stories) should reuse this format; the small plots of ordinary topics (LE-274, LE-516) take only the learner as the hero and one question. The pilot season is done; on the owner's request the other seasons wait until it has been played.
 
 - [ ] `Opus / Astra` **LE-479 - Decide whether scene answers count as evidence.** The pilot records none and leads to ordinary cards instead
   (GDD, "Story topics"). After the owner has played it, decide whether an unassisted typed or built answer should count as recall, and how a
@@ -313,7 +305,7 @@ LE-476 replaced the tips with one host who tells stories. These tasks make the h
 - [ ] `Sonnet / Sol` **LE-213 - Bound personal-vocabulary import backups.**
 - [ ] `Sonnet / Sol` **LE-214 - Log damaged story progress** like the other repositories.
 - [ ] `Owner` **LE-216 - Publish on Google Play**: upload keystore, release bundle, device check, privacy policy URL and Play
-  Console forms (`Store/play-console.md`).
+  Console forms (`Store/play-console.md`). The device check includes Android Back, also before the first tap (LE-239).
 
 ## P2 — Tasks for Junie Lite (23 December 2026)
 
@@ -766,21 +758,30 @@ Each finding was counted by script: the unit has no `canDo`, a hint repeats the 
   Coverage target: `LogLearningActivity(SkillProfile profile)` aggregate output and empty/null boundaries.
   Coverage added: UTF-8 byte count and null snapshot/store refusals; successful measured save and persisted size; aggregate logging, empty-profile silence and null-profile refusal.
   Edit done, remaining: Unity compilation and focused `LocalProfileDiagnosticsTests` EditMode run; Junie Lite does not run Unity Editor.
-- [ ] `Junie Lite / Luna` **JL-170 — Tests for `SettingsRepository`.**
+- [ ] `Sonnet / Sol` `Medium` **JL-170 — Tests for `SettingsRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/SettingsRepository.cs`. Tests: `SettingsTests.cs`.
   Refusals: constructor `SettingsRepository(SaveStore store)`: `store == null` → `ArgumentNullException`. `LoadAsync()`: `data == null` → `ArgumentException` ("Empty settings."); `data == null) throw new ArgumentException("Empty settings."); data.Validate(); } catch (ArgumentException error` → `InvalidSaveDataException` ("Invalid settings; original files preserved."). `SaveAsync(AppSettings snapshot)`: `_preserveStoredFile` → `InvalidOperationException` ("Stored settings are unreadable and are preserved unchanged.").
-- [ ] `Junie Lite / Luna` **JL-171 — Tests for `SkillProfileRepository`, part 1.**
+  Coverage added: null-store constructor refusal; stored JSON `null` falls back to default settings, preserves the original file and blocks subsequent writes.
+  Edit done, remaining: Unity compilation and focused `SettingsTests` EditMode run; Junie Lite does not run Unity Editor.
+- [ ] `Sonnet / Sol` `Medium` **JL-171 — Tests for `SkillProfileRepository`, part 1.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/SkillProfileRepository.cs`. Tests: `SkillProfileRepositoryTests.cs`.
-  Refusals: constructor `SkillProfileRepository(SaveStore store, Curriculum curriculum)`: `store == null` → `ArgumentNullException`. `LoadAsync()`: `data == null` → `ArgumentException` ("Empty skill profile."); `_curriculum == null` → `ArgumentException` ("Skill session checkpoint validation requires the current curriculum."); "Invalid skill profile; original files preserved." → `InvalidSaveDataException`. `SaveAsync(SkillProfile snapshot)`: `_checkpointUnavailable` → `InvalidOperationException` ("Unavailable skill checkpoint must be explicitly discarded before saving."); `_preserveStoredFile` → `InvalidOperationException` ("Unsupported skill profile data is preserved unchanged."); `snapshot == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-172 — Tests for `SkillProfileRepository`, part 2.**
+  Steps: add focused EditMode tests for the null-store constructor, a null stored document, a checkpoint loaded without a curriculum, and a null save snapshot. Keep the existing unsupported-version preservation test; do not change runtime code or unrelated tests.
+  Behavior: invalid skill-profile data yields `InvalidSaveDataException` and is preserved; without a curriculum, a stored checkpoint is marked unavailable and removed from the returned profile, and saving remains blocked until explicit discard.
+  Check: Unity compilation without Console errors, then focused EditMode `SkillProfileRepositoryTests`. Junie Lite does not run Unity Editor.
+  Coverage added: null-store and null-snapshot parameter refusals; stored JSON `null` error detail, file preservation and write blocking; missing-curriculum checkpoint-unavailable behavior and blocked save. Existing coverage verifies unsupported-version preservation and blocked writes.
+  Edit done, remaining: Unity compilation and focused `SkillProfileRepositoryTests` EditMode run; Junie Lite does not run Unity Editor.
+- [ ] `Sonnet / Sol` `Medium` **JL-172 — Tests for `SkillProfileRepository`, part 2.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/SkillProfileRepository.cs`. Tests: `SkillProfileRepositoryTests.cs`.
   Refusals: `DiscardUnavailableCheckpointAsync(SkillProfile snapshot)`: `!_checkpointUnavailable` → `InvalidOperationException` ("There is no unavailable skill checkpoint to discard."); `_preserveStoredFile` → `InvalidOperationException` ("Unsupported skill profile data is preserved unchanged."); `snapshot == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-173 — Tests for `StoryProgressRepository`.**
+  Escalated from `Junie Lite / Luna`: the card omits test steps and a check; `_preserveStoredFile` cannot coexist with `_checkpointUnavailable` through the public API, so exercising that guard needs a test-design decision.
+- [ ] `Sonnet / Sol` `Medium` **JL-173 — Tests for `StoryProgressRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/StoryProgressRepository.cs`. Tests: `StoryProgressRepositoryTests.cs`.
   Refusals: constructor `StoryProgressRepository(SaveStore store)`: `store == null` → `ArgumentNullException`. `SaveAsync(StoryProgressDocument snapshot)`: `snapshot == null` → `ArgumentNullException`; `WritesBlocked` → `InvalidOperationException` ("Unsupported story progress is preserved unchanged.").
-- [ ] `Junie Lite / Luna` **JL-174 — Tests for `WeeklyReviewRepository`.**
+  Escalated from `Junie Lite / Luna`: the card names refusals but has no test steps or verification command.
+- [ ] `Sonnet / Sol` `Medium` **JL-174 — Tests for `WeeklyReviewRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/WeeklyReviewRepository.cs`. Tests: `WeeklyReviewRepositoryTests.cs` (new file).
   Refusals: constructor `WeeklyReviewRepository(SaveStore store)`: `store == null` → `ArgumentNullException`. `SaveAsync(WeeklyReviewDocument snapshot)`: `snapshot == null` → `ArgumentNullException`; `WritesBlocked` → `InvalidOperationException` ("Unsupported weekly review data is preserved unchanged.").
+  Escalated from `Junie Lite / Luna`: the card names refusals but has no test steps or verification command.
 
 ### Steps for meaning hints
 
@@ -791,22 +792,6 @@ LE-189 split by unit. In the named file replace only the `hint` values that star
 3. The hint must point to one answer among the `options`.
 4. Find the rest with `git grep -c "Начало ответа" -- Content/Units/FILE`; the count must become zero. Then run the three content checks from step 5.
 
-- [ ] `Junie Lite / Luna` **JL-175 — `a0.coffee`: meaning hints.**
-  File: `Content/Units/a0.coffee.json` — 1 hints start with "Начало ответа". Exercises: `a0.coffee.coffee`.
-- [ ] `Junie Lite / Luna` **JL-176 — `a0.days`: meaning hints.**
-  File: `Content/Units/a0.days.json` — 1 hints start with "Начало ответа". Exercises: `a0.days.monday`.
-- [ ] `Junie Lite / Luna` **JL-177 — `a0.family`: meaning hints.**
-  File: `Content/Units/a0.family.json` — 1 hints start with "Начало ответа". Exercises: `a0.family.my-family`.
-- [ ] `Junie Lite / Luna` **JL-178 — `a0.hello`: meaning hints.**
-  File: `Content/Units/a0.hello.json` — 1 hints start with "Начало ответа". Exercises: `a0.hello.hello`.
-- [ ] `Junie Lite / Luna` **JL-179 — `a0.my-name`: meaning hints.**
-  File: `Content/Units/a0.my-name.json` — 1 hints start with "Начало ответа". Exercises: `a0.my-name.name`.
-- [ ] `Junie Lite / Luna` **JL-180 — `a0.numbers`: meaning hints.**
-  File: `Content/Units/a0.numbers.json` — 1 hints start with "Начало ответа". Exercises: `a0.numbers.two`.
-- [ ] `Junie Lite / Luna` **JL-181 — `a0.where-things`: meaning hints.**
-  File: `Content/Units/a0.where-things.json` — 1 hints start with "Начало ответа". Exercises: `a0.where-things.phone`.
-- [ ] `Junie Lite / Luna` **JL-182 — `a1.bus-stop`: meaning hints.**
-  File: `Content/Units/a1.bus-stop.json` — 12 hints start with "Начало ответа".
 - [ ] `Junie Lite / Luna` **JL-183 — `a1.bus-vocabulary`: meaning hints.**
   File: `Content/Units/a1.bus-vocabulary.json` — 16 hints start with "Начало ответа".
 - [ ] `Junie Lite / Luna` **JL-184 — `a1.classroom`: meaning hints.**

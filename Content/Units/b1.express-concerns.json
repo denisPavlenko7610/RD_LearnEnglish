@@ -3,9 +3,12 @@
   "level": "B1",
   "title": "Тактично обозначить опасение",
   "goal": "Спокойно назвать возможный риск и предложить проверить факт до принятия решения.",
-  "rule": "Чтобы выразить сомнение без обвинения, используйте I’m concerned that… и назовите конкретное возможное последствие. Затем предложите проверку через Could we check whether…? Возможность не следует выдавать за установленный факт.\n\nI’m concerned that there may not be enough seats. Could we check the room capacity?",
+  "rule": "Чтобы выразить сомнение без обвинения, используйте I’m concerned that… и назовите конкретное возможное последствие. Затем предложите проверку через Could we check whether…? Возможность не следует выдавать за установленный факт.\n\nI’m concerned that there may not be enough seats. Could we check the room capacity? — Меня беспокоит, что мест может не хватить. Можем проверить вместимость комнаты?",
   "pattern": "I'm concerned that … · Could we check whether …?",
   "mistake": "О возможной проблеме говорят I'm concerned that…, а не «I concern that».",
+  "focus": ["concerned that", "Could we check"],
+  "wrong": "I concern that it is late.",
+  "right": "I'm concerned that it is late.",
   "exercises": [
     {
       "id": "b1.express-concerns.01",

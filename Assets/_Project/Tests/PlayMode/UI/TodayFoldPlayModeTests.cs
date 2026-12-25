@@ -15,7 +15,6 @@ namespace LearnEnglish.PlayTests
 	public sealed class TodayFoldPlayModeTests : BootFlowTestBase
 	{
 		private static readonly string[] Looks = { "city", "manga", "neon", "race", "calm" };
-		private static readonly string[] TimeButtons = { "time5", "time10", "time15", "timeFree" };
 
 		private PanelSettings _panel;
 		private PanelScaleMode _scaleMode;
@@ -24,7 +23,7 @@ namespace LearnEnglish.PlayTests
 		private uint _previousHeight;
 
 		[UnityTest]
-		public IEnumerator TodayShowsDurationAndStartWithoutScrolling()
+		public IEnumerator TodayShowsStartWithoutScrolling()
 		{
 			Application.runInBackground = true;
 			PlayModeWindow.GetRenderingResolution(out _previousWidth, out _previousHeight);
@@ -82,16 +81,12 @@ namespace LearnEnglish.PlayTests
 				yield return Capture(width + "x" + height + "-" + look);
 				var viewport = Root.Q<ScrollView>("homeScreen").contentViewport.worldBound;
 				string context = width + "x" + height + " " + look;
-				foreach (string name in new[] { "headline", "continueButton", "time5", "time10", "time15", "timeFree" })
+				foreach (string name in new[] { "headline", "continueButton" })
 				{
 					var bounds = Root.Q(name).worldBound;
 					Assert.That(bounds.yMin, Is.GreaterThanOrEqualTo(viewport.yMin - 1), context + " " + name);
 					Assert.That(bounds.yMax, Is.LessThanOrEqualTo(viewport.yMax + 1), context + " " + name);
 				}
-
-				float row = Root.Q(TimeButtons[0]).worldBound.y;
-				foreach (string name in TimeButtons)
-					Assert.That(Root.Q(name).worldBound.y, Is.EqualTo(row).Within(1), context + " " + name);
 			}
 		}
 

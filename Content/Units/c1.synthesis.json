@@ -3,9 +3,12 @@
   "level": "C1",
   "title": "Сопоставление источников",
   "goal": "Ознакомиться с точным сравнением выводов.",
-  "rule": "Предварительный модуль C1. Whereas подчёркивает различие, both — совпадение, neither — отрицание для двух объектов. При обобщении сохраняйте ограничения источников.\n\nBoth reports identify a delay.\nThe first focuses on cost, whereas the second examines reliability.",
+  "rule": "Предварительный модуль C1. Whereas подчёркивает различие, both — совпадение, neither — отрицание для двух объектов. При обобщении сохраняйте ограничения источников.\n\nBoth reports identify a delay. — В обоих отчётах отмечена задержка.\nThe first focuses on cost, whereas the second examines reliability. — Первый сосредоточен на расходах, а второй рассматривает надёжность.",
   "pattern": "Whereas … · Both … · Neither …",
   "mistake": "С both используют глагол во множественном числе: Both reports identify, а не «identifies».",
+  "focus": ["Both", "whereas"],
+  "wrong": "Both reports identifies a delay.",
+  "right": "Both reports identify a delay.",
   "exercises": [
     {
       "id": "c1.synthesis.01",

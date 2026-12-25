@@ -23,6 +23,8 @@ The Python validator also maintains pilot-specific content metadata and inventor
   "title": "Replace with a concise Russian title",
   "goal": "Replace with one practical learner goal in Russian.",
   "rule": "Replace with a concise Russian explanation.\n\nAdd an English example and its Russian meaning.",
+  "pattern": "Replace with the English pattern.",
+  "mistake": "Replace with one common mistake and the correct form, in Russian.",
   "modelPhrase": "Replace with a short, natural English model.",
   "exercises": [
     {
@@ -42,7 +44,7 @@ The Python validator also maintains pilot-specific content metadata and inventor
 }
 ```
 
-The example is intentionally not validator-ready until all placeholder text and IDs are replaced and the unit is registered. `level`, `theme`, `title`, `goal`, `rule`, `exercises`, and `status` are required by the current content workflow; `descriptors`, `canDo`, and `modelPhrase` are optional where the content does not use them. If `canDo` is present, provide one statement per numbered lesson. `rule` must include Russian explanation and examples; the current validator limits it to 750 characters and expects a blank line between explanation and examples.
+The example is intentionally not validator-ready until all placeholder text and IDs are replaced and the unit is registered. `level`, `theme`, `title`, `goal`, `rule`, `exercises`, and `status` are required by the current content workflow; `descriptors`, `canDo`, and `modelPhrase` are optional where the content does not use them. If `canDo` is present, provide one statement per numbered lesson. `rule` must include Russian explanation and examples; the current validator limits it to 750 characters and expects a blank line between explanation and examples. `pattern` (up to 120 characters) and `mistake` (up to 220) are required and shown as separate parts of the rule card.
 
 ## Exercise template
 
@@ -72,6 +74,7 @@ Use only fields required by the selected exercise format; the current `Exercise`
 | Recognition | `options` | Use 2–4 distinct options and exactly one authored correct option. Keep distractors plausible but not also correct. |
 | Vocabulary choice | `options`, `vocabularyTerm` | Three or four options, the term first. Never add "Начните с" or "Используйте": typed review names the first letter itself. At A2–B2 about half of the words start this way. |
 | Situational reply | `dialogue`, `options` | ID `<unit>.scene`, stage `recognise`. One short everyday scene, three replies, one that works. Wrong replies fail on fact, tone or purpose; the explanation says why. |
+| Topic plot | none | Every `dialogue`, `transcript` and `Прочитайте…` card of a topic listed in `Tools/TopicPlots.py` belongs to one problem, names a recurring character and also makes sense alone. The last one is a dialogue that answers the question. Rewrite scenes only: IDs, answers, options and lessons stay. |
 | Assembly | `tokens`, optionally `distractors` | The tokens must reconstruct an accepted answer; no answer token may be repeated as a distractor. Keep within the current tile limit. |
 | Matching | `pairs` with `left` and `right` | Use distinct pairs with unambiguous mapping. From A2 to B2 a unit with at least four vocabulary terms has exactly one, ID `<unit>.pairs`, built from its own terms. Skill-linked variants also require a distinct `skillId` for each pair. |
 | Dialogue / use | `dialogue` | Provide enough turns to establish context. Keep an authored answer or route unknown intent to a neutral self-check/fallback. |

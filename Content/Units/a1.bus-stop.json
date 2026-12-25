@@ -6,6 +6,9 @@
   "rule": "Does this bus go to …? — «Этот автобус едет до …?». После does глагол без -s. Which bus goes to …? — «Какой автобус едет до …?»: Which bus здесь подлежащее, поэтому does не нужен. Get off — выйти, get on — сесть, wait for — ждать.\n\nDoes this bus go to the airport? — Этот автобус едет в аэропорт?\nGet off at the next stop. — Выйдите на следующей остановке.",
   "pattern": "Does this bus go to …? · Which bus goes to …?",
   "mistake": "be обязателен (The bus is late), перед ticket нужен артикль (a ticket), после wait нужен for.",
+  "focus": ["Does this bus go to", "Which bus goes to"],
+  "wrong": "The bus late.",
+  "right": "The bus is late.",
   "exercises": [
     {
       "id": "a1.bus-stop.01",
@@ -171,14 +174,14 @@
         "late",
         "passenger"
       ],
-      "hint": "Начало ответа: se…",
+      "hint": "То, на чём пассажир сидит во время поездки.",
       "explanation": "A seat — место, на котором сидят. Is this seat free? — вежливый вопрос в автобусе.",
       "vocabularyTerm": "seat",
       "vocabularyMeaning": "место для сидения",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "There is one free ___ at the back of the bus. (Одно свободное место сзади. Начните с s.)",
-        "hint": "Начало ответа: se…",
+        "hint": "То, на чём пассажир сидит во время поездки.",
         "explanation": "A seat — место, на котором сидят. Is this seat free? — вежливый вопрос в автобусе."
       },
       "lesson": 2,
@@ -198,14 +201,14 @@
         "passenger",
         "fare"
       ],
-      "hint": "Начало ответа: time…",
+      "hint": "Таблица с временем отправления и прибытия автобусов.",
       "explanation": "Timetable — расписание движения транспорта. Check the timetable — посмотреть расписание.",
       "vocabularyTerm": "timetable",
       "vocabularyMeaning": "расписание",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ says the next bus is at nine. (В расписании сказано, что следующий автобус в девять. Начните с t.)",
-        "hint": "Начало ответа: time…",
+        "hint": "Таблица с временем отправления и прибытия автобусов.",
         "explanation": "Timetable — расписание движения транспорта. Check the timetable — посмотреть расписание."
       },
       "lesson": 2,
@@ -225,14 +228,14 @@
         "passenger",
         "pay"
       ],
-      "hint": "Начало ответа: fa…",
+      "hint": "Сумма, которую нужно отдать за конкретный маршрут.",
       "explanation": "Fare — плата за проезд. Ticket — документ на поездку, а fare — его цена.",
       "vocabularyTerm": "fare",
       "vocabularyMeaning": "стоимость проезда",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ is two pounds for adults. (Проезд для взрослых стоит два фунта. Начните с f.)",
-        "hint": "Начало ответа: fa…",
+        "hint": "Сумма, которую нужно отдать за конкретный маршрут.",
         "explanation": "Fare — плата за проезд. Ticket — документ на поездку, а fare — его цена."
       },
       "lesson": 2,
@@ -252,14 +255,14 @@
         "fare",
         "pay"
       ],
-      "hint": "Начало ответа: pass…",
+      "hint": "Человек едет в транспорте и не управляет им.",
       "explanation": "Passenger — человек, который едет в транспорте, но не управляет им.",
       "vocabularyTerm": "passenger",
       "vocabularyMeaning": "пассажир",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The bus was full, so one ___ stood near the door. (Автобус был полон, и один пассажир стоял у двери. Начните с p.)",
-        "hint": "Начало ответа: pass…",
+        "hint": "Человек едет в транспорте и не управляет им.",
         "explanation": "Passenger — человек, который едет в транспорте, но не управляет им."
       },
       "lesson": 2,
@@ -274,7 +277,7 @@
         "seat"
       ],
       "options": [],
-      "hint": "Начало ответа: se…",
+      "hint": "Предмет, на котором можно устроиться во время поездки.",
       "explanation": "Пары: seat — место для сидения; timetable — расписание; fare — стоимость проезда; passenger — пассажир.",
       "pairs": [
         {
@@ -310,14 +313,14 @@
         "passenger",
         "pay"
       ],
-      "hint": "Начало ответа: la…",
+      "hint": "Расписание уже обещало прибытие, но автобус ещё не приехал.",
       "explanation": "Late — позже назначенного времени. Be late for work — опоздать на работу. Противоположность — early.",
       "vocabularyTerm": "late",
       "vocabularyMeaning": "позже нужного времени",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "I am ___ for work because the bus was slow. (Я опаздываю на работу, потому что автобус задержался. Начните с l.)",
-        "hint": "Начало ответа: la…",
+        "hint": "Так говорят о человеке, который не успел к назначенному времени.",
         "explanation": "Late — позже назначенного времени. Be late for work — опоздать на работу. Противоположность — early."
       },
       "lesson": 2,
@@ -337,14 +340,14 @@
         "timetable",
         "late"
       ],
-      "hint": "Начало ответа: pa…",
+      "hint": "Действие с картой или наличными при покупке билета.",
       "explanation": "Pay by card — заплатить картой. Pay the driver — заплатить водителю.",
       "vocabularyTerm": "pay",
       "vocabularyMeaning": "платить",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Please ___ the driver when you get on. (Заплатите водителю при посадке. Начните с p.)",
-        "hint": "Начало ответа: pa…",
+        "hint": "Это делают с деньгами за поездку, если билет покупают у водителя.",
         "explanation": "Pay by card — заплатить картой. Pay the driver — заплатить водителю."
       },
       "lesson": 3,
@@ -364,14 +367,14 @@
         "wait for",
         "every ten minutes"
       ],
-      "hint": "Начало ответа: ticket…",
+      "hint": "Устройство, где пассажир самостоятельно получает билет перед поездкой.",
       "explanation": "Ticket machine — автомат, в котором покупают билеты. Machine — машина, аппарат.",
       "vocabularyTerm": "ticket machine",
       "vocabularyMeaning": "автомат для продажи билетов",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is broken. Please ask the driver. (Автомат не работает. Спросите водителя. Два слова. Начните с t.)",
-        "hint": "Начало ответа: ticket…",
+        "hint": "Помогает купить билет без обращения к водителю.",
         "explanation": "Ticket machine — автомат, в котором покупают билеты. Machine — машина, аппарат."
       },
       "lesson": 3,
@@ -392,14 +395,14 @@
         "wait for",
         "every ten minutes"
       ],
-      "hint": "Начало ответа: single…",
+      "hint": "Выбирают, когда обратную поездку планируют отдельно.",
       "explanation": "Single ticket (и one-way ticket) — билет в один конец.",
       "vocabularyTerm": "single ticket",
       "vocabularyMeaning": "билет в один конец",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "A ___ is cheaper if you travel one way. (Билет в один конец дешевле, если едешь в одну сторону. Два слова. Начните с s.)",
-        "hint": "Начало ответа: single…",
+        "hint": "Подходит, если обратный путь по этому маршруту не нужен.",
         "explanation": "Single ticket (и one-way ticket) — билет в один конец."
       },
       "lesson": 3,
@@ -419,14 +422,14 @@
         "single ticket",
         "ticket machine"
       ],
-      "hint": "Начало ответа: wait…",
+      "hint": "Действие на остановке до прибытия нужного транспорта.",
       "explanation": "Wait for + кого-то или что-то: wait for the bus. После wait нужен предлог for.",
       "vocabularyTerm": "wait for",
       "vocabularyMeaning": "ждать кого-то или что-то",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Please ___ me at the bus stop. (Подождите меня на остановке. Два слова. Начните с w.)",
-        "hint": "Начало ответа: wait…",
+        "hint": "Просьба остаться на месте до вашего появления.",
         "explanation": "Wait for + кого-то или что-то: wait for the bus. После wait нужен предлог for."
       },
       "lesson": 3,
@@ -447,14 +450,14 @@
         "single ticket",
         "ticket machine"
       ],
-      "hint": "Начало ответа: every te…",
+      "hint": "Обозначает повторяющийся интервал между приездами транспорта.",
       "explanation": "Every ten minutes — каждые десять минут. Every + число + minutes описывает регулярность.",
       "vocabularyTerm": "every ten minutes",
       "vocabularyMeaning": "каждые десять минут",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "There is a bus to the airport ___. (Автобус до аэропорта ходит каждые десять минут. Три слова. Начните с e.)",
-        "hint": "Начало ответа: every te…",
+        "hint": "Так описывают одинаковый промежуток между автобусами.",
         "explanation": "Every ten minutes — каждые десять минут. Every + число + minutes описывает регулярность."
       },
       "lesson": 3,
@@ -475,14 +478,14 @@
         "ticket machine",
         "wait for"
       ],
-      "hint": "Начало ответа: city…",
+      "hint": "Часть города с главными улицами и деловыми зданиями.",
       "explanation": "City centre — центр города (британское написание; американское — city center).",
       "vocabularyTerm": "city centre",
       "vocabularyMeaning": "центр города",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Many shops are in the ___. (Много магазинов находятся в центре города. Два слова. Начните с c.)",
-        "hint": "Начало ответа: city…",
+        "hint": "Здесь часто находятся крупные магазины и городские службы.",
         "explanation": "City centre — центр города (британское написание; американское — city center)."
       },
       "lesson": 4,

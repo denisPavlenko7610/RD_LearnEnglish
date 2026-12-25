@@ -370,7 +370,7 @@ namespace LearnEnglish
 				evaluation.IntentId,
 				evaluation.Evaluation,
 				_missionAssisted,
-				_view.Budget.ActiveSeconds
+				_view.Tracker.ActiveSeconds
 			), recordsActivity);
 		}
 
@@ -379,7 +379,7 @@ namespace LearnEnglish
 			if (_view.RehearsalPresenter.Recording || MissionSession?.State != MissionSessionState.Running)
 				return;
 
-			await PersistMissionActionAsync(() => MissionSession.SkipCurrentAsync(_view.Budget.ActiveSeconds));
+			await PersistMissionActionAsync(() => MissionSession.SkipCurrentAsync(_view.Tracker.ActiveSeconds));
 		}
 
 		internal async Awaitable ExitMissionAsync()
@@ -388,7 +388,7 @@ namespace LearnEnglish
 				return;
 
 			_view.RehearsalPresenter.ClearRehearsal();
-			await PersistMissionActionAsync(() => MissionSession.ExitAsync(_view.Budget.ActiveSeconds));
+			await PersistMissionActionAsync(() => MissionSession.ExitAsync(_view.Tracker.ActiveSeconds));
 		}
 
 		private async Awaitable PersistMissionActionAsync(Func<Awaitable<bool>> action, bool recordsLearningActivity =
@@ -543,10 +543,8 @@ namespace LearnEnglish
 
 			if (continueToday)
 			{
-				_view.Budget.Choose(5);
-				_view.RenderTime();
 				_view.RenderTodayPreview();
-				_view.StartTopic(SessionPlanner.TodaySource, 2, 5, false);
+				_view.StartTopic(SessionPlanner.TodaySource, 2, EverydayView.ExtraPlanSteps, false);
 			}
 			else if (finished)
 				_view.ShowHomeAfterFinishedSession();
@@ -587,6 +585,7 @@ namespace LearnEnglish
 			MissionAnswerField.SetEnabled(canEdit && !_view.RehearsalPresenter.Recording);
 			MissionButton("missionModelReveal").SetEnabled(canEdit && !_view.RehearsalPresenter.Recording &&
 				!string.IsNullOrWhiteSpace(MissionModelPhrase));
+			MissionButton("missionRecorderOpen").SetEnabled(canEdit);
 			MissionButton("missionRecord").SetEnabled(canEdit);
 			MissionButton("missionPlayRecording").SetEnabled(canEdit && !_view.RehearsalPresenter.Recording &&
 				_view.RehearsalPresenter.RecordedSamples > 0);
@@ -606,7 +605,7 @@ namespace LearnEnglish
 		private MissionNode FindMissionNode(string nodeId) =>
 			Array.Find(_missionDefinition?.nodes ?? Array.Empty<MissionNode>(), node => node.id == nodeId);
 
-		private VisualElement MissionElement(string name) => _view.Root.Q<VisualElement>(name);
+		internal VisualElement MissionElement(string name) => _view.Root.Q<VisualElement>(name);
 		internal Label MissionLabel(string name) => _view.Root.Q<Label>(name);
 		internal Button MissionButton(string name) => _view.Root.Q<Button>(name);
 		private void ShowMissionPanel(bool visible) =>

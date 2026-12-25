@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Найти рабочий компромисс",
   "goal": "Согласовать промежуточный результат и условие для окончательного действия.",
-  "rule": "Компромисс учитывает реальные ограничения обеих сторон. Разделите доступный промежуточный шаг и окончательный результат; условие обозначьте через as long as или provided that. Не обещайте результат до завершения необходимой проверки.\n\nWe could send a brief status on Wednesday and share the final file on Thursday, provided that the checks are complete.",
+  "rule": "Компромисс учитывает реальные ограничения обеих сторон. Разделите доступный промежуточный шаг и окончательный результат; условие обозначьте через as long as или provided that. Не обещайте результат до завершения необходимой проверки.\n\nWe could send a brief status on Wednesday and share the final file on Thursday, provided that the checks are complete. — Мы могли бы прислать краткий статус в среду, а итоговый файл в четверг, при условии что проверки будут завершены.",
   "pattern": "We could … provided that / as long as …",
   "mistake": "После provided that не ставьте will: provided that the checks are complete.",
+  "focus": ["We could", "provided that"],
+  "wrong": "provided that the checks will be complete",
+  "right": "provided that the checks are complete",
   "exercises": [
     {
       "id": "b2.negotiate-compromise.01",

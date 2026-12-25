@@ -3,9 +3,12 @@
   "level": "C1",
   "title": "Точные фразовые глаголы в обсуждении",
   "goal": "Описать постепенную замену, исправление деталей и причины.",
-  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nWe’ll phase out the old system over the next year. — Мы постепенно выведем старую систему из использования в течение года.\nWe still need to iron out a few details before signing. — До подписания нужно утрясти несколько деталей.",
   "pattern": "фраза с ___ → пропущенный фразовый глагол",
   "mistake": "Не забывайте частицу: без неё фразовый глагол меняет значение.",
+  "focus": ["phase out", "iron out"],
+  "wrong": "We need to flesh the timeline.",
+  "right": "We need to flesh out the timeline.",
   "exercises": [
     {
       "id": "c1.everyday-phrasal.phase-out",

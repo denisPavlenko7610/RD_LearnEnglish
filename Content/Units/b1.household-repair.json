@@ -6,6 +6,9 @@
   "rule": "Отделяйте наблюдение от предположения о причине: укажите, что происходит и когда. Затем попросите осмотр или назовите удобное время визита.\n\nThe tap has been leaking since this morning. — Кран подтекает с утра.",
   "pattern": "… has been + -ing since …",
   "mistake": "Для того, что длится до сих пор, не используйте Present Continuous с since: has been leaking, а не «is leaking since».",
+  "focus": ["has been leaking", "since"],
+  "wrong": "The tap is leaking since Monday.",
+  "right": "The tap has been leaking since Monday.",
   "exercises": [
     {
       "id": "b1.household-repair.01",

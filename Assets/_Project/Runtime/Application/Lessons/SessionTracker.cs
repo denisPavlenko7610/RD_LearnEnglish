@@ -5,44 +5,30 @@ using LearnEnglish.Core;
 
 namespace LearnEnglish
 {
-	public sealed class SessionBudget
+	public sealed class SessionTracker
 	{
-		public static readonly int[] Options = { 5, 10, 15 };
 		private readonly IClock _clock;
 		private readonly List<string> _canDo = new();
 		private double? _startedMonotonicSeconds;
 		private double _activeSeconds;
 		private bool _paused;
-		public int Minutes { get; private set; }
 		public int Lessons { get; private set; }
 		public IReadOnlyList<string> CanDo => _canDo;
 		public double ActiveSeconds => _activeSeconds + (_startedMonotonicSeconds == null
 			? 0d
 			: Math.Max(0d, _clock.MonotonicSeconds - _startedMonotonicSeconds.Value));
-		public bool IsSet => Minutes > 0;
 
-		public SessionBudget(IClock clock)
+		public SessionTracker(IClock clock)
 		{
 			_clock = clock ?? throw new ArgumentNullException(nameof(clock));
 		}
 
-		public void Choose(int minutes)
-		{
-			if (minutes != 0 && Array.IndexOf(Options, minutes) < 0)
-				throw new ArgumentOutOfRangeException(nameof(minutes));
-
-			Minutes = minutes;
-			ResetElapsedTime();
-			Lessons = 0;
-			_canDo.Clear();
-		}
-
-		public void Restore(int minutes, double activeSeconds, IEnumerable<SessionStepOutcome> outcomes)
+		public void Restore(double activeSeconds, IEnumerable<SessionStepOutcome> outcomes)
 		{
 			if (double.IsNaN(activeSeconds) || double.IsInfinity(activeSeconds) || activeSeconds < 0d)
 				throw new ArgumentOutOfRangeException(nameof(activeSeconds));
 
-			Choose(minutes);
+			Restart();
 			_activeSeconds = activeSeconds;
 			foreach (var outcome in outcomes ?? Enumerable.Empty<SessionStepOutcome>())
 			{
@@ -55,7 +41,7 @@ namespace LearnEnglish
 
 		public void Begin()
 		{
-			if (IsSet && !_paused && _startedMonotonicSeconds == null)
+			if (!_paused && _startedMonotonicSeconds == null)
 				_startedMonotonicSeconds = _clock.MonotonicSeconds;
 		}
 
@@ -77,11 +63,6 @@ namespace LearnEnglish
 			_startedMonotonicSeconds = _clock.MonotonicSeconds;
 			_paused = false;
 		}
-
-		public bool Reached => IsSet &&
-			_activeSeconds + (_startedMonotonicSeconds == null
-				? 0d
-				: Math.Max(0d, _clock.MonotonicSeconds - _startedMonotonicSeconds.Value)) >= Minutes * 60d;
 
 		public void LessonDone(string canDo)
 		{

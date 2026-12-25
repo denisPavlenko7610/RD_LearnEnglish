@@ -20,5 +20,19 @@ namespace LearnEnglish.Tests
 
 			Assert.That(insets, Is.EqualTo(Vector4.zero));
 		}
+
+		[Test]
+		public void KeyboardInsetScalesScreenPixelsToPanelUnits()
+		{
+			float inset = DeviceLayout.KeyboardInset(new Rect(0, 0, 2400, 500), new Vector2(2400, 1080), 1200);
+
+			Assert.That(inset, Is.EqualTo(250));
+		}
+
+		[Test]
+		public void HiddenKeyboardAddsNoInset()
+		{
+			Assert.That(DeviceLayout.KeyboardInset(default, new Vector2(2400, 1080), 1200), Is.Zero);
+		}
 	}
 }

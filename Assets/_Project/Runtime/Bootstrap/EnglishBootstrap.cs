@@ -167,7 +167,7 @@ namespace LearnEnglish
 					? Path.Combine(UnityEngine.Application.persistentDataPath, SaveFolder)
 					: _saveDirectoryOverride;
 				_saveDirectory = directory;
-				var store = new SaveStore(directory);
+				var store = new SaveStore(new DamagedSavePreservingStorage(directory), new UnityJsonSaveSerializer());
 				var repository = new ProfileRepository(store, curriculum);
 				var skillRepository = new SkillProfileRepository(store, curriculum);
 				var missionSessionFactory = new MissionSessionFactory(

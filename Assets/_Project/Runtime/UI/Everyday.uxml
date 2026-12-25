@@ -90,16 +90,6 @@
                                 <ui:Label name="todayGoal" class="card-title"/>
                                 <ui:Label name="todayComposition" class="small"/>
                             </ui:VisualElement>
-                            <ui:VisualElement name="timeCard" class="hero-time">
-                                <ui:Label name="timeTitle" class="card-title"/>
-                                <ui:VisualElement name="timeRow" class="tabs">
-                                    <ui:Button name="time5"/>
-                                    <ui:Button name="time10"/>
-                                    <ui:Button name="time15"/>
-                                    <ui:Button name="timeFree"/>
-                                </ui:VisualElement>
-                                <ui:Label name="timeNote" class="small"/>
-                            </ui:VisualElement>
                             <ui:VisualElement class="row hero-actions">
                                 <ui:Button name="continueButton" class="accent"/>
                                 <ui:Button name="reviewButton" class="ghost hidden"/>
@@ -1355,7 +1345,7 @@
                                 </ui:VisualElement>
                                 <ui:Button name="adventureUndo" class="ghost"/>
                             </ui:VisualElement>
-                            <ui:TextField name="adventureAnswer"/>
+                            <ui:TextField name="adventureAnswer" auto-correction="false" keyboard-type="ASCIICapable" hide-mobile-input="true"/>
                             <ui:Label name="adventureHintText" class="reference adventure-hint"/>
                             <ui:VisualElement name="adventureFeedback" class="feedback">
                                 <ui:Label name="adventureFeedbackTitle" class="feedback-title"/>
@@ -1553,7 +1543,7 @@
                     <ui:Label name="placementProbeNote" class="small"/>
                     <ui:Label name="placementWritingTitle" class="prompt"/>
                     <ui:Label name="placementWritingPrompt" class="rule"/>
-                    <ui:TextField name="placementWritingInput" multiline="true"/>
+                    <ui:TextField name="placementWritingInput" multiline="true" auto-correction="false" keyboard-type="ASCIICapable" hide-mobile-input="true"/>
                     <ui:Button name="placementWritingCheck" class="ghost"/>
                     <ui:Label name="placementWritingStatus" class="small"/>
                     <ui:Label name="placementWritingSamples" class="rule hidden"/>
@@ -1654,15 +1644,19 @@
                             <ui:Label name="missionPracticeInstruction" class="small"/>
                             <ui:Button name="missionModelReveal" class="ghost"/>
                             <ui:Label name="missionModelPhrase" class="dialogue-text hidden"/>
-                            <ui:VisualElement class="row">
-                                <ui:Button name="missionRecord" class="ghost"/>
-                                <ui:Button name="missionPlayRecording" class="ghost"/>
-                                <ui:Button name="missionPlayRecordingSlow" class="ghost"/>
-                                <ui:Button name="missionClearRecording" class="ghost"/>
+                            <ui:Button name="missionRecorderOpen" class="ghost"/>
+                            <ui:VisualElement name="missionRecorder" class="hidden">
+                                <ui:Label name="missionRecorderNote" class="small"/>
+                                <ui:VisualElement class="row">
+                                    <ui:Button name="missionRecord" class="ghost"/>
+                                    <ui:Button name="missionPlayRecording" class="ghost hidden"/>
+                                    <ui:Button name="missionPlayRecordingSlow" class="ghost hidden"/>
+                                    <ui:Button name="missionClearRecording" class="ghost hidden"/>
+                                </ui:VisualElement>
+                                <ui:Label name="missionRecordingStatus" class="small"/>
                             </ui:VisualElement>
-                            <ui:Label name="missionRecordingStatus" class="small"/>
                         </ui:VisualElement>
-                        <ui:TextField name="missionAnswer" multiline="true"/>
+                        <ui:TextField name="missionAnswer" multiline="true" auto-correction="false" keyboard-type="ASCIICapable" hide-mobile-input="true"/>
                         <ui:VisualElement class="row help-row">
                             <ui:Button name="missionHint" class="ghost"/>
                             <ui:Button name="missionSkip" class="ghost"/>
@@ -1692,12 +1686,16 @@
                     <ui:VisualElement name="modelPractice" class="hidden">
                         <ui:Label name="modelInstruction" class="small"/>
                         <ui:Label name="modelPhrase" class="dialogue-text"/>
-                        <ui:VisualElement class="row">
-                            <ui:Button name="recordModel" class="ghost"/>
-                            <ui:Button name="playRecording" class="ghost"/>
-                            <ui:Button name="clearRecording" class="ghost"/>
+                        <ui:Button name="recorderOpen" class="ghost"/>
+                        <ui:VisualElement name="recorder" class="hidden">
+                            <ui:Label name="recorderNote" class="small"/>
+                            <ui:VisualElement class="row">
+                                <ui:Button name="recordModel" class="ghost"/>
+                                <ui:Button name="playRecording" class="ghost hidden"/>
+                                <ui:Button name="clearRecording" class="ghost hidden"/>
+                            </ui:VisualElement>
+                            <ui:Label name="recordingStatus" class="small"/>
                         </ui:VisualElement>
-                        <ui:Label name="recordingStatus" class="small"/>
                     </ui:VisualElement>
                     <ui:Button name="beginButton" class="primary"/>
                 </ui:VisualElement>
@@ -1756,7 +1754,19 @@
                             </ui:Button>
                         </ui:VisualElement>
                         <ui:VisualElement name="assembly" class="assembly hidden">
-                            <ui:Label name="assemblyAnswer" class="assembly-answer"/>
+                            <ui:VisualElement name="assemblyAnswer" class="assembly-answer">
+                                <ui:Label name="assemblyEmpty" class="assembly-empty" picking-mode="Ignore"/>
+                                <ui:Button name="picked0" class="word-token hidden"/>
+                                <ui:Button name="picked1" class="word-token hidden"/>
+                                <ui:Button name="picked2" class="word-token hidden"/>
+                                <ui:Button name="picked3" class="word-token hidden"/>
+                                <ui:Button name="picked4" class="word-token hidden"/>
+                                <ui:Button name="picked5" class="word-token hidden"/>
+                                <ui:Button name="picked6" class="word-token hidden"/>
+                                <ui:Button name="picked7" class="word-token hidden"/>
+                                <ui:Button name="picked8" class="word-token hidden"/>
+                                <ui:Button name="picked9" class="word-token hidden"/>
+                            </ui:VisualElement>
                             <ui:VisualElement class="row">
                                 <ui:Button name="token0" class="word-token"/>
                                 <ui:Button name="token1" class="word-token"/>
@@ -1801,7 +1811,8 @@
                                 </ui:Button>
                             </ui:VisualElement>
                         </ui:VisualElement>
-                        <ui:TextField name="answerInput"/>
+                        <ui:TextField name="answerInput" auto-correction="false" keyboard-type="ASCIICapable" hide-mobile-input="true"/>
+                        <ui:Button name="switchInput" class="ghost switch-input hidden"/>
                         <ui:Button name="checkButton" class="primary"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="row help-row">

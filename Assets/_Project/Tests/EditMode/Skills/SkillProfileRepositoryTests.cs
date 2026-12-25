@@ -31,6 +31,27 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void RepositoryConstructorRejectsNullStore()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() => new SkillProfileRepository(null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("store"));
+		}
+
+		[UnityTest]
+		public IEnumerator SaveRejectsNullSnapshot()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			var save = new SkillProfileRepository(new SaveStore(directory)).SaveAsync(null).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			var exception = Assert.Throws<ArgumentNullException>(() => save.GetResult());
+
+			Assert.That(exception.ParamName, Is.EqualTo("snapshot"));
+		}
+
+		[Test]
 		public void LearningActivityAggregationGroupsModeOutcomeAndSecondsWithoutIdentifiers()
 		{
 			const string privatePhrase = "private learner phrase must not appear";
@@ -119,6 +140,63 @@ namespace LearnEnglish.Tests
 			while (!save.IsCompleted)
 				yield return null;
 			save.GetResult();
+		}
+
+		[UnityTest]
+		public IEnumerator CheckpointWithoutCurriculumIsMarkedUnavailableAndCannotBeOverwritten()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, SkillProfileRepository.Slot + ".json");
+			var curriculum = TestCurriculum.Create();
+			string stored = JsonUtility.ToJson(new SkillProfile { sessionCheckpoint = CreateCheckpoint(curriculum) });
+			File.WriteAllText(path, stored);
+			var repository = new SkillProfileRepository(new SaveStore(directory));
+			var load = repository.LoadAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var profile = load.GetResult();
+
+			Assert.That(repository.CheckpointUnavailable, Is.True);
+			Assert.That(profile.sessionCheckpoint, Is.Null);
+
+			var save = repository.SaveAsync(profile).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			var exception = Assert.Throws<InvalidOperationException>(() => save.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo(
+				"Unavailable skill checkpoint must be explicitly discarded before saving."));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(stored));
+		}
+
+		[UnityTest]
+		public IEnumerator NullStoredSkillProfileIsRejectedAndCannotBeOverwritten()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, SkillProfileRepository.Slot + ".json");
+			const string storedNull = "null";
+			File.WriteAllText(path, storedNull);
+			var repository = new SkillProfileRepository(new SaveStore(directory));
+			var load = repository.LoadAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			Assert.Throws<InvalidSaveDataException>(() => load.GetResult());
+			Assert.That(File.ReadAllText(path), Is.EqualTo(storedNull));
+
+			var save = repository.SaveAsync(new SkillProfile()).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			var saveException = Assert.Throws<InvalidOperationException>(() => save.GetResult());
+
+			Assert.That(saveException.Message, Is.EqualTo(
+				"Unsupported skill profile data is preserved unchanged."));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(storedNull));
 		}
 
 		[Test]

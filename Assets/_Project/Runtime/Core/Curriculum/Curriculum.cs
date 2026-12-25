@@ -291,6 +291,9 @@ namespace LearnEnglish.Core
 		public string rule;
 		public string pattern;
 		public string mistake;
+		public string[] focus;
+		public string wrong;
+		public string right;
 		public string modelPhrase;
 		public Exercise[] exercises;
 		[NonSerialized] public string personalEntryId;

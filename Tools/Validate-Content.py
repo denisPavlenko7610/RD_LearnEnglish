@@ -11,6 +11,7 @@ from LessonPlan import lesson_problems
 from CoursePlan import CLUSTERS, LEXICAL_LESSONS, TEMPLATE_UNITS
 from CourseDescriptors import DESCRIPTORS
 from EnglishTextCheck import english_text_problems
+from TopicPlots import PLOTS, plot_problems
 from UnitTemplate import lexical_template_problems, template_problems
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = ('draft', 'validated', 'reviewed', 'native', 'trialled')
@@ -130,6 +131,14 @@ def validate_format_variety(units):
             run = run + 1 if card['prompt'] == previous else 1
             previous = card['prompt']
             assert run <= MAX_SAME_PROMPT_RUN, f'Too many cards with one prompt in a row: {card["id"]}'
+
+
+def validate_topic_plots(units):
+    by_id = {unit['id']: unit for unit in units}
+    for unit_id, question in PLOTS.items():
+        assert unit_id in by_id and question.endswith('?'), f'Plot needs a known unit and a question: {unit_id}'
+        problems = plot_problems(by_id[unit_id])
+        assert not problems, '\n'.join(problems)
 
 
 def validate_can_do_attainable(units):
@@ -804,6 +813,20 @@ def rule_card_problem(unit):
         value = unit.get(key, '').strip()
         if not value or len(value) > limit:
             return f'Missing or long {key}: {unit["id"]}'
+    return rule_emphasis_problem(unit)
+
+
+def rule_emphasis_problem(unit):
+    focus = unit.get('focus', [])
+    pair = [unit.get('wrong', '').strip(), unit.get('right', '').strip()]
+    if not (focus and all(pair)):
+        return f'Missing focus or wrong/right pair: {unit["id"]}'
+    if any(pair) and (not all(pair) or pair[0] == pair[1] or max(map(len, pair)) > 80):
+        return f'Wrong/right pair must be two different short phrases: {unit["id"]}'
+    shown = unit.get('pattern', '') + '\n' + unit['rule'].partition('\n\n')[2]
+    if len(focus) > 2 or any(
+            not re.search(rf'(?<![A-Za-z]){re.escape(item)}(?![A-Za-z])', shown, re.I) for item in focus):
+        return f'Focus must be up to two fragments of the pattern or examples: {unit["id"]}'
     return None
 
 
@@ -931,6 +954,7 @@ def validate(curriculum=None):
     validate_choice_cues(cards)
     validate_doubled_punctuation(cards)
     validate_format_variety(units)
+    validate_topic_plots(units)
     validate_can_do_attainable(units)
     strings = check_localization()
     assert all('vocabularyPos_' + r['pos'] in strings for r in reference)

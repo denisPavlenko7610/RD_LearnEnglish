@@ -6,6 +6,9 @@
   "rule": "Формы и звонки состоят из коротких действий. Fill in — заполнить, tick — отметить галочкой, cross out — зачеркнуть, write down — записать. По телефону: call back — перезвонить, hang up — положить трубку, get through — дозвониться, leave a message — оставить сообщение. Call off — отменить.\n\nPlease tick the box. — Пожалуйста, поставьте галочку.\nI will call you back. — Я вам перезвоню.",
   "pattern": "fill in · write down · call back · call off",
   "mistake": "Слово details чаще стоит во множественном числе: please send me the details.",
+  "focus": ["tick", "call you back"],
+  "wrong": "Please send me the detail.",
+  "right": "Please send me the details.",
   "exercises": [
     {
       "id": "a2.forms-and-changes.fill-in",

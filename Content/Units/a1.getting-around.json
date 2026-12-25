@@ -6,6 +6,9 @@
   "rule": "Дорогу объясняют короткими командами: go straight, turn left, turn right. Слева и справа — on the left и on the right. Go past — пройти мимо, cross the road — перейти дорогу, at the end of the street — в конце улицы.\n\nGo straight, then turn left at the bank. — Идите прямо, потом поверните налево у банка.\nThe station is on the right. — Вокзал справа.",
   "pattern": "Go straight, turn left / right at …",
   "mistake": "Место поворота называют с at: turn left at the bank, а не in the bank.",
+  "focus": ["at"],
+  "wrong": "Turn left in the bank.",
+  "right": "Turn left at the bank.",
   "exercises": [
     {
       "id": "a1.getting-around.go-straight",

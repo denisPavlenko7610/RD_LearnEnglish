@@ -80,7 +80,7 @@ namespace LearnEnglish.PlayTests
 				Assert.That(Root.Q<Label>("lessonTopic").text, Is.EqualTo(curriculum.UnitFor(step.exerciseId).title));
 				Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг {index + 1} из {expectedPlan.steps.Length}"));
 				Assert.That(Shown(exercise.HasPairs ? "pairs" : exercise.HasTokens ? "assembly" :
-					exercise.options.Length > 0 ? "choices" : "answerInput"), Is.True);
+					exercise.options.Length > 0 ? "choices" : "assembly"), Is.True);
 
 				if (index == 0)
 				{
@@ -109,7 +109,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Label>("doneTip"), Is.Not.Null);
 			Assert.That(Root.Q<Label>("doneTip").text, Is.Not.Empty);
 			Assert.That(Shown("doneContinue"), Is.True);
-			Assert.That(Root.Q<Button>("doneContinue").text, Is.EqualTo("Ещё 5 минут"));
+			Assert.That(Root.Q<Button>("doneContinue").text, Is.EqualTo("Ещё занятие"));
 			Assert.That(Root.Q<Button>("doneHome").text, Is.EqualTo("Завершить"));
 			Assert.That(Root.focusController.focusedElement, Is.SameAs(Root.Q<Button>("doneHome")));
 			string savePath = Path.Combine(_directory, "adult-english-v1.json");

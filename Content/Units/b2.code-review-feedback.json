@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Ответить на комментарий code review",
   "goal": "Ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку.",
-  "rule": "В code review отвечайте по наблюдаемому поведению: подтвердите замечание, уточните границу изменения, предложите небольшой шаг и проверку именно этого случая. Не приписывайте комментарию намерения и не обещайте лишний рефакторинг.\n\nThanks for pointing this out. I will add a clear message for an empty date filter and test it separately.",
+  "rule": "В code review отвечайте по наблюдаемому поведению: подтвердите замечание, уточните границу изменения, предложите небольшой шаг и проверку именно этого случая. Не приписывайте комментарию намерения и не обещайте лишний рефакторинг.\n\nThanks for pointing this out. I will add a clear message for an empty date filter and test it separately. — Спасибо, что указали на это. Я добавлю понятное сообщение для пустого фильтра по датам и отдельно его проверю.",
   "pattern": "Thanks for pointing this out. I will … and test …",
   "mistake": "Не пропускайте out: point this out — указать на это.",
+  "focus": ["Thanks for pointing this out"],
+  "wrong": "Thanks for pointing this.",
+  "right": "Thanks for pointing this out.",
   "exercises": [
     {
       "id": "b2.code-review-feedback.01",

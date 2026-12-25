@@ -6,6 +6,9 @@
   "rule": "Monday — понедельник, Tuesday — вторник, Wednesday — среда, Thursday — четверг, Friday — пятница, Saturday — суббота, Sunday — воскресенье. Названия дней пишут с большой буквы. Today is Monday. — «Сегодня понедельник». Читаются: Monday [мандэй], Friday [фрайдэй], Sunday [сандэй].\n\nToday is Friday. — Сегодня пятница.\nToday is Saturday. — Сегодня суббота.",
   "pattern": "Today is [день недели].",
   "mistake": "День недели с маленькой буквы — ошибка: пишите Monday, а не «monday».",
+  "focus": ["Today is"],
+  "wrong": "Today is monday.",
+  "right": "Today is Monday.",
   "exercises": [
     {
       "id": "a0.days.01",
@@ -269,14 +272,14 @@
         "Monday"
       ],
       "options": [],
-      "hint": "Начало ответа: Mon…",
+      "hint": "Это первый день рабочей недели.",
       "explanation": "Monday — «понедельник». Читается [мандэй].",
       "vocabularyTerm": "Monday",
       "vocabularyMeaning": "понедельник",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "See you on ___. (До встречи в понедельник. Начните с M.)",
-        "hint": "Начало ответа: Mon…",
+        "hint": "Вспомните, какой день начинает рабочую неделю.",
         "explanation": "Monday — «понедельник». Читается [мандэй]."
       },
       "lesson": 3,

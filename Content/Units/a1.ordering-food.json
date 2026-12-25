@@ -6,6 +6,9 @@
   "rule": "В кафе используют вежливые просьбы Can I have …? и I would like …. Названия блюд — существительные: soup, bread, cheese. Многие продукты нельзя посчитать, поэтому some bread, some cheese, some rice, а не «a bread». Hungry — «голодный», delicious — «очень вкусный».\n\nI would like some soup, please. — Я бы хотел суп, пожалуйста.\nThe bill, please. — Счёт, пожалуйста.",
   "pattern": "Can I have …? · I would like some …",
   "mistake": "I am hungry, а не «I have hunger».",
+  "focus": ["Can I have", "I would like"],
+  "wrong": "I have hunger.",
+  "right": "I am hungry.",
   "exercises": [
     {
       "id": "a1.ordering-food.can-i-have",

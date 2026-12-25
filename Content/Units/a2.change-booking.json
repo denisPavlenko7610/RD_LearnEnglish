@@ -6,6 +6,9 @@
   "rule": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? — «Вам подходит пятница?» Reschedule — перенести на другое время, change — изменить, confirm — подтвердить.\n\nCould we move it to Friday? — Можем перенести на пятницу?\nFriday works for me. — Мне подходит пятница.",
   "pattern": "Could we move it to …? · Does … work for you?",
   "mistake": "«в пятницу» — on Friday, «в десять» — at ten, а «на пятницу» после move — to Friday.",
+  "focus": ["Could we move", "works for me"],
+  "wrong": "Could we move it on Friday?",
+  "right": "Could we move it to Friday?",
   "exercises": [
     {
       "id": "a2.change-booking.01",

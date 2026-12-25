@@ -179,7 +179,6 @@ namespace LearnEnglish.PlayTests
 			WriteRouteProfile("a2.past");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen"));
-			Press("time5");
 			StartToday(Object.FindAnyObjectByType<EverydayView>());
 			yield return AdvanceToMission();
 			yield return Visit("mission");

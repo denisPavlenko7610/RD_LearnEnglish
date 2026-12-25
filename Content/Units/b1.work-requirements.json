@@ -3,9 +3,12 @@
   "level": "B1",
   "title": "Уточнить требования к результату",
   "goal": "Уточнить обязательный результат и критерии приёмки рабочей задачи.",
-  "rule": "Отделяйте обязательные требования от необязательных деталей. В косвенном вопросе сохраняйте прямой порядок слов: Could you clarify whether the chart is required? Acceptance criteria — проверяемые условия готового результата.\n\nCould you clarify whether the report needs a chart?",
+  "rule": "Отделяйте обязательные требования от необязательных деталей. В косвенном вопросе сохраняйте прямой порядок слов: Could you clarify whether the chart is required? Acceptance criteria — проверяемые условия готового результата.\n\nCould you clarify whether the report needs a chart? — Уточните, пожалуйста, нужна ли в отчёте диаграмма.",
   "pattern": "Could you clarify whether … is required?",
   "mistake": "В косвенном вопросе не меняйте порядок слов: whether the chart is required, а не «whether is the chart required».",
+  "focus": ["Could you clarify whether"],
+  "wrong": "whether is the chart required",
+  "right": "whether the chart is required",
   "exercises": [
     {
       "id": "b1.work-requirements.01",

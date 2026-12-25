@@ -50,7 +50,7 @@ namespace LearnEnglish.Core
 				.ToArray();
 			legacyRequest.introducedExerciseIds = introducedMapped;
 			legacyRequest.maxRepairs = Math.Max(0, request.maxRepairs - skillRepairs);
-			var legacyPlan = SessionPlanner.Build(legacyRequest, curriculum, legacyProfile, utcNow);
+			var legacyPlan = SessionPlanner.BuildInPriorityOrder(legacyRequest, curriculum, legacyProfile, utcNow);
 
 			var orderedSteps = new List<PlannedStep>(skillPlan.steps.Length + legacyPlan.steps.Length);
 			for (int index = 0; index < skillPlan.steps.Length; index++)
@@ -92,6 +92,8 @@ namespace LearnEnglish.Core
 				.ToList();
 			if (steps.Count == 0)
 				return legacyPlan;
+			if (request.source == SessionPlanner.TodaySource)
+				steps = SessionStepMixer.Arrange(steps, curriculum, legacyProfile, skillProfile).ToList();
 
 			var plan = new SessionPlan
 			{

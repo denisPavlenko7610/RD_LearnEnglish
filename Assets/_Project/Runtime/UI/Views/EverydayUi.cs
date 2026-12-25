@@ -149,14 +149,6 @@ namespace LearnEnglish
 		placementButton,
 		welcomeFind,
 		welcomeFindNote,
-		timeCard,
-		timeTitle,
-		timeRow,
-		time5,
-		time10,
-		time15,
-		timeFree,
-		timeNote,
 		todayGoal,
 		todayComposition,
 		adviceCard,
@@ -241,6 +233,9 @@ namespace LearnEnglish
 		recordModel,
 		playRecording,
 		clearRecording,
-		recordingStatus
+		recordingStatus,
+		recorderOpen,
+		recorder,
+		recorderNote
 	}
 }

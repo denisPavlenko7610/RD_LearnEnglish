@@ -6,6 +6,9 @@
   "rule": "Past Continuous (was или were + глагол с -ing) описывает действие, которое шло в момент в прошлом: At eight I was working. Past Simple называет короткое событие, которое произошло в это время: I was cooking when the phone rang. While — «пока», when — «когда».\n\nI was working when you called. — Я работал, когда вы позвонили.\nWhat were you doing at eight? — Что вы делали в восемь?",
   "pattern": "was / were + -ing · … when + Past Simple",
   "mistake": "После was и were нужен -ing — I was working, а не «I was work».",
+  "focus": ["was working", "What were you doing"],
+  "wrong": "I was work.",
+  "right": "I was working.",
   "exercises": [
     {
       "id": "a2.past-continuous.01",
@@ -569,20 +572,20 @@
     {
       "id": "a2.past-continuous.15",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Yesterday evening I was cooking when my neighbour knocked at the door. He was holding a small box. He asked me to look after it.\n\nWhat was the neighbour holding? Write three words.",
+      "context": "At eight yesterday my dog was in the bath when my neighbour Leo knocked at the door. He was holding a small box. It was on the floor outside my flat, and there was no name on it.\n\nWhat was Leo holding? Write three words.",
       "answers": [
         "a small box"
       ],
       "options": [],
       "hint": "Найдите слова was holding.",
-      "explanation": "He was holding a small box — сосед держал маленькую коробку.",
+      "explanation": "He was holding a small box — Лео держал маленькую коробку.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.past-continuous.16",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "At nine the shop was very busy. A man was shouting and children were running around. Then the manager arrived and everything was quiet.\n\nWhat was the man doing? Write one word.",
+      "context": "There was a shop label on the box, so I asked Anna, who works in that shop. She said: “At seven the shop was very busy. A man was shouting and children were running around. I do not remember who bought the box.”\n\nWhat was the man doing? Write one word.",
       "answers": [
         "shouting"
       ],
@@ -595,7 +598,7 @@
     {
       "id": "a2.past-continuous.scene",
       "prompt": "Выберите подходящую реплику",
-      "context": "Как Том объяснит, чем был занят в тот момент?",
+      "context": "Ben звонил вам в восемь, когда собака была в ванне. Как объяснить, чем вы были заняты в тот момент?",
       "answers": [
         "Sorry, I was washing the dog."
       ],
@@ -613,7 +616,7 @@
     {
       "id": "a2.past-continuous.17",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: Sorry I missed your call. I was driving and I could not answer. I am at home now. Call me back. Tom\n\nWhy did Tom miss the call? Write two words.",
+      "context": "Message: Sorry I missed your call about the box. I was driving and I could not answer. The box is not mine. Ask Sam, he lives opposite you. Tom\n\nWhy did Tom miss the call? Write two words.",
       "answers": [
         "was driving",
         "he was driving"
@@ -627,59 +630,59 @@
     {
       "id": "a2.past-continuous.18",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Говорящий рассказывает, что случилось. Что делал он, когда зазвонил телефон? Напишите одно слово.",
+      "context": "Вы позвонили соседу: его зовут Sam. Он рассказывает, что видел вчера. Что он делал, когда зазвонил телефон? Напишите одно слово.",
       "answers": [
         "sleeping",
         "asleep"
       ],
       "options": [],
       "hint": "Процесс назван после слов I was.",
-      "explanation": "Говорящий: I was sleeping. Он спал.",
-      "transcript": "I was sleeping when the phone rang. My sister was calling from the station. She wanted to know where to meet me. I went to the window, checked the weather, and told her I would be there in ten minutes.",
+      "explanation": "Сэм говорит: I was sleeping. Он спал.",
+      "transcript": "Hello? Sorry, I was sleeping when the phone rang. No, the box is not mine. But yesterday evening I was looking out of the window, and I saw Maya near your door. She was carrying a big bag, and a man was waiting for her in the street.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.past-continuous.19",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Что делал Том? Напишите одно слово.",
+      "context": "Вы спрашиваете Maya о коробке. Что она делала, когда вы звонили? Напишите одно слово.",
       "answers": [
         "cooking"
       ],
       "options": [],
       "hint": "Процесс назван после слов I was.",
-      "explanation": "Том говорит: I was cooking. Он готовил.",
-      "dialogue": "Anna: Why did you not answer?\n\nTom: I was cooking and the radio was loud.\n\nAnna: Oh, I see.",
+      "explanation": "Майя говорит: I was cooking. Она готовила.",
+      "dialogue": "You: I called you last night, Maya. Why did you not answer?\n\nMaya: I was cooking and the radio was loud.\n\nYou: Did you leave a box at my door?\n\nMaya: A box? Ask me on Saturday!",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.past-continuous.20",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Чего ждал герой? Напишите два слова.",
+      "context": "Коробка стоит у вас дома, а Leo слышит её через стену. Чего вы ждали в десять? Напишите два слова.",
       "answers": [
         "the bus",
         "for the bus"
       ],
       "options": [],
-      "hint": "Ответ героя во второй реплике.",
+      "hint": "Ваш ответ во второй реплике.",
       "explanation": "Вы говорите: I was waiting for the bus. Вы ждали автобус.",
-      "dialogue": "Kate: What were you doing at ten?\n\nYou: I was waiting for the bus.\n\nKate: For an hour?\n\nYou: No, for ten minutes.",
+      "dialogue": "Leo: What were you doing at ten this morning?\n\nYou: I was waiting for the bus. Why?\n\nLeo: Your box was ringing. I heard it through the wall.\n\nYou: Ringing? I am going home now!",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.past-continuous.21",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Говорящий рассказывает о прогулке. Что началось? Напишите одно слово.",
+      "context": "Maya наконец рассказывает, откуда взялась коробка. Что началось по дороге к вам? Напишите одно слово.",
       "answers": [
         "rain",
         "it started to rain"
       ],
       "options": [],
       "hint": "Событие названо после слова when.",
-      "explanation": "Говорящий: it started to rain. Начался дождь.",
-      "transcript": "We were walking when it started to rain. We were still a long way from the car. My friend had an umbrella, so we shared it. We stopped under a tree to check the map and found a shorter way back.",
+      "explanation": "Майя говорит: it started to rain. Начался дождь.",
+      "transcript": "All right, I can explain. Ben and I were walking to your house when it started to rain. The box was getting wet, so we left it at your door and ran to the bus stop. Please do not open it before Saturday. It is for your birthday!",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -687,13 +690,13 @@
     {
       "id": "a2.past-continuous.22",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Note: While I was shopping, my phone fell out of my bag. A kind man found it and brought it to the shop.\n\nWhat was the writer doing? Write one word.",
+      "context": "Card in the box: While I was shopping, I saw this old clock. You are always late, so I bought it for you. It rings every morning at ten. Happy birthday! Maya\n\nWhat was Maya doing when she saw the clock? Write one word.",
       "answers": [
         "shopping"
       ],
       "options": [],
       "hint": "Найдите слово While.",
-      "explanation": "While I was shopping — автор делал покупки.",
+      "explanation": "While I was shopping — Майя делала покупки.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -701,7 +704,7 @@
     {
       "id": "a2.past-continuous.23",
       "prompt": "Напишите короткое сообщение по-английски",
-      "context": "Друг спрашивает: “Why were you late?” Ответьте: «Потому что я ждал автобус.» Начните с Because.",
+      "context": "Вы опоздали на свой день рождения. Ben спрашивает: “Why were you late?” Ответьте: «Потому что я ждал автобус.» Начните с Because.",
       "answers": [
         "Because I was waiting for the bus"
       ],
@@ -715,14 +718,14 @@
     {
       "id": "a2.past-continuous.24",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Что он делал? Напишите четыре слова.",
+      "context": "На дне рождения осталась последняя загадка. Что делал Ben у вашей двери? Напишите четыре слова.",
       "answers": [
         "talking on the phone"
       ],
       "options": [],
       "hint": "Процесс назван после слов He was.",
-      "explanation": "Коллега говорит: He was talking on the phone. Он говорил по телефону.",
-      "dialogue": "You: What was he doing when you arrived?\n\nColleague: He was talking on the phone.\n\nYou: OK, I will wait.",
+      "explanation": "Майя говорит: He was talking on the phone. Бен говорил по телефону.",
+      "dialogue": "You: Why did Ben not knock at my door?\n\nMaya: He was talking on the phone. He was calling you!\n\nYou: And I was washing the dog!",
       "transfer": true,
       "lesson": 5,
       "stage": "use"

@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Зафиксировать итог встречи без выдуманных решений",
   "goal": "Зафиксировать согласованное решение и действия отдельно от вопросов, которые ещё не решены.",
-  "rule": "В follow-up отдельно обозначайте согласованные решения, действия с ответственными и сроки, а также открытые вопросы. Предложение участника не становится решением, пока группа его не подтвердила.\n\nWe agreed to extend the pilot by a week. The second session is still undecided.",
+  "rule": "В follow-up отдельно обозначайте согласованные решения, действия с ответственными и сроки, а также открытые вопросы. Предложение участника не становится решением, пока группа его не подтвердила.\n\nWe agreed to extend the pilot by a week. The second session is still undecided. — Мы договорились продлить пилотный запуск на неделю. По второй сессии решения пока нет.",
   "pattern": "We agreed to … · … is still undecided.",
   "mistake": "После agreed to идёт начальная форма: agreed to extend, а не «agreed to extending».",
+  "focus": ["agreed to", "still undecided"],
+  "wrong": "We agreed to extending it.",
+  "right": "We agreed to extend it.",
   "exercises": [
     {
       "id": "b2.meeting-follow-up.01",

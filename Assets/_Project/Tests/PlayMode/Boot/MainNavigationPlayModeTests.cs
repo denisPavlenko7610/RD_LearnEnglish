@@ -32,6 +32,36 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator BackClosesLayersThenReturnsToTodayAndLeavesOnlyFromThere()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && Shown("mainNavigation"));
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			Assert.That(GetPrivateMember<bool>(view, "BackLeavesApp"), Is.False);
+
+			int exits = 0;
+			SetPrivateMember(view, "LeaveApp", (Action)(() => exits++));
+			SendKey(Root.Q("homeScreen"), KeyCode.Escape);
+			Assert.That(exits, Is.Zero);
+
+			SetPrivateMember(view, "BackLeavesApp", true);
+			Press("mainNavPractice");
+			Press("subjectWork");
+			Press("settingsButton");
+			SendKey(Root.Q("settingsScreen"), KeyCode.Escape);
+			Assert.That(Shown("practiceTopic"), Is.True);
+			SendKey(Root.Q("homeScreen"), KeyCode.Escape);
+			Assert.That(Shown("practiceCatalog"), Is.True);
+			SendKey(Root.Q("homeScreen"), KeyCode.Escape);
+			AssertSection("mainNavToday");
+			Assert.That(Shown("todaySection"), Is.True);
+			Assert.That(exits, Is.Zero);
+
+			SendKey(Root.Q("homeScreen"), KeyCode.Escape);
+			Assert.That(exits, Is.EqualTo(1));
+		}
+
+		[UnityTest]
 		public IEnumerator MainNavigationKeepsSavedSettingsAndBlocksUnsavedPersonalEntryExit()
 		{
 			var settings = new AppSettings
@@ -133,11 +163,11 @@ namespace LearnEnglish.PlayTests
 				Press("settingsButton");
 				AssertOnlyScreen("settingsScreen");
 				AssertSection(null);
-				Assert.That(Shown("settingsBack"), Is.True, open);
-				Assert.That(Shown(back), Is.False, open);
+				Assert.That(HeaderShown("settingsBack"), Is.True, open);
+				Assert.That(HeaderShown(back), Is.False, open);
 				Press("settingsBack");
 				AssertOnlyScreen(screen);
-				Assert.That(Shown(back), Is.True, open);
+				Assert.That(HeaderShown(back), Is.True, open);
 				Press("settingsButton");
 				SendKey(Root.Q("settingsScreen"), KeyCode.Escape);
 				AssertOnlyScreen(screen);
@@ -224,6 +254,7 @@ namespace LearnEnglish.PlayTests
 		{
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && Shown("mainNavigation"));
+			PreferTyping();
 			Press("mainNavPractice");
 			Press("vocabularyButton");
 			Root.Q<TextField>("vocabularySearch").value = "phase out";
@@ -257,6 +288,9 @@ namespace LearnEnglish.PlayTests
 				"storyScreen", "placementScreen", "lessonScreen", "settingsScreen" };
 			Assert.That(screens.Where(Shown), Is.EqualTo(new[] { expected }));
 		}
+
+		private bool HeaderShown(string button) =>
+			Shown(button) && !Root.Q(button).parent.ClassListContains("hidden");
 
 		private void AssertSection(string expected)
 		{

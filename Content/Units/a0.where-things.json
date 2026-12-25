@@ -6,6 +6,9 @@
   "rule": "Where is the key? — «Где ключ?» Ответ: It's on the table. — «Он на столе». On — «на», in — «в»: on the table, in the bag. Key — ключ, bag — сумка, phone — телефон, book — книга, table — стол. Here — «здесь», there — «там». Читаются: key [ки], bag [бэг], phone [фоун], book [бук], table [тэйбл], here [хиэ].\n\nWhere is my phone? — Где мой телефон?\nIt's in the bag. — Он в сумке.",
   "pattern": "Where is …? — It's on / in …",
   "mistake": "Не пропускайте it и is: It's on the table, а не «On table».",
+  "focus": ["It's", "Where is"],
+  "wrong": "On table.",
+  "right": "It's on the table.",
   "exercises": [
     {
       "id": "a0.where-things.01",
@@ -328,14 +331,14 @@
         "phone"
       ],
       "options": [],
-      "hint": "Начало ответа: ph…",
+      "hint": "Устройство, с помощью которого можно позвонить или написать.",
       "explanation": "Phone — «телефон». Читается [фоун].",
       "vocabularyTerm": "phone",
       "vocabularyMeaning": "телефон",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "I have my ___ in my bag. (Мой телефон в моей сумке. Начните с p.)",
-        "hint": "Начало ответа: ph…",
+        "hint": "С его помощью можно связаться с человеком на расстоянии.",
         "explanation": "Phone — «телефон». Читается [фоун]."
       },
       "lesson": 3,

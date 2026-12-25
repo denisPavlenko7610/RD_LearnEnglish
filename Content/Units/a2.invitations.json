@@ -6,6 +6,9 @@
   "rule": "Would you like to …? — приглашение: Would you like to come to dinner? Принять: I’d love to. Отказаться вежливо: I’m afraid I can’t, but thanks for asking. Предложить: Why don’t we …? Shall we …? Let’s ….\n\nWould you like to come to dinner on Friday? — Хотите прийти на ужин в пятницу?\nI’d love to, but I’m afraid I’m busy. — С удовольствием, но, боюсь, я занят.",
   "pattern": "Would you like to …? · Shall we …? · Why don't we …?",
   "mistake": "После would like нужен to + глагол, а после why don’t we, shall we и let’s глагол стоит без to.",
+  "focus": ["Would you like to"],
+  "wrong": "Would you like come?",
+  "right": "Would you like to come?",
   "exercises": [
     {
       "id": "a2.invitations.01",
@@ -565,7 +568,7 @@
     {
       "id": "a2.invitations.14",
       "prompt": "Передайте информацию по-английски",
-      "context": "Гость не видит приглашение. В приглашении: Dinner — Friday, 8 p.m., Park Road 5\n\nСкажите ему по-английски, во сколько ужин. Начните с Dinner is at.",
+      "context": "Гость не видит приглашение. В приглашении: Dinner — Tuesday, 8 p.m., Park Road 5\n\nСкажите ему по-английски, во сколько ужин. Начните с Dinner is at.",
       "answers": [
         "Dinner is at eight",
         "Dinner is at 8",
@@ -580,7 +583,7 @@
     {
       "id": "a2.invitations.15",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Hi Tom! I am having a small party on Saturday at seven. We are going to have pizza and music. Would you like to come? Please let me know by Thursday. Nina\n\nWhen must Tom reply? Write the day.",
+      "context": "Maya sent me this message by mistake: Hi Tom! I am having a small party on Friday at seven. We are going to have pizza and music. Would you like to come? Please let me know by Thursday. It is a secret!\n\nWhen must Tom reply? Write the day.",
       "answers": [
         "Thursday",
         "by Thursday"
@@ -594,7 +597,7 @@
     {
       "id": "a2.invitations.16",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: Thank you for asking, but I cannot come on Friday. I have a lesson. Maybe next week? Sam\n\nWhy can Sam not come? Write two words.",
+      "context": "I invited all my friends to dinner on Friday. The first answer: Thank you for asking, but I cannot come on Friday. I have a lesson. Maybe next week? Sam\n\nWhy can Sam not come? Write two words.",
       "answers": [
         "a lesson",
         "has a lesson",
@@ -609,7 +612,7 @@
     {
       "id": "a2.invitations.scene",
       "prompt": "Выберите подходящую реплику",
-      "context": "Как вежливо отказаться и не обидеть Анну?",
+      "context": "Anna тоже не придёт к вам в пятницу. В субботу вечером вы работаете. Как вежливо отказаться и не обидеть её?",
       "answers": [
         "I’d love to, but I’m working that evening."
       ],
@@ -620,80 +623,80 @@
       ],
       "hint": "Вежливый отказ: благодарность или желание плюс причина.",
       "explanation": "I’d love to, but… смягчает отказ и называет причину. Второй ответ звучит грубо, третий не отвечает на приглашение.",
-      "dialogue": "Anna: We’re having a small dinner on Saturday. Would you like to come?",
+      "dialogue": "Anna: Sorry, I’m busy on Friday. But we’re having a small dinner on Saturday. Would you like to come?",
       "lesson": 4,
       "stage": "recognise"
     },
     {
       "id": "a2.invitations.17",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Invitation: Join us for coffee on Sunday at four! Drop by anytime. Address: 12 Green Street. Ben and Eva\n\nWhat is the address? Write the number and street.",
+      "context": "Message: Sorry, I am busy on Friday too. But join me for coffee on Sunday at four! My new address is 12 Green Street. Ben\n\nWhat is the address? Write the number and street.",
       "answers": [
         "12 Green Street"
       ],
       "options": [],
-      "hint": "Найдите слово Address.",
-      "explanation": "Address: 12 Green Street — адрес указан в приглашении.",
+      "hint": "Найдите слово address.",
+      "explanation": "My new address is 12 Green Street — адрес указан в сообщении.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.invitations.18",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Вас приглашают. На какой день? Напишите день.",
+      "context": "Leo отвечает на ваше приглашение. В пятницу он занят. На какой день он зовёт вас? Напишите день.",
       "answers": [
         "Sunday",
         "on Sunday"
       ],
       "options": [],
-      "hint": "День назван в конце.",
-      "explanation": "Говорящий: lunch on Sunday. Приглашение на воскресенье.",
-      "transcript": "Would you like to join us for lunch on Sunday? We are meeting in the park near my flat. You do not need to bring food, but please bring something to drink. If the weather is bad, we can have lunch at my place.",
+      "hint": "Ищите день после слов join us for lunch.",
+      "explanation": "Лео говорит: lunch on Sunday. Он приглашает на воскресенье.",
+      "transcript": "Dinner on Friday? Sorry, I am afraid I can’t. But would you like to join us for lunch on Sunday? We are meeting in the park near my flat. You do not need to bring food, but please bring something to drink.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.invitations.19",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Когда они пойдут в кино? Напишите день.",
+      "context": "В пятницу заняты уже все, даже Tom. Когда вы пойдёте с ним в кино? Напишите день.",
       "answers": [
         "Saturday",
         "on Saturday"
       ],
       "options": [],
       "hint": "Том соглашается на другой день.",
-      "explanation": "Том говорит: Saturday works for me. Они пойдут в субботу.",
-      "dialogue": "Anna: Would you like to come to the cinema on Friday?\n\nTom: I would love to, but I am busy on Friday.\n\nAnna: How about Saturday?\n\nTom: Saturday works for me.",
+      "explanation": "Том говорит: Saturday works for me. Вы пойдёте в субботу.",
+      "dialogue": "You: Would you like to come to the cinema on Friday?\n\nTom: I would love to, but I am busy on Friday.\n\nYou: You too? How about Saturday afternoon?\n\nTom: Saturday works for me.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.invitations.20",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Куда предлагает пойти Кейт? Напишите три слова.",
+      "context": "Maya почему-то не хочет говорить о пятнице. Куда она предлагает пойти? Напишите три слова.",
       "answers": [
         "the new café",
         "the new cafe"
       ],
       "options": [],
       "hint": "Место названо в последней реплике.",
-      "explanation": "Кейт говорит: Let’s try the new café. Она предлагает новое кафе.",
-      "dialogue": "Kate: Why don’t we have lunch together?\n\nYou: Good idea. Where shall we go?\n\nKate: Let’s try the new café.",
+      "explanation": "Майя говорит: Let’s try the new café. Она предлагает новое кафе.",
+      "dialogue": "You: Everybody is busy on Friday. Why?\n\nMaya: Really? Why don’t we have lunch together tomorrow?\n\nYou: Good idea. Where shall we go?\n\nMaya: Let’s try the new café.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.invitations.21",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Приглашение. Что планируют? Напишите одно слово.",
+      "context": "Ещё одно сообщение от Maya попало к вам по ошибке. Что планируют на пятницу? Напишите одно слово.",
       "answers": [
         "party",
         "a party"
       ],
       "options": [],
       "hint": "Событие названо после слов having.",
-      "explanation": "Говорящий: having a party. Планируют вечеринку.",
-      "transcript": "We are having a party on Friday. Please come along! It will be a small group, mostly people from our class. We will start at seven, but you can come later if you are working. I can send you the address this afternoon.",
+      "explanation": "Майя говорит: having a party. Планируют вечеринку.",
+      "transcript": "We are having a party on Friday. Please come along! It will be a small group, and our guest does not know anything. If you get an invitation to dinner on Friday, say that you are busy. I can send you the address this afternoon.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -701,7 +704,7 @@
     {
       "id": "a2.invitations.22",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: Thank you for the invitation. I would love to come, but I will be late because I finish work at eight. Is that OK? Max\n\nWhen does Max finish work? Write the time in digits.",
+      "context": "Message to Maya: Thank you for the invitation. I would love to come on Friday, but I will be late because I finish work at eight. Is that OK? Please do not start without me! Leo\n\nWhen does Leo finish work? Write the time in digits.",
       "answers": [
         "8",
         "8:00",
@@ -709,7 +712,7 @@
       ],
       "options": [],
       "hint": "Найдите слова finish work at.",
-      "explanation": "I finish work at eight — Макс заканчивает работу в восемь.",
+      "explanation": "I finish work at eight — Лео заканчивает работу в восемь.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -717,7 +720,7 @@
     {
       "id": "a2.invitations.23",
       "prompt": "Напишите короткое сообщение по-английски",
-      "context": "Коллега зовёт вас на кофе. Предложите другой день: «Может, в другой раз?» Начните с Maybe.",
+      "context": "Пятница. Коллега зовёт вас на кофе, но Maya просила вас быть дома вечером. Предложите другой день: «Может, в другой раз?» Начните с Maybe.",
       "answers": [
         "Maybe another time",
         "Maybe some other time"
@@ -732,15 +735,15 @@
     {
       "id": "a2.invitations.24",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Во сколько ужин? Напишите цифрой.",
+      "context": "Пятница, звонит Maya. Во сколько ужин? Напишите цифрой.",
       "answers": [
         "7",
         "seven"
       ],
       "options": [],
       "hint": "Время названо в третьей реплике.",
-      "explanation": "Вы говорите: At seven. Ужин в семь.",
-      "dialogue": "You: Would you like to join us for dinner?\n\nFriend: It depends. What time?\n\nYou: At seven.\n\nFriend: OK, I can come at seven.",
+      "explanation": "Майя говорит: At seven. Ужин в семь.",
+      "dialogue": "Maya: Would you like to join us for dinner tonight?\n\nYou: It depends. What time?\n\nMaya: At seven, at Ben’s flat. We want to celebrate your new job!\n\nYou: I know. You sent me the message for Tom!",
       "transfer": true,
       "lesson": 5,
       "stage": "use"

@@ -6,6 +6,9 @@
   "rule": "Рассказ о прошлом строят по порядку: First, … Then, … After that, … Finally, … Правильные глаголы получают -ed (visited, walked), неправильные меняют форму: go — went, see — saw, buy — bought, take — took.\n\nFirst we visited the beach. Then we had lunch. — Сначала мы пошли на пляж. Потом пообедали.\nFinally, we went home by train. — Наконец, мы поехали домой на поезде.",
   "pattern": "First, … Then, … After that, … Finally, …",
   "mistake": "В рассказе все глаголы стоят в прошедшем — I visited the museum and bought a ticket, а не «I visit … and buy».",
+  "focus": ["First", "Finally"],
+  "wrong": "I visit the museum yesterday.",
+  "right": "I visited the museum yesterday.",
   "exercises": [
     {
       "id": "a2.last-weekend.01",

@@ -6,6 +6,9 @@
   "rule": "Вежливые фразы делают просьбу и ответ мягче. Please добавляйте к просьбе, sorry — когда извиняетесь или не расслышали, you’re welcome — ответ на thank you. How are you? — вопрос о делах, ответ: Fine, thanks.\n\nCan I have some water, please? — Можно воды, пожалуйста?\nThank you! — You’re welcome. — Спасибо! — Пожалуйста.",
   "pattern": "…, please. · Thank you. — You're welcome.",
   "mistake": "На thank you отвечают you’re welcome, а не please.",
+  "focus": ["You're welcome"],
+  "wrong": "Thank you. — Please.",
+  "right": "Thank you. — You're welcome.",
   "exercises": [
     {
       "id": "a1.everyday-expressions.excuse-me",

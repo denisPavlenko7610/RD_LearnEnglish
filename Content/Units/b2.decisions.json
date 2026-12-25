@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Сравнение решений",
   "goal": "Построить аргумент и указать на ограничение.",
-  "rule": "Although вводит придаточное с подлежащим и глаголом. Despite ставится перед существительным или -ing. However связывает самостоятельные утверждения.\n\nAlthough it is costly, it saves time.\nDespite the cost, we chose it.",
+  "rule": "Although вводит придаточное с подлежащим и глаголом. Despite ставится перед существительным или -ing. However связывает самостоятельные утверждения.\n\nAlthough it is costly, it saves time. — Хотя это дорого, это экономит время.\nDespite the cost, we chose it. — Несмотря на стоимость, мы выбрали этот вариант.",
   "pattern": "Although + подлежащее + глагол · Despite + существительное / -ing",
   "mistake": "Не говорите despite of — после despite предлог не нужен.",
+  "focus": ["Although", "Despite"],
+  "wrong": "despite of the cost",
+  "right": "despite the cost",
   "exercises": [
     {
       "id": "b2.decisions.01",

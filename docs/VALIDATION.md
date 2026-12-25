@@ -2,6 +2,139 @@
 
 ## Current verification
 
+### LE-239 Android Back
+
+Unity `7000.0.0b2`, 25 December 2026, on a working tree with uncommitted work from other sessions.
+
+- PlayMode: `MainNavigationPlayModeTests` **8/8** with the new exit case, `MissionKeyboardPlayModeTests` **1/1**,
+  `ExerciseInteractionPlayModeTests` **12/12**. EditMode and the rest of PlayMode were not run.
+- The test sends the Escape key event, which is how Android Back arrives, and replaces the platform flag and the quit call.
+
+Limits: no Android device or Player build. Real Back delivery, also before the first tap, and `Application.Quit` belong to LE-216.
+
+### LE-275 mixed Today plans
+
+Unity `7000.0.0b2`, 25 December 2026, on a working tree with uncommitted work from other sessions.
+
+- `SessionStepMixerTests` **9/9**; full EditMode **847 of 847** on the final code.
+- `LongRunPlanTests` plays 45 or 90 days of plans on the authored course and checks that every planned format matches the card shown.
+  "Long run" counts cards that are at least the third of one format in a row:
+
+| Plan | Cards | Long run | Plans ending on a new card |
+|---|---|---|---|
+| 10 steps, 90 days, before | 900 | 206 | 90 |
+| 10 steps, 90 days, after | 900 | 27 | 1 (first day) |
+| 5 steps, 45 days, after | 225 | 3 | 1 (first day) |
+| 15 steps, 90 days, 20% errors, after | 1,350 | 30 | 1 (first day) |
+
+- The remaining long runs are plans whose selected cards cannot be separated while new cards keep their authored order.
+- Full PlayMode **99 of 99** on the same shared tree; no script or asset changed after the run started.
+
+Limits: counts are for planned order; repairs added during a session and switching blocks to typing are not counted. The simulated
+learner reached A1, so B1 and B2 plans were not measured. No learner, Player build or device was involved.
+
+### LE-519 damaged saves replaced by a backup
+
+The loss was reproduced before the fix with a readable `.bak` and a primary holding `null`, broken JSON or an unsupported version: no copy
+was left after three settings saves. A parallel agent session reported the same for a truncated file and `{"version":999}` in `profile-v2`.
+
+Unity `7000.0.0b2`, 25 December 2026, after the fix: `DamagedSavePreservingStorageTests` **6/6** (including a failed copy that stops the write),
+full EditMode **838 of 838**, `SaveRecoveryPlayModeTests` **5/5**, including a boot that recovers settings from the backup and keeps the original.
+
+Full PlayMode: **96 of 100**. The four failures are outside persistence:
+
+- `PersonalVocabularyPracticePlayModeTests.EditingAWordRemovesOnlyItsCardFromThePausedPlan` expects the typing instruction, not the word-block one.
+- `SessionPlanFlowPlayModeTests.TodayPlanUsesTheExistingExerciseViewsAndAdvancesToItsEnd` expects "Ещё 5 минут", but the button says "Ещё занятие".
+- `TempAnswerBlocksCaptureTests.Capture` (600 and 1280) writes to a temporary folder of another session that no longer exists.
+
+Later the same day the first two tests were aligned with the current interface: the resumed card shows the word-block instruction and, after
+switching to typing, its authored prompt; the button says "Ещё занятие". `PersonalVocabularyPracticePlayModeTests` passed **3/3** and
+`SessionPlanFlowPlayModeTests` **2/2**. The temporary capture test was deleted.
+The full PlayMode suite then passed **99 of 99** on the shared working tree, which also held the uncommitted LE-275 changes.
+
+Limits: a Player build and a device were not run. The learner is not told in the interface that a backup was loaded; only the log says so.
+Copies in `damaged-*` are never removed automatically.
+
+### LE-518 null save files
+
+A save file holding `null` is rejected with `InvalidSaveDataException` and stays unchanged on disk, and later saves are refused, for
+settings, personal vocabulary, the v1 profile and the skill profile. The v1 `ProfileRepository` write block is new.
+
+Unity `7000.0.0b2` EditMode, 25 December 2026: the four `NullStored*` tests passed, then the full assembly passed **832 of 832**. The Editor
+reported no compilation errors.
+
+Limits: PlayMode, a Player build and a device were not run. Story progress, adventure progress and weekly review use the same catch and
+write block by code reading, but have no test with a `null` file.
+
+### LE-274 small shared plots
+
+67 cards in six A2 topics were rewritten on 25 December 2026. A script compared the topics with `HEAD`: exercise IDs, answers, options,
+lessons and stages are identical. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**, with two new plot fixtures.
+
+Unity `7000.0.0b2` EditMode: **828 of 832** passed. The four failures are the `NullStored*` persistence tests recorded earlier the same day;
+this change does not touch persistence (LE-518).
+
+Limits: PlayMode, screen captures, a Player build and a device were not run, since only scene texts changed. The validator proves the
+structure of a plot, not that it is interesting. The new content is accepted by the owner without review.
+
+### JL-181 `a0.where-things` meaning hints
+
+Replaced the first-letter hints in `a0.where-things.phone` and its review context with short Russian use hints that do not
+reveal the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. No `Начало ответа` hint remains in `Content/Units/a0.where-things.json`. Unity EditMode
+tests were not run; the content checks required for this task passed.
+
+### JL-182 `a1.bus-stop` meaning hints
+
+Replaced the 12 first-letter hints in `a1.bus-stop` and the 11 matching review-context hints with short Russian meaning or use hints
+that do not reveal the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check`
+passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a1.bus-stop.json`.
+Unity EditMode tests were not run; the content checks required for this task passed.
+
+### JL-180 `a0.numbers` meaning hints
+
+Replaced the first-letter hints in `a0.numbers.two` and its review context with short Russian meaning hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. No `Начало ответа` hint remains in `Content/Units/a0.numbers.json`. Unity EditMode
+tests were not run; the content checks required for this task passed.
+
+### JL-179 `a0.my-name` meaning hints
+
+Replaced the first-letter hints in `a0.my-name.name` and its review context with short Russian use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. No `Начало ответа` hint remains in `Content/Units/a0.my-name.json`. Unity EditMode
+tests were not run; the content checks required for this task passed.
+
+### JL-178 `a0.hello` meaning hints
+
+Replaced the first-letter hints in `a0.hello.hello` and its review context with short Russian use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. No `Начало ответа` hint remains in `Content/Units/a0.hello.json`. Unity EditMode
+tests were not run; the content checks required for this task passed.
+
+### JL-177 `a0.family` meaning hints
+
+Replaced the first-letter hints in `a0.family.my-family` and its review context with short Russian meaning hints that do not
+reveal the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. No `Начало ответа` hint remains in `Content/Units/a0.family.json`. Unity EditMode
+tests were not run; all checks required for this content task passed.
+
+### JL-176 `a0.days` meaning hints
+
+Replaced the first-letter hints in `a0.days.monday` and its review context with short Russian meaning hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. No `Начало ответа` hint remains in `Content/Units/a0.days.json`. Unity EditMode
+tests were not run; all checks required for this content task passed.
+
+### JL-175 `a0.coffee` meaning hints
+
+Replaced the first-letter hints in `a0.coffee.coffee` and its review context with short Russian use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **47/47**. `git grep -c "Начало ответа" -- Content/Units/a0.coffee.json` found no
+matches (exit 1 is the expected Git result for no matches). Unity EditMode content tests were not run; this card's required
+content checks passed, and Junie Lite does not run Unity Editor.
+
 ### Station Aurora pilot adventure
 
 Covers LE-475, LE-477, LE-478, LE-480, LE-481, LE-482 and LE-484 on 25 December 2026, Unity `7000.0.0b2` in the open Editor.
@@ -90,6 +223,22 @@ Added direct EditMode tests for UTF-8 JSON byte counts and null snapshot/store r
 size, aggregate learning-activity logging without learner identifiers, silence for an empty profile, and null-profile
 rejection. Runtime code was unchanged. Unity compilation and the focused `LocalProfileDiagnosticsTests` run were not
 performed because Junie Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`. No Unity pass is claimed.
+
+### JL-170 `SettingsRepository` tests — Unity verification pending
+
+Added EditMode tests for the null-store constructor refusal and a stored JSON `null` that falls back to default settings,
+preserves its original file, and blocks subsequent writes. Runtime code was unchanged. Unity compilation and the focused
+`SettingsTests` run were not performed because Junie Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`.
+No Unity pass is claimed.
+
+### JL-171 `SkillProfileRepository` tests — Unity verification pending
+
+Added EditMode tests for null-store and null-snapshot refusals, a stored JSON `null` that is rejected and preserved while
+subsequent writes are blocked, and a stored checkpoint loaded without a curriculum that is marked unavailable and cannot
+be overwritten. Existing coverage verifies preservation and write blocking for an unsupported profile version. Runtime
+code was unchanged. Unity compilation and the focused `SkillProfileRepositoryTests` run were not performed because Junie
+Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`. Targeted `git diff --check` passed with Git's
+LF-to-CRLF warnings for the test file and `docs/TASKS.md`. No Unity pass is claimed.
 
 ### JL-161 and JL-162 `StoryProgressSession` tests
 
@@ -4302,3 +4451,45 @@ Editor 7000.0.0b2, 2026-12-25. The working tree also held uncommitted work from 
   600x720, Anime city).
 - Collapsing of a finished level was not exercised: no test profile has every card of a level recalled.
 - No check on a phone, with touch or with a mouse wheel.
+
+## LE-235 rule card
+
+2026-12-25, Unity 7000.0.0b2 Editor, with another session editing the same working tree during the run.
+
+- Content: `Build-Content.py` and its validator passed after the change; `Test-ContentValidator.py` 47 passed.
+- EditMode: the two new `CurriculumContentTests` rule-card tests passed. The full run had 801 tests; failures seen were
+  null-stored-document tests of persistence, which do not touch the rule card.
+- PlayMode: `PlanRecovery` 3/3, `ExerciseInteraction` 12/12, `PersonalVocabularyPractice` 3/3.
+- Not run: visual check of the card layout in any theme or size, the full PlayMode suite, a device. The new texts have
+  had no native or independent language review.
+
+### Removed the session duration choice (25 December 2026)
+
+The Today duration block and its timer limit were removed. EditMode: 810 of 814 passed; the 4 failures were `NullStored*`
+tests from a concurrent session. PlayMode passed for the Today, mission, main navigation and plan recovery classes.
+`ScreenCapture` was superseded by a concurrent test run and the full PlayMode suite was not run. No device check.
+
+## Lesson text emphasis, 25 December 2026
+
+- Passed: content validator and build; `LessonTextMarkupTests` (4); PlayMode classes PlanRecovery (3), ExerciseInteraction (12), VocabularyPractice (6), MatchingPair (4); Play captures at 1280x720 in Midnight and Sunrise.
+- EditMode full run: 814 of 818. The four `NullStored*` persistence tests fail on messages and exception types of the shared RD.Save module; this change does not touch persistence.
+- Not run: full PlayMode, 600 and 960 captures, Android device. `focus`, `wrong` and `right` covered A0 and A1 at this check; A2-C1 were added later the same day and checked by the content validator and build only.
+- Decision (owner, 25 December 2026): the new emphasis markup and the wrong/right pairs are accepted as they are. No native-speaker review is planned or open; it was not run.
+- 25 December 2026: the agent looked through captures of all 109 A2-C1 rule cards (Midnight, 1280 wide, rendered off the real screen flow). Fixed: C1 expressions and phrasal cards showed another topic's examples, the A2 morning phrasal pair did not match its mistake text, untranslated examples were smaller than translated ones. The fixed cards were not captured again.
+
+## LE-240 touch keyboards
+
+2026-12-25, Unity 7000.0.0b2 Editor, with another session working in the same tree and Editor.
+
+- EditMode passed, including two new `DeviceLayout.KeyboardInset` tests. PlayMode `TouchKeyboard` 2/2; the last completed full
+  PlayMode run passed 101/101.
+- The keyboard was simulated as 40% of a 1280x720 screen on one typed vocabulary card. The mission, adventure and placement
+  screens were checked only for field settings, not for layout with the keyboard.
+- Only a device can show: whether Android reports `TouchScreenKeyboard.area`, whether the keyboard honours no autocorrection,
+  no suggestions and the Latin layout, how typing works without the native input box, and the layout at the 960x540 touch
+  reference resolution with a real keyboard height.
+
+## LE-241 focus loss
+
+2026-12-25, Unity 7000.0.0b2 Editor. EditMode `SessionTrackerTests` 9/9 and PlayMode `TodayActiveTimePlayModeTests` 1/1
+passed. The test sends the focus and pause callbacks directly; a real Alt+Tab in a Windows player was not run.

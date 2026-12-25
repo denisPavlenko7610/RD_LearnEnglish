@@ -6,6 +6,9 @@
   "rule": "My name is Anna — «Меня зовут Анна». Короче: I'm Anna (I'm = I am). What's your name? — «Как вас зовут?». Nice to meet you — «приятно познакомиться». Where are you from? — «Откуда вы?». I'm from Ukraine — «Я из Украины».\n\nWhat's your name? — Как вас зовут?\nI'm from Poland. — Я из Польши.",
   "pattern": "My name is … · I'm from …",
   "mistake": "Не пропускайте am: I'm from Poland, а не «I from Poland».",
+  "focus": ["I'm from", "My name is"],
+  "wrong": "I from Poland.",
+  "right": "I'm from Poland.",
   "exercises": [
     {
       "id": "a0.my-name.01",
@@ -282,14 +285,14 @@
         "name"
       ],
       "options": [],
-      "hint": "Начало ответа: na…",
+      "hint": "Так узнают, как обратиться к человеку.",
       "explanation": "Name — «имя». My name is… — «Меня зовут…».",
       "vocabularyTerm": "name",
       "vocabularyMeaning": "имя, название",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "My ___ is Tom. (Меня зовут Том. Начните с n.)",
-        "hint": "Начало ответа: na…",
+        "hint": "Так называют то, что человек сообщает при знакомстве.",
         "explanation": "Name — «имя». My name is… — «Меня зовут…»."
       },
       "lesson": 3,

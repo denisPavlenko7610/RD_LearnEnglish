@@ -21,7 +21,23 @@ namespace LearnEnglish.Core
 		private const ulong FnvOffset = 14695981039346656037UL;
 		private const ulong FnvPrime = 1099511628211UL;
 
-		public static SessionPlan Build(SessionRequest request, Curriculum curriculum, Profile profile, DateTime utcNow)
+		public static SessionPlan Build(SessionRequest request, Curriculum curriculum, Profile profile, DateTime utcNow) =>
+			Build(request, curriculum, profile, utcNow, true);
+
+		internal static SessionPlan BuildInPriorityOrder(
+			SessionRequest request,
+			Curriculum curriculum,
+			Profile profile,
+			DateTime utcNow
+		) => Build(request, curriculum, profile, utcNow, false);
+
+		private static SessionPlan Build(
+			SessionRequest request,
+			Curriculum curriculum,
+			Profile profile,
+			DateTime utcNow,
+			bool mixFormats
+		)
 		{
 			if (request == null)
 				throw new ArgumentNullException(nameof(request));
@@ -128,6 +144,9 @@ namespace LearnEnglish.Core
 				if (unseenIndex < selectedNew.Count)
 					steps.Add(ToStep(selectedNew[unseenIndex++], curriculum));
 			}
+
+			if (mixFormats && source == TodaySource)
+				steps = SessionStepMixer.Arrange(steps, curriculum, profile, null).ToList();
 
 			var availableUnitIds = new HashSet<string>(available.Select(x => x.UnitId), StringComparer.Ordinal);
 			string resumeUnitId = !string.IsNullOrEmpty(routeUnitId) && curriculum?.units?.Any(unit => unit?.id == routeUnitId) == true

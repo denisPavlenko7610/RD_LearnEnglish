@@ -841,11 +841,6 @@ Button:disabled {
     margin-top: 10px;
 }
 
-.time-card .tabs {
-    margin-top: 12px;
-    margin-bottom: 10px;
-}
-
 .welcome-card {
     margin-top: 0;
     margin-bottom: 18px;
@@ -1009,9 +1004,32 @@ Button:disabled {
     border-color: var(--line);
     border-radius: 14px;
     padding: 14px 16px;
-    min-height: 52px;
+    min-height: 72px;
     margin: 0 3px 10px;
     font-size: 19px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.assembly-answer.drop-target {
+    border-color: var(--accent);
+    background-color: var(--accent-soft);
+}
+
+.assembly-empty {
+    color: var(--text-2);
+    white-space: normal;
+    flex-shrink: 1;
+}
+
+.word-token.dragging {
+    opacity: 0.8;
+    border-color: var(--accent);
+}
+
+.switch-input {
+    align-self: flex-start;
 }
 
 .assembly Button.word-token {
@@ -1126,13 +1144,34 @@ Button:disabled {
 }
 
 .rule-pattern {
-    font-size: 17px;
+    font-size: 21px;
     white-space: normal;
     margin-top: 4px;
 }
 
 .rule-part .rule {
     margin: 4px 0 0;
+}
+
+.lesson-text {
+    --lesson-english: var(--accent-text);
+    --lesson-muted: var(--text-3);
+    --lesson-mark: var(--accent);
+}
+
+.rule-pair {
+    font-size: 19px;
+    margin-top: 4px;
+    white-space: normal;
+}
+
+.rule-wrong {
+    color: var(--warn);
+}
+
+.rule-right {
+    color: var(--ok);
+    -unity-font-definition: var(--font-strong);
 }
 
 .course .rule-mistake {
@@ -2127,19 +2166,6 @@ TextField:focus .unity-text-field__input {
 
 .today-details-plan {
     margin-bottom: 10px;
-}
-
-.time-card .tabs {
-    margin-top: 8px;
-    margin-bottom: 6px;
-}
-
-.time-card .tabs Button {
-    flex-grow: 1;
-    min-width: 0;
-    min-height: 40px;
-    margin-right: 4px;
-    padding: 7px 8px;
 }
 
 .today-side-column {
@@ -3559,20 +3585,6 @@ TextField:focus .unity-text-field__input {
     font-size: 16px;
 }
 
-.look-poster .hero-time .tabs {
-    margin: 6px 0 4px 0;
-    flex-wrap: nowrap;
-}
-
-.look-poster .hero-time .tabs Button {
-    flex-shrink: 1;
-    flex-basis: auto;
-    min-width: 0;
-    margin: 0 2px;
-    padding: 7px 8px;
-    font-size: 15px;
-}
-
 .look-poster .hero-actions {
     margin-top: 14px;
 }
@@ -3678,11 +3690,7 @@ TextField:focus .unity-text-field__input {
     padding: 14px 20px;
 }
 
-.short #timeNote {
-    display: none;
-}
-
-.short .hero-plan, .short .hero-time {
+.short .hero-plan {
     margin-bottom: 6px;
 }
 
@@ -3777,7 +3785,7 @@ TextField:focus .unity-text-field__input {
     display: none;
 }
 
-.hero-plan, .hero-time {
+.hero-plan {
     margin-bottom: 12px;
 }
 
@@ -4333,16 +4341,6 @@ TextField:focus .unity-text-field__input {
     border-color: var(--text);
     border-radius: 4px;
     background-image: url("project://database/Assets/_Project/Art/Themes/Burst.png");
-}
-
-.hero-time .tabs {
-    flex-wrap: nowrap;
-}
-
-.hero-time .tabs Button {
-    min-width: 0;
-    padding: 7px 5px;
-    font-size: 14px;
 }
 
 .look-card .theme-caption {
@@ -5344,15 +5342,6 @@ TextField:focus .unity-text-field__input {
     border-radius: 4px;
 }
 
-.compact #timeRow Button {
-    flex-shrink: 0;
-    white-space: nowrap;
-}
-
-.compact #timeRow {
-    flex-wrap: wrap;
-}
-
 .short .lesson-companion {
     flex-shrink: 1;
     overflow: hidden;
@@ -5406,4 +5395,20 @@ TextField:focus .unity-text-field__input {
 .header-back.back-button:hover, .header-back.back-button:focus {
     background-color: var(--surface-3);
     border-color: var(--accent);
+}
+
+.keyboard-open .screen-header,
+.keyboard-open .switch-input,
+.keyboard-open .personal-vocabulary-exercise-action {
+    display: none;
+}
+
+.keyboard-open .prompt {
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.keyboard-open .context {
+    font-size: 18px;
+    margin: 4px 0;
 }

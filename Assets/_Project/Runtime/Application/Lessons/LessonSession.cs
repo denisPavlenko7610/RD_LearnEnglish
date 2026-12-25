@@ -40,6 +40,7 @@ namespace LearnEnglish
 		private bool _isManualPractice;
 		private bool _isVocabularyPractice;
 		private bool _forceTypedRecall;
+		private bool _blocksSeen;
 		private SessionPlan _plan;
 		private List<SessionStep> _planSteps;
 		private int _planIndex;
@@ -88,6 +89,8 @@ namespace LearnEnglish
 		private SessionStep CurrentSkillStep => _planSteps != null && _planIndex >= 0 && _planIndex < _planSteps.Count &&
 			_planSteps[_planIndex].isSkillStep ? _planSteps[_planIndex] : null;
 		private bool IsCurrentSkillStep => CurrentSkillStep != null;
+		private SkillProgress CurrentSkillProgress =>
+			_skillProfile.skills.SingleOrDefault(progress => progress.skillId == CurrentSkillStep.skillId);
 		private bool IsFirstAttempt => Current != null && (IsCurrentSkillStep
 			? !_skillProfile.skills.Any(progress => progress.skillId == CurrentSkillStep.skillId)
 			: Profile.items.All(x => x.id != Current.id));
@@ -98,24 +101,23 @@ namespace LearnEnglish
 				if (Current == null)
 					return true;
 
-				if (IsCurrentSkillStep)
-				{
-					var skillProgress = _skillProfile.skills.SingleOrDefault(progress => progress.skillId == CurrentSkillStep.skillId);
-					return skillProgress == null || skillProgress.independentCount == 0;
-				}
-
-				var progress = Profile.items.SingleOrDefault(x => x.id == Current.id);
-				return progress == null || progress.successes == 0 || progress.failed;
+				return IsCurrentSkillStep
+					? CardFormatPolicy.NeedsScaffolding(CurrentSkillProgress)
+					: CardFormatPolicy.NeedsScaffolding(Profile.items.SingleOrDefault(x => x.id == Current.id));
 			}
 		}
-		public bool UsesChoices => !_forceTypedRecall && Current != null && Current.options.Length > 0 &&
-			(IsCurrentSkillStep
-				? CurrentSkillStep.mode == ExerciseMode.Recognition
-				: NeedsScaffolding || Current.IsDialogue);
-		public bool UsesAssembly => !_forceTypedRecall && Current != null && Current.HasTokens &&
-			(IsCurrentSkillStep ? CurrentSkillStep.mode == ExerciseMode.Assembly : NeedsScaffolding);
-		public bool UsesPairs => !_forceTypedRecall && Current != null && Current.HasPairs &&
-			(IsCurrentSkillStep ? CurrentSkillStep.mode == ExerciseMode.Matching : NeedsScaffolding);
+		public bool UsesChoices => !_forceTypedRecall && Current != null &&
+			CardFormatPolicy.UsesChoices(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public bool UsesAssembly => !_forceTypedRecall && Current != null &&
+			CardFormatPolicy.UsesAssembly(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public bool UsesPairs => !_forceTypedRecall && Current != null &&
+			CardFormatPolicy.UsesPairs(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public AnswerBlocks Blocks { get; private set; }
+		public bool UsesBlocks { get; private set; }
+		public bool UsesTiles => UsesAssembly || UsesBlocks;
+		public bool CanSwitchInput => Blocks != null && State == LessonSessionState.Presenting;
+		public bool PrefersTyping { get; set; }
+		private bool TypesAnswer => !UsesChoices && !UsesTiles && !UsesPairs;
 		private string CurrentEvidenceKind
 		{
 			get
@@ -125,7 +127,7 @@ namespace LearnEnglish
 
 				return UsesChoices || UsesPairs
 					? EvidenceChannel.Choice
-					: UsesAssembly
+					: UsesTiles || _blocksSeen
 						? EvidenceChannel.Assembly
 						: EvidenceChannel.Writing;
 			}
@@ -299,7 +301,7 @@ namespace LearnEnglish
 			ResetAnswer();
 			var evidence = Profile.items.Single(x => x.id == exerciseId);
 			_currentIsReview = LearningPolicy.NeedsReview(evidence, utcNow);
-			SetReviewContext(evidence);
+			PrepareCurrent(evidence);
 			State = LessonSessionState.Presenting;
 		}
 
@@ -469,7 +471,7 @@ namespace LearnEnglish
 			State = LessonSessionState.Presenting;
 			var evidence = Profile.items.SingleOrDefault(x => x.id == exerciseId);
 			_currentIsReview = evidence != null && LearningPolicy.NeedsReview(evidence, utcNow);
-			SetReviewContext(evidence);
+			PrepareCurrent(evidence);
 		}
 
 		public bool Submit(string answer, DateTime utcNow)
@@ -477,12 +479,12 @@ namespace LearnEnglish
 			if (State != LessonSessionState.Presenting || Current == null || string.IsNullOrWhiteSpace(answer))
 				return false;
 
-			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs &&
-				CurrentEvidenceKind == EvidenceChannel.Writing;
+			bool writesAnswer = CurrentEvidenceKind != EvidenceChannel.Reading && (TypesAnswer || UsesBlocks);
 			AnswerEvaluation evaluation;
-			if (typedRecall && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))
+			if (writesAnswer && (Current.openResponse ||
+				(TypesAnswer && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))))
 				evaluation = AnswerEvaluator.EvaluateOpenResponse(answer, Current.answers, CurrentEvidenceKind);
-			else if (typedRecall && CurrentEvidenceKind == EvidenceChannel.Writing)
+			else if (writesAnswer && TypesAnswer)
 				evaluation = AnswerEvaluator.EvaluateTypedRecall(answer, Current.answers, CurrentEvidenceKind);
 			else
 				evaluation = AnswerEvaluator.Evaluate(answer, Current.answers, CurrentEvidenceKind);
@@ -537,14 +539,13 @@ namespace LearnEnglish
 			_currentAttemptId = Guid.NewGuid().ToString("N");
 			Evaluation = evaluation;
 			Correct = evaluation.Outcome == AnswerOutcome.Correct;
-			bool typedRecall = !UsesChoices && !UsesAssembly && !UsesPairs &&
-				CurrentEvidenceKind == EvidenceChannel.Writing;
+			bool typedRecall = TypesAnswer && CurrentEvidenceKind == EvidenceChannel.Writing;
 			if (IsCurrentSkillStep)
 			{
 				_pendingSkillProfile = ApplySkillEvidence(
 					ToAttemptOutcome(Evaluation.Outcome),
 					Evaluation.EvidenceKind,
-					CurrentSkillStep.mode,
+					Evaluation.EvidenceKind == EvidenceChannel.Assembly ? ExerciseMode.Assembly : CurrentSkillStep.mode,
 					Assisted,
 					_currentAttemptId,
 					utcNow
@@ -798,7 +799,7 @@ namespace LearnEnglish
 			CurrentExerciseUnit = Unit;
 			var evidence = Profile.items.SingleOrDefault(x => x.id == Current.id);
 			_currentIsReview = evidence != null && LearningPolicy.NeedsReview(evidence, utcNow);
-			SetReviewContext(evidence);
+			PrepareCurrent(evidence);
 			State = LessonSessionState.Presenting;
 		}
 
@@ -812,7 +813,7 @@ namespace LearnEnglish
 			_currentIsReview = _currentIsRepair || (step.isSkillStep
 				? step.isDueReview
 				: evidence != null && LearningPolicy.NeedsReview(evidence, utcNow));
-			SetReviewContext(step.isSkillStep ? null : evidence);
+			PrepareCurrent(step.isSkillStep ? null : evidence);
 			State = LessonSessionState.Presenting;
 		}
 
@@ -937,12 +938,40 @@ namespace LearnEnglish
 					CurrentExerciseUnit = Unit;
 				}
 			}
-			SetReviewContext(Profile.items.SingleOrDefault(p => p.id == Current.id));
+			PrepareCurrent(Profile.items.SingleOrDefault(p => p.id == Current.id));
 			State = LessonSessionState.Presenting;
+		}
+
+		private void PrepareCurrent(ExerciseProgress evidence)
+		{
+			SetReviewContext(evidence);
+			Blocks = _forceTypedRecall || !TypesAnswer
+				? null
+				: AnswerBlocks.For(_curriculum, CurrentExerciseUnit, Current);
+			UsesBlocks = Blocks != null && !PrefersTyping && !StartsWithTyping();
+			_blocksSeen = UsesBlocks;
+		}
+
+		private bool StartsWithTyping() => IsCurrentSkillStep
+			? CardFormatPolicy.StartsWithTyping(CurrentSkillProgress)
+			: CardFormatPolicy.StartsWithTyping(CurrentExerciseUnit, Current, Profile);
+
+		public bool SwitchInput()
+		{
+			if (!CanSwitchInput)
+				return false;
+
+			UsesBlocks = !UsesBlocks;
+			_blocksSeen |= UsesBlocks;
+			PrefersTyping = !UsesBlocks;
+			return true;
 		}
 
 		private void ResetAnswer()
 		{
+			Blocks = null;
+			UsesBlocks = false;
+			_blocksSeen = false;
 			_currentAttemptId = null;
 			Assisted = false;
 			Answered = false;

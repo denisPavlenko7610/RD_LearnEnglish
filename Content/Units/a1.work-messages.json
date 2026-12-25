@@ -6,6 +6,9 @@
   "rule": "В коротком сообщении используют простые структуры: Can you …? — просьба, I will … — обещание, Please … — вежливое указание. Время и срок: at ten, on Monday, by Friday — «не позже пятницы». Thanks for your help и Best wishes завершают письмо.\n\nPlease send me the file by Friday. — Пришлите мне файл до пятницы.\nI will call you at ten. — Я позвоню вам в десять.",
   "pattern": "Can you …? · I will … · Please … by Friday.",
   "mistake": "После by нужен срок (by Friday), а не «to Friday».",
+  "focus": ["by"],
+  "wrong": "Send it to Friday.",
+  "right": "Send it by Friday.",
   "exercises": [
     {
       "id": "a1.work-messages.01",

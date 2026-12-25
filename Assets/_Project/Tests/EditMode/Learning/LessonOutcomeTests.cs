@@ -9,7 +9,10 @@ namespace LearnEnglish.Tests
 {
 	public sealed class LessonOutcomeTests : LearningTestBase
 	{
-		private (LessonSession Session, Exercise Card) CreateCompletableLessonSession(Exercise card = null)
+		private (LessonSession Session, Exercise Card) CreateCompletableLessonSession(
+			Exercise card = null,
+			bool prefersTyping = true
+		)
 		{
 			var unit = First;
 			card ??= unit.exercises.First(x =>
@@ -18,7 +21,10 @@ namespace LearnEnglish.Tests
 			foreach (var exercise in unit.exercises.Where(x => x.id != card.id))
 				profile = LearningPolicy.Record(profile, unit.id, exercise, true, false, _now, false);
 
-			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile)
+			{
+				PrefersTyping = prefersTyping
+			};
 			session.Start(unit, _now);
 			Assert.That(session.Current, Is.SameAs(card));
 			return (session, card);
@@ -74,6 +80,11 @@ namespace LearnEnglish.Tests
 			Assert.That(guided.Session.Submit(guided.Card.answers[0], _now), Is.True);
 			Assert.That(guided.Session.LessonFinished, Is.True);
 			Assert.That(guided.Session.CanDoConfirmed, Is.False);
+
+			var blocks = CreateCompletableLessonSession(prefersTyping: false);
+			Assert.That(blocks.Session.UsesBlocks, Is.True);
+			Assert.That(blocks.Session.Submit(blocks.Card.answers[0], _now), Is.True);
+			Assert.That(blocks.Session.CanDoConfirmed, Is.False);
 
 			var independent = CreateCompletableLessonSession();
 			Assert.That(independent.Session.Submit(independent.Card.answers[0], _now), Is.True);
@@ -134,7 +145,7 @@ namespace LearnEnglish.Tests
 			var profile = guided.Session.Profile;
 
 			var later = _now.AddDays(2);
-			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
+			var session = new LessonSession(_curriculum, new MemoryRepository(), profile) { PrefersTyping = true };
 			var plan = SessionPlanner.Build(
 				new SessionRequest { source = SessionPlanner.ReviewOnlySource, budget = 5, seed = 1 },
 				_curriculum, profile, later);

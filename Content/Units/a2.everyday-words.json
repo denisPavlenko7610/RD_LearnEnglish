@@ -6,6 +6,9 @@
   "rule": "Эти слова часто встречаются в расписаниях, сообщениях и разговорах о планах. Choose — выбрать, prefer — предпочитать: I prefer tea to coffee. Reserve — забронировать, receive — получить: I received your message. Notice — заметить, refuse — отказаться, continue — продолжать, increase — расти, repair — чинить.\n\nI would like to reserve a table. — Я хотел бы забронировать столик.\nPrices will increase in March. — Цены вырастут в марте.",
   "pattern": "I prefer … to … · I would like to reserve …",
   "mistake": "После prefer используйте to: prefer tea to coffee, а не than.",
+  "focus": ["would like to", "will"],
+  "wrong": "I prefer tea than coffee.",
+  "right": "I prefer tea to coffee.",
   "exercises": [
     {
       "id": "a2.everyday-words.arrive",

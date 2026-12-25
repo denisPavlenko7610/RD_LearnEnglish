@@ -11,6 +11,8 @@
         <ui:Label name="ruleExplanation" class="rule"/>
         <ui:VisualElement name="ruleMistakePart" class="rule-part rule-mistake">
             <ui:Label name="ruleMistakeTitle" class="rule-part-title"/>
+            <ui:Label name="ruleWrong" class="rule-pair rule-wrong"/>
+            <ui:Label name="ruleRight" class="rule-pair rule-right"/>
             <ui:Label name="ruleMistake" class="rule"/>
         </ui:VisualElement>
     </ui:VisualElement>

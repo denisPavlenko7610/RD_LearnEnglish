@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.IO;
+using System.Text.RegularExpressions;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using RD.Save;
@@ -61,7 +62,7 @@ namespace LearnEnglish.Tests
 
 			var repository = new PersonalVocabularyRepository(new SaveStore(directory));
 			LogAssert.Expect(LogType.Warning,
-				"Personal vocabulary could not be loaded and is preserved unchanged: Invalid personal vocabulary; original files preserved.");
+				new Regex("^Personal vocabulary could not be loaded and is preserved unchanged: "));
 			var load = repository.LoadAsync().GetAwaiter();
 			while (!load.IsCompleted)
 				yield return null;

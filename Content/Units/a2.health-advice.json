@@ -6,6 +6,9 @@
   "rule": "Совет дают с should и shouldn’t: You should rest — «Вам стоит отдохнуть», You shouldn’t work tonight — «Не стоит работать». Вопрос: What should I do? Количество: too much с несчитаемыми, too many с исчисляемыми, plenty of — «много».\n\nYou should drink more water. — Вам стоит пить больше воды.\nYou shouldn’t sit all day. — Не стоит сидеть весь день.",
   "pattern": "You should / shouldn't + глагол · What should I do?",
   "mistake": "После should глагол без to — You should see a doctor, а не «You should to see».",
+  "focus": ["should", "shouldn’t"],
+  "wrong": "You should to see a doctor.",
+  "right": "You should see a doctor.",
   "exercises": [
     {
       "id": "a2.health-advice.01",
@@ -539,7 +542,7 @@
     {
       "id": "a2.health-advice.15",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Doctor’s advice: You have the flu. You should stay in bed for three days. Drink plenty of water and take one tablet in the evening. Do not go to work.\n\nHow many days should the patient stay in bed? Write the number in digits.",
+      "context": "Leo cannot come on our Sunday walk. His doctor wrote: You have the flu. You should stay in bed for three days. Take one tablet in the evening. Do not go to work.\n\nHow many days should Leo stay in bed? Write the number in digits.",
       "answers": [
         "3"
       ],
@@ -552,13 +555,13 @@
     {
       "id": "a2.health-advice.16",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: I feel much better, thank you for the advice. I am going to sleep eight hours every night and eat more fruit. Mia\n\nWhat will Mia eat more of? Write one word.",
+      "context": "Message: I feel much better, thank you for the advice. I am going to sleep eight hours every night and eat more fruit. I can come on Sunday! Maya\n\nWhat will Maya eat more of? Write one word.",
       "answers": [
         "fruit"
       ],
       "options": [],
       "hint": "Найдите слова eat more.",
-      "explanation": "Eat more fruit — Миа будет есть больше фруктов.",
+      "explanation": "Eat more fruit — Майя будет есть больше фруктов.",
       "lesson": 4,
       "stage": "use"
     },
@@ -596,7 +599,7 @@
     {
       "id": "a2.health-advice.17",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Health tips\n1. Sleep seven to eight hours.\n2. Walk for thirty minutes a day.\n3. Do not eat too much sugar.\n\nHow long should you walk every day? Write the number in digits.",
+      "context": "I wrote these tips for Maya, Ben and Tom before our Sunday walk:\n1. Sleep seven to eight hours.\n2. Walk for thirty minutes a day.\n3. Do not eat too much sugar.\n\nHow long should they walk every day? Write the number in digits.",
       "answers": [
         "30",
         "thirty"
@@ -610,12 +613,12 @@
     {
       "id": "a2.health-advice.18",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Врач даёт совет. Что нужно пить? Напишите одно слово.",
+      "context": "Ben тоже заболел перед воскресной прогулкой, и вы пошли к врачу вместе. Что ему нужно пить? Напишите одно слово.",
       "answers": [
         "water"
       ],
       "options": [],
-      "hint": "Напиток назван в конце.",
+      "hint": "Напиток назван в первой фразе.",
       "explanation": "Врач: drink plenty of water. Нужно пить воду.",
       "transcript": "You should rest and drink plenty of water. It may help to have a quiet evening at home. Write down how you feel during the day. If you are worried about anything before your next visit, call the clinic and ask to speak to a nurse.",
       "lesson": 4,
@@ -624,7 +627,7 @@
     {
       "id": "a2.health-advice.19",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Сколько часов спит герой? Напишите цифрой.",
+      "context": "Вы помогали всем: Leo, Maya и Ben. Теперь врач спрашивает о вас. Сколько часов вы спите? Напишите цифрой.",
       "answers": [
         "5",
         "five"
@@ -632,35 +635,35 @@
       "options": [],
       "hint": "Число названо в последней реплике.",
       "explanation": "Вы говорите: only five hours. Вы спите пять часов.",
-      "dialogue": "Doctor: What is the matter?\n\nYou: I feel tired all the time.\n\nDoctor: Do you sleep enough?\n\nYou: No, only five hours.",
+      "dialogue": "Doctor: What is the matter?\n\nYou: I help all my friends, but I feel tired all the time.\n\nDoctor: Do you sleep enough?\n\nYou: No, only five hours.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.health-advice.20",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Что советует Том сначала? Напишите три слова.",
+      "context": "До воскресной прогулки два дня. Что советует Tom сначала? Напишите три слова.",
       "answers": [
         "drink more water"
       ],
       "options": [],
       "hint": "Первый совет в реплике Тома.",
       "explanation": "Том говорит: drink more water. Сначала нужно пить больше воды.",
-      "dialogue": "Anna: I have a headache again.\n\nTom: You should drink more water and take a break.\n\nAnna: Good idea.",
+      "dialogue": "You: I have a headache again.\n\nTom: You should drink more water and take a break.\n\nYou: But I must write more tips for Sunday!",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.health-advice.21",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Совет. Что нельзя делать сегодня вечером? Напишите одно слово.",
+      "context": "Maya звонит вам накануне прогулки. Что вам нельзя делать сегодня вечером? Напишите одно слово.",
       "answers": [
         "work"
       ],
       "options": [],
       "hint": "Запрещённое действие названо после слов should not.",
-      "explanation": "Говорящий: should not work. Работать нельзя.",
-      "transcript": "You should not work tonight. Get some rest. Call your manager if you need someone to cover your evening shift. You can check how you feel in the morning before making any plans. The clinic can give you a note if you need one.",
+      "explanation": "Майя говорит: should not work. Работать нельзя.",
+      "transcript": "You should not work tonight. Get some rest. Anna can finish the plan for the walk, and Tom can buy the food. Switch off your phone and go to bed early. You can check how you feel in the morning before making any plans.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -668,7 +671,7 @@
     {
       "id": "a2.health-advice.22",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Note: Take care! You have a cold, so you should stay at home and rest. Call me if you need anything. Max\n\nWhere should the reader stay? Write two words.",
+      "context": "Note: Take care! You have a cold, so you should stay at home and rest. I am well again, so I can bring you some soup. Call me if you need anything. Leo\n\nWhere should you stay? Write two words.",
       "answers": [
         "at home"
       ],
@@ -682,7 +685,7 @@
     {
       "id": "a2.health-advice.23",
       "prompt": "Напишите короткое сообщение по-английски",
-      "context": "Друг спрашивает: “What should I do?” Посоветуйте: «Вам стоит отдохнуть.» Начните с You should.",
+      "context": "Tom тоже устал перед прогулкой и спрашивает вас: “What should I do?” Посоветуйте: «Вам стоит отдохнуть.» Начните с You should.",
       "answers": [
         "You should rest",
         "You should get some rest",
@@ -698,14 +701,14 @@
     {
       "id": "a2.health-advice.24",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Куда должен пойти герой? Напишите одно слово.",
+      "context": "Воскресенье. Вы всё-таки пришли на прогулку. Куда вам советует пойти Anna? Напишите одно слово.",
       "answers": [
         "home"
       ],
       "options": [],
       "hint": "Место названо во второй реплике.",
-      "explanation": "Коллега говорит: go home. Нужно идти домой.",
-      "dialogue": "You: I do not feel well.\n\nColleague: You should go home and sleep.\n\nYou: Yes, I will go now.",
+      "explanation": "Анна говорит: go home. Нужно идти домой.",
+      "dialogue": "You: I am ready for the walk, but I do not feel well.\n\nAnna: You should go home and sleep.\n\nYou: And the walk?\n\nAnna: We will wait for you and go next Sunday. Now follow your own tips!",
       "transfer": true,
       "lesson": 5,
       "stage": "use"

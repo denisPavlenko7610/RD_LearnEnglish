@@ -6,6 +6,9 @@
   "rule": "Сначала назовите проверяемую проблему и факт покупки, затем попросите обмен или возврат.\n\nCould I return it for a refund? — Можно вернуть это и получить деньги обратно?",
   "pattern": "Could I return it for a refund / exchange it?",
   "mistake": "Не говорите return back — return уже значит «вернуть».",
+  "focus": ["return it", "refund"],
+  "wrong": "return it back",
+  "right": "return it",
   "exercises": [
     {
       "id": "b1.return-refund.01",

@@ -6,6 +6,9 @@
   "rule": "Точные слова помогают обсуждать решения: assume — считать без проверки, assess — оценивать, limitation — ограничение. Отделяйте то, что уже проверено, от того, что только предполагается.\n\nWe assume the price will stay the same. — Мы предполагаем, что цена не изменится.\nThe main limitation is time. — Главное ограничение — время.",
   "pattern": "assume · assess · limitation",
   "mistake": "Не путайте assume и assess: assume — считать без проверки, assess — оценивать после изучения.",
+  "focus": ["assume", "limitation"],
+  "wrong": "I will assume the results after the study.",
+  "right": "I will assess the results after the study.",
   "exercises": [
     {
       "id": "b2.everyday-words.assume",

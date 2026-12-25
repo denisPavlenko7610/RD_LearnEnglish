@@ -20,7 +20,7 @@ namespace LearnEnglish.Tests
 				profile = LearningPolicy.Record(profile, unit.id, exercise, true, false, _now);
 
 			var repository = new MemoryRepository();
-			var session = new LessonSession(_curriculum, repository, profile);
+			var session = new LessonSession(_curriculum, repository, profile) { PrefersTyping = true };
 			session.Start(unit, _now);
 			Assert.That(session.Current, Is.SameAs(lastExercise));
 			Assert.That(session.Submit(lastExercise.answers[0], _now), Is.True);

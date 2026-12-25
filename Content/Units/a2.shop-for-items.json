@@ -6,6 +6,9 @@
   "rule": "Для товара используйте Do you have…? или Is it available…? Чтобы уточнить примерку, спросите Could I try this on?\n\nDo you have this in a smaller size? — У вас есть это в меньшем размере?",
   "pattern": "Do you have …? · Is it available …? · Could I try this on?",
   "mistake": "Местоимение ставится между try и on: try it on, а не «try on it».",
+  "focus": ["Do you have"],
+  "wrong": "Can I try on it?",
+  "right": "Can I try it on?",
   "exercises": [
     {
       "id": "a2.shop-for-items.01",

@@ -6,6 +6,9 @@
   "rule": "Короткие прилагательные получают -er в сравнительной степени и the -est в превосходной: cheaper, the cheapest. Длинные используют more и the most: more expensive, the most expensive. Than — «чем»: This flat is cheaper than that one.\n\nThis flat is bigger than the old one. — Эта квартира больше старой.\nIt is the cheapest in the area. — Она самая дешёвая в районе.",
   "pattern": "cheaper than … · the cheapest · more / the most + прилагательное",
   "mistake": "Не говорите «more cheap» — для коротких прилагательных нужно cheaper, а после сравнительной степени нужен than.",
+  "focus": ["than", "the cheapest"],
+  "wrong": "more cheap than",
+  "right": "cheaper than",
   "exercises": [
     {
       "id": "a2.choosing-flat.01",
@@ -559,7 +562,7 @@
     {
       "id": "a2.choosing-flat.14",
       "prompt": "Передайте информацию по-английски",
-      "context": "Друг не видит объявление. В объявлении: Flat A: £800 per month. Flat B: £950 per month.\n\nСкажите ему по-английски, какая квартира дешевле. Начните с Flat A is.",
+      "context": "Tom ищет квартиру в другом городе и не видит объявление. В объявлении: Flat A: £800 per month. Flat B: £950 per month.\n\nСкажите ему по-английски, какая квартира дешевле. Начните с Flat A is.",
       "answers": [
         "Flat A is cheaper than Flat B",
         "Flat A is cheaper",
@@ -574,7 +577,7 @@
     {
       "id": "a2.choosing-flat.15",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Flat A has two bedrooms and a balcony. It is £900 a month. Flat B has one bedroom and a garden. It is £700 a month. Flat B is closer to the station.\n\nWhich flat is cheaper? Write A or B.",
+      "context": "Maya found two adverts for me. Flat A has two bedrooms and a balcony. It is £900 a month. Flat B has one bedroom and a garden. It is £700 a month. The advert for Flat B says: “Ask about the music.”\n\nWhich flat is cheaper? Write A or B.",
       "answers": [
         "B",
         "Flat B"
@@ -588,7 +591,7 @@
     {
       "id": "a2.choosing-flat.16",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: I saw three flats today. The first was the biggest, but it was very noisy. The second was the quietest, and the third was the cheapest. I like the second one. Mia\n\nWhich flat does Mia like? Write the word.",
+      "context": "Message: I saw three flats for you today. The first was the biggest, but it was very noisy. The second was the quietest, and the third was the cheapest. I like the second one, but nobody told me about the music! Maya\n\nWhich flat does Maya like? Write the word.",
       "answers": [
         "second",
         "the second",
@@ -596,14 +599,14 @@
       ],
       "options": [],
       "hint": "Найдите слова I like.",
-      "explanation": "I like the second one — Миа нравится вторая.",
+      "explanation": "I like the second one — Майе нравится вторая.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.choosing-flat.scene",
       "prompt": "Выберите подходящую реплику",
-      "context": "Вам важнее короткая дорога. Что вы скажете?",
+      "context": "Maya напоминает: вам важнее короткая дорога. Что вы скажете агенту?",
       "answers": [
         "The second one suits me better, then."
       ],
@@ -621,7 +624,7 @@
     {
       "id": "a2.choosing-flat.17",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Viewing notes: The kitchen is more modern than in my old flat. The bedroom is smaller, but the view is nicer. The landlord says the deposit is one month’s rent.\n\nWhat is the deposit? Write three words.",
+      "context": "My notes for Maya: The kitchen in Flat B is more modern than in my old flat. The bedroom is smaller, but the view is nicer. The deposit is one month’s rent. I asked the landlord about the music, but he only smiled.\n\nWhat is the deposit? Write three words.",
       "answers": [
         "one month's rent"
       ],
@@ -634,49 +637,49 @@
     {
       "id": "a2.choosing-flat.18",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Агент сравнивает. Какая квартира дешевле? Напишите одно слово: this или that.",
+      "context": "Вы и Maya стоите в квартире A. Агент сравнивает её с квартирой B. Какая дешевле? Напишите одно слово: this или that.",
       "answers": [
         "that"
       ],
       "options": [],
       "hint": "Дешевле названа после слова but.",
       "explanation": "Агент: that one is cheaper. Дешевле та квартира.",
-      "transcript": "This flat is bigger, but that one is cheaper. The bigger place has room for a large table, and the smaller one has a nice view. Both places are near a bus stop. We can visit them again if you want to compare.",
+      "transcript": "This flat is bigger, but that one is cheaper. The bigger place has room for a large table, and the smaller one has a nice view. Both places are near a bus stop. The music? Sorry, you should ask the landlord about that.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.choosing-flat.19",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Где находится самая дорогая квартира? Напишите два слова.",
+      "context": "Вы и Maya снова спрашиваете агента о квартире A. Где находится самая дорогая квартира? Напишите два слова.",
       "answers": [
         "Park Road"
       ],
       "options": [],
       "hint": "Улица названа в третьей реплике.",
       "explanation": "Агент говорит: the one on Park Road. Самая дорогая на Park Road.",
-      "dialogue": "Agent: This is the biggest flat in the area.\n\nYou: Is it the most expensive too?\n\nAgent: No, the one on Park Road is more expensive.\n\nYou: OK, I like this one.",
+      "dialogue": "Agent: This is the biggest flat in the area.\n\nYou: Is it the most expensive too?\n\nAgent: No, the one on Park Road is more expensive.\n\nYou: And which one has the music?\n\nAgent: Only Flat B.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.choosing-flat.20",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Какой район тише? Напишите три слова.",
+      "context": "Вы советуетесь с другом: Tom хорошо знает город. Какой район тише? Напишите три слова.",
       "answers": [
         "the old town"
       ],
       "options": [],
       "hint": "Район назван во второй реплике.",
       "explanation": "Том говорит: The old town is quieter. Старый город тише.",
-      "dialogue": "Anna: Which area is quieter?\n\nTom: The old town is quieter than the centre.\n\nAnna: And is it close to the station?\n\nTom: Yes, it is.",
+      "dialogue": "You: Which area is quieter?\n\nTom: The old town is quieter than the centre.\n\nYou: Flat B is there. But the advert says something about music.\n\nTom: Music? In the old town?",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.choosing-flat.21",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Агент сравнивает. Какая квартира самая тихая? Напишите одно слово.",
+      "context": "Maya просит агента сравнить все три квартиры. Какая самая тихая? Напишите одно слово.",
       "answers": [
         "second",
         "the second"
@@ -684,7 +687,7 @@
       "options": [],
       "hint": "Номер назван после слова flat.",
       "explanation": "Агент: The second flat is the quietest. Самая тихая вторая.",
-      "transcript": "The second flat is the quietest of all. It looks away from the main road and has thick windows. The first place has a better kitchen, but you can hear the traffic there. The third place is next to a busy café.",
+      "transcript": "The second flat is the quietest of all. It looks away from the main road and has thick windows. The first place is bigger, but you can hear the traffic there. The third place is next to a busy café. And the music? Come on Friday evening and listen.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -692,14 +695,14 @@
     {
       "id": "a2.choosing-flat.22",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: I like the flat in the centre because it is closer to my work. It is smaller than the others, but it is more modern. Eva\n\nWhy does Eva like the flat? Write four words.",
+      "context": "Message: I am going to take Flat A. It is noisier than the others, but I like it because it is closer to my work. So Flat B can be yours. Tell me about the music! Ben\n\nWhy does Ben like Flat A? Write four words.",
       "answers": [
         "closer to my work",
         "it is closer to my work"
       ],
       "options": [],
       "hint": "Найдите слово because.",
-      "explanation": "It is closer to my work — квартира ближе к работе.",
+      "explanation": "It is closer to my work — квартира ближе к работе Бена.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -707,7 +710,7 @@
     {
       "id": "a2.choosing-flat.23",
       "prompt": "Напишите короткое сообщение по-английски",
-      "context": "Агент спрашивает: “Is it big enough?” Ответьте: «Да, она больше, чем моя старая квартира.» Начните с Yes.",
+      "context": "Maya и вы пришли в квартиру B в пятницу вечером. Агент спрашивает: “Is it big enough?” Ответьте: «Да, она больше, чем моя старая квартира.» Начните с Yes.",
       "answers": [
         "Yes, it is bigger than my old flat",
         "Yes it is bigger than my old flat",
@@ -723,7 +726,7 @@
     {
       "id": "a2.choosing-flat.24",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "На сколько фунтов дешевле? Напишите цифрами.",
+      "context": "Сейчас вы узнаете секрет квартиры B. На сколько фунтов она дешевле старой? Напишите цифрами.",
       "answers": [
         "100",
         "£100"
@@ -731,7 +734,7 @@
       "options": [],
       "hint": "Сумма названа во второй реплике.",
       "explanation": "Агент говорит: £100 cheaper. Аренда дешевле на 100 фунтов.",
-      "dialogue": "You: Is the rent cheaper than in the old flat?\n\nAgent: Yes, it is £100 cheaper.\n\nYou: Great, I will take it.",
+      "dialogue": "You: I pay £800 now. Is Flat B cheaper?\n\nAgent: Yes, it is £100 cheaper.\n\nYou: And the music?\n\nAgent: The landlord plays the piano on Fridays, and all the neighbours come to listen.\n\nYou: Great, I will take it! Maya will want to come every week.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"

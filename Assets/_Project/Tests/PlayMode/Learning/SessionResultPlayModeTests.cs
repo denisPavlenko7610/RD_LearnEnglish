@@ -59,6 +59,7 @@ namespace LearnEnglish.PlayTests
 				() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text),
 				"home loads for can-do plan result"
 			);
+			PreferTyping();
 
 			Press("continueButton");
 			Assert.That(Shown("lessonIntro"), Is.True);

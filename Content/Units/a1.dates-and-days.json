@@ -6,6 +6,9 @@
   "rule": "Дни недели и месяцы пишутся с большой буквы: Monday, May. День недели — с on: on Friday; месяц — с in: in May. Порядковые числа: first, second, third, fourth, fifth. What day is it? — «Какой сегодня день?» What’s the date? — «Какое сегодня число?»\n\nThe meeting is on Friday. — Встреча в пятницу.\nMy birthday is in May. — Мой день рождения в мае.",
   "pattern": "on + день · in + месяц",
   "mistake": "По-английски on Monday, а не «in Monday».",
+  "focus": ["on", "in"],
+  "wrong": "in Monday",
+  "right": "on Monday",
   "exercises": [
     {
       "id": "a1.dates-and-days.01",

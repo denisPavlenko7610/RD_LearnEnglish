@@ -6,6 +6,9 @@
   "rule": "Если рейс задержали, говорят: The flight is delayed. Спросить: How long is the delay? Сообщить о потерянном багаже: My luggage hasn’t arrived. Delay — задержка (существительное), delayed — задержанный (прилагательное).\n\nOur flight is delayed by two hours. — Наш рейс задержан на два часа.\nMy suitcase hasn’t arrived. — Мой чемодан не прибыл.",
   "pattern": "The … is delayed. · My … hasn't arrived.",
   "mistake": "luggage несчитаемое — my luggage is, а не «my luggages are».",
+  "focus": ["is delayed", "hasn't arrived"],
+  "wrong": "My luggages are late.",
+  "right": "My luggage is late.",
   "exercises": [
     {
       "id": "a2.delays-luggage.01",
@@ -572,7 +575,7 @@
     {
       "id": "a2.delays-luggage.15",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Flight information\nBA204 to Rome — Gate 12 — 10:30 — DELAYED (11:45)\nBA310 to Paris — Gate 5 — 10:40 — On time\n\nWhich gate is the Paris flight? Write the number in digits.",
+      "context": "Anna and I are at the airport. Our first flight has landed, and our next flight is to Paris.\n\nBA204 to Rome — Gate 12 — 10:30 — DELAYED (11:45)\nBA310 to Paris — Gate 5 — 10:40 — On time\n\nWhich gate is the Paris flight? Write the number in digits.",
       "answers": [
         "5",
         "gate 5"
@@ -586,20 +589,20 @@
     {
       "id": "a2.delays-luggage.16",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: Sorry, my flight is delayed and I missed my connecting flight. I will arrive tomorrow morning. Can you tell the hotel? Ana\n\nWhen will Ana arrive? Write two words.",
+      "context": "Message: Sorry, my flight is delayed and I missed my connecting flight. I will arrive in Paris tomorrow morning. Is the present for Leo still in your suitcase? His party is tomorrow evening! Sam\n\nWhen will Sam arrive? Write two words.",
       "answers": [
         "tomorrow morning"
       ],
       "options": [],
       "hint": "Найдите слова I will arrive.",
-      "explanation": "I will arrive tomorrow morning — Ана приедет завтра утром.",
+      "explanation": "I will arrive in Paris tomorrow morning — Сэм приедет завтра утром.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.delays-luggage.scene",
       "prompt": "Выберите подходящую реплику",
-      "context": "Как описать пропавший чемодан?",
+      "context": "Чемодан с подарком, который ждёт Leo, не приехал. Как описать этот чемодан?",
       "answers": [
         "It’s a small green one with a broken wheel."
       ],
@@ -617,7 +620,7 @@
     {
       "id": "a2.delays-luggage.17",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Lost property form\nName: Ali Reza\nItem: black suitcase\nLast seen: baggage claim 3\nPhone: 07700 900111\n\nWhere was the suitcase last seen? Write three words.",
+      "context": "Lost property form\nName: Anna Cole\nItem: my friend’s green suitcase\nLast seen: baggage claim 3\nPhone: 07700 900111\n\nWhere was the suitcase last seen? Write three words.",
       "answers": [
         "baggage claim 3"
       ],
@@ -630,58 +633,58 @@
     {
       "id": "a2.delays-luggage.18",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Объявление. На сколько задержан рейс? Напишите цифрой.",
+      "context": "Вы и Anna ждёте рейс в Париж и новостей о чемодане. На сколько часов задержан рейс? Напишите цифрой.",
       "answers": [
         "1",
         "one"
       ],
       "options": [],
       "hint": "Срок назван после слов delayed by.",
-      "explanation": "Диктор: delayed by one hour. Задержка на час.",
-      "transcript": "Flight 204 to Rome is delayed by one hour. The departure board will show the new time when it is ready. Please stay in this part of the terminal. You can buy food nearby, but make sure you can still hear the announcements.",
+      "explanation": "В объявлении: delayed by one hour. Задержка на час.",
+      "transcript": "Flight 310 to Paris is delayed by one hour. The departure board will show the new time when it is ready. Please stay in this part of the terminal. You can buy food nearby, but make sure you can still hear the announcements.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.delays-luggage.19",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Какого цвета чемодан? Напишите одно слово.",
+      "context": "Вы и Anna ищете ваш чемодан, и сотрудник нашёл какой-то другой. Какого он цвета? Напишите одно слово.",
       "answers": [
         "black"
       ],
       "options": [],
       "hint": "Цвет назван в третьей реплике.",
-      "explanation": "Вы говорите: It is black. Чемодан чёрный.",
-      "dialogue": "You: Excuse me, my suitcase has not arrived.\n\nStaff: I am sorry. What does it look like?\n\nYou: It is black and has a red label.\n\nStaff: Please fill in this form.",
+      "explanation": "Сотрудник говорит: It is black. Найденный чемодан чёрный, а ваш зелёный.",
+      "dialogue": "Staff: We have found a suitcase from your flight.\n\nYou: What does it look like?\n\nStaff: It is black and has a red label.\n\nYou: Sorry, that is not mine. Mine is green.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.delays-luggage.20",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "На сколько часов задержан рейс? Напишите цифрой.",
+      "context": "Вы снова смотрите на табло. На сколько часов теперь задержан рейс? Напишите цифрой.",
       "answers": [
         "2",
         "two"
       ],
       "options": [],
       "hint": "Срок назван во второй реплике.",
-      "explanation": "Том говорит: delayed by two hours. Задержка два часа.",
-      "dialogue": "Anna: Is our flight on time?\n\nTom: No, it is delayed by two hours.\n\nAnna: Then we have time for lunch.",
+      "explanation": "Анна говорит: delayed by two hours. Задержка два часа.",
+      "dialogue": "You: Is our flight on time now?\n\nAnna: No, now it is delayed by two hours.\n\nYou: Then we have time to look for the suitcase again.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.delays-luggage.21",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Объявление. К какому выходу? Напишите цифрой.",
+      "context": "Чемодана всё ещё нет, но вам и Anna пора лететь в Париж. К какому выходу идти? Напишите цифрой.",
       "answers": [
         "5",
         "five"
       ],
       "options": [],
-      "hint": "Номер назван в конце.",
-      "explanation": "Диктор: gate five. Нужно идти к выходу 5.",
+      "hint": "Номер назван в первой фразе.",
+      "explanation": "В объявлении: gate five. Нужно идти к выходу 5.",
       "transcript": "Passengers for Paris, please go to gate five. Boarding will begin in a few minutes. Please have your documents ready and wait until your group is called. If you need help getting to the plane, speak to a member of staff by the doors.",
       "transfer": true,
       "lesson": 5,
@@ -690,7 +693,7 @@
     {
       "id": "a2.delays-luggage.22",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Email: We are sorry that your flight was delayed. We will send your luggage to your hotel tomorrow. Please keep this email.\n\nWhere will they send the luggage? Write two words.",
+      "context": "Email for you and Anna: We are sorry that your suitcase is late. We think it is on a plane to Berlin by mistake. We will send your luggage to your hotel tomorrow.\n\nWhere will they send the luggage? Write two words.",
       "answers": [
         "your hotel",
         "to your hotel",
@@ -706,7 +709,7 @@
     {
       "id": "a2.delays-luggage.23",
       "prompt": "Напишите короткое сообщение по-английски",
-      "context": "Сотрудник спрашивает: “Which flight?” Ответьте: «Рейс из Рима.» Начните с The flight.",
+      "context": "Вы уже в Париже и звоните в аэропорт: чемодан с подарком для Leo нужен завтра. Сотрудник спрашивает: “Which flight?” Ответьте: «Рейс из Рима.» Начните с The flight.",
       "answers": [
         "The flight from Rome"
       ],
@@ -720,7 +723,7 @@
     {
       "id": "a2.delays-luggage.24",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Когда вылетает рейс в Берлин? Напишите цифрой.",
+      "context": "Чемодан с подарком для Leo по ошибке попал в самолёт до Берлина. Когда вылетает этот рейс? Напишите цифрой.",
       "answers": [
         "6",
         "six"
@@ -728,7 +731,7 @@
       "options": [],
       "hint": "Время названо во второй реплике.",
       "explanation": "Сотрудник говорит: It leaves at six. Рейс вылетает в шесть.",
-      "dialogue": "You: Has the flight to Berlin left yet?\n\nStaff: No, it is delayed. It leaves at six.\n\nYou: Thank you.",
+      "dialogue": "You: Has the flight to Berlin left yet?\n\nStaff: No, it is delayed. It leaves at six.\n\nYou: Great! Can you take my green suitcase off the plane?\n\nStaff: Yes, I can see it. It will be in Paris tomorrow morning.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"

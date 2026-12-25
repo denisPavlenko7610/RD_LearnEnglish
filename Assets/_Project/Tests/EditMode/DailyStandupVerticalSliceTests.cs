@@ -52,7 +52,10 @@ namespace LearnEnglish.Tests
 			var checkpoint = repository.Checkpoint.Copy();
 			Assert.That(checkpoint.cursor, Is.EqualTo(4));
 			Assert.That(checkpoint.outcomes, Has.Length.EqualTo(4));
-			var resumed = new LessonSession(curriculum, repository, repository.Snapshot, checkpoint);
+			var resumed = new LessonSession(curriculum, repository, repository.Snapshot, checkpoint)
+			{
+				PrefersTyping = true
+			};
 			resumed.RestorePlan(checkpoint, now);
 
 			Assert.That(resumed.Current.id, Is.EqualTo("b1.daily-standup.recall"));

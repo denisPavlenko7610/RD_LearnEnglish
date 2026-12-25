@@ -8,13 +8,13 @@ The three main navigation sections are Today, Practice, and Progress. A left sid
 
 - **Current section.** One tab is marked: Today, Practice or Progress. Dictionary, Words in Pictures, the phrasebook, My Words and Stories belong to Practice, so its tab stays marked and all tabs stay available there. While Settings is open only Settings is marked.
 - **Activities hide the tabs.** A lesson (including a mission and its result), the placement check and the My Words entry form hide the tabs, because leaving them ends a task or drops typed text. Settings and Themes stay available and closing them returns to the same question with the typed answer kept. Everything else is reached after leaving the activity; the only side step from a lesson is "add to My Words", which returns to the same card.
-- **One Back rule.** Back is the first control of the screen, has an arrow and names its destination. It always goes up one level: an open layer (entry form, delete confirmation, transfer panel, story, additional placement probes) closes first, then the screen returns to the section it was opened from. Escape does the same, and in a selected Practice topic it returns to the catalog. An open dropdown list closes before the screen does.
+- **One Back rule.** Back is the first control of the screen, has an arrow and names its destination. It always goes up one level: an open layer (entry form, delete confirmation, transfer panel, story, additional placement probes) closes first, then the screen returns to the section it was opened from. Escape does the same, and in a selected Practice topic it returns to the catalog. An open dropdown list closes before the screen does. Android Back follows the same rule and goes one step further on Home: from the Practice catalog it returns to Today, and from Today it leaves the app. It never leaves while an answer or setting is still waiting to be saved. Escape on PC never closes the app.
 - **Lesson exit is not Back.** The lesson header button ends the lesson and names where it leads; Escape asks for confirmation first.
 - A tab always opens the top of its section. Leaving a story by a tab closes the reader; its saved episode is kept. Tabs and Back wait while a save is pending.
 
 | Screen | Main action | Additional information/actions |
 |---|---|---|
-| Today | Start / continue a lesson | Always-visible route goal and plan composition, 5/10/15-minute or unlimited budget, compact course summary, and a link to the roadmap; the timer never limits an answer |
+| Today | Start / continue a lesson | Always-visible route goal and plan composition, compact course summary, and a link to the roadmap; there is no duration choice or timer limit |
 | Lesson plan | Start or skip the introduction | Today's content: reviews / new material / mission |
 | Exercise | Answer | Hint, skip, exit |
 | Mission | Reply to the NPC | Model, self-recording, self-check |
@@ -76,9 +76,7 @@ When a learner chooses to use My Words, the screen offers export to a read-only,
 │ ← Выйти / сохранить             Шаг 4 из 8         │
 │ Миссия · Daily meeting                            │
 │ Alex: Have you tested the build yet?                │
-│ Запись [Записать себя] [Послушать себя]            │
-│ [Слушать медленно] [Удалить запись]                │
-│ Самопроверка без оценки произношения               │
+│ [Потренировать произношение]                       │
 │                                                   │
 │ Сообщи, что ещё не проверял сборку.                │
 │ [ I haven't tested the build yet.              ]  │
@@ -108,10 +106,16 @@ The Today host (a person or the fox, never both) speaks in a bubble at the top o
 
 ## Interaction rules
 
+- The rule card shows, in order, “Образец”, “Примеры”, the explanation and “Частая ошибка” as separate labels, in the lesson introduction, the topic preview and the in-exercise rule. An empty part is hidden with its heading; long cards scroll with the screen.
 - Do not require confirmation for every correct answer, but allow time to read feedback. Enter checks an answer; the next Enter continues without submitting twice. Esc during an active lesson opens an exit confirmation with “Остаться” and “Выйти”; Escape closes the confirmation, and exit is unavailable while a save is pending. Focus moves to the active answer or next available action and remains in the visible area of the scrollable screen.
 - On Progress, Escape returns to the section it was opened from. During an active multiple-choice exercise, top-row or keypad 1–4 select the correspondingly numbered visible choice; a key without a matching active choice does not submit an answer.
 - Toggle, DropdownField, Foldout and scrollable screens show a 2px theme-accent border when focused. Scrollable screens participate in the keyboard tab order.
-- When a topic lesson ends inside a Today plan, show a short note above the next card instead of a completion screen. A finished plan, or a reached time budget, still has its own result screen, and focus goes to the button styled as primary.
+- When a topic lesson ends inside a Today plan, show a short note above the next card instead of a completion screen. A finished plan still has its own result screen, and focus goes to the button styled as primary.
+- Word blocks are the usual way to answer (rules in “Word blocks before typing” in the GDD). A tap adds a block to the answer row and
+  a tap on a placed block returns it; dragging inserts, moves or removes it, and the row is highlighted while it can accept the block.
+  “Ввести с клавиатуры” and “Собрать из блоков” switch the current card. “Убрать последнее” and keyboard focus keep working without dragging.
+- English answer fields turn off autocorrection and ask for a Latin keyboard. On a touch keyboard the screen is lifted above it
+  and the back header and secondary actions are hidden, so the question and Check stay visible.
 - After a wrong typed or assembled answer, show “Ваш ответ” above the closest authored answer and underline the differing words in both.
 - After a multiple-choice submission, show `✓` on the correct option and `×` on the selected incorrect option. In matching, show `✓` on a found pair and `×` briefly on a mismatch; symbols supplement, rather than depend on, theme colors.
 - Show one primary button per screen. Do not display all statistics and filters at once. Phrase entry must support paste, deletion, a standard apostrophe and keyboard input.
@@ -123,7 +127,7 @@ The Today host (a person or the fox, never both) speaks in a bubble at the top o
 - Result: show the topics and steps in the finite plan, confirm can-do only for independently confirmed typed recall, and offer one neutral suggestion. Completion and skips are not mastery; the learner may finish the lesson or start a new five-minute plan.
 - Interruption: no confirmation is needed if the save succeeds; offer “Продолжить с шага N.” If saving fails, retain the pending state and a clear message without resetting the session; retry only the write. On OS shutdown, restore the latest saved checkpoint and do not count an unsaved answer. Do not apply an incompatible plan version or unavailable step: show a warning, preserve the profile and offer an explicit discard of the old plan; start a new Today plan only after the discard saves successfully. If discard fails, keep the original save and allow retry.
 
-The mission screen is embedded in the Today/ReviewOnly plan. It shows the goal and role in Russian, repeats the NPC role beside each English line, keeps a scrollable history of authored lines, and offers a typed response, hint and skip. The history never stores free-form learner text: a known response shows the matching authored example, an unknown response a neutral self-check marker, and a skip an explicit skip marker. Only an exact normalized answer selects an intent transition; an unknown phrase receives authored alternatives and follows the fallback without a red incorrect state. Revealing a hint or answer example marks the current response as assisted. Learners may repeat the current short line as often as they like; audio practice has no punitive timer. They may optionally record a repetition and play it locally at normal or slow speed; the temporary recording can be deleted and is only for self-check, with no automated assessment, mastery or learning evidence. Learners may also formulate a response first, then reveal one authored example and compare it with their temporary recording. Without a microphone, typed responses, a model to read, skip and exit remain available.
+The mission screen is embedded in the Today/ReviewOnly plan. It shows the goal and role in Russian, repeats the NPC role beside each English line, keeps a scrollable history of authored lines, and offers a typed response, hint and skip. The history never stores free-form learner text: a known response shows the matching authored example, an unknown response a neutral self-check marker, and a skip an explicit skip marker. Only an exact normalized answer selects an intent transition; an unknown phrase receives authored alternatives and follows the fallback without a red incorrect state. Revealing a hint or answer example marks the current response as assisted. Learners may repeat the current short line as often as they like; audio practice has no punitive timer. Recording is offered by one “Потренировать произношение” action, both on a model card and in the mission; it opens the recorder with a short note that there is no score and nothing is saved, and playback and delete appear only once a recording exists. Moving to another card or line closes the recorder. They may optionally record a repetition and play it locally at normal or slow speed; the temporary recording can be deleted and is only for self-check, with no automated assessment, mastery or learning evidence. Learners may also formulate a response first, then reveal one authored example and compare it with their temporary recording. Without a microphone, typed responses, a model to read, skip and exit remain available.
 
 The mission has a separate Completed/Exited result with no can-do or mastery claim. A response, skip or exit is saved before the next state is shown; on failure, retry the same checkpoint write. The result's close button clears the checkpoint in both profile slots only after the save succeeds; if clearing fails, the result and retry remain available.
 

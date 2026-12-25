@@ -3,9 +3,12 @@
   "level": "C1",
   "title": "Устойчивые выражения для точной речи",
   "goal": "Делать осторожные выводы и объяснять, что скрывается за первым впечатлением.",
-  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
-  "pattern": "I've just ___ home. → got",
+  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nWe revised the plan in light of the latest findings. — Мы пересмотрели план с учётом последних результатов.\nOn the whole, the project went well. — В целом проект прошёл хорошо.",
+  "pattern": "фраза с ___ → пропущенное выражение",
   "mistake": "Вводите только пропущенное выражение, а не всю фразу.",
+  "focus": ["in light of", "On the whole"],
+  "wrong": "in the light on the findings",
+  "right": "in light of the findings",
   "exercises": [
     {
       "id": "c1.everyday-expressions.at-face-value",

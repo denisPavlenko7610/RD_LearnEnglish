@@ -7,6 +7,9 @@
   "rule": "Because вводит причину и отвечает на вопрос «почему»; после него идёт полноценная часть предложения. So вводит следствие: сначала названа причина, после so — результат. Although вводит контраст: несмотря на факт в его части, произошло другое. Не добавляйте but к той же конструкции с although.\n\nWe moved the review online because two colleagues couldn't travel. — Мы перенесли обзор в онлайн, потому что двое коллег не могли приехать.\nTwo colleagues couldn't travel, so we moved the review online. — Двое коллег не могли приехать, поэтому мы перенесли обзор в онлайн.\nAlthough it was raining, we went for a walk. — Хотя шёл дождь, мы пошли гулять.",
   "pattern": "because + причина · so + следствие · although + контраст",
   "mistake": "Не добавляйте but к предложению с although: одной связки достаточно.",
+  "focus": ["because", "Although"],
+  "wrong": "Although it rained, but we walked.",
+  "right": "Although it rained, we walked.",
   "canDo": [
     "Я могу объяснить, почему изменил решение, используя связки причины, следствия и контраста.",
     "Вспоминать и применять выражения: due to, therefore, that is why.",

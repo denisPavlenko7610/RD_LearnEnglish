@@ -6,6 +6,9 @@
   "rule": "Для I используйте am, для he/she/it — is, для you/we/they — are. В вопросе be стоит перед подлежащим: Are you ready? Where are you from? — «Откуда вы?». Перед профессией нужен артикль: a teacher, an engineer. Притяжательные слова: my, your, his, her.\n\nI am an engineer. — Я инженер.\nAre you ready? — Вы готовы?",
   "pattern": "I am · he/she/it is · you/we/they are",
   "mistake": "be обязателен — I am a teacher, а не «I teacher».",
+  "focus": ["am", "is"],
+  "wrong": "I teacher.",
+  "right": "I am a teacher.",
   "exercises": [
     {
       "id": "a1.introductions.01",

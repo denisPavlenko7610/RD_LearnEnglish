@@ -6,6 +6,9 @@
   "rule": "Past Continuous (was или were + -ing) описывает процесс в прошлом. Past Simple называет короткое событие на его фоне. When вводит короткое событие, while — процесс.\n\nI was talking when the call dropped. — Я говорил, когда звонок оборвался.\nWe were waiting when the lights went out. — Мы ждали, когда погас свет.",
   "pattern": "was / were + -ing + when + Past Simple",
   "mistake": "После was и were нужен -ing.",
+  "focus": ["was talking", "were waiting"],
+  "wrong": "I was talk when it dropped.",
+  "right": "I was talking when it dropped.",
   "exercises": [
     {
       "id": "a2.during-outage.01",

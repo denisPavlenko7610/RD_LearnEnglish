@@ -6,6 +6,9 @@
   "rule": "Для записи скажите make an appointment. Routine check-up — профилактический осмотр, а follow-up — повторный приём после первого визита. Symptom — признак болезни, prescription — рецепт на лекарство. В русском «у меня кашель» нет артикля, а по-английски нужен a: a cough, a fever, a runny nose.\n\nI’d like to make an appointment. — Я хотел бы записаться.\nI have a runny nose. — У меня насморк.",
   "pattern": "make an appointment · I have a + симптом",
   "mistake": "Не пропускайте артикль перед симптомом: I have a cough, а не «I have cough».",
+  "focus": ["make an appointment", "I have a"],
+  "wrong": "I have cough.",
+  "right": "I have a cough.",
   "exercises": [
     {
       "id": "a2.health-visit.appointment",

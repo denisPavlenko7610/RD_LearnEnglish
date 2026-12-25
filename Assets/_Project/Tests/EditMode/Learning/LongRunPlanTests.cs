@@ -115,6 +115,10 @@ namespace LearnEnglish.Tests
 			int maximumDue = 0;
 			int shortPlans = 0;
 			int confirmed = 0;
+			int cards = 0;
+			int longRuns = 0;
+			int longNewRuns = 0;
+			int newEndings = 0;
 			for (int day = 0; day < days; day++)
 			{
 				var session = new LessonSession(content.Curriculum, repository, repository.Profile, null, false,
@@ -139,9 +143,32 @@ namespace LearnEnglish.Tests
 				foreach (var step in plan.steps.Where(step => !step.isSkillStep && !known.Contains(step.exerciseId)))
 					Assert.That(Level(content.Curriculum, step.unitId), Is.LessThanOrEqualTo(routeLevel + 1), step.exerciseId);
 
+				var formats = plan.steps
+					.Select(step => CardFormatPolicy.Resolve(step, content.Curriculum, repository.Profile, skillRepository.Profile))
+					.ToArray();
+				var isNew = plan.steps.Select(step => step.isSkillStep
+					? !step.isDueReview && !step.isRepair
+					: !known.Contains(step.exerciseId)).ToArray();
+				for (int index = 2; index < formats.Length; index++)
+				{
+					if (formats[index] != formats[index - 1] || formats[index] != formats[index - 2])
+						continue;
+					longRuns++;
+					if (isNew[index] && isNew[index - 1] && isNew[index - 2])
+						longNewRuns++;
+				}
+				if (isNew[^1])
+					newEndings++;
+				cards += formats.Length;
+				var formatById = plan.steps.Zip(formats, (step, format) => (step.exerciseId, format))
+					.ToDictionary(pair => pair.exerciseId, pair => pair.format);
+
 				session.StartPlan(plan, now);
+				var shown = new HashSet<string>();
 				for (int guard = 0; !session.PlanCompleted && guard < 60; guard++)
 				{
+					if (shown.Add(session.Current.id))
+						Assert.That(ShownFormat(session), Is.EqualTo(formatById[session.Current.id]), session.Current.id);
 					bool wrong = random.NextDouble() < errorRate;
 					if (session.UsesPairs)
 						session.SubmitPairs(!wrong, now);
@@ -164,11 +191,25 @@ namespace LearnEnglish.Tests
 			int routeIndex = Array.FindIndex(order, unit => unit.id == repository.Profile.lastUnit);
 			Debug.Log($"minutes={minutes} errors={errorRate} days={days} route={repository.Profile.lastUnit} index={routeIndex} " +
 				$"known={repository.Profile.items.Count} due={final.PendingCount(now)} maxDue={maximumDue} " +
-				$"shortPlans={shortPlans} canDo={confirmed}");
+				$"shortPlans={shortPlans} canDo={confirmed} " +
+				$"cards={cards} longRuns={longRuns} longNewRuns={longNewRuns} newEndings={newEndings}");
 			Assert.That(routeIndex, Is.GreaterThan(0));
 			Assert.That(shortPlans, Is.Zero);
+			Assert.That(newEndings, Is.EqualTo(1));
+			Assert.That(longRuns * 20, Is.LessThan(cards));
 			Assert.That(confirmed, Is.GreaterThan(0));
 			Assert.That(repository.Profile.items.Count, Is.GreaterThanOrEqualTo(days * (minutes * 2 / 5) * 9 / 10));
+		}
+
+		private static CardFormat ShownFormat(LessonSession session)
+		{
+			if (session.Current.HasTranscript || session.Current.IsDialogue)
+				return CardFormat.Text;
+			if (session.UsesChoices)
+				return CardFormat.Choice;
+			if (session.UsesPairs)
+				return CardFormat.Pairs;
+			return session.UsesTiles ? CardFormat.Blocks : CardFormat.Typing;
 		}
 
 		private static Curriculum EmptyCurriculum() => new() { units = Array.Empty<Unit>() };

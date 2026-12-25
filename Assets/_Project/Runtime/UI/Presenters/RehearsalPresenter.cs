@@ -27,16 +27,22 @@ namespace LearnEnglish
 
 		internal void BindRehearsal()
 		{
+			_view.B(EverydayUi.recorderOpen).text = _view.T("recorderOpen");
+			_view.L(EverydayUi.recorderNote).text = _view.T("recorderNote");
+			_view.B(EverydayUi.recorderOpen).clicked += OpenRecorder;
 			_view.B(EverydayUi.playRecording).text = _view.T("playRecording");
 			_view.B(EverydayUi.clearRecording).text = _view.T("clearRecording");
 			_view.B(EverydayUi.recordModel).clicked += () => ToggleRecording(_view.L(EverydayUi.recordingStatus));
 			_view.B(EverydayUi.playRecording).clicked += PlayRecording;
-			_view.B(EverydayUi.clearRecording).clicked += ClearRehearsal;
+			_view.B(EverydayUi.clearRecording).clicked += DiscardRecording;
 			UpdateRecordingControls();
 		}
 
 		internal void BindMissionRehearsal()
 		{
+			_view.MissionPresenter.MissionButton("missionRecorderOpen").text = _view.T("recorderOpen");
+			_view.MissionPresenter.MissionLabel("missionRecorderNote").text = _view.T("recorderNote");
+			_view.MissionPresenter.MissionButton("missionRecorderOpen").clicked += OpenMissionRecorder;
 			_view.MissionPresenter.MissionButton("missionRecord").text = _view.T("recordModel");
 			_view.MissionPresenter.MissionButton("missionPlayRecording").text = _view.T("playRecording");
 			_view.MissionPresenter.MissionButton("missionPlayRecordingSlow").text = _view.T("playRecordingSlow");
@@ -45,8 +51,28 @@ namespace LearnEnglish
 				ToggleRecording(_view.MissionPresenter.MissionLabel("missionRecordingStatus"));
 			_view.MissionPresenter.MissionButton("missionPlayRecording").clicked += PlayRecording;
 			_view.MissionPresenter.MissionButton("missionPlayRecordingSlow").clicked += PlayRecordingSlow;
-			_view.MissionPresenter.MissionButton("missionClearRecording").clicked += ClearRehearsal;
+			_view.MissionPresenter.MissionButton("missionClearRecording").clicked += DiscardRecording;
 			UpdateRecordingControls();
+		}
+
+		private void OpenRecorder()
+		{
+			_view.Show(EverydayUi.recorderOpen, false);
+			_view.Show(EverydayUi.recorder, true);
+			_view.FocusAndReveal(_view.B(EverydayUi.recordModel));
+		}
+
+		private void OpenMissionRecorder()
+		{
+			ShowMissionRecorder(true);
+			_view.FocusAndReveal(_view.MissionPresenter.MissionButton("missionRecord"));
+		}
+
+		private void ShowMissionRecorder(bool open)
+		{
+			_view.MissionPresenter.MissionButton("missionRecorderOpen")
+				.EnableInClassList(EverydayView.Hidden, open);
+			_view.MissionPresenter.MissionElement("missionRecorder").EnableInClassList(EverydayView.Hidden, !open);
 		}
 
 		private void ToggleRecording(Label status)
@@ -64,7 +90,7 @@ namespace LearnEnglish
 				return;
 			}
 			#endif
-			ClearRehearsal();
+			DiscardRecording();
 			if (Microphone.devices.Length == 0)
 			{
 				status.text = _view.T("microphoneUnavailable");
@@ -134,6 +160,14 @@ namespace LearnEnglish
 
 		internal void ClearRehearsal()
 		{
+			DiscardRecording();
+			_view.Show(EverydayUi.recorderOpen, true);
+			_view.Show(EverydayUi.recorder, false);
+			ShowMissionRecorder(false);
+		}
+
+		private void DiscardRecording()
+		{
 			ReleaseRecording();
 			_activeRecordingStatus = null;
 			_view.L(EverydayUi.recordingStatus).text = string.Empty;
@@ -169,6 +203,8 @@ namespace LearnEnglish
 			_view.B(EverydayUi.recordModel).text = _view.T(Recording ? "stopRecording" : "recordModel");
 			_view.B(EverydayUi.playRecording).SetEnabled(!Recording && RecordedSamples > 0);
 			_view.B(EverydayUi.clearRecording).SetEnabled(RehearsalClip != null);
+			_view.Show(EverydayUi.playRecording, RecordedSamples > 0);
+			_view.Show(EverydayUi.clearRecording, RehearsalClip != null);
 
 			bool canPracticeMission = !_view.Busy &&
 				_view.MissionPresenter.MissionSession?.State == MissionSessionState.Running &&
@@ -176,6 +212,7 @@ namespace LearnEnglish
 			bool canAnswerMission = canPracticeMission && !Recording;
 			_view.MissionPresenter.MissionButton("missionRecord").text = _view.T(Recording ? "stopRecording"
 				: "recordModel");
+			_view.MissionPresenter.MissionButton("missionRecorderOpen").SetEnabled(canPracticeMission);
 			_view.MissionPresenter.MissionButton("missionRecord").SetEnabled(canPracticeMission);
 			_view.MissionPresenter.MissionButton("missionHint").SetEnabled(canAnswerMission);
 			_view.MissionPresenter.MissionButton("missionSkip").SetEnabled(canAnswerMission);
@@ -191,6 +228,11 @@ namespace LearnEnglish
 			);
 			_view.MissionPresenter.MissionButton("missionClearRecording").SetEnabled(canPracticeMission &&
 				RehearsalClip != null);
+			foreach (string name in new[] { "missionPlayRecording", "missionPlayRecordingSlow" })
+				_view.MissionPresenter.MissionButton(name)
+					.EnableInClassList(EverydayView.Hidden, RecordedSamples <= 0);
+			_view.MissionPresenter.MissionButton("missionClearRecording")
+				.EnableInClassList(EverydayView.Hidden, RehearsalClip == null);
 			if (_view.MissionPresenter.MissionAnswerField != null)
 				_view.MissionPresenter.MissionAnswerField.SetEnabled(canAnswerMission);
 		}
@@ -198,20 +240,12 @@ namespace LearnEnglish
 		internal void HandleApplicationPause(bool paused)
 		{
 			_view.SettingsPresenter.RefreshDailyWordReminder();
-			if (_view.Clock != null)
-			{
-				if (paused)
-					_view.Budget.Pause();
-				else
-					_view.Budget.Resume();
-			}
-
 			if (paused && _view.Root != null)
 			{
 				_view.VocabularyPresenter.StopWordSpeech();
 				_view.WeeklyReviewSession?.SuspendTracking();
 				_view.ProgressPresenter.PersistWeeklyReview();
-				ClearRehearsal();
+				DiscardRecording();
 			}
 		}
 

@@ -6,6 +6,9 @@
   "rule": "Hello и Hi — «привет». Good morning — «доброе утро». Goodbye и Bye — «до свидания», «пока». Thank you — «спасибо». Please — «пожалуйста», когда вы о чём-то просите. Читаются: hello [хэлоу], goodbye [гудбай], thank you [сэнк ю], please [плиз].\n\nHello! — Здравствуйте!\nThank you. Goodbye! — Спасибо. До свидания!",
   "pattern": "Hello! · Thank you. · Goodbye!",
   "mistake": "Goodbye говорят только при прощании — при встрече нужно Hello или Hi.",
+  "focus": ["Goodbye"],
+  "wrong": "Goodbye! (при встрече)",
+  "right": "Hello!",
   "exercises": [
     {
       "id": "a0.hello.01",
@@ -292,14 +295,14 @@
         "hello"
       ],
       "options": [],
-      "hint": "Начало ответа: he…",
+      "hint": "Так начинают разговор при встрече с новым коллегой.",
       "explanation": "Hello — «здравствуйте», «привет». Читается [хэлоу].",
       "vocabularyTerm": "hello",
       "vocabularyMeaning": "привет, здравствуйте",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "I say ___ when I arrive. (Я здороваюсь, когда прихожу. Начните с h.)",
-        "hint": "Начало ответа: he…",
+        "hint": "Этой фразой начинают общение, когда приходят.",
         "explanation": "Hello — «здравствуйте», «привет». Читается [хэлоу]."
       },
       "lesson": 3,

@@ -3,9 +3,12 @@
   "level": "C1",
   "title": "Точность и осторожные выводы",
   "goal": "Ознакомиться со смягчением категоричных утверждений.",
-  "rule": "Предварительный модуль C1. Hedging помогает соотнести уверенность с доказательствами: appears to, may, is likely to. Не подменяйте вероятность гарантией.\n\nThe change appears to have improved performance.\nThe evidence suggests a possible link.",
+  "rule": "Предварительный модуль C1. Hedging помогает соотнести уверенность с доказательствами: appears to, may, is likely to. Не подменяйте вероятность гарантией.\n\nThe change appears to have improved performance. — Судя по всему, изменение повысило производительность.\nThe evidence suggests a possible link. — Данные указывают на возможную связь.",
   "pattern": "appears to / is likely to + глагол · suggests …",
   "mistake": "Не говорите suggests to: the evidence suggests a link или suggests that ….",
+  "focus": ["appears to", "suggests"],
+  "wrong": "The evidence suggests to a link.",
+  "right": "The evidence suggests a link.",
   "exercises": [
     {
       "id": "c1.precision.01",

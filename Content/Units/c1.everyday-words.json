@@ -3,9 +3,12 @@
   "level": "C1",
   "title": "Точность в сложных обсуждениях",
   "goal": "Выбрать точный глагол для анализа рисков, данных и позиции.",
-  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
-  "pattern": "I need ___ water. → some",
+  "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nThe backup plan should mitigate the impact of an outage. — Резервный план должен смягчить последствия сбоя.\nThe report cites two studies to substantiate its claim. — В отчёте приведены два исследования, подтверждающие это утверждение.",
+  "pattern": "фраза с ___ → пропущенное слово",
   "mistake": "Вводите только пропущенное слово, а не всю фразу.",
+  "focus": ["mitigate", "substantiate"],
+  "wrong": "two studies to substantiate on its claim",
+  "right": "two studies to substantiate its claim",
   "exercises": [
     {
       "id": "c1.everyday-words.mitigate",

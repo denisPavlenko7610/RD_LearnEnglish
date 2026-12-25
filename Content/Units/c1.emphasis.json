@@ -3,9 +3,12 @@
   "level": "C1",
   "title": "Акцент в формальной речи",
   "goal": "Ознакомиться с инверсией после ограничительных выражений.",
-  "rule": "Предварительный модуль C1. После Only then / Not until в начале предложения возникает инверсия во главной части.\n\nOnly then did we understand the risk.\nNot until Friday did we receive confirmation.",
+  "rule": "Предварительный модуль C1. После Only then / Not until в начале предложения возникает инверсия во главной части.\n\nOnly then did we understand the risk. — Только тогда мы осознали риск.\nNot until Friday did we receive confirmation. — Лишь в пятницу мы получили подтверждение.",
   "pattern": "Only then did … · Not until … did …",
   "mistake": "После Only then в начале нужна инверсия: did we understand, а не «we understood».",
+  "focus": ["Only then did", "Not until"],
+  "wrong": "Only then we understood.",
+  "right": "Only then did we understand.",
   "exercises": [
     {
       "id": "c1.emphasis.01",

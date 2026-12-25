@@ -2255,6 +2255,46 @@ Open tasks live in [TASKS.md](TASKS.md).
   pending-save navigation and retry refusal coverage.
   - Evidence: Unity Editor `7000.0.0b2` compiled the updated test assembly; all 22 focused `StoryProgressSessionTests` passed. See
     [Validation](VALIDATION.md#jl-161-and-jl-162-storyprogresssession-tests).
+- [x] **JL-175 - `a0.coffee`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-175-a0coffee-meaning-hints).
+- [x] **JL-176 - `a0.days`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian meaning hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-176-a0days-meaning-hints).
+- [x] **JL-177 - `a0.family`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian meaning hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-177-a0family-meaning-hints).
+- [x] **JL-178 - `a0.hello`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-178-a0hello-meaning-hints).
+- [x] **JL-179 - `a0.my-name`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-179-a0my-name-meaning-hints).
+- [x] **JL-180 - `a0.numbers`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian meaning hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-180-a0numbers-meaning-hints).
+- [x] **JL-181 - `a0.where-things`: meaning hints.** Replaced the first-letter cues in the recall exercise and its review context
+  with short Russian use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 47 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-181-a0where-things-meaning-hints).
+- [x] **JL-182 - `a1.bus-stop`: meaning hints.** Replaced the 12 first-letter cues in the unit and the 11 matching review-context
+  cues with short Russian meaning or use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-182-a1bus-stop-meaning-hints).
 - [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
   Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
   smaller and short windows hide the time explanation.
@@ -2297,3 +2337,62 @@ Open tasks live in [TASKS.md](TASKS.md).
     tree in code. Rows therefore have a fixed height. UnityTemplates has no module for this.
   - Decision: "finished" means every card of every topic in the level was recalled independently.
   - Evidence: see [Validation](VALIDATION.md#le-232-progress-screen).
+- [x] **LE-235 - Structure the rule card.** Pattern, examples, explanation and common mistake are separate labels of one
+  authored `RuleCard.uxml`, used by the lesson introduction, the topic preview and the in-exercise rule.
+  - Decision: `pattern` and `mistake` are new unit fields filled for all 145 topics; the 53 existing "Для русскоязычных"
+    notes moved from `rule` into `mistake`. Examples stay the part of `rule` after the blank line.
+  - Evidence: see [Validation](VALIDATION.md#le-235-rule-card).
+- [x] **LE-515 - Word blocks before typing.** Tapping or dragging blocks is the default answer input; typing appears for practised
+  material and mainly from B1.
+  - Decision: blocks are generated from the authored answers and nearby course words, so no content file changed. Two input buttons on the
+    card switch the mode; the choice is not saved, so no save format changed.
+  - Decision: block answers are Assembly evidence. A0-A2 can-do statements are therefore confirmed later, on a typed repeat.
+  - UnityTemplates has no drag-and-drop module, so `WordBlockDrag` is a small local manipulator.
+  - Evidence: see [Validation](VALIDATION.md#le-515-word-blocks-before-typing).
+- [x] **LE-274 - Give topics a small shared plot.** Six A2 pilot topics now tell one problem from the first text to the last dialogue, with the
+  learner as the hero: a box without a name (`a2.past-continuous`), a lost suitcase (`a2.delays-luggage`), a flat with strange music
+  (`a2.choosing-flat`), friends who are all busy on Friday (`a2.invitations`), a Sunday walk (`a2.health-advice`) and an unknown guest in a
+  call (`a2.video-calls`). 67 cards were rewritten.
+  - Decision: only scene texts changed. IDs, answers, options, lessons and stages are the same, so saved progress stays valid.
+  - Decision: no new unit field, screen or save. Each card restates its situation, because reviews show cards one at a time.
+  - Decision: `Tools/TopicPlots.py` lists the topics and their questions, and the validator checks characters, scene count and the closing dialogue.
+  - The other topics are LE-516 and LE-517.
+  - Evidence: see [Validation](VALIDATION.md#le-274-small-shared-plots).
+- [x] **LE-275 - Mix formats across a Today plan.** At most two cards of one format in a row when the selected cards allow it, and the last
+  card is one the learner has recalled, or at least answered correctly, before.
+  - Decision: a format is the learner's action: choose, text or dialogue, blocks, pairs, typing.
+  - Decision: only the order changes, not the selection. Reviews still lead, but one may move later as a separator and one is kept for the
+    end when at least two are planned; a single due review opens the plan, so leaving early does not lose it. New cards keep their authored order, so a longer run remains when the plan has nothing to separate them.
+  - Decision: in A0-A2 blocks are not typed recall, so few cards count as recalled. A correct earlier answer is the fallback for the end.
+  - Decision: review-only sessions, session repairs and the mission keep their place; no save format changed.
+  - Evidence: see [Validation](VALIDATION.md#le-275-mixed-today-plans).
+- [x] **LE-518 - Fix the four `NullStored*` tests.** The shared RD.Save module rejects a file holding `null` in its serializer with
+  `InvalidSaveDataException`, before the repository check runs. With no readable backup, `SaveStore` wraps it as "no valid primary or backup
+  copy". The original file was never touched.
+  - Cause: the tests were added on 25 December 2026 and expected the text of the repository check, which a `null` file never reaches.
+    This `SaveStore` wrapping dates from August 2026, so it was not a regression in the shared module.
+  - Settings, personal vocabulary and the skill profile already blocked writes after such a load. The v1 `ProfileRepository` did not: only the
+    stopped boot protected its file. It now rejects saves until a later load succeeds.
+  - Decision: tests check the exception type, the unchanged file and the blocked save, not the message text of the shared module.
+  - Evidence: see [Validation](VALIDATION.md#le-518-null-save-files).
+- [x] **LE-519 - Keep a damaged save that its backup replaces.** When the primary file was damaged or unsupported but its `.bak` was readable,
+  the repositories loaded the backup and allowed writes. The first save moved the damaged file into `.bak` and the second erased it.
+  - `DamagedSavePreservingStorage` wraps the shared `FileSaveStorage` for every slot and copies the rejected file to `damaged-<UTC time>`
+    before the next write. A failed copy stops the write, so the save can be retried.
+  - Decision: recovery from the backup stays automatic and saving continues. Blocking writes would make a recoverable save read-only.
+  - Decision: the wrapper is local, because RD.Save has no hook for this and the shared module is not edited for one project.
+  - Evidence: see [Validation](VALIDATION.md#le-519-damaged-saves-replaced-by-a-backup).
+- [x] **LE-239 - Handle Android Back and exit.** Back closes the top layer, returns to the previous screen and leaves the app from Today.
+  - Decision: from the Practice catalog Back goes to Today first. It does not leave while an answer or setting waits to be saved.
+    Escape on PC never closes the app.
+  - Evidence: see [Validation](VALIDATION.md#le-239-android-back).
+- [x] **LE-240 - Configure answer fields for touch keyboards.** The lesson, mission, adventure and placement writing fields turn
+  off autocorrection, hide the native mobile input box and ask for an ASCII keyboard. The screen is padded by the keyboard
+  height and scrolls to the question, the field and the action.
+  - Decision: while the keyboard is open the back header, the input switch and "add to My Words" are hidden and the context text
+    is smaller. Search and My Words fields keep the system defaults, because they also take Russian text.
+  - Evidence: see [Validation](VALIDATION.md#le-240-touch-keyboards).
+- [x] **LE-241 - Stop active time when the window loses focus.** Losing focus or pausing the application stops the session
+  clock; it resumes only when the window is focused and the application is not paused.
+  - Note: the code and its PlayMode test were already in commit `0f48df3`; this pass verified them and closed the task.
+  - Evidence: see [Validation](VALIDATION.md#le-241-focus-loss).

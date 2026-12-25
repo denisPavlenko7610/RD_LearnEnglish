@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Взвесить преимущества и ограничения вариантов",
   "goal": "Сопоставить практические преимущества и ограничения вариантов и обосновать рекомендацию.",
-  "rule": "Сравнивая варианты, называйте критерии, важные именно для этой ситуации: кому удобно читать, что можно проверить или отфильтровать и сколько поддержки потребуется. Не представляйте рекомендацию как универсально лучшую.\n\nA PDF is easy to scan, whereas a CSV lets the operations team filter the figures.",
+  "rule": "Сравнивая варианты, называйте критерии, важные именно для этой ситуации: кому удобно читать, что можно проверить или отфильтровать и сколько поддержки потребуется. Не представляйте рекомендацию как универсально лучшую.\n\nA PDF is easy to scan, whereas a CSV lets the operations team filter the figures. — PDF легко просмотреть, а CSV позволяет операционной команде фильтровать цифры.",
   "pattern": "A … is …, whereas … lets …",
   "mistake": "После let глагол без to: lets the team filter, а не «lets the team to filter».",
+  "focus": ["whereas", "lets"],
+  "wrong": "lets the team to filter",
+  "right": "lets the team filter",
   "exercises": [
     {
       "id": "b2.weigh-trade-offs.01",

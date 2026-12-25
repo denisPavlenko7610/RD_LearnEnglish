@@ -6,6 +6,9 @@
   "rule": "Назовите напиток и добавьте please: Coffee, please. — «Кофе, пожалуйста». Coffee — кофе, tea — чай, water — вода. Here you are — «вот, пожалуйста», когда что-то подают. Can I have …? — «Можно мне …?». Читаются: coffee [кофи], tea [ти], water [уотэ].\n\nCoffee, please. — Кофе, пожалуйста.\nCan I have tea, please? — Можно мне чай, пожалуйста?",
   "pattern": "[напиток], please. · Can I have …, please?",
   "mistake": "Одного названия напитка мало для вежливой просьбы — добавляйте please.",
+  "focus": ["please"],
+  "wrong": "Coffee.",
+  "right": "Coffee, please.",
   "exercises": [
     {
       "id": "a0.coffee.01",
@@ -271,14 +274,14 @@
         "coffee"
       ],
       "options": [],
-      "hint": "Начало ответа: cof…",
+      "hint": "После cup of назовите напиток.",
       "explanation": "Coffee — «кофе». Читается [кофи].",
       "vocabularyTerm": "coffee",
       "vocabularyMeaning": "кофе",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Good morning! ___, please. (Доброе утро! Кофе, пожалуйста. Начните с c.)",
-        "hint": "Начало ответа: cof…",
+        "hint": "После приветствия назовите напиток.",
         "explanation": "Coffee — «кофе». Читается [кофи]."
       },
       "lesson": 3,

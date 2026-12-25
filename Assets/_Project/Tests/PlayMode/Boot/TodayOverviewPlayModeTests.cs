@@ -33,9 +33,6 @@ namespace LearnEnglish.PlayTests
 				Assert.That(home.Contains(Root.Q(name).worldBound.center), Is.True, name);
 			Assert.That(Root.Q<Label>("todayGoal").text, Is.Not.Empty);
 			Assert.That(Root.Q<Label>("todayComposition").text, Is.Not.Empty);
-			Press("time5");
-			Assert.That(Root.Q<Button>("time5").ClassListContains("selected"), Is.True);
-			AssertTodayOverviewVisible();
 			Press("mainNavPractice");
 			Assert.That(Shown("practiceSection"), Is.True);
 			Assert.That(Shown("todaySection"), Is.False);
@@ -76,7 +73,6 @@ namespace LearnEnglish.PlayTests
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 			AssertTodayOverviewVisible();
 
-			Assert.That(Root.Q<Button>("time10").ClassListContains("selected"), Is.True);
 			Assert.That(Root.Q<Label>("headline").text, Is.EqualTo(routeUnit.title));
 			Assert.That(Root.Q<Label>("subtitle").text, Is.EqualTo(routeUnit.goal));
 			int newGoalCount = expectedPlan.steps.Select(step => step.unitId).Distinct().Count();
@@ -86,25 +82,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Button>("continueButton").text, Is.EqualTo("Начать занятие"));
 			Assert.That(Shown("practiceSection"), Is.False);
 			Assert.That(Shown("todayOverview"), Is.True);
-			var lightPlan = BuildExpectedPlan(
-				new SessionRequest
-				{
-					source = SessionPlanner.TodaySource,
-					budget = 5,
-					seed = profile.attempts,
-					resumeUnitId = routeUnit.id,
-					maxRepairs = 2
-				},
-				curriculum,
-				profile,
-				DateTime.UtcNow
-			);
-			Press("time5");
-			Assert.That(
-				Root.Q<Label>("todayComposition").text,
-				Is.EqualTo($"План: {lightPlan.steps.Length} шагов · повторений: 0 · новых целей: {lightPlan.steps.Select(step => step.unitId).Distinct().Count()}"));
 			Assert.That(profile.attempts, Is.Zero);
-			Press("time10");
 
 			Press("continueButton");
 			Assert.That(Shown("lessonIntro"), Is.True);

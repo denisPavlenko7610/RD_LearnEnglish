@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Встреча: согласовать решение",
   "goal": "Сопоставить предложения, уточнить ограничения и зафиксировать следующие действия.",
-  "rule": "Whereas помогает сопоставить варианты, а provided that вводит необходимое условие. В косвенном вопросе сохраняется прямой порядок слов. Would be helpful смягчает просьбу.\n\nOption A saves time, whereas Option B reduces the cost.\nWe can confirm the supplier provided that support is guaranteed.",
+  "rule": "Whereas помогает сопоставить варианты, а provided that вводит необходимое условие. В косвенном вопросе сохраняется прямой порядок слов. Would be helpful смягчает просьбу.\n\nOption A saves time, whereas Option B reduces the cost. — Вариант A экономит время, тогда как вариант B снижает расходы.\nWe can confirm the supplier provided that support is guaranteed. — Мы можем утвердить поставщика при условии, что поддержка гарантирована.",
   "pattern": "…, whereas … · … provided that …",
   "mistake": "Не ставьте but после whereas: одной связки достаточно.",
+  "focus": ["whereas", "provided that"],
+  "wrong": "A is fast, whereas but B is cheap.",
+  "right": "A is fast, whereas B is cheap.",
   "exercises": [
     {
       "id": "b2.meeting-actions.01",

@@ -58,6 +58,19 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator DamagedSettingsReplacedByTheirBackupAreKeptAside()
+		{
+			var backup = new AppSettings { focus = StudyFocus.LegacyListening, welcomed = true };
+			Seed(SettingsRepository.Slot, "{");
+			File.WriteAllText(Path.Combine(_directory, SettingsRepository.Slot + ".json.bak"), JsonUtility.ToJson(backup));
+			yield return Boot();
+
+			yield return WaitFor(() => Directory.GetDirectories(_directory, "damaged-*").Length == 1);
+			string preserved = Path.Combine(Directory.GetDirectories(_directory, "damaged-*")[0], SettingsRepository.Slot + ".json");
+			Assert.That(ReadSave(preserved), Is.EqualTo("{"));
+		}
+
+		[UnityTest]
 		public IEnumerator ClosingSettingsReturnsToTheStoryScreenOnly()
 		{
 			yield return Boot();

@@ -328,6 +328,27 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'one prompt in a row'):
             VALIDATOR.validate_format_variety([{**unit, 'exercises': [word] * 4}])
 
+    def test_topic_plot_keeps_recurring_characters_and_closes_in_a_dialogue(self):
+        prompt = 'Прочитайте и ответьте по-английски'
+        cards = [{'id': f'plot.{name}', 'prompt': prompt, 'context': f'Message from {name}.'}
+                 for name in ('Maya', 'Sam', 'Leo', 'Anna', 'Tom')]
+        closing = {'id': 'plot.end', 'prompt': 'Выберите', 'context': 'Кто это был?', 'dialogue': 'Ben: It was me.'}
+        problems = VALIDATOR.plot_problems
+        self.assertEqual(problems({'id': 'plot', 'exercises': cards + [closing]}), [])
+        self.assertIn('at least 6 scenes', problems({'id': 'plot', 'exercises': cards})[0])
+        stranger = {**cards[0], 'context': 'Message from Kate.'}
+        self.assertEqual(problems({'id': 'plot', 'exercises': [stranger] + cards[1:] + [closing]}),
+                         ['Plot scene without a recurring character: plot.Maya'])
+        self.assertEqual(problems({'id': 'plot', 'exercises': [closing] + cards}),
+                         ['Plot must end in a dialogue: plot.Tom'])
+        same = [{**card, 'context': 'Message from Ben.'} for card in cards]
+        self.assertEqual(problems({'id': 'plot', 'exercises': same + [closing]}),
+                         ['Plot needs at least 3 recurring characters: plot'])
+
+    def test_topic_plots_reject_an_unknown_unit(self):
+        with self.assertRaisesRegex(AssertionError, 'known unit'):
+            VALIDATOR.validate_topic_plots([])
+
     def test_mission_rejects_cycle(self):
         missions = copy.deepcopy(self.missions)
         mission = missions['entries'][0]['mission']

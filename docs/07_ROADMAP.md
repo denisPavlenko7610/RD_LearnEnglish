@@ -5,7 +5,7 @@ scope decisions. [Validation](VALIDATION.md) records executed checks and current
 
 ## Implemented scope
 
-- The offline PC app offers Today sessions with the route goal, plan composition, time budget and compact course progress
+- The offline PC app offers Today sessions with the route goal, plan composition and compact course progress
   always visible, plus a separate Progress screen with the ordered course roadmap, skill evidence and weekly review.
   Practice remains a separate catalog. Personal vocabulary is an optional Practice utility, not a primary navigation section.
 - The dictionary and optional personal vocabulary integrate system pronunciation where available. Android also has
@@ -51,8 +51,8 @@ Planned: its review by the owner, then more seasons (LE-479, LE-483 to LE-497), 
 
 1. **Done in the first slice:** recognition before recall, matching at every level, 68 situational replies, and the
    run limit (LE-258, LE-268 to LE-271).
-2. **Next, no new mechanics:** finish the scenes (LE-272), check every generated choice (LE-273), give scenes a shared
-   plot (LE-274) and mix formats across a whole Today plan (LE-275).
+2. **Next, no new mechanics:** finish the scenes (LE-272), check every generated choice (LE-273), extend the shared
+   plot from the six pilot topics (LE-274, done) to the others (LE-516, LE-517) and mix formats across a whole Today plan (LE-275, done).
 3. **New mechanics, one at a time:** find the mistake (LE-276), put a conversation in order (LE-277), picture choices for
    beginners (LE-278), a short text with several gaps (LE-279). Each needs a GDD rule, authored UXML, keyboard and touch
    input, save and resume behavior and tests before content is written for it.

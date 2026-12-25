@@ -3,9 +3,12 @@
   "level": "A2",
   "title": "Когда вы не расслышали",
   "goal": "Попросить повторить и уточнить смысл без неловкости.",
-  "rule": "В разговоре важнее восстановить понимание, чем сделать вид, что всё ясно. Could you say that again? — вежливая просьба повторить. What do you mean by …? — уточнение смысла. Do you mean …? — проверка догадки. Sorry, I didn’t catch that — «Простите, я не расслышал».\n\nCould you say that again, please?\nDo you mean this Friday?",
+  "rule": "В разговоре важнее восстановить понимание, чем сделать вид, что всё ясно. Could you say that again? — вежливая просьба повторить. What do you mean by …? — уточнение смысла. Do you mean …? — проверка догадки. Sorry, I didn’t catch that — «Простите, я не расслышал».\n\nCould you say that again, please? — Не могли бы вы повторить это ещё раз?\nDo you mean this Friday? — Вы имеете в виду эту пятницу?",
   "pattern": "Could you say that again? · What do you mean by …?",
   "mistake": "После could глагол стоит без to.",
+  "focus": ["Could you", "Do you mean"],
+  "wrong": "Could you to repeat that?",
+  "right": "Could you repeat that?",
   "exercises": [
     {
       "id": "a2.conversation.01",

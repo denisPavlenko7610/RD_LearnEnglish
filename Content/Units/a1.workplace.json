@@ -6,6 +6,9 @@
   "rule": "Can you help me? — просьба о помощи; Can you send me the file? — просьба что-то сделать. Please и thanks делают просьбу вежливой. I need … — «мне нужно …», I have a meeting — «у меня встреча».\n\nCan you help me, please? — Можете мне помочь, пожалуйста?\nI need a pen. — Мне нужна ручка.",
   "pattern": "Can you + глагол …, please? · I need …",
   "mistake": "Перед исчисляемым предметом нужен артикль (a computer), а после can глагол стоит без to.",
+  "focus": ["Can you", "I need"],
+  "wrong": "I need computer.",
+  "right": "I need a computer.",
   "exercises": [
     {
       "id": "a1.workplace.01",

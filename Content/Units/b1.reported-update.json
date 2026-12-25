@@ -6,6 +6,9 @@
   "rule": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.\n\nMaya said that the file was ready. — Майя сказала, что файл был готов.\nMaya told me the file was ready. — Майя сказала мне, что файл был готов.",
   "pattern": "say (that) … · tell me (that) …",
   "mistake": "Не говорите said me: либо said that …, либо told me ….",
+  "focus": ["said that", "told me"],
+  "wrong": "Maya said me the file was ready.",
+  "right": "Maya told me the file was ready.",
   "exercises": [
     {
       "id": "b1.reported-update.01",

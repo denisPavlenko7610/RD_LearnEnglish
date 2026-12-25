@@ -6,6 +6,9 @@
   "rule": "На видеозвонке часто нужны фразы: Can you hear me? — «Вы меня слышите?», You’re on mute — «У вас выключен микрофон», I can’t see your screen — «Я не вижу ваш экран». Share your screen — показать экран, turn up и turn down — сделать громче и тише.\n\nCan you hear me? — Вы меня слышите?\nYou’re on mute. — У вас выключен микрофон.",
   "pattern": "Can you hear me? · You're on mute. · I can't see your screen.",
   "mistake": "После can’t hear и can’t see нужен объект — I can’t hear you.",
+  "focus": ["Can you hear", "You’re on mute"],
+  "wrong": "I can’t hear.",
+  "right": "I can’t hear you.",
   "exercises": [
     {
       "id": "a2.video-calls.01",
@@ -569,7 +572,7 @@
     {
       "id": "a2.video-calls.15",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: The call is at ten. Click the link, turn on your camera and mute your microphone until you speak. If the sound is bad, use headphones.\n\nWhat should you mute? Write two words.",
+      "context": "Message: Our team call is at ten. There will be six of us. Click the link and mute your microphone until you speak. Ben is on holiday, so he will not join us. Maya\n\nWhat should you mute? Write two words.",
       "answers": [
         "your microphone",
         "the microphone",
@@ -584,7 +587,7 @@
     {
       "id": "a2.video-calls.16",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Chat: Anna: I can hear an echo. Tom: Sorry, I will turn down the speaker. Anna: Better now, thanks.\n\nWhat will Tom turn down? Write two words.",
+      "context": "Chat\nAnna: I can hear an echo.\nTom: Sorry, I will turn down the speaker.\nAnna: Better now, thanks. But who is Guest 7?\n\nWhat will Tom turn down? Write two words.",
       "answers": [
         "the speaker",
         "speaker"
@@ -598,7 +601,7 @@
     {
       "id": "a2.video-calls.scene",
       "prompt": "Выберите подходящую реплику",
-      "context": "Что проверить в первую очередь?",
+      "context": "Leo вас видит, но не слышит. Что проверить в первую очередь?",
       "answers": [
         "Let me check if I’m on mute."
       ],
@@ -609,14 +612,14 @@
       ],
       "hint": "Видно хорошо, проблема со звуком.",
       "explanation": "On mute — выключен микрофон. Камера уже работает, а показ экрана не вернёт звук.",
-      "dialogue": "Colleague: I can see you, but I can’t hear a thing.",
+      "dialogue": "Leo: I can see you, but I can’t hear a thing.",
       "lesson": 4,
       "stage": "recognise"
     },
     {
       "id": "a2.video-calls.17",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Message: The link does not work. I will send you a new one in five minutes. Please wait. Eva\n\nHow long will Eva take? Write the number in digits.",
+      "context": "Message: The link does not work for Sam. I will send a new one in five minutes. Please wait. And Guest 7, please tell us your name! Maya\n\nHow long will Maya take? Write the number in digits.",
       "answers": [
         "5",
         "five"
@@ -630,7 +633,7 @@
     {
       "id": "a2.video-calls.18",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Говорящий извиняется. Что с его микрофоном было? Напишите одно слово.",
+      "context": "Все думают, что Guest 7 — это Tom. Он отвечает. Что было с его микрофоном? Напишите одно слово.",
       "answers": [
         "mute",
         "on mute",
@@ -638,29 +641,29 @@
       ],
       "options": [],
       "hint": "Причина названа после слов I was.",
-      "explanation": "Говорящий: I was on mute. Микрофон был выключен.",
-      "transcript": "Sorry, I was on mute. Can you hear me now? I could hear the question, but I was using the wrong button. Let me answer it now. I can show the group a picture after that if it helps explain what I mean.",
+      "explanation": "Том говорит: I was on mute. Микрофон был выключен.",
+      "transcript": "Sorry, I was on mute. Can you hear me now? I could hear the question, but I was using the wrong button. No, I am not Guest 7. You can see my name on the screen. Ask Sam. He is going to show us the list of names.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.video-calls.19",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Что Sam сделает снова? Напишите три слова.",
+      "context": "Sam хочет показать список участников. Что он сделает снова? Напишите три слова.",
       "answers": [
         "share it again"
       ],
       "options": [],
       "hint": "Действие названо в третьей реплике.",
-      "explanation": "Sam говорит: I will share it again. Он снова покажет экран.",
-      "dialogue": "Sam: Can you see my screen?\n\nYou: No, I cannot. It is black.\n\nSam: Wait, I will share it again.\n\nYou: Now I can see it.",
+      "explanation": "Сэм говорит: I will share it again. Он снова покажет экран.",
+      "dialogue": "Sam: Can you see my screen?\n\nYou: No, I cannot. It is black.\n\nSam: Wait, I will share it again.\n\nYou: Now I can see it. There are seven names, not six!",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.video-calls.20",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Что выключит герой? Напишите два слова.",
+      "context": "Leo плохо вас слышит. Что вы выключите? Напишите два слова.",
       "answers": [
         "the camera",
         "camera"
@@ -668,14 +671,14 @@
       "options": [],
       "hint": "Действие названо во второй реплике.",
       "explanation": "Вы говорите: I will turn off the camera. Вы выключите камеру.",
-      "dialogue": "Jo: Your voice is breaking up.\n\nYou: Sorry, my connection is bad. I will turn off the camera.\n\nJo: Good idea.",
+      "dialogue": "Leo: Your voice is breaking up.\n\nYou: Sorry, my connection is bad. I will turn off the camera.\n\nLeo: Good idea. Now I can see two black windows: you and Guest 7.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a2.video-calls.21",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Инструкция. Что нужно включить? Напишите два слова.",
+      "context": "Maya хочет узнать, кто такой Guest 7. Что она просит включить? Напишите два слова.",
       "answers": [
         "your camera",
         "the camera",
@@ -683,8 +686,8 @@
       ],
       "options": [],
       "hint": "Включить нужно первое названное.",
-      "explanation": "Инструкция: turn on your camera. Нужно включить камеру.",
-      "transcript": "Please turn on your camera and mute your microphone. We will take a quick picture of the whole group before the session starts. There will be time to ask questions at the end. You can also type a question in the chat at any time.",
+      "explanation": "Майя говорит: turn on your camera. Нужно включить камеру.",
+      "transcript": "Please turn on your camera and mute your microphone. I want to see everybody for a minute. There should be six of us here, but I can count seven. Guest 7, we are not angry. We only want to know who you are.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
@@ -692,7 +695,7 @@
     {
       "id": "a2.video-calls.22",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Note: I cannot join the call because my microphone does not work. I will write in the chat. Please share the link again. Ben\n\nWhere will Ben write? Write two words.",
+      "context": "Note: Hello from Guest 7! I cannot speak because my microphone does not work. I will write in the chat. I am on holiday, but I wanted to see you all. Ben\n\nWhere will Ben write? Write two words.",
       "answers": [
         "the chat",
         "in the chat"
@@ -707,7 +710,7 @@
     {
       "id": "a2.video-calls.23",
       "prompt": "Напишите короткое сообщение по-английски",
-      "context": "Коллега спрашивает: “Can you hear me?” Ответьте: «Да, но звук слишком тихий.» Начните с Yes.",
+      "context": "Ben починил микрофон и спрашивает: “Can you hear me?” Ответьте: «Да, но звук слишком тихий.» Начните с Yes.",
       "answers": [
         "Yes, but the sound is too quiet",
         "Yes but the sound is too quiet",
@@ -724,14 +727,14 @@
     {
       "id": "a2.video-calls.24",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Чем воспользуется коллега? Напишите одно слово.",
+      "context": "Guest 7 найден, но в звонке снова эхо. Чем воспользуется Ben? Напишите одно слово.",
       "answers": [
         "headphones"
       ],
       "options": [],
       "hint": "Предмет назван во второй реплике.",
-      "explanation": "Коллега говорит: I will use headphones. Он наденет наушники.",
-      "dialogue": "You: I can hear an echo.\n\nColleague: Sorry, I will use headphones.\n\nYou: Thanks, that is better.",
+      "explanation": "Бен говорит: I will use headphones. Он наденет наушники.",
+      "dialogue": "You: I can hear an echo again.\n\nBen: Sorry, that is my second computer. I will use headphones.\n\nYou: Thanks, that is better. Are you Guest 8 too?",
       "transfer": true,
       "lesson": 5,
       "stage": "use"

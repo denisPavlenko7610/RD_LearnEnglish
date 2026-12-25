@@ -16,19 +16,18 @@ Transfer is separate evidence: a correct independent answer counts as transfer o
 
 ## Основной цикл
 
-Домой → «Сегодня» (персональный план) → восстановление 2–4 знакомых целей → короткая модель нового языка → несколько разнородных упражнений → ситуация с целью → результат → сохранение и свободное завершение. Занятие конечно, пауза и возврат доступны всегда. Смешанный Today-план на 5/10/15 минут содержит не более 5/10/15 шагов соответственно и вводит не более трёх новых целей; в текущем legacy-каталоге цель представлена unit, поэтому в одной цели могут быть несколько шагов-упражнений. Today заполняет выбранное число шагов, пока есть доступные карточки. Доля новых карточек зависит от очереди due-повторов: обычно новых до половины плана, а когда очередь превышает утроенное число шагов — до двух пятых. Темп курса важнее размера очереди: при ежедневных занятиях очередь может расти, просроченные повторы идут по приоритету. Если повторов меньше, чем свободных мест, остаток занимают новые; если новых нет, повторы заполняют план. Очистить весь долг приложение не требует и не показывает его как долг. Маршрутная тема — последняя сохранённая; когда в ней не осталось неизученных карточек, Today переходит к следующей теме в порядке курса (по уровням A0–C1, внутри уровня по авторскому порядку). Новые карточки берутся из маршрутной темы, затем из следующих тем по порядку, поэтому без выбора пользователя не приходят темы более чем на уровень выше маршрутной. Личные записи занимают не более одной из трёх целей раньше следующих тем. Фокус меняет порядок тем только внутри уровня. Review-only выбирает приоритетные due-карточки: не более 5 при бюджете 5 минут и 8 при 10/15 минутах, без новых; сначала по одной из каждой темы, затем оставшиеся места занимают следующие по приоритету карточки тех же тем. В план попадают только упражнения со стабильными ID из доступного каталога. Это верхняя граница плана, не обещание длительности ответа: бюджет занятия учитывает только активное время по монотонным часам и останавливается при паузе приложения; календарные сроки повторения используют UTC независимо от активного времени. Не нужно проходить всю просроченную очередь.
+Домой → «Сегодня» (персональный план) → восстановление 2–4 знакомых целей → короткая модель нового языка → несколько разнородных упражнений → ситуация с целью → результат → сохранение и свободное завершение. Занятие конечно, пауза и возврат доступны всегда. Пользователь не выбирает длительность занятия: смешанный Today-план содержит не более 10 шагов и вводит не более трёх новых целей; в текущем legacy-каталоге цель представлена unit, поэтому в одной цели могут быть несколько шагов-упражнений. Today заполняет это число шагов, пока есть доступные карточки. Доля новых карточек зависит от очереди due-повторов: обычно новых до половины плана, а когда очередь превышает утроенное число шагов — до двух пятых. Темп курса важнее размера очереди: при ежедневных занятиях очередь может расти, просроченные повторы идут по приоритету. Если повторов меньше, чем свободных мест, остаток занимают новые; если новых нет, повторы заполняют план. Очистить весь долг приложение не требует и не показывает его как долг. Маршрутная тема — последняя сохранённая; когда в ней не осталось неизученных карточек, Today переходит к следующей теме в порядке курса (по уровням A0–C1, внутри уровня по авторскому порядку). Новые карточки берутся из маршрутной темы, затем из следующих тем по порядку, поэтому без выбора пользователя не приходят темы более чем на уровень выше маршрутной. Личные записи занимают не более одной из трёх целей раньше следующих тем. Фокус меняет порядок тем только внутри уровня. Review-only выбирает приоритетные due-карточки: не более 8 (5 в коротком дополнительном занятии), без новых; сначала по одной из каждой темы, затем оставшиеся места занимают следующие по приоритету карточки тех же тем. В план попадают только упражнения со стабильными ID из доступного каталога. Это верхняя граница плана, не обещание длительности ответа: учёт занятия считает только активное время по монотонным часам и останавливается при паузе приложения; календарные сроки повторения используют UTC независимо от активного времени. Не нужно проходить всю просроченную очередь.
 
 Пропуск упражнения не создаёт учебную попытку в профиле и не меняет прогресс или подтверждение can-do. В конечном Today/ReviewOnly checkpoint сохраняет пропуск только как исход шага и новый курсор, атомарно с профилем; он не превращается в учебную попытку. Выход до ответа безопасно закрывает текущую карточку; после ответа, а в плане также после пропуска, выход разрешён только после успешного сохранения. Если запись не удалась, результат остаётся ожидающим повтора сохранения и не теряется при попытке выйти; при принудительном закрытии приложения восстановление начинается с последнего успешно записанного checkpoint, а незаписанный ответ не считается попыткой. Пауза останавливает аудио, запись и активный таймер. Если сохранённый план больше не совместим с версией содержимого или содержит недоступный шаг, приложение не применяет его и не теряет сохранённый профиль: оно предлагает явно отказаться от старого плана и начать новый; пока отказ не записан успешно, старое сохранение остаётся нетронутым. Пустое содержимое показывает отдельное пустое состояние и позволяет вернуться без создания фиктивной попытки.
 
 | Режим | Состав, стартовая настройка | Цель |
 |---|---|---|
-| 5 минут | Ориентировочно 40–50% повторов, до 3 новых целей; модель, 2 коротких действия, необязательный мини-диалог | Даже в плохой день есть смысл открыть |
-| 10 минут (по умолчанию) | Ориентировочно 40–50% повторов, до 3 новых целей; 2–3 действия, миссия из 3–4 реплик | Основной цикл |
-| 15 минут | Ориентировочно 40–50% повторов, до 3 новых целей; чтение истории, миссия и перенос | Больше полноценной практики |
+| Today | До 10 шагов: ориентировочно 40–50% повторов, до 3 новых целей; 2–3 действия, миссия из 3–4 реплик | Основной цикл |
+| Ещё занятие | До 5 шагов после завершённого плана, по желанию | Короткое продолжение |
 | Повторить | 5–8 приоритетных целей, новые не добавлять | Самостоятельное обслуживание памяти |
 | Свободный | Любой урок/тема/слово, явно конечная порция | Выбор без вмешательства курса |
 
-Это ориентиры, не гарантированное время: длинная реплика оценивается по большей длительности; если бюджет закончился, закончить текущий шаг и предложить выход.
+Занятие ограничено объёмом, а не временем: порога по минутам и предложения остановиться по таймеру нет.
 
 Today and ReviewOnly execute the generated finite plan in its exact ordered step sequence on the existing exercise UI and show the current step out of the total. Saved answers and skips advance by the plan cursor, not by independent recall or mastery; skipping records no learning attempt or profile progress, but its plan outcome and cursor are checkpointed with the profile. Finishing the plan is not a mastery claim. Existing authored micro-lesson can-do rules still apply when a planned step completes that lesson. When the time choice is Free, Today uses a bounded 10-minute plan without starting the active-time closing threshold.
 
@@ -64,21 +63,54 @@ My Words is an optional utility opened from Practice, not a core section in the 
 
 ### Опора после ошибки
 
-После ошибки сохранять подходящую опору упражнения: выбор, конструктор или сопоставление. Не переключать пользователя на ввод только потому, что карточка уже предъявлялась. Правильный ответ без подсказки в опорном формате переводит следующее предъявление к самостоятельному recall; ошибка или assisted answer не продвигают формат.
+После ошибки сохранять подходящую опору упражнения: выбор, конструктор или сопоставление. Не переключать пользователя на ввод только потому, что карточка уже предъявлялась. Правильный ответ без подсказки в опорном формате открывает следующий формат по правилам раздела «Word blocks before typing»; ошибка или assisted answer не продвигают формат.
+
+### Word blocks before typing
+
+Building an answer from word blocks is the default input; typing is occasional and grows with level and practice. Choice and
+matching cards keep their own first format. For every other answer:
+
+- **A0-A2.** The learner uses blocks. Typing appears only when every card of the topic has been attempted and this card has at
+  least two successes, and then on every second repeat.
+- **B1 and above.** The first meeting uses blocks. After a success the card is typed. Open writing tasks start with typing.
+- **After a mistake** the card returns to blocks at every level. Mapped skill steps use blocks until the latest scored answer for
+  the skill is an unassisted success.
+- **The learner may switch** between blocks and typing on the card. Choosing typing also applies to the next cards until the
+  learner chooses blocks again or restarts the app.
+- Blocks are tapped or dragged into the answer row. A placed block can be moved or returned by a tap or by dragging it out.
+- Blocks come from the first authored answer. Wrong blocks come from the reading text, the same topic, theme or level and never
+  occur in an accepted answer. A sentence to correct offers its own wrong words first. Longer answers are grouped into at most eight blocks. If two plausible wrong blocks cannot be
+  found for a one-word answer, the card is typed; a yes/no answer needs only the opposite word.
+- Blocks are supported production: they advance review but are not recognition, independent recall, mastery or can-do evidence. An
+  answer typed after its blocks were shown counts the same way.
+- The cold-recall attempt, missions, the placement writing prompt and My Words keep typing.
 
 ### Exercise variety
 
 A topic should feel like using English, not filling in the same form. These rules apply from A2 to B2:
 
 - **Meet, then recall.** About half of the vocabulary cards in each lesson start as a choice of three or four words and
-  return as typed recall. The choice is recognition evidence only. A choice card never shows a first-letter cue; when the
-  same card returns as typed recall, the instruction names the first letter.
+  return in blocks or as typed recall. The choice is recognition evidence only. A choice card never shows a first-letter cue; when
+  the same card returns as typed recall, the instruction names the first letter.
 - **Consolidate.** Every topic with vocabulary has one matching card built from its own words, placed after they appear.
 - **Use it in a situation.** A situational reply shows one line of a small everyday scene and asks which answer works.
   All options are grammatical unless the topic teaches that form; the wrong ones fail on fact, tone or purpose, and the
   explanation says why. It stays a choice on review, because an equally good free answer cannot be scored exactly. It
   is therefore never recall or can-do evidence.
-- **Change the activity.** At most three cards in a row use the same instruction.
+- **One topic, one small plot.** The dialogues, messages and situational reply of a topic follow one problem of the learner and the
+  recurring characters (Maya, Sam, Leo, Anna, Tom, Ben): it opens in the first text, develops in each scene and is resolved in the last
+  dialogue. The learner is the hero, and the question is worth an answer (who left the box?), without the unusual worlds, branches or
+  narrator of story topics. Cards also return alone in reviews, so each one restates what it needs and never depends on another card.
+  A plot changes scenes, not targets: exercise IDs and answers stay. Service roles (doctor, agent, staff) may speak. Six A2 topics are
+  the pilot; the other topics follow in LE-516 and LE-517.
+- **Change the activity.** At most three cards in a row use the same instruction inside a topic.
+- **Mix a Today plan.** A format is what the learner does: choose, work with a text or dialogue, build from blocks, match or
+  type. A Today plan shows at most two cards of one format in a row whenever its cards allow it. Failed and due reviews come first, but
+  one may move later to separate cards of one format. New cards never change their authored order, so a plan with too few
+  other formats, such as the first day, can still have a longer run. The last card is one the learner recalled before, or,
+  when there is none, one answered correctly before. A single due review opens the plan instead of
+  waiting for the end; then, or without such a card, the plan ends as it falls. A repair added during the session and a
+  mission after the cards keep their own place. Selection does not change, and review-only sessions stay in due order.
 - Distractors come from the same topic or theme, match the word type where possible and never fit the shown meaning.
 
 Interest comes first from people, problems and choices, and then from the companion below. Do not add points, timers or
@@ -175,6 +207,17 @@ The Dictionary and My Words offer optional pronunciation of the displayed Englis
 
 Реальная задача — часть единого потока упражнений: пользователь пишет рабочее сообщение, резюме тикета или ответ на запрос по видимому intent-rubric (какие факты, выполненные действия и следующий шаг сообщить). После ответа показываются один или несколько authored model examples для сравнения. Только точное совпадение с полным авторским примером получает обычный результат Correct; любая другая непустая формулировка получает нейтральный `NeedsSelfCheck`, без оценки грамматики, ключевых слов или качества письма. Самопроверка не создаёт учебную попытку, mastery или can-do, а сырой текст ответа не сохраняется. Механика использует общий экран упражнений и не создаёт отдельный тренажёр.
 
+### Карточка правила
+
+Карточка правила темы состоит из четырёх отдельных частей: образец (английская схема фразы), примеры с переводом, объяснение по-русски и одна частая ошибка с правильным вариантом. Каждая тема курса заполняет все четыре части. Для личных слов показывается только объяснение.
+
+Текст урока выделяется по ролям, одинаково во всех темах. Английский внутри русского текста получает цвет акцента и
+полужирное начертание, транскрипция мелкая и приглушённая, каждый пример с переводом занимает две строки: английская крупнее,
+перевод приглушён. Пропуск `___` и изучаемая конструкция отмечаются маркером; конструкцию задаёт автор темы (поле `focus`,
+не больше двух фрагментов из образца или примеров). Частая ошибка может начинаться с пары «Не так / Так» (поля `wrong` и
+`right`): неверный вариант зачёркнут. Каждая тема заполняет `focus`, `wrong` и `right`. Различие не передаётся только цветом.
+Реплики лиса и персонажей этим правилом не оформляются.
+
 ## Миссии
 
 Каждая имеет цель, роль, короткую вводную, 3–6 уникальных узлов диалога, 1–2 primary skills, допустимые намерения, подсказки, fallback-реакции и 1 перенос после миссии. У графа есть явные стартовый и единственный финальный узлы; все узлы достижимы от старта и каждый путь ведёт к финалу. Переходы по намерениям и fallback ссылаются только на существующие узлы; intent ID ссылаются на навыки вида `intent`. Циклы и тупиковые ветви запрещены, поэтому миссия всегда конечна.
@@ -251,7 +294,7 @@ The v2 planner uses only validated authored variants with an explicit primary sk
 
 For a selected skill, prefer an authored context not already recorded for that skill when one is available, then prefer a variant other than the most recently attempted one. Use the latest format and review stage to guide variation; when independent recall is still insufficient, prefer an authored independent-recall format and a suitable `recall`/`use` stage when available. If no alternative exists, a repeated context, format or variant is permitted rather than inventing content. Planning never creates evidence or claims transfer.
 
-The v2 plan remains finite: at most one step per minute of the selected 5/10/15-minute budget; ReviewOnly is additionally capped at five steps for five minutes and eight for ten or fifteen minutes. Seeded ties are deterministic. The LE-048 runtime pilot composes v2 skill steps for explicit legacy mappings with legacy steps for unmapped exercises in one ordered Today/ReviewOnly plan. A mapped exercise ID is excluded from the legacy candidate pool, and no more than one step per skill is included; both sources use the existing exercise UI.
+The v2 plan remains finite: at most ten steps (five for the optional extra session); ReviewOnly is additionally capped at eight steps (five for the extra session). Seeded ties are deterministic. The LE-048 runtime pilot composes v2 skill steps for explicit legacy mappings with legacy steps for unmapped exercises in one ordered Today/ReviewOnly plan. A mapped exercise ID is excluded from the legacy candidate pool, and no more than one step per skill is included; both sources use the existing exercise UI.
 
 The pilot starts mapped skills with an empty v2 profile; existing v1 history remains untouched in its original `adult-english-v1` slot and is never imported into mastery or scheduling before the first release. A mapped-step commit stores the v2 profile and composed-plan checkpoint together in `profile-v2`; an unmapped-step commit stores the v1 profile and the same checkpoint together in `adult-english-v1`. On resume, Boot accepts the newest valid checkpoint for the same plan; conflicting or incompatible checkpoints remain preserved until explicit discard. Finishing a plan clears both checkpoint copies. A `NeedsSelfCheck` answer on a mapped step may optionally append a distinct `SelfReported` event; it never scores the answer, changes mastery or advances review.
 
@@ -263,7 +306,7 @@ Assess each skill independently from its latest ten eligible attempts: unassiste
 
 Цель по умолчанию: повседневный английский + рабочая коммуникация. Недельный ориентир — примерно 70% general и 30% work/tech; это не квота отдельной сессии и не основание исключать доступный материал. Пользователь может выбрать фокус general, work, listening или speaking. Фокус только мягко ранжирует доступные новые элементы следующего Today-плана: обязательные due-повторы и repair сохраняют приоритет, а при отсутствии подходящего содержимого план использует другие доступные элементы. Смена фокуса не переписывает попытки, прогресс, маршрут или сохранённый checkpoint. Listening-фокус не превращает текст/транскрипт или недоступную запись в listening evidence; speaking-фокус и текстовые диалоги не подтверждают speaking evidence.
 
-После 14 полных дней без успешно сохранённой оцениваемой учебной попытки предложить лёгкое возвращение с выбранными по умолчанию 5 минутами. Это необязательная рекомендация: остальные длительности и старт остаются доступны, пропуск не создаёт долг, не обнуляет прогресс и не блокирует занятия. Дата обновляется только после успешного сохранения учебной попытки, а не при открытии приложения или пропуске.
+После 14 полных дней без успешно сохранённой оцениваемой учебной попытки предложить лёгкое возвращение приветствием компаньона. План не меняется, старт остаётся доступен, пропуск не создаёт долг, не обнуляет прогресс и не блокирует занятия. Дата обновляется только после успешного сохранения учебной попытки, а не при открытии приложения или пропуске.
 
 «Не хочу эту тему» в ручной практике возвращает в каталог без учебной попытки; пропуск шага Today/ReviewOnly остаётся только исходом конечного плана и не меняет учебный профиль. Никаких длинных настроек до первого занятия.
 

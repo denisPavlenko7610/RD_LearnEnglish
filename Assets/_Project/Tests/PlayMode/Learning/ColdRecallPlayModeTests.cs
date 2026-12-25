@@ -78,6 +78,7 @@ namespace LearnEnglish.PlayTests
 			File.WriteAllText(path, JsonUtility.ToJson(profile));
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			PreferTyping();
 
 			Press("startButton");
 			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(candidate.Unit.title));

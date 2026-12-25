@@ -6,6 +6,9 @@
   "rule": "By Friday — не позднее пятницы. Until Friday — действие продолжается до пятницы. Within two days — в течение двух дней от указанного момента.\n\nSend the file by Friday. — Пришлите до пятницы включительно.\nI’m away until Friday. — Меня не будет до пятницы.",
   "pattern": "by + срок · until + конец действия · within + период",
   "mistake": "Не путайте by и until: Send it by Friday, а не «Send it until Friday».",
+  "focus": ["by", "until"],
+  "wrong": "Send it until Friday.",
+  "right": "Send it by Friday.",
   "exercises": [
     {
       "id": "b1.word-deadlines.01",

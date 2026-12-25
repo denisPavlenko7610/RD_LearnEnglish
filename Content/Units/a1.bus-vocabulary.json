@@ -6,6 +6,9 @@
   "rule": "В городе удобно различать виды транспорта: bus — автобус, tram — трамвай, train — поезд, taxi — такси. Способ передвижения называют с by и без артикля: by bus, by train; «пешком» — on foot. Stop — остановка, station — вокзал или станция, route — маршрут, journey — поездка.\n\nI go to work by bus. — Я езжу на работу на автобусе.\nWe go to the airport by taxi. — Мы едем в аэропорт на такси.",
   "pattern": "go by bus / train · go on foot",
   "mistake": "Не говорите by the bus, артикль здесь не нужен.",
+  "focus": ["by", "on foot"],
+  "wrong": "by the bus",
+  "right": "by bus",
   "exercises": [
     {
       "id": "a1.bus-vocabulary.bus-stop",

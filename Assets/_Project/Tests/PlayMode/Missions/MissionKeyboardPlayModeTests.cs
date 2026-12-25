@@ -23,7 +23,6 @@ namespace LearnEnglish.PlayTests
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			OpenTodayDetails();
-			Press("time5");
 			StartToday(view);
 			yield return AdvanceToMission();
 

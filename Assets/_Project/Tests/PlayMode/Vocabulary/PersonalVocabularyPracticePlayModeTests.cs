@@ -206,7 +206,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("checkpointRecovery"), Is.False);
 			Press("continueButton");
 			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo("Шаг 2 из 2"));
-			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(unit.exercises[1].prompt));
+			AssertResumedGapCard(unit.exercises[1]);
 			yield return DestroyOwners();
 
 			SceneManager.LoadScene("Boot");
@@ -214,7 +214,15 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("checkpointRecovery"), Is.False);
 			Press("continueButton");
 			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo("Шаг 2 из 2"));
-			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(unit.exercises[1].prompt));
+			AssertResumedGapCard(unit.exercises[1]);
+		}
+
+		private void AssertResumedGapCard(Exercise exercise)
+		{
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo("Подставьте подходящий блок вместо пропуска"));
+			Press("switchInput");
+			Assert.That(Shown("answerInput"), Is.True);
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(exercise.prompt));
 		}
 	}
 }

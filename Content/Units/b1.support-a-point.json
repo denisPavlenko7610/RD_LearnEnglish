@@ -3,9 +3,12 @@
   "level": "B1",
   "title": "Поддержать мнение доводом и примером",
   "goal": "Объяснить практический выбор через одну причину и подходящий пример.",
-  "rule": "Сначала назовите позицию, затем добавьте релевантную причину. For example вводит пример, который помогает проверить, как предложение сработает в заданной ситуации.\n\nOne reason to choose Saturday is that the shared room is available then. For example, all four volunteers can help.",
+  "rule": "Сначала назовите позицию, затем добавьте релевантную причину. For example вводит пример, который помогает проверить, как предложение сработает в заданной ситуации.\n\nOne reason to choose Saturday is that the shared room is available then. For example, all four volunteers can help. — Одна из причин выбрать субботу: общая комната тогда свободна. Например, смогут помочь все четыре волонтёра.",
   "pattern": "One reason to … is that … · For example, …",
   "mistake": "После One reason нужно is that, а не «is because».",
+  "focus": ["One reason", "For example"],
+  "wrong": "One reason is because it is free.",
+  "right": "One reason is that it is free.",
   "exercises": [
     {
       "id": "b1.support-a-point.01",

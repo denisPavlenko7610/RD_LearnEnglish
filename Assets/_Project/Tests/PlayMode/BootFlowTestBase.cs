@@ -128,6 +128,9 @@ public class BootFlowTestBase
 		button.SendEvent(submit);
 	}
 
+	protected static void PreferTyping() =>
+		GetPrivateMember<LessonSession>(UnityEngine.Object.FindAnyObjectByType<EverydayView>(), "Session").PrefersTyping = true;
+
 	protected string CourseSummary()
 	{
 		Press("progressButton");
@@ -239,7 +242,7 @@ public class BootFlowTestBase
 
 	protected IEnumerator AdvanceToMission()
 	{
-		for (int index = 0; index < 12 && !Shown("missionPanel"); index++)
+		for (int index = 0; index < 32 && !Shown("missionPanel"); index++)
 		{
 			if (Shown("lessonIntro"))
 			{

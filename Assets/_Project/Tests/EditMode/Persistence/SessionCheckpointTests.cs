@@ -283,10 +283,16 @@ namespace LearnEnglish.Tests
 			while (!load.IsCompleted)
 				yield return null;
 
-			var exception = Assert.Throws<InvalidSaveDataException>(() => load.GetResult());
+			Assert.Throws<InvalidSaveDataException>(() => load.GetResult());
+			Assert.That(File.ReadAllText(path), Is.EqualTo(invalidDocument));
 
-			Assert.That(exception.InnerException, Is.TypeOf<ArgumentException>());
-			Assert.That(exception.InnerException.Message, Is.EqualTo("Empty profile."));
+			var save = repository.SaveAsync(new Profile()).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			var saveException = Assert.Throws<InvalidOperationException>(() => save.GetResult());
+
+			Assert.That(saveException.Message, Is.EqualTo("Unsupported English profile data is preserved unchanged."));
 			Assert.That(File.ReadAllText(path), Is.EqualTo(invalidDocument));
 		}
 

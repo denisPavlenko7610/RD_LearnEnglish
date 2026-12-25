@@ -6,6 +6,9 @@
   "rule": "What — что, where — где, who — кто, when — когда, why — почему, how — как. Вопросительное слово стоит в начале: Where do you live? С be глагол идёт после него: Where is the bank? Why — вопрос, because — ответ.\n\nWhere do you live? — Где вы живёте?\nWhy are you late? — Почему вы опоздали?",
   "pattern": "What / Where / Why + do/does + подлежащее + глагол?",
   "mistake": "После вопросительного слова нужен do или does — Where do you work?, а не «Where you work?».",
+  "focus": ["do", "does"],
+  "wrong": "Where you work?",
+  "right": "Where do you work?",
   "exercises": [
     {
       "id": "a1.question-words.01",

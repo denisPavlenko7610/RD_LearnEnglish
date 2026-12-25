@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Text.RegularExpressions;
 using LearnEnglish.Core;
 using NUnit.Framework;
 using RD.Save;
@@ -14,6 +15,14 @@ namespace LearnEnglish.Tests
 	{
 		private static string NewDirectory() =>
 			Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+
+		[Test]
+		public void RepositoryConstructorRejectsNullStore()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() => new SettingsRepository(null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("store"));
+		}
 
 		[Test]
 		public void DefaultThemeIsWarmAndOnlyKnownThemesAreValid()
@@ -431,6 +440,33 @@ namespace LearnEnglish.Tests
 
 			Assert.Throws<InvalidOperationException>(() => save.GetResult());
 			Assert.That(File.ReadAllText(path), Is.EqualTo(unsupported));
+		}
+
+		[UnityTest]
+		public IEnumerator NullStoredSettingsAreRejectedAndOriginalFilePreserved()
+		{
+			string directory = NewDirectory();
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, SettingsRepository.Slot + ".json");
+			const string storedNull = "null";
+			File.WriteAllText(path, storedNull);
+			LogAssert.Expect(
+				LogType.Warning,
+				new Regex("^English settings were unreadable and are preserved unchanged: ")
+			);
+			var repository = new SettingsRepository(new SaveStore(directory));
+			var load = repository.LoadAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			Assert.That(load.GetResult().theme, Is.EqualTo(AppThemes.Sunrise));
+			Assert.That(repository.WritesBlocked, Is.True);
+			var save = repository.SaveAsync(new AppSettings { theme = AppThemes.Ocean }).GetAwaiter();
+			while (!save.IsCompleted)
+				yield return null;
+
+			Assert.Throws<InvalidOperationException>(() => save.GetResult());
+			Assert.That(File.ReadAllText(path), Is.EqualTo(storedNull));
 		}
 
 		[Test]

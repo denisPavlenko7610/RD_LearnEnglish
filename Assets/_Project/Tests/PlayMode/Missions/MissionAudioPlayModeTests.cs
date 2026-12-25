@@ -23,7 +23,6 @@ namespace LearnEnglish.PlayTests
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			OpenTodayDetails();
-			Press("time5");
 			StartToday(view);
 			yield return AdvanceToMission();
 
@@ -39,6 +38,11 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Button>("missionPlayRecording"), Is.Not.Null);
 			Assert.That(Root.Q<Button>("missionPlayRecordingSlow"), Is.Not.Null);
 			Assert.That(Root.Q<Button>("missionClearRecording"), Is.Not.Null);
+			Assert.That(Shown("missionRecord"), Is.False);
+			Press("missionRecorderOpen");
+			Assert.That(Shown("missionRecord"), Is.True);
+			Assert.That(Shown("missionPlayRecording"), Is.False);
+			Assert.That(Shown("missionClearRecording"), Is.False);
 
 			Press("missionModelReveal");
 			Assert.That(Shown("missionModelPhrase"), Is.True);
@@ -61,7 +65,6 @@ namespace LearnEnglish.PlayTests
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			OpenTodayDetails();
-			Press("time5");
 			StartToday(view);
 			yield return AdvanceToMission();
 
@@ -85,7 +88,6 @@ namespace LearnEnglish.PlayTests
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			OpenTodayDetails();
-			Press("time5");
 			StartToday(view);
 			yield return AdvanceToMission();
 

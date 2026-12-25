@@ -15,6 +15,7 @@ namespace LearnEnglish
 		public const string Slot = "adult-english-v1";
 		private readonly SaveStore _store;
 		private readonly Curriculum _curriculum;
+		private bool _preserveStoredFile;
 		private bool _checkpointUnavailable;
 
 		public ProfileRepository(SaveStore store, Curriculum curriculum)
@@ -30,6 +31,7 @@ namespace LearnEnglish
 
 		public async Awaitable<ProfileSaveState> LoadStateAsync()
 		{
+			_preserveStoredFile = false;
 			_checkpointUnavailable = false;
 			try
 			{
@@ -79,6 +81,11 @@ namespace LearnEnglish
 			{
 				return new ProfileSaveState();
 			}
+			catch (InvalidSaveDataException)
+			{
+				_preserveStoredFile = true;
+				throw;
+			}
 		}
 
 		public Awaitable SaveAsync(Profile snapshot) => SaveAsync(snapshot, null);
@@ -102,6 +109,9 @@ namespace LearnEnglish
 
 		private async Awaitable WriteAsync(Profile snapshot, SessionCheckpoint checkpoint)
 		{
+			if (_preserveStoredFile)
+				throw new InvalidOperationException("Unsupported English profile data is preserved unchanged.");
+
 			snapshot.Validate(_curriculum);
 			checkpoint?.Validate(_curriculum);
 			var detached = snapshot.Copy();

@@ -3,9 +3,12 @@
   "level": "B1",
   "title": "Рабочие сообщения",
   "goal": "Понять просьбу и описать действие в пассиве.",
-  "rule": "Passive: be + past participle. Он полезен, когда важен результат, а исполнитель второстепенен. Could you ...? смягчает просьбу.\n\nThe file was deleted.\nCould you send the report?",
+  "rule": "Passive: be + past participle. Он полезен, когда важен результат, а исполнитель второстепенен. Could you ...? смягчает просьбу.\n\nThe file was deleted. — Файл удалили.\nCould you send the report? — Не могли бы вы отправить отчёт?",
   "pattern": "be + past participle · Could you …?",
   "mistake": "Не пропускайте be: The file was deleted, а не «The file deleted».",
+  "focus": ["was deleted", "Could you"],
+  "wrong": "The file deleted.",
+  "right": "The file was deleted.",
   "exercises": [
     {
       "id": "b1.messages.01",

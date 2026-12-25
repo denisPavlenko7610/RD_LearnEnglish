@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using System;
 using System.Collections;
 using System.IO;
@@ -59,6 +60,8 @@ namespace LearnEnglish.PlayTests
 				}
 			};
 		}
+
+		private static string Visible(string markup) => Regex.Replace(markup, "<[^>]*>", string.Empty);
 
 		[UnityTest]
 		public IEnumerator UnsupportedSavedPlanOffersDiscardAndStartsFromSavedProgress()
@@ -128,6 +131,7 @@ namespace LearnEnglish.PlayTests
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text),
 				"home after loading initial profile"
 			);
+			PreferTyping();
 
 			Assert.That(Root.Q("topicRule").Q<Label>("ruleExplanation").text.Length, Is.GreaterThan(50));
 			Press("continueButton");
@@ -202,10 +206,14 @@ namespace LearnEnglish.PlayTests
 			if (expectIntro)
 			{
 				var card = Root.Q("introRule");
-				Assert.That(card.Q<Label>("ruleExplanation").text, Is.EqualTo(expectedUnit.Explanation));
-				Assert.That(card.Q<Label>("ruleExamples").text, Is.EqualTo(expectedUnit.Examples));
-				Assert.That(card.Q<Label>("rulePattern").text, Is.EqualTo(expectedUnit.pattern));
-				Assert.That(card.Q<Label>("ruleMistake").text, Is.EqualTo(expectedUnit.mistake));
+				Assert.That(Visible(card.Q<Label>("ruleExplanation").text),
+					Is.EqualTo(Visible(LessonTextMarkup.Explanation(expectedUnit.Explanation, default))));
+				Assert.That(Visible(card.Q<Label>("ruleExamples").text),
+					Is.EqualTo(Visible(LessonTextMarkup.Examples(expectedUnit.Examples, default, expectedUnit.focus))));
+				Assert.That(Visible(card.Q<Label>("rulePattern").text),
+					Is.EqualTo(Visible(LessonTextMarkup.Pattern(expectedUnit.pattern, default, expectedUnit.focus))));
+				Assert.That(Visible(card.Q<Label>("ruleMistake").text),
+					Is.EqualTo(Visible(LessonTextMarkup.Mixed(expectedUnit.mistake, default))));
 			}
 		}
 
@@ -260,6 +268,7 @@ namespace LearnEnglish.PlayTests
 
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			PreferTyping();
 			Press("continueButton");
 			if (Shown("lessonIntro"))
 				Press("beginButton");

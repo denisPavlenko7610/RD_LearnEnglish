@@ -26,6 +26,7 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
+			PreferTyping();
 
 			Press("vocabularyButton");
 			Assert.That(Shown("vocabularyScreen"), Is.True);
@@ -78,6 +79,7 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
+			PreferTyping();
 
 			string courseTopic = Root.Q<Label>("topicTitle").text;
 			Press("vocabularyButton");
@@ -121,6 +123,7 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
+			PreferTyping();
 
 			Press("phrasebookButton");
 			Assert.That(Shown("vocabularyScreen"), Is.True);

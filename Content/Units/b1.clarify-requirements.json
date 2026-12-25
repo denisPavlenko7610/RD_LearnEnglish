@@ -6,6 +6,9 @@
   "rule": "What do you mean by + слово или фраза? — просьба объяснить конкретную формулировку. Do you mean + ваше предположение? — проверка того, верно ли вы поняли. Во втором вопросе назовите догадку, которую нужно подтвердить.\n\nWhat do you mean by “soon”? — Что вы имеете в виду под «скоро»?\nDo you mean the main entrance? — Вы имеете в виду главный вход?",
   "pattern": "What do you mean by …? · Do you mean …?",
   "mistake": "Не говорите What do you mean under …: нужен предлог by.",
+  "focus": ["What do you mean by", "Do you mean"],
+  "wrong": "What do you mean under “soon”?",
+  "right": "What do you mean by “soon”?",
   "canDo": [
     "Я могу уточнить неясную формулировку и проверить своё понимание.",
     "Вспоминать и применять выражения: ambiguous, specify, vague.",

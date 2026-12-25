@@ -68,6 +68,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(routeIndex, Is.GreaterThanOrEqualTo(0));
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			PreferTyping();
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			SetPrivateMember(view, "SelectedUnitIndex", routeIndex);

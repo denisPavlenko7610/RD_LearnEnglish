@@ -6,6 +6,9 @@
   "rule": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.\n\nI’m afraid Friday won’t work for us. — Боюсь, пятница нам не подходит.\nWould you be willing to extend the deadline? — Вы готовы продлить срок?",
   "pattern": "I'm afraid … · Would you be willing to …? · In return, …",
   "mistake": "willing требует to + глагол: willing to extend, а не «willing extending».",
+  "focus": ["I’m afraid", "Would you be willing to"],
+  "wrong": "willing extending",
+  "right": "willing to extend",
   "exercises": [
     {
       "id": "b2.negotiation.01",

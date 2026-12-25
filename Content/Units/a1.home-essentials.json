@@ -6,6 +6,9 @@
   "rule": "Названия вещей в доме обычно можно посчитать: a table, two tables. Перед одной вещью нужен артикль a или an: a chair, an armchair. Где стоит вещь, показывают предлоги: on the table, in the cupboard, next to the sofa.\n\nThe key is on the table. — Ключ лежит на столе.\nThere is a plate in the cupboard. — В шкафу стоит тарелка.",
   "pattern": "a/an + предмет · The … is on / in / next to …",
   "mistake": "Артикль нужен и в простом предложении — This is a table, а не «This is table».",
+  "focus": ["a/an"],
+  "wrong": "This is table.",
+  "right": "This is a table.",
   "exercises": [
     {
       "id": "a1.home-essentials.key",

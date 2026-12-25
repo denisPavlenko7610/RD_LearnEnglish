@@ -3,9 +3,12 @@
   "level": "B2",
   "title": "Передача информации",
   "goal": "Передать сообщение и сформулировать косвенный вопрос.",
-  "rule": "В косвенном вопросе порядок слов утвердительный: where the file is. В прошедшем reported speech времена часто сдвигаются назад, если контекст этого требует.\n\nCould you tell me where the file is?\nHe said that he was busy at that moment.",
+  "rule": "В косвенном вопросе порядок слов утвердительный: where the file is. В прошедшем reported speech времена часто сдвигаются назад, если контекст этого требует.\n\nCould you tell me where the file is? — Не подскажете, где находится файл?\nHe said that he was busy at that moment. — Он сказал, что в тот момент был занят.",
   "pattern": "Could you tell me where … is? · He said that …",
   "mistake": "Не переставляйте is вперёд в косвенном вопросе: where the file is, а не «where is the file».",
+  "focus": ["Could you tell me", "He said that"],
+  "wrong": "Could you tell me where is the file?",
+  "right": "Could you tell me where the file is?",
   "exercises": [
     {
       "id": "b2.reporting.01",

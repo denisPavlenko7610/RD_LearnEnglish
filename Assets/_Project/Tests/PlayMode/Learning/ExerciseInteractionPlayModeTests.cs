@@ -92,6 +92,7 @@ namespace LearnEnglish.PlayTests
 			var translation = unit.exercises.Single(x => x.id == "a2.word-use.03");
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			PreferTyping();
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			SetPrivateMember(view, "SelectedUnitIndex", Array.FindIndex(curriculum.units, x => x.id == unit.id));
@@ -220,6 +221,7 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
+			PreferTyping();
 
 			Press("levelA1");
 			int topicIndex = Array.IndexOf(curriculum.units.Where(x => x.level == unit.level).ToArray(), unit);
@@ -231,7 +233,11 @@ namespace LearnEnglish.PlayTests
 			view.SendMessage("ShowIntroduction");
 			Assert.That(Root.Q("introRule").Q<Label>("ruleExplanation").text, Does.Contain("Get off"));
 			Assert.That(Shown("modelPractice"), Is.True);
-			Assert.That(Root.Q<Button>("playRecording").enabledSelf, Is.False);
+			Assert.That(Shown("recordModel"), Is.False);
+			Press("recorderOpen");
+			Assert.That(Shown("recordModel"), Is.True);
+			Assert.That(Shown("playRecording"), Is.False);
+			Assert.That(Shown("clearRecording"), Is.False);
 			Press("beginButton");
 			AssertTranscriptVisible(unit.exercises[0]);
 
@@ -313,6 +319,7 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
 			);
+			PreferTyping();
 
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			SetPrivateMember(view, "SelectedUnitIndex", Array.IndexOf(curriculum.units, unit));

@@ -6,6 +6,9 @@
   "rule": "1 — one, 2 — two, 3 — three, 4 — four, 5 — five, 6 — six, 7 — seven, 8 — eight, 9 — nine, 10 — ten. Чтобы заказать несколько напитков, назовите число: Two coffees, please. Во множественном числе обычно добавляют -s: one coffee, two coffees.\n\nTwo teas, please. — Два чая, пожалуйста.\nOne water, please. — Одну воду, пожалуйста.",
   "pattern": "[число] + [предмет]s, please.",
   "mistake": "После two и больше нужно множественное число: two coffees, а не «two coffee».",
+  "focus": ["two"],
+  "wrong": "two coffee",
+  "right": "two coffees",
   "exercises": [
     {
       "id": "a0.numbers.01",
@@ -269,14 +272,14 @@
         "two"
       ],
       "options": [],
-      "hint": "Начало ответа: tw…",
+      "hint": "Слово для количества чашек, указанного после have.",
       "explanation": "Two — «два». Читается [ту].",
       "vocabularyTerm": "two",
       "vocabularyMeaning": "два",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Table for ___, please. (Столик на двоих. Начните с t.)",
-        "hint": "Начало ответа: tw…",
+        "hint": "Сколько гостей можно разместить за этим столиком?",
         "explanation": "Two — «два». Читается [ту]."
       },
       "lesson": 3,

@@ -6,6 +6,9 @@
   "rule": "Вежливый вопрос можно начать с Could you tell me…? Для маршрута полезны go straight, turn left/right и go past.\n\nCould you tell me how to get to the library? — Не подскажете, как пройти к библиотеке?",
   "pattern": "Could you tell me how to get to …?",
   "mistake": "После Could you tell me порядок слов прямой: where the library is, а не «where is the library».",
+  "focus": ["Could you tell me"],
+  "wrong": "Could you tell me where is the library?",
+  "right": "Could you tell me where the library is?",
   "exercises": [
     {
       "id": "a2.ask-directions.01",

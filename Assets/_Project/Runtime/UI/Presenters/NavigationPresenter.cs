@@ -88,7 +88,7 @@ namespace LearnEnglish
 
 		internal bool GoBack()
 		{
-			if (_view.Root.Q(className: GenericDropdownMenu.ussClassName) != null)
+			if (DropdownOpen())
 				return false;
 
 			if (_view.LessonExitOpen)
@@ -113,6 +113,22 @@ namespace LearnEnglish
 				_view.PracticePresenter.ReturnToCatalog();
 			else
 				return false;
+
+			return true;
+		}
+
+		internal bool LeaveFromHome()
+		{
+			if (!_view.BackLeavesApp || DropdownOpen())
+				return false;
+
+			if (!CanNavigateMainNavigation() || _view.SettingsSession.HasPendingSave)
+				return true;
+
+			if (_view.HomeNavigationTarget == EverydayView.MainNavPractice)
+				NavigateMainNavigation(EverydayView.MainNavToday);
+			else
+				_view.LeaveApp();
 
 			return true;
 		}
@@ -153,6 +169,8 @@ namespace LearnEnglish
 
 		private bool ActivityOpen() => _view.LessonOpen || _view.PlacementPresenter.PlacementOpen ||
 			IsShown(nameof(EverydayUi.personalEntryForm));
+
+		private bool DropdownOpen() => _view.Root.Q(className: GenericDropdownMenu.ussClassName) != null;
 
 		private bool IsShown(string name) => !_view.E(name).ClassListContains(EverydayView.Hidden);
 	}
