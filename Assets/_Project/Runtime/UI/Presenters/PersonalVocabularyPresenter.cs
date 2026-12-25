@@ -38,10 +38,8 @@ namespace LearnEnglish
 
 		internal void BindPersonalVocabulary()
 		{
-			_view.B(EverydayUi.personalVocabularyButton).text = _view.T("personalVocabularyButton");
 			_view.B(EverydayUi.personalVocabularyButton).clicked += OpenPersonalVocabulary;
 			_view.PersonalVocabularyTransferPresenter.BindPersonalVocabularyTransfer();
-			_view.B(EverydayUi.personalVocabularyBack).text = _view.T("personalVocabularyBack");
 			_view.B(EverydayUi.personalVocabularyBack).clicked += BackFromPersonalVocabulary;
 			_view.B(EverydayUi.personalVocabularyAdd).text = _view.T("personalVocabularyAdd");
 			_view.B(EverydayUi.personalVocabularyAdd).clicked += () => OpenPersonalEntryEditor(string.Empty,
@@ -232,8 +230,6 @@ namespace LearnEnglish
 				_view.LessonOpen = true;
 				_view.Show(EverydayUi.personalVocabularyScreen, false);
 				_view.Show(EverydayUi.lessonScreen, true);
-				_view.B(EverydayUi.homeButton).text = _view.T(_view.VocabularyPresenter.ReturnToVocabulary
-					? "vocabularyReturn" : "homeButton");
 				_view.ExercisePresenter.RenderExercise();
 				return;
 			}
@@ -260,6 +256,23 @@ namespace LearnEnglish
 			_pendingPersonalSaveAction = PersonalSaveAction.None;
 			_view.L(EverydayUi.personalVocabularyStatus).text = string.Empty;
 			CompletePersonalEntryFlow();
+		}
+
+		internal void RenderBack()
+		{
+			bool editing = !_view.E(EverydayUi.personalEntryForm).ClassListContains(EverydayView.Hidden);
+			bool layerOpen = editing ||
+				!_view.E(EverydayUi.personalDeleteConfirmation).ClassListContains(EverydayView.Hidden) ||
+				_view.PersonalVocabularyTransferPresenter.IsPersonalVocabularyTransferPanelOpen();
+			string label = _view.NavigationPresenter.HomeLabel();
+			if (editing && _personalEditorReturnToLesson)
+				label = _view.T("backToLesson");
+			else if (editing && _personalEditorReturnToVocabulary)
+				label = _view.T("vocabularyReturn");
+			else if (layerOpen)
+				label = _view.T("personalVocabularyReturn");
+
+			_view.B(EverydayUi.personalVocabularyBack).text = label;
 		}
 
 		internal void BackFromPersonalVocabulary()
@@ -497,7 +510,6 @@ namespace LearnEnglish
 					RefreshPersonalCurriculum();
 					var action = _pendingPersonalSaveAction;
 					_pendingPersonalSaveAction = PersonalSaveAction.None;
-					_view.L(EverydayUi.personalVocabularyStatus).text = string.Empty;
 					if (action == PersonalSaveAction.Editor)
 						CompletePersonalEntryFlow();
 					else if (action == PersonalSaveAction.Delete)
@@ -534,10 +546,11 @@ namespace LearnEnglish
 
 		private void RefreshPersonalCurriculum()
 		{
-			if (!_view.Session.HasPersonalVocabularySteps)
+			bool planStepsDropped = !_view.Session.HasPersonalVocabularySteps &&
 				_view.Session.UpdatePersonalVocabularyEntries(PersonalVocabularySession.Entries);
-			if (_view.Session.CheckpointUnavailable)
-				_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("personalVocabularyCheckpointUnavailable");
+			_view.L(EverydayUi.personalVocabularyStatus).text = _view.Session.CheckpointUnavailable
+				? _view.T("personalVocabularyCheckpointUnavailable")
+				: planStepsDropped ? _view.T("personalVocabularyPlanStepsDropped") : string.Empty;
 		}
 
 		internal void UpdatePersonalVocabularyControls()

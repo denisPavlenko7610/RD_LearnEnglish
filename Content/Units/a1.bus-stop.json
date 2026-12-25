@@ -3,7 +3,9 @@
   "level": "A1",
   "title": "Остановка и автобус",
   "goal": "Найти нужный автобус, спросить водителя, купить билет и сказать, где вы выйдете.",
-  "rule": "Does this bus go to …? — «Этот автобус едет до …?». После does глагол без -s. Which bus goes to …? — «Какой автобус едет до …?»: Which bus здесь подлежащее, поэтому does не нужен. Get off — выйти, get on — сесть, wait for — ждать. Для русскоязычных: be обязателен (The bus is late), перед ticket нужен артикль (a ticket), после wait нужен for.\n\nDoes this bus go to the airport? — Этот автобус едет в аэропорт?\nGet off at the next stop. — Выйдите на следующей остановке.",
+  "rule": "Does this bus go to …? — «Этот автобус едет до …?». После does глагол без -s. Which bus goes to …? — «Какой автобус едет до …?»: Which bus здесь подлежащее, поэтому does не нужен. Get off — выйти, get on — сесть, wait for — ждать.\n\nDoes this bus go to the airport? — Этот автобус едет в аэропорт?\nGet off at the next stop. — Выйдите на следующей остановке.",
+  "pattern": "Does this bus go to …? · Which bus goes to …?",
+  "mistake": "be обязателен (The bus is late), перед ticket нужен артикль (a ticket), после wait нужен for.",
   "exercises": [
     {
       "id": "a1.bus-stop.01",

@@ -47,8 +47,8 @@ namespace LearnEnglish.PlayTests
 			AssertWithinRoot(appRoot, "subjectAll");
 
 			Press("mainNavProgress");
-			yield return WaitFor(() => Shown("progressScreen") && Root.Q<ListView>("courseRoadmapList").worldBound.width > 0);
-			AssertWithinRoot(appRoot, "courseRoadmapList");
+			yield return WaitFor(() => Shown("progressScreen") && Root.Q<ListView>("courseRoadmapListA0").worldBound.width > 0);
+			AssertWithinRoot(appRoot, "courseRoadmapListA0");
 		}
 
 		private static void AssertWithinRoot(VisualElement appRoot, string name)

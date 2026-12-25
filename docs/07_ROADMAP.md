@@ -23,7 +23,7 @@ scope decisions. [Validation](VALIDATION.md) records executed checks and current
 
 ## Delivery plan
 
-Phases follow risk: first what makes learning wrong, then daily use, then breadth. Phase 1 is implemented except the rest of LE-227;
+Phases follow risk: first what makes learning wrong, then daily use, then breadth. Phase 1 is implemented;
 [Tasks](TASKS.md) holds the details and acceptance of each item.
 
 | Phase | Goal | Tasks | Exit condition |
@@ -42,6 +42,10 @@ Phases follow risk: first what makes learning wrong, then daily use, then breadt
 
 Done on 23 December 2026: modern anime style with dialogue partners (LE-300), ten themes, the fox companion, milestones, theme of the week, sounds and effects (LE-294 to
 LE-297). Real-device performance, battery use and sound balance are not checked.
+
+Done on 25 December 2026: one companion at a time with stories instead of tips (LE-476). The pilot
+adventure "Station Aurora" (food, A1) has six episodes where the learner is the hero (LE-477, LE-478, LE-480 to LE-482, LE-484).
+Planned: its review by the owner, then more seasons (LE-479, LE-483 to LE-497), and richer hosts (LE-498 to LE-514).
 
 ### Phase 2A order
 

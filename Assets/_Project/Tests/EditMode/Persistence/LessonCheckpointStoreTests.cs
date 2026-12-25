@@ -50,26 +50,6 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void MarkUnavailableClearsRememberedCheckpoint()
-		{
-			var store = new LessonCheckpointStore(
-				new MemoryRepository(),
-				null,
-				Checkpoint(),
-				false,
-				false,
-				true,
-				false
-			);
-
-			store.MarkUnavailable();
-
-			Assert.That(store.CheckpointUnavailable, Is.True);
-			Assert.That(store.CheckpointInSkillProfile, Is.True);
-			Assert.That(store.LastCheckpoint, Is.Null);
-		}
-
-		[Test]
 		public void ForgetClearedResetsCheckpointState()
 		{
 			var store = new LessonCheckpointStore(

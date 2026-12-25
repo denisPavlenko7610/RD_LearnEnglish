@@ -39,6 +39,38 @@ namespace LearnEnglish.PlayTests
 		};
 
 		[UnityTest]
+		public IEnumerator ProgressGroupsTopicsInOneScrollAreaAndOpensATopic()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var first = curriculum.units.First(unit => unit.level == "A0");
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Press("progressButton");
+			var list = Root.Q<ListView>("courseRoadmapListA0");
+			yield return WaitFor(() => list.Query<Button>("roadmapUnitRow").ToList().Count == list.itemsSource.Count &&
+				list.worldBound.height > 0);
+
+			Assert.That(Root.Q<Foldout>("courseRoadmapGroupA0").value, Is.True);
+			Assert.That(list.worldBound.height, Is.EqualTo(list.itemsSource.Count * list.fixedItemHeight).Within(1));
+			var rows = list.Query<Button>("roadmapUnitRow").ToList();
+			foreach (var row in rows)
+				Assert.That(row.Q("roadmapUnitBar").parent.worldBound.yMax, Is.LessThanOrEqualTo(row.worldBound.yMax + 1));
+			var skills = Root.Q<ListView>("progressSkillList");
+			foreach (var card in skills.Query<VisualElement>(className: "progress-skill-card").ToList())
+				Assert.That(card.Q("progressSkillTransfer").parent.worldBound.yMax,
+					Is.LessThanOrEqualTo(card.worldBound.yMax + 1));
+
+			var button = rows.Single(row => row.Q<Label>("roadmapUnitTitle").text == first.title);
+			Press(button);
+
+			Assert.That(Shown("progressScreen"), Is.False);
+			Assert.That(Shown("homeScreen"), Is.True);
+			Assert.That(Shown("practiceTopic"), Is.True);
+		}
+
+		[UnityTest]
 		public IEnumerator ProgressSeparatesKnowledgeStatusDelayedRecallTransferAndRefresh()
 		{
 			var catalog = JsonUtility.FromJson<SkillCatalog>(

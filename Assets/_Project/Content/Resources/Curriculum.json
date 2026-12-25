@@ -6,6 +6,8 @@
       "title": "Привет и пока",
       "goal": "Поздороваться, попрощаться и сказать «спасибо» и «пожалуйста».",
       "rule": "Hello и Hi — «привет». Good morning — «доброе утро». Goodbye и Bye — «до свидания», «пока». Thank you — «спасибо». Please — «пожалуйста», когда вы о чём-то просите. Читаются: hello [хэлоу], goodbye [гудбай], thank you [сэнк ю], please [плиз].\n\nHello! — Здравствуйте!\nThank you. Goodbye! — Спасибо. До свидания!",
+      "pattern": "Hello! · Thank you. · Goodbye!",
+      "mistake": "Goodbye говорят только при прощании — при встрече нужно Hello или Hi.",
       "exercises": [
         {
           "id": "a0.hello.01",
@@ -412,6 +414,8 @@
       "title": "Меня зовут…",
       "goal": "Назвать своё имя, спросить имя и сказать, откуда вы.",
       "rule": "My name is Anna — «Меня зовут Анна». Короче: I'm Anna (I'm = I am). What's your name? — «Как вас зовут?». Nice to meet you — «приятно познакомиться». Where are you from? — «Откуда вы?». I'm from Ukraine — «Я из Украины».\n\nWhat's your name? — Как вас зовут?\nI'm from Poland. — Я из Польши.",
+      "pattern": "My name is … · I'm from …",
+      "mistake": "Не пропускайте am: I'm from Poland, а не «I from Poland».",
       "exercises": [
         {
           "id": "a0.my-name.01",
@@ -825,6 +829,8 @@
       "title": "Кофе, пожалуйста",
       "goal": "Заказать напиток и поблагодарить.",
       "rule": "Назовите напиток и добавьте please: Coffee, please. — «Кофе, пожалуйста». Coffee — кофе, tea — чай, water — вода. Here you are — «вот, пожалуйста», когда что-то подают. Can I have …? — «Можно мне …?». Читаются: coffee [кофи], tea [ти], water [уотэ].\n\nCoffee, please. — Кофе, пожалуйста.\nCan I have tea, please? — Можно мне чай, пожалуйста?",
+      "pattern": "[напиток], please. · Can I have …, please?",
+      "mistake": "Одного названия напитка мало для вежливой просьбы — добавляйте please.",
       "exercises": [
         {
           "id": "a0.coffee.01",
@@ -1227,6 +1233,8 @@
       "title": "Числа от 1 до 10",
       "goal": "Назвать число и заказать несколько напитков.",
       "rule": "1 — one, 2 — two, 3 — three, 4 — four, 5 — five, 6 — six, 7 — seven, 8 — eight, 9 — nine, 10 — ten. Чтобы заказать несколько напитков, назовите число: Two coffees, please. Во множественном числе обычно добавляют -s: one coffee, two coffees.\n\nTwo teas, please. — Два чая, пожалуйста.\nOne water, please. — Одну воду, пожалуйста.",
+      "pattern": "[число] + [предмет]s, please.",
+      "mistake": "После two и больше нужно множественное число: two coffees, а не «two coffee».",
       "exercises": [
         {
           "id": "a0.numbers.01",
@@ -1626,6 +1634,8 @@
       "title": "Моя семья",
       "goal": "Показать близких и сказать, кто это.",
       "rule": "This is my mother. — «Это моя мама». My — «мой, моя, моё»: my mother, my brother. Mother — мама, father — папа, sister — сестра, brother — брат, friend — друг или подруга, family — семья. Читаются: mother [мазэ], father [фазэ], sister [систэ], brother [бразэ].\n\nThis is my sister. — Это моя сестра.\nThis is my friend. — Это мой друг.",
+      "pattern": "This is my [родственник].",
+      "mistake": "Не пропускайте is: This is my mother, а не «This my mother».",
       "exercises": [
         {
           "id": "a0.family.01",
@@ -2028,6 +2038,8 @@
       "title": "Дни недели",
       "goal": "Назвать день недели и сказать, какой сегодня день.",
       "rule": "Monday — понедельник, Tuesday — вторник, Wednesday — среда, Thursday — четверг, Friday — пятница, Saturday — суббота, Sunday — воскресенье. Названия дней пишут с большой буквы. Today is Monday. — «Сегодня понедельник». Читаются: Monday [мандэй], Friday [фрайдэй], Sunday [сандэй].\n\nToday is Friday. — Сегодня пятница.\nToday is Saturday. — Сегодня суббота.",
+      "pattern": "Today is [день недели].",
+      "mistake": "День недели с маленькой буквы — ошибка: пишите Monday, а не «monday».",
       "exercises": [
         {
           "id": "a0.days.01",
@@ -2426,6 +2438,8 @@
       "title": "Где что лежит",
       "goal": "Спросить, где вещь, и сказать, где она лежит.",
       "rule": "Where is the key? — «Где ключ?» Ответ: It's on the table. — «Он на столе». On — «на», in — «в»: on the table, in the bag. Key — ключ, bag — сумка, phone — телефон, book — книга, table — стол. Here — «здесь», there — «там». Читаются: key [ки], bag [бэг], phone [фоун], book [бук], table [тэйбл], here [хиэ].\n\nWhere is my phone? — Где мой телефон?\nIt's in the bag. — Он в сумке.",
+      "pattern": "Where is …? — It's on / in …",
+      "mistake": "Не пропускайте it и is: It's on the table, а не «On table».",
       "exercises": [
         {
           "id": "a0.where-things.01",
@@ -2829,7 +2843,9 @@
       "level": "A1",
       "title": "Знакомство и работа",
       "goal": "Представиться, спросить имя и профессию, сказать, откуда вы, и представить коллегу.",
-      "rule": "Для I используйте am, для he/she/it — is, для you/we/they — are. В вопросе be стоит перед подлежащим: Are you ready? Where are you from? — «Откуда вы?». Перед профессией нужен артикль: a teacher, an engineer. Притяжательные слова: my, your, his, her. Для русскоязычных: be обязателен — I am a teacher, а не «I teacher».\n\nI am an engineer. — Я инженер.\nAre you ready? — Вы готовы?",
+      "rule": "Для I используйте am, для he/she/it — is, для you/we/they — are. В вопросе be стоит перед подлежащим: Are you ready? Where are you from? — «Откуда вы?». Перед профессией нужен артикль: a teacher, an engineer. Притяжательные слова: my, your, his, her.\n\nI am an engineer. — Я инженер.\nAre you ready? — Вы готовы?",
+      "pattern": "I am · he/she/it is · you/we/they are",
+      "mistake": "be обязателен — I am a teacher, а не «I teacher».",
       "exercises": [
         {
           "id": "a1.introductions.01",
@@ -3645,7 +3661,9 @@
       "level": "A1",
       "title": "Числа, цены и деньги",
       "goal": "Называть числа и цены, понимать сумму и расплатиться.",
-      "rule": "Числа до ста строятся просто: twenty-one, thirty-five, a hundred. Цену в фунтах читают так: £3.50 — three pounds fifty. How much is it? — «Сколько стоит?», How much are they? — о нескольких вещах. Pay by card и pay in cash — заплатить картой и наличными. Для русскоязычных: после числа больше одного нужно pounds, а числа от 21 до 99 пишутся через дефис.\n\nHow much is the ticket? — Сколько стоит билет?\nIt is three pounds fifty. — Три фунта пятьдесят.",
+      "rule": "Числа до ста строятся просто: twenty-one, thirty-five, a hundred. Цену в фунтах читают так: £3.50 — three pounds fifty. How much is it? — «Сколько стоит?», How much are they? — о нескольких вещах. Pay by card и pay in cash — заплатить картой и наличными.\n\nHow much is the ticket? — Сколько стоит билет?\nIt is three pounds fifty. — Три фунта пятьдесят.",
+      "pattern": "How much is …? — It is … pounds …",
+      "mistake": "После числа больше одного нужно pounds, а числа от 21 до 99 пишутся через дефис.",
       "exercises": [
         {
           "id": "a1.numbers-money.01",
@@ -4425,7 +4443,9 @@
       "level": "A1",
       "title": "Вопросительные слова",
       "goal": "Задавать простые вопросы с what, where, who, when, why и how и понимать ответ.",
-      "rule": "What — что, where — где, who — кто, when — когда, why — почему, how — как. Вопросительное слово стоит в начале: Where do you live? С be глагол идёт после него: Where is the bank? Why — вопрос, because — ответ. Для русскоязычных: после вопросительного слова нужен do или does — Where do you work?, а не «Where you work?».\n\nWhere do you live? — Где вы живёте?\nWhy are you late? — Почему вы опоздали?",
+      "rule": "What — что, where — где, who — кто, when — когда, why — почему, how — как. Вопросительное слово стоит в начале: Where do you live? С be глагол идёт после него: Where is the bank? Why — вопрос, because — ответ.\n\nWhere do you live? — Где вы живёте?\nWhy are you late? — Почему вы опоздали?",
+      "pattern": "What / Where / Why + do/does + подлежащее + глагол?",
+      "mistake": "После вопросительного слова нужен do или does — Where do you work?, а не «Where you work?».",
       "exercises": [
         {
           "id": "a1.question-words.01",
@@ -5202,7 +5222,9 @@
       "level": "A1",
       "title": "Обычный рабочий день",
       "goal": "Рассказать о своём дне, назвать время и частоту и задать вопрос о привычках.",
-      "rule": "Present Simple описывает привычки и расписание. После he/she/it добавляйте -s. В вопросах и отрицаниях используйте do/does и don’t/doesn’t; после does глагол без -s: Does she work…? Время: at nine, on Monday, in the morning. Для русскоязычных: -s нужен только с he/she/it, а в вопросе он «переходит» к does.\n\nI work from home.\nDoes she work on Fridays?",
+      "rule": "Present Simple описывает привычки и расписание. После he/she/it добавляйте -s. В вопросах и отрицаниях используйте do/does и don’t/doesn’t; после does глагол без -s: Does she work…? Время: at nine, on Monday, in the morning.\n\nI work from home.\nDoes she work on Fridays?",
+      "pattern": "I/you/we/they work · he/she/it works · Does she work?",
+      "mistake": "-s нужен только с he/she/it, а в вопросе он «переходит» к does.",
       "exercises": [
         {
           "id": "a1.routines.01",
@@ -6054,7 +6076,9 @@
       "level": "A1",
       "title": "Кафе и простые просьбы",
       "goal": "Заказать еду и напиток, понять цену, заплатить и вежливо отказаться от лишнего.",
-      "rule": "Can I have ...? — простая вежливая просьба. Порцию в кафе называют с артиклем: a coffee, a tea, a sandwich. Воду и сахар посчитать нельзя, поэтому some water, some sugar. Would you like …? — «Хотите …?». How much is …? — «Сколько стоит …?». Для русскоязычных: артикль нужен перед исчисляемым предметом, а несколько предметов получают -s или -es (two sandwiches).\n\nCan I have a coffee, please?\nI would like an apple.",
+      "rule": "Can I have ...? — простая вежливая просьба. Порцию в кафе называют с артиклем: a coffee, a tea, a sandwich. Воду и сахар посчитать нельзя, поэтому some water, some sugar. Would you like …? — «Хотите …?». How much is …? — «Сколько стоит …?».\n\nCan I have a coffee, please?\nI would like an apple.",
+      "pattern": "Can I have a/an …, please? · Would you like …?",
+      "mistake": "Артикль нужен перед исчисляемым предметом, а несколько предметов получают -s или -es (two sandwiches).",
       "exercises": [
         {
           "id": "a1.services.01",
@@ -6886,7 +6910,9 @@
       "level": "A1",
       "title": "Остановка и автобус",
       "goal": "Найти нужный автобус, спросить водителя, купить билет и сказать, где вы выйдете.",
-      "rule": "Does this bus go to …? — «Этот автобус едет до …?». После does глагол без -s. Which bus goes to …? — «Какой автобус едет до …?»: Which bus здесь подлежащее, поэтому does не нужен. Get off — выйти, get on — сесть, wait for — ждать. Для русскоязычных: be обязателен (The bus is late), перед ticket нужен артикль (a ticket), после wait нужен for.\n\nDoes this bus go to the airport? — Этот автобус едет в аэропорт?\nGet off at the next stop. — Выйдите на следующей остановке.",
+      "rule": "Does this bus go to …? — «Этот автобус едет до …?». После does глагол без -s. Which bus goes to …? — «Какой автобус едет до …?»: Which bus здесь подлежащее, поэтому does не нужен. Get off — выйти, get on — сесть, wait for — ждать.\n\nDoes this bus go to the airport? — Этот автобус едет в аэропорт?\nGet off at the next stop. — Выйдите на следующей остановке.",
+      "pattern": "Does this bus go to …? · Which bus goes to …?",
+      "mistake": "be обязателен (The bus is late), перед ticket нужен артикль (a ticket), после wait нужен for.",
       "exercises": [
         {
           "id": "a1.bus-stop.01",
@@ -7675,7 +7701,9 @@
       "level": "A1",
       "title": "Слова для поездки на автобусе",
       "goal": "Понять, где сесть, какой маршрут выбрать и где выйти.",
-      "rule": "В городе удобно различать виды транспорта: bus — автобус, tram — трамвай, train — поезд, taxi — такси. Способ передвижения называют с by и без артикля: by bus, by train; «пешком» — on foot. Stop — остановка, station — вокзал или станция, route — маршрут, journey — поездка. Для русскоязычных: не говорите by the bus, артикль здесь не нужен.\n\nI go to work by bus. — Я езжу на работу на автобусе.\nWe go to the airport by taxi. — Мы едем в аэропорт на такси.",
+      "rule": "В городе удобно различать виды транспорта: bus — автобус, tram — трамвай, train — поезд, taxi — такси. Способ передвижения называют с by и без артикля: by bus, by train; «пешком» — on foot. Stop — остановка, station — вокзал или станция, route — маршрут, journey — поездка.\n\nI go to work by bus. — Я езжу на работу на автобусе.\nWe go to the airport by taxi. — Мы едем в аэропорт на такси.",
+      "pattern": "go by bus / train · go on foot",
+      "mistake": "Не говорите by the bus, артикль здесь не нужен.",
       "exercises": [
         {
           "id": "a1.bus-vocabulary.bus-stop",
@@ -8261,7 +8289,9 @@
       "level": "A1",
       "title": "Действия в дороге",
       "goal": "Сесть в транспорт, выйти и вернуться за вещью.",
-      "rule": "Фразовый глагол — это глагол с частицей, и его значение часто нельзя угадать. Get on и get off — сесть в автобус или поезд и выйти из них; get in и get out of — сесть в машину или такси и выйти из них. Come back — вернуться, set off — отправиться в путь, slow down — снизить скорость. Для русскоязычных: частица зависит от транспорта — get on the bus, но get in the taxi.\n\nGet on the bus here. — Садитесь на автобус здесь.\nPlease get out of the taxi. — Пожалуйста, выйдите из такси.",
+      "rule": "Фразовый глагол — это глагол с частицей, и его значение часто нельзя угадать. Get on и get off — сесть в автобус или поезд и выйти из них; get in и get out of — сесть в машину или такси и выйти из них. Come back — вернуться, set off — отправиться в путь, slow down — снизить скорость.\n\nGet on the bus here. — Садитесь на автобус здесь.\nPlease get out of the taxi. — Пожалуйста, выйдите из такси.",
+      "pattern": "get on / off the bus · get in / out of the car",
+      "mistake": "Частица зависит от транспорта — get on the bus, но get in the taxi.",
       "exercises": [
         {
           "id": "a1.public-transport-actions.get-on",
@@ -8808,7 +8838,9 @@
       "level": "A1",
       "title": "Размер одежды",
       "goal": "Спросить о размере и цвете, примерить вещь и сказать, что вы берёте.",
-      "rule": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on. This и that — для одной вещи, these и those — для нескольких: these shoes. Too big — «слишком большой». Для русскоязычных: shoes, jeans и trousers — во множественном числе, поэтому these jeans, try them on.\n\nDo you have this in a larger size? — Есть это на размер больше?\nCan I try it on? — Можно это примерить?",
+      "rule": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on. This и that — для одной вещи, these и those — для нескольких: these shoes. Too big — «слишком большой».\n\nDo you have this in a larger size? — Есть это на размер больше?\nCan I try it on? — Можно это примерить?",
+      "pattern": "Do you have this in …? · Can I try it on?",
+      "mistake": "shoes, jeans и trousers — во множественном числе, поэтому these jeans, try them on.",
       "exercises": [
         {
           "id": "a1.shop-size.01",
@@ -9683,7 +9715,9 @@
       "level": "A1",
       "title": "Часы работы",
       "goal": "Спросить, когда открыто нужное место, и понять расписание работы.",
-      "rule": "What time does … open? — вопрос о часах открытия. At ставьте перед точным временем, on — перед днями недели. Open from nine to five — открыто с девяти до пяти; open until six — открыто до шести. Для русскоязычных: после does глагол без -s (What time does it close?), а время 9:30 читают nine thirty или half past nine.\n\nWhat time does the library open? — Во сколько открывается библиотека?\nIt opens at ten on Sundays. — По воскресеньям она открывается в десять.",
+      "rule": "What time does … open? — вопрос о часах открытия. At ставьте перед точным временем, on — перед днями недели. Open from nine to five — открыто с девяти до пяти; open until six — открыто до шести.\n\nWhat time does the library open? — Во сколько открывается библиотека?\nIt opens at ten on Sundays. — По воскресеньям она открывается в десять.",
+      "pattern": "What time does … open? · Open from … to …",
+      "mistake": "После does глагол без -s (What time does it close?), а время 9:30 читают nine thirty или half past nine.",
       "exercises": [
         {
           "id": "a1.opening-hours.01",
@@ -10566,7 +10600,9 @@
       "level": "A1",
       "title": "Дни, даты и месяцы",
       "goal": "Назвать день недели, месяц и дату и договориться о дне встречи.",
-      "rule": "Дни недели и месяцы пишутся с большой буквы: Monday, May. День недели — с on: on Friday; месяц — с in: in May. Порядковые числа: first, second, third, fourth, fifth. What day is it? — «Какой сегодня день?» What’s the date? — «Какое сегодня число?» Для русскоязычных: по-английски on Monday, а не «in Monday».\n\nThe meeting is on Friday. — Встреча в пятницу.\nMy birthday is in May. — Мой день рождения в мае.",
+      "rule": "Дни недели и месяцы пишутся с большой буквы: Monday, May. День недели — с on: on Friday; месяц — с in: in May. Порядковые числа: first, second, third, fourth, fifth. What day is it? — «Какой сегодня день?» What’s the date? — «Какое сегодня число?»\n\nThe meeting is on Friday. — Встреча в пятницу.\nMy birthday is in May. — Мой день рождения в мае.",
+      "pattern": "on + день · in + месяц",
+      "mistake": "По-английски on Monday, а не «in Monday».",
       "exercises": [
         {
           "id": "a1.dates-and-days.01",
@@ -11343,7 +11379,9 @@
       "level": "A1",
       "title": "Осмотр квартиры",
       "goal": "Спросить о квартире, понять объявление, узнать цену и расположение и описать комнату.",
-      "rule": "There is — когда говорим об одном предмете, there are — о нескольких. В вопросе is или are идёт первым: Is there a lift? Предлоги места: in, on, under, next to. Отрицание: There is no lift или There isn’t a lift. Для русскоязычных: английское предложение начинается с there is или there are, а не с предмета: «Есть стол» — There is a table.\n\nIs there a washing machine? — Есть стиральная машина?\nThere are two chairs in the kitchen. — На кухне два стула.",
+      "rule": "There is — когда говорим об одном предмете, there are — о нескольких. В вопросе is или are идёт первым: Is there a lift? Предлоги места: in, on, under, next to. Отрицание: There is no lift или There isn’t a lift.\n\nIs there a washing machine? — Есть стиральная машина?\nThere are two chairs in the kitchen. — На кухне два стула.",
+      "pattern": "There is + один · There are + несколько · Is there …?",
+      "mistake": "Английское предложение начинается с there is или there are, а не с предмета: «Есть стол» — There is a table.",
       "exercises": [
         {
           "id": "a1.room-viewing.01",
@@ -12216,7 +12254,9 @@
       "level": "A1",
       "title": "Контакты и запись",
       "goal": "Назвать свои контакты, записаться на приём или забронировать столик и попросить повторить.",
-      "rule": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to. What’s your phone number? — «Какой у вас номер телефона?» Номер называют по цифрам, а дату — с днём недели: Monday, 5 May. Для русскоязычных: в адресе электронной почты @ читают at, а точку — dot; после can нет to.\n\nCan you spell your name? — Можете назвать имя по буквам?\nCan you repeat that, please? — Можете повторить, пожалуйста?",
+      "rule": "Can you …? — простая просьба. Spell значит назвать слово по буквам, repeat — повторить. После can глагол идёт без to. What’s your phone number? — «Какой у вас номер телефона?» Номер называют по цифрам, а дату — с днём недели: Monday, 5 May.\n\nCan you spell your name? — Можете назвать имя по буквам?\nCan you repeat that, please? — Можете повторить, пожалуйста?",
+      "pattern": "Can you + глагол …?",
+      "mistake": "В адресе электронной почты @ читают at, а точку — dot; после can нет to.",
       "exercises": [
         {
           "id": "a1.contact-details.01",
@@ -13105,7 +13145,9 @@
       "level": "A1",
       "title": "Самочувствие и помощь",
       "goal": "Сказать, что болит или как вы себя чувствуете, попросить помощи и понять простой совет.",
-      "rule": "Жалобу описывают так: I have a headache — «у меня болит голова»; I feel ill — «я плохо себя чувствую»; My back hurts — «болит спина». Совет: You should rest — «вам стоит отдохнуть». Вопрос What’s the matter? — «Что случилось?» Для русскоязычных: при боли говорят I have a headache с артиклем, а не «I have headache».\n\nI have a headache. — У меня болит голова.\nWhat’s the matter? — Что случилось?",
+      "rule": "Жалобу описывают так: I have a headache — «у меня болит голова»; I feel ill — «я плохо себя чувствую»; My back hurts — «болит спина». Совет: You should rest — «вам стоит отдохнуть». Вопрос What’s the matter? — «Что случилось?»\n\nI have a headache. — У меня болит голова.\nWhat’s the matter? — Что случилось?",
+      "pattern": "I have a … · My … hurts · You should …",
+      "mistake": "При боли говорят I have a headache с артиклем, а не «I have headache».",
       "exercises": [
         {
           "id": "a1.health-basics.01",
@@ -13877,7 +13919,9 @@
       "level": "A1",
       "title": "Где встретимся",
       "goal": "Договориться о месте и времени встречи и объяснить, где вы находитесь.",
-      "rule": "Outside — снаружи, next to — рядом, opposite — напротив, between — между. Let’s meet … — простое предложение о встрече. Shall we meet at six? — «Давайте встретимся в шесть?» How about Friday? — «А как насчёт пятницы?» Для русскоязычных: после Let’s и shall we глагол без to (Let’s meet), а время называют с at: at six.\n\nLet’s meet outside the cinema. — Встретимся у кинотеатра снаружи.\nThe café is opposite the library. — Кафе напротив библиотеки.",
+      "rule": "Outside — снаружи, next to — рядом, opposite — напротив, between — между. Let’s meet … — простое предложение о встрече. Shall we meet at six? — «Давайте встретимся в шесть?» How about Friday? — «А как насчёт пятницы?»\n\nLet’s meet outside the cinema. — Встретимся у кинотеатра снаружи.\nThe café is opposite the library. — Кафе напротив библиотеки.",
+      "pattern": "Let's meet … · Shall we meet at …?",
+      "mistake": "После Let’s и shall we глагол без to (Let’s meet), а время называют с at: at six.",
       "exercises": [
         {
           "id": "a1.meet-up.01",
@@ -14756,7 +14800,9 @@
       "level": "A1",
       "title": "Увлечения на выходных",
       "goal": "Рассказать, что вам нравится делать в свободное время, сказать, что вы умеете, и спросить об этом собеседника.",
-      "rule": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t. Can и can’t показывают умение: I can swim. После can глагол без to и без -s: She can swim. Для русскоязычных: после like и enjoy нужен -ing (I like reading), а после can — начальная форма.\n\nI like reading in the evening. — Мне нравится читать вечером.\nI enjoy cooking at weekends. — Я люблю готовить по выходным.",
+      "rule": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t. Can и can’t показывают умение: I can swim. После can глагол без to и без -s: She can swim.\n\nI like reading in the evening. — Мне нравится читать вечером.\nI enjoy cooking at weekends. — Я люблю готовить по выходным.",
+      "pattern": "like / enjoy + -ing · can / can't + глагол",
+      "mistake": "После like и enjoy нужен -ing (I like reading), а после can — начальная форма.",
       "exercises": [
         {
           "id": "a1.weekend-hobbies.01",
@@ -15633,7 +15679,9 @@
       "level": "A1",
       "title": "Погода, одежда и цвета",
       "goal": "Описать погоду, выбрать одежду и назвать цвет.",
-      "rule": "О погоде говорят с it: It is sunny — «Солнечно», It is cold — «Холодно». What is the weather like? — «Какая погода?» Одежду носят: I wear a coat; цвет стоит перед существительным: a red coat. Для русскоязычных: в английском нужно подлежащее it — It is cold, а не «Is cold».\n\nIt is cold today. — Сегодня холодно.\nI wear a warm coat. — Я ношу тёплое пальто.",
+      "rule": "О погоде говорят с it: It is sunny — «Солнечно», It is cold — «Холодно». What is the weather like? — «Какая погода?» Одежду носят: I wear a coat; цвет стоит перед существительным: a red coat.\n\nIt is cold today. — Сегодня холодно.\nI wear a warm coat. — Я ношу тёплое пальто.",
+      "pattern": "It is + погода · I wear a + цвет + вещь",
+      "mistake": "В английском нужно подлежащее it — It is cold, а не «Is cold».",
       "exercises": [
         {
           "id": "a1.weather-clothes.01",
@@ -16407,7 +16455,9 @@
       "level": "A1",
       "title": "Базовые слова на каждый день",
       "goal": "Потренировать слова о семье, людях и привычках.",
-      "rule": "Эти слова нужны почти в каждом разговоре. Want — «хотеть», need — «нуждаться»: I want a coffee, I need a coat. Know — «знать», remember — «помнить». Be busy, be tired, be ready — прилагательные после be. Для русскоязычных: перед глаголом после want нужно to — I want to go.\n\nI am busy today. — Сегодня я занят.\nShe is ready. — Она готова.",
+      "rule": "Эти слова нужны почти в каждом разговоре. Want — «хотеть», need — «нуждаться»: I want a coffee, I need a coat. Know — «знать», remember — «помнить». Be busy, be tired, be ready — прилагательные после be.\n\nI am busy today. — Сегодня я занят.\nShe is ready. — Она готова.",
+      "pattern": "want / need + a … · want to + глагол · be + busy / ready",
+      "mistake": "Перед глаголом после want нужно to — I want to go.",
       "exercises": [
         {
           "id": "a1.everyday-words.need",
@@ -16964,7 +17014,9 @@
       "level": "A1",
       "title": "Семья и люди",
       "goal": "Рассказать о семье и близких, назвать возраст и описать человека.",
-      "rule": "Члены семьи: mother, father, sister, brother, wife, husband, son, daughter; родители — parents, дети — children. Возраст называют с be: I am thirty, She is ten years old. Описание человека: tall — высокий. Для русскоязычных: возраст называют с be, а не с have — I am thirty, а не «I have thirty».\n\nThis is my sister. She is thirty. — Это моя сестра. Ей тридцать.\nHe has two children. — У него двое детей.",
+      "rule": "Члены семьи: mother, father, sister, brother, wife, husband, son, daughter; родители — parents, дети — children. Возраст называют с be: I am thirty, She is ten years old. Описание человека: tall — высокий.\n\nThis is my sister. She is thirty. — Это моя сестра. Ей тридцать.\nHe has two children. — У него двое детей.",
+      "pattern": "This is my … · She is … years old.",
+      "mistake": "Возраст называют с be, а не с have — I am thirty, а не «I have thirty».",
       "exercises": [
         {
           "id": "a1.family-people.01",
@@ -17754,7 +17806,9 @@
       "level": "A1",
       "title": "Простые просьбы и вежливые фразы",
       "goal": "Вежливо привлечь внимание и ответить собеседнику.",
-      "rule": "Вежливые фразы делают просьбу и ответ мягче. Please добавляйте к просьбе, sorry — когда извиняетесь или не расслышали, you’re welcome — ответ на thank you. How are you? — вопрос о делах, ответ: Fine, thanks. Для русскоязычных: на thank you отвечают you’re welcome, а не please.\n\nCan I have some water, please? — Можно воды, пожалуйста?\nThank you! — You’re welcome. — Спасибо! — Пожалуйста.",
+      "rule": "Вежливые фразы делают просьбу и ответ мягче. Please добавляйте к просьбе, sorry — когда извиняетесь или не расслышали, you’re welcome — ответ на thank you. How are you? — вопрос о делах, ответ: Fine, thanks.\n\nCan I have some water, please? — Можно воды, пожалуйста?\nThank you! — You’re welcome. — Спасибо! — Пожалуйста.",
+      "pattern": "…, please. · Thank you. — You're welcome.",
+      "mistake": "На thank you отвечают you’re welcome, а не please.",
       "exercises": [
         {
           "id": "a1.everyday-expressions.excuse-me",
@@ -18314,7 +18368,9 @@
       "level": "A1",
       "title": "Фразовые глаголы в быту",
       "goal": "Понять короткие указания и описать обычные действия.",
-      "rule": "Эти фразовые глаголы описывают домашние дела. Wake up — проснуться, get up — встать с кровати. Put on — надеть, switch on и switch off — включить и выключить. С существительным частица может стоять после него или перед ним: switch on the light и switch the light on; с местоимением — только между: switch it on. Для русскоязычных: не говорите switch on it.\n\nSwitch the light on, please. — Включите свет, пожалуйста.\nI always wake up at six. — Я всегда просыпаюсь в шесть.",
+      "rule": "Эти фразовые глаголы описывают домашние дела. Wake up — проснуться, get up — встать с кровати. Put on — надеть, switch on и switch off — включить и выключить. С существительным частица может стоять после него или перед ним: switch on the light и switch the light on; с местоимением — только между: switch it on.\n\nSwitch the light on, please. — Включите свет, пожалуйста.\nI always wake up at six. — Я всегда просыпаюсь в шесть.",
+      "pattern": "switch the light on = switch on the light · switch it on",
+      "mistake": "Не говорите switch on it.",
       "exercises": [
         {
           "id": "a1.everyday-phrasal.sit-down",
@@ -18870,7 +18926,9 @@
       "level": "A1",
       "title": "Дом и нужные вещи",
       "goal": "Найти вещи дома и понять простые указания.",
-      "rule": "Названия вещей в доме обычно можно посчитать: a table, two tables. Перед одной вещью нужен артикль a или an: a chair, an armchair. Где стоит вещь, показывают предлоги: on the table, in the cupboard, next to the sofa. Для русскоязычных: артикль нужен и в простом предложении — This is a table, а не «This is table».\n\nThe key is on the table. — Ключ лежит на столе.\nThere is a plate in the cupboard. — В шкафу стоит тарелка.",
+      "rule": "Названия вещей в доме обычно можно посчитать: a table, two tables. Перед одной вещью нужен артикль a или an: a chair, an armchair. Где стоит вещь, показывают предлоги: on the table, in the cupboard, next to the sofa.\n\nThe key is on the table. — Ключ лежит на столе.\nThere is a plate in the cupboard. — В шкафу стоит тарелка.",
+      "pattern": "a/an + предмет · The … is on / in / next to …",
+      "mistake": "Артикль нужен и в простом предложении — This is a table, а не «This is table».",
       "exercises": [
         {
           "id": "a1.home-essentials.key",
@@ -19427,7 +19485,9 @@
       "level": "A1",
       "title": "Заказ еды и оплата",
       "goal": "Попросить напиток, счёт или еду с собой.",
-      "rule": "В кафе используют вежливые просьбы Can I have …? и I would like …. Названия блюд — существительные: soup, bread, cheese. Многие продукты нельзя посчитать, поэтому some bread, some cheese, some rice, а не «a bread». Hungry — «голодный», delicious — «очень вкусный». Для русскоязычных: I am hungry, а не «I have hunger».\n\nI would like some soup, please. — Я бы хотел суп, пожалуйста.\nThe bill, please. — Счёт, пожалуйста.",
+      "rule": "В кафе используют вежливые просьбы Can I have …? и I would like …. Названия блюд — существительные: soup, bread, cheese. Многие продукты нельзя посчитать, поэтому some bread, some cheese, some rice, а не «a bread». Hungry — «голодный», delicious — «очень вкусный».\n\nI would like some soup, please. — Я бы хотел суп, пожалуйста.\nThe bill, please. — Счёт, пожалуйста.",
+      "pattern": "Can I have …? · I would like some …",
+      "mistake": "I am hungry, а не «I have hunger».",
       "exercises": [
         {
           "id": "a1.ordering-food.can-i-have",
@@ -19984,7 +20044,9 @@
       "level": "A1",
       "title": "Покупка продуктов",
       "goal": "Купить продукты: спросить цену и количество, назвать нужное и понять, что есть в магазине.",
-      "rule": "Продукты бывают считаемые и несчитаемые. Считаемые: an apple, two apples — вопрос How many? Несчитаемые: milk, rice, water — вопрос How much? и слова some и any: I need some milk. Do you have any eggs? Количество называют так: a kilo of rice, a bottle of water, a packet of tea. Для русскоязычных: не говорите a milk — используйте some milk или a bottle of milk.\n\nHow much is the cheese? — Сколько стоит сыр?\nI need some apples and a bottle of water. — Мне нужны яблоки и бутылка воды.",
+      "rule": "Продукты бывают считаемые и несчитаемые. Считаемые: an apple, two apples — вопрос How many? Несчитаемые: milk, rice, water — вопрос How much? и слова some и any: I need some milk. Do you have any eggs? Количество называют так: a kilo of rice, a bottle of water, a packet of tea.\n\nHow much is the cheese? — Сколько стоит сыр?\nI need some apples and a bottle of water. — Мне нужны яблоки и бутылка воды.",
+      "pattern": "How many …? / How much …? · some / any + несчитаемое",
+      "mistake": "Не говорите a milk — используйте some milk или a bottle of milk.",
       "exercises": [
         {
           "id": "a1.food-shopping.01",
@@ -20772,7 +20834,9 @@
       "level": "A1",
       "title": "Ориентиры и дорога",
       "goal": "Понять, где повернуть и как найти нужное место.",
-      "rule": "Дорогу объясняют короткими командами: go straight, turn left, turn right. Слева и справа — on the left и on the right. Go past — пройти мимо, cross the road — перейти дорогу, at the end of the street — в конце улицы. Для русскоязычных: место поворота называют с at: turn left at the bank, а не in the bank.\n\nGo straight, then turn left at the bank. — Идите прямо, потом поверните налево у банка.\nThe station is on the right. — Вокзал справа.",
+      "rule": "Дорогу объясняют короткими командами: go straight, turn left, turn right. Слева и справа — on the left и on the right. Go past — пройти мимо, cross the road — перейти дорогу, at the end of the street — в конце улицы.\n\nGo straight, then turn left at the bank. — Идите прямо, потом поверните налево у банка.\nThe station is on the right. — Вокзал справа.",
+      "pattern": "Go straight, turn left / right at …",
+      "mistake": "Место поворота называют с at: turn left at the bank, а не in the bank.",
       "exercises": [
         {
           "id": "a1.getting-around.go-straight",
@@ -21329,7 +21393,9 @@
       "level": "A1",
       "title": "Рабочее место и помощь",
       "goal": "Назвать вещи на рабочем месте, попросить о помощи и понять простую просьбу коллеги.",
-      "rule": "Can you help me? — просьба о помощи; Can you send me the file? — просьба что-то сделать. Please и thanks делают просьбу вежливой. I need … — «мне нужно …», I have a meeting — «у меня встреча». Для русскоязычных: перед исчисляемым предметом нужен артикль (a computer), а после can глагол стоит без to.\n\nCan you help me, please? — Можете мне помочь, пожалуйста?\nI need a pen. — Мне нужна ручка.",
+      "rule": "Can you help me? — просьба о помощи; Can you send me the file? — просьба что-то сделать. Please и thanks делают просьбу вежливой. I need … — «мне нужно …», I have a meeting — «у меня встреча».\n\nCan you help me, please? — Можете мне помочь, пожалуйста?\nI need a pen. — Мне нужна ручка.",
+      "pattern": "Can you + глагол …, please? · I need …",
+      "mistake": "Перед исчисляемым предметом нужен артикль (a computer), а после can глагол стоит без to.",
       "exercises": [
         {
           "id": "a1.workplace.01",
@@ -22110,7 +22176,9 @@
       "level": "A1",
       "title": "Короткие сообщения коллегам",
       "goal": "Написать и понять короткое рабочее сообщение: просьба, срок и подтверждение.",
-      "rule": "В коротком сообщении используют простые структуры: Can you …? — просьба, I will … — обещание, Please … — вежливое указание. Время и срок: at ten, on Monday, by Friday — «не позже пятницы». Thanks for your help и Best wishes завершают письмо. Для русскоязычных: после by нужен срок (by Friday), а не «to Friday».\n\nPlease send me the file by Friday. — Пришлите мне файл до пятницы.\nI will call you at ten. — Я позвоню вам в десять.",
+      "rule": "В коротком сообщении используют простые структуры: Can you …? — просьба, I will … — обещание, Please … — вежливое указание. Время и срок: at ten, on Monday, by Friday — «не позже пятницы». Thanks for your help и Best wishes завершают письмо.\n\nPlease send me the file by Friday. — Пришлите мне файл до пятницы.\nI will call you at ten. — Я позвоню вам в десять.",
+      "pattern": "Can you …? · I will … · Please … by Friday.",
+      "mistake": "После by нужен срок (by Friday), а не «to Friday».",
       "exercises": [
         {
           "id": "a1.work-messages.01",
@@ -22891,7 +22959,9 @@
       "level": "A1",
       "title": "Занятие английским",
       "goal": "Понимать простые указания на занятии, спрашивать значение слова и просить повторить.",
-      "rule": "На занятии часто нужны вопросы: What does … mean? — «Что значит …?», How do you say … in English? — «Как сказать … по-английски?», How do you spell it? — «Как это пишется?». Учитель говорит: Open your book, Listen, Write. После please и в указаниях глагол без to. Для русскоязычных: say — «сказать» (say it), а tell требует человека (tell me).\n\nWhat does “borrow” mean? — Что значит «borrow»?\nCan you repeat that, please? — Можете повторить, пожалуйста?",
+      "rule": "На занятии часто нужны вопросы: What does … mean? — «Что значит …?», How do you say … in English? — «Как сказать … по-английски?», How do you spell it? — «Как это пишется?». Учитель говорит: Open your book, Listen, Write. После please и в указаниях глагол без to.\n\nWhat does “borrow” mean? — Что значит «borrow»?\nCan you repeat that, please? — Можете повторить, пожалуйста?",
+      "pattern": "What does … mean? · How do you say … in English?",
+      "mistake": "say — «сказать» (say it), а tell требует человека (tell me).",
       "exercises": [
         {
           "id": "a1.classroom.01",
@@ -23673,6 +23743,8 @@
       "title": "Зонт для дождливой прогулки",
       "goal": "Взять подходящую вещь в дождливый день и сообщить о готовности.",
       "rule": "Present Simple описывает привычку или инструкцию, а Present Continuous — происходящее сейчас или план на сегодня. Because связывает предмет с причиной.\n\nI am taking an umbrella because it is raining.",
+      "pattern": "Present Continuous (am/is/are + -ing) · because + причина",
+      "mistake": "Не пропускайте am, is или are: I am taking an umbrella, а не «I taking».",
       "exercises": [
         {
           "id": "a1.rainy-walk.01",
@@ -24081,7 +24153,9 @@
       "level": "A2",
       "title": "Как прошёл день",
       "goal": "Рассказать о завершённых событиях.",
-      "rule": "Past Simple нужен для завершённого прошлого. Правильные глаголы получают -ed (worked, called), неправильные меняют форму (go — went, see — saw, have — had). Вопрос и отрицание строят с did: Did you go? I didn’t go. После did глагол в начальной форме. Время: yesterday, last week, two days ago. Для русскоязычных: в вопросе нужен did — Did you work?, а не «You worked?».\n\nI finished the report yesterday. — Вчера я закончил отчёт.\nI didn’t go to the office. — Я не ходил в офис.",
+      "rule": "Past Simple нужен для завершённого прошлого. Правильные глаголы получают -ed (worked, called), неправильные меняют форму (go — went, see — saw, have — had). Вопрос и отрицание строят с did: Did you go? I didn’t go. После did глагол в начальной форме. Время: yesterday, last week, two days ago.\n\nI finished the report yesterday. — Вчера я закончил отчёт.\nI didn’t go to the office. — Я не ходил в офис.",
+      "pattern": "Past Simple: глагол-ed / 2-я форма · Did you + глагол?",
+      "mistake": "В вопросе нужен did — Did you work?, а не «You worked?».",
       "exercises": [
         {
           "id": "a2.past.01",
@@ -25153,7 +25227,9 @@
       "level": "A2",
       "title": "Прошлые выходные",
       "goal": "Рассказать о прошедших выходных или поездке по порядку.",
-      "rule": "Рассказ о прошлом строят по порядку: First, … Then, … After that, … Finally, … Правильные глаголы получают -ed (visited, walked), неправильные меняют форму: go — went, see — saw, buy — bought, take — took. Для русскоязычных: в рассказе все глаголы стоят в прошедшем — I visited the museum and bought a ticket, а не «I visit … and buy».\n\nFirst we visited the beach. Then we had lunch. — Сначала мы пошли на пляж. Потом пообедали.\nFinally, we went home by train. — Наконец, мы поехали домой на поезде.",
+      "rule": "Рассказ о прошлом строят по порядку: First, … Then, … After that, … Finally, … Правильные глаголы получают -ed (visited, walked), неправильные меняют форму: go — went, see — saw, buy — bought, take — took.\n\nFirst we visited the beach. Then we had lunch. — Сначала мы пошли на пляж. Потом пообедали.\nFinally, we went home by train. — Наконец, мы поехали домой на поезде.",
+      "pattern": "First, … Then, … After that, … Finally, …",
+      "mistake": "В рассказе все глаголы стоят в прошедшем — I visited the museum and bought a ticket, а не «I visit … and buy».",
       "exercises": [
         {
           "id": "a2.last-weekend.01",
@@ -26222,7 +26298,9 @@
       "level": "A2",
       "title": "Что вы делали, когда…",
       "goal": "Рассказать, что происходило в момент в прошлом и что произошло в это время.",
-      "rule": "Past Continuous (was или were + глагол с -ing) описывает действие, которое шло в момент в прошлом: At eight I was working. Past Simple называет короткое событие, которое произошло в это время: I was cooking when the phone rang. While — «пока», when — «когда». Для русскоязычных: после was и were нужен -ing — I was working, а не «I was work».\n\nI was working when you called. — Я работал, когда вы позвонили.\nWhat were you doing at eight? — Что вы делали в восемь?",
+      "rule": "Past Continuous (was или were + глагол с -ing) описывает действие, которое шло в момент в прошлом: At eight I was working. Past Simple называет короткое событие, которое произошло в это время: I was cooking when the phone rang. While — «пока», when — «когда».\n\nI was working when you called. — Я работал, когда вы позвонили.\nWhat were you doing at eight? — Что вы делали в восемь?",
+      "pattern": "was / were + -ing · … when + Past Simple",
+      "mistake": "После was и were нужен -ing — I was working, а не «I was work».",
       "exercises": [
         {
           "id": "a2.past-continuous.01",
@@ -27287,7 +27365,9 @@
       "level": "A2",
       "title": "Планы и договорённости",
       "goal": "Обсудить намерение и уже назначенную встречу.",
-      "rule": "Be going to + глагол — намерение: I am going to study tonight. Present Continuous с будущим временем — договорённость, которая уже назначена: We are meeting the client tomorrow. Will — решение в момент речи или обещание: I will call you. Для русскоязычных: am, is или are обязательны — I am going to, а не «I going to»; после will нет to.\n\nI am going to study tonight. — Сегодня вечером я собираюсь заниматься.\nWe are meeting the client tomorrow. — Завтра мы встречаемся с клиентом.",
+      "rule": "Be going to + глагол — намерение: I am going to study tonight. Present Continuous с будущим временем — договорённость, которая уже назначена: We are meeting the client tomorrow. Will — решение в момент речи или обещание: I will call you.\n\nI am going to study tonight. — Сегодня вечером я собираюсь заниматься.\nWe are meeting the client tomorrow. — Завтра мы встречаемся с клиентом.",
+      "pattern": "am/is/are going to + глагол · will + глагол",
+      "mistake": "am, is или are обязательны — I am going to, а не «I going to»; после will нет to.",
       "exercises": [
         {
           "id": "a2.plans.01",
@@ -28355,7 +28435,9 @@
       "level": "A2",
       "title": "Приглашения и предложения",
       "goal": "Пригласить, принять приглашение или вежливо отказаться и договориться о времени.",
-      "rule": "Would you like to …? — приглашение: Would you like to come to dinner? Принять: I’d love to. Отказаться вежливо: I’m afraid I can’t, but thanks for asking. Предложить: Why don’t we …? Shall we …? Let’s …. Для русскоязычных: после would like нужен to + глагол, а после why don’t we, shall we и let’s глагол стоит без to.\n\nWould you like to come to dinner on Friday? — Хотите прийти на ужин в пятницу?\nI’d love to, but I’m afraid I’m busy. — С удовольствием, но, боюсь, я занят.",
+      "rule": "Would you like to …? — приглашение: Would you like to come to dinner? Принять: I’d love to. Отказаться вежливо: I’m afraid I can’t, but thanks for asking. Предложить: Why don’t we …? Shall we …? Let’s ….\n\nWould you like to come to dinner on Friday? — Хотите прийти на ужин в пятницу?\nI’d love to, but I’m afraid I’m busy. — С удовольствием, но, боюсь, я занят.",
+      "pattern": "Would you like to …? · Shall we …? · Why don't we …?",
+      "mistake": "После would like нужен to + глагол, а после why don’t we, shall we и let’s глагол стоит без to.",
       "exercises": [
         {
           "id": "a2.invitations.01",
@@ -29439,7 +29521,9 @@
       "level": "A2",
       "title": "Опыт и результат",
       "goal": "Сказать, что уже сделано, и сравнить варианты.",
-      "rule": "Present Perfect: have или has + причастие. Он связывает прошлое с настоящим: важен результат или опыт. Ever и never — «когда-либо» и «никогда»; already и yet — «уже» и «ещё». При точном завершённом времени (yesterday, last week) нужен Past Simple. Для русскоязычных: не говорите I have seen him yesterday — со словом yesterday используется Past Simple.\n\nI have sent the email. — Я отправил письмо.\nI sent it yesterday. — Я отправил его вчера.",
+      "rule": "Present Perfect: have или has + причастие. Он связывает прошлое с настоящим: важен результат или опыт. Ever и never — «когда-либо» и «никогда»; already и yet — «уже» и «ещё». При точном завершённом времени (yesterday, last week) нужен Past Simple.\n\nI have sent the email. — Я отправил письмо.\nI sent it yesterday. — Я отправил его вчера.",
+      "pattern": "have / has + причастие",
+      "mistake": "Не говорите I have seen him yesterday — со словом yesterday используется Past Simple.",
       "exercises": [
         {
           "id": "a2.experience.01",
@@ -30512,7 +30596,9 @@
       "level": "A2",
       "title": "Слова в полезных сочетаниях",
       "goal": "Выбрать точное слово для повседневной ситуации.",
-      "rule": "Слова учите вместе с их окружением. Borrow — взять на время, lend — дать на время: I borrow your pen, you lend me your pen. Say — произнести слова (say hello), tell — сообщить кому-то (tell me, tell a story). У do и make свои сочетания: make a mistake, make a phone call, но do the shopping и do me a favour. Для русскоязычных: не говорите do a mistake — ошибку «делают» глаголом make.\n\nCan you lend me your pen? — Можете одолжить мне ручку?\nI made a mistake. — Я ошибся.",
+      "rule": "Слова учите вместе с их окружением. Borrow — взять на время, lend — дать на время: I borrow your pen, you lend me your pen. Say — произнести слова (say hello), tell — сообщить кому-то (tell me, tell a story). У do и make свои сочетания: make a mistake, make a phone call, но do the shopping и do me a favour.\n\nCan you lend me your pen? — Можете одолжить мне ручку?\nI made a mistake. — Я ошибся.",
+      "pattern": "borrow ← взять · lend → дать · make a mistake · do the shopping",
+      "mistake": "Не говорите do a mistake — ошибку «делают» глаголом make.",
       "exercises": [
         {
           "id": "a2.word-use.01",
@@ -31579,7 +31665,9 @@
       "level": "A2",
       "title": "Когда вы не расслышали",
       "goal": "Попросить повторить и уточнить смысл без неловкости.",
-      "rule": "В разговоре важнее восстановить понимание, чем сделать вид, что всё ясно. Could you say that again? — вежливая просьба повторить. What do you mean by …? — уточнение смысла. Do you mean …? — проверка догадки. Sorry, I didn’t catch that — «Простите, я не расслышал». Для русскоязычных: после could глагол стоит без to.\n\nCould you say that again, please?\nDo you mean this Friday?",
+      "rule": "В разговоре важнее восстановить понимание, чем сделать вид, что всё ясно. Could you say that again? — вежливая просьба повторить. What do you mean by …? — уточнение смысла. Do you mean …? — проверка догадки. Sorry, I didn’t catch that — «Простите, я не расслышал».\n\nCould you say that again, please?\nDo you mean this Friday?",
+      "pattern": "Could you say that again? · What do you mean by …?",
+      "mistake": "После could глагол стоит без to.",
       "exercises": [
         {
           "id": "a2.conversation.01",
@@ -32651,6 +32739,8 @@
       "title": "Попросить повторить",
       "goal": "Попросить собеседника повторить сказанное или говорить немного медленнее.",
       "rule": "Если вы не расслышали, вежливо попросите повторить: Could you say that again? Если собеседник говорит слишком быстро, попросите его говорить a bit more slowly; вариант a bit slower тоже естественен. После could используйте глагол без to.\n\nCould you say that again, please? — Не могли бы вы повторить, пожалуйста?\nCould you speak a bit more slowly? — Не могли бы вы говорить немного медленнее?",
+      "pattern": "Could you + глагол …, please?",
+      "mistake": "После could не нужен to: Could you say that again?, а не «Could you to say».",
       "canDo": [
         "Я могу вежливо попросить повторить сказанное или говорить медленнее."
       ],
@@ -32776,6 +32866,8 @@
       "title": "Договориться о времени",
       "goal": "Предложить время для встречи или визита и уточнить, подходит ли оно собеседнику.",
       "rule": "Чтобы узнать, свободен ли собеседник, спросите Are you free on Friday afternoon? Перед днём недели обычно ставится on; в разговорной речи его можно опустить. Чтобы уточнить, подходит ли предложенное время, спросите Does 3 p.m. work for you? После does используйте work без окончания -s; в утвердительном ответе: Friday afternoon works for me. или Yes, that works for me.\n\nAre you free on Friday afternoon? — Ты свободен в пятницу днём?\nDoes 3 p.m. work for you? — Тебе подходит 15:00?",
+      "pattern": "Are you free on …? · Does … work for you?",
+      "mistake": "В вопросе с does не добавляйте -s: Does 3 p.m. work for you?, а не «Does it works».",
       "canDo": [
         "Я могу предложить время встречи и уточнить, подходит ли оно собеседнику."
       ],
@@ -32929,6 +33021,8 @@
       "title": "Перенести встречу",
       "goal": "Вежливо попросить перенести уже назначенную встречу, предложить новое время и подтвердить договорённость.",
       "rule": "Could we move ... to + новое время? — вежливая просьба изменить время уже назначенной встречи. Can we reschedule ... for + новое время? — ещё один способ предложить перенос. Например: Can we reschedule for this afternoon? — Можем перенести на сегодня после обеда. Для подтверждения подойдут Thursday afternoon works for me. или That works for me.\n\nCould we move our meeting to Thursday afternoon? — Можем перенести нашу встречу на четверг после обеда?\nThursday afternoon works for me. — Четверг после обеда мне подходит.",
+      "pattern": "Could we move … to …? · Can we reschedule … for …?",
+      "mistake": "Новое время после move вводят с to: move it to Thursday, а не «move it on Thursday».",
       "canDo": [
         "Я могу попросить перенести встречу на другое время и подтвердить, что новое время мне подходит."
       ],
@@ -33080,6 +33174,8 @@
       "title": "Рассказать, что случилось",
       "goal": "Рассказать о завершённом событии и указать, когда оно произошло.",
       "rule": "Past Simple описывает завершённое событие. Правильные глаголы получают -ed (report → reported), неправильные меняют форму (find → found; miss → missed). С yesterday говорим о событии вчера; ago ставится после промежутка времени: two days ago. В вопросе используйте did + начальная форма, в отрицании — didn't + начальная форма. С завершённым временем yesterday или two days ago нужен Past Simple, а не Present Perfect.\n\nI reported the bug yesterday. — Вчера я сообщил об ошибке.\nThe parcel arrived two days ago. — Посылка прибыла два дня назад.",
+      "pattern": "Past Simple + yesterday / … ago · did / didn't + глагол",
+      "mistake": "После did и didn't не ставьте прошедшую форму: Did you find it?, а не «Did you found it?».",
       "canDo": [
         "Я могу рассказать о завершённом событии и указать, когда оно произошло."
       ],
@@ -33231,6 +33327,8 @@
       "title": "Объяснить проблему",
       "goal": "Объяснить, в чём состоит проблема, и описать, когда она возникает.",
       "rule": "Чтобы описать неисправность, используйте The problem is (that)... — «Проблема в том, что...». Укажите условие с when: It doesn't work when I open the settings. После he/she/it ставьте doesn't + начальную форму (doesn't open), после I/you/we/they — don't + начальную форму (the buttons don't respond). Не добавляйте -s после doesn't: doesn't opens — неверно.\n\nThe problem is that the app doesn't open when I tap the icon. — Проблема в том, что приложение не открывается, когда я нажимаю значок.",
+      "pattern": "The problem is that … doesn't / don't + глагол",
+      "mistake": "После doesn't не добавляйте -s: it doesn't open, а не «it doesn't opens».",
       "canDo": [
         "Я могу описать неисправность и сказать, когда она возникает."
       ],
@@ -33391,7 +33489,9 @@
       "level": "A2",
       "title": "Что уже сделано",
       "goal": "Рассказать о прогрессе работы: что сделано, что ещё нет и каков следующий шаг.",
-      "rule": "Прогресс описывают Present Perfect: I have finished the draft — «я закончил черновик»; I haven’t started the report yet — «я ещё не начал отчёт». Для частичного результата: half done, on schedule, behind schedule. Следующий шаг: I will send it tomorrow. Для русскоязычных: результат к сегодняшнему дню — Present Perfect, а точное время — Past Simple: I finished it yesterday.\n\nI have finished the first draft. — Я закончил первый черновик.\nI haven’t started the report yet. — Я ещё не начал отчёт.",
+      "rule": "Прогресс описывают Present Perfect: I have finished the draft — «я закончил черновик»; I haven’t started the report yet — «я ещё не начал отчёт». Для частичного результата: half done, on schedule, behind schedule. Следующий шаг: I will send it tomorrow.\n\nI have finished the first draft. — Я закончил первый черновик.\nI haven’t started the report yet. — Я ещё не начал отчёт.",
+      "pattern": "I have + причастие · I haven't … yet",
+      "mistake": "Результат к сегодняшнему дню — Present Perfect, а точное время — Past Simple: I finished it yesterday.",
       "exercises": [
         {
           "id": "a2.progress-update.01",
@@ -34466,7 +34566,9 @@
       "level": "A2",
       "title": "Цена и ценность",
       "goal": "Выбирать price, cost и worth по смыслу.",
-      "rule": "Price — цена, которую назначил продавец: The price is fifty pounds. Cost — стоимость или расход: How much does it cost? Worth — ценность: it is worth fifty pounds, it is worth trying. Charge — брать плату: they charge a fee. Spend — тратить деньги или время, waste — тратить зря. Для русскоязычных: платят за что-то с for — pay for dinner.\n\nThe price is fifty pounds. — Цена пятьдесят фунтов.\nIt is worth trying. — Это стоит попробовать.",
+      "rule": "Price — цена, которую назначил продавец: The price is fifty pounds. Cost — стоимость или расход: How much does it cost? Worth — ценность: it is worth fifty pounds, it is worth trying. Charge — брать плату: they charge a fee. Spend — тратить деньги или время, waste — тратить зря.\n\nThe price is fifty pounds. — Цена пятьдесят фунтов.\nIt is worth trying. — Это стоит попробовать.",
+      "pattern": "The price is … · How much does it cost? · It is worth …",
+      "mistake": "Платят за что-то с for — pay for dinner.",
       "exercises": [
         {
           "id": "a2.word-choice.01",
@@ -35517,7 +35619,9 @@
       "level": "A2",
       "title": "Выбираем жильё: сравнения",
       "goal": "Сравнить квартиры по цене, размеру и району и объяснить свой выбор.",
-      "rule": "Короткие прилагательные получают -er в сравнительной степени и the -est в превосходной: cheaper, the cheapest. Длинные используют more и the most: more expensive, the most expensive. Than — «чем»: This flat is cheaper than that one. Для русскоязычных: не говорите «more cheap» — для коротких прилагательных нужно cheaper, а после сравнительной степени нужен than.\n\nThis flat is bigger than the old one. — Эта квартира больше старой.\nIt is the cheapest in the area. — Она самая дешёвая в районе.",
+      "rule": "Короткие прилагательные получают -er в сравнительной степени и the -est в превосходной: cheaper, the cheapest. Длинные используют more и the most: more expensive, the most expensive. Than — «чем»: This flat is cheaper than that one.\n\nThis flat is bigger than the old one. — Эта квартира больше старой.\nIt is the cheapest in the area. — Она самая дешёвая в районе.",
+      "pattern": "cheaper than … · the cheapest · more / the most + прилагательное",
+      "mistake": "Не говорите «more cheap» — для коротких прилагательных нужно cheaper, а после сравнительной степени нужен than.",
       "exercises": [
         {
           "id": "a2.choosing-flat.01",
@@ -36593,7 +36697,9 @@
       "level": "A2",
       "title": "Проснуться, встать и выйти",
       "goal": "Различать wake up, get up и head out.",
-      "rule": "Wake up — проснуться, get up — встать с кровати: I wake up at six, but I get up at seven. Get dressed — одеться, get ready — собраться, have a shower — принять душ. Head out — выйти из дома, leave for — отправиться куда-то: we leave for work at eight. Sleep in — поспать подольше, oversleep — проспать. Для русскоязычных: wake up и get up — разные действия, не смешивайте их.\n\nI get up at seven and have a shower. — Я встаю в семь и принимаю душ.\nWe head out at eight. — Мы выходим в восемь.",
+      "rule": "Wake up — проснуться, get up — встать с кровати: I wake up at six, but I get up at seven. Get dressed — одеться, get ready — собраться, have a shower — принять душ. Head out — выйти из дома, leave for — отправиться куда-то: we leave for work at eight. Sleep in — поспать подольше, oversleep — проспать.\n\nI get up at seven and have a shower. — Я встаю в семь и принимаю душ.\nWe head out at eight. — Мы выходим в восемь.",
+      "pattern": "wake up → get up → get dressed → head out",
+      "mistake": "wake up и get up — разные действия, не смешивайте их.",
       "exercises": [
         {
           "id": "a2.phrasal-morning.01",
@@ -37666,7 +37772,9 @@
       "level": "A2",
       "title": "Где моя посылка",
       "goal": "Уточнить, доставлена ли посылка и когда её ждать.",
-      "rule": "Has it arrived yet? — «Она уже пришла?». Yet стоит в конце вопроса или отрицания; already — «уже» в утверждении. Track — отслеживать посылку, deliver — доставлять, collect — забирать. Для русскоязычных: в вопросе с yet нужен Present Perfect, а не Past Simple.\n\nHas the parcel arrived yet? — Посылка уже пришла?\nIt hasn’t arrived yet. — Она ещё не пришла.",
+      "rule": "Has it arrived yet? — «Она уже пришла?». Yet стоит в конце вопроса или отрицания; already — «уже» в утверждении. Track — отслеживать посылку, deliver — доставлять, collect — забирать.\n\nHas the parcel arrived yet? — Посылка уже пришла?\nIt hasn’t arrived yet. — Она ещё не пришла.",
+      "pattern": "Has … arrived yet? · It hasn't … yet.",
+      "mistake": "В вопросе с yet нужен Present Perfect, а не Past Simple.",
       "exercises": [
         {
           "id": "a2.delivery-update.01",
@@ -38727,7 +38835,9 @@
       "level": "A2",
       "title": "Перенос записи",
       "goal": "Предложить другой день и подтвердить договорённость.",
-      "rule": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? — «Вам подходит пятница?» Reschedule — перенести на другое время, change — изменить, confirm — подтвердить. Для русскоязычных: «в пятницу» — on Friday, «в десять» — at ten, а «на пятницу» после move — to Friday.\n\nCould we move it to Friday? — Можем перенести на пятницу?\nFriday works for me. — Мне подходит пятница.",
+      "rule": "Could we move it to …? — вежливый способ предложить перенос. Does Friday work for you? — «Вам подходит пятница?» Reschedule — перенести на другое время, change — изменить, confirm — подтвердить.\n\nCould we move it to Friday? — Можем перенести на пятницу?\nFriday works for me. — Мне подходит пятница.",
+      "pattern": "Could we move it to …? · Does … work for you?",
+      "mistake": "«в пятницу» — on Friday, «в десять» — at ten, а «на пятницу» после move — to Friday.",
       "exercises": [
         {
           "id": "a2.change-booking.01",
@@ -39817,7 +39927,9 @@
       "level": "A2",
       "title": "Обмен и возврат",
       "goal": "Объяснить проблему с покупкой и попросить обмен.",
-      "rule": "Exchange X for Y — обменять X на Y. Refund — возврат денег, replacement — замена, receipt — чек. Проблему описывают так: It doesn’t work, It’s too small, There is a hole in it. Для русскоязычных: после exchange нужен for — exchange it for a larger one.\n\nCould I exchange this for a smaller one? — Можно обменять это на размер меньше?\nI’d like a refund, please. — Я хотел бы вернуть деньги.",
+      "rule": "Exchange X for Y — обменять X на Y. Refund — возврат денег, replacement — замена, receipt — чек. Проблему описывают так: It doesn’t work, It’s too small, There is a hole in it.\n\nCould I exchange this for a smaller one? — Можно обменять это на размер меньше?\nI’d like a refund, please. — Я хотел бы вернуть деньги.",
+      "pattern": "exchange … for … · I'd like a refund, please.",
+      "mistake": "После exchange нужен for — exchange it for a larger one.",
       "exercises": [
         {
           "id": "a2.return-item.01",
@@ -40894,7 +41006,9 @@
       "level": "A2",
       "title": "Что случилось во время звонка",
       "goal": "Описать, что происходило, когда что-то прервало действие.",
-      "rule": "Past Continuous (was или were + -ing) описывает процесс в прошлом. Past Simple называет короткое событие на его фоне. When вводит короткое событие, while — процесс. Для русскоязычных: после was и were нужен -ing.\n\nI was talking when the call dropped. — Я говорил, когда звонок оборвался.\nWe were waiting when the lights went out. — Мы ждали, когда погас свет.",
+      "rule": "Past Continuous (was или were + -ing) описывает процесс в прошлом. Past Simple называет короткое событие на его фоне. When вводит короткое событие, while — процесс.\n\nI was talking when the call dropped. — Я говорил, когда звонок оборвался.\nWe were waiting when the lights went out. — Мы ждали, когда погас свет.",
+      "pattern": "was / were + -ing + when + Past Simple",
+      "mistake": "После was и were нужен -ing.",
       "exercises": [
         {
           "id": "a2.during-outage.01",
@@ -41975,7 +42089,9 @@
       "level": "A2",
       "title": "Собираемся в поездку",
       "goal": "Сказать, достаточно ли вещей и что нужно взять.",
-      "rule": "Enough перед существительным означает «достаточно»; после прилагательного он стоит после него: big enough. Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемыми; a few — несколько, a little — немного. Для русскоязычных: enough стоит перед существительным (enough water), но после прилагательного.\n\nWe have enough water. — У нас достаточно воды.\nYou packed too many bags. — Вы взяли слишком много сумок.",
+      "rule": "Enough перед существительным означает «достаточно»; после прилагательного он стоит после него: big enough. Too many употребляйте с исчисляемыми предметами, too much — с неисчисляемыми; a few — несколько, a little — немного.\n\nWe have enough water. — У нас достаточно воды.\nYou packed too many bags. — Вы взяли слишком много сумок.",
+      "pattern": "enough + существительное · прилагательное + enough · too many / too much",
+      "mistake": "enough стоит перед существительным (enough water), но после прилагательного.",
       "exercises": [
         {
           "id": "a2.packing.01",
@@ -43049,7 +43165,9 @@
       "level": "A2",
       "title": "Задержки и потерянный багаж",
       "goal": "Узнать о задержке рейса, сообщить о потерянном багаже и понять объявление.",
-      "rule": "Если рейс задержали, говорят: The flight is delayed. Спросить: How long is the delay? Сообщить о потерянном багаже: My luggage hasn’t arrived. Delay — задержка (существительное), delayed — задержанный (прилагательное). Для русскоязычных: luggage несчитаемое — my luggage is, а не «my luggages are».\n\nOur flight is delayed by two hours. — Наш рейс задержан на два часа.\nMy suitcase hasn’t arrived. — Мой чемодан не прибыл.",
+      "rule": "Если рейс задержали, говорят: The flight is delayed. Спросить: How long is the delay? Сообщить о потерянном багаже: My luggage hasn’t arrived. Delay — задержка (существительное), delayed — задержанный (прилагательное).\n\nOur flight is delayed by two hours. — Наш рейс задержан на два часа.\nMy suitcase hasn’t arrived. — Мой чемодан не прибыл.",
+      "pattern": "The … is delayed. · My … hasn't arrived.",
+      "mistake": "luggage несчитаемое — my luggage is, а не «my luggages are».",
       "exercises": [
         {
           "id": "a2.delays-luggage.01",
@@ -44121,7 +44239,9 @@
       "level": "A2",
       "title": "Помощь с приложением",
       "goal": "Понять и дать короткую инструкцию для приложения.",
-      "rule": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С местоимением частица ставится после него: turn it off. Click, scroll, update — действия в приложении. Для русскоязычных: после log in нужен with или to — log in with your email, а не «log in on».\n\nLog in with your email. — Войдите с помощью электронной почты.\nTurn it off and wait. — Выключите и подождите.",
+      "rule": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С местоимением частица ставится после него: turn it off. Click, scroll, update — действия в приложении.\n\nLog in with your email. — Войдите с помощью электронной почты.\nTurn it off and wait. — Выключите и подождите.",
+      "pattern": "log in with … · turn it on / off",
+      "mistake": "После log in нужен with или to — log in with your email, а не «log in on».",
       "exercises": [
         {
           "id": "a2.technical-help.01",
@@ -45189,7 +45309,9 @@
       "level": "A2",
       "title": "Видеозвонки и сообщения",
       "goal": "Провести рабочий видеозвонок: проверить звук, показать экран и исправить простые проблемы.",
-      "rule": "На видеозвонке часто нужны фразы: Can you hear me? — «Вы меня слышите?», You’re on mute — «У вас выключен микрофон», I can’t see your screen — «Я не вижу ваш экран». Share your screen — показать экран, turn up и turn down — сделать громче и тише. Для русскоязычных: после can’t hear и can’t see нужен объект — I can’t hear you.\n\nCan you hear me? — Вы меня слышите?\nYou’re on mute. — У вас выключен микрофон.",
+      "rule": "На видеозвонке часто нужны фразы: Can you hear me? — «Вы меня слышите?», You’re on mute — «У вас выключен микрофон», I can’t see your screen — «Я не вижу ваш экран». Share your screen — показать экран, turn up и turn down — сделать громче и тише.\n\nCan you hear me? — Вы меня слышите?\nYou’re on mute. — У вас выключен микрофон.",
+      "pattern": "Can you hear me? · You're on mute. · I can't see your screen.",
+      "mistake": "После can’t hear и can’t see нужен объект — I can’t hear you.",
       "exercises": [
         {
           "id": "a2.video-calls.01",
@@ -46264,7 +46386,9 @@
       "level": "A2",
       "title": "Поездки и повседневные дела",
       "goal": "Применить частые слова о планах, вещах и услугах.",
-      "rule": "Эти слова часто встречаются в расписаниях, сообщениях и разговорах о планах. Choose — выбрать, prefer — предпочитать: I prefer tea to coffee. Reserve — забронировать, receive — получить: I received your message. Notice — заметить, refuse — отказаться, continue — продолжать, increase — расти, repair — чинить. Для русскоязычных: после prefer используйте to: prefer tea to coffee, а не than.\n\nI would like to reserve a table. — Я хотел бы забронировать столик.\nPrices will increase in March. — Цены вырастут в марте.",
+      "rule": "Эти слова часто встречаются в расписаниях, сообщениях и разговорах о планах. Choose — выбрать, prefer — предпочитать: I prefer tea to coffee. Reserve — забронировать, receive — получить: I received your message. Notice — заметить, refuse — отказаться, continue — продолжать, increase — расти, repair — чинить.\n\nI would like to reserve a table. — Я хотел бы забронировать столик.\nPrices will increase in March. — Цены вырастут в марте.",
+      "pattern": "I prefer … to … · I would like to reserve …",
+      "mistake": "После prefer используйте to: prefer tea to coffee, а не than.",
       "exercises": [
         {
           "id": "a2.everyday-words.arrive",
@@ -47332,7 +47456,9 @@
       "level": "A2",
       "title": "Фразы для планов и встреч",
       "goal": "Уточнить время, выразить мнение и попросить собеседника подождать.",
-      "rule": "Выражения делают речь связной. At first — сначала, in fact — на самом деле, to be honest — честно говоря, as usual — как обычно, by mistake — по ошибке, for a while — какое-то время, in the end — в конце концов, up to you — решать вам. После looking forward to идёт существительное или форма с -ing. Для русскоязычных: не говорите looking forward to see, нужно seeing.\n\nTo be honest, I am tired. — Честно говоря, я устал.\nI am looking forward to the weekend. — Я жду выходных.",
+      "rule": "Выражения делают речь связной. At first — сначала, in fact — на самом деле, to be honest — честно говоря, as usual — как обычно, by mistake — по ошибке, for a while — какое-то время, in the end — в конце концов, up to you — решать вам. После looking forward to идёт существительное или форма с -ing.\n\nTo be honest, I am tired. — Честно говоря, я устал.\nI am looking forward to the weekend. — Я жду выходных.",
+      "pattern": "At first … · In the end … · looking forward to + -ing",
+      "mistake": "Не говорите looking forward to see, нужно seeing.",
       "exercises": [
         {
           "id": "a2.everyday-expressions.on-time",
@@ -48395,7 +48521,9 @@
       "level": "A2",
       "title": "Поездка и дела с фразовыми глаголами",
       "goal": "Зарегистрироваться, забрать человека и вернуть вещь.",
-      "rule": "Фразовый глагол — это глагол с частицей, и значение часто нельзя угадать по частям. Look after — присматривать, carry on — продолжать, give up — сдаваться или бросать, sort out — разобраться, fill up — наполнить. Hand in — сдать, show up — прийти, throw away — выбросить, put away — убрать. Если после глагола стоит местоимение, оно идёт внутрь: throw it away, put them away. Для русскоязычных: look after — без of.\n\nPlease hand in the form on Friday. — Пожалуйста, сдайте форму в пятницу.\nI will throw it away. — Я это выброшу.",
+      "rule": "Фразовый глагол — это глагол с частицей, и значение часто нельзя угадать по частям. Look after — присматривать, carry on — продолжать, give up — сдаваться или бросать, sort out — разобраться, fill up — наполнить. Hand in — сдать, show up — прийти, throw away — выбросить, put away — убрать. Если после глагола стоит местоимение, оно идёт внутрь: throw it away, put them away.\n\nPlease hand in the form on Friday. — Пожалуйста, сдайте форму в пятницу.\nI will throw it away. — Я это выброшу.",
+      "pattern": "look after … · throw it away · put them away",
+      "mistake": "look after — без of.",
       "exercises": [
         {
           "id": "a2.everyday-phrasal.check-in",
@@ -49458,6 +49586,8 @@
       "title": "Запись к врачу",
       "goal": "Объяснить простую проблему и понять детали записи.",
       "rule": "Для записи скажите make an appointment. Routine check-up — профилактический осмотр, а follow-up — повторный приём после первого визита. Symptom — признак болезни, prescription — рецепт на лекарство. В русском «у меня кашель» нет артикля, а по-английски нужен a: a cough, a fever, a runny nose.\n\nI’d like to make an appointment. — Я хотел бы записаться.\nI have a runny nose. — У меня насморк.",
+      "pattern": "make an appointment · I have a + симптом",
+      "mistake": "Не пропускайте артикль перед симптомом: I have a cough, а не «I have cough».",
       "exercises": [
         {
           "id": "a2.health-visit.appointment",
@@ -50519,7 +50649,9 @@
       "level": "A2",
       "title": "Советы и здоровье",
       "goal": "Попросить совета, дать совет и объяснить его причину.",
-      "rule": "Совет дают с should и shouldn’t: You should rest — «Вам стоит отдохнуть», You shouldn’t work tonight — «Не стоит работать». Вопрос: What should I do? Количество: too much с несчитаемыми, too many с исчисляемыми, plenty of — «много». Для русскоязычных: после should глагол без to — You should see a doctor, а не «You should to see».\n\nYou should drink more water. — Вам стоит пить больше воды.\nYou shouldn’t sit all day. — Не стоит сидеть весь день.",
+      "rule": "Совет дают с should и shouldn’t: You should rest — «Вам стоит отдохнуть», You shouldn’t work tonight — «Не стоит работать». Вопрос: What should I do? Количество: too much с несчитаемыми, too many с исчисляемыми, plenty of — «много».\n\nYou should drink more water. — Вам стоит пить больше воды.\nYou shouldn’t sit all day. — Не стоит сидеть весь день.",
+      "pattern": "You should / shouldn't + глагол · What should I do?",
+      "mistake": "После should глагол без to — You should see a doctor, а не «You should to see».",
       "exercises": [
         {
           "id": "a2.health-advice.01",
@@ -51569,6 +51701,8 @@
       "title": "Договорённости и помощь",
       "goal": "Вежливо попросить изменить запись или объяснить условие.",
       "rule": "В службе поддержки удобно спросить Is it possible to …? или Would you mind …? После possible ставьте to перед глаголом, после mind — форму с -ing. In advance означает «заранее», at the latest — «самое позднее», а within two days — «в течение двух дней». В переводе «сообщите мне» в выражении let me know нужен глагол know без to.\n\nWould you mind checking the date? — Не могли бы вы проверить дату?\nPlease let me know by Friday at the latest. — Сообщите мне самое позднее к пятнице.",
+      "pattern": "Is it possible to + глагол? · Would you mind + -ing?",
+      "mistake": "После mind не ставьте to: Would you mind checking?, а не «mind to check».",
       "exercises": [
         {
           "id": "a2.service-desk.is-it-possible",
@@ -52628,7 +52762,9 @@
       "level": "A2",
       "title": "Формы, звонки и перенос планов",
       "goal": "Заполнить форму, перезвонить и записать детали.",
-      "rule": "Формы и звонки состоят из коротких действий. Fill in — заполнить, tick — отметить галочкой, cross out — зачеркнуть, write down — записать. По телефону: call back — перезвонить, hang up — положить трубку, get through — дозвониться, leave a message — оставить сообщение. Call off — отменить. Для русскоязычных: слово details чаще стоит во множественном числе: please send me the details.\n\nPlease tick the box. — Пожалуйста, поставьте галочку.\nI will call you back. — Я вам перезвоню.",
+      "rule": "Формы и звонки состоят из коротких действий. Fill in — заполнить, tick — отметить галочкой, cross out — зачеркнуть, write down — записать. По телефону: call back — перезвонить, hang up — положить трубку, get through — дозвониться, leave a message — оставить сообщение. Call off — отменить.\n\nPlease tick the box. — Пожалуйста, поставьте галочку.\nI will call you back. — Я вам перезвоню.",
+      "pattern": "fill in · write down · call back · call off",
+      "mistake": "Слово details чаще стоит во множественном числе: please send me the details.",
       "exercises": [
         {
           "id": "a2.forms-and-changes.fill-in",
@@ -53694,6 +53830,8 @@
       "title": "Изменения в дороге",
       "goal": "Понять сообщение о рейсе и уточнить маршрут.",
       "rule": "На табло delayed означает задержку, а cancelled — отмену. При отмене рейса ищите replacement bus. Return ticket — билет туда и обратно, seat reservation — бронь конкретного места. В русском говорят «с третьей платформы», а в английском номер обычно стоит после слова platform: from platform three, без артикля.\n\nThe train is delayed. — Поезд задерживается.\nThe replacement bus leaves from the main entrance. — Автобус взамен поезда отправляется от главного входа.",
+      "pattern": "The … is delayed / cancelled. · from platform + номер",
+      "mistake": "Не говорите from the platform three — номер платформы употребляется без артикля: from platform three.",
       "exercises": [
         {
           "id": "a2.travel-changes.delay",
@@ -54745,6 +54883,8 @@
       "title": "Выбрать подходящую вещь",
       "goal": "Уточнить наличие, размер, цвет и цену товара перед покупкой.",
       "rule": "Для товара используйте Do you have…? или Is it available…? Чтобы уточнить примерку, спросите Could I try this on?\n\nDo you have this in a smaller size? — У вас есть это в меньшем размере?",
+      "pattern": "Do you have …? · Is it available …? · Could I try this on?",
+      "mistake": "Местоимение ставится между try и on: try it on, а не «try on it».",
       "exercises": [
         {
           "id": "a2.shop-for-items.01",
@@ -54890,6 +55030,8 @@
       "title": "Спросить дорогу в городе",
       "goal": "Вежливо спросить маршрут, понять ориентиры и уточнить непонятное название.",
       "rule": "Вежливый вопрос можно начать с Could you tell me…? Для маршрута полезны go straight, turn left/right и go past.\n\nCould you tell me how to get to the library? — Не подскажете, как пройти к библиотеке?",
+      "pattern": "Could you tell me how to get to …?",
+      "mistake": "После Could you tell me порядок слов прямой: where the library is, а не «where is the library».",
       "exercises": [
         {
           "id": "a2.ask-directions.01",
@@ -55036,6 +55178,8 @@
       "title": "Позвонить и уточнить информацию",
       "goal": "Начать короткий звонок, назвать его цель и переспросить важную деталь.",
       "rule": "В начале звонка назовите его цель: I’m calling to ask about… Если информацию не расслышали, вежливо попросите повторить.\n\nI’m calling to ask about the Saturday class. — Я звоню узнать о субботнем занятии.",
+      "pattern": "I'm calling to ask about …",
+      "mistake": "После calling нужен to + глагол: I'm calling to ask, а не «I'm calling for ask».",
       "exercises": [
         {
           "id": "a2.phone-calls.01",
@@ -55183,6 +55327,8 @@
       "title": "Ключи пропали",
       "goal": "Поискать потерянную вещь и аккуратно сообщить о возможных местах.",
       "rule": "Past Simple подходит для завершённого действия при поиске. Might, could и may показывают предположение, а не подтверждённый факт. Если место неизвестно, назовите следующий практический шаг.\n\nThe keys might be under the bag.",
+      "pattern": "might / could / may + глагол",
+      "mistake": "После might не нужен to: might be, а не «might to be».",
       "exercises": [
         {
           "id": "a2.missing-keys.01",
@@ -55388,6 +55534,8 @@
       "title": "План пикника с запасным вариантом",
       "goal": "Договориться о пикнике и понятном плане на случай дождя.",
       "rule": "First Conditional описывает реальное условие в будущем: if + Present Simple, will + base verb. Хороший план называет основное место, погодное условие и запасной вариант.\n\nIf it rains, we will use the community room.",
+      "pattern": "If + Present Simple, … will + глагол",
+      "mistake": "Не ставьте will после if: If it rains, а не «If it will rain».",
       "exercises": [
         {
           "id": "a2.neighbourhood-picnic.01",
@@ -55592,6 +55740,8 @@
       "title": "Опыт работы и длительность",
       "goal": "Различить начало периода и его продолжительность.",
       "rule": "For — продолжительность; since — момент начала. Present Perfect Continuous подчёркивает продолжающуюся деятельность.\n\nI have worked here since 2020.\nI have been studying for two hours.",
+      "pattern": "for + длительность · since + начало · have been + -ing",
+      "mistake": "С for и since о продолжающемся действии не используйте Present Simple: I have worked here since 2020, а не «I work here since 2020».",
       "exercises": [
         {
           "id": "b1.duration.01",
@@ -56664,6 +56814,8 @@
       "title": "Реальные и возможные решения",
       "goal": "Обсудить условие и предположить другой вариант.",
       "rule": "First conditional: if + Present Simple, will + глагол — реальная возможность. Second conditional: if + Past Simple, would + глагол — гипотеза.\n\nIf it rains, I will stay home.\nIf I had more time, I would study more.",
+      "pattern": "If + Present Simple, will … · If + Past Simple, would …",
+      "mistake": "Не ставьте will или would после if: If I had more time, а не «If I would have more time».",
       "exercises": [
         {
           "id": "b1.conditions.01",
@@ -57744,6 +57896,8 @@
       "title": "Рабочие сообщения",
       "goal": "Понять просьбу и описать действие в пассиве.",
       "rule": "Passive: be + past participle. Он полезен, когда важен результат, а исполнитель второстепенен. Could you ...? смягчает просьбу.\n\nThe file was deleted.\nCould you send the report?",
+      "pattern": "be + past participle · Could you …?",
+      "mistake": "Не пропускайте be: The file was deleted, а не «The file deleted».",
       "exercises": [
         {
           "id": "b1.messages.01",
@@ -58811,6 +58965,8 @@
       "title": "Фразовые глаголы: повседневные действия",
       "goal": "Правильно поставить объект и местоимение.",
       "rule": "Turn off — выключить; put off — отложить. Эти значения отделяемые: turn off the light / turn the light off. Местоимение ставится только в середине: turn it off.\n\nPlease turn it off.\nWe put off the meeting until Monday.",
+      "pattern": "turn off the light = turn the light off · turn it off",
+      "mistake": "Не говорите turn off it или put off it: местоимение ставится в середину.",
       "exercises": [
         {
           "id": "b1.phrasal-actions.01",
@@ -59887,6 +60043,8 @@
       "title": "Фразовые глаголы: рабочие вопросы",
       "goal": "Разобраться в look into и run out of.",
       "rule": "Look into an issue — изучить проблему, разобраться. Это значение не отделяется: look into it. Run out of — исчерпать запас. Учим конкретное значение с ситуацией.\n\nI will look into it.\nWe have run out of paper.",
+      "pattern": "look into it · run out of + существительное",
+      "mistake": "look into не разделяется: look into it, а не «look it into».",
       "exercises": [
         {
           "id": "b1.phrasal-work.01",
@@ -60969,6 +61127,8 @@
       "title": "Естественные словосочетания",
       "goal": "Говорить make a decision и meet a deadline.",
       "rule": "Слова сочетаются не произвольно. Make a decision — принять решение; meet a deadline — уложиться в срок; take responsibility — взять ответственность.\n\nWe need to make a decision.\nCan we meet the deadline?",
+      "pattern": "make a decision · meet a deadline · take responsibility",
+      "mistake": "Решение по-английски «делают»: make a decision, а не «do a decision».",
       "exercises": [
         {
           "id": "b1.collocations.01",
@@ -62070,6 +62230,8 @@
       "title": "Дедлайны: by, until и within",
       "goal": "Указывать срок, длительность и окно времени.",
       "rule": "By Friday — не позднее пятницы. Until Friday — действие продолжается до пятницы. Within two days — в течение двух дней от указанного момента.\n\nSend the file by Friday. — Пришлите до пятницы включительно.\nI’m away until Friday. — Меня не будет до пятницы.",
+      "pattern": "by + срок · until + конец действия · within + период",
+      "mistake": "Не путайте by и until: Send it by Friday, а не «Send it until Friday».",
       "exercises": [
         {
           "id": "b1.word-deadlines.01",
@@ -63144,6 +63306,8 @@
       "title": "Назначить, перенести или отменить",
       "goal": "Пользоваться set up, put off и call off.",
       "rule": "Set up a meeting — организовать встречу. Put off a meeting — отложить. Call off a meeting — отменить. У всех трёх местоимение ставится между глаголом и частицей: call it off.\n\nLet’s set up a call. — Давайте назначим звонок.\nWe had to call it off. — Нам пришлось отменить.",
+      "pattern": "set up / put off / call off a meeting · call it off",
+      "mistake": "Не ставьте местоимение после частицы: call it off, а не «call off it».",
       "exercises": [
         {
           "id": "b1.phrasal-arrangements.01",
@@ -64225,6 +64389,8 @@
       "title": "Уточнение требований",
       "goal": "Уточнить, что входит в задачу, и проверить понимание.",
       "rule": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.\n\nDo you mean the first draft? — Вы имеете в виду первый черновик?\nJust to confirm, we only need the totals. — Уточню: нам нужны только итоги.",
+      "pattern": "Do you mean …? · Just to confirm, …",
+      "mistake": "В вопросе нужен do: Do you mean the first draft?, а не «You mean …?» в деловом разговоре.",
       "exercises": [
         {
           "id": "b1.project-brief.01",
@@ -65307,6 +65473,8 @@
       "title": "Передать сообщение коллеги",
       "goal": "Сообщить, что уже сказали или спросили.",
       "rule": "Say можно употребить без получателя: She said … Tell требует получателя: She told me … В косвенной речи that часто можно опустить.\n\nMaya said that the file was ready. — Майя сказала, что файл был готов.\nMaya told me the file was ready. — Майя сказала мне, что файл был готов.",
+      "pattern": "say (that) … · tell me (that) …",
+      "mistake": "Не говорите said me: либо said that …, либо told me ….",
       "exercises": [
         {
           "id": "b1.reported-update.01",
@@ -66412,6 +66580,8 @@
       "title": "Что изменилось со временем",
       "goal": "Описать привычку, которая осталась в прошлом.",
       "rule": "Used to + глагол описывает бывшую привычку или состояние. После did используйте use to. Указание now помогает показать перемену.\n\nI used to cycle to work. — Раньше я ездил на работу на велосипеде.\nDid you use to live here? — Вы раньше здесь жили?",
+      "pattern": "used to + глагол · did you use to …?",
+      "mistake": "После did пишите use to без -d: Did you use to live here?",
       "exercises": [
         {
           "id": "b1.used-to.01",
@@ -67512,6 +67682,8 @@
       "title": "Когда планы в дороге меняются",
       "goal": "Согласовать следующий шаг после отмены поездки.",
       "rule": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.\n\nOur train has been cancelled. — Наш поезд отменили.\nIf the next train is full, we can take a bus. — Если мест нет, можем поехать автобусом.",
+      "pattern": "be cancelled / delayed · If + Present Simple, can + глагол",
+      "mistake": "Не пропускайте be в пассиве: Our train has been cancelled, а не «has cancelled».",
       "exercises": [
         {
           "id": "b1.travel-repair.01",
@@ -68609,6 +68781,8 @@
       "title": "Безопасность видеовстреч",
       "goal": "Проверить запросы приложения и выбрать безопасный способ участия во встрече.",
       "rule": "Проверяйте, зачем приложению нужны личные данные и разрешения. Unless означает «если не» и вводит исключение; whereas сопоставляет два факта. Вежливый вопрос помогает уточнить цель запроса.\n\nDo not share personal data unless you know who will receive it.\nThe call needs camera access, whereas it does not need your location.",
+      "pattern": "unless + Present Simple · …, whereas …",
+      "mistake": "Не добавляйте второе отрицание после unless: unless you know, а не «unless you don't know».",
       "exercises": [
         {
           "id": "b1.video-support.01",
@@ -69276,6 +69450,8 @@
       "title": "Рабочая техническая неполадка",
       "goal": "Описать знакомый технический сбой, перечислить уже выполненные проверки и запросить следующий шаг.",
       "rule": "При описании неполадки отделяйте наблюдаемые факты от предположений: укажите, когда возникла ошибка, какие шаги уже выполнены и что показывает статус. Present Perfect связывает недавнее действие с текущим результатом; Past Simple используйте с завершённым временем. Сохраните копию перед восстановлением файла.\n\nWe have restarted the app, but the sync status is still paused.\nThe connection test passed yesterday, and the upload is working now.",
+      "pattern": "We have + причастие, but … is still …",
+      "mistake": "Не используйте Present Perfect с yesterday: The test passed yesterday, а не «has passed yesterday».",
       "exercises": [
         {
           "id": "b1.troubleshooting.01",
@@ -69977,6 +70153,8 @@
       "title": "Уточнить требования",
       "goal": "Уточнить неоднозначное требование и проверить, правильно ли вы его поняли.",
       "rule": "What do you mean by + слово или фраза? — просьба объяснить конкретную формулировку. Do you mean + ваше предположение? — проверка того, верно ли вы поняли. Во втором вопросе назовите догадку, которую нужно подтвердить.\n\nWhat do you mean by “soon”? — Что вы имеете в виду под «скоро»?\nDo you mean the main entrance? — Вы имеете в виду главный вход?",
+      "pattern": "What do you mean by …? · Do you mean …?",
+      "mistake": "Не говорите What do you mean under …: нужен предлог by.",
       "canDo": [
         "Я могу уточнить неясную формулировку и проверить своё понимание.",
         "Вспоминать и применять выражения: ambiguous, specify, vague.",
@@ -71134,6 +71312,8 @@
       "title": "Предложить решение",
       "goal": "Предложить практичный вариант и показать, что решение ещё обсуждается.",
       "rule": "We could + глагол в начальной форме — один из возможных вариантов. What if + подлежащее + глагол в Past Simple? — предложение рассмотреть возможный вариант; Past Simple здесь не говорит о прошлом. Обе конструкции предлагают идею, а не утверждают, что решение уже принято.\n\nWe could share the agenda first. — Мы могли бы сначала поделиться повесткой.\nWhat if we moved the review online? — Что, если мы проведём обзор онлайн?",
+      "pattern": "We could + глагол · What if we + Past Simple?",
+      "mistake": "После could не нужен to: We could share, а не «We could to share».",
       "canDo": [
         "Я могу предложить практичный вариант решения, не выдавая его за уже принятое.",
         "Вспоминать и применять выражения: option, feasible, brainstorm.",
@@ -72291,6 +72471,8 @@
       "title": "Ежедневный статус работы",
       "goal": "Сообщить, что уже сделано и что ещё предстоит проверить.",
       "rule": "Present Perfect связывает завершённое действие с текущим результатом: I've fixed the crash — «Я исправил сбой» (сбой исправлен сейчас). В отрицании haven't + причастие + yet означает, что действие пока не выполнено. Если указан завершённый момент в прошлом, например yesterday, используйте Past Simple: I fixed it yesterday. В вопросе Have you tested the build yet? естественный краткий ответ — Not yet.\n\nI've fixed the crash, but I haven't tested the build yet. — Я исправил сбой, но пока не протестировал сборку.\nI fixed the crash yesterday. — Я исправил сбой вчера.",
+      "pattern": "I've + причастие · I haven't + причастие + yet",
+      "mistake": "Не используйте Present Perfect с yesterday: I fixed it yesterday, а не «I've fixed it yesterday».",
       "canDo": [
         "Я могу сообщить, что уже исправлено и что ещё предстоит проверить.",
         "Вспоминать и применять выражения: blocker, on track, wrap up.",
@@ -73386,6 +73568,8 @@
       "title": "Прогресс на учебном курсе",
       "goal": "Обсудить прогресс в обучении, объяснить затруднение и уточнить следующий практический шаг.",
       "rule": "Present Perfect связывает недавний результат с текущей задачей; Present Perfect Continuous подчёркивает продолжающееся обучение. Since указывает на начало периода, for — на его длительность. Although вводит уступку, а после suggest можно использовать that + подлежащее + начальную форму глагола.\n\nI have completed the first module, but I still need to revise my listening notes.\nI have been attending the course since September.",
+      "pattern": "have + причастие · have been + -ing · since / for",
+      "mistake": "После suggest не ставьте me to: suggest that I revise, а не «suggest me to revise».",
       "exercises": [
         {
           "id": "b1.learning-progress.01",
@@ -74059,6 +74243,8 @@
       "title": "Что важно для решения",
       "goal": "Обсуждать выбор, поддержку и улучшения.",
       "rule": "Слова для обсуждения решений часто требуют определённой формы после себя. После avoid и suggest действие ставится в форму на -ing, после decide и plan — to + глагол. Likely и unlikely сочетаются с to + глагол.\n\nWe should avoid making the same mistake. — Нам стоит не повторять ту же ошибку.\nThe price is likely to rise. — Цена, вероятно, вырастет.",
+      "pattern": "avoid / suggest + -ing · decide / plan + to + глагол",
+      "mistake": "Не говорите avoid to make — после avoid нужна форма на -ing.",
       "exercises": [
         {
           "id": "b1.everyday-words.avoid",
@@ -75180,6 +75366,8 @@
       "title": "Рабочие сочетания",
       "goal": "Договориться о сроке, варианте и следующих шагах.",
       "rule": "Рабочие сочетания запоминайте целиком: глагол в них не переводится дословно. Говорят set a deadline и meet a deadline, make an appointment, но do a task. In charge of называет ответственного, on hold — приостановленную работу.\n\nCan we set a deadline for Friday? — Можем установить срок на пятницу?\nWho is in charge of the budget? — Кто отвечает за бюджет?",
+      "pattern": "set / meet a deadline · in charge of … · on hold",
+      "mistake": "Срок по-английски «ставят» глаголом set: set a deadline, а не «put a deadline».",
       "exercises": [
         {
           "id": "b1.everyday-expressions.make-a-decision",
@@ -76300,6 +76488,8 @@
       "title": "Фразовые глаголы для задач",
       "goal": "Перенести задачу, разобраться с проблемой и придумать решение.",
       "rule": "Значение фразового глагола часто не следует из его частей, поэтому учите его вместе с ситуацией. В отделяемых глаголах местоимение стоит между глаголом и частицей: think it over. В неотделяемых — после частицы: deal with it.\n\nI will think it over until Monday. — Я обдумаю это до понедельника.\nCan you deal with it today? — Можешь заняться этим сегодня?",
+      "pattern": "think it over (отделяемый) · deal with it (неотделяемый)",
+      "mistake": "Не говорите deal it with: with остаётся рядом с глаголом.",
       "exercises": [
         {
           "id": "b1.everyday-phrasal.put-off",
@@ -77413,6 +77603,8 @@
       "title": "Познакомиться в новой группе",
       "goal": "Кратко представиться на встрече клуба и задать собеседнику вопрос по теме.",
       "rule": "Для знакомства назовите один факт о себе и интерес. Затем задайте простой открытый вопрос.\n\nI'm new to the group. — Я впервые в этой группе.\nI'm interested in local history. — Я интересуюсь местной историей.",
+      "pattern": "I'm new to … · I'm interested in …",
+      "mistake": "Интерес вводят с in: interested in history, а не «interested by» или «interested on».",
       "exercises": [
         {
           "id": "b1.meet-new-people.01",
@@ -78564,6 +78756,8 @@
       "title": "Попросить обмен или возврат денег",
       "goal": "Объяснить причину возврата покупки и вежливо попросить о подходящем решении.",
       "rule": "Сначала назовите проверяемую проблему и факт покупки, затем попросите обмен или возврат.\n\nCould I return it for a refund? — Можно вернуть это и получить деньги обратно?",
+      "pattern": "Could I return it for a refund / exchange it?",
+      "mistake": "Не говорите return back — return уже значит «вернуть».",
       "exercises": [
         {
           "id": "b1.return-refund.01",
@@ -79710,6 +79904,8 @@
       "title": "Описать бытовую неисправность",
       "goal": "Сообщить наблюдаемые признаки домашней проблемы и договориться о проверке.",
       "rule": "Отделяйте наблюдение от предположения о причине: укажите, что происходит и когда. Затем попросите осмотр или назовите удобное время визита.\n\nThe tap has been leaking since this morning. — Кран подтекает с утра.",
+      "pattern": "… has been + -ing since …",
+      "mistake": "Для того, что длится до сих пор, не используйте Present Continuous с since: has been leaking, а не «is leaking since».",
       "exercises": [
         {
           "id": "b1.household-repair.01",
@@ -80861,6 +81057,8 @@
       "title": "Составить краткий профиль CV",
       "goal": "Кратко описать проверяемые навыки и релевантные обязанности в профиле CV.",
       "rule": "В кратком профиле назовите релевантную обязанность и навык, которыми можете подтвердить опыт. Не добавляйте вымышленные квалификации.\n\nI have experience preparing weekly reports. — У меня есть опыт подготовки еженедельных отчётов.",
+      "pattern": "I have experience + -ing …",
+      "mistake": "experience в значении «опыт» неисчисляемое: не говорите «an experience» или «experiences».",
       "exercises": [
         {
           "id": "b1.cv-profile.01",
@@ -81988,6 +82186,8 @@
       "title": "Рассказать об опыте работы",
       "goal": "Различить общий профессиональный опыт и один завершённый проект с датой.",
       "rule": "Для опыта, который продолжается сейчас, используйте Present Perfect с since/for. Для завершённой задачи с конкретным временем используйте Past Simple.\n\nI have supported the service since 2023. I worked on an update last spring.",
+      "pattern": "have + причастие + since / for · Past Simple + last …",
+      "mistake": "С конкретным прошлым временем нужен Past Simple: I worked on it last spring, а не «I have worked».",
       "exercises": [
         {
           "id": "b1.work-experience.01",
@@ -83117,6 +83317,8 @@
       "title": "Уточнить требования к результату",
       "goal": "Уточнить обязательный результат и критерии приёмки рабочей задачи.",
       "rule": "Отделяйте обязательные требования от необязательных деталей. В косвенном вопросе сохраняйте прямой порядок слов: Could you clarify whether the chart is required? Acceptance criteria — проверяемые условия готового результата.\n\nCould you clarify whether the report needs a chart?",
+      "pattern": "Could you clarify whether … is required?",
+      "mistake": "В косвенном вопросе не меняйте порядок слов: whether the chart is required, а не «whether is the chart required».",
       "exercises": [
         {
           "id": "b1.work-requirements.01",
@@ -84244,6 +84446,8 @@
       "title": "Договориться о реалистичном сроке",
       "goal": "Объяснить ограничение по времени и предложить реалистичный новый срок.",
       "rule": "Для изменения срока назовите причину, предложите конкретную дату и договоритесь о промежуточном обновлении.\n\nCould we move the deadline to Wednesday? — Можем перенести срок на среду?",
+      "pattern": "Could we move the deadline to …?",
+      "mistake": "«Перенести на среду» — move to Wednesday, а не «move on Wednesday».",
       "exercises": [
         {
           "id": "b1.negotiate-deadline.01",
@@ -85377,6 +85581,8 @@
       "title": "Выразить мнение и объяснить выбор",
       "goal": "Выбрать подходящий вариант для взрослого повседневного сценария и объяснить выбор одной причиной.",
       "rule": "Для спокойного выражения мнения можно использовать I think… или In my view…. Свяжите выбор с причиной через because; личное мнение не делает другие варианты неправильными.\n\nIn my view, a morning meeting is more convenient because the room is available then.",
+      "pattern": "I think … · In my view, … because …",
+      "mistake": "Не говорите According to me — своё мнение вводят с In my view или I think.",
       "exercises": [
         {
           "id": "b1.share-opinion.01",
@@ -86522,6 +86728,8 @@
       "title": "Поддержать мнение доводом и примером",
       "goal": "Объяснить практический выбор через одну причину и подходящий пример.",
       "rule": "Сначала назовите позицию, затем добавьте релевантную причину. For example вводит пример, который помогает проверить, как предложение сработает в заданной ситуации.\n\nOne reason to choose Saturday is that the shared room is available then. For example, all four volunteers can help.",
+      "pattern": "One reason to … is that … · For example, …",
+      "mistake": "После One reason нужно is that, а не «is because».",
       "exercises": [
         {
           "id": "b1.support-a-point.01",
@@ -87651,6 +87859,8 @@
       "title": "Тактично обозначить опасение",
       "goal": "Спокойно назвать возможный риск и предложить проверить факт до принятия решения.",
       "rule": "Чтобы выразить сомнение без обвинения, используйте I’m concerned that… и назовите конкретное возможное последствие. Затем предложите проверку через Could we check whether…? Возможность не следует выдавать за установленный факт.\n\nI’m concerned that there may not be enough seats. Could we check the room capacity?",
+      "pattern": "I'm concerned that … · Could we check whether …?",
+      "mistake": "О возможной проблеме говорят I'm concerned that…, а не «I concern that».",
       "exercises": [
         {
           "id": "b1.express-concerns.01",
@@ -88805,6 +89015,8 @@
       "title": "Небольшой сюрприз для соседа",
       "goal": "Спланировать тихое спокойное мероприятие с понятными ограничениями.",
       "rule": "Could и would помогают предлагать варианты. Past Simple сообщает о завершённой подготовке; при изменении плана укажите причину. Учитывайте предпочтения человека и не предполагайте, что ему понравится любой сюрприз.\n\nWe could keep the event small and meet in the garden.",
+      "pattern": "We could / would + глагол …",
+      "mistake": "После could не нужен to: We could meet, а не «We could to meet».",
       "exercises": [
         {
           "id": "b1.neighbour-surprise-day.01",
@@ -89953,6 +90165,8 @@
       "title": "План общего сада",
       "goal": "Обозначить ограничение и предложить проверку для общего проекта.",
       "rule": "I am concerned that мягко обозначает опасение. May, might и could говорят о возможной, а не подтверждённой проблеме. Практичный план включает проверку, запасной вариант и время начала.\n\nI am concerned that we may not have enough tools. Could we check the shed first?",
+      "pattern": "I am concerned that … may / might / could …",
+      "mistake": "После may и might не нужен to: we may not have, а не «we may to not have».",
       "exercises": [
         {
           "id": "b1.neighbour-project.01",
@@ -91189,6 +91403,8 @@
       "title": "Ошибки прошлого и выводы",
       "goal": "Обсудить нереальное прошлое и обоснованный вывод.",
       "rule": "Third conditional: if + had + participle, would have + participle. Must have + participle — уверенный вывод о прошлом.\n\nIf we had tested it, we would have found the bug.\nShe must have missed the email.",
+      "pattern": "If + had + participle, would have + participle · must have + participle",
+      "mistake": "Не ставьте would в часть с if: If we had tested it, а не «If we would have tested it».",
       "exercises": [
         {
           "id": "b2.hypotheses.01",
@@ -92263,6 +92479,8 @@
       "title": "Сравнение решений",
       "goal": "Построить аргумент и указать на ограничение.",
       "rule": "Although вводит придаточное с подлежащим и глаголом. Despite ставится перед существительным или -ing. However связывает самостоятельные утверждения.\n\nAlthough it is costly, it saves time.\nDespite the cost, we chose it.",
+      "pattern": "Although + подлежащее + глагол · Despite + существительное / -ing",
+      "mistake": "Не говорите despite of — после despite предлог не нужен.",
       "exercises": [
         {
           "id": "b2.decisions.01",
@@ -93358,6 +93576,8 @@
       "title": "Передача информации",
       "goal": "Передать сообщение и сформулировать косвенный вопрос.",
       "rule": "В косвенном вопросе порядок слов утвердительный: where the file is. В прошедшем reported speech времена часто сдвигаются назад, если контекст этого требует.\n\nCould you tell me where the file is?\nHe said that he was busy at that moment.",
+      "pattern": "Could you tell me where … is? · He said that …",
+      "mistake": "Не переставляйте is вперёд в косвенном вопросе: where the file is, а не «where is the file».",
       "exercises": [
         {
           "id": "b2.reporting.01",
@@ -94445,6 +94665,8 @@
       "title": "Идиомы без буквального перевода",
       "goal": "Понять on the same page и a rule of thumb.",
       "rule": "Be on the same page — одинаково понимать ситуацию; уместно в обычном рабочем общении. A rule of thumb — приблизительное практическое правило, не гарантия.\n\nLet’s make sure we’re on the same page.\nAs a rule of thumb, allow extra time.",
+      "pattern": "be on the same page · as a rule of thumb",
+      "mistake": "Идиомы не меняют по словам: on the same page, а не «on one page».",
       "exercises": [
         {
           "id": "b2.idioms.01",
@@ -95519,6 +95741,8 @@
       "title": "Пословицы в живом контексте",
       "goal": "Понять смысл и уместность знакомых выражений.",
       "rule": "Better late than never — лучше поздно, чем никогда: часто мягкая реакция на запоздалое действие. Actions speak louder than words — поступки важнее слов. Пословица не заменяет конкретный совет и может прозвучать назидательно.\n\nYou finally backed up your files? Better late than never.\nActions speak louder than words: show the working result.",
+      "pattern": "Better late than never. · Actions speak louder than words.",
+      "mistake": "Не меняйте слова в пословице: Better late than never, а не «Better later than never».",
       "exercises": [
         {
           "id": "b2.proverbs.01",
@@ -96583,6 +96807,8 @@
       "title": "Данные, доказательства и выводы",
       "goal": "Различать evidence, proof и conclusion.",
       "rule": "Evidence — сведения в пользу вывода, слово неисчисляемое. Proof — убедительное подтверждение. A conclusion — сам вывод. Можно сказать a piece of evidence и draw a conclusion.\n\nWe found no evidence of a leak.\nIt’s too early to draw a conclusion.",
+      "pattern": "a piece of evidence · draw a conclusion",
+      "mistake": "evidence неисчисляемое: не говорите «an evidence» или «evidences».",
       "exercises": [
         {
           "id": "b2.word-evidence.01",
@@ -97673,6 +97899,8 @@
       "title": "Разобраться и довести до конца",
       "goal": "Освоить look into, follow up on и carry out в рабочем контексте.",
       "rule": "Look into — разобраться в проблеме. Follow up on — вернуться к вопросу или проверить, что дальше. Carry out — выполнить задачу, проверку или исследование.\n\nI’ll follow up on the request tomorrow.\nThey carried out the safety checks.",
+      "pattern": "look into … · follow up on … · carry out …",
+      "mistake": "Не теряйте on: follow up on the request, а не «follow up the request on».",
       "exercises": [
         {
           "id": "b2.phrasal-followup.01",
@@ -98746,6 +98974,8 @@
       "title": "Риски и оговорки",
       "goal": "Дать рекомендацию и назвать условие, при котором она подходит.",
       "rule": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.\n\nWe can launch provided that the tests pass. — Можно запускать при условии успешных тестов.\nWe’ll wait unless the issue is resolved. — Мы подождём, если проблему не решат.",
+      "pattern": "… provided that … · … unless …",
+      "mistake": "Не ставьте will после provided that и unless: unless the issue is resolved, а не «unless it will be resolved».",
       "exercises": [
         {
           "id": "b2.project-risk.01",
@@ -99844,6 +100074,8 @@
       "title": "Переговоры о сроках",
       "goal": "Предложить встречное условие и смягчить отказ.",
       "rule": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.\n\nI’m afraid Friday won’t work for us. — Боюсь, пятница нам не подходит.\nWould you be willing to extend the deadline? — Вы готовы продлить срок?",
+      "pattern": "I'm afraid … · Would you be willing to …? · In return, …",
+      "mistake": "willing требует to + глагол: willing to extend, а не «willing extending».",
       "exercises": [
         {
           "id": "b2.negotiation.01",
@@ -100943,6 +101175,8 @@
       "title": "Причина или совпадение",
       "goal": "Отделить наблюдение от вывода о причине.",
       "rule": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.\n\nThe figures suggest a small improvement. — Цифры указывают на небольшое улучшение.\nSeasonal demand may have affected the results. — На результаты мог повлиять сезонный спрос.",
+      "pattern": "… suggests … · may have + participle",
+      "mistake": "account for требует for: the figures account for the change, а не «account the change».",
       "exercises": [
         {
           "id": "b2.evidence.01",
@@ -102045,6 +102279,8 @@
       "title": "Встреча: согласовать решение",
       "goal": "Сопоставить предложения, уточнить ограничения и зафиксировать следующие действия.",
       "rule": "Whereas помогает сопоставить варианты, а provided that вводит необходимое условие. В косвенном вопросе сохраняется прямой порядок слов. Would be helpful смягчает просьбу.\n\nOption A saves time, whereas Option B reduces the cost.\nWe can confirm the supplier provided that support is guaranteed.",
+      "pattern": "…, whereas … · … provided that …",
+      "mistake": "Не ставьте but после whereas: одной связки достаточно.",
       "exercises": [
         {
           "id": "b2.meeting-actions.01",
@@ -102738,6 +102974,8 @@
       "title": "Деловая переписка о сроках",
       "goal": "Написать ясное и тактичное деловое письмо с уточнением сроков, условий и следующего действия.",
       "rule": "В деловом письме кратко подтвердите получение, назовите конкретное уточнение и предложите следующий шаг. Косвенный вопрос сохраняет прямой порядок слов; would appreciate it if смягчает просьбу. Не представляйте предварительную дату как окончательно согласованную.\n\nCould you confirm when the revised estimate will be ready?\nWe would appreciate written confirmation by Wednesday.",
+      "pattern": "Could you confirm when … will be ready? · We would appreciate …",
+      "mistake": "В косвенном вопросе порядок слов прямой: when the estimate will be ready, а не «when will the estimate be ready».",
       "exercises": [
         {
           "id": "b2.professional-correspondence.01",
@@ -103431,6 +103669,8 @@
       "title": "Рабочая презентация и вопросы аудитории",
       "goal": "Представить рекомендацию на основе данных и уверенно отвечать на уточняющие вопросы аудитории.",
       "rule": "Whereas помогает сопоставить варианты, а provided that вводит обязательное условие. В косвенном вопросе сохраняется прямой порядок слов. Для гипотезы используйте if + Past Simple и would + глагол.\n\nOption A is faster, whereas Option B costs less.\nWe can recommend the wider trial provided that the results remain consistent.",
+      "pattern": "…, whereas … · provided that … · If + Past Simple, would + глагол",
+      "mistake": "Не ставьте would после if: If we tried it, а не «If we would try it».",
       "exercises": [
         {
           "id": "b2.presentation-brief.01",
@@ -104126,6 +104366,8 @@
       "title": "Точные слова для обсуждения решений",
       "goal": "Проверить допущения, оценить эффект и описать ограничения.",
       "rule": "Точные слова помогают обсуждать решения: assume — считать без проверки, assess — оценивать, limitation — ограничение. Отделяйте то, что уже проверено, от того, что только предполагается.\n\nWe assume the price will stay the same. — Мы предполагаем, что цена не изменится.\nThe main limitation is time. — Главное ограничение — время.",
+      "pattern": "assume · assess · limitation",
+      "mistake": "Не путайте assume и assess: assume — считать без проверки, assess — оценивать после изучения.",
       "exercises": [
         {
           "id": "b2.everyday-words.assume",
@@ -105248,6 +105490,8 @@
       "title": "Аргументы и оговорки",
       "goal": "Уточнить основание, подчеркнуть различие и смягчить вывод.",
       "rule": "Связывайте вывод с основанием и смягчайте его, когда данных мало: on the grounds that, to a certain extent, that said. Так аргумент звучит спокойно и точно.\n\nThat said, we still need more data. — При этом нам всё ещё нужны данные.\nI agree to a certain extent. — Отчасти согласен.",
+      "pattern": "on the grounds that … · to a certain extent · That said, …",
+      "mistake": "Нужны все слова выражения: on the grounds that, а не «on ground that».",
       "exercises": [
         {
           "id": "b2.everyday-expressions.take-into-account",
@@ -106372,6 +106616,8 @@
       "title": "Фразовые глаголы в проектах",
       "goal": "Провести проверку, исключить причину и вернуться к вопросу.",
       "rule": "Фразовые глаголы проектной работы учите вместе с ситуацией: carry out — проводить, rule out — исключать причину, go back to — вернуться к вопросу. Отделяемые глаголы берут местоимение между частями.\n\nWe ruled it out. — Мы это исключили.\nI will go back to the client on Monday. — Я вернусь к клиенту в понедельник.",
+      "pattern": "carry out · rule out · go back to",
+      "mistake": "Не ставьте местоимение после out: rule it out, а не «rule out it».",
       "exercises": [
         {
           "id": "b2.everyday-phrasal.carry-out",
@@ -107495,6 +107741,8 @@
       "title": "Составить воспроизводимый bug report",
       "goal": "Описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки.",
       "rule": "Для полезного bug report укажите среду, шаги, ожидаемый результат и фактическое поведение. Не выдавайте предположение о причине за факт.\n\nExpected: the file is saved. Actual: no file appears.",
+      "pattern": "Expected: … Actual: …",
+      "mistake": "Не подменяйте факт догадкой: пишите «no file appears», а не предполагаемую причину.",
       "exercises": [
         {
           "id": "b2.bug-report.01",
@@ -108641,6 +108889,8 @@
       "title": "Обсудить архитектурные варианты",
       "goal": "Сравнить технические подходы по ограничениям и предложить проверяемый выбор.",
       "rule": "Сравнивайте варианты по конкретным ограничениям и последствиям. Разделяйте наблюдаемые преимущества, риски и гипотезы; при неопределённости предложите ограниченный пилот.\n\nA shared queue is simpler to monitor, while separate queues isolate failures.",
+      "pattern": "A … is simpler to …, while …",
+      "mistake": "Не говорите more simpler: сравнительная форма уже есть — simpler.",
       "exercises": [
         {
           "id": "b2.architecture-options.01",
@@ -109767,6 +110017,8 @@
       "title": "Найти рабочий компромисс",
       "goal": "Согласовать промежуточный результат и условие для окончательного действия.",
       "rule": "Компромисс учитывает реальные ограничения обеих сторон. Разделите доступный промежуточный шаг и окончательный результат; условие обозначьте через as long as или provided that. Не обещайте результат до завершения необходимой проверки.\n\nWe could send a brief status on Wednesday and share the final file on Thursday, provided that the checks are complete.",
+      "pattern": "We could … provided that / as long as …",
+      "mistake": "После provided that не ставьте will: provided that the checks are complete.",
       "exercises": [
         {
           "id": "b2.negotiate-compromise.01",
@@ -110917,6 +111169,8 @@
       "title": "Написать ясное рабочее письмо",
       "goal": "Передать контекст, сформулировать одну конкретную просьбу и обозначить срок ответа.",
       "rule": "Краткое рабочее письмо сообщает только нужный контекст, задаёт конкретный вопрос или действие и указывает срок. В косвенном вопросе сохраняйте прямой порядок слов: Could you confirm whether installation is included? Не представляйте неизвестное как факт.\n\nThank you for the updated plan. Could you confirm whether installation is included by Tuesday?",
+      "pattern": "Thank you for … Could you confirm whether … by …?",
+      "mistake": "После whether порядок слов прямой: whether installation is included, а не «whether is installation included».",
       "exercises": [
         {
           "id": "b2.write-clear-email.01",
@@ -112097,6 +112351,8 @@
       "title": "Подвести итог обсуждения",
       "goal": "Кратко зафиксировать решение, ответственных и сроки после рабочего обсуждения.",
       "rule": "В резюме отделяйте принятое решение от последующих действий. Для каждой задачи укажите ответственного и срок; не добавляйте обещания, которых не было в обсуждении.\n\nWe agreed to keep the current format. Lee will check the room, and Mina will confirm the attendee count by Thursday.",
+      "pattern": "We agreed to … · … will … by …",
+      "mistake": "После agreed нужен to + глагол: agreed to keep, а не «agreed keeping».",
       "exercises": [
         {
           "id": "b2.summarize-discussion.01",
@@ -113240,6 +113496,8 @@
       "title": "Взвесить преимущества и ограничения вариантов",
       "goal": "Сопоставить практические преимущества и ограничения вариантов и обосновать рекомендацию.",
       "rule": "Сравнивая варианты, называйте критерии, важные именно для этой ситуации: кому удобно читать, что можно проверить или отфильтровать и сколько поддержки потребуется. Не представляйте рекомендацию как универсально лучшую.\n\nA PDF is easy to scan, whereas a CSV lets the operations team filter the figures.",
+      "pattern": "A … is …, whereas … lets …",
+      "mistake": "После let глагол без to: lets the team filter, а не «lets the team to filter».",
       "exercises": [
         {
           "id": "b2.weigh-trade-offs.01",
@@ -114448,6 +114706,8 @@
       "title": "Ответить на комментарий code review",
       "goal": "Ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку.",
       "rule": "В code review отвечайте по наблюдаемому поведению: подтвердите замечание, уточните границу изменения, предложите небольшой шаг и проверку именно этого случая. Не приписывайте комментарию намерения и не обещайте лишний рефакторинг.\n\nThanks for pointing this out. I will add a clear message for an empty date filter and test it separately.",
+      "pattern": "Thanks for pointing this out. I will … and test …",
+      "mistake": "Не пропускайте out: point this out — указать на это.",
       "exercises": [
         {
           "id": "b2.code-review-feedback.01",
@@ -115577,6 +115837,8 @@
       "title": "Написать ясную рабочую процедуру",
       "goal": "Описать рабочую процедуру с предварительным условием, последовательностью действий и проверяемым результатом.",
       "rule": "Пишите инструкции как последовательность наблюдаемых действий. Укажите доступ или другой предварительный шаг, затем само действие и проверку результата до замены или отправки. Условия с if и before помогают не перепутать порядок.\n\nFirst save a copy of the current report; then check the month and total before replacing it.",
+      "pattern": "First …; then … before …",
+      "mistake": "После before не ставьте will: before you replace it, а не «before you will replace it».",
       "exercises": [
         {
           "id": "b2.write-procedure.01",
@@ -116708,6 +116970,8 @@
       "title": "Следовать многошаговой инструкции",
       "goal": "Пересказать многошаговую инструкцию, сохранив порядок, условия и ограничения.",
       "rule": "В длинной инструкции отделяйте обязательный порядок действий от условных веток. Связки only after, only if, until и otherwise показывают, когда действие разрешено и что делать при другом результате. Не добавляйте шаги, которых нет в запросе.\n\nReplace the shared file only if validation passes; otherwise, keep the original and report the error.",
+      "pattern": "… only if / only after …; otherwise, …",
+      "mistake": "otherwise не заменяет if: условие задайте через only if, а другой исход — через otherwise.",
       "exercises": [
         {
           "id": "b2.follow-complex-instructions.01",
@@ -117854,6 +118118,8 @@
       "title": "Зафиксировать итог встречи без выдуманных решений",
       "goal": "Зафиксировать согласованное решение и действия отдельно от вопросов, которые ещё не решены.",
       "rule": "В follow-up отдельно обозначайте согласованные решения, действия с ответственными и сроки, а также открытые вопросы. Предложение участника не становится решением, пока группа его не подтвердила.\n\nWe agreed to extend the pilot by a week. The second session is still undecided.",
+      "pattern": "We agreed to … · … is still undecided.",
+      "mistake": "После agreed to идёт начальная форма: agreed to extend, а не «agreed to extending».",
       "exercises": [
         {
           "id": "b2.meeting-follow-up.01",
@@ -119000,6 +119266,8 @@
       "title": "Вежливо не согласиться с опорой на данные",
       "goal": "Вежливо выразить несогласие, сославшись на ограниченные данные и предложив проверяемый следующий шаг.",
       "rule": "В сложном рабочем обсуждении признайте, что в предложении понятно или полезно. Затем точно назовите ограничение данных: отсутствие проверки — не доказательство ошибки. Предложите небольшой тест, который поможет принять решение.\n\nI understand the deadline; however, we have only completed an internal test.",
+      "pattern": "I understand …; however, …",
+      "mistake": "however не соединяет части одной запятой: ставьте перед ним точку или точку с запятой.",
       "exercises": [
         {
           "id": "b2.disagree-with-evidence.01",
@@ -120151,6 +120419,8 @@
       "title": "Обед в двух залах",
       "goal": "Сопоставить тишину, вместимость и доступность и предложить проверяемое решение.",
       "rule": "Whereas и while помогают сопоставить варианты, may и might отмечают неопределённость. Рекомендация B2 называет критерии, признаёт ограничение и предлагает проверку вместо уверенного универсального решения.\n\nThe back room is quieter, but it may not hold the whole group.",
+      "pattern": "… is …, but it may …",
+      "mistake": "После may не нужен to: may not hold, а не «may not to hold».",
       "exercises": [
         {
           "id": "b2.lunch-space.01",
@@ -121303,6 +121573,8 @@
       "title": "Точность и осторожные выводы",
       "goal": "Ознакомиться со смягчением категоричных утверждений.",
       "rule": "Предварительный модуль C1. Hedging помогает соотнести уверенность с доказательствами: appears to, may, is likely to. Не подменяйте вероятность гарантией.\n\nThe change appears to have improved performance.\nThe evidence suggests a possible link.",
+      "pattern": "appears to / is likely to + глагол · suggests …",
+      "mistake": "Не говорите suggests to: the evidence suggests a link или suggests that ….",
       "exercises": [
         {
           "id": "c1.precision.01",
@@ -121378,6 +121650,8 @@
       "title": "Акцент в формальной речи",
       "goal": "Ознакомиться с инверсией после ограничительных выражений.",
       "rule": "Предварительный модуль C1. После Only then / Not until в начале предложения возникает инверсия во главной части.\n\nOnly then did we understand the risk.\nNot until Friday did we receive confirmation.",
+      "pattern": "Only then did … · Not until … did …",
+      "mistake": "После Only then в начале нужна инверсия: did we understand, а не «we understood».",
       "exercises": [
         {
           "id": "c1.emphasis.01",
@@ -121447,6 +121721,8 @@
       "title": "Сопоставление источников",
       "goal": "Ознакомиться с точным сравнением выводов.",
       "rule": "Предварительный модуль C1. Whereas подчёркивает различие, both — совпадение, neither — отрицание для двух объектов. При обобщении сохраняйте ограничения источников.\n\nBoth reports identify a delay.\nThe first focuses on cost, whereas the second examines reliability.",
+      "pattern": "Whereas … · Both … · Neither …",
+      "mistake": "С both используют глагол во множественном числе: Both reports identify, а не «identifies».",
       "exercises": [
         {
           "id": "c1.synthesis.01",
@@ -121521,6 +121797,8 @@
       "title": "Точность в сложных обсуждениях",
       "goal": "Выбрать точный глагол для анализа рисков, данных и позиции.",
       "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+      "pattern": "I need ___ water. → some",
+      "mistake": "Вводите только пропущенное слово, а не всю фразу.",
       "exercises": [
         {
           "id": "c1.everyday-words.mitigate",
@@ -121643,6 +121921,8 @@
       "title": "Устойчивые выражения для точной речи",
       "goal": "Делать осторожные выводы и объяснять, что скрывается за первым впечатлением.",
       "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+      "pattern": "I've just ___ home. → got",
+      "mistake": "Вводите только пропущенное выражение, а не всю фразу.",
       "exercises": [
         {
           "id": "c1.everyday-expressions.at-face-value",
@@ -121768,6 +122048,8 @@
       "title": "Точные фразовые глаголы в обсуждении",
       "goal": "Описать постепенную замену, исправление деталей и причины.",
       "rule": "Прочитайте всю фразу и обратите внимание на перевод пропуска. Введите только то, чего не хватает.\n\nI need ___ water. (Мне нужно немного воды.) → some\nI’ve just ___ home. (Я только что вернулся. Используйте get.) → got",
+      "pattern": "фраза с ___ → пропущенный фразовый глагол",
+      "mistake": "Не забывайте частицу: без неё фразовый глагол меняет значение.",
       "exercises": [
         {
           "id": "c1.everyday-phrasal.phase-out",
@@ -121894,6 +122176,8 @@
       "title": "Объяснить причину решения",
       "goal": "Объяснить, почему вы изменили план или решение.",
       "rule": "Because вводит причину и отвечает на вопрос «почему»; после него идёт полноценная часть предложения. So вводит следствие: сначала названа причина, после so — результат. Although вводит контраст: несмотря на факт в его части, произошло другое. Не добавляйте but к той же конструкции с although.\n\nWe moved the review online because two colleagues couldn't travel. — Мы перенесли обзор в онлайн, потому что двое коллег не могли приехать.\nTwo colleagues couldn't travel, so we moved the review online. — Двое коллег не могли приехать, поэтому мы перенесли обзор в онлайн.\nAlthough it was raining, we went for a walk. — Хотя шёл дождь, мы пошли гулять.",
+      "pattern": "because + причина · so + следствие · although + контраст",
+      "mistake": "Не добавляйте but к предложению с although: одной связки достаточно.",
       "canDo": [
         "Я могу объяснить, почему изменил решение, используя связки причины, следствия и контраста.",
         "Вспоминать и применять выражения: due to, therefore, that is why.",
@@ -123058,6 +123342,8 @@
       "title": "Рассказать об опыте",
       "goal": "Рассказать об общем опыте и назвать конкретную завершённую задачу.",
       "rule": "Для общего опыта без конкретного завершённого времени используйте Present Perfect: have/has + past participle. I've worked with... сообщает об опыте к настоящему моменту; это не обязательно означает, что вы продолжаете это делать. Для отдельной законченной задачи с указанным завершённым временем используйте Past Simple: I worked on... last year. Work with обычно употребляется с инструментом или людьми; work on — с задачей или проектом.\n\nI've worked with Figma on several projects. — Я работал с Figma над несколькими проектами (опыт без точной даты).\nI worked on the booking update last year. — В прошлом году я работал над обновлением бронирования (конкретный завершённый период).",
+      "pattern": "I've + participle · I + Past Simple … last year",
+      "mistake": "Если названо завершённое время (last year), не используйте Present Perfect.",
       "canDo": [
         "Я могу рассказать об общем рабочем опыте и назвать отдельную завершённую задачу с временем.",
         "Вспоминать и применять выражения: challenge, for the first time, lesson learned.",
@@ -124204,6 +124490,8 @@
       "title": "Вежливо не согласиться",
       "goal": "Вежливо выразить несогласие и кратко объяснить свою позицию.",
       "rule": "Смягчите несогласие, сначала признав мысль собеседника: I see your point, but... — Я понимаю вашу точку зрения, но... Затем назовите свою позицию и причину. I'm not sure (that)... — Я не уверен, что... — звучит мягче, чем прямое You're wrong. Выберите выражение, которое подходит к смыслу и регистру ситуации.\n\nI see your point, but keeping the tests will help us find regressions. — Я понимаю вашу точку зрения, но тесты помогут нам находить регрессии.\nI'm not sure that's the best approach. — Не уверен, что это лучший подход.",
+      "pattern": "I see your point, but … · I'm not sure (that) …",
+      "mistake": "Не начинайте с прямого You're wrong — сначала признайте мысль собеседника.",
       "canDo": [
         "Я могу вежливо не согласиться и кратко объяснить свою позицию в рабочей и повседневной ситуации.",
         "Вспоминать и применять выражения: see your point, see it differently, not quite.",
@@ -125363,6 +125651,8 @@
       "title": "Подвести итог обсуждения",
       "goal": "Кратко обозначить согласованный следующий шаг и пообещать сообщить о результате.",
       "rule": "Чтобы подвести итог, назовите конкретное действие: So, the next step is... — Итак, следующий шаг — ... Затем обозначьте, когда сообщите о результате: I'll let you know... — Я сообщу вам... Уточните срок или условие, если это важно. Не заменяйте итог расплывчатым Sounds good.\n\nSo, the next step is to send the draft by Thursday. I'll let you know when it's ready. — Итак, следующий шаг — отправить черновик к четвергу. Я сообщу вам, когда он будет готов.",
+      "pattern": "So, the next step is … · I'll let you know …",
+      "mistake": "После when о будущем не ставьте will: when it is ready, а не «when it will be ready».",
       "canDo": [
         "Я могу кратко подвести итог обсуждения, назвав следующий шаг и обещая сообщить о результате.",
         "Вспоминать и применять выражения: to sum up, action item, decide on.",

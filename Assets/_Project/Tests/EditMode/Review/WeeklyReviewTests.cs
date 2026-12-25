@@ -43,10 +43,28 @@ namespace LearnEnglish.Tests
 			public DateTime UtcNow { get; private set; } = new(2026, 12, 14, 12, 0, 0, DateTimeKind.Utc);
 			public double MonotonicSeconds { get; private set; }
 
+			public void SetUtcNow(DateTime utcNow) => UtcNow = utcNow;
+
+			public void SetMonotonicSeconds(double seconds) => MonotonicSeconds = seconds;
+
 			public void Advance(double seconds)
 			{
 				MonotonicSeconds += seconds;
 				UtcNow = UtcNow.AddSeconds(seconds);
+			}
+		}
+
+		private sealed class SequencedClock : IClock
+		{
+			private readonly double[] _monotonicValues;
+			private int _monotonicReadIndex;
+
+			public DateTime UtcNow { get; } = new(2026, 12, 14, 12, 0, 0, DateTimeKind.Utc);
+			public double MonotonicSeconds => _monotonicValues[Math.Min(_monotonicReadIndex++, _monotonicValues.Length - 1)];
+
+			public SequencedClock(params double[] monotonicValues)
+			{
+				_monotonicValues = monotonicValues;
 			}
 		}
 
@@ -110,6 +128,97 @@ namespace LearnEnglish.Tests
 			Assert.That(PracticeStrand.ForExercise(new Exercise { dialogue = "Hello." }), Is.EqualTo(PracticeStrand.Output));
 			Assert.That(PracticeStrand.ForExercise(new Exercise()), Is.EqualTo(PracticeStrand.Output));
 			Assert.That(PracticeStrand.All, Has.Length.EqualTo(4));
+		}
+
+		[TestCase("repository")]
+		[TestCase("document")]
+		[TestCase("clock")]
+		public void SessionConstructorRejectsNullRequiredDependencies(string argumentName)
+		{
+			IWeeklyReviewRepository repository = new MemoryRepository();
+			WeeklyReviewDocument document = new();
+			IClock clock = new MutableClock();
+			switch (argumentName)
+			{
+				case "repository":
+					repository = null;
+					break;
+				case "document":
+					document = null;
+					break;
+				case "clock":
+					clock = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentNullException>(() =>
+				new WeeklyReviewSession(repository, document, clock));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+		}
+
+		[Test]
+		public void TrackActivityRejectsUnknownStrand()
+		{
+			var repository = new MemoryRepository();
+			var session = new WeeklyReviewSession(repository, new WeeklyReviewDocument(), new MutableClock());
+
+			var exception = Assert.Throws<ArgumentException>(() => session.TrackActivity("unknown-strand"));
+
+			Assert.That(exception.ParamName, Is.EqualTo("strand"));
+			Assert.That(exception.Message, Does.StartWith("Unknown practice strand."));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(repository.SaveCalls, Is.Zero);
+		}
+
+		[TestCase(double.NaN)]
+		[TestCase(double.PositiveInfinity)]
+		[TestCase(double.NegativeInfinity)]
+		public void TrackActivityRejectsInvalidMonotonicTime(double monotonicSeconds)
+		{
+			var repository = new MemoryRepository();
+			var clock = new MutableClock();
+			clock.SetMonotonicSeconds(monotonicSeconds);
+			var session = new WeeklyReviewSession(repository, new WeeklyReviewDocument(), clock);
+
+			var exception = Assert.Throws<InvalidOperationException>(() => session.TrackActivity(PracticeStrand.Input));
+
+			Assert.That(exception.Message, Is.EqualTo("Monotonic clock returned an invalid time."));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(repository.SaveCalls, Is.Zero);
+		}
+
+		[TestCase(DateTimeKind.Local)]
+		[TestCase(DateTimeKind.Unspecified)]
+		public void TrackActivityRejectsNonUtcClockTime(DateTimeKind kind)
+		{
+			var repository = new MemoryRepository();
+			var clock = new MutableClock();
+			clock.SetUtcNow(DateTime.SpecifyKind(new DateTime(2026, 12, 14, 12, 0, 0), kind));
+			var session = new WeeklyReviewSession(repository, new WeeklyReviewDocument(), clock);
+
+			var exception = Assert.Throws<InvalidOperationException>(() => session.TrackActivity(PracticeStrand.Input));
+
+			Assert.That(exception.Message, Is.EqualTo("Weekly review clock must return UTC."));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(repository.SaveCalls, Is.Zero);
+		}
+
+		[TestCase(double.NaN)]
+		[TestCase(double.PositiveInfinity)]
+		[TestCase(double.NegativeInfinity)]
+		public void RecordUserInteractionRejectsInvalidMonotonicTime(double monotonicSeconds)
+		{
+			var repository = new MemoryRepository();
+			var clock = new SequencedClock(0d, monotonicSeconds);
+			var session = new WeeklyReviewSession(repository, new WeeklyReviewDocument(), clock);
+
+			var exception = Assert.Throws<InvalidOperationException>(() =>
+				session.RecordUserInteraction(PracticeStrand.Input));
+
+			Assert.That(exception.Message, Is.EqualTo("Monotonic clock returned an invalid time."));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(repository.SaveCalls, Is.Zero);
 		}
 
 		[Test]

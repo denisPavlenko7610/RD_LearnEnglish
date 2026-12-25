@@ -18,10 +18,11 @@ namespace LearnEnglish.PlayTests
 	public sealed class CompanionPlayModeTests : BootFlowTestBase
 	{
 		[UnityTest]
-		public IEnumerator FoxGreetsGuidesReactsAndMarksTheFirstMilestoneOnce()
+		public IEnumerator OneCompanionStaysThroughTheLessonAndMarksTheFirstMilestoneOnce()
 		{
 			yield return OpenHome();
-			Assert.That(Root.Q<Label>("homeFoxSay").text, Is.Not.Empty);
+			Assert.That(Root.Q<Label>("homeTalkText").text, Is.Not.Empty);
+			Assert.That(Shown("homeFoxButton"), Is.Not.EqualTo(Shown("homeCharacter")));
 			Assert.That(Shown("lessonCompanion"), Is.False);
 			Assert.That(Root.Q("milestoneFirstStep").ClassListContains("milestone-earned"), Is.False);
 
@@ -29,17 +30,21 @@ namespace LearnEnglish.PlayTests
 			if (Shown("lessonIntro"))
 				Press("beginButton");
 			Assert.That(Shown("lessonCompanion"), Is.True);
-			string tip = Root.Q<Label>("lessonFoxSay").text;
-			Assert.That(tip, Is.Not.Empty);
-			Press("lessonFoxButton");
-			Assert.That(Root.Q<Label>("lessonFoxSay").text, Is.Not.EqualTo(tip));
-
+			AssertOneCompanion();
+			string story = Root.Q<Label>("companionSay").text;
+			Assert.That(story, Is.Not.Empty);
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			var session = GetPrivateMember<LessonSession>(view, "Session");
+			Press("companionButton");
+			Assert.That(Root.Q<Label>("companionSay").text, Is.Not.EqualTo(story));
+			Assert.That(session.Assisted, Is.False);
+			Press("hintButton");
 			Assert.That(session.Assisted, Is.True);
 			PressAnswer(session.Current.answers[0]);
 			yield return WaitFor(() => Shown("advanceButton"), "assisted answer feedback");
-			Assert.That(Root.Q("lessonFox").Q(className: "fox").ClassListContains("fox-mood-happy"), Is.True);
+			Assert.That(Root.Q("companionFox").Q(className: "fox").ClassListContains("fox-mood-happy"), Is.True);
+			Assert.That(Root.Q("companionPortrait").ClassListContains("partner-happy"), Is.True);
+			AssertOneCompanion();
 			Assert.That(Root.Q("rewardToast").ClassListContains("reward-toast-away"), Is.True);
 
 			Press("advanceButton");
@@ -53,38 +58,44 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
-		public IEnumerator DialogueCardShowsItsPartnerAndReactsToTheAnswer()
+		public IEnumerator DialoguePartnerBecomesTheOnlyCompanion()
 		{
 			yield return OpenHome();
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
-			var presenter = GetPrivateMember<object>(view, "PartnerPresenter");
-			var portrait = Root.Q("dialoguePortrait");
+			var presenter = GetPrivateMember<object>(view, "CompanionPresenter");
+			var session = GetPrivateMember<LessonSession>(view, "Session");
+			var portrait = Root.Q("companionPortrait");
+			Press("continueButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
 
-			Call(presenter, "ShowDialogue", "You: Hello!\n\nTom: Hi!");
-			Assert.That(Root.Q<Label>("dialoguePartnerName").text, Is.EqualTo("Tom"));
-			Assert.That(Root.Q("dialoguePartner").ClassListContains("hidden"), Is.False);
-			string tom = Portrait(portrait);
-			Assert.That(new[] { "partner-jun", "partner-sam", "partner-aravind", "partner-kai" }, Does.Contain(tom));
-			Call(presenter, "React", "dialoguePortrait", AnswerOutcome.Correct);
+			string dialogue = session.Current.dialogue;
+			string id = session.Current.id;
+			try
+			{
+				session.Current.dialogue = "You: Hello!\n\nTom: Hi!";
+				session.Current.id = "test.dialogue";
+				Call(presenter, "ShowTask");
+			}
+			finally
+			{
+				session.Current.dialogue = dialogue;
+				session.Current.id = id;
+			}
+			Assert.That(Root.Q<Label>("companionName").text, Is.EqualTo("Tom"));
+			Assert.That(new[] { "partner-jun", "partner-sam", "partner-aravind", "partner-kai" }, Does.Contain(Portrait(portrait)));
+			AssertOneCompanion();
+			Call(presenter, "ReactInMission", AnswerOutcome.Correct);
 			Assert.That(portrait.ClassListContains("partner-happy"), Is.True);
-			Assert.That(Root.Q("feedbackPartnerSay").ClassListContains("hidden"), Is.False);
-			Assert.That(Root.Q<Label>("feedbackPartnerSay").text, Does.StartWith("Tom: "));
-			Call(presenter, "ShowDialogue", "Anna: Good morning!");
-			Assert.That(new[] { "partner-nora", "partner-rin", "partner-lilia" }, Does.Contain(Portrait(portrait)));
-			Assert.That(portrait.ClassListContains("partner-happy"), Is.False);
-			Call(presenter, "ShowDialogue", new object[] { null });
-			Assert.That(Root.Q("dialoguePartner").ClassListContains("hidden"), Is.True);
-			Call(presenter, "React", "dialoguePortrait", AnswerOutcome.Correct);
-			Assert.That(Root.Q("feedbackPartnerSay").ClassListContains("hidden"), Is.True);
 
 			Call(presenter, "ShowMission", "Robin · интервьюер");
-			Assert.That(Root.Q<Label>("missionPartnerName").text, Is.EqualTo("Robin"));
-			Assert.That(Root.Q<Label>("missionPartnerSay").text, Does.StartWith("Robin: "));
+			Assert.That(Root.Q<Label>("companionName").text, Is.EqualTo("Robin"));
+			Assert.That(portrait.ClassListContains("partner-happy"), Is.False);
 			Call(presenter, "ShowMission", "Sam · администратор клиники");
-			Assert.That(Portrait(Root.Q("missionPortrait")), Is.EqualTo("partner-sam"));
+			Assert.That(Portrait(portrait), Is.EqualTo("partner-sam"));
 			Call(presenter, "ShowMission", "A new member at a community garden");
-			string caption = Root.Q<Label>("missionPartnerName").text;
-			Assert.That(Portrait(Root.Q("missionPortrait")), Is.EqualTo("partner-" + caption.ToLowerInvariant()));
+			string caption = Root.Q<Label>("companionName").text;
+			Assert.That(Portrait(portrait), Is.EqualTo("partner-" + caption.ToLowerInvariant()));
 		}
 
 		[UnityTest]
@@ -113,10 +124,12 @@ namespace LearnEnglish.PlayTests
 			var lines = view.GetType().Assembly.GetType("LearnEnglish.CharacterLines");
 			var keyOf = lines.GetMethod("Key", BindingFlags.Static | BindingFlags.NonPublic);
 			var countOf = lines.GetMethod("Count", BindingFlags.Static | BindingFlags.NonPublic);
-			string[] everywhere = { "Correct", "Wrong", "Typo", "Mission" };
-			string[] home = { "Home", "Review", "Return", "Morning", "Evening" };
-			foreach (string character in new[] { "Nora", "Rin", "Lilia", "Jun", "Sam", "Aravind", "Kai" })
-			foreach (string moment in character == "Rin" ? everywhere : everywhere.Concat(home))
+			string[] everywhere = { "Story", "Correct", "Helped", "Wrong", "Typo", "SelfCheck", "Skip", "Hint", "Done" };
+			string[] home = { "Review", "Return", "Morning", "Evening" };
+			foreach (string character in CompanionRotation.Hosts)
+			foreach (string moment in everywhere
+				.Concat(CompanionRotation.HomeHosts.Contains(character) ? home : new string[0])
+				.Concat(character == CompanionRotation.Fox ? new string[0] : new[] { "Mission" }))
 			for (int turn = 0; turn < (int)countOf.Invoke(null, new object[] { moment }); turn++)
 				Assert.That(keys, Does.Contain((string)keyOf.Invoke(null, new object[] { character, moment, turn })));
 		}
@@ -143,7 +156,15 @@ namespace LearnEnglish.PlayTests
 			.GetMethod(method, BindingFlags.Instance | BindingFlags.NonPublic).Invoke(target, arguments);
 
 		private static string Portrait(VisualElement element) => element.GetClasses().Single(name =>
-			name.StartsWith("partner-") && name is not ("partner-portrait" or "partner-away" or "partner-happy"));
+			name.StartsWith("partner-") && !name.StartsWith("partner-mood-") &&
+			name is not ("partner-portrait" or "partner-away" or "partner-happy" or "partner-worried"));
+
+		private void AssertOneCompanion()
+		{
+			Assert.That(Shown("lessonCompanion"), Is.True);
+			Assert.That(Shown("companionFox"), Is.Not.EqualTo(Shown("companionPortrait")));
+			Assert.That(Root.Q<Label>("companionName").text, Is.Not.Empty);
+		}
 
 		private void PressAnswer(string answer) => Press(Root.Query<Button>().Where(button =>
 			button.name != null && button.name.StartsWith("option") && button.text == answer).First().name);

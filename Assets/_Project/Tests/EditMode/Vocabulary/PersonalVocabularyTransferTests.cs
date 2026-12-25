@@ -67,6 +67,51 @@ namespace LearnEnglish.Tests
 			));
 		}
 
+		[Test]
+		public void CodecSerializeRejectsNullDocument()
+		{
+			var exception = Assert.Throws<ArgumentNullException>(() =>
+				new PersonalVocabularyTransferCodec().Serialize(null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("document"));
+		}
+
+		[Test]
+		public void CodecMatchesEquivalentVocabularySnapshots()
+		{
+			var vocabulary = new PersonalVocabulary
+			{
+				entries = { CreateEntry("coffee", "coffee", "a drink", "I drink coffee.", "Work", true) }
+			};
+
+			Assert.That(new PersonalVocabularyTransferCodec().VocabulariesMatch(vocabulary, vocabulary.Copy()), Is.True);
+		}
+
+		[Test]
+		public void CodecDoesNotMatchDifferentVocabularySnapshots()
+		{
+			var left = new PersonalVocabulary
+			{
+				entries = { CreateEntry("coffee", "coffee", "a drink") }
+			};
+			var right = left.Copy();
+			right.entries[0].meaning = "a hot drink";
+
+			Assert.That(new PersonalVocabularyTransferCodec().VocabulariesMatch(left, right), Is.False);
+		}
+
+		[TestCase(true, false)]
+		[TestCase(false, true)]
+		[TestCase(true, true)]
+		public void CodecDoesNotMatchNullVocabularySnapshots(bool nullLeft, bool nullRight)
+		{
+			var vocabulary = new PersonalVocabulary();
+			var left = nullLeft ? null : vocabulary;
+			var right = nullRight ? null : vocabulary;
+
+			Assert.That(new PersonalVocabularyTransferCodec().VocabulariesMatch(left, right), Is.False);
+		}
+
 		[UnityTest]
 		public IEnumerator ExportRoundTripPreservesSensesContextsAndFields()
 		{

@@ -31,6 +31,36 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => new AppSettings { version = 2 }.Validate());
 		}
 
+		[TestCase("repository")]
+		[TestCase("settings")]
+		public void SessionConstructorRejectsNullRequiredArguments(string argumentName)
+		{
+			ISettingsRepository repository = new MemorySettings();
+			AppSettings settings = new();
+			switch (argumentName)
+			{
+				case "repository":
+					repository = null;
+					break;
+				case "settings":
+					settings = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentNullException>(() => new SettingsSession(repository, settings));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+		}
+
+		[Test]
+		public void SessionConstructorRejectsInvalidSettings()
+		{
+			var exception = Assert.Throws<ArgumentException>(() =>
+				new SettingsSession(new MemorySettings(), new AppSettings { theme = "invalid" }));
+
+			Assert.That(exception.Message, Is.EqualTo("Unsupported or invalid settings."));
+		}
+
 		[Test]
 		public void LookDefaultsToCityAndRejectsUnknownValues()
 		{
@@ -104,6 +134,93 @@ namespace LearnEnglish.Tests
 			Assert.That(session.ShouldOfferLightReturn(lastAttempt.AddDays(14)), Is.True);
 			Assert.That(session.HasPendingSave, Is.True);
 			Assert.Throws<ArgumentException>(() => session.ShouldOfferLightReturn(DateTime.Now));
+		}
+
+		[TestCase(DateTimeKind.Local)]
+		[TestCase(DateTimeKind.Unspecified)]
+		public void RecordLearningActivityRejectsNonUtcTime(DateTimeKind kind)
+		{
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			var utcNow = DateTime.SpecifyKind(new DateTime(2026, 12, 14, 12, 0, 0), kind);
+
+			var exception = Assert.Throws<ArgumentException>(() => session.RecordLearningActivity(utcNow));
+
+			Assert.That(exception.ParamName, Is.EqualTo("utcNow"));
+			Assert.That(exception.Message, Does.StartWith("Learning activity time must be UTC."));
+			Assert.That(session.HasPendingSave, Is.False);
+		}
+
+		[Test]
+		public void SoundPreferenceChangesOnlyWhenTheValueChanges()
+		{
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+
+			Assert.That(session.SoundsEnabled, Is.True);
+			Assert.That(session.SelectSounds(false), Is.True);
+			Assert.That(session.SoundsEnabled, Is.False);
+			Assert.That(session.SelectSounds(false), Is.False);
+			Assert.That(session.SelectSounds(true), Is.True);
+			Assert.That(session.SoundsEnabled, Is.True);
+			Assert.That(session.HasPendingSave, Is.True);
+		}
+
+		[Test]
+		public void MotionPreferenceChangesOnlyWhenTheValueChanges()
+		{
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+
+			Assert.That(session.MotionEnabled, Is.True);
+			Assert.That(session.SelectMotion(false), Is.True);
+			Assert.That(session.MotionEnabled, Is.False);
+			Assert.That(session.SelectMotion(false), Is.False);
+			Assert.That(session.SelectMotion(true), Is.True);
+			Assert.That(session.MotionEnabled, Is.True);
+			Assert.That(session.HasPendingSave, Is.True);
+		}
+
+		[Test]
+		public void WeeklyThemeLessonsCountOnlyWithinTheRecordedWeek()
+		{
+			var utcNow = new DateTime(2026, 12, 14, 12, 0, 0, DateTimeKind.Utc);
+			var settings = new AppSettings();
+			settings.weeklyTheme.week = WeeklyTheme.WeekOf(utcNow);
+			settings.weeklyTheme.lessons.AddRange(new[] { "lesson.one", "lesson.two" });
+			var session = new SettingsSession(new MemorySettings(), settings);
+
+			Assert.That(session.WeeklyThemeLessons(utcNow), Is.EqualTo(2));
+			Assert.That(session.WeeklyThemeLessons(utcNow.AddDays(7)), Is.Zero);
+		}
+
+		[Test]
+		public void RecordWeeklyThemeLessonRequiresCurrentThemeAndUniqueLessonIds()
+		{
+			var utcNow = new DateTime(2026, 12, 14, 12, 0, 0, DateTimeKind.Utc);
+			string theme = WeeklyTheme.ThemeOf(utcNow);
+			string otherTheme = theme == Themes.Ids[0] ? Themes.Ids[1] : Themes.Ids[0];
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+
+			Assert.That(session.RecordWeeklyThemeLesson(otherTheme, "lesson.one", utcNow), Is.False);
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(session.RecordWeeklyThemeLesson(theme, "lesson.one", utcNow), Is.True);
+			Assert.That(session.RecordWeeklyThemeLesson(theme, "lesson.one", utcNow), Is.False);
+			Assert.That(session.WeeklyThemeLessons(utcNow), Is.EqualTo(1));
+			Assert.That(session.HasPendingSave, Is.True);
+		}
+
+		[Test]
+		public void RecordWeeklyThemeLessonAwardsOnePostcardAtTheGoalAndCapsWeeklyLessons()
+		{
+			var utcNow = new DateTime(2026, 12, 14, 12, 0, 0, DateTimeKind.Utc);
+			string theme = WeeklyTheme.ThemeOf(utcNow);
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+
+			for (int i = 0; i < WeeklyTheme.LessonGoal; i++)
+				Assert.That(session.RecordWeeklyThemeLesson(theme, $"lesson.{i}", utcNow), Is.True);
+
+			Assert.That(session.Postcards, Is.EqualTo(1));
+			Assert.That(session.WeeklyThemeLessons(utcNow), Is.EqualTo(WeeklyTheme.LessonGoal));
+			Assert.That(session.RecordWeeklyThemeLesson(theme, "lesson.extra", utcNow), Is.False);
+			Assert.That(session.Postcards, Is.EqualTo(1));
 		}
 
 		[TestCase(StudyFocus.General, "travel", ExerciseMode.TypedRecall, false, false, 0)]

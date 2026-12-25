@@ -1,5 +1,6 @@
 using System;
 using System.Globalization;
+using System.Linq;
 using LearnEnglish.Core;
 using UnityEngine;
 
@@ -59,10 +60,22 @@ namespace LearnEnglish
 			if (skillCheckpoint.cursor > checkpoint.cursor)
 				return (skillCheckpoint, true, false);
 
+			if (skillCheckpoint.cursor == checkpoint.cursor && HasSameOutcomes(checkpoint, skillCheckpoint) &&
+				skillCheckpoint.activeSeconds != checkpoint.activeSeconds)
+			{
+				return skillCheckpoint.activeSeconds > checkpoint.activeSeconds
+					? (skillCheckpoint, true, false)
+					: (checkpoint, false, false);
+			}
+
 			bool conflict = skillCheckpoint.cursor == checkpoint.cursor &&
 				JsonUtility.ToJson(checkpoint) != JsonUtility.ToJson(skillCheckpoint);
 			return (checkpoint, false, conflict);
 		}
+
+		private static bool HasSameOutcomes(SessionCheckpoint first, SessionCheckpoint second) =>
+			first.outcomes.Select(outcome => outcome.attemptId)
+				.SequenceEqual(second.outcomes.Select(outcome => outcome.attemptId), StringComparer.Ordinal);
 
 		private static bool TryParsePlanned(SessionCheckpoint checkpoint, out DateTime planned) =>
 			DateTime.TryParse(checkpoint.plan.plannedUtc, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind, out planned);
@@ -70,16 +83,6 @@ namespace LearnEnglish
 		public void Remember(SessionCheckpoint checkpoint)
 		{
 			_lastCheckpoint = checkpoint?.Copy();
-		}
-
-		public void MarkUnavailable()
-		{
-			CheckpointUnavailable = true;
-			if (CheckpointInSkillProfile)
-				_skillCheckpointUnavailable = true;
-			else
-				_v1CheckpointUnavailable = true;
-			_lastCheckpoint = null;
 		}
 
 		public void ForgetCleared()

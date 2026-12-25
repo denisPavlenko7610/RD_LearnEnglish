@@ -4,6 +4,8 @@
   "title": "Встреча: согласовать решение",
   "goal": "Сопоставить предложения, уточнить ограничения и зафиксировать следующие действия.",
   "rule": "Whereas помогает сопоставить варианты, а provided that вводит необходимое условие. В косвенном вопросе сохраняется прямой порядок слов. Would be helpful смягчает просьбу.\n\nOption A saves time, whereas Option B reduces the cost.\nWe can confirm the supplier provided that support is guaranteed.",
+  "pattern": "…, whereas … · … provided that …",
+  "mistake": "Не ставьте but после whereas: одной связки достаточно.",
   "exercises": [
     {
       "id": "b2.meeting-actions.01",

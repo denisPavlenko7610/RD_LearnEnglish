@@ -63,7 +63,7 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
-		public void PersonalVocabularyVersionForUsesOnlyReferencedEntries()
+		public void PersonalEntryVersionDependsOnlyOnThatEntry()
 		{
 			var entries = new[]
 			{
@@ -73,23 +73,19 @@ namespace LearnEnglish.Tests
 			var curriculum = EmptyCurriculum();
 			curriculum.SetPersonalVocabularyEntries(entries);
 
-			string version = curriculum.PersonalVocabularyVersionFor(new[]
-			{
-				new SessionStep { personalEntryId = entries[0].id },
-				new SessionStep { personalEntryId = "unknown-entry" },
-				new SessionStep()
-			});
+			string version = curriculum.PersonalEntryVersion(entries[0].id);
 
 			Assert.That(version, Is.EqualTo(PersonalVocabularyCurriculumBuilder.ContentVersion(new[] { entries[0] })));
 		}
 
 		[Test]
-		public void PersonalVocabularyVersionForReturnsEmptyForNoSteps()
+		public void PersonalEntryVersionIsEmptyForAnUnknownOrMissingEntry()
 		{
 			var curriculum = EmptyCurriculum();
 			curriculum.SetPersonalVocabularyEntries(new[] { CreatePersonalEntry("entry", "issue", "a problem") });
 
-			Assert.That(curriculum.PersonalVocabularyVersionFor(Array.Empty<SessionStep>()), Is.Empty);
+			Assert.That(curriculum.PersonalEntryVersion("unknown-entry"), Is.Empty);
+			Assert.That(curriculum.PersonalEntryVersion(null), Is.Empty);
 		}
 
 		[Test]

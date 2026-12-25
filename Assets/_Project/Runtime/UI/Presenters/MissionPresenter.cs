@@ -85,7 +85,7 @@ namespace LearnEnglish
 			_view.L(EverydayUi.lessonLevel).text = string.IsNullOrEmpty(level) ? string.Empty
 				: _view.PracticePresenter.LevelLabel(level);
 			ShowMissionPanel(true);
-			_view.PartnerPresenter.ShowMission(_missionDefinition.role);
+			_view.CompanionPresenter.ShowMission(_missionDefinition.role);
 			RenderMission();
 		}
 
@@ -103,7 +103,7 @@ namespace LearnEnglish
 			var evidence = MissionSession.Evidence;
 			RenderMissionHistory(evidence, MissionSession.CurrentNodeId);
 			if (evidence.Length > 0)
-				_view.PartnerPresenter.React("missionPortrait", evidence[evidence.Length - 1].Outcome);
+				_view.CompanionPresenter.ReactInMission(evidence[evidence.Length - 1].Outcome);
 			MissionLabel("missionGoal").text = _missionDefinition.goal;
 			MissionLabel("missionRole").text = _missionDefinition.role;
 			MissionLabel("missionIntroduction").text = _missionDefinition.introduction;

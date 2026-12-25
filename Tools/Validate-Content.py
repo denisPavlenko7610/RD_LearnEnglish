@@ -458,6 +458,53 @@ def story_catalog_problems(stories):
     return problems
 
 
+ADVENTURE_SPEAKERS = {'Fox', 'Radio', 'Recording', 'Nora', 'Jun', 'Sam', 'Aravind'}
+ADVENTURE_KINDS = {'choose', 'listen', 'build', 'type'}
+
+
+def adventure_problems(content, unit_ids):
+    problems = []
+    for season in content['seasons']:
+        if len(season['episodes']) != 6:
+            problems.append(f'{season["id"]} needs six episodes')
+        for episode in season['episodes']:
+            place = f'{season["id"]}/{episode["id"]}'
+            nodes = {node['id']: node for node in episode['nodes']}
+            tasks = [node['task'] for node in episode['nodes'] if node.get('task')]
+            if episode['practiceUnitId'] not in unit_ids:
+                problems.append(f'{place} links to an unknown topic')
+            if not 8 <= len(tasks) <= 12:
+                problems.append(f'{place} has {len(tasks)} tasks; an episode needs 8-12')
+            if {task['kind'] for task in tasks} != ADVENTURE_KINDS:
+                problems.append(f'{place} must use all four task formats')
+            if not any(node.get('choices') for node in episode['nodes']):
+                problems.append(f'{place} has no plot choice')
+            for node in episode['nodes']:
+                targets = [choice['next'] for choice in node.get('choices', [])] or ([node['next']] if node['next'] else [])
+                if node['speaker'] not in ADVENTURE_SPEAKERS:
+                    problems.append(f'{place}/{node["id"]} has an unknown speaker')
+                if any(target not in nodes for target in targets):
+                    problems.append(f'{place}/{node["id"]} leads nowhere')
+                if len(node['text']) > 160:
+                    problems.append(f'{place}/{node["id"]} is longer than 160 characters')
+            lengths = {}
+            for node in reversed(episode['nodes']):
+                following = [choice['next'] for choice in node.get('choices', [])] or ([node['next']] if node['next'] else [])
+                lengths[node['id']] = {count + bool(node.get('task')) for target in following for count in lengths.get(target, {0})} \
+                    or {int(bool(node.get('task')))}
+            if len(lengths[episode['startNodeId']]) != 1:
+                problems.append(f'{place} gives a different number of tasks on different paths')
+    return problems
+
+
+def check_adventure_content(unit_ids, project_root=ROOT):
+    content = read_json(project_root / 'Assets/_Project/Content/Resources/AdventureContent.json')
+    assert_text_only(content, 'Adventure content')
+    problems = adventure_problems(content, unit_ids)
+    assert not problems, 'Adventure problems:\n' + '\n'.join(problems)
+    return sum(len(season['episodes']) for season in content['seasons'])
+
+
 def check_story_content(project_root=ROOT):
     resources = project_root / 'Assets/_Project/Content/Resources'
     pack = read_json(resources / 'ContentPackManifest.json')
@@ -750,6 +797,16 @@ def report_daily_word_catalog():
     return entry_count, counts
 
 
+def rule_card_problem(unit):
+    if unit['rule'].count('\n\n') != 1:
+        return f'Rule must be an explanation and examples: {unit["id"]}'
+    for key, limit in (('pattern', 120), ('mistake', 220)):
+        value = unit.get(key, '').strip()
+        if not value or len(value) > limit:
+            return f'Missing or long {key}: {unit["id"]}'
+    return None
+
+
 def validate(curriculum=None):
     pack = check_content_pack()
     daily_word_entry_count, daily_word_counts = report_daily_word_catalog()
@@ -760,6 +817,7 @@ def validate(curriculum=None):
     check_placement(data, units)
     missions = check_mission_content()
     story_count = check_story_content()
+    adventure_count = check_adventure_content({unit['id'] for unit in data['units']})
     resources = ROOT / 'Assets/_Project/Content/Resources'
     text_problems = english_text_problems(
         data, missions, read_json(resources / 'StoryContent.json')
@@ -860,6 +918,7 @@ def validate(curriculum=None):
         assert '\n\n' in u['rule'], f'Missing examples: {u["id"]}'
         assert len(u['rule']) <= 750, f'Explanation too long: {u["id"]}'
         assert re.search('[А-Яа-я]', u['rule']), f'Missing Russian explanation: {u["id"]}'
+        assert rule_card_problem(u) is None, rule_card_problem(u)
         for c in u['exercises']:
             if 'reviewContext' in c:
                 review = c['reviewContext']
@@ -909,6 +968,7 @@ def validate(curriculum=None):
     print(f'REPORT: pack={pack["packId"]}@{pack["packVersion"]} locale={pack["locale"]}; units={len(units)} exercises={len(cards)} unitStatuses={dict(unit_statuses)}')
     print(f'REPORT: missions={len(missions["entries"])} missionStatuses={dict(mission_statuses)} transfers={len(transfer_variants)} transferStatuses={dict(transfer_statuses)} transcripts={transcript_count}; levels={dict(Counter(u["level"] for u in units))}')
     print(f'REPORT: stories={story_count}')
+    print(f'REPORT: adventure episodes={adventure_count}')
 
 
 if __name__ == '__main__':

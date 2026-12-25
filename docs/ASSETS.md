@@ -36,7 +36,8 @@
 - The mood marks and the cheek blush and open mouths of Nora, Rin and Jun were drawn over the sprites with a local script.
 - Rejected on 23 December 2026: ready-made foxes (pixel art or a children's cartoon look), "Free Japanese Backgrounds"
   (AI-assisted, old-Japan theme) and Noraneko Games sprites (their terms forbid any pairing with AI).
-- `Art/Icons` holds copies of Tabler icons already recorded under "Words in Pictures", with the same MIT license.
+- `Art/Icons` holds copies of Tabler icons already recorded under "Words in Pictures", with the same MIT license;
+  `Back.svg` is `arrow-left`. `Radio.svg` (the voice on the radio in "Station Aurora") was drawn for this project.
 - `Art/Fonts/Inter-*.ttf` (weights 430 and 620) and `Exo2-*.ttf` (Bold 700, ExtraBold Italic 800) are static instances of the
   variable fonts from https://github.com/google/fonts, SIL Open Font License 1.1, texts in `Inter-OFL.txt` and
   `Exo2-OFL.txt`. Inter contains the IPA letters used by the course.

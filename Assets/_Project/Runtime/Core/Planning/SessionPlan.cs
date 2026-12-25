@@ -30,7 +30,6 @@ namespace LearnEnglish.Core
 		public string focus;
 		public SessionStep[] steps = Array.Empty<SessionStep>();
 		public MissionSessionPlan mission;
-		public string personalVocabularyVersion;
 		public int maxRepairs;
 		public string plannedUtc;
 		public string contentVersion;
@@ -38,7 +37,7 @@ namespace LearnEnglish.Core
 			(mission?.EstimatedSeconds ?? 0);
 		public bool IsEmpty => string.IsNullOrEmpty(id) && string.IsNullOrEmpty(source) &&
 			string.IsNullOrEmpty(resumeUnitId) && budget == 0 && seed == 0 && (steps == null || steps.Length == 0) &&
-			(mission == null || mission.IsEmpty) && string.IsNullOrEmpty(personalVocabularyVersion) &&
+			(mission == null || mission.IsEmpty) &&
 			maxRepairs == 0 && string.IsNullOrEmpty(plannedUtc) &&
 			string.IsNullOrEmpty(contentVersion);
 
@@ -56,25 +55,8 @@ namespace LearnEnglish.Core
 			resumeUnitId = resumeUnitId,
 			budget = budget,
 			seed = seed,
-			steps = steps?.Select(step => step == null ? null : new SessionStep
-			{
-				unitId = step.unitId,
-				exerciseId = step.exerciseId,
-				source = step.source,
-				personalEntryId = step.personalEntryId,
-				estimatedSeconds = step.estimatedSeconds,
-				isRepair = step.isRepair,
-				isSkillStep = step.isSkillStep,
-				skillId = step.skillId,
-				contextId = step.contextId,
-				mode = step.mode,
-				lessonStage = step.lessonStage,
-				reviewStage = step.reviewStage,
-				isDueReview = step.isDueReview,
-				needsIndependentRecall = step.needsIndependentRecall
-			}).ToArray() ?? Array.Empty<SessionStep>(),
+			steps = steps?.Select(step => step == null ? null : step.Copy()).ToArray() ?? Array.Empty<SessionStep>(),
 			mission = mission?.Copy(),
-			personalVocabularyVersion = personalVocabularyVersion,
 			maxRepairs = maxRepairs,
 			plannedUtc = plannedUtc,
 			contentVersion = contentVersion
@@ -88,6 +70,7 @@ namespace LearnEnglish.Core
 		public string exerciseId;
 		public string source;
 		public string personalEntryId;
+		public string personalEntryVersion;
 		public int estimatedSeconds;
 		public bool isRepair;
 		public bool isSkillStep;
@@ -98,6 +81,8 @@ namespace LearnEnglish.Core
 		public int reviewStage;
 		public bool isDueReview;
 		public bool needsIndependentRecall;
+
+		public SessionStep Copy() => (SessionStep)MemberwiseClone();
 	}
 
 	[Serializable]
@@ -133,10 +118,8 @@ namespace LearnEnglish.Core
 			if (plan.contentVersion != SessionPlanner.ContentVersion &&
 				plan.contentVersion != SessionPlanner.SkillContentVersion)
 				throw new ArgumentException($"Session checkpoint plan content version '{plan.contentVersion}' is unsupported.");
-			bool hasPersonalStep = plan.steps.Any(step => step?.source == SessionPlanner.PersonalVocabularySource);
-			if (hasPersonalStep != !string.IsNullOrEmpty(plan.personalVocabularyVersion) ||
-				(hasPersonalStep && plan.personalVocabularyVersion != curriculum.PersonalVocabularyVersionFor(plan.steps)))
-				throw new ArgumentException("Session checkpoint personal vocabulary version is unavailable or changed.");
+			if (plan.steps.Any(step => step != null && !curriculum.HasCurrentPersonalEntry(step)))
+				throw new ArgumentException("Session checkpoint personal vocabulary entry is unavailable or changed.");
 			if (contentVersion != plan.contentVersion)
 				throw new ArgumentException($"Session checkpoint content version '{contentVersion}' does not match its plan.");
 			if (string.IsNullOrWhiteSpace(plan.id))
@@ -148,7 +131,7 @@ namespace LearnEnglish.Core
 				throw new ArgumentException("Session checkpoint source is unsupported.");
 			if ((plan.budget != 5 && plan.budget != 10 && plan.budget != 15) || plan.maxRepairs < 0)
 				throw new ArgumentException("Session checkpoint budget or repair limit is invalid.");
-			if ((plan.steps.Length == 0 && plan.mission == null) || cursor < (plan.mission == null ? 1 : 0) ||
+			if ((plan.steps.Length == 0 && plan.mission == null) || cursor < 0 ||
 				cursor > plan.steps.Length || outcomes.Length != cursor)
 				throw new ArgumentException($"Session checkpoint cursor {cursor} does not match {outcomes.Length} outcomes.");
 			if (plan.mission != null && plan.EstimatedSeconds > plan.budget * 60)
@@ -276,6 +259,40 @@ namespace LearnEnglish.Core
 				throw new ArgumentException("Session checkpoint plan content version does not match its skill steps.");
 		}
 
+		public SessionCheckpoint WithoutChangedPersonalEntries(Curriculum curriculum)
+		{
+			if (curriculum == null)
+				throw new ArgumentNullException(nameof(curriculum));
+
+			var result = Copy();
+			if (plan?.steps == null || outcomes == null || outcomes.Length != cursor || cursor > plan.steps.Length)
+				return result;
+
+			var keptIndexes = Enumerable.Range(0, plan.steps.Length)
+				.Where(index => plan.steps[index]?.source != SessionPlanner.PersonalVocabularySource ||
+					curriculum.HasCurrentPersonalEntry(plan.steps[index]))
+				.ToArray();
+			if (keptIndexes.Length == plan.steps.Length)
+				return result;
+			if (keptIndexes.Length == 0 && plan.mission == null)
+				return null;
+
+			result.plan.steps = keptIndexes.Select(index => plan.steps[index]?.Copy()).ToArray();
+			result.cursor = keptIndexes.Count(index => index < cursor);
+			result.outcomes = new SessionStepOutcome[result.cursor];
+			for (int index = 0; index < result.cursor; index++)
+			{
+				var outcome = outcomes[keptIndexes[index]]?.Copy();
+				if (outcome != null)
+					outcome.stepIndex += index - keptIndexes[index];
+				result.outcomes[index] = outcome;
+			}
+			if (missionCheckpoint == null && result.cursor > 0)
+				result.attemptId = result.outcomes[result.cursor - 1]?.attemptId;
+
+			return result;
+		}
+
 		public SessionCheckpoint Copy() => new()
 		{
 			plan = CopyPlan(plan),
@@ -295,25 +312,8 @@ namespace LearnEnglish.Core
 			resumeUnitId = source.resumeUnitId,
 			budget = source.budget,
 			seed = source.seed,
-			steps = source.steps?.Select(step => step == null ? null : new SessionStep
-				{
-					unitId = step.unitId,
-					exerciseId = step.exerciseId,
-					source = step.source,
-					personalEntryId = step.personalEntryId,
-					estimatedSeconds = step.estimatedSeconds,
-					isRepair = step.isRepair,
-					isSkillStep = step.isSkillStep,
-					skillId = step.skillId,
-					contextId = step.contextId,
-					mode = step.mode,
-					lessonStage = step.lessonStage,
-					reviewStage = step.reviewStage,
-					isDueReview = step.isDueReview,
-					needsIndependentRecall = step.needsIndependentRecall
-				}).ToArray(),
+			steps = source.steps?.Select(step => step == null ? null : step.Copy()).ToArray(),
 			mission = source.mission?.Copy(),
-			personalVocabularyVersion = source.personalVocabularyVersion,
 			maxRepairs = source.maxRepairs,
 			plannedUtc = source.plannedUtc,
 			contentVersion = source.contentVersion

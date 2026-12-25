@@ -4,6 +4,8 @@
   "title": "Ежедневный статус работы",
   "goal": "Сообщить, что уже сделано и что ещё предстоит проверить.",
   "rule": "Present Perfect связывает завершённое действие с текущим результатом: I've fixed the crash — «Я исправил сбой» (сбой исправлен сейчас). В отрицании haven't + причастие + yet означает, что действие пока не выполнено. Если указан завершённый момент в прошлом, например yesterday, используйте Past Simple: I fixed it yesterday. В вопросе Have you tested the build yet? естественный краткий ответ — Not yet.\n\nI've fixed the crash, but I haven't tested the build yet. — Я исправил сбой, но пока не протестировал сборку.\nI fixed the crash yesterday. — Я исправил сбой вчера.",
+  "pattern": "I've + причастие · I haven't + причастие + yet",
+  "mistake": "Не используйте Present Perfect с yesterday: I fixed it yesterday, а не «I've fixed it yesterday».",
   "canDo": [
     "Я могу сообщить, что уже исправлено и что ещё предстоит проверить.",
     "Вспоминать и применять выражения: blocker, on track, wrap up.",

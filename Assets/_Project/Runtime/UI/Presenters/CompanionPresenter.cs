@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
 using LearnEnglish.Core;
 using UnityEngine;
 using UnityEngine.UIElements;
@@ -8,10 +10,15 @@ namespace LearnEnglish
 	internal sealed class CompanionPresenter
 	{
 		private const long FrameMilliseconds = 16;
-		private const long OfferHelpMilliseconds = 45000;
-		private const int ReactionVariants = 3;
-		private const int NightStarts = 20;
-		private const int DayStarts = 6;
+		private const long EnterMilliseconds = 32;
+		private const float BreathSpeed = 1.6f;
+		private const float BreathHeight = 1.6f;
+		private const string HappyClass = "partner-happy";
+		private const string WorriedClass = "partner-worried";
+		private const string AwayClass = "partner-away";
+		private const string MoodPrefix = "partner-mood-";
+		private const string HeroPrefix = "hero-";
+		private static readonly Regex EnglishPhrase = new("[A-Za-z]+(?:[ '’-][A-Za-z]+)*", RegexOptions.CultureInvariant);
 		private static readonly Vector2 IdlePause = new(2.5f, 6f);
 		private static readonly Vector2 StudyPause = new(7f, 14f);
 		private static readonly FoxActivity[] Idle =
@@ -23,12 +30,23 @@ namespace LearnEnglish
 		{
 			FoxActivity.Look, FoxActivity.Listen, FoxActivity.Stretch, FoxActivity.TailSweep, FoxActivity.Leaf
 		};
+		private static readonly string[] CorrectMoods = { null, "laugh", "proud" };
+		private static readonly string[] IncorrectMoods = { null, "surprised", "thinking" };
+		private static readonly string[] StoryMoods = { null, "laugh", "proud", "surprised", "shy", "determined" };
+		private static readonly string[] Moods = { "laugh", "shy", "surprised", "thinking", "proud", "determined" };
+		private static readonly string[] HomeMoods = { string.Empty, "-laugh", "-proud" };
 		private readonly EverydayView _view;
-		private FoxPuppet _home;
-		private FoxPuppet _lesson;
-		private FoxPuppet _done;
+		private readonly CompanionRotation _rotation = new();
+		private FoxPuppet _homeFox;
+		private FoxPuppet _fox;
+		private VisualElement _homeCharacter;
+		private VisualElement _portrait;
 		private IVisualElementScheduledItem _motion;
-		private IVisualElementScheduledItem _offerHelp;
+		private string _homeClass;
+		private string _homeHost;
+		private string _shownName;
+		private string _shownHost;
+		private string _cardId;
 		private int _reaction;
 
 		internal CompanionPresenter(EverydayView view)
@@ -38,16 +56,18 @@ namespace LearnEnglish
 
 		internal void Bind()
 		{
-			_home = new FoxPuppet(_view.E("homeFox"), 0f, IdlePause, Idle);
-			_lesson = new FoxPuppet(_view.E("lessonFox"), 1.7f, StudyPause, Study);
-			_done = new FoxPuppet(_view.E("doneFox"), 3.1f, IdlePause, Study);
-			_view.B("lessonFoxButton").tooltip = _view.T("foxHintTooltip");
-			_view.B("lessonFoxButton").clicked += OnLessonFoxPressed;
-			_view.B("homeFoxButton").tooltip = _view.T("foxHomeTooltip");
-			_view.B("homeFoxButton").clicked += OnHomeFoxPressed;
+			_homeFox = new FoxPuppet(_view.E("homeFox"), 0f, IdlePause, Idle);
+			_fox = new FoxPuppet(_view.E("companionFox"), 1.7f, StudyPause, Study);
+			_homeCharacter = _view.E("homeCharacter");
+			_portrait = _view.E("companionPortrait");
+			_view.B("companionButton").tooltip = _view.T("talkNext");
+			_view.B("companionButton").clicked += TalkInRail;
+			_view.B("homeFoxButton").tooltip = _view.T("talkNext");
+			_view.B("homeFoxButton").clicked += TalkAtHome;
+			_view.B("homeTalkButton").tooltip = _view.T("talkNext");
+			_view.B("homeTalkButton").clicked += TalkAtHome;
+			_homeCharacter.RegisterCallback<ClickEvent>(_ => TalkAtHome());
 			_motion = _view.Root.schedule.Execute(Tick).Every(FrameMilliseconds);
-			_offerHelp = _view.Root.schedule.Execute(OfferHelp);
-			_offerHelp.Pause();
 			ApplyMotion();
 		}
 
@@ -60,158 +80,229 @@ namespace LearnEnglish
 			}
 
 			_motion.Pause();
-			HoldPoses();
+			_homeFox.Hold();
+			_fox.Hold();
+			_homeCharacter.style.translate = StyleKeyword.Null;
 		}
 
-		internal void Greet(int dueReviews, bool lightReturn)
+		internal void ShowHome(int dueReviews, bool lightReturn)
 		{
-			_offerHelp.Pause();
-			int hour = _view.Clock.UtcNow.ToLocalTime().Hour;
-			bool night = hour >= NightStarts || hour < DayStarts;
-			string key = lightReturn ? "foxGreetReturn"
-				: _view.Session.Profile.attempts == 0 ? "foxGreetFirst"
-				: dueReviews > 0 ? "foxGreetReview"
-				: night ? "foxGreetNight"
-				: hour < 12 ? "foxGreetMorning" : "foxGreetDay";
-			_view.L("homeFoxSay").text = _view.T(key, dueReviews);
-			SetMood(_home, FoxMood.Greet);
+			var now = _view.Clock.UtcNow.ToLocalTime();
+			int day = now.DayOfYear;
+			_rotation.StartDay(day);
+			_cardId = null;
+			_homeHost = _rotation.HomeHost;
+			bool fox = _homeHost == CompanionRotation.Fox;
+			_view.Show("homeCharacter", !fox);
+			_view.Show("homeFoxButton", fox);
+			SetHomePose(lightReturn ? "-laugh" : dueReviews > 0 ? "-proud" : HomeMoods[day % HomeMoods.Length]);
+			SetFoxMood(_homeFox, FoxMood.Greet);
+			string moment = CharacterLines.Greeting(dueReviews, lightReturn, now.Hour, day);
+			SayAtHome(moment == CharacterLines.Story ? NextStory(_homeHost, _ => true) : Line(_homeHost, moment));
 		}
 
 		internal void ShowTask()
 		{
-			SayInLesson(_view.T(TaskTipKey()));
-			SetMood(_lesson, _view.Session.Current.HasTranscript ? FoxMood.Read : FoxMood.Think);
-			_offerHelp.ExecuteLater(OfferHelpMilliseconds);
+			var exercise = _view.Session.Current;
+			if (exercise.id == _cardId)
+				return;
+
+			_cardId = exercise.id;
+			string speaker = exercise.IsDialogue ? DialogueCast.PartnerIn(exercise.dialogue) : null;
+			_rotation.BeginCard(speaker == null ? null : DialogueCast.CharacterOf(DialogueCast.PortraitFor(speaker)));
+			Enter(speaker ?? _rotation.Host);
+			TellStory();
 		}
 
-		internal void ShowRule()
+		internal void ShowMission(string role)
 		{
-			_offerHelp.Pause();
-			SayInLesson(_view.T("foxRule"));
-			SetMood(_lesson, FoxMood.Read);
+			string speaker = DialogueCast.NameInRole(role);
+			string character = DialogueCast.CharacterOf(DialogueCast.PortraitFor(speaker));
+			_cardId = null;
+			_rotation.BeginCard(character);
+			Enter(DialogueCast.IsName(speaker) ? speaker : character);
+			Say(Line(_rotation.Host, CharacterLines.Mission));
+			SetPose(FoxMood.Greet, null);
+		}
+
+		internal void ShowGuide()
+		{
+			_cardId = null;
+			_rotation.Next();
+			Enter(_rotation.Host);
+			TellStory();
 		}
 
 		internal void ShowHint()
 		{
-			_offerHelp.Pause();
-			SayInLesson(_view.T("foxHint"));
-			SetMood(_lesson, FoxMood.Think);
+			Say(Line(_rotation.Host, CharacterLines.Hint));
+			SetPose(FoxMood.Think, "thinking");
 			_view.EffectsPresenter.Play(SoundEffect.Hint);
 		}
 
 		internal void ShowSkipped()
 		{
-			_offerHelp.Pause();
-			SayInLesson(_view.T("foxSkipped"));
-			SetMood(_lesson, FoxMood.Idle);
+			_cardId = null;
+			Say(Line(_rotation.Host, CharacterLines.Skip));
+			SetPose(FoxMood.Idle, null);
 		}
 
 		internal void React(AnswerOutcome outcome)
 		{
-			_offerHelp.Pause();
-			_reaction = (_reaction + 1) % ReactionVariants;
-			switch (outcome)
-			{
-				case AnswerOutcome.Correct:
-					SayInLesson(_view.T(_view.Session.Assisted ? "foxCorrectAssisted" : "foxCorrect" + _reaction));
-					SetMood(_lesson, FoxMood.Happy);
-					_view.EffectsPresenter.Play(SoundEffect.Correct);
-					break;
-				case AnswerOutcome.Incorrect:
-					SayInLesson(_view.T("foxWrong" + _reaction));
-					SetMood(_lesson, FoxMood.Comfort);
-					_view.EffectsPresenter.Play(SoundEffect.Wrong);
-					break;
-				default:
-					SayInLesson(_view.T(outcome == AnswerOutcome.MinorTypo ? "foxTypo" : "foxSelfCheck"));
-					SetMood(_lesson, FoxMood.Read);
-					break;
-			}
+			_cardId = null;
+			ShowReaction(outcome, _view.Session.Assisted);
+			if (outcome == AnswerOutcome.Correct)
+				_view.EffectsPresenter.Play(SoundEffect.Correct);
+			else if (outcome == AnswerOutcome.Incorrect)
+				_view.EffectsPresenter.Play(SoundEffect.Wrong);
 		}
+
+		internal void ReactInMission(AnswerOutcome outcome) => ShowReaction(outcome, false);
 
 		internal void Celebrate()
 		{
-			_offerHelp.Pause();
-			SetMood(_done, FoxMood.Happy);
+			_cardId = null;
+			_reaction++;
+			Say(Line(_rotation.Host, CharacterLines.Done));
+			SetPose(FoxMood.Happy, "laugh");
 			_view.EffectsPresenter.Enter(_view.E("lessonDone"));
 			_view.EffectsPresenter.Play(SoundEffect.LessonDone);
 		}
 
-		internal void ShowGuide(string key)
+		private void ShowReaction(AnswerOutcome outcome, bool assisted)
 		{
-			_offerHelp.Pause();
-			SayInLesson(_view.T(key));
-			if (_lesson.Mood != FoxMood.Idle)
-				SetMood(_lesson, FoxMood.Idle);
-		}
-
-		private string TaskTipKey()
-		{
-			var session = _view.Session;
-			var exercise = session.Current;
-			if (session.UsesPairs)
-				return "foxTipPairs";
-			if (session.UsesAssembly)
-				return "foxTipAssembly";
-			if (exercise.HasTranscript)
-				return "foxTipReading";
-			if (exercise.IsDialogue)
-				return session.UsesChoices ? "foxTipScene" : "foxTipDialogue";
-			if (session.UsesChoices)
-				return "foxTipChoice";
-			return exercise.openResponse ? "foxTipOpen" : "foxTipTyped";
-		}
-
-		private void OnLessonFoxPressed()
-		{
-			if (_view.LessonOpen && !_view.LessonDone && !_view.IntroOpen && !_view.LessonExitOpen && !_view.Busy &&
-				_view.Session.Current != null && !_view.Session.Answered && !_view.MissionPresenter.MissionPanelOpen)
+			_reaction++;
+			switch (outcome)
 			{
-				_view.ExercisePresenter.ShowNextHint();
-				return;
+				case AnswerOutcome.Correct:
+					Say(Line(_rotation.Host, assisted ? CharacterLines.Helped : CharacterLines.Correct));
+					SetPose(FoxMood.Happy, CorrectMoods[_reaction % CorrectMoods.Length]);
+					_portrait.AddToClassList(HappyClass);
+					break;
+				case AnswerOutcome.Incorrect:
+					Say(Line(_rotation.Host, CharacterLines.Wrong));
+					SetPose(FoxMood.Comfort, IncorrectMoods[_reaction % IncorrectMoods.Length]);
+					_portrait.AddToClassList(WorriedClass);
+					break;
+				case AnswerOutcome.MinorTypo:
+					Say(Line(_rotation.Host, CharacterLines.Typo));
+					SetPose(FoxMood.Read, "shy");
+					break;
+				default:
+					Say(Line(_rotation.Host, CharacterLines.SelfCheck));
+					SetPose(FoxMood.Read, "determined");
+					break;
+			}
+		}
+
+		private void TalkInRail()
+		{
+			if (!_view.Busy)
+				TellStory();
+		}
+
+		private void TalkAtHome()
+		{
+			SayAtHome(NextStory(_homeHost, _ => true));
+			SetFoxMood(_homeFox, FoxMood.Happy);
+			_reaction++;
+			SetHomePose(HomeMoods[_reaction % HomeMoods.Length]);
+		}
+
+		private void TellStory()
+		{
+			Say(NextStory(_rotation.Host, StoryFilter()));
+			_reaction++;
+			SetPose(FoxMood.Greet, StoryMoods[_reaction % StoryMoods.Length]);
+		}
+
+		private Func<string, bool> StoryFilter()
+		{
+			if (!_view.LessonOpen || _view.MissionPresenter.MissionPanelOpen || _view.Session.Current == null)
+				return CompanionChatter.IsPlain;
+
+			var texts = new List<string>(CompanionChatter.CardTexts(_view.Session.Current));
+			return line => !CompanionChatter.SharesWord(line, texts);
+		}
+
+		private string NextStory(string host, Func<string, bool> suits)
+		{
+			int count = CharacterLines.Count(CharacterLines.Story);
+			string line = null;
+			for (int attempt = 0; attempt < count; attempt++)
+			{
+				line = _view.T(CharacterLines.Key(host, CharacterLines.Story, _rotation.NextStory(host, count)));
+				if (suits(line))
+					break;
 			}
 
-			_reaction = (_reaction + 1) % ReactionVariants;
-			if (!_view.LessonOpen)
-				SayInLesson(_view.T("foxFact" + _reaction));
-			SetMood(_lesson, FoxMood.Greet);
+			return line;
 		}
 
-		private void OnHomeFoxPressed()
+		private string Line(string host, string moment) => _view.T(CharacterLines.Key(host, moment, _reaction));
+
+		private void Say(string line) => _view.L("companionSay").text = MarkEnglish(line);
+
+		private void SayAtHome(string line)
 		{
-			_reaction = (_reaction + 1) % ReactionVariants;
-			_view.L("homeFoxSay").text = _view.T("foxFact" + _reaction);
-			SetMood(_home, FoxMood.Happy);
+			_view.L("homeTalkName").text = _homeHost;
+			_view.L("homeTalkText").text = MarkEnglish(line);
 		}
 
-		private void OfferHelp()
+		private static string MarkEnglish(string line) => EnglishPhrase.Replace(line, "<b>$0</b>");
+
+		private void Enter(string name)
 		{
-			if (_view.LessonOpen && _view.Session.Current != null && !_view.Session.Answered)
-				SayInLesson(_view.T("foxOfferHelp"));
+			string host = _rotation.Host;
+			_view.L("companionName").text = name;
+			if (host == _shownHost && name == _shownName)
+				return;
+
+			_shownHost = host;
+			_shownName = name;
+			bool fox = host == CompanionRotation.Fox;
+			_view.Show("companionFox", fox);
+			_view.Show("companionPortrait", !fox);
+			string shown = DialogueCast.PortraitOf(host);
+			foreach (string known in DialogueCast.Portraits)
+				_portrait.EnableInClassList(known, known == shown);
+			if (!_view.SettingsSession.MotionEnabled)
+				return;
+
+			_portrait.AddToClassList(AwayClass);
+			_portrait.schedule.Execute(() => _portrait.RemoveFromClassList(AwayClass)).StartingIn(EnterMilliseconds);
 		}
 
-		private void SayInLesson(string text) => _view.L("lessonFoxSay").text = text;
+		private void SetPose(FoxMood foxMood, string mood)
+		{
+			SetFoxMood(_fox, foxMood);
+			_portrait.RemoveFromClassList(HappyClass);
+			_portrait.RemoveFromClassList(WorriedClass);
+			foreach (string known in Moods)
+				_portrait.EnableInClassList(MoodPrefix + known, known == mood);
+		}
 
-		private void SetMood(FoxPuppet fox, FoxMood mood)
+		private void SetHomePose(string mood)
+		{
+			if (_homeClass != null)
+				_homeCharacter.RemoveFromClassList(_homeClass);
+			_homeClass = HeroPrefix + _homeHost.ToLowerInvariant() + mood;
+			_homeCharacter.AddToClassList(_homeClass);
+		}
+
+		private void SetFoxMood(FoxPuppet fox, FoxMood mood)
 		{
 			fox.SetMood(mood);
 			if (!_view.SettingsSession.MotionEnabled)
 				fox.Hold();
 		}
 
-		private void HoldPoses()
-		{
-			_home.Hold();
-			_lesson.Hold();
-			_done.Hold();
-		}
-
 		private void Tick()
 		{
 			float time = Time.unscaledTime;
-			_home.Tick(time);
-			_lesson.Tick(time);
-			_done.Tick(time);
+			_homeFox.Tick(time);
+			_fox.Tick(time);
+			_homeCharacter.style.translate = new Translate(0f, Mathf.Sin(time * BreathSpeed) * BreathHeight);
 		}
 	}
 }

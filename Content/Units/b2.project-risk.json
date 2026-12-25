@@ -4,6 +4,8 @@
   "title": "Риски и оговорки",
   "goal": "Дать рекомендацию и назвать условие, при котором она подходит.",
   "rule": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.\n\nWe can launch provided that the tests pass. — Можно запускать при условии успешных тестов.\nWe’ll wait unless the issue is resolved. — Мы подождём, если проблему не решат.",
+  "pattern": "… provided that … · … unless …",
+  "mistake": "Не ставьте will после provided that и unless: unless the issue is resolved, а не «unless it will be resolved».",
   "exercises": [
     {
       "id": "b2.project-risk.01",

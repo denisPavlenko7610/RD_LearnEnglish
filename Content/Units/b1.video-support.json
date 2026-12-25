@@ -4,6 +4,8 @@
   "title": "Безопасность видеовстреч",
   "goal": "Проверить запросы приложения и выбрать безопасный способ участия во встрече.",
   "rule": "Проверяйте, зачем приложению нужны личные данные и разрешения. Unless означает «если не» и вводит исключение; whereas сопоставляет два факта. Вежливый вопрос помогает уточнить цель запроса.\n\nDo not share personal data unless you know who will receive it.\nThe call needs camera access, whereas it does not need your location.",
+  "pattern": "unless + Present Simple · …, whereas …",
+  "mistake": "Не добавляйте второе отрицание после unless: unless you know, а не «unless you don't know».",
   "exercises": [
     {
       "id": "b1.video-support.01",

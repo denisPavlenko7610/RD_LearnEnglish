@@ -4,6 +4,8 @@
   "title": "Позвонить и уточнить информацию",
   "goal": "Начать короткий звонок, назвать его цель и переспросить важную деталь.",
   "rule": "В начале звонка назовите его цель: I’m calling to ask about… Если информацию не расслышали, вежливо попросите повторить.\n\nI’m calling to ask about the Saturday class. — Я звоню узнать о субботнем занятии.",
+  "pattern": "I'm calling to ask about …",
+  "mistake": "После calling нужен to + глагол: I'm calling to ask, а не «I'm calling for ask».",
   "exercises": [
     {
       "id": "a2.phone-calls.01",

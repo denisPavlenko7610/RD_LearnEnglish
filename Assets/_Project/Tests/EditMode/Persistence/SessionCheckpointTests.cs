@@ -214,6 +214,98 @@ namespace LearnEnglish.Tests
 			Assert.That(load.GetResult().checkpoint, Is.Null);
 		}
 
+		[Test]
+		public void ProfileDocumentToSaveStateReturnsProfileAndDetachedCheckpoint()
+		{
+			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now);
+			profile.confirmedLessons.Add(First.id + ".lesson-1");
+			var checkpoint = CreateValidCheckpoint(profile);
+			var document = new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				confirmedLessons = profile.confirmedLessons,
+				checkpoint = checkpoint
+			};
+
+			var state = document.ToSaveState();
+			string checkpointExerciseId = checkpoint.plan.steps[0].exerciseId;
+
+			Assert.That(state.profile.version, Is.EqualTo(profile.version));
+			Assert.That(state.profile.attempts, Is.EqualTo(profile.attempts));
+			Assert.That(state.profile.lastUnit, Is.EqualTo(profile.lastUnit));
+			Assert.That(state.profile.items.Single().id, Is.EqualTo(Card.id));
+			Assert.That(state.profile.recentReviews, Is.EqualTo(profile.recentReviews));
+			Assert.That(state.profile.confirmedLessons, Is.EqualTo(profile.confirmedLessons));
+			Assert.That(state.checkpoint, Is.Not.Null);
+			Assert.That(state.checkpoint.attemptId, Is.EqualTo(checkpoint.attemptId));
+			Assert.That(state.checkpoint, Is.Not.SameAs(checkpoint));
+			Assert.That(state.checkpoint.plan, Is.Not.SameAs(checkpoint.plan));
+			Assert.That(state.checkpoint.outcomes, Is.Not.SameAs(checkpoint.outcomes));
+
+			checkpoint.cursor = 0;
+			checkpoint.plan.steps[0].exerciseId = "changed.exercise";
+			checkpoint.outcomes[0].exerciseId = "changed.exercise";
+
+			Assert.That(state.checkpoint.cursor, Is.EqualTo(1));
+			Assert.That(state.checkpoint.plan.steps[0].exerciseId, Is.EqualTo(checkpointExerciseId));
+			Assert.That(state.checkpoint.outcomes[0].exerciseId, Is.EqualTo(checkpointExerciseId));
+		}
+
+		[Test]
+		public void ProfileDocumentToSaveStateTreatsEmptyCheckpointAsAbsent()
+		{
+			var document = new ProfileDocument
+			{
+				checkpoint = new SessionCheckpoint { plan = new SessionPlan() }
+			};
+
+			var state = document.ToSaveState();
+
+			Assert.That(state.profile, Is.Not.Null);
+			Assert.That(state.checkpoint, Is.Null);
+		}
+
+		[UnityTest]
+		public IEnumerator NullStoredProfileIsRejectedAndPreserved()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			Directory.CreateDirectory(directory);
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			const string invalidDocument = "null";
+			File.WriteAllText(path, invalidDocument);
+
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var load = repository.LoadStateAsync().GetAwaiter();
+			while (!load.IsCompleted)
+				yield return null;
+
+			var exception = Assert.Throws<InvalidSaveDataException>(() => load.GetResult());
+
+			Assert.That(exception.InnerException, Is.TypeOf<ArgumentException>());
+			Assert.That(exception.InnerException.Message, Is.EqualTo("Empty profile."));
+			Assert.That(File.ReadAllText(path), Is.EqualTo(invalidDocument));
+		}
+
+		[UnityTest]
+		public IEnumerator DiscardUnavailableCheckpointRejectsWhenNoCheckpointIsUnavailable()
+		{
+			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
+			string path = Path.Combine(directory, ProfileRepository.Slot + ".json");
+			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
+			var discard = repository.DiscardUnavailableCheckpointAsync(new Profile()).GetAwaiter();
+			while (!discard.IsCompleted)
+				yield return null;
+
+			var exception = Assert.Throws<InvalidOperationException>(() => discard.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo("There is no unavailable checkpoint to discard."));
+			Assert.That(File.Exists(path), Is.False);
+		}
+
 		[UnityTest]
 		public IEnumerator IncompleteCheckpointRequiresExplicitDiscardAndPreservesProfile()
 		{

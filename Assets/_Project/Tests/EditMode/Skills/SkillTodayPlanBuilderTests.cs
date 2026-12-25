@@ -310,7 +310,7 @@ namespace LearnEnglish.Tests
 			var personalStep = plan.steps.First(step => step.source == SessionPlanner.PersonalVocabularySource);
 			Assert.That(plan.steps.Any(step => step.isSkillStep), Is.True);
 			Assert.That(personalStep.personalEntryId, Is.EqualTo(entry.id));
-			Assert.That(plan.personalVocabularyVersion, Is.EqualTo(curriculum.PersonalVocabularyVersion));
+			Assert.That(personalStep.personalEntryVersion, Is.EqualTo(curriculum.PersonalEntryVersion(entry.id)).And.Not.Empty);
 
 			var copiedPlan = plan.Copy();
 			var checkpoint = new SessionCheckpoint
@@ -340,9 +340,10 @@ namespace LearnEnglish.Tests
 			);
 			var restoredCheckpoint = restoredDocument.CheckpointOrNull;
 			Assert.That(restoredCheckpoint, Is.Not.Null);
-			Assert.That(restoredCheckpoint.plan.personalVocabularyVersion, Is.EqualTo(curriculum.PersonalVocabularyVersion));
-			Assert.That(restoredCheckpoint.plan.steps.First(step => step.source == SessionPlanner.PersonalVocabularySource)
-				.personalEntryId, Is.EqualTo(entry.id));
+			var restoredStep = restoredCheckpoint.plan.steps
+				.First(step => step.source == SessionPlanner.PersonalVocabularySource);
+			Assert.That(restoredStep.personalEntryId, Is.EqualTo(entry.id));
+			Assert.That(restoredStep.personalEntryVersion, Is.EqualTo(personalStep.personalEntryVersion));
 			restoredCheckpoint.Validate(curriculum);
 
 			entry.example = "The meeting starts at nine.";

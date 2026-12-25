@@ -4,6 +4,8 @@
   "title": "Рабочая техническая неполадка",
   "goal": "Описать знакомый технический сбой, перечислить уже выполненные проверки и запросить следующий шаг.",
   "rule": "При описании неполадки отделяйте наблюдаемые факты от предположений: укажите, когда возникла ошибка, какие шаги уже выполнены и что показывает статус. Present Perfect связывает недавнее действие с текущим результатом; Past Simple используйте с завершённым временем. Сохраните копию перед восстановлением файла.\n\nWe have restarted the app, but the sync status is still paused.\nThe connection test passed yesterday, and the upload is working now.",
+  "pattern": "We have + причастие, but … is still …",
+  "mistake": "Не используйте Present Perfect с yesterday: The test passed yesterday, а не «has passed yesterday».",
   "exercises": [
     {
       "id": "b1.troubleshooting.01",

@@ -871,17 +871,6 @@ Button:disabled {
     margin: 4px -4px 8px;
 }
 
-.subject-all {
-    flex-basis: 100%;
-    flex-grow: 1;
-    min-height: 40px;
-    margin: 4px;
-    border-radius: 20px;
-    background-color: transparent;
-    color: var(--text-2);
-    font-size: 14px;
-}
-
 .subject-card {
     flex-direction: column;
     align-items: stretch;
@@ -946,7 +935,7 @@ Button:disabled {
     margin-bottom: 6px;
 }
 
-.ladder-row {
+.ladder-row, .topic-result {
     flex-direction: row;
     align-items: center;
     min-height: 44px;
@@ -1123,6 +1112,35 @@ Button:disabled {
 .course .rule {
     font-size: 15px;
     margin: 17px 0;
+}
+
+.rule-part {
+    margin-top: 12px;
+}
+
+.rule-part-title {
+    font-size: 13px;
+    -unity-font-style: bold;
+    color: var(--accent);
+    white-space: normal;
+}
+
+.rule-pattern {
+    font-size: 17px;
+    white-space: normal;
+    margin-top: 4px;
+}
+
+.rule-part .rule {
+    margin: 4px 0 0;
+}
+
+.course .rule-mistake {
+    padding: 10px 14px;
+    border-left-width: 3px;
+    border-left-color: var(--warn);
+    border-radius: 10px;
+    background-color: var(--warn-soft);
 }
 
 .row, .pager {
@@ -1846,13 +1864,17 @@ TextField:focus .unity-text-field__input {
     margin-top: 18px;
 }
 
+.progress-list .unity-scroller--vertical {
+    display: none;
+}
+
 .progress-skill-list {
-    height: 520px;
-    min-height: 360px;
     margin-top: 12px;
 }
 
 .progress-skill-card {
+    height: 240px;
+    overflow: hidden;
     padding: 16px 18px;
     margin-bottom: 10px;
     border-width: 1px;
@@ -1872,6 +1894,9 @@ TextField:focus .unity-text-field__input {
 
 .progress-skill-title {
     margin-top: 8px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
 }
 
 .progress-skill-channels {
@@ -1879,15 +1904,13 @@ TextField:focus .unity-text-field__input {
 }
 
 .progress-skill-facts {
+    flex-direction: column;
+    align-items: flex-start;
     margin-top: 8px;
 }
 
-.progress-skill-fact {
-    min-width: 240px;
-    margin-right: 12px;
-}
-
 .progress-skill-refresh {
+    margin-top: 4px;
     color: var(--warn);
 }
 
@@ -2013,18 +2036,6 @@ TextField:focus .unity-text-field__input {
     padding: 14px 24px 10px;
 }
 
-.practice-tools {
-    margin-top: 12px;
-    padding-top: 10px;
-    border-top-width: 1px;
-    border-top-color: var(--line);
-}
-
-.practice-back {
-    align-self: flex-start;
-    margin-bottom: 8px;
-}
-
 .lesson-progress {
     margin-top: 0;
     margin-bottom: 14px;
@@ -2041,7 +2052,7 @@ TextField:focus .unity-text-field__input {
     margin-top: 18px;
 }
 
-.progress-breakdown > Toggle {
+.progress-breakdown > Toggle, .course-roadmap-group > Toggle {
     min-height: 46px;
     margin: 0;
     padding: 0 18px;
@@ -2051,12 +2062,12 @@ TextField:focus .unity-text-field__input {
     background-color: var(--surface-2);
 }
 
-.progress-breakdown > Toggle:hover {
+.progress-breakdown > Toggle:hover, .course-roadmap-group > Toggle:hover {
     background-color: var(--surface-3);
     border-color: var(--accent-line);
 }
 
-.progress-breakdown Toggle .unity-label {
+.progress-breakdown Toggle .unity-label, .course-roadmap-group > Toggle .unity-label {
     color: var(--text);
 }
 
@@ -2152,13 +2163,22 @@ TextField:focus .unity-text-field__input {
     padding: 6px 12px;
 }
 
-.course-roadmap-list {
-    height: 520px;
-    min-height: 360px;
+.course-roadmap-group {
     margin-top: 12px;
 }
 
+.course-roadmap-list {
+    margin-top: 8px;
+}
+
 .course-roadmap-row {
+    flex-direction: column;
+    align-items: stretch;
+    height: 100px;
+    justify-content: center;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
     margin-bottom: 8px;
     padding: 12px 14px;
     border-width: 1px;
@@ -2185,6 +2205,8 @@ TextField:focus .unity-text-field__input {
     flex-shrink: 1;
     min-width: 0;
     margin-left: 10px;
+    white-space: normal;
+    -unity-text-align: middle-left;
     font-size: 16px;
     -unity-font-definition: var(--font-strong);
 }
@@ -2287,21 +2309,6 @@ TextField:focus .unity-text-field__input {
 
 .nav-icon-words {
     background-image: url("project://database/Assets/_Project/Art/Icons/Words.svg");
-}
-
-.tool-button {
-    padding-left: 44px;
-    min-height: 48px;
-    flex-grow: 1;
-    flex-basis: 45%;
-    -unity-text-align: middle-left;
-    background-color: var(--surface-2);
-    border-color: var(--line);
-    color: var(--text);
-}
-
-.compact .tool-button {
-    min-height: 62px;
 }
 
 .tool-icon {
@@ -2501,13 +2508,6 @@ TextField:focus .unity-text-field__input {
     padding: 10px 14px;
 }
 
-.fox-bubble-hero {
-    position: absolute;
-    left: 18px;
-    top: 18px;
-    right: 130px;
-}
-
 .fox-say {
     color: var(--text);
     font-size: 15px;
@@ -2547,25 +2547,8 @@ TextField:focus .unity-text-field__input {
     min-height: 220px;
 }
 
-.done-fox {
-    position: absolute;
-    right: 16px;
-    top: 16px;
-    width: 160px;
-    height: 160px;
-}
-
 .compact .lesson-done {
     padding-right: 18px;
-}
-
-.compact .done-fox {
-    position: relative;
-    right: 0;
-    top: 0;
-    width: 120px;
-    height: 120px;
-    align-self: center;
 }
 
 .compact .hero-scene {
@@ -2577,12 +2560,6 @@ TextField:focus .unity-text-field__input {
     width: 158px;
     height: 158px;
     right: 8px;
-}
-
-.compact .fox-bubble-hero {
-    left: 10px;
-    top: 10px;
-    right: 10px;
 }
 
 .week-card {
@@ -3061,7 +3038,7 @@ TextField:focus .unity-text-field__input {
     -unity-font-style: normal;
 }
 
-.prompt, .card-title, .feedback-title, .partner-name {
+.prompt, .card-title, .feedback-title {
     -unity-font-definition: var(--font-title);
     -unity-font-style: normal;
 }
@@ -3209,16 +3186,6 @@ TextField:focus .unity-text-field__input {
 .compact .lesson-companion .fox-button {
     width: 88px;
     height: 88px;
-}
-
-.done-fox {
-    width: 124px;
-    height: 124px;
-}
-
-.compact .done-fox {
-    width: 100px;
-    height: 100px;
 }
 
 .lesson-done {
@@ -3374,14 +3341,6 @@ TextField:focus .unity-text-field__input {
     height: 118px;
 }
 
-.fox-bubble-hero {
-    left: 14px;
-    top: auto;
-    bottom: 162px;
-    right: auto;
-    max-width: 52%;
-}
-
 .compact .hero-character {
     width: 170px;
     height: 348px;
@@ -3418,30 +3377,6 @@ TextField:focus .unity-text-field__input {
     flex-basis: 0;
 }
 
-.partner-card {
-    width: 124px;
-    height: 138px;
-    flex-shrink: 0;
-    margin: 12px 14px 0 0;
-    border-radius: 10px;
-    overflow: hidden;
-    justify-content: flex-end;
-    background-image: var(--hero);
-    background-size: cover;
-    background-position: center;
-}
-
-.partner-card-large {
-    width: 172px;
-    height: 190px;
-    margin-top: 0;
-}
-
-.compact .partner-card {
-    width: 96px;
-    height: 108px;
-}
-
 .partner-portrait {
     position: absolute;
     left: 0;
@@ -3461,17 +3396,6 @@ TextField:focus .unity-text-field__input {
     translate: 34px 0;
     opacity: 0;
     transition-duration: 0ms;
-}
-
-.partner-name {
-    background-color: var(--accent);
-    color: var(--on-accent);
-    font-size: 13px;
-    padding: 2px 8px;
-    margin: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
 }
 
 .partner-nora {
@@ -3532,10 +3456,6 @@ TextField:focus .unity-text-field__input {
 
 .partner-aravind.partner-worried {
     background-image: url("project://database/Assets/_Project/Art/Characters/AravindWorried.png");
-}
-
-.compact .fox-bubble-hero {
-    bottom: 126px;
 }
 
 .compact .rail .header-button {
@@ -3689,14 +3609,6 @@ TextField:focus .unity-text-field__input {
     height: 164px;
 }
 
-.look-poster .fox-bubble-hero {
-    left: 14px;
-    bottom: 166px;
-    width: 172px;
-    max-width: none;
-    border-radius: 16px 16px 16px 4px;
-}
-
 .look-poster #todayOverview .today-side-column {
     flex-direction: row;
     flex-grow: 1;
@@ -3738,12 +3650,6 @@ TextField:focus .unity-text-field__input {
     left: 0;
     width: 118px;
     height: 118px;
-}
-
-.compact .look-poster .fox-bubble-hero {
-    left: 6px;
-    bottom: 112px;
-    width: 128px;
 }
 
 .short .look-poster #todaySection .intro {
@@ -3804,10 +3710,6 @@ TextField:focus .unity-text-field__input {
     padding: 5px 12px;
     border-radius: 10px;
     background-color: var(--surface);
-}
-
-.compact .look-poster .fox-bubble-hero {
-    top: auto;
 }
 
 .compact .look-poster #todayOverview .today-side-column {
@@ -4032,10 +3934,6 @@ TextField:focus .unity-text-field__input {
     background-color: rgba(0, 0, 0, 0);
 }
 
-.look-poster #courseLabel {
-    display: none;
-}
-
 .look-poster #practiceTopic {
     padding: 26px 28px;
     border-width: 1px;
@@ -4058,22 +3956,6 @@ TextField:focus .unity-text-field__input {
 
 .look-poster .subject-grid {
     margin: 0 -6px;
-}
-
-.look-poster .subject-all {
-    flex-grow: 0;
-    flex-basis: auto;
-    margin: 0 6px 8px;
-    padding: 6px 20px;
-    background-color: var(--surface);
-    border-color: var(--edge);
-    color: var(--text);
-}
-
-.look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
-    background-color: var(--accent);
-    border-color: var(--accent);
-    color: var(--on-accent);
 }
 
 .look-poster .subject-grid {
@@ -4154,13 +4036,20 @@ TextField:focus .unity-text-field__input {
     flex-basis: auto;
 }
 
-.look-poster .practice-tools {
-    margin-top: 14px;
-    padding: 14px;
+.look-poster .practice-finder, .look-poster .practice-tools {
+    padding: 14px 18px;
     border-width: 1px;
     border-color: var(--edge);
     border-radius: 20px;
     background-color: var(--glass);
+}
+
+.look-poster .practice-finder {
+    margin-top: 12px;
+}
+
+.look-poster .practice-tools {
+    margin-top: 14px;
 }
 
 .look-poster .topic-preview {
@@ -4265,24 +4154,6 @@ TextField:focus .unity-text-field__input {
     -unity-font-definition: var(--font-display);
 }
 
-.look-poster .partner-card {
-    width: 172px;
-    height: 190px;
-    border-width: 2px;
-    border-color: var(--edge);
-    border-radius: 16px;
-}
-
-.look-poster .partner-name {
-    font-size: 15px;
-    padding: 4px 10px;
-}
-
-.compact .look-poster .partner-card {
-    width: 122px;
-    height: 138px;
-}
-
 .look-poster #lessonIntro .feedback-title, .look-poster #lessonDone .feedback-title {
     font-size: 28px;
     -unity-font-definition: var(--font-display);
@@ -4339,11 +4210,11 @@ TextField:focus .unity-text-field__input {
     background-image: var(--city);
 }
 
-.look-poster .partner-card, .look-poster .topic-preview {
+.look-poster .topic-preview {
     background-image: var(--city);
 }
 
-.look-manga .progress-card, .look-manga .course, .look-manga .lesson-content, .look-manga .settings-content, .look-manga .hero-copy, .look-manga .page-banner-copy, .look-manga #practiceTopic, .look-manga .practice-tools, .look-manga .fox-bubble, .look-manga #todayOverview .progress-card {
+.look-manga .progress-card, .look-manga .course, .look-manga .lesson-content, .look-manga .settings-content, .look-manga .hero-copy, .look-manga .page-banner-copy, .look-manga #practiceTopic, .look-manga .practice-tools, .look-manga .practice-finder, .look-manga .fox-bubble, .look-manga #todayOverview .progress-card {
     border-width: 3px;
     border-color: var(--text);
     border-radius: 4px;
@@ -4361,7 +4232,7 @@ TextField:focus .unity-text-field__input {
     background-color: var(--surface);
 }
 
-.look-manga .subject-card, .look-manga .subject-card:hover, .look-manga .partner-card, .look-manga .choices Button, .look-manga .milestone, .look-manga .topic-preview, .look-manga .stat, .look-manga .course-roadmap-row {
+.look-manga .subject-card, .look-manga .subject-card:hover, .look-manga .choices Button, .look-manga .milestone, .look-manga .topic-preview, .look-manga .stat, .look-manga .course-roadmap-row {
     border-width: 2px;
     border-color: var(--text);
     border-radius: 3px;
@@ -4434,20 +4305,6 @@ TextField:focus .unity-text-field__input {
     background-position: right;
 }
 
-.look-poster .subject-all, .look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
-    flex-basis: 100%;
-    margin: 0 0.7% 6px;
-    background-color: var(--surface);
-    border-width: 2px;
-    border-color: var(--edge);
-    color: var(--text);
-}
-
-.look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
-    border-color: var(--accent);
-    color: var(--accent-text);
-}
-
 .look-poster #milestonesCard {
     margin-top: 0;
 }
@@ -4502,7 +4359,7 @@ TextField:focus .unity-text-field__input {
     margin-left: 0;
 }
 
-.look-poster .subject-card, .look-poster .subject-card:hover, .look-poster .subject-all, .look-poster .subject-all.selected, .look-poster .subject-all.selected:hover {
+.look-poster .subject-card, .look-poster .subject-card:hover {
     margin-left: 0.6%;
     margin-right: 0.6%;
 }
@@ -4516,10 +4373,6 @@ TextField:focus .unity-text-field__input {
     margin-bottom: 18px;
 }
 
-.compact .look-calm .fox-bubble-hero {
-    top: auto;
-}
-
 .look-race {
     --font-text: url("project://database/Assets/_Project/Art/Fonts/Inter-Regular.ttf");
     --font-strong: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
@@ -4528,11 +4381,11 @@ TextField:focus .unity-text-field__input {
     -unity-font-definition: var(--font-text);
 }
 
-.app.look-race, .look-card.look-race > .look-preview, .look-race .partner-card, .look-race .topic-preview, .look-race .settings-content .page-banner-art, .look-race .theme-scene {
+.app.look-race, .look-card.look-race > .look-preview, .look-race .topic-preview, .look-race .settings-content .page-banner-art, .look-race .theme-scene {
     background-image: var(--hero);
 }
 
-.look-race .progress-card, .look-race .course, .look-race .lesson-content, .look-race .settings-content, .look-race .hero-copy, .look-race .page-banner-copy, .look-race #practiceTopic, .look-race .practice-tools, .look-race #todayOverview .progress-card {
+.look-race .progress-card, .look-race .course, .look-race .lesson-content, .look-race .settings-content, .look-race .hero-copy, .look-race .page-banner-copy, .look-race #practiceTopic, .look-race .practice-tools, .look-race .practice-finder, .look-race #todayOverview .progress-card {
     background-color: var(--surface);
     border-color: var(--shadow);
     border-width: 2px 6px 7px 2px;
@@ -4541,7 +4394,7 @@ TextField:focus .unity-text-field__input {
     border-radius: 4px 22px 4px 22px;
 }
 
-.look-race .fox-bubble, .look-race .subject-card, .look-race .subject-card:hover, .look-race .partner-card, .look-race .milestone, .look-race .topic-preview, .look-race .tool-button, .look-race .stat, .look-race .choices Button, .look-race .subject-all, .look-race .course-roadmap-row {
+.look-race .fox-bubble, .look-race .subject-card, .look-race .subject-card:hover, .look-race .milestone, .look-race .topic-preview, .look-race .tool-button, .look-race .stat, .look-race .choices Button, .look-race .subject-all, .look-race .topic-result, .look-race .course-roadmap-row {
     border-color: var(--shadow);
     border-width: 2px 5px 5px 2px;
     border-radius: 3px 14px 3px 14px;
@@ -4551,7 +4404,7 @@ TextField:focus .unity-text-field__input {
     border-width: 0;
 }
 
-.look-race .subject-card:hover, .look-race .subject-card.selected, .look-race .subject-card.selected:hover, .look-race .choices Button:hover, .look-race .subject-all.selected, .look-race .subject-all.selected:hover, .look-race .course-roadmap-row.current-route, .look-race .milestones-grid .milestone.milestone-earned {
+.look-race .subject-card:hover, .look-race .subject-card.selected, .look-race .subject-card.selected:hover, .look-race .choices Button:hover, .look-race .course-roadmap-row.current-route, .look-race .milestones-grid .milestone.milestone-earned {
     border-color: var(--accent);
 }
 
@@ -4672,10 +4525,6 @@ TextField:focus .unity-text-field__input {
     display: none;
 }
 
-.compact .look-poster .tool-button {
-    min-height: 68px;
-}
-
 .compact .look-poster .progress-legend-item {
     max-width: 100%;
     margin-right: 0;
@@ -4726,7 +4575,7 @@ TextField:focus .unity-text-field__input {
     letter-spacing: -0.4px;
 }
 
-.look-neon .rail, .look-neon .progress-card, .look-neon .course, .look-neon .lesson-content, .look-neon .settings-content, .look-neon .hero-copy, .look-neon .page-banner-copy, .look-neon #practiceTopic, .look-neon .practice-tools, .look-neon .fox-bubble, .look-neon #todayOverview .progress-card {
+.look-neon .rail, .look-neon .progress-card, .look-neon .course, .look-neon .lesson-content, .look-neon .settings-content, .look-neon .hero-copy, .look-neon .page-banner-copy, .look-neon #practiceTopic, .look-neon .practice-tools, .look-neon .practice-finder, .look-neon .fox-bubble, .look-neon #todayOverview .progress-card {
     background-color: var(--surface);
     border-color: var(--accent-line);
 }
@@ -4736,7 +4585,7 @@ TextField:focus .unity-text-field__input {
     border-color: var(--accent);
 }
 
-.look-neon .subject-card, .look-neon .partner-card, .look-neon .choices Button, .look-neon .milestone, .look-neon .topic-preview, .look-neon .stat, .look-neon .course-roadmap-row {
+.look-neon .subject-card, .look-neon .choices Button, .look-neon .milestone, .look-neon .topic-preview, .look-neon .stat, .look-neon .course-roadmap-row {
     border-color: var(--line-hi);
 }
 
@@ -4752,7 +4601,7 @@ TextField:focus .unity-text-field__input {
     border-color: var(--warn);
 }
 
-.look-neon .topic-preview, .look-neon .partner-card, .look-neon .settings-content .page-banner-art {
+.look-neon .topic-preview, .look-neon .settings-content .page-banner-art {
     background-image: var(--neon);
 }
 
@@ -4814,14 +4663,6 @@ TextField:focus .unity-text-field__input {
 
 .compact .hero-talk-text {
     font-size: 12px;
-}
-
-.partner-say {
-    margin: 4px 0 6px 0;
-    white-space: normal;
-    font-size: 16px;
-    color: var(--accent-text);
-    -unity-font-definition: var(--font-strong);
 }
 
 .compact .look-poster .hero-character {
@@ -5160,7 +5001,7 @@ TextField:focus .unity-text-field__input {
     min-width: 0;
 }
 
-.compact .choices Button, .compact .tool-button {
+.compact .choices Button {
     min-width: 240px;
 }
 
@@ -5176,7 +5017,7 @@ TextField:focus .unity-text-field__input {
     width: 36px;
 }
 
-.compact .ladder-row {
+.compact .ladder-row, .compact .topic-result {
     flex-wrap: wrap;
 }
 
@@ -5194,12 +5035,6 @@ TextField:focus .unity-text-field__input {
     width: 176px;
 }
 
-.compact .look-calm .fox-bubble-hero {
-    left: 6px;
-    right: 6px;
-    max-width: none;
-}
-
 .short .welcome-tiles {
     flex-direction: row;
 }
@@ -5207,4 +5042,368 @@ TextField:focus .unity-text-field__input {
 .short .welcome-tile {
     flex-basis: 28%;
     min-width: 190px;
+}
+
+.practice-finder {
+    flex-shrink: 0;
+    margin-bottom: 8px;
+}
+
+.practice-head {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topic-results-note {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+}
+
+.subject-all {
+    justify-content: center;
+    padding: 8px 18px 8px 44px;
+    margin-right: 0;
+    border-color: var(--line-hi);
+    background-color: var(--surface-2);
+    color: var(--text);
+    font-size: 15px;
+}
+
+.subject-all:hover, .topic-result:hover {
+    border-color: var(--accent);
+    background-color: var(--surface-3);
+}
+
+.practice-tools {
+    flex-shrink: 0;
+    margin-top: 12px;
+    padding-top: 14px;
+    border-top-width: 1px;
+    border-top-color: var(--line);
+}
+
+.tool-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 6px -3px 0;
+}
+
+.tool-button {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    flex-grow: 1;
+    flex-basis: 30%;
+    min-width: 240px;
+    min-height: 68px;
+    padding: 10px 14px 10px 48px;
+    background-color: var(--surface-2);
+    border-color: var(--line);
+    color: var(--text);
+}
+
+.compact .tool-button {
+    flex-basis: 45%;
+}
+
+.tool-name, .tool-note {
+    white-space: normal;
+    -unity-text-align: middle-left;
+}
+
+.tool-name {
+    font-size: 16px;
+    -unity-font-definition: var(--font-strong);
+    color: var(--text);
+}
+
+.tool-note {
+    margin-top: 2px;
+    font-size: 14px;
+    color: var(--text-2);
+}
+
+.look-calm .subject-card {
+    flex-grow: 0;
+    flex-basis: auto;
+    width: 18.8%;
+    min-width: 0;
+    margin: 4px 0.6%;
+}
+
+.look-calm .subject-grid {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.look-calm .subject-head {
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.look-calm .subject-name {
+    width: 100%;
+    flex-shrink: 0;
+    margin-top: 8px;
+    white-space: normal;
+}
+
+.look-calm .subject-rung {
+    position: absolute;
+    right: 0;
+    top: 5px;
+}
+
+.look-calm .subject-range, .look-calm .subject-evidence {
+    white-space: normal;
+}
+
+.compact .look-calm .subject-card {
+    width: 48.8%;
+}
+
+.back-button, .banner-action.back-button {
+    flex-shrink: 0;
+    padding-left: 40px;
+    background-image: url("project://database/Assets/_Project/Art/Icons/Back.svg");
+    background-size: 20px 20px;
+    background-position: left 12px center;
+    background-repeat: no-repeat;
+    -unity-background-image-tint-color: var(--text-3);
+}
+
+.lesson-bar .topic-title {
+    flex-shrink: 1;
+    white-space: normal;
+    -unity-text-align: upper-right;
+}
+
+.look-poster .rail .header-button.selected, .look-poster .rail .header-button.selected:hover {
+    background-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.look-poster .rail .header-button.selected .nav-icon {
+    -unity-background-image-tint-color: var(--on-accent);
+}
+
+.lesson-done, .compact .lesson-done {
+    padding-right: 18px;
+    min-height: 0;
+}
+
+.lesson-companion .fox-button {
+    width: 160px;
+    height: 160px;
+}
+
+.compact .lesson-companion .fox-button {
+    width: 112px;
+    height: 112px;
+}
+
+.intro .hero-fox, .look-poster .intro .hero-fox {
+    left: auto;
+    right: 40px;
+    bottom: 12px;
+    width: 300px;
+    height: 300px;
+}
+
+.compact .intro .hero-fox, .compact .look-poster .intro .hero-fox {
+    left: auto;
+    right: 4px;
+    bottom: 8px;
+    width: 200px;
+    height: 200px;
+}
+
+.adventure-card {
+    flex-shrink: 0;
+    margin: 0 0 14px;
+    padding: 16px 20px;
+    border-width: 2px;
+    border-color: var(--accent-line);
+    border-radius: 16px;
+    background-color: var(--surface);
+    -unity-text-align: middle-left;
+    white-space: normal;
+}
+
+.adventure-card:hover {
+    border-color: var(--accent);
+}
+
+.adventure-card .small, .adventure-card .card-title, .adventure-card .eyebrow {
+    white-space: normal;
+}
+
+.adventure-card .small {
+    color: var(--text);
+}
+
+.adventure-history {
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.adventure-history .small {
+    margin-top: 4px;
+    white-space: normal;
+}
+
+.adventure-history .adventure-own-line {
+    color: var(--accent-text);
+}
+
+#adventureChoices .choices {
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+#adventureChoices .choices Button {
+    flex-shrink: 0;
+    flex-basis: auto;
+    width: auto;
+    height: 76px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.adventure-stage {
+    flex-direction: row;
+    align-items: flex-end;
+    flex-shrink: 0;
+}
+
+.adventure-figure {
+    width: 150px;
+    height: 170px;
+    margin-right: 14px;
+    flex-shrink: 0;
+}
+
+.compact .adventure-figure {
+    width: 104px;
+    height: 124px;
+    margin-right: 8px;
+}
+
+.adventure-bubble {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background-color: var(--surface-2);
+}
+
+.adventure-text {
+    margin-top: 4px;
+    color: var(--text);
+    font-size: 20px;
+    white-space: normal;
+}
+
+.adventure-meaning {
+    margin-top: 6px;
+    white-space: normal;
+}
+
+.adventure-line-tools {
+    margin-left: -12px;
+}
+
+.adventure-prompt {
+    margin: 16px 0 10px;
+    color: var(--text);
+    font-size: 17px;
+    white-space: normal;
+}
+
+.adventure-hint {
+    white-space: normal;
+}
+
+.adventure-actions {
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.adventure-signal {
+    left: 25px;
+    right: 25px;
+    top: 30px;
+    bottom: 30px;
+    background-image: url("project://database/Assets/_Project/Art/Icons/Radio.svg");
+    -unity-background-image-tint-color: var(--accent-text);
+}
+
+.look-manga .adventure-card, .look-manga .adventure-bubble, .look-race .adventure-card, .look-race .adventure-bubble {
+    border-radius: 4px;
+}
+
+.compact #timeRow Button {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.compact #timeRow {
+    flex-wrap: wrap;
+}
+
+.short .lesson-companion {
+    flex-shrink: 1;
+    overflow: hidden;
+}
+
+.short .lesson-companion .fox-bubble {
+    flex-shrink: 1;
+    overflow: hidden;
+    padding: 6px 8px;
+    margin-bottom: 4px;
+}
+
+.short .lesson-companion .fox-say {
+    font-size: 11px;
+}
+
+.short .lesson-companion .fox-button {
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
+}
+
+.short .adventure-figure {
+    width: 110px;
+    height: 124px;
+}
+
+.screen-header {
+    width: 100%;
+    max-width: 900px;
+    align-self: center;
+    flex-shrink: 0;
+    margin-bottom: 8px;
+}
+
+.header-slot {
+    align-items: flex-start;
+}
+
+.header-back.back-button {
+    min-height: 44px;
+    margin: 0;
+    padding-right: 20px;
+    color: var(--text-1);
+    background-color: var(--surface-2);
+    border-width: 2px;
+    border-color: var(--accent-line);
+    border-radius: 12px;
+}
+
+.header-back.back-button:hover, .header-back.back-button:focus {
+    background-color: var(--surface-3);
+    border-color: var(--accent);
 }

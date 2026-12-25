@@ -1572,8 +1572,21 @@ Open tasks live in [TASKS.md](TASKS.md).
 - [x] **LE-226 - One minor-typo rule**: an attempt that neither advances nor resets the schedule.
 - [x] **LE-228 - Replace 28 A0 cards that showed their own answer** with a Russian meaning; a validator rule rejects it.
   - Evidence for LE-219 to LE-226 and LE-228: see [Validation](VALIDATION.md#phase-1-learning-flow-le-219-to-le-228).
-  - The full PlayMode suite passed **79/79**. Limits: no manual live Play, Player build or device check. LE-227 stays open for the changed or
-    deleted entry case.
+  - The full PlayMode suite passed **79/79**. Limits: no manual live Play, Player build or device check.
+- [x] **LE-227 - Drop only the affected step after a My Words change.** A changed or deleted entry removes its own steps from
+  the paused plan; the rest resumes, also after a restart.
+  - Decision: every step of that entry goes, answered or not, so an old answer never queues a repair with new text. Attempts
+    in the learning profile stay. A plan with no steps and no mission left is forgotten.
+  - Evidence: EditMode **713/713**, PlayMode **88/88**. See [Validation](VALIDATION.md#le-227-paused-plan-after-a-my-words-change).
+  - Limits: no manual live Play, Player build or device check.
+- [x] **LE-238 - Keep navigation consistent.** One marked section, tabs on every Practice tool and one Back rule, also for Escape.
+  - Decision: only a lesson, the placement check and the My Words entry form hide the tabs; Settings stay available there and
+    return to the same question. Back names its destination and goes up one level. The rules are in
+    [UX](05_UX_UI.md#moving-between-screens).
+  - Fixed on the way: a blank screen after story, Settings, Progress; placement answers lost by opening Settings; "choose the
+    level myself" after placement opening Today; a dictionary lesson naming the wrong return after an answer.
+  - Evidence: EditMode **743/743**, PlayMode **94/94**. See [Validation](VALIDATION.md#le-238-consistent-navigation).
+  - Limits: no Player build, device check or manual live Play. Android Back is LE-239.
 - [x] **LE-191 - Fix doubled punctuation**: 616 cards; a validator rule rejects it.
 - [x] **LE-201, LE-258 - Vary A2-B2 formats**: at most three identical prompts in a row, checked by the validator and a test.
 - [x] **LE-229 - Open Today at the top.** **LE-233 - Compact lesson header.** **LE-237 - Enter finishes the finished plan.**
@@ -2193,9 +2206,94 @@ Open tasks live in [TASKS.md](TASKS.md).
   `checkpoint` argument error before general checkpoint validation.
   - Evidence: Unity recompilation succeeded and all 20 focused `MissionSessionFactoryTests` passed. See
     [Validation](VALIDATION.md#jl-151-missionsessionfactory-tests).
+- [x] **JL-152 - Tests for `PersonalVocabularySession`, part 1.** Added constructor null-argument cases and refusal tests for
+  deleting an unknown entry, retrying without a pending save, and `AcceptVerifiedImport` with a null snapshot or while a
+  save is pending. Rejected operations preserve session/repository state and do not write.
+  - Evidence: Unity recompilation succeeded and all 10 focused `PersonalVocabularySessionTests` passed, including the
+    seven new cases. See [Validation](VALIDATION.md#jl-152-personalvocabularysession-tests).
+- [x] **JL-153 - Tests for `PersonalVocabularySession`, part 2.** Added `AcceptVerifiedImport` success coverage for replacing
+  the current vocabulary with a detached snapshot, plus the empty-vocabulary boundary that clears existing entries without
+  writing to the repository.
+  - Evidence: Unity recompilation succeeded and all 12 focused `PersonalVocabularySessionTests` passed. See
+    [Validation](VALIDATION.md#jl-153-personalvocabularysession-tests).
+- [x] **JL-154 - Tests for `PersonalVocabularyImportPreview`.** Added coverage for owner identity, detached current and
+  mode-specific snapshots, empty-vocabulary boundaries, and the applied-state transition. Internal members are exercised
+  through reflection because the application and test code are separate assemblies.
+  - Evidence: Unity recompilation succeeded and all six focused `PersonalVocabularyImportPreviewTests` passed. See
+    [Validation](VALIDATION.md#jl-154-personalvocabularyimportpreview-tests).
+- [x] **JL-155 - Tests for `PersonalVocabularyTransferService`, part 1.** Added constructor refusal coverage for null
+  repository, codec and backup dependencies; each test asserts the matching argument name.
+  - Evidence: Unity recompilation succeeded and all three focused `PersonalVocabularyTransferServiceTests` passed. See
+    [Validation](VALIDATION.md#jl-155-personalvocabularytransferservice-tests).
+- [x] **JL-156 - Tests for `PersonalVocabularyTransferService`, part 2.** Added `ApplyImportAsync` refusal coverage for null,
+  foreign, invalid-mode and already-applied previews; an import already in progress; stale current vocabulary; and a
+  read-back mismatch after write.
+  - Evidence: Unity recompilation succeeded and all seven focused `PersonalVocabularyTransferServiceTests` passed. See
+    [Validation](VALIDATION.md#jl-156-personalvocabularytransferservice-tests).
+- [x] **JL-157 - Tests for `WeeklyReviewSession`.** Added constructor null-dependency coverage and refusal tests for an
+  unknown strand, NaN/infinite monotonic time in both activity methods, and Local/Unspecified UTC clock values.
+  - Evidence: Unity recompilation completed without errors and all 23 focused `WeeklyReviewTests` passed. See
+    [Validation](VALIDATION.md#jl-157-weeklyreviewsession-tests).
+- [x] **JL-158 - Tests for `AdSession`.** Added parameterized constructor refusal coverage for null `ads`, `settings`,
+  `clock` and `save` dependencies, asserting each `ArgumentNullException` parameter name.
+  - Evidence: Unity recompilation completed without errors, and all four focused `AdSessionTests` passed. See
+    [Validation](VALIDATION.md#jl-158-adsession-tests).
+- [x] **JL-159 - Tests for `DailyWordReminderSession`.** Added constructor null-dependency coverage and direct
+  `DisableAsync` tests for canceling an active notification schedule and idempotently clearing an empty schedule.
+  - Evidence: Unity recompilation succeeded and all 15 focused `DailyWordTests` passed. See
+    [Validation](VALIDATION.md#jl-159-dailywordremindersession-tests).
+- [x] **JL-160 - Tests for `SettingsSession`.** Added constructor refusal coverage for null dependencies and invalid
+  settings, non-UTC `RecordLearningActivity` cases, sound/motion preference changes, and weekly-theme counting and
+  recording boundaries, including the postcard goal.
+  - Evidence: Unity Editor `7000.0.0b2` compiled the updated test assembly and all 38 focused `SettingsTests` passed. See
+    [Validation](VALIDATION.md#jl-160-settingssession-tests).
+- [x] **JL-161 - Tests for `StoryProgressSession`, part 1.** Added constructor null-dependency coverage, unknown-story
+  refusal coverage, and pending-save refusals for opening and closing a story.
+  - Evidence: Unity Editor `7000.0.0b2` compiled the updated test assembly; all 22 focused `StoryProgressSessionTests` passed. See
+    [Validation](VALIDATION.md#jl-161-and-jl-162-storyprogresssession-tests).
+- [x] **JL-162 - Tests for `StoryProgressSession`, part 2.** Added choice validation, close and replay behavior, and
+  pending-save navigation and retry refusal coverage.
+  - Evidence: Unity Editor `7000.0.0b2` compiled the updated test assembly; all 22 focused `StoryProgressSessionTests` passed. See
+    [Validation](VALIDATION.md#jl-161-and-jl-162-storyprogresssession-tests).
 - [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
   Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
   smaller and short windows hide the time explanation.
   - Decision: the first-run welcome card stays above the plan; its three entry choices are the next step on a new profile.
   - Evidence: `TodayFoldPlayModeTests` and the affected PlayMode fixtures passed, EditMode 588/588. See
     [Validation](VALIDATION.md#le-230-today-main-action).
+- [x] **LE-231 - Rework the Practice hub.** Practice shows a topic search, a Topics group and a separate Tools group. Each of the six
+  tools has an icon, a name and a short description. "По уровням" became the bordered control "Выбрать по уровню" beside the Topics
+  heading, and subject cards keep equal widths, so no card stretches over a row in any style.
+  - Decision: search ignores the track filter, shows at most eight topics and matches the start of words; it never changes the route.
+    Returning from the Words or Phrasal verbs track resets the filter, because the catalog always shows every subject.
+  - Decision: `TopicSearch` is project code. UnityTemplates has no text search module and HelpReader `ObjectSearch` ranks recipe pages;
+    only its rule that every typed word must match was reused.
+  - Evidence: `TopicSearchTests`, `TopicNavigationPlayModeTests`, EditMode 743/743, PlayMode 90/90. See
+    [Validation](VALIDATION.md#le-231-practice-hub).
+- [x] **LE-476 - One companion who tells stories instead of giving tips.** The fox and the people no longer speak together. One host
+  stands on Today and in the lesson rail, changes after every three cards and gives way to the partner in a dialogue or mission. The
+  45-second help offer, format tips and the fox's hint press are removed. Eight hosts have 24 stories each and new reactions.
+  - Decision: the first set of lines relied on simple jokes and was replaced the same day after owner feedback with facts, word origins and
+    small personal moments; unexplained English words were removed.
+  - Decision: `PartnerPresenter` is merged into `CompanionPresenter`; `CompanionRotation` and `CompanionChatter` in Core own the turn
+    order and the leak rule. Portraits left the dialogue and mission cards, so nobody is shown twice.
+  - Evidence: see [Validation](VALIDATION.md#le-476-one-companion-with-stories).
+- [x] **LE-475 - Fix two Today layout findings.** The time row wraps when its labels do not fit, so no label breaks or is cut at 600x720.
+  The hero fox stays inside its scene at 1280x720.
+  - Evidence: `ScreenCapturePlayModeTests` reports no finding at 600x720, 960x540 and 1280x720. See
+    [Validation](VALIDATION.md#station-aurora-pilot-adventure).
+- [x] **LE-477, LE-478, LE-480, LE-481, LE-482, LE-484 - Pilot adventure "Station Aurora".** The food topic at A1 as six episodes where the
+  learner is the hero: 64 tasks in four formats, a plot choice in every episode and later lines that depend on it.
+  - Decision: `AdventureCatalog` is a separate model. `StoryDefinition` has no speakers, tasks or branches, and `MissionDefinition` allows
+    six nodes and typed intents only. UnityTemplates has no dialogue module.
+  - Decision: scene answers are practice and record no evidence; the episode ends with ordinary cards of the linked topic (LE-479).
+  - Decision: progress has its own save slot `adventure-progress-v1` instead of the lesson checkpoint, so a lesson and an episode can both
+    stay unfinished.
+  - Decision: the other seasons (LE-489 to LE-496) wait at the owner's request.
+  - Evidence: see [Validation](VALIDATION.md#station-aurora-pilot-adventure).
+- [x] **LE-232 - Rework Progress.** One scroll area, the roadmap grouped by level with finished groups collapsed, and a topic row opens
+  that topic.
+  - Decision: the lists stay `ListView` with authored row templates, sized to their full content, because the project forbids building the
+    tree in code. Rows therefore have a fixed height. UnityTemplates has no module for this.
+  - Decision: "finished" means every card of every topic in the level was recalled independently.
+  - Evidence: see [Validation](VALIDATION.md#le-232-progress-screen).

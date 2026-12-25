@@ -4,6 +4,8 @@
   "title": "Обсудить архитектурные варианты",
   "goal": "Сравнить технические подходы по ограничениям и предложить проверяемый выбор.",
   "rule": "Сравнивайте варианты по конкретным ограничениям и последствиям. Разделяйте наблюдаемые преимущества, риски и гипотезы; при неопределённости предложите ограниченный пилот.\n\nA shared queue is simpler to monitor, while separate queues isolate failures.",
+  "pattern": "A … is simpler to …, while …",
+  "mistake": "Не говорите more simpler: сравнительная форма уже есть — simpler.",
   "exercises": [
     {
       "id": "b2.architecture-options.01",

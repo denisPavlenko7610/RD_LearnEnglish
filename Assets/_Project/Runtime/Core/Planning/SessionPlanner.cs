@@ -142,7 +142,6 @@ namespace LearnEnglish.Core
 				budget = request.budget,
 				seed = request.seed,
 				steps = steps.ToArray(),
-				personalVocabularyVersion = curriculum.PersonalVocabularyVersionFor(steps),
 				maxRepairs = request.maxRepairs,
 				plannedUtc = utcNow.ToString("O", CultureInfo.InvariantCulture),
 				contentVersion = ContentVersion
@@ -157,7 +156,8 @@ namespace LearnEnglish.Core
 				unitId = candidate.UnitId,
 				exerciseId = candidate.ExerciseId,
 				source = string.IsNullOrEmpty(personalEntryId) ? string.Empty : PersonalVocabularySource,
-				personalEntryId = personalEntryId
+				personalEntryId = personalEntryId,
+				personalEntryVersion = curriculum.PersonalEntryVersion(personalEntryId)
 			};
 		}
 

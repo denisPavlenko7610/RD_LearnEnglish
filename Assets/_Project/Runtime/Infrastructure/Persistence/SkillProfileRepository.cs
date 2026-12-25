@@ -47,7 +47,9 @@ namespace LearnEnglish
 									if (_curriculum == null)
 										throw new ArgumentException("Skill session checkpoint validation requires the current curriculum.");
 
-									data.sessionCheckpoint.Validate(_curriculum);
+									data.sessionCheckpoint =
+										data.sessionCheckpoint.WithoutChangedPersonalEntries(_curriculum);
+									data.sessionCheckpoint?.Validate(_curriculum);
 								}
 								catch (ArgumentException)
 								{

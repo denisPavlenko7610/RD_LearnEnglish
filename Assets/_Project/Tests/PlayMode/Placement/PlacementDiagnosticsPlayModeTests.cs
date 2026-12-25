@@ -68,7 +68,7 @@ namespace LearnEnglish.PlayTests
 			StringAssert.Contains("Старт", Root.Q<Label>("placementResultTitle").text);
 			Press("placementAgain");
 			Assert.That(Shown("placementQuestion"), Is.True);
-			Press("placeLeave");
+			Press("placementBack");
 			Assert.That(Shown("homeScreen"), Is.True);
 			Assert.That(Shown("placementScreen"), Is.False);
 			Assert.That(Shown("welcomeCard"), Is.True);

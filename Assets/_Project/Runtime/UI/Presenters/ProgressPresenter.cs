@@ -34,8 +34,8 @@ namespace LearnEnglish
 
 		private ListView _progressSkillList;
 		private List<ProgressSkillRow> _progressRows = new();
-		private ListView _courseRoadmapList;
-		private List<CourseRoadmapRow> _courseRoadmapRows = new();
+		private const string RoadmapRowName = "roadmapUnitRow";
+		private readonly Dictionary<string, ListView> _courseRoadmapLists = new(StringComparer.Ordinal);
 		private CourseProgress _sessionBaseline;
 		internal bool ProgressOpen { get; set; }
 
@@ -87,7 +87,6 @@ namespace LearnEnglish
 		{
 			_view.B("progressButton").text = _view.T("progressButton");
 			_view.B("progressButton").clicked += OpenProgress;
-			_view.B("progressBackButton").text = _view.T("progressBackButton");
 			_view.B("progressBackButton").clicked += CloseProgress;
 			_view.Root.Q<Foldout>("progressBreakdown").text = _view.T("progressBreakdown");
 			_view.L("progressScreenTitle").text = _view.T("progressScreenTitle");
@@ -123,25 +122,21 @@ namespace LearnEnglish
 
 			_progressSkillList.selectionType = SelectionType.None;
 			_progressSkillList.bindItem = BindProgressSkillRow;
-			_courseRoadmapList = _view.Root.Q<ListView>("courseRoadmapList");
-			if (_courseRoadmapList == null || _courseRoadmapList.itemTemplate == null)
-				throw new InvalidOperationException("Progress screen requires its authored course roadmap ListView item template.");
+			foreach (string level in Curriculum.Levels)
+			{
+				var list = _view.Root.Q<ListView>("courseRoadmapList" + level);
+				if (list == null || list.itemTemplate == null)
+					throw new InvalidOperationException("Progress screen requires its authored course roadmap ListView item template.");
 
-			_courseRoadmapList.selectionType = SelectionType.None;
-			_courseRoadmapList.bindItem = BindCourseRoadmapRow;
+				list.selectionType = SelectionType.None;
+				list.bindItem = (element, index) => BindCourseRoadmapRow(list, element, index);
+				_courseRoadmapLists[level] = list;
+			}
 		}
 
 		internal void OpenProgress()
 		{
-			bool fromHome = !_view.E(EverydayUi.homeScreen).ClassListContains(EverydayView.Hidden);
-			bool fromPersonalVocabulary = _view.PersonalVocabularyPresenter.PersonalVocabularyOpen &&
-				!_view.E(EverydayUi.personalVocabularyList).ClassListContains(EverydayView.Hidden) &&
-				_view.E(EverydayUi.personalEntryForm).ClassListContains(EverydayView.Hidden) &&
-				_view.E(EverydayUi.personalDeleteConfirmation).ClassListContains(EverydayView.Hidden);
-			if (_view.Busy || _view.Session.HasPendingSave ||
-				_view.PersonalVocabularyPresenter.PersonalVocabularySession.HasPendingSave ||
-				_view.StoriesPresenter.StoryProgressSession?.HasPendingSave == true || (!fromHome &&
-				!fromPersonalVocabulary))
+			if (!_view.NavigationPresenter.CanNavigateMainNavigation())
 				return;
 
 			_view.RehearsalPresenter.ClearRehearsal();
@@ -149,7 +144,8 @@ namespace LearnEnglish
 			_view.SettingsOpen = false;
 			_view.VocabularyPresenter.VocabularyOpen = false;
 			_view.PersonalVocabularyPresenter.PersonalVocabularyOpen = false;
-			_view.PlacementPresenter.PlacementOpen = false;
+			_view.StoriesPresenter.CloseReader();
+			_view.AdventurePresenter.Close();
 			_view.Show(EverydayUi.homeScreen, false);
 			_view.Show(EverydayUi.lessonScreen, false);
 			_view.Show(EverydayUi.settingsScreen, false);
@@ -157,23 +153,38 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.personalVocabularyScreen, false);
 			_view.Show(EverydayUi.placementScreen, false);
 			_view.Show("storyScreen", false);
+			_view.Show("adventureScreen", false);
 			_view.Show("progressScreen", true);
 			_view.B(EverydayUi.settingsButton).EnableInClassList(EverydayView.Selected, false);
 			_view.Root.Q<ScrollView>("progressScreen").scrollOffset = Vector2.zero;
 			RenderProgress();
-			_view.NavigationPresenter.SetMainNavigationSelection(EverydayView.MainNavProgress);
+			_view.B("progressBackButton").text = _view.NavigationPresenter.HomeLabel();
 		}
 
 		internal void CloseProgress()
 		{
-			if (!ProgressOpen || _view.Busy || _view.Session.HasPendingSave ||
-				_view.PersonalVocabularyPresenter.PersonalVocabularySession.HasPendingSave ||
-				_view.StoriesPresenter.StoryProgressSession?.HasPendingSave == true)
+			if (!CanLeaveProgress())
 				return;
 
 			ProgressOpen = false;
 			_view.Show("progressScreen", false);
 			_view.ShowHome();
+		}
+
+		private bool CanLeaveProgress() => ProgressOpen && !_view.Busy && !_view.Session.HasPendingSave &&
+			!_view.PersonalVocabularyPresenter.PersonalVocabularySession.HasPendingSave &&
+			_view.StoriesPresenter.StoryProgressSession?.HasPendingSave != true;
+
+		private void OpenTopic(Unit unit)
+		{
+			if (!CanLeaveProgress())
+				return;
+
+			ProgressOpen = false;
+			_view.HomeNavigationTarget = EverydayView.MainNavPractice;
+			_view.PracticePresenter.OpenCatalog();
+			_view.ShowHome();
+			_view.PracticePresenter.OpenUnit(Array.IndexOf(_view.Curriculum.units, unit));
 		}
 
 		internal CourseProgress BuildCourseProgress() => CourseProgress.Build(
@@ -273,7 +284,7 @@ namespace LearnEnglish
 		private void RenderCourseRoadmap(CourseProgress progress)
 		{
 			string currentUnitId = _view.Session.Profile.lastUnit;
-			_courseRoadmapRows = (_view.Curriculum.units ?? Array.Empty<Unit>())
+			var rows = (_view.Curriculum.units ?? Array.Empty<Unit>())
 				.Where(unit => unit != null && unit.exercises is { Length: > 0 })
 				.Select(unit => new CourseRoadmapRow(
 					unit,
@@ -281,10 +292,21 @@ namespace LearnEnglish
 					string.Equals(unit.id, currentUnitId, StringComparison.Ordinal)
 				))
 				.ToList();
-			_courseRoadmapList.itemsSource = _courseRoadmapRows;
-			_courseRoadmapList.EnableInClassList(EverydayView.Hidden, _courseRoadmapRows.Count == 0);
-			_view.Show("courseRoadmapEmpty", _courseRoadmapRows.Count == 0);
-			_courseRoadmapList.Rebuild();
+			_view.Show("courseRoadmapEmpty", rows.Count == 0);
+			foreach (string level in Curriculum.Levels)
+			{
+				var levelRows = rows.Where(row => row.Unit.level == level).ToList();
+				int complete = levelRows.Count(row => row.Progress.Recalled == row.Progress.Total);
+				var group = _view.Root.Q<Foldout>("courseRoadmapGroup" + level);
+				group.EnableInClassList(EverydayView.Hidden, levelRows.Count == 0);
+				group.text = _view.T("courseRoadmapLevel", _view.PracticePresenter.LevelLabel(level), complete,
+					levelRows.Count);
+				group.SetValueWithoutNotify(complete < levelRows.Count);
+				var list = _courseRoadmapLists[level];
+				list.style.height = levelRows.Count * list.fixedItemHeight;
+				list.itemsSource = levelRows;
+				list.Rebuild();
+			}
 		}
 
 		private void RenderBreakdownRow(string name, string title, ProgressTally tally)
@@ -342,6 +364,7 @@ namespace LearnEnglish
 			_view.L("progressAppliedCount").text = _progressRows.Count(row =>
 				row.Status == SkillKnowledgeStatus.Applied).ToString();
 			_view.L("progressNeedsRefreshCount").text = _progressRows.Count(row => row.NeedsRefresh).ToString();
+			_progressSkillList.style.height = _progressRows.Count * _progressSkillList.fixedItemHeight;
 			_progressSkillList.itemsSource = _progressRows;
 			_progressSkillList.EnableInClassList(EverydayView.Hidden, _progressRows.Count == 0);
 			_view.Show("progressSkillListEmpty", _progressRows.Count == 0);
@@ -497,6 +520,8 @@ namespace LearnEnglish
 			if (_view.StoriesPresenter.StoryProgressSession?.CurrentStory != null &&
 				!_view.E("storyReader").ClassListContains(EverydayView.Hidden))
 				return PracticeStrand.Input;
+			if (_view.AdventurePresenter.InScene)
+				return PracticeStrand.Input;
 			if (!_view.LessonOpen || _view.LessonDone)
 				return null;
 			if (_view.RehearsalPresenter.IsFluencyPracticeActive)
@@ -532,12 +557,16 @@ namespace LearnEnglish
 			refresh.EnableInClassList(EverydayView.Hidden, !row.NeedsRefresh);
 		}
 
-		private void BindCourseRoadmapRow(VisualElement element, int index)
+		private void BindCourseRoadmapRow(ListView list, VisualElement element, int index)
 		{
-			if (index < 0 || index >= _courseRoadmapRows.Count)
+			if (list.itemsSource is not List<CourseRoadmapRow> rows || index < 0 || index >= rows.Count)
 				return;
 
-			var row = _courseRoadmapRows[index];
+			var row = rows[index];
+			var button = element.Q<Button>(RoadmapRowName);
+			if (button.userData == null)
+				button.clicked += () => OpenTopic((Unit)button.userData);
+			button.userData = row.Unit;
 			element.Q<Label>("roadmapUnitLevel").text = _view.PracticePresenter.LevelLabel(row.Unit.level);
 			element.Q<Label>("roadmapUnitTitle").text = row.Unit.title;
 			var current = element.Q<Label>("roadmapUnitCurrent");
@@ -549,7 +578,7 @@ namespace LearnEnglish
 				row.Progress.Total
 			);
 			RenderStack(element.Q<VisualElement>("roadmapUnitBar"), row.Progress);
-			element.EnableInClassList("current-route", row.IsCurrent);
+			button.EnableInClassList("current-route", row.IsCurrent);
 		}
 
 		private string ProgressChannelSummary(SkillProgress progress)

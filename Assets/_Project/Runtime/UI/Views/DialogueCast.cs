@@ -34,6 +34,8 @@ namespace LearnEnglish
 			? null
 			: char.ToUpperInvariant(portrait[PortraitPrefix.Length]) + portrait.Substring(PortraitPrefix.Length + 1);
 
+		internal static string PortraitOf(string character) => PortraitPrefix + character.ToLowerInvariant();
+
 		internal static string PortraitFor(string speaker)
 		{
 			if (string.IsNullOrEmpty(speaker))
@@ -42,7 +44,7 @@ namespace LearnEnglish
 			if (ServiceNames.Contains(speaker))
 				return "partner-sam";
 
-			string ownPortrait = PortraitPrefix + speaker.ToLowerInvariant();
+			string ownPortrait = PortraitOf(speaker);
 			if (Array.IndexOf(Everyone, ownPortrait) >= 0)
 				return ownPortrait;
 

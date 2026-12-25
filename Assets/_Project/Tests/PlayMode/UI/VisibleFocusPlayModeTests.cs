@@ -1,6 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
 using NUnit.Framework;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
@@ -21,6 +24,7 @@ namespace LearnEnglish.PlayTests
 			"personalVocabularyScreen",
 			"progressScreen",
 			"storyScreen",
+			"adventureScreen",
 			"placementScreen",
 			"lessonScreen",
 			"missionHistory",
@@ -43,6 +47,24 @@ namespace LearnEnglish.PlayTests
 			new Color32(180, 226, 74, 255),
 			new Color32(255, 122, 47, 255)
 		};
+
+		#if UNITY_EDITOR
+		private uint _previousWidth;
+		private uint _previousHeight;
+
+		[SetUp]
+		public void SetFullSizeView()
+		{
+			PlayModeWindow.GetRenderingResolution(out _previousWidth, out _previousHeight);
+			PlayModeWindow.SetCustomRenderingResolution(1280, 720, "Focus 1280x720");
+		}
+
+		[TearDown]
+		public void RestoreView()
+		{
+			PlayModeWindow.SetCustomRenderingResolution(_previousWidth, _previousHeight, "Restored");
+		}
+		#endif
 
 		[UnityTest]
 		public IEnumerator InteractiveControlsHaveVisibleFocusInEveryTheme()

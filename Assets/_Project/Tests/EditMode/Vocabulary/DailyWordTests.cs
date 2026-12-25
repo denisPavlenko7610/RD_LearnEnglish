@@ -186,6 +186,61 @@ namespace LearnEnglish.Tests
 				Is.EqualTo(new DateTime(2026, 1, 3, 12, 0, 0, DateTimeKind.Local)));
 		}
 
+		[TestCase("catalog")]
+		[TestCase("scheduler")]
+		public void ReminderSessionConstructorRejectsNullRequiredDependencies(string argumentName)
+		{
+			DailyWordCatalog catalog = LoadCatalog();
+			IDailyWordNotificationScheduler scheduler = new MemoryScheduler();
+			switch (argumentName)
+			{
+				case "catalog":
+					catalog = null;
+					break;
+				case "scheduler":
+					scheduler = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentNullException>(() =>
+				new DailyWordReminderSession(catalog, scheduler, ImmediateFrameAsync));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+		}
+
+		[Test]
+		public void DisableAsyncCancelsScheduledNotifications()
+		{
+			var scheduler = new MemoryScheduler();
+			var session = CreateSession(LoadCatalog(), scheduler);
+			var now = new DateTime(2026, 1, 1, 10, 0, 0, DateTimeKind.Local);
+			session.EnableAsync(DailyWordLevel.A1, now, level => level, entry => entry.term).GetAwaiter().GetResult();
+			int cancellationsBeforeDisable = scheduler.Cancelled.Count;
+
+			session.DisableAsync().GetAwaiter().GetResult();
+
+			Assert.That(scheduler.Cancelled.Count,
+				Is.EqualTo(cancellationsBeforeDisable + DailyWordReminderSession.ScheduledDays));
+			Assert.That(scheduler.Cancelled.Skip(cancellationsBeforeDisable).All(id =>
+				id >= DailyWordReminderSession.FirstNotificationId &&
+				id < DailyWordReminderSession.FirstNotificationId + DailyWordReminderSession.ScheduledDays), Is.True);
+			Assert.That(scheduler.Scheduled, Has.Count.EqualTo(DailyWordReminderSession.ScheduledDays));
+		}
+
+		[Test]
+		public void DisableAsyncClearsAnEmptyScheduleOnlyOnce()
+		{
+			var scheduler = new MemoryScheduler();
+			var session = CreateSession(LoadCatalog(), scheduler);
+
+			session.DisableAsync().GetAwaiter().GetResult();
+			int cancellationsAfterFirstDisable = scheduler.Cancelled.Count;
+			session.DisableAsync().GetAwaiter().GetResult();
+
+			Assert.That(cancellationsAfterFirstDisable, Is.EqualTo(DailyWordReminderSession.ScheduledDays));
+			Assert.That(scheduler.Cancelled.Count, Is.EqualTo(cancellationsAfterFirstDisable));
+		}
+
 		[Test]
 		public void DisablingCancelsOnlyOwnedNotifications()
 		{

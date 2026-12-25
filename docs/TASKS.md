@@ -3,6 +3,7 @@
 <!-- stage-order: phase 2 = LE-180, LE-229–LE-244, LE-282–LE-290 → phase 3 = LE-245–LE-249 -->
 <!-- stage-order: phase 4 = LE-186, LE-188–LE-198, LE-204–LE-206, LE-254, LE-258–LE-261 → phase 5 = LE-199, LE-200, LE-202, LE-203, LE-255, LE-262 -->
 <!-- stage-order: UI changes = LE-229–LE-233, LE-246–LE-248 → store captures = LE-265 -->
+<!-- stage-order: pilot season check = LE-483 → seasons = LE-487–LE-496 -->
 <!-- stage-order: advertising texts = LE-264 → publishing = LE-216 -->
 <!-- stage-order: language foundation = LE-301–LE-316 → Chinese pilot = LE-317–LE-328 → pilot gate = LE-329 → other languages = LE-330–LE-473 -->
 
@@ -54,30 +55,17 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | JL-147–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
-| `Sonnet / Sol` | LE-232, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
-| `Opus / Astra` | LE-227, LE-231, LE-238, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
+| `Junie Lite / Luna` | JL-147–JL-160, JL-170–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-235, LE-239, LE-240, LE-241, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-169, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Opus / Astra` | LE-479, LE-487, LE-488, LE-501, LE-502, LE-503, LE-509, LE-511, LE-512, LE-274, LE-275, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
-
-## P1 — Learning flow
-
-- [ ] `Opus / Astra` **LE-227 - Drop only the affected step after a My Words change.** `[read]` Editing entries the paused plan does
-  not use now keeps it. A changed or deleted entry that the plan uses still makes the whole checkpoint unavailable.
-  Done when only that step is removed and the rest of the plan resumes.
 
 ## P2 — UX and accessibility
 
-- [ ] `Opus / Astra` **LE-231 - Rework the Practice hub.** Group subjects apart from tools (dictionary, pictures, My Words, stories,
-  placement), give each tool an icon and one line of description, remove the orphan full-width card, make "By level" look
-  like a control and add topic search in Russian and English.
-- [ ] `Sonnet / Sol` **LE-232 - Rework Progress.** Use one scroll area instead of fixed-height lists inside a scroll view, group topics
-  by level with collapsed finished groups, and let a topic row open that topic.
 - [ ] `Sonnet / Sol` **LE-235 - Structure the rule card**: pattern, English examples, Russian explanation and a common mistake as
   separate authored labels instead of one block of text. Long rules stay scrollable.
-- [ ] `Opus / Astra` **LE-238 - Keep navigation consistent.** Add icons with labels, mark the current section, provide one Back rule for
-  dictionary, stories, placement and pictures, and define which destinations stay available during a lesson.
 - [ ] `Sonnet / Sol` **LE-239 - Handle Android Back and exit.** Back closes the top layer, then returns to the previous screen, then
-  leaves the app from Home, never losing a saved answer. Cover the mapping with input tests; device behavior belongs to
+  leaves the app from Home, never losing a saved answer. Reuse `NavigationPresenter.GoBack()`, which already steps back for Escape. Cover the mapping with input tests; device behavior belongs to
   LE-216.
 - [ ] `Sonnet / Sol` **LE-240 - Configure answer fields for touch keyboards.** Disable autocorrection and suggestions where Unity
   allows it, choose the keyboard type, and keep the prompt and Check above the keyboard. Test with a simulated keyboard
@@ -92,7 +80,7 @@ that mostly check screens.
 - [ ] `Sonnet / Sol` **LE-282 - Simplify a dictionary row.** `[run]` Every row shows three text buttons and "Ещё не проверено". Make
   listening an icon, open the rest from the row and show the status only when there is one.
 - [ ] `Sonnet / Sol` **LE-283 - Tidy Settings.** `[run]` Themes push licences and credits into the middle, the focus note says
-  "due-повторы" and "speaking", and Practice stays highlighted together with Settings.
+  "due-повторы" and "speaking".
 - [ ] `Sonnet / Sol` **LE-284 - Return a chosen assembly word by tapping it.** `[run]` Only the last word can be removed now.
 - [ ] `Sonnet / Sol` **LE-287 - Fix the clipped bottom edge.** `[run]` Long screens end about 10 px above the window edge, which cuts
   through cards.
@@ -120,6 +108,96 @@ that mostly check screens.
   self-check; at least one per B1 and B2 topic.
 - [ ] `Opus / Astra` **LE-281 - Close each topic with a real-life task** that combines three of its targets in a new situation, such as a
   note to a neighbour or a reply to a hotel. Reuse the open response and never claim mastery from it.
+
+## P2 — Story topics
+
+The product owner asked on 25 December 2026 for separate topics, such as food, with a full story that the characters tell and the learner
+studies through. They then chose the learner as the hero and unusual adventures instead of everyday sketches. LE-274 (a shared plot) and LE-257 (deeper stories) should reuse this format once it is chosen. The pilot season is done; on the owner's request the other seasons wait until it has been played.
+
+- [ ] `Opus / Astra` **LE-479 - Decide whether scene answers count as evidence.** The pilot records none and leads to ordinary cards instead
+  (GDD, "Story topics"). After the owner has played it, decide whether an unassisted typed or built answer should count as recall, and how a
+  review would use a new context without spoiling the plot. Depends on LE-483.
+- [ ] `Sonnet / Sol` **LE-483 - Check the pilot season.** Play all six episodes in the Editor with right, wrong, skipped and hinted answers
+  and every choice, capture them in every style and compare format variety and repetition with the old topic. State plainly that no learner
+  has tried it.
+- [ ] `Sonnet / Sol` **LE-485 - Open an episode with a recap.** Two or three lines of "previously" where the learner recalls words of the
+  last episode. Uses due reviews first.
+- [ ] `Sonnet / Sol` **LE-486 - Tease the next episode on the result screen.** One line from the host about what happens next. No timer,
+  countdown or mention of absence.
+- [ ] `Opus / Astra` **LE-487 - Show topics as a shelf of seasons.** Practice shows a cover, the question of the season and the episode
+  reached; the plain topic list stays one press away. Update the UX document first. Depends on LE-483.
+- [ ] `Opus / Astra` **LE-488 - Plan the seasons for A0 to B2.** A table of all 145 topics: which season and episode each one joins, which
+  stay plain, the lead character and the question of the season. No topic loses its content or saved progress. Depends on LE-483.
+- [ ] `Sonnet / Sol` **LE-489 - Write a season, home, A1: The house with one extra room.** Working idea: the plan of the house does not
+  match its rooms, and the notes on the furniture are addressed to the learner. Six episodes, 8-12 tasks each, at least four formats,
+  existing vocabulary first. Depends on LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-490 - Write a season, travel, A2: The train outside the timetable.** Working idea: a night train stops where no
+  station exists; tickets, directions and passengers who know where the learner is going. Six episodes, 8-12 tasks each, at least four
+  formats, existing vocabulary first. Depends on LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-491 - Write a season, work, A2-B1: First shift at mission control.** Working idea: a ship that was lost forty
+  years ago answers a routine call; messages, instructions and deadlines. Six episodes, 8-12 tasks each, at least four formats, existing
+  vocabulary first. Depends on LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-492 - Write a season, health and habits, A2: The sleep laboratory.** Working idea: five volunteers see the same
+  dream; body, sleep, symptoms and advice. Six episodes, 8-12 tasks each, at least four formats, existing vocabulary first. Depends on
+  LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-493 - Write a season, money and shopping, A2: The market of lost things.** Working idea: every stall sells
+  something its owner forgot; prices, bargaining, returns and descriptions. Six episodes, 8-12 tasks each, at least four formats, existing
+  vocabulary first. Depends on LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-494 - Write a season, nature and weather, A1-A2: The valley without wind.** Working idea: plants in an abandoned
+  greenhouse react to words; weather, plants and past events. Six episodes, 8-12 tasks each, at least four formats, existing vocabulary
+  first. Depends on LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-495 - Write a season, technology, B1: The message from next Tuesday.** Working idea: a phone receives messages a
+  week early; devices, plans and explanations. Six episodes, 8-12 tasks each, at least four formats, existing vocabulary first. Depends on
+  LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-496 - Write a season, art and events, B1: The unfinished film.** Working idea: a director vanished in 1974 and
+  left the last scene to the learner; opinions, invitations and retelling. Six episodes, 8-12 tasks each, at least four formats, existing
+  vocabulary first. Depends on LE-483 and LE-488.
+- [ ] `Sonnet / Sol` **LE-497 - Find scene backgrounds.** A polar station, night train, old house, control room, laboratory, night market,
+  greenhouse and film studio. Search project assets first, then free art whose license allows commercial use; follow each author's AI terms
+  and record provenance in `ASSETS.md`.
+
+## P2 — Living companions
+
+LE-476 replaced the tips with one host who tells stories. These tasks make the hosts richer; none may bring tips or a second speaker back.
+
+- [ ] `Sonnet / Sol` **LE-498 - Explain a bold English word on press.** Pressing a word in a host's story shows its Russian meaning in
+  place. Meanings are authored with the line, and every English word in a story has one. Works by touch and keyboard.
+- [ ] `Sonnet / Sol` **LE-499 - Add a story word to My Words.** One optional action after the meaning is open. It adds an entry and never
+  counts as recall. Depends on LE-498.
+- [ ] `Sonnet / Sol` **LE-500 - Remember told stories between sessions.** Keep the position of each host in settings, so the next day
+  continues instead of starting from a date. A damaged value falls back to the date.
+- [ ] `Opus / Astra` **LE-501 - Tell stories in chains.** Three-part stories where each part comes on a later card and the last one answers
+  a question set in the first. At least four chains per host. No simple jokes. Depends on LE-500.
+- [ ] `Opus / Astra` **LE-502 - Match stories to the topic.** A food topic brings food stories, a travel topic travel ones, with the leak
+  rule kept. Tag the lines and fall back to the general pool.
+- [ ] `Opus / Astra` **LE-503 - Grow the English with the level.** Decide whether B1 and above should get whole short English lines with a
+  meaning on press. Below B1 most lines stay Russian and an English word is explained in the line, as the GDD says.
+- [ ] `Sonnet / Sol` **LE-504 - Write 24 more stories per host.** Same fields, at most 120 characters, no advice and no simple jokes; mostly
+  Russian, with any English word explained in the line. Every fact has a source recorded with the batch. Remove a line that is not
+  interesting without its joke.
+- [ ] `Sonnet / Sol` **LE-505 - Check every fact in the stories.** The 192 stories were written from general knowledge without looking
+  anything up. Confirm each fact and word origin in a reliable source, record it in `docs/COMPANION_FACTS.md`, and fix or replace the wrong
+  ones. Do this before a release.
+- [ ] `Sonnet / Sol` **LE-506 - Match the face to the line.** Give each story an expression (laugh, surprise, shy, proud) instead of the
+  current cycle, for the people and the fox.
+- [ ] `Sonnet / Sol` **LE-507 - Choose how much the hosts talk.** Settings: stories and reactions, reactions only, or quiet. The host stays
+  visible in every mode.
+- [ ] `Sonnet / Sol` **LE-508 - Choose favourite hosts.** Settings let the learner switch hosts off; at least one stays on. Dialogue
+  partners are not affected.
+- [ ] `Opus / Astra` **LE-509 - Add two new hosts.** Two adult characters with a field of their own, for example an astronomer
+  and a retired sea captain. Find art under the asset rules with at least six expressions, then write their lines. Record
+  rejected sources.
+- [ ] `Sonnet / Sol` **LE-510 - Give Rin large art for Today.** Rin is the only person who never stands on Today. Build the pose from the
+  licensed layered sprite, or record why it is impossible.
+- [ ] `Opus / Astra` **LE-511 - Two truths and one invention.** A short reading game: a host says three English sentences about themselves and the
+  learner finds the invented one. Uses known vocabulary and gives no mastery.
+- [ ] `Opus / Astra` **LE-512 - Ask the learner back.** Now and then a host asks an easy open question about the learner's day ("Tea or
+  coffee?"). The answer is optional, stays on the device, is self-checked and gives no evidence.
+- [ ] `Sonnet / Sol` **LE-513 - False friends.** A host tells what happens when a false friend (magazine, artist, accurate) is taken
+  literally, followed by one normal exercise. At least twelve, mapped to existing topics.
+- [ ] `Sonnet / Sol` **LE-514 - More interesting example sentences.** Replace flat contexts in the ten most used A1 and A2 topics with small
+  situations worth reading. Keep answers, IDs and one correct option. No simple jokes. Batches of at most 50 items, each followed by the
+  validator.
 
 ## P2 — Visual design
 
@@ -604,66 +682,90 @@ Each finding was counted by script: the unit has no `canDo`, a hint repeats the 
   Code: `Assets/_Project/Runtime/Application/Missions/MissionSessionFactory.cs`. Tests: `MissionSessionFactoryTests.cs`.
   Refusals: `Create(plan, profile, skillProfile, checkpoint, checkpointInSkillProfile)`: `plan?.mission == null` → `ArgumentException` ("A mission session requires a planned mission."); `entry == null` → `ArgumentException` ("Session plan references unavailable authored mission "). `ValidateCheckpoint(SessionCheckpoint checkpoint)`: `checkpoint == null` → `ArgumentNullException`; `checkpoint.plan.mission == null` → `ArgumentException` ("Mission checkpoint has no planned mission."); `entry == null` → `ArgumentException` ("Mission checkpoint references unavailable content ").
   Coverage: `Create` rejection and success paths, `FindDefinition`/`FindMissionLevel` results, `AttachIfFits` attachment and unchanged-plan paths, and `ValidateCheckpoint` valid and refusal cases.
-- [ ] `Junie Lite / Luna` **JL-152 — Tests for `PersonalVocabularySession`, part 1.**
+- [x] `Junie Lite / Luna` **JL-152 — Tests for `PersonalVocabularySession`, part 1.**
   Code: `Assets/_Project/Runtime/Application/PersonalVocabulary/PersonalVocabularySession.cs`. Tests: `PersonalVocabularySessionTests.cs`.
   Refusals: constructor `PersonalVocabularySession(IPersonalVocabularyRepository repository, PersonalVocabulary vocabulary, IClock clock)`: `repository == null` → `ArgumentNullException`; `clock == null` → `ArgumentNullException`; `vocabulary == null` → `ArgumentNullException`. `DeleteAsync(string id)`: `candidate.entries.RemoveAll(entry => entry.id == id) != 1` → `InvalidOperationException` ("Personal entry does not exist."). `RetryPendingSaveAsync()`: `_pendingSave == null` → `InvalidOperationException` ("There is no personal vocabulary save to retry."). `AcceptVerifiedImport(PersonalVocabulary snapshot)`: `snapshot == null` → `ArgumentNullException`; `_pendingSave != null` → `InvalidOperationException` ("Retry the pending personal vocabulary save first.").
-- [ ] `Junie Lite / Luna` **JL-153 — Tests for `PersonalVocabularySession`, part 2.**
+  Coverage: all three null constructor arguments, deleting an unknown entry, retrying without a pending save, and both `AcceptVerifiedImport` refusals; rejected operations preserve state and do not write.
+- [x] `Junie Lite / Luna` **JL-153 — Tests for `PersonalVocabularySession`, part 2.**
   Code: `Assets/_Project/Runtime/Application/PersonalVocabulary/PersonalVocabularySession.cs`. Tests: `PersonalVocabularySessionTests.cs`.
   No test calls: `AcceptVerifiedImport(PersonalVocabulary snapshot)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-154 — Tests for `PersonalVocabularyImportPreview`.**
+  Coverage: successful import replaces the current vocabulary with a detached snapshot; an empty valid vocabulary clears existing entries without writing to the repository.
+- [x] `Junie Lite / Luna` **JL-154 — Tests for `PersonalVocabularyImportPreview`.**
   Code: `Assets/_Project/Runtime/Application/PersonalVocabulary/PersonalVocabularyTransferService.cs`. Tests: `PersonalVocabularyImportPreviewTests.cs` (new file).
   No test calls: `BelongsTo(object owner)`, `CopyCurrent()`, `CopyFor(PersonalVocabularyImportMode mode)`, `MarkApplied()`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-155 — Tests for `PersonalVocabularyTransferService`, part 1.**
+  Coverage: owner identity, detached current/merge/replace snapshots, empty-vocabulary boundaries, and the applied-state transition.
+- [x] `Junie Lite / Luna` **JL-155 — Tests for `PersonalVocabularyTransferService`, part 1.**
   Code: `Assets/_Project/Runtime/Application/PersonalVocabulary/PersonalVocabularyTransferService.cs`. Tests: `PersonalVocabularyTransferServiceTests.cs` (new file).
   Refusals: constructor `PersonalVocabularyTransferService(IPersonalVocabularyRepository repository, IPersonalVocabularyTransferCodec codec, IPersonalVocabularyImportBackup backup, SkillCatalog skillCatalog)`: `repository == null` → `ArgumentNullException`; `codec == null` → `ArgumentNullException`; `backup == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-156 — Tests for `PersonalVocabularyTransferService`, part 2.**
+  Coverage: all three required null dependencies are rejected with the matching parameter name.
+- [x] `Junie Lite / Luna` **JL-156 — Tests for `PersonalVocabularyTransferService`, part 2.**
   Code: `Assets/_Project/Runtime/Application/PersonalVocabulary/PersonalVocabularyTransferService.cs`. Tests: `PersonalVocabularyTransferServiceTests.cs`.
   Refusals: `ApplyImportAsync(PersonalVocabularyImportPreview preview, PersonalVocabularyImportMode mode)`: `preview == null` → `ArgumentNullException`; `!preview.BelongsTo(this)` → `ArgumentException` ("Import preview was created by a different transfer service."); `mode != PersonalVocabularyImportMode.Merge && mode != PersonalVocabularyImportMode.Replace` → `ArgumentOutOfRangeException`; `preview.WasApplied` → `InvalidOperationException` ("Import preview has already been applied."); `_importInProgress` → `InvalidOperationException` ("A personal vocabulary import is already in progress."); `!_codec.VocabulariesMatch(preview.CopyCurrent(), current)` → `InvalidOperationException` ("Personal vocabulary changed after import preview; create a new preview before importing."); `!_codec.VocabulariesMatch(candidate, restored)` → `IOException`.
-- [ ] `Junie Lite / Luna` **JL-157 — Tests for `WeeklyReviewSession`.**
+  Coverage: all listed refusals, including concurrent import while the first load is pending and read-back mismatch after write.
+- [x] `Junie Lite / Luna` **JL-157 — Tests for `WeeklyReviewSession`.**
   Code: `Assets/_Project/Runtime/Application/Reviews/WeeklyReviewSession.cs`. Tests: `WeeklyReviewTests.cs`.
   Refusals: constructor `WeeklyReviewSession(IWeeklyReviewRepository repository, WeeklyReviewDocument document, IClock clock)`: `repository == null` → `ArgumentNullException`; `document == null` → `ArgumentNullException`; `clock == null` → `ArgumentNullException`. `TrackActivity(string strand)`: `strand != null && !PracticeStrand.IsKnown(strand)` → `ArgumentException` ("Unknown practice strand."); `double.IsNaN(monotonicNow) || double.IsInfinity(monotonicNow)` → `InvalidOperationException` ("Monotonic clock returned an invalid time."); `utcNow.Kind != DateTimeKind.Utc` → `InvalidOperationException` ("Weekly review clock must return UTC."). `RecordUserInteraction(string strand)`: `double.IsNaN(monotonicNow) || double.IsInfinity(monotonicNow)` → `InvalidOperationException` ("Monotonic clock returned an invalid time.").
-- [ ] `Junie Lite / Luna` **JL-158 — Tests for `AdSession`.**
+  Coverage: all three constructor null dependencies, unknown strand, NaN and infinite monotonic values in both activity methods, and Local/Unspecified UTC clock values.
+- [x] `Junie Lite / Luna` **JL-158 — Tests for `AdSession`.**
   Code: `Assets/_Project/Runtime/Application/Settings/AdSession.cs`. Tests: `AdSessionTests.cs` (new file).
   Refusals: constructor `AdSession(IInterstitialAds ads, SettingsSession settings, IClock clock, Action save)`: `ads == null` → `ArgumentNullException`; `settings == null` → `ArgumentNullException`; `clock == null` → `ArgumentNullException`; `save == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-159 — Tests for `DailyWordReminderSession`.**
+  Coverage: all four null dependencies are rejected with their matching parameter names.
+- [x] `Junie Lite / Luna` **JL-159 — Tests for `DailyWordReminderSession`.**
   Code: `Assets/_Project/Runtime/Application/Settings/DailyWordReminderSession.cs`. Tests: `DailyWordTests.cs`.
   Refusals: constructor `DailyWordReminderSession(DailyWordCatalog catalog, IDailyWordNotificationScheduler scheduler, Func<Awaitable> nextFrameAsync)`: `catalog == null` → `ArgumentNullException`; `scheduler == null` → `ArgumentNullException`.
   No test calls: `DisableAsync()`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-160 — Tests for `SettingsSession`.**
+  Coverage: both constructor null arguments are rejected with their matching parameter names; `DisableAsync` cancels notifications for an active schedule and clears an empty schedule only once.
+- [x] `Junie Lite / Luna` **JL-160 — Tests for `SettingsSession`.**
   Code: `Assets/_Project/Runtime/Application/Settings/SettingsSession.cs`. Tests: `SettingsTests.cs`.
-  Refusals: constructor `SettingsSession(ISettingsRepository repository, AppSettings settings)`: `settings == null` → `ArgumentNullException`; `settings == null) throw new ArgumentNullException(nameof(settings)); settings.Validate();` → `ArgumentNullException`. `RecordLearningActivity(DateTime utcNow)`: `utcNow.Kind != DateTimeKind.Utc` → `ArgumentException` ("Learning activity time must be UTC.").
+  Refusals: constructor `SettingsSession(ISettingsRepository repository, AppSettings settings)`: `settings == null` → `ArgumentNullException`; `settings.Validate()` rejects invalid settings with `ArgumentException`; `repository == null` → `ArgumentNullException`. `RecordLearningActivity(DateTime utcNow)`: `utcNow.Kind != DateTimeKind.Utc` → `ArgumentException` ("Learning activity time must be UTC.").
   No test calls: `SelectSounds(bool enabled)`, `SelectMotion(bool enabled)`, `WeeklyThemeLessons(DateTime utcNow)`, `RecordWeeklyThemeLesson(string theme, string lessonId, DateTime utcNow)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-161 — Tests for `StoryProgressSession`, part 1.**
+  Coverage: constructor refusals, non-UTC activity timestamps, changed/unchanged sound and motion preferences, current-week lesson counts, and weekly-theme lesson acceptance, duplicate/theme/goal boundaries, and postcard award.
+- [x] `Sonnet / Sol` **JL-161 — Tests for `StoryProgressSession`, part 1.**
   Code: `Assets/_Project/Runtime/Application/Stories/StoryProgressSession.cs`. Tests: `StoryProgressSessionTests.cs`.
   Refusals: constructor `StoryProgressSession(StoryContentCatalog catalog, IStoryProgressRepository repository, StoryProgressDocument progress, IClock clock)`: `catalog == null` → `ArgumentNullException`; `repository == null` → `ArgumentNullException`; `progress == null` → `ArgumentNullException`; `clock == null` → `ArgumentNullException`. `OpenStory(string storyId)`: `HasPendingSave` → `InvalidOperationException` ("Retry the pending story progress save before opening another story."); `story == null` → `ArgumentException` ("Story is not in the content catalog."). `CloseStory()`: `HasPendingSave` → `InvalidOperationException` ("Retry the pending story progress save before leaving the reader.").
-- [ ] `Junie Lite / Luna` **JL-162 — Tests for `StoryProgressSession`, part 2.**
+  Coverage: Unity Editor `7000.0.0b2` compiled the updated test assembly; all 22 focused `StoryProgressSessionTests` passed, including the constructor, open-story and pending-save cases.
+- [x] `Sonnet / Sol` **JL-162 — Tests for `StoryProgressSession`, part 2.**
   Code: `Assets/_Project/Runtime/Application/Stories/StoryProgressSession.cs`. Tests: `StoryProgressSessionTests.cs`.
   Refusals: `SelectChoice(string choiceId)`: "No story is open." → `InvalidOperationException`; `episode.choices.All(choice => choice.id != choiceId)` → `ArgumentException` ("Story choice is not part of the current episode."). `ContinueAsync()`: `HasPendingSave` → `InvalidOperationException` ("Retry the pending story progress save first."). `PreviousAsync()`: `HasPendingSave` → `InvalidOperationException` ("Retry the pending story progress save first."). `ReplayAsync()`: `HasPendingSave` → `InvalidOperationException` ("Retry the pending story progress save first."). `RetryPendingSaveAsync()`: `_pendingSave == null` → `InvalidOperationException` ("There is no story progress save to retry.").
-  No test calls: `CloseStory()`, `SelectChoice(string choiceId)`, `ReplayAsync()`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-163 — Tests for `JsonLocalizationProvider`.**
+  Coverage added: `CloseStory()` clears the reader state; `SelectChoice(string choiceId)` accepts an authored choice and rejects a closed story or unknown choice; `ReplayAsync()` resets and persists progress; navigation rejects pending saves; retry rejects when no save is pending.
+  Verification: Unity Editor `7000.0.0b2` compiled the updated test assembly; all 22 focused `StoryProgressSessionTests` passed. See [Validation](VALIDATION.md#jl-161-and-jl-162-storyprogresssession-tests).
+- [ ] `Sonnet / Sol` **JL-163 — Tests for `JsonLocalizationProvider`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Localization/JsonLocalizationProvider.cs`. Tests: `JsonLocalizationProviderTests.cs` (new file).
   Refusals: `SetLocaleAsync(string locale, CancellationToken cancellationToken)`: `arguments.Length > 0) text = string.Format(CultureInfo.InvariantCulture, text, arguments); return true; } public async Awaitable …` → `ArgumentException` ("Unsupported locale.").
   No test calls: `TryGet(string key, object[] arguments, out string text)`, `SetLocaleAsync(string locale, CancellationToken cancellationToken)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-164 — Tests for `PersonalVocabularyImportBackupRepository`.**
+  Coverage added: stored text with and without format arguments, missing-key result, supported locale and unsupported-locale refusal.
+  Edit done, remaining: Unity compilation and focused EditMode run; Junie Lite cannot run Unity Editor.
+- [ ] `Sonnet / Sol` **JL-164 — Tests for `PersonalVocabularyImportBackupRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/PersonalVocabularyImportBackupRepository.cs`. Tests: `PersonalVocabularyImportBackupRepositoryTests.cs` (new file).
   Refusals: constructor `PersonalVocabularyImportBackupRepository(SaveStore store, SkillCatalog skillCatalog)`: `store == null` → `ArgumentNullException`. `CreateVerifiedBackupAsync(PersonalVocabulary snapshot)`: `snapshot == null` → `ArgumentNullException`; `JsonUtility.ToJson(detached) != JsonUtility.ToJson(restored)` → `InvalidSaveDataException`.
-- [ ] `Junie Lite / Luna` **JL-165 — Tests for `PersonalVocabularyRepository`.**
+  Edit done, remaining: Unity compilation and focused EditMode run; Junie Lite cannot run Unity Editor.
+- [ ] `Sonnet / Sol` **JL-165 — Tests for `PersonalVocabularyRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/PersonalVocabularyRepository.cs`. Tests: `PersonalVocabularyRepositoryTests.cs`.
   Refusals: constructor `PersonalVocabularyRepository(SaveStore store, SkillCatalog skillCatalog)`: `store == null` → `ArgumentNullException`. `LoadAsync()`: `data == null` → `ArgumentException` ("Empty personal vocabulary."); `data == null) throw new ArgumentException("Empty personal vocabulary."); data.Validate(_skillCatalog); } catch (ArgumentException error` → `InvalidSaveDataException` ("Invalid personal vocabulary; original files preserved."). `SaveAsync(PersonalVocabulary snapshot)`: `WritesBlocked` → `InvalidOperationException` ("Unsupported personal vocabulary data is preserved unchanged."); `snapshot == null` → `ArgumentNullException`.
-- [ ] `Junie Lite / Luna` **JL-166 — Tests for `PersonalVocabularyTransferCodec`.**
+  Coverage added: null store and null snapshot refusals; a stored JSON `null` is rejected, preserved unchanged and blocks subsequent writes. Existing coverage retains the missing-slot round trip and unsupported-version preservation.
+  Edit done, remaining: Unity compilation and focused EditMode run; Junie Lite does not run Unity Editor.
+- [ ] `Sonnet / Sol` `Medium` **JL-166 — Tests for `PersonalVocabularyTransferCodec`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/PersonalVocabularyTransferCodec.cs`. Tests: `PersonalVocabularyTransferTests.cs`.
   Refusals: `Serialize(PersonalVocabularyExportDocument document)`: `document == null` → `ArgumentNullException`.
   No test calls: `VocabulariesMatch(PersonalVocabulary left, PersonalVocabulary right)`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-167 — Tests for `ProfileRepository`.**
+  Coverage added: `Serialize(null)` parameter-name refusal; matching and differing snapshots; null left, right and both snapshots return false.
+  Edit done, remaining: Unity compilation and focused EditMode run; Junie Lite does not run Unity Editor.
+- [ ] `Sonnet / Sol` `Medium` **JL-167 — Tests for `ProfileRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/ProfileRepository.cs`. Tests: `SessionCheckpointTests.cs`.
   Refusals: `LoadStateAsync()`: `data == null` → `ArgumentException` ("Empty profile."); `data == null) throw new ArgumentException("Empty profile."); data.ToProfile().Validate(_curriculum); } catch (ArgumentException error` → `InvalidSaveDataException` ("Invalid English profile; original files preserved."). `SaveAsync(Profile snapshot, SessionCheckpoint checkpoint)`: `_checkpointUnavailable` → `InvalidOperationException` ("Unavailable checkpoint must be explicitly discarded before saving."). `DiscardUnavailableCheckpointAsync(Profile snapshot)`: `!_checkpointUnavailable` → `InvalidOperationException` ("There is no unavailable checkpoint to discard.").
-- [ ] `Junie Lite / Luna` **JL-168 — Tests for `ProfileDocument`.**
+  Coverage added: a stored JSON `null` is rejected with its original contents preserved; direct discard without an unavailable checkpoint is refused without creating a save. Existing tests cover invalid profile data, blocked writes while a checkpoint is unavailable, and successful explicit discard.
+  Edit done, remaining: Unity compilation and focused EditMode run; Junie Lite does not run Unity Editor.
+- [ ] `Sonnet / Sol` `Medium` **JL-168 — Tests for `ProfileDocument`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/ProfileRepository.cs`. Tests: `SessionCheckpointTests.cs`.
   No test calls: `ToSaveState()`. Cover the usual result and the boundary.
-- [ ] `Junie Lite / Luna` **JL-169 — Tests for `LocalProfileDiagnostics`.**
+  Coverage added: `ToSaveState()` maps profile fields and returns an independent copy of a non-empty checkpoint; an empty checkpoint becomes null.
+  Edit done, remaining: Unity compilation and focused `SessionCheckpointTests` EditMode run; Junie Lite does not run Unity Editor.
+- [ ] `Sonnet / Sol` `Medium` **JL-169 — Tests for `LocalProfileDiagnostics`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/ProfileRepository.cs`. Tests: `LocalProfileDiagnosticsTests.cs` (new file).
   Refusals: `GetJsonUtf8ByteCount(T snapshot)`: `ReferenceEquals(snapshot, null)` → `ArgumentNullException`. `SaveAsync(SaveStore store, string slot, T snapshot)`: `store == null` → `ArgumentNullException`.
-  No test calls: `LogLearningActivity(SkillProfile profile)`. Cover the usual result and the boundary.
+  Coverage target: `LogLearningActivity(SkillProfile profile)` aggregate output and empty/null boundaries.
+  Coverage added: UTF-8 byte count and null snapshot/store refusals; successful measured save and persisted size; aggregate logging, empty-profile silence and null-profile refusal.
+  Edit done, remaining: Unity compilation and focused `LocalProfileDiagnosticsTests` EditMode run; Junie Lite does not run Unity Editor.
 - [ ] `Junie Lite / Luna` **JL-170 — Tests for `SettingsRepository`.**
   Code: `Assets/_Project/Runtime/Infrastructure/Persistence/SettingsRepository.cs`. Tests: `SettingsTests.cs`.
   Refusals: constructor `SettingsRepository(SaveStore store)`: `store == null` → `ArgumentNullException`. `LoadAsync()`: `data == null` → `ArgumentException` ("Empty settings."); `data == null) throw new ArgumentException("Empty settings."); data.Validate(); } catch (ArgumentException error` → `InvalidSaveDataException` ("Invalid settings; original files preserved."). `SaveAsync(AppSettings snapshot)`: `_preserveStoredFile` → `InvalidOperationException` ("Stored settings are unreadable and are preserved unchanged.").
@@ -1026,9 +1128,9 @@ Language note: Neutral 你; short sentences; explain articles, tenses and plural
 
 - [ ] `Sonnet / Sol` **LE-317 - Simplified Chinese: fonts.** Candidates from google/fonts, all OFL: text and buttons Noto Sans SC; titles ZCOOL KuaiLe (Anime city) and ZCOOL QingKe HuangYou (Manga, Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-318 - Simplified Chinese: interface.** `UIStrings.zh-Hans.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-319 - Simplified Chinese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-318 - Simplified Chinese: interface.** `UIStrings.zh-Hans.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-319 - Simplified Chinese: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-320 - Simplified Chinese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-321 - Simplified Chinese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-322 - Simplified Chinese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1052,9 +1154,9 @@ Language note: Neutral Latin American Spanish with "tú"; warn about false frien
 
 - [ ] `Sonnet / Sol` **LE-330 - Spanish: fonts.** Candidates from google/fonts, all OFL: the current fonts; check ¿ ¡ ñ and accents in every style. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-331 - Spanish: interface.** `UIStrings.es.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-332 - Spanish: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-331 - Spanish: interface.** `UIStrings.es.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-332 - Spanish: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-333 - Spanish: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-334 - Spanish: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-335 - Spanish: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1073,9 +1175,9 @@ Language note: "Você"; warn about false friends (pretend, push) and preposition
 
 - [ ] `Sonnet / Sol` **LE-342 - Brazilian Portuguese: fonts.** Candidates from google/fonts, all OFL: the current fonts; check ã õ ç in every style. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-343 - Brazilian Portuguese: interface.** `UIStrings.pt-BR.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-344 - Brazilian Portuguese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-343 - Brazilian Portuguese: interface.** `UIStrings.pt-BR.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-344 - Brazilian Portuguese: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-345 - Brazilian Portuguese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-346 - Brazilian Portuguese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-347 - Brazilian Portuguese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1094,9 +1196,9 @@ Language note: "आप"; everyday Hindi with common English loans; explain artic
 
 - [ ] `Sonnet / Sol` **LE-354 - Hindi: fonts.** Candidates from google/fonts, all OFL: text Noto Sans Devanagari or Mukta; titles Baloo 2 (Anime city), Modak (Manga), Teko or Rajdhani (Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-355 - Hindi: interface.** `UIStrings.hi.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-356 - Hindi: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-355 - Hindi: interface.** `UIStrings.hi.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-356 - Hindi: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-357 - Hindi: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-358 - Hindi: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-359 - Hindi: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1115,9 +1217,9 @@ Language note: Modern Standard Arabic, plain and gender-neutral where possible; 
 
 - [ ] `Sonnet / Sol` **LE-366 - Arabic: fonts.** Candidates from google/fonts, all OFL: text Noto Sans Arabic or Vazirmatn; titles Rubik Arabic (Anime city), Lalezar (Manga), Changa (Neon, Race), Cairo for buttons. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-367 - Arabic: interface.** `UIStrings.ar.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-368 - Arabic: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-367 - Arabic: interface.** `UIStrings.ar.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-368 - Arabic: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-369 - Arabic: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-370 - Arabic: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-371 - Arabic: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1136,9 +1238,9 @@ Language note: "Kamu"; explain tenses, plurals and he/she, which Indonesian does
 
 - [ ] `Sonnet / Sol` **LE-378 - Indonesian: fonts.** Candidates from google/fonts, all OFL: the current fonts. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-379 - Indonesian: interface.** `UIStrings.id.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-380 - Indonesian: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-379 - Indonesian: interface.** `UIStrings.id.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-380 - Indonesian: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-381 - Indonesian: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-382 - Indonesian: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-383 - Indonesian: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1157,9 +1259,9 @@ Language note: "Sen"; explain word order, articles and prepositions against suff
 
 - [ ] `Sonnet / Sol` **LE-390 - Turkish: fonts.** Candidates from google/fonts, all OFL: the current fonts; check İ ı ğ ş and upper case. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-391 - Turkish: interface.** `UIStrings.tr.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-392 - Turkish: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-391 - Turkish: interface.** `UIStrings.tr.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-392 - Turkish: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-393 - Turkish: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-394 - Turkish: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-395 - Turkish: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1178,9 +1280,9 @@ Language note: です/ます; kanji of everyday level; explain articles, plurals
 
 - [ ] `Sonnet / Sol` **LE-402 - Japanese: fonts.** Candidates from google/fonts, all OFL: text M PLUS Rounded 1c or Noto Sans JP; titles RocknRoll One (Anime city), Dela Gothic One (Manga), Reggae One (Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-403 - Japanese: interface.** `UIStrings.ja.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-404 - Japanese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-403 - Japanese: interface.** `UIStrings.ja.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-404 - Japanese: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-405 - Japanese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-406 - Japanese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-407 - Japanese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1199,9 +1301,9 @@ Language note: 해요 style; explain articles, prepositions and word order. Ever
 
 - [ ] `Sonnet / Sol` **LE-414 - Korean: fonts.** Candidates from google/fonts, all OFL: text Noto Sans KR; titles Jua (Anime city), Black Han Sans (Manga), Do Hyeon (Neon, Race). Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-415 - Korean: interface.** `UIStrings.ko.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-416 - Korean: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-415 - Korean: interface.** `UIStrings.ko.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-416 - Korean: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-417 - Korean: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-418 - Korean: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-419 - Korean: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1220,9 +1322,9 @@ Language note: "Bạn"; stacked accents must not be clipped; explain tenses and 
 
 - [ ] `Sonnet / Sol` **LE-426 - Vietnamese: fonts.** Candidates from google/fonts, all OFL: text Be Vietnam Pro or Inter; titles Dela Gothic One (Manga), Tektur (Neon), Exo 2 (Race) and Nunito instead of Rubik, which has no Vietnamese. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-427 - Vietnamese: interface.** `UIStrings.vi.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-428 - Vietnamese: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-427 - Vietnamese: interface.** `UIStrings.vi.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-428 - Vietnamese: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-429 - Vietnamese: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-430 - Vietnamese: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-431 - Vietnamese: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1241,9 +1343,9 @@ Language note: "Vous"; warn about false friends (library, actually) and present 
 
 - [ ] `Sonnet / Sol` **LE-438 - French: fonts.** Candidates from google/fonts, all OFL: the current fonts; check œ, « » and the narrow space before ; : ! ?. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-439 - French: interface.** `UIStrings.fr.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-440 - French: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-439 - French: interface.** `UIStrings.fr.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-440 - French: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-441 - French: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-442 - French: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-443 - French: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1262,9 +1364,9 @@ Language note: "Du"; warn about false friends (become, gift) and word order. Eve
 
 - [ ] `Sonnet / Sol` **LE-450 - German: fonts.** Candidates from google/fonts, all OFL: the current fonts; long compounds need care in buttons. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-451 - German: interface.** `UIStrings.de.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-452 - German: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-451 - German: interface.** `UIStrings.de.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-452 - German: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-453 - German: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-454 - German: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-455 - German: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.
@@ -1283,9 +1385,9 @@ Language note: "Tu"; warn about false friends (parents, argument), articles and 
 
 - [ ] `Sonnet / Sol` **LE-462 - Italian: fonts.** Candidates from google/fonts, all OFL: the current fonts. Check glyphs, digits, English and IPA, add the license files and `ASSETS.md` records. Done when captures of all five styles
   show no empty boxes or clipped accents.
-- [ ] `Sonnet / Sol` **LE-463 - Italian: interface.** `UIStrings.it.json` without the `talk*` and `fox*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
-- [ ] `Opus / Astra` **LE-464 - Italian: characters and fox.** All `talk*` and `fox*` keys. Keep each character's voice and adapt jokes instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
-  96 characters and bubbles fit at 600x720.
+- [ ] `Sonnet / Sol` **LE-463 - Italian: interface.** `UIStrings.it.json` without the `talk*` keys. Buttons stay as short as in Russian. Done when validation passes and Today, Practice, a lesson, Progress and Settings are captured at 600x720.
+- [ ] `Opus / Astra` **LE-464 - Italian: characters and fox.** All `talk*` keys. Keep each character's voice and adapt wording and word-origin facts instead of translating them word for word; no shaming, hurry or guilt about absence. Done when no line is over
+  120 characters and bubbles fit at 600x720.
 - [ ] `Sonnet / Sol` **LE-465 - Italian: A0 and A1.** 36 units, 1,118 exercises: titles, goals, rules, can-do statements, prompts, contexts, hints, explanations and meanings. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-466 - Italian: A2.** 38 units, 1,513 exercises, the same fields. Done when the level reports 100%.
 - [ ] `Sonnet / Sol` **LE-467 - Italian: B1.** 37 units, 1,779 exercises, the same fields. Done when the level reports 100%.

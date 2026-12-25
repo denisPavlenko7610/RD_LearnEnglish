@@ -22,6 +22,7 @@ namespace LearnEnglish
 		public const string MissionContentResource = "MissionContent";
 		public const string DailyWordCatalogResource = "DailyWordCatalog";
 		public const string PictureVocabularyCatalogResource = "PictureVocabulary/Catalog";
+		public const string AdventureResource = "AdventureContent";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
 		[SerializeField] private SceneCatalog _scenes;
@@ -127,6 +128,8 @@ namespace LearnEnglish
 				ValidateResource(pack.packId, pack.unitsResource, curriculum.Validate);
 				var stories = LoadRequiredResource<StoryContentCatalog>(pack.storiesResource, pack.packId);
 				ValidateResource(pack.packId, pack.storiesResource, stories.Validate);
+				var adventures = LoadRequiredResource<AdventureCatalog>(AdventureResource, pack.packId);
+				ValidateResource(pack.packId, AdventureResource, adventures.Validate);
 				var skillCatalog = LoadRequiredResource<SkillCatalog>(pack.skillsResource, pack.packId);
 				var missionContent = LoadRequiredResource<MissionContentCatalog>(pack.missionsResource, pack.packId);
 				ValidateResource(pack.packId, pack.missionsResource, () => missionContent.Validate(skillCatalog));
@@ -177,6 +180,7 @@ namespace LearnEnglish
 				);
 				var personalVocabularyRepository = new PersonalVocabularyRepository(store, skillCatalog);
 				var storyProgressRepository = new StoryProgressRepository(store);
+				var adventureProgressRepository = new AdventureProgressRepository(store);
 				var weeklyReviewRepository = new WeeklyReviewRepository(store);
 				var personalVocabularyTransferService = new PersonalVocabularyTransferService(
 					personalVocabularyRepository,
@@ -199,6 +203,9 @@ namespace LearnEnglish
 				if (!this)
 					return;
 				var storyProgress = await LoadSlotAsync(StoryProgressRepository.Slot, storyProgressRepository.LoadAsync());
+				if (!this)
+					return;
+				var adventureProgress = await LoadSlotAsync(AdventureProgressRepository.Slot, adventureProgressRepository.LoadAsync());
 				if (!this)
 					return;
 				var weeklyReview = await LoadSlotAsync(WeeklyReviewRepository.Slot, weeklyReviewRepository.LoadAsync());
@@ -267,7 +274,8 @@ namespace LearnEnglish
 					),
 					_wordSpeech,
 					_ads,
-					_sounds
+					_sounds,
+					new AdventureSession(adventures, adventureProgressRepository, adventureProgress)
 				);
 				_document.enabled = false;
 			}

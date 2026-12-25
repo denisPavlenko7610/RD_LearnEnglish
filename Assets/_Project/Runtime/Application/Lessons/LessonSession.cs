@@ -62,8 +62,6 @@ namespace LearnEnglish
 		public bool IsPlanSession => _plan != null;
 		public bool HasPersonalVocabularySteps =>
 			_planSteps?.Any(step => step.source == SessionPlanner.PersonalVocabularySource) == true;
-		public bool HasPersonalVocabularyCheckpoint =>
-			_checkpoints.LastCheckpoint?.plan?.steps?.Any(step => step?.source == SessionPlanner.PersonalVocabularySource) == true;
 		public bool PlanCompleted => _planCompleted;
 		public int PlanStepNumber => _planSteps == null || _planSteps.Count == 0 ? 0 : _planIndex + 1;
 		public int PlanStepCount => _planSteps?.Count ?? 0;
@@ -143,16 +141,24 @@ namespace LearnEnglish
 		public bool IsMappedExercise(string exerciseId) =>
 			!string.IsNullOrEmpty(exerciseId) && _mappedExerciseIds.Contains(exerciseId);
 
-		public void UpdatePersonalVocabularyEntries(PersonalEntry[] entries)
+		public bool UpdatePersonalVocabularyEntries(PersonalEntry[] entries)
 		{
-			var checkpointSteps = _checkpoints.LastCheckpoint?.plan?.steps ?? Array.Empty<SessionStep>();
-			string previousVersion = _curriculum.PersonalVocabularyVersionFor(checkpointSteps);
 			_curriculum.SetPersonalVocabularyEntries(entries);
-			if (!HasPersonalVocabularyCheckpoint ||
-				previousVersion == _curriculum.PersonalVocabularyVersionFor(checkpointSteps))
-				return;
+			var checkpoint = _checkpoints.LastCheckpoint;
+			if (checkpoint == null)
+				return false;
 
-			_checkpoints.MarkUnavailable();
+			var remaining = checkpoint.WithoutChangedPersonalEntries(_curriculum);
+			if (remaining?.plan.steps.Length == checkpoint.plan.steps.Length)
+				return false;
+
+			if (_checkpoints.CheckpointInSkillProfile)
+				_skillProfile.sessionCheckpoint = remaining?.Copy();
+			if (remaining == null)
+				_checkpoints.ForgetCleared();
+			else
+				_checkpoints.Remember(remaining);
+			return true;
 		}
 
 		public SkillProgress SkillProgressForExercise(string exerciseId)
@@ -323,7 +329,7 @@ namespace LearnEnglish
 
 			_plan = CopyPlan(plan);
 			_planSteps = steps;
-			_plan.steps = steps.Select(CopyStep).ToArray();
+			_plan.steps = steps.Select(step => step.Copy()).ToArray();
 			_planIndex = 0;
 			_planCompleted = steps.Count == 0;
 			Source = plan.source;
@@ -370,10 +376,8 @@ namespace LearnEnglish
 				throw new ArgumentException("Session plan repair limit is invalid.", nameof(plan));
 			if (plan.steps == null)
 				throw new ArgumentException("Session plan steps are required.", nameof(plan));
-			bool hasPersonalStep = plan.steps.Any(step => step?.source == SessionPlanner.PersonalVocabularySource);
-			if (hasPersonalStep != !string.IsNullOrEmpty(plan.personalVocabularyVersion) ||
-				(hasPersonalStep && plan.personalVocabularyVersion != _curriculum.PersonalVocabularyVersionFor(plan.steps)))
-				throw new ArgumentException("Session plan personal vocabulary version is unavailable or changed.", nameof(plan));
+			if (plan.steps.Any(step => step != null && !_curriculum.HasCurrentPersonalEntry(step)))
+				throw new ArgumentException("Session plan personal vocabulary entry is unavailable or changed.", nameof(plan));
 			plan.mission?.Validate();
 			if (plan.mission != null && plan.EstimatedSeconds > plan.budget * 60)
 				throw new ArgumentException("Session plan exceeds its estimated time budget.", nameof(plan));
@@ -418,7 +422,7 @@ namespace LearnEnglish
 				else if (hasSkillStep && _mappedExerciseIds.Contains(step.exerciseId))
 					throw new ArgumentException("A mapped exercise cannot also be a legacy step in the same plan.", nameof(plan));
 
-				steps.Add(CopyStep(step));
+				steps.Add(step.Copy());
 			}
 
 			return steps;
@@ -823,18 +827,8 @@ namespace LearnEnglish
 			{
 				_repairActionByExerciseId.Remove(repair.id);
 				_sessionRepairs++;
-				var repairUnit = _curriculum.UnitFor(repair.id);
-				_planSteps.Insert(nextIndex, new SessionStep
-				{
-					unitId = repairUnit.id,
-					exerciseId = repair.id,
-					source = string.IsNullOrEmpty(repairUnit.personalEntryId)
-						? string.Empty
-						: SessionPlanner.PersonalVocabularySource,
-					personalEntryId = repairUnit.personalEntryId ?? string.Empty,
-					isRepair = true
-				});
-				_plan.steps = _planSteps.Select(CopyStep).ToArray();
+				_planSteps.Insert(nextIndex, CreateRepairStep(repair));
+				_plan.steps = _planSteps.Select(step => step.Copy()).ToArray();
 			}
 
 			if (nextIndex >= _planSteps.Count)
@@ -1004,7 +998,7 @@ namespace LearnEnglish
 
 			_plan = CopyPlan(checkpoint.plan);
 			_checkpoints.Remember(checkpoint);
-			_planSteps = _plan.steps.Select(CopyStep).ToList();
+			_planSteps = _plan.steps.Select(step => step.Copy()).ToList();
 			_planIndex = checkpoint.cursor;
 			_planCompleted = _planIndex == _planSteps.Count;
 			Source = _plan.source;
@@ -1123,23 +1117,11 @@ namespace LearnEnglish
 			if (_pendingOutcome == null)
 				throw new InvalidOperationException("A plan answer outcome is required for its checkpoint.");
 
-			var steps = _planSteps.Select(CopyStep).ToList();
+			var steps = _planSteps.Select(step => step.Copy()).ToList();
 			int cursor = _planIndex + 1;
 			var repair = FindReadyRepair(profile);
 			if (repair != null)
-			{
-				var repairUnit = _curriculum.UnitFor(repair.id);
-				steps.Insert(cursor, new SessionStep
-				{
-					unitId = repairUnit.id,
-					exerciseId = repair.id,
-					source = string.IsNullOrEmpty(repairUnit.personalEntryId)
-						? string.Empty
-						: SessionPlanner.PersonalVocabularySource,
-					personalEntryId = repairUnit.personalEntryId ?? string.Empty,
-					isRepair = true
-				});
-			}
+				steps.Insert(cursor, CreateRepairStep(repair));
 
 			var plan = CopyPlan(_plan);
 			plan.steps = steps.ToArray();
@@ -1156,23 +1138,20 @@ namespace LearnEnglish
 			};
 		}
 
-		private static SessionStep CopyStep(SessionStep step) => new()
+		private SessionStep CreateRepairStep(Exercise repair)
 		{
-			unitId = step.unitId,
-			exerciseId = step.exerciseId,
-			source = step.source,
-			personalEntryId = step.personalEntryId,
-			estimatedSeconds = step.estimatedSeconds,
-			isRepair = step.isRepair,
-			isSkillStep = step.isSkillStep,
-			skillId = step.skillId,
-			contextId = step.contextId,
-			mode = step.mode,
-			lessonStage = step.lessonStage,
-			reviewStage = step.reviewStage,
-			isDueReview = step.isDueReview,
-			needsIndependentRecall = step.needsIndependentRecall
-		};
+			var unit = _curriculum.UnitFor(repair.id);
+			string personalEntryId = unit.personalEntryId ?? string.Empty;
+			return new SessionStep
+			{
+				unitId = unit.id,
+				exerciseId = repair.id,
+				source = personalEntryId.Length == 0 ? string.Empty : SessionPlanner.PersonalVocabularySource,
+				personalEntryId = personalEntryId,
+				personalEntryVersion = _curriculum.PersonalEntryVersion(personalEntryId),
+				isRepair = true
+			};
+		}
 
 		private static SessionPlan CopyPlan(SessionPlan plan) => new()
 		{
@@ -1182,9 +1161,8 @@ namespace LearnEnglish
 			resumeUnitId = plan.resumeUnitId,
 			budget = plan.budget,
 			seed = plan.seed,
-			steps = plan.steps?.Select(CopyStep).ToArray(),
+			steps = plan.steps?.Select(step => step.Copy()).ToArray(),
 			mission = plan.mission?.Copy(),
-			personalVocabularyVersion = plan.personalVocabularyVersion,
 			maxRepairs = plan.maxRepairs,
 			plannedUtc = plan.plannedUtc,
 			contentVersion = plan.contentVersion

@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="rule-card">
+        <ui:VisualElement name="rulePatternPart" class="rule-part">
+            <ui:Label name="rulePatternTitle" class="rule-part-title"/>
+            <ui:Label name="rulePattern" class="rule-pattern"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="ruleExamplesPart" class="rule-part">
+            <ui:Label name="ruleExamplesTitle" class="rule-part-title"/>
+            <ui:Label name="ruleExamples" class="rule"/>
+        </ui:VisualElement>
+        <ui:Label name="ruleExplanation" class="rule"/>
+        <ui:VisualElement name="ruleMistakePart" class="rule-part rule-mistake">
+            <ui:Label name="ruleMistakeTitle" class="rule-part-title"/>
+            <ui:Label name="ruleMistake" class="rule"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

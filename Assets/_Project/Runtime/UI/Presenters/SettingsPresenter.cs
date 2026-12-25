@@ -9,6 +9,7 @@ namespace LearnEnglish
 	{
 		private readonly EverydayView _view;
 		private bool _storyOpen;
+		private bool _adventureOpen;
 
 		internal SettingsPresenter(EverydayView view)
 		{
@@ -32,7 +33,6 @@ namespace LearnEnglish
 		{
 			_view.RehearsalPresenter.ClearRehearsal();
 			_view.SettingsOpen = true;
-			_view.PlacementPresenter.PlacementOpen = false;
 			_view.Show(EverydayUi.placementScreen, false);
 			_view.Show(EverydayUi.homeScreen, false);
 			_view.Show(EverydayUi.lessonScreen, false);
@@ -46,6 +46,8 @@ namespace LearnEnglish
 				: string.Empty;
 			_storyOpen = !_view.E("storyScreen").ClassListContains(EverydayView.Hidden);
 			_view.Show("storyScreen", false);
+			_adventureOpen = !_view.E("adventureScreen").ClassListContains(EverydayView.Hidden);
+			_view.Show("adventureScreen", false);
 			RenderFocus();
 			_view.Root.Q<ScrollView>(nameof(EverydayUi.settingsScreen)).scrollOffset = Vector2.zero;
 		}
@@ -63,8 +65,10 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.settingsScreen, false);
 			_view.Show(EverydayUi.homeScreen, !_view.LessonOpen && !_view.VocabularyPresenter.VocabularyOpen &&
 				!_view.PersonalVocabularyPresenter.PersonalVocabularyOpen && !_view.ProgressPresenter.ProgressOpen &&
-				!_storyOpen);
+				!_view.PlacementPresenter.PlacementOpen && !_storyOpen && !_adventureOpen);
+			_view.Show(EverydayUi.placementScreen, _view.PlacementPresenter.PlacementOpen);
 			_view.Show("storyScreen", _storyOpen);
+			_view.Show("adventureScreen", _adventureOpen);
 			_view.Show(EverydayUi.lessonScreen, _view.LessonOpen);
 			_view.Show(EverydayUi.vocabularyScreen, _view.VocabularyPresenter.VocabularyOpen);
 			_view.Show(EverydayUi.personalVocabularyScreen, _view.PersonalVocabularyPresenter.PersonalVocabularyOpen);

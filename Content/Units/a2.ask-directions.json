@@ -4,6 +4,8 @@
   "title": "Спросить дорогу в городе",
   "goal": "Вежливо спросить маршрут, понять ориентиры и уточнить непонятное название.",
   "rule": "Вежливый вопрос можно начать с Could you tell me…? Для маршрута полезны go straight, turn left/right и go past.\n\nCould you tell me how to get to the library? — Не подскажете, как пройти к библиотеке?",
+  "pattern": "Could you tell me how to get to …?",
+  "mistake": "После Could you tell me порядок слов прямой: where the library is, а не «where is the library».",
   "exercises": [
     {
       "id": "a2.ask-directions.01",

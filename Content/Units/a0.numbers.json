@@ -4,6 +4,8 @@
   "title": "Числа от 1 до 10",
   "goal": "Назвать число и заказать несколько напитков.",
   "rule": "1 — one, 2 — two, 3 — three, 4 — four, 5 — five, 6 — six, 7 — seven, 8 — eight, 9 — nine, 10 — ten. Чтобы заказать несколько напитков, назовите число: Two coffees, please. Во множественном числе обычно добавляют -s: one coffee, two coffees.\n\nTwo teas, please. — Два чая, пожалуйста.\nOne water, please. — Одну воду, пожалуйста.",
+  "pattern": "[число] + [предмет]s, please.",
+  "mistake": "После two и больше нужно множественное число: two coffees, а не «two coffee».",
   "exercises": [
     {
       "id": "a0.numbers.01",

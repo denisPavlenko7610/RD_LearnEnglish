@@ -95,8 +95,6 @@ namespace LearnEnglish
 
 			foreach (EverydayUi id in new[]
 				{
-					EverydayUi.vocabularyButton, EverydayUi.phrasebookButton, EverydayUi.pictureVocabularyButton,
-					EverydayUi.vocabularyBack,
 					EverydayUi.vocabularyPrevious, EverydayUi.vocabularyNext
 				})
 			{
@@ -266,7 +264,7 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.lessonScreen, false);
 			_view.Show(EverydayUi.vocabularyScreen, true);
 			_view.Show(EverydayUi.personalVocabularyScreen, false);
-			_view.B(EverydayUi.homeButton).text = _view.T("homeButton");
+			_view.B(EverydayUi.vocabularyBack).text = _view.NavigationPresenter.HomeLabel();
 			RenderVocabulary();
 		}
 
@@ -460,7 +458,6 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.vocabularyScreen, false);
 			_view.Show(EverydayUi.personalVocabularyScreen, false);
 			_view.Show(EverydayUi.lessonScreen, true);
-			_view.B(EverydayUi.homeButton).text = _view.T("vocabularyReturn");
 			_view.ExercisePresenter.RenderExercise();
 		}
 

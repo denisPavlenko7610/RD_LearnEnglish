@@ -150,13 +150,14 @@ namespace LearnEnglish
 						await PersonalVocabularyTransferService.ApplyImportAsync(_personalVocabularyImportPreview, mode);
 					var personalVocabulary = _view.PersonalVocabularyPresenter.PersonalVocabularySession;
 					personalVocabulary.AcceptVerifiedImport(importedVocabulary);
-					_view.Session.UpdatePersonalVocabularyEntries(personalVocabulary.Entries);
+					bool planStepsDropped = _view.Session.UpdatePersonalVocabularyEntries(personalVocabulary.Entries);
 					_personalVocabularyImportPreview = null;
 					ShowPersonalVocabularyTransferPanel(false);
 					_view.Show(EverydayUi.personalVocabularyList, true);
 					_view.L(EverydayUi.personalVocabularyStatus).text = _view.T(mode == PersonalVocabularyImportMode.Merge
 						? "personalVocabularyTransferMergeDone"
-						: "personalVocabularyTransferReplaceDone");
+						: "personalVocabularyTransferReplaceDone") +
+						(planStepsDropped ? " " + _view.T("personalVocabularyPlanStepsDropped") : string.Empty);
 					_view.PersonalVocabularyPresenter.RenderPersonalVocabulary();
 				},
 				_view.PersonalVocabularyPresenter.UpdatePersonalVocabularyControls,
@@ -232,6 +233,7 @@ namespace LearnEnglish
 			_view.Show("personalVocabularyTransferActions", hasPreview);
 			_view.Show("personalVocabularyTransferMerge", hasPreview);
 			_view.Show("personalVocabularyTransferReplace", hasPreview);
+			_view.PersonalVocabularyPresenter.RenderBack();
 		}
 	}
 }

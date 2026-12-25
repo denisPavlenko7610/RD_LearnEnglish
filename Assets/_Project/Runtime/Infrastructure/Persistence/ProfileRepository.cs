@@ -56,6 +56,7 @@ namespace LearnEnglish
 				var checkpoint = document.CheckpointOrNull;
 				try
 				{
+					checkpoint = checkpoint?.WithoutChangedPersonalEntries(_curriculum);
 					checkpoint?.Validate(_curriculum);
 				}
 				catch (ArgumentException)

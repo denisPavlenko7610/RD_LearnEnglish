@@ -129,7 +129,7 @@ namespace LearnEnglish.PlayTests
 				"home after loading initial profile"
 			);
 
-			Assert.That(Root.Q<Label>("topicRule").text.Length, Is.GreaterThan(50));
+			Assert.That(Root.Q("topicRule").Q<Label>("ruleExplanation").text.Length, Is.GreaterThan(50));
 			Press("continueButton");
 			Assert.That(Shown("lessonIntro"), Is.True);
 			Press("beginButton");
@@ -200,7 +200,13 @@ namespace LearnEnglish.PlayTests
 				Is.EqualTo($"Шаг {checkpoint.cursor + 1} из {checkpoint.plan.steps.Length}"));
 			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(expectedExercise.prompt));
 			if (expectIntro)
-				Assert.That(Root.Q<Label>("introRule").text, Is.EqualTo(expectedUnit.rule));
+			{
+				var card = Root.Q("introRule");
+				Assert.That(card.Q<Label>("ruleExplanation").text, Is.EqualTo(expectedUnit.Explanation));
+				Assert.That(card.Q<Label>("ruleExamples").text, Is.EqualTo(expectedUnit.Examples));
+				Assert.That(card.Q<Label>("rulePattern").text, Is.EqualTo(expectedUnit.pattern));
+				Assert.That(card.Q<Label>("ruleMistake").text, Is.EqualTo(expectedUnit.mistake));
+			}
 		}
 
 		[UnityTest]

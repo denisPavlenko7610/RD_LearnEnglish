@@ -40,7 +40,7 @@ namespace LearnEnglish
 
 			foreach (EverydayUi id in new[]
 				{
-					EverydayUi.welcomeFind, EverydayUi.placementButton, EverydayUi.placeUnknown, EverydayUi.placeLeave,
+					EverydayUi.welcomeFind, EverydayUi.placeUnknown,
 					EverydayUi.placementManual,
 					EverydayUi.placementAgain, EverydayUi.placementDiagnosticsButton, EverydayUi.placementWritingCheck,
 					EverydayUi.placementProbeSkip, EverydayUi.placementProbeManual
@@ -53,7 +53,7 @@ namespace LearnEnglish
 				_view.B(PlacementOptions[i]).clicked += () => AnswerPlacement(index);
 			}
 			_view.B(EverydayUi.placeUnknown).clicked += () => AnswerPlacement(-1);
-			_view.B(EverydayUi.placeLeave).clicked += LeavePlacement;
+			_view.B(EverydayUi.placementBack).clicked += BackFromPlacement;
 			_view.B(EverydayUi.welcomeFind).clicked += OpenPlacement;
 			_view.B(EverydayUi.placementButton).clicked += OpenPlacement;
 			_view.B(EverydayUi.placementStart).clicked += AcceptPlacement;
@@ -105,8 +105,14 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.placementScreen, false);
 		}
 
-		internal void LeavePlacement()
+		internal void BackFromPlacement()
 		{
+			if (_placementDiagnostic != null)
+			{
+				SkipPlacementDiagnostics();
+				return;
+			}
+
 			ClosePlacement();
 			_view.ShowHome();
 		}
@@ -123,6 +129,7 @@ namespace LearnEnglish
 		private void RenderPlacement()
 		{
 			bool finished = _placement.Finished;
+			_view.B(EverydayUi.placementBack).text = _view.NavigationPresenter.HomeLabel();
 			_view.Show(EverydayUi.placementQuestion, !finished);
 			_view.Show(EverydayUi.placementResult, finished);
 			_view.Show(EverydayUi.placementDiagnostics, false);
@@ -162,6 +169,7 @@ namespace LearnEnglish
 				return;
 
 			_placementDiagnostic = new PlacementDiagnostic(_writingProbe);
+			_view.B(EverydayUi.placementBack).text = _view.T("backToPlacementResult");
 			_view.L(EverydayUi.placementWritingPrompt).text = _writingProbe.prompt;
 			_view.Root.Q<TextField>(nameof(EverydayUi.placementWritingInput)).value = string.Empty;
 			_view.L(EverydayUi.placementWritingStatus).text = string.Empty;
@@ -218,6 +226,8 @@ namespace LearnEnglish
 		{
 			if (_placementDiagnostic != null)
 				_placementDiagnostic.Skip();
+			_placementDiagnostic = null;
+			_view.B(EverydayUi.placementBack).text = _view.NavigationPresenter.HomeLabel();
 
 			_view.Root.Q<TextField>(nameof(EverydayUi.placementWritingInput)).value = string.Empty;
 			_view.Show(EverydayUi.placementDiagnostics, false);
@@ -263,6 +273,7 @@ namespace LearnEnglish
 			_view.RememberWelcome();
 			_view.Track = null;
 			_view.Subject = null;
+			_view.HomeNavigationTarget = EverydayView.MainNavPractice;
 			_view.ShowHome();
 			_view.PracticePresenter.SelectLevel(level);
 			var scroll = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));

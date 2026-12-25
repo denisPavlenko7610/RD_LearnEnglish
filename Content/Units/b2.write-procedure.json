@@ -4,6 +4,8 @@
   "title": "Написать ясную рабочую процедуру",
   "goal": "Описать рабочую процедуру с предварительным условием, последовательностью действий и проверяемым результатом.",
   "rule": "Пишите инструкции как последовательность наблюдаемых действий. Укажите доступ или другой предварительный шаг, затем само действие и проверку результата до замены или отправки. Условия с if и before помогают не перепутать порядок.\n\nFirst save a copy of the current report; then check the month and total before replacing it.",
+  "pattern": "First …; then … before …",
+  "mistake": "После before не ставьте will: before you replace it, а не «before you will replace it».",
   "exercises": [
     {
       "id": "b2.write-procedure.01",

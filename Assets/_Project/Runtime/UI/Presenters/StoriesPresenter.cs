@@ -22,7 +22,6 @@ namespace LearnEnglish
 
 		internal void BindStoryUi()
 		{
-			_view.B("storiesButton").text = _view.T("storiesButton");
 			_view.B("storiesButton").clicked += OpenStoryLibrary;
 			_view.B("storiesButton").SetEnabled(StoryProgressSession != null);
 			_view.B("storyLibraryBack").clicked += BackFromStoryScreen;
@@ -90,15 +89,23 @@ namespace LearnEnglish
 
 			if (StoryProgressSession.CurrentStory != null)
 			{
-				StoryProgressSession.CloseStory();
-				_view.Show("storyReader", false);
-				_view.Show("storyLibrary", true);
+				CloseReader();
 				UpdateStoryLibrary();
 				return;
 			}
 
 			_view.Show("storyScreen", false);
 			_view.ShowHome();
+		}
+
+		internal void CloseReader()
+		{
+			if (StoryProgressSession?.CurrentStory == null || StoryProgressSession.HasPendingSave)
+				return;
+
+			StoryProgressSession.CloseStory();
+			_view.Show("storyReader", false);
+			_view.Show("storyLibrary", true);
 		}
 
 		private void UpdateStoryLibrary()
@@ -115,7 +122,7 @@ namespace LearnEnglish
 			_view.L("storyLibraryPage").text = _view.T("storyLibraryPage", _storyLibraryPage + 1, pages);
 			_view.B("storyLibraryPrevious").SetEnabled(!_view.Busy && hasStories && _storyLibraryPage > 0);
 			_view.B("storyLibraryNext").SetEnabled(!_view.Busy && hasStories && _storyLibraryPage < pages - 1);
-			_view.B("storyLibraryBack").text = _view.T("storyLibraryBack");
+			_view.B("storyLibraryBack").text = _view.NavigationPresenter.HomeLabel();
 			_view.B("storyLibraryBack").SetEnabled(!_view.Busy && !StoryProgressSession.HasPendingSave);
 			_view.Show("storyProgressWarning", StoryProgressSession.WritesBlocked);
 

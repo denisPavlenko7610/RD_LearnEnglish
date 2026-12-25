@@ -4,6 +4,8 @@
   "title": "Изменения в дороге",
   "goal": "Понять сообщение о рейсе и уточнить маршрут.",
   "rule": "На табло delayed означает задержку, а cancelled — отмену. При отмене рейса ищите replacement bus. Return ticket — билет туда и обратно, seat reservation — бронь конкретного места. В русском говорят «с третьей платформы», а в английском номер обычно стоит после слова platform: from platform three, без артикля.\n\nThe train is delayed. — Поезд задерживается.\nThe replacement bus leaves from the main entrance. — Автобус взамен поезда отправляется от главного входа.",
+  "pattern": "The … is delayed / cancelled. · from platform + номер",
+  "mistake": "Не говорите from the platform three — номер платформы употребляется без артикля: from platform three.",
   "exercises": [
     {
       "id": "a2.travel-changes.delay",

@@ -129,6 +129,141 @@ namespace LearnEnglish.Tests
 			Assert.That(repository.SaveCalls, Is.EqualTo(2));
 		}
 
+		[TestCase("repository")]
+		[TestCase("vocabulary")]
+		[TestCase("clock")]
+		public void ConstructorRejectsNullRequiredArguments(string argumentName)
+		{
+			IPersonalVocabularyRepository repository = new MemoryRepository();
+			PersonalVocabulary vocabulary = new();
+			IClock clock = new FixedClock();
+			switch (argumentName)
+			{
+				case "repository":
+					repository = null;
+					break;
+				case "vocabulary":
+					vocabulary = null;
+					break;
+				case "clock":
+					clock = null;
+					break;
+			}
+
+			var exception = Assert.Throws<ArgumentNullException>(() =>
+				new PersonalVocabularySession(repository, vocabulary, clock));
+
+			Assert.That(exception.ParamName, Is.EqualTo(argumentName));
+		}
+
+		[UnityTest]
+		public IEnumerator DeleteRejectsUnknownEntryWithoutWritingOrChangingState()
+		{
+			var repository = new MemoryRepository
+			{
+				Stored = new PersonalVocabulary
+				{
+					entries = { CreateEntry("coffee", "coffee", "a drink") }
+				}
+			};
+			var session = new PersonalVocabularySession(repository, repository.Stored, new FixedClock());
+
+			var delete = session.DeleteAsync("unknown-entry").GetAwaiter();
+			while (!delete.IsCompleted)
+				yield return null;
+
+			var exception = Assert.Throws<InvalidOperationException>(() => delete.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo("Personal entry does not exist."));
+			Assert.That(session.Entries, Has.Length.EqualTo(1));
+			Assert.That(session.Entries[0].id, Is.EqualTo("coffee"));
+			Assert.That(repository.Stored.entries, Has.Count.EqualTo(1));
+			Assert.That(repository.SaveCalls, Is.Zero);
+		}
+
+		[UnityTest]
+		public IEnumerator RetryPendingSaveRejectsWhenNoSaveIsPending()
+		{
+			var repository = new MemoryRepository();
+			var session = new PersonalVocabularySession(repository, new PersonalVocabulary(), new FixedClock());
+
+			var retry = session.RetryPendingSaveAsync().GetAwaiter();
+			while (!retry.IsCompleted)
+				yield return null;
+
+			var exception = Assert.Throws<InvalidOperationException>(() => retry.GetResult());
+
+			Assert.That(exception.Message, Is.EqualTo("There is no personal vocabulary save to retry."));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(repository.SaveCalls, Is.Zero);
+		}
+
+		[Test]
+		public void AcceptVerifiedImportRejectsNullSnapshot()
+		{
+			var session = new PersonalVocabularySession(new MemoryRepository(), new PersonalVocabulary(), new FixedClock());
+
+			var exception = Assert.Throws<ArgumentNullException>(() => session.AcceptVerifiedImport(null));
+
+			Assert.That(exception.ParamName, Is.EqualTo("snapshot"));
+		}
+
+		[Test]
+		public void AcceptVerifiedImportReplacesVocabularyWithDetachedSnapshot()
+		{
+			var repository = new MemoryRepository();
+			var session = new PersonalVocabularySession(
+				repository,
+				new PersonalVocabulary { entries = { CreateEntry("old-entry", "old", "old meaning") } },
+				new FixedClock());
+			var importedEntry = CreateEntry("imported-entry", "coffee", "a drink");
+			var snapshot = new PersonalVocabulary { entries = { importedEntry } };
+
+			session.AcceptVerifiedImport(snapshot);
+			importedEntry.meaning = "changed after import";
+
+			Assert.That(session.Entries, Has.Length.EqualTo(1));
+			Assert.That(session.Entries[0].id, Is.EqualTo("imported-entry"));
+			Assert.That(session.Entries[0].meaning, Is.EqualTo("a drink"));
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(repository.SaveCalls, Is.Zero);
+			Assert.That(repository.Stored.entries, Is.Empty);
+		}
+
+		[Test]
+		public void AcceptVerifiedImportAcceptsEmptyVocabularyAndClearsEntries()
+		{
+			var session = new PersonalVocabularySession(
+				new MemoryRepository(),
+				new PersonalVocabulary { entries = { CreateEntry("old-entry", "old", "old meaning") } },
+				new FixedClock());
+
+			session.AcceptVerifiedImport(new PersonalVocabulary());
+
+			Assert.That(session.Entries, Is.Empty);
+			Assert.That(session.HasPendingSave, Is.False);
+		}
+
+		[UnityTest]
+		public IEnumerator AcceptVerifiedImportRejectsWhileSaveIsPending()
+		{
+			var repository = new MemoryRepository { FailNextWrite = true };
+			var session = new PersonalVocabularySession(repository, new PersonalVocabulary(), new FixedClock());
+			var add = session.AddAsync("coffee", "a drink", "", "").GetAwaiter();
+			while (!add.IsCompleted)
+				yield return null;
+			Assert.Throws<IOException>(() => add.GetResult());
+
+			var exception = Assert.Throws<InvalidOperationException>(() =>
+				session.AcceptVerifiedImport(new PersonalVocabulary()));
+
+			Assert.That(exception.Message, Is.EqualTo("Retry the pending personal vocabulary save first."));
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.Entries, Is.Empty);
+			Assert.That(repository.Stored.entries, Is.Empty);
+			Assert.That(repository.SaveCalls, Is.EqualTo(1));
+		}
+
 		private static PersonalEntry CreateEntry(string id, string term, string meaning) => new()
 		{
 			id = id,

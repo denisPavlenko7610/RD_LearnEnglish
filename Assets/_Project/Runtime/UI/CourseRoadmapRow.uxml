@@ -1,5 +1,5 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
-    <ui:VisualElement class="course-roadmap-row">
+    <ui:Button name="roadmapUnitRow" class="course-roadmap-row">
         <ui:VisualElement class="row course-roadmap-heading">
             <ui:Label name="roadmapUnitLevel" class="pill"/>
             <ui:Label name="roadmapUnitTitle" class="roadmap-unit-title"/>
@@ -13,5 +13,5 @@
             </ui:VisualElement>
             <ui:Label name="roadmapUnitTally" class="small roadmap-unit-tally"/>
         </ui:VisualElement>
-    </ui:VisualElement>
+    </ui:Button>
 </ui:UXML>

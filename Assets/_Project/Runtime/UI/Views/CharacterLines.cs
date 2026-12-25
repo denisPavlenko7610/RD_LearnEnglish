@@ -2,15 +2,20 @@ namespace LearnEnglish
 {
 	internal static class CharacterLines
 	{
-		internal const string Home = "Home";
+		internal const string Story = "Story";
 		internal const string Review = "Review";
 		internal const string Return = "Return";
 		internal const string Morning = "Morning";
 		internal const string Evening = "Evening";
 		internal const string Correct = "Correct";
+		internal const string Helped = "Helped";
 		internal const string Wrong = "Wrong";
 		internal const string Typo = "Typo";
+		internal const string SelfCheck = "SelfCheck";
+		internal const string Skip = "Skip";
+		internal const string Hint = "Hint";
 		internal const string Mission = "Mission";
+		internal const string Done = "Done";
 		private const string KeyPrefix = "talk";
 		private const int EveningStarts = 18;
 		private const int DayStarts = 5;
@@ -24,10 +29,11 @@ namespace LearnEnglish
 
 		internal static int Count(string moment) => moment switch
 		{
-			Home => 6,
+			Story => 24,
 			Correct => 5,
 			Wrong => 4,
 			Typo => 2,
+			Done => 2,
 			_ => 1
 		};
 
@@ -38,8 +44,8 @@ namespace LearnEnglish
 			if (dueReviews > 0)
 				return Review;
 			if (day % 2 == 0)
-				return Home;
-			return hour >= EveningStarts || hour < DayStarts ? Evening : hour < MorningEnds ? Morning : Home;
+				return Story;
+			return hour >= EveningStarts || hour < DayStarts ? Evening : hour < MorningEnds ? Morning : Story;
 		}
 	}
 }

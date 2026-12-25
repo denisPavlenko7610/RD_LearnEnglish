@@ -14,19 +14,21 @@ namespace LearnEnglish.Core
 		[NonSerialized] public VocabularyReference vocabularyReference;
 		[NonSerialized] private Unit[] _personalUnits = Array.Empty<Unit>();
 		[NonSerialized] private PersonalEntry[] _personalEntries = Array.Empty<PersonalEntry>();
-		[NonSerialized] private string _personalVocabularyVersion;
 		public IEnumerable<Unit> PlanningUnits => units.Concat(_personalUnits ?? Array.Empty<Unit>());
 		public IEnumerable<Exercise> Exercises => PlanningUnits.SelectMany(x => x.exercises);
 		public bool HasPlacement => placement != null && placement.Length > 0;
-		public string PersonalVocabularyVersion => _personalVocabularyVersion ?? string.Empty;
 
-		public string PersonalVocabularyVersionFor(IEnumerable<SessionStep> steps)
+		public string PersonalEntryVersion(string entryId) => string.IsNullOrEmpty(entryId)
+			? string.Empty
+			: PersonalVocabularyCurriculumBuilder.ContentVersion(
+				(_personalEntries ?? Array.Empty<PersonalEntry>()).Where(entry => entry.id == entryId).ToArray());
+
+		public bool HasCurrentPersonalEntry(SessionStep step)
 		{
-			var ids = new HashSet<string>(steps
-				.Where(step => !string.IsNullOrEmpty(step?.personalEntryId))
-				.Select(step => step.personalEntryId), StringComparer.Ordinal);
-			return PersonalVocabularyCurriculumBuilder.ContentVersion(
-				(_personalEntries ?? Array.Empty<PersonalEntry>()).Where(entry => ids.Contains(entry.id)).ToArray());
+			string version = PersonalEntryVersion(step.personalEntryId);
+			return step.source == SessionPlanner.PersonalVocabularySource
+				? version.Length > 0 && step.personalEntryVersion == version
+				: string.IsNullOrEmpty(step.personalEntryVersion);
 		}
 
 		public void SetPersonalVocabularyEntries(PersonalEntry[] entries)
@@ -52,7 +54,6 @@ namespace LearnEnglish.Core
 
 			_personalUnits = personalUnits;
 			_personalEntries = entries.Select(entry => entry.Copy()).ToArray();
-			_personalVocabularyVersion = PersonalVocabularyCurriculumBuilder.ContentVersion(entries);
 		}
 
 		public void Validate()
@@ -288,9 +289,31 @@ namespace LearnEnglish.Core
 		public string title;
 		public string goal;
 		public string rule;
+		public string pattern;
+		public string mistake;
 		public string modelPhrase;
 		public Exercise[] exercises;
 		[NonSerialized] public string personalEntryId;
+
+		private const string ExamplesSeparator = "\n\n";
+
+		public string Explanation
+		{
+			get
+			{
+				int split = rule.IndexOf(ExamplesSeparator, StringComparison.Ordinal);
+				return split < 0 ? rule : rule.Substring(0, split);
+			}
+		}
+
+		public string Examples
+		{
+			get
+			{
+				int split = rule.IndexOf(ExamplesSeparator, StringComparison.Ordinal);
+				return split < 0 ? string.Empty : rule.Substring(split + ExamplesSeparator.Length);
+			}
+		}
 
 		public int LessonCount => exercises.Length == 0 ? 0 : exercises.Max(x => x.lesson);
 

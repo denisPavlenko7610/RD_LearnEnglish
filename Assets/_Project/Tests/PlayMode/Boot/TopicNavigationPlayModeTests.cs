@@ -46,6 +46,90 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator SearchFindsATopicInBothLanguagesAndKeepsTheTodayRoute()
+		{
+			Directory.CreateDirectory(_directory);
+			File.WriteAllText(
+				Path.Combine(_directory, ProfileRepository.Slot + ".json"),
+				JsonUtility.ToJson(new Profile { lastUnit = "a1.introductions" })
+			);
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			string route = Root.Q<Label>("headline").text;
+			Press("mainNavPractice");
+			var search = Root.Q<TextField>("topicSearch");
+
+			search.value = "travel";
+			Assert.That(Shown("topicResult0"), Is.True);
+			search.value = "поездка";
+			Assert.That(Shown("topicResults"), Is.True);
+			Assert.That(Shown("subjectTabs"), Is.False);
+			Assert.That(Shown("practiceTools"), Is.False);
+			string title = Root.Q<Button>("topicResult0").Q<Label>(className: "ladder-title").text;
+			Assert.That(title, Does.Contain("оездк"));
+			Press("topicResult0");
+			Assert.That(Shown("practiceTopic"), Is.True);
+			Assert.That(Root.Q<Label>("topicTitle").text, Is.EqualTo(title));
+			Assert.That(Shown("ladder"), Is.True);
+			Assert.That(Root.Q<Label>("headline").text, Is.EqualTo(route));
+
+			Press("practiceBack");
+			Assert.That(search.value, Is.EqualTo("поездка"));
+			Assert.That(Shown("topicResults"), Is.True);
+			search.value = "zzzz";
+			Assert.That(Shown("topicResult0"), Is.False);
+			Assert.That(Root.Q<Label>("topicResultsNote").text, Is.Not.Empty);
+			Press("topicSearchClear");
+			Assert.That(search.value, Is.Empty);
+			Assert.That(Shown("topicResults"), Is.False);
+			Assert.That(Shown("subjectTabs"), Is.True);
+			Assert.That(Shown("practiceTools"), Is.True);
+
+			search.value = "travel";
+			Press("mainNavPractice");
+			Assert.That(search.value, Is.Empty);
+			Press("filterWords");
+			Press("practiceBack");
+			Assert.That(Shown("subjectTabs"), Is.True);
+			Assert.That(Root.Q<Button>("filterAll").ClassListContains("selected"), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator CatalogCardsKeepEqualWidthsAndEveryToolHasADescription()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			Press("mainNavPractice");
+			var app = Root.Q("appRoot");
+			var tools = Root.Query<Button>(className: "tool-button").ToList();
+			Assert.That(tools, Has.Count.EqualTo(6));
+			foreach (var tool in tools)
+			{
+				Assert.That(tool.Q<Label>(className: "tool-name").text, Is.Not.Empty);
+				Assert.That(tool.Q<Label>(className: "tool-note").text, Is.Not.Empty);
+				Assert.That(tool.Q(className: "tool-icon"), Is.Not.Null);
+			}
+
+			foreach (int width in new[] { 1280, 960, 600 })
+			{
+				Root.style.width = width;
+				foreach (string look in new[] { "calm", "city", "manga", "neon", "race" })
+				{
+					foreach (string name in new[] { "calm", "city", "manga", "neon", "race" })
+						app.EnableInClassList("look-" + name, name == look);
+					app.EnableInClassList("look-poster", look != "calm");
+					for (int frame = 0; frame < 5; frame++)
+						yield return null;
+
+					var widths = Root.Query<Button>(className: "subject-card").ToList()
+						.Select(card => card.worldBound.width).ToArray();
+					Assert.That(widths.Max() - widths.Min(), Is.LessThan(2), look + " at " + width);
+					Assert.That(widths.Max(), Is.LessThan(Root.Q("subjectTabs").worldBound.width * 0.6f), look + " at " + width);
+				}
+			}
+		}
+
+		[UnityTest]
 		public IEnumerator NextUnitStaysWithinTheSelectedTheme()
 		{
 			var curriculum =

@@ -23,7 +23,6 @@ namespace LearnEnglish
 				_view.B(target).clicked += () => NavigateMainNavigation(captured);
 			}
 
-			SetMainNavigationSelection(_view.SelectedNavigationTarget);
 			UpdateMainNavigation();
 		}
 
@@ -33,31 +32,22 @@ namespace LearnEnglish
 				return;
 
 			if (_view.SettingsOpen)
-			{
 				_view.SettingsPresenter.CloseSettings();
-				_view.Show("storyScreen", false);
-			}
 
 			switch (target)
 			{
 				case EverydayView.MainNavToday:
 				case EverydayView.MainNavPractice:
 					_view.HomeNavigationTarget = target;
-					_view.PracticePresenter.ShowTopic(false);
+					_view.PracticePresenter.OpenCatalog();
 					if (_view.E(EverydayUi.homeScreen).ClassListContains(EverydayView.Hidden))
 						_view.ShowHome();
 
-					SetMainNavigationSelection(target);
 					ShowHomeTarget();
 					break;
 				case EverydayView.MainNavProgress:
-					if (_view.ProgressPresenter.ProgressOpen)
-					{
-						SetMainNavigationSelection(target);
-						return;
-					}
-
-					_view.ProgressPresenter.OpenProgress();
+					if (!_view.ProgressPresenter.ProgressOpen)
+						_view.ProgressPresenter.OpenProgress();
 					break;
 			}
 		}
@@ -65,8 +55,7 @@ namespace LearnEnglish
 		internal void NavigateToPractice()
 		{
 			_view.HomeNavigationTarget = EverydayView.MainNavPractice;
-			_view.PracticePresenter.ShowTopic(false);
-			SetMainNavigationSelection(EverydayView.MainNavPractice);
+			_view.PracticePresenter.OpenCatalog();
 			ShowHomeTarget();
 		}
 
@@ -75,23 +64,64 @@ namespace LearnEnglish
 			bool showToday = _view.HomeNavigationTarget == EverydayView.MainNavToday;
 			_view.E("todaySection").EnableInClassList(EverydayView.Hidden, !showToday);
 			_view.E("practiceSection").EnableInClassList(EverydayView.Hidden, showToday);
+			_view.B(EverydayUi.homeButton).text = LessonReturnLabel();
 			_view.UpdateLessonDock();
+			UpdateMainNavigation();
 
 			var home = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));
 			home.scrollOffset = Vector2.zero;
 		}
 
-		private bool CanNavigateMainNavigation()
+		internal string HomeLabel() => _view.T(_view.HomeNavigationTarget == EverydayView.MainNavToday
+			? "backToToday"
+			: "backToPractice");
+
+		internal string LessonReturnLabel()
 		{
-			if (_view.Busy || _view.LessonOpen || _view.PlacementPresenter.PlacementOpen ||
-				_view.VocabularyPresenter.VocabularyOpen ||
-				_view.Session?.HasPendingSave == true ||
-				_view.PersonalVocabularyPresenter.PersonalVocabularySession?.HasPendingSave == true ||
-				_view.StoriesPresenter.StoryProgressSession?.HasPendingSave == true)
+			if (_view.VocabularyPresenter.ReturnToVocabulary)
+				return _view.T("vocabularyReturn");
+
+			return _view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary
+				? _view.T("personalVocabularyReturn")
+				: HomeLabel();
+		}
+
+		internal bool GoBack()
+		{
+			if (_view.Root.Q(className: GenericDropdownMenu.ussClassName) != null)
 				return false;
 
-			return _view.E(EverydayUi.personalEntryForm).ClassListContains(EverydayView.Hidden);
+			if (_view.LessonExitOpen)
+				_view.CancelLessonExit();
+			else if (_view.SettingsOpen)
+				_view.SettingsPresenter.CloseSettings();
+			else if (_view.VocabularyPresenter.VocabularyOpen)
+				_view.ShowHome();
+			else if (_view.PersonalVocabularyPresenter.PersonalVocabularyOpen)
+				_view.PersonalVocabularyPresenter.BackFromPersonalVocabulary();
+			else if (IsShown("storyScreen"))
+				_view.StoriesPresenter.BackFromStoryScreen();
+			else if (IsShown("adventureScreen"))
+				_view.AdventurePresenter.Back();
+			else if (_view.PlacementPresenter.PlacementOpen)
+				_view.PlacementPresenter.BackFromPlacement();
+			else if (_view.ProgressPresenter.ProgressOpen)
+				_view.ProgressPresenter.CloseProgress();
+			else if (_view.LessonOpen)
+				_view.OpenLessonExitConfirmation();
+			else if (_view.HomeNavigationTarget == EverydayView.MainNavPractice && _view.TopicOpen)
+				_view.PracticePresenter.ReturnToCatalog();
+			else
+				return false;
+
+			return true;
 		}
+
+		internal bool CanNavigateMainNavigation() => !ActivityOpen() && !_view.Busy &&
+			_view.Session?.HasPendingSave != true &&
+			_view.PersonalVocabularyPresenter.PersonalVocabularySession?.HasPendingSave != true &&
+			_view.StoriesPresenter.StoryProgressSession?.HasPendingSave != true &&
+			_view.AdventurePresenter.Session?.HasPendingSave != true;
 
 		internal void UpdateMainNavigation()
 		{
@@ -102,27 +132,28 @@ namespace LearnEnglish
 			if (navigation == null)
 				return;
 
-			bool mainSurfaceVisible = !_view.E(EverydayUi.homeScreen).ClassListContains(EverydayView.Hidden) ||
-				!_view.E(EverydayUi.settingsScreen).ClassListContains(EverydayView.Hidden) ||
-				!_view.E(EverydayUi.personalVocabularyScreen).ClassListContains(EverydayView.Hidden) ||
-				!_view.E("progressScreen").ClassListContains(EverydayView.Hidden);
-			bool navigationVisible = mainSurfaceVisible && !_view.LessonOpen &&
-				!_view.PlacementPresenter.PlacementOpen && !_view.VocabularyPresenter.VocabularyOpen &&
-				_view.E(EverydayUi.personalEntryForm).ClassListContains(EverydayView.Hidden) &&
-				_view.E("storyScreen").ClassListContains(EverydayView.Hidden);
-			navigation.EnableInClassList(EverydayView.Hidden, !navigationVisible);
-			bool canNavigate = navigationVisible && CanNavigateMainNavigation();
+			navigation.EnableInClassList(EverydayView.Hidden, ActivityOpen());
+			bool canNavigate = CanNavigateMainNavigation();
+			string section = CurrentSection();
 			foreach (string target in new[] { EverydayView.MainNavToday, EverydayView.MainNavPractice,
 				EverydayView.MainNavProgress })
+			{
 				_view.B(target).SetEnabled(canNavigate);
+				_view.B(target).EnableInClassList(EverydayView.Selected, target == section);
+			}
 		}
 
-		internal void SetMainNavigationSelection(string target)
+		private string CurrentSection()
 		{
-			_view.SelectedNavigationTarget = target;
-			foreach (string name in new[] { EverydayView.MainNavToday, EverydayView.MainNavPractice,
-				EverydayView.MainNavProgress })
-				_view.B(name).EnableInClassList(EverydayView.Selected, name == target);
+			if (_view.SettingsOpen)
+				return null;
+
+			return _view.ProgressPresenter.ProgressOpen ? EverydayView.MainNavProgress : _view.HomeNavigationTarget;
 		}
+
+		private bool ActivityOpen() => _view.LessonOpen || _view.PlacementPresenter.PlacementOpen ||
+			IsShown(nameof(EverydayUi.personalEntryForm));
+
+		private bool IsShown(string name) => !_view.E(name).ClassListContains(EverydayView.Hidden);
 	}
 }

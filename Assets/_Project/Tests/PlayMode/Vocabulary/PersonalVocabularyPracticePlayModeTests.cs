@@ -1,4 +1,6 @@
+using System;
 using System.Collections;
+using System.Globalization;
 using System.IO;
 using System.Linq;
 using LearnEnglish.Core;
@@ -37,7 +39,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(practice.text, Is.EqualTo("Повторить"));
 			Press(practice);
 			yield return WaitFor(() => Shown("lessonScreen") && Shown("lessonIntro"), "Personal vocabulary practice intro");
-			Assert.That(Root.Q<Label>("introRule").text, Does.Contain("Вспомните слово"));
+			Assert.That(Root.Q("introRule").Q<Label>("ruleExplanation").text, Does.Contain("Вспомните слово"));
 			Press("beginButton");
 			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo("a problem"));
 			Root.Q<TextField>("answerInput").value = "issue";
@@ -119,6 +121,100 @@ namespace LearnEnglish.PlayTests
 					.Q<Label>(className: "personal-vocabulary-detail").text)
 				.ToArray();
 			Assert.That(details.Any(detail => detail.Contains("to stop using something gradually")), Is.True);
+		}
+
+		[UnityTest]
+		public IEnumerator EditingAWordRemovesOnlyItsCardFromThePausedPlan()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var unit = curriculum.units.Single(x => x.id == "a1.introductions");
+			var entry = new PersonalEntry
+			{
+				id = "personal-issue",
+				term = "issue",
+				meaning = "a problem",
+				createdUtc = "2026-11-18T12:00:00.0000000Z"
+			};
+			curriculum.SetPersonalVocabularyEntries(new[] { entry });
+			var vocabulary = new PersonalVocabulary();
+			vocabulary.entries.Add(entry);
+			const string attemptId = "paused-attempt";
+			var checkpoint = new SessionCheckpoint
+			{
+				plan = new SessionPlan
+				{
+					id = "plan.paused-personal",
+					source = SessionPlanner.TodaySource,
+					resumeUnitId = unit.id,
+					budget = 10,
+					steps = new[]
+					{
+						new SessionStep { unitId = unit.id, exerciseId = unit.exercises[0].id },
+						new SessionStep
+						{
+							unitId = PersonalVocabularyCurriculumBuilder.UnitId(entry.id),
+							exerciseId = PersonalVocabularyCurriculumBuilder.ExerciseId(entry.id, true),
+							source = SessionPlanner.PersonalVocabularySource,
+							personalEntryId = entry.id,
+							personalEntryVersion = curriculum.PersonalEntryVersion(entry.id)
+						},
+						new SessionStep { unitId = unit.id, exerciseId = unit.exercises[1].id }
+					},
+					plannedUtc = DateTime.UtcNow.ToString("O", CultureInfo.InvariantCulture),
+					contentVersion = SessionPlanner.ContentVersion
+				},
+				cursor = 1,
+				outcomes = new[]
+				{
+					new SessionStepOutcome
+					{
+						exerciseId = unit.exercises[0].id,
+						attemptId = attemptId,
+						isMainPractice = true
+					}
+				},
+				activeSeconds = 7d,
+				contentVersion = SessionPlanner.ContentVersion,
+				attemptId = attemptId
+			};
+			checkpoint.Validate(curriculum);
+			var profile = LearningPolicy.Record(new Profile(), unit.id, unit.exercises[0], true, false, DateTime.UtcNow);
+			Directory.CreateDirectory(_directory);
+			File.WriteAllText(Path.Combine(_directory, PersonalVocabularyRepository.Slot + ".json"),
+				JsonUtility.ToJson(vocabulary));
+			File.WriteAllText(Path.Combine(_directory, ProfileRepository.Slot + ".json"), JsonUtility.ToJson(new ProfileDocument
+			{
+				version = profile.version,
+				attempts = profile.attempts,
+				lastUnit = profile.lastUnit,
+				items = profile.items,
+				recentReviews = profile.recentReviews,
+				checkpoint = checkpoint
+			}));
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Assert.That(Shown("checkpointRecovery"), Is.False);
+			Press("personalVocabularyButton");
+			Press(Root.Q("personalVocabularyRow0").Q<Button>(className: "personal-vocabulary-edit"));
+			Root.Q<TextField>("personalEntryMeaning").value = "a concern";
+			Press("personalEntrySave");
+			yield return WaitFor(() => !Shown("personalEntryForm"), "Personal vocabulary edit");
+			Assert.That(Root.Q<Label>("personalVocabularyStatus").text, Does.Contain("убраны из отложенного занятия"));
+			Press("personalVocabularyBack");
+			Assert.That(Shown("checkpointRecovery"), Is.False);
+			Press("continueButton");
+			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo("Шаг 2 из 2"));
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(unit.exercises[1].prompt));
+			yield return DestroyOwners();
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			Assert.That(Shown("checkpointRecovery"), Is.False);
+			Press("continueButton");
+			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo("Шаг 2 из 2"));
+			Assert.That(Root.Q<Label>("prompt").text, Is.EqualTo(unit.exercises[1].prompt));
 		}
 	}
 }

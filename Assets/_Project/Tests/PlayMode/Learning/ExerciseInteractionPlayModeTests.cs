@@ -229,7 +229,7 @@ namespace LearnEnglish.PlayTests
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			Press("startButton");
 			view.SendMessage("ShowIntroduction");
-			Assert.That(Root.Q<Label>("introRule").text, Does.Contain("Get off"));
+			Assert.That(Root.Q("introRule").Q<Label>("ruleExplanation").text, Does.Contain("Get off"));
 			Assert.That(Shown("modelPractice"), Is.True);
 			Assert.That(Root.Q<Button>("playRecording").enabledSelf, Is.False);
 			Press("beginButton");

@@ -1,0 +1,1974 @@
+{
+  "seasons": [
+    {
+      "contentVersion": "adventure-v1",
+      "id": "adventure.station-aurora",
+      "title": "Станция «Аврора»",
+      "question": "Суп ещё горячий, чашек пять, людей нет. Куда исчезла команда и откуда здесь вы?",
+      "level": "A1",
+      "status": "validated",
+      "episodes": [
+        {
+          "id": "five-cups",
+          "title": "Пять чашек",
+          "teaser": "Почерк ваш, а вы этого не писали. И кто-то унёс из кладовой еду ровно на троих.",
+          "practiceUnitId": "a1.ordering-food",
+          "startNodeId": "s01",
+          "nodes": [
+            {
+              "id": "s01",
+              "speaker": "Fox",
+              "text": "Вы открываете глаза. Потолок чужой, за окном метель, рядом сидит лиса. Это я. Мы на станции «Аврора», на самом краю карты.",
+              "meaning": "",
+              "next": "s02"
+            },
+            {
+              "id": "s02",
+              "speaker": "Fox",
+              "text": "На столе ужин, над тарелкой ещё поднимается пар. Пять стульев, пять чашек. Людей ни одного. И тут в кармане вашей куртки оживает рация.",
+              "meaning": "",
+              "next": "s03"
+            },
+            {
+              "id": "s03",
+              "speaker": "Radio",
+              "text": "Hello? Is anyone there?",
+              "meaning": "Алло? Там кто-нибудь есть?",
+              "next": "s04",
+              "task": {
+                "kind": "choose",
+                "prompt": "Ответьте голосу, что вы здесь.",
+                "options": [
+                  "Here you are.",
+                  "Yes, I'm here.",
+                  "Yes, I here."
+                ],
+                "answers": [
+                  "Yes, I'm here."
+                ],
+                "hint": "Нужен глагол be: I am.",
+                "explanation": "I'm here значит «я здесь». Here you are говорят, когда что-то протягивают.",
+                "spoken": "Yes, I'm here."
+              }
+            },
+            {
+              "id": "s04",
+              "speaker": "Radio",
+              "text": "Good. What can you see on the table?",
+              "meaning": "Хорошо. Что вы видите на столе?",
+              "next": "s05",
+              "task": {
+                "kind": "build",
+                "prompt": "Скажите, что видите суп и хлеб.",
+                "options": [
+                  "can",
+                  "bread",
+                  "see",
+                  "soup",
+                  "I",
+                  "and",
+                  "some"
+                ],
+                "answers": [
+                  "I can see some soup and bread."
+                ],
+                "hint": "Начните с I can see.",
+                "explanation": "После can глагол стоит без изменений: I can see.",
+                "spoken": "I can see some soup and bread."
+              }
+            },
+            {
+              "id": "s05",
+              "speaker": "Radio",
+              "text": "Is the soup cold?",
+              "meaning": "Суп холодный?",
+              "next": "s06",
+              "task": {
+                "kind": "type",
+                "prompt": "Над тарелкой пар. Допишите: No, it's …",
+                "options": [],
+                "answers": [
+                  "hot",
+                  "No, it's hot",
+                  "It's hot",
+                  "No, it is hot",
+                  "It is hot"
+                ],
+                "hint": "Три буквы, начинается на h.",
+                "explanation": "Hot значит «горячий». Тёплый был бы warm.",
+                "spoken": "No, it's hot."
+              }
+            },
+            {
+              "id": "s06",
+              "speaker": "Radio",
+              "text": "Hot? Then somebody was there a minute ago. How many cups are there?",
+              "meaning": "Горячий? Значит, минуту назад там кто-то был. Сколько там чашек?",
+              "next": "s07",
+              "task": {
+                "kind": "choose",
+                "prompt": "Назовите число чашек.",
+                "options": [
+                  "There are five cup.",
+                  "There are five cups.",
+                  "There is five cups."
+                ],
+                "answers": [
+                  "There are five cups."
+                ],
+                "hint": "Чашек несколько, значит there are и окончание -s.",
+                "explanation": "Для нескольких предметов говорят there are, а слово получает -s: five cups.",
+                "spoken": "There are five cups."
+              }
+            },
+            {
+              "id": "s07",
+              "speaker": "Radio",
+              "text": "Five? There are only four people in the team.",
+              "meaning": "Пять? В команде всего четыре человека.",
+              "next": "s08",
+              "task": {
+                "kind": "listen",
+                "prompt": "Сколько человек в команде?",
+                "options": [
+                  "Семь",
+                  "Три",
+                  "Четыре",
+                  "Пять"
+                ],
+                "answers": [
+                  "Четыре"
+                ],
+                "hint": "Прислушайтесь к числу после only.",
+                "explanation": "Four people: четыре человека. А чашек пять.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s08",
+              "speaker": "Fox",
+              "text": "Рация трещит. На пятой чашке кто-то нацарапал слово, но буквы почти стёрлись. Спросите, пока голос не пропал.",
+              "meaning": "",
+              "next": "",
+              "choices": [
+                {
+                  "text": "Who are you?",
+                  "meaning": "Кто вы?",
+                  "flag": "asked-who",
+                  "next": "who"
+                },
+                {
+                  "text": "Where is everybody?",
+                  "meaning": "Где все?",
+                  "flag": "asked-where",
+                  "next": "where"
+                }
+              ]
+            },
+            {
+              "id": "who",
+              "speaker": "Radio",
+              "text": "My name is…",
+              "meaning": "Меня зовут… (дальше треск, имени не слышно)",
+              "next": "code"
+            },
+            {
+              "id": "where",
+              "speaker": "Radio",
+              "text": "I don't know. I ask the same question every hour.",
+              "meaning": "Не знаю. Я задаю тот же вопрос каждый час.",
+              "next": "code"
+            },
+            {
+              "id": "code",
+              "speaker": "Radio",
+              "text": "Listen. The next room is closed. The code is in the kitchen. Look for a recipe.",
+              "meaning": "Слушайте. Соседняя комната закрыта. Код на кухне. Ищите рецепт.",
+              "next": "s12",
+              "task": {
+                "kind": "choose",
+                "prompt": "Что нужно найти на кухне?",
+                "options": [
+                  "Карту",
+                  "Рецепт",
+                  "Ключ",
+                  "Фонарь"
+                ],
+                "answers": [
+                  "Рецепт"
+                ],
+                "hint": "Последнее слово: recipe.",
+                "explanation": "Recipe читается «рэсипи» и значит «рецепт».",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s12",
+              "speaker": "Fox",
+              "text": "Рецепт висит на холодильнике. «Soup for the door: 7 potatoes, 2 onions, 9 eggs». Суп для двери. Так и написано.",
+              "meaning": "",
+              "next": "s13",
+              "task": {
+                "kind": "type",
+                "prompt": "Сколько нужно картофелин? Напишите число английским словом.",
+                "options": [],
+                "answers": [
+                  "seven",
+                  "seven potatoes"
+                ],
+                "hint": "Начинается на s, пять букв.",
+                "explanation": "Seven potatoes: семь картофелин.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s13",
+              "speaker": "Radio",
+              "text": "Read it to me. How many onions?",
+              "meaning": "Прочитайте мне. Сколько луковиц?",
+              "next": "s14",
+              "task": {
+                "kind": "choose",
+                "prompt": "Посмотрите в рецепт: 2 onions.",
+                "options": [
+                  "Two onion.",
+                  "Too onions.",
+                  "Two onions."
+                ],
+                "answers": [
+                  "Two onions."
+                ],
+                "hint": "Число пишется two, а луковиц больше одной.",
+                "explanation": "Two это «два», too значит «тоже» или «слишком». Звучат они одинаково.",
+                "spoken": "Two onions."
+              }
+            },
+            {
+              "id": "s14",
+              "speaker": "Radio",
+              "text": "And how many eggs?",
+              "meaning": "А сколько яиц?",
+              "next": "s15",
+              "task": {
+                "kind": "build",
+                "prompt": "Скажите, что в рецепте девять яиц.",
+                "options": [
+                  "are",
+                  "nine",
+                  "There",
+                  "eggs"
+                ],
+                "answers": [
+                  "There are nine eggs."
+                ],
+                "hint": "Начните с There are.",
+                "explanation": "Число стоит перед словом, а слово получает -s: nine eggs.",
+                "spoken": "There are nine eggs."
+              }
+            },
+            {
+              "id": "s15",
+              "speaker": "Fox",
+              "text": "Семь, два, девять. За стеной щёлкает замок. Дверь открывается сама, и из темноты тянет холодом.",
+              "meaning": "",
+              "next": "s16"
+            },
+            {
+              "id": "s16",
+              "speaker": "Fox",
+              "text": "На стене отрывной календарь: понедельник, третье марта. На столе раскрытый журнал. Последняя запись сделана четвёртого марта. Завтра.",
+              "meaning": "",
+              "next": "s17"
+            },
+            {
+              "id": "s17",
+              "speaker": "Fox",
+              "text": "В записи три строчки: «It is warm here. He is asleep. I need some food».",
+              "meaning": "",
+              "next": "s18",
+              "task": {
+                "kind": "choose",
+                "prompt": "Что нужно тому, кто это написал?",
+                "options": [
+                  "Тепло",
+                  "Еда",
+                  "Сон",
+                  "Вода"
+                ],
+                "answers": [
+                  "Еда"
+                ],
+                "hint": "Смотрите на слово после need some.",
+                "explanation": "I need some food: мне нужна еда.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s18",
+              "speaker": "Fox",
+              "text": "Почерк мелкий, с наклоном влево. Вы берёте карандаш, чтобы сравнить.",
+              "meaning": "",
+              "next": "s19",
+              "task": {
+                "kind": "type",
+                "prompt": "Напишите под записью слово «еда» по-английски.",
+                "options": [],
+                "answers": [
+                  "food"
+                ],
+                "hint": "Четыре буквы, две одинаковые в середине.",
+                "explanation": "Food: еда. Это слово есть и в записи.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s19",
+              "speaker": "Fox",
+              "text": "Два слова стоят одно под другим. Буквы одинаковые, до последнего хвостика. Это писали вы.",
+              "meaning": "",
+              "next": ""
+            }
+          ]
+        },
+        {
+          "id": "dustless-shelf",
+          "title": "Полка без пыли",
+          "teaser": "За дальней дверью кладовой горит зелёный свет. В такую метель там кто-то выращивает помидоры.",
+          "practiceUnitId": "a1.food-shopping",
+          "startNodeId": "s01",
+          "nodes": [
+            {
+              "id": "s01",
+              "speaker": "Fox",
+              "text": "Завтрашнее число, ваш почерк и ни одного воспоминания. Голова кружится. Прежде чем думать дальше, надо поесть.",
+              "meaning": "",
+              "next": "s02"
+            },
+            {
+              "id": "s02",
+              "speaker": "Radio",
+              "text": "You are very quiet. Are you hungry?",
+              "meaning": "Вы притихли. Проголодались?",
+              "next": "s03",
+              "task": {
+                "kind": "type",
+                "prompt": "Согласитесь. Допишите: Yes, I'm …",
+                "options": [],
+                "answers": [
+                  "hungry",
+                  "Yes, I'm hungry",
+                  "I'm hungry",
+                  "Yes, I am hungry",
+                  "I am hungry"
+                ],
+                "hint": "Начинается на h, внутри есть ng.",
+                "explanation": "По-английски голодными «являются»: I'm hungry.",
+                "spoken": "Yes, I'm hungry."
+              }
+            },
+            {
+              "id": "s03",
+              "speaker": "Radio",
+              "text": "Go to the food store. Is there any food?",
+              "meaning": "Идите в кладовую. Там есть еда?",
+              "next": "s04",
+              "task": {
+                "kind": "choose",
+                "prompt": "Ответьте, что еда есть.",
+                "options": [
+                  "Yes, there is some food.",
+                  "Yes, there is any food.",
+                  "Yes, there are some food."
+                ],
+                "answers": [
+                  "Yes, there is some food."
+                ],
+                "hint": "В утверждении говорят some, а food не считают поштучно.",
+                "explanation": "Some в утверждении, any в вопросе. Food неисчисляемое, поэтому there is.",
+                "spoken": "Yes, there is some food."
+              }
+            },
+            {
+              "id": "s04",
+              "speaker": "Fox",
+              "text": "На двери список, на полках банки. По списку помидоров десять банок. Вы считаете дважды: шесть.",
+              "meaning": "",
+              "next": "s05"
+            },
+            {
+              "id": "s05",
+              "speaker": "Radio",
+              "text": "The list says ten tins. How many can you see?",
+              "meaning": "В списке десять банок. Сколько вы видите?",
+              "next": "s06",
+              "task": {
+                "kind": "build",
+                "prompt": "Скажите, что видите только шесть банок.",
+                "options": [
+                  "six",
+                  "only",
+                  "see",
+                  "tins",
+                  "can",
+                  "I"
+                ],
+                "answers": [
+                  "I can see only six tins."
+                ],
+                "hint": "Only стоит перед числом.",
+                "explanation": "Only six tins: только шесть банок.",
+                "spoken": "I can see only six tins."
+              }
+            },
+            {
+              "id": "s06",
+              "speaker": "Fox",
+              "text": "Четырёх банок нет. На других полках тоже пустые места: круглые, прямоугольные. Вокруг ровная пыль, а под ними чисто. Унесли совсем недавно.",
+              "meaning": "",
+              "next": "s07"
+            },
+            {
+              "id": "s07",
+              "speaker": "Radio",
+              "text": "What about the cheese?",
+              "meaning": "А что с сыром?",
+              "next": "s08",
+              "task": {
+                "kind": "choose",
+                "prompt": "Сыра нет. Скажите об этом.",
+                "options": [
+                  "There isn't any cheese.",
+                  "There aren't any cheese.",
+                  "There isn't some cheese."
+                ],
+                "answers": [
+                  "There isn't any cheese."
+                ],
+                "hint": "В отрицании нужно any.",
+                "explanation": "There isn't any cheese: сыра нет совсем. После isn't ставят any.",
+                "spoken": "There isn't any cheese."
+              }
+            },
+            {
+              "id": "s08",
+              "speaker": "Radio",
+              "text": "Bread, cheese, chocolate and tea. That is food for a long walk.",
+              "meaning": "Хлеб, сыр, шоколад и чай. Это еда для долгого пути.",
+              "next": "s09",
+              "task": {
+                "kind": "listen",
+                "prompt": "Для чего берут такую еду?",
+                "options": [
+                  "Для животных",
+                  "Для долгой дороги",
+                  "Для больного",
+                  "Для праздника"
+                ],
+                "answers": [
+                  "Для долгой дороги"
+                ],
+                "hint": "Последние слова: a long walk.",
+                "explanation": "A long walk: долгая прогулка, долгий путь пешком.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s09",
+              "speaker": "Fox",
+              "text": "За банками записка: «Three people. Three days. Take the big bag. Sam».",
+              "meaning": "",
+              "next": "s10",
+              "task": {
+                "kind": "choose",
+                "prompt": "На сколько дней взяли еду?",
+                "options": [
+                  "На два дня",
+                  "На три дня",
+                  "На один день",
+                  "На неделю"
+                ],
+                "answers": [
+                  "На три дня"
+                ],
+                "hint": "Смотрите на слово days.",
+                "explanation": "Three days: три дня. И три человека.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s10",
+              "speaker": "Radio",
+              "text": "Three people? Then one person is still there. With you.",
+              "meaning": "Трое? Тогда один человек всё ещё там. С вами.",
+              "next": "s11",
+              "task": {
+                "kind": "choose",
+                "prompt": "Спросите, где он.",
+                "options": [
+                  "Where he is?",
+                  "Where are he?",
+                  "Where is he?"
+                ],
+                "answers": [
+                  "Where is he?"
+                ],
+                "hint": "В вопросе глагол стоит перед he.",
+                "explanation": "Where is he? Сначала вопросительное слово, потом is, потом he.",
+                "spoken": "Where is he?"
+              }
+            },
+            {
+              "id": "s11",
+              "speaker": "Fox",
+              "text": "Лампа мигает и желтеет. Энергии осталось на что-то одно: на большой прожектор на мачте или на тепло в кухне.",
+              "meaning": "",
+              "next": "s12"
+            },
+            {
+              "id": "s12",
+              "speaker": "Radio",
+              "text": "You have power for one thing. Choose.",
+              "meaning": "Энергии хватит на что-то одно. Выбирайте.",
+              "next": "",
+              "choices": [
+                {
+                  "text": "Turn on the big light.",
+                  "meaning": "Включить прожектор.",
+                  "flag": "big-light",
+                  "next": "light"
+                },
+                {
+                  "text": "Keep the kitchen warm.",
+                  "meaning": "Оставить тепло в кухне.",
+                  "flag": "warm-kitchen",
+                  "next": "warm"
+                }
+              ]
+            },
+            {
+              "id": "light",
+              "speaker": "Fox",
+              "text": "Луч уходит в метель и упирается в белое. На кухне быстро холодает. Вы греете руки о чашку и надеетесь, что этот свет кому-то нужен.",
+              "meaning": "",
+              "next": "drink"
+            },
+            {
+              "id": "warm",
+              "speaker": "Fox",
+              "text": "Печь гудит, по кухне идёт тепло, над крышей встаёт столб дыма. Мачта за окном остаётся тёмной.",
+              "meaning": "",
+              "next": "drink"
+            },
+            {
+              "id": "drink",
+              "speaker": "Radio",
+              "text": "Now drink something. What would you like?",
+              "meaning": "Теперь выпейте что-нибудь. Что вы хотите?",
+              "next": "s16",
+              "task": {
+                "kind": "build",
+                "prompt": "Вежливо попросите чай.",
+                "options": [
+                  "would",
+                  "some",
+                  "please",
+                  "tea,",
+                  "I",
+                  "like"
+                ],
+                "answers": [
+                  "I would like some tea, please."
+                ],
+                "hint": "Начните с I would like.",
+                "explanation": "I would like вежливее, чем I want.",
+                "spoken": "I would like some tea, please."
+              }
+            },
+            {
+              "id": "s16",
+              "speaker": "Radio",
+              "text": "I can only listen, but it's nice to talk about tea. How do you like it?",
+              "meaning": "Я могу только слушать, но о чае поговорить приятно. Какой вы любите?",
+              "next": "s17",
+              "task": {
+                "kind": "choose",
+                "prompt": "Скажите: с молоком, без сахара.",
+                "options": [
+                  "With milk and not sugar.",
+                  "With milk and no sugar.",
+                  "No milk and with sugar."
+                ],
+                "answers": [
+                  "With milk and no sugar."
+                ],
+                "hint": "No стоит прямо перед предметом.",
+                "explanation": "No sugar: без сахара. Not перед существительным так не ставят.",
+                "spoken": "With milk and no sugar."
+              }
+            },
+            {
+              "id": "s17",
+              "speaker": "Fox",
+              "text": "Вы тянетесь за молоком. Пакет открыт, рядом мокрый стакан.",
+              "meaning": "",
+              "next": "s18"
+            },
+            {
+              "id": "s18",
+              "speaker": "Radio",
+              "text": "Is the milk old?",
+              "meaning": "Молоко старое?",
+              "next": "s19",
+              "task": {
+                "kind": "type",
+                "prompt": "Нет, оно свежее. Допишите: No, it's …",
+                "options": [],
+                "answers": [
+                  "fresh",
+                  "No, it's fresh",
+                  "It's fresh",
+                  "No, it is fresh",
+                  "It is fresh"
+                ],
+                "hint": "Начинается на fr.",
+                "explanation": "Fresh: свежий. Значит, пакет открыли сегодня.",
+                "spoken": "No, it's fresh."
+              }
+            },
+            {
+              "id": "s19",
+              "speaker": "Fox",
+              "text": "Капля на стакане ещё не высохла. За дальней дверью кладовой горит зелёный свет, и оттуда пахнет помидорами. Живыми, с ветки.",
+              "meaning": "",
+              "next": ""
+            }
+          ]
+        },
+        {
+          "id": "green-room",
+          "title": "Зелёная комната",
+          "teaser": "Рация станции сломана ещё с прошлой недели. Тогда с кем вы разговариваете?",
+          "practiceUnitId": "a1.food-shopping",
+          "startNodeId": "s01",
+          "nodes": [
+            {
+              "id": "s01",
+              "speaker": "Fox",
+              "text": "За дверью лето. Влажная земля, лампы вместо солнца, листья до потолка. На столе между горшками лежит диктофон.",
+              "meaning": "",
+              "next": "s02"
+            },
+            {
+              "id": "s02",
+              "speaker": "Recording",
+              "text": "Day one. The new person is asleep. The tomatoes are red.",
+              "meaning": "День первый. Новенький человек спит. Помидоры красные.",
+              "next": "s03",
+              "task": {
+                "kind": "listen",
+                "prompt": "Кто спит?",
+                "options": [
+                  "Новый человек",
+                  "Капитан",
+                  "Повар",
+                  "Врач"
+                ],
+                "answers": [
+                  "Новый человек"
+                ],
+                "hint": "Слово new вы знаете.",
+                "explanation": "The new person: новый человек. Asleep значит «спит».",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s03",
+              "speaker": "Recording",
+              "text": "Day two. Still asleep. I make fresh soup every three hours.",
+              "meaning": "День второй. Всё ещё спит. Я варю свежий суп каждые три часа.",
+              "next": "s04",
+              "task": {
+                "kind": "choose",
+                "prompt": "Почему суп на столе был горячим?",
+                "options": [
+                  "Его варят каждые три часа",
+                  "Его грела лампа",
+                  "Его только что привезли",
+                  "Он стоял на печке"
+                ],
+                "answers": [
+                  "Его варят каждые три часа"
+                ],
+                "hint": "Every three hours.",
+                "explanation": "Every three hours: каждые три часа. Кто-то ждал, что вы проснётесь голодными.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s04",
+              "speaker": "Fox",
+              "text": "Новый человек. Кажется, это про вас.",
+              "meaning": "",
+              "next": "s05"
+            },
+            {
+              "id": "s05",
+              "speaker": "Radio",
+              "text": "What is in that room?",
+              "meaning": "Что в этой комнате?",
+              "next": "s06",
+              "task": {
+                "kind": "build",
+                "prompt": "Скажите, что тут много овощей.",
+                "options": [
+                  "lot",
+                  "of",
+                  "There",
+                  "are",
+                  "vegetables",
+                  "a"
+                ],
+                "answers": [
+                  "There are a lot of vegetables."
+                ],
+                "hint": "Начните с There are.",
+                "explanation": "A lot of подходит к любым предметам: a lot of vegetables.",
+                "spoken": "There are a lot of vegetables."
+              }
+            },
+            {
+              "id": "s06",
+              "speaker": "Radio",
+              "text": "Vegetables? In March? What colour are the tomatoes?",
+              "meaning": "Овощи? В марте? Какого цвета помидоры?",
+              "next": "s07",
+              "task": {
+                "kind": "type",
+                "prompt": "Вспомните запись. Допишите: They're …",
+                "options": [],
+                "answers": [
+                  "red",
+                  "They're red",
+                  "They are red"
+                ],
+                "hint": "Три буквы.",
+                "explanation": "They're red. Помидоры созрели, их пора снимать.",
+                "spoken": "They're red."
+              }
+            },
+            {
+              "id": "s07",
+              "speaker": "Fox",
+              "text": "На грядках таблички: carrots, onions, potatoes, strawberries.",
+              "meaning": "",
+              "next": "s08",
+              "task": {
+                "kind": "choose",
+                "prompt": "Какая табличка не про овощи?",
+                "options": [
+                  "potatoes",
+                  "carrots",
+                  "onions",
+                  "strawberries"
+                ],
+                "answers": [
+                  "strawberries"
+                ],
+                "hint": "Эти ягоды красные и сладкие.",
+                "explanation": "Strawberries: клубника. Остальные три овощи.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s08",
+              "speaker": "Fox",
+              "text": "Вы раздвигаете листья клубники. За ними торчит ботинок. Ботинок шевелится.",
+              "meaning": "",
+              "next": "s09"
+            },
+            {
+              "id": "s09",
+              "speaker": "Aravind",
+              "text": "Hello. Please don't run. I can't.",
+              "meaning": "Здравствуйте. Пожалуйста, не убегайте. Я не могу.",
+              "next": "s10",
+              "task": {
+                "kind": "choose",
+                "prompt": "Спросите, всё ли с ним в порядке.",
+                "options": [
+                  "Are you all right?",
+                  "Is you all right?",
+                  "Are you right all?"
+                ],
+                "answers": [
+                  "Are you all right?"
+                ],
+                "hint": "С you всегда are.",
+                "explanation": "Are you all right? спрашивают, когда человеку плохо.",
+                "spoken": "Are you all right?"
+              }
+            },
+            {
+              "id": "s10",
+              "speaker": "Aravind",
+              "text": "It's only my leg. I'm Aravind. I cook for you and I forget to eat.",
+              "meaning": "Это только нога. Я Аравинд. Готовлю для вас, а сам забываю поесть.",
+              "next": "s11",
+              "task": {
+                "kind": "build",
+                "prompt": "Предложите ему суп.",
+                "options": [
+                  "soup",
+                  "Would",
+                  "you",
+                  "some",
+                  "like"
+                ],
+                "answers": [
+                  "Would you like some soup?"
+                ],
+                "hint": "Начните с Would.",
+                "explanation": "В вежливом предложении говорят some, хотя это вопрос.",
+                "spoken": "Would you like some soup?"
+              }
+            },
+            {
+              "id": "s11",
+              "speaker": "Aravind",
+              "text": "Yes, please. You were asleep for two days.",
+              "meaning": "Да, пожалуйста. Вы спали два дня.",
+              "next": "s12",
+              "task": {
+                "kind": "listen",
+                "prompt": "Сколько вы спали?",
+                "options": [
+                  "Неделю",
+                  "Два часа",
+                  "Одну ночь",
+                  "Два дня"
+                ],
+                "answers": [
+                  "Два дня"
+                ],
+                "hint": "Число и слово days.",
+                "explanation": "For two days: в течение двух дней. Календарь на стене показывает не сегодняшний день.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s12",
+              "speaker": "Fox",
+              "text": "Он ест медленно, держа ложку двумя руками. У вас есть время на один вопрос.",
+              "meaning": "",
+              "next": "",
+              "choices": [
+                {
+                  "text": "Why are there five cups?",
+                  "meaning": "Почему чашек пять?",
+                  "flag": "asked-cups",
+                  "next": "cups"
+                },
+                {
+                  "text": "Do you know me?",
+                  "meaning": "Вы меня знаете?",
+                  "flag": "asked-me",
+                  "next": "me"
+                }
+              ]
+            },
+            {
+              "id": "cups",
+              "speaker": "Aravind",
+              "text": "Sam puts a cup on the table for every person. Then everybody comes home.",
+              "meaning": "Сэм ставит на стол чашку для каждого. Тогда все возвращаются домой.",
+              "next": "talk"
+            },
+            {
+              "id": "me",
+              "speaker": "Aravind",
+              "text": "A little. You came here at night, in the snow. You were alone.",
+              "meaning": "Немного. Вы пришли ночью, по снегу. Вы были совсем одни.",
+              "next": "talk"
+            },
+            {
+              "id": "talk",
+              "speaker": "Aravind",
+              "text": "Who are you talking to?",
+              "meaning": "С кем вы разговариваете?",
+              "next": "s16",
+              "task": {
+                "kind": "choose",
+                "prompt": "Ответьте: с человеком по рации.",
+                "options": [
+                  "I'm talk to a man on the radio.",
+                  "I talking to a man on the radio.",
+                  "I'm talking to a man on the radio."
+                ],
+                "answers": [
+                  "I'm talking to a man on the radio."
+                ],
+                "hint": "Действие идёт сейчас: I'm и -ing.",
+                "explanation": "I'm talking: я разговариваю прямо сейчас. Нужны обе части, am и -ing.",
+                "spoken": "I'm talking to a man on the radio."
+              }
+            },
+            {
+              "id": "s16",
+              "speaker": "Aravind",
+              "text": "That is not possible. Our radio is broken.",
+              "meaning": "Это невозможно. Наша рация сломана.",
+              "next": "s17",
+              "task": {
+                "kind": "choose",
+                "prompt": "Что не так с рацией станции?",
+                "options": [
+                  "Она сломана",
+                  "Она выключена",
+                  "Она новая",
+                  "Её украли"
+                ],
+                "answers": [
+                  "Она сломана"
+                ],
+                "hint": "Последнее слово: broken.",
+                "explanation": "Broken: сломанный.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s17",
+              "speaker": "Fox",
+              "text": "Он бледнеет. Рация у вас в руке щёлкает сама.",
+              "meaning": "",
+              "next": "s18"
+            },
+            {
+              "id": "s18",
+              "speaker": "Radio",
+              "text": "You are not alone now. Good. Say hello to Aravind.",
+              "meaning": "Теперь вы там не одни. Хорошо. Передайте привет Аравинду.",
+              "next": "s19"
+            },
+            {
+              "id": "s19",
+              "speaker": "Fox",
+              "text": "Вы не называли голосу этого имени.",
+              "meaning": "",
+              "next": ""
+            }
+          ]
+        },
+        {
+          "id": "the-voice",
+          "title": "Голос",
+          "teaser": "Нора и Сэм ушли с едой два дня назад. Идти им было шесть часов.",
+          "practiceUnitId": "a0.coffee",
+          "startNodeId": "s01",
+          "nodes": [
+            {
+              "id": "s01",
+              "speaker": "Aravind",
+              "text": "Give it to me, please. This isn't our radio. It's from the old house.",
+              "meaning": "Дайте её мне, пожалуйста. Это не наша рация. Она из старого дома.",
+              "next": "s02",
+              "task": {
+                "kind": "choose",
+                "prompt": "Откуда эта рация?",
+                "options": [
+                  "С самолёта",
+                  "С корабля",
+                  "Из кухни",
+                  "Из старого дома"
+                ],
+                "answers": [
+                  "Из старого дома"
+                ],
+                "hint": "Последние слова: the old house.",
+                "explanation": "From the old house: из старого дома. А лежала она в вашем кармане.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s02",
+              "speaker": "Fox",
+              "text": "Старый дом стоит за ледяной грядой, в шести часах пути. Связист Джун ушёл туда чинить антенну и пропал. Рация была у него.",
+              "meaning": "",
+              "next": "s03"
+            },
+            {
+              "id": "s03",
+              "speaker": "Aravind",
+              "text": "Ask him a question. Only Jun knows the answer.",
+              "meaning": "Задайте ему вопрос. Ответ знает только Джун.",
+              "next": "s04",
+              "task": {
+                "kind": "build",
+                "prompt": "Спросите, что он пьёт по утрам.",
+                "options": [
+                  "What",
+                  "drink",
+                  "do",
+                  "you",
+                  "the",
+                  "in",
+                  "morning"
+                ],
+                "answers": [
+                  "What do you drink in the morning?"
+                ],
+                "hint": "Порядок: What do you, потом действие.",
+                "explanation": "В вопросе о привычке нужен do: What do you drink?",
+                "spoken": "What do you drink in the morning?"
+              }
+            },
+            {
+              "id": "s04",
+              "speaker": "Radio",
+              "text": "Green tea. No milk, no sugar. And never coffee.",
+              "meaning": "Зелёный чай. Без молока, без сахара. И никогда не кофе.",
+              "next": "s05",
+              "task": {
+                "kind": "listen",
+                "prompt": "Что пьёт этот человек?",
+                "options": [
+                  "Зелёный чай без сахара",
+                  "Чай с молоком",
+                  "Кофе без сахара",
+                  "Горячее молоко"
+                ],
+                "answers": [
+                  "Зелёный чай без сахара"
+                ],
+                "hint": "Слово green означает цвет.",
+                "explanation": "Green tea, no sugar. А never coffee значит «кофе никогда».",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s05",
+              "speaker": "Aravind",
+              "text": "Many people like green tea. Ask about his food.",
+              "meaning": "Зелёный чай любят многие. Спросите о еде.",
+              "next": "s06",
+              "task": {
+                "kind": "type",
+                "prompt": "Утренняя еда. Допишите: What do you have for … ?",
+                "options": [],
+                "answers": [
+                  "breakfast",
+                  "What do you have for breakfast"
+                ],
+                "hint": "Начинается на br.",
+                "explanation": "Have breakfast: завтракать. Слово сложено из break и fast, «прервать пост».",
+                "spoken": "What do you have for breakfast?"
+              }
+            },
+            {
+              "id": "s06",
+              "speaker": "Radio",
+              "text": "Rice, an egg and one small tomato. I'm sorry about the tomato, Aravind.",
+              "meaning": "Рис, яйцо и один маленький помидор. Прости за помидор, Аравинд.",
+              "next": "s07",
+              "task": {
+                "kind": "choose",
+                "prompt": "Чего нет в его завтраке?",
+                "options": [
+                  "Яйца",
+                  "Риса",
+                  "Помидора",
+                  "Хлеба"
+                ],
+                "answers": [
+                  "Хлеба"
+                ],
+                "hint": "Он назвал три продукта: rice, egg, tomato.",
+                "explanation": "Rice, an egg, a tomato. О хлебе, bread, он не говорил.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s07",
+              "speaker": "Aravind",
+              "text": "One tomato every morning, from my garden. It's Jun. He's alive!",
+              "meaning": "Каждое утро один помидор с моей грядки. Это Джун. Он жив!",
+              "next": "s08"
+            },
+            {
+              "id": "s08",
+              "speaker": "Jun",
+              "text": "Yes, it's me. I'm Jun. I ask about everybody every hour.",
+              "meaning": "Да, это я. Я Джун. Я каждый час спрашиваю обо всех.",
+              "next": "s09",
+              "variants": [
+                {
+                  "flag": "asked-who",
+                  "text": "You asked my name on the first day. It's Jun. The battery is bad.",
+                  "meaning": "Вы спросили моё имя в первый же день. Я Джун. Батарея плохая."
+                }
+              ],
+              "task": {
+                "kind": "choose",
+                "prompt": "Скажите, что рады познакомиться.",
+                "options": [
+                  "Nice to meeting you, Jun.",
+                  "Nice to meet you, Jun.",
+                  "Nice meet to you, Jun."
+                ],
+                "answers": [
+                  "Nice to meet you, Jun."
+                ],
+                "hint": "Nice to и глагол без окончания.",
+                "explanation": "Nice to meet you говорят при первой встрече.",
+                "spoken": "Nice to meet you, Jun."
+              }
+            },
+            {
+              "id": "s09",
+              "speaker": "Jun",
+              "text": "I'm in the old house. I was ill. I'm better now, but I don't have any food.",
+              "meaning": "Я в старом доме. Я болел. Сейчас мне лучше, но у меня совсем нет еды.",
+              "next": "s10",
+              "task": {
+                "kind": "choose",
+                "prompt": "Что ему нужно?",
+                "options": [
+                  "Вода",
+                  "Лекарство",
+                  "Одеяло",
+                  "Еда"
+                ],
+                "answers": [
+                  "Еда"
+                ],
+                "hint": "Прислушайтесь к концу фразы.",
+                "explanation": "I don't have any food: у меня совсем нет еды.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s10",
+              "speaker": "Aravind",
+              "text": "Ask him about water.",
+              "meaning": "Спросите его о воде.",
+              "next": "s11",
+              "task": {
+                "kind": "choose",
+                "prompt": "Спросите, есть ли у него вода.",
+                "options": [
+                  "Do you have any water?",
+                  "Have you any water got?",
+                  "Are you have any water?"
+                ],
+                "answers": [
+                  "Do you have any water?"
+                ],
+                "hint": "Начните с Do you have.",
+                "explanation": "Do you have any water? В вопросе обычно any.",
+                "spoken": "Do you have any water?"
+              }
+            },
+            {
+              "id": "s11",
+              "speaker": "Jun",
+              "text": "Yes, there is snow, so there is water. And I have half an apple.",
+              "meaning": "Да, есть снег, значит, есть и вода. И у меня пол-яблока.",
+              "next": "s12"
+            },
+            {
+              "id": "s12",
+              "speaker": "Jun",
+              "text": "Someone was here when I was ill. In the morning there was hot tea next to me.",
+              "meaning": "Когда я болел, здесь кто-то был. Утром рядом со мной стоял горячий чай.",
+              "next": "",
+              "choices": [
+                {
+                  "text": "Who was it?",
+                  "meaning": "Кто это был?",
+                  "flag": "who-was-it",
+                  "next": "whowas"
+                },
+                {
+                  "text": "Was it good tea?",
+                  "meaning": "Чай был хороший?",
+                  "flag": "good-tea",
+                  "next": "goodtea"
+                }
+              ]
+            },
+            {
+              "id": "whowas",
+              "speaker": "Jun",
+              "text": "I don't know. My radio isn't here, and there are boots in the snow.",
+              "meaning": "Не знаю. Моей рации нет, а на снегу следы ботинок.",
+              "next": "two"
+            },
+            {
+              "id": "goodtea",
+              "speaker": "Jun",
+              "text": "It was the best tea of my life. But my radio is not here.",
+              "meaning": "Лучший чай в моей жизни. Только рации моей здесь нет.",
+              "next": "two"
+            },
+            {
+              "id": "two",
+              "speaker": "Jun",
+              "text": "I use the old radio on the wall. And there are two cups here. One is not mine.",
+              "meaning": "Я говорю по старой рации на стене. И здесь две чашки. Одна не моя.",
+              "next": "s16",
+              "task": {
+                "kind": "listen",
+                "prompt": "Сколько чашек в старом доме?",
+                "options": [
+                  "Две",
+                  "Одна",
+                  "Пять",
+                  "Три"
+                ],
+                "answers": [
+                  "Две"
+                ],
+                "hint": "Прислушайтесь к числу перед cups.",
+                "explanation": "Two cups. Одна из них чужая.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s16",
+              "speaker": "Aravind",
+              "text": "Nora and Sam went to you on Monday. With food for three days.",
+              "meaning": "Нора и Сэм пошли к тебе в понедельник. С едой на три дня.",
+              "next": "s17",
+              "task": {
+                "kind": "choose",
+                "prompt": "Когда они ушли?",
+                "options": [
+                  "В воскресенье",
+                  "Во вторник",
+                  "В понедельник",
+                  "В среду"
+                ],
+                "answers": [
+                  "В понедельник"
+                ],
+                "hint": "On и день недели.",
+                "explanation": "On Monday: в понедельник. С днями недели ставят on.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s17",
+              "speaker": "Aravind",
+              "text": "It's Wednesday today. Tell him the food is coming.",
+              "meaning": "Сегодня среда. Скажите ему, что еда скоро будет.",
+              "next": "s18",
+              "task": {
+                "kind": "build",
+                "prompt": "Подбодрите Джуна: еда уже в пути.",
+                "options": [
+                  "way",
+                  "on",
+                  "the",
+                  "The",
+                  "food",
+                  "is"
+                ],
+                "answers": [
+                  "The food is on the way."
+                ],
+                "hint": "Начните с The food is.",
+                "explanation": "On the way: в пути.",
+                "spoken": "The food is on the way."
+              }
+            },
+            {
+              "id": "s18",
+              "speaker": "Jun",
+              "text": "On the way? Nobody is here. Only snow.",
+              "meaning": "В пути? Здесь никого нет. Только снег.",
+              "next": ""
+            }
+          ]
+        },
+        {
+          "id": "two-lights",
+          "title": "Красная и зелёная",
+          "teaser": "На чужой чашке в старом доме написано имя. Нора спрашивает, хотите ли вы его услышать.",
+          "practiceUnitId": "a1.food-shopping",
+          "startNodeId": "s01",
+          "nodes": [
+            {
+              "id": "s01",
+              "speaker": "Fox",
+              "text": "Шесть часов пути, а прошло два дня. Аравинд крутит настройку. Сквозь треск пробивается женский голос, тихий, как из-под воды.",
+              "meaning": "",
+              "next": "s02"
+            },
+            {
+              "id": "s02",
+              "speaker": "Nora",
+              "text": "This is Nora. We can't see anything. Is anybody there?",
+              "meaning": "Это Нора. Мы ничего не видим. Там кто-нибудь есть?",
+              "next": "s03",
+              "task": {
+                "kind": "choose",
+                "prompt": "Спросите, слышит ли она вас.",
+                "options": [
+                  "Yes! Can you hears me?",
+                  "Yes! Do you can hear me?",
+                  "Yes! Can you hear me?"
+                ],
+                "answers": [
+                  "Yes! Can you hear me?"
+                ],
+                "hint": "Can стоит первым, глагол без окончания.",
+                "explanation": "В вопросе с can вспомогательный do не нужен: Can you hear me?",
+                "spoken": "Yes! Can you hear me?"
+              }
+            },
+            {
+              "id": "s03",
+              "speaker": "Nora",
+              "text": "Yes! Where are you?",
+              "meaning": "Да! Где вы?",
+              "next": "s04",
+              "task": {
+                "kind": "build",
+                "prompt": "Скажите, что вы на станции с Аравиндом.",
+                "options": [
+                  "I'm",
+                  "the",
+                  "with",
+                  "station",
+                  "Aravind",
+                  "at"
+                ],
+                "answers": [
+                  "I'm at the station with Aravind."
+                ],
+                "hint": "Сначала место, потом с кем.",
+                "explanation": "At the station: на станции.",
+                "spoken": "I'm at the station with Aravind."
+              }
+            },
+            {
+              "id": "s04",
+              "speaker": "Sam",
+              "text": "Sam here. We have two apples, some bread and cheese, and a little chocolate.",
+              "meaning": "Это Сэм. У нас два яблока, немного хлеба с сыром и чуть-чуть шоколада.",
+              "next": "s05",
+              "task": {
+                "kind": "listen",
+                "prompt": "Чего у них совсем мало?",
+                "options": [
+                  "Яблок",
+                  "Хлеба",
+                  "Чая",
+                  "Шоколада"
+                ],
+                "answers": [
+                  "Шоколада"
+                ],
+                "hint": "A little: чуть-чуть.",
+                "explanation": "A little chocolate: немножко шоколада. A little говорят о том, что не считают.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s05",
+              "speaker": "Aravind",
+              "text": "They need energy. What can they eat now?",
+              "meaning": "Им нужны силы. Что им сейчас съесть?",
+              "next": "s06",
+              "task": {
+                "kind": "choose",
+                "prompt": "Посоветуйте им съесть шоколад.",
+                "options": [
+                  "Eat some chocolate.",
+                  "Eating some chocolate.",
+                  "Eat a chocolates."
+                ],
+                "answers": [
+                  "Eat some chocolate."
+                ],
+                "hint": "Совет начинается прямо с глагола.",
+                "explanation": "Eat some chocolate. Для совета берут глагол без частицы и без you.",
+                "spoken": "Eat some chocolate."
+              }
+            },
+            {
+              "id": "s06",
+              "speaker": "Sam",
+              "text": "Good idea. And the apples?",
+              "meaning": "Хорошая мысль. А яблоки?",
+              "next": "s07",
+              "task": {
+                "kind": "type",
+                "prompt": "Пусть сохранят их для Джуна. Допишите: Save the … for Jun.",
+                "options": [],
+                "answers": [
+                  "apples",
+                  "Save the apples for Jun"
+                ],
+                "hint": "Их два, не забудьте окончание.",
+                "explanation": "Save the apples: сохраните яблоки. Их два, поэтому -s.",
+                "spoken": "Save the apples for Jun."
+              }
+            },
+            {
+              "id": "s07",
+              "speaker": "Nora",
+              "text": "Wait. I can see a light! A big one. Is that you?",
+              "meaning": "Подождите. Я вижу свет! Большой. Это вы?",
+              "next": "s08",
+              "variants": [
+                {
+                  "flag": "warm-kitchen",
+                  "text": "Wait. I can smell smoke! A warm kitchen. Is that you?",
+                  "meaning": "Подождите. Я чувствую дым! Тёплая кухня. Это вы?"
+                }
+              ],
+              "task": {
+                "kind": "build",
+                "prompt": "Объясните: да, станция позади них.",
+                "options": [
+                  "Yes,",
+                  "you",
+                  "behind",
+                  "station",
+                  "is",
+                  "the"
+                ],
+                "answers": [
+                  "Yes, the station is behind you."
+                ],
+                "hint": "Behind значит «позади».",
+                "explanation": "Behind you: позади вас. Теперь они понимают, куда идти дальше.",
+                "spoken": "Yes, the station is behind you."
+              }
+            },
+            {
+              "id": "s08",
+              "speaker": "Fox",
+              "text": "На карте от станции к старому дому тянется цепочка точек. На полях рукой Сэма: «Red tin: left. Green tin: right». Вот куда делись четыре банки.",
+              "meaning": "",
+              "next": "s09"
+            },
+            {
+              "id": "s09",
+              "speaker": "Sam",
+              "text": "I can see a tin on a stick! It is red.",
+              "meaning": "Вижу банку на палке! Красная.",
+              "next": "s10",
+              "task": {
+                "kind": "choose",
+                "prompt": "Подскажите, куда идти. Red tin: left.",
+                "options": [
+                  "Go left.",
+                  "Go straight.",
+                  "Go right."
+                ],
+                "answers": [
+                  "Go left."
+                ],
+                "hint": "Красная банка означает left.",
+                "explanation": "Go left: идите налево.",
+                "spoken": "Go left."
+              }
+            },
+            {
+              "id": "s10",
+              "speaker": "Sam",
+              "text": "Left. Now there is a green tin.",
+              "meaning": "Налево. Теперь зелёная банка.",
+              "next": "s11",
+              "task": {
+                "kind": "type",
+                "prompt": "Green tin: right. Допишите: Go …",
+                "options": [],
+                "answers": [
+                  "right",
+                  "Go right"
+                ],
+                "hint": "Пять букв, в середине gh.",
+                "explanation": "Go right: идите направо.",
+                "spoken": "Go right."
+              }
+            },
+            {
+              "id": "s11",
+              "speaker": "Nora",
+              "text": "There are two paths now. One is short. One is safe.",
+              "meaning": "Теперь две тропы. Одна короткая. Другая безопасная.",
+              "next": "",
+              "choices": [
+                {
+                  "text": "Take the short path.",
+                  "meaning": "Идите короткой.",
+                  "flag": "short-path",
+                  "next": "short"
+                },
+                {
+                  "text": "Take the safe path.",
+                  "meaning": "Идите безопасной.",
+                  "flag": "safe-path",
+                  "next": "safe"
+                }
+              ]
+            },
+            {
+              "id": "short",
+              "speaker": "Sam",
+              "text": "Fast, but not easy. One apple is in the snow now.",
+              "meaning": "Быстро, но непросто. Одно яблоко теперь в снегу.",
+              "next": "door"
+            },
+            {
+              "id": "safe",
+              "speaker": "Sam",
+              "text": "Slow, but fine. We still have two apples.",
+              "meaning": "Медленно, зато всё в порядке. У нас по-прежнему два яблока.",
+              "next": "door"
+            },
+            {
+              "id": "door",
+              "speaker": "Nora",
+              "text": "I can see a house! The door is closed.",
+              "meaning": "Вижу дом! Дверь закрыта.",
+              "next": "s15",
+              "task": {
+                "kind": "build",
+                "prompt": "Скажите Джуну, чтобы он открыл дверь.",
+                "options": [
+                  "Jun",
+                  "door,",
+                  "Open",
+                  "the"
+                ],
+                "answers": [
+                  "Open the door, Jun!"
+                ],
+                "hint": "Начните с Open.",
+                "explanation": "Open the door. Просьба начинается с глагола.",
+                "spoken": "Open the door, Jun!"
+              }
+            },
+            {
+              "id": "s15",
+              "speaker": "Fox",
+              "text": "В рации стук, скрип, потом три голоса сразу. Кто-то смеётся, кто-то плачет, кажется, это один и тот же человек.",
+              "meaning": "",
+              "next": "s16"
+            },
+            {
+              "id": "s16",
+              "speaker": "Sam",
+              "text": "Jun is eating bread and cheese. He is on his second cup of tea.",
+              "meaning": "Джун ест хлеб с сыром. Допивает вторую чашку чая.",
+              "next": "s17",
+              "task": {
+                "kind": "listen",
+                "prompt": "Что ест Джун?",
+                "options": [
+                  "Яблоко и шоколад",
+                  "Рис и яйцо",
+                  "Хлеб и сыр",
+                  "Суп и хлеб"
+                ],
+                "answers": [
+                  "Хлеб и сыр"
+                ],
+                "hint": "Два слова после eating.",
+                "explanation": "Bread and cheese: хлеб и сыр.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s17",
+              "speaker": "Nora",
+              "text": "There is a cup here with a name on it. It is not from our team.",
+              "meaning": "Здесь чашка, на ней имя. Она не из нашей команды.",
+              "next": "s18",
+              "task": {
+                "kind": "choose",
+                "prompt": "Что написано на чашке?",
+                "options": [
+                  "Рисунок",
+                  "Адрес",
+                  "Имя",
+                  "Дата"
+                ],
+                "answers": [
+                  "Имя"
+                ],
+                "hint": "С вами говорят о слове name.",
+                "explanation": "A name on it: на ней имя.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s18",
+              "speaker": "Nora",
+              "text": "Do you want to know the name?",
+              "meaning": "Хотите узнать это имя?",
+              "next": "s19",
+              "task": {
+                "kind": "type",
+                "prompt": "Согласитесь вежливо. Допишите: Yes, …",
+                "options": [],
+                "answers": [
+                  "please",
+                  "Yes, please",
+                  "Yes please"
+                ],
+                "hint": "Волшебное слово.",
+                "explanation": "Yes, please: да, пожалуйста.",
+                "spoken": "Yes, please."
+              }
+            },
+            {
+              "id": "s19",
+              "speaker": "Fox",
+              "text": "Нора читает имя вслух. Оно ваше.",
+              "meaning": "",
+              "next": ""
+            }
+          ]
+        },
+        {
+          "id": "the-fifth-cup",
+          "title": "Пятая чашка",
+          "teaser": "Сезон завершён. Серии можно пройти снова и выбрать иначе.",
+          "practiceUnitId": "a1.ordering-food",
+          "startNodeId": "s01",
+          "nodes": [
+            {
+              "id": "s01",
+              "speaker": "Fox",
+              "text": "К утру метель стихает. Под окнами скрипят лыжи, дверь распахивается, и в кухне становится тесно.",
+              "meaning": "",
+              "next": "s02"
+            },
+            {
+              "id": "s02",
+              "speaker": "Nora",
+              "text": "You look better! Do you remember me?",
+              "meaning": "Вы выглядите лучше! Вы меня помните?",
+              "next": "s03",
+              "task": {
+                "kind": "choose",
+                "prompt": "Вы узнали её по голосу. Скажите это.",
+                "options": [
+                  "You Nora. I know your voice.",
+                  "You're Nora. I know your voice.",
+                  "You're Nora. I knows your voice."
+                ],
+                "answers": [
+                  "You're Nora. I know your voice."
+                ],
+                "hint": "Нужно you're, а после I глагол без -s.",
+                "explanation": "You're Nora: вы Нора. I know, но he knows.",
+                "spoken": "You're Nora. I know your voice."
+              }
+            },
+            {
+              "id": "s03",
+              "speaker": "Nora",
+              "text": "Your plane stopped at the old house, not here. The snow was too bad.",
+              "meaning": "Ваш самолёт сел у старого дома, а не здесь. Снег был слишком сильный.",
+              "next": "s04",
+              "task": {
+                "kind": "choose",
+                "prompt": "Где сел самолёт?",
+                "options": [
+                  "На корабле",
+                  "У старого дома",
+                  "У станции",
+                  "В городе"
+                ],
+                "answers": [
+                  "У старого дома"
+                ],
+                "hint": "At the old house, not here.",
+                "explanation": "Not here: не здесь. Вы сначала попали к Джуну, а уже потом на станцию.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s04",
+              "speaker": "Jun",
+              "text": "I was ill. You made me tea, took my radio and walked here for help.",
+              "meaning": "Я болел. Вы заварили мне чай, взяли мою рацию и пошли сюда за помощью.",
+              "next": "s05",
+              "task": {
+                "kind": "listen",
+                "prompt": "Зачем вы пошли на станцию?",
+                "options": [
+                  "За помощью",
+                  "За рацией",
+                  "За чаем",
+                  "За лекарством"
+                ],
+                "answers": [
+                  "За помощью"
+                ],
+                "hint": "Последнее слово: help.",
+                "explanation": "For help: за помощью. Вы дошли, сказали всё Норе и проспали два дня.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s05",
+              "speaker": "Fox",
+              "text": "Выходит, потерялись не вы. Вы и были той самой помощью.",
+              "meaning": "",
+              "next": "s06"
+            },
+            {
+              "id": "s06",
+              "speaker": "Nora",
+              "text": "This journal is from the old house. The date line is between the two houses. When it is Monday here, what day is it there?",
+              "meaning": "Этот журнал из старого дома. Между домами проходит линия перемены дат. Когда здесь понедельник, какой день там?",
+              "next": "s07",
+              "task": {
+                "kind": "type",
+                "prompt": "Там уже следующий день. Напишите его по-английски.",
+                "options": [],
+                "answers": [
+                  "Tuesday",
+                  "It's Tuesday",
+                  "It is Tuesday"
+                ],
+                "hint": "Начинается на Tu.",
+                "explanation": "Tuesday: вторник. Вот откуда завтрашняя дата. А календарь с понедельника никто не отрывал.",
+                "spoken": "It's Tuesday."
+              }
+            },
+            {
+              "id": "s07",
+              "speaker": "Sam",
+              "text": "Enough questions. I am the cook, and everybody is hungry. Help me with the soup.",
+              "meaning": "Хватит вопросов. Я повар, и все голодные. Помогите мне с супом.",
+              "next": "s08",
+              "task": {
+                "kind": "build",
+                "prompt": "Спросите, что нам нужно.",
+                "options": [
+                  "do",
+                  "need",
+                  "What",
+                  "we"
+                ],
+                "answers": [
+                  "What do we need?"
+                ],
+                "hint": "Начните с What do.",
+                "explanation": "What do we need? Что нам нужно?",
+                "spoken": "What do we need?"
+              }
+            },
+            {
+              "id": "s08",
+              "speaker": "Sam",
+              "text": "Potatoes, onions and eggs. You know how many.",
+              "meaning": "Картошка, лук и яйца. Сколько, вы знаете.",
+              "next": "s09",
+              "task": {
+                "kind": "choose",
+                "prompt": "Вспомните код от двери.",
+                "options": [
+                  "Seven potatoes, two onions and nine eggs.",
+                  "Two potatoes, seven onions and nine eggs.",
+                  "Nine potatoes, two onions and seven eggs."
+                ],
+                "answers": [
+                  "Seven potatoes, two onions and nine eggs."
+                ],
+                "hint": "Семь, два, девять.",
+                "explanation": "7, 2, 9. Сэм плохо запоминает числа, зато рецепты никогда не забывает.",
+                "spoken": "Seven potatoes, two onions and nine eggs."
+              }
+            },
+            {
+              "id": "s09",
+              "speaker": "Sam",
+              "text": "First, cut the onions. Then boil the potatoes. The eggs are last.",
+              "meaning": "Сначала порежьте лук. Потом сварите картошку. Яйца в конце.",
+              "next": "s10",
+              "task": {
+                "kind": "choose",
+                "prompt": "Что кладут последним?",
+                "options": [
+                  "Яйца",
+                  "Картошку",
+                  "Лук",
+                  "Хлеб"
+                ],
+                "answers": [
+                  "Яйца"
+                ],
+                "hint": "Слово last.",
+                "explanation": "First: сначала, then: потом, last: в конце.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s10",
+              "speaker": "Sam",
+              "text": "Taste it. How is it?",
+              "meaning": "Попробуйте. Ну как?",
+              "next": "s11",
+              "task": {
+                "kind": "type",
+                "prompt": "Похвалите суп. Допишите: It's …",
+                "options": [],
+                "answers": [
+                  "delicious",
+                  "It's delicious",
+                  "It is delicious",
+                  "good",
+                  "It's good",
+                  "very good",
+                  "It's very good",
+                  "great",
+                  "It's great",
+                  "tasty",
+                  "It's tasty"
+                ],
+                "hint": "Например, слово на del-.",
+                "explanation": "Delicious: очень вкусно. Подходят и good, и great, и tasty.",
+                "spoken": "It's delicious."
+              }
+            },
+            {
+              "id": "s11",
+              "speaker": "Sam",
+              "text": "And two apples for Jun. All the way through the snow.",
+              "meaning": "И два яблока для Джуна. Через весь этот снег.",
+              "next": "s12",
+              "variants": [
+                {
+                  "flag": "short-path",
+                  "text": "And one apple for Jun. The other is still in the snow.",
+                  "meaning": "И одно яблоко для Джуна. Второе так и лежит в снегу."
+                }
+              ]
+            },
+            {
+              "id": "s12",
+              "speaker": "Sam",
+              "text": "I put a cup on the table for every person. Then everybody comes home.",
+              "meaning": "Я ставлю на стол чашку для каждого. Тогда все возвращаются домой.",
+              "next": "s13",
+              "variants": [
+                {
+                  "flag": "asked-cups",
+                  "text": "Aravind told you about the cups. Look at number five.",
+                  "meaning": "Аравинд рассказывал вам о чашках. Посмотрите на пятую."
+                }
+              ],
+              "task": {
+                "kind": "choose",
+                "prompt": "Для кого пятая чашка?",
+                "options": [
+                  "Для гостей",
+                  "Для лисы",
+                  "Для лётчика",
+                  "Для вас"
+                ],
+                "answers": [
+                  "Для вас"
+                ],
+                "hint": "В команде четверо. Кто пятый?",
+                "explanation": "For every person: для каждого. Пятый человек здесь вы.",
+                "spoken": ""
+              }
+            },
+            {
+              "id": "s13",
+              "speaker": "Fox",
+              "text": "Вы поворачиваете чашку к лампе. Теперь царапины складываются в слово. Это «welcome».",
+              "meaning": "",
+              "next": "s14"
+            },
+            {
+              "id": "s14",
+              "speaker": "Aravind",
+              "text": "Can you pass the bread, please?",
+              "meaning": "Передадите хлеб, пожалуйста?",
+              "next": "s15",
+              "task": {
+                "kind": "choose",
+                "prompt": "Протяните хлеб.",
+                "options": [
+                  "I'm here.",
+                  "Here are you.",
+                  "Here you are."
+                ],
+                "answers": [
+                  "Here you are."
+                ],
+                "hint": "Эту фразу говорят, когда что-то подают.",
+                "explanation": "Here you are: вот, пожалуйста. В первый день вы отвечали I’m here.",
+                "spoken": "Here you are."
+              }
+            },
+            {
+              "id": "s15",
+              "speaker": "Nora",
+              "text": "The plane comes on Friday. What would you like to do?",
+              "meaning": "Самолёт прилетает в пятницу. Что вы хотите делать?",
+              "next": "",
+              "choices": [
+                {
+                  "text": "I'd like to stay.",
+                  "meaning": "Я хочу остаться.",
+                  "flag": "stay",
+                  "next": "stayed"
+                },
+                {
+                  "text": "I'd like to go home.",
+                  "meaning": "Я хочу домой.",
+                  "flag": "go-home",
+                  "next": "left"
+                }
+              ]
+            },
+            {
+              "id": "stayed",
+              "speaker": "Nora",
+              "text": "Good. Dinner is at seven.",
+              "meaning": "Хорошо. Ужин в семь.",
+              "next": "end"
+            },
+            {
+              "id": "left",
+              "speaker": "Nora",
+              "text": "Then take the cup with you. It is yours.",
+              "meaning": "Тогда возьмите чашку с собой. Она ваша.",
+              "next": "end"
+            },
+            {
+              "id": "end",
+              "speaker": "Fox",
+              "text": "Вечером вы открываете журнал и впервые ставите верную дату.",
+              "meaning": "",
+              "next": "",
+              "variants": [
+                {
+                  "flag": "stay",
+                  "text": "Вечером вы срываете с календаря три листка и пишете в журнале верную дату. Внизу добавляете: «Five people. Five cups».",
+                  "meaning": ""
+                },
+                {
+                  "flag": "go-home",
+                  "text": "В пятницу самолёт поднимается над льдом. Внизу горит прожектор. В рюкзаке, завёрнутая в свитер, едет чашка.",
+                  "meaning": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

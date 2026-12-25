@@ -21,11 +21,11 @@ namespace LearnEnglish
 			_view.MissionPresenter.HideMissionPanel();
 			_view.BeginPractice();
 			var exercise = _view.Session.Current;
-			_view.B(EverydayUi.homeButton).text = _view.T(
-				_view.VocabularyPresenter.ReturnToVocabulary ? "vocabularyReturn" :
-				_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary ? "personalVocabularyReturn" :
-				_view.Session.Source == SessionPlanner.ManualPracticeSource ? "skipTopicButton" : "homeButton"
-			);
+			_view.B(EverydayUi.homeButton).text = !_view.VocabularyPresenter.ReturnToVocabulary &&
+				!_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary &&
+				_view.Session.Source == SessionPlanner.ManualPracticeSource
+					? _view.T("skipTopicButton")
+					: _view.NavigationPresenter.LessonReturnLabel();
 			UpdateHintButton();
 			bool hasSource = exercise.HasTranscript;
 			_view.Show(EverydayUi.sourcePractice, hasSource);
@@ -74,7 +74,6 @@ namespace LearnEnglish
 				!_view.Session.HasPersonalVocabularySteps);
 			_view.L(EverydayUi.dialogueText).text = exercise.dialogue ?? string.Empty;
 			_view.Show(EverydayUi.dialogueText, exercise.IsDialogue);
-			_view.PartnerPresenter.ShowDialogue(exercise.IsDialogue ? exercise.dialogue : null);
 			_view.Show(EverydayUi.reference, false);
 			_view.Show(EverydayUi.feedback, false);
 			_view.Show(EverydayUi.selfReportButton, false);
@@ -136,12 +135,21 @@ namespace LearnEnglish
 		{
 			_view.Session.UseHint();
 			_view.L(EverydayUi.referenceTitle).text = _view.T(rule ? "ruleTitle" : "hintTitle");
-			_view.L(EverydayUi.referenceText).text =
-				rule
-					? _view.Curriculum.UnitFor(_view.Session.Current.id).rule
-					: _view.Session.AlternateContext?.hint ?? _view.Session.Current.hint;
+			if (rule)
+				RuleCard.Show(_view.E(EverydayUi.referenceRule),
+					_view.Curriculum.UnitFor(_view.Session.Current.id), key => _view.T(key));
+			else
+				_view.L(EverydayUi.referenceText).text =
+					_view.Session.AlternateContext?.hint ?? _view.Session.Current.hint;
+			ShowReferenceRule(rule);
 			_view.L(EverydayUi.assistedStatus).text = _view.Session.Assisted ? _view.T("assisted") : string.Empty;
 			_view.Show(EverydayUi.reference, true);
+		}
+
+		private void ShowReferenceRule(bool rule)
+		{
+			_view.Show(EverydayUi.referenceRule, rule);
+			_view.Show(EverydayUi.referenceText, !rule);
 		}
 
 		internal void ShowNextHint()
@@ -167,10 +175,10 @@ namespace LearnEnglish
 			};
 			_view.L(EverydayUi.referenceTitle).text = _view.T(titleKey);
 			_view.L(EverydayUi.referenceText).text = text;
+			ShowReferenceRule(false);
 			_view.L(EverydayUi.assistedStatus).text = _view.T("assisted");
 			_view.Show(EverydayUi.reference, true);
 			_view.CompanionPresenter.ShowHint();
-			_view.PartnerPresenter.Ponder("dialoguePortrait");
 			UpdateHintButton();
 		}
 
@@ -305,7 +313,7 @@ namespace LearnEnglish
 			MarkChoices(picked);
 			_view.E(EverydayUi.answerControls).SetEnabled(false);
 			_view.B(EverydayUi.skipButton).SetEnabled(false);
-			_view.B(EverydayUi.homeButton).text = _view.T("homeButton");
+			_view.B(EverydayUi.homeButton).text = _view.NavigationPresenter.LessonReturnLabel();
 			_view.Show(EverydayUi.reference, false);
 			_view.Show(EverydayUi.feedback, true);
 			AnswerOutcome outcome = _view.Session.Evaluation.Outcome;
@@ -323,7 +331,6 @@ namespace LearnEnglish
 				: _view.T("expected", _view.Session.Current.answers[0]);
 			ShowGivenAnswer(picked, outcome);
 			_view.CompanionPresenter.React(outcome);
-			_view.PartnerPresenter.React("dialoguePortrait", outcome);
 			_view.Show(EverydayUi.expectedAnswer, !_view.Session.UsesPairs);
 			_view.L(EverydayUi.explanation).text = _view.Session.AlternateContext?.explanation
 				?? _view.Session.Current.explanation;
@@ -365,7 +372,7 @@ namespace LearnEnglish
 
 			_view.E(EverydayUi.answerControls).SetEnabled(false);
 			_view.B(EverydayUi.skipButton).SetEnabled(false);
-			_view.B(EverydayUi.homeButton).text = _view.T("homeButton");
+			_view.B(EverydayUi.homeButton).text = _view.NavigationPresenter.LessonReturnLabel();
 			_view.Show(EverydayUi.reference, false);
 			_view.Show(EverydayUi.feedback, true);
 			_view.Show(EverydayUi.selfReportButton, false);

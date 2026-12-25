@@ -2,6 +2,183 @@
 
 ## Current verification
 
+### Station Aurora pilot adventure
+
+Covers LE-475, LE-477, LE-478, LE-480, LE-481, LE-482 and LE-484 on 25 December 2026, Unity `7000.0.0b2` in the open Editor.
+
+- `AdventureSessionTests` cover the graph checks, the four task formats, branches, saved progress and refused writes.
+  `AdventurePlayModeTests` open the season from Practice and play its scenes in the real scene flow.
+- EditMode passed **788/788**. PlayMode passed **96/96**. An earlier run was 95/96: `VisibleFocusPlayModeTests` measured a
+  2 px border in a 600x720 Game view that a cancelled capture had left behind; the test now sets 1280x720 itself. Three story lines were
+  corrected after these runs; the adventure tests and the validators passed again on the final text.
+- `ScreenCapturePlayModeTests` passed with no finding at 600x720, 960x540 and 1280x720 in every style, with the new adventure screens.
+  Earlier runs the same day failed and led to fixes: time buttons on Today, the size of plot choice buttons, and Settings pushed off the
+  menu by a long story at 960x540. A sample of the 600x720 and 960x540 captures was viewed.
+- `Validate-Content.py` passed with six adventure episodes; `Test-ContentValidator.py` passed 47 tests.
+
+Limits: no native speaker reviewed the English and no learner played the season, so whether the plot is interesting is not known
+(LE-483). No Player build, device, touch or audio check. The validator proves the episode structure, not the quality of the story.
+
+### LE-476 One companion with stories
+
+`CompanionChatterTests` check the length of the lines, the number of plain stories per host and the rule that a line never gives
+away the answer. The test runs are the same as in "Station Aurora pilot adventure" above.
+
+Limits: the facts in the stories were written from memory and were not checked against sources (LE-505). Nobody but the author judged the tone.
+
+### LE-238 Consistent navigation
+
+Four new cases in `MainNavigationPlayModeTests` cover, for all five Practice tools, the marked section, visible tabs, Back,
+Escape, and Settings or a tab opened from the tool; leaving an open story by a tab; placement state across Settings and its
+step back; and a dictionary lesson with Settings and the My Words form. Unity `7000.0.0b2` compiled without errors. EditMode
+passed **743/743** before a last UXML/USS-only correction; PlayMode passed **94/94** after it. `Validate-Content.py` and
+`Build-Content.py --check` passed.
+
+`ScreenCapturePlayModeTests` first found that a button with a child icon does not measure its text, so the arrow is now the
+button background. After the fix it passed at 600x720 and 960x540. At 1280x720 it still fails with eight findings, all for the
+Today fox button and all part of open LE-475. A sample of the captures was viewed.
+
+Limits: closing an open dropdown by Escape before its screen is written but not tested. No Player build, device check or
+manual live Play.
+
+### JL-163 `JsonLocalizationProvider` tests — Unity verification pending
+
+Added EditMode tests for retrieved text with and without format arguments, missing keys, the supported `ru` locale and
+the unsupported-locale refusal. Runtime code was unchanged. Unity compilation and the focused EditMode run were not
+performed because Junie Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`. `git diff --check` passed;
+Git printed only line-ending conversion warnings. No Unity pass is claimed.
+
+### JL-164 `PersonalVocabularyImportBackupRepository` tests — Unity verification pending
+
+Added EditMode tests for null store and snapshot refusals, a detached verified backup, and a mismatched read-back refusal.
+Runtime code was unchanged. Unity compilation and the focused EditMode run were not performed because Junie Lite does not
+run Unity Editor; the task is escalated to `Sonnet / Sol`. `git diff --check` passed; Git printed only line-ending
+conversion warnings. No Unity pass is claimed.
+
+### JL-165 `PersonalVocabularyRepository` tests — Unity verification pending
+
+Added EditMode tests for a null store, a stored JSON `null` that remains unchanged and blocks subsequent writes, and a null
+save snapshot. Existing tests also cover the missing-slot round trip and preservation of an unsupported-version save.
+Runtime code was unchanged. Unity compilation and the focused EditMode run were not performed because Junie Lite does not
+run Unity Editor; the task is escalated to `Sonnet / Sol`. `git diff --check` passed with a line-ending conversion warning.
+No Unity pass is claimed.
+
+### JL-166 `PersonalVocabularyTransferCodec` tests — Unity verification pending
+
+Added direct EditMode tests for the `Serialize(null)` parameter refusal and `VocabulariesMatch` on equivalent, differing and
+null vocabulary snapshots. Runtime code was unchanged. Unity compilation and the focused EditMode run were not performed
+because Junie Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`. `git diff --check` passed; Git warned
+that `docs/TASKS.md` LF line endings will be converted to CRLF. No Unity pass is claimed.
+
+### JL-167 `ProfileRepository` tests — Unity verification pending
+
+Added EditMode tests that reject a stored JSON `null` profile while preserving its original contents, and reject discarding
+when no checkpoint is unavailable without creating a save. Existing tests cover invalid profile data, blocked writes while
+a checkpoint is unavailable, and successful explicit discard. Runtime code was unchanged by this task; Unity compilation
+and the focused `SessionCheckpointTests` run were not performed because Junie Lite does not run Unity Editor. The task is
+escalated to `Sonnet / Sol`; no Unity pass is claimed.
+
+### JL-168 `ProfileDocument` tests — Unity verification pending
+
+Added direct EditMode coverage for `ToSaveState()` mapping profile fields, detaching a non-empty checkpoint copy, and
+treating an empty checkpoint as absent. Unity compilation and the focused `SessionCheckpointTests` run were not performed
+because Junie Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`. No Unity pass is claimed.
+
+### JL-169 `LocalProfileDiagnostics` tests — Unity verification pending
+
+Added direct EditMode tests for UTF-8 JSON byte counts and null snapshot/store refusals, measured save results and persisted
+size, aggregate learning-activity logging without learner identifiers, silence for an empty profile, and null-profile
+rejection. Runtime code was unchanged. Unity compilation and the focused `LocalProfileDiagnosticsTests` run were not
+performed because Junie Lite does not run Unity Editor; the task is escalated to `Sonnet / Sol`. No Unity pass is claimed.
+
+### JL-161 and JL-162 `StoryProgressSession` tests
+
+The focused `StoryProgressSessionTests` run covers constructor null dependencies, unknown stories, choice validation,
+closing and replaying stories, and navigation or retry behavior while a save is pending. Unity Editor `7000.0.0b2`
+compiled the updated test assembly, and all **22/22** focused EditMode tests passed. After the run, the Editor remained in
+Edit Mode with `compiling=false`, `compilationFailed=false`, and `groundTruth.consoleErrors=0`.
+
+The captured Console history also contains an earlier error at `2026-12-25T08:50:24Z` for
+`Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll` (“Broken assembly … this assembly can cause crashes in the runtime”);
+it predates this test run and did not correspond to a current compile error. No PlayMode, Player build, device or manual
+live Play verification was performed.
+
+### LE-227 Paused plan after a My Words change
+
+Each personal step now stores the version of its entry. `PersonalVocabularyPausedPlanTests` covers a changed pending entry,
+deleted answered entries, a plan with nothing left, a mission plan, reload from both save slots and the choice between slots.
+`EditingAWordRemovesOnlyItsCardFromThePausedPlan` edits a word in the running UI, continues at the next step and repeats it
+after a restart. Unity `7000.0.0b2` compiled without errors; the full suites passed: EditMode **713/713**, PlayMode **88/88**.
+`Validate-Content.py` and `Build-Content.py --check` passed.
+
+Limits: import with a paused plan was not run through the UI. If a word is edited, steps are answered, and the word is then
+restored to its exact old text, a restart may pick the older save slot and repeat a step; this case was found by reading.
+No Player build, device check or manual live Play.
+
+### JL-160 `SettingsSession` tests
+
+Added constructor refusal coverage for null repository/settings arguments and invalid settings, Local/Unspecified
+`RecordLearningActivity` timestamps, sound and motion preference changes (including unchanged values), weekly-theme lesson
+counts within the recorded week, and `RecordWeeklyThemeLesson` acceptance, duplicate/theme/goal boundaries and postcard
+award. Unity Editor `7000.0.0b2` completed compilation and all 38 focused `SettingsTests` passed; runtime code was unchanged.
+The JL-160 task entry was corrected to match the constructor's actual exception contracts.
+
+### JL-159 `DailyWordReminderSession` tests
+
+Added constructor refusal coverage for null `catalog` and `scheduler`, plus direct `DisableAsync` coverage for canceling
+owned notifications and the empty-schedule idempotence boundary. Unity recompilation succeeded, and all 15 focused
+`DailyWordTests` passed; runtime code was unchanged.
+
+### JL-158 `AdSession` tests
+
+Added parameterized EditMode coverage for the constructor rejecting null `ads`, `settings`, `clock` and `save`
+dependencies, asserting each `ArgumentNullException` parameter name. Unity recompilation completed successfully
+(`compilationFailed=false`), and all four focused `AdSessionTests` passed; runtime code was unchanged.
+
+### JL-157 `WeeklyReviewSession` tests
+
+Added EditMode coverage for all three null constructor dependencies, unknown practice strands, NaN and positive/negative
+infinity from the monotonic clock in `TrackActivity` and `RecordUserInteraction`, and Local/Unspecified UTC values in
+`TrackActivity`. The `RecordUserInteraction` cases use a sequenced clock to exercise its post-tracking time validation.
+Unity recompilation completed successfully (`compilationFailed=false`), and all 23 focused `WeeklyReviewTests` passed;
+runtime code was unchanged.
+
+### JL-156 `PersonalVocabularyTransferService` tests
+
+Added EditMode coverage for `ApplyImportAsync` rejecting null, foreign, invalid-mode and already-applied previews, a
+concurrent import while the first load is pending, vocabulary changed since preview, and a repository read-back mismatch
+after a write. Unity recompilation completed successfully (`compilationFailed=false`), and all seven focused
+`PersonalVocabularyTransferServiceTests` passed; runtime code was unchanged.
+
+### JL-155 `PersonalVocabularyTransferService` tests
+
+Added EditMode tests for the constructor rejecting null `repository`, `codec` and `backup` dependencies, verifying each
+`ArgumentNullException` parameter name. Unity recompilation completed successfully (`compilationFailed=false`), and all
+three focused `PersonalVocabularyTransferServiceTests` passed; runtime code was unchanged.
+
+### JL-154 `PersonalVocabularyImportPreview` tests
+
+Added six EditMode tests for owner identity, detached current/merge/replace snapshots, empty-vocabulary boundaries, and the
+`MarkApplied` state transition. Since the preview's tested members are internal to the application assembly, the tests
+invoke them through reflection without changing runtime code. Unity recompilation succeeded (`compilationFailed=false`),
+and all six focused `PersonalVocabularyImportPreviewTests` passed.
+
+### JL-153 `PersonalVocabularySession` import tests
+
+Added `AcceptVerifiedImport` coverage for replacing the current vocabulary with an imported detached snapshot and for
+accepting an empty valid vocabulary to clear existing entries. The success path does not write to the repository.
+Unity recompilation completed with `compilationFailed=false`, and all 12 focused `PersonalVocabularySessionTests` passed;
+runtime code was unchanged.
+
+### JL-152 `PersonalVocabularySession` tests
+
+Added EditMode tests for all three null constructor arguments, deleting an unknown entry without writes or state changes,
+retrying when no save is pending, and both `AcceptVerifiedImport` refusals. The pending-save case verifies that a failed
+write remains pending and that import rejection does not mutate the session or repository. Unity recompilation succeeded
+(`compilationFailed=false`), and all 10 focused `PersonalVocabularySessionTests` passed, including the seven new cases;
+the full Unity EditMode suite also completed with exit code 0 (the returned summary did not expose its total test count).
+Runtime code was unchanged.
+
 ### JL-151 `MissionSessionFactory` tests
 
 Added EditMode coverage for `Create` refusals and success, `FindDefinition` and `FindMissionLevel` results,
@@ -4099,3 +4276,29 @@ Editor 7000.0.0b2, isolated save directories, 2026-12-24.
   TopicNavigation 4. EditMode 588/588.
 - The full PlayMode suite did not report a result in one run (the test status was lost after a test-runner scene-restore
   error), so it is not claimed. Not run: the explicit all-screens capture, a Player build, any device.
+
+## LE-231 Practice hub
+
+Editor 7000.0.0b2, isolated save directories, 2026-12-25.
+
+- Full suites: EditMode 743/743, PlayMode 90/90. The working tree also held uncommitted tests from other tasks. `Validate-Content.py`,
+  `Build-Content.py --check` and `Test-ContentValidator.py` passed.
+- `TopicSearchTests` covers ranking, both languages, common endings, empty and unmatched queries and the authored curriculum.
+  `TopicNavigationPlayModeTests` searches in the running UI, opens a result, keeps the Today route, clears the query, and compares subject
+  card widths in five styles at 1280, 960 and 600 units.
+- `ScreenCapturePlayModeTests` ran at 600x720, 960x540 and 1280x720 and now includes the search results. No finding concerns Practice at
+  any size. The run passed at 960x540 on the final styles. It fails at 600x720 (a time button on Today) and at 1280x720 (the Today fox button); see LE-475. The Today
+  styles were not changed here. An earlier 600x720 run on the same day passed, so that finding does not appear in every run.
+- The capture test measured the page height before a new style was laid out and stopped above the tools; it now waits two frames.
+- Captures of the catalog were read in Calm at all three sizes, Anime city and Manga at 600x720 and Race at 1280x720. Neon was only audited.
+
+## LE-232 Progress screen
+
+Editor 7000.0.0b2, 2026-12-25. The working tree also held uncommitted work from other tasks.
+
+- EditMode 788 passed. PlayMode, run by class: `ProgressDashboard` 2/2, `MainNavigation` 7/7, `ResponsiveLayout` 3/3, `VisibleFocus` 1/1.
+  The rest of PlayMode was not run. `Validate-Content.py` ran without errors.
+- `ScreenCapturePlayModeTests` passed with no finding at 600x720, 960x540 and 1280x720. Two Progress captures were read (1280x720 and
+  600x720, Anime city).
+- Collapsing of a finished level was not exercised: no test profile has every card of a level recalled.
+- No check on a phone, with touch or with a mouse wheel.

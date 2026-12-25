@@ -52,7 +52,7 @@ namespace LearnEnglish.Tests
 			Assert.That(reviewPlan.steps, Has.Length.EqualTo(1));
 			Assert.That(reviewPlan.steps[0].source, Is.EqualTo(SessionPlanner.PersonalVocabularySource));
 			Assert.That(reviewPlan.steps[0].personalEntryId, Is.EqualTo(entry.id));
-			Assert.That(reviewPlan.personalVocabularyVersion, Is.EqualTo(_curriculum.PersonalVocabularyVersion));
+			Assert.That(reviewPlan.steps[0].personalEntryVersion, Is.EqualTo(_curriculum.PersonalEntryVersion(entry.id)));
 			Assert.That(todayPlan.steps.Any(step => step.source == SessionPlanner.PersonalVocabularySource), Is.True);
 
 			var session = new LessonSession(_curriculum, new MemoryRepository(), profile);
@@ -94,47 +94,6 @@ namespace LearnEnglish.Tests
 			Assert.That(session.Profile.items.Single().recalls, Is.EqualTo(1));
 			Assert.That(session.Profile.lastUnit, Is.Empty);
 			Assert.That(session.SkillProfile.skills, Is.Empty);
-		}
-
-		[UnityTest]
-		public IEnumerator PersonalVocabularyCheckpointBecomesUnavailableWhenItsContentChanges()
-		{
-			var entry = CreatePersonalEntry("personal-meeting", "meeting", "an arranged discussion");
-			_curriculum.SetPersonalVocabularyEntries(new[] { entry });
-			var unit = _curriculum.PersonalUnitForEntry(entry.id);
-			var profile = LearningPolicy.Record(
-				new Profile { lastUnit = First.id }, unit.id, unit.exercises[0], true, false,
-				_now.AddDays(-3), updateResumeUnit: false
-			);
-			profile.items.Single(item => item.id == unit.exercises[0].id).dueTicks = _now.AddDays(-1).Ticks;
-			var repository = new MemoryRepository();
-			var session = new LessonSession(_curriculum, repository, profile);
-			var plan = SessionPlanner.Build(
-				new SessionRequest { source = SessionPlanner.ReviewOnlySource, budget = 5, seed = 9 },
-				_curriculum,
-				profile,
-				_now
-			);
-			session.StartPlan(plan, _now);
-			Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
-			var save = session.PersistAsync().GetAwaiter();
-			while (!save.IsCompleted)
-				yield return null;
-			save.GetResult();
-			var staleCheckpoint = session.LastCheckpoint;
-			Assert.That(session.HasPersonalVocabularyCheckpoint, Is.True);
-
-			var unrelated = CreatePersonalEntry("personal-other", "other", "not in the plan");
-			session.UpdatePersonalVocabularyEntries(new[] { entry, unrelated });
-			Assert.That(session.CheckpointUnavailable, Is.False);
-			staleCheckpoint.Validate(_curriculum);
-
-			entry.example = "The meeting starts at nine.";
-			session.UpdatePersonalVocabularyEntries(new[] { entry, unrelated });
-
-			Assert.That(session.CheckpointUnavailable, Is.True);
-			Assert.That(session.LastCheckpoint, Is.Null);
-			Assert.Throws<ArgumentException>(() => staleCheckpoint.Validate(_curriculum));
 		}
 	}
 }

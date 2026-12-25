@@ -8,6 +8,28 @@ namespace LearnEnglish.Tests
 	public sealed class CurriculumContentTests : LearningTestBase
 	{
 		[Test]
+		public void EveryRuleCardHasItsFourAuthoredParts()
+		{
+			foreach (var unit in _curriculum.units)
+			{
+				Assert.That(unit.pattern, Is.Not.Empty, unit.id);
+				Assert.That(unit.mistake, Is.Not.Empty, unit.id);
+				Assert.That(unit.Explanation, Is.Not.Empty, unit.id);
+				Assert.That(unit.Examples, Is.Not.Empty, unit.id);
+				Assert.That(unit.Explanation + "\n\n" + unit.Examples, Is.EqualTo(unit.rule), unit.id);
+			}
+		}
+
+		[Test]
+		public void RuleWithoutExamplesIsOnlyAnExplanation()
+		{
+			var unit = new Unit { rule = "Пояснение" };
+
+			Assert.That(unit.Explanation, Is.EqualTo("Пояснение"));
+			Assert.That(unit.Examples, Is.Empty);
+		}
+
+		[Test]
 		public void EntireCurriculumHasValidChoicesAndExplanations()
 		{
 			_curriculum.Validate();

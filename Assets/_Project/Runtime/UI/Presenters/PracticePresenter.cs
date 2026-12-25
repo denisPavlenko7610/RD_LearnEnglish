@@ -8,11 +8,115 @@ namespace LearnEnglish
 {
 	internal sealed class PracticePresenter
 	{
+		private const int TopicResultCount = 8;
+		private static readonly string[] ToolButtons =
+		{
+			nameof(EverydayUi.vocabularyButton), nameof(EverydayUi.pictureVocabularyButton),
+			nameof(EverydayUi.personalVocabularyButton), nameof(EverydayUi.phrasebookButton), "storiesButton",
+			nameof(EverydayUi.placementButton)
+		};
+
 		private readonly EverydayView _view;
+		private TopicSearch _topicSearch;
+		private int[] _foundUnits = Array.Empty<int>();
 
 		internal PracticePresenter(EverydayView view)
 		{
 			_view = view;
+		}
+
+		internal void BindCatalog()
+		{
+			_view.L("practiceToolsTitle").text = _view.T("practiceToolsTitle");
+			foreach (string name in ToolButtons)
+			{
+				var button = _view.B(name);
+				button.Q<Label>(className: "tool-name").text = _view.T(name);
+				button.Q<Label>(className: "tool-note").text = _view.T(name + "Note");
+			}
+
+			_topicSearch = new TopicSearch(_view.Curriculum, theme => _view.T("subject_" + theme));
+			var search = _view.Root.Q<TextField>("topicSearch");
+			search.label = _view.T("topicSearch");
+			search.RegisterValueChangedCallback(change => RenderSearch(change.newValue));
+			_view.B("topicSearchClear").text = _view.T("topicSearchClear");
+			_view.B("topicSearchClear").clicked += () =>
+			{
+				ClearSearch();
+				search.Focus();
+			};
+			for (int i = 0; i < TopicResultCount; i++)
+			{
+				int row = i;
+				_view.B("topicResult" + i).clicked += () => SelectSearchResult(row);
+			}
+		}
+
+		internal void OpenCatalog()
+		{
+			ClearSearch();
+			ReturnToCatalog();
+		}
+
+		internal void ReturnToCatalog()
+		{
+			if (_view.Track != null)
+				SelectTrack(null);
+			else
+				ShowTopic(false);
+		}
+
+		private void ClearSearch()
+		{
+			_view.Root.Q<TextField>("topicSearch").SetValueWithoutNotify(string.Empty);
+			RenderSearch(string.Empty);
+		}
+
+		private void RenderSearch(string query)
+		{
+			bool searching = !string.IsNullOrWhiteSpace(query);
+			_foundUnits = _topicSearch.Find(query);
+			_view.Show("topicResults", searching);
+			_view.Show("practiceSubjectsHead", !searching);
+			_view.Show(nameof(EverydayUi.subjectTabs), !searching);
+			_view.Show("practiceTools", !searching);
+			_view.L("topicResultsNote").text = _foundUnits.Length == 0
+				? _view.T("topicSearchEmpty")
+				: _view.T(_foundUnits.Length > TopicResultCount ? "topicSearchMore" : "topicSearchFound",
+					_foundUnits.Length, TopicResultCount);
+			for (int i = 0; i < TopicResultCount; i++)
+			{
+				var row = _view.B("topicResult" + i);
+				bool found = i < _foundUnits.Length;
+				row.EnableInClassList(EverydayView.Hidden, !found);
+				if (!found)
+					continue;
+
+				var unit = _view.Curriculum.units[_foundUnits[i]];
+				row.Q<Label>(className: EverydayView.LadderLevelClass).text = LevelLabel(unit.level);
+				row.Q<Label>(className: EverydayView.LadderTitleClass).text = unit.title;
+				row.Q<Label>(className: EverydayView.LadderEvidenceClass).text = string.IsNullOrEmpty(unit.theme)
+					? string.Empty
+					: _view.T("subject_" + unit.theme);
+			}
+		}
+
+		private void SelectSearchResult(int row)
+		{
+			if (row >= _foundUnits.Length)
+				return;
+
+			OpenUnit(_foundUnits[row]);
+		}
+
+		internal void OpenUnit(int index)
+		{
+			_view.SelectedUnitIndex = index;
+			_view.Track = null;
+			string theme = _view.Curriculum.units[index].theme;
+			_view.Subject = string.IsNullOrEmpty(theme) ? null : theme;
+			ShowTopic(true);
+			RenderTopic();
 		}
 
 		internal void ShowTopic(bool open)
@@ -45,7 +149,7 @@ namespace LearnEnglish
 			);
 			_view.L(EverydayUi.topicTitle).text = unit.title;
 			_view.L(EverydayUi.topicGoal).text = unit.goal;
-			_view.L(EverydayUi.topicRule).text = unit.rule;
+			RuleCard.Show(_view.E(EverydayUi.topicRule), unit, key => _view.T(key));
 			var recalledIds = RecalledIds();
 			var delayedIds = DelayedRecallIds();
 			int recalled = unit.exercises.Count(exercise => recalledIds.Contains(exercise.id));
@@ -63,8 +167,6 @@ namespace LearnEnglish
 			_view.L(EverydayUi.unitCounter).text = _view.Track == null ? position : LevelLabel(unit.level) + " · " +
 				position;
 			_view.Show(EverydayUi.levelTabs, _view.Track == null);
-			_view.Show(EverydayUi.subjectTabs, _view.Track == null);
-			_view.B(EverydayUi.subjectAll).EnableInClassList(EverydayView.Selected, _view.Subject == null);
 			foreach (string subject in Themes.Ids)
 				_view.Root.Q<Button>(EverydayView.SubjectButtonName(subject)).EnableInClassList(EverydayView.Selected,
 					subject == _view.Subject);

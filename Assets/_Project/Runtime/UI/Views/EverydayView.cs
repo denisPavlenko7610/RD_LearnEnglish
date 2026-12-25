@@ -39,7 +39,6 @@ namespace LearnEnglish
 		internal const string LadderEvidenceClass = "ladder-evidence";
 		internal CompanionPresenter CompanionPresenter { get; private set; }
 		internal EffectsPresenter EffectsPresenter { get; private set; }
-		internal PartnerPresenter PartnerPresenter { get; private set; }
 		internal ExercisePresenter ExercisePresenter { get; private set; }
 		internal MissionPresenter MissionPresenter { get; private set; }
 		internal NavigationPresenter NavigationPresenter { get; private set; }
@@ -53,6 +52,7 @@ namespace LearnEnglish
 		internal RewardPresenter RewardPresenter { get; private set; }
 		internal SettingsPresenter SettingsPresenter { get; private set; }
 		internal StoriesPresenter StoriesPresenter { get; private set; }
+		internal AdventurePresenter AdventurePresenter { get; private set; }
 		internal VocabularyPresenter VocabularyPresenter { get; private set; }
 		private static readonly EverydayUi[] TimeButtons = { EverydayUi.time5, EverydayUi.time10, EverydayUi.time15 };
 		internal Curriculum Curriculum { get; set; }
@@ -69,8 +69,7 @@ namespace LearnEnglish
 		internal IClock Clock { get; set; }
 		internal bool SettingsOpen { get; set; }
 		internal string HomeNavigationTarget { get; set; } = MainNavToday;
-		internal string SelectedNavigationTarget { get; set; } = MainNavToday;
-		private string _shownGuide;
+		private bool _guideShown;
 		private bool _lightReturnSuggested;
 		internal VisualElement Root { get; set; }
 		internal int SelectedUnitIndex { get; set; }
@@ -108,7 +107,6 @@ namespace LearnEnglish
 
 			CompanionPresenter = new CompanionPresenter(this);
 			EffectsPresenter = new EffectsPresenter(this);
-			PartnerPresenter = new PartnerPresenter(this);
 			ExercisePresenter = new ExercisePresenter(this);
 			MissionPresenter = new MissionPresenter(this);
 			NavigationPresenter = new NavigationPresenter(this);
@@ -122,6 +120,7 @@ namespace LearnEnglish
 			RewardPresenter = new RewardPresenter(this);
 			SettingsPresenter = new SettingsPresenter(this);
 			StoriesPresenter = new StoriesPresenter(this);
+			AdventurePresenter = new AdventurePresenter(this);
 			VocabularyPresenter = new VocabularyPresenter(this);
 		}
 
@@ -150,7 +149,8 @@ namespace LearnEnglish
 			DailyWordReminderSession dailyWordReminder = null,
 			IWordSpeech wordSpeech = null,
 			IInterstitialAds ads = null,
-			ISoundEffects sounds = null
+			ISoundEffects sounds = null,
+			AdventureSession adventures = null
 		)
 		{
 			if (Session != null)
@@ -213,11 +213,11 @@ namespace LearnEnglish
 			foreach (EverydayUi id in new[]
 				{
 					EverydayUi.continueButton, EverydayUi.reviewButton, EverydayUi.previousUnit, EverydayUi.nextUnit,
-					EverydayUi.startButton, EverydayUi.homeButton,
+					EverydayUi.startButton,
 					EverydayUi.hintButton, EverydayUi.ruleButton, EverydayUi.checkButton, EverydayUi.skipButton,
 					EverydayUi.advanceButton, EverydayUi.retryButton,
 					EverydayUi.dismissButton,
-					EverydayUi.settingsButton, EverydayUi.settingsDone, EverydayUi.doneContinue, EverydayUi.doneHome,
+					EverydayUi.settingsButton, EverydayUi.settingsDone, EverydayUi.doneContinue,
 					EverydayUi.welcomeZero, EverydayUi.welcomeChoose,
 					EverydayUi.checkpointDiscard, EverydayUi.rateEasy, EverydayUi.rateRight, EverydayUi.rateHard,
 					EverydayUi.coldRecallButton, EverydayUi.adviceStay,
@@ -225,12 +225,15 @@ namespace LearnEnglish
 				})
 				B(id).text = T(id.ToString());
 			B(EverydayUi.settingsButton).clicked += SettingsPresenter.ToggleSettings;
+			B("settingsBack").text = T("settingsBack");
+			B("settingsBack").clicked += SettingsPresenter.CloseSettings;
 			B("themeButton").Q<Label>().text = T("themeButton");
 			B("themeButton").clicked += SettingsPresenter.OpenThemes;
 			B(EverydayUi.settingsDone).clicked += SettingsPresenter.CloseSettings;
 			NavigationPresenter.BindMainNavigation();
 			B("practiceBack").text = T("practiceBack");
-			B("practiceBack").clicked += () => PracticePresenter.ShowTopic(false);
+			B("practiceBack").clicked += PracticePresenter.ReturnToCatalog;
+			PracticePresenter.BindCatalog();
 			L("focusTitle").text = T("focusTitle");
 			L("focusNote").text = T("focusNote");
 			L("dailyWordReminderTitle").text = T("dailyWordReminderTitle");
@@ -314,7 +317,7 @@ namespace LearnEnglish
 			B(EverydayUi.filterAll).clicked += () => PracticePresenter.SelectTrack(null);
 			B(EverydayUi.filterWords).clicked += () => PracticePresenter.SelectTrack(Unit.WordTrack);
 			B(EverydayUi.filterPhrasal).clicked += () => PracticePresenter.SelectTrack(Unit.PhrasalTrack);
-			B(EverydayUi.subjectAll).text = T("subjectAll");
+			B(EverydayUi.subjectAll).Q<Label>().text = T("subjectAll");
 			B(EverydayUi.subjectAll).clicked += () => PracticePresenter.SelectSubject(null);
 			foreach (string subject in Themes.Ids)
 			{
@@ -365,12 +368,13 @@ namespace LearnEnglish
 			MissionPresenter.BindMissionUi();
 			StoriesPresenter.StoryProgressSession = storyProgress;
 			StoriesPresenter.BindStoryUi();
+			AdventurePresenter.Session = adventures;
+			AdventurePresenter.Bind();
 			ProgressPresenter.BindProgressUi();
 			BindAds(ads);
 			EffectsPresenter.Sounds = sounds;
 			EffectsPresenter.Bind();
 			CompanionPresenter.Bind();
-			PartnerPresenter.Bind();
 			RewardPresenter.Bind();
 			ShowHome();
 		}
@@ -433,26 +437,44 @@ namespace LearnEnglish
 				!E(EverydayUi.exerciseBody).ClassListContains(Hidden) &&
 				E("missionPanel").ClassListContains(Hidden);
 			E("lessonDock").EnableInClassList(Hidden, !visible);
+			UpdateScreenHeader();
 			bool lesson = !E(EverydayUi.lessonScreen).ClassListContains(Hidden);
-			string guide = GuideKey();
-			E("lessonCompanion").EnableInClassList(Hidden, lesson
-				? !E("missionPanel").ClassListContains(Hidden) || !E("lessonDone").ClassListContains(Hidden)
-				: guide == null);
-			if (!lesson && guide != null && guide != _shownGuide)
-				CompanionPresenter.ShowGuide(guide);
-			_shownGuide = lesson ? null : guide;
+			bool guide = !lesson && GuideNeeded();
+			E("lessonCompanion").EnableInClassList(Hidden, !lesson && !guide);
+			bool guideOpened = guide && !_guideShown;
+			_guideShown = guide;
+			if (guideOpened)
+				CompanionPresenter.ShowGuide();
 		}
 
-		private string GuideKey()
+		private void UpdateScreenHeader()
 		{
-			if (!E(EverydayUi.settingsScreen).ClassListContains(Hidden))
-				return "foxGuideSettings";
-			if (!E("progressScreen").ClassListContains(Hidden))
-				return "foxGuideProgress";
-			if (!E(EverydayUi.homeScreen).ClassListContains(Hidden))
-				return E("practiceSection").ClassListContains(Hidden) ? null : "foxGuidePractice";
-			return "foxGuideReading";
+			bool practice = IsVisible(nameof(EverydayUi.homeScreen)) && IsVisible("practiceSection") &&
+				IsVisible("practiceTopic");
+			bool any = ShowHeaderSlot("headerPractice", practice);
+			any |= ShowHeaderSlot("headerLesson", IsVisible(nameof(EverydayUi.lessonScreen)));
+			any |= ShowHeaderSlot("headerVocabulary", IsVisible(nameof(EverydayUi.vocabularyScreen)));
+			any |= ShowHeaderSlot("headerPersonalVocabulary", IsVisible(nameof(EverydayUi.personalVocabularyScreen)));
+			any |= ShowHeaderSlot("headerProgress", IsVisible("progressScreen"));
+			any |= ShowHeaderSlot("headerAdventure", IsVisible("adventureScreen"));
+			any |= ShowHeaderSlot("headerStory", IsVisible("storyScreen"));
+			any |= ShowHeaderSlot("headerPlacement", IsVisible(nameof(EverydayUi.placementScreen)));
+			any |= ShowHeaderSlot("headerSettings", IsVisible(nameof(EverydayUi.settingsScreen)));
+			E("screenHeader").EnableInClassList(Hidden, !any);
 		}
+
+		private bool IsVisible(string name) => !E(name).ClassListContains(Hidden);
+
+		private bool ShowHeaderSlot(string name, bool visible)
+		{
+			E(name).EnableInClassList(Hidden, !visible);
+			return visible;
+		}
+
+		private bool GuideNeeded() => E(EverydayUi.settingsScreen).ClassListContains(Hidden) &&
+			E("progressScreen").ClassListContains(Hidden) &&
+			E(EverydayUi.homeScreen).ClassListContains(Hidden) &&
+			(E("adventureScreen").ClassListContains(Hidden) || E("adventureScene").ClassListContains(Hidden));
 
 		internal void FocusAndReveal(VisualElement element)
 		{
@@ -543,7 +565,8 @@ namespace LearnEnglish
 		{
 			if (Busy || Session.HasPendingSave ||
 				PersonalVocabularyPresenter.PersonalVocabularySession.HasPendingSave ||
-				StoriesPresenter.StoryProgressSession?.HasPendingSave == true)
+				StoriesPresenter.StoryProgressSession?.HasPendingSave == true ||
+				AdventurePresenter.Session?.HasPendingSave == true)
 				return;
 
 			LessonOpen = false;
@@ -558,10 +581,13 @@ namespace LearnEnglish
 			VocabularyPresenter.ReturnToVocabulary = false;
 			PlacementPresenter.PlacementOpen = false;
 			ProgressPresenter.ProgressOpen = false;
+			StoriesPresenter.CloseReader();
+			AdventurePresenter.Close();
 			Show(EverydayUi.placementScreen, false);
 			Show(EverydayUi.vocabularyScreen, false);
 			Show(EverydayUi.personalVocabularyScreen, false);
 			Show("storyScreen", false);
+			Show("adventureScreen", false);
 			Show("progressScreen", false);
 			Show(EverydayUi.homeScreen, true);
 			Show(EverydayUi.lessonScreen, false);
@@ -575,11 +601,9 @@ namespace LearnEnglish
 			Show(EverydayUi.welcomeCard, ShouldWelcome());
 			RenderCheckpointRecovery();
 			RenderTime();
-			CompanionPresenter.Greet(pending, _lightReturnSuggested);
-			PartnerPresenter.ShowHome(pending, _lightReturnSuggested);
+			CompanionPresenter.ShowHome(pending, _lightReturnSuggested);
 			PracticePresenter.RenderTopic();
 			SettingsPresenter.RefreshDailyWordReminder();
-			NavigationPresenter.SetMainNavigationSelection(HomeNavigationTarget);
 			NavigationPresenter.ShowHomeTarget();
 		}
 
@@ -596,6 +620,7 @@ namespace LearnEnglish
 			B(EverydayUi.vocabularyButton).SetEnabled(!unavailable);
 			B(EverydayUi.pictureVocabularyButton).SetEnabled(!unavailable);
 			B(EverydayUi.phrasebookButton).SetEnabled(!unavailable);
+			B("adventureButton").SetEnabled(!unavailable);
 			B("storiesButton").SetEnabled(!unavailable && StoriesPresenter.StoryProgressSession != null);
 			B(EverydayUi.checkpointDiscard).SetEnabled(unavailable && !Busy);
 		}
@@ -771,8 +796,9 @@ namespace LearnEnglish
 				return;
 			}
 
-			var previousOutcome = checkpoint.outcomes[checkpoint.cursor - 1];
-			ShowCurrent(Curriculum.UnitFor(previousOutcome.exerciseId));
+			ShowCurrent(checkpoint.cursor == 0
+				? null
+				: Curriculum.UnitFor(checkpoint.outcomes[checkpoint.cursor - 1].exerciseId));
 		}
 
 		private void ContinueToday(int maxRepairs, int maxPlanSteps = 0)
@@ -863,15 +889,16 @@ namespace LearnEnglish
 			IntroOpen = true;
 			L(EverydayUi.introTitle).text = T("ruleTitle");
 			var unit = Curriculum.UnitFor(Session.Current.id);
-			L(EverydayUi.introRule).text = Session.CurrentIsPersonalVocabulary
-				? T("personalVocabularyIntroduction")
-				: unit.rule;
+			var card = E(EverydayUi.introRule);
+			if (Session.CurrentIsPersonalVocabulary)
+				RuleCard.ShowText(card, T("personalVocabularyIntroduction"), key => T(key));
+			else
+				RuleCard.Show(card, unit, key => T(key));
 			bool hasModel = !Session.CurrentIsPersonalVocabulary && !string.IsNullOrEmpty(unit.modelPhrase);
 			Show(EverydayUi.modelPractice, hasModel);
 			L(EverydayUi.modelPhrase).text = unit.modelPhrase;
 			Show(EverydayUi.lessonIntro, true);
 			Show(EverydayUi.exerciseBody, false);
-			CompanionPresenter.ShowRule();
 			FocusAndReveal(B(EverydayUi.beginButton));
 		}
 
@@ -892,7 +919,7 @@ namespace LearnEnglish
 		private bool HasPendingLessonSave => Session?.HasPendingSave == true ||
 			MissionPresenter.MissionSession?.HasPendingSave == true;
 
-		private void OpenLessonExitConfirmation()
+		internal void OpenLessonExitConfirmation()
 		{
 			if (Busy || LessonExitOpen)
 				return;
@@ -912,7 +939,7 @@ namespace LearnEnglish
 			FocusAndReveal(B("lessonExitStay"));
 		}
 
-		private void CancelLessonExit()
+		internal void CancelLessonExit()
 		{
 			if (!LessonExitOpen)
 				return;
@@ -1119,8 +1146,9 @@ namespace LearnEnglish
 				? T("closingSaved") + " " + ReviewSummary()
 				: last ? T("lessonDoneLastNote") : T("lessonDoneNote", unit.LessonSize(lesson));
 			B(EverydayUi.doneContinue).text = T(_closing ? "closingContinue" : "doneContinue");
-			B(EverydayUi.doneHome).text = T(personalPractice ? "personalVocabularyReturn" : _closing ? "closingHome"
-				: "doneHome");
+			B(EverydayUi.doneHome).text = _closing && !personalPractice
+				? T("closingHome")
+				: NavigationPresenter.LessonReturnLabel();
 			Show(EverydayUi.doneContinue, !personalPractice);
 			Show(EverydayUi.doneHome, true);
 			B(EverydayUi.doneContinue).EnableInClassList("primary", !_closing && !personalPractice);
@@ -1257,7 +1285,7 @@ namespace LearnEnglish
 			Show(EverydayUi.doneHome, true);
 			L(EverydayUi.doneTitle).text = T("sessionEmptyTitle");
 			L(EverydayUi.doneNote).text = T("sessionEmptyNote");
-			B(EverydayUi.doneHome).text = T("doneHome");
+			B(EverydayUi.doneHome).text = NavigationPresenter.LessonReturnLabel();
 			FocusAndReveal(B(EverydayUi.doneHome));
 		}
 
@@ -1533,72 +1561,24 @@ namespace LearnEnglish
 
 		private void OnKey(KeyDownEvent evt)
 		{
-			if (LessonExitOpen)
-			{
-				if (evt.keyCode == KeyCode.Escape)
-				{
-					evt.StopImmediatePropagation();
-					evt.PreventDefault();
-					CancelLessonExit();
-				}
-
-				return;
-			}
-
-			if (SettingsOpen)
-			{
-				if (evt.keyCode == KeyCode.Escape)
-					SettingsPresenter.CloseSettings();
-
-				return;
-			}
-			if (VocabularyPresenter.VocabularyOpen && evt.keyCode == KeyCode.Escape)
-			{
-				ShowHome();
-				return;
-			}
-			if (PersonalVocabularyPresenter.PersonalVocabularyOpen)
-			{
-				if (evt.keyCode == KeyCode.Escape)
-					PersonalVocabularyPresenter.BackFromPersonalVocabulary();
-
-				return;
-			}
-			if (!E("storyScreen").ClassListContains(Hidden))
-			{
-				if (evt.keyCode == KeyCode.Escape)
-					StoriesPresenter.BackFromStoryScreen();
-
-				return;
-			}
-			if (PlacementPresenter.PlacementOpen)
-			{
-				if (evt.keyCode == KeyCode.Escape)
-					PlacementPresenter.LeavePlacement();
-
-				return;
-			}
-			if (ProgressPresenter.ProgressOpen)
-			{
-				if (evt.keyCode == KeyCode.Escape)
-				{
-					evt.StopImmediatePropagation();
-					evt.PreventDefault();
-					ProgressPresenter.CloseProgress();
-				}
-
-				return;
-			}
-			if (!LessonOpen)
-				return;
-
 			if (evt.keyCode == KeyCode.Escape)
+			{
+				if (!NavigationPresenter.GoBack())
+					return;
+
+				evt.StopImmediatePropagation();
+				evt.PreventDefault();
+				return;
+			}
+			if (AdventurePresenter.HandleKey(evt))
 			{
 				evt.StopImmediatePropagation();
 				evt.PreventDefault();
-				OpenLessonExitConfirmation();
 				return;
 			}
+			if (LessonExitOpen || SettingsOpen || !LessonOpen)
+				return;
+
 			if (MissionPresenter.MissionSession == null && SubmitChoiceFromKey(evt))
 				return;
 			if (evt.keyCode != KeyCode.Return && evt.keyCode != KeyCode.KeypadEnter)

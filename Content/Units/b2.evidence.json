@@ -4,6 +4,8 @@
   "title": "Причина или совпадение",
   "goal": "Отделить наблюдение от вывода о причине.",
   "rule": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.\n\nThe figures suggest a small improvement. — Цифры указывают на небольшое улучшение.\nSeasonal demand may have affected the results. — На результаты мог повлиять сезонный спрос.",
+  "pattern": "… suggests … · may have + participle",
+  "mistake": "account for требует for: the figures account for the change, а не «account the change».",
   "exercises": [
     {
       "id": "b2.evidence.01",

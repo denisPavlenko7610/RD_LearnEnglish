@@ -16,9 +16,6 @@ namespace LearnEnglish.PlayTests
 	[PostBuildCleanup("LearnEnglish.Editor.PlayFromBootTestScope")]
 	public sealed class ScreenCapturePlayModeTests : BootFlowTestBase
 	{
-		private const int Width = 600;
-		private const int Height = 720;
-
 		private static readonly string[] Themes =
 		{
 			"sunrise", "meadow", "sky", "lavender", "daylight", "dusk", "midnight", "ocean", "forest", "ember"
@@ -28,7 +25,10 @@ namespace LearnEnglish.PlayTests
 		private static readonly string[] CapturedThemes = { "sunrise", "midnight" };
 
 		private readonly SortedSet<string> _findings = new();
+		private readonly HashSet<string> _adventureKinds = new();
 		private string _output;
+		private int _width;
+		private int _height;
 		private PanelSettings _panel;
 		private PanelScaleMode _scaleMode;
 		private float _scale;
@@ -38,15 +38,17 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		[Explicit("Writes captures of every screen; run by name.")]
 		[Timeout(900000)]
-		public IEnumerator CaptureEveryScreenInEveryLookAtNarrowSize()
+		public IEnumerator CaptureEveryScreenInEveryLook([Values(600, 960, 1280)] int width)
 		{
-			_output = Path.GetFullPath(Path.Combine("TestResults", "captures", Width + "x" + Height));
+			_width = width;
+			_height = width == 960 ? 540 : 720;
+			_output = Path.GetFullPath(Path.Combine("TestResults", "captures", _width + "x" + _height));
 			if (Directory.Exists(_output))
 				Directory.Delete(_output, true);
 			Directory.CreateDirectory(_output);
 			Application.runInBackground = true;
 			PlayModeWindow.GetRenderingResolution(out _previousWidth, out _previousHeight);
-			PlayModeWindow.SetCustomRenderingResolution(Width, Height, "Capture " + Width + "x" + Height);
+			PlayModeWindow.SetCustomRenderingResolution((uint)_width, (uint)_height, "Capture " + _width + "x" + _height);
 
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen"));
@@ -56,7 +58,7 @@ namespace LearnEnglish.PlayTests
 			_panel.scaleMode = PanelScaleMode.ConstantPixelSize;
 			_panel.scale = 1;
 			yield return WaitFor(
-				() => Mathf.Abs(Root.layout.width - Width) < 1 && Mathf.Abs(Root.layout.height - Height) < 1,
+				() => Mathf.Abs(Root.layout.width - _width) < 1 && Mathf.Abs(Root.layout.height - _height) < 1,
 				"narrow panel size"
 			);
 
@@ -64,6 +66,9 @@ namespace LearnEnglish.PlayTests
 
 			Press("mainNavPractice");
 			yield return Visit("practice-catalog");
+			Root.Q<TextField>("topicSearch").value = "работа";
+			yield return Visit("practice-search");
+			Press("topicSearchClear");
 			Press("subjectWork");
 			yield return Visit("practice-topic");
 
@@ -91,6 +96,35 @@ namespace LearnEnglish.PlayTests
 			yield return Settle();
 			Press("storyLibraryBack");
 
+			yield return Open("adventureButton");
+			yield return Visit("adventure-shelf");
+			Press("adventureEpisodeOpen0");
+			yield return Visit("adventure-fox");
+			for (int step = 0; step < 60 && !Shown("adventureDone"); step++)
+			{
+				if (Shown("adventureChoices"))
+				{
+					yield return Visit("adventure-choice");
+					Press("adventureChoice0");
+				}
+				else if (Shown("adventureHint"))
+				{
+					string kind = Shown("adventureOptions") ? "options" : Shown("adventureAssembly") ? "build" : "type";
+					Press("adventureHint");
+					if (_adventureKinds.Add(kind))
+						yield return Visit("adventure-" + kind);
+					Press("adventureReveal");
+					if (_adventureKinds.Add(kind + "-solved"))
+						yield return Visit("adventure-" + kind + "-solved");
+				}
+				else if (Shown("adventureNext"))
+					Press("adventureNext");
+				yield return Settle();
+			}
+			yield return Visit("adventure-done");
+			Press("adventureShelfButton");
+			Press("adventureBack");
+
 			yield return Open("placementButton");
 			yield return Visit("placement-start");
 			if (Shown("placementStart"))
@@ -103,7 +137,7 @@ namespace LearnEnglish.PlayTests
 			}
 			yield return Visit("placement-result");
 
-			Press(Shown("placementManual") ? "placementManual" : "placeLeave");
+			Press(Shown("placementManual") ? "placementManual" : "placementBack");
 			yield return Settle();
 			Press("mainNavToday");
 			yield return Settle();
@@ -127,7 +161,7 @@ namespace LearnEnglish.PlayTests
 				yield return Settle();
 				yield return Visit("lesson-feedback");
 			}
-			for (int step = 0; step < 40 && !Shown("doneHome"); step++)
+			for (int step = 0; step < 40 && !Shown("lessonDone"); step++)
 			{
 				if (Shown("lessonIntro"))
 					Press("beginButton");
@@ -137,7 +171,7 @@ namespace LearnEnglish.PlayTests
 					Press("skipButton");
 				yield return Settle();
 			}
-			Assert.That(Shown("doneHome"), Is.True, "The plan did not finish.");
+			Assert.That(Shown("lessonDone"), Is.True, "The plan did not finish.");
 			yield return Visit("lesson-done");
 
 			yield return DestroyOwners();
@@ -164,6 +198,10 @@ namespace LearnEnglish.PlayTests
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen"), "today after leaving the mission");
 			yield return Visit("today-returning");
+			bool foxDay = Shown("homeFoxButton");
+			Root.Q("homeCharacter").EnableInClassList("hidden", !foxDay);
+			Root.Q("homeFoxButton").EnableInClassList("hidden", foxDay);
+			yield return Visit("today-other-host");
 			Press("mainNavProgress");
 			yield return WaitFor(() => Shown("progressScreen"));
 			yield return Visit("progress");
@@ -220,6 +258,8 @@ namespace LearnEnglish.PlayTests
 			{
 				string look = Looks[index % Looks.Length];
 				ApplyStyle(app, CapturedThemes[index], look);
+				yield return null;
+				yield return null;
 				yield return Capture(scroll, screen, CapturedThemes[index] + "-" + look);
 			}
 

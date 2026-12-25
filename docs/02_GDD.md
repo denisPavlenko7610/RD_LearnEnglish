@@ -100,17 +100,26 @@ This replaces the earlier ban on mascots. The same day the owner rejected a chil
 - **Expressions.** Each character has nine expressions with small anime marks (note, sweat drop, exclamation, question,
   stars, spark). They vary after correct and incorrect answers and hints; none of them mocks or scolds the learner. The
   character on Today changes daily.
-- **Character lines.** Each character has their own voice: Nora reads, Rin is dry, Lilia travels, Jun is sleepy, Sam runs a
-  cafe, Aravind is calm, Kai is dramatic. On Today the character says one line and another on each press. After a dialogue
-  answer the partner adds one line to the feedback. Lines are jokes and support: they never contain the answer, hurry,
-  shame or mention a missed day.
-- **Dialogue partners.** Seven characters (Nora, Rin, Lilia, Jun, Sam, Aravind, Kai) stand in for the people in dialogues. A dialogue
-  card and a mission show the partner's portrait and name; the expression changes after the answer. The portrait is
-  chosen from the speaker's name, so the same speaker always looks the same. It gives no clue to the answer.
-- **Fox.** One fox greets the learner on Today, sits beside the task in a lesson, explains how to approach the
-  current format and reacts to the answer. After a mistake it is calm and helpful, never sad or disappointed. Pressing
-  it opens the next voluntary hint, with the same assisted-answer rule as the hint button. It never gives away an answer
-  by itself and never sends messages about absence.
+- **One companion at a time.** The product owner decided this on 25 December 2026. A fox and a person never speak on the same
+  screen. One host stands on Today; one host is always visible in the left rail during a lesson, a mission, the result and
+  the reading and word screens. Practice, Progress and Settings keep only their banner art.
+- **Hosts.** The fox, Nora, Rin, Lilia, Jun, Sam, Aravind and Kai take turns: a new host of the day on Today (Rin has no large
+  art and appears only in the rail) and a new host after every three cards in a lesson. In a dialogue or a mission the
+  conversation partner becomes the host under their own name, so the same speaker always looks the same.
+- **Stories, not tips.** A host never explains how to solve a card. With each new card, and on each press, the host tells one
+  curious thing: a true fact, where a word came from, or a small moment from their life. Each has a field: the fox knows animals,
+  Nora books and words, Rin technology, Lilia travel, Jun sound and sleep, Sam food, Aravind plants, Kai speed, space and film. Each
+  host has 24 stories of at most 120 characters; one host does not repeat a story in a session until all were told.
+- **Humour.** The product owner rejected simple jokes on 25 December 2026. A line must stay interesting with the joke removed. No
+  slapstick, forced puns, food theft, clumsiness or talking tails; when in doubt, write it without humour. Reactions are short
+  and human.
+- **English in lines.** Most lines are entirely Russian. An English word appears mainly when the line is about that word and is explained in
+  the same line; it is shown in bold. A story is never learning evidence.
+- **No leaks.** Before an answer a story may not contain an English word that stands anywhere on the current card. Missions,
+  placement, dictionary and story screens use only stories without English.
+- **Reactions.** After an answer, hint, skip or finished lesson the host adds one line. Lines never contain the answer, hurry,
+  mock, shame or mention a missed day. Pressing the host opens another story, never a hint; hints stay on their own
+  button.
 - **Milestones.** Twelve milestones are calculated from saved evidence: first correct card, independent recall (10, 100,
   500), delayed recall (5, 50, 250), confirmed can-do statements (1, 10, 40) and completed topics (1, 10). They are
   never lost, bought or needed to open content, and do not certify a level.
@@ -179,6 +188,24 @@ MissionRunner показывает только authored intent-переходы
 Экран миссии показывает цель, роль NPC и историю чата; роль повторяется у каждой реплики персонажа. Каждый переход содержит полные authored английские варианты ответа. Текст сопоставляется только точной нормализацией этих вариантов; неизвестный ответ сохраняется как `NeedsSelfCheck`, показывает authored примеры без красной ошибки и ведёт по fallback. Сырой введённый текст не входит в историю или checkpoint: история показывает сохранённый authored вариант, self-check либо пропуск. Подсказка отмечает текущий ответ assisted до раскрытия и не подтверждает навык. Реплики NPC только текстовые; озвучивания реплик в приложении нет. Shadowing использует короткую текущую авторскую реплику NPC: пользователь повторяет её вручную без таймера и ограничения количества повторов. Собственную необязательную временную запись можно слушать в обычном или медленном темпе офлайн. Она служит только самопроверке и не получает автоматической оценки произношения/беглости, не создаёт mastery, recall или evidence миссии. Завершение миссии не подтверждает can-do; явный выход сохраняет terminal state, а checkpoint остаётся до отдельного подтверждённого закрытия итогового экрана после завершения или выхода.
 
 Пример: «Перенести встречу» — коллега предлагает 10:00, пользователь просит после обеда, коллега уточняет 14:00, пользователь подтверждает. Допустимы `Could we move it to the afternoon?`, `Can we reschedule for this afternoon?`, а при свободном ответе неизвестный вариант получает self-check, не красный крест. Перенос: через несколько дней нужно перенести звонок врачу, а не встречу.
+
+### Story topics
+
+The product owner chose the direction on 25 December 2026. The pilot season "Station Aurora" (food, A1) is implemented; other seasons wait.
+
+- The learner is the hero. Characters speak to them, and their answers change what happens next.
+- The setting is unusual: a mystery, an expedition, a space station, a night train that is not on the timetable. Everyday topics (food,
+  travel, home, work, health) are studied inside the adventure because the plot needs them, not as a cafe or shop sketch.
+- One season is one topic with six episodes and one question that is answered in the last one. Each episode has a turn and at least one
+  choice with a visible consequence. No choice is punished, and every path teaches the same targets.
+- Tension comes from the mystery. No gore, cruelty, politics or religion, and the humour rule of the companions applies.
+- The fox narrates in Russian, everyone else speaks English. One speaker is on screen at a time and replaces the companion in the rail. The
+  translation of a line, the hint and the answer are always available.
+- A wrong answer leaves the task open for another try and changes nothing in the plot. Only an explicit choice changes the plot.
+- A listening task hides the line until it is answered. Without an English voice on the device the line is shown as text.
+- Scene tasks are practice, not evidence: they never change skill progress or reviews. An episode ends with the lines that needed help and
+  a button that opens ordinary cards of the linked topic, where evidence and review follow the normal rules.
+- An episode opens after the previous one is finished and can be replayed; a replay forgets only the choices of that episode.
 
 ### Мир и интерес
 
@@ -256,7 +283,7 @@ Learners may export their personal entries to a versioned JSON document, copy it
 
 Before applying an import, validate the full document and show a preview with separate merge and replace outcomes. Merge deduplicates only entries with the same normalized term and meaning and identical example, note and skill link; it keeps distinct meanings and differing contexts as separate entries. If an imported stable ID belongs to a different sense, assign a new ID so existing review history is not silently attributed to another meaning. Replace is a separate explicit choice and retains every imported sense and context, except for such ID remapping.
 
-Before either mutation, reload the current dictionary, reject a stale preview, and create and verify a detached backup of the existing entries. Invalid or unsupported exports, stale previews and backup failures do not change the active dictionary. A change or deletion of a personal entry used by a checkpoint makes that checkpoint unavailable until the learner explicitly discards that checkpoint; it does not discard the learning profile or the backup. Editing entries the checkpoint does not use keeps it. Unsupported or damaged existing vocabulary data stays preserved and read-only.
+Before either mutation, reload the current dictionary, reject a stale preview, and create and verify a detached backup of the existing entries. Invalid or unsupported exports, stale previews and backup failures do not change the active dictionary. A change or deletion of a personal entry removes only the steps of that entry from a paused plan, answered or not; the other steps, their answers and the active time stay, and the plan resumes at the next remaining step. Attempts already recorded in the learning profile stay. A plan with no steps and no mission left is forgotten. Editing entries the plan does not use keeps it whole. Unsupported or damaged existing vocabulary data stays preserved and read-only.
 
 ## Advertising
 
