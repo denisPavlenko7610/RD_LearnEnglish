@@ -92,6 +92,36 @@ that do not reveal the answer or its initial letters. `Build-Content.py`, `Valid
 passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a1.bus-stop.json`.
 Unity EditMode tests were not run; the content checks required for this task passed.
 
+### JL-183 `a1.bus-vocabulary` meaning hints
+
+Replaced the 16 first-letter hints in `a1.bus-vocabulary` and the 15 matching review-context hints with short Russian meaning or use
+hints that do not reveal the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check`
+passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a1.bus-vocabulary.json`.
+Unity EditMode tests were not run; the content checks required for this task passed.
+
+### JL-184 `a1.classroom` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a1.classroom.json`.
+Unity EditMode tests were not run; the content checks required for this task passed.
+
+### JL-185 `a1.contact-details` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a1.contact-details.json`.
+The inline count/length check did not run because PowerShell quoting stripped Python string quotes; the 25 changed hints were
+reviewed manually for the 90-character limit and content rules. Unity EditMode tests were not run because this was a
+content-only task.
+
+### JL-186 `a1.dates-and-days` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.dates-and-days.json`. Unity EditMode tests were not run because this was a content-only task.
+
 ### JL-180 `a0.numbers` meaning hints
 
 Replaced the first-letter hints in `a0.numbers.two` and its review context with short Russian meaning hints that do not reveal

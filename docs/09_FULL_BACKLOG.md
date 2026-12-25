@@ -2295,6 +2295,29 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
     tests passed; the old hint prefix no longer appears in the unit. See
     [Validation](VALIDATION.md#jl-182-a1bus-stop-meaning-hints).
+- [x] **JL-183 - `a1.bus-vocabulary`: meaning hints.** Replaced the 16 first-letter cues and 15 matching review-context cues
+  with short Russian meaning or use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-183-a1bus-vocabulary-meaning-hints).
+- [x] **JL-184 - `a1.classroom`: meaning hints.** Replaced 13 first-letter cues and 12 matching review-context cues with short
+  Russian meaning or use hints that do not reveal the answer or its initial letters.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; the old hint prefix no longer appears in the unit. See
+    [Validation](VALIDATION.md#jl-184-a1classroom-meaning-hints).
+- [x] **JL-185 - `a1.contact-details`: meaning hints.** Replaced 13 first-letter cues and 12 matching review-context cues with
+  short Russian meaning or use hints that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains in the unit. The targeted inline count/length command was blocked by PowerShell
+    quoting, so the 25 changed hint values were reviewed manually. See
+    [Validation](VALIDATION.md#jl-185-a1contact-details-meaning-hints).
+- [x] **JL-186 - `a1.dates-and-days`: meaning hints.** Replaced 13 first-letter cues and 12 matching review-context cues with
+  short Russian meaning or use hints that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains in the unit. See
+    [Validation](VALIDATION.md#jl-186-a1dates-and-days-meaning-hints).
 - [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
   Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
   smaller and short windows hide the time explanation.
