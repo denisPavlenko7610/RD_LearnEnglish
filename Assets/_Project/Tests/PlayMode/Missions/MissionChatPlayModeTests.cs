@@ -161,7 +161,7 @@ namespace LearnEnglish.PlayTests
 			Press("missionSubmit");
 			yield return WaitFor(() => Root.Q<Label>("missionResultTitle").text == "Диалог завершён");
 			Assert.That(ReadStoredCheckpoint().missionCheckpoint.state, Is.EqualTo(MissionRunState.Completed));
-			Assert.That(Root.Q<Label>("lessonEvidence").text, Does.Contain("не подтверждает"));
+			Assert.That(Root.Q<Label>("lessonEvidence").text, Does.Contain("навык она не засчитывает"));
 			Assert.That(Shown("missionPlanSummary"), Is.True);
 			Assert.That(Shown("missionPlanCanDo"), Is.False);
 			Assert.That(Shown("missionContinue"), Is.True);

@@ -233,9 +233,9 @@ namespace LearnEnglish.PlayTests
 			view.SendMessage("ShowIntroduction");
 			Assert.That(Root.Q("introRule").Q<Label>("ruleExplanation").text, Does.Contain("Get off"));
 			Assert.That(Shown("modelPractice"), Is.True);
-			Assert.That(Shown("recordModel"), Is.False);
+			Assert.That(Shown("recorder"), Is.False);
 			Press("recorderOpen");
-			Assert.That(Shown("recordModel"), Is.True);
+			Assert.That(Shown("recorder"), Is.True);
 			Assert.That(Shown("playRecording"), Is.False);
 			Assert.That(Shown("clearRecording"), Is.False);
 			Press("beginButton");

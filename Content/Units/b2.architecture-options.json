@@ -164,14 +164,14 @@
         "decouple",
         "interface"
       ],
-      "hint": "Начало ответа: scal…",
+      "hint": "Что позволит системе выдержать рост числа пользователей?",
       "explanation": "Scalable — масштабируемый. Is this design scalable?",
       "vocabularyTerm": "scalable",
       "vocabularyMeaning": "масштабируемый",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We need a ___ solution. (Нужно масштабируемое решение. Начните с s.)",
-        "hint": "Начало ответа: scal…",
+        "hint": "Какое качество пригодится, если клиентов станет больше?",
         "explanation": "Scalable — масштабируемый. We need a scalable solution."
       },
       "lesson": 2,
@@ -186,14 +186,14 @@
         "latency"
       ],
       "options": [],
-      "hint": "Начало ответа: late…",
+      "hint": "Что пользователь замечает между запросом и ответом системы?",
       "explanation": "Latency — задержка (отклика). High latency annoys users.",
       "vocabularyTerm": "latency",
       "vocabularyMeaning": "задержка (отклика)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We measured the ___. (Мы измерили задержку. Начните с l.)",
-        "hint": "Начало ответа: late…",
+        "hint": "Какой промежуток измерили между отправкой запроса и реакцией?",
         "explanation": "Latency — задержка (отклика). We measured the latency."
       },
       "lesson": 2,
@@ -213,14 +213,14 @@
         "migration path",
         "room to grow"
       ],
-      "hint": "Начало ответа: single…",
+      "hint": "Какой общий элемент при поломке может остановить все сервисы?",
       "explanation": "Single point of failure — единая точка отказа. One server is a single point of failure.",
       "vocabularyTerm": "single point of failure",
       "vocabularyMeaning": "единая точка отказа",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Avoid a ___. (Избегайте единой точки отказа. Начните с s.)",
-        "hint": "Начало ответа: single…",
+        "hint": "Какой риск появляется, если все сервисы зависят от одного узла?",
         "explanation": "Single point of failure — единая точка отказа. Avoid a single point of failure."
       },
       "lesson": 2,
@@ -235,14 +235,14 @@
         "maintenance overhead"
       ],
       "options": [],
-      "hint": "Начало ответа: maintenance…",
+      "hint": "Какая дополнительная работа появляется при поддержке двух систем?",
       "explanation": "Maintenance overhead — накладные расходы на поддержку. Two systems add maintenance overhead.",
       "vocabularyTerm": "maintenance overhead",
       "vocabularyMeaning": "накладные расходы на поддержку",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Can we reduce the ___? (Можно сократить расходы на поддержку? Начните с m.)",
-        "hint": "Начало ответа: maintenance…",
+        "hint": "Что сократится, если команде придётся обслуживать меньше решений?",
         "explanation": "Maintenance overhead — накладные расходы на поддержку. Can we reduce the maintenance overhead?"
       },
       "lesson": 2,
@@ -262,14 +262,14 @@
         "redundancy",
         "dependency"
       ],
-      "hint": "Начало ответа: deco…",
+      "hint": "Как сделать, чтобы изменения одного сервиса меньше влияли на другой?",
       "explanation": "Decouple — разделить, снять связность. We can decouple the two services.",
       "vocabularyTerm": "decouple",
       "vocabularyMeaning": "разделить, снять связность",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "It helps to ___ the storage from the logic. (Полезно отделить хранение от логики. Начните с d.)",
-        "hint": "Начало ответа: deco…",
+        "hint": "Как организовать хранение отдельно от логики, чтобы менять их независимо?",
         "explanation": "Decouple — разделить, снять связность. It helps to decouple the storage from the logic."
       },
       "lesson": 2,
@@ -360,14 +360,14 @@
         "isolate",
         "migration"
       ],
-      "hint": "Начало ответа: lo…",
+      "hint": "Какой показатель растёт в полдень и требует больше ресурсов?",
       "explanation": "Load — нагрузка. The load rises at noon.",
       "vocabularyTerm": "load",
       "vocabularyMeaning": "нагрузка",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Can it handle the ___? (Выдержит ли она нагрузку? Начните с l.)",
-        "hint": "Начало ответа: lo…",
+        "hint": "Что должна выдержать система, когда запросов становится больше?",
         "explanation": "Load — нагрузка. Can it handle the load?"
       },
       "lesson": 3,
@@ -382,14 +382,14 @@
         "rollback"
       ],
       "options": [],
-      "hint": "Начало ответа: roll…",
+      "hint": "Какой план поможет вернуть предыдущую версию после неудачного выпуска?",
       "explanation": "Rollback — откат. Every release needs a rollback plan.",
       "vocabularyTerm": "rollback",
       "vocabularyMeaning": "откат",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "A ___ took five minutes. (Откат занял пять минут. Начните с r.)",
-        "hint": "Начало ответа: roll…",
+        "hint": "Что заняло пять минут, когда команда вернула прежнее состояние?",
         "explanation": "Rollback — откат. A rollback took five minutes."
       },
       "lesson": 3,
@@ -409,14 +409,14 @@
         "maintenance overhead",
         "downtime window"
       ],
-      "hint": "Начало ответа: proof…",
+      "hint": "Что собрать в малом объёме, чтобы проверить идею до полной разработки?",
       "explanation": "Proof of concept — прототип для проверки идеи. We built a proof of concept.",
       "vocabularyTerm": "proof of concept",
       "vocabularyMeaning": "прототип для проверки идеи",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "A small ___ will answer this. (Небольшой прототип ответит на этот вопрос. Начните с p.)",
-        "hint": "Начало ответа: proof…",
+        "hint": "Какой небольшой опыт быстро покажет, работает ли предложение?",
         "explanation": "Proof of concept — прототип для проверки идеи. A small proof of concept will answer this."
       },
       "lesson": 3,
@@ -431,14 +431,14 @@
         "fault tolerance"
       ],
       "options": [],
-      "hint": "Начало ответа: fault…",
+      "hint": "Какое свойство помогает системе продолжать работу при сбоях?",
       "explanation": "Fault tolerance — отказоустойчивость. This design improves fault tolerance.",
       "vocabularyTerm": "fault tolerance",
       "vocabularyMeaning": "отказоустойчивость",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "How much ___ do we need? (Какая отказоустойчивость нам нужна? Начните с f.)",
-        "hint": "Начало ответа: fault…",
+        "hint": "Что позволяет сервису не остановиться при отказе одного узла?",
         "explanation": "Fault tolerance — отказоустойчивость. How much fault tolerance do we need?"
       },
       "lesson": 3,
@@ -458,14 +458,14 @@
         "failover",
         "interface"
       ],
-      "hint": "Начало ответа: depl…",
+      "hint": "Какой этап переносит готовое изменение в рабочую среду?",
       "explanation": "Deployment — развёртывание. The deployment takes ten minutes.",
       "vocabularyTerm": "deployment",
       "vocabularyMeaning": "развёртывание",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We automated the ___. (Мы автоматизировали развёртывание. Начните с d.)",
-        "hint": "Начало ответа: depl…",
+        "hint": "Что автоматизировали, чтобы новая версия стала доступна?",
         "explanation": "Deployment — развёртывание. We automated the deployment."
       },
       "lesson": 3,
@@ -513,14 +513,14 @@
         "insist",
         "branch"
       ],
-      "hint": "Начало ответа: isol…",
+      "hint": "Как ограничить последствия сбоя одной очередью?",
       "explanation": "Isolate — изолировать. Separate queues isolate failures.",
       "vocabularyTerm": "isolate",
       "vocabularyMeaning": "изолировать",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We need to ___ the fault. (Нужно изолировать неисправность. Начните с i.)",
-        "hint": "Начало ответа: isol…",
+        "hint": "Как не дать неисправности затронуть соседние сервисы?",
         "explanation": "Isolate — изолировать. We need to isolate the fault."
       },
       "lesson": 4,
@@ -535,14 +535,14 @@
         "monolith"
       ],
       "options": [],
-      "hint": "Начало ответа: mono…",
+      "hint": "Какой тип приложения сложно менять, если он собран как одно целое?",
       "explanation": "Monolith — монолит (единое приложение). The old monolith is hard to change.",
       "vocabularyTerm": "monolith",
       "vocabularyMeaning": "монолит (единое приложение)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We kept the ___ for now. (Пока мы оставили монолит. Начните с m.)",
-        "hint": "Начало ответа: mono…",
+        "hint": "Какой вариант команда пока не стала делить на отдельные сервисы?",
         "explanation": "Monolith — монолит (единое приложение). We kept the monolith for now."
       },
       "lesson": 4,
@@ -562,14 +562,14 @@
         "modular design",
         "room to grow"
       ],
-      "hint": "Начало ответа: out…",
+      "hint": "Как описать функцию, доступную сразу после установки без настройки?",
       "explanation": "Out of the box — из коробки, сразу. It works out of the box.",
       "vocabularyTerm": "out of the box",
       "vocabularyMeaning": "из коробки, сразу",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Does it support login ___? (Есть ли вход из коробки? Начните с o.)",
-        "hint": "Начало ответа: out…",
+        "hint": "Нужно ли добавлять отдельный модуль, чтобы вход работал сразу?",
         "explanation": "Out of the box — из коробки, сразу. Does it support login out of the box?"
       },
       "lesson": 4,
@@ -584,14 +584,14 @@
         "migration path"
       ],
       "options": [],
-      "hint": "Начало ответа: migration…",
+      "hint": "Какой план покажет порядок перехода со старой системы на новую?",
       "explanation": "Migration path — путь перехода. What is the migration path?",
       "vocabularyTerm": "migration path",
       "vocabularyMeaning": "путь перехода",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "We need a safe ___. (Нужен безопасный путь перехода. Начните с m.)",
-        "hint": "Начало ответа: migration…",
+        "hint": "Как перейти на новую платформу с понятными этапами и запасным вариантом?",
         "explanation": "Migration path — путь перехода. We need a safe migration path."
       },
       "lesson": 4,
@@ -642,14 +642,14 @@
         "migration",
         "concession"
       ],
-      "hint": "Начало ответа: comp…",
+      "hint": "Какую небольшую часть системы можно заменить отдельно?",
       "explanation": "Component — компонент. Each component is small.",
       "vocabularyTerm": "component",
       "vocabularyMeaning": "компонент",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Replace one ___. (Замените один компонент. Начните с c.)",
-        "hint": "Начало ответа: comp…",
+        "hint": "Что можно обновить, не переписывая продукт целиком?",
         "explanation": "Component — компонент. Replace one component."
       },
       "lesson": 5,
@@ -664,14 +664,14 @@
         "dependency"
       ],
       "options": [],
-      "hint": "Начало ответа: depe…",
+      "hint": "Какой внешний пакет требуется этому модулю для работы?",
       "explanation": "Dependency — зависимость. This adds a dependency.",
       "vocabularyTerm": "dependency",
       "vocabularyMeaning": "зависимость",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Remove the ___. (Уберите зависимость. Начните с d.)",
-        "hint": "Начало ответа: depe…",
+        "hint": "Что убрать, чтобы код меньше полагался на стороннюю библиотеку?",
         "explanation": "Dependency — зависимость. Remove the dependency."
       },
       "lesson": 5,
@@ -691,14 +691,14 @@
         "throughput",
         "redundancy"
       ],
-      "hint": "Начало ответа: bott…",
+      "hint": "Что ограничивает скорость, даже когда остальные части системы справляются?",
       "explanation": "Bottleneck — узкое место. The database is a bottleneck.",
       "vocabularyTerm": "bottleneck",
       "vocabularyMeaning": "узкое место",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Find the ___. (Найдите узкое место. Начните с b.)",
-        "hint": "Начало ответа: bott…",
+        "hint": "Какой участок проверить, если производительность упирается в одну часть?",
         "explanation": "Bottleneck — узкое место. Find the bottleneck."
       },
       "lesson": 5,
@@ -713,14 +713,14 @@
         "throughput"
       ],
       "options": [],
-      "hint": "Начало ответа: thro…",
+      "hint": "Сколько операций система успевает обработать за заданное время?",
       "explanation": "Throughput — пропускная способность. The throughput is low.",
       "vocabularyTerm": "throughput",
       "vocabularyMeaning": "пропускная способность",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We measured ___. (Измерили пропускную способность. Начните с t.)",
-        "hint": "Начало ответа: thro…",
+        "hint": "Какой показатель сравнить, считая запросы, завершённые за секунду?",
         "explanation": "Throughput — пропускная способность. We measured throughput."
       },
       "lesson": 5,
@@ -740,14 +740,14 @@
         "over-engineer",
         "scalable"
       ],
-      "hint": "Начало ответа: redu…",
+      "hint": "Какой запасной элемент добавляют, чтобы пережить отказ основного узла?",
       "explanation": "Redundancy — избыточность (резерв). Add some redundancy.",
       "vocabularyTerm": "redundancy",
       "vocabularyMeaning": "избыточность (резерв)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "___ costs money. (Резерв стоит денег. Начните с r.)",
-        "hint": "Начало ответа: redu…",
+        "hint": "Что повысит устойчивость системы, хотя потребует дополнительных ресурсов?",
         "explanation": "Redundancy — избыточность (резерв). redundancy costs money."
       },
       "lesson": 5,
@@ -762,14 +762,14 @@
         "failover"
       ],
       "options": [],
-      "hint": "Начало ответа: fail…",
+      "hint": "Какое действие проверили после имитации отказа основного сервера?",
       "explanation": "Failover — переключение на резерв. We tested the failover.",
       "vocabularyTerm": "failover",
       "vocabularyMeaning": "переключение на резерв",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "___ takes a minute. (Переключение занимает минуту. Начните с f.)",
-        "hint": "Начало ответа: fail…",
+        "hint": "Что займёт минуту, если активный сервер перестанет отвечать?",
         "explanation": "Failover — переключение на резерв. failover takes a minute."
       },
       "lesson": 5,
@@ -784,14 +784,14 @@
         "caching"
       ],
       "options": [],
-      "hint": "Начало ответа: cach…",
+      "hint": "Как ускорить повторные запросы к часто используемым данным?",
       "explanation": "Caching — кэширование. caching makes pages faster.",
       "vocabularyTerm": "caching",
       "vocabularyMeaning": "кэширование",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Add ___ here. (Добавьте кэш здесь. Начните с c.)",
-        "hint": "Начало ответа: cach…",
+        "hint": "Что добавить рядом с часто читаемыми страницами, чтобы реже обращаться к источнику?",
         "explanation": "Caching — кэширование. Add caching here."
       },
       "lesson": 5,
@@ -811,14 +811,14 @@
         "modular design",
         "step-by-step rollout"
       ],
-      "hint": "Начало ответа: queue…",
+      "hint": "Как сгладить всплески запросов, обрабатывая их постепенно?",
       "explanation": "Queue system — система очередей. A queue system smooths peaks.",
       "vocabularyTerm": "queue system",
       "vocabularyMeaning": "система очередей",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "We need a ___. (Нужна система очередей. Начните с q.)",
-        "hint": "Начало ответа: queue…",
+        "hint": "Какой механизм удерживает задания, пока исполнитель занят?",
         "explanation": "Queue system — система очередей. We need a queue system."
       },
       "lesson": 6,
@@ -833,14 +833,14 @@
         "modular design"
       ],
       "options": [],
-      "hint": "Начало ответа: modular…",
+      "hint": "Как устроить проект, чтобы отдельные части можно было менять независимо?",
       "explanation": "Modular design — модульная архитектура. A modular design is easier to change.",
       "vocabularyTerm": "modular design",
       "vocabularyMeaning": "модульная архитектура",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "We chose ___. (Выбрали модульность. Начните с m.)",
-        "hint": "Начало ответа: modular…",
+        "hint": "Что упростит замену одного блока без перестройки всего решения?",
         "explanation": "Modular design — модульная архитектура. We chose modular design."
       },
       "lesson": 6,
@@ -860,14 +860,14 @@
         "security review",
         "fault tolerance"
       ],
-      "hint": "Начало ответа: legacy…",
+      "hint": "Какое старое решение продолжает обслуживать важные процессы?",
       "explanation": "Legacy system — устаревшая система. The legacy system is slow.",
       "vocabularyTerm": "legacy system",
       "vocabularyMeaning": "устаревшая система",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Keep the ___ for now. (Пока оставим старую. Начните с l.)",
-        "hint": "Начало ответа: legacy…",
+        "hint": "Что пока оставляют в работе, хотя оно уже устарело?",
         "explanation": "Legacy system — устаревшая система. Keep the legacy system for now."
       },
       "lesson": 6,
@@ -882,14 +882,14 @@
         "migration"
       ],
       "options": [],
-      "hint": "Начало ответа: migr…",
+      "hint": "Какой переход на новую среду займёт месяц?",
       "explanation": "Migration — переезд, миграция. The migration takes a month.",
       "vocabularyTerm": "migration",
       "vocabularyMeaning": "переезд, миграция",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Plan the ___. (Спланируйте миграцию. Начните с m.)",
-        "hint": "Начало ответа: migr…",
+        "hint": "Какой процесс спланировать перед отказом от прежней платформы?",
         "explanation": "Migration — переезд, миграция. Plan the migration."
       },
       "lesson": 6,
@@ -909,14 +909,14 @@
         "security review",
         "room to grow"
       ],
-      "hint": "Начало ответа: backup…",
+      "hint": "Что сохранить отдельно, чтобы восстановить данные после потери оригинала?",
       "explanation": "Backup copy — резервная копия. Make a backup copy.",
       "vocabularyTerm": "backup copy",
       "vocabularyMeaning": "резервная копия",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is old. (Копия старая. Начните с b.)",
-        "hint": "Начало ответа: backup…",
+        "hint": "Какой экземпляр данных обновить, если он давно не менялся?",
         "explanation": "Backup copy — резервная копия. The backup copy is old."
       },
       "lesson": 6,
@@ -931,14 +931,14 @@
         "downtime window"
       ],
       "options": [],
-      "hint": "Начало ответа: downtime…",
+      "hint": "Когда заранее запланировать отключение для установки обновлений?",
       "explanation": "Downtime window — окно простоя. We booked a downtime window.",
       "vocabularyTerm": "downtime window",
       "vocabularyMeaning": "окно простоя",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is at night. (Простой запланирован на ночь. Начните с d.)",
-        "hint": "Начало ответа: downtime…",
+        "hint": "На какой промежуток поставить работы, если пользователи не смогут войти?",
         "explanation": "Downtime window — окно простоя. The downtime window is at night."
       },
       "lesson": 6,
@@ -953,14 +953,14 @@
         "data store"
       ],
       "options": [],
-      "hint": "Начало ответа: data…",
+      "hint": "Где приложение держит записи, нужные ему для работы?",
       "explanation": "Data store — хранилище данных. One data store is enough.",
       "vocabularyTerm": "data store",
       "vocabularyMeaning": "хранилище данных",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is full. (Хранилище заполнено. Начните с d.)",
-        "hint": "Начало ответа: data…",
+        "hint": "Что проверить, если системе некуда записывать новые данные?",
         "explanation": "Data store — хранилище данных. The data store is full."
       },
       "lesson": 6,
@@ -980,14 +980,14 @@
         "deployment",
         "redundancy"
       ],
-      "hint": "Начало ответа: inte…",
+      "hint": "Какой публичный контракт должны соблюдать подключающиеся сервисы?",
       "explanation": "Interface — интерфейс. The interface is simple.",
       "vocabularyTerm": "interface",
       "vocabularyMeaning": "интерфейс",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Keep the ___ stable. (Держите интерфейс стабильным. Начните с i.)",
-        "hint": "Начало ответа: inte…",
+        "hint": "Что нельзя менять без предупреждения, если от этого зависят клиенты?",
         "explanation": "Interface — интерфейс. Keep the interface stable."
       },
       "lesson": 7,
@@ -1002,14 +1002,14 @@
         "security review"
       ],
       "options": [],
-      "hint": "Начало ответа: security…",
+      "hint": "Какую проверку провести перед запуском, чтобы найти уязвимости?",
       "explanation": "Security review — проверка безопасности. Book a security review.",
       "vocabularyTerm": "security review",
       "vocabularyMeaning": "проверка безопасности",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "It passed the ___. (Прошло проверку. Начните с s.)",
-        "hint": "Начало ответа: security…",
+        "hint": "Что должно пройти перед подключением нового внешнего сервиса?",
         "explanation": "Security review — проверка безопасности. It passed the security review."
       },
       "lesson": 7,
@@ -1029,14 +1029,14 @@
         "backup copy",
         "downtime window"
       ],
-      "hint": "Начало ответа: cost…",
+      "hint": "Какие расходы учесть не только при покупке, но и во время эксплуатации?",
       "explanation": "Cost of ownership — стоимость владения. The cost of ownership is high.",
       "vocabularyTerm": "cost of ownership",
       "vocabularyMeaning": "стоимость владения",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Compare the ___. (Сравните стоимость владения. Начните с c.)",
-        "hint": "Начало ответа: cost…",
+        "hint": "Что сравнить вместе с первоначальной ценой и будущим обслуживанием?",
         "explanation": "Cost of ownership — стоимость владения. Compare the cost of ownership."
       },
       "lesson": 7,
@@ -1051,14 +1051,14 @@
         "over-engineer"
       ],
       "options": [],
-      "hint": "Начало ответа: over…",
+      "hint": "Как не добавлять сложность, которая не нужна текущим требованиям?",
       "explanation": "Over-engineer — переусложнять. Do not over-engineer it.",
       "vocabularyTerm": "over-engineer",
       "vocabularyMeaning": "переусложнять",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We tend to ___. (Мы склонны усложнять. Начните с o.)",
-        "hint": "Начало ответа: over…",
+        "hint": "Какой риск возникает, если решение строят под редкие сценарии заранее?",
         "explanation": "Over-engineer — переусложнять. We tend to over-engineer."
       },
       "lesson": 7,
@@ -1078,14 +1078,14 @@
         "maintenance overhead",
         "step-by-step rollout"
       ],
-      "hint": "Начало ответа: room…",
+      "hint": "Какой запас оставить, если число пользователей со временем вырастет?",
       "explanation": "Room to grow — запас для роста. This leaves room to grow.",
       "vocabularyTerm": "room to grow",
       "vocabularyMeaning": "запас для роста",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Is there ___? (Есть куда расти? Начните с r.)",
-        "hint": "Начало ответа: room…",
+        "hint": "Хватит ли возможностей для новых функций по мере развития продукта?",
         "explanation": "Room to grow — запас для роста. Is there room to grow?"
       },
       "lesson": 7,
@@ -1100,14 +1100,14 @@
         "step-by-step rollout"
       ],
       "options": [],
-      "hint": "Начало ответа: step-by-step…",
+      "hint": "Как запускать обновление небольшими этапами, проверяя результат каждого?",
       "explanation": "Step-by-step rollout — поэтапное внедрение. We plan a step-by-step rollout.",
       "vocabularyTerm": "step-by-step rollout",
       "vocabularyMeaning": "поэтапное внедрение",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "A ___ is safer. (Поэтапный выпуск безопаснее. Начните с s.)",
-        "hint": "Начало ответа: step-by-step…",
+        "hint": "Какой порядок запуска снизит риск для пользователей?",
         "explanation": "Step-by-step rollout — поэтапное внедрение. A step-by-step rollout is safer."
       },
       "lesson": 7,

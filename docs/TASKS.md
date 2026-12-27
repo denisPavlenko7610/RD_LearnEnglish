@@ -55,17 +55,14 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | JL-147–JL-160, JL-187–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
-| `Sonnet / Sol` | LE-516, LE-517, LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-242, LE-243, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-174, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Junie Lite / Luna` | JL-147–JL-160, JL-283–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | JL-281 (escalated from `Junie Lite / Luna`) |
+| `Sonnet / Sol` | LE-516, LE-517, LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, JL-248, JL-253, JL-262, JL-270, JL-277, JL-200, JL-205, JL-210, JL-245, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-174, JL-189, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
 | `Opus / Astra` | LE-479, LE-487, LE-488, LE-501, LE-502, LE-503, LE-509, LE-511, LE-512, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
 
 ## P2 — UX and accessibility
 
-- [ ] `Sonnet / Sol` **LE-242 - Offer voice recording only on request.** Do not show two disabled recording buttons on the first A0
-  card; open the recorder from one optional action with a short explanation.
-- [ ] `Sonnet / Sol` **LE-243 - Rewrite technical interface wording** in plain Russian, for example "история учебных свидетельств",
-  and correct `welcomeChooseNote`, which says topics are below.
 - [ ] `Sonnet / Sol` **LE-244 - Add a text size setting** (100%, 115%, 130%) with no clipped controls at 960x540 and 600x720.
 - [ ] `Sonnet / Sol` **LE-282 - Simplify a dictionary row.** `[run]` Every row shows three text buttons and "Ещё не проверено". Make
   listening an icon, open the rest from the row and show the status only when there is one.
@@ -792,198 +789,39 @@ LE-189 split by unit. In the named file replace only the `hint` values that star
 3. The hint must point to one answer among the `options`.
 4. Find the rest with `git grep -c "Начало ответа" -- Content/Units/FILE`; the count must become zero. Then run the three content checks from step 5.
 
-- [ ] `Junie Lite / Luna` **JL-187 — `a1.everyday-expressions`: meaning hints.**
-  File: `Content/Units/a1.everyday-expressions.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-188 — `a1.everyday-phrasal`: meaning hints.**
-  File: `Content/Units/a1.everyday-phrasal.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-189 — `a1.everyday-words`: meaning hints.**
+- [ ] `Sonnet / Sol` `Medium` **JL-189 — `a1.everyday-words`: meaning hints.**
   File: `Content/Units/a1.everyday-words.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-190 — `a1.family-people`: meaning hints.**
-  File: `Content/Units/a1.family-people.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-191 — `a1.food-shopping`: meaning hints.**
-  File: `Content/Units/a1.food-shopping.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-192 — `a1.getting-around`: meaning hints.**
-  File: `Content/Units/a1.getting-around.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-193 — `a1.health-basics`: meaning hints.**
-  File: `Content/Units/a1.health-basics.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-194 — `a1.home-essentials`: meaning hints.**
-  File: `Content/Units/a1.home-essentials.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-195 — `a1.introductions`: meaning hints.**
-  File: `Content/Units/a1.introductions.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-196 — `a1.meet-up`: meaning hints.**
-  File: `Content/Units/a1.meet-up.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-197 — `a1.numbers-money`: meaning hints.**
-  File: `Content/Units/a1.numbers-money.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-198 — `a1.opening-hours`: meaning hints.**
-  File: `Content/Units/a1.opening-hours.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-199 — `a1.ordering-food`: meaning hints.**
-  File: `Content/Units/a1.ordering-food.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-200 — `a1.public-transport-actions`: meaning hints.**
+  Escalated from `Junie Lite / Luna`: two targeted acceptance checks failed at command construction (PowerShell/Python quoting and an invalid command character). The content edit was reverted; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-200 — `a1.public-transport-actions`: meaning hints.**
   File: `Content/Units/a1.public-transport-actions.json` — 15 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-201 — `a1.question-words`: meaning hints.**
-  File: `Content/Units/a1.question-words.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-202 — `a1.room-viewing`: meaning hints.**
-  File: `Content/Units/a1.room-viewing.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-203 — `a1.routines`: meaning hints.**
-  File: `Content/Units/a1.routines.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-204 — `a1.services`: meaning hints.**
-  File: `Content/Units/a1.services.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-205 — `a1.shop-size`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two failed acceptance-check attempts: the first verifier command failed in PowerShell quoting; the corrected check found a 92-character hint over the 90-character limit. The content edit was reverted; shorten the hint, then rerun the targeted and standard content checks.
+- [ ] `Sonnet / Sol` `Medium` **JL-205 — `a1.shop-size`: meaning hints.**
   File: `Content/Units/a1.shop-size.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-206 — `a1.weather-clothes`: meaning hints.**
-  File: `Content/Units/a1.weather-clothes.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-207 — `a1.weekend-hobbies`: meaning hints.**
-  File: `Content/Units/a1.weekend-hobbies.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-208 — `a1.work-messages`: meaning hints.**
-  File: `Content/Units/a1.work-messages.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-209 — `a1.workplace`: meaning hints.**
-  File: `Content/Units/a1.workplace.json` — 13 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-210 — `a2.change-booking`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted acceptance-check attempts failed during PowerShell command construction. The content edit was reverted; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-210 — `a2.change-booking`: meaning hints.**
   File: `Content/Units/a2.change-booking.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-211 — `a2.choosing-flat`: meaning hints.**
-  File: `Content/Units/a2.choosing-flat.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-212 — `a2.conversation`: meaning hints.**
-  File: `Content/Units/a2.conversation.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-213 — `a2.delays-luggage`: meaning hints.**
-  File: `Content/Units/a2.delays-luggage.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-214 — `a2.delivery-update`: meaning hints.**
-  File: `Content/Units/a2.delivery-update.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-215 — `a2.during-outage`: meaning hints.**
-  File: `Content/Units/a2.during-outage.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-216 — `a2.everyday-expressions`: meaning hints.**
-  File: `Content/Units/a2.everyday-expressions.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-217 — `a2.everyday-phrasal`: meaning hints.**
-  File: `Content/Units/a2.everyday-phrasal.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-218 — `a2.everyday-words`: meaning hints.**
-  File: `Content/Units/a2.everyday-words.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-219 — `a2.experience`: meaning hints.**
-  File: `Content/Units/a2.experience.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-220 — `a2.forms-and-changes`: meaning hints.**
-  File: `Content/Units/a2.forms-and-changes.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-221 — `a2.health-advice`: meaning hints.**
-  File: `Content/Units/a2.health-advice.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-222 — `a2.health-visit`: meaning hints.**
-  File: `Content/Units/a2.health-visit.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-223 — `a2.invitations`: meaning hints.**
-  File: `Content/Units/a2.invitations.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-224 — `a2.last-weekend`: meaning hints.**
-  File: `Content/Units/a2.last-weekend.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-225 — `a2.packing`: meaning hints.**
-  File: `Content/Units/a2.packing.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-226 — `a2.past-continuous`: meaning hints.**
-  File: `Content/Units/a2.past-continuous.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-227 — `a2.past`: meaning hints.**
-  File: `Content/Units/a2.past.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-228 — `a2.phrasal-morning`: meaning hints.**
-  File: `Content/Units/a2.phrasal-morning.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-229 — `a2.plans`: meaning hints.**
-  File: `Content/Units/a2.plans.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-230 — `a2.progress-update`: meaning hints.**
-  File: `Content/Units/a2.progress-update.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-231 — `a2.return-item`: meaning hints.**
-  File: `Content/Units/a2.return-item.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-232 — `a2.service-desk`: meaning hints.**
-  File: `Content/Units/a2.service-desk.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-233 — `a2.technical-help`: meaning hints.**
-  File: `Content/Units/a2.technical-help.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-234 — `a2.travel-changes`: meaning hints.**
-  File: `Content/Units/a2.travel-changes.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-235 — `a2.video-calls`: meaning hints.**
-  File: `Content/Units/a2.video-calls.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-236 — `a2.word-choice`: meaning hints.**
-  File: `Content/Units/a2.word-choice.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-237 — `a2.word-use`: meaning hints.**
-  File: `Content/Units/a2.word-use.json` — 25 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-238 — `b1.clarify-requirements`: meaning hints.**
-  File: `Content/Units/b1.clarify-requirements.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-239 — `b1.collocations`: meaning hints.**
-  File: `Content/Units/b1.collocations.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-240 — `b1.conditions`: meaning hints.**
-  File: `Content/Units/b1.conditions.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-241 — `b1.cv-profile`: meaning hints.**
-  File: `Content/Units/b1.cv-profile.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-242 — `b1.daily-standup`: meaning hints.**
-  File: `Content/Units/b1.daily-standup.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-243 — `b1.disagree-politely`: meaning hints.**
-  File: `Content/Units/b1.disagree-politely.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-244 — `b1.duration`: meaning hints.**
-  File: `Content/Units/b1.duration.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-245 — `b1.everyday-expressions`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted acceptance-check commands failed because PowerShell stripped nested quotes; the edit was reverted. Confirm the hint count and 90-character limit with a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-245 — `b1.everyday-expressions`: meaning hints.**
   File: `Content/Units/b1.everyday-expressions.json` — 39 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-246 — `b1.everyday-phrasal`: meaning hints.**
-  File: `Content/Units/b1.everyday-phrasal.json` — 39 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-247 — `b1.everyday-words`: meaning hints.**
-  File: `Content/Units/b1.everyday-words.json` — 39 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-248 — `b1.explain-reasons`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted acceptance checks failed during PowerShell command construction; neither reached its assertions. The content build passed, but the targeted count, answer-leak and 90-character checks still need a reliable run. The content edit was reverted.
+- [ ] `Sonnet / Sol` `Medium` **JL-248 — `b1.explain-reasons`: meaning hints.**
   File: `Content/Units/b1.explain-reasons.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-249 — `b1.express-concerns`: meaning hints.**
-  File: `Content/Units/b1.express-concerns.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-250 — `b1.household-repair`: meaning hints.**
-  File: `Content/Units/b1.household-repair.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-251 — `b1.learning-progress`: meaning hints.**
-  File: `Content/Units/b1.learning-progress.json` — 10 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-252 — `b1.meet-new-people`: meaning hints.**
-  File: `Content/Units/b1.meet-new-people.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-253 — `b1.meeting-summary`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted acceptance-check commands failed: inline Python was mangled by PowerShell quoting; the follow-up reported the acceptance predicates but failed while computing the maximum length with an unsupported `Measure-Object -Property` expression. The content edits were reverted; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-253 — `b1.meeting-summary`: meaning hints.**
   File: `Content/Units/b1.meeting-summary.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-254 — `b1.messages`: meaning hints.**
-  File: `Content/Units/b1.messages.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-255 — `b1.negotiate-deadline`: meaning hints.**
-  File: `Content/Units/b1.negotiate-deadline.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-256 — `b1.neighbour-project`: meaning hints.**
-  File: `Content/Units/b1.neighbour-project.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-257 — `b1.neighbour-surprise-day`: meaning hints.**
-  File: `Content/Units/b1.neighbour-surprise-day.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-258 — `b1.phrasal-actions`: meaning hints.**
-  File: `Content/Units/b1.phrasal-actions.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-259 — `b1.phrasal-arrangements`: meaning hints.**
-  File: `Content/Units/b1.phrasal-arrangements.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-260 — `b1.phrasal-work`: meaning hints.**
-  File: `Content/Units/b1.phrasal-work.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-261 — `b1.project-brief`: meaning hints.**
-  File: `Content/Units/b1.project-brief.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-262 — `b1.propose-solutions`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two unsuccessful targeted checks: the old-prefix check found two unchanged hints, and the Python verifier failed during PowerShell argument parsing before its assertions. The content edits were reverted; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-262 — `b1.propose-solutions`: meaning hints.**
   File: `Content/Units/b1.propose-solutions.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-263 — `b1.reported-update`: meaning hints.**
-  File: `Content/Units/b1.reported-update.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-264 — `b1.return-refund`: meaning hints.**
-  File: `Content/Units/b1.return-refund.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-265 — `b1.share-experience`: meaning hints.**
-  File: `Content/Units/b1.share-experience.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-266 — `b1.share-opinion`: meaning hints.**
-  File: `Content/Units/b1.share-opinion.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-267 — `b1.support-a-point`: meaning hints.**
-  File: `Content/Units/b1.support-a-point.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-268 — `b1.travel-repair`: meaning hints.**
-  File: `Content/Units/b1.travel-repair.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-269 — `b1.troubleshooting`: meaning hints.**
-  File: `Content/Units/b1.troubleshooting.json` — 10 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-270 — `b1.used-to`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted acceptance-check commands failed during PowerShell argument parsing before assertions ran. The content edits were reverted; establish a reliable targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-270 — `b1.used-to`: meaning hints.**
   File: `Content/Units/b1.used-to.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-271 — `b1.video-support`: meaning hints.**
-  File: `Content/Units/b1.video-support.json` — 10 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-272 — `b1.word-deadlines`: meaning hints.**
-  File: `Content/Units/b1.word-deadlines.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-273 — `b1.work-experience`: meaning hints.**
-  File: `Content/Units/b1.work-experience.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-274 — `b1.work-requirements`: meaning hints.**
-  File: `Content/Units/b1.work-requirements.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-275 — `b2.architecture-options`: meaning hints.**
-  File: `Content/Units/b2.architecture-options.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-276 — `b2.bug-report`: meaning hints.**
-  File: `Content/Units/b2.bug-report.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-277 — `b2.code-review-feedback`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted inspection commands failed: PowerShell quoting mangled the first Python command, and the second could not emit Russian output using the Windows console encoding. No content edits were made; use a UTF-8-safe targeted check before editing the unit.
+- [ ] `Sonnet / Sol` `Medium` **JL-277 — `b2.code-review-feedback`: meaning hints.**
   File: `Content/Units/b2.code-review-feedback.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-278 — `b2.decisions`: meaning hints.**
-  File: `Content/Units/b2.decisions.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-279 — `b2.disagree-with-evidence`: meaning hints.**
-  File: `Content/Units/b2.disagree-with-evidence.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-280 — `b2.everyday-expressions`: meaning hints.**
-  File: `Content/Units/b2.everyday-expressions.json` — 39 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-281 — `b2.everyday-phrasal`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted acceptance checks found separate hints over the 90-character limit (91 characters each). Draft edits were reverted; no content build, validation, catalog check or content tests ran. JL-277 remains open.
+- [ ] `Sonnet / Sol` `Medium` **JL-281 — `b2.everyday-phrasal`: meaning hints.**
   File: `Content/Units/b2.everyday-phrasal.json` — 39 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-282 — `b2.everyday-words`: meaning hints.**
-  File: `Content/Units/b2.everyday-words.json` — 39 hints start with "Начало ответа".
+  Escalated from `Junie Lite / Luna` after two targeted Python audits failed during PowerShell argument parsing before assertions ran. Draft edits were reverted. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content tests passed on the draft; an independent scan found no hints over 90 characters, but the answer/meaning-leak audit did not run. A reliable targeted audit is still needed before completion.
 - [ ] `Junie Lite / Luna` **JL-283 — `b2.evidence`: meaning hints.**
   File: `Content/Units/b2.evidence.json` — 34 hints start with "Начало ответа".
 - [ ] `Junie Lite / Luna` **JL-284 — `b2.follow-complex-instructions`: meaning hints.**

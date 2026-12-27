@@ -181,14 +181,14 @@
         "intermittent",
         "severity"
       ],
-      "hint": "Начало ответа: repr…",
+      "hint": "Как проверить, повторяется ли сбой на другом устройстве при тех же действиях?",
       "explanation": "Reproduce — воспроизвести (ошибку). I cannot reproduce the fault.",
       "vocabularyTerm": "reproduce",
       "vocabularyMeaning": "воспроизвести (ошибку)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Can you ___ it on another device? (Можете воспроизвести это на другом устройстве? Начните с r.)",
-        "hint": "Начало ответа: repr…",
+        "hint": "Как понять, возникает ли та же неисправность при повторе сценария?",
         "explanation": "Reproduce — воспроизвести (ошибку). Can you reproduce it on another device?"
       },
       "lesson": 2,
@@ -203,14 +203,14 @@
         "intermittent"
       ],
       "options": [],
-      "hint": "Начало ответа: inte…",
+      "hint": "Как описать ошибку, которая возникает лишь время от времени?",
       "explanation": "Intermittent — периодический, нерегулярный. The error is intermittent.",
       "vocabularyTerm": "intermittent",
       "vocabularyMeaning": "периодический, нерегулярный",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We have an ___ connection fault. (У нас периодически пропадает соединение. Начните с i.)",
-        "hint": "Начало ответа: inte…",
+        "hint": "Как назвать соединение, которое то работает, то пропадает?",
         "explanation": "Intermittent — периодический, нерегулярный. We have an intermittent connection fault."
       },
       "lesson": 2,
@@ -230,14 +230,14 @@
         "workaround",
         "screenshot"
       ],
-      "hint": "Начало ответа: envi…",
+      "hint": "Какие сведения об устройстве и версии помогут проверить отчёт?",
       "explanation": "Environment — окружение (устройство, версия). State your environment in the report.",
       "vocabularyTerm": "environment",
       "vocabularyMeaning": "окружение (устройство, версия)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The bug only appears in one ___. (Ошибка появляется только в одном окружении. Начните с e.)",
-        "hint": "Начало ответа: envi…",
+        "hint": "Что указать, если ошибка проявляется лишь на одной версии приложения?",
         "explanation": "Environment — окружение (устройство, версия). The bug only appears in one environment."
       },
       "lesson": 2,
@@ -252,14 +252,14 @@
         "steps to reproduce"
       ],
       "options": [],
-      "hint": "Начало ответа: steps…",
+      "hint": "Какой перечень действий позволит тестировщику снова увидеть сбой?",
       "explanation": "Steps to reproduce — шаги воспроизведения. Please list the steps to reproduce.",
       "vocabularyTerm": "steps to reproduce",
       "vocabularyMeaning": "шаги воспроизведения",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ are missing. (Шагов воспроизведения нет. Начните с s.)",
-        "hint": "Начало ответа: steps…",
+        "hint": "Что нужно перечислить, чтобы коллега повторил сценарий?",
         "explanation": "Steps to reproduce — шаги воспроизведения. The steps to reproduce are missing."
       },
       "lesson": 2,
@@ -279,14 +279,14 @@
         "trigger a fault",
         "assign a ticket"
       ],
-      "hint": "Начало ответа: expected…",
+      "hint": "Что должно произойти при корректной работе функции?",
       "explanation": "Expected behaviour — ожидаемое поведение. Describe the expected behaviour.",
       "vocabularyTerm": "expected behaviour",
       "vocabularyMeaning": "ожидаемое поведение",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is to save the file. (Ожидается, что файл сохранится. Начните с e.)",
-        "hint": "Начало ответа: expected…",
+        "hint": "Какой результат пользователь должен увидеть при успешном сохранении?",
         "explanation": "Expected behaviour — ожидаемое поведение. The expected behaviour is to save the file."
       },
       "lesson": 2,
@@ -377,14 +377,14 @@
         "priority level",
         "log file"
       ],
-      "hint": "Начало ответа: actual…",
+      "hint": "Что зафиксировать, если после нажатия открылась пустая страница?",
       "explanation": "Actual behaviour — фактическое поведение. The actual behaviour is a blank page.",
       "vocabularyTerm": "actual behaviour",
       "vocabularyMeaning": "фактическое поведение",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Compare it with the ___. (Сравните с фактическим поведением. Начните с a.)",
-        "hint": "Начало ответа: actual…",
+        "hint": "Что сравнивают с планируемым результатом после ошибки?",
         "explanation": "Actual behaviour — фактическое поведение. Compare it with the actual behaviour."
       },
       "lesson": 3,
@@ -399,14 +399,14 @@
         "severity"
       ],
       "options": [],
-      "hint": "Начало ответа: seve…",
+      "hint": "Насколько серьёзный ущерб ошибка наносит работе?",
       "explanation": "Severity — серьёзность. What is the severity of this bug?",
       "vocabularyTerm": "severity",
       "vocabularyMeaning": "серьёзность",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Set the ___ to high. (Укажите высокую серьёзность. Начните с s.)",
-        "hint": "Начало ответа: seve…",
+        "hint": "Как оценить влияние сбоя при выборе high или low?",
         "explanation": "Severity — серьёзность. Set the severity to high."
       },
       "lesson": 3,
@@ -426,14 +426,14 @@
         "consistently",
         "hotfix"
       ],
-      "hint": "Начало ответа: scre…",
+      "hint": "Какое наглядное подтверждение покажет пустую страницу или сбой?",
       "explanation": "Screenshot — снимок экрана. I attached a screenshot.",
       "vocabularyTerm": "screenshot",
       "vocabularyMeaning": "снимок экрана",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "A ___ helps a lot. (Снимок экрана очень помогает. Начните с s.)",
-        "hint": "Начало ответа: scre…",
+        "hint": "Что приложить, чтобы команда увидела то же изображение?",
         "explanation": "Screenshot — снимок экрана. A screenshot helps a lot."
       },
       "lesson": 3,
@@ -448,14 +448,14 @@
         "workaround"
       ],
       "options": [],
-      "hint": "Начало ответа: work…",
+      "hint": "Как временно выполнить задачу, пока обычный путь не работает?",
       "explanation": "Workaround — обходное решение. Is there a workaround?",
       "vocabularyTerm": "workaround",
       "vocabularyMeaning": "обходное решение",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ is to restart the app. (Обходной путь — перезапустить приложение. Начните с w.)",
-        "hint": "Начало ответа: work…",
+        "hint": "Что поможет продолжить работу, если обычный способ не сработал?",
         "explanation": "Workaround — обходное решение. The workaround is to restart the app."
       },
       "lesson": 3,
@@ -475,14 +475,14 @@
         "defect",
         "screenshot"
       ],
-      "hint": "Начало ответа: regr…",
+      "hint": "Как назвать ошибку, появившуюся после изменения в функции, которая раньше работала?",
       "explanation": "Regression — регрессия (снова сломалось). This looks like a regression.",
       "vocabularyTerm": "regression",
       "vocabularyMeaning": "регрессия (снова сломалось)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The update caused a ___. (Обновление вызвало регрессию. Начните с r.)",
-        "hint": "Начало ответа: regr…",
+        "hint": "Что произошло, если обновление снова нарушило работу исправной функции?",
         "explanation": "Regression — регрессия (снова сломалось). The update caused a regression."
       },
       "lesson": 3,
@@ -534,14 +534,14 @@
         "build number",
         "since the update"
       ],
-      "hint": "Начало ответа: crash…",
+      "hint": "Какие данные приложение может отправить после аварийного закрытия?",
       "explanation": "Crash report — отчёт о сбое. The app sends a crash report.",
       "vocabularyTerm": "crash report",
       "vocabularyMeaning": "отчёт о сбое",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Attach the ___ if you can. (По возможности приложите отчёт о сбое. Начните с c.)",
-        "hint": "Начало ответа: crash…",
+        "hint": "Что приложить, чтобы разработчики получили сведения о закрытии без предупреждения?",
         "explanation": "Crash report — отчёт о сбое. Attach the crash report if you can."
       },
       "lesson": 4,
@@ -556,14 +556,14 @@
         "log file"
       ],
       "options": [],
-      "hint": "Начало ответа: log…",
+      "hint": "В каком файле сохраняются отметки времени и события приложения?",
       "explanation": "Log file — файл журнала. Check the log file.",
       "vocabularyTerm": "log file",
       "vocabularyMeaning": "файл журнала",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ shows the time of the error. (В журнале видно время ошибки. Начните с l.)",
-        "hint": "Начало ответа: log…",
+        "hint": "Где посмотреть записи событий перед моментом сбоя?",
         "explanation": "Log file — файл журнала. The log file shows the time of the error."
       },
       "lesson": 4,
@@ -582,14 +582,14 @@
         "split up",
         "clean up"
       ],
-      "hint": "Начало ответа: freeze…",
+      "hint": "Что может случиться с экраном, если он перестал реагировать на нажатия?",
       "explanation": "Freeze up — зависнуть. The screen may freeze up.",
       "vocabularyTerm": "freeze up",
       "vocabularyMeaning": "зависнуть",
       "vocabularyKind": "phrasal",
       "reviewContext": {
         "context": "Why does the app ___ here? (Почему здесь приложение зависает? Начните с f.)",
-        "hint": "Начало ответа: freeze…",
+        "hint": "Как описать приложение, которое не отвечает на действия пользователя?",
         "explanation": "Freeze up — зависнуть. Why does the app freeze up here?"
       },
       "lesson": 4,
@@ -604,14 +604,14 @@
         "click through"
       ],
       "options": [],
-      "hint": "Начало ответа: click…",
+      "hint": "Как последовательно проверить все пункты меню, переходя между ними?",
       "explanation": "Click through — пройти по экранам. I will click through the menu.",
       "vocabularyTerm": "click through",
       "vocabularyMeaning": "пройти по экранам",
       "vocabularyKind": "phrasal",
       "reviewContext": {
         "context": "Please ___ the pages one by one. (Пройдите по страницам по одной. Начните с c.)",
-        "hint": "Начало ответа: click…",
+        "hint": "Что сделать со страницами одну за другой, проверяя их поведение?",
         "explanation": "Click through — пройти по экранам. Please click through the pages one by one."
       },
       "lesson": 4,
@@ -662,14 +662,14 @@
         "reopen",
         "hotfix"
       ],
-      "hint": "Начало ответа: def…",
+      "hint": "Как назвать подтверждённую проблему, внесённую в систему отслеживания?",
       "explanation": "Defect — дефект. We logged a defect.",
       "vocabularyTerm": "defect",
       "vocabularyMeaning": "дефект",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ is minor. (Дефект мелкий. Начните с d.)",
-        "hint": "Начало ответа: def…",
+        "hint": "Как назвать обнаруженное отклонение, которое занесли в трекер?",
         "explanation": "Defect — дефект. The defect is minor."
       },
       "lesson": 5,
@@ -684,14 +684,14 @@
         "stack trace"
       ],
       "options": [],
-      "hint": "Начало ответа: stack…",
+      "hint": "Какая техническая запись показывает цепочку вызовов до сбоя?",
       "explanation": "Stack trace — трассировка стека. Attach the stack trace.",
       "vocabularyTerm": "stack trace",
       "vocabularyMeaning": "трассировка стека",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ points to one file. (Трассировка указывает на один файл. Начните с s.)",
-        "hint": "Начало ответа: stack…",
+        "hint": "Что помогает найти файл, где ошибка передавалась между функциями?",
         "explanation": "Stack trace — трассировка стека. The stack trace points to one file."
       },
       "lesson": 5,
@@ -711,14 +711,14 @@
         "crash report",
         "log file"
       ],
-      "hint": "Начало ответа: error…",
+      "hint": "Какой текст появляется, когда программа сообщает о сбое?",
       "explanation": "Error message — сообщение об ошибке. Copy the error message.",
       "vocabularyTerm": "error message",
       "vocabularyMeaning": "сообщение об ошибке",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is unclear. (Сообщение непонятное. Начните с e.)",
-        "hint": "Начало ответа: error…",
+        "hint": "Что скопировать, если надпись на экране непонятна?",
         "explanation": "Error message — сообщение об ошибке. The error message is unclear."
       },
       "lesson": 5,
@@ -733,14 +733,14 @@
         "build number"
       ],
       "options": [],
-      "hint": "Начало ответа: build…",
+      "hint": "Какой идентификатор выпуска отличает установленную сборку от другой?",
       "explanation": "Build number — номер сборки. State the build number.",
       "vocabularyTerm": "build number",
       "vocabularyMeaning": "номер сборки",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Which ___ is this? (Какая это сборка? Начните с b.)",
-        "hint": "Начало ответа: build…",
+        "hint": "Что указать, чтобы команда поняла, какую сборку вы тестировали?",
         "explanation": "Build number — номер сборки. Which build number is this?"
       },
       "lesson": 5,
@@ -760,14 +760,14 @@
         "fix in progress",
         "log file"
       ],
-      "hint": "Начало ответа: console…",
+      "hint": "Какие строки показывают системные сообщения и ошибки во время запуска?",
       "explanation": "Console output — вывод консоли. Copy the console output.",
       "vocabularyTerm": "console output",
       "vocabularyMeaning": "вывод консоли",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ shows two errors. (В консоли две ошибки. Начните с c.)",
-        "hint": "Начало ответа: console…",
+        "hint": "Где посмотреть технические сообщения, если приложение выдало две ошибки?",
         "explanation": "Console output — вывод консоли. The console output shows two errors."
       },
       "lesson": 5,
@@ -782,14 +782,14 @@
         "freeze"
       ],
       "options": [],
-      "hint": "Начало ответа: fre…",
+      "hint": "Как описать программу, которая перестала реагировать и не обновляет экран?",
       "explanation": "Freeze — зависать. The app may freeze.",
       "vocabularyTerm": "freeze",
       "vocabularyMeaning": "зависать",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Screens ___ at times. (Экраны иногда зависают. Начните с f.)",
-        "hint": "Начало ответа: fre…",
+        "hint": "Что происходит, если экран или программа больше не реагирует?",
         "explanation": "Freeze — зависать. Screens freeze at times."
       },
       "lesson": 5,
@@ -804,14 +804,14 @@
         "fail silently"
       ],
       "options": [],
-      "hint": "Начало ответа: fail…",
+      "hint": "Как описать сохранение без результата и без сообщения об ошибке?",
       "explanation": "Fail silently — молча не срабатывать. The save may fail silently.",
       "vocabularyTerm": "fail silently",
       "vocabularyMeaning": "молча не срабатывать",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Some scripts ___. (Некоторые скрипты молча падают. Начните с f.)",
-        "hint": "Начало ответа: fail…",
+        "hint": "Что делают скрипты, если прекращают работу без уведомления?",
         "explanation": "Fail silently — молча не срабатывать. Some scripts fail silently."
       },
       "lesson": 5,
@@ -831,14 +831,14 @@
         "actual behaviour",
         "since the update"
       ],
-      "hint": "Начало ответа: trigger…",
+      "hint": "Чем может закончиться обработка слишком длинного имени?",
       "explanation": "Trigger a fault — вызывать сбой. A long name can trigger a fault.",
       "vocabularyTerm": "trigger a fault",
       "vocabularyMeaning": "вызывать сбой",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "What can ___? (Что может вызвать сбой? Начните с t.)",
-        "hint": "Начало ответа: trigger…",
+        "hint": "Как описать влияние неверного ввода на работу приложения?",
         "explanation": "Trigger a fault — вызывать сбой. What can trigger a fault?"
       },
       "lesson": 6,
@@ -853,14 +853,14 @@
         "affected users"
       ],
       "options": [],
-      "hint": "Начало ответа: affected…",
+      "hint": "Кому сообщить, если проблема затронула несколько человек?",
       "explanation": "Affected users — затронутые пользователи. Count the affected users.",
       "vocabularyTerm": "affected users",
       "vocabularyMeaning": "затронутые пользователи",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Inform ___. (Сообщите затронутым. Начните с a.)",
-        "hint": "Начало ответа: affected…",
+        "hint": "Кому из клиентов отправить уведомление о проблеме?",
         "explanation": "Affected users — затронутые пользователи. Inform affected users."
       },
       "lesson": 6,
@@ -880,14 +880,14 @@
         "crash report",
         "log file"
       ],
-      "hint": "Начало ответа: priority…",
+      "hint": "Какой параметр поможет решить, какую заявку команда возьмёт первой?",
       "explanation": "Priority level — уровень приоритета. Set the priority level.",
       "vocabularyTerm": "priority level",
       "vocabularyMeaning": "уровень приоритета",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is low. (Приоритет низкий. Начните с p.)",
-        "hint": "Начало ответа: priority…",
+        "hint": "Что установить, чтобы понять срочность обращения?",
         "explanation": "Priority level — уровень приоритета. The priority level is low."
       },
       "lesson": 6,
@@ -902,14 +902,14 @@
         "assign a ticket"
       ],
       "options": [],
-      "hint": "Начало ответа: assign…",
+      "hint": "Как передать конкретную заявку ответственному разработчику?",
       "explanation": "Assign a ticket — назначить заявку. Please assign a ticket to me.",
       "vocabularyTerm": "assign a ticket",
       "vocabularyMeaning": "назначить заявку",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Who will ___? (Кто назначит? Начните с a.)",
-        "hint": "Начало ответа: assign…",
+        "hint": "Что сделать, чтобы конкретный специалист стал владельцем обращения?",
         "explanation": "Assign a ticket — назначить заявку. Who will assign a ticket?"
       },
       "lesson": 6,
@@ -929,14 +929,14 @@
         "build number",
         "since the update"
       ],
-      "hint": "Начало ответа: close…",
+      "hint": "Что сделать с обращением после проверки и завершения работ?",
       "explanation": "Close a ticket — закрыть заявку. You may close a ticket.",
       "vocabularyTerm": "close a ticket",
       "vocabularyMeaning": "закрыть заявку",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Do not ___ yet. (Пока не закрывайте. Начните с c.)",
-        "hint": "Начало ответа: close…",
+        "hint": "Как отметить заявку, когда проблему решили и открытых действий не осталось?",
         "explanation": "Close a ticket — закрыть заявку. Do not close a ticket yet."
       },
       "lesson": 6,
@@ -951,14 +951,14 @@
         "reopen"
       ],
       "options": [],
-      "hint": "Начало ответа: reo…",
+      "hint": "Что сделать с делом, если после закрытия проблема вернулась?",
       "explanation": "Reopen — открыть заново. We had to reopen it.",
       "vocabularyTerm": "reopen",
       "vocabularyMeaning": "открыть заново",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Please ___ the case. (Откройте дело заново. Начните с r.)",
-        "hint": "Начало ответа: reo…",
+        "hint": "Как вернуть обращение в работу после новой жалобы?",
         "explanation": "Reopen — открыть заново. Please reopen the case."
       },
       "lesson": 6,
@@ -973,14 +973,14 @@
         "hotfix"
       ],
       "options": [],
-      "hint": "Начало ответа: hot…",
+      "hint": "Какое быстрое изменение выпустили для устранения блокирующей ошибки?",
       "explanation": "Hotfix — срочное исправление. We shipped a hotfix.",
       "vocabularyTerm": "hotfix",
       "vocabularyMeaning": "срочное исправление",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ is live. (Фикс выложен. Начните с h.)",
-        "hint": "Начало ответа: hot…",
+        "hint": "Что выпустить без ожидания планового обновления при критичном сбое?",
         "explanation": "Hotfix — срочное исправление. The hotfix is live."
       },
       "lesson": 6,
@@ -1000,14 +1000,14 @@
         "request changes",
         "leave as is"
       ],
-      "hint": "Начало ответа: release…",
+      "hint": "Где перечисляют исправления и изменения, включённые в новую версию?",
       "explanation": "Release notes — примечания к выпуску. Read the release notes.",
       "vocabularyTerm": "release notes",
       "vocabularyMeaning": "примечания к выпуску",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Add it to ___. (Добавьте в примечания. Начните с r.)",
-        "hint": "Начало ответа: release…",
+        "hint": "В каком документе сообщить пользователям, что изменилось после выпуска?",
         "explanation": "Release notes — примечания к выпуску. Add it to release notes."
       },
       "lesson": 7,
@@ -1022,14 +1022,14 @@
         "user report"
       ],
       "options": [],
-      "hint": "Начало ответа: user…",
+      "hint": "Как назвать обращение, в котором человек впервые описал обнаруженную проблему?",
       "explanation": "User report — сообщение пользователя. We got a user report.",
       "vocabularyTerm": "user report",
       "vocabularyMeaning": "сообщение пользователя",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "This ___ is vague. (Сообщение расплывчатое. Начните с u.)",
-        "hint": "Начало ответа: user…",
+        "hint": "Что поступило от клиента, если в нём пока мало подробностей?",
         "explanation": "User report — сообщение пользователя. This user report is vague."
       },
       "lesson": 7,
@@ -1049,14 +1049,14 @@
         "screenshot",
         "defect"
       ],
-      "hint": "Начало ответа: cons…",
+      "hint": "Как описать сбой, который повторяется при каждой проверке в одинаковых условиях?",
       "explanation": "Consistently — стабильно, каждый раз. It fails consistently.",
       "vocabularyTerm": "consistently",
       "vocabularyMeaning": "стабильно, каждый раз",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Can you ___ repeat it? (Получается повторять стабильно? Начните с c.)",
-        "hint": "Начало ответа: cons…",
+        "hint": "Как оценить тест, если каждый повтор даёт один и тот же результат?",
         "explanation": "Consistently — стабильно, каждый раз. Can you consistently repeat it?"
       },
       "lesson": 7,
@@ -1071,14 +1071,14 @@
         "rarely"
       ],
       "options": [],
-      "hint": "Начало ответа: rar…",
+      "hint": "Как указать, что ошибка появляется лишь в небольшом числе случаев?",
       "explanation": "Rarely — редко. It happens rarely.",
       "vocabularyTerm": "rarely",
       "vocabularyMeaning": "редко",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "We ___ see it. (Мы редко это видим. Начните с r.)",
-        "hint": "Начало ответа: rar…",
+        "hint": "Как часто видят сбой, если большинство повторов проходят нормально?",
         "explanation": "Rarely — редко. We rarely see it."
       },
       "lesson": 7,
@@ -1098,14 +1098,14 @@
         "crash report",
         "fix in progress"
       ],
-      "hint": "Начало ответа: since…",
+      "hint": "С какого события начались проблемы, которые продолжаются до сих пор?",
       "explanation": "Since the update — после обновления. since the update, it has been slow.",
       "vocabularyTerm": "since the update",
       "vocabularyMeaning": "после обновления",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "It broke ___. (Сломалось после обновления. Начните с s.)",
-        "hint": "Начало ответа: since…",
+        "hint": "Как связать замедление приложения с выпуском новой версии?",
         "explanation": "Since the update — после обновления. It broke since the update."
       },
       "lesson": 7,
@@ -1120,14 +1120,14 @@
         "fix in progress"
       ],
       "options": [],
-      "hint": "Начало ответа: fix…",
+      "hint": "Какой статус поставить, если разработчики взялись за проблему, но результата ещё нет?",
       "explanation": "Fix in progress — исправление в работе. A fix in progress is planned.",
       "vocabularyTerm": "fix in progress",
       "vocabularyMeaning": "исправление в работе",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ takes a day. (Работа над исправлением займёт день. Начните с f.)",
-        "hint": "Начало ответа: fix…",
+        "hint": "Что указать, если команда продолжает устранять проблему и ей нужен ещё день?",
         "explanation": "Fix in progress — исправление в работе. The fix in progress takes a day."
       },
       "lesson": 7,

@@ -95,7 +95,7 @@ namespace LearnEnglish.PlayTests
 
 			StringAssert.Contains($"встречалось: {document.items.Count}", CourseSummary());
 			Assert.That(Root.Q<Button>("continueButton").enabledSelf, Is.False);
-			Assert.That(Root.Q<Label>("checkpointRecoveryNote").text, Does.Contain("Ваш прогресс сохранён"));
+			Assert.That(Root.Q<Label>("checkpointRecoveryNote").text, Does.Contain("Прогресс сохранён"));
 			Press("checkpointDiscard");
 			yield return WaitFor(() => Shown("lessonScreen") && !Shown("checkpointRecovery"));
 

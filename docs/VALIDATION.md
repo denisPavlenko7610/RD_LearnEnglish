@@ -122,6 +122,700 @@ the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and
 `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
 `Content/Units/a1.dates-and-days.json`. Unity EditMode tests were not run because this was a content-only task.
 
+### JL-187 `a1.everyday-expressions` meaning hints
+
+Replaced 15 first-letter hints and 14 matching review-context hints with short Russian meaning or use hints that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.everyday-expressions.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-188 `a1.everyday-phrasal` meaning hints
+
+Replaced 15 first-letter hints and 14 matching review-context hints with short Russian use or situation clues that do not reveal
+the answer or its initial letters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.everyday-phrasal.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-189 `a1.everyday-words` verification attempt — incomplete
+
+A targeted check confirmed the draft had 15 exercise hints and 14 review-context hints within 90 characters. Two attempts to
+complete the prefix check failed during command construction, before the assertion ran; the draft content edit was reverted and
+the task escalated to `Sonnet / Sol`. No content validators were run for JL-189.
+
+### JL-190 `a1.family-people` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use clues that do not reveal
+the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.family-people.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-191 `a1.food-shopping` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use clues that do not reveal
+the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.food-shopping.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-192 `a1.getting-around` meaning hints
+
+Replaced 15 first-letter hints and 14 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. All 29 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.getting-around.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-193 `a1.health-basics` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.health-basics.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-194 `a1.home-essentials` meaning hints
+
+Replaced 15 first-letter hints and 14 matching review-context hints with short Russian meaning or use clues that do not reveal
+the answer or its initial letters. All 29 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.home-essentials.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-195 `a1.introductions` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use clues that do not reveal
+the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.introductions.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-196 `a1.meet-up` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning or use clues that do not reveal
+the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.meet-up.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-197 `a1.numbers-money` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.numbers-money.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-198 `a1.opening-hours` meaning hints
+
+Replaced 13 first-letter hints and 12 matching review-context hints with short Russian meaning, use or time clues that do not
+reveal the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.opening-hours.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-199 `a1.ordering-food` meaning hints
+
+Replaced 15 first-letter exercise hints and 14 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 29 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.ordering-food.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-202 `a1.room-viewing` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters (maximum 66). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a1.room-viewing.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-203 `a1.routines` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters (maximum 86). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a1.routines.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-204 `a1.services` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters (maximum 86). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a1.services.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-206 `a1.weather-clothes` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.weather-clothes.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-207 `a1.weekend-hobbies` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.weekend-hobbies.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-208 `a1.work-messages` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a1.work-messages.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-209 `a1.workplace` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters (maximum 77). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a1.workplace.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-211 `a2.choosing-flat` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 50 hints are within 90 characters (maximum 71). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.choosing-flat.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-212 `a2.conversation` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 50 hints are within 90 characters (maximum 76). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.conversation.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-213 `a2.delays-luggage` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 50 hints are within 90 characters. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a2.delays-luggage.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-214 `a2.delivery-update` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 50 hints are within 90 characters (maximum 75). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/a2.delivery-update.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-215 `a2.during-outage` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, and a maximum
+length of 80 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.during-outage.json`. Unity EditMode tests were not run because
+this was a content-only task.
+
+### JL-216 `a2.everyday-expressions` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, and a maximum
+length of 68 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.everyday-expressions.json`. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-217 `a2.everyday-phrasal` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, and a maximum
+length of 71 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.everyday-phrasal.json`. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-218 `a2.everyday-words` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, and a maximum
+length of 74 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.everyday-words.json`. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-219 `a2.experience` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, and a maximum
+length of 82 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.experience.json`. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-220 `a2.forms-and-changes` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, and a maximum
+length of 79 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.forms-and-changes.json`. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-221 `a2.health-advice` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, no matching
+first-three-letter answer prefixes and a maximum length of 73 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check`
+passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a2.health-advice.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-222 `a2.health-visit` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answer text, no matching
+first-three-letter answer prefixes and a maximum length of 73 characters. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check`
+passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in
+`Content/Units/a2.health-visit.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-223 `a2.invitations` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or situation clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 exercises, 50 hints, no exact answers or matching
+first-three-letter answer prefixes and a maximum length of 75 characters. No `Начало ответа` hint remains in
+`Content/Units/a2.invitations.json`. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-224 `a2.last-weekend` meaning hints
+
+Replaced 24 first-letter exercise hints and 24 matching review-context hints with short Russian situation or use clues. The remaining
+`first-of-all` pair already used meaning-based hints. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old
+prefix, missing hint, exact answer or answer-prefix, and a maximum length of 75 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.last-weekend.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-225 `a2.packing` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 82 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.packing.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-226 `a2.past-continuous` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 76 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.past-continuous.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-227 `a2.past` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 85 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.past.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-228 `a2.phrasal-morning` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 73 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.phrasal-morning.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-229 `a2.plans` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 79 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.plans.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-230 `a2.progress-update` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 67 characters. The first build exposed
+missing `vocabularyMeaning` fields from an incomplete patch; their original values were restored before the successful final run.
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.progress-update.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-231 `a2.return-item` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 76 characters. Source comparison confirmed
+that only the target hint values changed in the unit. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check`
+passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.return-item.json`.
+Unity EditMode tests were not run because this was a content-only task.
+
+### JL-232 `a2.service-desk` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer or first-three-letter answer prefix, and a maximum length of 76 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/a2.service-desk.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-233 `a2.technical-help` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix,
+missing hint, exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters
+(maximum 80). `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py`
+passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.technical-help.json`. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-234 `a2.travel-changes` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises and 50 hint values; no old prefix
+or hints over 90 characters remain. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed;
+`Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint remains in `Content/Units/a2.travel-changes.json`.
+Unity EditMode tests were not run because this was a content-only task.
+
+### JL-235 `a2.video-calls` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old
+prefix, missing hint, exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters
+(maximum 82). `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed
+**49/49**. No `Начало ответа` hint remains in `Content/Units/a2.video-calls.json`. Unity EditMode tests were not run because this was
+a content-only task.
+
+### JL-236 `a2.word-choice` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises and 50 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 71).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.word-choice.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-237 `a2.word-use` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 25 vocabulary exercises and 50 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 87).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a2.word-use.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-238 `b1.clarify-requirements` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 87).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.clarify-requirements.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-239 `b1.collocations` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 81).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.collocations.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-240 `b1.conditions` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 83).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.conditions.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-241 `b1.cv-profile` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 84).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.cv-profile.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-242 `b1.daily-standup` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 84).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.daily-standup.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-243 `b1.disagree-politely` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 76).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.disagree-politely.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-244 `b1.duration` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix,
+exact answer, first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 76).
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.duration.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-246 `b1.everyday-phrasal` meaning hints
+
+Replaced 39 first-letter exercise hints and 39 matching review-context hints with short Russian situation or usage clues that do not
+reveal the answer or its initial letters. A targeted file search found no old prefix or hint over 90 characters; `git diff --numstat`
+confirmed 78 hint-line replacements, and manual review found no answer or initial-letter cues. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.everyday-phrasal.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-247 `b1.everyday-words` meaning hints
+
+Replaced 39 first-letter exercise hints and 39 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. The diff confirms exactly 78 hint-line replacements; no old prefix remains, no hint is
+over 90 characters, and manual review found no answer or initial-letter cues. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a
+content-only task.
+
+### JL-249 `b1.express-concerns` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian situation or usage clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or exact `vocabularyMeaning`; all hints are within 90 characters (maximum 90). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.express-concerns.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-250 `b1.household-repair` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 87). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.household-repair.json`. Unity EditMode tests were not run because this was a
+content-only task.
+
+### JL-251 `b1.learning-progress` meaning hints
+
+Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 10 vocabulary exercises and 20 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 84). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.learning-progress.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-252 `b1.meet-new-people` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted review confirmed exactly 68 hint-line replacements, no old prefix, answer,
+first-three-letter cue or direct vocabulary meaning, and all hints within 90 characters. `Build-Content.py` and `Validate-Content.py`
+passed; `Build-Content.py --check` confirmed `Curriculum.json` is up to date; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/b1.meet-new-people.json`. Unity EditMode tests were not run because this was a content-only
+task.
+
+### JL-254 `b1.messages` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/b1.messages.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-255 `b1.negotiate-deadline` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 81). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/b1.negotiate-deadline.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-256 `b1.neighbour-project` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 73). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/b1.neighbour-project.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-257 `b1.neighbour-surprise-day` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/b1.neighbour-surprise-day.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-258 `b1.phrasal-actions` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No `Начало ответа` hint
+remains in `Content/Units/b1.phrasal-actions.json`. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-259 `b1.phrasal-arrangements` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted review confirmed 34 vocabulary exercises and 68 hints within 90 characters, with no
+old prefix; `git grep` found no `Начало ответа` in `Content/Units/b1.phrasal-arrangements.json`. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-260 `b1.phrasal-work` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 86). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-261 `b1.project-brief` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 80). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-263 `b1.reported-update` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or grammar clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 67). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-264 `b1.return-refund` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 73). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-265 `b1.share-experience` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 72). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-266 `b1.share-opinion` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 82). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-267 `b1.support-a-point` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 70). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-268 `b1.travel-repair` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 82 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-269 `b1.troubleshooting` meaning hints
+
+Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 20 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 84 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-271 `b1.video-support` meaning hints
+
+Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 20 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 89 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-272 `b1.word-deadlines` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 78 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-273 `b1.work-experience` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 71 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-274 `b1.work-requirements` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 77 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-275 `b2.architecture-options` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 83 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-276 `b2.bug-report` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 85 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-277 `b2.code-review-feedback` meaning hints — escalated
+
+Two targeted acceptance-check runs stopped at separate 91-character hints (`follow-up-change`, then `edge-case`), above the 90-character
+limit. Draft edits were reverted and `Content/Units/b2.code-review-feedback.json` is unchanged. No content build, validation, catalog check or
+content tests were run. The task was escalated to `Sonnet / Sol`; no pass is claimed.
+
+### JL-278 `b2.decisions` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 90 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-279 `b2.disagree-with-evidence` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 80 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-280 `b2.everyday-expressions` meaning hints
+
+Replaced 39 first-letter exercise hints and 39 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 78 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 78 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-281 `b2.everyday-phrasal` meaning hints — escalated
+
+A draft replaced 39 exercise hints and 39 matching review-context hints. The diff contained only those 78 hint fields; an independent scan
+found no hint over 90 characters. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and
+`Test-ContentValidator.py` (**49/49**) passed on the draft. Two separate targeted Python audits failed during PowerShell argument
+parsing before their assertions ran, so the exact count and answer/meaning-leak predicates remain unverified. The draft was reverted and
+`Curriculum.json` rebuilt from the unchanged content source. `JL-281` remains open and is escalated to `Sonnet / Sol`.
+
+### JL-282 `b2.everyday-words` meaning hints
+
+Replaced 39 first-letter exercise hints and 39 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 78 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 59 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-201 `a1.question-words` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do
+not reveal the answer or its initial letters. All 25 hints are within 90 characters (maximum 82). `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. No
+`Начало ответа` hint remains in `Content/Units/a1.question-words.json`. Unity EditMode tests were not run because this was a content-only task.
+
 ### JL-180 `a0.numbers` meaning hints
 
 Replaced the first-letter hints in `a0.numbers.two` and its review context with short Russian meaning hints that do not reveal
@@ -4523,3 +5217,16 @@ tests from a concurrent session. PlayMode passed for the Today, mission, main na
 
 2026-12-25, Unity 7000.0.0b2 Editor. EditMode `SessionTrackerTests` 9/9 and PlayMode `TodayActiveTimePlayModeTests` 1/1
 passed. The test sends the focus and pause callbacks directly; a real Alt+Tab in a Windows player was not run.
+
+## LE-242 recording on request
+
+- 26 December 2026, Unity 7000.0.0b2 Editor: scripts compiled without errors; the full EditMode run passed.
+- Full PlayMode run: 99 of 101 passed; the two failures were wrong new assertions in the tests, and after the fix those
+  tests passed (1 of 1 and 3 of 3).
+- Not run: a real microphone recording, the Android permission prompt and a device.
+
+## LE-243 plain interface wording
+
+- 26 December 2026, Unity 7000.0.0b2 Editor: `Validate-Content.py` ran, the full EditMode run had no failures and the full
+  PlayMode run passed 101 of 101. Two assertions that expected the old wording were updated.
+- Not run: a manual screen review of the new strings, and an Android player or device.

@@ -2318,6 +2318,564 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
     tests passed; no old hint prefix remains in the unit. See
     [Validation](VALIDATION.md#jl-186-a1dates-and-days-meaning-hints).
+- [x] **JL-187 - `a1.everyday-expressions`: meaning hints.** Replaced 15 exercise hints and 14 matching review-context hints with
+  short Russian meaning or use hints that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains in the unit. See
+    [Validation](VALIDATION.md#jl-187-a1everyday-expressions-meaning-hints).
+- [x] **JL-188 - `a1.everyday-phrasal`: meaning hints.** Replaced 15 exercise hints and 14 matching review-context hints with
+  short Russian use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains in the unit. See
+    [Validation](VALIDATION.md#jl-188-a1everyday-phrasal-meaning-hints).
+- [x] **JL-190 - `a1.family-people`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning or use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-190-a1family-people-meaning-hints).
+- [x] **JL-191 - `a1.food-shopping`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning or use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-191-a1food-shopping-meaning-hints).
+- [x] **JL-192 - `a1.getting-around`: meaning hints.** Replaced 15 exercise hints and 14 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 29 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-192-a1getting-around-meaning-hints).
+- [x] **JL-193 - `a1.health-basics`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-193-a1health-basics-meaning-hints).
+- [x] **JL-194 - `a1.home-essentials`: meaning hints.** Replaced 15 exercise hints and 14 matching review-context hints with
+  short Russian meaning or use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 29 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-194-a1home-essentials-meaning-hints).
+- [x] **JL-195 - `a1.introductions`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning or use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-195-a1introductions-meaning-hints).
+- [x] **JL-196 - `a1.meet-up`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning or use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-196-a1meet-up-meaning-hints).
+- [x] **JL-197 - `a1.numbers-money`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-197-a1numbers-money-meaning-hints).
+- [x] **JL-198 - `a1.opening-hours`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or time clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-198-a1opening-hours-meaning-hints).
+- [x] **JL-199 - `a1.ordering-food`: meaning hints.** Replaced 15 exercise hints and 14 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 29 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-199-a1ordering-food-meaning-hints).
+- [x] **JL-201 - `a1.question-words`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-201-a1question-words-meaning-hints).
+- [x] **JL-202 - `a1.room-viewing`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters (maximum 66). See
+    [Validation](VALIDATION.md#jl-202-a1room-viewing-meaning-hints).
+- [x] **JL-203 - `a1.routines`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters (maximum 86). See
+    [Validation](VALIDATION.md#jl-203-a1routines-meaning-hints).
+- [x] **JL-204 - `a1.services`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters (maximum 86). See
+    [Validation](VALIDATION.md#jl-204-a1services-meaning-hints).
+- [x] **JL-206 - `a1.weather-clothes`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-206-a1weather-clothes-meaning-hints).
+- [x] **JL-207 - `a1.weekend-hobbies`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-207-a1weekend-hobbies-meaning-hints).
+- [x] **JL-208 - `a1.work-messages`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-208-a1work-messages-meaning-hints).
+- [x] **JL-209 - `a1.workplace`: meaning hints.** Replaced 13 exercise hints and 12 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 25 new hints are within 90 characters (maximum 77). See
+    [Validation](VALIDATION.md#jl-209-a1workplace-meaning-hints).
+- [x] **JL-211 - `a2.choosing-flat`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 50 new hints are within 90 characters (maximum 71). See
+    [Validation](VALIDATION.md#jl-211-a2choosing-flat-meaning-hints).
+- [x] **JL-212 - `a2.conversation`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 50 new hints are within 90 characters (maximum 76). See
+    [Validation](VALIDATION.md#jl-212-a2conversation-meaning-hints).
+- [x] **JL-213 - `a2.delays-luggage`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 50 new hints are within 90 characters. See
+    [Validation](VALIDATION.md#jl-213-a2delays-luggage-meaning-hints).
+- [x] **JL-214 - `a2.delivery-update`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 50 hints are within 90 characters (maximum 75). See
+    [Validation](VALIDATION.md#jl-214-a2delivery-update-meaning-hints).
+- [x] **JL-215 - `a2.during-outage`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 50 hints are within 90 characters (maximum 80). See
+    [Validation](VALIDATION.md#jl-215-a2during-outage-meaning-hints).
+- [x] **JL-216 - `a2.everyday-expressions`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix remains and all 50 hints are within 90 characters (maximum 68). See
+    [Validation](VALIDATION.md#jl-216-a2everyday-expressions-meaning-hints).
+- [x] **JL-217 - `a2.everyday-phrasal`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer text remains and all 50 hints are within 90 characters (maximum 71). See
+    [Validation](VALIDATION.md#jl-217-a2everyday-phrasal-meaning-hints).
+- [x] **JL-218 - `a2.everyday-words`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer text remains and all 50 hints are within 90 characters (maximum 74). See
+    [Validation](VALIDATION.md#jl-218-a2everyday-words-meaning-hints).
+- [x] **JL-219 - `a2.experience`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer text remains and all 50 hints are within 90 characters (maximum 82). See
+    [Validation](VALIDATION.md#jl-219-a2experience-meaning-hints).
+- [x] **JL-220 - `a2.forms-and-changes`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer text remains and all 50 hints are within 90 characters (maximum 79). See
+    [Validation](VALIDATION.md#jl-220-a2forms-and-changes-meaning-hints).
+- [x] **JL-221 - `a2.health-advice`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer text remains and all 50 hints are within 90 characters (maximum 73). See
+    [Validation](VALIDATION.md#jl-221-a2health-advice-meaning-hints).
+- [x] **JL-222 - `a2.health-visit`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer text remains and all 50 hints are within 90 characters (maximum 73). See
+    [Validation](VALIDATION.md#jl-222-a2health-visit-meaning-hints).
+- [x] **JL-223 - `a2.invitations`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with
+  short Russian meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py`
+    tests passed; no old hint prefix or exact answer/first-three-letter prefix remains and all 50 hints are within 90 characters (maximum 75). See
+    [Validation](VALIDATION.md#jl-223-a2invitations-meaning-hints).
+- [x] **JL-224 - `a2.last-weekend`: meaning hints.** Replaced 24 exercise hints and 24 matching review-context hints with
+  short Russian situation or use clues. The remaining `first-of-all` pair already had meaning-based hints, so all 25 exercise/review pairs now meet the requirement.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises, 50 hint values, no old prefix, missing hint, exact answer or answer-prefix, and a maximum length of 75 characters. `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-224-a2last-weekend-meaning-hints).
+- [x] **JL-225 - `a2.packing`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 82). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-225-a2packing-meaning-hints).
+- [x] **JL-226 - `a2.past-continuous`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 76). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-226-a2past-continuous-meaning-hints).
+- [x] **JL-227 - `a2.past`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 85). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-227-a2past-meaning-hints).
+- [x] **JL-228 - `a2.phrasal-morning`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 73). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-228-a2phrasal-morning-meaning-hints).
+- [x] **JL-229 - `a2.plans`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 79). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-229-a2plans-meaning-hints).
+- [x] **JL-230 - `a2.progress-update`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 67). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-230-a2progress-update-meaning-hints).
+- [x] **JL-231 - `a2.return-item`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 76). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-231-a2return-item-meaning-hints).
+- [x] **JL-232 - `a2.service-desk`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer
+    or first-three-letter answer prefix; all hints are within 90 characters (maximum 76). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-232-a2service-desk-meaning-hints).
+- [x] **JL-233 - `a2.technical-help`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer,
+    first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 80). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-233-a2technical-help-meaning-hints).
+- [x] **JL-234 - `a2.travel-changes`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values; no old prefix or hints over 90 characters remain.
+    `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-234-a2travel-changes-meaning-hints).
+- [x] **JL-235 - `a2.video-calls`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, with no old prefix, missing hint, exact answer,
+    first-three-letter answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 82). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-235-a2video-calls-meaning-hints).
+- [x] **JL-236 - `a2.word-choice`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 71). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-236-a2word-choice-meaning-hints).
+- [x] **JL-237 - `a2.word-use`: meaning hints.** Replaced 25 exercise hints and 25 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 25 vocabulary exercises and 50 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 87). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-237-a2word-use-meaning-hints).
+- [x] **JL-238 - `b1.clarify-requirements`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 87). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-238-b1clarify-requirements-meaning-hints).
+- [x] **JL-239 - `b1.collocations`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 81). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-239-b1collocations-meaning-hints).
+- [x] **JL-240 - `b1.conditions`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 83). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-240-b1conditions-meaning-hints).
+- [x] **JL-241 - `b1.cv-profile`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 84). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-241-b1cv-profile-meaning-hints).
+- [x] **JL-242 - `b1.daily-standup`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 84). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-242-b1daily-standup-meaning-hints).
+- [x] **JL-243 - `b1.disagree-politely`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 76). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-243-b1disagree-politely-meaning-hints).
+- [x] **JL-244 - `b1.duration`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hint values, no old prefix, exact answer, first-three-letter
+    answer prefix or direct vocabulary meaning; all hints are within 90 characters (maximum 76). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-244-b1duration-meaning-hints).
+- [x] **JL-246 - `b1.everyday-phrasal`: meaning hints.** Replaced 39 exercise hints and 39 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted search found no old prefix or hint longer than 90 characters; review confirmed no answer or initial-letter cues,
+    and `git diff --numstat` confirmed exactly 78 hint-line replacements. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-246-b1everyday-phrasal-meaning-hints).
+- [x] **JL-247 - `b1.everyday-words`: meaning hints.** Replaced 39 exercise hints and 39 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: the diff confirmed exactly 78 hint-line replacements; no old prefix remains, no hint is over 90 characters, and manual
+    review found no answer or initial-letter cues. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49
+    `Test-ContentValidator.py` tests passed. See [Validation](VALIDATION.md#jl-247-b1everyday-words-meaning-hints).
+- [x] **JL-249 - `b1.express-concerns`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  situation or usage clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: targeted checks confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 90). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-249-b1express-concerns-meaning-hints).
+- [x] **JL-250 - `b1.household-repair`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 87). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-250-b1household-repair-meaning-hints).
+- [x] **JL-251 - `b1.learning-progress`: meaning hints.** Replaced 10 exercise hints and 10 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 10 vocabulary exercises and 20 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 84). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-251-b1learning-progress-meaning-hints).
+- [x] **JL-252 - `b1.meet-new-people`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: exactly 68 hint lines changed; a targeted review confirmed no old prefix, answer, first-three-letter cue or direct
+    `vocabularyMeaning`, and all hints are within 90 characters. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check`
+    and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-252-b1meet-new-people-meaning-hints).
+- [x] **JL-254 - `b1.messages`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-254-b1messages-meaning-hints).
+- [x] **JL-255 - `b1.negotiate-deadline`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 81). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-255-b1negotiate-deadline-meaning-hints).
+- [x] **JL-256 - `b1.neighbour-project`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 73). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-256-b1neighbour-project-meaning-hints).
+- [x] **JL-257 - `b1.neighbour-surprise-day`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short
+  Russian meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-257-b1neighbour-surprise-day-meaning-hints).
+- [x] **JL-258 - `b1.phrasal-actions`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-258-b1phrasal-actions-meaning-hints).
+- [x] **JL-259 - `b1.phrasal-arrangements`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted review confirmed 34 vocabulary exercises and 68 hints within 90 characters, without answer or initial-letter
+    clues; `git grep` found no old prefix. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49
+    `Test-ContentValidator.py` tests passed. See [Validation](VALIDATION.md#jl-259-b1phrasal-arrangements-meaning-hints).
+- [x] **JL-260 - `b1.phrasal-work`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 86). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-260-b1phrasal-work-meaning-hints).
+- [x] **JL-261 - `b1.project-brief`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 80). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-261-b1project-brief-meaning-hints).
+- [x] **JL-263 - `b1.reported-update`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or grammar clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 67). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-263-b1reported-update-meaning-hints).
+- [x] **JL-264 - `b1.return-refund`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 73). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-264-b1return-refund-meaning-hints).
+- [x] **JL-265 - `b1.share-experience`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 72). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-265-b1share-experience-meaning-hints).
+- [x] **JL-266 - `b1.share-opinion`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 82). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-266-b1share-opinion-meaning-hints).
+- [x] **JL-267 - `b1.support-a-point`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 70). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-267-b1support-a-point-meaning-hints).
+- [x] **JL-268 - `b1.travel-repair`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted check confirmed 34 vocabulary exercises and 68 hints, no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 82). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-268-b1travel-repair-meaning-hints).
+- [x] **JL-269 - `b1.troubleshooting`: meaning hints.** Replaced 10 exercise hints and 10 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 20 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 84). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-269-b1troubleshooting-meaning-hints).
+- [x] **JL-271 - `b1.video-support`: meaning hints.** Replaced 10 exercise hints and 10 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 20 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 89). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-271-b1video-support-meaning-hints).
+- [x] **JL-272 - `b1.word-deadlines`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 78). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-272-b1word-deadlines-meaning-hints).
+- [x] **JL-273 - `b1.work-experience`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 71). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-273-b1work-experience-meaning-hints).
+- [x] **JL-274 - `b1.work-requirements`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 77). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-274-b1work-requirements-meaning-hints).
+- [x] **JL-275 - `b2.architecture-options`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 83). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-275-b2architecture-options-meaning-hints).
+- [x] **JL-276 - `b2.bug-report`: meaning hints.** Replaced 34 exercise hints and 34 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all hints are within 90 characters (maximum 85). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-276-b2bug-report-meaning-hints).
+- [x] **JL-278 - `b2.decisions`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  situation clues; answers and all other card data are unchanged.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 90 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-278-b2decisions-meaning-hints).
+- [x] **JL-279 - `b2.disagree-with-evidence`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all are within 90 characters (maximum 80). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-279-b2disagree-with-evidence-meaning-hints).
+- [x] **JL-280 - `b2.everyday-expressions`: meaning hints.** Replaced 39 exercise hints and 39 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 78 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all are within 90 characters (maximum 78). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-280-b2everyday-expressions-meaning-hints).
+- [x] **JL-282 - `b2.everyday-words`: meaning hints.** Replaced 39 exercise hints and 39 matching review-context hints with short Russian
+  meaning, use or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 78 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; all are within 90 characters (maximum 59). `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-282-b2everyday-words-meaning-hints).
 - [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
   Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
   smaller and short windows hide the time explanation.
@@ -2419,3 +2977,13 @@ Open tasks live in [TASKS.md](TASKS.md).
   clock; it resumes only when the window is focused and the application is not paused.
   - Note: the code and its PlayMode test were already in commit `0f48df3`; this pass verified them and closed the task.
   - Evidence: see [Validation](VALIDATION.md#le-241-focus-loss).
+- [x] **LE-242 - Offer voice recording only on request.** The model card and the mission show one “Потренировать
+  произношение” action; it opens the recorder with a short note, and playback and delete appear only once a recording
+  exists. Moving to another card or line closes it.
+  - Evidence: see [Validation](VALIDATION.md#le-242-recording-on-request).
+- [x] **LE-243 - Rewrite technical interface wording** in plain Russian. Replaced 38 strings: the roadmap and progress
+  notes, dialogue practice, extra placement tasks, personal vocabulary transfer, the focus note and weekly strands.
+  `welcomeChooseNote` no longer says that topics are below. The vocabulary source note no longer names a repository file;
+  the licence attribution is unchanged.
+  - Priority assigned when selected: Medium.
+  - Evidence: see [Validation](VALIDATION.md#le-243-plain-interface-wording).
