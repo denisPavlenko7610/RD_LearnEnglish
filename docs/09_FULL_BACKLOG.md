@@ -2876,6 +2876,69 @@ Open tasks live in [TASKS.md](TASKS.md).
     prefix or direct `vocabularyMeaning`; all are within 90 characters (maximum 59). `Build-Content.py`, `Validate-Content.py`,
     `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
     [Validation](VALIDATION.md#jl-282-b2everyday-words-meaning-hints).
+- [x] **JL-284 - `b2.follow-complex-instructions`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short
+  Russian meaning or use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 63 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-284-b2follow-complex-instructions-meaning-hints).
+- [x] **JL-285 - `b2.hypotheses`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian meaning or
+  use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 68 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-285-b2hypotheses-meaning-hints).
+- [x] **JL-286 - `b2.idioms`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian meaning, use or
+  situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 72 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-286-b2idioms-meaning-hints).
+- [x] **JL-287 - `b2.lunch-space`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian meaning or
+  situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 70 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-287-b2lunch-space-meaning-hints).
+- [x] **JL-289 - `b2.meeting-follow-up`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 80 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-289-b2meeting-follow-up-meaning-hints).
+- [x] **JL-290 - `b2.negotiate-compromise`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 67 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-290-b2negotiate-compromise-meaning-hints).
+- [x] **JL-292 - `b2.phrasal-followup`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 78 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-292-b2phrasal-followup-meaning-hints).
+- [x] **JL-293 - `b2.presentation-brief`: meaning hints.** Replaced 10 exercise and 10 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 20 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 64 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-293-b2presentation-brief-meaning-hints).
+- [x] **JL-294 - `b2.professional-correspondence`: meaning hints.** Replaced 10 exercise and 10 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 20 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 72 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-294-b2professional-correspondence-meaning-hints).
 - [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
   Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
   smaller and short windows hide the time explanation.

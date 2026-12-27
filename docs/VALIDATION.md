@@ -809,6 +809,101 @@ first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum leng
 `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
 not run because this was a content-only task.
 
+### JL-283 `b2.evidence` meaning hints — escalated
+
+A draft replaced 34 exercise hints and 34 matching review-context hints. The targeted audit confirmed 68 hints, a maximum length of 69
+characters, no old prefixes or answer/meaning leaks, and no non-hint changes. `Build-Content.py`, `Validate-Content.py`,
+`Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed on that hint-only draft. During two subsequent attempts to
+correct adjacent copy, the build rejected changing a vocabulary answer away from `vocabularyTerm` and then rejected a context without
+exactly one `___`. All draft edits were reverted; `Build-Content.py` passed on the restored source and confirmed `Curriculum.json` is up to
+date. `JL-283` remains open and is escalated to `Sonnet / Sol`; no completion is claimed.
+
+### JL-284 `b2.follow-complex-instructions` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or use clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 63 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-285 `b2.hypotheses` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or use clues that do not reveal
+the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 68 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-286 `b2.idioms` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning, use or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 72 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-287 `b2.lunch-space` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 70 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-288 `b2.meeting-actions` meaning hints — escalated
+
+Two targeted audit commands failed during PowerShell argument parsing before their Python assertions ran, so neither evaluated the content.
+The draft's 20 hint edits were reverted. `JL-288` remains open and is escalated to `Sonnet / Sol`; use a PowerShell-safe invocation for
+the targeted audit. No content build or tests were run for this card.
+
+### JL-289 `b2.meeting-follow-up` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 80 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-290 `b2.negotiate-compromise` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 67 characters. The first audit invocation failed during
+PowerShell argument parsing before its assertions ran; the PowerShell-safe rerun passed. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-291 `b2.negotiation` meaning hints — escalated
+
+Two targeted audit commands failed during PowerShell argument parsing before their Python assertions ran, so neither evaluated the content.
+No content edits were made. `JL-291` remains open and is escalated to `Sonnet / Sol`; use a PowerShell-safe invocation for the targeted audit.
+No content build or tests were run for this card.
+
+### JL-292 `b2.phrasal-followup` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints have no old prefix, exact answer,
+first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum length is 78 characters. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
+not run because this was a content-only task.
+
+### JL-293 `b2.presentation-brief` meaning hints
+
+Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 20 hints match their review pairs, have
+no old prefix, exact answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 64).
+The first audit invocation failed during PowerShell argument parsing before assertions; the PowerShell-safe rerun passed. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-294 `b2.professional-correspondence` meaning hints
+
+Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 20 hints match their review pairs, have
+no old prefix, exact answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 72).
+The first audit invocation failed during PowerShell argument parsing before assertions; the PowerShell-safe rerun passed. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
+because this was a content-only task.
+
 ### JL-201 `a1.question-words` meaning hints
 
 Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues that do

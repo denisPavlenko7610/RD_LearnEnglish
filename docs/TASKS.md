@@ -55,8 +55,8 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | JL-147–JL-160, JL-283–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
-| `Sonnet / Sol` | JL-281 (escalated from `Junie Lite / Luna`) |
+| `Junie Lite / Luna` | JL-147–JL-160, JL-295–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Sonnet / Sol` | JL-281, JL-283, JL-288, JL-291 (escalated from `Junie Lite / Luna`) |
 | `Sonnet / Sol` | LE-516, LE-517, LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, JL-248, JL-253, JL-262, JL-270, JL-277, JL-200, JL-205, JL-210, JL-245, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-174, JL-189, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
 | `Opus / Astra` | LE-479, LE-487, LE-488, LE-501, LE-502, LE-503, LE-509, LE-511, LE-512, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
@@ -822,30 +822,15 @@ LE-189 split by unit. In the named file replace only the `hint` values that star
 - [ ] `Sonnet / Sol` `Medium` **JL-281 — `b2.everyday-phrasal`: meaning hints.**
   File: `Content/Units/b2.everyday-phrasal.json` — 39 hints start with "Начало ответа".
   Escalated from `Junie Lite / Luna` after two targeted Python audits failed during PowerShell argument parsing before assertions ran. Draft edits were reverted. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content tests passed on the draft; an independent scan found no hints over 90 characters, but the answer/meaning-leak audit did not run. A reliable targeted audit is still needed before completion.
-- [ ] `Junie Lite / Luna` **JL-283 — `b2.evidence`: meaning hints.**
+- [ ] `Sonnet / Sol` `Medium` **JL-283 — `b2.evidence`: meaning hints.**
   File: `Content/Units/b2.evidence.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-284 — `b2.follow-complex-instructions`: meaning hints.**
-  File: `Content/Units/b2.follow-complex-instructions.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-285 — `b2.hypotheses`: meaning hints.**
-  File: `Content/Units/b2.hypotheses.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-286 — `b2.idioms`: meaning hints.**
-  File: `Content/Units/b2.idioms.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-287 — `b2.lunch-space`: meaning hints.**
-  File: `Content/Units/b2.lunch-space.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-288 — `b2.meeting-actions`: meaning hints.**
+  Escalated after two failed builds during adjacent copy corrections: the vocabulary answer must remain identical to `vocabularyTerm`, and its context must contain exactly one `___`. The hint-only draft passed its targeted audit and content checks, but all draft edits were reverted; retry within the existing content invariants.
+- [ ] `Sonnet / Sol` `Medium` **JL-288 — `b2.meeting-actions`: meaning hints.**
   File: `Content/Units/b2.meeting-actions.json` — 10 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-289 — `b2.meeting-follow-up`: meaning hints.**
-  File: `Content/Units/b2.meeting-follow-up.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-290 — `b2.negotiate-compromise`: meaning hints.**
-  File: `Content/Units/b2.negotiate-compromise.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-291 — `b2.negotiation`: meaning hints.**
+  Escalated from `Junie Lite / Luna` after two targeted audit commands failed during PowerShell argument parsing before Python assertions ran. The hint draft was reverted; rerun the audit with a PowerShell-safe invocation before editing.
+- [ ] `Sonnet / Sol` `Medium` **JL-291 — `b2.negotiation`: meaning hints.**
   File: `Content/Units/b2.negotiation.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-292 — `b2.phrasal-followup`: meaning hints.**
-  File: `Content/Units/b2.phrasal-followup.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-293 — `b2.presentation-brief`: meaning hints.**
-  File: `Content/Units/b2.presentation-brief.json` — 10 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-294 — `b2.professional-correspondence`: meaning hints.**
-  File: `Content/Units/b2.professional-correspondence.json` — 10 hints start with "Начало ответа".
+  Escalated from `Junie Lite / Luna` after two targeted audit commands failed during PowerShell argument parsing before assertions ran. No content edits were made; use a PowerShell-safe invocation for the targeted audit.
 - [ ] `Junie Lite / Luna` **JL-295 — `b2.project-risk`: meaning hints.**
   File: `Content/Units/b2.project-risk.json` — 34 hints start with "Начало ответа".
 - [ ] `Junie Lite / Luna` **JL-296 — `b2.proverbs`: meaning hints.**
