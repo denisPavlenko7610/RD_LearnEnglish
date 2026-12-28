@@ -9,7 +9,7 @@ directly constructs dependencies and opens App through RD.SceneFlow.
 ```text
 Bootstrap -> Presentation, Application, Infrastructure, Core
 Presentation -> Application, Core, RD.Localization
-Infrastructure -> Application, Core, RD.Save, RD.Audio, RD.Localization, Unity Mobile Notifications
+Infrastructure -> Application, Core, RD.Save, RD.Localization, Unity Mobile Notifications
 Application -> Core
 Core -> System
 ```

@@ -91,6 +91,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## Task records
 
 - Use `docs/TASKS.md` as the task entry point and keep backlog status and acceptance evidence in `docs/09_FULL_BACKLOG.md`.
+- After acceptance, either keep the task marked complete with its stable ID or remove its card; removal is optional. A missing dependency ID does not block queue selection unless `docs/09_FULL_BACKLOG.md` explicitly records unfinished or blocked work. This does not bypass acceptance or Gate rules.
 
 ## Fix what you notice
 
@@ -124,11 +125,9 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 ## Update the task list after a task
 
-- In the same edit that closes a task (removes it, marks it done or shortens its card), update the tasks that wait for it: search
-  the task document for its ID, including ranges that cover it, in waiting lines, dependency tables, `stage-order` comments and prose.
-- Remove the closed ID from each waiting line or table cell and split a range around it; delete the line when nothing is left.
-- If the result changes what a waiting task has to do (files, APIs, scope, a decision, or a blocker that remains), update its card
-  too. A task that was closed only partly stays listed as a blocker, with what is still missing.
+- Completion still follows the task's acceptance and Gate rules. An accepted task may remain marked complete with its stable ID or be removed; do not remove unfinished work or a Gate that has not passed.
+- A dependency blocks only while its task is listed as open or the current status explicitly records it as incomplete or blocked. A missing task ID is assumed complete for queue selection and does not block by itself; this assumption is not proof that acceptance passed and does not override explicit status evidence.
+- Completed or missing IDs may remain in dependency references, tables and `stage-order` comments. Update waiting tasks only when their actual remaining scope or blocker changes; keep partially complete work explicitly listed with what remains.
 
 ## Task priority
 

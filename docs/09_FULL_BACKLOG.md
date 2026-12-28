@@ -1692,11 +1692,29 @@ Open tasks live in [TASKS.md](TASKS.md).
   and `.04`.
   - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; all statements are within
     the 110-character limit and `Curriculum.json` is up to date. See [Validation](VALIDATION.md#jl-016-a1meet-up-can-do-statements-and-hints).
+- [x] **JL-017 - `a1.numbers-money`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's five lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted count, infinitive, lesson-example and length check, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed; all statements are within the 110-character limit and `Curriculum.json` is up
+    to date. See [Validation](VALIDATION.md#jl-017-a1numbers-money-can-do-statements).
+- [x] **JL-018 - `a1.opening-hours`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's six lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted count, infinitive, lesson-example and length check, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed; all statements are within the 110-character limit and `Curriculum.json` is up
+    to date. See [Validation](VALIDATION.md#jl-018-a1opening-hours-can-do-statements).
 - [x] **JL-019 - `a1.ordering-food`: can-do statements.** Added one lesson-specific Russian can-do statement with an
   English example for each of the unit's four lessons.
   - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; all statements start with
     an infinitive, are within the 110-character limit, and `Curriculum.json` is up to date. See
     [Validation](VALIDATION.md#jl-019-a1ordering-food-can-do-statements).
+- [x] **JL-020 - `a1.public-transport-actions`: can-do statements.** Added one lesson-specific Russian can-do statement
+  with an English example for each of the unit's four lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted count, infinitive, lesson-example and length check, `Build-Content.py`, `Validate-Content.py`
+    and `Build-Content.py --check` passed; all statements are within the 110-character limit and `Curriculum.json` is up
+    to date. See [Validation](VALIDATION.md#jl-020-a1public-transport-actions-can-do-statements).
 - [x] **JL-021 - `a1.question-words`: can-do statements.** Added one lesson-specific Russian can-do statement with an
   English example for each of the unit's five lessons.
   - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; all statements are within
@@ -1709,11 +1727,23 @@ Open tasks live in [TASKS.md](TASKS.md).
   example for each of the unit's five lessons.
   - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; all statements are within
     the 110-character limit and `Curriculum.json` is up to date. See [Validation](VALIDATION.md#jl-024-a1services-can-do-statements).
+- [x] **JL-025 - `a1.shop-size`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's six lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted lesson-example, infinitive and length check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed; all statements are within the 110-character limit and `Curriculum.json` is up to
+    date. See [Validation](VALIDATION.md#jl-025-a1shop-size-can-do-statements).
 - [x] **JL-027 - `a1.weekend-hobbies`: can-do statements.** Added one lesson-specific Russian can-do statement with an
   English example for each of the unit's six lessons.
   - Evidence: `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; all statements start with
     an infinitive, are within the 110-character limit, and `Curriculum.json` is up to date. See
     [Validation](VALIDATION.md#jl-027-a1weekend-hobbies-can-do-statements).
+- [x] **JL-028 - `a1.work-messages`: can-do statements.** Added one lesson-specific Russian can-do statement with an
+  English example for each of the unit's five lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted lesson-example, infinitive and length check, `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed; all statements are within the 110-character limit and `Curriculum.json` is up to
+    date. See [Validation](VALIDATION.md#jl-028-a1work-messages-can-do-statements).
 - [x] **JL-029 - `a1.workplace`: can-do statements, hints that give the answer.** Added one lesson-specific Russian
   can-do statement with an English example for each of the unit's five lessons and rewrote the initial and review hints
   for `.12` so they guide a polite response without giving its answer.
@@ -1736,6 +1766,13 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: the targeted statement-count, infinitive, example and length check, `Build-Content.py`,
     `Validate-Content.py` and `Build-Content.py --check` passed; all statements are within the 110-character limit and
     `Curriculum.json` is up to date. See [Validation](VALIDATION.md#jl-033-a2delays-luggage-can-do-statements).
+- [x] **JL-034 - `a2.delivery-update`: can-do statements and answer-giving hint.** Added one lesson-specific Russian
+  can-do statement with an English example for each of the unit's seven lessons and rewrote the `.04` hint to cue the
+  past participle without including the accepted answer.
+  - Priority assigned when selected: Medium.
+  - Evidence: manual lesson/example, infinitive, length and hint review; `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-034-a2delivery-update-can-do-statements-and-hint).
 - [x] **JL-035 - `a2.during-outage`: can-do statements, hints that give the answer.** Added one lesson-specific Russian
   can-do statement with an English example for each of the unit's seven lessons and rewrote the `.03` hint and its review
   hint without the answer.
@@ -1840,6 +1877,13 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
     `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
     [Validation](VALIDATION.md#jl-057-a2video-calls-can-do-statements).
+- [x] **JL-058 - `a2.word-choice`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's seven lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted statement-count, infinitive, lesson-answer/context and length check confirmed all seven lesson
+    mappings, with a maximum length of 70 characters. `Build-Content.py`, `Validate-Content.py` and
+    `Build-Content.py --check` passed; `Curriculum.json` is up to date. See
+    [Validation](VALIDATION.md#jl-058-a2word-choice-can-do-statements).
 - [x] **JL-059 - `a2.word-use`: can-do statements.** Added one lesson-specific Russian can-do statement with an
   English example for each of the unit's seven lessons.
   - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
@@ -1876,6 +1920,12 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Evidence: the targeted statement-count, infinitive, lesson-answer and length check, `Build-Content.py`,
     `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` matches the source. See
     [Validation](VALIDATION.md#jl-068-b1everyday-words-can-do-statements).
+- [x] **JL-069 - `b1.express-concerns`: answer that stands out by length.** Lengthened the three wrong options in
+  `b1.express-concerns.01` while preserving their blaming, dismissive or refusing intent.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted option-length check confirmed 104, 112 and 95 characters versus 74 for the correct answer;
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. See
+    [Validation](VALIDATION.md#jl-069-b1express-concerns-answer-length).
 - [x] **JL-070 - `b1.learning-progress`: can-do statements, answer that stands out by length.** Added one lesson-specific
   Russian can-do statement with an English example for each of the unit's four lessons and lengthened the wrong choices
   in `b1.learning-progress.10` and `b1.learning-progress.19`.
@@ -1886,6 +1936,13 @@ Open tasks live in [TASKS.md](TASKS.md).
   to describe their attitude toward the topic without including the accepted answer.
   - Evidence: the targeted hint/answer and generated-catalog checks, `Build-Content.py`, `Validate-Content.py` and
     `Build-Content.py --check` passed. See [Validation](VALIDATION.md#jl-071-b1meet-new-people-hint).
+- [x] **JL-072 - `b1.messages`: can-do statements.** Added one lesson-specific Russian can-do statement with an English
+  example for each of the unit's seven lessons.
+  - Priority assigned when selected: Medium.
+  - Evidence: the targeted statement-count, infinitive (including `-ться`), lesson-example and length audit passed;
+    `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Curriculum.json` contains the same
+    statements. Test runners were not run during the temporary testing pause. See
+    [Validation](VALIDATION.md#jl-072-b1messages-can-do-statements).
 - [x] **JL-073 - `b1.negotiate-deadline`: answer that stands out by length.** Lengthened the three wrong choices in
   `b1.negotiate-deadline.01` so the correct answer is not the only long option; the alternatives remain wrong on tone,
   practicality or the need for testing.
@@ -3125,6 +3182,9 @@ Open tasks live in [TASKS.md](TASKS.md).
   continues. A damaged position falls back to the date. Evidence:
   [VALIDATION](VALIDATION.md#le-483-pilot-season-check-and-le-500-story-positions).
 
+- **LE-511 - Two truths and one invention.** Implemented on Today for its seven rotating hosts. Acceptance remains open
+  pending Play verification. Unity compilation passed. [Validation](VALIDATION.md#le-511-two-truths-and-one-invention).
+
 - [x] **LE-501 - Tell stories in chains.** All 15 hosts have four three-part stories. Each question, clue and answer is a separate
   Russian line, told on a different exercise card by the same host.
   - Priority assigned when selected: Medium.
@@ -3213,3 +3273,30 @@ Open tasks live in [TASKS.md](TASKS.md).
     single-colour or misleading picture. The owner approved the download and the removal on 28 December 2026.
   - Evidence and limits: see [Validation](VALIDATION.md#le-521-colour-pictures-and-icons-28-december-2026). Full PlayMode
     was not completed.
+
+- [x] **LE-183 - Compare the CI whitespace check with the merge base.** Pull requests now fetch full history and compare
+  `HEAD` to the merge base with `origin/$GITHUB_BASE_REF`; local and non-pull-request runs retain the working-tree check.
+  - Priority assigned when selected: Medium.
+  - Evidence and limits: static review confirmed the pull-request base ref and merge-base diff are wired into the workflow;
+    `git diff --check` passed. Tests and GitHub Actions execution were not run during the temporary testing pause. See
+    [Validation](VALIDATION.md#le-183-ci-whitespace-check).
+
+- [x] **LE-266 - Correct stale UX and validation notes.** Replaced the obsolete top-navigation mockups with current conceptual
+  layouts for the side rail, Today plan, course summary and lesson dock; interface verification now calls for landscape-only
+  mobile checks. `VALIDATION.md` already records the LE-153 Player builds and their remaining device limits.
+  - Priority assigned when selected: Medium.
+  - Evidence and limits: `git diff --check` passed. Documentation-only; no tests, builds, captures or device checks were run.
+    Historical limits remain tied to their dated checks. See [Validation](VALIDATION.md#le-266-documentation-refresh).
+
+- [x] **LE-208 - Remove the unused `RD.Audio` reference.** Removed the unused `RD.Audio` assembly reference from
+  `LearnEnglish.Infrastructure.asmdef` and updated the architecture diagram. Bootstrap's audio references and the shared
+  package remain unchanged.
+  - Priority assigned when selected: Low.
+  - Evidence and limits: no Infrastructure C# source references `RD.Audio`; the asmdef is valid JSON. Unity
+    `7000.0.0b2` compilation succeeded on a follow-up after the initial 120-second wait timed out; Console reported no
+    current errors. Tests were not run under the temporary testing pause. See
+    [Validation](VALIDATION.md#le-208-infrastructure-assembly-reference).
+
+- [x] **JL-300 - `b2.word-evidence` meaning hints.** Replaced 34 first-letter hints and their 34 matching review-context hints with short Russian meaning or use clues; answers and other exercise fields remain unchanged.
+  - Priority assigned when selected: Medium.
+  - Evidence and limits: the targeted audit confirmed 34 matching pairs / 68 hints, maximum 81 characters, no answer strings, first-three-letter prefixes or exact `vocabularyMeaning` leaks, and one correct option in each choice exercise. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. `Test-ContentValidator.py` was not run under the temporary testing pause. See [Validation](VALIDATION.md#jl-300-b2word-evidence-meaning-hints).

@@ -4469,7 +4469,14 @@
       "modelPhrase": "How much is it? Three pounds fifty.",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "спросить о цене и назвать стоимость: How much is the ticket? Three pounds fifty.",
+        "понять, когда вход бесплатный: The museum is free on Sundays.",
+        "спросить о цене и назвать стоимость: How much is it? It costs twenty pounds.",
+        "спросить о цене и сообщить способ оплаты: How much are these apples? I pay in cash.",
+        "понять цену из диалога и уточнить оплату: It is twelve pounds. Can I pay by card?"
+      ]
     },
     {
       "id": "a1.question-words",
@@ -8891,7 +8898,13 @@
       ],
       "cluster": "Places, directions and transport",
       "theme": "city",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "понять, как сесть в автобус или выйти из него: You can get on the bus here.",
+        "сообщить, когда начинается поездка: We set off at six in the morning.",
+        "понять, что автомобиль может сломаться: Our car will break down if we do not fix it.",
+        "попросить водителя сбавить скорость: Please slow down."
+      ]
     },
     {
       "id": "a1.shop-size",
@@ -9773,7 +9786,15 @@
       "modelPhrase": "Do you have this in a larger size?",
       "cluster": "Food and shopping",
       "theme": "food",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "попросить примерить вещь: Can I try it on?",
+        "сказать, что брюки малы: These trousers are too small.",
+        "сообщить о решении купить вещь: I'll take it",
+        "спросить, есть ли эта рубашка синего цвета: Do you have this shirt in blue?",
+        "назвать свой размер: I am medium",
+        "попросить примерить эту рубашку: Can I try this shirt on?"
+      ]
     },
     {
       "id": "a1.opening-hours",
@@ -10663,7 +10684,15 @@
       "modelPhrase": "What time does the library open on Sundays?",
       "cluster": "Routines and time",
       "theme": "time",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "спросить время открытия библиотеки: What time does the library open?",
+        "понять, до какого времени открыт бассейн: The pool is open until ten at night.",
+        "спросить, когда закрывается банк: What time does the bank close?",
+        "сообщить часы работы магазина: The shop is open from nine to six.",
+        "сказать, что магазин закрыт по воскресеньям: The shop is closed on Sundays.",
+        "спросить, работает ли почта в субботу: Is the post office open on Saturday?"
+      ]
     },
     {
       "id": "a1.dates-and-days",
@@ -23098,7 +23127,14 @@
       "modelPhrase": "I will send you the file by Friday.",
       "cluster": "Work and study",
       "theme": "work",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "пообещать позвонить коллеге: I will call you",
+        "завершить письмо вежливой формулой: Best wishes",
+        "пообещать отправить файл завтра: I will send you the file tomorrow.",
+        "ответить коллеге о сроке: Yes, I will send the report today",
+        "сообщить срок отправки отчёта: I will send you the report by Friday."
+      ]
     },
     {
       "id": "a1.classroom",
@@ -35832,7 +35868,16 @@
       ],
       "cluster": "Home and housing",
       "theme": "food",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "показать ценность попытки: It is worth trying",
+        "описать траты на кофе: I spend too much money on coffee.",
+        "объяснить невозможность покупки телефона: I cannot afford a new phone.",
+        "спросить о скидке студентам: Is there a discount for students?",
+        "попросить оплатить наличными: Can you pay in cash?",
+        "узнать стоимость ремонта: How much does the repair cost",
+        "сообщить о доплате за парковку: Parking costs extra"
+      ]
     },
     {
       "id": "a2.choosing-flat",
@@ -38071,7 +38116,7 @@
             "arrived"
           ],
           "options": [],
-          "hint": "Has it arrived yet? — «Она уже пришла?». Yet часто стоит в конце вопроса или отрицания; already обозначает, что действие уже произошло.",
+          "hint": "После hasn’t нужен глагол в форме причастия прошедшего времени.",
           "explanation": "После hasn’t нужна форма arrived.",
           "dialogue": "You: Has the parcel arrived yet?\n\nSupport: No, it’s still at the depot.\n\nYou: Thanks. I’ll check again tomorrow.",
           "lesson": 1,
@@ -39062,7 +39107,16 @@
       "modelPhrase": "Has my parcel arrived yet?",
       "cluster": "Appointments and services",
       "theme": "health",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "спросить, прибыла ли посылка: Has the parcel arrived yet?",
+        "попросить номер для отслеживания: Can I have the tracking number, please?",
+        "спросить, доставят ли посылку сегодня: Will it be delivered today?",
+        "сообщить, что вы можете отследить посылку: Can I track my parcel?",
+        "сказать, что вы будете ждать дома: I will wait at home.",
+        "уточнить интервал доставки: The delivery window is from noon to three.",
+        "попросить повторно отправить код доставки: Could you resend the delivery code?"
+      ]
     },
     {
       "id": "a2.change-booking",
@@ -59298,7 +59352,16 @@
       ],
       "cluster": "Correspondence",
       "theme": "work",
-      "status": "validated"
+      "status": "validated",
+      "canDo": [
+        "описать отправку отчёта в пассиве: The report was sent yesterday.",
+        "сообщить, что отчёт уже отправлен: The report has already been sent.",
+        "попросить вежливо переслать письмо себе: Could you forward this email to me?",
+        "попросить вычитать письмо перед отправкой: Could you proofread my email before I send it?",
+        "проверить список адресатов перед отправкой: Check the recipient list before sending.",
+        "поблагодарить за деловой запрос: Thank you for your inquiry.",
+        "связаться с клиентом: I will reach out to the client."
+      ]
     },
     {
       "id": "b1.phrasal-actions",
@@ -88325,9 +88388,9 @@
           ],
           "options": [
             "I’m a little concerned that we may not have enough time to check the file.",
-            "You have made the schedule impossible.",
-            "This plan is careless.",
-            "I refuse to discuss the schedule."
+            "You have made the schedule impossible, so there is no point in discussing any alternative with the team.",
+            "This plan is careless and should be rejected without checking any of its details or discussing possible changes.",
+            "I refuse to discuss the schedule because the decision is final and no further input is welcome."
           ],
           "hint": "Опишите возможный риск, а не обвиняйте собеседника.",
           "explanation": "I’m concerned that… позволяет спокойно обозначить сомнение по поводу ситуации.",
@@ -97412,14 +97475,14 @@
             "bias",
             "overcautious"
           ],
-          "hint": "Начало ответа: find…",
+          "hint": "Так называют то, что исследователи установили после проверки данных.",
           "explanation": "Findings — результаты (исследования). The findings surprised the team.",
           "vocabularyTerm": "findings",
           "vocabularyMeaning": "результаты (исследования)",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Please share your ___. (Поделитесь, пожалуйста, результатами. Начните с f.)",
-            "hint": "Начало ответа: find…",
+            "hint": "Так называют то, что исследователи установили после проверки данных.",
             "explanation": "Findings — результаты (исследования). Please share your findings."
           },
           "lesson": 2,
@@ -97434,14 +97497,14 @@
             "hypothesis"
           ],
           "options": [],
-          "hint": "Начало ответа: hypo…",
+          "hint": "Идея, которую исследователь проверяет на данных, прежде чем принять.",
           "explanation": "Hypothesis — гипотеза. Our hypothesis was wrong.",
           "vocabularyTerm": "hypothesis",
           "vocabularyMeaning": "гипотеза",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Let us test this ___. (Давайте проверим эту гипотезу. Начните с h.)",
-            "hint": "Начало ответа: hypo…",
+            "hint": "Идея, которую исследователь проверяет на данных, прежде чем принять.",
             "explanation": "Hypothesis — гипотеза. Let us test this hypothesis."
           },
           "lesson": 2,
@@ -97461,14 +97524,14 @@
             "baseline",
             "replicate"
           ],
-          "hint": "Начало ответа: corr…",
+          "hint": "Когда два показателя меняются вместе, это само по себе не доказывает причинность.",
           "explanation": "Correlation — взаимосвязь. A correlation does not prove a cause.",
           "vocabularyTerm": "correlation",
           "vocabularyMeaning": "взаимосвязь",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "There is a ___ between sleep and focus. (Есть связь между сном и вниманием. Начните с c.)",
-            "hint": "Начало ответа: corr…",
+            "hint": "Когда два показателя меняются вместе, это само по себе не доказывает причинность.",
             "explanation": "Correlation — взаимосвязь. There is a correlation between sleep and focus."
           },
           "lesson": 2,
@@ -97483,14 +97546,14 @@
             "sample size"
           ],
           "options": [],
-          "hint": "Начало ответа: sample…",
+          "hint": "Число участников или наблюдений, на которых основан результат.",
           "explanation": "Sample size — объём выборки. The sample size is too small.",
           "vocabularyTerm": "sample size",
           "vocabularyMeaning": "объём выборки",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "What was the ___? (Какой был объём выборки? Начните с s.)",
-            "hint": "Начало ответа: sample…",
+            "hint": "Число участников или наблюдений, на которых основан результат.",
             "explanation": "Sample size — объём выборки. What was the sample size?"
           },
           "lesson": 2,
@@ -97510,14 +97573,14 @@
             "significant",
             "preliminary"
           ],
-          "hint": "Начало ответа: cred…",
+          "hint": "Источник оценивают по репутации и тому, можно ли проверить его сведения.",
           "explanation": "Credible — заслуживающий доверия. Is this source credible?",
           "vocabularyTerm": "credible",
           "vocabularyMeaning": "заслуживающий доверия",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "We need more ___ data. (Нам нужны более достоверные данные. Начните с c.)",
-            "hint": "Начало ответа: cred…",
+            "hint": "Источник оценивают по репутации и тому, можно ли проверить его сведения.",
             "explanation": "Credible — заслуживающий доверия. We need more credible data."
           },
           "lesson": 2,
@@ -97606,14 +97669,14 @@
             "anomaly",
             "unproven"
           ],
-          "hint": "Начало ответа: corr…",
+          "hint": "Сопоставить утверждение с независимым источником.",
           "explanation": "Corroborate — подтвердить (другими данными). A second report may corroborate the claim.",
           "vocabularyTerm": "corroborate",
           "vocabularyMeaning": "подтвердить (другими данными)",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Can anyone ___ the story? (Кто-нибудь может подтвердить этот рассказ? Начните с c.)",
-            "hint": "Начало ответа: corr…",
+            "hint": "Сопоставить утверждение с независимым источником.",
             "explanation": "Corroborate — подтвердить (другими данными). Can anyone corroborate the story?"
           },
           "lesson": 3,
@@ -97628,14 +97691,14 @@
             "refute"
           ],
           "options": [],
-          "hint": "Начало ответа: ref…",
+          "hint": "Показать, что новые данные противоречат утверждению.",
           "explanation": "Refute — опровергнуть. The test results refute the theory.",
           "vocabularyTerm": "refute",
           "vocabularyMeaning": "опровергнуть",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Nobody could ___ the argument. (Никто не смог опровергнуть довод. Начните с r.)",
-            "hint": "Начало ответа: ref…",
+            "hint": "Показать, что новые данные противоречат утверждению.",
             "explanation": "Refute — опровергнуть. Nobody could refute the argument."
           },
           "lesson": 3,
@@ -97655,14 +97718,14 @@
             "solid evidence",
             "peer review"
           ],
-          "hint": "Начало ответа: tentative…",
+          "hint": "Осторожное утверждение, которое ещё может измениться при новых данных.",
           "explanation": "Tentative conclusion — предварительный вывод. This is a tentative conclusion.",
           "vocabularyTerm": "tentative conclusion",
           "vocabularyMeaning": "предварительный вывод",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We can offer only a ___. (Мы можем дать лишь предварительный вывод. Начните с t.)",
-            "hint": "Начало ответа: tentative…",
+            "hint": "Осторожное утверждение, которое ещё может измениться при новых данных.",
             "explanation": "Tentative conclusion — предварительный вывод. We can offer only a tentative conclusion."
           },
           "lesson": 3,
@@ -97677,14 +97740,14 @@
             "inconclusive"
           ],
           "options": [],
-          "hint": "Начало ответа: inco…",
+          "hint": "Результат не позволяет уверенно выбрать между возможными объяснениями.",
           "explanation": "Inconclusive — неокончательный, не дающий ответа. The test was inconclusive.",
           "vocabularyTerm": "inconclusive",
           "vocabularyMeaning": "неокончательный, не дающий ответа",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "So far the evidence is ___. (Пока данные не позволяют сделать вывод. Начните с i.)",
-            "hint": "Начало ответа: inco…",
+            "hint": "Результат не позволяет уверенно выбрать между возможными объяснениями.",
             "explanation": "Inconclusive — неокончательный, не дающий ответа. So far the evidence is inconclusive."
           },
           "lesson": 3,
@@ -97704,14 +97767,14 @@
             "peer review",
             "margin of error"
           ],
-          "hint": "Начало ответа: data…",
+          "hint": "Совокупность записей, которую исследователь использует для работы.",
           "explanation": "Data set — набор данных. The data set has many gaps.",
           "vocabularyTerm": "data set",
           "vocabularyMeaning": "набор данных",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We cleaned the ___ first. (Сначала мы очистили набор данных. Начните с d.)",
-            "hint": "Начало ответа: data…",
+            "hint": "Совокупность записей, которую исследователь использует для работы.",
             "explanation": "Data set — набор данных. We cleaned the data set first."
           },
           "lesson": 3,
@@ -97764,14 +97827,14 @@
             "hypothesis",
             "overcautious"
           ],
-          "hint": "Начало ответа: bi…",
+          "hint": "Систематическое влияние отбора или измерения на полученный результат.",
           "explanation": "Bias — искажение, предвзятость. The survey may show bias.",
           "vocabularyTerm": "bias",
           "vocabularyMeaning": "искажение, предвзятость",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "We tried to reduce ___. (Мы старались уменьшить искажения. Начните с b.)",
-            "hint": "Начало ответа: bi…",
+            "hint": "Систематическое влияние отбора или измерения на полученный результат.",
             "explanation": "Bias — искажение, предвзятость. We tried to reduce bias."
           },
           "lesson": 4,
@@ -97786,14 +97849,14 @@
             "outlier"
           ],
           "options": [],
-          "hint": "Начало ответа: outl…",
+          "hint": "Одно значение заметно отличается от остальных и способно влиять на среднее.",
           "explanation": "Outlier — выброс, нетипичное значение. One outlier changed the average.",
           "vocabularyTerm": "outlier",
           "vocabularyMeaning": "выброс, нетипичное значение",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "We checked every ___. (Мы проверили каждый выброс. Начните с o.)",
-            "hint": "Начало ответа: outl…",
+            "hint": "Одно значение заметно отличается от остальных и способно влиять на среднее.",
             "explanation": "Outlier — выброс, нетипичное значение. We checked every outlier."
           },
           "lesson": 4,
@@ -97813,14 +97876,14 @@
             "variable",
             "unproven"
           ],
-          "hint": "Начало ответа: anec…",
+          "hint": "Опирается на личные истории, а не на систематически собранные наблюдения.",
           "explanation": "Anecdotal — основанный на отдельных случаях. That is only anecdotal evidence.",
           "vocabularyTerm": "anecdotal",
           "vocabularyMeaning": "основанный на отдельных случаях",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "The claim is based on ___ reports. (Утверждение основано на единичных отзывах. Начните с a.)",
-            "hint": "Начало ответа: anec…",
+            "hint": "Опирается на личные истории, а не на систематически собранные наблюдения.",
             "explanation": "Anecdotal — основанный на отдельных случаях. The claim is based on anecdotal reports."
           },
           "lesson": 4,
@@ -97835,14 +97898,14 @@
             "statistics"
           ],
           "options": [],
-          "hint": "Начало ответа: stat…",
+          "hint": "Числовые сведения, которые собирают и обрабатывают для изучения вопроса.",
           "explanation": "Statistics — статистика. The statistics show a clear trend.",
           "vocabularyTerm": "statistics",
           "vocabularyMeaning": "статистика",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Do not trust ___ without a source. (Не доверяйте статистике без источника. Начните с s.)",
-            "hint": "Начало ответа: stat…",
+            "hint": "Числовые сведения, которые собирают и обрабатывают для изучения вопроса.",
             "explanation": "Statistics — статистика. Do not trust statistics without a source."
           },
           "lesson": 4,
@@ -97892,14 +97955,14 @@
             "under review",
             "peer review"
           ],
-          "hint": "Начало ответа: evidence…",
+          "hint": "Вывод надёжнее, когда его поддерживают несколько независимых источников.",
           "explanation": "Evidence base — доказательная база. Our evidence base is small.",
           "vocabularyTerm": "evidence base",
           "vocabularyMeaning": "доказательная база",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Build a stronger ___. (Укрепите базу данных. Начните с e.)",
-            "hint": "Начало ответа: evidence…",
+            "hint": "Вывод надёжнее, когда его поддерживают несколько независимых источников.",
             "explanation": "Evidence base — доказательная база. Build a stronger evidence base."
           },
           "lesson": 5,
@@ -97914,14 +97977,14 @@
             "analysis"
           ],
           "options": [],
-          "hint": "Начало ответа: anal…",
+          "hint": "Тщательное изучение сведений помогает увидеть закономерности и ошибки.",
           "explanation": "Analysis — анализ. The analysis took a week.",
           "vocabularyTerm": "analysis",
           "vocabularyMeaning": "анализ",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Run a new ___. (Проведите новый анализ. Начните с a.)",
-            "hint": "Начало ответа: anal…",
+            "hint": "Тщательное изучение сведений помогает увидеть закономерности и ошибки.",
             "explanation": "Analysis — анализ. Run a new analysis."
           },
           "lesson": 5,
@@ -97941,14 +98004,14 @@
             "baseline",
             "outlier"
           ],
-          "hint": "Начало ответа: vari…",
+          "hint": "Параметр, который исследователь может менять или измерять.",
           "explanation": "Variable — переменная, фактор. Price is one variable.",
           "vocabularyTerm": "variable",
           "vocabularyMeaning": "переменная, фактор",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Change one ___ at a time. (Меняйте по одному фактору. Начните с v.)",
-            "hint": "Начало ответа: vari…",
+            "hint": "Параметр, который исследователь может менять или измерять.",
             "explanation": "Variable — переменная, фактор. Change one variable at a time."
           },
           "lesson": 5,
@@ -97963,14 +98026,14 @@
             "trend"
           ],
           "options": [],
-          "hint": "Начало ответа: tre…",
+          "hint": "Направление, в котором показатель постепенно меняется со временем.",
           "explanation": "Trend — тенденция. The trend is upward.",
           "vocabularyTerm": "trend",
           "vocabularyMeaning": "тенденция",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "We see a clear ___. (Видна ясная тенденция. Начните с t.)",
-            "hint": "Начало ответа: tre…",
+            "hint": "Направление, в котором показатель постепенно меняется со временем.",
             "explanation": "Trend — тенденция. We see a clear trend."
           },
           "lesson": 5,
@@ -97990,14 +98053,14 @@
             "unproven",
             "anecdotal"
           ],
-          "hint": "Начало ответа: anom…",
+          "hint": "Результат не соответствует обычной картине и требует проверки.",
           "explanation": "Anomaly — аномалия. This result is an anomaly.",
           "vocabularyTerm": "anomaly",
           "vocabularyMeaning": "аномалия",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "We found one ___. (Нашли одну аномалию. Начните с a.)",
-            "hint": "Начало ответа: anom…",
+            "hint": "Результат не соответствует обычной картине и требует проверки.",
             "explanation": "Anomaly — аномалия. We found one anomaly."
           },
           "lesson": 5,
@@ -98012,14 +98075,14 @@
             "margin of error"
           ],
           "options": [],
-          "hint": "Начало ответа: margin…",
+          "hint": "Допустимый диапазон неточности вокруг измеренного значения.",
           "explanation": "Margin of error — погрешность. The margin of error is two points.",
           "vocabularyTerm": "margin of error",
           "vocabularyMeaning": "погрешность",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Allow for a ___. (Учитывайте погрешность. Начните с m.)",
-            "hint": "Начало ответа: margin…",
+            "hint": "Допустимый диапазон неточности вокруг измеренного значения.",
             "explanation": "Margin of error — погрешность. Allow for a margin of error."
           },
           "lesson": 5,
@@ -98034,14 +98097,14 @@
             "skewed sample"
           ],
           "options": [],
-          "hint": "Начало ответа: skewed…",
+          "hint": "Группа отобрана так, что одни случаи представлены заметно чаще других.",
           "explanation": "Skewed sample — смещённая выборка. A skewed sample gives wrong results.",
           "vocabularyTerm": "skewed sample",
           "vocabularyMeaning": "смещённая выборка",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Is it a ___? (Выборка смещена? Начните с s.)",
-            "hint": "Начало ответа: skewed…",
+            "hint": "Группа отобрана так, что одни случаи представлены заметно чаще других.",
             "explanation": "Skewed sample — смещённая выборка. Is it a skewed sample?"
           },
           "lesson": 5,
@@ -98061,14 +98124,14 @@
             "outlier",
             "correlation"
           ],
-          "hint": "Начало ответа: repl…",
+          "hint": "Провести исследование тем же способом, чтобы проверить прежний результат.",
           "explanation": "Replicate — повторить (результат). Can we replicate the test?",
           "vocabularyTerm": "replicate",
           "vocabularyMeaning": "повторить (результат)",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Others could not ___ it. (Другие не смогли повторить. Начните с r.)",
-            "hint": "Начало ответа: repl…",
+            "hint": "Провести исследование тем же способом, чтобы проверить прежний результат.",
             "explanation": "Replicate — повторить (результат). Others could not replicate it."
           },
           "lesson": 6,
@@ -98083,14 +98146,14 @@
             "peer review"
           ],
           "options": [],
-          "hint": "Начало ответа: peer…",
+          "hint": "Перед публикацией работу оценивают другие специалисты этой области.",
           "explanation": "Peer review — рецензирование коллегами. The paper passed peer review.",
           "vocabularyTerm": "peer review",
           "vocabularyMeaning": "рецензирование коллегами",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "It needs ___. (Ей нужна проверка коллегами. Начните с p.)",
-            "hint": "Начало ответа: peer…",
+            "hint": "Перед публикацией работу оценивают другие специалисты этой области.",
             "explanation": "Peer review — рецензирование коллегами. It needs peer review."
           },
           "lesson": 6,
@@ -98110,14 +98173,14 @@
             "actions speak louder than words",
             "on the face of things"
           ],
-          "hint": "Начало ответа: source…",
+          "hint": "Их проверяют до округления, группировки и построения диаграмм.",
           "explanation": "Source figures — исходные цифры. Send me the source figures.",
           "vocabularyTerm": "source figures",
           "vocabularyMeaning": "исходные цифры",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ are unclear. (Исходные цифры неясны. Начните с s.)",
-            "hint": "Начало ответа: source…",
+            "hint": "Их проверяют до округления, группировки и построения диаграмм.",
             "explanation": "Source figures — исходные цифры. The source figures are unclear."
           },
           "lesson": 6,
@@ -98132,14 +98195,14 @@
             "baseline"
           ],
           "options": [],
-          "hint": "Начало ответа: base…",
+          "hint": "Запишите показатель до начала изменений, чтобы сравнить с ним результат позже.",
           "explanation": "Baseline — исходный уровень. We measured a baseline.",
           "vocabularyTerm": "baseline",
           "vocabularyMeaning": "исходный уровень",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Compare with the ___. (Сравните с базовым уровнем. Начните с b.)",
-            "hint": "Начало ответа: base…",
+            "hint": "Запишите показатель до начала изменений, чтобы сравнить с ним результат позже.",
             "explanation": "Baseline — исходный уровень. Compare with the baseline."
           },
           "lesson": 6,
@@ -98159,14 +98222,14 @@
             "trigger",
             "observation"
           ],
-          "hint": "Начало ответа: repr…",
+          "hint": "Группа должна достаточно точно отражать состав всей целевой совокупности.",
           "explanation": "Representative — репрезентативный. Is the sample representative?",
           "vocabularyTerm": "representative",
           "vocabularyMeaning": "репрезентативный",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "It is not a ___ group. (Группа нерепрезентативна. Начните с r.)",
-            "hint": "Начало ответа: repr…",
+            "hint": "Группа должна достаточно точно отражать состав всей целевой совокупности.",
             "explanation": "Representative — репрезентативный. It is not a representative group."
           },
           "lesson": 6,
@@ -98181,14 +98244,14 @@
             "unproven"
           ],
           "options": [],
-          "hint": "Начало ответа: unpr…",
+          "hint": "Фактами пока не удалось обосновать это утверждение.",
           "explanation": "Unproven — недоказанный. The idea is still unproven.",
           "vocabularyTerm": "unproven",
           "vocabularyMeaning": "недоказанный",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "That claim is ___. (Это утверждение не доказано. Начните с u.)",
-            "hint": "Начало ответа: unpr…",
+            "hint": "Фактами пока не удалось обосновать это утверждение.",
             "explanation": "Unproven — недоказанный. That claim is unproven."
           },
           "lesson": 6,
@@ -98203,14 +98266,14 @@
             "solid evidence"
           ],
           "options": [],
-          "hint": "Начало ответа: solid…",
+          "hint": "Нужны независимые проверки, а полученный результат должен воспроизводиться.",
           "explanation": "Solid evidence — веские доказательства. We need solid evidence.",
           "vocabularyTerm": "solid evidence",
           "vocabularyMeaning": "веские доказательства",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Is there ___? (Есть веские доказательства? Начните с s.)",
-            "hint": "Начало ответа: solid…",
+            "hint": "Нужны независимые проверки, а полученный результат должен воспроизводиться.",
             "explanation": "Solid evidence — веские доказательства. Is there solid evidence?"
           },
           "lesson": 6,
@@ -98230,14 +98293,14 @@
             "outlier",
             "corroborate"
           ],
-          "hint": "Начало ответа: sk…",
+          "hint": "Такое влияние может сдвинуть среднее значение в одну сторону.",
           "explanation": "Skew — искажать. One case can skew the average.",
           "vocabularyTerm": "skew",
           "vocabularyMeaning": "искажать",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "This may ___ the results. (Это может исказить результаты. Начните с s.)",
-            "hint": "Начало ответа: sk…",
+            "hint": "Такое влияние может сдвинуть среднее значение в одну сторону.",
             "explanation": "Skew — искажать. This may skew the results."
           },
           "lesson": 7,
@@ -98252,14 +98315,14 @@
             "confirm a pattern"
           ],
           "options": [],
-          "hint": "Начало ответа: confirm…",
+          "hint": "Увидеть тот же повторяющийся результат в новых наблюдениях.",
           "explanation": "Confirm a pattern — подтвердить закономерность. More tests may confirm a pattern.",
           "vocabularyTerm": "confirm a pattern",
           "vocabularyMeaning": "подтвердить закономерность",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We cannot ___ yet. (Пока подтвердить нельзя. Начните с c.)",
-            "hint": "Начало ответа: confirm…",
+            "hint": "Увидеть тот же повторяющийся результат в новых наблюдениях.",
             "explanation": "Confirm a pattern — подтвердить закономерность. We cannot confirm a pattern yet."
           },
           "lesson": 7,
@@ -98279,14 +98342,14 @@
             "on the face of things",
             "pros outweigh the cons"
           ],
-          "hint": "Начало ответа: draw…",
+          "hint": "Связать наблюдения с тем, что из них следует.",
           "explanation": "Draw conclusions — делать выводы. It is early to draw conclusions.",
           "vocabularyTerm": "draw conclusions",
           "vocabularyMeaning": "делать выводы",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We can ___ later. (Выводы сделаем позже. Начните с d.)",
-            "hint": "Начало ответа: draw…",
+            "hint": "Связать наблюдения с тем, что из них следует.",
             "explanation": "Draw conclusions — делать выводы. We can draw conclusions later."
           },
           "lesson": 7,
@@ -98301,14 +98364,14 @@
             "beyond the scope"
           ],
           "options": [],
-          "hint": "Начало ответа: beyond…",
+          "hint": "Эту тему не обещали рассматривать в данном исследовании.",
           "explanation": "Beyond the scope — за рамками. That is beyond the scope of this study.",
           "vocabularyTerm": "beyond the scope",
           "vocabularyMeaning": "за рамками",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The cost is ___. (Расходы вне рамок. Начните с b.)",
-            "hint": "Начало ответа: beyond…",
+            "hint": "Эту тему не обещали рассматривать в данном исследовании.",
             "explanation": "Beyond the scope — за рамками. The cost is beyond the scope."
           },
           "lesson": 7,
@@ -98328,14 +98391,14 @@
             "lack of data",
             "solid evidence"
           ],
-          "hint": "Начало ответа: under…",
+          "hint": "Проверка ещё продолжается, и решение пока не принято.",
           "explanation": "Under review — на рассмотрении. The report is under review.",
           "vocabularyTerm": "under review",
           "vocabularyMeaning": "на рассмотрении",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The policy is ___. (Политика пересматривается. Начните с u.)",
-            "hint": "Начало ответа: under…",
+            "hint": "Проверка ещё продолжается, и решение пока не принято.",
             "explanation": "Under review — на рассмотрении. The policy is under review."
           },
           "lesson": 7,
@@ -98350,14 +98413,14 @@
             "lack of data"
           ],
           "options": [],
-          "hint": "Начало ответа: lack…",
+          "hint": "Доступной информации пока недостаточно для надёжной оценки.",
           "explanation": "Lack of data — нехватка данных. The lack of data is a problem.",
           "vocabularyTerm": "lack of data",
           "vocabularyMeaning": "нехватка данных",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We stopped for ___. (Остановились из-за нехватки данных. Начните с l.)",
-            "hint": "Начало ответа: lack…",
+            "hint": "Доступной информации пока недостаточно для надёжной оценки.",
             "explanation": "Lack of data — нехватка данных. We stopped for lack of data."
           },
           "lesson": 7,

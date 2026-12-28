@@ -97,7 +97,23 @@ try
 	Invoke-ExternalCheck 'Pilot gate audit tests' 'python' @('Tools/Test-PilotGateAudit.py')
 	Invoke-ExternalCheck 'Course audit' 'python' @('Tools/Audit-Course.py')
 	Invoke-ExternalCheck 'Pilot gate audit' 'python' @('Tools/Audit-PilotGate.py')
-	Invoke-ExternalCheck 'Whitespace check' 'git' @('diff', '--check')
+	if ([string]::IsNullOrWhiteSpace($env:GITHUB_BASE_REF))
+	{
+		Invoke-ExternalCheck 'Whitespace check' 'git' @('diff', '--check')
+	}
+	else
+	{
+		$baseBranch = "origin/$($env:GITHUB_BASE_REF)"
+		$mergeBase = & git merge-base HEAD $baseBranch
+		if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($mergeBase))
+		{
+			Add-CheckResult 'Whitespace check' $false ("could not resolve merge base with {0}" -f $baseBranch)
+		}
+		else
+		{
+			Invoke-ExternalCheck 'Whitespace check' 'git' @('diff', '--check', $mergeBase, 'HEAD')
+		}
+	}
 
 	if ($Unity)
 	{

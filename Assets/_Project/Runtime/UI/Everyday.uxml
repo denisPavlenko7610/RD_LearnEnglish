@@ -106,6 +106,15 @@
                             </ui:Button>
                         </ui:VisualElement>
                     </ui:VisualElement>
+                    <ui:Button name="hostQuizOpen" class="ghost"/>
+                    <ui:VisualElement name="hostQuiz" class="progress-card hidden">
+                        <ui:Label name="hostQuizPrompt" class="card-title"/>
+                        <ui:Button name="hostQuizChoice0" class="ghost host-quiz-choice"/>
+                        <ui:Button name="hostQuizChoice1" class="ghost host-quiz-choice"/>
+                        <ui:Button name="hostQuizChoice2" class="ghost host-quiz-choice"/>
+                        <ui:Label name="hostQuizResult" class="small host-quiz-result hidden"/>
+                        <ui:Button name="hostQuizClose" class="ghost"/>
+                    </ui:VisualElement>
                     <ui:VisualElement name="checkpointRecovery" class="progress-card hidden">
                         <ui:Label name="checkpointRecoveryTitle" class="card-title"/>
                         <ui:Label name="checkpointRecoveryNote" class="small"/>

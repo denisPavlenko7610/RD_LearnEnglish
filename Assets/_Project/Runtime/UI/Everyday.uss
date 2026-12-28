@@ -4742,6 +4742,10 @@ TextField:focus .unity-text-field__input {
     border-color: var(--text);
 }
 
+.host-quiz-choice, .host-quiz-result {
+    white-space: normal;
+}
+
 .hero-talk-name {
     color: var(--accent-text);
     font-size: var(--fs-13);

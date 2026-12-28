@@ -186,6 +186,10 @@ This replaces the earlier ban on mascots. The same day the owner rejected a chil
 - **Topic stories.** On exercise cards, a standalone line from the card's curriculum theme can alternate with the general
   host stories. An eligible chain part takes priority. All lines pass the same word check; a missing or unsuitable
   topic line falls back to the general host pool.
+- **Two truths and one invention.** On Today, the daily host offers an optional reading game with three short English
+  sentences about themselves. Use familiar A1 words and simple present forms. Two statements are true within the host's
+  story. The third is invented. A single choice reveals it and explains it in Russian. The game creates no learning
+  evidence, does not affect the plan and has no saved state.
 - **Humour.** The product owner rejected simple jokes on 25 December 2026. A line must stay interesting with the joke removed. No
   slapstick, forced puns, food theft, clumsiness or talking tails; when in doubt, write it without humour. Reactions are short
   and human.

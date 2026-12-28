@@ -43,6 +43,10 @@ A conversation-order card shows shuffled lines as full-width buttons. Pressing a
 
 An adventure has its own card at the top of Practice. It opens a shelf with the question of the season and six episodes; locked episodes say what opens them. A scene shows the last two lines, one large speaker with a bubble, and the task, choice or Continue in the same place. The fox narrates and the companion in the rail is hidden. Translation, hint and, after a hint or a mistake, the answer are one press away. Keys 1-4 answer or choose, Enter checks or continues, Escape goes back to the shelf. The end of an episode lists the lines that needed help and offers the next episode and ordinary cards of the linked topic.
 
+On Today, the optional companion game opens a card below the host. Choose one of three English sentences by touch,
+mouse or keyboard. The card reveals the invented sentence and a short Russian explanation. A close button returns focus
+to the launcher. Opening the game again starts a fresh attempt.
+
 Each part of a companion story uses the existing lesson bubble. A new exercise card can show the next part by that host.
 Pressing the companion, opening Today or opening a guide can show a standalone line without consuming a pending part.
 
@@ -68,35 +72,37 @@ Personal entries may appear in a finite Today/ReviewOnly plan as identified pers
 
 When a learner chooses to use My Words, the screen offers export to a read-only, versioned JSON field with an explicit copy action, and import from pasted JSON. Import first shows a preview of the merge and replace outcomes, including duplicate senses, retained context variants, ID remapping and entries removed by replacement. Merge and replace are separate confirmation actions; both create and verify a local backup before saving. The screen states that transfer stays on-device, does not include learning progress, and is not cloud sync. Invalid data, a stale preview or a blocked dictionary keeps the active entries unchanged and explains that no import was applied.
 
-## Wireframes (conceptual, not verified screenshots)
+## Wireframes (conceptual hierarchy; not verified screenshots)
+
+Today keeps the primary navigation and theme/settings actions in the side rail. The scrollable main area puts the plan
+and Continue action beside the host scene, then shows course progress and the weekly theme.
 
 ```text
-┌───────────────────────────────────────────────────┐
-│ English Everyday  Сегодня · Практика · Прогресс · ⚙   │
-│                                                   │
-│ Добро пожаловать                                 │
-│ Сегодня: рассказать о ходе работы                 │
-│               [ Начать занятие ]                  │
-│ План на сегодня · время занятия · текущая тема     │
-│ Прогресс курса [полоса] · карточки · [Дорожная карта] │
-└───────────────────────────────────────────────────┘
+┌──────────────────────┬──────────────────────────────────────────────┐
+│ Fox English          │ Цель и состав плана                          │
+│ Сегодня              │ [Продолжить]          Персонаж · реплика     │
+│ Практика             │                      Лиса                    │
+│ Прогресс             ├──────────────────────────┬───────────────────┤
+│                      │ Прогресс курса · обзор   │ Тема недели       │
+│ Оформление           │ Обзор маршрута · этап    │                   │
+│ Настройки            └──────────────────────────┴───────────────────┘
+└──────────────────────┴──────────────────────────────────────────────┘
 ```
 
+During a lesson, navigation tabs are hidden. The lesson content scrolls while save status and the primary next action
+stay in the bottom dock.
+
 ```text
-┌───────────────────────────────────────────────────┐
-│ ← Выйти / сохранить             Шаг 4 из 8         │
-│ Миссия · Daily meeting                            │
-│ Alex: Have you tested the build yet?                │
-│ [Потренировать произношение]                       │
-│                                                   │
-│ Сообщи, что ещё не проверял сборку.                │
-│ [ I haven't tested the build yet.              ]  │
-│ [Подсказка] [Пропустить]             [Проверить]  │
-│                                                   │
-│ ✓ Подходит.                                        │
-│ Yet — пока ещё; полезно в отрицаниях.             │
-│                                      [Дальше]     │
-└───────────────────────────────────────────────────┘
+┌──────────────────────┬──────────────────────────────────────────────┐
+│ Ведущий              │ ← Выйти · уровень · шаг                      │
+│ Реплика              │ Прогресс занятия · тема                      │
+│                      │ Задание                                       │
+│                      │ Диалог · контекст                             │
+│                      │ [Варианты / блоки / поле ответа] [Проверить]  │
+│                      │ [Подсказка] [Пропустить] [Правило]            │
+│ Оформление           ├──────────────────────────────────────────────┤
+│ Настройки            │ Статус сохранения       [Дальше]              │
+└──────────────────────┴──────────────────────────────────────────────┘
 ```
 
 After the placement guide, the learner can open optional diagnostics: a separate independent-writing field with an example-comparison button, a speaking self-report. The result states that the default Today plan may begin below the suggested band when higher-level units are draft; “Choose a level manually” opens Practice and scrolls to the authored level tabs, where the learner can select any level. “Skip probes” returns to the result. Diagnostics do not save typed responses or present speaking as an assessed skill.
@@ -154,4 +160,4 @@ Loading, Ready, Empty, Answered, Saving, SaveError, Paused, Completed, MicDenied
 
 ## Interface verification
 
-Check a real desktop at 1280×720 and 1920×1080 with 125–150% scaling; if a phone is in scope, check portrait layout and touch. All dialogue must fit or scroll without hiding the primary button; exit-confirmation actions wrap to the next line on narrow screens. Exercises must be keyboard-accessible; focus returns to the field or next available action, and the focused control scrolls into view. Check contrast and long Russian strings for clipped actions. Do not create custom controls without a specific need.
+Check a real desktop at 1280×720 and 1920×1080 with 125–150% scaling. The app is landscape-only; if an Android phone is in scope, check both landscape orientations and touch on a real device. Physical-device safe areas and touch remain unverified until that check is run. All dialogue must fit or scroll without hiding the primary button; exit-confirmation actions wrap to the next line on narrow screens. Exercises must be keyboard-accessible; focus returns to the field or next available action, and the focused control scrolls into view. Check contrast and long Russian strings for clipped actions. Do not create custom controls without a specific need.

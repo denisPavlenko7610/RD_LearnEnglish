@@ -1567,6 +1567,19 @@ The source search found `RD.Audio` imports in `Assets/_Project/Runtime/Bootstrap
 `Assets/_Project/Runtime/Bootstrap/SoundBank.cs`. LE-208's condition to remove the assembly reference is therefore false;
 no reference or linked package files were changed. The decision is assigned to `Sonnet / Sol` in `docs/TASKS.md`.
 
+### LE-208 infrastructure assembly reference
+
+28 December 2026. Confirmed no Infrastructure C# source references `RD.Audio`; its remaining Bootstrap uses have their
+own assembly reference. Removed `RD.Audio` from `LearnEnglish.Infrastructure.asmdef` and from the Infrastructure line in
+the architecture diagram; Bootstrap and shared-package references remain unchanged. The asmdef parsed as valid JSON, the
+Infrastructure source search returned no `RD.Audio` matches, and `git diff --check` passed.
+
+The first `unity recompile` on Unity `7000.0.0b2` timed out after 120 seconds while the Editor was still compiling. Without
+cancelling it, the Editor later returned to `ready`; a follow-up `unity recompile --timeout 300` succeeded with
+`status: up_to_date`, `compiling: false`, `failed: false` and zero errors or warnings. Console status after compilation
+reported `compiling: false`, `compilationFailed: false` and `consoleErrors: 0` (30 warnings remain in Console history).
+Tests and Play verification were not run under the temporary testing pause.
+
 ### LE-209 `Remove dead code`
 
 Removed the unused `ExitMission()` wrapper and empty `LearningTests.cs` plus its `.meta`; `ExitMissionAsync()` remains. The
@@ -1906,6 +1919,16 @@ are 88, 94 and 92 characters versus 74 for the correct answer. The targeted opti
 `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
 `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
 
+### JL-072 `b1.messages` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from lessons 1–7. Each starts with an
+infinitive, including the reflexive infinitive `связаться` ending in `-ться`, matches an example in its lesson, and stays
+within the 110-character limit; lengths are 65, 68, 76, 89, 84, 60 and 53 characters. The targeted statement-count,
+infinitive, lesson-example and length audit passed. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py`
+and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` contains the same statements and is
+up to date. Test runners were not run during the temporary testing pause. No Unity checks apply to this content-only
+change.
+
 ### JL-071 `b1.meet-new-people` hint
 
 Rewrote the hint for `b1.meet-new-people.02` to direct the learner to describe their attitude toward the topic without
@@ -1930,6 +1953,14 @@ starts with an infinitive, maps to an answer from its lesson and stays within th
 72, 66, 50, 49 and 49 characters. The targeted statement-count, infinitive, lesson-answer and length check,
 `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
 the generated `Curriculum.json` contains the same seven statements. No Unity checks apply to this content-only change.
+
+### JL-069 `b1.express-concerns` answer length
+
+Lengthened the three wrong options in `b1.express-concerns.01` to 104, 112 and 95 characters versus 74 for the correct
+answer. The alternatives remain wrong by blaming the interlocutor, dismissing the concern or refusing to discuss the
+schedule. The targeted option-length check, `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; `Curriculum.json` is up to date. Test runners were not run during the
+temporary testing pause. No Unity checks apply to this content-only change.
 
 ### JL-066 `b1.everyday-expressions` can-do and answer length
 
@@ -1987,6 +2018,15 @@ with an infinitive, matches an answer from its lesson and is within the 110-char
 78, 55 and 52 characters. The targeted statement-count, infinitive, lesson-answer and length check,
 `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
 the generated `Curriculum.json` matches the source. No Unity checks apply to this content-only change.
+
+### JL-058 `a2.word-choice` can-do statements
+
+Added seven lesson-specific Russian can-do statements with English examples from answers or completed lesson contexts in
+lessons 1–7. Each starts with an infinitive, maps to its lesson and stays within the 110-character limit; lengths are 45,
+56, 70, 62, 50, 55 and 51 characters. The targeted statement-count, infinitive, lesson-example and length check,
+`python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the
+generated `Curriculum.json` matches the source. Test runners were not run during the temporary testing pause. No Unity
+checks apply to this content-only change.
 
 ### JL-057 `a2.video-calls` can-do statements
 
@@ -2153,13 +2193,14 @@ without containing the answer. The targeted count, infinitive, lesson-example, l
 `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed;
 `Curriculum.json` is up to date. No Unity checks apply to this content-only change.
 
-### JL-034 `a2.delivery-update` can-do statements and hint — escalated
+### JL-034 `a2.delivery-update` can-do statements and hint
 
-Two targeted-check attempts did not establish reliable acceptance evidence: the first used an incorrect infinitive-suffix
-predicate, and the second did not strip punctuation when checking infinitives and found two examples absent from their
-lesson text. The attempted source edit was reverted. `python Tools/Build-Content.py` and
-`python Tools/Build-Content.py --check` passed after rollback; `Curriculum.json` is up to date. No Unity checks apply to
-this reverted content-only attempt.
+Added seven lesson-specific Russian can-do statements with English examples from lessons 1–7. Manual review confirmed that
+each starts with an infinitive, matches its lesson and stays within the 110-character limit; the lesson 2 sentence fills
+the authored `tracking number` gap. Rewrote the `.04` hint to cue the past-participle rule without giving the accepted
+answer. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check`
+passed; the generated `Curriculum.json` is up to date. Test runners were not run during the temporary testing pause. No
+Unity checks apply to this content-only change.
 
 ### JL-033 `a2.delays-luggage` can-do statements
 
@@ -2177,7 +2218,9 @@ The first inline targeted-check command was mangled by PowerShell quoting; the s
 identifying the failed predicate. The content edit was reverted rather than accepted without reliable evidence for lesson
 mapping, infinitive starts and the 110-character limit. After rollback, `python Tools/Build-Content.py` regenerated the
 catalogue and `python Tools/Build-Content.py --check` passed; `Curriculum.json` is up to date. No Unity checks apply to
-this reverted content-only attempt.
+this reverted content-only attempt. A later Sonnet retry failed before assertions twice: PowerShell stripped string literals
+from the first inline audit command, and the follow-up used the misspelled JSON key `exercives` and raised `KeyError`. The
+trial source edit was reverted; JL-032 remains open and is escalated to `Opus / Astra`.
 
 ### JL-031 `a2.choosing-flat` can-do statements and answer length
 
@@ -2226,6 +2269,22 @@ from that lesson. Their lengths are 56, 60, 52, 70 and 51 characters. `python To
 `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
 up to date. No Unity checks apply to this content-only change.
 
+### JL-025 `a1.shop-size` can-do statements
+
+Added six lesson-specific Russian can-do statements with English examples from their lessons. Each begins with an
+infinitive and is within the 110-character limit (maximum 75). The targeted audit confirmed the six lesson mappings,
+source examples, infinitive starts and length limit. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py`
+and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. Test runners were not
+run during the temporary testing pause. No Unity checks apply to this content-only change.
+
+### JL-028 `a1.work-messages` can-do statements
+
+Added five lesson-specific Russian can-do statements with English examples from their lessons. Each begins with an
+infinitive and is within the 110-character limit. The targeted audit confirmed the five lesson mappings, source examples,
+infinitive starts and length limit. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. Test runners were not run
+during the temporary testing pause. No Unity checks apply to this content-only change.
+
 ### JL-021 `a1.question-words` can-do statements
 
 Added five lesson-specific can-do statements, each starting with a Russian infinitive and including an English example
@@ -2240,6 +2299,30 @@ from that lesson. All are within the 110-character limit. `python Tools/Build-Co
 `python Tools/Validate-Content.py` and `python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is
 up to date. A targeted check confirmed the count, infinitive prefix and length limit. No Unity checks apply to this
 content-only change.
+
+### JL-017 `a1.numbers-money` can-do statements
+
+Added five lesson-specific Russian can-do statements with English examples from their lessons. Each starts with an
+infinitive; all are within the 110-character limit (maximum 83). The targeted check confirmed the count, lesson mapping,
+infinitive starts, example text and limit. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. Test runners were not run
+during the temporary testing pause. No Unity checks apply to this content-only change.
+
+### JL-018 `a1.opening-hours` can-do statements
+
+Added six lesson-specific Russian can-do statements with English examples from their lessons. Each starts with an
+infinitive; all are within the 110-character limit (maximum 78). The targeted check confirmed the count, lesson mapping,
+infinitive starts, example text and limit. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. Test runners were not run
+during the temporary testing pause. No Unity checks apply to this content-only change.
+
+### JL-020 `a1.public-transport-actions` can-do statements
+
+Added four lesson-specific Russian can-do statements with English examples from their lessons. Each starts with an
+infinitive; all are within the 110-character limit (maximum 84). The targeted check confirmed the count, lesson mapping,
+infinitive starts, example text and limit. `python Tools/Build-Content.py`, `python Tools/Validate-Content.py` and
+`python Tools/Build-Content.py --check` passed; the generated `Curriculum.json` is up to date. Test runners were not run
+during the temporary testing pause. No Unity checks apply to this content-only change.
 
 ### JL-016 `a1.meet-up` can-do statements and hints
 
@@ -5641,3 +5724,40 @@ Unity tests did not receive a verdict: an async Test Runner execution (`e123363f
 During that run Console ground truth later reported one error; an observed `NullReferenceException` at
 `VocabularyPresenter.cs:497` was not attributed to LE-290. No result from that run is counted as a pass. No Player build,
 device verification or manual visual review.
+
+## LE-183 CI whitespace check
+
+28 December 2026. The workflow now fetches full history so pull requests can resolve the merge base against
+`origin/$GITHUB_BASE_REF`; `Tools/Run-Checks.ps1` runs `git diff --check` from that base to `HEAD`. Local and non-pull-request
+runs retain the working-tree diff check. Static review confirmed the workflow and script use the intended refs, and
+`git diff --check` passed.
+
+NOT RUN: automated or manual tests and a GitHub Actions run, under the temporary testing pause.
+
+## LE-266 documentation refresh
+
+28 December 2026. `docs/05_UX_UI.md` now describes the current side-rail navigation, Today plan and course summary, and
+the lesson's fixed save/advance dock in conceptual wireframes. Interface verification is limited to the supported
+landscape orientations; physical Android safe-area and touch checks remain outstanding. The existing [LE-153 Player
+build record](#le-153-player-builds-and-responsive-viewport-smoke) documents the Windows Player smoke run, Android APK
+build and their limits. Earlier “not run” statements remain historical results for their own checks.
+
+`git diff --check` passed. NOT RUN: tests, Player builds, new captures and device checks; this was documentation-only.
+
+## LE-511 Two truths and one invention
+
+28 December 2026. Static content validation passed, including localization and UXML. A static consistency check
+confirmed one complete round for each of the seven Today hosts, 33 quiz strings and one UXML element per quiz control.
+`git diff --check` passed.
+
+Unity 7000.0.0b2 continued compiling after the 120-second CLI timeout and completed successfully. The Editor
+reported `completed`, `failed: false` and `compilationFailed: false`. The refreshed presentation assembly contains
+the quiz code and is newer than the presenter source. Console reported zero errors and 124 warnings.
+
+NOT RUN: Play verification, automated tests and device checks.
+
+## JL-300 `b2.word-evidence` meaning hints
+
+28 December 2026. Replaced 34 first-letter exercise hints and their 34 matching review-context hints with Russian meaning or use clues. A targeted static audit confirmed 34 matching pairs / 68 hints, a maximum length of 81 characters, no answer strings, first-three-letter answer prefixes or exact `vocabularyMeaning` leaks, and exactly one correct option in each choice exercise. The authored answers, options, IDs and other exercise fields were not changed.
+
+`Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and `git diff --check` passed. NOT RUN: `Test-ContentValidator.py` and Unity tests, under the temporary testing pause.

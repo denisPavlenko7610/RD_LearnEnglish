@@ -50,6 +50,8 @@ namespace LearnEnglish
 		private string _cardId;
 		private int _reaction;
 		private int _topicStoryTurn;
+		private readonly Button[] _hostQuizChoices = new Button[3];
+		private int _inventedChoice;
 
 		internal CompanionPresenter(EverydayView view)
 		{
@@ -69,6 +71,7 @@ namespace LearnEnglish
 			_view.B("homeTalkButton").tooltip = _view.T("talkNext");
 			_view.B("homeTalkButton").clicked += TalkAtHome;
 			_homeCharacter.RegisterCallback<ClickEvent>(_ => TalkAtHome());
+			BindHostQuiz();
 			_motion = _view.Root.schedule.Execute(Tick).Every(FrameMilliseconds);
 			ApplyMotion();
 		}
@@ -94,6 +97,8 @@ namespace LearnEnglish
 			_rotation.StartDay(day);
 			_cardId = null;
 			_homeHost = _rotation.HomeHost;
+			_inventedChoice = day % _hostQuizChoices.Length;
+			SetHostQuizOpen(false);
 			bool fox = _homeHost == CompanionRotation.Fox;
 			_view.Show("homeCharacter", !fox);
 			_view.Show("homeFoxButton", fox);
@@ -101,6 +106,62 @@ namespace LearnEnglish
 			SetFoxMood(_homeFox, FoxMood.Greet);
 			string moment = CharacterLines.Greeting(dueReviews, lightReturn, now.Hour, day);
 			SayAtHome(moment == CharacterLines.Story ? NextStory(_homeHost, _ => true) : Line(_homeHost, moment));
+		}
+
+		private void BindHostQuiz()
+		{
+			var open = _view.B("hostQuizOpen");
+			open.text = _view.T("hostQuizOpen");
+			open.clicked += OpenHostQuiz;
+			var close = _view.B("hostQuizClose");
+			close.text = _view.T("hostQuizClose");
+			close.clicked += () =>
+			{
+				SetHostQuizOpen(false);
+				open.Focus();
+			};
+
+			for (int i = 0; i < _hostQuizChoices.Length; i++)
+			{
+				int choice = i;
+				var button = _view.B($"hostQuizChoice{i}");
+				_hostQuizChoices[i] = button;
+				button.clicked += () => RevealHostQuiz(choice);
+			}
+		}
+
+		private void OpenHostQuiz()
+		{
+			string prefix = "hostQuiz" + _homeHost;
+			_view.L("hostQuizPrompt").text = _view.T("hostQuizPrompt", _homeHost);
+			int truth = 0;
+			for (int i = 0; i < _hostQuizChoices.Length; i++)
+			{
+				string suffix = i == _inventedChoice ? "Invention" : $"Truth{++truth}";
+				_hostQuizChoices[i].text = _view.T(prefix + suffix);
+				_hostQuizChoices[i].SetEnabled(true);
+			}
+
+			_view.Show("hostQuizResult", false);
+			SetHostQuizOpen(true);
+			_hostQuizChoices[0].Focus();
+		}
+
+		private void RevealHostQuiz(int choice)
+		{
+			string feedback = choice == _inventedChoice ? "hostQuizCorrect" : "hostQuizReveal";
+			_view.L("hostQuizResult").text = _view.T(feedback, _hostQuizChoices[_inventedChoice].text,
+				_view.T("hostQuiz" + _homeHost + "Explanation"));
+			foreach (var button in _hostQuizChoices)
+				button.SetEnabled(false);
+			_view.Show("hostQuizResult", true);
+			_view.B("hostQuizClose").Focus();
+		}
+
+		private void SetHostQuizOpen(bool open)
+		{
+			_view.Show("hostQuiz", open);
+			_view.Show("hostQuizOpen", !open);
 		}
 
 		internal void ShowTask()

@@ -34,8 +34,8 @@ Phases follow risk: first what makes learning wrong, then daily use, then breadt
 | 3. Visual design | One coherent, readable look | LE-245 to LE-249 | Tokens documented and used; contrast stays at 4.5:1 or higher in all themes |
 | 4. Honest exercises | Cards test recall and explain mistakes | LE-186, LE-188 to LE-198, LE-201, LE-204 to LE-206, LE-254, LE-258 to LE-261 | Validator rules cover each fixed defect class |
 | 5. Course breadth | Balanced A1-B2 reading, writing and topics | LE-199, LE-200, LE-202, LE-203, LE-255 to LE-257, LE-262, LE-263 | The outcome matrix is updated from evidence; listening and speaking remain gaps |
-| 6. Structure and speed | Safe changes and measured performance | LE-181, LE-183 to LE-185, LE-208 to LE-215, LE-250 to LE-253 | Behavior tests are unchanged; before and after measurements are recorded |
-| 7. Release | A truthful store release | LE-207, LE-216, LE-264 to LE-266 | Store, privacy and in-app statements match the released build |
+| 6. Structure and speed | Safe changes and measured performance | LE-181, LE-184 to LE-185, LE-209 to LE-215, LE-250 to LE-253 | Behavior tests are unchanged; before and after measurements are recorded |
+| 7. Release | A truthful store release | LE-207, LE-216, LE-264 to LE-265 | Store, privacy and in-app statements match the released build |
 | 8. Languages | The course explains English in 13 more languages | LE-301 to LE-473 | The Chinese pilot passes its gate; each enabled language is complete and captured in every design style |
 
 ### New look and companion

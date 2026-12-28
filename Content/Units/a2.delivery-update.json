@@ -73,7 +73,7 @@
         "arrived"
       ],
       "options": [],
-      "hint": "Has it arrived yet? — «Она уже пришла?». Yet часто стоит в конце вопроса или отрицания; already обозначает, что действие уже произошло.",
+      "hint": "После hasn’t нужен глагол в форме причастия прошедшего времени.",
       "explanation": "После hasn’t нужна форма arrived.",
       "dialogue": "You: Has the parcel arrived yet?\n\nSupport: No, it’s still at the depot.\n\nYou: Thanks. I’ll check again tomorrow.",
       "lesson": 1,
@@ -1064,5 +1064,14 @@
   "modelPhrase": "Has my parcel arrived yet?",
   "cluster": "Appointments and services",
   "theme": "health",
-  "status": "validated"
+  "status": "validated",
+  "canDo": [
+    "спросить, прибыла ли посылка: Has the parcel arrived yet?",
+    "попросить номер для отслеживания: Can I have the tracking number, please?",
+    "спросить, доставят ли посылку сегодня: Will it be delivered today?",
+    "сообщить, что вы можете отследить посылку: Can I track my parcel?",
+    "сказать, что вы будете ждать дома: I will wait at home.",
+    "уточнить интервал доставки: The delivery window is from noon to three.",
+    "попросить повторно отправить код доставки: Could you resend the delivery code?"
+  ]
 }
