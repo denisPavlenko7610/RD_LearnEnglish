@@ -53,8 +53,8 @@
 - The mood marks and the cheek blush and open mouths of Nora, Rin and Jun were drawn over the sprites with a local script.
 - Rejected on 23 December 2026: ready-made foxes (pixel art or a children's cartoon look), "Free Japanese Backgrounds"
   (AI-assisted, old-Japan theme) and Noraneko Games sprites (their terms forbid any pairing with AI).
-- `Art/Icons` holds copies of Tabler icons already recorded under "Words in Pictures", with the same MIT license;
-  `Back.svg` is `arrow-left`. `Radio.svg` (the voice on the radio in "Station Aurora") was drawn for this project.
+- `Art/Icons` holds colour Fluent Emoji Flat SVGs (MIT, the commit recorded under "Words in Pictures"), renamed to the
+  icon IDs and not otherwise modified. Nothing tints them.
 - `Art/Fonts/Inter-*.ttf` (weights 430 and 620) and `Exo2-*.ttf` (Bold 700, ExtraBold Italic 800) are static instances of the
   variable fonts from https://github.com/google/fonts, SIL Open Font License 1.1, texts in `Inter-OFL.txt` and
   `Exo2-OFL.txt`. Inter contains the IPA letters used by the course.
@@ -84,22 +84,21 @@ Added 2026-12-22, copied from the sibling Career_XP project.
 
 ## Words in Pictures
 
-The current offline catalog contains 868 cards across 11 topics, using 787 distinct
-[Tabler Icons Outline SVGs, version 3.60.0](https://github.com/tabler/tabler-icons/tree/v3.60.0/icons/outline), by
-Pawel Kuna and contributors. The [MIT license](https://github.com/tabler/tabler-icons/blob/v3.60.0/LICENSE) is bundled
-in full and shown in Settings with the source and creator credit. The SVG geometry and 2px strokes come from the
-published package. The imported copies set the theme-tinted stroke and fill to white for UI Toolkit and omit redundant
-markup. Every card records its stable ID, the source URL and its shared image key.
+The offline catalog holds 533 cards across 11 topics with 445 distinct colour SVGs (about 1 MB of source files) from
+the Flat style of [Fluent Emoji](https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets)
+by Microsoft, downloaded on 28 December 2026 at that commit (LE-521). Files are renamed to lowercase image keys and not
+otherwise modified. Every card records its stable ID, source URL and image key. The MIT license permits commercial use;
+it is bundled as `PictureChoiceArt/FluentEmojiLicense.txt` and shown in Settings.
 
-The current selection adds 581 terms and preserves 287 cards from the former Twemoji catalog; 459 former Twemoji cards
-remain only in the external backup. The catalog assigns 277 cards a bundled NGSL frequency rank using the term itself
-or, for a phrase, a selected headword.
-Headword ranks do not measure the frequency of the entire phrase. Illustrations are shared by terms and phrases that use
-the same artwork. The 746-card Twemoji catalog, art and license remain in the external backup.
+The former Tabler Icons catalog (2160 cards) stays in Git history. Its 1627 cards that no colour picture shows clearly,
+mostly verb phrases sharing one glyph, are no longer part of the app.
 
-The 787 SVG files total 301,343 bytes. The SVGs, catalog and license total 536,895 bytes, or 275,079 bytes in a test ZIP.
-These figures measure source files before Unity import; the ZIP is a size check, not a Player build measurement. The app
-bundles selected and adapted artwork from the published `@tabler/icons` archive.
+### Picture choices
+
+`Resources/PictureChoiceArt` holds 31 unmodified colour SVGs (64,373 bytes) from the Flat style of
+[Fluent Emoji](https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets) by
+Microsoft, downloaded on 28 December 2026 at that commit. Files are renamed to the card picture IDs. The MIT license
+permits commercial use; its text is bundled as `FluentEmojiLicense.txt` and shown in Settings.
 
 ### Legacy Flaticon assets
 

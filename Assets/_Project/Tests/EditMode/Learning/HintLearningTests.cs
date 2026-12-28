@@ -8,6 +8,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class HintLearningTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[UnityTest]
 		public IEnumerator HintLadderMarksResponseAssistedBeforeEveryRungAndStopsAfterModel()
 		{

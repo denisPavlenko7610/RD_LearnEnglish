@@ -22,6 +22,30 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator DesktopLandscapeKeepsCoreScreensWithinBounds() => VerifyViewport(1280, 720, false, false);
 
+		[UnityTest]
+		public IEnumerator ProgressScreenLeavesBottomClearanceAtDesktopResolution() => VerifyProgressBottomClearance(1280, 720, false, false);
+
+		[UnityTest]
+		public IEnumerator ProgressScreenLeavesBottomClearanceAtNarrowResolution() => VerifyProgressBottomClearance(600, 720, true, false);
+
+		private IEnumerator VerifyProgressBottomClearance(int width, int height, bool compact, bool shortLayout)
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			Root.style.width = width;
+			Root.style.height = height;
+			yield return WaitFor(
+				() => Mathf.Abs(Root.layout.width - width) < 1 && Mathf.Abs(Root.layout.height - height) < 1 &&
+					Root.ClassListContains("compact") == compact && Root.ClassListContains("short") == shortLayout
+			);
+			Press("mainNavProgress");
+			yield return WaitFor(() => Shown("progressScreen"));
+
+			var app = Root.Q<VisualElement>("appRoot");
+			var progress = Root.Q<ScrollView>("progressScreen");
+			Assert.That(app.worldBound.yMax - progress.worldBound.yMax, Is.GreaterThanOrEqualTo(24), $"{width}x{height} should leave 24px below the progress screen.");
+		}
+
 		private IEnumerator VerifyViewport(int width, int height, bool compact, bool shortLayout)
 		{
 			SceneManager.LoadScene("Boot");

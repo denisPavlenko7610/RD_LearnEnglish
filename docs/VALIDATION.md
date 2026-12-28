@@ -22,6 +22,14 @@ Limits: uncommitted working tree; no physical device; bundle not installed or ru
 
 NOT RUN: EditMode after these style changes, a Player build and a device.
 
+### LE-284 chosen assembly word — PlayMode verdict pending
+
+28 December 2026, Unity `7000.0.0b2`.
+
+- Code review confirmed `EverydayView` binds each placed button to its own index and `ExercisePresenter.RemovePicked` removes that indexed token before re-rendering. Added `TappingAnyPlacedBlockReturnsItToTheBank`, which checks removing a middle token and returning it to the bank.
+- Test discovery registered the new case in `LearnEnglish.PlayModeTests` (118 PlayMode tests total). Status polls spanning more than two minutes showed the focused run `running` while `playerLoopTicking` was true; `test cancel` returned `cancelled`. The Editor returned to `stopped` with `sceneDirty=false`; Console ground truth reported zero errors. Two warnings during cancellation referred to the pre-existing `Assets/Plugins/Android/googlemobileads-unity.aar.meta` PluginImporter version. LE-284 remains open pending a PlayMode verdict.
+- A second focused `TappingAnyPlacedBlockReturnsItToTheBank` run also remained `running` for over two minutes while frames advanced (`frameCount` 146 to 5,373); it was cancelled without a verdict. The Editor returned to `stopped`, `sceneDirty=false`, and Console ground truth again reported zero errors. Six warnings referred to the pre-existing `Assets/Plugins/Android/googlemobileads-unity.aar.meta` PluginImporter version (four during startup and two during cancellation). LE-284 remains open.
+
 ### LE-283 Settings
 
 28 December 2026, Unity `7000.0.0b2`, uncommitted working tree with changes from other sessions.
@@ -842,13 +850,18 @@ first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum leng
 `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
 not run because this was a content-only task.
 
-### JL-281 `b2.everyday-phrasal` meaning hints — escalated
+### JL-281 `b2.everyday-phrasal` meaning hints — escalated to Opus/Astra
 
 A draft replaced 39 exercise hints and 39 matching review-context hints. The diff contained only those 78 hint fields; an independent scan
 found no hint over 90 characters. `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and
 `Test-ContentValidator.py` (**49/49**) passed on the draft. Two separate targeted Python audits failed during PowerShell argument
 parsing before their assertions ran, so the exact count and answer/meaning-leak predicates remain unverified. The draft was reverted and
-`Curriculum.json` rebuilt from the unchanged content source. `JL-281` remains open and is escalated to `Sonnet / Sol`.
+`Curriculum.json` rebuilt from the unchanged content source. `JL-281` remained open and was escalated to `Sonnet / Sol` at that time.
+
+A later Sonnet attempt on 28 December 2026 found two answer-prefix leaks by manual review: `feedback` contains `bac` from `hold back`, and
+`Again` exposes a word in `set off again`. After the second finding, all 78 source-hint edits were reverted and the task was raised to
+`Opus / Astra`. No targeted audit, build or validation ran on that draft. After rollback, `Build-Content.py --check`,
+`Validate-Content.py` and `Test-ContentValidator.py` (**49/49**) passed on the restored project. `JL-281` remains open.
 
 ### JL-282 `b2.everyday-words` meaning hints
 
@@ -858,14 +871,20 @@ first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum leng
 `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
 not run because this was a content-only task.
 
-### JL-283 `b2.evidence` meaning hints — escalated
+### JL-283 `b2.evidence` meaning hints
 
 A draft replaced 34 exercise hints and 34 matching review-context hints. The targeted audit confirmed 68 hints, a maximum length of 69
 characters, no old prefixes or answer/meaning leaks, and no non-hint changes. `Build-Content.py`, `Validate-Content.py`,
 `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed on that hint-only draft. During two subsequent attempts to
 correct adjacent copy, the build rejected changing a vocabulary answer away from `vocabularyTerm` and then rejected a context without
 exactly one `___`. All draft edits were reverted; `Build-Content.py` passed on the restored source and confirmed `Curriculum.json` is up to
-date. `JL-283` remains open and is escalated to `Sonnet / Sol`; no completion is claimed.
+date. `JL-283` remained open and was escalated to `Sonnet / Sol` at that time.
+
+Current source verification, 28 December 2026: a targeted audit confirmed 34 vocabulary exercises with 34 matching review-context hints
+(68 total), maximum length 69 characters, no stale prefixes, full answers, first-three-letter answer prefixes or exact `vocabularyMeaning`
+leaks, and one correct option in each choice exercise. `Build-Content.py --check` reported `Curriculum.json` up to date;
+`Validate-Content.py` passed; `Test-ContentValidator.py` passed **49/49**. No content source changes were needed; JL-283 is closed as an
+already-present implementation.
 
 ### JL-284 `b2.follow-complex-instructions` meaning hints
 
@@ -899,11 +918,13 @@ first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum leng
 `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were
 not run because this was a content-only task.
 
-### JL-288 `b2.meeting-actions` meaning hints — escalated
+### JL-288 `b2.meeting-actions` meaning hints
 
-Two targeted audit commands failed during PowerShell argument parsing before their Python assertions ran, so neither evaluated the content.
-The draft's 20 hint edits were reverted. `JL-288` remains open and is escalated to `Sonnet / Sol`; use a PowerShell-safe invocation for
-the targeted audit. No content build or tests were run for this card.
+Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning or use clues. A targeted audit
+confirmed the 20 hints match their review pairs, contain no old prefix, answer, first-three-letter answer prefix or exact
+`vocabularyMeaning`, and are within 90 characters (maximum 73). Comparison with `HEAD` confirmed only those 20 `hint` fields changed.
+`Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. Unity EditMode
+tests were not run because this was a content-only task.
 
 ### JL-289 `b2.meeting-follow-up` meaning hints
 
@@ -921,11 +942,13 @@ first-three-letter answer prefix or direct `vocabularyMeaning`; the maximum leng
 PowerShell argument parsing before its assertions ran; the PowerShell-safe rerun passed. `Build-Content.py`, `Validate-Content.py` and
 `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
 
-### JL-291 `b2.negotiation` meaning hints — escalated
+### JL-291 `b2.negotiation` meaning hints
 
-Two targeted audit commands failed during PowerShell argument parsing before their Python assertions ran, so neither evaluated the content.
-No content edits were made. `JL-291` remains open and is escalated to `Sonnet / Sol`; use a PowerShell-safe invocation for the targeted audit.
-No content build or tests were run for this card.
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or use clues. A targeted audit
+confirmed all 68 hints match their review pairs, contain no old prefix, answer, first-three-letter answer prefix or exact
+`vocabularyMeaning`, and are within 90 characters (maximum 75). Comparison against `HEAD` confirmed only those hint fields changed.
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode
+tests were not run because this was a content-only task.
 
 ### JL-292 `b2.phrasal-followup` meaning hints
 
@@ -970,6 +993,67 @@ no old prefix, exact answer, first-three-letter answer prefix or direct `vocabul
 The first audit invocation failed during PowerShell argument parsing before assertions; the PowerShell-safe rerun passed. `Build-Content.py`,
 `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
 because this was a content-only task.
+
+### JL-297 `b2.reporting` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. The targeted audit confirmed all 68 hints match their review pairs, contain no answer, first-three-letter
+answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 74); each choice exercise has exactly one correct option.
+The first audit invocation lost Python path quoting in PowerShell before its assertions; the PowerShell here-string rerun passed. Also corrected
+the review example for `bring someone up to speed` so its blank and sentence are grammatical. `Build-Content.py`, `Validate-Content.py` and
+`Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-298 `b2.summarize-discussion` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. The targeted audit confirmed all 68 hints match their review pairs, contain no answer, first-three-letter
+answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 68); each choice exercise has exactly one correct option.
+`Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-299 `b2.weigh-trade-offs` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or use clues. The targeted audit confirmed all 68 hints match their review pairs, contain no answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 72); each choice exercise has exactly one correct option. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-301 `b2.write-clear-email` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or use clues. The targeted audit confirmed all 68 hints match their review pairs, contain no answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 70); each choice exercise has exactly one correct option. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-302 `b2.write-procedure` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or use clues. The targeted audit confirmed all 68 hints match their review pairs, contain no answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 78); each choice exercise has exactly one correct option. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-303 `c1.everyday-expressions` meaning hints
+
+Replaced five first-letter exercise hints and five matching review-context hints with short Russian meaning or use clues. The targeted audit confirmed all 10 hints match their review pairs, contain no answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 62). `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-304 `c1.everyday-phrasal` meaning hints
+
+Replaced five first-letter exercise hints and five matching review-context hints with short Russian meaning or use clues. The targeted audit confirmed all 10 hints match their review pairs, contain no answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 77). `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-305 `c1.everyday-words` meaning hints
+
+Replaced five first-letter exercise hints and five matching review-context hints with short Russian meaning or use clues. The targeted audit confirmed all 10 hints match their review pairs, contain no answer, first-three-letter answer prefix or exact `vocabularyMeaning`, and are within 90 characters (maximum 69). `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-189 `a1.everyday-words` meaning hints
+
+Replaced 15 first-letter exercise hints and 14 matching review-context hints with short Russian meaning or grammar clues. The targeted audit confirmed all 14 review hints match their exercise hints; all 29 hints contain no answer, first-three-letter answer prefix or exact vocabulary meaning and are within 90 characters (maximum 80). Each choice exercise has exactly one correct option. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-200 `a1.public-transport-actions` meaning hints
+
+Replaced 15 first-letter exercise hints and 14 matching review-context hints with short Russian meaning, use or grammar clues. The targeted audit confirmed all 14 review hints match their exercise hints; all 29 hints contain no answer, first-three-letter answer prefix or exact vocabulary meaning and are within 90 characters (maximum 76). Each choice exercise has exactly one correct option, and no first-letter hint remains in the unit. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-205 `a1.shop-size` meaning hints
+
+Replaced 13 first-letter exercise hints and 12 matching review-context hints with short Russian meaning, use or grammar clues. The targeted audit confirmed all 12 review hints match their exercise hints; all 25 hints contain no answer, first-three-letter answer prefix or exact vocabulary meaning and are within 90 characters (maximum 83). Each choice exercise has exactly one correct option, and no first-letter hint remains in the unit. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-210 `a2.change-booking` meaning hints
+
+Replaced 25 first-letter exercise hints and 25 matching review-context hints with short Russian meaning, use or grammar clues. The targeted audit confirmed all 50 hints match their review pairs, contain no answer, first-three-letter answer prefix or exact `vocabularyMeaning`, and are within 90 characters (maximum 87). Each choice exercise has exactly one correct option, and no first-letter hint remains in the unit. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
+
+### JL-245 `b1.everyday-expressions` meaning hints
+
+Replaced 39 first-letter exercise hints and 39 matching review-context hints with short Russian meaning, use or grammar clues. The targeted audit confirmed all 78 hints match their review pairs, contain no answer, first-three-letter answer prefix or exact `vocabularyMeaning`, and are within 90 characters (maximum 87). Each choice exercise has exactly one correct option, and no first-letter hint remains in the unit. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run because this was a content-only task.
 
 ### JL-201 `a1.question-words` meaning hints
 
@@ -5481,3 +5565,79 @@ eight complete story chains. The editor reported a stale Selma portrait import w
 After refresh, there were no new portrait, UXML or USS import warnings during the companion run. `Validate-Content.py`
 passed, including build scene paths. `Test-ContentValidator.py` passed 49/49, and `git diff --check` passed.
 No full Unity suite, Player build or physical-device run.
+
+## LE-287 clipped bottom edge
+
+28 December 2026, Unity 7000.0.0b2 in the open Editor. The new narrow-layout regression reproduced a `0px` bottom
+clearance with the compact rule; after adding `24px` to the base and compact `.app-main` padding, the narrow test passed
+1/1. `ResponsiveLayoutPlayModeTests` passed 5/5, including Progress at `1280×720` and `600×720`.
+
+Console ground truth: zero errors and no compilation failure. Recent logs had no UXML or USS import warnings; the four
+current warnings concern ECS scene unloading and the existing Android plugin importer serialization version. No Player
+build, device run or screenshot review.
+
+## LE-288 topic preview
+
+28 December 2026, Unity `7000.0.0b2`. The first focused PlayMode attempt found the new preview label missing because the
+changed UXML had not yet been imported. After `unity command asset refresh`, `TopicPreviewShowsActivitiesLessonCountAndApproximateTime`
+passed 1/1 and the full `TopicNavigationPlayModeTests` fixture passed 7/7. The test checks a real searchable topic's activity
+format, authored lesson count and five-minute-rounded estimate.
+
+`Tools/Validate-Content.py` passed, including UXML and localization validation; `Tools/Test-ContentValidator.py` passed
+49/49. The Editor reported no compilation failure and zero console errors. No full Unity suite, Player build, device run or
+screenshot review.
+
+No new UXML or USS import warnings appeared. Four current Editor warnings concern the existing Android plugin importer
+serialization version and ECS scene unloading. `git diff --check` and `git diff --cached --check` passed; Git printed only
+LF-to-CRLF notices for dirty PlayMode test files.
+
+## LE-278 picture choices (28 December 2026)
+
+- `Tools/Validate-Content.py` reported no error and `Tools/Build-Content.py --check` reported an up-to-date catalogue.
+- Full EditMode: 864/864 passed. PlayMode, filtered runs: `PictureChoice` 2/2, `ExerciseInteraction` 14/14, `ResponsiveLayout` 5/5.
+- Not run: full PlayMode and `Companion`. Another run in the same Editor superseded those attempts.
+- Editor captures at a narrow window showed both directions and the answered state. No device or other look was checked.
+- Colour art: the 32 cards now use Fluent Emoji SVGs. After the swap: `PictureChoiceCatalogTests` 3/3, PlayMode
+  `PictureChoice` 2/2 and `PictureVocabulary` 1/1. Two Editor captures showed five of the pictures in colour; the others
+  were not looked at in Unity.
+- Words in Pictures and the interface icons moved to LE-521, recorded below.
+
+## LE-521 colour pictures and icons (28 December 2026)
+
+- `Tools/Validate-Content.py` reported no error. Compilation had no error. Full EditMode: 864 passed, none failed.
+- PlayMode, filtered runs: `PictureVocabulary` 1/1, `PictureChoice` 2/2, `ResponsiveLayout` 1/1.
+- Full PlayMode and the complete screen capture were not finished: other runs in the same Editor superseded them.
+- Captures at 1280x720 of Today, Practice, the dictionary and Words in Pictures showed colour icons and pictures. The
+  progress screen, milestones, settings, other sizes, a Player build and a device were not looked at.
+
+## LE-289 paused-plan preview
+
+28 December 2026, Unity `7000.0.0b2`. Explicit `script recompile` returned `up_to_date`; Console ground truth reported
+`compilationFailed: false` and `consoleErrors: 0`.
+
+PlayMode tests `BootExplanationAnswerHintPersistenceAndRestart` and `RestartAfterPlanCommitResumesNextStepWithoutCountingAgain`
+each passed **1/1** (7.75s and 4.86s). They verify that after restarting a paused exercise plan, Today shows the saved
+unit title, goal and current step, Continue resumes the checkpoint's next exercise, and the saved attempt count does not
+increase again.
+
+The earlier hanging PlayMode request was cancelled before these focused runs. `Tools/Validate-Content.py` passed,
+including localization and UXML checks; `Tools/Test-ContentValidator.py` passed 49/49. After the two filtered tests
+reported success, stopping Play Mode caused Unity Test Runner to log two shutdown errors: `Playmode tests were aborted
+because the player was stopped` and `An unexpected error happened while running tests`. The two named filtered results
+had passed 1/1 each; final test status and Console after stopping were not clean. No full PlayMode suite, Player build,
+screenshot review or device run.
+
+## LE-290 result vocabulary to My Words
+
+28 December 2026, Unity `7000.0.0b2`. Explicit script compilation completed with `failed: false` and
+`compilationFailed: false`; Console ground truth reported zero errors at that point. `Tools/Validate-Content.py`
+passed, including localization and UXML validation, and `Tools/Test-ContentValidator.py` passed 49/49. `git diff --check`
+and `git diff --cached --check` passed.
+
+Added EditMode tests for one-snapshot batch persistence, duplicate-sense handling and retrying a failed write, plus a
+PlayMode test for selecting a result word, saving only that word to My Words and preserving the learning profile. These
+Unity tests did not receive a verdict: an async Test Runner execution (`e123363f90104a5cb5c6bbd146bb7f3d`) remained
+`running` without a summary while the Editor was in Play Mode. It was not cancelled because its origin was unknown.
+During that run Console ground truth later reported one error; an observed `NullReferenceException` at
+`VocabularyPresenter.cs:497` was not attributed to LE-290. No result from that run is counted as a pass. No Player build,
+device verification or manual visual review.

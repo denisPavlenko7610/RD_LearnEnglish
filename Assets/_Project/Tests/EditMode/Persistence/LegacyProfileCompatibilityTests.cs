@@ -13,6 +13,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class LegacyProfileCompatibilityTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[UnityTest]
 		public IEnumerator RemovedExerciseProgressLoadsAndRemainsUnchanged()
 		{

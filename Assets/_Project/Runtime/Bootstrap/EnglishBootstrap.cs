@@ -22,6 +22,7 @@ namespace LearnEnglish
 		public const string MissionContentResource = "MissionContent";
 		public const string DailyWordCatalogResource = "DailyWordCatalog";
 		public const string PictureVocabularyCatalogResource = "PictureVocabulary/Catalog";
+		public const string PictureChoiceResource = "PictureChoices";
 		public const string AdventureResource = "AdventureContent";
 		public const string StringsResource = "UIStrings";
 		public const string SaveFolder = "EnglishEveryday";
@@ -144,6 +145,8 @@ namespace LearnEnglish
 					pack.packId
 				);
 				ValidateResource(pack.packId, PictureVocabularyCatalogResource, pictureVocabularyCatalog.Validate);
+				var pictureChoices = LoadRequiredResource<PictureChoiceCatalog>(PictureChoiceResource, pack.packId);
+				ValidateResource(pack.packId, PictureChoiceResource, () => pictureChoices.Validate(curriculum));
 				var skillMapping = LoadRequiredResource<LegacyProfileMappingManifest>(pack.skillMappingResource, pack.packId);
 				var skillLessons = ValidateResource(
 					pack.packId,
@@ -276,7 +279,8 @@ namespace LearnEnglish
 					_wordSpeech,
 					_ads,
 					_sounds,
-					new AdventureSession(adventures, adventureProgressRepository, adventureProgress)
+					new AdventureSession(adventures, adventureProgressRepository, adventureProgress),
+					pictureChoices: pictureChoices
 				);
 				_document.enabled = false;
 			}

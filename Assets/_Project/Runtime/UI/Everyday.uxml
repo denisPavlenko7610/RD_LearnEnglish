@@ -377,7 +377,8 @@
                             <ui:Label name="topicGoal" class="topic-goal"/>
                         </ui:VisualElement>
                         <ui:VisualElement class="topic-evidence">
-                            <ui:Label name="topicDialogue" class="dialogue-tag hidden"/>
+                            <ui:Label name="topicActivities" class="topic-activities small"/>
+                            <ui:Label name="topicLessonEstimate" class="topic-lesson-estimate small"/>
                             <ui:Label name="topicProgress" class="small"/>
                             <ui:ProgressBar name="topicMeter" class="topic-meter"/>
                         </ui:VisualElement>
@@ -682,7 +683,7 @@
                     <ui:Image name="pictureVocabularyImage" class="picture-vocabulary-image" picking-mode="Ignore"/>
                     <ui:Label name="pictureVocabularyTerm" class="vocabulary-term picture-vocabulary-term"/>
                     <ui:Label name="pictureVocabularyMeaning" class="vocabulary-meaning picture-vocabulary-meaning"/>
-                    <ui:Button name="pictureVocabularySpeak" class="ghost vocabulary-speak hidden"/>
+                    <ui:Button name="pictureVocabularySpeak" class="ghost hidden"/>
                     <ui:Button name="pictureVocabularySave" class="ghost"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow0" class="row vocabulary-row">
@@ -1738,6 +1739,25 @@
                     <ui:Label name="doneCanDoNote" class="small hidden"/>
                     <ui:Label name="donePractice" class="rule hidden"/>
                     <ui:Label name="doneNote" class="rule"/>
+                    <ui:VisualElement name="doneWords" class="reference hidden">
+                        <ui:Label name="doneWordsTitle" class="eyebrow"/>
+                        <ui:Label name="doneWordsNote" class="small"/>
+                        <ui:Toggle name="doneWord0"/>
+                        <ui:Toggle name="doneWord1"/>
+                        <ui:Toggle name="doneWord2"/>
+                        <ui:Toggle name="doneWord3"/>
+                        <ui:Toggle name="doneWord4"/>
+                        <ui:Toggle name="doneWord5"/>
+                        <ui:Toggle name="doneWord6"/>
+                        <ui:Toggle name="doneWord7"/>
+                        <ui:Toggle name="doneWord8"/>
+                        <ui:Toggle name="doneWord9"/>
+                        <ui:VisualElement class="row">
+                            <ui:Button name="doneWordsAdd" class="ghost"/>
+                            <ui:Button name="doneWordsRetry" class="ghost hidden"/>
+                        </ui:VisualElement>
+                        <ui:Label name="doneWordsStatus" class="small hidden"/>
+                    </ui:VisualElement>
                     <ui:Label name="doneProgress" class="rule done-progress hidden"/>
                     <ui:Label name="doneTip" class="small hidden"/>
                     <ui:Label name="rateTitle" class="small"/>
@@ -1759,6 +1779,7 @@
                     <ui:VisualElement class="dialogue-row">
                         <ui:Label name="dialogueText" class="dialogue-text hidden"/>
                     </ui:VisualElement>
+                    <ui:Image name="exercisePicture" class="exercise-picture hidden" picking-mode="Ignore"/>
                     <ui:Label name="context" class="context"/>
                     <ui:VisualElement class="row personal-vocabulary-exercise-action">
                         <ui:Button name="addExerciseToPersonalVocabulary" class="ghost hidden"/>
@@ -1767,20 +1788,25 @@
                         <ui:Label name="sourceTranscript" class="dialogue-text"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="answerControls">
+                        <ui:Button name="pictureTextButton" class="ghost switch-input hidden"/>
                         <ui:VisualElement name="choices" class="choices">
                             <ui:Button name="option0">
+                                <ui:Image name="option0Picture" class="choice-picture hidden" picking-mode="Ignore"/>
                                 <ui:Label class="option-number" text="1" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option1">
+                                <ui:Image name="option1Picture" class="choice-picture hidden" picking-mode="Ignore"/>
                                 <ui:Label class="option-number" text="2" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option2">
+                                <ui:Image name="option2Picture" class="choice-picture hidden" picking-mode="Ignore"/>
                                 <ui:Label class="option-number" text="3" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>
                             <ui:Button name="option3">
+                                <ui:Image name="option3Picture" class="choice-picture hidden" picking-mode="Ignore"/>
                                 <ui:Label class="option-number" text="4" picking-mode="Ignore"/>
                                 <ui:Label class="answer-feedback-cue hidden"/>
                             </ui:Button>

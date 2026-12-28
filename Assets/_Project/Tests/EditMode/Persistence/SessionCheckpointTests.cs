@@ -12,6 +12,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class SessionCheckpointTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		private SessionCheckpoint CreateValidCheckpoint(Profile profile)
 		{
 			var plan = SessionPlanner.Build(

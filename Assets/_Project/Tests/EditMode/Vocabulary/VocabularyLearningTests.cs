@@ -8,6 +8,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class VocabularyLearningTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[Test]
 		public void A1VocabularyTargetsOfferChoicesFirstAndTypingOnRepeat()
 		{

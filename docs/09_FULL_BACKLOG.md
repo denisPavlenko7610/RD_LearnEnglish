@@ -1595,6 +1595,21 @@ Open tasks live in [TASKS.md](TASKS.md).
 - [x] **LE-268 to LE-271 - First slice of varied exercises**: recognition before recall (about 1,381 generated choices),
   matching at every level, 68 situational replies and the run limit.
 - [x] **LE-286 - Number keys on choices**: a 1 to 4 badge on every option.
+- [x] **LE-287 - Fix the clipped bottom edge.** The app content now reserves a 24px bottom clearance in desktop and compact layouts.
+  - Evidence: Unity `7000.0.0b2` `ResponsiveLayoutPlayModeTests` passed **5/5**; the Progress screen is checked at `1280×720` and `600×720`. Console ground truth: zero errors and no UXML/USS import warnings.
+  - Limits: No Player build, device run or screenshot review. Four current warnings concern ECS scene unloading and the Android plugin importer serialization version.
+- [x] **LE-288 - Describe a topic before it starts.** The selected-topic preview lists available activity formats, lesson count and a rough, non-binding duration estimate.
+  - Priority at selection: Medium.
+  - Evidence: Unity `7000.0.0b2` PlayMode `TopicPreviewShowsActivitiesLessonCountAndApproximateTime` passed **1/1** after asset refresh; `TopicNavigationPlayModeTests` passed **7/7**. `Validate-Content.py` and `Test-ContentValidator.py` passed; `git diff --check` is recorded in Validation.
+  - Limits: No full Unity suite, Player build, device run or screenshot review.
+- [x] **LE-289 - Resume honestly.** Today previews the saved topic, goal and current step from a paused exercise plan; Continue resumes that checkpoint instead of rebuilding the plan.
+  - Priority at selection: Medium.
+  - Evidence: Unity `7000.0.0b2` `script recompile` returned `up_to_date`; at the compile check, Console ground truth reported zero errors and no compilation failure. `BootExplanationAnswerHintPersistenceAndRestart` and `RestartAfterPlanCommitResumesNextStepWithoutCountingAgain` passed **1/1** each. See [Validation](VALIDATION.md#le-289-paused-plan-preview).
+  - Limits: Stopping Play Mode afterward produced two Test Runner shutdown errors; the focused test results had passed before this. No full Unity suite, Player build, device run or screenshot review.
+- [x] **LE-290 - List new words on the result screen.** Finished authored lessons and finite plans show distinct new vocabulary pairs; one optional action adds the selected pairs to My Words in a single save without creating learning evidence.
+  - Priority at selection: Medium.
+  - Evidence: Unity `7000.0.0b2` script compilation completed with `failed: false` and `compilationFailed: false`. `Tools/Validate-Content.py`, `Tools/Test-ContentValidator.py` (49/49), and `git diff --check` passed. Batch-save and result-screen regression tests were added.
+  - Limits: No trustworthy LE-290 Unity test verdict: async run `e123363f90104a5cb5c6bbd146bb7f3d` remained active without a summary; it was not cancelled. A Console `NullReferenceException` in `VocabularyPresenter.cs:497` occurred during that run and was not attributed to LE-290. No Player build or device run.
 - [x] **LE-294 - New look with ten themes**, illustrated banners and a direct theme button. Restyled by LE-300.
 - [x] **LE-295 - Fox companion**: greetings, format tips, answer reactions, a voluntary hint on press and idle activities.
 - [x] **LE-296 - Milestones and theme of the week**: 12 milestones from saved evidence and a weekly postcard.
@@ -2876,6 +2891,10 @@ Open tasks live in [TASKS.md](TASKS.md).
     prefix or direct `vocabularyMeaning`; all are within 90 characters (maximum 59). `Build-Content.py`, `Validate-Content.py`,
     `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
     [Validation](VALIDATION.md#jl-282-b2everyday-words-meaning-hints).
+- [x] **JL-283 - `b2.evidence`: meaning hints.** The tracked source already contains 34 meaning hints with matching review-context hints; no content changes were needed.
+  - Priority assigned when selected: Medium.
+  - Evidence: a current-source audit confirmed 68 matching hints, maximum length 69, no stale prefix, full answer, first-three-letter or exact `vocabularyMeaning` leak, and one correct option per choice exercise. `Build-Content.py --check`, `Validate-Content.py` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-283-b2evidence-meaning-hints).
 - [x] **JL-284 - `b2.follow-complex-instructions`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short
   Russian meaning or use clues that do not reveal the answer or its initial letters.
   - Priority assigned when selected: Medium.
@@ -2904,6 +2923,13 @@ Open tasks live in [TASKS.md](TASKS.md).
     prefix or direct `vocabularyMeaning`; the maximum length is 70 characters. `Build-Content.py`, `Validate-Content.py`,
     `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
     [Validation](VALIDATION.md#jl-287-b2lunch-space-meaning-hints).
+- [x] **JL-288 - `b2.meeting-actions`: meaning hints.** Replaced 10 exercise and 10 matching review-context hints with short Russian meaning or
+  use clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only the 20 hint fields changed; all match their review pairs, have no old prefix, exact
+    answer, first-three-letter answer prefix or exact `vocabularyMeaning`, and are within 90 characters (maximum 73). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-288-b2meeting-actions-meaning-hints).
 - [x] **JL-289 - `b2.meeting-follow-up`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
   meaning or situation clues that do not reveal the answer or its initial letters.
   - Priority assigned when selected: Medium.
@@ -2918,6 +2944,13 @@ Open tasks live in [TASKS.md](TASKS.md).
     prefix or direct `vocabularyMeaning`; the maximum length is 67 characters. `Build-Content.py`, `Validate-Content.py`,
     `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
     [Validation](VALIDATION.md#jl-290-b2negotiate-compromise-meaning-hints).
+- [x] **JL-291 - `b2.negotiation`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only the 68 hint fields changed; all match their review pairs, have no old prefix, exact
+    answer, first-three-letter answer prefix or exact `vocabularyMeaning`, and are within 90 characters (maximum 75). `Build-Content.py`,
+    `Validate-Content.py`, `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-291-b2negotiation-meaning-hints).
 - [x] **JL-292 - `b2.phrasal-followup`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
   meaning or situation clues that do not reveal the answer or its initial letters.
   - Priority assigned when selected: Medium.
@@ -3128,3 +3161,55 @@ Open tasks live in [TASKS.md](TASKS.md).
   Settings offers now; the focus note has no "due" or "speaking" wording (already fixed before this task).
   Evidence: [VALIDATION.md](VALIDATION.md), "LE-283 Settings". The clipped text found on the way was fixed
   the same day: [VALIDATION.md](VALIDATION.md), "Text clipping at 130% and in the rail".
+
+- [x] **JL-297 - `b2.reporting` meaning hints.** Replaced the first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Also corrected the malformed review example for `bring someone up to speed`.
+  - Evidence: 34 exercise pairs / 68 hints passed the targeted audit; content checks and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-297-b2reporting-meaning-hints).
+- [x] **JL-298 - `b2.summarize-discussion` meaning hints.** Replaced the first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Evidence: 34 exercise pairs / 68 hints passed the targeted audit; content checks and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-298-b2summarize-discussion-meaning-hints).
+- [x] **JL-299 - `b2.weigh-trade-offs` meaning hints.** Replaced 34 first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 34 exercise pairs / 68 hints passed the targeted audit (maximum 72 characters; no answer, initial-letter or direct-meaning leaks; every choice exercise has one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-299-b2weigh-trade-offs-meaning-hints).
+- [x] **JL-301 - `b2.write-clear-email` meaning hints.** Replaced 34 first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 34 exercise pairs / 68 hints passed the targeted audit (maximum 70 characters; no answer, initial-letter or direct-meaning leaks; every choice exercise has one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-301-b2write-clear-email-meaning-hints).
+- [x] **JL-302 - `b2.write-procedure` meaning hints.** Replaced 34 first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 34 exercise pairs / 68 hints passed the targeted audit (maximum 78 characters; no answer, initial-letter or direct-meaning leaks; every choice exercise has one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-302-b2write-procedure-meaning-hints).
+- [x] **JL-303 - `c1.everyday-expressions` meaning hints.** Replaced five first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 5 exercise pairs / 10 hints passed the targeted audit (maximum 62 characters; no answer, initial-letter or direct-meaning leaks). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-303-c1everyday-expressions-meaning-hints).
+- [x] **JL-304 - `c1.everyday-phrasal` meaning hints.** Replaced five first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 5 exercise pairs / 10 hints passed the targeted audit (maximum 77 characters; no answer, initial-letter or direct-meaning leaks). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-304-c1everyday-phrasal-meaning-hints).
+- [x] **JL-305 - `c1.everyday-words` meaning hints.** Replaced five first-letter clues with short Russian meaning and use hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 5 exercise pairs / 10 hints passed the targeted audit (maximum 69 characters; no answer, initial-letter or exact `vocabularyMeaning` leaks). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-305-c1everyday-words-meaning-hints).
+- [x] **JL-189 - `a1.everyday-words` meaning hints.** Replaced 15 first-letter vocabulary clues and 14 matching review-context clues with short Russian meaning or grammar hints.
+  - Priority assigned when selected: Medium.
+  - Evidence: 15 exercise hints / 14 matching review hints passed the targeted audit (29 hints total, maximum 80 characters; no answer, initial-letter or exact-meaning leaks; each choice exercise has exactly one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-189-a1everyday-words-meaning-hints).
+- [x] **JL-200 - `a1.public-transport-actions` meaning hints.** Replaced 15 first-letter clues with short Russian meaning, use and grammar hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 15 exercise hints / 14 matching review hints passed the targeted audit (29 hints total, maximum 76 characters; no answer, initial-prefix, stale-prefix or exact-meaning leaks; every choice exercise has exactly one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-200-a1public-transport-actions-meaning-hints).
+- [x] **JL-205 - `a1.shop-size` meaning hints.** Replaced 13 first-letter clues with short Russian meaning, use and grammar hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 13 exercise hints / 12 matching review hints passed the targeted audit (25 hints total, maximum 83 characters; no answer, initial-prefix, stale-prefix or exact-meaning leaks; every choice exercise has exactly one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-205-a1shop-size-meaning-hints).
+- [x] **JL-210 - `a2.change-booking` meaning hints.** Replaced 25 first-letter clues with short Russian meaning, use and grammar hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 25 exercise hints / 25 matching review hints passed the targeted audit (50 hints total, maximum 87 characters; no answer, initial-prefix, stale-prefix or exact-meaning leaks; every choice exercise has exactly one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-210-a2change-booking-meaning-hints).
+- [x] **JL-245 - `b1.everyday-expressions` meaning hints.** Replaced 39 first-letter clues with short Russian meaning, use and grammar hints in the exercises and their review contexts.
+  - Priority assigned when selected: Medium.
+  - Evidence: 39 exercise/review pairs / 78 hints passed the targeted audit (maximum 87 characters; no answer, initial-prefix, stale-prefix or exact-meaning leaks; every choice exercise has exactly one correct option). `Build-Content.py`, `Validate-Content.py`, `Build-Content.py --check` and all 49 content-validator tests passed. See [Validation](VALIDATION.md#jl-245-b1everyday-expressions-meaning-hints).
+- [x] **LE-278 - Picture choices for A0 to A2.** 32 cards ask for the word of a picture or the picture of a word, with a switch to the
+  written card; IDs, answers and evidence are unchanged.
+  - Priority assigned when selected: Medium.
+  - Decision: cards are listed one by one in `PictureChoices.json`. The owner ruled out single-colour pictures, so they use colour
+    Fluent Emoji art; four cards without a fitting picture stay written. Words in Pictures and interface icons moved to LE-521.
+  - Evidence and limits: see [Validation](VALIDATION.md#le-278-picture-choices-28-december-2026). Full PlayMode was not completed.
+- [x] **LE-521 - Colour pictures and interface icons.** Words in Pictures and the 32 navigation and tool icons use colour
+  Fluent Emoji art.
+  - Priority assigned when selected: Medium.
+  - Decision: 533 of 2160 cards have a picture that shows the word; the others left the catalog instead of keeping a
+    single-colour or misleading picture. The owner approved the download and the removal on 28 December 2026.
+  - Evidence and limits: see [Validation](VALIDATION.md#le-521-colour-pictures-and-icons-28-december-2026). Full PlayMode
+    was not completed.

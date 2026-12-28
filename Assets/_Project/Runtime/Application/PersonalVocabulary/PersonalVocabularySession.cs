@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using LearnEnglish.Core;
@@ -51,6 +52,40 @@ namespace LearnEnglish
 			candidate.entries.Add(entry.Copy());
 			await PersistMutationAsync(candidate);
 			return entry.id;
+		}
+
+		public async Awaitable<int> AddManyAsync(IReadOnlyList<(string term, string meaning)> entries)
+		{
+			if (entries == null)
+				throw new ArgumentNullException(nameof(entries));
+
+			EnsureCanMutate();
+			var candidate = _vocabulary.Copy();
+			string createdUtc = _clock.UtcNow.ToUniversalTime().ToString("O", CultureInfo.InvariantCulture);
+			int added = 0;
+			foreach (var value in entries)
+			{
+				var entry = new PersonalEntry
+				{
+					id = Guid.NewGuid().ToString("N"),
+					term = NormalizeRequired(value.term),
+					meaning = NormalizeRequired(value.meaning),
+					example = string.Empty,
+					sourceNote = string.Empty,
+					createdUtc = createdUtc
+				};
+				entry.Validate();
+				if (candidate.entries.Any(existing => SameSense(existing, entry)))
+					continue;
+
+				candidate.entries.Add(entry);
+				added++;
+			}
+
+			if (added > 0)
+				await PersistMutationAsync(candidate);
+
+			return added;
 		}
 
 		public async Awaitable UpdateAsync(string id, string term, string meaning, string example, string sourceNote)
@@ -138,5 +173,9 @@ namespace LearnEnglish
 
 		private static string NormalizeOptional(string value) =>
 			string.IsNullOrWhiteSpace(value) ? string.Empty : value.Trim();
+
+		private static bool SameSense(PersonalEntry first, PersonalEntry second) =>
+			string.Equals(first.term, second.term, StringComparison.OrdinalIgnoreCase) &&
+			string.Equals(first.meaning, second.meaning, StringComparison.Ordinal);
 	}
 }

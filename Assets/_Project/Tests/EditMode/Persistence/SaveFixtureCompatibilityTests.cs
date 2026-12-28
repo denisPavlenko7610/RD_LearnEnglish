@@ -11,6 +11,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class SaveFixtureCompatibilityTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[UnityTest]
 		public IEnumerator AnonymousSaveFixturesLoadFromSeparateCopies()
 		{

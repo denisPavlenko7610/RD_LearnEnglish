@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using LearnEnglish.Core;
 using UnityEngine;
@@ -17,9 +18,13 @@ namespace LearnEnglish
 
 		private const int PersonalVocabularyPageSize = 8;
 		private const string PersonalVocabularyRowPrefix = "personalVocabularyRow";
+		private const int ResultVocabularyRowCount = 10;
+		private const string ResultVocabularyRowPrefix = "doneWord";
 		internal PersonalVocabularySession PersonalVocabularySession { get; set; }
 		private PersonalEntry[] _visiblePersonalEntries = Array.Empty<PersonalEntry>();
+		private readonly List<ResultVocabularyWord> _newSessionVocabulary = new();
 		private int _personalVocabularyPage;
+		private int _pendingResultVocabularyCount;
 		internal bool PersonalVocabularyOpen { get; set; }
 		internal bool ReturnToPersonalVocabulary { get; set; }
 		private bool _personalEditorReturnToLesson;
@@ -33,7 +38,20 @@ namespace LearnEnglish
 			None,
 			Editor,
 			List,
-			Delete
+			Delete,
+			ResultVocabulary
+		}
+
+		private sealed class ResultVocabularyWord
+		{
+			public string Term { get; }
+			public string Meaning { get; }
+
+			public ResultVocabularyWord(string term, string meaning)
+			{
+				Term = term;
+				Meaning = meaning;
+			}
 		}
 
 		internal void BindPersonalVocabulary()
@@ -58,6 +76,12 @@ namespace LearnEnglish
 			_view.B(EverydayUi.personalDeleteConfirm).clicked += ConfirmPersonalEntryDelete;
 			_view.B(EverydayUi.personalDeleteCancel).text = _view.T("personalVocabularyCancel");
 			_view.B(EverydayUi.personalDeleteCancel).clicked += CancelPersonalEntryDelete;
+			_view.L(EverydayUi.doneWordsTitle).text = _view.T("doneWordsTitle");
+			_view.L(EverydayUi.doneWordsNote).text = _view.T("doneWordsNote");
+			_view.B(EverydayUi.doneWordsAdd).text = _view.T("doneWordsAdd");
+			_view.B(EverydayUi.doneWordsAdd).clicked += AddSelectedResultVocabulary;
+			_view.B(EverydayUi.doneWordsRetry).text = _view.T("doneWordsRetry");
+			_view.B(EverydayUi.doneWordsRetry).clicked += RetryPersonalVocabularySave;
 			_view.L(EverydayUi.personalVocabularyTitle).text = _view.T("personalVocabularyTitle");
 			_view.L(EverydayUi.personalVocabularyEmpty).text = _view.T("personalVocabularyEmpty");
 			_view.L(EverydayUi.personalDeletePrompt).text = _view.T("personalVocabularyDeletePrompt");
@@ -72,6 +96,9 @@ namespace LearnEnglish
 				_view.T("personalEntryExampleLabel");
 			_view.Root.Q<TextField>(nameof(EverydayUi.personalEntrySourceNote)).label =
 				_view.T("personalEntrySourceNoteLabel");
+			for (int i = 0; i < ResultVocabularyRowCount; i++)
+				_view.Root.Q<Toggle>(ResultVocabularyRowPrefix + i).RegisterValueChangedCallback(_ =>
+					UpdateResultVocabularyControls());
 
 			for (int i = 0; i < PersonalVocabularyPageSize; i++)
 			{
@@ -92,8 +119,7 @@ namespace LearnEnglish
 
 		internal void OpenPersonalVocabulary()
 		{
-			if (_view.Busy || PersonalVocabularySession.HasPendingSave ||
-				(_view.Session.State != LessonSessionState.Ready && !_view.Session.TryExit()))
+			if (_view.Busy || (_view.Session.State != LessonSessionState.Ready && !_view.Session.TryExit()))
 				return;
 
 			_view.RehearsalPresenter.ClearRehearsal();
@@ -124,6 +150,152 @@ namespace LearnEnglish
 
 		internal void OpenPersonalEntryFromVocabulary(VocabularyPresenter.VocabularyRow row) =>
 			OpenPersonalEntryEditor(row.Term, row.Meaning, null, false, true);
+
+		internal void BeginResultVocabularyCapture()
+		{
+			_newSessionVocabulary.Clear();
+		}
+
+		internal void CaptureNewSessionVocabulary()
+		{
+			var session = _view.Session;
+			var exercise = session?.Current;
+			if (exercise == null || session.CurrentIsPersonalVocabulary ||
+				session.Source is not (SessionPlanner.TodaySource or SessionPlanner.ReviewOnlySource or
+					SessionPlanner.ManualPracticeSource) ||
+				string.IsNullOrWhiteSpace(exercise.vocabularyTerm) ||
+				string.IsNullOrWhiteSpace(exercise.vocabularyMeaning) ||
+				session.HasLearningEvidenceForExercise(exercise.id) ||
+				_newSessionVocabulary.Count >= ResultVocabularyRowCount)
+				return;
+
+			string term = exercise.vocabularyTerm.Trim();
+			string meaning = exercise.vocabularyMeaning.Trim();
+			if (_newSessionVocabulary.Any(word => SameSense(word.Term, word.Meaning, term, meaning)))
+				return;
+
+			_newSessionVocabulary.Add(new ResultVocabularyWord(term, meaning));
+		}
+
+		internal void RenderResultVocabulary(string status = null)
+		{
+			bool hasWords = _newSessionVocabulary.Count > 0;
+			_view.Show(EverydayUi.doneWords, hasWords);
+			if (!hasWords)
+				return;
+
+			var entries = PersonalVocabularySession.Entries;
+			for (int i = 0; i < ResultVocabularyRowCount; i++)
+			{
+				var toggle = _view.Root.Q<Toggle>(ResultVocabularyRowPrefix + i);
+				bool visible = i < _newSessionVocabulary.Count;
+				toggle.EnableInClassList(EverydayView.Hidden, !visible);
+				toggle.SetValueWithoutNotify(false);
+				if (!visible)
+				{
+					toggle.SetEnabled(false);
+					continue;
+				}
+
+				var word = _newSessionVocabulary[i];
+				bool alreadySaved = IsAlreadySaved(entries, word);
+				toggle.text = alreadySaved
+					? _view.T("doneWordAlreadySaved", word.Term, word.Meaning)
+					: word.Term + " — " + word.Meaning;
+				toggle.SetEnabled(!alreadySaved);
+			}
+
+			string message = status;
+			if (string.IsNullOrEmpty(message) && PersonalVocabularySession.WritesBlocked)
+				message = _view.T("personalVocabularyReadOnly");
+			else if (string.IsNullOrEmpty(message) && PersonalVocabularySession.HasPendingSave &&
+				_pendingPersonalSaveAction != PersonalSaveAction.ResultVocabulary)
+				message = _view.T("personalVocabularySaveError");
+			_view.L(EverydayUi.doneWordsStatus).text = message ?? string.Empty;
+			_view.Show(EverydayUi.doneWordsStatus, !string.IsNullOrEmpty(message));
+			bool canRetry = PersonalVocabularySession.HasPendingSave &&
+				_pendingPersonalSaveAction == PersonalSaveAction.ResultVocabulary;
+			_view.Show(EverydayUi.doneWordsRetry, canRetry);
+			_view.B(EverydayUi.doneWordsRetry).SetEnabled(canRetry && !_view.Busy);
+			UpdateResultVocabularyControls();
+		}
+
+		private void AddSelectedResultVocabulary()
+		{
+			if (_view.Busy || !PersonalVocabularySession.CanWrite)
+				return;
+
+			var entries = PersonalVocabularySession.Entries;
+			var selected = new List<ResultVocabularyWord>();
+			for (int i = 0; i < _newSessionVocabulary.Count; i++)
+			{
+				var toggle = _view.Root.Q<Toggle>(ResultVocabularyRowPrefix + i);
+				var word = _newSessionVocabulary[i];
+				if (toggle.value && !IsAlreadySaved(entries, word))
+					selected.Add(word);
+			}
+
+			if (selected.Count == 0)
+				return;
+
+			_pendingResultVocabularyCount = selected.Count;
+			PersistResultVocabulary(selected.ToArray());
+		}
+
+		private async void PersistResultVocabulary(ResultVocabularyWord[] selected)
+		{
+			await _view.RunBusyAsync(
+				async () =>
+				{
+					int added = await PersonalVocabularySession.AddManyAsync(
+						selected.Select(word => (word.Term, word.Meaning)).ToArray());
+					RefreshPersonalCurriculum();
+					_pendingPersonalSaveAction = PersonalSaveAction.None;
+					_pendingResultVocabularyCount = 0;
+					RenderResultVocabulary(added > 0
+						? _view.T("doneWordsAdded", added)
+						: _view.T("doneWordsAlreadyAdded"));
+				},
+				UpdateResultVocabularyControls,
+				error =>
+				{
+					Debug.LogWarning("Result vocabulary save failed: " + error);
+					bool pending = PersonalVocabularySession.HasPendingSave;
+					_pendingPersonalSaveAction = pending
+						? PersonalSaveAction.ResultVocabulary
+						: PersonalSaveAction.None;
+					_view.L(EverydayUi.doneWordsStatus).text = _view.T(
+						pending ? "personalVocabularySaveError" : "personalVocabularyInvalidEntry");
+					_view.Show(EverydayUi.doneWordsStatus, true);
+					_view.Show(EverydayUi.doneWordsRetry, pending);
+					UpdateResultVocabularyControls();
+				}
+			);
+		}
+
+		private void UpdateResultVocabularyControls()
+		{
+			bool selected = false;
+			var entries = PersonalVocabularySession.Entries;
+			for (int i = 0; i < _newSessionVocabulary.Count; i++)
+			{
+				var toggle = _view.Root.Q<Toggle>(ResultVocabularyRowPrefix + i);
+				selected |= toggle.value && !IsAlreadySaved(entries, _newSessionVocabulary[i]);
+			}
+
+			_view.B(EverydayUi.doneWordsAdd).SetEnabled(selected && PersonalVocabularySession.CanWrite &&
+				!_view.Busy);
+			bool canRetry = PersonalVocabularySession.HasPendingSave &&
+				_pendingPersonalSaveAction == PersonalSaveAction.ResultVocabulary;
+			_view.B(EverydayUi.doneWordsRetry).SetEnabled(canRetry && !_view.Busy);
+		}
+
+		private static bool IsAlreadySaved(IEnumerable<PersonalEntry> entries, ResultVocabularyWord word) =>
+			entries.Any(entry => SameSense(entry.term, entry.meaning, word.Term, word.Meaning));
+
+		private static bool SameSense(string firstTerm, string firstMeaning, string secondTerm, string secondMeaning) =>
+			string.Equals(firstTerm, secondTerm, StringComparison.OrdinalIgnoreCase) &&
+			string.Equals(firstMeaning, secondMeaning, StringComparison.Ordinal);
 
 		internal void OpenPersonalEntryFromExercise()
 		{
@@ -433,6 +605,7 @@ namespace LearnEnglish
 			if (unit == null)
 				return;
 
+			BeginResultVocabularyCapture();
 			_view.Session.StartManualPractice(unit, _view.Clock.UtcNow);
 			ReturnToPersonalVocabulary = true;
 			PersonalVocabularyOpen = false;
@@ -519,14 +692,37 @@ namespace LearnEnglish
 						_view.Show(EverydayUi.personalVocabularyList, true);
 						RenderPersonalVocabulary();
 					}
+					else if (action == PersonalSaveAction.ResultVocabulary)
+					{
+						int added = _pendingResultVocabularyCount;
+						_pendingResultVocabularyCount = 0;
+						if (PersonalVocabularyOpen)
+						{
+							RenderPersonalVocabulary();
+							_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("doneWordsAdded", added);
+						}
+						else
+							RenderResultVocabulary(_view.T("doneWordsAdded", added));
+					}
 					else
 						RenderPersonalVocabulary();
 				},
-				UpdatePersonalVocabularyControls,
+				() =>
+				{
+					UpdatePersonalVocabularyControls();
+					UpdateResultVocabularyControls();
+				},
 				error =>
 				{
 					UnityEngine.Debug.LogWarning("Personal vocabulary retry failed: " + error);
 					_view.L(EverydayUi.personalVocabularyStatus).text = _view.T("personalVocabularySaveError");
+					if (_pendingPersonalSaveAction == PersonalSaveAction.ResultVocabulary)
+					{
+						_view.L(EverydayUi.doneWordsStatus).text = _view.T("personalVocabularySaveError");
+						_view.Show(EverydayUi.doneWordsStatus, true);
+						_view.Show(EverydayUi.doneWordsRetry, true);
+						UpdateResultVocabularyControls();
+					}
 				}
 			);
 		}

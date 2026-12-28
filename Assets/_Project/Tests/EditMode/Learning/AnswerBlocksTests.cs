@@ -9,6 +9,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class AnswerBlocksTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		private static bool IsTyped(Exercise card) => card.options.Length == 0 && !card.HasTokens && !card.HasPairs;
 
 		private Exercise GapCard(string level) => _curriculum.units.Where(unit => unit.level == level)

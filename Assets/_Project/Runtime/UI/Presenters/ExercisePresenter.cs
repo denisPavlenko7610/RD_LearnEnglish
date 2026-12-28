@@ -10,7 +10,12 @@ namespace LearnEnglish
 	internal sealed class ExercisePresenter
 	{
 		private const string PickedWordClass = "mistake-picked";
+		private const string PictureResourcePath = "PictureChoiceArt/";
+		private const string PictureChoiceClass = "picture-choice";
 		private readonly EverydayView _view;
+		private PictureChoice _picture;
+		private PictureChoice[] _pictureOptions = Array.Empty<PictureChoice>();
+		private string _writtenExerciseId;
 		private int _pickedWord = -1;
 		private readonly List<int> _placedLines = new();
 		private int[] _shownLines = Array.Empty<int>();
@@ -25,6 +30,7 @@ namespace LearnEnglish
 			_view.MissionPresenter.HideMissionPanel();
 			_view.BeginPractice();
 			var exercise = _view.Session.Current;
+			_view.PersonalVocabularyPresenter.CaptureNewSessionVocabulary();
 			_view.B(EverydayUi.homeButton).text = !_view.VocabularyPresenter.ReturnToVocabulary &&
 				!_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary &&
 				_view.Session.Source == SessionPlanner.ManualPracticeSource
@@ -74,8 +80,23 @@ namespace LearnEnglish
 			if (_view.Session.UsesMistake)
 				context = SentenceMistake.Instruction(exercise, context);
 			LessonText.Set(_view.L(EverydayUi.context), palette => LessonTextMarkup.Mixed(context, palette));
-			_view.Show(EverydayUi.context, !_view.Session.UsesPairs && !_view.Session.UsesOrder &&
+			var listed = _view.Session.UsesChoices && _view.Session.AlternateContext == null
+				? _view.PictureChoices?.Find(exercise.id)
+				: null;
+			_picture = exercise.id == _writtenExerciseId ? null : listed;
+			if (_picture != null)
+				_view.L(EverydayUi.prompt).text = _picture.AskPicture
+					? _view.T("pictureChoosePicture", _picture.Term)
+					: _view.T("pictureChooseWord");
+			_view.Show(EverydayUi.context, _picture == null && !_view.Session.UsesPairs && !_view.Session.UsesOrder &&
 				!string.IsNullOrEmpty(context));
+			_view.Show(EverydayUi.pictureTextButton, listed != null);
+			if (listed != null)
+				_view.B(EverydayUi.pictureTextButton).text =
+					_view.T(_picture == null ? "pictureShowPicture" : "pictureShowText");
+			var shown = _view.Root.Q<Image>(nameof(EverydayUi.exercisePicture));
+			_view.Show(EverydayUi.exercisePicture, _picture is { AskPicture: false });
+			shown.vectorImage = _picture is { AskPicture: false } ? LoadPicture(_picture) : null;
 			_view.Show(EverydayUi.addExerciseToPersonalVocabulary,
 				!string.IsNullOrWhiteSpace(exercise.vocabularyTerm) &&
 				_view.PersonalVocabularyPresenter.PersonalVocabularySession.CanWrite &&
@@ -105,7 +126,15 @@ namespace LearnEnglish
 			ConfigureOrder();
 			UpdateHintButton();
 			_view.L(EverydayUi.saveStatus).text = string.Empty;
-			_view.Options = exercise.options.OrderBy(_ => UnityEngine.Random.value).ToArray();
+			_pictureOptions = _picture is { AskPicture: true }
+				? _view.PictureChoices.Distractors(_picture, count => UnityEngine.Random.Range(0, count))
+					.Append(_picture)
+					.OrderBy(_ => UnityEngine.Random.value)
+					.ToArray()
+				: Array.Empty<PictureChoice>();
+			_view.Options = _pictureOptions.Length > 0
+				? _pictureOptions.Select(choice => choice.Term).ToArray()
+				: exercise.options.OrderBy(_ => UnityEngine.Random.value).ToArray();
 			foreach (EverydayUi id in new[] { EverydayUi.option0, EverydayUi.option1, EverydayUi.option2,
 				EverydayUi.option3 })
 			{
@@ -116,10 +145,40 @@ namespace LearnEnglish
 				var cue = _view.B(id).Q<Label>(className: EverydayView.FeedbackCueClass);
 				cue.text = string.Empty;
 				cue.EnableInClassList(EverydayView.Hidden, true);
+				bool pictured = index < _pictureOptions.Length;
+				_view.B(id).EnableInClassList(PictureChoiceClass, pictured);
+				var image = _view.B(id).Q<Image>();
+				image.EnableInClassList(EverydayView.Hidden, !pictured);
+				image.vectorImage = pictured ? LoadPicture(_pictureOptions[index]) : null;
 				if (index < _view.Options.Length)
-					_view.B(id).text = _view.Options[index];
+					_view.B(id).text = pictured ? string.Empty : _view.Options[index];
 			}
 			_view.Root.Q<ScrollView>(EverydayUi.lessonScreen.ToString()).scrollOffset = Vector2.zero;
+		}
+
+		internal void TogglePictureText()
+		{
+			if (_view.Busy || _view.Session.Answered)
+				return;
+
+			_writtenExerciseId = _picture == null ? null : _view.Session.Current.id;
+			RenderExercise();
+			_view.FocusCurrentResponse();
+		}
+
+		private static VectorImage LoadPicture(PictureChoice choice) =>
+			UnityEngine.Resources.Load<VectorImage>(PictureResourcePath + choice.Picture);
+
+		private void RevealPictureText()
+		{
+			_view.Show(EverydayUi.pictureTextButton, false);
+			if (_picture == null)
+				return;
+
+			_view.Show(EverydayUi.context, !string.IsNullOrEmpty(_view.Session.Current.context));
+			var buttons = new[] { EverydayUi.option0, EverydayUi.option1, EverydayUi.option2, EverydayUi.option3 };
+			for (int i = 0; i < _pictureOptions.Length; i++)
+				_view.B(buttons[i]).text = _pictureOptions[i].Term;
 		}
 
 		private void ConfigureMistake()
@@ -558,6 +617,7 @@ namespace LearnEnglish
 		internal void ShowAnswerFeedback(string picked)
 		{
 			MarkChoices(picked);
+			RevealPictureText();
 			_view.E(EverydayUi.answerControls).SetEnabled(false);
 			_view.B(EverydayUi.skipButton).SetEnabled(false);
 			_view.B(EverydayUi.homeButton).text = _view.NavigationPresenter.LessonReturnLabel();
@@ -629,6 +689,7 @@ namespace LearnEnglish
 			_view.B(EverydayUi.homeButton).text = _view.NavigationPresenter.LessonReturnLabel();
 			_view.Show(EverydayUi.reference, false);
 			_view.Show(EverydayUi.feedback, true);
+			RevealPictureText();
 			_view.Show(EverydayUi.selfReportButton, false);
 			_view.Show(EverydayUi.selfReportStatus, false);
 			_view.E(EverydayUi.feedback).EnableInClassList("incorrect", false);

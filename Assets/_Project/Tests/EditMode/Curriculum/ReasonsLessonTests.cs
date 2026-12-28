@@ -7,6 +7,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class ReasonsLessonTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[Test]
 		public void ReasonsLessonContrastsBecauseSoAndAlthoughWithTypedChangedDecisionAnswers()
 		{

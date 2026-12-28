@@ -7,6 +7,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class EarlyLessonContentTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[Test]
 		public void AskToRepeatLessonHasTypedRecallInAddressAndColleagueContexts()
 		{

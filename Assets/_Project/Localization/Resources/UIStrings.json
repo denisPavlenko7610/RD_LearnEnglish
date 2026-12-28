@@ -57,6 +57,14 @@
       "text": "сценарный диалог"
     },
     {
+      "key": "todayPausedPlanTitle",
+      "text": "Продолжение плана"
+    },
+    {
+      "key": "todayPausedStep",
+      "text": "Шаг {0} из {1}"
+    },
+    {
       "key": "checkpointRecoveryTitle",
       "text": "Сохранённый план больше недоступен"
     },
@@ -399,6 +407,34 @@
     {
       "key": "lessonDoneLastNote",
       "text": "Первый проход закончен. Дальше идёт повторение: те же задания, но ответ нужно вспомнить и написать самому. Можно сделать это позже."
+    },
+    {
+      "key": "doneWordsTitle",
+      "text": "Новые слова"
+    },
+    {
+      "key": "doneWordsNote",
+      "text": "Выберите слова, которые хотите сохранить. Это не меняет учебный прогресс."
+    },
+    {
+      "key": "doneWordsAdd",
+      "text": "Добавить выбранные"
+    },
+    {
+      "key": "doneWordsRetry",
+      "text": "Повторить сохранение"
+    },
+    {
+      "key": "doneWordsAdded",
+      "text": "Добавлено записей в «Мои слова»: {0}."
+    },
+    {
+      "key": "doneWordsAlreadyAdded",
+      "text": "Выбранные записи уже есть в «Мои слова»."
+    },
+    {
+      "key": "doneWordAlreadySaved",
+      "text": "{0} — {1} · уже в «Мои слова»"
     },
     {
       "key": "doneContinue",
@@ -857,6 +893,22 @@
       "text": "Вспомните и введите по-английски. Первая буква: {0}"
     },
     {
+      "key": "pictureChooseWord",
+      "text": "Какое слово подходит к картинке?"
+    },
+    {
+      "key": "pictureChoosePicture",
+      "text": "Выберите картинку: {0}"
+    },
+    {
+      "key": "pictureShowText",
+      "text": "Задание текстом"
+    },
+    {
+      "key": "pictureShowPicture",
+      "text": "Задание с картинкой"
+    },
+    {
       "key": "recallPrompt",
       "text": "Вспомните ответ и введите по-английски без вариантов"
     },
@@ -873,8 +925,44 @@
       "text": "Ваш прогресс"
     },
     {
-      "key": "topicDialogue",
-      "text": "В теме есть диалог"
+      "key": "topicActivities",
+      "text": "Форматы: {0}"
+    },
+    {
+      "key": "topicLessonEstimate",
+      "text": "Уроки: {0} · около {1} мин"
+    },
+    {
+      "key": "topicActivityChoice",
+      "text": "выбор"
+    },
+    {
+      "key": "topicActivityMatching",
+      "text": "сопоставление"
+    },
+    {
+      "key": "topicActivityAssembly",
+      "text": "сборка фразы"
+    },
+    {
+      "key": "topicActivityReading",
+      "text": "чтение"
+    },
+    {
+      "key": "topicActivityDialogue",
+      "text": "диалог"
+    },
+    {
+      "key": "topicActivityArrange",
+      "text": "порядок реплик"
+    },
+    {
+      "key": "topicActivityCorrection",
+      "text": "исправление ошибки"
+    },
+    {
+      "key": "topicActivityAnswer",
+      "text": "письменный ответ"
     },
     {
       "key": "filterAll",
@@ -986,11 +1074,11 @@
     },
     {
       "key": "pictureAttributionNote",
-      "text": "Иллюстрации «Слов в картинках» — Tabler Icons Outline, Paweł Kuna и участники проекта. Лицензия MIT. Источник: tabler.io/icons. Цвет линий адаптирован к теме приложения."
+      "text": "Картинки «Слов в картинках», упражнений и значки приложения — Fluent Emoji (стиль Flat), © Microsoft Corporation. Лицензия MIT. Источник: github.com/microsoft/fluentui-emoji."
     },
     {
       "key": "pictureAttributionLicense",
-      "text": "Tabler Icons · MIT"
+      "text": "Fluent Emoji · MIT"
     },
     {
       "key": "pictureVocabularyNature",

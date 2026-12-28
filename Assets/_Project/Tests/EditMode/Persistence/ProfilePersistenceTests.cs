@@ -11,6 +11,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class ProfilePersistenceTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[UnityTest]
 		public IEnumerator ProgressRoundTripsAndOptionsBecomeRecallAfterRestart()
 		{

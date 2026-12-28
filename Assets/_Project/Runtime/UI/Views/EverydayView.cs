@@ -60,6 +60,7 @@ namespace LearnEnglish
 		internal const int ExtraPlanSteps = 5;
 		internal Curriculum Curriculum { get; set; }
 		internal PictureVocabularyCatalog PictureVocabularyCatalog { get; private set; }
+		internal PictureChoiceCatalog PictureChoices { get; private set; }
 		internal SkillCatalogIndex SkillCatalog { get; set; }
 		private LessonDefinition[] _skillLessons = Array.Empty<LessonDefinition>();
 		private LocalizationService _strings;
@@ -162,7 +163,8 @@ namespace LearnEnglish
 			IWordSpeech wordSpeech = null,
 			IInterstitialAds ads = null,
 			ISoundEffects sounds = null,
-			AdventureSession adventures = null
+			AdventureSession adventures = null,
+			PictureChoiceCatalog pictureChoices = null
 		)
 		{
 			if (Session != null)
@@ -174,6 +176,7 @@ namespace LearnEnglish
 			Curriculum = curriculum;
 			PictureVocabularyCatalog = pictureVocabularyCatalog
 				?? throw new ArgumentNullException(nameof(pictureVocabularyCatalog));
+			PictureChoices = pictureChoices;
 			SkillCatalog = skillCatalog;
 			_skillLessons = skillLessons ?? Array.Empty<LessonDefinition>();
 			_strings = strings;
@@ -213,7 +216,7 @@ namespace LearnEnglish
 				{
 					EverydayUi.brand, EverydayUi.tagline, EverydayUi.eyebrow, EverydayUi.headline, EverydayUi.subtitle,
 					EverydayUi.courseLabel, EverydayUi.pilotNotice,
-					EverydayUi.progressTitle, EverydayUi.topicDialogue,
+					EverydayUi.progressTitle,
 					EverydayUi.settingsTitle, EverydayUi.settingsSubtitle, EverydayUi.pictureAttributionNote,
 					EverydayUi.welcomeTitle, EverydayUi.welcomeNote, EverydayUi.welcomeZeroNote,
 					EverydayUi.welcomeChooseNote, EverydayUi.checkpointRecoveryTitle, EverydayUi.checkpointRecoveryNote,
@@ -377,6 +380,7 @@ namespace LearnEnglish
 			}
 			L("orderEmpty").text = T("orderEmpty");
 			B("switchInput").clicked += ExercisePresenter.SwitchInput;
+			B(EverydayUi.pictureTextButton).clicked += ExercisePresenter.TogglePictureText;
 			B(EverydayUi.levelA0).text = T("levelStart");
 			foreach (EverydayUi id in new[] { EverydayUi.levelA0, EverydayUi.levelA1, EverydayUi.levelA2,
 				EverydayUi.levelB1, EverydayUi.levelB2, EverydayUi.levelC1 })
@@ -922,6 +926,7 @@ namespace LearnEnglish
 			if (Session.CheckpointUnavailable)
 				return;
 
+			PersonalVocabularyPresenter.BeginResultVocabularyCapture();
 			RememberWelcome();
 			ProgressPresenter.CaptureSessionBaseline();
 			Tracker.Restart();
@@ -1212,6 +1217,7 @@ namespace LearnEnglish
 			L(EverydayUi.doneCanDo).text = canDo ?? string.Empty;
 			L(EverydayUi.doneCanDoNote).text = T(hasCanDo ? "doneCanDoNote" : "doneCanDoPendingNote");
 			ProgressPresenter.RenderSessionProgress(unit);
+			PersonalVocabularyPresenter.RenderResultVocabulary();
 			bool canRate = !string.IsNullOrEmpty(unit.theme) &&
 				Session.Source == SessionPlanner.ManualPracticeSource && !Session.IsColdRecall;
 			Show(EverydayUi.rateTitle, canRate);
@@ -1287,6 +1293,7 @@ namespace LearnEnglish
 			L(EverydayUi.doneTitle).text = T("sessionPlanDoneTitle");
 			L(EverydayUi.doneNote).text = T("sessionPlanDoneNote");
 			ProgressPresenter.RenderSessionProgress(null);
+			PersonalVocabularyPresenter.RenderResultVocabulary();
 			Show(EverydayUi.doneContinue, true);
 			B(EverydayUi.doneContinue).text = T("sessionPlanContinue");
 			B(EverydayUi.doneContinue).EnableInClassList("primary", false);
@@ -1312,6 +1319,7 @@ namespace LearnEnglish
 			Show(EverydayUi.lessonIntro, false);
 			Show(EverydayUi.exerciseBody, false);
 			Show(EverydayUi.lessonDone, true);
+			Show(EverydayUi.doneWords, false);
 			Show(EverydayUi.doneCanDoTitle, false);
 			Show(EverydayUi.doneCanDo, false);
 			Show(EverydayUi.doneCanDoNote, false);
@@ -1358,6 +1366,7 @@ namespace LearnEnglish
 			if (!Session.TryExit())
 				return;
 
+			PersonalVocabularyPresenter.BeginResultVocabularyCapture();
 			Session.StartColdRecall(exerciseId, Clock.UtcNow);
 			LessonDone = false;
 			_doneUnit = null;
@@ -1407,6 +1416,9 @@ namespace LearnEnglish
 
 		internal void RenderTodayPreview()
 		{
+			if (RenderPausedPlanPreview())
+				return;
+
 			var profile = Session.Profile;
 			var skillProfile = Session.SkillProfile;
 			int routeIndex = Array.FindIndex(Curriculum.units, unit => unit.id == profile.lastUnit);
@@ -1451,6 +1463,33 @@ namespace LearnEnglish
 				? composition
 				: composition + " · " + T("todayMissionIncluded");
 			B(EverydayUi.continueButton).text = T(routeIndex >= 0 ? "continueButton" : "todayStartButton");
+		}
+
+		private bool RenderPausedPlanPreview()
+		{
+			if (Session.CheckpointUnavailable)
+				return false;
+
+			var checkpoint = Session.LastCheckpoint;
+			var plan = checkpoint?.plan;
+			if (plan?.steps == null || checkpoint.cursor < 0 || checkpoint.cursor >= plan.steps.Length)
+				return false;
+
+			var step = plan.steps[checkpoint.cursor];
+			if (step == null)
+				return false;
+
+			var plannedUnit = Curriculum.UnitById(step.unitId);
+			if (plannedUnit == null)
+				return false;
+
+			L(EverydayUi.eyebrow).text = T("todayEyebrow", PracticePresenter.LevelLabel(plannedUnit.level));
+			L(EverydayUi.headline).text = plannedUnit.title;
+			L(EverydayUi.subtitle).text = plannedUnit.goal;
+			L(EverydayUi.todayGoal).text = T("todayPausedPlanTitle");
+			L(EverydayUi.todayComposition).text = T("todayPausedStep", checkpoint.cursor + 1, plan.steps.Length);
+			B(EverydayUi.continueButton).text = T("continueButton");
+			return true;
 		}
 
 		private SessionPlan BuildTodayPlan(SessionRequest request, bool includeMission = true)

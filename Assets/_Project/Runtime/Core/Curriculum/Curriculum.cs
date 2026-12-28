@@ -14,6 +14,9 @@ namespace LearnEnglish.Core
 		[NonSerialized] public VocabularyReference vocabularyReference;
 		[NonSerialized] private Unit[] _personalUnits = Array.Empty<Unit>();
 		[NonSerialized] private PersonalEntry[] _personalEntries = Array.Empty<PersonalEntry>();
+		[NonSerialized] private Unit[] _indexedUnits;
+		[NonSerialized] private Dictionary<string, Unit> _unitsById;
+		[NonSerialized] private Dictionary<string, Unit> _unitsByExercise;
 		public IEnumerable<Unit> PlanningUnits => units.Concat(_personalUnits ?? Array.Empty<Unit>());
 		public IEnumerable<Exercise> Exercises => PlanningUnits.SelectMany(x => x.exercises);
 		public bool HasPlacement => placement != null && placement.Length > 0;
@@ -54,6 +57,7 @@ namespace LearnEnglish.Core
 
 			_personalUnits = personalUnits;
 			_personalEntries = entries.Select(entry => entry.Copy()).ToArray();
+			_indexedUnits = null;
 		}
 
 		public void Validate()
@@ -278,9 +282,44 @@ namespace LearnEnglish.Core
 			return -1;
 		}
 
-		public Unit UnitFor(string exerciseId) => PlanningUnits.Single(x => x.exercises.Any(e => e.id == exerciseId));
+		public Unit UnitFor(string exerciseId)
+		{
+			IndexUnits();
+			return exerciseId != null && _unitsByExercise.TryGetValue(exerciseId, out var unit) &&
+				Contains(unit, exerciseId)
+					? unit
+					: PlanningUnits.Single(x => Contains(x, exerciseId));
+		}
 
-		public Unit UnitById(string unitId) => PlanningUnits.SingleOrDefault(x => x != null && x.id == unitId);
+		public Unit UnitById(string unitId)
+		{
+			IndexUnits();
+			return unitId != null && _unitsById.TryGetValue(unitId, out var unit) && unit.id == unitId
+				? unit
+				: PlanningUnits.SingleOrDefault(x => x != null && x.id == unitId);
+		}
+
+		private static bool Contains(Unit unit, string exerciseId) => unit.exercises.Any(e => e.id == exerciseId);
+
+		private void IndexUnits()
+		{
+			if (_indexedUnits != null && _indexedUnits == units)
+				return;
+
+			_indexedUnits = units;
+			_unitsById = new Dictionary<string, Unit>(StringComparer.Ordinal);
+			_unitsByExercise = new Dictionary<string, Unit>(StringComparer.Ordinal);
+			foreach (var unit in PlanningUnits)
+			{
+				if (unit?.id != null)
+					_unitsById[unit.id] = unit;
+				foreach (var exercise in unit?.exercises ?? Array.Empty<Exercise>())
+				{
+					if (exercise?.id != null)
+						_unitsByExercise[exercise.id] = unit;
+				}
+			}
+		}
 
 		public Unit PersonalUnitForEntry(string entryId) =>
 			(_personalUnits ?? Array.Empty<Unit>()).SingleOrDefault(unit => unit.personalEntryId == entryId);

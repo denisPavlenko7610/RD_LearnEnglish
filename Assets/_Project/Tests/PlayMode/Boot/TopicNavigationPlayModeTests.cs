@@ -46,6 +46,41 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator TopicPreviewShowsActivitiesLessonCountAndApproximateTime()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var unit = curriculum.units.First(x => x.exercises.Any(exercise => exercise.options.Length > 0));
+			int lessonCount = unit.exercises.Where(exercise => exercise.lesson > 0)
+				.Select(exercise => exercise.lesson)
+				.Distinct()
+				.Count();
+			if (lessonCount == 0)
+				lessonCount = 1;
+			int approximateMinutes = ((unit.exercises.Length * 45 + 299) / 300) * 5;
+			if (approximateMinutes == 0)
+				approximateMinutes = 5;
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			Press("mainNavPractice");
+			var search = Root.Q<TextField>("topicSearch");
+			search.value = unit.title;
+			yield return WaitFor(() => Shown("topicResults"));
+			int row = Enumerable.Range(0, 8).First(index => Shown("topicResult" + index) &&
+				Root.Q<Button>("topicResult" + index).Q<Label>(className: "ladder-title").text == unit.title);
+			Press("topicResult" + row);
+
+			var activities = Root.Q<Label>("topicActivities");
+			var estimate = Root.Q<Label>("topicLessonEstimate");
+			Assert.That(activities, Is.Not.Null);
+			Assert.That(activities.text, Does.Contain("выбор"));
+			Assert.That(estimate, Is.Not.Null);
+			Assert.That(estimate.text, Does.Contain("Уроки: " + lessonCount));
+			Assert.That(estimate.text, Does.Contain("около " + approximateMinutes + " мин"));
+		}
+
+		[UnityTest]
 		public IEnumerator SearchFindsATopicInBothLanguagesAndKeepsTheTodayRoute()
 		{
 			Directory.CreateDirectory(_directory);

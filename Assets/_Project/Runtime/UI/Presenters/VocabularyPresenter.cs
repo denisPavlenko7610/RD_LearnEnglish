@@ -122,9 +122,8 @@ namespace LearnEnglish
 				_view.PersonalVocabularyPresenter.OpenPersonalEntryFromVocabulary(_visibleVocabulary[_vocabularyPage]);
 			_view.Root.Q<Foldout>(nameof(EverydayUi.pictureAttributionLicense)).text =
 				_view.T("pictureAttributionLicense");
-			_view.L(EverydayUi.pictureAttributionText).text = UnityEngine.Resources.Load<UnityEngine.TextAsset>(
-				PictureVocabularyResourcePath + "/TablerIconsLicense"
-			)?.text;
+			_view.L(EverydayUi.pictureAttributionText).text = UnityEngine.Resources
+				.Load<UnityEngine.TextAsset>("PictureChoiceArt/FluentEmojiLicense")?.text;
 			_view.B(EverydayUi.vocabularyBack).clicked += _view.ShowHome;
 			_view.B(EverydayUi.vocabularyPrevious).clicked += () => MoveVocabularyPage(-1);
 			_view.B(EverydayUi.vocabularyNext).clicked += () => MoveVocabularyPage(1);

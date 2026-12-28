@@ -9,6 +9,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class LearningPolicyTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		[TestCase(0, 1)]
 		[TestCase(1, 3)]
 		[TestCase(2, 7)]

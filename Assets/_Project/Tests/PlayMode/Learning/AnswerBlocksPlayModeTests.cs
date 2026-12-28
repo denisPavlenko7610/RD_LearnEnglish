@@ -100,6 +100,22 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator TappingAnyPlacedBlockReturnsItToTheBank()
+		{
+			yield return OpenBlocks();
+			string[] words = Session.Blocks.Words;
+			for (int i = 0; i < 3; i++)
+				Press(Block(words[i]));
+
+			Assert.That(Placed, Is.EqualTo(words.Take(3).ToArray()));
+			Press("picked1");
+			Assert.That(Placed, Is.EqualTo(new[] { words[0], words[2] }));
+
+			Press(Block(words[1]));
+			Assert.That(Placed, Is.EqualTo(new[] { words[0], words[2], words[1] }));
+		}
+
+		[UnityTest]
 		public IEnumerator DraggingInsertsMovesAndRemovesBlocks()
 		{
 			yield return OpenBlocks();

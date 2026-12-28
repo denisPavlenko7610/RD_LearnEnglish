@@ -9,6 +9,8 @@ namespace LearnEnglish.Tests
 {
 	public sealed class LessonOutcomeTests : LearningTestBase
 	{
+		protected override bool SharesCurriculum => true;
+
 		private (LessonSession Session, Exercise Card) CreateCompletableLessonSession(
 			Exercise card = null,
 			bool prefersTyping = true

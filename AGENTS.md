@@ -80,6 +80,8 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 - First search the project for existing assets and use suitable ones. Only if none fits should you download free assets that match the project's learning needs and visual direction; verify from the authoritative source that the license permits commercial use, and record provenance and license details in `docs/ASSETS.md`.
 
+- No black-and-white or single-colour pictures and icons: every picture and icon the learner sees is in colour.
+
 ## Check UnityTemplates first
 
 - Before writing reusable code (parsing, saves, settings, audio, input, navigation, UI helpers, timers, localization, startup, state machines, stats, wallet, inventory, quests, cameras and so on), look in the sibling `../UnityTemplates` for an existing module or kit. Scan `../UnityTemplates/Assets/UnityTemplates/Documentation/ModulesCatalog.md` (every package in one line with its dependencies), then read the module `README.md`.
@@ -100,6 +102,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 ## Test scope and order
 
+- Temporary testing pause: do not start automated or manual test runs (including Unity EditMode/PlayMode and other test runners) until the owner explicitly lifts this rule. Do not cancel or interfere with an already-active run; report it as active without treating it as a pass. Relevant non-test static and validation checks may still run.
 - Match the test run to the change. Do not run every test after a small edit. Where this file says tests must pass, it means the
   tests of the scope chosen here.
 - Choose the widest scope that any changed file hits:
@@ -118,6 +121,14 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 - After a fix rerun the failed tests first, then the chosen scope once. Do not rerun a passed scope when nothing it covers has changed.
 - When the dependents are unclear, go one scope wider. Report the scope that was run and what was not.
 - A content change runs `Tools/Validate-Content.py` and the content tests. `Tools/Run-Checks.ps1 -Unity` is the full run.
+
+## Update the task list after a task
+
+- In the same edit that closes a task (removes it, marks it done or shortens its card), update the tasks that wait for it: search
+  the task document for its ID, including ranges that cover it, in waiting lines, dependency tables, `stage-order` comments and prose.
+- Remove the closed ID from each waiting line or table cell and split a range around it; delete the line when nothing is left.
+- If the result changes what a waiting task has to do (files, APIs, scope, a decision, or a blocker that remains), update its card
+  too. A task that was closed only partly stays listed as a blocker, with what is still missing.
 
 ## Task priority
 

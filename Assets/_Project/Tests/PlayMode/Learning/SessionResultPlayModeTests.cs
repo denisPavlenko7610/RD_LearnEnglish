@@ -189,5 +189,53 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Shown("doneCanDo"), Is.False);
 			Assert.That(Root.Q<Label>("doneCanDoNote").text, Does.Contain("Практика завершена"));
 		}
+
+		[UnityTest]
+		public IEnumerator ResultAddsOnlySelectedNewWordToPersonalVocabularyWithoutLearningEvidence()
+		{
+			var curriculum =
+				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
+			var unit = curriculum.units.Single(candidate => candidate.id == "a1.everyday-words");
+			var firstLesson = unit.exercises.Where(exercise => exercise.lesson == 1).ToArray();
+			var firstWord = firstLesson.First(exercise => !string.IsNullOrWhiteSpace(exercise.vocabularyTerm));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text),
+				"home loads for a new-word result");
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateMember(view, "SelectedUnitIndex", Array.IndexOf(curriculum.units, unit));
+			InvokePrivate(view, "PracticePresenter.RenderTopic");
+			Press("startButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+
+			for (int index = 0; index < firstLesson.Length; index++)
+			{
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"), "manual lesson skip feedback");
+				Press("advanceButton");
+				if (index + 1 < firstLesson.Length && Shown("lessonIntro"))
+					Press("beginButton");
+			}
+
+			Assert.That(Shown("lessonDone"), Is.True);
+			Assert.That(Shown("doneWords"), Is.True);
+			var wordToggle = Root.Q<Toggle>("doneWord0");
+			StringAssert.Contains(firstWord.vocabularyTerm, wordToggle.text);
+			StringAssert.Contains(firstWord.vocabularyMeaning, wordToggle.text);
+			wordToggle.value = true;
+			Press("doneWordsAdd");
+			yield return WaitFor(() => Root.Q<Label>("doneWordsStatus").text.Contains("Добавлено записей"),
+				"selected result word save");
+
+			var personalVocabulary = GetPrivateMember<PersonalVocabularySession>(view,
+				"PersonalVocabularyPresenter.PersonalVocabularySession");
+			var savedEntries = personalVocabulary.Entries;
+			Assert.That(savedEntries, Has.Length.EqualTo(1));
+			Assert.That(savedEntries[0].term, Is.EqualTo(firstWord.vocabularyTerm));
+			Assert.That(savedEntries[0].meaning, Is.EqualTo(firstWord.vocabularyMeaning));
+			Assert.That(GetPrivateMember<LessonSession>(view, "Session").Profile.items, Is.Empty);
+			Assert.That(Shown("lessonDone"), Is.True);
+		}
 	}
 }

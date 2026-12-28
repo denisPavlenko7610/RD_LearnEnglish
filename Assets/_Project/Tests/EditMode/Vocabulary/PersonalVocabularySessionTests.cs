@@ -67,6 +67,62 @@ namespace LearnEnglish.Tests
 		}
 
 		[UnityTest]
+		public IEnumerator AddManyPersistsOneSnapshotAndSkipsAnExistingSense()
+		{
+			var repository = new MemoryRepository
+			{
+				Stored = new PersonalVocabulary
+				{
+					entries = { CreateEntry("coffee-sense", "coffee", "a drink") }
+				}
+			};
+			var session = new PersonalVocabularySession(repository, repository.Stored, new FixedClock());
+
+			var write = session.AddManyAsync(new[]
+			{
+				(" coffee ", " a drink "),
+				("coffee", "a social drink"),
+				("tea", "a drink"),
+				("coffee", "a social drink")
+			}).GetAwaiter();
+			while (!write.IsCompleted)
+				yield return null;
+
+			Assert.That(write.GetResult(), Is.EqualTo(2));
+			Assert.That(session.Entries, Has.Length.EqualTo(3));
+			Assert.That(repository.Stored.entries, Has.Count.EqualTo(3));
+			Assert.That(repository.SaveCalls, Is.EqualTo(1));
+			Assert.That(Array.FindAll(session.Entries, entry => entry.term == "coffee"), Has.Length.EqualTo(2));
+		}
+
+		[UnityTest]
+		public IEnumerator FailedBatchWriteRetriesTheSameSnapshotWithoutReapplyingEntries()
+		{
+			var repository = new MemoryRepository { FailNextWrite = true };
+			var session = new PersonalVocabularySession(repository, new PersonalVocabulary(), new FixedClock());
+
+			var write = session.AddManyAsync(new[] { ("coffee", "a drink"), ("tea", "a drink") }).GetAwaiter();
+			while (!write.IsCompleted)
+				yield return null;
+
+			Assert.Throws<IOException>(() => write.GetResult());
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.Entries, Is.Empty);
+			Assert.That(repository.Stored.entries, Is.Empty);
+			Assert.That(repository.SaveCalls, Is.EqualTo(1));
+
+			var retry = session.RetryPendingSaveAsync().GetAwaiter();
+			while (!retry.IsCompleted)
+				yield return null;
+			retry.GetResult();
+
+			Assert.That(session.HasPendingSave, Is.False);
+			Assert.That(session.Entries, Has.Length.EqualTo(2));
+			Assert.That(repository.Stored.entries, Has.Count.EqualTo(2));
+			Assert.That(repository.SaveCalls, Is.EqualTo(2));
+		}
+
+		[UnityTest]
 		public IEnumerator UpdateFavoriteAndDeleteAffectOnlyTheSelectedStableId()
 		{
 			var repository = new MemoryRepository

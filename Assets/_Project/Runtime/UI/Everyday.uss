@@ -1199,14 +1199,17 @@ Button:disabled {
     margin-bottom: 12px;
 }
 
-.dialogue-tag {
-    color: var(--accent-text);
-    background-color: var(--accent-soft);
-    border-radius: 10px;
-    padding: 5px 11px;
-    margin-bottom: 10px;
-    font-size: var(--fs-13);
-    align-self: flex-start;
+.topic-activities, .topic-lesson-estimate {
+    white-space: normal;
+}
+
+.topic-activities {
+    color: var(--text-2);
+}
+
+.topic-lesson-estimate {
+    color: var(--text-3);
+    margin-top: 4px;
 }
 
 .rule {
@@ -1378,11 +1381,33 @@ Button:disabled {
 }
 
 .picture-vocabulary-image {
-    --unity-image-tint-color: var(--text);
     width: 160px;
     max-width: 100%;
     height: 160px;
     flex-shrink: 0;
+}
+
+.exercise-picture {
+    width: 144px;
+    height: 144px;
+    margin: 4px 0 12px 0;
+    align-self: center;
+    flex-shrink: 0;
+}
+
+.choice-picture {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    align-self: center;
+    flex-shrink: 0;
+}
+
+.choices Button.picture-choice {
+    min-height: 124px;
+    align-items: center;
+    justify-content: center;
+    -unity-text-align: lower-center;
 }
 
 .picture-vocabulary-term {
@@ -1422,7 +1447,6 @@ Button:disabled {
     width: 22px;
     height: 22px;
     background-image: url("project://database/Assets/_Project/Art/Icons/Volume.svg");
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .vocabulary-actions {
@@ -1840,7 +1864,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .app-main {
-    padding: 0 12px;
+    padding: 0 12px 24px;
 }
 
 .compact .rail {
@@ -2188,7 +2212,7 @@ TextField:focus .unity-text-field__input {
     flex-grow: 1;
     flex-shrink: 1;
     min-width: 0;
-    padding: 14px 24px 10px;
+    padding: 14px 24px 24px;
 }
 
 .lesson-progress {
@@ -2414,11 +2438,6 @@ TextField:focus .unity-text-field__input {
     width: 22px;
     height: 22px;
     translate: 0 -50%;
-    -unity-background-image-tint-color: var(--text-3);
-}
-
-.navigation-tab.selected .nav-icon {
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .nav-icon-today {
@@ -2451,10 +2470,6 @@ TextField:focus .unity-text-field__input {
 
 .nav-icon-words {
     background-image: url("project://database/Assets/_Project/Art/Icons/Words.svg");
-}
-
-.tool-icon {
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .primary {
@@ -2505,7 +2520,6 @@ TextField:focus .unity-text-field__input {
     background-size: 26px 26px;
     background-position: center;
     background-repeat: no-repeat;
-    -unity-background-image-tint-color: #ffffff;
 }
 
 .subject-icon-people {
@@ -2771,7 +2785,6 @@ TextField:focus .unity-text-field__input {
 .milestone-icon {
     width: 30px;
     height: 30px;
-    -unity-background-image-tint-color: #ffffff;
 }
 
 .milestone-medal-small {
@@ -2836,11 +2849,11 @@ TextField:focus .unity-text-field__input {
 }
 
 .milestones-grid .milestone .milestone-icon {
-    -unity-background-image-tint-color: var(--text-3);
+    opacity: 0.35;
 }
 
 .milestones-grid .milestone.milestone-earned .milestone-icon {
-    -unity-background-image-tint-color: #ffffff;
+    opacity: 1;
 }
 
 .milestone-name {
@@ -3145,12 +3158,10 @@ TextField:focus .unity-text-field__input {
 
 .nav-icon-settings {
     background-image: url("project://database/Assets/_Project/Art/Icons/Settings.svg");
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .nav-icon-palette {
     background-image: url("project://database/Assets/_Project/Art/Icons/Palette.svg");
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .fox-leaf {
@@ -3253,7 +3264,6 @@ TextField:focus .unity-text-field__input {
     border-radius: 8px;
     background-size: 20px 20px;
     background-color: var(--accent-soft);
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .week-icon {
@@ -3403,10 +3413,6 @@ TextField:focus .unity-text-field__input {
     border-color: var(--accent-line);
 }
 
-.milestone-icon {
-    -unity-background-image-tint-color: var(--accent-text);
-}
-
 .milestones-grid .milestone .milestone-medal {
     background-color: rgba(0, 0, 0, 0);
     border-color: var(--line-hi);
@@ -3415,10 +3421,6 @@ TextField:focus .unity-text-field__input {
 .milestones-grid .milestone-first.milestone-earned .milestone-medal, .milestones-grid .milestone-recall.milestone-earned .milestone-medal, .milestones-grid .milestone-memory.milestone-earned .milestone-medal, .milestones-grid .milestone-skill.milestone-earned .milestone-medal, .milestones-grid .milestone-topic.milestone-earned .milestone-medal {
     background-color: var(--accent);
     border-color: var(--accent);
-}
-
-.milestones-grid .milestone.milestone-earned .milestone-icon {
-    -unity-background-image-tint-color: var(--on-accent);
 }
 
 .week-stamp {
@@ -3661,10 +3663,6 @@ TextField:focus .unity-text-field__input {
 .look-poster .navigation-tab.selected, .look-poster .navigation-tab.selected:hover {
     background-color: var(--accent);
     color: var(--on-accent);
-}
-
-.look-poster .navigation-tab.selected .nav-icon {
-    -unity-background-image-tint-color: var(--on-accent);
 }
 
 .look-poster .hero-copy {
@@ -4132,7 +4130,6 @@ TextField:focus .unity-text-field__input {
     border-radius: 12px;
     background-color: var(--accent);
     background-size: 22px 22px;
-    -unity-background-image-tint-color: var(--on-accent);
 }
 
 .look-poster .subject-head, .look-poster .subject-range, .look-poster .subject-evidence, .look-poster .subject-bar {
@@ -4584,16 +4581,8 @@ TextField:focus .unity-text-field__input {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-.look-race .rail .nav-icon {
-    -unity-background-image-tint-color: #f6f4ff;
-}
-
 .look-race .rail .navigation-tab.selected, .look-race .rail .navigation-tab.selected:hover {
     color: var(--on-accent);
-}
-
-.look-race .rail .navigation-tab.selected .nav-icon {
-    -unity-background-image-tint-color: var(--on-accent);
 }
 
 .look-race .rail .navigation-tab:focus, .look-race .rail .header-button:focus {
@@ -5286,7 +5275,6 @@ TextField:focus .unity-text-field__input {
     background-size: 20px 20px;
     background-position: left 12px center;
     background-repeat: no-repeat;
-    -unity-background-image-tint-color: var(--text-3);
 }
 
 .lesson-bar .topic-title {
@@ -5298,10 +5286,6 @@ TextField:focus .unity-text-field__input {
 .look-poster .rail .header-button.selected, .look-poster .rail .header-button.selected:hover {
     background-color: var(--accent);
     color: var(--on-accent);
-}
-
-.look-poster .rail .header-button.selected .nav-icon {
-    -unity-background-image-tint-color: var(--on-accent);
 }
 
 .lesson-done, .compact .lesson-done {
@@ -5453,7 +5437,6 @@ TextField:focus .unity-text-field__input {
     top: 30px;
     bottom: 30px;
     background-image: url("project://database/Assets/_Project/Art/Icons/Radio.svg");
-    -unity-background-image-tint-color: var(--accent-text);
 }
 
 .look-manga .adventure-card, .look-manga .adventure-bubble, .look-race .adventure-card, .look-race .adventure-bubble {

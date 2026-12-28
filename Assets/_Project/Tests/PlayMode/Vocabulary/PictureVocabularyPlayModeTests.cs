@@ -45,7 +45,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(image.vectorImage.name, Is.EqualTo("bug"));
 			search.value = "яблоко";
 			Assert.That(Root.Q<Label>("pictureVocabularyTerm").text, Is.EqualTo("apple"));
-			Assert.That(image.vectorImage.name, Is.EqualTo("apple"));
+			Assert.That(image.vectorImage.name, Is.EqualTo("red-apple"));
 			Root.Q<DropdownField>("vocabularyTheme").index = Array.IndexOf(Themes.Ids, "tech") + 1;
 			Assert.That(Shown("vocabularyEmpty"), Is.True);
 			Assert.That(Shown("pictureVocabularyCard"), Is.False);
@@ -65,7 +65,7 @@ namespace LearnEnglish.PlayTests
 			Assert.That(JsonUtility.FromJson<PersonalVocabulary>(ReadSave(path)).entries[0].term, Is.EqualTo("apple"));
 			Press("vocabularyBack");
 			Press("settingsButton");
-			Assert.That(Root.Q<Label>("pictureAttributionNote").text, Does.Contain("Tabler Icons Outline"));
+			Assert.That(Root.Q<Label>("pictureAttributionNote").text, Does.Contain("Fluent Emoji"));
 			Assert.That(Root.Q<Foldout>("pictureAttributionLicense").text, Does.Contain("MIT"));
 			Assert.That(Root.Q<Label>("pictureAttributionText").text, Does.Contain("MIT License"));
 		}

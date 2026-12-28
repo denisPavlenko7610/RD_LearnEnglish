@@ -198,6 +198,12 @@ namespace LearnEnglish.PlayTests
 			StringAssert.Contains($"встречалось: {expectedAttempts}", CourseSummary());
 
 			Assert.That(UnityEngine.Object.FindObjectsByType<EnglishBootstrap>().Length, Is.EqualTo(1));
+			Assert.That(Root.Q<Label>("headline").text, Is.EqualTo(expectedUnit.title));
+			Assert.That(Root.Q<Label>("subtitle").text, Is.EqualTo(expectedUnit.goal));
+			StringAssert.Contains(
+				$"Шаг {checkpoint.cursor + 1} из {checkpoint.plan.steps.Length}",
+				Root.Q<Label>("todayComposition").text
+			);
 			Press("continueButton");
 			Assert.That(Shown("lessonIntro"), Is.EqualTo(expectIntro));
 			Assert.That(Root.Q<Label>("lessonStep").text,
@@ -288,6 +294,16 @@ namespace LearnEnglish.PlayTests
 			Assert.That(savedDocument.checkpoint.plan.contentVersion, Is.EqualTo(expectedPlan.contentVersion));
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var pausedCheckpoint = savedDocument.checkpoint;
+			var pausedStep = pausedCheckpoint.plan.steps[pausedCheckpoint.cursor];
+			var pausedUnit = curriculum.units.Single(unit => unit.id == pausedStep.unitId);
+			Assert.That(Root.Q<Label>("headline").text, Is.EqualTo(pausedUnit.title));
+			Assert.That(Root.Q<Label>("subtitle").text, Is.EqualTo(pausedUnit.goal));
+			StringAssert.Contains(
+				$"Шаг {pausedCheckpoint.cursor + 1} из {pausedCheckpoint.plan.steps.Length}",
+				Root.Q<Label>("todayComposition").text
+			);
 
 			Press("continueButton");
 			Assert.That(Root.Q<Label>("lessonStep").text, Is.EqualTo($"Шаг 2 из {expectedPlan.steps.Length}"));

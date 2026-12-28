@@ -9,6 +9,9 @@ namespace LearnEnglish
 	internal sealed class PracticePresenter
 	{
 		private const int TopicResultCount = 8;
+		private const int ApproximateExerciseSeconds = 45;
+		private const int ApproximateTimeBlockMinutes = 5;
+		private const int ApproximateTimeBlockSeconds = ApproximateTimeBlockMinutes * 60;
 		private static readonly string[] ToolButtons =
 		{
 			nameof(EverydayUi.vocabularyButton), nameof(EverydayUi.pictureVocabularyButton),
@@ -187,8 +190,44 @@ namespace LearnEnglish
 					_view.InSubject(x)));
 			}
 			_view.Show(EverydayUi.topicImage, unit.id == EverydayView.CafeUnit);
-			_view.Show(EverydayUi.topicDialogue, unit.exercises.Any(x => x.IsDialogue));
+			RenderTopicOverview(unit);
 			_view.RenderTodayPreview();
+		}
+
+		private void RenderTopicOverview(Unit unit)
+		{
+			var exercises = unit.exercises;
+			var activityNames = new List<string>();
+			if (exercises.Any(exercise => exercise.options.Length > 0))
+				activityNames.Add(_view.T("topicActivityChoice"));
+			if (exercises.Any(exercise => exercise.HasPairs))
+				activityNames.Add(_view.T("topicActivityMatching"));
+			if (exercises.Any(exercise => exercise.HasTokens))
+				activityNames.Add(_view.T("topicActivityAssembly"));
+			if (exercises.Any(exercise => exercise.HasTranscript))
+				activityNames.Add(_view.T("topicActivityReading"));
+			if (exercises.Any(exercise => exercise.IsDialogue))
+				activityNames.Add(_view.T("topicActivityDialogue"));
+			if (exercises.Any(exercise => exercise.arrange))
+				activityNames.Add(_view.T("topicActivityArrange"));
+			if (exercises.Any(exercise => exercise.HasFaulty))
+				activityNames.Add(_view.T("topicActivityCorrection"));
+			if (activityNames.Count == 0 || exercises.Any(exercise =>
+				exercise.options.Length == 0 && !exercise.HasPairs && !exercise.HasTokens && !exercise.HasTranscript &&
+				!exercise.IsDialogue && !exercise.arrange && !exercise.HasFaulty))
+				activityNames.Add(_view.T("topicActivityAnswer"));
+
+			_view.L(EverydayUi.topicActivities).text = _view.T("topicActivities", string.Join(" · ", activityNames));
+			int lessonCount = exercises.Where(exercise => exercise.lesson > 0)
+				.Select(exercise => exercise.lesson)
+				.Distinct()
+				.Count();
+			if (lessonCount == 0)
+				lessonCount = 1;
+			int durationBlocks = Math.Max(1,
+				(exercises.Length * ApproximateExerciseSeconds + ApproximateTimeBlockSeconds - 1) / ApproximateTimeBlockSeconds);
+			int approximateMinutes = durationBlocks * ApproximateTimeBlockMinutes;
+			_view.L(EverydayUi.topicLessonEstimate).text = _view.T("topicLessonEstimate", lessonCount, approximateMinutes);
 		}
 
 		internal void ToggleRulePreview()
