@@ -1,6 +1,55 @@
 # Validation record
 
+## Release bundle 1.0 (27 December 2026)
+
+Unity `7000.0.0b2`: EditMode 853/853, PlayMode 107/107, content validator without errors. `Build release AAB` produced
+`Builds/Android/FoxEnglish-1.0-1.aab` (package `com.rd.learnenglish`, target API 36, min API 26) signed with the owner's
+`Keystore/user.keystore`. The merged manifest was read; AdMob app ID and release ad unit are present.
+
+Limits: uncommitted working tree; no physical device; bundle not installed or run; not yet uploaded to Play Console.
+
 ## Current verification
+
+### Text clipping at 130% and in the rail
+
+28 December 2026, Unity `7000.0.0b2`, uncommitted working tree with changes from other sessions.
+
+- Supersedes the two open findings under "LE-283 Settings". All PlayMode **110/110**; `TextScale` **3/3**.
+- `CaptureEveryScreenInEveryLook` at 600, 960 and 1280 passed with no findings; one 960 dictionary capture was viewed.
+- A compact window shorter than 600 now has a 164 px rail without the brand, so a whole story fits.
+- Some fixes add a few pixels of margin or height where UI Toolkit measured a wrapped label one line short. The result
+  depends on text width, so other texts or panel scales can still hit it.
+
+NOT RUN: EditMode after these style changes, a Player build and a device.
+
+### LE-283 Settings
+
+28 December 2026, Unity `7000.0.0b2`, uncommitted working tree with changes from other sessions.
+
+- The content validator passed. EditMode **854/854**. PlayMode filters `Settings` **14/14** (new case included),
+  `MainNavigation` **8/8**, `SaveRecovery` **5/5**, `TextScale` **2/3**.
+- `LargestTextFitsNarrowViewport` fails on `feelNote` in Settings and a roadmap title on Progress; the same two findings
+  appear with the previous control order, so this change did not cause them.
+- `CaptureEveryScreenInEveryLook(960)` wrote its captures and failed on clipped rail text ("Оформление", "Настройки")
+  and companion bubbles. The sunrise city Settings captures (top and bottom) were viewed.
+
+NOT RUN: the rest of PlayMode, other capture widths, a Player build and a device.
+
+### LE-282 dictionary row
+
+28 December 2026, Unity `7000.0.0b2`, uncommitted working tree with changes from other sessions.
+
+- The content validator passed. PlayMode filtered `Vocabulary|VisibleFocus|TextScale`: **17/17**.
+- `CaptureEveryScreenInEveryLook(1280)` passed; the dictionary captures at 1280x720 were viewed for the sunrise city
+  and midnight manga looks.
+- Fixed on the way: `Art/Icons/Volume.svg` was missing, and `.compact .welcome-tiles` kept wrapping in a column.
+- `NU1105` came from an IDE restore of the generated solution, which omits registry and built-in packages: the error
+  stayed in `project.assets.json` and Unity replayed it. `dotnet restore Main.EntryPoint.csproj` cleared it. It can
+  return after another IDE restore. The command also appends to `Library/MSBuild/ProjectPath.UnityAdditionalFile.txt`,
+  after which scripts show as missing: write the single project path back and request a clean script build
+  (`RequestScriptCompilationOptions.CleanBuildCache`).
+
+NOT RUN: EditMode, the rest of PlayMode, a Player build and a device.
 
 ### LE-239 Android Back
 
@@ -900,6 +949,24 @@ because this was a content-only task.
 Replaced 10 first-letter exercise hints and 10 matching review-context hints with short Russian meaning or situation clues that do not
 reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 20 hints match their review pairs, have
 no old prefix, exact answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 72).
+The first audit invocation failed during PowerShell argument parsing before assertions; the PowerShell-safe rerun passed. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-295 `b2.project-risk` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints match their review pairs, have
+no old prefix, exact answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 71).
+The first audit invocation failed during PowerShell argument parsing before assertions; the PowerShell-safe rerun passed. `Build-Content.py`,
+`Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
+because this was a content-only task.
+
+### JL-296 `b2.proverbs` meaning hints
+
+Replaced 34 first-letter exercise hints and 34 matching review-context hints with short Russian meaning or situation clues that do not
+reveal the answer or its initial letters. A targeted comparison confirmed only hints changed; all 68 hints match their review pairs, have
+no old prefix, exact answer, first-three-letter answer prefix or direct `vocabularyMeaning`, and are within 90 characters (maximum 70).
 The first audit invocation failed during PowerShell argument parsing before assertions; the PowerShell-safe rerun passed. `Build-Content.py`,
 `Validate-Content.py` and `Build-Content.py --check` passed; `Test-ContentValidator.py` passed **49/49**. Unity EditMode tests were not run
 because this was a content-only task.
@@ -5325,3 +5392,92 @@ passed. The test sends the focus and pause callbacks directly; a real Alt+Tab in
 - 26 December 2026, Unity 7000.0.0b2 Editor: `Validate-Content.py` ran, the full EditMode run had no failures and the full
   PlayMode run passed 101 of 101. Two assertions that expected the old wording were updated.
 - Not run: a manual screen review of the new strings, and an Android player or device.
+
+### LE-483 pilot season check and LE-500 story positions
+
+27 December 2026, Unity `7000.0.0b2` in the open Editor.
+
+- `AdventurePlayModeTests` play all six episodes on both branches through the real screen, rotating right, wrong then
+  right, hint then wrong then right, and revealed answers. It passed 4/4. The first run failed because the hint appeared
+  both above the answer and in the feedback; this and the three other defects listed in the backlog are fixed.
+- `ScreenCapturePlayModeTests` ran at 600x720, 960x540 and 1280x720. It found one clipped label outside the season (the
+  Food card in Practice, calm style, 1280x720); after the fix 1280x720 passed. 600x720 and 960x540 passed before that
+  one-line calm-style fix and were not rerun. Two captures of the season were viewed.
+- Variety: 64 tasks (31 choose, 12 build, 12 type, 9 listen), 10 to 12 per episode, at most four of one kind in a row
+  (episode 4) and no repeated English answer. About a third of the tasks (22) are comprehension questions with Russian
+  options. The ordinary topics `a1.ordering-food` (22 cards, 16 with the same prompt) and `a1.food-shopping` (37 cards)
+  are far more uniform in wording; this compares the data, not the interest of a learner.
+- `CompanionRotationTests` and `CompanionPlayModeTests` cover the saved story position and a damaged one.
+- The first full PlayMode run after LE-500 failed 5 of 104 tests: saving a story position at once blocked navigation for a
+  moment. Positions are now written with the next settings save or when the app loses focus, pauses or quits. The final
+  PlayMode run passed 104/104. A process killed without any of these loses only the latest story positions.
+- EditMode passed 852/852. `Validate-Content.py`, `Build-Content.py --check` and 49 content tests passed.
+
+Limits: no learner has tried the season, so whether the plot is interesting is not known. No Player build, device, touch
+or audio check.
+
+## Seven companion hosts from RDLearn, 27 December 2026
+
+Unity 7000.0.0b2: scripts compiled; EditMode tests matching `Companion` passed; `CompanionPlayModeTests` passed 6 of 6.
+The screens with the new portraits were not reviewed manually. No player build or device run.
+
+## LE-244 text size setting, 27 December 2026
+
+Unity 7000.0.0b2 in the open Editor: scripts compiled, EditMode 853/853, PlayMode 107/107, `Validate-Content.py` passed.
+`TextScalePlayModeTests` checks live switching, restart, and text fit at 130% on Settings, Today, Practice and Progress at
+600x720 and 960x540, also on pictures, dictionary, My Words and one lesson card. Other work edited the tree and used the
+Editor during the session: several runs ended as `superseded`, and one full run failed 2 `ResponsiveLayout` tests because
+the Game view had been left at 960x540; after restoring 1280x720 the full run passed. Missions, stories and the season were
+not checked for fit at 130%, nothing was reviewed by eye, and there was no player build or device run.
+
+## LE-501 companion story chains
+
+28 December 2026, Unity 7000.0.0b2. Batch compilation passed. The editor logs showed no UXML or USS import warnings
+and `Validate-Content.py` passed, including build scene paths. `Test-ContentValidator.py` passed 49/49.
+`CompanionChatterTests` passed 9/9, including four complete Russian-only chains per host and the story length limit.
+
+`CompanionPlayModeTests` passed 7/7 in Play Mode with isolated saves. The chain test checks all three parts on consecutive
+exercise cards, verifies that pressing the companion on Today and during a lesson leaves the next part pending, and uses
+the actual rail host after navigation. The first run assumed that the Today host would open the lesson. After that test
+fixture was corrected, the targeted retry passed 1/1 before the companion suite was rerun. The existing relaunch test
+covered the shared saved story position. `git diff --check` passed.
+
+The full Unity test suite, Player build, physical devices and manual layout review were outside this run.
+
+## LE-276 find the mistake
+
+28 December 2026. EditMode 858/858, PlayMode 111/111, `Tools/Validate-Content.py` and `Tools/Test-ContentValidator.py` passed. One editor
+Play screenshot of the new card in a narrow window was viewed.
+
+Limits: no Player build, device or touch keyboard check.
+
+## LE-277 put a conversation in order
+
+28 December 2026. EditMode 861/861, `Tools/Validate-Content.py` and `Tools/Test-ContentValidator.py` passed. The full PlayMode run passed
+110/112; the two failures expected a choice on cards that now start as an order. Both tests were updated and
+`ExerciseInteractionPlayModeTests` then passed 14/14. The full PlayMode run was not repeated.
+
+Limits: the layout was not viewed in a screenshot. Key presses, the hint, touch, a Player build and a device were not checked; the test
+presses buttons through UI events.
+
+## LE-502 topic-matched companion stories
+
+28 December 2026, Unity 7000.0.0b2. Compilation completed with zero console errors after the saved cursor.
+`CompanionChatterTests` passed 9/9. `CompanionPlayModeTests` passed 7/7 with isolated saves, including a check that
+the first lesson story matches the active exercise theme and that three-part stories keep their order.
+The first PlayMode request was superseded by a domain reload. A new run completed after the reload.
+
+`Validate-Content.py` passed, including the 20 theme keys and build scene paths. `Test-ContentValidator.py` passed
+49/49, and `git diff --check` passed. No full suite, Player build or physical-device run.
+
+## LE-509 two new companion hosts
+
+28 December 2026, Unity 7000.0.0b2. Compilation passed with no new console errors. The filtered companion EditMode
+suite passed 18/18, and `CompanionPlayModeTests` passed 8/8 with isolated saves. The new PlayMode test verified that
+each new host resolves to their own portrait in the lesson rail and displays a localized line.
+
+Checked the portrait contact sheet and verified 16 distinct 360x360 PNGs with unique GUIDs, 72 story lines, and
+eight complete story chains. The editor reported a stale Selma portrait import while an earlier test run was active.
+After refresh, there were no new portrait, UXML or USS import warnings during the companion run. `Validate-Content.py`
+passed, including build scene paths. `Test-ContentValidator.py` passed 49/49, and `git diff --check` passed.
+No full Unity suite, Player build or physical-device run.

@@ -531,6 +531,7 @@
       "id": "a1.work-messages.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Please send me the file to Friday. Исправьте предлог.",
+      "faulty": "Please send me the file to Friday.",
       "answers": [
         "Please send me the file by Friday"
       ],
@@ -691,6 +692,7 @@
       "hint": "Ответ Тома на вопрос о готовности.",
       "explanation": "Том говорит: I will finish it tomorrow. Отчёт будет завтра.",
       "dialogue": "Anna: Is the report ready?\n\nTom: Not yet. I will finish it tomorrow.\n\nAnna: OK. Please send it by ten.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

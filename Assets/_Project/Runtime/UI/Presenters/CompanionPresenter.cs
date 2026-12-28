@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Text.RegularExpressions;
 using LearnEnglish.Core;
 using UnityEngine;
@@ -48,6 +49,7 @@ namespace LearnEnglish
 		private string _shownHost;
 		private string _cardId;
 		private int _reaction;
+		private int _topicStoryTurn;
 
 		internal CompanionPresenter(EverydayView view)
 		{
@@ -111,7 +113,7 @@ namespace LearnEnglish
 			string speaker = exercise.IsDialogue ? DialogueCast.PartnerIn(exercise.dialogue) : null;
 			_rotation.BeginCard(speaker == null ? null : DialogueCast.CharacterOf(DialogueCast.PortraitFor(speaker)));
 			Enter(speaker ?? _rotation.Host);
-			TellStory();
+			TellStory(onNewCard: true);
 		}
 
 		internal void ShowMission(string role)
@@ -209,9 +211,9 @@ namespace LearnEnglish
 			SetHomePose(HomeMoods[_reaction % HomeMoods.Length]);
 		}
 
-		private void TellStory()
+		private void TellStory(bool onNewCard = false)
 		{
-			Say(NextStory(_rotation.Host, StoryFilter()));
+			Say(NextStory(_rotation.Host, StoryFilter(), onNewCard));
 			_reaction++;
 			SetPose(FoxMood.Greet, StoryMoods[_reaction % StoryMoods.Length]);
 		}
@@ -225,17 +227,70 @@ namespace LearnEnglish
 			return line => !CompanionChatter.SharesWord(line, texts);
 		}
 
-		private string NextStory(string host, Func<string, bool> suits)
+		private string NextStory(string host, Func<string, bool> suits, bool onNewCard = false)
 		{
 			int count = CharacterLines.Count(CharacterLines.Story);
-			string line = null;
-			for (int attempt = 0; attempt < count; attempt++)
+			int standaloneCount = CharacterLines.StandaloneStoryCount;
+			int? previous = _view.SettingsSession.ToldStory(host);
+			bool chainPending = previous >= standaloneCount - 1 && previous < count - 1;
+			if (onNewCard && !chainPending && TopicStory(suits) is string topicLine)
+				return topicLine;
+
+			int story = previous is int told && told < count
+				? (told + 1) % count
+				: _rotation.NextStory(host, standaloneCount);
+
+			for (; story < standaloneCount; story++)
 			{
-				line = _view.T(CharacterLines.Key(host, CharacterLines.Story, _rotation.NextStory(host, count)));
+				string line = _view.T(CharacterLines.Key(host, CharacterLines.Story, story));
 				if (suits(line))
-					break;
+					return RememberStory(host, story, line);
 			}
 
+			if (onNewCard)
+			{
+				string part = _view.T(CharacterLines.Key(host, CharacterLines.Story, story));
+				if (suits(part))
+					return RememberStory(host, story, part);
+			}
+
+			for (int offset = 0; offset < standaloneCount; offset++)
+			{
+				int index = (_reaction + offset) % standaloneCount;
+				string line = _view.T(CharacterLines.Key(host, CharacterLines.Story, index));
+				if (suits(line))
+					return line;
+			}
+
+			return string.Empty;
+		}
+
+		private string TopicStory(Func<string, bool> suits)
+		{
+			int turn = _topicStoryTurn++;
+			if (turn % 2 != 0)
+				return null;
+
+			var exercise = _view.Session.Current;
+			string theme = _view.Curriculum.PlanningUnits
+				.FirstOrDefault(unit => unit.exercises.Any(card => card.id == exercise.id))?.theme;
+			if (string.IsNullOrEmpty(theme))
+				return null;
+
+			for (int offset = 0; offset < 2; offset++)
+			{
+				string key = CharacterLines.TopicKey(theme, turn / 2 + offset);
+				string line = _view.T(key);
+				if (!string.IsNullOrWhiteSpace(line) && line != key && suits(line))
+					return line;
+			}
+
+			return null;
+		}
+
+		private string RememberStory(string host, int story, string line)
+		{
+			_view.SettingsSession.RecordToldStory(host, story);
 			return line;
 		}
 

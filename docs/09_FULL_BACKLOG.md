@@ -2939,6 +2939,20 @@ Open tasks live in [TASKS.md](TASKS.md).
     prefix or direct `vocabularyMeaning`; the maximum length is 72 characters. `Build-Content.py`, `Validate-Content.py`,
     `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
     [Validation](VALIDATION.md#jl-294-b2professional-correspondence-meaning-hints).
+- [x] **JL-295 - `b2.project-risk`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 71 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-295-b2project-risk-meaning-hints).
+- [x] **JL-296 - `b2.proverbs`: meaning hints.** Replaced 34 exercise and 34 matching review-context hints with short Russian
+  meaning or situation clues that do not reveal the answer or its initial letters.
+  - Priority assigned when selected: Medium.
+  - Evidence: a targeted comparison confirmed only hints changed; all 68 have no old prefix, exact answer, first-three-letter answer
+    prefix or direct `vocabularyMeaning`; the maximum length is 70 characters. `Build-Content.py`, `Validate-Content.py`,
+    `Build-Content.py --check` and all 49 `Test-ContentValidator.py` tests passed. See
+    [Validation](VALIDATION.md#jl-296-b2proverbs-meaning-hints).
 - [x] **LE-230 - Put the main action first on Today.** Today keeps the topic heading, the four time choices in one row and
   Start above the fold; the course-wide counts and bar moved off Today (Progress already shows them); the heading is
   smaller and short windows hide the time explanation.
@@ -3010,6 +3024,18 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Decision: in A0-A2 blocks are not typed recall, so few cards count as recalled. A correct earlier answer is the fallback for the end.
   - Decision: review-only sessions, session repairs and the mission keep their place; no save format changed.
   - Evidence: see [Validation](VALIDATION.md#le-275-mixed-today-plans).
+- [x] **LE-276 - Find the mistake.** The learner taps the wrong word in a sentence and types the replacement; 81 A1–B2 correction
+  cards use it.
+  - Decision: the fix is typed, not chosen, so no new distractors are authored.
+  - Decision: only existing correction cards with exactly one replaced word take the format (new `faulty` field). No card IDs, answers,
+    lessons or save formats changed.
+  - Decision: one attempt with recognition evidence; after an unassisted success the card goes back to blocks or typing.
+  - Evidence: see [Validation](VALIDATION.md#le-276-find-the-mistake).
+- [x] **LE-277 - Put a conversation in order.** The learner presses shuffled lines in order; 92 A0-B2 dialogue cards, one per topic, use it.
+  - Decision: existing dialogues with one natural order are marked `arrange`. No card IDs, answers, lessons or save formats changed.
+  - Decision: one attempt with recognition evidence; after an unassisted success the card returns to its comprehension question.
+  - Decision: four topics whose lines fit more than one order stay unmarked.
+  - Evidence: see [Validation](VALIDATION.md#le-277-put-a-conversation-in-order).
 - [x] **LE-518 - Fix the four `NullStored*` tests.** The shared RD.Save module rejects a file holding `null` in its serializer with
   `InvalidSaveDataException`, before the repository check runs. With no readable backup, `SaveStore` wraps it as "no valid primary or backup
   copy". The original file was never touched.
@@ -3044,9 +3070,61 @@ Open tasks live in [TASKS.md](TASKS.md).
   произношение” action; it opens the recorder with a short note, and playback and delete appear only once a recording
   exists. Moving to another card or line closes it.
   - Evidence: see [Validation](VALIDATION.md#le-242-recording-on-request).
+- [x] **LE-244 - Add a text size setting.** Settings offers 100%, 115% and 130%, saved and applied at once. Every font size in
+  `Everyday.uss` is an `--fs-*` variable; at 130% the compact side rail is tightened (its companion shrinks) and the
+  Progress rows are heightened.
+  Evidence: EditMode 853/853, PlayMode 107/107 including fit checks of Settings, Today, Practice and Progress at 600x720 and
+  960x540; also pictures, dictionary, My Words and one lesson card. Missions, stories and the season have no fit check at
+  130%; dropdown popups keep the base size.
 - [x] **LE-243 - Rewrite technical interface wording** in plain Russian. Replaced 38 strings: the roadmap and progress
   notes, dialogue practice, extra placement tasks, personal vocabulary transfer, the focus note and weekly strands.
   `welcomeChooseNote` no longer says that topics are below. The vocabulary source note no longer names a repository file;
   the licence attribution is unchanged.
   - Priority assigned when selected: Medium.
   - Evidence: see [Validation](VALIDATION.md#le-243-plain-interface-wording).
+
+- [x] **LE-483 - Check the pilot season.** All six episodes of "Station Aurora" were played in the Editor with right,
+  wrong, hinted and revealed answers on both branches. Fixed: the hint was shown twice after a mistake; a correct answer
+  after a hint or translation was titled as a shown answer; three valid word orders were rejected; one ending mentioned
+  the searchlight even when the learner had kept the kitchen warm. No learner has tried the season. Evidence:
+  [VALIDATION](VALIDATION.md#le-483-pilot-season-check-and-le-500-story-positions).
+- [x] **LE-500 - Remember told stories between sessions.** Settings keep the last story of each host, so the next launch
+  continues. A damaged position falls back to the date. Evidence:
+  [VALIDATION](VALIDATION.md#le-483-pilot-season-check-and-le-500-story-positions).
+
+- [x] **LE-501 - Tell stories in chains.** All 15 hosts have four three-part stories. Each question, clue and answer is a separate
+  Russian line, told on a different exercise card by the same host.
+  - Priority assigned when selected: Medium.
+  - Decision: append the parts to the existing per-host story sequence and reuse the saved position. Today, guides and companion
+    presses can offer a standalone story while a part waits for an exercise card.
+  - Evidence: [Validation](VALIDATION.md#le-501-companion-story-chains).
+
+- [x] **LE-502 - Match stories to the topic.** Twenty localized lines cover all ten curriculum themes.
+  - Priority assigned when selected: Medium.
+  - Decision: theme-tagged lines alternate with the general pool on exercise cards. The existing leak filter applies, and pending
+    chain parts have priority. Topic lines leave the saved host sequence in place.
+  - Evidence: [Validation](VALIDATION.md#le-502-topic-matched-companion-stories).
+
+- [x] **LE-503 - Grow the English with the level.** Set the rule in the GDD under "English in lines".
+  - Priority assigned when selected: Medium.
+  - Decision: allow short standalone English sentences on B1, B2 and optional C1 exercise cards with an authored Russian
+    translation on request. Use the card level so mixed sessions respect the boundary. Keep the same word check and do not
+    treat opening a story translation as exercise assistance.
+  - Implementation and pilot content are tracked in LE-520.
+
+- [x] **LE-509 - Add two new hosts.** Selma is an astronomer and Hugo is a retired sea captain. Each has eight portrait
+  expressions, 24 standalone stories, four three-part stories and the regular reaction lines.
+  - Priority assigned when selected: Medium.
+  - Decision: append both to the lesson rail rotation and provide named portraits for dialogue without changing the
+    portrait assignments of existing unnamed speakers. Provenance and rejected assets are in [Asset sources](ASSETS.md).
+  - Evidence: [Validation](VALIDATION.md#le-509-two-new-companion-hosts).
+
+- [x] **LE-282 - Simplify a dictionary row.** Listening is an icon, the other actions open from the row, one row at a
+  time, and the status appears only when there is one. Also fixed: the listen icon file was missing, and at 130% on a
+  narrow window the welcome tiles wrapped into a second column outside the screen.
+  Evidence: see [Validation](VALIDATION.md#le-282-dictionary-row).
+
+- [x] **LE-283 - Tidy Settings.** "О приложении" is the last card, below the save status and Done; the subtitle names what
+  Settings offers now; the focus note has no "due" or "speaking" wording (already fixed before this task).
+  Evidence: [VALIDATION.md](VALIDATION.md), "LE-283 Settings". The clipped text found on the way was fixed
+  the same day: [VALIDATION.md](VALIDATION.md), "Text clipping at 130% and in the rail".

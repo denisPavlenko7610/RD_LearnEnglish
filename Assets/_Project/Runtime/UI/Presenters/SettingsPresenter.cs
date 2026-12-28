@@ -84,6 +84,40 @@ namespace LearnEnglish
 			SaveSettings();
 		}
 
+		internal static string TextScaleButtonName(int percent) => "textScale" + percent;
+
+		internal void BindTextScale()
+		{
+			_view.L("textScaleTitle").text = _view.T("textScaleTitle");
+			foreach (int percent in TextScales.All)
+			{
+				int captured = percent;
+				var button = _view.B(TextScaleButtonName(percent));
+				button.text = _view.T(TextScaleButtonName(percent));
+				button.clicked += () => SelectTextScale(captured);
+			}
+		}
+
+		internal void SelectTextScale(int percent)
+		{
+			if (_view.SettingsSession.SelectTextScale(percent))
+				ApplyTextScale();
+
+			SaveSettings();
+		}
+
+		internal void ApplyTextScale()
+		{
+			foreach (int percent in TextScales.All)
+			{
+				bool active = percent == _view.SettingsSession.TextScale;
+				_view.E(EverydayUi.appRoot).EnableInClassList(TextScales.ClassName(percent), active);
+				_view.B(TextScaleButtonName(percent)).EnableInClassList(EverydayView.Selected, active);
+			}
+
+			_view.ProgressPresenter.ApplyTextScale(_view.SettingsSession.TextScale);
+		}
+
 		internal void SelectFocus(string focus)
 		{
 			if (_view.SettingsSession.SelectFocus(focus))
@@ -99,6 +133,7 @@ namespace LearnEnglish
 			foreach (string key in new[] { "practiceBannerTitle", "practiceBannerNote" })
 				_view.L(key).text = _view.T(key);
 			_view.L("feelNote").text = _view.T("feelNote");
+			_view.L("aboutTitle").text = _view.T("aboutTitle");
 			_view.L("artCredits").text = _view.T("artCredits");
 			var sounds = _view.Root.Q<Toggle>("soundsToggle");
 			sounds.label = _view.T("soundsLabel");

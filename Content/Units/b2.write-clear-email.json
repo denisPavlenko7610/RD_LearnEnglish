@@ -88,6 +88,7 @@
       "hint": "Используйте косвенный вопрос с прямым порядком слов и задайте срок ответа.",
       "explanation": "В письме ясно указаны нужные сведения и срок ответа.",
       "dialogue": "Mina: I need to ask the venue about projector access.\n\nAlex: What should the email include?\n\nMina: A clear question and a reply date.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -525,6 +526,7 @@
       "id": "b2.write-clear-email.14",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I look forward to hear from you. Исправьте фразу.",
+      "faulty": "I look forward to hear from you.",
       "answers": [
         "I look forward to hearing from you",
         "I am looking forward to hearing from you",

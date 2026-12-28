@@ -84,6 +84,7 @@
       "hint": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t.",
       "explanation": "Enjoy cooking — получать удовольствие от готовки.",
       "dialogue": "Eli: What do you do at weekends?\n\nYou: I enjoy cooking.\n\nEli: Nice! What do you like to cook?",
+      "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
@@ -611,6 +612,7 @@
       "id": "a1.weekend-hobbies.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I like swim at weekends. Исправьте форму глагола.",
+      "faulty": "I like swim at weekends.",
       "answers": [
         "I like swimming at weekends",
         "I like to swim at weekends"
@@ -625,6 +627,7 @@
       "id": "a1.weekend-hobbies.14",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She can plays the guitar. Исправьте форму глагола.",
+      "faulty": "She can plays the guitar.",
       "answers": [
         "She can play the guitar"
       ],

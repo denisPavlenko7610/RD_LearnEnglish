@@ -473,6 +473,7 @@
       "id": "a2.last-weekend.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We buyed a souvenir. Исправьте глагол.",
+      "faulty": "We buyed a souvenir.",
       "answers": [
         "We bought a souvenir"
       ],
@@ -486,6 +487,7 @@
       "id": "a2.last-weekend.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Yesterday we go to the beach. Исправьте глагол.",
+      "faulty": "Yesterday we go to the beach.",
       "answers": [
         "Yesterday we went to the beach"
       ],
@@ -654,6 +656,7 @@
       "hint": "Место названо во второй реплике.",
       "explanation": "Вы говорите: We went to the beach. Они ходили на пляж.",
       "dialogue": "Kate: How was your trip?\n\nYou: It was wonderful. We went to the beach.\n\nKate: Did you take any photos?\n\nYou: Yes, a lot.",
+      "arrange": true,
       "lesson": 4,
       "stage": "use"
     },

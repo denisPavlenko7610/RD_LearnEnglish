@@ -25,7 +25,7 @@ The three main navigation sections are Today, Practice, and Progress. A left sid
 
 On Android, Settings offers an off-by-default “слово дня” toggle and explains that it schedules a local notification for 12:00 device-local time. Enabling it is the only point that requests Android notification permission; if permission is denied or later revoked, the toggle and saved setting return to off, and the UI directs the learner to system settings before they try again. Learning remains usable. Disabling the toggle cancels this feature's pending notifications. Each notification contains one English headword or phrasal verb, its IPA transcription and Russian meaning; the level is the last saved route unit (A0 uses the A1 list), not an overall proficiency estimate. The setting is absent on other platforms.
 
-Settings displays the picture catalog's source and a collapsible section with the full graphics license and copyright notice.
+Settings ends with one "О приложении" card after every control, the Done button included: the course scope, character and sound credits, the picture catalog's source and a collapsible section with the full graphics license and copyright notice.
 
 ## Progress
 
@@ -39,7 +39,12 @@ Add a weekly review card above the skill list with active practice minutes, an o
 
 ## Story Reader
 
+A conversation-order card shows shuffled lines as full-width buttons. Pressing a line places it, numbered, in the answer; pressing a placed line returns it. Focus moves to the next waiting line and then to Check, which works when every line is placed. The hint shows the first line.
+
 An adventure has its own card at the top of Practice. It opens a shelf with the question of the season and six episodes; locked episodes say what opens them. A scene shows the last two lines, one large speaker with a bubble, and the task, choice or Continue in the same place. The fox narrates and the companion in the rail is hidden. Translation, hint and, after a hint or a mistake, the answer are one press away. Keys 1-4 answer or choose, Enter checks or continues, Escape goes back to the shelf. The end of an episode lists the lines that needed help and offers the next episode and ordinary cards of the linked topic.
+
+Each part of a companion story uses the existing lesson bubble. A new exercise card can show the next part by that host.
+Pressing the companion, opening Today or opening a guide can show a standalone line without consuming a pending part.
 
 Stories live in Practice as a browsable library. All structurally validated non-draft stories are listed; editorial or native-speaker review is not required for publication. Optional `reviewed`, `native` and `trialled` labels report evidence only when it exists. Each card shows its title, intended level and reading status; the reader restores an unfinished story at its saved episode, while a completed story opens from the beginning for rereading. Show episode text in a scrollable region, optional Russian glosses. Optional decision choices are never graded, and the primary Continue action remains available without selecting one; the learner can move back, continue, leave for the library and reread at any time. Save episode position and completion locally, separately from learning progress; never show mastery, a score or a mandatory quiz.
 
@@ -50,6 +55,8 @@ Practice opens Words in Pictures in the Dictionary. The picture view shows a sin
 ## Personal Vocabulary
 
 My Words is an optional Practice utility; learners can ignore it without setup or import. It supports search across the English phrase, meaning, example, and note; add, edit, and favorite actions. Adding from the catalog or current exercise prefills only the known term and meaning, which the learner can edit; entries with the same term but different meanings remain separate. Examples and notes are optional. The Listen button appears next to English terms in the Dictionary and My Words when an installed offline English voice is available. A new request interrupts the current pronunciation. Leaving the list or pausing the app stops playback. Each entry has a manual “Review” action in the shared exercise UI; it does not start a separate trainer and returns to the list when finished.
+
+A Dictionary row shows the term, its meaning, a learning status only after the word has evidence, and a speaker icon for Listen. Activating the rest of the row by click, touch or keyboard opens its Practice and Add to My Words actions; one row is open at a time, and a new search, filter or page closes it.
 
 Deletion requires explicit confirmation and removes the entry by stable ID without changing the bundled catalog, skills, or learning progress. An unknown or damaged save remains untouched and makes the section read-only; a failed write can be retried without reapplying the mutation.
 
@@ -100,6 +107,8 @@ On a touch device the panel uses a 960×540 reference resolution and at least 56
 
 Five design styles (`look-calm`, `look-city`, `look-manga`, `look-neon`, `look-race`; all but Calm also carry `look-poster`) are classes on the app root beside the colour theme class, so any style works with any of the ten themes. Settings opens with the style cards, then the colour cards; both apply at once and are saved. Each style sets its own fonts through `--font-text`, `--font-strong`, `--font-title` and `--font-display`.
 
+Settings offers a text size of 100%, 115% or 130% (`text-100`, `text-115`, `text-130` on the app root), applied at once and saved. It scales font sizes only, so every `font-size` in `Everyday.uss` uses an `--fs-*` variable. Controls must wrap or scroll instead of clipping at 960x540 and 600x720. A compact window shorter than 600 widens the rail and hides the brand there, so the host's story fits.
+
 Themes share one structure: the theme scene fills the window, panels are 95% opaque with a thin light edge and a 20 px radius, and one saturated accent marks the selected section and the main action. Today is one main panel (topic, plan, time, Start) beside a large character, with progress and the theme of the week below. The rail has a direct "Оформление" button and Subject cards show an illustrated cover with a character and differ by cover, icon, title and progress; in Calm they stay neutral without a cover. Text never sits on an illustration without a solid surface, and backdrop tones are generated to keep secondary text at 4.5:1. Fonts by style: Calm and Race use Exo 2 and Inter; Anime city uses Rubik and M PLUS Rounded; Manga uses Dela Gothic One and Fira Sans; Neon uses Tektur and Fira Sans. The companion in the rail is 160 px, 112 px on compact widths.
 
 The Today host (a person or the fox, never both) speaks in a bubble at the top of the scene; the bubble and the figure show the next story. In a lesson, a mission, the result and the reading and word screens the only host stands in the left rail with a name and a bubble above, so it stays visible while the task scrolls and controls never shift. Pressing it shows another story. The fox props ignore the pointer. Use one accent per theme; pair semantic colors with an icon or text. Enabled body text and control labels must meet a measured contrast ratio of at least 4.5:1 in every theme. Choice feedback uses `✓` for the correct option and `×` for a selected incorrect option; matching uses `✓` for a found pair and a brief `×` for a mismatch. These cues remain distinct without color. Do not cover the screen in bright red when an answer is wrong. Typography hierarchy: headings 24–30, body text 16–20 and English dialogue 20–26 logical px; verify actual DPI scaling and `PanelSettings`. Provide adequate touch targets and contrast, and ensure English apostrophes and Cyrillic are legible. Optional animations may last 120–220 ms but must not delay input. Explain why disabled buttons are unavailable instead of simply hiding them.
@@ -116,6 +125,8 @@ The Today host (a person or the fox, never both) speaks in a bubble at the top o
   “Ввести с клавиатуры” and “Собрать из блоков” switch the current card. “Убрать последнее” and keyboard focus keep working without dragging.
 - English answer fields turn off autocorrection and ask for a Latin keyboard. On a touch keyboard the screen is lifted above it
   and the back header and secondary actions are hidden, so the question and Check stay visible.
+- “Найдите ошибку” shows the faulty sentence as tiles. A tap or Enter on a tile marks it and opens a field named after that word;
+  Check stays disabled until a word is marked. Feedback shows the learner's sentence beside the correct one.
 - After a wrong typed or assembled answer, show “Ваш ответ” above the closest authored answer and underline the differing words in both.
 - After a multiple-choice submission, show `✓` on the correct option and `×` on the selected incorrect option. In matching, show `✓` on a found pair and `×` briefly on a mismatch; symbols supplement, rather than depend on, theme colors.
 - Show one primary button per screen. Do not display all statistics and filters at once. Phrase entry must support paste, deletion, a standard apostrophe and keyboard input.

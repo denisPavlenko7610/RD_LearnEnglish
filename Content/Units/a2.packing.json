@@ -76,6 +76,7 @@
       "hint": "После are поставьте слово, обозначающее нужное количество.",
       "explanation": "После are слово enough само выражает достаточность.",
       "dialogue": "Al: Do we have enough water?\n\nYou: Yes, two bottles should be fine.\n\nAl: Great. Let’s leave.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -553,6 +554,7 @@
       "id": "a2.packing.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We have too much bags. Исправьте фразу.",
+      "faulty": "We have too much bags.",
       "answers": [
         "We have too many bags"
       ],
@@ -566,6 +568,7 @@
       "id": "a2.packing.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I have too many luggage. Исправьте фразу.",
+      "faulty": "I have too many luggage.",
       "answers": [
         "I have too much luggage"
       ],

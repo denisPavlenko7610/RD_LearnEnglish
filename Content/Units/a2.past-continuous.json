@@ -473,6 +473,7 @@
       "id": "a2.past-continuous.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I was work when you called. Исправьте глагол.",
+      "faulty": "I was work when you called.",
       "answers": [
         "I was working when you called"
       ],
@@ -486,6 +487,7 @@
       "id": "a2.past-continuous.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She was cook when the phone rang. Исправьте фразу.",
+      "faulty": "She was cook when the phone rang.",
       "answers": [
         "She was cooking when the phone rang"
       ],
@@ -653,6 +655,7 @@
       "hint": "Процесс назван после слов I was.",
       "explanation": "Майя говорит: I was cooking. Она готовила.",
       "dialogue": "You: I called you last night, Maya. Why did you not answer?\n\nMaya: I was cooking and the radio was loud.\n\nYou: Did you leave a box at my door?\n\nMaya: A box? Ask me on Saturday!",
+      "arrange": true,
       "lesson": 4,
       "stage": "use"
     },

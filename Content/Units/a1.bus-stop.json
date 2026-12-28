@@ -88,6 +88,7 @@
       "hint": "Does this bus go to …? — «Этот автобус едет до …?». После does используйте go. Get off означает «выйти из транспорта».",
       "explanation": "At the next stop — на следующей остановке.",
       "dialogue": "You: Does this bus go to the museum?\n\nDriver: Yes. Get off at the next stop.\n\nYou: Thanks!",
+      "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
@@ -592,6 +593,7 @@
       "id": "a1.bus-stop.14",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Does this bus goes to the station? Исправьте только форму глагола.",
+      "faulty": "Does this bus goes to the station?",
       "answers": [
         "Does this bus go to the station?"
       ],

@@ -3,10 +3,66 @@
     --font-strong: url("project://database/Assets/_Project/Art/Fonts/Inter-SemiBold.ttf");
     --font-title: url("project://database/Assets/_Project/Art/Fonts/Exo2-Bold.ttf");
     --font-display: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
-    font-size: 17px;
+    font-size: var(--fs-17);
     height: 100%;
     background-color: #e6ddd0;
     -unity-font-definition: var(--font-text);
+}
+
+.app.text-115 {
+    --fs-11: 13px;
+    --fs-12: 14px;
+    --fs-13: 15px;
+    --fs-14: 16px;
+    --fs-15: 17px;
+    --fs-16: 18px;
+    --fs-17: 20px;
+    --fs-18: 21px;
+    --fs-19: 22px;
+    --fs-20: 23px;
+    --fs-21: 24px;
+    --fs-22: 25px;
+    --fs-24: 28px;
+    --fs-25: 29px;
+    --fs-26: 30px;
+    --fs-27: 31px;
+    --fs-28: 32px;
+    --fs-30: 35px;
+    --fs-31: 36px;
+    --fs-32: 37px;
+    --fs-34: 39px;
+    --fs-36: 41px;
+    --fs-38: 44px;
+    --fs-40: 46px;
+    font-size: var(--fs-17);
+}
+
+.app.text-130 {
+    --fs-11: 14px;
+    --fs-12: 16px;
+    --fs-13: 17px;
+    --fs-14: 18px;
+    --fs-15: 20px;
+    --fs-16: 21px;
+    --fs-17: 22px;
+    --fs-18: 23px;
+    --fs-19: 25px;
+    --fs-20: 26px;
+    --fs-21: 27px;
+    --fs-22: 29px;
+    --fs-24: 31px;
+    --fs-25: 33px;
+    --fs-26: 34px;
+    --fs-27: 35px;
+    --fs-28: 36px;
+    --fs-30: 39px;
+    --fs-31: 40px;
+    --fs-32: 42px;
+    --fs-34: 44px;
+    --fs-36: 47px;
+    --fs-38: 49px;
+    --fs-40: 52px;
+    font-size: var(--fs-17);
 }
 
 .app.theme-midnight, .theme-card.theme-midnight {
@@ -370,7 +426,7 @@
     -unity-text-align: middle-left;
     background-color: transparent;
     color: var(--text-2);
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .navigation-tab.selected, .navigation-tab.selected:hover {
@@ -392,7 +448,7 @@
 }
 
 .brand {
-    font-size: 16px;
+    font-size: var(--fs-16);
     letter-spacing: 0;
     -unity-font-definition: var(--font-strong);
 }
@@ -409,7 +465,7 @@ Label {
 
 .small, .status {
     color: var(--text-3);
-    font-size: 14px;
+    font-size: var(--fs-14);
 }
 
 .status {
@@ -417,19 +473,19 @@ Label {
 }
 
 .eyebrow {
-    font-size: 13px;
+    font-size: var(--fs-13);
     letter-spacing: 0;
     color: var(--accent-text);
     -unity-font-definition: var(--font-strong);
 }
 
 .card-title {
-    font-size: 19px;
+    font-size: var(--fs-19);
     -unity-font-definition: var(--font-strong);
 }
 
 .pill {
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
     background-color: var(--accent-soft);
@@ -446,7 +502,7 @@ Button {
     margin: 3px;
     background-color: var(--surface-2);
     color: var(--text);
-    font-size: 16px;
+    font-size: var(--fs-16);
     -unity-text-align: middle-center;
     white-space: normal;
     transition-duration: 140ms;
@@ -490,7 +546,7 @@ Button:disabled {
     color: var(--on-accent);
     border-color: var(--accent);
     min-height: 50px;
-    font-size: 17px;
+    font-size: var(--fs-17);
     -unity-font-definition: var(--font-strong);
 }
 
@@ -506,7 +562,7 @@ Button:disabled {
     border-color: var(--cta);
     min-height: 52px;
     padding: 10px 26px;
-    font-size: 17px;
+    font-size: var(--fs-17);
     -unity-font-definition: var(--font-strong);
     border-radius: 14px;
 }
@@ -522,7 +578,7 @@ Button:disabled {
     border-color: transparent;
     color: var(--text-2);
     min-height: 40px;
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .ghost:hover, .ghost:active {
@@ -533,7 +589,7 @@ Button:disabled {
 
 .header-button {
     min-height: 40px;
-    font-size: 14px;
+    font-size: var(--fs-14);
     padding: 6px 18px;
     margin: 0;
     border-radius: 20px;
@@ -597,13 +653,13 @@ Button:disabled {
 }
 
 .headline {
-    font-size: 36px;
+    font-size: var(--fs-36);
     -unity-font-definition: var(--font-strong);
     margin-bottom: 12px;
 }
 
 .subtitle {
-    font-size: 17px;
+    font-size: var(--fs-17);
     color: var(--text-2);
     margin-bottom: 26px;
 }
@@ -649,7 +705,7 @@ Button:disabled {
 }
 
 .stat-value {
-    font-size: 32px;
+    font-size: var(--fs-32);
     -unity-font-definition: var(--font-strong);
 }
 
@@ -662,7 +718,7 @@ Button:disabled {
 }
 
 .stat-label {
-    font-size: 13px;
+    font-size: var(--fs-13);
     color: var(--text-3);
     margin-top: 2px;
 }
@@ -710,7 +766,7 @@ Button:disabled {
 }
 
 .topic-level {
-    font-size: 13px;
+    font-size: var(--fs-13);
     color: var(--text);
     -unity-font-definition: var(--font-strong);
     letter-spacing: 0;
@@ -894,7 +950,7 @@ Button:disabled {
 .subject-name {
     flex-grow: 1;
     flex-shrink: 1;
-    font-size: 17px;
+    font-size: var(--fs-17);
     -unity-font-definition: var(--font-strong);
     color: var(--text);
 }
@@ -905,13 +961,13 @@ Button:disabled {
     border-radius: 12px;
     background-color: var(--accent-soft);
     color: var(--accent-text);
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
 }
 
 .subject-range, .subject-evidence {
     margin-top: 4px;
-    font-size: 13px;
+    font-size: var(--fs-13);
     color: var(--text-3);
 }
 
@@ -950,7 +1006,7 @@ Button:disabled {
 .ladder-level {
     width: 64px;
     flex-shrink: 0;
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
 }
@@ -958,7 +1014,7 @@ Button:disabled {
 .ladder-title {
     flex-grow: 1;
     flex-shrink: 1;
-    font-size: 15px;
+    font-size: var(--fs-15);
     color: var(--text);
 }
 
@@ -968,13 +1024,13 @@ Button:disabled {
     border-radius: 10px;
     background-color: var(--accent-soft);
     color: var(--accent-text);
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
 }
 
 .ladder-evidence {
     margin-left: 10px;
-    font-size: 13px;
+    font-size: var(--fs-13);
     color: var(--text-3);
 }
 
@@ -983,7 +1039,7 @@ Button:disabled {
 }
 
 .topic-filters Button {
-    font-size: 14px;
+    font-size: var(--fs-14);
     padding: 7px 15px;
     min-height: 38px;
     border-radius: 19px;
@@ -1006,7 +1062,7 @@ Button:disabled {
     padding: 14px 16px;
     min-height: 72px;
     margin: 0 3px 10px;
-    font-size: 19px;
+    font-size: var(--fs-19);
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
@@ -1033,10 +1089,42 @@ Button:disabled {
 }
 
 .assembly Button.word-token {
-    font-size: 18px;
+    font-size: var(--fs-18);
     min-width: 50px;
     border-radius: 14px;
     background-color: var(--surface-3);
+}
+
+.mistake-fix {
+    color: var(--text-2);
+    white-space: normal;
+    margin: 6px 3px;
+}
+
+.assembly Button.order-line {
+    height: auto;
+    min-height: 44px;
+    margin: 3px;
+    padding: 8px 14px;
+    white-space: normal;
+    -unity-text-align: middle-left;
+    font-size: var(--fs-15);
+    border-radius: 14px;
+    background-color: var(--surface-3);
+}
+
+.order-answer {
+    margin-bottom: 10px;
+    padding: 4px;
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: var(--accent-soft);
+}
+
+.order-empty {
+    color: var(--text-2);
+    white-space: normal;
+    margin: 6px 8px;
 }
 
 .assembly #assemblyUndo {
@@ -1059,7 +1147,7 @@ Button:disabled {
     margin: 4px 0;
     padding: 12px 16px;
     border-radius: 16px;
-    font-size: 18px;
+    font-size: var(--fs-18);
     white-space: normal;
     -unity-text-align: middle-left;
 }
@@ -1095,13 +1183,13 @@ Button:disabled {
     flex-shrink: 0;
     margin-left: 8px;
     min-width: 20px;
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-font-definition: var(--font-strong);
     -unity-text-align: middle-center;
 }
 
 .topic-title {
-    font-size: 30px;
+    font-size: var(--fs-30);
     -unity-font-definition: var(--font-strong);
     margin-bottom: 8px;
 }
@@ -1117,18 +1205,18 @@ Button:disabled {
     border-radius: 10px;
     padding: 5px 11px;
     margin-bottom: 10px;
-    font-size: 13px;
+    font-size: var(--fs-13);
     align-self: flex-start;
 }
 
 .rule {
-    font-size: 17px;
+    font-size: var(--fs-17);
     margin: 13px 0;
     color: var(--text-2);
 }
 
 .course .rule {
-    font-size: 15px;
+    font-size: var(--fs-15);
     margin: 17px 0;
 }
 
@@ -1137,14 +1225,14 @@ Button:disabled {
 }
 
 .rule-part-title {
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-style: bold;
     color: var(--accent);
     white-space: normal;
 }
 
 .rule-pattern {
-    font-size: 21px;
+    font-size: var(--fs-21);
     white-space: normal;
     margin-top: 4px;
 }
@@ -1160,7 +1248,7 @@ Button:disabled {
 }
 
 .rule-pair {
-    font-size: 19px;
+    font-size: var(--fs-19);
     margin-top: 4px;
     white-space: normal;
 }
@@ -1237,7 +1325,7 @@ Button:disabled {
 
 .mission-speaker {
     color: var(--accent-text);
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
 }
 
@@ -1299,13 +1387,13 @@ Button:disabled {
 
 .picture-vocabulary-term {
     margin-top: 8px;
-    font-size: 26px;
+    font-size: var(--fs-26);
     -unity-text-align: middle-center;
 }
 
 .picture-vocabulary-meaning {
     margin-bottom: 8px;
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-text-align: middle-center;
 }
 
@@ -1313,10 +1401,38 @@ Button:disabled {
     flex-grow: 1;
     flex-basis: 220px;
     flex-shrink: 1;
+    align-items: flex-start;
+    margin: 0;
+    padding: 4px 8px;
+    background-color: transparent;
+    border-color: transparent;
+    -unity-text-align: middle-left;
+}
+
+.vocabulary-speak {
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    min-height: 46px;
+    padding: 0;
+}
+
+.vocabulary-speak-icon {
+    width: 22px;
+    height: 22px;
+    background-image: url("project://database/Assets/_Project/Art/Icons/Volume.svg");
+    -unity-background-image-tint-color: var(--accent-text);
+}
+
+.vocabulary-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-basis: 100%;
 }
 
 .vocabulary-term {
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-font-definition: var(--font-strong);
     white-space: normal;
 }
@@ -1359,7 +1475,7 @@ Button:disabled {
 }
 
 .personal-vocabulary-term {
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-font-definition: var(--font-strong);
     white-space: normal;
 }
@@ -1404,7 +1520,7 @@ Button:disabled {
 .story-episode-text {
     background-color: var(--surface-2);
     border-radius: 12px;
-    font-size: 19px;
+    font-size: var(--fs-19);
     margin: 12px 0;
     padding: 18px;
     white-space: normal;
@@ -1455,7 +1571,7 @@ Button:disabled {
 
 .lesson-topic {
     color: var(--text-2);
-    font-size: 16px;
+    font-size: var(--fs-16);
     margin-bottom: 16px;
 }
 
@@ -1465,7 +1581,7 @@ Button:disabled {
     border-radius: 12px;
     padding: 8px 13px;
     margin-bottom: 12px;
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .lesson-details {
@@ -1484,16 +1600,16 @@ Button:disabled {
     border-radius: 12px;
     padding: 6px 13px;
     margin-bottom: 14px;
-    font-size: 13px;
+    font-size: var(--fs-13);
 }
 
 .prompt {
     color: var(--text-3);
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .context {
-    font-size: 26px;
+    font-size: var(--fs-26);
     -unity-font-definition: var(--font-strong);
     margin: 16px 0 18px;
 }
@@ -1511,7 +1627,7 @@ Button:disabled {
     margin: 4px;
     padding: 12px 42px 12px 20px;
     border-radius: 16px;
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-text-align: middle-left;
 }
 
@@ -1542,12 +1658,12 @@ Button:disabled {
 
 TextField {
     margin: 3px 3px 12px;
-    font-size: 19px;
+    font-size: var(--fs-19);
 }
 
 TextField > .unity-text-field__label {
     color: var(--text-3);
-    font-size: 14px;
+    font-size: var(--fs-14);
     margin-bottom: 6px;
 }
 
@@ -1598,7 +1714,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .feedback-title {
-    font-size: 19px;
+    font-size: var(--fs-19);
     -unity-font-definition: var(--font-strong);
     margin-bottom: 8px;
 }
@@ -1612,7 +1728,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .feedback-body {
-    font-size: 16px;
+    font-size: var(--fs-16);
     margin: 4px 0;
     color: var(--text);
 }
@@ -1625,7 +1741,7 @@ TextField:focus .unity-text-field__input {
     padding: 16px 20px;
     margin-top: 12px;
     color: var(--text);
-    font-size: 18px;
+    font-size: var(--fs-18);
 }
 
 .context-image {
@@ -1698,7 +1814,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .theme-name {
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-font-definition: var(--font-strong);
     color: var(--text);
 }
@@ -1709,12 +1825,12 @@ TextField:focus .unity-text-field__input {
     border-radius: 9px;
     background-color: var(--accent-soft);
     color: var(--accent-text);
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
 }
 
 .theme-note {
-    font-size: 13px;
+    font-size: var(--fs-13);
     color: var(--text-3);
     margin-top: 2px;
 }
@@ -1752,7 +1868,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .headline {
-    font-size: 31px;
+    font-size: var(--fs-31);
 }
 
 .compact .illustrated-hero {
@@ -1765,11 +1881,11 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .topic-preview .topic-title {
-    font-size: 24px;
+    font-size: var(--fs-24);
 }
 
 .compact .context {
-    font-size: 22px;
+    font-size: var(--fs-22);
 }
 
 
@@ -1778,7 +1894,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .stat-value {
-    font-size: 26px;
+    font-size: var(--fs-26);
 }
 
 .compact .theme-card {
@@ -2123,7 +2239,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .short .headline {
-    font-size: 30px;
+    font-size: var(--fs-30);
 }
 
 .touch Button {
@@ -2131,7 +2247,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .touch .small, .touch .status, .touch .stat-label {
-    font-size: 16px;
+    font-size: var(--fs-16);
 }
 
 .touch .unity-scroller--vertical {
@@ -2139,7 +2255,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .rail .brand {
-    font-size: 13px;
+    font-size: var(--fs-13);
 }
 
 .compact .rail .brand-mark {
@@ -2233,7 +2349,7 @@ TextField:focus .unity-text-field__input {
     margin-left: 10px;
     white-space: normal;
     -unity-text-align: middle-left;
-    font-size: 16px;
+    font-size: var(--fs-16);
     -unity-font-definition: var(--font-strong);
 }
 
@@ -2288,7 +2404,7 @@ TextField:focus .unity-text-field__input {
 
 .navigation-tab {
     padding-left: 46px;
-    font-size: 16px;
+    font-size: var(--fs-16);
 }
 
 .nav-icon {
@@ -2536,7 +2652,7 @@ TextField:focus .unity-text-field__input {
 
 .fox-say {
     color: var(--text);
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .lesson-companion {
@@ -2565,7 +2681,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .fox-say {
-    font-size: 13px;
+    font-size: var(--fs-13);
 }
 
 .lesson-done {
@@ -2729,13 +2845,13 @@ TextField:focus .unity-text-field__input {
 
 .milestone-name {
     margin-top: 8px;
-    font-size: 14px;
+    font-size: var(--fs-14);
     -unity-text-align: middle-center;
     color: var(--text);
 }
 
 .milestone-value {
-    font-size: 13px;
+    font-size: var(--fs-13);
     color: var(--text-3);
 }
 
@@ -2771,7 +2887,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .reward-title {
-    font-size: 18px;
+    font-size: var(--fs-18);
     -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
 }
@@ -2990,7 +3106,7 @@ TextField:focus .unity-text-field__input {
     padding: 0;
     border-radius: 11px;
     -unity-text-align: middle-center;
-    font-size: 15px;
+    font-size: var(--fs-15);
     -unity-font-definition: var(--font-strong);
     color: var(--accent-text);
     background-color: var(--accent-soft);
@@ -3162,7 +3278,7 @@ TextField:focus .unity-text-field__input {
     border-color: var(--line-hi);
     background-color: rgba(0, 0, 0, 0);
     color: var(--text-2);
-    font-size: 13px;
+    font-size: var(--fs-13);
 }
 
 .choices Button {
@@ -3227,7 +3343,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .fox-say {
-    font-size: 14px;
+    font-size: var(--fs-14);
 }
 
 .fox-head {
@@ -3485,12 +3601,12 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .rail .header-button {
-    padding: 6px 4px 6px 28px;
-    font-size: 11px;
+    padding: 6px 0 6px 22px;
+    font-size: var(--fs-11);
 }
 
 .compact .rail .header-button .nav-icon {
-    left: 6px;
+    left: 3px;
     width: 16px;
     height: 16px;
 }
@@ -3506,13 +3622,13 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .rail .navigation-tab {
-    padding: 7px 4px 7px 34px;
-    font-size: 13px;
+    padding: 7px 0 7px 30px;
+    font-size: var(--fs-13);
 }
 
 .compact .rail .navigation-tab .nav-icon {
     position: absolute;
-    left: 8px;
+    left: 4px;
     margin: 0;
 }
 
@@ -3568,7 +3684,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster #headline {
-    font-size: 38px;
+    font-size: var(--fs-38);
     margin-bottom: 4px;
     white-space: normal;
 }
@@ -3582,7 +3698,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster .hero-copy .card-title {
-    font-size: 16px;
+    font-size: var(--fs-16);
 }
 
 .look-poster .hero-actions {
@@ -3593,7 +3709,7 @@ TextField:focus .unity-text-field__input {
     min-height: 60px;
     padding: 10px 40px;
     border-radius: 16px;
-    font-size: 21px;
+    font-size: var(--fs-21);
     -unity-font-definition: url("project://database/Assets/_Project/Art/Fonts/Exo2-ExtraBoldItalic.ttf");
 }
 
@@ -3649,7 +3765,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .look-poster #headline {
-    font-size: 34px;
+    font-size: var(--fs-34);
 }
 
 .compact .look-poster .hero-character {
@@ -3669,16 +3785,16 @@ TextField:focus .unity-text-field__input {
 }
 
 .short .look-poster #headline {
-    font-size: 28px;
+    font-size: var(--fs-28);
 }
 
 .short #headline {
-    font-size: 26px;
+    font-size: var(--fs-26);
     margin-bottom: 4px;
 }
 
 .short #subtitle {
-    font-size: 15px;
+    font-size: var(--fs-15);
     margin-bottom: 8px;
 }
 
@@ -3876,7 +3992,7 @@ TextField:focus .unity-text-field__input {
     border-radius: 6px;
     background-color: var(--surface);
     color: var(--text);
-    font-size: 17px;
+    font-size: var(--fs-17);
     -unity-font-definition: var(--font-display);
 }
 
@@ -3913,7 +4029,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster .page-banner-copy .topic-title {
-    font-size: 40px;
+    font-size: var(--fs-40);
     white-space: normal;
 }
 
@@ -4026,7 +4142,7 @@ TextField:focus .unity-text-field__input {
 
 .look-poster .subject-name {
     white-space: normal;
-    font-size: 17px;
+    font-size: var(--fs-17);
     -unity-font-definition: var(--font-title);
 }
 
@@ -4101,7 +4217,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster .card-title {
-    font-size: 21px;
+    font-size: var(--fs-21);
 }
 
 .look-poster .stat-value {
@@ -4130,12 +4246,12 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster .context {
-    font-size: 32px;
+    font-size: var(--fs-32);
     -unity-font-definition: var(--font-strong);
 }
 
 .compact .look-poster .context {
-    font-size: 25px;
+    font-size: var(--fs-25);
 }
 
 .look-poster .choices Button {
@@ -4143,7 +4259,7 @@ TextField:focus .unity-text-field__input {
     padding-left: 72px;
     border-width: 2px;
     border-radius: 16px;
-    font-size: 20px;
+    font-size: var(--fs-20);
 }
 
 .look-poster .choices Button:hover {
@@ -4158,17 +4274,17 @@ TextField:focus .unity-text-field__input {
     border-radius: 12px;
     background-color: var(--accent);
     color: var(--on-accent);
-    font-size: 19px;
+    font-size: var(--fs-19);
     -unity-font-definition: var(--font-display);
 }
 
 .look-poster #lessonIntro .feedback-title, .look-poster #lessonDone .feedback-title {
-    font-size: 28px;
+    font-size: var(--fs-28);
     -unity-font-definition: var(--font-display);
 }
 
 .look-poster #modelPhrase {
-    font-size: 24px;
+    font-size: var(--fs-24);
     -unity-font-definition: var(--font-strong);
 }
 
@@ -4191,7 +4307,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-poster .feedback .feedback-title {
-    font-size: 24px;
+    font-size: var(--fs-24);
     -unity-font-definition: var(--font-display);
 }
 
@@ -4205,7 +4321,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .look-poster .page-banner-copy .topic-title {
-    font-size: 30px;
+    font-size: var(--fs-30);
 }
 
 .compact .look-poster .banner-character {
@@ -4278,31 +4394,31 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-manga #headline {
-    font-size: 38px;
+    font-size: var(--fs-38);
 }
 
 .compact .look-manga #headline {
-    font-size: 27px;
+    font-size: var(--fs-27);
 }
 
 .look-manga .page-banner-copy .topic-title {
-    font-size: 34px;
+    font-size: var(--fs-34);
 }
 
 .compact .look-manga .page-banner-copy .topic-title {
-    font-size: 25px;
+    font-size: var(--fs-25);
 }
 
 .look-manga .card-title {
-    font-size: 18px;
+    font-size: var(--fs-18);
 }
 
 .look-manga .subject-name {
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .look-manga .primary {
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .look-manga .prompt {
@@ -4349,7 +4465,7 @@ TextField:focus .unity-text-field__input {
 
 .look-card .theme-name {
     margin-right: 9px;
-    font-size: 16px;
+    font-size: var(--fs-16);
     -unity-font-definition: var(--font-title);
 }
 
@@ -4498,11 +4614,11 @@ TextField:focus .unity-text-field__input {
 .look-sample {
     left: 4px;
     padding: 2px 6px;
-    font-size: 14px;
+    font-size: var(--fs-14);
 }
 
 .look-card.look-manga .look-sample, .look-card.look-manga .theme-name {
-    font-size: 13px;
+    font-size: var(--fs-13);
 }
 
 .look-card .theme-name {
@@ -4604,11 +4720,11 @@ TextField:focus .unity-text-field__input {
 }
 
 .look-neon #headline {
-    font-size: 40px;
+    font-size: var(--fs-40);
 }
 
 .compact .look-neon #headline {
-    font-size: 30px;
+    font-size: var(--fs-30);
 }
 
 .hero-talk, .hero-talk:hover, .hero-talk:active {
@@ -4639,14 +4755,14 @@ TextField:focus .unity-text-field__input {
 
 .hero-talk-name {
     color: var(--accent-text);
-    font-size: 13px;
+    font-size: var(--fs-13);
     -unity-font-definition: var(--font-strong);
     -unity-text-align: upper-left;
 }
 
 .hero-talk-text {
     color: var(--text);
-    font-size: 14px;
+    font-size: var(--fs-14);
     white-space: normal;
     -unity-text-align: upper-left;
     -unity-font-definition: var(--font-text);
@@ -4660,7 +4776,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .hero-talk-text {
-    font-size: 12px;
+    font-size: var(--fs-12);
 }
 
 .compact .look-poster .hero-character {
@@ -4992,6 +5108,7 @@ TextField:focus .unity-text-field__input {
 
 .compact .welcome-tiles {
     flex-direction: column;
+    flex-wrap: nowrap;
 }
 
 .compact .welcome-tile {
@@ -5004,7 +5121,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .look-race .subject-name {
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .compact .look-poster .intro .hero-fox {
@@ -5065,7 +5182,7 @@ TextField:focus .unity-text-field__input {
     border-color: var(--line-hi);
     background-color: var(--surface-2);
     color: var(--text);
-    font-size: 15px;
+    font-size: var(--fs-15);
 }
 
 .subject-all:hover, .topic-result:hover {
@@ -5111,14 +5228,14 @@ TextField:focus .unity-text-field__input {
 }
 
 .tool-name {
-    font-size: 16px;
+    font-size: var(--fs-16);
     -unity-font-definition: var(--font-strong);
     color: var(--text);
 }
 
 .tool-note {
     margin-top: 2px;
-    font-size: 14px;
+    font-size: var(--fs-14);
     color: var(--text-2);
 }
 
@@ -5155,6 +5272,7 @@ TextField:focus .unity-text-field__input {
 
 .look-calm .subject-range, .look-calm .subject-evidence {
     white-space: normal;
+    flex-shrink: 0;
 }
 
 .compact .look-calm .subject-card {
@@ -5300,7 +5418,7 @@ TextField:focus .unity-text-field__input {
 .adventure-text {
     margin-top: 4px;
     color: var(--text);
-    font-size: 20px;
+    font-size: var(--fs-20);
     white-space: normal;
 }
 
@@ -5316,7 +5434,7 @@ TextField:focus .unity-text-field__input {
 .adventure-prompt {
     margin: 16px 0 10px;
     color: var(--text);
-    font-size: 17px;
+    font-size: var(--fs-17);
     white-space: normal;
 }
 
@@ -5342,6 +5460,26 @@ TextField:focus .unity-text-field__input {
     border-radius: 4px;
 }
 
+.compact.short .rail {
+    width: 164px;
+}
+
+.compact.short .rail-brand {
+    display: none;
+}
+
+.daily-word-reminder > .small, .weekly-review > .small, .stat > .stat-label {
+    margin-right: 6px;
+}
+
+.compact .app.text-130 .course-roadmap-heading {
+    min-height: 64px;
+}
+
+.compact .app.text-130 .roadmap-unit-title {
+    align-self: stretch;
+}
+
 .short .lesson-companion {
     flex-shrink: 1;
     overflow: hidden;
@@ -5355,7 +5493,7 @@ TextField:focus .unity-text-field__input {
 }
 
 .short .lesson-companion .fox-say {
-    font-size: 11px;
+    font-size: var(--fs-11);
 }
 
 .short .lesson-companion .fox-button {
@@ -5409,6 +5547,378 @@ TextField:focus .unity-text-field__input {
 }
 
 .keyboard-open .context {
-    font-size: 18px;
+    font-size: var(--fs-18);
     margin: 4px 0;
+}
+
+.partner-zoya {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaNeutral.png");
+}
+
+.partner-zoya.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaHappy.png");
+}
+
+.partner-zoya.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaWorried.png");
+}
+
+.partner-zoya.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaLaugh.png");
+}
+
+.partner-zoya.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaShy.png");
+}
+
+.partner-zoya.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaSurprised.png");
+}
+
+.partner-zoya.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaThinking.png");
+}
+
+.partner-zoya.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaProud.png");
+}
+
+.partner-zoya.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ZoyaNeutral.png");
+}
+
+.partner-vera {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraNeutral.png");
+}
+
+.partner-vera.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraHappy.png");
+}
+
+.partner-vera.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraWorried.png");
+}
+
+.partner-vera.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraLaugh.png");
+}
+
+.partner-vera.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraShy.png");
+}
+
+.partner-vera.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraSurprised.png");
+}
+
+.partner-vera.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraThinking.png");
+}
+
+.partner-vera.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraProud.png");
+}
+
+.partner-vera.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/VeraNeutral.png");
+}
+
+.partner-lada {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaNeutral.png");
+}
+
+.partner-lada.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaHappy.png");
+}
+
+.partner-lada.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaWorried.png");
+}
+
+.partner-lada.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaLaugh.png");
+}
+
+.partner-lada.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaShy.png");
+}
+
+.partner-lada.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaSurprised.png");
+}
+
+.partner-lada.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaThinking.png");
+}
+
+.partner-lada.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaProud.png");
+}
+
+.partner-lada.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/LadaNeutral.png");
+}
+
+.partner-dina {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaNeutral.png");
+}
+
+.partner-dina.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaHappy.png");
+}
+
+.partner-dina.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaWorried.png");
+}
+
+.partner-dina.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaLaugh.png");
+}
+
+.partner-dina.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaShy.png");
+}
+
+.partner-dina.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaSurprised.png");
+}
+
+.partner-dina.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaThinking.png");
+}
+
+.partner-dina.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaProud.png");
+}
+
+.partner-dina.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/DinaNeutral.png");
+}
+
+.partner-timur {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurNeutral.png");
+}
+
+.partner-timur.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurHappy.png");
+}
+
+.partner-timur.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurWorried.png");
+}
+
+.partner-timur.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurLaugh.png");
+}
+
+.partner-timur.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurShy.png");
+}
+
+.partner-timur.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurSurprised.png");
+}
+
+.partner-timur.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurThinking.png");
+}
+
+.partner-timur.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurProud.png");
+}
+
+.partner-timur.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/TimurNeutral.png");
+}
+
+.partner-mark {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkNeutral.png");
+}
+
+.partner-mark.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkHappy.png");
+}
+
+.partner-mark.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkWorried.png");
+}
+
+.partner-mark.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkLaugh.png");
+}
+
+.partner-mark.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkShy.png");
+}
+
+.partner-mark.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkSurprised.png");
+}
+
+.partner-mark.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkThinking.png");
+}
+
+.partner-mark.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkProud.png");
+}
+
+.partner-mark.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/MarkNeutral.png");
+}
+
+.partner-arsen {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenNeutral.png");
+}
+
+.partner-arsen.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenHappy.png");
+}
+
+.partner-arsen.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenWorried.png");
+}
+
+.partner-arsen.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenLaugh.png");
+}
+
+.partner-arsen.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenShy.png");
+}
+
+.partner-arsen.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenSurprised.png");
+}
+
+.partner-arsen.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenThinking.png");
+}
+
+.partner-arsen.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenProud.png");
+}
+
+.partner-arsen.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/ArsenNeutral.png");
+}
+
+.partner-selma {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaNeutral.png");
+}
+
+.partner-selma.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaHappy.png");
+}
+
+.partner-selma.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaWorried.png");
+}
+
+.partner-selma.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaLaugh.png");
+}
+
+.partner-selma.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaShy.png");
+}
+
+.partner-selma.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaSurprised.png");
+}
+
+.partner-selma.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaThinking.png");
+}
+
+.partner-selma.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaProud.png");
+}
+
+.partner-selma.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/SelmaNeutral.png");
+}
+
+.partner-hugo {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoNeutral.png");
+}
+
+.partner-hugo.partner-happy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoHappy.png");
+}
+
+.partner-hugo.partner-worried {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoWorried.png");
+}
+
+.partner-hugo.partner-mood-laugh {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoLaugh.png");
+}
+
+.partner-hugo.partner-mood-shy {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoShy.png");
+}
+
+.partner-hugo.partner-mood-surprised {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoSurprised.png");
+}
+
+.partner-hugo.partner-mood-thinking {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoThinking.png");
+}
+
+.partner-hugo.partner-mood-proud {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoProud.png");
+}
+
+.partner-hugo.partner-mood-determined {
+    background-image: url("project://database/Assets/_Project/Art/Characters/HugoNeutral.png");
+}
+
+.compact .app.text-130 .rail .navigation-tab {
+    padding-left: 29px;
+    padding-right: 0;
+}
+
+.app.text-115 .course-roadmap-row {
+    height: 116px;
+}
+
+.app.text-130 .course-roadmap-row {
+    height: 132px;
+}
+
+.app.text-115 .progress-skill-card {
+    height: 270px;
+}
+
+.app.text-130 .progress-skill-card {
+    height: 300px;
+}
+
+.compact .app.text-130 .rail .theme-button {
+    flex-shrink: 0;
+}
+
+.compact .app.text-130 .rail .lesson-companion {
+    flex-shrink: 0;
+}
+
+.compact .app.text-130 .rail .lesson-companion .fox-say {
+    font-size: var(--fs-11);
+}
+
+.compact .app.text-130 .rail .lesson-companion .fox-bubble {
+    padding: 5px 6px;
+    flex-shrink: 0;
+}
+
+.compact .app.text-130 .rail .lesson-companion .fox-button {
+    width: 68px;
+    height: 68px;
+}
+
+.assembly Button.word-token.mistake-picked, .assembly Button.word-token.mistake-picked:hover {
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
 }

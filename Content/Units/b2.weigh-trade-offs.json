@@ -91,6 +91,7 @@
       "hint": "Разделите краткий обзор и фильтрацию данных между форматами.",
       "explanation": "Рекомендация учитывает разные задачи читателей, не объявляя один формат универсальным.",
       "dialogue": "Maya: The managers want something they can scan before the meeting.\n\nAlex: Operations still needs to compare monthly totals.\n\nMaya: Can one format meet both needs?",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -557,6 +558,7 @@
       "id": "b2.weigh-trade-offs.16",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "This option is easier to read as that one. Исправьте фразу.",
+      "faulty": "This option is easier to read as that one.",
       "answers": [
         "This option is easier to read than that one"
       ],

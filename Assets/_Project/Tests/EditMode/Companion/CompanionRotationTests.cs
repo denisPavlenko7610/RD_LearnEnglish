@@ -75,6 +75,28 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ToldStoriesContinueOnAnotherDay()
+		{
+			var rotation = new CompanionRotation();
+			rotation.ResumeAfter("Nora", 22);
+			rotation.StartDay(200);
+			Assert.That(rotation.NextStory("Nora", 24), Is.EqualTo(23));
+			Assert.That(rotation.NextStory("Nora", 24), Is.Zero);
+		}
+
+		[TestCase("Nora", -1)]
+		[TestCase("Stranger", 3)]
+		public void DamagedPositionFallsBackToTheDate(string host, int story)
+		{
+			var damaged = new CompanionRotation();
+			damaged.ResumeAfter(host, story);
+			damaged.StartDay(200);
+			var fresh = new CompanionRotation();
+			fresh.StartDay(200);
+			Assert.That(damaged.NextStory(host, 24), Is.EqualTo(fresh.NextStory(host, 24)));
+		}
+
+		[Test]
 		public void InvalidArgumentsAreRejected()
 		{
 			var rotation = new CompanionRotation();

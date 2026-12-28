@@ -50,6 +50,18 @@ namespace LearnEnglish.Core
 		public static string ClassName(string id) => ClassPrefix + id;
 	}
 
+	public static class TextScales
+	{
+		public const int Default = 100;
+		public const string ClassPrefix = "text-";
+
+		public static int[] All => new[] { Default, 115, 130 };
+
+		public static bool IsKnown(int percent) => Array.IndexOf(All, percent) >= 0;
+
+		public static string ClassName(int percent) => ClassPrefix + percent;
+	}
+
 	[Serializable]
 	public sealed class DifficultyAnswer
 	{
@@ -134,6 +146,15 @@ namespace LearnEnglish.Core
 	}
 
 	[Serializable]
+	public sealed class StoryPosition
+	{
+		public string host;
+		public int story;
+
+		public StoryPosition Copy() => (StoryPosition)MemberwiseClone();
+	}
+
+	[Serializable]
 	public sealed class AppSettings
 	{
 		public const int CurrentVersion = 1;
@@ -144,6 +165,7 @@ namespace LearnEnglish.Core
 		public string focus = StudyFocus.General;
 		public string lastLearningUtc = string.Empty;
 		public int weeklyGoalMinutes;
+		public int textScale = TextScales.Default;
 		public const int MaxDifficultyAnswers = 60;
 		public bool welcomed;
 		public bool dailyWordReminderEnabled;
@@ -153,10 +175,11 @@ namespace LearnEnglish.Core
 		public bool soundsEnabled = true;
 		public bool motionEnabled = true;
 		public WeeklyThemeProgress weeklyTheme = new();
+		public List<StoryPosition> stories = new();
 
 		public void Validate()
 		{
-			if (version != CurrentVersion || !AppThemes.IsKnown(theme) || !AppLooks.IsKnown(look))
+			if (version != CurrentVersion || !AppThemes.IsKnown(theme) || !AppLooks.IsKnown(look) || !TextScales.IsKnown(textScale))
 				throw new ArgumentException("Unsupported or invalid settings.");
 
 			if (Array.IndexOf(WeeklyGoalOptions, weeklyGoalMinutes) < 0 ||
@@ -191,6 +214,9 @@ namespace LearnEnglish.Core
 				: difficulty.Select(x => x.Copy()).ToList();
 			copy.ads = ads == null ? new AdHistory() : ads.Copy();
 			copy.weeklyTheme = weeklyTheme == null ? new WeeklyThemeProgress() : weeklyTheme.Copy();
+			copy.stories = stories == null
+				? new List<StoryPosition>()
+				: stories.Where(x => x != null).Select(x => x.Copy()).ToList();
 			return copy;
 		}
 	}

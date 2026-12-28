@@ -552,6 +552,7 @@
       "id": "a2.delivery-update.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Has the parcel arrive yet? Исправьте глагол.",
+      "faulty": "Has the parcel arrive yet?",
       "answers": [
         "Has the parcel arrived yet"
       ],
@@ -669,6 +670,7 @@
       "hint": "Ответ героя в последней реплике.",
       "explanation": "Вы говорите: I will wait at home. Вы будете ждать дома.",
       "dialogue": "Support: Have you checked the tracking number?\n\nYou: Yes. It says out for delivery.\n\nSupport: Then the courier is on the way.\n\nYou: Thanks. I will wait at home.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

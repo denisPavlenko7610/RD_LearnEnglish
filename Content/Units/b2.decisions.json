@@ -81,6 +81,7 @@
       "hint": "Рита предлагает сравнить расходы за целый год.",
       "explanation": "Up front — «сразу, при покупке». Annual costs — годовые расходы. Более низкая стартовая цена может скрывать частые платежи.",
       "dialogue": "Rita: The new supplier is cheaper up front, but they charge for every support call.\n\nDan: In that case, I’d stick with our current supplier. We call support most weeks.\n\nRita: Fair point. Let’s compare the annual costs before we decide.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -444,6 +445,7 @@
       "id": "b2.decisions.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Despite it is expensive, we bought it. Исправьте фразу.",
+      "faulty": "Despite it is expensive, we bought it.",
       "answers": [
         "Although it is expensive, we bought it",
         "Although it was expensive, we bought it",

@@ -483,6 +483,7 @@
       "id": "a2.delays-luggage.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The flight has delayed. Исправьте фразу.",
+      "faulty": "The flight has delayed.",
       "answers": [
         "The flight is delayed",
         "The flight has been delayed"
@@ -656,6 +657,7 @@
       "hint": "Цвет назван в третьей реплике.",
       "explanation": "Сотрудник говорит: It is black. Найденный чемодан чёрный, а ваш зелёный.",
       "dialogue": "Staff: We have found a suitcase from your flight.\n\nYou: What does it look like?\n\nStaff: It is black and has a red label.\n\nYou: Sorry, that is not mine. Mine is green.",
+      "arrange": true,
       "lesson": 4,
       "stage": "use"
     },

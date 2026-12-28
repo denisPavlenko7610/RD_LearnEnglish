@@ -89,6 +89,7 @@
       "hint": "Переспросите о двух состояниях, не предлагая переписывать весь экран.",
       "explanation": "Уточняющий вопрос сохраняет различие, которое обозначила Rina.",
       "dialogue": "Rina: I left a review comment about the empty date filter.\n\nSam: Do you want the page to reject every search without a date?\n\nRina: No, I want the empty filter explained separately from a search with no matches.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -478,6 +479,7 @@
       "id": "b2.code-review-feedback.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I will add a test for check this case. Исправьте фразу.",
+      "faulty": "I will add a test for check this case.",
       "answers": [
         "I will add a test to check this case",
         "I’ll add a test to check this case"

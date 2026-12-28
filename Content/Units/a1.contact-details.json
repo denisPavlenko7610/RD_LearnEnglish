@@ -631,6 +631,7 @@
       "id": "a1.contact-details.14",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "My name are Anna. Исправьте форму be.",
+      "faulty": "My name are Anna.",
       "answers": [
         "My name is Anna"
       ],
@@ -709,6 +710,7 @@
       "hint": "Фамилия стоит после имени Anna.",
       "explanation": "Anna называет фамилию Cole и затем читает её по буквам: C-O-L-E.",
       "dialogue": "Clerk: Hello. What is your name?\n\nYou: Anna Cole.\n\nClerk: How do you spell Cole?\n\nYou: C-O-L-E.",
+      "arrange": true,
       "lesson": 5,
       "stage": "recognise"
     },

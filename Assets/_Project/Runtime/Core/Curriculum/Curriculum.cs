@@ -156,6 +156,24 @@ namespace LearnEnglish.Core
 					{
 						throw new ArgumentException("Invalid distractor tiles for " + exercise.id);
 					}
+					if (exercise.HasFaulty &&
+						(exercise.options.Length > 0 ||
+							exercise.HasTokens ||
+							exercise.HasPairs ||
+							exercise.HasTranscript ||
+							exercise.IsOpenResponse ||
+							SentenceMistake.For(exercise) == null))
+						throw new ArgumentException("Invalid find-the-mistake sentence for " + exercise.id);
+
+					if (exercise.arrange &&
+						(exercise.HasTokens ||
+							exercise.HasPairs ||
+							exercise.HasFaulty ||
+							exercise.HasTranscript ||
+							exercise.openResponse ||
+							ConversationOrder.For(exercise) == null))
+						throw new ArgumentException("Invalid conversation order for " + exercise.id);
+
 					if (exercise.HasPairs &&
 						(exercise.pairs.Length < Exercise.MinPairs ||
 							exercise.pairs.Length > Exercise.MaxPairs ||
@@ -368,6 +386,7 @@ namespace LearnEnglish.Core
 		public const int MaxTiles = MaxTokens + MaxDistractors;
 		public const int MinPairs = 3;
 		public const int MaxPairs = 4;
+		public const int MaxMistakeWords = 12;
 		public string id;
 		public string prompt;
 		public string context;
@@ -380,7 +399,10 @@ namespace LearnEnglish.Core
 		public MatchPair[] pairs;
 		public bool HasPairs => pairs is { Length: > 0 };
 		public bool openResponse;
+		public string faulty;
+		public bool HasFaulty => !string.IsNullOrWhiteSpace(faulty);
 		public string dialogue;
+		public bool arrange;
 		public string transcript;
 		public bool HasTranscript => !string.IsNullOrWhiteSpace(transcript);
 		public ReviewContext reviewContext;

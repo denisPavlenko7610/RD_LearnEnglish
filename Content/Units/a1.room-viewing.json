@@ -85,6 +85,7 @@
       "hint": "There is — когда говорим об одном предмете, there are — о нескольких. В вопросе is или are идёт первым.",
       "explanation": "Перед a fridge в таком вопросе ставят Is there.",
       "dialogue": "Agent: This is the kitchen.\n\nYou: Is there a washing machine?\n\nAgent: Yes, it’s next to the fridge.",
+      "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
@@ -617,6 +618,7 @@
       "id": "a1.room-viewing.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "There is two windows in the room. Исправьте форму be.",
+      "faulty": "There is two windows in the room.",
       "answers": [
         "There are two windows in the room"
       ],

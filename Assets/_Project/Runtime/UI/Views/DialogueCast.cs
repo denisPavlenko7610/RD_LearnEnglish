@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace LearnEnglish
 {
@@ -8,11 +9,21 @@ namespace LearnEnglish
 		private const string LearnerName = "You";
 		private const string PortraitPrefix = "partner-";
 		private const int LongestSpeakerName = 24;
-		private static readonly string[] Women = { "partner-nora", "partner-rin", "partner-lilia" };
-		private static readonly string[] Men = { "partner-jun", "partner-sam", "partner-aravind", "partner-kai" };
+		private static readonly string[] Women =
+		{
+			"partner-nora", "partner-rin", "partner-lilia",
+			"partner-zoya", "partner-vera", "partner-lada", "partner-dina"
+		};
+		private static readonly string[] Men =
+		{
+			"partner-jun", "partner-sam", "partner-aravind", "partner-kai",
+			"partner-timur", "partner-mark", "partner-arsen"
+		};
 		private static readonly string[] Everyone =
 		{
-			"partner-nora", "partner-jun", "partner-rin", "partner-sam", "partner-aravind", "partner-lilia", "partner-kai"
+			"partner-nora", "partner-jun", "partner-rin", "partner-sam", "partner-aravind", "partner-lilia", "partner-kai",
+			"partner-zoya", "partner-vera", "partner-lada", "partner-dina",
+			"partner-timur", "partner-mark", "partner-arsen"
 		};
 		private static readonly HashSet<string> WomenNames = new(StringComparer.Ordinal)
 		{
@@ -28,7 +39,8 @@ namespace LearnEnglish
 			"Sam", "Waiter", "Shop", "Shop assistant", "Clerk", "Staff"
 		};
 
-		internal static IReadOnlyList<string> Portraits => Everyone;
+		internal static IReadOnlyList<string> Portraits { get; } =
+			new List<string>(Everyone) { "partner-selma", "partner-hugo" }.AsReadOnly();
 
 		internal static string CharacterOf(string portrait) => string.IsNullOrEmpty(portrait)
 			? null
@@ -45,7 +57,7 @@ namespace LearnEnglish
 				return "partner-sam";
 
 			string ownPortrait = PortraitOf(speaker);
-			if (Array.IndexOf(Everyone, ownPortrait) >= 0)
+			if (Portraits.Contains(ownPortrait))
 				return ownPortrait;
 
 			string[] group = WomenNames.Contains(speaker) ? Women : MenNames.Contains(speaker) ? Men : Everyone;

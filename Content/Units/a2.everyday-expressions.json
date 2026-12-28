@@ -393,6 +393,7 @@
       "id": "a2.everyday-expressions.03",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I am looking forward to see you. Исправьте фразу.",
+      "faulty": "I am looking forward to see you.",
       "answers": [
         "I am looking forward to seeing you"
       ],
@@ -802,6 +803,7 @@
       "id": "a2.everyday-expressions.11",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We reached the station at time. Замените at на предлог из выражения «вовремя».",
+      "faulty": "We reached the station at time.",
       "answers": [
         "We reached the station on time"
       ],
@@ -1030,6 +1032,7 @@
       "hint": "В ответ на просьбу by + all + means.",
       "explanation": "By all means — охотное согласие.",
       "dialogue": "Lina: Do you mind if I open the window?\n\nAmir: I am fine with that.\n\nLina: Shall I open it now?",
+      "arrange": true,
       "lesson": 7,
       "stage": "use"
     },

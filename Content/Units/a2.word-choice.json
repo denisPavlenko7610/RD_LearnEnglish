@@ -50,6 +50,7 @@
       "id": "a2.word-choice.03",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "It is worth repair. Replace only the form of repair.",
+      "faulty": "It is worth repair.",
       "answers": [
         "It is worth repairing"
       ],
@@ -1026,6 +1027,7 @@
       "hint": "Картой — by card.",
       "explanation": "Способы оплаты: by card и in cash.",
       "dialogue": "Mina: This desk is forty pounds.\n\nLeo: Does delivery cost extra?\n\nMina: No, delivery is included.",
+      "arrange": true,
       "lesson": 7,
       "stage": "use"
     },

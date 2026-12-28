@@ -471,6 +471,7 @@
       "id": "a2.video-calls.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I cannot hear you good. Исправьте фразу.",
+      "faulty": "I cannot hear you good.",
       "answers": [
         "I cannot hear you well",
         "I can't hear you well"
@@ -485,6 +486,7 @@
       "id": "a2.video-calls.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "You are in mute. Исправьте предлог.",
+      "faulty": "You are in mute.",
       "answers": [
         "You are on mute"
       ],
@@ -657,6 +659,7 @@
       "hint": "Действие названо в третьей реплике.",
       "explanation": "Сэм говорит: I will share it again. Он снова покажет экран.",
       "dialogue": "Sam: Can you see my screen?\n\nYou: No, I cannot. It is black.\n\nSam: Wait, I will share it again.\n\nYou: Now I can see it. There are seven names, not six!",
+      "arrange": true,
       "lesson": 4,
       "stage": "use"
     },

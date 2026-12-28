@@ -546,6 +546,7 @@
       "id": "a2.experience.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She has went to the bank. Исправьте глагол.",
+      "faulty": "She has went to the bank.",
       "answers": [
         "She has gone to the bank"
       ],
@@ -660,6 +661,7 @@
       "hint": "Число названо во второй реплике.",
       "explanation": "Том говорит: twice. Он был в Италии два раза.",
       "dialogue": "Anna: Have you ever been to Italy?\n\nTom: Yes, I have. I have been there twice.\n\nAnna: Did you like it?\n\nTom: Yes, I loved it.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

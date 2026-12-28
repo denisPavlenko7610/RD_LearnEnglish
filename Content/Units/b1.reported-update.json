@@ -77,6 +77,7 @@
       "hint": "Учитывайте, кому адресовано сообщение, и согласуйте форму с этим дополнением.",
       "explanation": "Tell → told. Получатель me стоит сразу после глагола.",
       "dialogue": "You: Did you hear from Nina?\n\nRob: Yes, she told me the parcel was ready.\n\nYou: Great. I’ll collect it after lunch.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -455,6 +456,7 @@
       "id": "b1.reported-update.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "He said me that the room was free. Исправьте фразу.",
+      "faulty": "He said me that the room was free.",
       "answers": [
         "He told me that the room was free",
         "He told me the room was free",

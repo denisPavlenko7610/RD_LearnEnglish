@@ -60,6 +60,19 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator AboutCardClosesSettingsAndFocusNoteIsPlainRussian()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			Press("settingsButton");
+			var about = Root.Q("aboutSetting");
+			Assert.That(about.parent.IndexOf(about), Is.EqualTo(about.parent.childCount - 1));
+			string note = Root.Q<Label>("focusNote").text;
+			Assert.That(note, Is.Not.Empty);
+			Assert.That(note, Does.Not.Contain("due").And.Not.Contain("speaking"));
+		}
+
+		[UnityTest]
 		public IEnumerator LookSwitchesLiveKeepsThemeAndSurvivesRestart()
 		{
 			SceneManager.LoadScene("Boot");

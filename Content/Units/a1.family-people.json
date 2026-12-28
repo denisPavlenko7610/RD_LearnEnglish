@@ -529,6 +529,7 @@
       "id": "a1.family-people.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She have two children. Исправьте глагол.",
+      "faulty": "She have two children.",
       "answers": [
         "She has two children"
       ],
@@ -691,6 +692,7 @@
       "hint": "Возраст назван в последней реплике.",
       "explanation": "Вы говорите: She is twenty-five. Сестре 25 лет.",
       "dialogue": "Anna: Do you have any brothers or sisters?\n\nYou: I have one sister.\n\nAnna: How old is she?\n\nYou: She is twenty-five.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

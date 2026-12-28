@@ -33,6 +33,23 @@
   https://linxuelian.itch.io/charres-glb-avd-si), `SamHeroProud` (SAM After Hours outfit) and `Kai*`, assembled from the
   layers of the customizable sprite HMLF001 (https://linxuelian.itch.io/customchar-hmlf001-malebust): base body,
   shopkeeper face and shirt, Kawamuru hair, Faraway Gaze eyes, heavy scarf.
+- `Zoya*`, `Vera*`, `Lada*`, `Dina*`, `Timur*`, `Mark*` and `Arsen*` were added on 27 December 2026 from the
+  portraits of the sibling RDLearn project (its `NOTICE`), converted from WebP to PNG at 360x360. By LinXueLian, CC BY 4.0,
+  no generative AI according to the pages: Zoya, Vera, Lada and Dina from "FBFFFM001 Fullbody Girl"
+  (https://linxuelian.itch.io/customchar-fbfffm001-fullbodyfemale, page checked on 27 December 2026); Timur, Mark
+  and Arsen from HMLF001 (https://linxuelian.itch.io/customchar-hmlf001-malebust). Layers combined and cropped; mood marks
+  added; RDLearn drew Zoya's earpiece and Vera's glasses. They have no large or determined art.
+- LE-509, 28 December 2026: `Selma*.png` uses LinXueLian's "FBFFFM001 Fullbody Girl" (CC BY 4.0,
+  https://linxuelian.itch.io/customchar-fbfffm001-fullbodyfemale, https://creativecommons.org/licenses/by/4.0/).
+  The head-and-shoulder portraits combine the Mocha body, Yuelan brows and mouths, Taiyakina ginger hair and green
+  eyes, and the Moderna navy blouse from the cached original packs. Composited, cropped and resized to 360x360.
+- `Hugo*.png` uses the blue-shirt variant of LinXueLian's "Mr McKay Modern-Day Dad"
+  (https://linxuelian.itch.io/charres-modn-mrmckay). The eight cropped and resized adaptations use CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). Attribution appears in Settings. Both source pages disclose no
+  generative AI. The original archives are kept out of the repository.
+- Rejected for LE-509: the two-character free sample has only five expressions per character; RDLearn's Delta is a robot
+  with reserved rights; RDLearn's Iona is the Lilia sprite already used here. Mei's free set is noncommercial and includes
+  a school uniform (https://ratarios.itch.io/mei-sprite).
 - The mood marks and the cheek blush and open mouths of Nora, Rin and Jun were drawn over the sprites with a local script.
 - Rejected on 23 December 2026: ready-made foxes (pixel art or a children's cartoon look), "Free Japanese Backgrounds"
   (AI-assisted, old-Japan theme) and Noraneko Games sprites (their terms forbid any pairing with AI).

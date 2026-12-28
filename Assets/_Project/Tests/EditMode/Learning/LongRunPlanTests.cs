@@ -172,6 +172,10 @@ namespace LearnEnglish.Tests
 					bool wrong = random.NextDouble() < errorRate;
 					if (session.UsesPairs)
 						session.SubmitPairs(!wrong, now);
+					else if (session.UsesMistake)
+						session.SubmitMistake(session.Mistake.Index, wrong ? "zzz" : session.Mistake.Fix, now);
+					else if (session.UsesOrder)
+						session.SubmitOrder(OrderFor(session, wrong), now);
 					else
 						session.Submit(wrong ? "zzz qqq" : session.Current.answers[0], now);
 					if (session.CanDoConfirmed)
@@ -201,14 +205,24 @@ namespace LearnEnglish.Tests
 			Assert.That(repository.Profile.items.Count, Is.GreaterThanOrEqualTo(days * (minutes * 2 / 5) * 9 / 10));
 		}
 
+		private static int[] OrderFor(LessonSession session, bool wrong)
+		{
+			var order = Enumerable.Range(0, session.Order.Lines.Length);
+			return (wrong ? order.Reverse() : order).ToArray();
+		}
+
 		private static CardFormat ShownFormat(LessonSession session)
 		{
+			if (session.UsesOrder)
+				return CardFormat.Order;
 			if (session.Current.HasTranscript || session.Current.IsDialogue)
 				return CardFormat.Text;
 			if (session.UsesChoices)
 				return CardFormat.Choice;
 			if (session.UsesPairs)
 				return CardFormat.Pairs;
+			if (session.UsesMistake)
+				return CardFormat.Mistake;
 			return session.UsesTiles ? CardFormat.Blocks : CardFormat.Typing;
 		}
 

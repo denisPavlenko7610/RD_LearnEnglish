@@ -1222,6 +1222,7 @@
           "hint": "Первая реплика Тома.",
           "explanation": "Water — «вода». Том просит воду.",
           "dialogue": "Tom: Water, please.\n\nWaiter: Here you are.\n\nTom: Thank you.",
+          "arrange": true,
           "lesson": 3,
           "stage": "recognise"
         }
@@ -2953,6 +2954,7 @@
           "hint": "Посмотрите на последнюю реплику Майи.",
           "explanation": "I work in support — «я работаю в службе поддержки». Sales относится к Бену.",
           "dialogue": "Maya: Hi, I’m Maya. Is this your first day?\n\nBen: Yes, it is. I’m Ben. I work in sales.\n\nMaya: Nice to meet you, Ben. I work in support.",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -3446,6 +3448,7 @@
           "id": "a1.introductions.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "He are from Italy. Исправьте форму be.",
+          "faulty": "He are from Italy.",
           "answers": [
             "He is from Italy"
           ],
@@ -4193,6 +4196,7 @@
           "id": "a1.numbers-money.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "It is two pound. Исправьте фразу.",
+          "faulty": "It is two pound.",
           "answers": [
             "It is two pounds"
           ],
@@ -4206,6 +4210,7 @@
           "id": "a1.numbers-money.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "How many is the ticket? Исправьте слово.",
+          "faulty": "How many is the ticket?",
           "answers": [
             "How much is the ticket"
           ],
@@ -4370,6 +4375,7 @@
           "hint": "Цена названа во второй реплике.",
           "explanation": "Клерк говорит: twelve pounds. Билет стоит 12 фунтов.",
           "dialogue": "You: How much is the ticket?\n\nClerk: It is twelve pounds.\n\nYou: Can I pay by card?\n\nClerk: Yes, of course.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -5148,6 +5154,7 @@
           "hint": "Имя названо в последней реплике.",
           "explanation": "Том говорит: Her name is Mrs Green. Учителя зовут миссис Грин.",
           "dialogue": "Anna: Who is that?\n\nTom: That is my teacher.\n\nAnna: What is her name?\n\nTom: Her name is Mrs Green.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -5832,6 +5839,7 @@
           "id": "a1.routines.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She work from home on Mondays. Исправьте глагол.",
+          "faulty": "She work from home on Mondays.",
           "answers": [
             "She works from home on Mondays"
           ],
@@ -5910,6 +5918,7 @@
           "hint": "Ответ Тома на вопрос о конце работы.",
           "explanation": "Том отвечает на вопрос When do you finish? словами At four.",
           "dialogue": "Anna: What time do you start work?\n\nTom: I start at eight.\n\nAnna: And when do you finish?\n\nTom: At four.",
+          "arrange": true,
           "lesson": 4,
           "stage": "recognise"
         },
@@ -6195,6 +6204,7 @@
           "hint": "Размер указан сразу перед словом coffee.",
           "explanation": "Small — маленький размер. To go значит «с собой» и не относится к размеру.",
           "dialogue": "Sam: Hi. What can I get you?\n\nKate: A small coffee, please. To go.\n\nSam: Sure. Anything else?\n\nKate: No, that’s all. Thanks.",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -6696,6 +6706,7 @@
           "id": "a1.services.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I would like a water. Исправьте слово перед water.",
+          "faulty": "I would like a water.",
           "answers": [
             "I would like some water"
           ],
@@ -6709,6 +6720,7 @@
           "id": "a1.services.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Can I have two coffee? Исправьте слово coffee.",
+          "faulty": "Can I have two coffee?",
           "answers": [
             "Can I have two coffees"
           ],
@@ -7031,6 +7043,7 @@
           "hint": "Does this bus go to …? — «Этот автобус едет до …?». После does используйте go. Get off означает «выйти из транспорта».",
           "explanation": "At the next stop — на следующей остановке.",
           "dialogue": "You: Does this bus go to the museum?\n\nDriver: Yes. Get off at the next stop.\n\nYou: Thanks!",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -7535,6 +7548,7 @@
           "id": "a1.bus-stop.14",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Does this bus goes to the station? Исправьте только форму глагола.",
+          "faulty": "Does this bus goes to the station?",
           "answers": [
             "Does this bus go to the station?"
           ],
@@ -8788,6 +8802,7 @@
           "id": "a1.public-transport-actions.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Please get on of the taxi. Исправьте фразу.",
+          "faulty": "Please get on of the taxi.",
           "answers": [
             "Please get out of the taxi"
           ],
@@ -8966,6 +8981,7 @@
           "hint": "Do you have this in …? — «У вас это есть в …?». Try it on — «примерить это». Местоимение it ставится между try и on.",
           "explanation": "Try it on — примерить именно эту вещь.",
           "dialogue": "You: Do you have this in a smaller size?\n\nAssistant: Yes, here you are.\n\nYou: Great, thanks.",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -9494,6 +9510,7 @@
           "id": "a1.shop-size.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "This shoes are too small. Исправьте слово this.",
+          "faulty": "This shoes are too small.",
           "answers": [
             "These shoes are too small"
           ],
@@ -10394,6 +10411,7 @@
           "id": "a1.opening-hours.14",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The shop opens in nine o’clock. Исправьте предлог.",
+          "faulty": "The shop opens in nine o’clock.",
           "answers": [
             "The shop opens at nine o'clock",
             "The shop opens at nine"
@@ -10473,6 +10491,7 @@
           "hint": "Время указано после слова to.",
           "explanation": "Клерк говорит: from ten to twelve. В субботу банк закрывается в двенадцать.",
           "dialogue": "You: Is the bank open on Saturday?\n\nClerk: Yes, from ten to twelve.\n\nYou: And on Sunday?\n\nClerk: No, we are closed on Sundays.",
+          "arrange": true,
           "lesson": 5,
           "stage": "recognise"
         },
@@ -11161,6 +11180,7 @@
           "id": "a1.dates-and-days.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The meeting is in Friday. Исправьте предлог.",
+          "faulty": "The meeting is in Friday.",
           "answers": [
             "The meeting is on Friday"
           ],
@@ -11174,6 +11194,7 @@
           "id": "a1.dates-and-days.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "My birthday is on May. Исправьте предлог.",
+          "faulty": "My birthday is on May.",
           "answers": [
             "My birthday is in May"
           ],
@@ -11330,6 +11351,7 @@
           "hint": "Число названо в последней реплике.",
           "explanation": "Анна говорит: on the fifteenth. Урок пятнадцатого.",
           "dialogue": "Anna: What is the date today?\n\nTom: It is the twelfth of March.\n\nAnna: Thanks. My lesson is on the fifteenth.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -11515,6 +11537,7 @@
           "hint": "There is — когда говорим об одном предмете, there are — о нескольких. В вопросе is или are идёт первым.",
           "explanation": "Перед a fridge в таком вопросе ставят Is there.",
           "dialogue": "Agent: This is the kitchen.\n\nYou: Is there a washing machine?\n\nAgent: Yes, it’s next to the fridge.",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -12047,6 +12070,7 @@
           "id": "a1.room-viewing.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "There is two windows in the room. Исправьте форму be.",
+          "faulty": "There is two windows in the room.",
           "answers": [
             "There are two windows in the room"
           ],
@@ -12939,6 +12963,7 @@
           "id": "a1.contact-details.14",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "My name are Anna. Исправьте форму be.",
+          "faulty": "My name are Anna.",
           "answers": [
             "My name is Anna"
           ],
@@ -13017,6 +13042,7 @@
           "hint": "Фамилия стоит после имени Anna.",
           "explanation": "Anna называет фамилию Cole и затем читает её по буквам: C-O-L-E.",
           "dialogue": "Clerk: Hello. What is your name?\n\nYou: Anna Cole.\n\nClerk: How do you spell Cole?\n\nYou: C-O-L-E.",
+          "arrange": true,
           "lesson": 5,
           "stage": "recognise"
         },
@@ -13726,6 +13752,7 @@
           "id": "a1.health-basics.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "My back hurt. Исправьте глагол.",
+          "faulty": "My back hurt.",
           "answers": [
             "My back hurts"
           ],
@@ -13886,6 +13913,7 @@
           "hint": "Совет врача в последней реплике.",
           "explanation": "Врач говорит: drink water. Нужно пить воду.",
           "dialogue": "Doctor: What is the matter?\n\nYou: I have a headache and a sore throat.\n\nDoctor: You should rest and drink water.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -14065,6 +14093,7 @@
           "hint": "После Let’s используйте глагол в начальной форме, без to.",
           "explanation": "После Let’s нужна начальная форма meet.",
           "dialogue": "Nina: Where shall we meet?\n\nYou: Let’s meet outside the cinema.\n\nNina: Good idea. See you at six.",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -14605,6 +14634,7 @@
           "id": "a1.meet-up.14",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Shall we meeting at seven? Исправьте глагол.",
+          "faulty": "Shall we meeting at seven?",
           "answers": [
             "Shall we meet at seven"
           ],
@@ -14947,6 +14977,7 @@
           "hint": "Like + действие с -ing подходит для увлечений. Enjoy тоже требует -ing. Для отрицания после I используйте don’t.",
           "explanation": "Enjoy cooking — получать удовольствие от готовки.",
           "dialogue": "Eli: What do you do at weekends?\n\nYou: I enjoy cooking.\n\nEli: Nice! What do you like to cook?",
+          "arrange": true,
           "lesson": 1,
           "stage": "recognise"
         },
@@ -15474,6 +15505,7 @@
           "id": "a1.weekend-hobbies.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I like swim at weekends. Исправьте форму глагола.",
+          "faulty": "I like swim at weekends.",
           "answers": [
             "I like swimming at weekends",
             "I like to swim at weekends"
@@ -15488,6 +15520,7 @@
           "id": "a1.weekend-hobbies.14",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She can plays the guitar. Исправьте форму глагола.",
+          "faulty": "She can plays the guitar.",
           "answers": [
             "She can play the guitar"
           ],
@@ -16431,6 +16464,7 @@
           "hint": "Ответ Анны в последней реплике.",
           "explanation": "Анна говорит: I will wear my coat. Она наденет пальто.",
           "dialogue": "Anna: What is the weather like?\n\nTom: It is windy and cold.\n\nAnna: Then I will wear my coat.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -17615,6 +17649,7 @@
           "id": "a1.family-people.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She have two children. Исправьте глагол.",
+          "faulty": "She have two children.",
           "answers": [
             "She has two children"
           ],
@@ -17777,6 +17812,7 @@
           "hint": "Возраст назван в последней реплике.",
           "explanation": "Вы говорите: She is twenty-five. Сестре 25 лет.",
           "dialogue": "Anna: Do you have any brothers or sisters?\n\nYou: I have one sister.\n\nAnna: How old is she?\n\nYou: She is twenty-five.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -18344,6 +18380,7 @@
           "id": "a1.everyday-expressions.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I no understand. Исправьте фразу.",
+          "faulty": "I no understand.",
           "answers": [
             "I don't understand",
             "I do not understand"
@@ -20649,6 +20686,7 @@
           "id": "a1.food-shopping.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I need a milk. Исправьте фразу.",
+          "faulty": "I need a milk.",
           "answers": [
             "I need some milk"
           ],
@@ -20662,6 +20700,7 @@
           "id": "a1.food-shopping.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "How much apples do you want? Исправьте фразу.",
+          "faulty": "How much apples do you want?",
           "answers": [
             "How many apples do you want"
           ],
@@ -20824,6 +20863,7 @@
           "hint": "Место названо в последней реплике.",
           "explanation": "Ассистент говорит: on the shelf by the door. Яйца лежат у двери.",
           "dialogue": "Assistant: Can I help you?\n\nYou: Yes. Do you have any eggs?\n\nAssistant: Yes, on the shelf by the door.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -21384,6 +21424,7 @@
           "id": "a1.getting-around.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Turn left in the bank. Исправьте предлог.",
+          "faulty": "Turn left in the bank.",
           "answers": [
             "Turn left at the bank"
           ],
@@ -22172,6 +22213,7 @@
           "hint": "Ответ Анны на вопрос о проблеме.",
           "explanation": "Анна говорит: There is no paper. В принтере нет бумаги.",
           "dialogue": "Anna: Can you help me with the printer?\n\nTom: Sure. What is the problem?\n\nAnna: There is no paper.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -22803,6 +22845,7 @@
           "id": "a1.work-messages.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Please send me the file to Friday. Исправьте предлог.",
+          "faulty": "Please send me the file to Friday.",
           "answers": [
             "Please send me the file by Friday"
           ],
@@ -22963,6 +23006,7 @@
           "hint": "Ответ Тома на вопрос о готовности.",
           "explanation": "Том говорит: I will finish it tomorrow. Отчёт будет завтра.",
           "dialogue": "Anna: Is the report ready?\n\nTom: Not yet. I will finish it tomorrow.\n\nAnna: OK. Please send it by ten.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -23742,6 +23786,7 @@
           "hint": "Слово названо в кавычках.",
           "explanation": "Анна спрашивает: How do you spell “restaurant”?",
           "dialogue": "Teacher: Do you have any questions?\n\nAnna: Yes. How do you spell “restaurant”?\n\nTeacher: R-E-S-T-A-U-R-A-N-T.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -24228,6 +24273,7 @@
           "hint": "Ответьте коротко и назовите причину.",
           "explanation": "A short reason is enough for this familiar situation.",
           "dialogue": "Sam: It is starting to rain.\n\nMaya: I have an umbrella.\n\nSam: Good. Do you need a raincoat too?",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -24790,6 +24836,7 @@
           "id": "a2.past.11",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I goed to the office on Monday. Исправьте глагол.",
+          "faulty": "I goed to the office on Monday.",
           "answers": [
             "I went to the office on Monday"
           ],
@@ -24803,6 +24850,7 @@
           "id": "a2.past.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Did you went to the party? Исправьте вопрос.",
+          "faulty": "Did you went to the party?",
           "answers": [
             "Did you go to the party"
           ],
@@ -24914,6 +24962,7 @@
           "hint": "Место названо во второй реплике.",
           "explanation": "Том говорит: I stayed at home. Он оставался дома.",
           "dialogue": "Anna: What did you do at the weekend?\n\nTom: I stayed at home. I watched a film.\n\nAnna: Was it good?\n\nTom: Yes, I loved it.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -25808,6 +25857,7 @@
           "id": "a2.last-weekend.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "We buyed a souvenir. Исправьте глагол.",
+          "faulty": "We buyed a souvenir.",
           "answers": [
             "We bought a souvenir"
           ],
@@ -25821,6 +25871,7 @@
           "id": "a2.last-weekend.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Yesterday we go to the beach. Исправьте глагол.",
+          "faulty": "Yesterday we go to the beach.",
           "answers": [
             "Yesterday we went to the beach"
           ],
@@ -25989,6 +26040,7 @@
           "hint": "Место названо во второй реплике.",
           "explanation": "Вы говорите: We went to the beach. Они ходили на пляж.",
           "dialogue": "Kate: How was your trip?\n\nYou: It was wonderful. We went to the beach.\n\nKate: Did you take any photos?\n\nYou: Yes, a lot.",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -26882,6 +26934,7 @@
           "id": "a2.past-continuous.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I was work when you called. Исправьте глагол.",
+          "faulty": "I was work when you called.",
           "answers": [
             "I was working when you called"
           ],
@@ -26895,6 +26948,7 @@
           "id": "a2.past-continuous.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She was cook when the phone rang. Исправьте фразу.",
+          "faulty": "She was cook when the phone rang.",
           "answers": [
             "She was cooking when the phone rang"
           ],
@@ -27062,6 +27116,7 @@
           "hint": "Процесс назван после слов I was.",
           "explanation": "Майя говорит: I was cooking. Она готовила.",
           "dialogue": "You: I called you last night, Maya. Why did you not answer?\n\nMaya: I was cooking and the radio was loud.\n\nYou: Did you leave a box at my door?\n\nMaya: A box? Ask me on Saturday!",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -27567,6 +27622,7 @@
           "hint": "Первое время — прежняя договорённость. Найдите время, на которое они согласились.",
           "explanation": "Could we make it three? — «Можем перенести на три?» Фраза Three works for me подтверждает согласие.",
           "dialogue": "Nina: Are we still meeting at two?\n\nLeo: Could we make it three? My train is running late.\n\nNina: Three works for me. Same place?\n\nLeo: Yes, see you there.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -29219,6 +29275,7 @@
           "hint": "Том соглашается на другой день.",
           "explanation": "Том говорит: Saturday works for me. Вы пойдёте в субботу.",
           "dialogue": "You: Would you like to come to the cinema on Friday?\n\nTom: I would love to, but I am busy on Friday.\n\nYou: You too? How about Saturday afternoon?\n\nTom: Saturday works for me.",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -30187,6 +30244,7 @@
           "id": "a2.experience.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She has went to the bank. Исправьте глагол.",
+          "faulty": "She has went to the bank.",
           "answers": [
             "She has gone to the bank"
           ],
@@ -30301,6 +30359,7 @@
           "hint": "Число названо во второй реплике.",
           "explanation": "Том говорит: twice. Он был в Италии два раза.",
           "dialogue": "Anna: Have you ever been to Italy?\n\nTom: Yes, I have. I have been there twice.\n\nAnna: Did you like it?\n\nTom: Yes, I loved it.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -31180,6 +31239,7 @@
           "id": "a2.word-use.07",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I did a mistake in the form. Исправьте фразу.",
+          "faulty": "I did a mistake in the form.",
           "answers": [
             "I made a mistake in the form"
           ],
@@ -31544,6 +31604,7 @@
           "id": "a2.word-use.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Our guide said us a funny story. Замените только said.",
+          "faulty": "Our guide said us a funny story.",
           "answers": [
             "Our guide told us a funny story"
           ],
@@ -31753,6 +31814,7 @@
           "hint": "Ева даёт блокнот, поэтому нужен lend.",
           "explanation": "С местоимением it естествен порядок lend it to you.",
           "dialogue": "Alex: I forgot my notebook.\n\nEva: I have a spare one.\n\nAlex: Can I borrow it until lunch?",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -31885,6 +31947,7 @@
           "hint": "Последняя реплика исправляет недоразумение.",
           "explanation": "Six — шесть, sixteen — шестнадцать. Did you say…? помогает уточнить то, что вы услышали.",
           "dialogue": "Alex: Excuse me, which platform is it for Leeds?\n\nJo: Platform six. The train leaves in ten minutes.\n\nAlex: Sorry, did you say sixteen?\n\nJo: Six. Just six.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -34119,6 +34182,7 @@
           "id": "a2.progress-update.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She has not start the test yet. Исправьте глагол.",
+          "faulty": "She has not start the test yet.",
           "answers": [
             "She has not started the test yet",
             "She hasn't started the test yet"
@@ -34292,6 +34356,7 @@
           "hint": "День назван в последней реплике.",
           "explanation": "Вы говорите: We will start on Monday. Тестирование начнётся в понедельник.",
           "dialogue": "Boss: How is the project going?\n\nYou: We are on schedule. The design is finished.\n\nBoss: Have you started testing?\n\nYou: Not yet. We will start on Monday.",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -34763,6 +34828,7 @@
           "id": "a2.word-choice.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "It is worth repair. Replace only the form of repair.",
+          "faulty": "It is worth repair.",
           "answers": [
             "It is worth repairing"
           ],
@@ -35739,6 +35805,7 @@
           "hint": "Картой — by card.",
           "explanation": "Способы оплаты: by card и in cash.",
           "dialogue": "Mina: This desk is forty pounds.\n\nLeo: Does delivery cost extra?\n\nMina: No, delivery is included.",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -36428,6 +36495,7 @@
           "hint": "Улица названа в третьей реплике.",
           "explanation": "Агент говорит: the one on Park Road. Самая дорогая на Park Road.",
           "dialogue": "Agent: This is the biggest flat in the area.\n\nYou: Is it the most expensive too?\n\nAgent: No, the one on Park Road is more expensive.\n\nYou: And which one has the music?\n\nAgent: Only Flat B.",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -36900,6 +36968,7 @@
           "id": "a2.phrasal-morning.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I get up at six, but I stay in bed until seven. Replace get up with the phrase for waking.",
+          "faulty": "I get up at six, but I stay in bed until seven.",
           "answers": [
             "I wake up at six, but I stay in bed until seven"
           ],
@@ -37695,6 +37764,7 @@
           "id": "a2.phrasal-morning.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I need to get dress before breakfast. Замените dress.",
+          "faulty": "I need to get dress before breakfast.",
           "answers": [
             "I need to get dressed before breakfast"
           ],
@@ -38480,6 +38550,7 @@
           "id": "a2.delivery-update.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Has the parcel arrive yet? Исправьте глагол.",
+          "faulty": "Has the parcel arrive yet?",
           "answers": [
             "Has the parcel arrived yet"
           ],
@@ -38597,6 +38668,7 @@
           "hint": "Ответ героя в последней реплике.",
           "explanation": "Вы говорите: I will wait at home. Вы будете ждать дома.",
           "dialogue": "Support: Have you checked the tracking number?\n\nYou: Yes. It says out for delivery.\n\nSupport: Then the courier is on the way.\n\nYou: Thanks. I will wait at home.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -39554,6 +39626,7 @@
           "id": "a2.change-booking.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Could we move it on Friday? Исправьте предлог.",
+          "faulty": "Could we move it on Friday?",
           "answers": [
             "Could we move it to Friday"
           ],
@@ -39567,6 +39640,7 @@
           "id": "a2.change-booking.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Does Friday works for you? Исправьте глагол.",
+          "faulty": "Does Friday works for you?",
           "answers": [
             "Does Friday work for you"
           ],
@@ -39682,6 +39756,7 @@
           "hint": "Герой соглашается на предложенное время.",
           "explanation": "Регистратор предлагает Monday at four, и вы отвечаете: That works for me.",
           "dialogue": "Reception: We have a slot on Monday at nine.\n\nYou: Sorry, I cannot do mornings. Is there anything later?\n\nReception: Yes, Monday at four.\n\nYou: That works for me.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -40646,6 +40721,7 @@
           "id": "a2.return-item.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I want to exchange it to a larger one. Исправьте предлог.",
+          "faulty": "I want to exchange it to a larger one.",
           "answers": [
             "I want to exchange it for a larger one"
           ],
@@ -40659,6 +40735,7 @@
           "id": "a2.return-item.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The headphones does not work. Исправьте глагол.",
+          "faulty": "The headphones does not work.",
           "answers": [
             "The headphones do not work",
             "The headphones don't work"
@@ -40775,6 +40852,7 @@
           "hint": "Выбор героя в последней реплике.",
           "explanation": "Вы говорите: A replacement, please. Вы выбираете замену.",
           "dialogue": "Assistant: What is the problem?\n\nYou: The zip is broken.\n\nAssistant: Would you like a replacement or a refund?\n\nYou: A replacement, please.",
+          "arrange": true,
           "lesson": 5,
           "stage": "use"
         },
@@ -41246,6 +41324,7 @@
           "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
           "explanation": "I was writing — процесс в момент перезапуска.",
           "dialogue": "Jo: What happened to your call?\n\nYou: My laptop restarted.\n\nJo: What were you doing at the time?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -41732,6 +41811,7 @@
           "id": "a2.during-outage.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I was save the file when the power went out. Исправьте фразу.",
+          "faulty": "I was save the file when the power went out.",
           "answers": [
             "I was saving the file when the power went out"
           ],
@@ -41745,6 +41825,7 @@
           "id": "a2.during-outage.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The call dropped while I am talking. Исправьте фразу.",
+          "faulty": "The call dropped while I am talking.",
           "answers": [
             "The call dropped while I was talking"
           ],
@@ -42333,6 +42414,7 @@
           "hint": "После are поставьте слово, обозначающее нужное количество.",
           "explanation": "После are слово enough само выражает достаточность.",
           "dialogue": "Al: Do we have enough water?\n\nYou: Yes, two bottles should be fine.\n\nAl: Great. Let’s leave.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -42810,6 +42892,7 @@
           "id": "a2.packing.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "We have too much bags. Исправьте фразу.",
+          "faulty": "We have too much bags.",
           "answers": [
             "We have too many bags"
           ],
@@ -42823,6 +42906,7 @@
           "id": "a2.packing.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I have too many luggage. Исправьте фразу.",
+          "faulty": "I have too many luggage.",
           "answers": [
             "I have too much luggage"
           ],
@@ -43819,6 +43903,7 @@
           "id": "a2.delays-luggage.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The flight has delayed. Исправьте фразу.",
+          "faulty": "The flight has delayed.",
           "answers": [
             "The flight is delayed",
             "The flight has been delayed"
@@ -43992,6 +44077,7 @@
           "hint": "Цвет назван в третьей реплике.",
           "explanation": "Сотрудник говорит: It is black. Найденный чемодан чёрный, а ваш зелёный.",
           "dialogue": "Staff: We have found a suitcase from your flight.\n\nYou: What does it look like?\n\nStaff: It is black and has a red label.\n\nYou: Sorry, that is not mine. Mine is green.",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -44488,6 +44574,7 @@
           "hint": "Log in — войти в аккаунт, log out — выйти. Turn on и turn off — включить и выключить. С it говорим turn it off.",
           "explanation": "Log in with your work email — войдите с рабочей почтой.",
           "dialogue": "You: I can’t open my account.\n\nSam: Are you using your work email?\n\nYou: No, I’m using my personal one.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -45957,6 +46044,7 @@
           "id": "a2.video-calls.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I cannot hear you good. Исправьте фразу.",
+          "faulty": "I cannot hear you good.",
           "answers": [
             "I cannot hear you well",
             "I can't hear you well"
@@ -45971,6 +46059,7 @@
           "id": "a2.video-calls.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "You are in mute. Исправьте предлог.",
+          "faulty": "You are in mute.",
           "answers": [
             "You are on mute"
           ],
@@ -46143,6 +46232,7 @@
           "hint": "Действие названо в третьей реплике.",
           "explanation": "Сэм говорит: I will share it again. Он снова покажет экран.",
           "dialogue": "Sam: Can you see my screen?\n\nYou: No, I cannot. It is black.\n\nSam: Wait, I will share it again.\n\nYou: Now I can see it. There are seven names, not six!",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -46959,6 +47049,7 @@
           "id": "a2.everyday-words.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I prefer tea than coffee. Исправьте фразу.",
+          "faulty": "I prefer tea than coffee.",
           "answers": [
             "I prefer tea to coffee"
           ],
@@ -47371,6 +47462,7 @@
           "id": "a2.everyday-words.11",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The colour depends of the light. Замените of.",
+          "faulty": "The colour depends of the light.",
           "answers": [
             "The colour depends on the light"
           ],
@@ -47601,6 +47693,7 @@
           "hint": "После can нужен глагол без to.",
           "explanation": "I can send it again — предложение повторить отправку.",
           "dialogue": "Zoe: I did not get the file.\n\nEli: I sent it this morning.\n\nZoe: Could you send it again?",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -48032,6 +48125,7 @@
           "id": "a2.everyday-expressions.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I am looking forward to see you. Исправьте фразу.",
+          "faulty": "I am looking forward to see you.",
           "answers": [
             "I am looking forward to seeing you"
           ],
@@ -48441,6 +48535,7 @@
           "id": "a2.everyday-expressions.11",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "We reached the station at time. Замените at на предлог из выражения «вовремя».",
+          "faulty": "We reached the station at time.",
           "answers": [
             "We reached the station on time"
           ],
@@ -48669,6 +48764,7 @@
           "hint": "В ответ на просьбу by + all + means.",
           "explanation": "By all means — охотное согласие.",
           "dialogue": "Lina: Do you mind if I open the window?\n\nAmir: I am fine with that.\n\nLina: Shall I open it now?",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -50573,6 +50669,7 @@
           "id": "a2.health-visit.11",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I have an toothache. Замените an на правильный артикль.",
+          "faulty": "I have an toothache.",
           "answers": [
             "I have a toothache"
           ],
@@ -51294,6 +51391,7 @@
           "id": "a2.health-advice.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "She should goes to bed early. Исправьте фразу.",
+          "faulty": "She should goes to bed early.",
           "answers": [
             "She should go to bed early"
           ],
@@ -51477,6 +51575,7 @@
           "hint": "Число названо в последней реплике.",
           "explanation": "Вы говорите: only five hours. Вы спите пять часов.",
           "dialogue": "Doctor: What is the matter?\n\nYou: I help all my friends, but I feel tired all the time.\n\nDoctor: Do you sleep enough?\n\nYou: No, only five hours.",
+          "arrange": true,
           "lesson": 4,
           "stage": "use"
         },
@@ -52921,6 +53020,7 @@
           "hint": "После for поставьте letting.",
           "explanation": "Thank you for letting me know благодарит за полученную информацию.",
           "dialogue": "Agent: I can see your booking.\n\nMaya: Is the new date confirmed?\n\nAgent: Yes, it is now the 15th.",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -53353,6 +53453,7 @@
           "id": "a2.forms-and-changes.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "We had to cancel off the meeting. Исправьте фразу.",
+          "faulty": "We had to cancel off the meeting.",
           "answers": [
             "We had to call off the meeting"
           ],
@@ -53992,6 +54093,7 @@
           "hint": "Write down — записать.",
           "explanation": "Could you write down my number? оставляет способ связаться с Бо.",
           "dialogue": "Agent: I am sorry, Kim is not at her desk.\n\nBo: I need to tell her about Friday.\n\nAgent: She will be back at noon.",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -54828,6 +54930,7 @@
           "id": "a2.travel-changes.11",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Where does the replacement bus leaves from? Замените leaves.",
+          "faulty": "Where does the replacement bus leaves from?",
           "answers": [
             "Where does the replacement bus leave from"
           ],
@@ -55054,6 +55157,7 @@
           "hint": "После does пишите leave.",
           "explanation": "В названии platform six артикль не нужен.",
           "dialogue": "Lena: The board says platform six.\n\nRob: Our ticket says platform three.\n\nLena: Let's ask someone.",
+          "arrange": true,
           "lesson": 7,
           "stage": "use"
         },
@@ -55175,6 +55279,7 @@
           "hint": "Сначала отрицательно ответьте про синий цвет, затем предложите зелёный.",
           "explanation": "Ответ сохраняет обе части информации: нужного цвета нет, другой вариант есть.",
           "dialogue": "Customer: I’m looking for a small backpack for a day trip.\n\nAssistant: This one is light, and it has two side pockets.\n\nCustomer: Do you have it in blue?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -55326,6 +55431,7 @@
           "hint": "Подтвердите место с помощью Yes, it is…",
           "explanation": "Next to и beside обозначают, что объекты находятся рядом.",
           "dialogue": "Visitor: Excuse me, how do I get to the community centre?\n\nLocal resident: Go straight ahead and turn right at the bridge.\n\nVisitor: Is it next to the park?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -55477,6 +55583,7 @@
           "hint": "Спросите о наличии свободного места в группе.",
           "explanation": "Is there still a place…? подходит для уточнения свободных мест.",
           "dialogue": "Organiser: Good afternoon, community centre.\n\nCaller: Hello. I’m calling to ask about the Saturday class.\n\nOrganiser: Of course. What would you like to know?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -55629,6 +55736,7 @@
           "hint": "Use might or could для осторожной гипотезы.",
           "explanation": "Might/could expresses possibility, not certainty.",
           "dialogue": "Leo: Have you checked the kitchen table?\n\nMaya: Yes, I have.\n\nLeo: They might be under the bag.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -55839,6 +55947,7 @@
           "hint": "Задайте практический вопрос о распределении вещей.",
           "explanation": "A clear division of items makes the plan workable.",
           "dialogue": "Maya: If it is sunny, we can meet outside.\n\nSam: And if it rains?\n\nMaya: We can use the room. I will bring lemonade.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -58548,6 +58657,7 @@
           "id": "b1.messages.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The invoice was send yesterday. Исправьте фразу.",
+          "faulty": "The invoice was send yesterday.",
           "answers": [
             "The invoice was sent yesterday"
           ],
@@ -60362,6 +60472,7 @@
           "hint": "Ищите выражение со значением «разобраться в этом» в ответе Марка.",
           "explanation": "Look into it — «разобраться в этом». В этом значении into стоит перед дополнением it.",
           "dialogue": "Ellie: The tracking page says it was delivered, but there’s nothing at the door.\n\nMark: I’ll look into it. Could you send me the tracking number?\n\nEllie: Sure, I’ll forward the email now.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -61449,6 +61560,7 @@
           "hint": "В реплике Анны материал назван после take care of.",
           "explanation": "Anna берёт на себя charts — диаграммы. Meet the deadline значит «уложиться в срок».",
           "dialogue": "Chris: Do you think we can meet the deadline?\n\nAnna: If we send the draft today, yes. I can take care of the charts.\n\nChris: Great. I’ll finish the summary.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -61812,6 +61924,7 @@
           "id": "b1.collocations.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "We did a decision yesterday. Исправьте фразу.",
+          "faulty": "We did a decision yesterday.",
           "answers": [
             "We made a decision yesterday"
           ],
@@ -62516,6 +62629,7 @@
           "id": "b1.word-deadlines.03",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Send the invoice until Friday. Replace until to mean no later than Friday.",
+          "faulty": "Send the invoice until Friday.",
           "answers": [
             "Send the invoice by Friday"
           ],
@@ -62888,6 +63002,7 @@
           "id": "b1.word-deadlines.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I will be away by Friday. Исправьте фразу.",
+          "faulty": "I will be away by Friday.",
           "answers": [
             "I will be away until Friday",
             "I’ll be away until Friday"
@@ -64709,6 +64824,7 @@
           "hint": "Do you mean …? уточняет смысл. Just to confirm, … вводит короткое подтверждение договорённости. Include — включать в состав.",
           "explanation": "Leave out — опустить, не включать.",
           "dialogue": "Alex: Please send me a short summary.\n\nYou: Do you mean just the main findings?\n\nAlex: Yes, leave out the raw figures.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -65795,6 +65911,7 @@
           "hint": "Учитывайте, кому адресовано сообщение, и согласуйте форму с этим дополнением.",
           "explanation": "Tell → told. Получатель me стоит сразу после глагола.",
           "dialogue": "You: Did you hear from Nina?\n\nRob: Yes, she told me the parcel was ready.\n\nYou: Great. I’ll collect it after lunch.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -66173,6 +66290,7 @@
           "id": "b1.reported-update.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "He said me that the room was free. Исправьте фразу.",
+          "faulty": "He said me that the room was free.",
           "answers": [
             "He told me that the room was free",
             "He told me the room was free",
@@ -66905,6 +67023,7 @@
           "hint": "Определите, какая форма нужна для утверждения о регулярном действии в прошлом.",
           "explanation": "В утверждении о бывшей привычке используется used to.",
           "dialogue": "Eva: Do you still cycle to work?\n\nYou: No, I drive now.\n\nEva: I remember seeing your bike here every day.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -67281,6 +67400,7 @@
           "id": "b1.used-to.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Did you used to live here? Исправьте фразу.",
+          "faulty": "Did you used to live here?",
           "answers": [
             "Did you use to live here"
           ],
@@ -68010,6 +68130,7 @@
           "hint": "Be cancelled — быть отменённым, be delayed — задерживаться. If + Present Simple выражает возможное условие; can в результате показывает доступный вариант.",
           "explanation": "Until описывает, как долго будет продолжаться ожидание.",
           "dialogue": "You: Has our train been cancelled?\n\nStaff: Yes. The next one leaves at six.\n\nYou: Right. We can wait here until then.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -69378,6 +69499,7 @@
           "id": "b1.video-support.04",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The invitation link look suspicious, so I did not open it. Исправьте фразу.",
+          "faulty": "The invitation link look suspicious, so I did not open it.",
           "answers": [
             "The invitation link looks suspicious, so I did not open it"
           ],
@@ -69426,6 +69548,7 @@
           "hint": "Найдите причину в последней реплике.",
           "explanation": "Kai говорит, что разрешение optional — необязательное.",
           "dialogue": "Kai: The app asks to use my contacts.\n\nNoor: Do you need to share contacts for this meeting?\n\nKai: No. The host said that permission is optional.",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -69519,6 +69642,7 @@
           "id": "b1.video-support.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "They did not checked the privacy notice before joining. Исправьте фразу.",
+          "faulty": "They did not checked the privacy notice before joining.",
           "answers": [
             "They did not check the privacy notice before joining"
           ],
@@ -70118,6 +70242,7 @@
           "hint": "Найдите вопрос во второй реплике.",
           "explanation": "Sam спросил о статусе синхронизации.",
           "dialogue": "Leah: The upload stops after a connection timeout.\n\nSam: Have you checked the sync status?\n\nLeah: Yes. It says paused, so I will contact support.",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -70930,6 +71055,7 @@
           "id": "b1.clarify-requirements.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "What do you mean with “final”? Исправьте фразу.",
+          "faulty": "What do you mean with “final”?",
           "answers": [
             "What do you mean by “final”",
             "What do you mean by \"final\"",
@@ -74233,6 +74359,7 @@
           "hint": "Найдите план в последней реплике.",
           "explanation": "Mila спросит, как сгруппировать основные выражения.",
           "dialogue": "Mila: I understand the examples, but I am not sure how to organise my notes.\n\nJon: The tutor is holding a feedback session after class.\n\nMila: I will ask how to group the key phrases.",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -76115,6 +76242,7 @@
           "id": "b1.everyday-expressions.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Let us do an appointment for Monday. Исправьте фразу.",
+          "faulty": "Let us do an appointment for Monday.",
           "answers": [
             "Let us make an appointment for Monday",
             "Let’s make an appointment for Monday"
@@ -78385,6 +78513,7 @@
           "id": "b1.meet-new-people.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I am interesting in photography. Исправьте фразу.",
+          "faulty": "I am interesting in photography.",
           "answers": [
             "I am interested in photography",
             "I’m interested in photography"
@@ -79127,6 +79256,7 @@
           "hint": "Подтвердите возможность возврата, затем попросите показать чек.",
           "explanation": "Короткая вежливая просьба помогает перейти к проверке покупки.",
           "dialogue": "Customer: I bought this kettle on Monday, but it does not switch on.\n\nAssistant: I’m sorry about that. Do you have the receipt?\n\nCustomer: Yes, I do. Could I return it for a refund?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -80280,6 +80410,7 @@
           "hint": "Назовите день и время, когда сможете открыть дверь.",
           "explanation": "Ответ сообщает только доступное время и не утверждает, что ремонт уже выполнен.",
           "dialogue": "Caretaker: Oak Street Repairs. How can I help?\n\nResident: The kitchen tap has been leaking since this morning.\n\nCaretaker: I can arrange a visit. When will someone be home?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -81450,6 +81581,7 @@
           "hint": "Найдите, что Jordan проверяет в CV profile.",
           "explanation": "Jordan checks spreadsheet totals before sharing the reports.",
           "dialogue": "Recruiter: Which part of the role have you done before?\n\nJordan: I have prepared weekly reports for a small team.\n\nRecruiter: What do you check before sending them?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -81823,6 +81955,7 @@
           "id": "b1.cv-profile.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I am responsible of the reports. Исправьте фразу.",
+          "faulty": "I am responsible of the reports.",
           "answers": [
             "I am responsible for the reports",
             "I’m responsible for the reports"
@@ -82582,6 +82715,7 @@
           "hint": "Найдите в проектной истории период Last spring.",
           "explanation": "Sam worked on a payment update last spring.",
           "dialogue": "Interviewer: Have you worked with payment systems?\n\nSam: I have supported a booking service since 2023.\n\nInterviewer: Did you work on a particular update?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -83718,6 +83852,7 @@
           "hint": "Найдите ответ аналитика в последней реплике.",
           "explanation": "В ответе перечислены total requests и unresolved items.",
           "dialogue": "Analyst: The brief says to prepare a weekly summary.\n\nColleague: Should it include every request or only unresolved ones?\n\nAnalyst: Include the total requests and the unresolved items.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -84847,6 +84982,7 @@
           "hint": "Найдите условие после Yes, if…",
           "explanation": "Сначала Mina отправит краткую сводку, затем полный черновик.",
           "dialogue": "Manager: Can you share the tested draft by Tuesday?\n\nMina: Tuesday is needed for the final checks. Could we share it on Wednesday morning?\n\nManager: Yes, if you send me the short summary first.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -85972,6 +86108,7 @@
           "hint": "Выразите предпочтение и свяжите его с доступным помещением.",
           "explanation": "Ответ подходит к фактам диалога и даёт причину, а не только оценку.",
           "dialogue": "Maya: We could hold the reading hour outside.\n\nAlex: The weather may change, and the library room is free in the morning.\n\nMaya: Which option do you prefer?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -87121,6 +87258,7 @@
           "hint": "Задайте нейтральный вопрос о дополнительном примере или причине.",
           "explanation": "Уточняющий вопрос помогает проверить аргумент, не отвергая чужое мнение.",
           "dialogue": "Rina: I would choose Saturday morning for the workshop.\n\nSam: What supports that choice?\n\nRina: All four volunteers can help then.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -87509,6 +87647,7 @@
           "id": "b1.support-a-point.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I agree for two reason. Исправьте фразу.",
+          "faulty": "I agree for two reason.",
           "answers": [
             "I agree for two reasons"
           ],
@@ -88255,6 +88394,7 @@
           "hint": "Задайте вопрос о вместимости до подтверждения.",
           "explanation": "Проверка конкретного факта помогает обсудить риск без обвинений.",
           "dialogue": "Alex: We could invite everyone to the small room.\n\nMina: I’m concerned that it may be crowded.\n\nAlex: What could we check first?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -89416,6 +89556,7 @@
           "hint": "Назовите размер и место встречи.",
           "explanation": "The answer links the plan to Sam’s preference without insulting anyone.",
           "dialogue": "Maya: Sam likes small gatherings.\n\nLeo: A big surprise may be too much.\n\nMaya: I agree. What could we organise instead?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -90568,6 +90709,7 @@
           "hint": "Свяжите сомнение с конкретной проверкой.",
           "explanation": "This kind of answer separates a possibility from a confirmed fact.",
           "dialogue": "Maya: We could start planting at nine.\n\nSam: I am concerned that the tools are still in the library.\n\nMaya: Could we check the shed and call the library first?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -92880,6 +93022,7 @@
           "hint": "Рита предлагает сравнить расходы за целый год.",
           "explanation": "Up front — «сразу, при покупке». Annual costs — годовые расходы. Более низкая стартовая цена может скрывать частые платежи.",
           "dialogue": "Rita: The new supplier is cheaper up front, but they charge for every support call.\n\nDan: In that case, I’d stick with our current supplier. We call support most weeks.\n\nRita: Fair point. Let’s compare the annual costs before we decide.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -93243,6 +93386,7 @@
           "id": "b2.decisions.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "Despite it is expensive, we bought it. Исправьте фразу.",
+          "faulty": "Despite it is expensive, we bought it.",
           "answers": [
             "Although it is expensive, we bought it",
             "Although it was expensive, we bought it",
@@ -93980,6 +94124,7 @@
           "hint": "Причина названа в первой реплике после due to.",
           "explanation": "Due to вводит причину: a missing part — недостающая деталь. Четверг — ожидаемая дата, а не подтверждённая.",
           "dialogue": "Iris: The installer said the delay was due to a missing part.\n\nTom: Did they say when it would arrive?\n\nIris: They expect it on Thursday, but they haven’t confirmed it.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -95426,6 +95571,7 @@
           "id": "b2.idioms.08",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "As a rule of thumbs, allow extra time. Исправьте фразу.",
+          "faulty": "As a rule of thumbs, allow extra time.",
           "answers": [
             "As a rule of thumb, allow extra time"
           ],
@@ -96178,14 +96324,14 @@
             "better late than never",
             "in moderation"
           ],
-          "hint": "Начало ответа: second…",
+          "hint": "Опишите навык, который выполняется почти автоматически после практики.",
           "explanation": "Second nature — вторая натура, привычное дело. Backing up files is now second nature.",
           "vocabularyTerm": "second nature",
           "vocabularyMeaning": "вторая натура, привычное дело",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "After a year, typing is ___ to me. (Через год печатать стало привычно. Начните с s.)",
-            "hint": "Начало ответа: second…",
+            "hint": "Опишите навык, который выполняется почти автоматически после практики.",
             "explanation": "Second nature — вторая натура, привычное дело. After a year, typing is second nature to me."
           },
           "lesson": 2,
@@ -96200,14 +96346,14 @@
             "common sense"
           ],
           "options": [],
-          "hint": "Начало ответа: common…",
+          "hint": "Подумайте о простом и разумном решении в обычной ситуации.",
           "explanation": "Common sense — здравый смысл. Use common sense with passwords.",
           "vocabularyTerm": "common sense",
           "vocabularyMeaning": "здравый смысл",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "It is just ___ to keep a copy. (Хранить копию — просто здравый смысл. Начните с c.)",
-            "hint": "Начало ответа: common…",
+            "hint": "Подумайте о простом и разумном решении в обычной ситуации.",
             "explanation": "Common sense — здравый смысл. It is just common sense to keep a copy."
           },
           "lesson": 2,
@@ -96227,14 +96373,14 @@
             "draw conclusions",
             "take turns"
           ],
-          "hint": "Начало ответа: pros…",
+          "hint": "Сравните, какая сторона решения перевешивает другую.",
           "explanation": "Pros outweigh the cons — плюсы перевешивают минусы. In this case the pros outweigh the cons.",
           "vocabularyTerm": "pros outweigh the cons",
           "vocabularyMeaning": "плюсы перевешивают минусы",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Do the ___ here? (Перевешивают ли здесь плюсы? Начните с p.)",
-            "hint": "Начало ответа: pros…",
+            "hint": "Сравните, какая сторона решения перевешивает другую.",
             "explanation": "Pros outweigh the cons — плюсы перевешивают минусы. Do the pros outweigh the cons here?"
           },
           "lesson": 2,
@@ -96249,14 +96395,14 @@
             "well-meaning"
           ],
           "options": [],
-          "hint": "Начало ответа: well…",
+          "hint": "Различайте мотивы совета и его практическую пользу.",
           "explanation": "Well-meaning — доброжелательный (с благими намерениями). It was a well-meaning comment.",
           "vocabularyTerm": "well-meaning",
           "vocabularyMeaning": "доброжелательный (с благими намерениями)",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "The advice was ___ but not useful. (Совет был из лучших побуждений, но не помог. Начните с w.)",
-            "hint": "Начало ответа: well…",
+            "hint": "Различайте мотивы совета и его практическую пользу.",
             "explanation": "Well-meaning — доброжелательный (с благими намерениями). The advice was well-meaning but not useful."
           },
           "lesson": 2,
@@ -96276,14 +96422,14 @@
             "reasoning",
             "demanding"
           ],
-          "hint": "Начало ответа: patr…",
+          "hint": "Оцените, не звучит ли фраза свысока для собеседника.",
           "explanation": "Patronising — снисходительный, поучающий. A proverb can sound patronising.",
           "vocabularyTerm": "patronising",
           "vocabularyMeaning": "снисходительный, поучающий",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Please avoid a ___ tone. (Избегайте, пожалуйста, поучающего тона. Начните с p.)",
-            "hint": "Начало ответа: patr…",
+            "hint": "Оцените, не звучит ли фраза свысока для собеседника.",
             "explanation": "Patronising — снисходительный, поучающий. Please avoid a patronising tone."
           },
           "lesson": 2,
@@ -96371,14 +96517,14 @@
             "a blessing in disguise",
             "better late than never"
           ],
-          "hint": "Начало ответа: in mo…",
+          "hint": "Определите, какое количество остаётся разумным, без крайности.",
           "explanation": "In moderation — в меру. Coffee is fine in moderation.",
           "vocabularyTerm": "in moderation",
           "vocabularyMeaning": "в меру",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Use humour ___. (Шутить нужно в меру. Начните с i.)",
-            "hint": "Начало ответа: in mo…",
+            "hint": "Определите, какое количество остаётся разумным, без крайности.",
             "explanation": "In moderation — в меру. Use humour in moderation."
           },
           "lesson": 3,
@@ -96393,14 +96539,14 @@
             "prevention is better than cure"
           ],
           "options": [],
-          "hint": "Начало ответа: prevention…",
+          "hint": "Подумайте о проверке до поломки, а не после неё.",
           "explanation": "Prevention is better than cure — лучше предупредить, чем лечить. We check the pipes because prevention is better than cure.",
           "vocabularyTerm": "prevention is better than cure",
           "vocabularyMeaning": "лучше предупредить, чем лечить",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "In safety, ___. (В безопасности лучше предупредить, чем исправлять. Начните с p.)",
-            "hint": "Начало ответа: prevention…",
+            "hint": "Подумайте о проверке до поломки, а не после неё.",
             "explanation": "Prevention is better than cure — лучше предупредить, чем лечить. In safety, prevention is better than cure."
           },
           "lesson": 3,
@@ -96420,14 +96566,14 @@
             "at the drop of a hat",
             "learn from experience"
           ],
-          "hint": "Начало ответа: the…",
+          "hint": "Укажите предпочтительный момент начала, не откладывая.",
           "explanation": "The sooner the better — чем скорее, тем лучше. Send the report: the sooner the better.",
           "vocabularyTerm": "the sooner the better",
           "vocabularyMeaning": "чем скорее, тем лучше",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "When should we start? ___. (Когда начинать? Чем скорее, тем лучше. Начните с t.)",
-            "hint": "Начало ответа: the…",
+            "hint": "Укажите предпочтительный момент начала, не откладывая.",
             "explanation": "The sooner the better — чем скорее, тем лучше. When should we start? the sooner the better."
           },
           "lesson": 3,
@@ -96442,14 +96588,14 @@
             "easier said than done"
           ],
           "options": [],
-          "hint": "Начало ответа: easier…",
+          "hint": "Сравните простоту совета с усилиями, нужными для его выполнения.",
           "explanation": "Easier said than done — легче сказать, чем сделать. Stopping the habit is easier said than done.",
           "vocabularyTerm": "easier said than done",
           "vocabularyMeaning": "легче сказать, чем сделать",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Just relax is ___. (Просто расслабиться — легче сказать, чем сделать. Начните с e.)",
-            "hint": "Начало ответа: easier…",
+            "hint": "Сравните простоту совета с усилиями, нужными для его выполнения.",
             "explanation": "Easier said than done — легче сказать, чем сделать. Just relax is easier said than done."
           },
           "lesson": 3,
@@ -96469,14 +96615,14 @@
             "keep your options open",
             "out of the blue"
           ],
-          "hint": "Начало ответа: practice…",
+          "hint": "Подчеркните, как регулярные попытки улучшают навык.",
           "explanation": "Practice makes perfect — повторение — мать учения. Keep speaking English; practice makes perfect.",
           "vocabularyTerm": "practice makes perfect",
           "vocabularyMeaning": "повторение — мать учения",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "As they say, ___. (Как говорится, мастерство приходит с практикой. Начните с p.)",
-            "hint": "Начало ответа: practice…",
+            "hint": "Подчеркните, как регулярные попытки улучшают навык.",
             "explanation": "Practice makes perfect — повторение — мать учения. As they say, practice makes perfect."
           },
           "lesson": 3,
@@ -96525,14 +96671,14 @@
             "haste makes waste",
             "second nature"
           ],
-          "hint": "Начало ответа: look…",
+          "hint": "Проверьте условия и последствия, прежде чем принять решение.",
           "explanation": "Look before you leap — семь раз отмерь. Read the contract first; look before you leap.",
           "vocabularyTerm": "look before you leap",
           "vocabularyMeaning": "семь раз отмерь",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "My advice is to ___. (Мой совет — сначала всё проверить. Начните с l.)",
-            "hint": "Начало ответа: look…",
+            "hint": "Проверьте условия и последствия, прежде чем принять решение.",
             "explanation": "Look before you leap — семь раз отмерь. My advice is to look before you leap."
           },
           "lesson": 4,
@@ -96547,14 +96693,14 @@
             "too good to be true"
           ],
           "options": [],
-          "hint": "Начало ответа: too…",
+          "hint": "Оцените, не вызывает ли чрезмерно выгодное предложение сомнений.",
           "explanation": "Too good to be true — слишком хорошо, чтобы быть правдой. This price seems too good to be true.",
           "vocabularyTerm": "too good to be true",
           "vocabularyMeaning": "слишком хорошо, чтобы быть правдой",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "If an offer is ___, check it. (Если предложение слишком хорошее, проверьте его. Начните с t.)",
-            "hint": "Начало ответа: too…",
+            "hint": "Оцените, не вызывает ли чрезмерно выгодное предложение сомнений.",
             "explanation": "Too good to be true — слишком хорошо, чтобы быть правдой. If an offer is too good to be true, check it."
           },
           "lesson": 4,
@@ -96574,14 +96720,14 @@
             "get to the point",
             "second nature"
           ],
-          "hint": "Начало ответа: take…",
+          "hint": "Не доверяйте утверждению без проверки источника.",
           "explanation": "Take with a pinch of salt — не принимать на веру. take with a pinch of salt what you read online.",
           "vocabularyTerm": "take with a pinch of salt",
           "vocabularyMeaning": "не принимать на веру",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "I would ___ that claim. (Я бы не принял это утверждение на веру. Начните с t.)",
-            "hint": "Начало ответа: take…",
+            "hint": "Не доверяйте утверждению без проверки источника.",
             "explanation": "Take with a pinch of salt — не принимать на веру. I would take with a pinch of salt that claim."
           },
           "lesson": 4,
@@ -96596,14 +96742,14 @@
             "get to the point"
           ],
           "options": [],
-          "hint": "Начало ответа: get…",
+          "hint": "Попросите собеседника перейти от подробностей к главной мысли.",
           "explanation": "Get to the point — перейти к сути. Please get to the point.",
           "vocabularyTerm": "get to the point",
           "vocabularyMeaning": "перейти к сути",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The email takes long to ___. (Письмо долго переходит к сути. Начните с g.)",
-            "hint": "Начало ответа: get…",
+            "hint": "Попросите собеседника перейти от подробностей к главной мысли.",
             "explanation": "Get to the point — перейти к сути. The email takes long to get to the point."
           },
           "lesson": 4,
@@ -96652,14 +96798,14 @@
             "cross that bridge when we come to it",
             "out of the blue"
           ],
-          "hint": "Начало ответа: better…",
+          "hint": "Поддержите запоздалый, но полезный шаг вместо отказа от него.",
           "explanation": "Better late than never — лучше поздно, чем никогда. better late than never, the report arrived.",
           "vocabularyTerm": "better late than never",
           "vocabularyMeaning": "лучше поздно, чем никогда",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "___, she replied. (Лучше поздно, чем никогда: она ответила. Начните с b.)",
-            "hint": "Начало ответа: better…",
+            "hint": "Поддержите запоздалый, но полезный шаг вместо отказа от него.",
             "explanation": "Better late than never — лучше поздно, чем никогда. better late than never, she replied."
           },
           "lesson": 5,
@@ -96674,14 +96820,14 @@
             "haste makes waste"
           ],
           "options": [],
-          "hint": "Начало ответа: haste…",
+          "hint": "Напомните, что спешка может привести к лишней работе.",
           "explanation": "Haste makes waste — поспешишь — людей насмешишь. Slow down: haste makes waste.",
           "vocabularyTerm": "haste makes waste",
           "vocabularyMeaning": "поспешишь — людей насмешишь",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "They say that ___. (Говорят, поспешность вредит. Начните с h.)",
-            "hint": "Начало ответа: haste…",
+            "hint": "Напомните, что спешка может привести к лишней работе.",
             "explanation": "Haste makes waste — поспешишь — людей насмешишь. They say that haste makes waste."
           },
           "lesson": 5,
@@ -96696,14 +96842,14 @@
             "Rome was not built in a day"
           ],
           "options": [],
-          "hint": "Начало ответа: Rome…",
+          "hint": "Напомните, что большой результат требует времени.",
           "explanation": "Rome was not built in a day — Рим не сразу строился. Rome was not built in a day.",
           "vocabularyTerm": "Rome was not built in a day",
           "vocabularyMeaning": "Рим не сразу строился",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Be patient; ___. (Наберитесь терпения, не всё сразу. Начните с r.)",
-            "hint": "Начало ответа: Rome…",
+            "hint": "Напомните, что большой результат требует времени.",
             "explanation": "Rome was not built in a day — Рим не сразу строился. Be patient; Rome was not built in a day."
           },
           "lesson": 5,
@@ -96723,14 +96869,14 @@
             "take turns",
             "by no means"
           ],
-          "hint": "Начало ответа: actions…",
+          "hint": "Сопоставьте обещания с тем, что человек действительно сделал.",
           "explanation": "Actions speak louder than words — дела говорят громче слов. actions speak louder than words, so fix it.",
           "vocabularyTerm": "actions speak louder than words",
           "vocabularyMeaning": "дела говорят громче слов",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "They say ___. (Говорят, дела громче слов. Начните с a.)",
-            "hint": "Начало ответа: actions…",
+            "hint": "Сопоставьте обещания с тем, что человек действительно сделал.",
             "explanation": "Actions speak louder than words — дела говорят громче слов. They say actions speak louder than words."
           },
           "lesson": 5,
@@ -96745,14 +96891,14 @@
             "two heads are better than one"
           ],
           "options": [],
-          "hint": "Начало ответа: two…",
+          "hint": "Предложите привлечь ещё одного человека для решения задачи.",
           "explanation": "Two heads are better than one — одна голова хорошо, а две лучше. two heads are better than one, so ask Sam.",
           "vocabularyTerm": "two heads are better than one",
           "vocabularyMeaning": "одна голова хорошо, а две лучше",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Remember: ___. (Одна голова хорошо, а две лучше. Начните с t.)",
-            "hint": "Начало ответа: two…",
+            "hint": "Предложите привлечь ещё одного человека для решения задачи.",
             "explanation": "Two heads are better than one — одна голова хорошо, а две лучше. Remember: two heads are better than one."
           },
           "lesson": 5,
@@ -96772,14 +96918,14 @@
             "get to the point",
             "a blessing in disguise"
           ],
-          "hint": "Начало ответа: all…",
+          "hint": "Не судите о предложении только по привлекательной внешней стороне.",
           "explanation": "All that glitters is not gold — не всё то золото, что блестит. Remember, all that glitters is not gold.",
           "vocabularyTerm": "all that glitters is not gold",
           "vocabularyMeaning": "не всё то золото, что блестит",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Check the offer: ___. (Проверьте предложение: не всё то золото. Начните с a.)",
-            "hint": "Начало ответа: all…",
+            "hint": "Не судите о предложении только по привлекательной внешней стороне.",
             "explanation": "All that glitters is not gold — не всё то золото, что блестит. Check the offer: all that glitters is not gold."
           },
           "lesson": 5,
@@ -96794,14 +96940,14 @@
             "cross that bridge when we come to it"
           ],
           "options": [],
-          "hint": "Начало ответа: cross…",
+          "hint": "Отложите решение конкретной проблемы до появления фактов.",
           "explanation": "Cross that bridge when we come to it — будем решать по мере поступления. We will cross that bridge when we come to it.",
           "vocabularyTerm": "cross that bridge when we come to it",
           "vocabularyMeaning": "будем решать по мере поступления",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Let us ___. (Не будем забегать вперёд. Начните с c.)",
-            "hint": "Начало ответа: cross…",
+            "hint": "Отложите решение конкретной проблемы до появления фактов.",
             "explanation": "Cross that bridge when we come to it — будем решать по мере поступления. Let us cross that bridge when we come to it."
           },
           "lesson": 5,
@@ -96821,14 +96967,14 @@
             "two heads are better than one",
             "all that glitters is not gold"
           ],
-          "hint": "Начало ответа: a bl…",
+          "hint": "Опишите неприятное событие, которое позже принесло пользу.",
           "explanation": "A blessing in disguise — нет худа без добра. The delay was a blessing in disguise.",
           "vocabularyTerm": "a blessing in disguise",
           "vocabularyMeaning": "нет худа без добра",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "It may be ___. (Возможно, это к лучшему. Начните с a.)",
-            "hint": "Начало ответа: a bl…",
+            "hint": "Опишите неприятное событие, которое позже принесло пользу.",
             "explanation": "A blessing in disguise — нет худа без добра. It may be a blessing in disguise."
           },
           "lesson": 6,
@@ -96843,14 +96989,14 @@
             "learn from experience"
           ],
           "options": [],
-          "hint": "Начало ответа: learn…",
+          "hint": "Извлеките выводы из прошлой попытки команды.",
           "explanation": "Learn from experience — учиться на опыте. Good teams learn from experience.",
           "vocabularyTerm": "learn from experience",
           "vocabularyMeaning": "учиться на опыте",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We must ___. (Надо учиться на опыте. Начните с l.)",
-            "hint": "Начало ответа: learn…",
+            "hint": "Извлеките выводы из прошлой попытки команды.",
             "explanation": "Learn from experience — учиться на опыте. We must learn from experience."
           },
           "lesson": 6,
@@ -96870,14 +97016,14 @@
             "learn from experience",
             "look before you leap"
           ],
-          "hint": "Начало ответа: keep…",
+          "hint": "Пока не исключайте альтернативы при выборе дальнейшего шага.",
           "explanation": "Keep your options open — не отрезать пути. It is wise to keep your options open.",
           "vocabularyTerm": "keep your options open",
           "vocabularyMeaning": "не отрезать пути",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Try to ___. (Постарайтесь не закрывать двери. Начните с k.)",
-            "hint": "Начало ответа: keep…",
+            "hint": "Пока не исключайте альтернативы при выборе дальнейшего шага.",
             "explanation": "Keep your options open — не отрезать пути. Try to keep your options open."
           },
           "lesson": 6,
@@ -96892,14 +97038,14 @@
             "see how things go"
           ],
           "options": [],
-          "hint": "Начало ответа: see…",
+          "hint": "Сначала понаблюдайте за развитием ситуации, затем решите.",
           "explanation": "See how things go — посмотреть, как пойдёт. We will see how things go.",
           "vocabularyTerm": "see how things go",
           "vocabularyMeaning": "посмотреть, как пойдёт",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Let us ___. (Давайте понаблюдаем. Начните с s.)",
-            "hint": "Начало ответа: see…",
+            "hint": "Сначала понаблюдайте за развитием ситуации, затем решите.",
             "explanation": "See how things go — посмотреть, как пойдёт. Let us see how things go."
           },
           "lesson": 6,
@@ -96919,14 +97065,14 @@
             "too good to be true",
             "learn from experience"
           ],
-          "hint": "Начало ответа: play…",
+          "hint": "Выберите осторожный вариант, который снижает вероятность проблем.",
           "explanation": "Play it safe — перестраховаться. We decided to play it safe.",
           "vocabularyTerm": "play it safe",
           "vocabularyMeaning": "перестраховаться",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Do you want to ___? (Хотите действовать осторожно? Начните с p.)",
-            "hint": "Начало ответа: play…",
+            "hint": "Выберите осторожный вариант, который снижает вероятность проблем.",
             "explanation": "Play it safe — перестраховаться. Do you want to play it safe?"
           },
           "lesson": 6,
@@ -96941,14 +97087,14 @@
             "trust but verify"
           ],
           "options": [],
-          "hint": "Начало ответа: trust…",
+          "hint": "Проверьте данные, даже если источник кажется надёжным.",
           "explanation": "Trust but verify — доверяй, но проверяй. Our rule is: trust but verify.",
           "vocabularyTerm": "trust but verify",
           "vocabularyMeaning": "доверяй, но проверяй",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "___, especially with figures. (Доверяй, но проверяй, особенно цифры. Начните с t.)",
-            "hint": "Начало ответа: trust…",
+            "hint": "Проверьте данные, даже если источник кажется надёжным.",
             "explanation": "Trust but verify — доверяй, но проверяй. trust but verify, especially with figures."
           },
           "lesson": 6,
@@ -96963,14 +97109,14 @@
             "out of the blue"
           ],
           "options": [],
-          "hint": "Начало ответа: out…",
+          "hint": "Опишите событие, которого никто не ожидал.",
           "explanation": "Out of the blue — неожиданно, как гром среди ясного неба. The call came out of the blue.",
           "vocabularyTerm": "out of the blue",
           "vocabularyMeaning": "неожиданно, как гром среди ясного неба",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "___, he resigned. (Ни с того ни с сего он уволился. Начните с o.)",
-            "hint": "Начало ответа: out…",
+            "hint": "Опишите событие, которого никто не ожидал.",
             "explanation": "Out of the blue — неожиданно, как гром среди ясного неба. out of the blue, he resigned."
           },
           "lesson": 6,
@@ -96990,14 +97136,14 @@
             "trust but verify",
             "cross that bridge when we come to it"
           ],
-          "hint": "Начало ответа: at th…",
+          "hint": "Покажите готовность действовать без промедления.",
           "explanation": "At the drop of a hat — мгновенно, по первому зову. She helps at the drop of a hat.",
           "vocabularyTerm": "at the drop of a hat",
           "vocabularyMeaning": "мгновенно, по первому зову",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "He changes plans ___. (Он меняет планы мгновенно. Начните с a.)",
-            "hint": "Начало ответа: at th…",
+            "hint": "Покажите готовность действовать без промедления.",
             "explanation": "At the drop of a hat — мгновенно, по первому зову. He changes plans at the drop of a hat."
           },
           "lesson": 7,
@@ -97012,14 +97158,14 @@
             "well-intentioned"
           ],
           "options": [],
-          "hint": "Начало ответа: well…",
+          "hint": "Оцените намерение за поступком, даже если оно было неудачным.",
           "explanation": "Well-intentioned — из лучших побуждений. The advice was well-intentioned.",
           "vocabularyTerm": "well-intentioned",
           "vocabularyMeaning": "из лучших побуждений",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "It is a ___ mistake. (Это ошибка из добрых побуждений. Начните с w.)",
-            "hint": "Начало ответа: well…",
+            "hint": "Оцените намерение за поступком, даже если оно было неудачным.",
             "explanation": "Well-intentioned — из лучших побуждений. It is a well-intentioned mistake."
           },
           "lesson": 7,
@@ -97039,14 +97185,14 @@
             "well-intentioned",
             "far-sighted"
           ],
-          "hint": "Начало ответа: shor…",
+          "hint": "Учитывайте отдалённые последствия, а не только ближайшую выгоду.",
           "explanation": "Short-sighted — недальновидный. Cutting tests is short-sighted.",
           "vocabularyTerm": "short-sighted",
           "vocabularyMeaning": "недальновидный",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "That is a ___ view. (Это недальновидно. Начните с s.)",
-            "hint": "Начало ответа: shor…",
+            "hint": "Учитывайте отдалённые последствия, а не только ближайшую выгоду.",
             "explanation": "Short-sighted — недальновидный. That is a short-sighted view."
           },
           "lesson": 7,
@@ -97061,14 +97207,14 @@
             "far-sighted"
           ],
           "options": [],
-          "hint": "Начало ответа: far-…",
+          "hint": "Оцените, предусмотрены ли будущие потребности при принятии решения.",
           "explanation": "Far-sighted — дальновидный. It was a far-sighted decision.",
           "vocabularyTerm": "far-sighted",
           "vocabularyMeaning": "дальновидный",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "She is a ___ manager. (Она дальновидный руководитель. Начните с f.)",
-            "hint": "Начало ответа: far-…",
+            "hint": "Оцените, предусмотрены ли будущие потребности при принятии решения.",
             "explanation": "Far-sighted — дальновидный. She is a far-sighted manager."
           },
           "lesson": 7,
@@ -97088,14 +97234,14 @@
             "well-intentioned",
             "far-sighted"
           ],
-          "hint": "Начало ответа: leve…",
+          "hint": "Опишите человека, который не теряет самообладание в сложной ситуации.",
           "explanation": "Level-headed — рассудительный. We need a level-headed person.",
           "vocabularyTerm": "level-headed",
           "vocabularyMeaning": "рассудительный",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "He stayed ___. (Он сохранял хладнокровие. Начните с l.)",
-            "hint": "Начало ответа: leve…",
+            "hint": "Опишите человека, который не теряет самообладание в сложной ситуации.",
             "explanation": "Level-headed — рассудительный. He stayed level-headed."
           },
           "lesson": 7,
@@ -97110,14 +97256,14 @@
             "overcautious"
           ],
           "options": [],
-          "hint": "Начало ответа: over…",
+          "hint": "Оцените, не мешают ли избыточные проверки действовать.",
           "explanation": "Overcautious — чрезмерно осторожный. Do not be overcautious.",
           "vocabularyTerm": "overcautious",
           "vocabularyMeaning": "чрезмерно осторожный",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "The plan seems ___. (План кажется слишком осторожным. Начните с o.)",
-            "hint": "Начало ответа: over…",
+            "hint": "Оцените, не мешают ли избыточные проверки действовать.",
             "explanation": "Overcautious — чрезмерно осторожный. The plan seems overcautious."
           },
           "lesson": 7,
@@ -99391,6 +99537,7 @@
           "hint": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.",
           "explanation": "Provided that сохраняет смысл обязательного условия only if.",
           "dialogue": "Lena: Can we migrate the data on Friday?\n\nPavel: Only if Support is available.\n\nLena: Let’s check with them first.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -99456,14 +99603,14 @@
             "stress test",
             "dependency risk"
           ],
-          "hint": "Начало ответа: contingency…",
+          "hint": "Подготовьте порядок действий на случай, если основной вариант сорвётся.",
           "explanation": "Contingency plan — план на случай проблем. Every launch needs a contingency plan.",
           "vocabularyTerm": "contingency plan",
           "vocabularyMeaning": "план на случай проблем",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "What is our ___ if the server fails? (Какой у нас план, если сервер откажет? Начните с c.)",
-            "hint": "Начало ответа: contingency…",
+            "hint": "Подготовьте порядок действий на случай, если основной вариант сорвётся.",
             "explanation": "Contingency plan — план на случай проблем. What is our contingency plan if the server fails?"
           },
           "lesson": 2,
@@ -99478,14 +99625,14 @@
             "likelihood"
           ],
           "options": [],
-          "hint": "Начало ответа: like…",
+          "hint": "Сопоставьте, насколько реален срыв срока, с другими исходами.",
           "explanation": "Likelihood — вероятность. The likelihood of a delay is low.",
           "vocabularyTerm": "likelihood",
           "vocabularyMeaning": "вероятность",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "How do you judge the ___? (Как вы оцениваете вероятность? Начните с l.)",
-            "hint": "Начало ответа: like…",
+            "hint": "Сопоставьте, насколько реален срыв срока, с другими исходами.",
             "explanation": "Likelihood — вероятность. How do you judge the likelihood?"
           },
           "lesson": 2,
@@ -99505,14 +99652,14 @@
             "setback",
             "safeguard"
           ],
-          "hint": "Начало ответа: imp…",
+          "hint": "Уточните, что изменится для пользователей после запуска.",
           "explanation": "Impact — влияние, последствия. What is the impact on users?",
           "vocabularyTerm": "impact",
           "vocabularyMeaning": "влияние, последствия",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "The ___ could be serious. (Последствия могут быть серьёзными. Начните с i.)",
-            "hint": "Начало ответа: imp…",
+            "hint": "Уточните, что изменится для пользователей после запуска.",
             "explanation": "Impact — влияние, последствия. The impact could be serious."
           },
           "lesson": 2,
@@ -99527,14 +99674,14 @@
             "mitigation"
           ],
           "options": [],
-          "hint": "Начало ответа: miti…",
+          "hint": "Предусмотрите шаги, которые помогут ограничить возможный ущерб.",
           "explanation": "Mitigation — меры снижения риска. We need a mitigation for this risk.",
           "vocabularyTerm": "mitigation",
           "vocabularyMeaning": "меры снижения риска",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Backups are a simple ___. (Резервные копии — простая мера. Начните с m.)",
-            "hint": "Начало ответа: miti…",
+            "hint": "Предусмотрите шаги, которые помогут ограничить возможный ущерб.",
             "explanation": "Mitigation — меры снижения риска. Backups are a simple mitigation."
           },
           "lesson": 2,
@@ -99554,14 +99701,14 @@
             "impact",
             "safeguard"
           ],
-          "hint": "Начало ответа: setb…",
+          "hint": "Опишите, из-за чего команда ненадолго отстала от графика.",
           "explanation": "Setback — задержка, неудача. We had a small setback last week.",
           "vocabularyTerm": "setback",
           "vocabularyMeaning": "задержка, неудача",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Every project has a ___ or two. (В любом проекте бывают неудачи. Начните с s.)",
-            "hint": "Начало ответа: setb…",
+            "hint": "Опишите, из-за чего команда ненадолго отстала от графика.",
             "explanation": "Setback — задержка, неудача. Every project has a setback or two."
           },
           "lesson": 2,
@@ -99651,14 +99798,14 @@
             "vulnerable",
             "foreseeable"
           ],
-          "hint": "Начало ответа: tole…",
+          "hint": "Решите, можно ли оставить этот уровень риска без новых мер.",
           "explanation": "Tolerable — приемлемый, терпимый. A short delay is tolerable.",
           "vocabularyTerm": "tolerable",
           "vocabularyMeaning": "приемлемый, терпимый",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Is that level of risk ___? (Такой уровень риска приемлем? Начните с t.)",
-            "hint": "Начало ответа: tole…",
+            "hint": "Решите, можно ли оставить этот уровень риска без новых мер.",
             "explanation": "Tolerable — приемлемый, терпимый. Is that level of risk tolerable?"
           },
           "lesson": 3,
@@ -99673,14 +99820,14 @@
             "downtime"
           ],
           "options": [],
-          "hint": "Начало ответа: down…",
+          "hint": "Назовите промежуток, когда сервис временно недоступен.",
           "explanation": "Downtime — простой (системы). We expect one hour of downtime.",
           "vocabularyTerm": "downtime",
           "vocabularyMeaning": "простой (системы)",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Planned ___ is announced early. (О плановом простое сообщают заранее. Начните с d.)",
-            "hint": "Начало ответа: down…",
+            "hint": "Назовите промежуток, когда сервис временно недоступен.",
             "explanation": "Downtime — простой (системы). Planned downtime is announced early."
           },
           "lesson": 3,
@@ -99700,14 +99847,14 @@
             "dependency risk",
             "reduce exposure"
           ],
-          "hint": "Начало ответа: worst…",
+          "hint": "Обсудите исход, который создаст для команды наибольшие трудности.",
           "explanation": "Worst case — худший случай. In the worst case, we lose one day.",
           "vocabularyTerm": "worst case",
           "vocabularyMeaning": "худший случай",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Plan for the ___. (Планируйте на худший случай. Начните с w.)",
-            "hint": "Начало ответа: worst…",
+            "hint": "Обсудите исход, который создаст для команды наибольшие трудности.",
             "explanation": "Worst case — худший случай. Plan for the worst case."
           },
           "lesson": 3,
@@ -99722,14 +99869,14 @@
             "fallback option"
           ],
           "options": [],
-          "hint": "Начало ответа: fallback…",
+          "hint": "Заранее выберите замену, если основной вариант не сработает.",
           "explanation": "Fallback option — запасной вариант. The old version is our fallback option.",
           "vocabularyTerm": "fallback option",
           "vocabularyMeaning": "запасной вариант",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Keep a ___ ready. (Держите запасной вариант наготове. Начните с f.)",
-            "hint": "Начало ответа: fallback…",
+            "hint": "Заранее выберите замену, если основной вариант не сработает.",
             "explanation": "Fallback option — запасной вариант. Keep a fallback option ready."
           },
           "lesson": 3,
@@ -99749,14 +99896,14 @@
             "severity level",
             "worst case"
           ],
-          "hint": "Начало ответа: dependency…",
+          "hint": "Оцените, как задержка у поставщика может повлиять на запуск.",
           "explanation": "Dependency risk — риск из-за зависимости. The delivery is a dependency risk.",
           "vocabularyTerm": "dependency risk",
           "vocabularyMeaning": "риск из-за зависимости",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "List every ___. (Перечислите все такие риски. Начните с d.)",
-            "hint": "Начало ответа: dependency…",
+            "hint": "Оцените, как задержка у поставщика может повлиять на запуск.",
             "explanation": "Dependency risk — риск из-за зависимости. List every dependency risk."
           },
           "lesson": 3,
@@ -99808,14 +99955,14 @@
             "escalation path",
             "monitor closely"
           ],
-          "hint": "Начало ответа: residual…",
+          "hint": "Зафиксируйте, какая угроза сохранится после проверок и защитных мер.",
           "explanation": "Residual risk — остаточный риск. Some residual risk remains after testing.",
           "vocabularyTerm": "residual risk",
           "vocabularyMeaning": "остаточный риск",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Who accepts the ___? (Кто принимает остаточный риск? Начните с r.)",
-            "hint": "Начало ответа: residual…",
+            "hint": "Зафиксируйте, какая угроза сохранится после проверок и защитных мер.",
             "explanation": "Residual risk — остаточный риск. Who accepts the residual risk?"
           },
           "lesson": 4,
@@ -99830,14 +99977,14 @@
             "escalation path"
           ],
           "options": [],
-          "hint": "Начало ответа: escalation…",
+          "hint": "Определите, к кому обратиться, если команда не решит проблему сама.",
           "explanation": "Escalation path — порядок эскалации. Agree on an escalation path first.",
           "vocabularyTerm": "escalation path",
           "vocabularyMeaning": "порядок эскалации",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ is on the wiki page. (Порядок эскалации описан на странице. Начните с e.)",
-            "hint": "Начало ответа: escalation…",
+            "hint": "Определите, к кому обратиться, если команда не решит проблему сама.",
             "explanation": "Escalation path — порядок эскалации. The escalation path is on the wiki page."
           },
           "lesson": 4,
@@ -99857,14 +100004,14 @@
             "tolerable",
             "vulnerable"
           ],
-          "hint": "Начало ответа: cav…",
+          "hint": "Добавьте условие, которое ограничивает рекомендацию.",
           "explanation": "Caveat — оговорка. There is one caveat.",
           "vocabularyTerm": "caveat",
           "vocabularyMeaning": "оговорка",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "I would add a ___ about cost. (Я бы сделал оговорку о стоимости. Начните с c.)",
-            "hint": "Начало ответа: cav…",
+            "hint": "Добавьте условие, которое ограничивает рекомендацию.",
             "explanation": "Caveat — оговорка. I would add a caveat about cost."
           },
           "lesson": 4,
@@ -99879,14 +100026,14 @@
             "precaution"
           ],
           "options": [],
-          "hint": "Начало ответа: prec…",
+          "hint": "Сделайте это до запуска, чтобы не допустить возможной проблемы.",
           "explanation": "Precaution — мера предосторожности. As a precaution, we saved a copy.",
           "vocabularyTerm": "precaution",
           "vocabularyMeaning": "мера предосторожности",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Wearing gloves is a simple ___. (Перчатки — простая мера предосторожности. Начните с p.)",
-            "hint": "Начало ответа: prec…",
+            "hint": "Сделайте это до запуска, чтобы не допустить возможной проблемы.",
             "explanation": "Precaution — мера предосторожности. Wearing gloves is a simple precaution."
           },
           "lesson": 4,
@@ -99936,14 +100083,14 @@
             "reduce exposure",
             "worst case"
           ],
-          "hint": "Начало ответа: risk…",
+          "hint": "Сведите угрозы проекта и ответственных за них в один список.",
           "explanation": "Risk register — реестр рисков. Add it to the risk register.",
           "vocabularyTerm": "risk register",
           "vocabularyMeaning": "реестр рисков",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ is out of date. (Реестр устарел. Начните с r.)",
-            "hint": "Начало ответа: risk…",
+            "hint": "Сведите угрозы проекта и ответственных за них в один список.",
             "explanation": "Risk register — реестр рисков. The risk register is out of date."
           },
           "lesson": 5,
@@ -99958,14 +100105,14 @@
             "probability"
           ],
           "options": [],
-          "hint": "Начало ответа: prob…",
+          "hint": "Сравните, насколько реален сбой, с другими возможными исходами.",
           "explanation": "Probability — вероятность. The probability is low.",
           "vocabularyTerm": "probability",
           "vocabularyMeaning": "вероятность",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Rate the ___. (Оцените вероятность. Начните с p.)",
-            "hint": "Начало ответа: prob…",
+            "hint": "Сравните, насколько реален сбой, с другими возможными исходами.",
             "explanation": "Probability — вероятность. Rate the probability."
           },
           "lesson": 5,
@@ -99985,14 +100132,14 @@
             "precaution",
             "mitigation"
           ],
-          "hint": "Начало ответа: expo…",
+          "hint": "Проверьте, где сбой может сильнее всего затронуть проект.",
           "explanation": "Exposure — подверженность риску. Our exposure is high.",
           "vocabularyTerm": "exposure",
           "vocabularyMeaning": "подверженность риску",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Reduce the ___. (Снизьте подверженность. Начните с e.)",
-            "hint": "Начало ответа: expo…",
+            "hint": "Проверьте, где сбой может сильнее всего затронуть проект.",
             "explanation": "Exposure — подверженность риску. Reduce the exposure."
           },
           "lesson": 5,
@@ -100007,14 +100154,14 @@
             "trigger event"
           ],
           "options": [],
-          "hint": "Начало ответа: trigger…",
+          "hint": "Назовите событие, после которого нужно перейти к запасному сценарию.",
           "explanation": "Trigger event — событие-триггер. What is the trigger event?",
           "vocabularyTerm": "trigger event",
           "vocabularyMeaning": "событие-триггер",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Name each ___. (Назовите каждый триггер. Начните с t.)",
-            "hint": "Начало ответа: trigger…",
+            "hint": "Назовите событие, после которого нужно перейти к запасному сценарию.",
             "explanation": "Trigger event — событие-триггер. Name each trigger event."
           },
           "lesson": 5,
@@ -100034,14 +100181,14 @@
             "escalation path",
             "acknowledge receipt"
           ],
-          "hint": "Начало ответа: early…",
+          "hint": "Ищите признак, который появляется перед развитием проблемы.",
           "explanation": "Early warning — раннее предупреждение. This is an early warning.",
           "vocabularyTerm": "early warning",
           "vocabularyMeaning": "раннее предупреждение",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We need ___. (Нужно раннее предупреждение. Начните с e.)",
-            "hint": "Начало ответа: early…",
+            "hint": "Ищите признак, который появляется перед развитием проблемы.",
             "explanation": "Early warning — раннее предупреждение. We need early warning."
           },
           "lesson": 5,
@@ -100056,14 +100203,14 @@
             "risk owner"
           ],
           "options": [],
-          "hint": "Начало ответа: risk…",
+          "hint": "Назначьте сотрудника, который будет следить за пунктом и докладывать.",
           "explanation": "Risk owner — ответственный за риск. Who is the risk owner?",
           "vocabularyTerm": "risk owner",
           "vocabularyMeaning": "ответственный за риск",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Each ___ reports weekly. (Каждый ответственный отчитывается раз в неделю. Начните с r.)",
-            "hint": "Начало ответа: risk…",
+            "hint": "Назначьте сотрудника, который будет следить за пунктом и докладывать.",
             "explanation": "Risk owner — ответственный за риск. Each risk owner reports weekly."
           },
           "lesson": 5,
@@ -100078,14 +100225,14 @@
             "severity level"
           ],
           "options": [],
-          "hint": "Начало ответа: severity…",
+          "hint": "Оцените, насколько серьёзны возможные последствия сбоя.",
           "explanation": "Severity level — уровень серьёзности. Set the severity level.",
           "vocabularyTerm": "severity level",
           "vocabularyMeaning": "уровень серьёзности",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ is high. (Серьёзность высокая. Начните с s.)",
-            "hint": "Начало ответа: severity…",
+            "hint": "Оцените, насколько серьёзны возможные последствия сбоя.",
             "explanation": "Severity level — уровень серьёзности. The severity level is high."
           },
           "lesson": 5,
@@ -100105,14 +100252,14 @@
             "setback",
             "skip"
           ],
-          "hint": "Начало ответа: safe…",
+          "hint": "Добавьте защитный шаг перед важным изменением.",
           "explanation": "Safeguard — защитная мера. A backup is a safeguard.",
           "vocabularyTerm": "safeguard",
           "vocabularyMeaning": "защитная мера",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Add a ___. (Добавьте защитную меру. Начните с s.)",
-            "hint": "Начало ответа: safe…",
+            "hint": "Добавьте защитный шаг перед важным изменением.",
             "explanation": "Safeguard — защитная мера. Add a safeguard."
           },
           "lesson": 6,
@@ -100127,14 +100274,14 @@
             "delay buffer"
           ],
           "options": [],
-          "hint": "Начало ответа: delay…",
+          "hint": "Оставьте в графике дополнительное время на непредвиденные ожидания.",
           "explanation": "Delay buffer — запас на задержки. We kept a delay buffer.",
           "vocabularyTerm": "delay buffer",
           "vocabularyMeaning": "запас на задержки",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ is gone. (Запас исчерпан. Начните с d.)",
-            "hint": "Начало ответа: delay…",
+            "hint": "Оставьте в графике дополнительное время на непредвиденные ожидания.",
             "explanation": "Delay buffer — запас на задержки. The delay buffer is gone."
           },
           "lesson": 6,
@@ -100154,14 +100301,14 @@
             "severity level",
             "reduce exposure"
           ],
-          "hint": "Начало ответа: scope…",
+          "hint": "Следите, чтобы новые требования не сдвигали сроки без пересмотра плана.",
           "explanation": "Scope creep — расползание объёма. Watch for scope creep.",
           "vocabularyTerm": "scope creep",
           "vocabularyMeaning": "расползание объёма",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "___ hurts plans. (Разрастание объёма вредит планам. Начните с s.)",
-            "hint": "Начало ответа: scope…",
+            "hint": "Следите, чтобы новые требования не сдвигали сроки без пересмотра плана.",
             "explanation": "Scope creep — расползание объёма. scope creep hurts plans."
           },
           "lesson": 6,
@@ -100176,14 +100323,14 @@
             "overrun"
           ],
           "options": [],
-          "hint": "Начало ответа: over…",
+          "hint": "Сравните фактические расходы с бюджетом по итогам этапа.",
           "explanation": "Overrun — перерасход, превышение. We expect an overrun.",
           "vocabularyTerm": "overrun",
           "vocabularyMeaning": "перерасход, превышение",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "The ___ was small. (Превышение было небольшим. Начните с o.)",
-            "hint": "Начало ответа: over…",
+            "hint": "Сравните фактические расходы с бюджетом по итогам этапа.",
             "explanation": "Overrun — перерасход, превышение. The overrun was small."
           },
           "lesson": 6,
@@ -100203,14 +100350,14 @@
             "overrun",
             "mitigation"
           ],
-          "hint": "Начало ответа: vuln…",
+          "hint": "Проверьте, может ли сбой легко затронуть этот участок системы.",
           "explanation": "Vulnerable — уязвимый. The system is vulnerable.",
           "vocabularyTerm": "vulnerable",
           "vocabularyMeaning": "уязвимый",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "Which part is ___? (Какая часть уязвима? Начните с v.)",
-            "hint": "Начало ответа: vuln…",
+            "hint": "Проверьте, может ли сбой легко затронуть этот участок системы.",
             "explanation": "Vulnerable — уязвимый. Which part is vulnerable?"
           },
           "lesson": 6,
@@ -100225,14 +100372,14 @@
             "foreseeable"
           ],
           "options": [],
-          "hint": "Начало ответа: fore…",
+          "hint": "Учтите проблему, о которой можно подумать заранее.",
           "explanation": "Foreseeable — предсказуемый. The issue was foreseeable.",
           "vocabularyTerm": "foreseeable",
           "vocabularyMeaning": "предсказуемый",
           "vocabularyKind": "words",
           "reviewContext": {
             "context": "In the ___ future, no change. (В обозримом будущем без изменений. Начните с f.)",
-            "hint": "Начало ответа: fore…",
+            "hint": "Учтите проблему, о которой можно подумать заранее.",
             "explanation": "Foreseeable — предсказуемый. In the foreseeable future, no change."
           },
           "lesson": 6,
@@ -100247,14 +100394,14 @@
             "stress test"
           ],
           "options": [],
-          "hint": "Начало ответа: stress…",
+          "hint": "Проверьте систему при нагрузке выше обычной, чтобы найти слабые места.",
           "explanation": "Stress test — стресс-тест. We ran a stress test.",
           "vocabularyTerm": "stress test",
           "vocabularyMeaning": "стресс-тест",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ failed. (Стресс-тест не пройден. Начните с s.)",
-            "hint": "Начало ответа: stress…",
+            "hint": "Проверьте систему при нагрузке выше обычной, чтобы найти слабые места.",
             "explanation": "Stress test — стресс-тест. The stress test failed."
           },
           "lesson": 6,
@@ -100274,14 +100421,14 @@
             "worst case",
             "risk register"
           ],
-          "hint": "Начало ответа: chain…",
+          "hint": "Уточните, кому команда передаёт решения по служебной линии.",
           "explanation": "Chain of command — порядок подчинения и сообщения. Follow the chain of command.",
           "vocabularyTerm": "chain of command",
           "vocabularyMeaning": "порядок подчинения и сообщения",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "The ___ is clear. (Порядок подчинения ясен. Начните с c.)",
-            "hint": "Начало ответа: chain…",
+            "hint": "Уточните, кому команда передаёт решения по служебной линии.",
             "explanation": "Chain of command — порядок подчинения и сообщения. The chain of command is clear."
           },
           "lesson": 7,
@@ -100296,14 +100443,14 @@
             "knock-on delay"
           ],
           "options": [],
-          "hint": "Начало ответа: knock-on…",
+          "hint": "Проверьте, не сдвинет ли один срыв сроки следующих этапов.",
           "explanation": "Knock-on delay — цепная задержка. This may cause a knock-on delay.",
           "vocabularyTerm": "knock-on delay",
           "vocabularyMeaning": "цепная задержка",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "One ___ follows another. (Одна задержка тянет другую. Начните с k.)",
-            "hint": "Начало ответа: knock-on…",
+            "hint": "Проверьте, не сдвинет ли один срыв сроки следующих этапов.",
             "explanation": "Knock-on delay — цепная задержка. One knock-on delay follows another."
           },
           "lesson": 7,
@@ -100323,14 +100470,14 @@
             "easy to filter",
             "except when"
           ],
-          "hint": "Начало ответа: acceptable…",
+          "hint": "Решите, можно ли продолжить работу без дополнительных мер.",
           "explanation": "Acceptable risk — приемлемый риск. Is this an acceptable risk?",
           "vocabularyTerm": "acceptable risk",
           "vocabularyMeaning": "приемлемый риск",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "We call it ___. (Мы считаем это приемлемым. Начните с a.)",
-            "hint": "Начало ответа: acceptable…",
+            "hint": "Решите, можно ли продолжить работу без дополнительных мер.",
             "explanation": "Acceptable risk — приемлемый риск. We call it acceptable risk."
           },
           "lesson": 7,
@@ -100345,14 +100492,14 @@
             "reduce exposure"
           ],
           "options": [],
-          "hint": "Начало ответа: reduce…",
+          "hint": "Ограничьте число ситуаций, в которых сбой может повлиять на работу.",
           "explanation": "Reduce exposure — снизить подверженность. Two suppliers reduce exposure.",
           "vocabularyTerm": "reduce exposure",
           "vocabularyMeaning": "снизить подверженность",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "How can we ___? (Как снизить уязвимость? Начните с r.)",
-            "hint": "Начало ответа: reduce…",
+            "hint": "Ограничьте число ситуаций, в которых сбой может повлиять на работу.",
             "explanation": "Reduce exposure — снизить подверженность. How can we reduce exposure?"
           },
           "lesson": 7,
@@ -100372,14 +100519,14 @@
             "scope creep",
             "escalation path"
           ],
-          "hint": "Начало ответа: monitor…",
+          "hint": "Проверяйте показатели часто, пока ситуация остаётся нестабильной.",
           "explanation": "Monitor closely — внимательно следить. We will monitor closely.",
           "vocabularyTerm": "monitor closely",
           "vocabularyMeaning": "внимательно следить",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Please ___. (Следите внимательно. Начните с m.)",
-            "hint": "Начало ответа: monitor…",
+            "hint": "Проверяйте показатели часто, пока ситуация остаётся нестабильной.",
             "explanation": "Monitor closely — внимательно следить. Please monitor closely."
           },
           "lesson": 7,
@@ -100394,14 +100541,14 @@
             "revise the plan"
           ],
           "options": [],
-          "hint": "Начало ответа: revise…",
+          "hint": "Обновите последовательность действий с учётом новых сроков и условий.",
           "explanation": "Revise the plan — пересмотреть план. We may need to revise the plan.",
           "vocabularyTerm": "revise the plan",
           "vocabularyMeaning": "пересмотреть план",
           "vocabularyKind": "expressions",
           "reviewContext": {
             "context": "Let us ___ now. (Пересмотрим план сейчас. Начните с r.)",
-            "hint": "Начало ответа: revise…",
+            "hint": "Обновите последовательность действий с учётом новых сроков и условий.",
             "explanation": "Revise the plan — пересмотреть план. Let us revise the plan now."
           },
           "lesson": 7,
@@ -100493,6 +100640,7 @@
           "hint": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.",
           "explanation": "Batch — партия. Собеседник предложил отправить первую партию отдельно.",
           "dialogue": "Client: Could you deliver everything by Tuesday?\n\nYou: I’m afraid Tuesday won’t work for the full order.\n\nClient: What about just the first batch?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -100873,6 +101021,7 @@
           "id": "b2.negotiation.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "We are willing for discuss the price. Исправьте фразу.",
+          "faulty": "We are willing for discuss the price.",
           "answers": [
             "We are willing to discuss the price",
             "We’re willing to discuss the price"
@@ -101596,6 +101745,7 @@
           "hint": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.",
           "explanation": "May have increased указывает на возможную причину в прошлом.",
           "dialogue": "Kim: Sign-ups rose after the redesign.\n\nYou: We also ran a large promotion that week.\n\nKim: Good point. We can’t isolate the effect of the redesign.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -101971,6 +102121,7 @@
           "id": "b2.evidence.09",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "This result accounts to the change. Исправьте фразу.",
+          "faulty": "This result accounts to the change.",
           "answers": [
             "This result accounts for the change",
             "This accounts for the change"
@@ -103041,6 +103192,7 @@
           "hint": "Найдите предложение в последней реплике.",
           "explanation": "Ava предлагает сначала сравнить полную стоимость.",
           "dialogue": "Ava: The Friday launch would keep the client’s schedule.\n\nOmar: It would also require weekend support.\n\nAva: Could we compare the full cost before deciding?",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -103739,6 +103891,7 @@
           "hint": "Найдите просьбу в последней реплике.",
           "explanation": "Nadia предлагает запросить письменное подтверждение даты.",
           "dialogue": "Nadia: The supplier has sent a revised estimate, but the date is still tentative.\n\nOleg: Should we ask who will be our point of contact?\n\nNadia: Yes, and request written confirmation of the date.",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -104436,6 +104589,7 @@
           "hint": "Найдите уточнение в последней реплике.",
           "explanation": "Пока отдельно нужно проверить вечернюю смену.",
           "dialogue": "Priya: I recommend option A because the trial reduced delays.\n\nMark: Does the result include the evening shift?\n\nPriya: Not yet. We should test that group before making a wider change.",
+          "arrange": true,
           "lesson": 3,
           "stage": "use"
         },
@@ -104529,6 +104683,7 @@
           "id": "b2.presentation-brief.13",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The three findings supports the recommendation. Исправьте фразу.",
+          "faulty": "The three findings supports the recommendation.",
           "answers": [
             "The three findings support the recommendation"
           ],
@@ -108207,6 +108362,7 @@
           "hint": "Найдите условие в последней реплике.",
           "explanation": "Ошибка воспроизводится на отчётах больше пятисот строк.",
           "dialogue": "Tester: The CSV export reaches 100%, but no file appears.\n\nEngineer: Does it happen with every report?\n\nTester: It happens with reports larger than five hundred rows.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -108599,6 +108755,7 @@
           "id": "b2.bug-report.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "The file don’t appear after export. Исправьте фразу.",
+          "faulty": "The file don’t appear after export.",
           "answers": [
             "The file doesn’t appear after export",
             "The file does not appear after export",
@@ -109359,6 +109516,7 @@
           "hint": "Сравните последствие общей и отдельных очередей.",
           "explanation": "Общая очередь удобнее, но её сбой может затронуть все сервисы.",
           "dialogue": "Ava: One shared queue would be easier to monitor.\n\nOmar: Separate queues could isolate a failure to one service.\n\nAva: Which risk matters more for the next release?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -110476,6 +110634,7 @@
           "hint": "Сохраните короткий срок для статуса, а проверку не сокращайте.",
           "explanation": "Ответ предлагает два шага и не утверждает, что финальный пакет уже готов.",
           "dialogue": "Nadia: The draft is ready, but the accessibility check needs another day.\n\nOmar: The client still needs an update tomorrow.\n\nNadia: Could we separate the update from the final package?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -111631,6 +111790,7 @@
           "hint": "Используйте косвенный вопрос с прямым порядком слов и задайте срок ответа.",
           "explanation": "В письме ясно указаны нужные сведения и срок ответа.",
           "dialogue": "Mina: I need to ask the venue about projector access.\n\nAlex: What should the email include?\n\nMina: A clear question and a reply date.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -112068,6 +112228,7 @@
           "id": "b2.write-clear-email.14",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I look forward to hear from you. Исправьте фразу.",
+          "faulty": "I look forward to hear from you.",
           "answers": [
             "I look forward to hearing from you",
             "I am looking forward to hearing from you",
@@ -112816,6 +112977,7 @@
           "hint": "Сначала назовите решение, затем действие Rina и срок.",
           "explanation": "Итог фиксирует agreed action и не добавляет неизвестных обещаний.",
           "dialogue": "Sam: We will keep the current workshop format.\n\nRina: I can check the room capacity by Tuesday.\n\nSam: Please send the confirmed number to the organiser.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -113967,6 +114129,7 @@
           "hint": "Разделите краткий обзор и фильтрацию данных между форматами.",
           "explanation": "Рекомендация учитывает разные задачи читателей, не объявляя один формат универсальным.",
           "dialogue": "Maya: The managers want something they can scan before the meeting.\n\nAlex: Operations still needs to compare monthly totals.\n\nMaya: Can one format meet both needs?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -114433,6 +114596,7 @@
           "id": "b2.weigh-trade-offs.16",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "This option is easier to read as that one. Исправьте фразу.",
+          "faulty": "This option is easier to read as that one.",
           "answers": [
             "This option is easier to read than that one"
           ],
@@ -115178,6 +115342,7 @@
           "hint": "Переспросите о двух состояниях, не предлагая переписывать весь экран.",
           "explanation": "Уточняющий вопрос сохраняет различие, которое обозначила Rina.",
           "dialogue": "Rina: I left a review comment about the empty date filter.\n\nSam: Do you want the page to reject every search without a date?\n\nRina: No, I want the empty filter explained separately from a search with no matches.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -115567,6 +115732,7 @@
           "id": "b2.code-review-feedback.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I will add a test for check this case. Исправьте фразу.",
+          "faulty": "I will add a test for check this case.",
           "answers": [
             "I will add a test to check this case",
             "I’ll add a test to check this case"
@@ -116311,6 +116477,7 @@
           "hint": "Свяжите разрешение на папку с началом экспорта.",
           "explanation": "Предварительное условие предотвращает начало процедуры без нужного доступа.",
           "dialogue": "Alex: The new guide says to request access before exporting.\n\nMaya: Why is that step needed?\n\nAlex: The export folder is shared only with authorised team members.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -117448,6 +117615,7 @@
           "hint": "Сохраните условие публикации и безопасный вариант при пропуске ответственного.",
           "explanation": "Only when и if связывают действие с проверенным условием.",
           "dialogue": "Maya: We need to update the schedule, but the instructions have two conditions.\n\nAlex: What happens if every shift has an owner?\n\nMaya: Then we can share it. If one is unassigned, we keep the draft private and ask the coordinator.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -118598,6 +118766,7 @@
           "hint": "Включите продление, действие Lee и нерешённый вопрос.",
           "explanation": "Точный итог различает согласованное действие и вопрос без решения.",
           "dialogue": "Sam: We agreed to keep the pilot open for another week.\n\nRina: Correct. Lee will check the room by Tuesday.\n\nSam: And did we agree to add a second session?\n\nRina: No, that question is still open.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -119752,6 +119921,7 @@
           "hint": "Сошлитесь на возможную путаницу и предложите проверить шаг доступа.",
           "explanation": "Предложение опирается на конкретный риск и остаётся ограниченным до проверки.",
           "dialogue": "Alex: We should publish the guide today; the internal account completed setup.\n\nMaya: I understand the timing, but the access step may confuse new users.\n\nAlex: What would you suggest instead?",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -120159,6 +120329,7 @@
           "id": "b2.disagree-with-evidence.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I am not agree that the evidence is enough. Исправьте фразу.",
+          "faulty": "I am not agree that the evidence is enough.",
           "answers": [
             "I do not agree that the evidence is enough",
             "I don’t agree that the evidence is enough"
@@ -120909,6 +121080,7 @@
           "hint": "Разделите группы по их непосредственной потребности.",
           "explanation": "A mixed layout addresses both quietness and capacity.",
           "dialogue": "Maya: The back room is quiet.\n\nSam: It may be too small for all 30 people.\n\nMaya: We could use a mixed layout.",
+          "arrange": true,
           "lesson": 1,
           "stage": "use"
         },
@@ -125440,6 +125612,7 @@
           "id": "b1.disagree-politely.12",
           "prompt": "Исправьте английскую фразу целиком.",
           "context": "I am not agree with this. Исправьте фразу.",
+          "faulty": "I am not agree with this.",
           "answers": [
             "I do not agree with this",
             "I don’t agree with this"

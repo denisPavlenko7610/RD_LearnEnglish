@@ -8,7 +8,7 @@ namespace LearnEnglish.Core
 		public const string Fox = "Fox";
 		public const int CardsPerHost = 3;
 		private const int StoryStride = 7;
-		private static readonly string[] Cast = { Fox, "Nora", "Kai", "Rin", "Jun", "Lilia", "Sam", "Aravind" };
+		private static readonly string[] Cast = { Fox, "Nora", "Kai", "Rin", "Jun", "Lilia", "Sam", "Aravind", "Zoya", "Vera", "Lada", "Dina", "Timur", "Mark", "Arsen", "Selma", "Hugo" };
 		private static readonly string[] HomeCast = { Fox, "Nora", "Kai", "Jun", "Lilia", "Sam", "Aravind" };
 		private readonly Dictionary<string, int> _stories = new(StringComparer.Ordinal);
 		private int _day = -1;
@@ -52,14 +52,22 @@ namespace LearnEnglish.Core
 			_cards = 0;
 		}
 
+		public void ResumeAfter(string host, int story)
+		{
+			if (story >= 0 && Array.IndexOf(Cast, host) >= 0)
+				_stories[host] = story;
+		}
+
 		public int NextStory(string host, int count)
 		{
 			if (count <= 0)
 				throw new ArgumentOutOfRangeException(nameof(count));
 
-			int turn = _stories.TryGetValue(host, out int previous) ? previous + 1 : Math.Max(_day, 0) * StoryStride;
-			_stories[host] = turn;
-			return turn % count;
+			int story = _stories.TryGetValue(host, out int previous)
+				? (previous % count + 1) % count
+				: (int)((long)Math.Max(_day, 0) * StoryStride % count);
+			_stories[host] = story;
+			return story;
 		}
 	}
 }

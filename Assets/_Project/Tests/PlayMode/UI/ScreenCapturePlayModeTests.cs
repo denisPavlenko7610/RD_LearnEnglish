@@ -210,6 +210,69 @@ namespace LearnEnglish.PlayTests
 			Assert.That(_findings, Is.Empty, string.Join("\n", _findings));
 		}
 
+		[UnityTest]
+		[Explicit("Overwrites the Google Play screenshots in Store; run by name.")]
+		[Timeout(900000)]
+		public IEnumerator CaptureStoreScreens()
+		{
+			_output = Path.GetFullPath(Path.Combine("Store", "screenshots"));
+			Application.runInBackground = true;
+			PlayModeWindow.GetRenderingResolution(out _previousWidth, out _previousHeight);
+			PlayModeWindow.SetCustomRenderingResolution(1920, 1080, "Store 1920x1080");
+
+			string root = _directory;
+			_directory = Path.Combine(root, "lesson");
+			WriteRouteProfile("b2.bug-report");
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			StartToday(Object.FindAnyObjectByType<EverydayView>());
+			yield return WaitFor(() => Shown("lessonScreen"));
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			yield return CaptureStoreScreen("4-lesson", "lavender", "neon");
+
+			yield return DestroyOwners();
+			_directory = Path.Combine(root, "browse");
+			WriteRouteProfile("a2.past");
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			yield return CaptureStoreScreen("1-today", "sunrise", "city");
+
+			Press("mainNavPractice");
+			yield return Settle();
+			Press("subjectWork");
+			yield return Settle();
+			Press("levelB1");
+			yield return CaptureStoreScreen("2-practice", "ocean", "manga", "levelTabs");
+
+			Press("mainNavProgress");
+			yield return WaitFor(() => Shown("progressScreen"));
+			yield return Settle();
+			foreach (var group in Root.Query<Foldout>(className: "course-roadmap-group").ToList())
+				group.value = false;
+			yield return CaptureStoreScreen("3-progress", "dusk", "race", "courseRoadmapCard");
+		}
+
+		private IEnumerator CaptureStoreScreen(string name, string theme, string look, string top = null)
+		{
+			yield return Settle();
+			ApplyStyle(Root.Q("appRoot"), theme, look);
+			yield return Settle();
+			if (top != null)
+			{
+				var element = Root.Q(top);
+				var scroll = element.GetFirstAncestorOfType<ScrollView>();
+				float offset = element.worldBound.yMin - scroll.contentViewport.worldBound.yMin - 24;
+				scroll.scrollOffset += new Vector2(0, offset);
+				yield return Settle();
+			}
+
+			yield return new WaitForEndOfFrame();
+			var texture = ScreenCapture.CaptureScreenshotAsTexture();
+			File.WriteAllBytes(Path.Combine(_output, name + ".png"), texture.EncodeToPNG());
+			Object.Destroy(texture);
+		}
+
 		[TearDown]
 		public void RestoreView()
 		{

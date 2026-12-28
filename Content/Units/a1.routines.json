@@ -583,6 +583,7 @@
       "id": "a1.routines.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She work from home on Mondays. Исправьте глагол.",
+      "faulty": "She work from home on Mondays.",
       "answers": [
         "She works from home on Mondays"
       ],
@@ -661,6 +662,7 @@
       "hint": "Ответ Тома на вопрос о конце работы.",
       "explanation": "Том отвечает на вопрос When do you finish? словами At four.",
       "dialogue": "Anna: What time do you start work?\n\nTom: I start at eight.\n\nAnna: And when do you finish?\n\nTom: At four.",
+      "arrange": true,
       "lesson": 4,
       "stage": "recognise"
     },

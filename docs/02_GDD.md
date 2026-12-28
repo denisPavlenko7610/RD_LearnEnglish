@@ -65,6 +65,31 @@ My Words is an optional utility opened from Practice, not a core section in the 
 
 После ошибки сохранять подходящую опору упражнения: выбор, конструктор или сопоставление. Не переключать пользователя на ввод только потому, что карточка уже предъявлялась. Правильный ответ без подсказки в опорном формате открывает следующий формат по правилам раздела «Word blocks before typing»; ошибка или assisted answer не продвигают формат.
 
+### Find the mistake
+
+Some correction cards hold one authored faulty sentence that differs from the accepted answer by exactly one replaced word
+(`faulty`). Added, removed or reordered words stay ordinary correction cards.
+
+- While the card is new, failed or has no success, the learner sees the faulty sentence as word tiles, taps the wrong word and types
+  its replacement. The tapped word can be changed until Check.
+- Both steps are one attempt: it is correct only when the right word is tapped and the replacement matches, ignoring case and
+  surrounding punctuation.
+- It is recognition evidence, like a choice card. After an unassisted success the card returns to its usual blocks or typed recall.
+- Mapped skill cards, cards with choices, tiles, pairs or a text, and open tasks do not use this format.
+
+### Put a conversation in order
+
+Some dialogue cards are marked `arrange`: their dialogue has three to five different lines and only one natural order.
+
+- While the card is new, failed or has no success, the learner sees the lines shuffled and presses them in the order of the
+  conversation. A placed line returns when it is pressed again. Check works when every line is placed. Click, touch and
+  keyboard use the same buttons.
+- The answer is correct only when the whole order matches. It is recognition evidence, like a choice card. After an
+  unassisted success the card returns to its comprehension question.
+- The hint shows the first line and marks the answer as assisted. Feedback shows the conversation in the right order.
+- The comprehension question, its options and its explanation are not shown in this format.
+- Mapped skill cards, cards with tiles, pairs, a text or a faulty sentence, and open tasks do not use this format.
+
 ### Word blocks before typing
 
 Building an answer from word blocks is the default input; typing is occasional and grows with level and practice. Choice and
@@ -104,7 +129,7 @@ A topic should feel like using English, not filling in the same form. These rule
   A plot changes scenes, not targets: exercise IDs and answers stay. Service roles (doctor, agent, staff) may speak. Six A2 topics are
   the pilot; the other topics follow in LE-516 and LE-517.
 - **Change the activity.** At most three cards in a row use the same instruction inside a topic.
-- **Mix a Today plan.** A format is what the learner does: choose, work with a text or dialogue, build from blocks, match or
+- **Mix a Today plan.** A format is what the learner does: choose, work with a text or dialogue, put a conversation in order, build from blocks, match or
   type. A Today plan shows at most two cards of one format in a row whenever its cards allow it. Failed and due reviews come first, but
   one may move later to separate cards of one format. New cards never change their authored order, so a plan with too few
   other formats, such as the first day, can still have a longer run. The last card is one the learner recalled before, or,
@@ -136,17 +161,32 @@ This replaces the earlier ban on mascots. The same day the owner rejected a chil
   screen. One host stands on Today; one host is always visible in the left rail during a lesson, a mission, the result and
   the reading and word screens. Practice, Progress and Settings keep only their banner art.
 - **Hosts.** The fox, Nora, Rin, Lilia, Jun, Sam, Aravind and Kai take turns: a new host of the day on Today (Rin has no large
-  art and appears only in the rail) and a new host after every three cards in a lesson. In a dialogue or a mission the
+  art and appears only in the rail) and a new host after every three cards in a lesson. On 27 December 2026 the product
+  owner added Zoya, Vera, Lada, Dina, Timur, Mark and Arsen from the sibling RDLearn project; like Rin they have
+  no large art and appear only in the rail. Selma (astronomy) and Hugo (retired sea captain) also join the rail rotation.
+  They tell small stories about observing the sky and life at sea. In a dialogue or a mission the
   conversation partner becomes the host under their own name, so the same speaker always looks the same.
 - **Stories, not tips.** A host never explains how to solve a card. With each new card, and on each press, the host tells one
   curious thing: a true fact, where a word came from, or a small moment from their life. Each has a field: the fox knows animals,
-  Nora books and words, Rin technology, Lilia travel, Jun sound and sleep, Sam food, Aravind plants, Kai speed, space and film. Each
-  host has 24 stories of at most 120 characters; one host does not repeat a story in a session until all were told.
+  Nora books and words, Rin technology, Lilia travel, Jun sound and sleep, Sam food, Aravind plants, Kai speed, space and film,
+  Zoya radio and signals, Vera records and dates, Lada weather and warmth, Dina light and screens, Timur streets and post,
+  Mark experiments, Arsen railways. Each
+  host has 24 standalone stories and four three-part stories, with at most 120 characters per line. The first part asks a question,
+  the second gives a clue and the third answers it. The parts are entirely in Russian and appear on separate exercise cards when
+  that host speaks. Today, guide screens and companion presses can show a standalone line while a part waits for a card.
+  The ordered story position is kept per host across launches and is written with the next settings save or when the app loses focus.
+- **Topic stories.** On exercise cards, a standalone line from the card's curriculum theme can alternate with the general
+  host stories. An eligible chain part takes priority. All lines pass the same word check; a missing or unsuitable
+  topic line falls back to the general host pool.
 - **Humour.** The product owner rejected simple jokes on 25 December 2026. A line must stay interesting with the joke removed. No
   slapstick, forced puns, food theft, clumsiness or talking tails; when in doubt, write it without humour. Reactions are short
   and human.
-- **English in lines.** Most lines are entirely Russian. An English word appears mainly when the line is about that word and is explained in
-  the same line; it is shown in bold. A story is never learning evidence.
+- **English in lines.** Below B1, most lines are entirely Russian. When a line features an English word, it is bold and explained
+  in the same line. B1, B2 and optional C1 exercise cards may occasionally show one standalone English sentence, at most 120
+  characters, with an authored Russian translation available in the same bubble by touch or keyboard. Use the current card's
+  level, including in mixed sessions. When an eligible line or its translation is unavailable, use the ordinary story pool.
+  English sentences follow the same word check as other stories. Opening the translation is optional and never creates
+  learning evidence or marks the exercise answer as assisted.
 - **No leaks.** Before an answer a story may not contain an English word that stands anywhere on the current card. Missions,
   placement, dictionary and story screens use only stories without English.
 - **Reactions.** After an answer, hint, skip or finished lesson the host adds one line. Lines never contain the answer, hurry,

@@ -532,6 +532,7 @@
       "id": "a2.past.11",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I goed to the office on Monday. Исправьте глагол.",
+      "faulty": "I goed to the office on Monday.",
       "answers": [
         "I went to the office on Monday"
       ],
@@ -545,6 +546,7 @@
       "id": "a2.past.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Did you went to the party? Исправьте вопрос.",
+      "faulty": "Did you went to the party?",
       "answers": [
         "Did you go to the party"
       ],
@@ -656,6 +658,7 @@
       "hint": "Место названо во второй реплике.",
       "explanation": "Том говорит: I stayed at home. Он оставался дома.",
       "dialogue": "Anna: What did you do at the weekend?\n\nTom: I stayed at home. I watched a film.\n\nAnna: Was it good?\n\nTom: Yes, I loved it.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

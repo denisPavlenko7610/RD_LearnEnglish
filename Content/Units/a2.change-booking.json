@@ -560,6 +560,7 @@
       "id": "a2.change-booking.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Could we move it on Friday? Исправьте предлог.",
+      "faulty": "Could we move it on Friday?",
       "answers": [
         "Could we move it to Friday"
       ],
@@ -573,6 +574,7 @@
       "id": "a2.change-booking.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Does Friday works for you? Исправьте глагол.",
+      "faulty": "Does Friday works for you?",
       "answers": [
         "Does Friday work for you"
       ],
@@ -688,6 +690,7 @@
       "hint": "Герой соглашается на предложенное время.",
       "explanation": "Регистратор предлагает Monday at four, и вы отвечаете: That works for me.",
       "dialogue": "Reception: We have a slot on Monday at nine.\n\nYou: Sorry, I cannot do mornings. Is there anything later?\n\nReception: Yes, Monday at four.\n\nYou: That works for me.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

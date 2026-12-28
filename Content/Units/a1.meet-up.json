@@ -86,6 +86,7 @@
       "hint": "После Let’s используйте глагол в начальной форме, без to.",
       "explanation": "После Let’s нужна начальная форма meet.",
       "dialogue": "Nina: Where shall we meet?\n\nYou: Let’s meet outside the cinema.\n\nNina: Good idea. See you at six.",
+      "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
@@ -626,6 +627,7 @@
       "id": "a1.meet-up.14",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Shall we meeting at seven? Исправьте глагол.",
+      "faulty": "Shall we meeting at seven?",
       "answers": [
         "Shall we meet at seven"
       ],

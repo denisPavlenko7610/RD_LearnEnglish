@@ -511,6 +511,7 @@
       "id": "a1.numbers-money.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "It is two pound. Исправьте фразу.",
+      "faulty": "It is two pound.",
       "answers": [
         "It is two pounds"
       ],
@@ -524,6 +525,7 @@
       "id": "a1.numbers-money.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "How many is the ticket? Исправьте слово.",
+      "faulty": "How many is the ticket?",
       "answers": [
         "How much is the ticket"
       ],
@@ -688,6 +690,7 @@
       "hint": "Цена названа во второй реплике.",
       "explanation": "Клерк говорит: twelve pounds. Билет стоит 12 фунтов.",
       "dialogue": "You: How much is the ticket?\n\nClerk: It is twelve pounds.\n\nYou: Can I pay by card?\n\nClerk: Yes, of course.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

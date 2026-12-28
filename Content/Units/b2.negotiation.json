@@ -78,6 +78,7 @@
       "hint": "I’m afraid … мягко предупреждает о неприятном ответе. Would you be willing to …? выясняет готовность к компромиссу. In return — взамен.",
       "explanation": "Batch — партия. Собеседник предложил отправить первую партию отдельно.",
       "dialogue": "Client: Could you deliver everything by Tuesday?\n\nYou: I’m afraid Tuesday won’t work for the full order.\n\nClient: What about just the first batch?",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -458,6 +459,7 @@
       "id": "b2.negotiation.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We are willing for discuss the price. Исправьте фразу.",
+      "faulty": "We are willing for discuss the price.",
       "answers": [
         "We are willing to discuss the price",
         "We’re willing to discuss the price"

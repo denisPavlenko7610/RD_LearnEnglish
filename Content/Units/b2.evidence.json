@@ -77,6 +77,7 @@
       "hint": "Suggest вводит осторожный вывод. Account for означает «объяснять» результат. May have + причастие выражает возможную причину в прошлом.",
       "explanation": "May have increased указывает на возможную причину в прошлом.",
       "dialogue": "Kim: Sign-ups rose after the redesign.\n\nYou: We also ran a large promotion that week.\n\nKim: Good point. We can’t isolate the effect of the redesign.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -452,6 +453,7 @@
       "id": "b2.evidence.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "This result accounts to the change. Исправьте фразу.",
+      "faulty": "This result accounts to the change.",
       "answers": [
         "This result accounts for the change",
         "This accounts for the change"

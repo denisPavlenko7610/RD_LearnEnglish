@@ -513,6 +513,7 @@
       "id": "a1.dates-and-days.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The meeting is in Friday. Исправьте предлог.",
+      "faulty": "The meeting is in Friday.",
       "answers": [
         "The meeting is on Friday"
       ],
@@ -526,6 +527,7 @@
       "id": "a1.dates-and-days.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "My birthday is on May. Исправьте предлог.",
+      "faulty": "My birthday is on May.",
       "answers": [
         "My birthday is in May"
       ],
@@ -682,6 +684,7 @@
       "hint": "Число названо в последней реплике.",
       "explanation": "Анна говорит: on the fifteenth. Урок пятнадцатого.",
       "dialogue": "Anna: What is the date today?\n\nTom: It is the twelfth of March.\n\nAnna: Thanks. My lesson is on the fifteenth.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

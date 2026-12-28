@@ -114,6 +114,30 @@ def validate_choice_cues(cards):
             f'Vocabulary choice gives the answer away: {card["id"]}'
 
 
+def validate_arranged_dialogues(cards):
+    for card in cards:
+        if 'arrange' not in card:
+            continue
+        assert card['arrange'] is True, f'Arrange must be true or absent: {card["id"]}'
+        assert not any(card.get(key) for key in ('tokens', 'pairs', 'transcript', 'faulty', 'openResponse')), \
+            f'Arranged dialogue mixes formats: {card["id"]}'
+        lines = [line.strip() for line in card.get('dialogue', '').split('\n') if line.strip()]
+        assert 3 <= len(lines) <= 5 and len(set(lines)) == len(lines), \
+            f'Arranged dialogue needs three to five different lines: {card["id"]}'
+
+
+def validate_faulty_sentences(cards):
+    for card in cards:
+        if 'faulty' not in card:
+            continue
+        assert not any(card.get(key) for key in ('options', 'tokens', 'pairs', 'transcript', 'dialogue', 'openResponse')), \
+            f'Find the mistake must be a plain sentence card: {card["id"]}'
+        words, corrected = card['faulty'].split(), card['answers'][0].split()
+        assert 2 <= len(words) <= 12 and len(words) == len(corrected) and \
+            sum(tile_word(a) != tile_word(b) for a, b in zip(words, corrected)) == 1, \
+            f'Find the mistake needs exactly one replaced word: {card["id"]}'
+
+
 def validate_doubled_punctuation(cards):
     for card in cards:
         review = card.get('reviewContext') or {}
@@ -264,6 +288,7 @@ def check_localization(project_root=ROOT):
             for name in re.findall(r'\b[A-Za-z_]\w*\b', navigation_match.group(1))
             if name in navigation_constants
         )
+    generated_keys.update(f'talkTopic_{theme}_{index}' for theme, _ in THEMES for index in range(2))
     validate_localization_keys(strings, sources, generated_keys)
     return strings
 
@@ -953,6 +978,8 @@ def validate(curriculum=None):
     validate_visible_answers(cards)
     validate_choice_cues(cards)
     validate_doubled_punctuation(cards)
+    validate_faulty_sentences(cards)
+    validate_arranged_dialogues(cards)
     validate_format_variety(units)
     validate_topic_plots(units)
     validate_can_do_attainable(units)

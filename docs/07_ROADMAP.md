@@ -45,7 +45,10 @@ LE-297). Real-device performance, battery use and sound balance are not checked.
 
 Done on 25 December 2026: one companion at a time with stories instead of tips (LE-476). The pilot
 adventure "Station Aurora" (food, A1) has six episodes where the learner is the hero (LE-477, LE-478, LE-480 to LE-482, LE-484).
-Planned: its review by the owner, then more seasons (LE-479, LE-483 to LE-497), and richer hosts (LE-498 to LE-514).
+Done on 28 December 2026: all 15 hosts tell four three-part stories across exercise cards (LE-501).
+Done on 28 December 2026: companions can tell stories matched to the exercise theme (LE-502).
+Done on 28 December 2026: Selma and Hugo join the lesson rail (LE-509).
+Planned: owner review of the pilot, more seasons (LE-479, LE-483 to LE-497), and further host features (LE-498, LE-499, LE-504 to LE-508, LE-510 to LE-514, LE-520).
 
 ### Phase 2A order
 
@@ -53,7 +56,7 @@ Planned: its review by the owner, then more seasons (LE-479, LE-483 to LE-497), 
    run limit (LE-258, LE-268 to LE-271).
 2. **Next, no new mechanics:** finish the scenes (LE-272), check every generated choice (LE-273), extend the shared
    plot from the six pilot topics (LE-274, done) to the others (LE-516, LE-517) and mix formats across a whole Today plan (LE-275, done).
-3. **New mechanics, one at a time:** find the mistake (LE-276), put a conversation in order (LE-277), picture choices for
+3. **New mechanics, one at a time:** find the mistake (LE-276), put a conversation in order (LE-277, done), picture choices for
    beginners (LE-278), a short text with several gaps (LE-279). Each needs a GDD rule, authored UXML, keyboard and touch
    input, save and resume behavior and tests before content is written for it.
 4. **Deeper tasks:** rewrite for a new tone or tense (LE-280) and a closing real-life task per topic (LE-281), together

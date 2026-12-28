@@ -20,6 +20,7 @@ namespace LearnEnglish
 		private bool _meaningShown;
 		private bool _textShown;
 		private bool _hintShown;
+		private bool _revealed;
 		private string _wrongOption;
 
 		internal AdventurePresenter(EverydayView view)
@@ -216,6 +217,7 @@ namespace LearnEnglish
 			_meaningShown = false;
 			_textShown = false;
 			_hintShown = false;
+			_revealed = false;
 			_wrongOption = null;
 			Answer.SetValueWithoutNotify(string.Empty);
 			_view.VocabularyPresenter.WordSpeech?.Stop();
@@ -311,7 +313,7 @@ namespace LearnEnglish
 
 			_view.L("adventurePrompt").text = task.prompt;
 			_view.L("adventureHintText").text = task.hint;
-			_view.Show("adventureHintText", _hintShown && waiting);
+			_view.Show("adventureHintText", _hintShown && waiting && !Session.Mistaken);
 			_view.Show("adventureOptions", task.UsesOptions);
 			for (int i = 0; i < OptionCount; i++)
 			{
@@ -359,7 +361,7 @@ namespace LearnEnglish
 			_view.Show("adventureFeedback", visible);
 			_view.E("adventureFeedback").EnableInClassList("incorrect", !Session.Solved);
 			_view.L("adventureFeedbackTitle").text = _view.T(!Session.Solved ? "adventureTryAgain"
-				: Session.Assisted ? "adventureShown" : "adventureRight");
+				: _revealed ? "adventureShown" : "adventureRight");
 			_view.L("adventureFeedbackText").text = Session.Solved
 				? (task.kind == AdventureTask.Type ? AnswerLine(task) + "\n" : string.Empty) + task.explanation
 				: task.hint;
@@ -438,6 +440,7 @@ namespace LearnEnglish
 		private void Reveal()
 		{
 			Session.Reveal();
+			_revealed = true;
 			Render();
 		}
 

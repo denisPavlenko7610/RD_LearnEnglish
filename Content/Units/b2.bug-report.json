@@ -101,6 +101,7 @@
       "hint": "Найдите условие в последней реплике.",
       "explanation": "Ошибка воспроизводится на отчётах больше пятисот строк.",
       "dialogue": "Tester: The CSV export reaches 100%, but no file appears.\n\nEngineer: Does it happen with every report?\n\nTester: It happens with reports larger than five hundred rows.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -493,6 +494,7 @@
       "id": "b2.bug-report.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The file don’t appear after export. Исправьте фразу.",
+      "faulty": "The file don’t appear after export.",
       "answers": [
         "The file doesn’t appear after export",
         "The file does not appear after export",

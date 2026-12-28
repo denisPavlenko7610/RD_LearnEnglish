@@ -83,6 +83,105 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator TappedWordAndTypedFixAreCheckedAsOneAnswer()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var unit = curriculum.units.Single(x => x.id == "a2.word-choice");
+			var card = unit.exercises.Single(x => x.id == "a2.word-choice.03");
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateMember(view, "SelectedUnitIndex", Array.FindIndex(curriculum.units, x => x.id == unit.id));
+			Press("startButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			var session = GetPrivateMember<LessonSession>(view, "Session");
+			for (int step = 0; session.Current.id != card.id && step < unit.exercises.Length; step++)
+			{
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+			}
+			Assert.That(session.Current.id, Is.EqualTo(card.id));
+			Assert.That(Shown("mistake"), Is.True);
+			Assert.That(Shown("answerInput"), Is.False);
+			Assert.That(Root.Q<Button>("checkButton").enabledSelf, Is.False);
+			Assert.That(Root.Q<Label>("context").text, Does.Not.Contain("worth"));
+
+			var mistake = session.Mistake;
+			Press("mistakeWord0");
+			Press("mistakeWord" + mistake.Index);
+			Assert.That(Root.Q("mistakeWord0").ClassListContains("mistake-picked"), Is.False);
+			Assert.That(Root.Q("mistakeWord" + mistake.Index).ClassListContains("mistake-picked"), Is.True);
+			Assert.That(session.Answered, Is.False);
+			Root.Q<TextField>("answerInput").value = mistake.Fix;
+			Press("checkButton");
+
+			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(Shown("givenAnswer"), Is.False);
+			yield return WaitFor(() => !GetPrivateMember<bool>(view, "Busy"));
+		}
+
+		private void PlaceLinesInOrder(Exercise exercise)
+		{
+			foreach (string line in ConversationOrder.For(exercise).Lines)
+				Press(Enumerable.Range(0, ConversationOrder.MaxLines).Select(i => "orderLine" + i)
+					.Single(name => Shown(name) && Root.Q<Button>(name).text == line));
+			Press("checkButton");
+		}
+
+		[UnityTest]
+		public IEnumerator ConversationLinesArePlacedReturnedAndCheckedAsOneAnswer()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var unit = curriculum.units.Single(x => x.id == "a1.bus-stop");
+			var card = unit.exercises.Single(x => x.arrange);
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateMember(view, "SelectedUnitIndex", Array.FindIndex(curriculum.units, x => x.id == unit.id));
+			Press("startButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			var session = GetPrivateMember<LessonSession>(view, "Session");
+			for (int step = 0; session.Current.id != card.id && step < unit.exercises.Length; step++)
+			{
+				Press("skipButton");
+				yield return WaitFor(() => Shown("advanceButton"));
+				Press("advanceButton");
+			}
+			Assert.That(session.Current.id, Is.EqualTo(card.id));
+			Assert.That(Shown("order"), Is.True);
+			Assert.That(Shown("dialogueText"), Is.False);
+			Assert.That(Shown("context"), Is.False);
+			Assert.That(Shown("answerInput"), Is.False);
+			var check = Root.Q<Button>("checkButton");
+			Assert.That(check.enabledSelf, Is.False);
+
+			var lines = session.Order.Lines;
+			Press("orderLine0");
+			Assert.That(Shown("orderLine0"), Is.False);
+			Press("orderPlaced0");
+			Assert.That(Shown("orderLine0"), Is.True);
+			foreach (string line in lines)
+				Press(Enumerable.Range(0, lines.Length).Select(i => "orderLine" + i)
+					.Single(name => Shown(name) && Root.Q<Button>(name).text == line));
+			Assert.That(check.enabledSelf, Is.True);
+			Press("checkButton");
+
+			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(Root.Q<Label>("expectedAnswer").text, Does.Contain(lines[0]));
+			Assert.That(Shown("explanation"), Is.False);
+			yield return WaitFor(() => !GetPrivateMember<bool>(view, "Busy"));
+		}
+
+		[UnityTest]
 		public IEnumerator WrongTypedAnswerIsShownBesideTheAuthoredOneWithMarkedDifferences()
 		{
 			var curriculum = JsonUtility.FromJson<Curriculum>(
@@ -183,7 +282,7 @@ namespace LearnEnglish.PlayTests
 				JsonUtility.FromJson<Curriculum>(Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text);
 			var unit = curriculum.units.Single(x => x.id == "a1.introductions");
 			var profile = new Profile();
-			foreach (var card in unit.exercises.Where(x => !x.IsDialogue))
+			foreach (var card in unit.exercises.Where(x => x.id != "a1.introductions.16"))
 			{
 				profile = LearningPolicy.Record(profile, unit.id, card, true, false, DateTime.UtcNow);
 			}
@@ -197,17 +296,17 @@ namespace LearnEnglish.PlayTests
 			Press("startButton");
 			Press("beginButton");
 			Assert.That(Shown("dialogueText"), Is.True);
-			Assert.That(Root.Q<Label>("dialogueText").text, Does.Contain("Maya:"));
+			Assert.That(Root.Q<Label>("dialogueText").text, Does.Contain("Anna:"));
 			Assert.That(Shown("feedback"), Is.False);
 			Assert.That(Shown("choices"), Is.True);
 			Assert.That(Shown("answerInput"), Is.False);
-			var support = Enumerable.Range(0, 4).Select(i => Root.Q<Button>("option" + i)).Single(x => x.text == "support");
+			var support = Enumerable.Range(0, 4).Select(i => Root.Q<Button>("option" + i)).Single(x => x.text == "designer");
 			Press(support.name);
 			yield return WaitFor(() => Shown("advanceButton"));
 
-			Assert.That(Root.Q<Label>("explanation").text, Does.Contain("службе поддержки"));
+			Assert.That(Root.Q<Label>("explanation").text, Does.Contain("Are you the new designer"));
 			var saved = JsonUtility.FromJson<Profile>(ReadSave(path));
-			var dialogue = saved.items.Single(x => x.id.Contains(".dialogue."));
+			var dialogue = saved.items.Single(x => x.id == "a1.introductions.16");
 			Assert.That(dialogue.successes, Is.EqualTo(1));
 			Assert.That(dialogue.recalls, Is.Zero);
 		}
@@ -268,11 +367,16 @@ namespace LearnEnglish.PlayTests
 			{
 				Exercise currentExercise = unit.exercises[exerciseIndex++];
 				AssertTranscriptVisible(currentExercise);
-				bool choice = answer is "next" or "6";
+				bool choice = answer == "6";
+				bool arranged = currentExercise.arrange;
+				Assert.That(arranged, Is.EqualTo(answer == "next"));
+				Assert.That(Shown("order"), Is.EqualTo(arranged));
 				Assert.That(Shown("choices"), Is.EqualTo(choice));
-				Assert.That(Shown("answerInput"), Is.EqualTo(!choice));
-				Assert.That(Shown("dialogueText"), Is.EqualTo(answer == "next"));
-				if (choice)
+				Assert.That(Shown("answerInput"), Is.EqualTo(!choice && !arranged));
+				Assert.That(Shown("dialogueText"), Is.False);
+				if (arranged)
+					PlaceLinesInOrder(currentExercise);
+				else if (choice)
 					Press(Enumerable.Range(0, 4).Select(index => Root.Q<Button>("option" + index)).Single(x => x.text == answer).name);
 				else
 				{

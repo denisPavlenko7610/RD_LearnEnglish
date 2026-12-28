@@ -524,6 +524,7 @@
       "id": "a1.health-basics.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "My back hurt. Исправьте глагол.",
+      "faulty": "My back hurt.",
       "answers": [
         "My back hurts"
       ],
@@ -684,6 +685,7 @@
       "hint": "Совет врача в последней реплике.",
       "explanation": "Врач говорит: drink water. Нужно пить воду.",
       "dialogue": "Doctor: What is the matter?\n\nYou: I have a headache and a sore throat.\n\nDoctor: You should rest and drink water.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

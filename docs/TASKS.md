@@ -55,19 +55,14 @@ that mostly check screens.
 
 | Label | Tasks |
 |---|---|
-| `Junie Lite / Luna` | JL-147–JL-160, JL-295–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
+| `Junie Lite / Luna` | JL-297–JL-305, LE-324–LE-325, LE-337–LE-338, LE-349–LE-350, LE-361–LE-362, LE-373–LE-374, LE-385–LE-386, LE-397–LE-398, LE-409–LE-410, LE-421–LE-422, LE-433–LE-434, LE-445–LE-446, LE-457–LE-458, LE-469–LE-470 |
 | `Sonnet / Sol` | JL-281, JL-283, JL-288, JL-291 (escalated from `Junie Lite / Luna`) |
-| `Sonnet / Sol` | LE-516, LE-517, LE-483, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-500, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-244, LE-282, LE-283, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, JL-248, JL-253, JL-262, JL-270, JL-277, JL-200, JL-205, JL-210, JL-245, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-174, JL-189, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
-| `Opus / Astra` | LE-479, LE-487, LE-488, LE-501, LE-502, LE-503, LE-509, LE-511, LE-512, LE-276, LE-277, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
+| `Sonnet / Sol` | LE-520, LE-516, LE-517, LE-485, LE-486, LE-489, LE-490, LE-491, LE-492, LE-493, LE-494, LE-495, LE-496, LE-497, LE-498, LE-499, LE-504, LE-505, LE-506, LE-507, LE-508, LE-510, LE-513, LE-514, LE-284, LE-287, LE-288, LE-289, LE-290, LE-272, LE-273, LE-280, LE-246, LE-249, LE-181, LE-183, LE-186, LE-251, LE-252, LE-253, LE-189, JL-248, JL-253, JL-262, JL-270, JL-277, JL-200, JL-205, JL-210, JL-245, LE-190, LE-192, LE-193, LE-194, LE-195, LE-197, LE-198, LE-200, LE-202, LE-203, LE-204, LE-206, LE-254, LE-256, LE-259, LE-260, LE-261, LE-263, LE-207, LE-208, LE-264, LE-265, LE-266, LE-210, LE-212, LE-213, LE-214, LE-291, LE-292, JL-013, JL-017, JL-018, JL-020, JL-022, JL-025, JL-026, JL-028, JL-032, JL-034, JL-052, JL-055, JL-056, JL-058, JL-065, JL-067, JL-069, JL-072, JL-075, JL-076, JL-089, JL-097, JL-098, JL-102, JL-106, JL-108, JL-113, JL-116, JL-144, JL-145, JL-161–JL-174, JL-189, LE-303–LE-305, LE-307–LE-308, LE-310–LE-311, LE-313, LE-315–LE-318, LE-320–LE-323, LE-326–LE-327, LE-330–LE-331, LE-333–LE-336, LE-339–LE-340, LE-342–LE-343, LE-345–LE-348, LE-351–LE-352, LE-354–LE-355, LE-357–LE-360, LE-363–LE-364, LE-366–LE-367, LE-369–LE-372, LE-375–LE-376, LE-378–LE-379, LE-381–LE-384, LE-387–LE-388, LE-390–LE-391, LE-393–LE-396, LE-399–LE-400, LE-402–LE-403, LE-405–LE-408, LE-411–LE-412, LE-414–LE-415, LE-417–LE-420, LE-423–LE-424, LE-426–LE-427, LE-429–LE-432, LE-435–LE-436, LE-438–LE-439, LE-441–LE-444, LE-447–LE-448, LE-450–LE-451, LE-453–LE-456, LE-459–LE-460, LE-462–LE-463, LE-465–LE-468, LE-471–LE-472 |
+| `Opus / Astra` | LE-479, LE-487, LE-488, LE-511, LE-512, LE-278, LE-279, LE-281, LE-245, LE-247, LE-248, LE-184, LE-185, LE-250, LE-188, LE-196, LE-199, LE-205, LE-255, LE-257, LE-262, LE-293, LE-301–LE-302, LE-306, LE-309, LE-312, LE-314, LE-319, LE-328–LE-329, LE-332, LE-341, LE-344, LE-353, LE-356, LE-365, LE-368, LE-377, LE-380, LE-389, LE-392, LE-401, LE-404, LE-413, LE-416, LE-425, LE-428, LE-437, LE-440, LE-449, LE-452, LE-461, LE-464, LE-473 |
 | `Owner` | LE-216 |
 
 ## P2 — UX and accessibility
 
-- [ ] `Sonnet / Sol` **LE-244 - Add a text size setting** (100%, 115%, 130%) with no clipped controls at 960x540 and 600x720.
-- [ ] `Sonnet / Sol` **LE-282 - Simplify a dictionary row.** `[run]` Every row shows three text buttons and "Ещё не проверено". Make
-  listening an icon, open the rest from the row and show the status only when there is one.
-- [ ] `Sonnet / Sol` **LE-283 - Tidy Settings.** `[run]` Themes push licences and credits into the middle, the focus note says
-  "due-повторы" and "speaking".
 - [ ] `Sonnet / Sol` **LE-284 - Return a chosen assembly word by tapping it.** `[run]` Only the last word can be removed now.
 - [ ] `Sonnet / Sol` **LE-287 - Fix the clipped bottom edge.** `[run]` Long screens end about 10 px above the window edge, which cuts
   through cards.
@@ -87,9 +82,6 @@ that mostly check screens.
   lessons stay. Do not repeat a pilot plot. Batches of at most 50 cards, each followed by the validator.
 - [ ] `Sonnet / Sol` `Medium` **LE-517 - Give B1 and B2 topics a shared plot.** Same rule, with adult problems for the level, in topics that have
   at least six scenes. The other A1 and A2 topics join when they reach that number. Depends on LE-272 and LE-516.
-- [ ] `Opus / Astra` **LE-276 - Find the mistake.** Tap the wrong word in a sentence, then choose or type the fix. Reuse the word tiles.
-  Record the two steps as one attempt.
-- [ ] `Opus / Astra` **LE-277 - Put a conversation in order.** Arrange three to five authored lines. Works by click, touch and keyboard.
 - [ ] `Opus / Astra` **LE-278 - Picture choices for A0 to A2.** Choose the word for a picture or the picture for a word, using only the
   existing licensed icons whose meaning is clear without text. The text alternative stays available.
 - [ ] `Opus / Astra` **LE-279 - Several gaps in one short text.** Three to five gaps in a message or notice with a shared word bank.
@@ -106,9 +98,6 @@ studies through. They then chose the learner as the hero and unusual adventures 
 - [ ] `Opus / Astra` **LE-479 - Decide whether scene answers count as evidence.** The pilot records none and leads to ordinary cards instead
   (GDD, "Story topics"). After the owner has played it, decide whether an unassisted typed or built answer should count as recall, and how a
   review would use a new context without spoiling the plot. Depends on LE-483.
-- [ ] `Sonnet / Sol` **LE-483 - Check the pilot season.** Play all six episodes in the Editor with right, wrong, skipped and hinted answers
-  and every choice, capture them in every style and compare format variety and repetition with the old topic. State plainly that no learner
-  has tried it.
 - [ ] `Sonnet / Sol` **LE-485 - Open an episode with a recap.** Two or three lines of "previously" where the learner recalls words of the
   last episode. Uses due reviews first.
 - [ ] `Sonnet / Sol` **LE-486 - Tease the next episode on the result screen.** One line from the host about what happens next. No timer,
@@ -153,14 +142,10 @@ LE-476 replaced the tips with one host who tells stories. These tasks make the h
   place. Meanings are authored with the line, and every English word in a story has one. Works by touch and keyboard.
 - [ ] `Sonnet / Sol` **LE-499 - Add a story word to My Words.** One optional action after the meaning is open. It adds an entry and never
   counts as recall. Depends on LE-498.
-- [ ] `Sonnet / Sol` **LE-500 - Remember told stories between sessions.** Keep the position of each host in settings, so the next day
-  continues instead of starting from a date. A damaged value falls back to the date.
-- [ ] `Opus / Astra` **LE-501 - Tell stories in chains.** Three-part stories where each part comes on a later card and the last one answers
-  a question set in the first. At least four chains per host. No simple jokes. Depends on LE-500.
-- [ ] `Opus / Astra` **LE-502 - Match stories to the topic.** A food topic brings food stories, a travel topic travel ones, with the leak
-  rule kept. Tag the lines and fall back to the general pool.
-- [ ] `Opus / Astra` **LE-503 - Grow the English with the level.** Decide whether B1 and above should get whole short English lines with a
-  meaning on press. Below B1 most lines stay Russian and an English word is explained in the line, as the GDD says.
+- [ ] `Sonnet / Sol` `Medium` **LE-520 - Show optional English companion sentences on B1+ cards.** Implement the GDD rule from
+  LE-503 using the translation control from LE-498. Author a small pilot set with Russian translations. Verify the B1 boundary
+  and mixed-level cards, the word check and fallback, optional reveal by touch and keyboard, and unchanged answer assistance.
+  Depends on LE-498.
 - [ ] `Sonnet / Sol` **LE-504 - Write 24 more stories per host.** Same fields, at most 120 characters, no advice and no simple jokes; mostly
   Russian, with any English word explained in the line. Every fact has a source recorded with the batch. Remove a line that is not
   interesting without its joke.
@@ -173,9 +158,6 @@ LE-476 replaced the tips with one host who tells stories. These tasks make the h
   visible in every mode.
 - [ ] `Sonnet / Sol` **LE-508 - Choose favourite hosts.** Settings let the learner switch hosts off; at least one stays on. Dialogue
   partners are not affected.
-- [ ] `Opus / Astra` **LE-509 - Add two new hosts.** Two adult characters with a field of their own, for example an astronomer
-  and a retired sea captain. Find art under the asset rules with at least six expressions, then write their lines. Record
-  rejected sources.
 - [ ] `Sonnet / Sol` **LE-510 - Give Rin large art for Today.** Rin is the only person who never stands on Today. Build the pose from the
   licensed layered sprite, or record why it is impossible.
 - [ ] `Opus / Astra` **LE-511 - Two truths and one invention.** A short reading game: a host says three English sentences about themselves and the
@@ -278,8 +260,12 @@ LE-476 replaced the tips with one host who tells stories. These tasks make the h
   2026-12-22: repository listing, policy and Console notes now describe advertising; in Play Console the Ads,
   Advertising ID, Data safety and listing answers are saved, not sent for review; the public privacy page is updated. Open: the
   merged manifest check, which needs an Android build.
+  2026-12-27: release bundle 1.0 (code 1) built; merged manifest has the AdMob app ID, AD_ID and ad-services permissions, plus
+  microphone and notifications, which the privacy text describes.
 - [ ] `Sonnet / Sol` **LE-265 - Retake store captures** after LE-229 to LE-233 and LE-246 to LE-248, and list only features that work in
   the released build.
+  2026-12-27: `ScreenCapturePlayModeTests.CaptureStoreScreens` retakes `Store/screenshots` in four themes across A2, B1, B2 and
+  the A0–C1 roadmap; the four images replaced the old ones in the Play Console draft. Open: check them against the released build.
 - [ ] `Sonnet / Sol` **LE-266 - Correct stale documents.** The UX document asks for a portrait check although the app is landscape only
   and its wireframes are old; the limits in `VALIDATION.md` predate the LE-153 Player builds.
 
@@ -831,10 +817,6 @@ LE-189 split by unit. In the named file replace only the `hint` values that star
 - [ ] `Sonnet / Sol` `Medium` **JL-291 — `b2.negotiation`: meaning hints.**
   File: `Content/Units/b2.negotiation.json` — 34 hints start with "Начало ответа".
   Escalated from `Junie Lite / Luna` after two targeted audit commands failed during PowerShell argument parsing before assertions ran. No content edits were made; use a PowerShell-safe invocation for the targeted audit.
-- [ ] `Junie Lite / Luna` **JL-295 — `b2.project-risk`: meaning hints.**
-  File: `Content/Units/b2.project-risk.json` — 34 hints start with "Начало ответа".
-- [ ] `Junie Lite / Luna` **JL-296 — `b2.proverbs`: meaning hints.**
-  File: `Content/Units/b2.proverbs.json` — 34 hints start with "Начало ответа".
 - [ ] `Junie Lite / Luna` **JL-297 — `b2.reporting`: meaning hints.**
   File: `Content/Units/b2.reporting.json` — 34 hints start with "Начало ответа".
 - [ ] `Junie Lite / Luna` **JL-298 — `b2.summarize-discussion`: meaning hints.**

@@ -798,6 +798,7 @@
       "id": "a2.travel-changes.11",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Where does the replacement bus leaves from? Замените leaves.",
+      "faulty": "Where does the replacement bus leaves from?",
       "answers": [
         "Where does the replacement bus leave from"
       ],
@@ -1024,6 +1025,7 @@
       "hint": "После does пишите leave.",
       "explanation": "В названии platform six артикль не нужен.",
       "dialogue": "Lena: The board says platform six.\n\nRob: Our ticket says platform three.\n\nLena: Let's ask someone.",
+      "arrange": true,
       "lesson": 7,
       "stage": "use"
     },

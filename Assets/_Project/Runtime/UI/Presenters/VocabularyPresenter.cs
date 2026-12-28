@@ -26,6 +26,7 @@ namespace LearnEnglish
 		private VocabularyRow[] _visibleVocabulary;
 		private VocabularyRow[] _pictureVocabulary;
 		private int _vocabularyPage;
+		private int _openRow = -1;
 		internal bool VocabularyOpen { get; set; }
 		internal bool ReturnToVocabulary { get; set; }
 		private readonly List<Button> _wordSpeechButtons = new();
@@ -157,14 +158,17 @@ namespace LearnEnglish
 			{
 				int index = i;
 				var row = _view.Root.Q(VocabularyRowPrefix + i);
-				var action = row.Q<Button>();
-				action.AddToClassList("vocabulary-practice");
+				row.Q<Button>(className: "vocabulary-entry").clicked += () => ToggleVocabularyRow(index);
+				var action = row.Q<Button>(className: "vocabulary-practice");
 				action.text = _view.T("vocabularyPractice");
 				action.clicked += () =>
 					OpenVocabularyExercise(_visibleVocabulary[_vocabularyPage * VocabularyPageSize + index]);
-				BindWordSpeech(row.Q<Button>(className: "vocabulary-speak"),
+				var speak = row.Q<Button>(className: "vocabulary-speak");
+				BindWordSpeech(speak,
 					() => _visibleVocabulary[_vocabularyPage * VocabularyPageSize + index].Term,
 					EverydayUi.vocabularySpeechStatus);
+				speak.text = string.Empty;
+				speak.tooltip = _view.T("wordSpeech");
 				var save = row.Q<Button>(className: "vocabulary-save");
 				save.text = _view.T("personalVocabularyAdd");
 				save.clicked += () => _view.PersonalVocabularyPresenter.OpenPersonalEntryFromVocabulary(
@@ -283,9 +287,24 @@ namespace LearnEnglish
 			RenderVocabulary();
 		}
 
+		private void ToggleVocabularyRow(int index)
+		{
+			_openRow = _openRow == index ? -1 : index;
+			ShowOpenVocabularyRow();
+		}
+
+		private void ShowOpenVocabularyRow()
+		{
+			for (int i = 0; i < VocabularyPageSize; i++)
+				_view.Root.Q(VocabularyRowPrefix + i).Q(className: "vocabulary-actions")
+					.EnableInClassList(EverydayView.Hidden, i != _openRow);
+		}
+
 		internal void RenderVocabulary()
 		{
 			StopWordSpeech();
+			_openRow = -1;
+			ShowOpenVocabularyRow();
 			RefreshWordSpeechAvailability();
 			var evidence = _view.Session.Profile.items.ToDictionary(x => x.id);
 			var now = _view.Clock.UtcNow;
@@ -363,9 +382,11 @@ namespace LearnEnglish
 				element.Q<Label>(className: "vocabulary-term").text = _view.T("vocabularyEntry", row.Term,
 					_view.PracticePresenter.LevelLabel(row.Level), type);
 				string meaning = string.IsNullOrWhiteSpace(row.Meaning) ? _view.T("vocabularyNoGloss") : row.Meaning;
+				string status = VocabularyStatus(row, progress, now);
 				element.Q<Label>(className: "vocabulary-meaning").text =
-					_view.T("vocabularyEntryDetail", meaning, VocabularyStatus(row, progress, now));
-				element.Q<Button>().EnableInClassList(EverydayView.Hidden, row.Exercise == null);
+					status == null ? meaning : _view.T("vocabularyEntryDetail", meaning, status);
+				element.Q<Button>(className: "vocabulary-practice")
+					.EnableInClassList(EverydayView.Hidden, row.Exercise == null);
 				element.Q<Button>(className: "vocabulary-save")
 					.SetEnabled(_view.PersonalVocabularyPresenter.PersonalVocabularySession.CanWrite);
 			}
@@ -431,7 +452,7 @@ namespace LearnEnglish
 			}
 			if (progress == null)
 			{
-				return _view.T("vocabularyNew");
+				return null;
 			}
 			if (progress.failed)
 			{

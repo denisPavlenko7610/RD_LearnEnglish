@@ -35,6 +35,13 @@ namespace LearnEnglish.PlayTests
 			Assert.That(story, Is.Not.Empty);
 			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
 			var session = GetPrivateMember<LessonSession>(view, "Session");
+			var curriculum = GetPrivateMember<Curriculum>(view, "Curriculum");
+			string theme = curriculum.UnitFor(session.Current.id).theme;
+			var strings = JsonUtility.FromJson<StringTable>(Resources.Load<TextAsset>("UIStrings").text);
+			var themedLines = strings.entries.Where(entry => entry.key.StartsWith($"talkTopic_{theme}_"))
+				.Select(entry => entry.text);
+			Assert.That(themedLines, Does.Contain(story));
+
 			Press("companionButton");
 			Assert.That(Root.Q<Label>("companionSay").text, Is.Not.EqualTo(story));
 			Assert.That(session.Assisted, Is.False);
@@ -55,6 +62,65 @@ namespace LearnEnglish.PlayTests
 				"first milestone toast"
 			);
 			Assert.That(Root.Q<Label>("rewardText").text, Is.EqualTo("Первый верный ответ"));
+		}
+
+		[UnityTest]
+		public IEnumerator TheNextLaunchContinuesTheStoriesOfTheHost()
+		{
+			yield return OpenHome();
+			Press("homeTalkButton");
+			string first = Root.Q<Label>("homeTalkText").text;
+			var settings = GetPrivateMember<SettingsSession>(
+				UnityEngine.Object.FindAnyObjectByType<EverydayView>(), "SettingsSession");
+			string host = Root.Q<Label>("homeTalkName").text;
+			int? told = settings.ToldStory(host);
+			Assert.That(told, Is.Not.Null);
+			Call(UnityEngine.Object.FindAnyObjectByType<EverydayView>(), "OnApplicationFocus", false);
+			yield return WaitFor(() => !settings.HasUnsavedStories && !settings.HasPendingSave, "story position saved");
+
+			yield return DestroyOwners();
+			yield return OpenHome();
+
+			var restarted = GetPrivateMember<SettingsSession>(
+				UnityEngine.Object.FindAnyObjectByType<EverydayView>(), "SettingsSession");
+			Press("homeTalkButton");
+			Assert.That(Root.Q<Label>("homeTalkText").text, Is.Not.EqualTo(first));
+			Assert.That(restarted.ToldStory(host), Is.Not.EqualTo(told));
+		}
+
+		[UnityTest]
+		public IEnumerator StoryChainAdvancesOnLaterCardsAndManualPressesLeaveItPending()
+		{
+			yield return OpenHome();
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			var settings = GetPrivateMember<SettingsSession>(view, "SettingsSession");
+			var session = GetPrivateMember<LessonSession>(view, "Session");
+			var strings = JsonUtility.FromJson<StringTable>(Resources.Load<TextAsset>("UIStrings").text);
+			foreach (string character in CompanionRotation.Hosts)
+				settings.RecordToldStory(character, 23);
+			Press("homeTalkButton");
+			string homeHost = Root.Q<Label>("homeTalkName").text;
+			Assert.That(settings.ToldStory(homeHost), Is.EqualTo(23));
+
+			Press("continueButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			string host = Root.Q<Label>("companionName").text;
+			for (int part = 24; part <= 26; part++)
+			{
+				string expected = strings.entries.Single(entry => entry.key == "talk" + host + "Story" + part).text;
+				Assert.That(Root.Q<Label>("companionSay").text, Is.EqualTo(expected));
+				Assert.That(settings.ToldStory(host), Is.EqualTo(part));
+				if (part == 26)
+					break;
+
+				Press("companionButton");
+				Assert.That(settings.ToldStory(host), Is.EqualTo(part));
+				PressAnswer(session.Current.answers[0]);
+				yield return WaitFor(() => Shown("advanceButton"), "answer feedback");
+				Press("advanceButton");
+				yield return WaitFor(() => !session.Answered, "next card");
+			}
 		}
 
 		[UnityTest]
@@ -83,7 +149,7 @@ namespace LearnEnglish.PlayTests
 				session.Current.id = id;
 			}
 			Assert.That(Root.Q<Label>("companionName").text, Is.EqualTo("Tom"));
-			Assert.That(new[] { "partner-jun", "partner-sam", "partner-aravind", "partner-kai" }, Does.Contain(Portrait(portrait)));
+			Assert.That(new[] { "partner-jun", "partner-sam", "partner-aravind", "partner-kai", "partner-timur", "partner-mark", "partner-arsen" }, Does.Contain(Portrait(portrait)));
 			AssertOneCompanion();
 			Call(presenter, "ReactInMission", AnswerOutcome.Correct);
 			Assert.That(portrait.ClassListContains("partner-happy"), Is.True);
@@ -96,6 +162,27 @@ namespace LearnEnglish.PlayTests
 			Call(presenter, "ShowMission", "A new member at a community garden");
 			string caption = Root.Q<Label>("companionName").text;
 			Assert.That(Portrait(portrait), Is.EqualTo("partner-" + caption.ToLowerInvariant()));
+		}
+
+		[UnityTest]
+		public IEnumerator NewHostsLoadTheirOwnPortraitsAndLines()
+		{
+			yield return OpenHome();
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			var presenter = GetPrivateMember<object>(view, "CompanionPresenter");
+			Press("continueButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			foreach (string host in new[] { "Selma", "Hugo" })
+			{
+				Call(presenter, "ShowMission", host);
+				yield return null;
+				var portrait = Root.Q("companionPortrait");
+				var art = portrait.resolvedStyle.backgroundImage;
+				Assert.That(Portrait(portrait), Is.EqualTo("partner-" + host.ToLowerInvariant()));
+				Assert.That(art.texture != null || art.sprite != null, Is.True, host);
+				Assert.That(Root.Q<Label>("companionSay").text, Is.Not.Empty.And.Not.StartWith("talk"));
+			}
 		}
 
 		[UnityTest]
@@ -179,6 +266,7 @@ namespace LearnEnglish.PlayTests
 		private sealed class StringEntry
 		{
 			public string key;
+			public string text;
 		}
 
 		private IEnumerator OpenHome()

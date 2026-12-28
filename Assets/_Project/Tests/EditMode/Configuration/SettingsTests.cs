@@ -89,6 +89,23 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void TextScaleDefaultsToFullSizeAndRejectsUnknownValues()
+		{
+			var legacy = JsonUtility.FromJson<AppSettings>("{\"version\":1,\"theme\":\"ocean\"}");
+			Assert.That(legacy.textScale, Is.EqualTo(TextScales.Default));
+			foreach (int percent in TextScales.All)
+				Assert.DoesNotThrow(() => new AppSettings { textScale = percent }.Validate());
+
+			Assert.Throws<ArgumentException>(() => new AppSettings { textScale = 0 }.Validate());
+			var session = new SettingsSession(new MemorySettings(), new AppSettings());
+			Assert.That(session.SelectTextScale(130), Is.True);
+			Assert.That(session.HasPendingSave, Is.True);
+			Assert.That(session.SelectTextScale(130), Is.False);
+			Assert.Throws<ArgumentOutOfRangeException>(() => session.SelectTextScale(200));
+			Assert.That(session.TextScale, Is.EqualTo(130));
+		}
+
+		[Test]
 		public void WelcomeIsMarkedOnceAndFilesWithoutItStartUnwelcomed()
 		{
 			Assert.That(new AppSettings().welcomed, Is.False);

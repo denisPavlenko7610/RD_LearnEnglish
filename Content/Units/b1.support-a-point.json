@@ -88,6 +88,7 @@
       "hint": "Задайте нейтральный вопрос о дополнительном примере или причине.",
       "explanation": "Уточняющий вопрос помогает проверить аргумент, не отвергая чужое мнение.",
       "dialogue": "Rina: I would choose Saturday morning for the workshop.\n\nSam: What supports that choice?\n\nRina: All four volunteers can help then.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -476,6 +477,7 @@
       "id": "b1.support-a-point.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I agree for two reason. Исправьте фразу.",
+      "faulty": "I agree for two reason.",
       "answers": [
         "I agree for two reasons"
       ],

@@ -106,18 +106,24 @@ namespace LearnEnglish
 					: CardFormatPolicy.NeedsScaffolding(Profile.items.SingleOrDefault(x => x.id == Current.id));
 			}
 		}
-		public bool UsesChoices => !_forceTypedRecall && Current != null &&
+		public bool UsesOrder => !_forceTypedRecall && Current != null &&
+			CardFormatPolicy.UsesOrder(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public ConversationOrder Order => UsesOrder ? ConversationOrder.For(Current) : null;
+		public bool UsesChoices => !_forceTypedRecall && Current != null && !UsesOrder &&
 			CardFormatPolicy.UsesChoices(Current, CurrentSkillStep?.mode, NeedsScaffolding);
 		public bool UsesAssembly => !_forceTypedRecall && Current != null &&
 			CardFormatPolicy.UsesAssembly(Current, CurrentSkillStep?.mode, NeedsScaffolding);
 		public bool UsesPairs => !_forceTypedRecall && Current != null &&
 			CardFormatPolicy.UsesPairs(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public bool UsesMistake => !_forceTypedRecall && Current != null &&
+			CardFormatPolicy.UsesMistake(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public SentenceMistake Mistake => UsesMistake ? SentenceMistake.For(Current) : null;
 		public AnswerBlocks Blocks { get; private set; }
 		public bool UsesBlocks { get; private set; }
 		public bool UsesTiles => UsesAssembly || UsesBlocks;
 		public bool CanSwitchInput => Blocks != null && State == LessonSessionState.Presenting;
 		public bool PrefersTyping { get; set; }
-		private bool TypesAnswer => !UsesChoices && !UsesTiles && !UsesPairs;
+		private bool TypesAnswer => !UsesChoices && !UsesTiles && !UsesPairs && !UsesMistake && !UsesOrder;
 		private string CurrentEvidenceKind
 		{
 			get
@@ -125,7 +131,7 @@ namespace LearnEnglish
 				if (Current != null && Current.HasTranscript && !IsColdRecall)
 					return EvidenceChannel.Reading;
 
-				return UsesChoices || UsesPairs
+				return UsesChoices || UsesPairs || UsesMistake || UsesOrder
 					? EvidenceChannel.Choice
 					: UsesTiles || _blocksSeen
 						? EvidenceChannel.Assembly
@@ -476,7 +482,8 @@ namespace LearnEnglish
 
 		public bool Submit(string answer, DateTime utcNow)
 		{
-			if (State != LessonSessionState.Presenting || Current == null || string.IsNullOrWhiteSpace(answer))
+			if (State != LessonSessionState.Presenting || Current == null || string.IsNullOrWhiteSpace(answer) ||
+				UsesMistake || UsesOrder)
 				return false;
 
 			bool writesAnswer = CurrentEvidenceKind != EvidenceChannel.Reading && (TypesAnswer || UsesBlocks);
@@ -506,6 +513,39 @@ namespace LearnEnglish
 			return Record(
 				new AnswerEvaluation(
 					withoutMistakes ? AnswerOutcome.Correct : AnswerOutcome.Incorrect,
+					CurrentEvidenceKind
+				),
+				utcNow
+			);
+		}
+
+		public bool SubmitMistake(int wordIndex, string fix, DateTime utcNow)
+		{
+			if (State != LessonSessionState.Presenting || Current == null || !UsesMistake ||
+				string.IsNullOrWhiteSpace(fix))
+				return false;
+
+			var mistake = Mistake;
+			if (wordIndex < 0 || wordIndex >= mistake.Words.Length)
+				return false;
+
+			return Record(
+				new AnswerEvaluation(
+					mistake.IsFixedBy(wordIndex, fix) ? AnswerOutcome.Correct : AnswerOutcome.Incorrect,
+					CurrentEvidenceKind
+				),
+				utcNow
+			);
+		}
+
+		public bool SubmitOrder(IReadOnlyList<int> order, DateTime utcNow)
+		{
+			if (State != LessonSessionState.Presenting || Current == null || !UsesOrder || !Order.IsComplete(order))
+				return false;
+
+			return Record(
+				new AnswerEvaluation(
+					Order.IsCorrect(order) ? AnswerOutcome.Correct : AnswerOutcome.Incorrect,
 					CurrentEvidenceKind
 				),
 				utcNow

@@ -32,6 +32,8 @@ namespace LearnEnglish
 		internal bool WeeklyReviewSaveFailed { get; set; }
 		internal bool WeeklyGoalSaveFailed { get; set; }
 
+		private const int RoadmapRowHeight = 108;
+		private const int SkillRowHeight = 250;
 		private ListView _progressSkillList;
 		private List<ProgressSkillRow> _progressRows = new();
 		private const string RoadmapRowName = "roadmapUnitRow";
@@ -132,6 +134,27 @@ namespace LearnEnglish
 				list.bindItem = (element, index) => BindCourseRoadmapRow(list, element, index);
 				_courseRoadmapLists[level] = list;
 			}
+
+			ApplyTextScale(_view.SettingsSession.TextScale);
+		}
+
+		internal void ApplyTextScale(int percent)
+		{
+			int extra = (percent - TextScales.Default) * 32 / 30;
+			foreach (var list in _courseRoadmapLists.Values)
+				ResizeRows(list, RoadmapRowHeight + extra);
+
+			ResizeRows(_progressSkillList, SkillRowHeight + extra * 2);
+		}
+
+		private static void ResizeRows(ListView list, int height)
+		{
+			if (list == null)
+				return;
+
+			list.fixedItemHeight = height;
+			if (list.itemsSource != null)
+				list.style.height = list.itemsSource.Count * height;
 		}
 
 		internal void OpenProgress()

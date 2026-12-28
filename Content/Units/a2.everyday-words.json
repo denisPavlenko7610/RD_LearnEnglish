@@ -393,6 +393,7 @@
       "id": "a2.everyday-words.03",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I prefer tea than coffee. Исправьте фразу.",
+      "faulty": "I prefer tea than coffee.",
       "answers": [
         "I prefer tea to coffee"
       ],
@@ -805,6 +806,7 @@
       "id": "a2.everyday-words.11",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The colour depends of the light. Замените of.",
+      "faulty": "The colour depends of the light.",
       "answers": [
         "The colour depends on the light"
       ],
@@ -1035,6 +1037,7 @@
       "hint": "После can нужен глагол без to.",
       "explanation": "I can send it again — предложение повторить отправку.",
       "dialogue": "Zoe: I did not get the file.\n\nEli: I sent it this morning.\n\nZoe: Could you send it again?",
+      "arrange": true,
       "lesson": 7,
       "stage": "use"
     },

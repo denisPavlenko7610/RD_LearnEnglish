@@ -106,6 +106,9 @@ namespace LearnEnglish
 		internal Button[] TokenButtons { get; set; }
 		internal Button[] PickedButtons { get; set; }
 		internal List<int> PickedTokens { get; } = new();
+		internal Button[] MistakeButtons { get; private set; }
+		internal Button[] OrderButtons { get; private set; }
+		internal Button[] PlacedOrderButtons { get; private set; }
 
 		private void Awake() => CreatePresenters();
 
@@ -270,12 +273,14 @@ namespace LearnEnglish
 				Root.Q<Button>(card).clicked += () => SettingsPresenter.SelectTheme(captured);
 			}
 			SettingsPresenter.BindLooks();
+			SettingsPresenter.BindTextScale();
 			Label saveStatus = L(EverydayUi.saveStatus);
 			saveStatus.AddToClassList("status-empty");
 			saveStatus.RegisterValueChangedCallback(change =>
 				saveStatus.EnableInClassList("status-empty", string.IsNullOrEmpty(change.newValue)));
 			SettingsPresenter.ApplyTheme();
 			SettingsPresenter.ApplyLook();
+			SettingsPresenter.ApplyTextScale();
 			SettingsPresenter.RenderFocus();
 			if (SettingsSession.HasPendingSave)
 				SettingsPresenter.SaveSettings(false);
@@ -353,6 +358,24 @@ namespace LearnEnglish
 					position => ExercisePresenter.DropPicked(index, position));
 			}
 			L("assemblyEmpty").text = T("assemblyEmpty");
+			MistakeButtons = Enumerable.Range(0, Exercise.MaxMistakeWords).Select(i => Root.Q<Button>("mistakeWord" + i))
+				.ToArray();
+			for (int i = 0; i < MistakeButtons.Length; i++)
+			{
+				int index = i;
+				MistakeButtons[i].clicked += () => ExercisePresenter.PickMistake(index);
+			}
+			OrderButtons = Enumerable.Range(0, ConversationOrder.MaxLines).Select(i => Root.Q<Button>("orderLine" + i))
+				.ToArray();
+			PlacedOrderButtons = Enumerable.Range(0, ConversationOrder.MaxLines)
+				.Select(i => Root.Q<Button>("orderPlaced" + i)).ToArray();
+			for (int i = 0; i < ConversationOrder.MaxLines; i++)
+			{
+				int index = i;
+				OrderButtons[i].clicked += () => ExercisePresenter.PlaceLine(index);
+				PlacedOrderButtons[i].clicked += () => ExercisePresenter.ReturnLine(index);
+			}
+			L("orderEmpty").text = T("orderEmpty");
 			B("switchInput").clicked += ExercisePresenter.SwitchInput;
 			B(EverydayUi.levelA0).text = T("levelStart");
 			foreach (EverydayUi id in new[] { EverydayUi.levelA0, EverydayUi.levelA1, EverydayUi.levelA2,
@@ -548,6 +571,10 @@ namespace LearnEnglish
 				target = B(EverydayUi.option0);
 			else if (Session.UsesTiles)
 				target = TokenButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
+			else if (Session.UsesMistake)
+				target = MistakeButtons[0];
+			else if (Session.UsesOrder)
+				target = OrderButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
 			else if (Session.UsesPairs)
 				target = PairsPresenter.PairLeftButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
 
@@ -1656,6 +1683,8 @@ namespace LearnEnglish
 		{
 			_applicationPaused = paused;
 			UpdateTrackerClock();
+			if (paused)
+				SaveToldStories();
 			RehearsalPresenter?.HandleApplicationPause(paused);
 		}
 
@@ -1663,7 +1692,17 @@ namespace LearnEnglish
 		{
 			_applicationFocused = hasFocus;
 			UpdateTrackerClock();
+			if (!hasFocus)
+				SaveToldStories();
 			RehearsalPresenter?.HandleApplicationFocus(hasFocus);
+		}
+
+		private void OnApplicationQuit() => SaveToldStories();
+
+		private void SaveToldStories()
+		{
+			if (SettingsSession?.HasUnsavedStories == true)
+				SettingsPresenter.SaveSettings(false);
 		}
 
 		private void UpdateTrackerClock()

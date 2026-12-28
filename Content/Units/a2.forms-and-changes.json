@@ -393,6 +393,7 @@
       "id": "a2.forms-and-changes.03",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We had to cancel off the meeting. Исправьте фразу.",
+      "faulty": "We had to cancel off the meeting.",
       "answers": [
         "We had to call off the meeting"
       ],
@@ -1032,6 +1033,7 @@
       "hint": "Write down — записать.",
       "explanation": "Could you write down my number? оставляет способ связаться с Бо.",
       "dialogue": "Agent: I am sorry, Kim is not at her desk.\n\nBo: I need to tell her about Friday.\n\nAgent: She will be back at noon.",
+      "arrange": true,
       "lesson": 7,
       "stage": "use"
     },

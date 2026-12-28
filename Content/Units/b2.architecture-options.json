@@ -102,6 +102,7 @@
       "hint": "Сравните последствие общей и отдельных очередей.",
       "explanation": "Общая очередь удобнее, но её сбой может затронуть все сервисы.",
       "dialogue": "Ava: One shared queue would be easier to monitor.\n\nOmar: Separate queues could isolate a failure to one service.\n\nAva: Which risk matters more for the next release?",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },

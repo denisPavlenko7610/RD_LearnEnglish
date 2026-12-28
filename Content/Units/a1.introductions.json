@@ -92,6 +92,7 @@
       "hint": "Посмотрите на последнюю реплику Майи.",
       "explanation": "I work in support — «я работаю в службе поддержки». Sales относится к Бену.",
       "dialogue": "Maya: Hi, I’m Maya. Is this your first day?\n\nBen: Yes, it is. I’m Ben. I work in sales.\n\nMaya: Nice to meet you, Ben. I work in support.",
+      "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
@@ -585,6 +586,7 @@
       "id": "a1.introductions.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "He are from Italy. Исправьте форму be.",
+      "faulty": "He are from Italy.",
       "answers": [
         "He is from Italy"
       ],

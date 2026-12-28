@@ -21,6 +21,35 @@ namespace LearnEnglish.PlayTests
 			Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-meaning").text;
 
 		[UnityTest]
+		public IEnumerator VocabularyRowOpensItsActionsOneAtATime()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text)
+			);
+
+			Press("vocabularyButton");
+			var first = Root.Q("vocabularyRow0");
+			var second = Root.Q("vocabularyRow1");
+			var firstActions = first.Q(className: "vocabulary-actions");
+			var secondActions = second.Q(className: "vocabulary-actions");
+			Assert.That(firstActions.ClassListContains("hidden"), Is.True);
+			Assert.That(VocabularyEntryStatus(), Does.Not.Contain("\n"));
+			Assert.That(first.Q<Button>(className: "vocabulary-speak").text, Is.Empty);
+
+			Press(first.Q<Button>(className: "vocabulary-entry"));
+			Assert.That(firstActions.ClassListContains("hidden"), Is.False);
+			Press(second.Q<Button>(className: "vocabulary-entry"));
+			Assert.That(firstActions.ClassListContains("hidden"), Is.True);
+			Assert.That(secondActions.ClassListContains("hidden"), Is.False);
+			Press(second.Q<Button>(className: "vocabulary-entry"));
+			Assert.That(secondActions.ClassListContains("hidden"), Is.True);
+
+			Press(first.Q<Button>(className: "vocabulary-entry"));
+			Press("vocabularyNext");
+			Assert.That(firstActions.ClassListContains("hidden"), Is.True);
+		}
+
+		[UnityTest]
 		public IEnumerator VocabularySearchShowsSavedRecallAfterMistakeAndRestart()
 		{
 			SceneManager.LoadScene("Boot");
@@ -34,7 +63,10 @@ namespace LearnEnglish.PlayTests
 			var search = Root.Q<TextField>("vocabularySearch");
 			search.value = "oak";
 			Assert.That(Root.Q("vocabularyRow0").Q<Label>(className: "vocabulary-term").text, Does.StartWith("oak"));
-			Assert.That(Root.Q("vocabularyRow0").Q<Button>().ClassListContains("hidden"), Is.True);
+			Assert.That(
+				Root.Q("vocabularyRow0").Q<Button>(className: "vocabulary-practice").ClassListContains("hidden"),
+				Is.True
+			);
 			Assert.That(Root.Q<Label>("vocabularySpeechStatus").ClassListContains("hidden"), Is.True);
 
 			Root.Q<DropdownField>("vocabularyScope").index = 0;

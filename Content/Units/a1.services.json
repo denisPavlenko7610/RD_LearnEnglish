@@ -89,6 +89,7 @@
       "hint": "Размер указан сразу перед словом coffee.",
       "explanation": "Small — маленький размер. To go значит «с собой» и не относится к размеру.",
       "dialogue": "Sam: Hi. What can I get you?\n\nKate: A small coffee, please. To go.\n\nSam: Sure. Anything else?\n\nKate: No, that’s all. Thanks.",
+      "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
@@ -590,6 +591,7 @@
       "id": "a1.services.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I would like a water. Исправьте слово перед water.",
+      "faulty": "I would like a water.",
       "answers": [
         "I would like some water"
       ],
@@ -603,6 +605,7 @@
       "id": "a1.services.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Can I have two coffee? Исправьте слово coffee.",
+      "faulty": "Can I have two coffee?",
       "answers": [
         "Can I have two coffees"
       ],

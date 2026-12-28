@@ -16,6 +16,9 @@ namespace LearnEnglish
 		internal const string Hint = "Hint";
 		internal const string Mission = "Mission";
 		internal const string Done = "Done";
+		internal const int StandaloneStoryCount = 24;
+		private const int StoryChainCount = 4;
+		private const int PartsPerChain = 3;
 		private const string KeyPrefix = "talk";
 		private const int EveningStarts = 18;
 		private const int DayStarts = 5;
@@ -27,9 +30,11 @@ namespace LearnEnglish
 			return KeyPrefix + character + moment + (turn % count + count) % count;
 		}
 
+		internal static string TopicKey(string theme, int turn) => $"talkTopic_{theme}_{turn % 2}";
+
 		internal static int Count(string moment) => moment switch
 		{
-			Story => 24,
+			Story => StandaloneStoryCount + StoryChainCount * PartsPerChain,
 			Correct => 5,
 			Wrong => 4,
 			Typo => 2,

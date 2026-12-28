@@ -50,7 +50,10 @@ namespace LearnEnglish.Tests
 			for (int index = 0; index < cards.Length; index++)
 			{
 				Assert.That(session.Current, Is.SameAs(cards[index]));
-				Assert.That(session.Submit(session.Current.answers[0], _now), Is.True);
+				bool submitted = session.UsesOrder
+					? session.SubmitOrder(Enumerable.Range(0, session.Order.Lines.Length).ToArray(), _now)
+					: session.Submit(session.Current.answers[0], _now);
+				Assert.That(submitted, Is.True);
 				Assert.That(session.Profile.lastUnit, Is.EqualTo(Second.id));
 				var save = session.PersistAsync().GetAwaiter();
 				while (!save.IsCompleted)

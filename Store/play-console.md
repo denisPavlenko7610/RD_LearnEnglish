@@ -16,7 +16,7 @@
 
 ## Upload checklist
 
-1. Run `Tools/New-UploadKeystore.ps1` once and back up `Keystore/` outside the repository.
+1. Sign with `Keystore/user.keystore`, alias `key`; back up `Keystore/` outside the repository.
 2. In Unity: Learn English > Android > Set signing password, then Build release AAB.
 3. Check the merged manifest permissions against `privacy-policy.md` and the data safety answer.
 4. Test on a physical device: keyboard, safe area, microphone, notifications, speech.

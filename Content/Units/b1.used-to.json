@@ -77,6 +77,7 @@
       "hint": "Определите, какая форма нужна для утверждения о регулярном действии в прошлом.",
       "explanation": "В утверждении о бывшей привычке используется used to.",
       "dialogue": "Eva: Do you still cycle to work?\n\nYou: No, I drive now.\n\nEva: I remember seeing your bike here every day.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -453,6 +454,7 @@
       "id": "b1.used-to.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Did you used to live here? Исправьте фразу.",
+      "faulty": "Did you used to live here?",
       "answers": [
         "Did you use to live here"
       ],

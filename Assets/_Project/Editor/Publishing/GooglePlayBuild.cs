@@ -11,8 +11,8 @@ namespace LearnEnglish.Editor
 	public static class GooglePlayBuild
 	{
 		private const string ApplicationIdentifier = "com.rd.learnenglish";
-		private const string KeystorePath = "Keystore/foxenglish-upload.keystore";
-		private const string KeyAlias = "foxenglish-upload";
+		private const string KeystorePath = "Keystore/user.keystore";
+		private const string KeyAlias = "key";
 		private const string BundleName = "FoxEnglish";
 		private const string PasswordVariable = "FOXENGLISH_KEYSTORE_PASS";
 		private const string PasswordKey = "FoxEnglish.Android.KeystorePass";
@@ -94,7 +94,7 @@ namespace LearnEnglish.Editor
 		{
 			if (!File.Exists(KeystorePath))
 			{
-				throw new BuildFailedException($"Upload keystore not found: {KeystorePath}. Run Tools/New-UploadKeystore.ps1.");
+				throw new BuildFailedException($"Upload keystore not found: {KeystorePath}.");
 			}
 
 			string password = Environment.GetEnvironmentVariable(PasswordVariable);

@@ -461,6 +461,7 @@
       "id": "a2.word-use.07",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I did a mistake in the form. Исправьте фразу.",
+      "faulty": "I did a mistake in the form.",
       "answers": [
         "I made a mistake in the form"
       ],
@@ -825,6 +826,7 @@
       "id": "a2.word-use.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Our guide said us a funny story. Замените только said.",
+      "faulty": "Our guide said us a funny story.",
       "answers": [
         "Our guide told us a funny story"
       ],
@@ -1034,6 +1036,7 @@
       "hint": "Ева даёт блокнот, поэтому нужен lend.",
       "explanation": "С местоимением it естествен порядок lend it to you.",
       "dialogue": "Alex: I forgot my notebook.\n\nEva: I have a spare one.\n\nAlex: Can I borrow it until lunch?",
+      "arrange": true,
       "lesson": 7,
       "stage": "use"
     },

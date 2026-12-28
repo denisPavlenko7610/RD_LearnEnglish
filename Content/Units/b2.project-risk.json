@@ -79,6 +79,7 @@
       "hint": "Provided that вводит обязательное условие. Unless означает «если не». Предложение We could … оставляет место для обсуждения.",
       "explanation": "Provided that сохраняет смысл обязательного условия only if.",
       "dialogue": "Lena: Can we migrate the data on Friday?\n\nPavel: Only if Support is available.\n\nLena: Let’s check with them first.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -144,14 +145,14 @@
         "stress test",
         "dependency risk"
       ],
-      "hint": "Начало ответа: contingency…",
+      "hint": "Подготовьте порядок действий на случай, если основной вариант сорвётся.",
       "explanation": "Contingency plan — план на случай проблем. Every launch needs a contingency plan.",
       "vocabularyTerm": "contingency plan",
       "vocabularyMeaning": "план на случай проблем",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "What is our ___ if the server fails? (Какой у нас план, если сервер откажет? Начните с c.)",
-        "hint": "Начало ответа: contingency…",
+        "hint": "Подготовьте порядок действий на случай, если основной вариант сорвётся.",
         "explanation": "Contingency plan — план на случай проблем. What is our contingency plan if the server fails?"
       },
       "lesson": 2,
@@ -166,14 +167,14 @@
         "likelihood"
       ],
       "options": [],
-      "hint": "Начало ответа: like…",
+      "hint": "Сопоставьте, насколько реален срыв срока, с другими исходами.",
       "explanation": "Likelihood — вероятность. The likelihood of a delay is low.",
       "vocabularyTerm": "likelihood",
       "vocabularyMeaning": "вероятность",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "How do you judge the ___? (Как вы оцениваете вероятность? Начните с l.)",
-        "hint": "Начало ответа: like…",
+        "hint": "Сопоставьте, насколько реален срыв срока, с другими исходами.",
         "explanation": "Likelihood — вероятность. How do you judge the likelihood?"
       },
       "lesson": 2,
@@ -193,14 +194,14 @@
         "setback",
         "safeguard"
       ],
-      "hint": "Начало ответа: imp…",
+      "hint": "Уточните, что изменится для пользователей после запуска.",
       "explanation": "Impact — влияние, последствия. What is the impact on users?",
       "vocabularyTerm": "impact",
       "vocabularyMeaning": "влияние, последствия",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ could be serious. (Последствия могут быть серьёзными. Начните с i.)",
-        "hint": "Начало ответа: imp…",
+        "hint": "Уточните, что изменится для пользователей после запуска.",
         "explanation": "Impact — влияние, последствия. The impact could be serious."
       },
       "lesson": 2,
@@ -215,14 +216,14 @@
         "mitigation"
       ],
       "options": [],
-      "hint": "Начало ответа: miti…",
+      "hint": "Предусмотрите шаги, которые помогут ограничить возможный ущерб.",
       "explanation": "Mitigation — меры снижения риска. We need a mitigation for this risk.",
       "vocabularyTerm": "mitigation",
       "vocabularyMeaning": "меры снижения риска",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Backups are a simple ___. (Резервные копии — простая мера. Начните с m.)",
-        "hint": "Начало ответа: miti…",
+        "hint": "Предусмотрите шаги, которые помогут ограничить возможный ущерб.",
         "explanation": "Mitigation — меры снижения риска. Backups are a simple mitigation."
       },
       "lesson": 2,
@@ -242,14 +243,14 @@
         "impact",
         "safeguard"
       ],
-      "hint": "Начало ответа: setb…",
+      "hint": "Опишите, из-за чего команда ненадолго отстала от графика.",
       "explanation": "Setback — задержка, неудача. We had a small setback last week.",
       "vocabularyTerm": "setback",
       "vocabularyMeaning": "задержка, неудача",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Every project has a ___ or two. (В любом проекте бывают неудачи. Начните с s.)",
-        "hint": "Начало ответа: setb…",
+        "hint": "Опишите, из-за чего команда ненадолго отстала от графика.",
         "explanation": "Setback — задержка, неудача. Every project has a setback or two."
       },
       "lesson": 2,
@@ -339,14 +340,14 @@
         "vulnerable",
         "foreseeable"
       ],
-      "hint": "Начало ответа: tole…",
+      "hint": "Решите, можно ли оставить этот уровень риска без новых мер.",
       "explanation": "Tolerable — приемлемый, терпимый. A short delay is tolerable.",
       "vocabularyTerm": "tolerable",
       "vocabularyMeaning": "приемлемый, терпимый",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Is that level of risk ___? (Такой уровень риска приемлем? Начните с t.)",
-        "hint": "Начало ответа: tole…",
+        "hint": "Решите, можно ли оставить этот уровень риска без новых мер.",
         "explanation": "Tolerable — приемлемый, терпимый. Is that level of risk tolerable?"
       },
       "lesson": 3,
@@ -361,14 +362,14 @@
         "downtime"
       ],
       "options": [],
-      "hint": "Начало ответа: down…",
+      "hint": "Назовите промежуток, когда сервис временно недоступен.",
       "explanation": "Downtime — простой (системы). We expect one hour of downtime.",
       "vocabularyTerm": "downtime",
       "vocabularyMeaning": "простой (системы)",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Planned ___ is announced early. (О плановом простое сообщают заранее. Начните с d.)",
-        "hint": "Начало ответа: down…",
+        "hint": "Назовите промежуток, когда сервис временно недоступен.",
         "explanation": "Downtime — простой (системы). Planned downtime is announced early."
       },
       "lesson": 3,
@@ -388,14 +389,14 @@
         "dependency risk",
         "reduce exposure"
       ],
-      "hint": "Начало ответа: worst…",
+      "hint": "Обсудите исход, который создаст для команды наибольшие трудности.",
       "explanation": "Worst case — худший случай. In the worst case, we lose one day.",
       "vocabularyTerm": "worst case",
       "vocabularyMeaning": "худший случай",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Plan for the ___. (Планируйте на худший случай. Начните с w.)",
-        "hint": "Начало ответа: worst…",
+        "hint": "Обсудите исход, который создаст для команды наибольшие трудности.",
         "explanation": "Worst case — худший случай. Plan for the worst case."
       },
       "lesson": 3,
@@ -410,14 +411,14 @@
         "fallback option"
       ],
       "options": [],
-      "hint": "Начало ответа: fallback…",
+      "hint": "Заранее выберите замену, если основной вариант не сработает.",
       "explanation": "Fallback option — запасной вариант. The old version is our fallback option.",
       "vocabularyTerm": "fallback option",
       "vocabularyMeaning": "запасной вариант",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Keep a ___ ready. (Держите запасной вариант наготове. Начните с f.)",
-        "hint": "Начало ответа: fallback…",
+        "hint": "Заранее выберите замену, если основной вариант не сработает.",
         "explanation": "Fallback option — запасной вариант. Keep a fallback option ready."
       },
       "lesson": 3,
@@ -437,14 +438,14 @@
         "severity level",
         "worst case"
       ],
-      "hint": "Начало ответа: dependency…",
+      "hint": "Оцените, как задержка у поставщика может повлиять на запуск.",
       "explanation": "Dependency risk — риск из-за зависимости. The delivery is a dependency risk.",
       "vocabularyTerm": "dependency risk",
       "vocabularyMeaning": "риск из-за зависимости",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "List every ___. (Перечислите все такие риски. Начните с d.)",
-        "hint": "Начало ответа: dependency…",
+        "hint": "Оцените, как задержка у поставщика может повлиять на запуск.",
         "explanation": "Dependency risk — риск из-за зависимости. List every dependency risk."
       },
       "lesson": 3,
@@ -496,14 +497,14 @@
         "escalation path",
         "monitor closely"
       ],
-      "hint": "Начало ответа: residual…",
+      "hint": "Зафиксируйте, какая угроза сохранится после проверок и защитных мер.",
       "explanation": "Residual risk — остаточный риск. Some residual risk remains after testing.",
       "vocabularyTerm": "residual risk",
       "vocabularyMeaning": "остаточный риск",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Who accepts the ___? (Кто принимает остаточный риск? Начните с r.)",
-        "hint": "Начало ответа: residual…",
+        "hint": "Зафиксируйте, какая угроза сохранится после проверок и защитных мер.",
         "explanation": "Residual risk — остаточный риск. Who accepts the residual risk?"
       },
       "lesson": 4,
@@ -518,14 +519,14 @@
         "escalation path"
       ],
       "options": [],
-      "hint": "Начало ответа: escalation…",
+      "hint": "Определите, к кому обратиться, если команда не решит проблему сама.",
       "explanation": "Escalation path — порядок эскалации. Agree on an escalation path first.",
       "vocabularyTerm": "escalation path",
       "vocabularyMeaning": "порядок эскалации",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is on the wiki page. (Порядок эскалации описан на странице. Начните с e.)",
-        "hint": "Начало ответа: escalation…",
+        "hint": "Определите, к кому обратиться, если команда не решит проблему сама.",
         "explanation": "Escalation path — порядок эскалации. The escalation path is on the wiki page."
       },
       "lesson": 4,
@@ -545,14 +546,14 @@
         "tolerable",
         "vulnerable"
       ],
-      "hint": "Начало ответа: cav…",
+      "hint": "Добавьте условие, которое ограничивает рекомендацию.",
       "explanation": "Caveat — оговорка. There is one caveat.",
       "vocabularyTerm": "caveat",
       "vocabularyMeaning": "оговорка",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "I would add a ___ about cost. (Я бы сделал оговорку о стоимости. Начните с c.)",
-        "hint": "Начало ответа: cav…",
+        "hint": "Добавьте условие, которое ограничивает рекомендацию.",
         "explanation": "Caveat — оговорка. I would add a caveat about cost."
       },
       "lesson": 4,
@@ -567,14 +568,14 @@
         "precaution"
       ],
       "options": [],
-      "hint": "Начало ответа: prec…",
+      "hint": "Сделайте это до запуска, чтобы не допустить возможной проблемы.",
       "explanation": "Precaution — мера предосторожности. As a precaution, we saved a copy.",
       "vocabularyTerm": "precaution",
       "vocabularyMeaning": "мера предосторожности",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Wearing gloves is a simple ___. (Перчатки — простая мера предосторожности. Начните с p.)",
-        "hint": "Начало ответа: prec…",
+        "hint": "Сделайте это до запуска, чтобы не допустить возможной проблемы.",
         "explanation": "Precaution — мера предосторожности. Wearing gloves is a simple precaution."
       },
       "lesson": 4,
@@ -624,14 +625,14 @@
         "reduce exposure",
         "worst case"
       ],
-      "hint": "Начало ответа: risk…",
+      "hint": "Сведите угрозы проекта и ответственных за них в один список.",
       "explanation": "Risk register — реестр рисков. Add it to the risk register.",
       "vocabularyTerm": "risk register",
       "vocabularyMeaning": "реестр рисков",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is out of date. (Реестр устарел. Начните с r.)",
-        "hint": "Начало ответа: risk…",
+        "hint": "Сведите угрозы проекта и ответственных за них в один список.",
         "explanation": "Risk register — реестр рисков. The risk register is out of date."
       },
       "lesson": 5,
@@ -646,14 +647,14 @@
         "probability"
       ],
       "options": [],
-      "hint": "Начало ответа: prob…",
+      "hint": "Сравните, насколько реален сбой, с другими возможными исходами.",
       "explanation": "Probability — вероятность. The probability is low.",
       "vocabularyTerm": "probability",
       "vocabularyMeaning": "вероятность",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Rate the ___. (Оцените вероятность. Начните с p.)",
-        "hint": "Начало ответа: prob…",
+        "hint": "Сравните, насколько реален сбой, с другими возможными исходами.",
         "explanation": "Probability — вероятность. Rate the probability."
       },
       "lesson": 5,
@@ -673,14 +674,14 @@
         "precaution",
         "mitigation"
       ],
-      "hint": "Начало ответа: expo…",
+      "hint": "Проверьте, где сбой может сильнее всего затронуть проект.",
       "explanation": "Exposure — подверженность риску. Our exposure is high.",
       "vocabularyTerm": "exposure",
       "vocabularyMeaning": "подверженность риску",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Reduce the ___. (Снизьте подверженность. Начните с e.)",
-        "hint": "Начало ответа: expo…",
+        "hint": "Проверьте, где сбой может сильнее всего затронуть проект.",
         "explanation": "Exposure — подверженность риску. Reduce the exposure."
       },
       "lesson": 5,
@@ -695,14 +696,14 @@
         "trigger event"
       ],
       "options": [],
-      "hint": "Начало ответа: trigger…",
+      "hint": "Назовите событие, после которого нужно перейти к запасному сценарию.",
       "explanation": "Trigger event — событие-триггер. What is the trigger event?",
       "vocabularyTerm": "trigger event",
       "vocabularyMeaning": "событие-триггер",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Name each ___. (Назовите каждый триггер. Начните с t.)",
-        "hint": "Начало ответа: trigger…",
+        "hint": "Назовите событие, после которого нужно перейти к запасному сценарию.",
         "explanation": "Trigger event — событие-триггер. Name each trigger event."
       },
       "lesson": 5,
@@ -722,14 +723,14 @@
         "escalation path",
         "acknowledge receipt"
       ],
-      "hint": "Начало ответа: early…",
+      "hint": "Ищите признак, который появляется перед развитием проблемы.",
       "explanation": "Early warning — раннее предупреждение. This is an early warning.",
       "vocabularyTerm": "early warning",
       "vocabularyMeaning": "раннее предупреждение",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "We need ___. (Нужно раннее предупреждение. Начните с e.)",
-        "hint": "Начало ответа: early…",
+        "hint": "Ищите признак, который появляется перед развитием проблемы.",
         "explanation": "Early warning — раннее предупреждение. We need early warning."
       },
       "lesson": 5,
@@ -744,14 +745,14 @@
         "risk owner"
       ],
       "options": [],
-      "hint": "Начало ответа: risk…",
+      "hint": "Назначьте сотрудника, который будет следить за пунктом и докладывать.",
       "explanation": "Risk owner — ответственный за риск. Who is the risk owner?",
       "vocabularyTerm": "risk owner",
       "vocabularyMeaning": "ответственный за риск",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Each ___ reports weekly. (Каждый ответственный отчитывается раз в неделю. Начните с r.)",
-        "hint": "Начало ответа: risk…",
+        "hint": "Назначьте сотрудника, который будет следить за пунктом и докладывать.",
         "explanation": "Risk owner — ответственный за риск. Each risk owner reports weekly."
       },
       "lesson": 5,
@@ -766,14 +767,14 @@
         "severity level"
       ],
       "options": [],
-      "hint": "Начало ответа: severity…",
+      "hint": "Оцените, насколько серьёзны возможные последствия сбоя.",
       "explanation": "Severity level — уровень серьёзности. Set the severity level.",
       "vocabularyTerm": "severity level",
       "vocabularyMeaning": "уровень серьёзности",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is high. (Серьёзность высокая. Начните с s.)",
-        "hint": "Начало ответа: severity…",
+        "hint": "Оцените, насколько серьёзны возможные последствия сбоя.",
         "explanation": "Severity level — уровень серьёзности. The severity level is high."
       },
       "lesson": 5,
@@ -793,14 +794,14 @@
         "setback",
         "skip"
       ],
-      "hint": "Начало ответа: safe…",
+      "hint": "Добавьте защитный шаг перед важным изменением.",
       "explanation": "Safeguard — защитная мера. A backup is a safeguard.",
       "vocabularyTerm": "safeguard",
       "vocabularyMeaning": "защитная мера",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Add a ___. (Добавьте защитную меру. Начните с s.)",
-        "hint": "Начало ответа: safe…",
+        "hint": "Добавьте защитный шаг перед важным изменением.",
         "explanation": "Safeguard — защитная мера. Add a safeguard."
       },
       "lesson": 6,
@@ -815,14 +816,14 @@
         "delay buffer"
       ],
       "options": [],
-      "hint": "Начало ответа: delay…",
+      "hint": "Оставьте в графике дополнительное время на непредвиденные ожидания.",
       "explanation": "Delay buffer — запас на задержки. We kept a delay buffer.",
       "vocabularyTerm": "delay buffer",
       "vocabularyMeaning": "запас на задержки",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is gone. (Запас исчерпан. Начните с d.)",
-        "hint": "Начало ответа: delay…",
+        "hint": "Оставьте в графике дополнительное время на непредвиденные ожидания.",
         "explanation": "Delay buffer — запас на задержки. The delay buffer is gone."
       },
       "lesson": 6,
@@ -842,14 +843,14 @@
         "severity level",
         "reduce exposure"
       ],
-      "hint": "Начало ответа: scope…",
+      "hint": "Следите, чтобы новые требования не сдвигали сроки без пересмотра плана.",
       "explanation": "Scope creep — расползание объёма. Watch for scope creep.",
       "vocabularyTerm": "scope creep",
       "vocabularyMeaning": "расползание объёма",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "___ hurts plans. (Разрастание объёма вредит планам. Начните с s.)",
-        "hint": "Начало ответа: scope…",
+        "hint": "Следите, чтобы новые требования не сдвигали сроки без пересмотра плана.",
         "explanation": "Scope creep — расползание объёма. scope creep hurts plans."
       },
       "lesson": 6,
@@ -864,14 +865,14 @@
         "overrun"
       ],
       "options": [],
-      "hint": "Начало ответа: over…",
+      "hint": "Сравните фактические расходы с бюджетом по итогам этапа.",
       "explanation": "Overrun — перерасход, превышение. We expect an overrun.",
       "vocabularyTerm": "overrun",
       "vocabularyMeaning": "перерасход, превышение",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The ___ was small. (Превышение было небольшим. Начните с o.)",
-        "hint": "Начало ответа: over…",
+        "hint": "Сравните фактические расходы с бюджетом по итогам этапа.",
         "explanation": "Overrun — перерасход, превышение. The overrun was small."
       },
       "lesson": 6,
@@ -891,14 +892,14 @@
         "overrun",
         "mitigation"
       ],
-      "hint": "Начало ответа: vuln…",
+      "hint": "Проверьте, может ли сбой легко затронуть этот участок системы.",
       "explanation": "Vulnerable — уязвимый. The system is vulnerable.",
       "vocabularyTerm": "vulnerable",
       "vocabularyMeaning": "уязвимый",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Which part is ___? (Какая часть уязвима? Начните с v.)",
-        "hint": "Начало ответа: vuln…",
+        "hint": "Проверьте, может ли сбой легко затронуть этот участок системы.",
         "explanation": "Vulnerable — уязвимый. Which part is vulnerable?"
       },
       "lesson": 6,
@@ -913,14 +914,14 @@
         "foreseeable"
       ],
       "options": [],
-      "hint": "Начало ответа: fore…",
+      "hint": "Учтите проблему, о которой можно подумать заранее.",
       "explanation": "Foreseeable — предсказуемый. The issue was foreseeable.",
       "vocabularyTerm": "foreseeable",
       "vocabularyMeaning": "предсказуемый",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "In the ___ future, no change. (В обозримом будущем без изменений. Начните с f.)",
-        "hint": "Начало ответа: fore…",
+        "hint": "Учтите проблему, о которой можно подумать заранее.",
         "explanation": "Foreseeable — предсказуемый. In the foreseeable future, no change."
       },
       "lesson": 6,
@@ -935,14 +936,14 @@
         "stress test"
       ],
       "options": [],
-      "hint": "Начало ответа: stress…",
+      "hint": "Проверьте систему при нагрузке выше обычной, чтобы найти слабые места.",
       "explanation": "Stress test — стресс-тест. We ran a stress test.",
       "vocabularyTerm": "stress test",
       "vocabularyMeaning": "стресс-тест",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ failed. (Стресс-тест не пройден. Начните с s.)",
-        "hint": "Начало ответа: stress…",
+        "hint": "Проверьте систему при нагрузке выше обычной, чтобы найти слабые места.",
         "explanation": "Stress test — стресс-тест. The stress test failed."
       },
       "lesson": 6,
@@ -962,14 +963,14 @@
         "worst case",
         "risk register"
       ],
-      "hint": "Начало ответа: chain…",
+      "hint": "Уточните, кому команда передаёт решения по служебной линии.",
       "explanation": "Chain of command — порядок подчинения и сообщения. Follow the chain of command.",
       "vocabularyTerm": "chain of command",
       "vocabularyMeaning": "порядок подчинения и сообщения",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "The ___ is clear. (Порядок подчинения ясен. Начните с c.)",
-        "hint": "Начало ответа: chain…",
+        "hint": "Уточните, кому команда передаёт решения по служебной линии.",
         "explanation": "Chain of command — порядок подчинения и сообщения. The chain of command is clear."
       },
       "lesson": 7,
@@ -984,14 +985,14 @@
         "knock-on delay"
       ],
       "options": [],
-      "hint": "Начало ответа: knock-on…",
+      "hint": "Проверьте, не сдвинет ли один срыв сроки следующих этапов.",
       "explanation": "Knock-on delay — цепная задержка. This may cause a knock-on delay.",
       "vocabularyTerm": "knock-on delay",
       "vocabularyMeaning": "цепная задержка",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "One ___ follows another. (Одна задержка тянет другую. Начните с k.)",
-        "hint": "Начало ответа: knock-on…",
+        "hint": "Проверьте, не сдвинет ли один срыв сроки следующих этапов.",
         "explanation": "Knock-on delay — цепная задержка. One knock-on delay follows another."
       },
       "lesson": 7,
@@ -1011,14 +1012,14 @@
         "easy to filter",
         "except when"
       ],
-      "hint": "Начало ответа: acceptable…",
+      "hint": "Решите, можно ли продолжить работу без дополнительных мер.",
       "explanation": "Acceptable risk — приемлемый риск. Is this an acceptable risk?",
       "vocabularyTerm": "acceptable risk",
       "vocabularyMeaning": "приемлемый риск",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "We call it ___. (Мы считаем это приемлемым. Начните с a.)",
-        "hint": "Начало ответа: acceptable…",
+        "hint": "Решите, можно ли продолжить работу без дополнительных мер.",
         "explanation": "Acceptable risk — приемлемый риск. We call it acceptable risk."
       },
       "lesson": 7,
@@ -1033,14 +1034,14 @@
         "reduce exposure"
       ],
       "options": [],
-      "hint": "Начало ответа: reduce…",
+      "hint": "Ограничьте число ситуаций, в которых сбой может повлиять на работу.",
       "explanation": "Reduce exposure — снизить подверженность. Two suppliers reduce exposure.",
       "vocabularyTerm": "reduce exposure",
       "vocabularyMeaning": "снизить подверженность",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "How can we ___? (Как снизить уязвимость? Начните с r.)",
-        "hint": "Начало ответа: reduce…",
+        "hint": "Ограничьте число ситуаций, в которых сбой может повлиять на работу.",
         "explanation": "Reduce exposure — снизить подверженность. How can we reduce exposure?"
       },
       "lesson": 7,
@@ -1060,14 +1061,14 @@
         "scope creep",
         "escalation path"
       ],
-      "hint": "Начало ответа: monitor…",
+      "hint": "Проверяйте показатели часто, пока ситуация остаётся нестабильной.",
       "explanation": "Monitor closely — внимательно следить. We will monitor closely.",
       "vocabularyTerm": "monitor closely",
       "vocabularyMeaning": "внимательно следить",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Please ___. (Следите внимательно. Начните с m.)",
-        "hint": "Начало ответа: monitor…",
+        "hint": "Проверяйте показатели часто, пока ситуация остаётся нестабильной.",
         "explanation": "Monitor closely — внимательно следить. Please monitor closely."
       },
       "lesson": 7,
@@ -1082,14 +1083,14 @@
         "revise the plan"
       ],
       "options": [],
-      "hint": "Начало ответа: revise…",
+      "hint": "Обновите последовательность действий с учётом новых сроков и условий.",
       "explanation": "Revise the plan — пересмотреть план. We may need to revise the plan.",
       "vocabularyTerm": "revise the plan",
       "vocabularyMeaning": "пересмотреть план",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "Let us ___ now. (Пересмотрим план сейчас. Начните с r.)",
-        "hint": "Начало ответа: revise…",
+        "hint": "Обновите последовательность действий с учётом новых сроков и условий.",
         "explanation": "Revise the plan — пересмотреть план. Let us revise the plan now."
       },
       "lesson": 7,

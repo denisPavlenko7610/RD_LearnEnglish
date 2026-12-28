@@ -686,76 +686,108 @@
                     <ui:Button name="pictureVocabularySave" class="ghost"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow0" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow1" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow2" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow3" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow4" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow5" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow6" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="vocabularyRow7" class="row vocabulary-row">
-                    <ui:VisualElement class="vocabulary-entry">
-                        <ui:Label class="vocabulary-term"/>
-                        <ui:Label class="vocabulary-meaning"/>
+                    <ui:Button class="vocabulary-entry">
+                        <ui:Label class="vocabulary-term" picking-mode="Ignore"/>
+                        <ui:Label class="vocabulary-meaning" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:Button class="ghost vocabulary-speak hidden">
+                        <ui:VisualElement class="vocabulary-speak-icon" picking-mode="Ignore"/>
+                    </ui:Button>
+                    <ui:VisualElement class="vocabulary-actions hidden">
+                        <ui:Button class="ghost vocabulary-practice"/>
+                        <ui:Button class="ghost vocabulary-save"/>
                     </ui:VisualElement>
-                    <ui:Button class="ghost"/>
-                    <ui:Button class="ghost vocabulary-speak hidden"/>
-                    <ui:Button class="ghost vocabulary-save"/>
                 </ui:VisualElement>
                 <ui:VisualElement class="pager">
                     <ui:Button name="vocabularyPrevious" class="ghost"/>
@@ -1781,6 +1813,40 @@
                             </ui:VisualElement>
                             <ui:Button name="assemblyUndo" class="ghost"/>
                         </ui:VisualElement>
+                        <ui:VisualElement name="mistake" class="assembly hidden">
+                            <ui:VisualElement class="row">
+                                <ui:Button name="mistakeWord0" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord1" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord2" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord3" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord4" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord5" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord6" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord7" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord8" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord9" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord10" class="word-token hidden"/>
+                                <ui:Button name="mistakeWord11" class="word-token hidden"/>
+                            </ui:VisualElement>
+                            <ui:Label name="mistakeFix" class="mistake-fix"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="order" class="assembly hidden">
+                            <ui:VisualElement name="orderAnswer" class="order-answer">
+                                <ui:Label name="orderEmpty" class="order-empty"/>
+                                <ui:Button name="orderPlaced0" class="order-line hidden"/>
+                                <ui:Button name="orderPlaced1" class="order-line hidden"/>
+                                <ui:Button name="orderPlaced2" class="order-line hidden"/>
+                                <ui:Button name="orderPlaced3" class="order-line hidden"/>
+                                <ui:Button name="orderPlaced4" class="order-line hidden"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="orderSource">
+                                <ui:Button name="orderLine0" class="order-line hidden"/>
+                                <ui:Button name="orderLine1" class="order-line hidden"/>
+                                <ui:Button name="orderLine2" class="order-line hidden"/>
+                                <ui:Button name="orderLine3" class="order-line hidden"/>
+                                <ui:Button name="orderLine4" class="order-line hidden"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
                         <ui:VisualElement name="pairs" class="pairs hidden">
                             <ui:VisualElement class="pair-column">
                                 <ui:Button name="pairLeft0">
@@ -1855,6 +1921,12 @@
                 <ui:Label name="settingsSubtitle" class="topic-goal"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-kai" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="textScaleTitle" class="card-title"/>
+                <ui:VisualElement class="tabs focus-tabs">
+                    <ui:Button name="textScale100"/>
+                    <ui:Button name="textScale115"/>
+                    <ui:Button name="textScale130"/>
                 </ui:VisualElement>
                 <ui:Label name="looksTitle" class="card-title"/>
                 <ui:Label name="looksNote" class="small"/>
@@ -2036,21 +2108,24 @@
                     <ui:Toggle name="soundsToggle"/>
                     <ui:Toggle name="motionToggle"/>
                     <ui:Label name="feelNote" class="small"/>
-                    <ui:Label name="artCredits" class="small"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="adsSetting" class="progress-card daily-word-reminder hidden">
                     <ui:Label name="adsTitle" class="card-title"/>
                     <ui:Label name="adsNote" class="small"/>
                     <ui:Button name="adsPrivacy" class="ghost hidden"/>
                 </ui:VisualElement>
-                <ui:Label name="pictureAttributionNote" class="small vocabulary-sources"/>
-                <ui:Foldout name="pictureAttributionLicense" value="false">
-                    <ui:Label name="pictureAttributionText" class="small vocabulary-sources"/>
-                </ui:Foldout>
-                <ui:Label name="tagline" class="small"/>
-                <ui:Label name="pilotNotice" class="small"/>
                 <ui:Label name="settingsStatus" class="status"/>
                 <ui:Button name="settingsDone" class="primary"/>
+                <ui:VisualElement name="aboutSetting" class="progress-card">
+                    <ui:Label name="aboutTitle" class="card-title"/>
+                    <ui:Label name="tagline" class="small"/>
+                    <ui:Label name="pilotNotice" class="small"/>
+                    <ui:Label name="artCredits" class="small"/>
+                    <ui:Label name="pictureAttributionNote" class="small vocabulary-sources"/>
+                    <ui:Foldout name="pictureAttributionLicense" value="false">
+                        <ui:Label name="pictureAttributionText" class="small vocabulary-sources"/>
+                    </ui:Foldout>
+                </ui:VisualElement>
             </ui:VisualElement>
         </ui:ScrollView>
         </ui:VisualElement>

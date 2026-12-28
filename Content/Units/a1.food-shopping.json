@@ -518,6 +518,7 @@
       "id": "a1.food-shopping.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I need a milk. Исправьте фразу.",
+      "faulty": "I need a milk.",
       "answers": [
         "I need some milk"
       ],
@@ -531,6 +532,7 @@
       "id": "a1.food-shopping.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "How much apples do you want? Исправьте фразу.",
+      "faulty": "How much apples do you want?",
       "answers": [
         "How many apples do you want"
       ],
@@ -693,6 +695,7 @@
       "hint": "Место названо в последней реплике.",
       "explanation": "Ассистент говорит: on the shelf by the door. Яйца лежат у двери.",
       "dialogue": "Assistant: Can I help you?\n\nYou: Yes. Do you have any eggs?\n\nAssistant: Yes, on the shelf by the door.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

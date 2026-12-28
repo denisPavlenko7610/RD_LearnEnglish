@@ -91,6 +91,7 @@
       "hint": "Сошлитесь на возможную путаницу и предложите проверить шаг доступа.",
       "explanation": "Предложение опирается на конкретный риск и остаётся ограниченным до проверки.",
       "dialogue": "Alex: We should publish the guide today; the internal account completed setup.\n\nMaya: I understand the timing, but the access step may confuse new users.\n\nAlex: What would you suggest instead?",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -498,6 +499,7 @@
       "id": "b2.disagree-with-evidence.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I am not agree that the evidence is enough. Исправьте фразу.",
+      "faulty": "I am not agree that the evidence is enough.",
       "answers": [
         "I do not agree that the evidence is enough",
         "I don’t agree that the evidence is enough"

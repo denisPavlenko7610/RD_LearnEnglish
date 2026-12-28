@@ -63,6 +63,24 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void EveryHostHasFourCompleteChainsWithNoEnglish()
+		{
+			var strings = JsonUtility.FromJson<StringTable>(Resources.Load<TextAsset>("UIStrings").text).entries;
+			var byKey = strings.ToDictionary(entry => entry.key, entry => entry.text);
+			foreach (string host in CompanionRotation.Hosts)
+			{
+				for (int chainStart = 24; chainStart < 36; chainStart += 3)
+				{
+					var parts = Enumerable.Range(chainStart, 3)
+						.Select(index => byKey["talk" + host + "Story" + index]).ToArray();
+					Assert.That(parts.All(CompanionChatter.IsPlain), Is.True, host);
+					Assert.That(parts[0], Does.EndWith("?"), host);
+					Assert.That(parts[2], Does.EndWith("."), host);
+				}
+			}
+		}
+
+		[Test]
 		public void EveryCourseCardLeavesEveryHostSomethingToTell()
 		{
 			var strings = JsonUtility.FromJson<StringTable>(Resources.Load<TextAsset>("UIStrings").text).entries;

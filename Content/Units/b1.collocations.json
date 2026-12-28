@@ -89,6 +89,7 @@
       "hint": "В реплике Анны материал назван после take care of.",
       "explanation": "Anna берёт на себя charts — диаграммы. Meet the deadline значит «уложиться в срок».",
       "dialogue": "Chris: Do you think we can meet the deadline?\n\nAnna: If we send the draft today, yes. I can take care of the charts.\n\nChris: Great. I’ll finish the summary.",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -452,6 +453,7 @@
       "id": "b1.collocations.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We did a decision yesterday. Исправьте фразу.",
+      "faulty": "We did a decision yesterday.",
       "answers": [
         "We made a decision yesterday"
       ],

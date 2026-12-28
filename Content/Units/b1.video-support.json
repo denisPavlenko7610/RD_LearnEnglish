@@ -343,6 +343,7 @@
       "id": "b1.video-support.04",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The invitation link look suspicious, so I did not open it. Исправьте фразу.",
+      "faulty": "The invitation link look suspicious, so I did not open it.",
       "answers": [
         "The invitation link looks suspicious, so I did not open it"
       ],
@@ -391,6 +392,7 @@
       "hint": "Найдите причину в последней реплике.",
       "explanation": "Kai говорит, что разрешение optional — необязательное.",
       "dialogue": "Kai: The app asks to use my contacts.\n\nNoor: Do you need to share contacts for this meeting?\n\nKai: No. The host said that permission is optional.",
+      "arrange": true,
       "lesson": 3,
       "stage": "use"
     },
@@ -484,6 +486,7 @@
       "id": "b1.video-support.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "They did not checked the privacy notice before joining. Исправьте фразу.",
+      "faulty": "They did not checked the privacy notice before joining.",
       "answers": [
         "They did not check the privacy notice before joining"
       ],

@@ -50,6 +50,7 @@
       "id": "b1.word-deadlines.03",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Send the invoice until Friday. Replace until to mean no later than Friday.",
+      "faulty": "Send the invoice until Friday.",
       "answers": [
         "Send the invoice by Friday"
       ],
@@ -422,6 +423,7 @@
       "id": "b1.word-deadlines.08",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I will be away by Friday. Исправьте фразу.",
+      "faulty": "I will be away by Friday.",
       "answers": [
         "I will be away until Friday",
         "I’ll be away until Friday"

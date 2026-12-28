@@ -557,6 +557,7 @@
       "id": "a2.return-item.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I want to exchange it to a larger one. Исправьте предлог.",
+      "faulty": "I want to exchange it to a larger one.",
       "answers": [
         "I want to exchange it for a larger one"
       ],
@@ -570,6 +571,7 @@
       "id": "a2.return-item.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The headphones does not work. Исправьте глагол.",
+      "faulty": "The headphones does not work.",
       "answers": [
         "The headphones do not work",
         "The headphones don't work"
@@ -686,6 +688,7 @@
       "hint": "Выбор героя в последней реплике.",
       "explanation": "Вы говорите: A replacement, please. Вы выбираете замену.",
       "dialogue": "Assistant: What is the problem?\n\nYou: The zip is broken.\n\nAssistant: Would you like a replacement or a refund?\n\nYou: A replacement, please.",
+      "arrange": true,
       "lesson": 5,
       "stage": "use"
     },

@@ -103,6 +103,7 @@
       "hint": "Найдите, что Jordan проверяет в CV profile.",
       "explanation": "Jordan checks spreadsheet totals before sharing the reports.",
       "dialogue": "Recruiter: Which part of the role have you done before?\n\nJordan: I have prepared weekly reports for a small team.\n\nRecruiter: What do you check before sending them?",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -476,6 +477,7 @@
       "id": "b1.cv-profile.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I am responsible of the reports. Исправьте фразу.",
+      "faulty": "I am responsible of the reports.",
       "answers": [
         "I am responsible for the reports",
         "I’m responsible for the reports"

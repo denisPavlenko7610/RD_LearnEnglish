@@ -141,7 +141,8 @@ public class BootFlowTestBase
 
 	protected void PressVocabularyExercise()
 	{
-		var button = Root.Q("vocabularyRow0").Q<Button>();
+		Press(Root.Q("vocabularyRow0").Q<Button>(className: "vocabulary-entry"));
+		var button = Root.Q("vocabularyRow0").Q<Button>(className: "vocabulary-practice");
 		Assert.That(button.ClassListContains("hidden"), Is.False);
 		using var submit = NavigationSubmitEvent.GetPooled();
 		submit.target = button;

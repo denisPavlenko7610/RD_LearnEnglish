@@ -486,6 +486,7 @@
       "id": "a2.progress-update.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She has not start the test yet. Исправьте глагол.",
+      "faulty": "She has not start the test yet.",
       "answers": [
         "She has not started the test yet",
         "She hasn't started the test yet"
@@ -659,6 +660,7 @@
       "hint": "День назван в последней реплике.",
       "explanation": "Вы говорите: We will start on Monday. Тестирование начнётся в понедельник.",
       "dialogue": "Boss: How is the project going?\n\nYou: We are on schedule. The design is finished.\n\nBoss: Have you started testing?\n\nYou: Not yet. We will start on Monday.",
+      "arrange": true,
       "lesson": 4,
       "stage": "use"
     },

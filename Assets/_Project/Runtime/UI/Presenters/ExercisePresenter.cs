@@ -9,7 +9,11 @@ namespace LearnEnglish
 {
 	internal sealed class ExercisePresenter
 	{
+		private const string PickedWordClass = "mistake-picked";
 		private readonly EverydayView _view;
+		private int _pickedWord = -1;
+		private readonly List<int> _placedLines = new();
+		private int[] _shownLines = Array.Empty<int>();
 
 		internal ExercisePresenter(EverydayView view)
 		{
@@ -26,7 +30,6 @@ namespace LearnEnglish
 				_view.Session.Source == SessionPlanner.ManualPracticeSource
 					? _view.T("skipTopicButton")
 					: _view.NavigationPresenter.LessonReturnLabel();
-			UpdateHintButton();
 			bool hasSource = exercise.HasTranscript;
 			_view.Show(EverydayUi.sourcePractice, hasSource);
 			_view.L(EverydayUi.sourceTranscript).text = exercise.transcript;
@@ -57,7 +60,9 @@ namespace LearnEnglish
 			_view.Show("lessonProgress", _view.Session.IsPlanSession);
 			_view.ProgressPresenter.RenderLessonTopicProgress(unit);
 			_view.L(EverydayUi.lessonEvidence).text = _view.T(EvidenceKeyForExercise(exercise.id));
-			_view.L(EverydayUi.prompt).text = _view.Session.AlternateContext != null ? _view.T("contextReviewPrompt") :
+			_view.L(EverydayUi.prompt).text = _view.Session.UsesMistake ? _view.T("mistakePrompt") :
+				_view.Session.UsesOrder ? _view.T("orderPrompt") :
+				_view.Session.AlternateContext != null ? _view.T("contextReviewPrompt") :
 				_view.Session.UsesBlocks ? BlocksPrompt(exercise) :
 				exercise.HasTokens && !_view.Session.UsesAssembly ? _view.T("assemblyRecall") :
 				exercise.options.Length > 0 && !_view.Session.UsesChoices && !string.IsNullOrEmpty(exercise.vocabularyTerm)
@@ -66,15 +71,17 @@ namespace LearnEnglish
 				!_view.Session.UsesPairs)
 					? _view.T("recallPrompt") : exercise.prompt;
 			string context = _view.Session.AlternateContext?.context ?? exercise.context;
+			if (_view.Session.UsesMistake)
+				context = SentenceMistake.Instruction(exercise, context);
 			LessonText.Set(_view.L(EverydayUi.context), palette => LessonTextMarkup.Mixed(context, palette));
-			_view.Show(EverydayUi.context, !_view.Session.UsesPairs &&
+			_view.Show(EverydayUi.context, !_view.Session.UsesPairs && !_view.Session.UsesOrder &&
 				!string.IsNullOrEmpty(context));
 			_view.Show(EverydayUi.addExerciseToPersonalVocabulary,
 				!string.IsNullOrWhiteSpace(exercise.vocabularyTerm) &&
 				_view.PersonalVocabularyPresenter.PersonalVocabularySession.CanWrite &&
 				!_view.Session.HasPersonalVocabularySteps);
 			_view.L(EverydayUi.dialogueText).text = exercise.dialogue ?? string.Empty;
-			_view.Show(EverydayUi.dialogueText, exercise.IsDialogue);
+			_view.Show(EverydayUi.dialogueText, exercise.IsDialogue && !_view.Session.UsesOrder);
 			_view.Show(EverydayUi.reference, false);
 			_view.Show(EverydayUi.feedback, false);
 			_view.Show(EverydayUi.selfReportButton, false);
@@ -83,7 +90,7 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.advanceButton, false);
 			_view.Show(EverydayUi.choices, _view.Session.UsesChoices);
 			_view.Show(EverydayUi.answerInput, !_view.Session.UsesChoices && !_view.Session.UsesTiles &&
-				!_view.Session.UsesPairs);
+				!_view.Session.UsesPairs && !_view.Session.UsesMistake && !_view.Session.UsesOrder);
 			_view.Show(EverydayUi.assembly, _view.Session.UsesTiles);
 			_view.Show("switchInput", _view.Session.CanSwitchInput);
 			_view.B("switchInput").text = _view.T(_view.Session.UsesBlocks ? "switchToTyping" : "switchToBlocks");
@@ -94,6 +101,9 @@ namespace LearnEnglish
 			_view.Input.SetValueWithoutNotify(string.Empty);
 			ConfigureAssembly(exercise);
 			_view.PairsPresenter.ConfigurePairs(exercise);
+			ConfigureMistake();
+			ConfigureOrder();
+			UpdateHintButton();
 			_view.L(EverydayUi.saveStatus).text = string.Empty;
 			_view.Options = exercise.options.OrderBy(_ => UnityEngine.Random.value).ToArray();
 			foreach (EverydayUi id in new[] { EverydayUi.option0, EverydayUi.option1, EverydayUi.option2,
@@ -110,6 +120,137 @@ namespace LearnEnglish
 					_view.B(id).text = _view.Options[index];
 			}
 			_view.Root.Q<ScrollView>(EverydayUi.lessonScreen.ToString()).scrollOffset = Vector2.zero;
+		}
+
+		private void ConfigureMistake()
+		{
+			var mistake = _view.Session.Mistake;
+			_pickedWord = -1;
+			_view.Show("mistake", mistake != null);
+			for (int i = 0; i < _view.MistakeButtons.Length; i++)
+			{
+				var button = _view.MistakeButtons[i];
+				bool visible = mistake != null && i < mistake.Words.Length;
+				button.EnableInClassList(EverydayView.Hidden, !visible);
+				button.RemoveFromClassList(PickedWordClass);
+				if (visible)
+					button.text = mistake.Words[i];
+			}
+			if (mistake != null)
+			{
+				_view.L("mistakeFix").text = _view.T("mistakePick");
+				_view.B(EverydayUi.checkButton).SetEnabled(false);
+			}
+		}
+
+		internal void PickMistake(int index)
+		{
+			var mistake = _view.Session.Mistake;
+			if (mistake == null || _view.Session.Answered || index >= mistake.Words.Length)
+				return;
+
+			_pickedWord = index;
+			for (int i = 0; i < _view.MistakeButtons.Length; i++)
+				_view.MistakeButtons[i].EnableInClassList(PickedWordClass, i == index);
+			_view.L("mistakeFix").text = _view.T("mistakeFix", PlainText(mistake.BareWord(index)));
+			_view.Show(EverydayUi.answerInput, true);
+			_view.B(EverydayUi.checkButton).SetEnabled(true);
+			_view.FocusAndReveal(_view.Input);
+		}
+
+		private void CheckMistake()
+		{
+			if (_view.Busy || _view.Session.Answered)
+				return;
+
+			var mistake = _view.Session.Mistake;
+			string fix = _view.Input.value;
+			if (!_view.Session.SubmitMistake(_pickedWord, fix, _view.Clock.UtcNow))
+			{
+				_view.L(EverydayUi.saveStatus).text = _view.T("emptyAnswer");
+				return;
+			}
+			ShowAnswerFeedback(mistake.Replace(_pickedWord, fix));
+		}
+
+		private void ConfigureOrder()
+		{
+			var order = _view.Session.Order;
+			_placedLines.Clear();
+			_view.Show("order", order != null);
+			if (order == null)
+			{
+				_shownLines = Array.Empty<int>();
+				return;
+			}
+
+			_shownLines = Enumerable.Range(0, order.Lines.Length).OrderBy(_ => UnityEngine.Random.value).ToArray();
+			if (order.IsCorrect(_shownLines))
+				Array.Reverse(_shownLines);
+			RenderOrder();
+		}
+
+		internal void PlaceLine(int index)
+		{
+			if (_view.Session.Order == null || _view.Session.Answered || index >= _shownLines.Length ||
+				_placedLines.Contains(_shownLines[index]))
+				return;
+
+			_placedLines.Add(_shownLines[index]);
+			RenderOrder();
+			var next = _view.OrderButtons.FirstOrDefault(button => !button.ClassListContains(EverydayView.Hidden));
+			_view.FocusAndReveal(next ?? _view.B(EverydayUi.checkButton));
+		}
+
+		internal void ReturnLine(int position)
+		{
+			if (_view.Session.Order == null || _view.Session.Answered || position >= _placedLines.Count)
+				return;
+
+			int line = _placedLines[position];
+			_placedLines.RemoveAt(position);
+			RenderOrder();
+			_view.FocusAndReveal(_view.OrderButtons[Array.IndexOf(_shownLines, line)]);
+		}
+
+		private void RenderOrder()
+		{
+			var order = _view.Session.Order;
+			_view.Show("orderEmpty", _placedLines.Count == 0);
+			for (int i = 0; i < ConversationOrder.MaxLines; i++)
+			{
+				bool placed = i < _placedLines.Count;
+				var target = _view.PlacedOrderButtons[i];
+				target.EnableInClassList(EverydayView.Hidden, !placed);
+				if (placed)
+					target.text = _view.T("orderLine", i + 1, PlainText(order.Lines[_placedLines[i]]));
+
+				bool waiting = i < _shownLines.Length && !_placedLines.Contains(_shownLines[i]);
+				var source = _view.OrderButtons[i];
+				source.EnableInClassList(EverydayView.Hidden, !waiting);
+				if (waiting)
+					source.text = PlainText(order.Lines[_shownLines[i]]);
+			}
+			_view.B(EverydayUi.checkButton).SetEnabled(_placedLines.Count == order.Lines.Length);
+		}
+
+		private void CheckOrder()
+		{
+			if (_view.Busy || _view.Session.Answered)
+				return;
+
+			string given = string.Join(" ", _placedLines);
+			if (_view.Session.SubmitOrder(_placedLines, _view.Clock.UtcNow))
+				ShowAnswerFeedback(given);
+		}
+
+		private string ExpectedText()
+		{
+			var exercise = _view.Session.Current;
+			var order = ConversationOrder.For(exercise);
+			return _view.Session.UsesOrder
+				? _view.T("orderExpected", PlainText(string.Join("\n", order.Lines)))
+				: _view.T("expected", exercise.answers[0]);
 		}
 
 		private string BlocksPrompt(Exercise exercise)
@@ -175,6 +316,12 @@ namespace LearnEnglish
 
 		internal void ShowNextHint()
 		{
+			if (_view.Session.UsesOrder)
+			{
+				ShowOrderHint();
+				return;
+			}
+
 			int rung = _view.Session.RevealNextHint();
 			if (rung == 0)
 				return;
@@ -201,6 +348,17 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.reference, true);
 			_view.CompanionPresenter.ShowHint();
 			UpdateHintButton();
+		}
+
+		private void ShowOrderHint()
+		{
+			_view.Session.UseHint();
+			_view.L(EverydayUi.referenceTitle).text = _view.T("hintTitle");
+			_view.L(EverydayUi.referenceText).text = _view.T("orderHint", PlainText(_view.Session.Order.Lines[0]));
+			ShowReferenceRule(false);
+			_view.L(EverydayUi.assistedStatus).text = _view.T("assisted");
+			_view.Show(EverydayUi.reference, true);
+			_view.CompanionPresenter.ShowHint();
 		}
 
 		private string MeaningHint(Exercise exercise)
@@ -241,7 +399,7 @@ namespace LearnEnglish
 				2 => "hintButtonWordBank",
 				_ => "hintButtonModel"
 			};
-			_view.B(EverydayUi.hintButton).text = _view.T(key);
+			_view.B(EverydayUi.hintButton).text = _view.T(_view.Session.UsesOrder ? "hintTitle" : key);
 		}
 
 
@@ -357,6 +515,18 @@ namespace LearnEnglish
 
 		internal void Check()
 		{
+			if (_view.Session.UsesOrder)
+			{
+				CheckOrder();
+				return;
+			}
+
+			if (_view.Session.UsesMistake)
+			{
+				CheckMistake();
+				return;
+			}
+
 			if (_view.Session.UsesTiles && !ReadyToCheck)
 				return;
 
@@ -405,7 +575,7 @@ namespace LearnEnglish
 			_view.L(EverydayUi.feedbackTitle).text = _view.T(feedbackKey);
 			_view.L(EverydayUi.expectedAnswer).text = outcome == AnswerOutcome.NeedsSelfCheck
 				? _view.T("selfCheckExamples", string.Join("\n", _view.Session.Current.answers))
-				: _view.T("expected", _view.Session.Current.answers[0]);
+				: ExpectedText();
 			ShowGivenAnswer(picked, outcome);
 			_view.CompanionPresenter.React(outcome);
 			_view.Show(EverydayUi.expectedAnswer, !_view.Session.UsesPairs);
@@ -419,6 +589,7 @@ namespace LearnEnglish
 
 		private void ShowExplanation()
 		{
+			_view.Show(EverydayUi.explanation, !_view.Session.UsesOrder);
 			string explanation = _view.Session.AlternateContext?.explanation ?? _view.Session.Current.explanation;
 			LessonText.Set(_view.L(EverydayUi.explanation),
 				palette => LessonTextMarkup.Mixed(explanation, palette));
@@ -427,7 +598,7 @@ namespace LearnEnglish
 		private void ShowGivenAnswer(string given, AnswerOutcome outcome)
 		{
 			bool visible = outcome != AnswerOutcome.Correct && !string.IsNullOrWhiteSpace(given) &&
-				!_view.Session.UsesChoices && !_view.Session.UsesPairs;
+				!_view.Session.UsesChoices && !_view.Session.UsesPairs && !_view.Session.UsesOrder;
 			_view.Show(EverydayUi.givenAnswer, visible);
 			if (!visible)
 				return;
@@ -464,7 +635,7 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.givenAnswer, false);
 			_view.L(EverydayUi.feedbackTitle).text = _view.T("skipped");
 			_view.CompanionPresenter.ShowSkipped();
-			_view.L(EverydayUi.expectedAnswer).text = _view.T("expected", _view.Session.Current.answers[0]);
+			_view.L(EverydayUi.expectedAnswer).text = ExpectedText();
 			_view.Show(EverydayUi.expectedAnswer, !_view.Session.UsesPairs);
 			ShowExplanation();
 			_view.Show(EverydayUi.retryButton, false);

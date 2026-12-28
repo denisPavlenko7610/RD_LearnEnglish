@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using LearnEnglish.Core;
 using UnityEngine;
@@ -10,10 +11,12 @@ namespace LearnEnglish
 		private readonly ISettingsRepository _repository;
 		private readonly AppSettings _settings;
 		private bool _dirty;
+		private bool _storiesDirty;
 		private bool _saving;
 
 		public string Theme => _settings.theme;
 		public string Look => _settings.look;
+		public int TextScale => _settings.textScale;
 		public string Focus => StudyFocus.IsKnown(_settings.focus)
 			? StudyFocus.Normalize(_settings.focus)
 			: StudyFocus.General;
@@ -26,6 +29,7 @@ namespace LearnEnglish
 		public bool AdsStarted => _settings.ads.AdsStarted;
 		public bool HasPendingSave => _dirty || _saving;
 		public bool IsReadOnly => _repository.WritesBlocked;
+		public bool HasUnsavedStories => _storiesDirty;
 
 		public SettingsSession(ISettingsRepository repository, AppSettings settings)
 		{
@@ -73,6 +77,19 @@ namespace LearnEnglish
 				return false;
 
 			_settings.look = look;
+			_dirty = true;
+			return true;
+		}
+
+		public bool SelectTextScale(int percent)
+		{
+			if (!TextScales.IsKnown(percent))
+				throw new ArgumentOutOfRangeException(nameof(percent));
+
+			if (_settings.textScale == percent)
+				return false;
+
+			_settings.textScale = percent;
 			_dirty = true;
 			return true;
 		}
@@ -130,6 +147,28 @@ namespace LearnEnglish
 
 			_settings.motionEnabled = enabled;
 			_dirty = true;
+			return true;
+		}
+
+		public int? ToldStory(string host)
+		{
+			var position = _settings.stories?.Find(x => x?.host == host);
+			return position is { story: >= 0 } ? position.story : null;
+		}
+
+		public bool RecordToldStory(string host, int story)
+		{
+			if (string.IsNullOrEmpty(host))
+				throw new ArgumentException("Story host is required.", nameof(host));
+			if (story < 0)
+				throw new ArgumentOutOfRangeException(nameof(story));
+			if (ToldStory(host) == story)
+				return false;
+
+			_settings.stories ??= new List<StoryPosition>();
+			_settings.stories.RemoveAll(x => x == null || x.host == host);
+			_settings.stories.Add(new StoryPosition { host = host, story = story });
+			_storiesDirty = true;
 			return true;
 		}
 
@@ -228,16 +267,19 @@ namespace LearnEnglish
 			_saving = true;
 			try
 			{
-				while (_dirty)
+				while (_dirty || _storiesDirty)
 				{
+					bool required = _dirty;
 					_dirty = false;
+					_storiesDirty = false;
 					try
 					{
 						await _repository.SaveAsync(_settings.Copy());
 					}
 					catch
 					{
-						_dirty = true;
+						_dirty = required;
+						_storiesDirty = true;
 						throw;
 					}
 				}

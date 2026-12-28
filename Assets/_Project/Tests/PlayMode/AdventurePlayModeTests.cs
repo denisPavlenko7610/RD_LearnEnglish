@@ -57,6 +57,97 @@ namespace LearnEnglish.PlayTests
 		}
 
 		[UnityTest]
+		public IEnumerator EveryEpisodePlaysWithWrongHintedAndRevealedAnswers([Values(0, 1)] int choice)
+		{
+			yield return OpenShelf();
+			Press("adventureEpisodeOpen0");
+			for (int episode = 0; episode < LearnEnglish.Core.AdventureSeason.EpisodeCount; episode++)
+			{
+				int task = 0;
+				int helped = 0;
+				for (int step = 0; step < 60 && !Session.Finished; step++)
+				{
+					var node = Session.Node;
+					if (Shown("adventureChoices"))
+						Press("adventureChoice" + choice);
+					else
+					{
+						if (node.HasTask)
+						{
+							helped += task % 4 == 0 ? 0 : 1;
+							AnswerWithHelp(node.task, task++ % 4);
+						}
+
+						Press("adventureNext");
+					}
+
+					yield return WaitFor(() => Session.Finished || Session.Node != node, "next scene after " + node.id);
+					yield return null;
+				}
+
+				Assert.That(Shown("adventureDone"), Is.True, "episode " + episode);
+				Assert.That(Session.Missed.Count, Is.EqualTo(helped), "episode " + episode);
+				if (episode + 1 < LearnEnglish.Core.AdventureSeason.EpisodeCount)
+					Press("adventureNextEpisode");
+			}
+
+			Assert.That(Shown("adventureNextEpisode"), Is.False);
+		}
+
+		private void AnswerWithHelp(LearnEnglish.Core.AdventureTask task, int help)
+		{
+			if (help == 1)
+			{
+				AnswerWrong(task);
+				Assert.That(Session.Solved, Is.False, task.prompt);
+				Assert.That(Shown("adventureFeedback"), Is.True, task.prompt);
+				Assert.That(Shown("adventureHintText") && Shown("adventureFeedbackText"), Is.False, task.prompt);
+				Answer(task);
+				return;
+			}
+
+			if (help == 2)
+			{
+				Press("adventureHint");
+				Assert.That(Shown("adventureHintText"), Is.True, task.prompt);
+				AnswerWrong(task);
+				Assert.That(Shown("adventureHintText"), Is.False, "Hint shown twice: " + task.prompt);
+				Answer(task);
+				Assert.That(FeedbackTitle, Is.EqualTo("Верно"), task.prompt);
+				return;
+			}
+
+			if (help == 3)
+			{
+				Press("adventureHint");
+				Press("adventureReveal");
+				Assert.That(Session.Solved, Is.True, task.prompt);
+				Assert.That(FeedbackTitle, Is.EqualTo("Вот правильный ответ"), task.prompt);
+				return;
+			}
+
+			Answer(task);
+		}
+
+		private string FeedbackTitle => Root.Q<Label>("adventureFeedbackTitle").text;
+
+		private void AnswerWrong(LearnEnglish.Core.AdventureTask task)
+		{
+			if (task.UsesOptions)
+			{
+				Press("adventureOption" + System.Array.FindIndex(task.options, option => option != task.answers[0]));
+				return;
+			}
+
+			if (task.kind == LearnEnglish.Core.AdventureTask.Build)
+				Press("adventureTile0");
+			else
+				Root.Q<TextField>("adventureAnswer").value = "wrong";
+
+			Press("adventureNext");
+		}
+
+		[UnityTest]
 		public IEnumerator FinishedEpisodeOpensOrdinaryCardsOfItsTopic()
 		{
 			yield return OpenShelf();

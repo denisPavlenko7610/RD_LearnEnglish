@@ -414,6 +414,7 @@
       "hint": "Найдите уточнение в последней реплике.",
       "explanation": "Пока отдельно нужно проверить вечернюю смену.",
       "dialogue": "Priya: I recommend option A because the trial reduced delays.\n\nMark: Does the result include the evening shift?\n\nPriya: Not yet. We should test that group before making a wider change.",
+      "arrange": true,
       "lesson": 3,
       "stage": "use"
     },
@@ -507,6 +508,7 @@
       "id": "b2.presentation-brief.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The three findings supports the recommendation. Исправьте фразу.",
+      "faulty": "The three findings supports the recommendation.",
       "answers": [
         "The three findings support the recommendation"
       ],

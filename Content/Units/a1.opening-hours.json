@@ -634,6 +634,7 @@
       "id": "a1.opening-hours.14",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The shop opens in nine o’clock. Исправьте предлог.",
+      "faulty": "The shop opens in nine o’clock.",
       "answers": [
         "The shop opens at nine o'clock",
         "The shop opens at nine"
@@ -713,6 +714,7 @@
       "hint": "Время указано после слова to.",
       "explanation": "Клерк говорит: from ten to twelve. В субботу банк закрывается в двенадцать.",
       "dialogue": "You: Is the bank open on Saturday?\n\nClerk: Yes, from ten to twelve.\n\nYou: And on Sunday?\n\nClerk: No, we are closed on Sundays.",
+      "arrange": true,
       "lesson": 5,
       "stage": "recognise"
     },

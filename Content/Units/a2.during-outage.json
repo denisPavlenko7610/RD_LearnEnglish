@@ -75,6 +75,7 @@
       "hint": "Past Continuous (was/were + -ing) описывает процесс в прошлом. Past Simple подходит для короткого события на его фоне.",
       "explanation": "I was writing — процесс в момент перезапуска.",
       "dialogue": "Jo: What happened to your call?\n\nYou: My laptop restarted.\n\nJo: What were you doing at the time?",
+      "arrange": true,
       "lesson": 1,
       "stage": "use"
     },
@@ -561,6 +562,7 @@
       "id": "a2.during-outage.12",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I was save the file when the power went out. Исправьте фразу.",
+      "faulty": "I was save the file when the power went out.",
       "answers": [
         "I was saving the file when the power went out"
       ],
@@ -574,6 +576,7 @@
       "id": "a2.during-outage.13",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The call dropped while I am talking. Исправьте фразу.",
+      "faulty": "The call dropped while I am talking.",
       "answers": [
         "The call dropped while I was talking"
       ],

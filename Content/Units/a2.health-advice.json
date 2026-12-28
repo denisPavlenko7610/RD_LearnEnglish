@@ -453,6 +453,7 @@
       "id": "a2.health-advice.09",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "She should goes to bed early. Исправьте фразу.",
+      "faulty": "She should goes to bed early.",
       "answers": [
         "She should go to bed early"
       ],
@@ -636,6 +637,7 @@
       "hint": "Число названо в последней реплике.",
       "explanation": "Вы говорите: only five hours. Вы спите пять часов.",
       "dialogue": "Doctor: What is the matter?\n\nYou: I help all my friends, but I feel tired all the time.\n\nDoctor: Do you sleep enough?\n\nYou: No, only five hours.",
+      "arrange": true,
       "lesson": 4,
       "stage": "use"
     },
