@@ -28,6 +28,17 @@ namespace LearnEnglish.PlayTests
 		[UnityTest]
 		public IEnumerator ProgressScreenLeavesBottomClearanceAtNarrowResolution() => VerifyProgressBottomClearance(600, 720, true, false);
 
+		[UnityTest]
+		public IEnumerator ChoosingStartingLevelOpensTheCourseLesson()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("welcomeCard"));
+
+			Press("courseStartB1");
+			yield return WaitFor(() => Shown("lessonIntro") && Shown("lessonScreen"));
+			Assert.That(Shown("welcomeCard"), Is.False);
+		}
+
 		private IEnumerator VerifyProgressBottomClearance(int width, int height, bool compact, bool shortLayout)
 		{
 			SceneManager.LoadScene("Boot");

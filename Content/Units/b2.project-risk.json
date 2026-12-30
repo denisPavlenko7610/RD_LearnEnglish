@@ -1,5 +1,6 @@
 {
   "id": "b2.project-risk",
+  "localization": "translate",
   "level": "B2",
   "title": "Риски и оговорки",
   "goal": "Дать рекомендацию и назвать условие, при котором она подходит.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b2.project-risk.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We can ship on Friday ___ that the tests pass first.",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b2.project-risk.02",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите «Мы могли бы пока отложить запуск». Используйте delay the launch и for now.",
       "answers": [
@@ -52,6 +55,7 @@
     },
     {
       "id": "b2.project-risk.03",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We’ll pause the rollout ___ the fault is fixed. (Use the word meaning 'if not'.)",
       "answers": [
@@ -70,6 +74,7 @@
     },
     {
       "id": "b2.project-risk.04",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Передайте условие. We can migrate on Friday ___ that Support is available.",
       "answers": [
@@ -85,6 +90,7 @@
     },
     {
       "id": "b2.project-risk.05",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "The backup is complete. The switch can go ahead provided that the client approves the downtime. Operations is already ready.\n\nЧьего согласия ещё ждут? Выпишите два слова с артиклем.",
       "answers": [
@@ -98,6 +104,7 @@
     },
     {
       "id": "b2.project-risk.06",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We can launch provided ___ the tests pass.",
       "answers": [
@@ -116,6 +123,7 @@
     },
     {
       "id": "b2.project-risk.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Предложите запасной план.",
       "answers": [
@@ -134,6 +142,7 @@
     },
     {
       "id": "b2.project-risk.contingency-plan",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Every launch needs a ___. (Каждому запуску нужен план на случай проблем.)",
       "answers": [
@@ -161,6 +170,7 @@
     },
     {
       "id": "b2.project-risk.likelihood",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ of a delay is low. (Вероятность задержки невелика. Начните с l.)",
       "answers": [
@@ -183,6 +193,7 @@
     },
     {
       "id": "b2.project-risk.impact",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What is the ___ on users? (Как это повлияет на пользователей?)",
       "answers": [
@@ -210,6 +221,7 @@
     },
     {
       "id": "b2.project-risk.mitigation",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We need a ___ for this risk. (Для этого риска нужны меры снижения. Начните с m.)",
       "answers": [
@@ -232,6 +244,7 @@
     },
     {
       "id": "b2.project-risk.setback",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We had a small ___ last week. (На прошлой неделе у нас случилась небольшая неудача.)",
       "answers": [
@@ -259,6 +272,7 @@
     },
     {
       "id": "b2.project-risk.07",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Мы можем сначала запустить пилот».",
       "answers": [
@@ -280,6 +294,7 @@
     },
     {
       "id": "b2.project-risk.08",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We will wait ___ the issue is resolved sooner.",
       "answers": [
@@ -298,6 +313,7 @@
     },
     {
       "id": "b2.project-risk.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «вероятность»?",
       "answers": [
@@ -329,6 +345,7 @@
     },
     {
       "id": "b2.project-risk.tolerable",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A short delay is ___. (Короткая задержка приемлема.)",
       "answers": [
@@ -356,6 +373,7 @@
     },
     {
       "id": "b2.project-risk.downtime",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We expect one hour of ___. (Ожидаем час простоя. Начните с d.)",
       "answers": [
@@ -378,6 +396,7 @@
     },
     {
       "id": "b2.project-risk.worst-case",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "In the ___, we lose one day. (В худшем случае мы потеряем день.)",
       "answers": [
@@ -405,6 +424,7 @@
     },
     {
       "id": "b2.project-risk.fallback-option",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The old version is our ___. (Старая версия — наш запасной вариант. Начните с f.)",
       "answers": [
@@ -427,6 +447,7 @@
     },
     {
       "id": "b2.project-risk.dependency-risk",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The delivery is a ___. (Поставка — риск из-за зависимости.)",
       "answers": [
@@ -454,6 +475,7 @@
     },
     {
       "id": "b2.project-risk.09",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We will launch unless the tests do not pass. Исправьте фразу.",
       "answers": [
@@ -470,6 +492,7 @@
     },
     {
       "id": "b2.project-risk.10",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "При условии резервной копии риск приемлем.",
       "answers": [
@@ -486,6 +509,7 @@
     },
     {
       "id": "b2.project-risk.residual-risk",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Some ___ remains after testing. (После тестирования остаётся некоторый риск.)",
       "answers": [
@@ -513,6 +537,7 @@
     },
     {
       "id": "b2.project-risk.escalation-path",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Agree on an ___ first. (Сначала согласуйте порядок эскалации. Начните с e.)",
       "answers": [
@@ -535,6 +560,7 @@
     },
     {
       "id": "b2.project-risk.caveat",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "There is one ___. (Есть одна оговорка.)",
       "answers": [
@@ -562,6 +588,7 @@
     },
     {
       "id": "b2.project-risk.precaution",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "As a ___, we saved a copy. (На всякий случай мы сохранили копию. Начните с p.)",
       "answers": [
@@ -584,6 +611,7 @@
     },
     {
       "id": "b2.project-risk.11",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Risk note: The update is scheduled for Saturday night. If it fails, the team will restore the old version by Sunday noon.\n\nBy when will the old version be restored after a failure? Answer with a short phrase.",
       "answers": [
@@ -599,6 +627,7 @@
     },
     {
       "id": "b2.project-risk.12",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите 2–3 предложения с рекомендацией перед обновлением системы. Рубрика: рекомендация, условие (provided that/unless) и запасной план.",
       "answers": [
@@ -614,6 +643,7 @@
     },
     {
       "id": "b2.project-risk.risk-register",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Add it to the ___. (Добавьте в реестр рисков.)",
       "answers": [
@@ -641,6 +671,7 @@
     },
     {
       "id": "b2.project-risk.probability",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ is low. (Вероятность низкая. Начните с p.)",
       "answers": [
@@ -663,6 +694,7 @@
     },
     {
       "id": "b2.project-risk.exposure",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Our ___ is high. (Мы сильно подвержены риску.)",
       "answers": [
@@ -690,6 +722,7 @@
     },
     {
       "id": "b2.project-risk.trigger-event",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "What is the ___? (Что будет сигналом? Начните с t.)",
       "answers": [
@@ -712,6 +745,7 @@
     },
     {
       "id": "b2.project-risk.early-warning",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This is an ___. (Это ранний сигнал.)",
       "answers": [
@@ -739,6 +773,7 @@
     },
     {
       "id": "b2.project-risk.risk-owner",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Who is the ___? (Кто отвечает за риск? Начните с r.)",
       "answers": [
@@ -761,6 +796,7 @@
     },
     {
       "id": "b2.project-risk.severity-level",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Set the ___. (Задайте уровень серьёзности. Начните с s.)",
       "answers": [
@@ -783,6 +819,7 @@
     },
     {
       "id": "b2.project-risk.safeguard",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A backup is a ___. (Копия — это защита.)",
       "answers": [
@@ -810,6 +847,7 @@
     },
     {
       "id": "b2.project-risk.delay-buffer",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We kept a ___. (Мы оставили запас на задержки. Начните с d.)",
       "answers": [
@@ -832,6 +870,7 @@
     },
     {
       "id": "b2.project-risk.scope-creep",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Watch for ___. (Следите за разрастанием объёма.)",
       "answers": [
@@ -859,6 +898,7 @@
     },
     {
       "id": "b2.project-risk.overrun",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We expect an ___. (Ожидаем превышение. Начните с o.)",
       "answers": [
@@ -881,6 +921,7 @@
     },
     {
       "id": "b2.project-risk.vulnerable",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The system is ___. (Система уязвима.)",
       "answers": [
@@ -908,6 +949,7 @@
     },
     {
       "id": "b2.project-risk.foreseeable",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The issue was ___. (Проблему можно было предвидеть. Начните с f.)",
       "answers": [
@@ -930,6 +972,7 @@
     },
     {
       "id": "b2.project-risk.stress-test",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We ran a ___. (Провели стресс-тест. Начните с s.)",
       "answers": [
@@ -952,6 +995,7 @@
     },
     {
       "id": "b2.project-risk.chain-of-command",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Follow the ___. (Соблюдайте порядок подчинения.)",
       "answers": [
@@ -979,6 +1023,7 @@
     },
     {
       "id": "b2.project-risk.knock-on-delay",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This may cause a ___. (Это вызовет цепную задержку. Начните с k.)",
       "answers": [
@@ -1001,6 +1046,7 @@
     },
     {
       "id": "b2.project-risk.acceptable-risk",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is this an ___? (Это приемлемый риск?)",
       "answers": [
@@ -1028,6 +1074,7 @@
     },
     {
       "id": "b2.project-risk.reduce-exposure",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Two suppliers ___. (Два поставщика снижают риск. Начните с r.)",
       "answers": [
@@ -1050,6 +1097,7 @@
     },
     {
       "id": "b2.project-risk.monitor-closely",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We will ___. (Будем внимательно следить.)",
       "answers": [
@@ -1077,6 +1125,7 @@
     },
     {
       "id": "b2.project-risk.revise-the-plan",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We may need to ___. (Возможно, придётся пересмотреть план. Начните с r.)",
       "answers": [

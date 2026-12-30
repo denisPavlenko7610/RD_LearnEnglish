@@ -19,6 +19,8 @@ namespace LearnEnglish.Tests
 			string directory = Path.Combine("TestResults", "saves", Guid.NewGuid().ToString("N"));
 			var repository = new ProfileRepository(new SaveStore(directory), _curriculum);
 			var profile = LearningPolicy.Record(new Profile(), First.id, Card, true, false, _now, false);
+			profile.courseStartLevel = First.level;
+			profile.courseUnit = First.id;
 			var save = repository.SaveAsync(profile).GetAwaiter();
 			while (!save.IsCompleted)
 				yield return null;
@@ -30,6 +32,8 @@ namespace LearnEnglish.Tests
 
 			var loaded = load.GetResult();
 			Assert.That(loaded.items[0].dueTicks, Is.EqualTo(profile.items[0].dueTicks));
+			Assert.That(loaded.courseStartLevel, Is.EqualTo(First.level));
+			Assert.That(loaded.courseUnit, Is.EqualTo(First.id));
 			var session = new LessonSession(_curriculum, repository, loaded);
 			session.Start(First, _now.AddDays(1));
 			Assert.That(session.Current.id, Is.EqualTo(Card.id));

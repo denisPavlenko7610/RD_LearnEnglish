@@ -1,5 +1,6 @@
 {
   "id": "b1.video-support",
+  "localization": "translate",
   "level": "B1",
   "title": "Безопасность видеовстреч",
   "goal": "Проверить запросы приложения и выбрать безопасный способ участия во встрече.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b1.video-support.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A video app asks to use your location, although you only need to join a call. What is the safest first step?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b1.video-support.02",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Зачем приложению нужен доступ к камере?»",
       "answers": [
@@ -52,6 +55,7 @@
     },
     {
       "id": "b1.video-support.permission",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The app needs your ___ before it can use the camera. (Приложению нужно разрешение перед использованием камеры.)",
       "answers": [
@@ -74,6 +78,7 @@
     },
     {
       "id": "b1.video-support.personal-data",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Do not enter your ___ on a public page. (Не вводите персональные данные на открытой странице.)",
       "answers": [
@@ -101,6 +106,7 @@
     },
     {
       "id": "b1.video-support.suspicious-link",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The message contains a ___ that asks for your password. (В сообщении есть подозрительная ссылка с просьбой ввести пароль.)",
       "answers": [
@@ -123,6 +129,7 @@
     },
     {
       "id": "b1.video-support.privacy-notice",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Read the ___ to see how the app uses your information. (Прочитайте уведомление о конфиденциальности, чтобы узнать, как приложение использует ваши данные.)",
       "answers": [
@@ -150,6 +157,7 @@
     },
     {
       "id": "b1.video-support.public-wi-fi",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Avoid entering account details over ___. (Не вводите данные аккаунта через общедоступную сеть Wi-Fi.)",
       "answers": [
@@ -172,6 +180,7 @@
     },
     {
       "id": "b1.video-support.two-step-verification",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "With ___, you need a code as well as a password. (При двухэтапной проверке нужен и пароль, и код.)",
       "answers": [
@@ -194,6 +203,7 @@
     },
     {
       "id": "b1.video-support.data-breach",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The company informed its users about a ___ last week. (На прошлой неделе компания сообщила пользователям об утечке данных.)",
       "answers": [
@@ -221,6 +231,7 @@
     },
     {
       "id": "b1.video-support.share-your-location",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "You do not need to ___ to join the video call. (Чтобы присоединиться к видеозвонку, не нужно сообщать своё местоположение.)",
       "answers": [
@@ -243,6 +254,7 @@
     },
     {
       "id": "b1.video-support.report-a-message",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "If a stranger sends a suspicious link, ___ and block the sender. (Если незнакомец прислал подозрительную ссылку, пожалуйтесь на сообщение и заблокируйте отправителя.)",
       "answers": [
@@ -270,6 +282,7 @@
     },
     {
       "id": "b1.video-support.meeting-passcode",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The invitation includes a ___ for the private session. (В приглашении есть код доступа к закрытой встрече.)",
       "answers": [
@@ -292,6 +305,7 @@
     },
     {
       "id": "b1.video-support.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «утечка данных»?",
       "answers": [
@@ -323,6 +337,7 @@
     },
     {
       "id": "b1.video-support.03",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "You can join the call ___ you enter the meeting passcode.",
       "answers": [
@@ -341,6 +356,7 @@
     },
     {
       "id": "b1.video-support.04",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The invitation link look suspicious, so I did not open it. Исправьте фразу.",
       "faulty": "The invitation link look suspicious, so I did not open it.",
@@ -355,6 +371,7 @@
     },
     {
       "id": "b1.video-support.05",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Не отправляйте персональные данные в открытый чат.",
       "answers": [
@@ -369,6 +386,7 @@
     },
     {
       "id": "b1.video-support.06",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Meeting app notice: Camera and microphone access are used during a call. Location access is optional. The host can admit people from the waiting room. Read the privacy notice before changing account settings.\n\nWhich permission is described as optional? Answer with two words.",
       "answers": [
@@ -382,6 +400,7 @@
     },
     {
       "id": "b1.video-support.07",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Why can Kai refuse the request? Answer with a short phrase.",
       "answers": [
@@ -398,6 +417,7 @@
     },
     {
       "id": "b1.video-support.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Попросите ведущего отправить код доступа к встрече лично вам. Начните с Could you.",
       "answers": [
@@ -411,6 +431,7 @@
     },
     {
       "id": "b1.video-support.09",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Что не следует публиковать в открытом чате? Ответьте двумя словами.",
       "answers": [
@@ -425,6 +446,7 @@
     },
     {
       "id": "b1.video-support.10",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A message says your account will close unless you enter your password on an unfamiliar page. What should you do?",
       "answers": [
@@ -443,6 +465,7 @@
     },
     {
       "id": "b1.video-support.11",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Я пожалуюсь на сообщение и заблокирую отправителя».",
       "answers": [
@@ -466,6 +489,7 @@
     },
     {
       "id": "b1.video-support.12",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We should not share personal data ___ we know who will receive it.",
       "answers": [
@@ -484,6 +508,7 @@
     },
     {
       "id": "b1.video-support.13",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "They did not checked the privacy notice before joining. Исправьте фразу.",
       "faulty": "They did not checked the privacy notice before joining.",
@@ -498,6 +523,7 @@
     },
     {
       "id": "b1.video-support.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Online class access: The host enabled a waiting room. Only invited participants may join. If an unfamiliar name requests access, do not admit the person; send the name to the organiser.\n\nWhat should the host do first when an unfamiliar name requests access?",
       "answers": [
@@ -513,6 +539,7 @@
     },
     {
       "id": "b1.video-support.15",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "What will Nora do? Answer with a short phrase.",
       "answers": [
@@ -528,6 +555,7 @@
     },
     {
       "id": "b1.video-support.16",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Сообщите коллеге: «Для этого звонка доступ к местоположению необязателен».",
       "answers": [
@@ -541,6 +569,7 @@
     },
     {
       "id": "b1.video-support.17",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "Сообщение ведущего: “Send the new meeting passcode only to invited participants.”\n\nПередайте правило коллеге по-английски. Начните с Send.",
       "answers": [
@@ -554,6 +583,7 @@
     },
     {
       "id": "b1.video-support.18",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Что следует сделать перед открытием неожиданной ссылки?",
       "answers": [
@@ -569,6 +599,7 @@
     },
     {
       "id": "b1.video-support.19",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The app requests permission to send notifications. You can still join the meeting without them. What is a reasonable choice?",
       "answers": [
@@ -587,6 +618,7 @@
     },
     {
       "id": "b1.video-support.20",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "The call needs camera access, ___ it does not need access to your contacts.",
       "answers": [
@@ -605,6 +637,7 @@
     },
     {
       "id": "b1.video-support.21",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Ведущий отправит ссылку только приглашённым участникам.",
       "answers": [
@@ -618,6 +651,7 @@
     },
     {
       "id": "b1.video-support.22",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Work device guidance: If you entered your password after opening an unexpected link, disconnect the device from the network and contact IT using the number in the staff directory. Keep the message for review.\n\nWhat should you do first after entering the password? Answer with a short action.",
       "answers": [
@@ -632,6 +666,7 @@
     },
     {
       "id": "b1.video-support.23",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы не уверены, действительно ли ведущему нужны ваши личные данные. Попросите его подтвердить запрос. Начните с Could you confirm.",
       "answers": [
@@ -646,6 +681,7 @@
     },
     {
       "id": "b1.video-support.24",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Permission summary: Camera and microphone access are used during calls. Location access is optional and only sets the time zone. Contacts are not used. You can change permissions in Settings.\n\nWhich access can you decline without affecting the call? Answer with two words.",
       "answers": [

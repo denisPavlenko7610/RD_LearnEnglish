@@ -210,6 +210,8 @@ namespace LearnEnglish
 				activityNames.Add(_view.T("topicActivityDialogue"));
 			if (exercises.Any(exercise => exercise.arrange))
 				activityNames.Add(_view.T("topicActivityArrange"));
+			if (exercises.Any(exercise => exercise.HasGaps))
+				activityNames.Add(_view.T("topicActivityGaps"));
 			if (exercises.Any(exercise => exercise.HasFaulty))
 				activityNames.Add(_view.T("topicActivityCorrection"));
 			if (activityNames.Count == 0 || exercises.Any(exercise =>

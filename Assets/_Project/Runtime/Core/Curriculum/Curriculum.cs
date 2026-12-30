@@ -178,6 +178,15 @@ namespace LearnEnglish.Core
 							ConversationOrder.For(exercise) == null))
 						throw new ArgumentException("Invalid conversation order for " + exercise.id);
 
+					if ((exercise.HasGaps || exercise.gapDistractors is { Length: > 0 }) &&
+						(exercise.HasTokens ||
+							exercise.HasPairs ||
+							exercise.HasFaulty ||
+							exercise.arrange ||
+							exercise.IsOpenResponse ||
+							GappedText.For(exercise) == null))
+						throw new ArgumentException("Invalid text with gaps for " + exercise.id);
+
 					if (exercise.HasPairs &&
 						(exercise.pairs.Length < Exercise.MinPairs ||
 							exercise.pairs.Length > Exercise.MaxPairs ||
@@ -444,6 +453,9 @@ namespace LearnEnglish.Core
 		public bool arrange;
 		public string transcript;
 		public bool HasTranscript => !string.IsNullOrWhiteSpace(transcript);
+		public string[] gaps;
+		public string[] gapDistractors;
+		public bool HasGaps => gaps is { Length: > 0 };
 		public ReviewContext reviewContext;
 		public string hint;
 		public string explanation;

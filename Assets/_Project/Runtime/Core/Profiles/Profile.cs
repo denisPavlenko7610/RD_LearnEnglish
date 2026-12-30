@@ -11,6 +11,8 @@ namespace LearnEnglish.Core
 		public int version = CurrentVersion;
 		public int attempts;
 		public string lastUnit = "";
+		public string courseStartLevel = "";
+		public string courseUnit = "";
 		public List<ExerciseProgress> items = new();
 		public List<bool> recentReviews = new();
 		public List<string> confirmedLessons = new();
@@ -26,6 +28,10 @@ namespace LearnEnglish.Core
 				confirmedLessons.Distinct().Count() != confirmedLessons.Count ||
 				recentReviews.Count > Math.Min(attempts, LearningPolicy.ReviewWindow - 1) ||
 				lastUnit == null ||
+				courseStartLevel == null ||
+				courseUnit == null ||
+				(courseStartLevel.Length > 0 && !Curriculum.Levels.Contains(courseStartLevel)) ||
+				(courseUnit.Length > 0 && string.IsNullOrWhiteSpace(courseUnit)) ||
 				(lastUnit.Length > 0 && string.IsNullOrWhiteSpace(lastUnit)))
 				throw new ArgumentException("Unsupported or invalid profile.");
 
@@ -60,6 +66,8 @@ namespace LearnEnglish.Core
 			version = version,
 			attempts = attempts,
 			lastUnit = lastUnit,
+			courseStartLevel = courseStartLevel,
+			courseUnit = courseUnit,
 			recentReviews = new List<bool>(recentReviews),
 			confirmedLessons = new List<string>(confirmedLessons),
 			items = items.Select(x => x.Copy()).ToList()

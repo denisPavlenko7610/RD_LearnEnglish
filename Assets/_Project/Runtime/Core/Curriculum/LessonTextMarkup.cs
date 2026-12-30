@@ -21,6 +21,7 @@ namespace LearnEnglish.Core
 	public static class LessonTextMarkup
 	{
 		private const string Word = "[A-Za-z]+(?:['’-][A-Za-z]+)*";
+		private const string EmptyGap = "_____";
 		private const string Translation = " — ";
 		private const string PronunciationLead = "Читаются:";
 
@@ -53,6 +54,16 @@ namespace LearnEnglish.Core
 
 		public static string Examples(string value, LessonTextPalette palette, string[] focus) =>
 			string.Join("\n", Plain(value).Split('\n').Select(line => Example(line, palette, focus)));
+
+		public static string Gaps(GappedText text, string[] placed, int active, LessonTextPalette palette) =>
+			text.Compose(Plain, index =>
+			{
+				string gap = "(" + (index + 1) + ") " + (placed[index] == null ? EmptyGap : "<b>" + placed[index] + "</b>");
+				return index == active ? Marked(gap, palette) : Colored(gap, palette.English);
+			});
+
+		public static string FilledGaps(GappedText text) =>
+			text.Compose(Plain, index => "<b>" + text.Words[index] + "</b>");
 
 		public static string Struck(string value) => "<s>" + Plain(value) + "</s>";
 

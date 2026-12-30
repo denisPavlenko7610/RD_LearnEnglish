@@ -1,5 +1,6 @@
 {
   "id": "a2.tell-what-happened",
+  "localization": "translate",
   "level": "A2",
   "title": "Рассказать, что случилось",
   "goal": "Рассказать о завершённом событии и указать, когда оно произошло.",
@@ -18,6 +19,7 @@
   "exercises": [
     {
       "id": "a2.tell-what-happened.recognition-bug",
+      "localization": "translate",
       "prompt": "Что команда обнаружила во время вчерашнего теста?",
       "context": "During yesterday's test, your teammate said: “We found a bug yesterday.”",
       "answers": [
@@ -36,6 +38,7 @@
     },
     {
       "id": "a2.tell-what-happened.assembly-parcel",
+      "localization": "translate",
       "prompt": "Соберите фразу о доставке.",
       "context": "Служба доставки сообщает, что посылка прибыла два дня назад.",
       "answers": [
@@ -57,6 +60,7 @@
     },
     {
       "id": "a2.tell-what-happened.recall-parcel",
+      "localization": "translate",
       "prompt": "Сообщите службе доставки, что произошло.",
       "context": "Вчера статус посылки сменился на Delivered, но вы её не получили.",
       "answers": [
@@ -73,6 +77,7 @@
     },
     {
       "id": "a2.tell-what-happened.recognition-ago",
+      "localization": "translate",
       "prompt": "Когда Alex сообщил об ошибке?",
       "context": "Alex says: “I reported the bug three days ago.”",
       "answers": [
@@ -91,6 +96,7 @@
     },
     {
       "id": "a2.tell-what-happened.assembly-question",
+      "localization": "translate",
       "prompt": "Соберите вопрос о вчерашнем тесте.",
       "context": "Уточните у коллеги, остановило ли приложение работу вчера.",
       "answers": [
@@ -112,6 +118,7 @@
     },
     {
       "id": "a2.tell-what-happened.recall-train",
+      "localization": "translate",
       "prompt": "Объясните, почему вы всё ещё ждёте на станции.",
       "context": "Друг видит вас на платформе. Ваш поезд ушёл час назад.",
       "answers": [
@@ -126,6 +133,7 @@
     },
     {
       "id": "a2.tell-what-happened.recall-bug-report",
+      "localization": "translate",
       "prompt": "Расскажите коллеге, что вы сделали вчера.",
       "context": "На сегодняшнем разборе теста коллега спрашивает, что произошло вчера. Вы нашли и зарегистрировали ошибку.",
       "answers": [
@@ -140,6 +148,7 @@
     },
     {
       "id": "a2.tell-what-happened.use-update",
+      "localization": "translate",
       "prompt": "Ответьте коллеге по-английски.",
       "context": "A teammate asks: “Did you test the update yesterday?” You did. Confirm and say when.",
       "answers": [
@@ -151,6 +160,44 @@
       "explanation": "Yes, I tested the update yesterday. — Да, я проверил обновление вчера.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "a2.tell-what-happened.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В офисе Ben спрашивает, почему вчерашний семинар начался поздно. Автобус группы задержался, и начало перенесли на двадцать минут. Что ответить?",
+      "answers": [
+        "The bus was late, so the workshop started twenty minutes late."
+      ],
+      "options": [
+        "The bus was late, so the workshop started twenty minutes late.",
+        "The workshop starts at nine tomorrow.",
+        "The bus arrives late every day.",
+        "The group finished the workshop yesterday."
+      ],
+      "hint": "Расскажите о причине задержки и о том, что произошло с началом семинара.",
+      "explanation": "Правильная реплика сообщает о вчерашней задержке и её результате; остальные меняют время, описывают привычку или говорят о завершении.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.tell-what-happened.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "На станции Maya спрашивает, почему вы звонили в службу доставки. Посылку вчера отправили не по тому адресу, и вы связались с офисом доставки. Что рассказать?",
+      "answers": [
+        "The parcel went to the wrong address yesterday, so I called the delivery office."
+      ],
+      "options": [
+        "The parcel went to the wrong address yesterday, so I called the delivery office.",
+        "The parcel will arrive at the right address tomorrow.",
+        "I called the delivery office before the parcel was sent.",
+        "The delivery office is across from the bank."
+      ],
+      "hint": "Назовите завершённое событие и следующий шаг в прошлом времени.",
+      "explanation": "Реплика объясняет вчерашнюю проблему и последующий звонок; другие варианты меняют время, последовательность или сообщают только место офиса.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ]
 }

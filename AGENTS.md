@@ -12,7 +12,8 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
   that range; read a document end to end only when the task changes its structure. Re-read the exact section before
   editing it and never cite a file you only searched.
 - Personal English learning for adults. A1 through B2 is the core path; C1 is an optional extension. Russian UI and
-  explanations, English learning material. Strings live in localization/content assets.
+  explanations are the source; other explanation languages are overlays ("Explanation languages" in `docs/02_GDD.md`). English
+  learning material is the same in every language. Strings live in localization/content assets.
 - Use practical, neutral adult topics: daily life, work, technology, travel and hobbies. Exclude sexual content, LGBT
   relationship/identity themes, political campaigning and religious persuasion from authored lessons. Never use
   disparaging descriptions of people.
@@ -103,7 +104,6 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 
 ## Test scope and order
 
-- Temporary testing pause: do not start automated or manual test runs (including Unity EditMode/PlayMode and other test runners) until the owner explicitly lifts this rule. Do not cancel or interfere with an already-active run; report it as active without treating it as a pass. Relevant non-test static and validation checks may still run.
 - Match the test run to the change. Do not run every test after a small edit. Where this file says tests must pass, it means the
   tests of the scope chosen here.
 - Choose the widest scope that any changed file hits:

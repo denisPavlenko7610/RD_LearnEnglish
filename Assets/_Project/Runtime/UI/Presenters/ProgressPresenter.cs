@@ -73,16 +73,18 @@ namespace LearnEnglish
 
 		private sealed class CourseRoadmapRow
 		{
-			public CourseRoadmapRow(Unit unit, ProgressTally progress, bool isCurrent)
+			public CourseRoadmapRow(Unit unit, ProgressTally progress, bool isCurrent, bool placed)
 			{
 				Unit = unit;
 				Progress = progress;
 				IsCurrent = isCurrent;
+				Placed = placed;
 			}
 
 			public Unit Unit { get; }
 			public ProgressTally Progress { get; }
 			public bool IsCurrent { get; }
+			public bool Placed { get; }
 		}
 
 		internal void BindProgressUi()
@@ -220,7 +222,7 @@ namespace LearnEnglish
 		internal void RenderHomeProgress()
 		{
 			var progress = BuildCourseProgress();
-			var routeUnit = _view.Curriculum.units.FirstOrDefault(unit => unit.id == _view.Session.Profile.lastUnit);
+			var routeUnit = _view.CourseTopic;
 			if (routeUnit == null)
 			{
 				_view.L("homeRouteProgress").text = _view.T("homeRouteProgressNone");
@@ -304,30 +306,35 @@ namespace LearnEnglish
 				RenderBreakdownRow("themeProgress" + theme, _view.T("subject_" + theme), progress.ForTheme(theme));
 		}
 
-		private void RenderCourseRoadmap(CourseProgress progress)
+		private void RenderCourseRoadmap()
 		{
-			string currentUnitId = _view.Session.Profile.lastUnit;
-			var rows = (_view.Curriculum.units ?? Array.Empty<Unit>())
-				.Where(unit => unit != null && unit.exercises is { Length: > 0 })
+			string currentUnitId = _view.CourseTopic?.id;
+			var profile = _view.Session.Profile;
+			var attempted = profile.items.Select(item => item.id).ToHashSet(StringComparer.Ordinal);
+			var rows = CourseRoute.Available(_view.Curriculum)
 				.Select(unit => new CourseRoadmapRow(
 					unit,
-					progress.ForUnit(unit.id),
-					string.Equals(unit.id, currentUnitId, StringComparison.Ordinal)
+					new ProgressTally(unit.exercises.Length,
+						unit.exercises.Count(exercise => attempted.Contains(exercise.id)), 0, 0),
+					string.Equals(unit.id, currentUnitId, StringComparison.Ordinal),
+					CourseRoute.PassedByPlacement(profile, unit)
 				))
 				.ToList();
 			_view.Show("courseRoadmapEmpty", rows.Count == 0);
 			foreach (string level in Curriculum.Levels)
 			{
 				var levelRows = rows.Where(row => row.Unit.level == level).ToList();
-				int complete = levelRows.Count(row => row.Progress.Recalled == row.Progress.Total);
+				int complete = levelRows.Count(row => row.Placed || row.Progress.Practised == row.Progress.Total);
 				var group = _view.Root.Q<Foldout>("courseRoadmapGroup" + level);
 				group.EnableInClassList(EverydayView.Hidden, levelRows.Count == 0);
 				group.text = _view.T("courseRoadmapLevel", _view.PracticePresenter.LevelLabel(level), complete,
 					levelRows.Count);
-				group.SetValueWithoutNotify(complete < levelRows.Count);
+				group.SetValueWithoutNotify(levelRows.Any(row => row.IsCurrent));
 				var list = _courseRoadmapLists[level];
-				list.style.height = levelRows.Count * list.fixedItemHeight;
-				list.itemsSource = levelRows;
+				var strips = Enumerable.Range(0, (levelRows.Count + 1) / 2)
+					.Select(index => levelRows.Skip(index * 2).Take(2).ToArray()).ToList();
+				list.style.height = strips.Count * list.fixedItemHeight;
+				list.itemsSource = strips;
 				list.Rebuild();
 			}
 		}
@@ -354,7 +361,7 @@ namespace LearnEnglish
 			var courseProgress = BuildCourseProgress();
 			_view.RewardPresenter.RenderProgress();
 			RenderCourseProgress(courseProgress);
-			RenderCourseRoadmap(courseProgress);
+			RenderCourseRoadmap();
 			RenderWeeklyReview();
 			var profile = _view.Session.SkillProfile;
 			var progressById = profile.skills.ToDictionary(progress => progress.skillId, StringComparer.Ordinal);
@@ -582,26 +589,35 @@ namespace LearnEnglish
 
 		private void BindCourseRoadmapRow(ListView list, VisualElement element, int index)
 		{
-			if (list.itemsSource is not List<CourseRoadmapRow> rows || index < 0 || index >= rows.Count)
+			if (list.itemsSource is not List<CourseRoadmapRow[]> rows || index < 0 || index >= rows.Count)
 				return;
 
-			var row = rows[index];
-			var button = element.Q<Button>(RoadmapRowName);
+			var strip = rows[index];
+			BindCourseTile(element.Q<Button>(RoadmapRowName), strip[0]);
+			var second = element.Q<Button>(RoadmapRowName + "Second");
+			second.EnableInClassList(EverydayView.Hidden, strip.Length == 1);
+			if (strip.Length == 2)
+				BindCourseTile(second, strip[1], "Second");
+		}
+
+		private void BindCourseTile(Button button, CourseRoadmapRow row, string suffix = "")
+		{
 			if (button.userData == null)
 				button.clicked += () => OpenTopic((Unit)button.userData);
 			button.userData = row.Unit;
-			element.Q<Label>("roadmapUnitLevel").text = _view.PracticePresenter.LevelLabel(row.Unit.level);
-			element.Q<Label>("roadmapUnitTitle").text = row.Unit.title;
-			var current = element.Q<Label>("roadmapUnitCurrent");
-			current.text = _view.T("courseRoadmapCurrent");
-			current.EnableInClassList(EverydayView.Hidden, !row.IsCurrent);
-			element.Q<Label>("roadmapUnitTally").text = _view.T(
-				"courseRoadmapUnitTally",
-				row.Progress.Recalled,
-				row.Progress.Total
-			);
-			RenderStack(element.Q<VisualElement>("roadmapUnitBar"), row.Progress);
+			button.Q<Label>("roadmapUnitLevel" + suffix).text = _view.PracticePresenter.LevelLabel(row.Unit.level);
+			button.Q<Label>("roadmapUnitTitle" + suffix).text = row.Unit.title;
+			var current = button.Q<Label>("roadmapUnitCurrent" + suffix);
+			current.text = row.Placed ? _view.T("courseRoutePlaced") : _view.T("courseRoadmapCurrent");
+			current.EnableInClassList(EverydayView.Hidden, !row.IsCurrent && !row.Placed);
+			var tally = button.Q<Label>("roadmapUnitTally" + suffix);
+			tally.text = _view.T("courseRoadmapUnitTally", row.Progress.Practised, row.Progress.Total);
+			tally.EnableInClassList(EverydayView.Hidden, row.Placed);
+			var bar = button.Q<VisualElement>("roadmapUnitBar" + suffix);
+			bar.EnableInClassList(EverydayView.Hidden, row.Placed);
+			RenderStack(bar, row.Progress);
 			button.EnableInClassList("current-route", row.IsCurrent);
+			button.EnableInClassList("placed-route", row.Placed);
 		}
 
 		private string ProgressChannelSummary(SkillProgress progress)

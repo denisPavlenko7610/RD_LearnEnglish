@@ -1,5 +1,6 @@
 {
   "id": "a2.ask-directions",
+  "localization": "translate",
   "level": "A2",
   "title": "Спросить дорогу в городе",
   "goal": "Вежливо спросить маршрут, понять ориентиры и уточнить непонятное название.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.ask-directions.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A visitor needs directions to the library. Which question is clear and polite?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a2.ask-directions.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "The post office is ___ the bank and the café.",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "a2.ask-directions.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите, как пройти к музею: «Как мне дойти до музея?»",
       "answers": [
@@ -65,6 +69,7 @@
     },
     {
       "id": "a2.ask-directions.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Which way should you turn at the bridge, and where is the library?",
       "answers": [
@@ -80,6 +85,7 @@
     },
     {
       "id": "a2.ask-directions.05",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Ответьте за местного жителя: подтвердите, что центр находится рядом с парком.",
       "answers": [
@@ -96,6 +102,7 @@
     },
     {
       "id": "a2.ask-directions.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы не расслышали название улицы. Попросите собеседника повторить его.",
       "answers": [
@@ -110,6 +117,7 @@
     },
     {
       "id": "a2.ask-directions.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Пройдите мимо банка и поверните направо.",
       "answers": [
@@ -124,6 +132,7 @@
     },
     {
       "id": "a2.ask-directions.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы стоите у автобусной станции и ищете городской музей. Спросите у прохожего, как туда пройти.",
       "answers": [
@@ -140,6 +149,44 @@
       },
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "a2.ask-directions.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "На вокзале Ben спрашивает, где находится библиотека. Вы знаете, что она рядом с почтой, напротив вокзала. Что ответить?",
+      "answers": [
+        "The library is beside the post office, across from the station."
+      ],
+      "options": [
+        "The library is beside the post office, across from the station.",
+        "The library is beside the café, across from the station.",
+        "The library is beside the post office, behind the station.",
+        "You can borrow a book there."
+      ],
+      "hint": "Выберите реплику, которая указывает оба известных ориентира.",
+      "explanation": "Библиотека находится рядом с почтой и напротив вокзала; остальные варианты меняют ориентир или не объясняют, где она находится.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.ask-directions.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "У автобусной станции Anna спрашивает дорогу к общественному центру. По карте нужно пройти мимо библиотеки и повернуть налево. Что ей сказать?",
+      "answers": [
+        "Go past the library and turn left."
+      ],
+      "options": [
+        "Go past the library and turn left.",
+        "Go past the library and turn right.",
+        "The community centre closes at six.",
+        "Could you show me the bus timetable?"
+      ],
+      "hint": "Сверьте направление с маршрутом на карте.",
+      "explanation": "Маршрут проходит мимо библиотеки и затем налево; другие варианты меняют поворот, сообщают не маршрут или задают другой вопрос.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ],
   "descriptors": [],

@@ -1,5 +1,6 @@
 {
   "id": "a2.reschedule-meeting",
+  "localization": "translate",
   "level": "A2",
   "title": "Перенести встречу",
   "goal": "Вежливо попросить перенести уже назначенную встречу, предложить новое время и подтвердить договорённость.",
@@ -18,6 +19,7 @@
   "exercises": [
     {
       "id": "a2.reschedule-meeting.recognition-request",
+      "localization": "translate",
       "prompt": "Что вы хотите сделать этой фразой?",
       "context": "A teammate calls about a meeting already planned for Thursday. You ask: “Could we move our meeting to Thursday afternoon?”",
       "answers": [
@@ -36,6 +38,7 @@
     },
     {
       "id": "a2.reschedule-meeting.assembly-request",
+      "localization": "translate",
       "prompt": "Соберите вопрос из слов.",
       "context": "Во время звонка попросите коллегу перенести встречу на пятницу утром.",
       "answers": [
@@ -59,6 +62,7 @@
     },
     {
       "id": "a2.reschedule-meeting.recall-call-request",
+      "localization": "translate",
       "prompt": "Попросите перенести встречу по-английски.",
       "context": "Представитель поставщика звонит насчёт демонстрации продукта, назначенной на среду. Он не сможет прийти; предложите перенести встречу на пятницу утром.",
       "answers": [
@@ -74,6 +78,7 @@
     },
     {
       "id": "a2.reschedule-meeting.recognition-reschedule",
+      "localization": "translate",
       "prompt": "Что означает просьба коллеги?",
       "context": "Your teammate asks: “Can we reschedule for this afternoon?”",
       "answers": [
@@ -92,6 +97,7 @@
     },
     {
       "id": "a2.reschedule-meeting.assembly-confirmation",
+      "localization": "translate",
       "prompt": "Соберите ответ из слов.",
       "context": "Коллега предлагает четверг после обеда. Подтвердите, что новое время вам подходит.",
       "answers": [
@@ -112,6 +118,7 @@
     },
     {
       "id": "a2.reschedule-meeting.recall-call-confirmation",
+      "localization": "translate",
       "prompt": "Подтвердите предложенное время по-английски.",
       "context": "Во время звонка коллега предлагает перенести встречу на пятницу в 15:00. Это время вам подходит.",
       "answers": [
@@ -126,6 +133,7 @@
     },
     {
       "id": "a2.reschedule-meeting.recall-booking-request",
+      "localization": "translate",
       "prompt": "Попросите перенести запись по-английски.",
       "context": "Вам звонят из клиники по поводу обычной записи на среду. Попросите перенести её на пятницу утром.",
       "answers": [
@@ -140,6 +148,7 @@
     },
     {
       "id": "a2.reschedule-meeting.recall-booking-confirmation",
+      "localization": "translate",
       "prompt": "Подтвердите время записи по-английски.",
       "context": "Администратор клиники предлагает пятницу утром. Это время вам подходит.",
       "answers": [
@@ -151,6 +160,44 @@
       "explanation": "Friday morning works for me. сообщает, что пятница утром вам подходит; That works for me. тоже подтверждает предложение.",
       "lesson": 1,
       "stage": "recall"
+    },
+    {
+      "id": "a2.reschedule-meeting.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В коворкинге Maya предлагает провести встречу в четверг в 14:00. Вы заняты в это время, свободны только в четверг в 16:00, а в пятницу не можете. Что ответить?",
+      "answers": [
+        "Could we move our meeting to Thursday at 4 p.m.?"
+      ],
+      "options": [
+        "Could we move our meeting to Thursday at 4 p.m.?",
+        "Thursday at 2 p.m. works for me.",
+        "Could we move our meeting to Friday at 4 p.m.?",
+        "Could you tell me where the meeting room is?"
+      ],
+      "hint": "Попросите перенести встречу на время, когда вы свободны.",
+      "explanation": "Нужно предложить четверг в 16:00; другие варианты подтверждают занятое время, меняют день или спрашивают о месте.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.reschedule-meeting.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В общественном центре Ben предлагает перенести встречу на вторник в 10:00. Вы можете и хотите прийти именно в это время. Как подтвердить договорённость?",
+      "answers": [
+        "Tuesday at 10 works for me."
+      ],
+      "options": [
+        "Tuesday at 10 works for me.",
+        "Could we move it to Wednesday morning?",
+        "I can't attend on Tuesday at 10.",
+        "Could you tell me where the room is?"
+      ],
+      "hint": "Подтвердите именно предложенные день и время.",
+      "explanation": "Tuesday at 10 works for me. подтверждает время; остальные предлагают другой день, отказываются или спрашивают о комнате.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ]
 }

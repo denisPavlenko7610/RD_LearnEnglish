@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using LearnEnglish.Core;
@@ -114,8 +115,8 @@ namespace LearnEnglish
 			{
 				_strings = null;
 				var table = LoadRequiredResource<LocalizedTable>(StringsResource, "<localization>");
-				_strings = new LocalizationService(new JsonLocalizationProvider(table));
-				await _strings.SetLocaleAsync("ru");
+				_strings = new LocalizationService(new JsonLocalizationProvider(table, FindTranslatedTables()));
+				await _strings.SetLocaleAsync(JsonLocalizationProvider.SourceLocale);
 				if (!this)
 					return;
 
@@ -317,6 +318,19 @@ namespace LearnEnglish
 			return string.IsNullOrWhiteSpace(localizedMessage) || localizedMessage == "bootError"
 				? fallbackMessage
 				: localizedMessage;
+		}
+
+		private static Dictionary<string, Func<LocalizedTable>> FindTranslatedTables()
+		{
+			var tables = new Dictionary<string, Func<LocalizedTable>>(StringComparer.Ordinal);
+			foreach (string language in JsonLocalizationProvider.Languages)
+			{
+				string resourceName = StringsResource + "." + language;
+				if (language != JsonLocalizationProvider.SourceLocale && Resources.Load<TextAsset>(resourceName) != null)
+					tables.Add(language, () => LoadRequiredResource<LocalizedTable>(resourceName, "<localization>"));
+			}
+
+			return tables;
 		}
 
 		private static T LoadRequiredResource<T>(string resourceName, string packId) where T : class

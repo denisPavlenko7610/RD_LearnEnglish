@@ -118,6 +118,7 @@ namespace LearnEnglish
 			var document = new ProfileDocument
 			{
 				version = detached.version, attempts = detached.attempts, lastUnit = detached.lastUnit,
+				courseStartLevel = detached.courseStartLevel, courseUnit = detached.courseUnit,
 				items = detached.items, recentReviews = detached.recentReviews,
 				confirmedLessons = detached.confirmedLessons,
 				checkpoint = checkpoint?.Copy()
@@ -136,6 +137,8 @@ namespace LearnEnglish
 		public int version;
 		public int attempts;
 		public string lastUnit;
+		public string courseStartLevel;
+		public string courseUnit;
 		public List<ExerciseProgress> items;
 		public List<bool> recentReviews;
 		public List<string> confirmedLessons;
@@ -152,6 +155,7 @@ namespace LearnEnglish
 		public Profile ToProfile() => new()
 		{
 			version = version, attempts = attempts, lastUnit = lastUnit, items = items, recentReviews = recentReviews,
+			courseStartLevel = courseStartLevel ?? "", courseUnit = courseUnit ?? "",
 			confirmedLessons = confirmedLessons ?? new List<string>()
 		};
 

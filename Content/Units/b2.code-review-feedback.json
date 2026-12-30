@@ -1,5 +1,6 @@
 {
   "id": "b2.code-review-feedback",
+  "localization": "translate",
   "level": "B2",
   "title": "Ответить на комментарий code review",
   "goal": "Ответить на комментарий кода, уточнив риск, конкретное изменение и нужную проверку.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b2.code-review-feedback.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A reviewer reports that an empty date filter returns an unclear blank page. Which reply is specific and collaborative?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b2.code-review-feedback.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "Could we show a message when the date field is empty, rather than ___ an unclear blank page?",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "b2.code-review-feedback.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Предложите проверить пустое поле до отправки запроса.",
       "answers": [
@@ -65,6 +69,7 @@
     },
     {
       "id": "b2.code-review-feedback.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Review comment\n“When the date is empty, the page shows no results without explaining why. Could we distinguish an empty filter from a search with no matching records?”\nCurrent behavior\nThe report request is sent with an empty date value.\n\nWhat two cases should the page distinguish?",
       "answers": [
@@ -79,6 +84,7 @@
     },
     {
       "id": "b2.code-review-feedback.05",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Ответьте за Sam: проверьте, правильно ли вы поняли область изменения.",
       "answers": [
@@ -95,6 +101,7 @@
     },
     {
       "id": "b2.code-review-feedback.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Ответьте на комментарий ревьюера: поле даты может быть пустым, и пользователю нужно понятное сообщение. Назовите изменение и соответствующий тест.",
       "answers": [
@@ -109,6 +116,7 @@
     },
     {
       "id": "b2.code-review-feedback.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Я добавлю проверку пустого поля и отдельный тест перед слиянием изменений.",
       "answers": [
@@ -123,6 +131,7 @@
     },
     {
       "id": "b2.code-review-feedback.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Ревьюер отметил, что пустой фильтр даты показывает непонятную пустую страницу. Напишите ответ. Рубрика: поблагодарите за замечание, ограничьте изменение этим состоянием и назовите отдельную проверку; не обещайте переписывать весь отчёт.",
       "answers": [
@@ -137,6 +146,7 @@
     },
     {
       "id": "b2.code-review-feedback.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Thanks for pointing this ___.",
       "answers": [
@@ -155,6 +165,7 @@
     },
     {
       "id": "b2.code-review-feedback.refactor",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We will not ___ the whole module. (Мы не будем переделывать весь модуль.)",
       "answers": [
@@ -182,6 +193,7 @@
     },
     {
       "id": "b2.code-review-feedback.edge-case",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Did you test this ___? (Вы проверили этот крайний случай? Начните с e.)",
       "answers": [
@@ -204,6 +216,7 @@
     },
     {
       "id": "b2.code-review-feedback.readability",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This change improves ___. (Это изменение улучшает читаемость.)",
       "answers": [
@@ -231,6 +244,7 @@
     },
     {
       "id": "b2.code-review-feedback.pull-request",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I opened a ___. (Я открыл запрос на слияние. Начните с p.)",
       "answers": [
@@ -253,6 +267,7 @@
     },
     {
       "id": "b2.code-review-feedback.reviewer",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ asked a question. (Рецензент задал вопрос.)",
       "answers": [
@@ -280,6 +295,7 @@
     },
     {
       "id": "b2.code-review-feedback.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Напишите: «Я добавлю проверку для этого случая».",
       "answers": [
@@ -303,6 +319,7 @@
     },
     {
       "id": "b2.code-review-feedback.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I will add a message ___ an empty list.",
       "answers": [
@@ -321,6 +338,7 @@
     },
     {
       "id": "b2.code-review-feedback.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «крайний случай»?",
       "answers": [
@@ -352,6 +370,7 @@
     },
     {
       "id": "b2.code-review-feedback.nitpick",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This is only a ___. (Это лишь мелкая придирка.)",
       "answers": [
@@ -379,6 +398,7 @@
     },
     {
       "id": "b2.code-review-feedback.unit-test",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I will add a ___. (Я добавлю модульный тест. Начните с u.)",
       "answers": [
@@ -401,6 +421,7 @@
     },
     {
       "id": "b2.code-review-feedback.side-effect-of-the-change",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is there a ___? (Есть побочный эффект изменения?)",
       "answers": [
@@ -428,6 +449,7 @@
     },
     {
       "id": "b2.code-review-feedback.valid-point",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "That is a ___. (Это справедливое замечание. Начните с v.)",
       "answers": [
@@ -450,6 +472,7 @@
     },
     {
       "id": "b2.code-review-feedback.naming",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is unclear here. (Именование здесь непонятно.)",
       "answers": [
@@ -477,6 +500,7 @@
     },
     {
       "id": "b2.code-review-feedback.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I will add a test for check this case. Исправьте фразу.",
       "faulty": "I will add a test for check this case.",
@@ -492,6 +516,7 @@
     },
     {
       "id": "b2.code-review-feedback.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Спасибо, что указали на это.",
       "answers": [
@@ -508,6 +533,7 @@
     },
     {
       "id": "b2.code-review-feedback.null-value",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The code does not handle a ___. (Код не обрабатывает пустое значение.)",
       "answers": [
@@ -535,6 +561,7 @@
     },
     {
       "id": "b2.code-review-feedback.leave-as-is",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I suggest we ___. (Предлагаю оставить как есть. Начните с l.)",
       "answers": [
@@ -557,6 +584,7 @@
     },
     {
       "id": "b2.code-review-feedback.backwards-compatible",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is the change ___? (Изменение обратно совместимо?)",
       "answers": [
@@ -584,6 +612,7 @@
     },
     {
       "id": "b2.code-review-feedback.error-handling",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ is missing. (Обработка ошибок отсутствует. Начните с e.)",
       "answers": [
@@ -606,6 +635,7 @@
     },
     {
       "id": "b2.code-review-feedback.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Comment: “The function crashes if the list is empty.” Reply: “Good catch. I will return early and add a unit test for this case.”\n\nWhat will be added for this case? Answer with a short phrase.",
       "answers": [
@@ -621,6 +651,7 @@
     },
     {
       "id": "b2.code-review-feedback.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Рецензент пишет: «Если файл не найден, приложение падает». Ответьте 2–3 предложениями. Рубрика: подтверждение, конкретное изменение и проверка.",
       "answers": [
@@ -636,6 +667,7 @@
     },
     {
       "id": "b2.code-review-feedback.code-base",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is large. (Кодовая база большая.)",
       "answers": [
@@ -663,6 +695,7 @@
     },
     {
       "id": "b2.code-review-feedback.branch-name",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Use a clear ___. (Дайте ветке понятное имя. Начните с b.)",
       "answers": [
@@ -685,6 +718,7 @@
     },
     {
       "id": "b2.code-review-feedback.commit-message",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Write a short ___. (Напишите краткое сообщение.)",
       "answers": [
@@ -712,6 +746,7 @@
     },
     {
       "id": "b2.code-review-feedback.merge-conflict",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We hit a ___. (Возник конфликт слияния. Начните с m.)",
       "answers": [
@@ -734,6 +769,7 @@
     },
     {
       "id": "b2.code-review-feedback.duplicate-code",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This is ___. (Это дубль кода.)",
       "answers": [
@@ -761,6 +797,7 @@
     },
     {
       "id": "b2.code-review-feedback.magic-number",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Avoid a ___. (Избегайте непонятных чисел. Начните с m.)",
       "answers": [
@@ -783,6 +820,7 @@
     },
     {
       "id": "b2.code-review-feedback.return-early",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We can ___. (Можно выйти пораньше. Начните с r.)",
       "answers": [
@@ -805,6 +843,7 @@
     },
     {
       "id": "b2.code-review-feedback.variable-name",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is unclear. (Имя переменной неясное.)",
       "answers": [
@@ -832,6 +871,7 @@
     },
     {
       "id": "b2.code-review-feedback.test-coverage",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ is low. (Покрытие низкое. Начните с t.)",
       "answers": [
@@ -854,6 +894,7 @@
     },
     {
       "id": "b2.code-review-feedback.style-guide",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Follow the ___. (Следуйте руководству по стилю.)",
       "answers": [
@@ -881,6 +922,7 @@
     },
     {
       "id": "b2.code-review-feedback.approve-with-comments",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I will ___. (Одобрю с замечаниями. Начните с a.)",
       "answers": [
@@ -903,6 +945,7 @@
     },
     {
       "id": "b2.code-review-feedback.request-changes",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I have to ___. (Придётся запросить правки.)",
       "answers": [
@@ -930,6 +973,7 @@
     },
     {
       "id": "b2.code-review-feedback.follow-up-change",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I will add a ___. (Сделаю отдельную правку. Начните с f.)",
       "answers": [
@@ -952,6 +996,7 @@
     },
     {
       "id": "b2.code-review-feedback.clean-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us ___ this file. (Приберём этот файл. Начните с c.)",
       "answers": [
@@ -974,6 +1019,7 @@
     },
     {
       "id": "b2.code-review-feedback.hard-code",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Do not ___ paths. (Не прописывайте пути в коде.)",
       "answers": [
@@ -1001,6 +1047,7 @@
     },
     {
       "id": "b2.code-review-feedback.spot-a-bug",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "A reviewer may ___. (Рецензент может заметить баг. Начните с s.)",
       "answers": [
@@ -1023,6 +1070,7 @@
     },
     {
       "id": "b2.code-review-feedback.rename",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Please ___ this. (Переименуйте это.)",
       "answers": [
@@ -1050,6 +1098,7 @@
     },
     {
       "id": "b2.code-review-feedback.split-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___ this function. (Разделите функцию. Начните с s.)",
       "answers": [
@@ -1072,6 +1121,7 @@
     },
     {
       "id": "b2.code-review-feedback.leave-a-comment",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I will ___. (Оставлю комментарий.)",
       "answers": [
@@ -1099,6 +1149,7 @@
     },
     {
       "id": "b2.code-review-feedback.nice-improvement",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "That is a ___. (Это хорошее улучшение. Начните с n.)",
       "answers": [

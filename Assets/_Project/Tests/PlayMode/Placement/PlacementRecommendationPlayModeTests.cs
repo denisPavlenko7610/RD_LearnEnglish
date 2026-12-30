@@ -39,7 +39,7 @@ namespace LearnEnglish.PlayTests
 			StringAssert.Contains("B2", Root.Q<Label>("placementResultTitle").text);
 			Assert.That(Root.Q<Button>("placementStart").text, Is.EqualTo("Начать доступное занятие"));
 			Press("placementStart");
-			Assert.That(Shown("lessonScreen"), Is.True);
+			yield return WaitFor(() => Shown("lessonScreen"));
 			string startedLevel = Root.Q<Label>("lessonLevel").text;
 			Assert.That(
 				curriculum.units.Any(unit => unit.level == startedLevel && UnitStatus.IsEligibleForToday(unit.status)),

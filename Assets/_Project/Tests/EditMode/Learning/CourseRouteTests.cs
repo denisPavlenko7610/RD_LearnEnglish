@@ -26,6 +26,29 @@ namespace LearnEnglish.Tests
 		};
 
 		[Test]
+		public void ChosenLevelPassesEarlierTopicsWithoutAddingLearningEvidence()
+		{
+			var curriculum = CreateCurriculum();
+			var profile = new Profile { courseStartLevel = "B1", courseUnit = "b1" };
+
+			Assert.That(CourseRoute.NextTopic(curriculum, profile).id, Is.EqualTo("b1"));
+			Assert.That(CourseRoute.PassedByPlacement(profile, curriculum.UnitById("a0")), Is.True);
+			Assert.That(profile.items, Is.Empty);
+
+			profile.items.Add(new ExerciseProgress { id = "b1.first" });
+			Assert.That(CourseRoute.NextTopic(curriculum, profile), Is.Null);
+		}
+
+		[Test]
+		public void SavedCoursePositionMovesPastUnattemptedTopicsWithoutWrapping()
+		{
+			var profile = new Profile { lastUnit = "a0", courseUnit = "b1" };
+
+			Assert.That(CourseRoute.NextTopic(CreateCurriculum(), profile).id, Is.EqualTo("b1"));
+			Assert.That(profile.items, Is.Empty);
+		}
+
+		[Test]
 		public void FromStartsAtRequestedUnitAndWrapsAround()
 		{
 			var route = CourseRoute.From(CreateCurriculum(), "a1").Select(unit => unit.id).ToArray();

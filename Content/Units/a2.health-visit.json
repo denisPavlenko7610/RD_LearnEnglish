@@ -1,5 +1,6 @@
 {
   "id": "a2.health-visit",
+  "localization": "rewrite",
   "level": "A2",
   "title": "Запись к врачу",
   "goal": "Объяснить простую проблему и понять детали записи.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.health-visit.appointment",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I’d like to make an ___ with a doctor. (Записаться.)",
       "answers": [
@@ -39,6 +41,7 @@
     },
     {
       "id": "a2.health-visit.fever",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I have a ___ and I feel cold. (Жар. На f.)",
       "answers": [
@@ -61,6 +64,7 @@
     },
     {
       "id": "a2.health-visit.cough",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I’ve had a ___ for three days. (Кашель.)",
       "answers": [
@@ -88,6 +92,7 @@
     },
     {
       "id": "a2.health-visit.prescription",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Can I collect this medicine without a ___? (Без рецепта. На pr.)",
       "answers": [
@@ -110,6 +115,7 @@
     },
     {
       "id": "a2.health-visit.symptom",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is a sore throat a common ___? (Симптом.)",
       "answers": [
@@ -137,6 +143,7 @@
     },
     {
       "id": "a2.health-visit.waiting-room",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please take a seat in the ___. (Зал ожидания, два слова на w.)",
       "answers": [
@@ -159,6 +166,7 @@
     },
     {
       "id": "a2.health-visit.receptionist",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Tell the ___ your name when you arrive at the clinic. (Администратор, на r.)",
       "answers": [
@@ -186,6 +194,7 @@
     },
     {
       "id": "a2.health-visit.runny-nose",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "My eyes are fine, but I have a ___. (Насморк, два слова на r.)",
       "answers": [
@@ -208,6 +217,7 @@
     },
     {
       "id": "a2.health-visit.medical-history",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The doctor asked about my ___ before the examination. (История болезней)",
       "answers": [
@@ -235,6 +245,7 @@
     },
     {
       "id": "a2.health-visit.check-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I feel fine. I am here for a routine ___. (Профилактический осмотр, на c.)",
       "answers": [
@@ -258,6 +269,7 @@
     },
     {
       "id": "a2.health-visit.painkiller",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I asked the pharmacist whether this ___ could help with my headache. (Обезболивающее, на p.)",
       "answers": [
@@ -285,6 +297,7 @@
     },
     {
       "id": "a2.health-visit.side-effect",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Is feeling sleepy a common ___ of this medicine? (Побочный эффект, два слова на s.)",
       "answers": [
@@ -307,6 +320,7 @@
     },
     {
       "id": "a2.health-visit.follow-up",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The nurse booked a ___ for next week so we can discuss the test results. (Повторный приём, на f.)",
       "answers": [
@@ -334,6 +348,7 @@
     },
     {
       "id": "a2.health-visit.blood-test",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The nurse took a small sample for a ___. (Анализ крови, два слова на b.)",
       "answers": [
@@ -356,6 +371,7 @@
     },
     {
       "id": "a2.health-visit.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I would like to ___ an appointment with Dr Lee.",
       "answers": [
@@ -374,6 +390,7 @@
     },
     {
       "id": "a2.health-visit.02",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I have a fever. I still need to see the doctor. A fever is a ___.",
       "answers": [
@@ -392,6 +409,7 @@
     },
     {
       "id": "a2.health-visit.03",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I have runny nose. Добавьте пропущенное слово.",
       "answers": [
@@ -405,6 +423,7 @@
     },
     {
       "id": "a2.health-visit.04",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "У меня кашель. Начните с I have.",
       "answers": [
@@ -418,6 +437,7 @@
     },
     {
       "id": "a2.health-visit.05",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Это побочный эффект?»",
       "answers": [
@@ -438,6 +458,7 @@
     },
     {
       "id": "a2.health-visit.06",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Мне нужен повторный приём».",
       "answers": [
@@ -457,6 +478,7 @@
     },
     {
       "id": "a2.health-visit.07",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Clinic message: Your check-up on Monday will start at 10:30. Please wait in room 4.\n\nWhich room should you wait in? Write the number.",
       "answers": [
@@ -470,6 +492,7 @@
     },
     {
       "id": "a2.health-visit.clinic",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I called the ___ to book a visit. (клиника, амбулаторный центр)",
       "answers": [
@@ -497,6 +520,7 @@
     },
     {
       "id": "a2.health-visit.reception-desk",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Give your name at the ___. (стойка регистрации)",
       "answers": [
@@ -519,6 +543,7 @@
     },
     {
       "id": "a2.health-visit.patient",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The doctor will see the next ___ now. (пациент)",
       "answers": [
@@ -546,6 +571,7 @@
     },
     {
       "id": "a2.health-visit.temperature",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The nurse took my ___. (температура тела)",
       "answers": [
@@ -568,6 +594,7 @@
     },
     {
       "id": "a2.health-visit.thermometer",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Where is the ___? I want to check my temperature. (термометр)",
       "answers": [
@@ -595,6 +622,7 @@
     },
     {
       "id": "a2.health-visit.dizziness",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I mentioned the ___ at my appointment. (головокружение)",
       "answers": [
@@ -617,6 +645,7 @@
     },
     {
       "id": "a2.health-visit.toothache",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I called the dentist because of a ___. (зубная боль)",
       "answers": [
@@ -644,6 +673,7 @@
     },
     {
       "id": "a2.health-visit.stomach-ache",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I went home early with a ___. (боль в животе)",
       "answers": [
@@ -667,6 +697,7 @@
     },
     {
       "id": "a2.health-visit.swelling",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "There is some ___ around my ankle. (отёк)",
       "answers": [
@@ -694,6 +725,7 @@
     },
     {
       "id": "a2.health-visit.test-results",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The clinic will send my ___ next week. (результаты анализов или обследования)",
       "answers": [
@@ -716,6 +748,7 @@
     },
     {
       "id": "a2.health-visit.see-a-doctor",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I need to ___ about this cough. (обратиться к врачу)",
       "answers": [
@@ -743,6 +776,7 @@
     },
     {
       "id": "a2.health-visit.08",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I called to ___ my appointment from Tuesday to Thursday.",
       "answers": [
@@ -761,6 +795,7 @@
     },
     {
       "id": "a2.health-visit.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I have had a cough ___ three days.",
       "answers": [
@@ -779,6 +814,7 @@
     },
     {
       "id": "a2.health-visit.10",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "The nurse took ___ temperature before I saw the doctor. (Мою.)",
       "answers": [
@@ -797,6 +833,7 @@
     },
     {
       "id": "a2.health-visit.11",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I have an toothache. Замените an на правильный артикль.",
       "faulty": "I have an toothache.",
@@ -811,6 +848,7 @@
     },
     {
       "id": "a2.health-visit.12",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Соберите «Мне нужно поговорить с администратором». Используйте receptionist.",
       "answers": [
@@ -833,6 +871,7 @@
     },
     {
       "id": "a2.health-visit.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Я записался на осмотр. Начните с I booked и используйте check-up или checkup.",
       "answers": [
@@ -847,6 +886,7 @@
     },
     {
       "id": "a2.health-visit.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "What time should you arrive? Write the time in digits.",
       "answers": [
@@ -857,11 +897,14 @@
       "hint": "Вычтите десять минут из времени приёма.",
       "explanation": "Приём начинается в 8:40. Прийти нужно в 8:30.",
       "transcript": "Clinic text: Your visit is on Tuesday at 8:40. Please arrive ten minutes early with your ID. Go directly to reception. The desk is just inside the main door. If you cannot make it that morning, call our office when you get this message and we will look for another time.",
+      "gaps": ["arrive", "directly", "inside", "make", "look"],
+      "gapDistractors": ["between"],
       "lesson": 6,
       "stage": "use"
     },
     {
       "id": "a2.health-visit.15",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Our clinic moved. The old entrance on King Street is closed. Use the entrance on Park Road this week.\n\nWhich road should patients use this week? Write the name.",
       "answers": [
@@ -875,6 +918,7 @@
     },
     {
       "id": "a2.health-visit.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Кашель держится неделю, но вам не хуже. Что ответить?",
       "answers": [
@@ -893,6 +937,7 @@
     },
     {
       "id": "a2.health-visit.16",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Which day should you call? Use one word.",
       "answers": [
@@ -907,6 +952,7 @@
     },
     {
       "id": "a2.health-visit.17",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Your check-up is confirmed. Bring a list of the medicines you take and show it to the doctor. You do not need to bring the boxes.\n\nWhat should you bring? Use two words.",
       "answers": [
@@ -920,6 +966,7 @@
     },
     {
       "id": "a2.health-visit.18",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "The travel clinic offers walk-in visits in the morning. After lunch, only patients with an appointment can see a nurse.\n\nWhen can you go without an appointment? Use three words.",
       "answers": [
@@ -934,6 +981,7 @@
     },
     {
       "id": "a2.health-visit.19",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Составьте сообщение: «Я хотел бы записаться на четверг». Начните с I would like, используйте an appointment.",
       "answers": [
@@ -948,6 +996,7 @@
     },
     {
       "id": "a2.health-visit.20",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите в регистратуру: «Где я могу подождать?» Начните с Where.",
       "answers": [
@@ -961,6 +1010,7 @@
     },
     {
       "id": "a2.health-visit.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «история перенесённых заболеваний»?",
       "answers": [
@@ -992,6 +1042,7 @@
     },
     {
       "id": "a2.health-visit.21",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "В стоматологии вы описываете жалобу: «У меня болит зуб с понедельника». Начните с I have had, используйте toothache.",
       "answers": [
@@ -1006,6 +1057,7 @@
     },
     {
       "id": "a2.health-visit.22",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы переносите профилактический осмотр в новой клинике. Спросите: «Можно перенести мой осмотр на пятницу?» Начните с Can I, используйте move и check-up.",
       "answers": [
@@ -1021,6 +1073,7 @@
     },
     {
       "id": "a2.health-visit.23",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Спросите от лица пациента: «Здесь зал ожидания?» Используйте Is this и waiting room.",
       "answers": [
@@ -1035,6 +1088,7 @@
     },
     {
       "id": "a2.health-visit.24",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "Сообщение стоматологии: “Please call us if the swelling gets worse.” Передайте его человеку, которому адресовано сообщение. Начните с Please call the clinic.",
       "answers": [

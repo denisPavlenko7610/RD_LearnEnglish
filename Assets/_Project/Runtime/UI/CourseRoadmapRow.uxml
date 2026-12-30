@@ -1,17 +1,34 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
-    <ui:Button name="roadmapUnitRow" class="course-roadmap-row">
-        <ui:VisualElement class="row course-roadmap-heading">
-            <ui:Label name="roadmapUnitLevel" class="pill"/>
-            <ui:Label name="roadmapUnitTitle" class="roadmap-unit-title"/>
-            <ui:Label name="roadmapUnitCurrent" class="pill roadmap-unit-current hidden"/>
-        </ui:VisualElement>
-        <ui:VisualElement class="row course-roadmap-progress">
-            <ui:VisualElement name="roadmapUnitBar" class="progress-stack roadmap-unit-bar">
-                <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
-                <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
-                <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
-            </ui:VisualElement>
-            <ui:Label name="roadmapUnitTally" class="small roadmap-unit-tally"/>
-        </ui:VisualElement>
-    </ui:Button>
+    <ui:VisualElement class="course-roadmap-strip">
+            <ui:Button name="roadmapUnitRow" class="course-roadmap-row">
+                <ui:VisualElement class="row course-roadmap-heading">
+                    <ui:Label name="roadmapUnitLevel" class="pill"/>
+                    <ui:Label name="roadmapUnitTitle" class="roadmap-unit-title"/>
+                    <ui:Label name="roadmapUnitCurrent" class="pill roadmap-unit-current hidden"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="row course-roadmap-progress">
+                    <ui:VisualElement name="roadmapUnitBar" class="progress-stack roadmap-unit-bar">
+                        <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                        <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                        <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                    </ui:VisualElement>
+                    <ui:Label name="roadmapUnitTally" class="small roadmap-unit-tally"/>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="roadmapUnitRowSecond" class="course-roadmap-row">
+                <ui:VisualElement class="row course-roadmap-heading">
+                    <ui:Label name="roadmapUnitLevelSecond" class="pill"/>
+                    <ui:Label name="roadmapUnitTitleSecond" class="roadmap-unit-title"/>
+                    <ui:Label name="roadmapUnitCurrentSecond" class="pill roadmap-unit-current hidden"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="row course-roadmap-progress">
+                    <ui:VisualElement name="roadmapUnitBarSecond" class="progress-stack roadmap-unit-bar">
+                        <ui:VisualElement class="progress-stack-segment progress-stack-delayed"/>
+                        <ui:VisualElement class="progress-stack-segment progress-stack-recalled"/>
+                        <ui:VisualElement class="progress-stack-segment progress-stack-practised"/>
+                    </ui:VisualElement>
+                    <ui:Label name="roadmapUnitTallySecond" class="small roadmap-unit-tally"/>
+                </ui:VisualElement>
+            </ui:Button>
+    </ui:VisualElement>
 </ui:UXML>

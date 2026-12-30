@@ -1,5 +1,6 @@
 {
   "id": "b2.evidence",
+  "localization": "translate",
   "level": "B2",
   "title": "Причина или совпадение",
   "goal": "Отделить наблюдение от вывода о причине.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b2.evidence.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Usage rose after the update, but several things changed at once. What can we reasonably say?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b2.evidence.02",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите «Другие факторы могли повлиять». Используйте may и matter.",
       "answers": [
@@ -50,6 +53,7 @@
     },
     {
       "id": "b2.evidence.03",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "A holiday might account ___ the temporary drop.",
       "answers": [
@@ -68,6 +72,7 @@
     },
     {
       "id": "b2.evidence.04",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Дополните осторожный вывод. The promotion may have ___ sign-ups. (Используйте increase.)",
       "answers": [
@@ -83,6 +88,7 @@
     },
     {
       "id": "b2.evidence.05",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "One office trialled a new tool in June. Productivity rose, but three contractors also joined in June. No comparison office was tracked.\n\nЧто ещё могло повлиять на результат? Дополните вывод словом из текста. The arrival of three ___ may have affected the results.",
       "answers": [
@@ -96,6 +102,7 @@
     },
     {
       "id": "b2.evidence.06",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The data ___ a small improvement.",
       "answers": [
@@ -114,6 +121,7 @@
     },
     {
       "id": "b2.evidence.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Как отделить совпадение от причины?",
       "answers": [
@@ -132,6 +140,7 @@
     },
     {
       "id": "b2.evidence.plausible",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "That is a ___ explanation. (Это правдоподобное объяснение.)",
       "answers": [
@@ -159,6 +168,7 @@
     },
     {
       "id": "b2.evidence.underlying-cause",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ was poor training. (Глубинной причиной было плохое обучение. Начните с u.)",
       "answers": [
@@ -181,6 +191,7 @@
     },
     {
       "id": "b2.evidence.coincidence",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It might be a ___. (Возможно, это совпадение.)",
       "answers": [
@@ -208,6 +219,7 @@
     },
     {
       "id": "b2.evidence.causal-link",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "There is no proven ___. (Доказанной причинной связи нет. Начните с c.)",
       "answers": [
@@ -230,6 +242,7 @@
     },
     {
       "id": "b2.evidence.attribute-to",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We ___ the rise to the weather. (Мы связываем рост с погодой.)",
       "answers": [
@@ -257,6 +270,7 @@
     },
     {
       "id": "b2.evidence.07",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Это может быть совпадением».",
       "answers": [
@@ -277,6 +291,7 @@
     },
     {
       "id": "b2.evidence.08",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Higher demand may have ___ the results.",
       "answers": [
@@ -295,6 +310,7 @@
     },
     {
       "id": "b2.evidence.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «правдоподобный»?",
       "answers": [
@@ -326,6 +342,7 @@
     },
     {
       "id": "b2.evidence.confounding-factor",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Season is a ___ here. (Здесь вмешивающийся фактор — сезон.)",
       "answers": [
@@ -353,6 +370,7 @@
     },
     {
       "id": "b2.evidence.observation",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This is only an ___. (Это только наблюдение. Начните с o.)",
       "answers": [
@@ -375,6 +393,7 @@
     },
     {
       "id": "b2.evidence.infer",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We cannot ___ that from one test. (Из одного теста такой вывод не сделать.)",
       "answers": [
@@ -402,6 +421,7 @@
     },
     {
       "id": "b2.evidence.statistically-significant",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The change is not ___. (Изменение статистически незначимо. Начните с s.)",
       "answers": [
@@ -424,6 +444,7 @@
     },
     {
       "id": "b2.evidence.control-group",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ used the old page. (Контрольная группа видела старую страницу.)",
       "answers": [
@@ -451,6 +472,7 @@
     },
     {
       "id": "b2.evidence.09",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "This result accounts to the change. Исправьте фразу.",
       "faulty": "This result accounts to the change.",
@@ -466,6 +488,7 @@
     },
     {
       "id": "b2.evidence.10",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Возможно, на это повлиял сезон.",
       "answers": [
@@ -482,6 +505,7 @@
     },
     {
       "id": "b2.evidence.rule-out-chance",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We need more data to ___. (Нужно больше данных, чтобы исключить случайность.)",
       "answers": [
@@ -509,6 +533,7 @@
     },
     {
       "id": "b2.evidence.in-all-likelihood",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___, the price change played a role. (По всей вероятности, изменение цены сыграло роль. Начните с i.)",
       "answers": [
@@ -531,6 +556,7 @@
     },
     {
       "id": "b2.evidence.speculative",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "That claim is ___. (Это утверждение — лишь догадка.)",
       "answers": [
@@ -558,6 +584,7 @@
     },
     {
       "id": "b2.evidence.consistent-with",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The result is ___ our idea. (Результат согласуется с нашей идеей. Начните с c.)",
       "answers": [
@@ -580,6 +607,7 @@
     },
     {
       "id": "b2.evidence.11",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Note: Visits rose by 12 percent after the redesign. A holiday campaign ran during the same two weeks, so the cause is uncertain.\n\nWhat ran during the same weeks? Answer with a short phrase.",
       "answers": [
@@ -595,6 +623,7 @@
     },
     {
       "id": "b2.evidence.12",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Руководитель говорит: «Новый дизайн увеличил продажи». Напишите 2–3 предложения осторожного ответа. Рубрика: отделите наблюдение от причины.",
       "answers": [
@@ -610,6 +639,7 @@
     },
     {
       "id": "b2.evidence.indication",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "There is no ___ of a fault. (Нет признаков неисправности.)",
       "answers": [
@@ -637,6 +667,7 @@
     },
     {
       "id": "b2.evidence.link-to",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We found a ___ sleep. (Нашли связь со сном. Начните с l.)",
       "answers": [
@@ -659,6 +690,7 @@
     },
     {
       "id": "b2.evidence.trigger",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Heat may be the ___. (Возможно, причина — жара.)",
       "answers": [
@@ -686,6 +718,7 @@
     },
     {
       "id": "b2.evidence.random",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The errors look ___. (Ошибки выглядят случайными. Начните с r.)",
       "answers": [
@@ -708,6 +741,7 @@
     },
     {
       "id": "b2.evidence.in-line-with",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This is ___ our test. (Это соответствует нашему тесту.)",
       "answers": [
@@ -735,6 +769,7 @@
     },
     {
       "id": "b2.evidence.contradict",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The data ___ the claim. (Данные противоречат утверждению. Начните с c.)",
       "answers": [
@@ -757,6 +792,7 @@
     },
     {
       "id": "b2.evidence.suggest-a-cause",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The timing may ___. (Время может указывать на причину. Начните с s.)",
       "answers": [
@@ -779,6 +815,7 @@
     },
     {
       "id": "b2.evidence.isolate-a-factor",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Try to ___. (Постарайтесь выделить фактор.)",
       "answers": [
@@ -806,6 +843,7 @@
     },
     {
       "id": "b2.evidence.happen-by-chance",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "It can ___. (Это может произойти случайно. Начните с h.)",
       "answers": [
@@ -828,6 +866,7 @@
     },
     {
       "id": "b2.evidence.measure-the-effect",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We must ___. (Надо измерить эффект.)",
       "answers": [
@@ -855,6 +894,7 @@
     },
     {
       "id": "b2.evidence.strong-indication",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This is a ___. (Это веский признак. Начните с s.)",
       "answers": [
@@ -877,6 +917,7 @@
     },
     {
       "id": "b2.evidence.incidental",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The match was ___. (Совпадение было побочным.)",
       "answers": [
@@ -904,6 +945,7 @@
     },
     {
       "id": "b2.evidence.precede",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The crash did not ___ it. (Сбой не предшествовал этому. Начните с p.)",
       "answers": [
@@ -926,6 +968,7 @@
     },
     {
       "id": "b2.evidence.coincide-with",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The spike may ___ the update. (Пик может совпадать с обновлением. Начните с c.)",
       "answers": [
@@ -948,6 +991,7 @@
     },
     {
       "id": "b2.evidence.log-entry",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Check the ___. (Проверьте запись журнала.)",
       "answers": [
@@ -975,6 +1019,7 @@
     },
     {
       "id": "b2.evidence.reasoning",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ is weak. (Рассуждение слабое. Начните с r.)",
       "answers": [
@@ -997,6 +1042,7 @@
     },
     {
       "id": "b2.evidence.conclusive",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The proof is not ___. (Доказательство не окончательное.)",
       "answers": [
@@ -1024,6 +1070,7 @@
     },
     {
       "id": "b2.evidence.cast-doubt-on",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "New data may ___ it. (Новые данные могут вызвать сомнения. Начните с c.)",
       "answers": [
@@ -1046,6 +1093,7 @@
     },
     {
       "id": "b2.evidence.reliability",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is unclear. (Надёжность неясна.)",
       "answers": [
@@ -1073,6 +1121,7 @@
     },
     {
       "id": "b2.evidence.narrow-the-field",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This helps ___. (Это помогает сузить круг. Начните с n.)",
       "answers": [

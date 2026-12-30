@@ -94,6 +94,7 @@ try
 	Invoke-ExternalCheck 'Curriculum matches Content sources' 'python' @('Tools/Build-Content.py', '--check')
 	Invoke-ExternalCheck 'Content validation' 'python' @('Tools/Validate-Content.py')
 	Invoke-ExternalCheck 'Content validator tests' 'python' @('Tools/Test-ContentValidator.py')
+	Invoke-ExternalCheck 'Locale transfer tests' 'python' @('Tools/Test-LocaleTransfer.py')
 	Invoke-ExternalCheck 'Pilot gate audit tests' 'python' @('Tools/Test-PilotGateAudit.py')
 	Invoke-ExternalCheck 'Course audit' 'python' @('Tools/Audit-Course.py')
 	Invoke-ExternalCheck 'Pilot gate audit' 'python' @('Tools/Audit-PilotGate.py')

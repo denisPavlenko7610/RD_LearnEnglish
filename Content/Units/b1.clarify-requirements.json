@@ -1,5 +1,6 @@
 {
   "id": "b1.clarify-requirements",
+  "localization": "translate",
   "level": "B1",
   "title": "Уточнить требования",
   "goal": "Уточнить неоднозначное требование и проверить, правильно ли вы его поняли.",
@@ -25,6 +26,7 @@
   "exercises": [
     {
       "id": "b1.clarify-requirements.recognise-meaning",
+      "localization": "translate",
       "prompt": "Выберите вопрос, который просит объяснить конкретное слово в тикете.",
       "context": "В тикете написано: “The change is urgent.” Вы не знаете, какой срок имеется в виду.",
       "answers": [
@@ -43,6 +45,7 @@
     },
     {
       "id": "b1.clarify-requirements.recognise-check",
+      "localization": "translate",
       "prompt": "Выберите вопрос, который проверяет вашу догадку.",
       "context": "Автор тикета пишет: “Add a summary to the report.” Вы хотите проверить, что нужен короткий итог, а не полный текст.",
       "answers": [
@@ -61,6 +64,7 @@
     },
     {
       "id": "b1.clarify-requirements.build-meaning",
+      "localization": "translate",
       "prompt": "Соберите вопрос о точном значении слова soon.",
       "context": "В комментарии к тикету срок указан только как soon.",
       "answers": [
@@ -82,6 +86,7 @@
     },
     {
       "id": "b1.clarify-requirements.build-check",
+      "localization": "translate",
       "prompt": "Соберите вопрос, чтобы проверить своё понимание.",
       "context": "В тикете сказано подготовить report. Вы хотите проверить, нужен ли полный отчёт.",
       "answers": [
@@ -103,6 +108,7 @@
     },
     {
       "id": "b1.clarify-requirements.recall-soon",
+      "localization": "translate",
       "prompt": "Напишите по-английски вопрос о точном значении soon.",
       "context": "В тикете: “Please update the dashboard soon.” Уточняющий вопрос: ___",
       "answers": [
@@ -121,6 +127,7 @@
     },
     {
       "id": "b1.clarify-requirements.recall-check",
+      "localization": "translate",
       "prompt": "Спросите по-английски, правильно ли вы поняли требование.",
       "context": "В тикете просят открыть отчёт команде. Вы предполагаете, что каждый участник сможет его редактировать.",
       "answers": [
@@ -134,6 +141,7 @@
     },
     {
       "id": "b1.clarify-requirements.use-deadline",
+      "localization": "translate",
       "prompt": "Напишите уточняющий вопрос по-английски.",
       "context": "В задаче сказано: “The report should be ready for review.” Вы хотите проверить, что его нужно закончить до встречи в пятницу.",
       "answers": [
@@ -147,6 +155,7 @@
     },
     {
       "id": "b1.clarify-requirements.transfer-order",
+      "localization": "translate",
       "prompt": "Уточните по-английски, какой вход имеется в виду.",
       "context": "Служба доставки пишет: “Your package will be left at the entrance.” Вы хотите проверить, что речь о главном входе в здание.",
       "answers": [
@@ -160,6 +169,7 @@
     },
     {
       "id": "b1.clarify-requirements.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What do you mean ___ “soon”?",
       "answers": [
@@ -178,6 +188,7 @@
     },
     {
       "id": "b1.clarify-requirements.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Слово friendly можно понять по-разному. Что спросить?",
       "answers": [
@@ -196,6 +207,7 @@
     },
     {
       "id": "b1.clarify-requirements.ambiguous",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The instruction is ___; it can mean two things. (Инструкция неоднозначна: её можно понять двумя способами.)",
       "answers": [
@@ -223,6 +235,7 @@
     },
     {
       "id": "b1.clarify-requirements.specify",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Could you ___ the file format? (Можете точно указать формат файла? Начните с s.)",
       "answers": [
@@ -245,6 +258,7 @@
     },
     {
       "id": "b1.clarify-requirements.vague",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The request is too ___ to start work. (Запрос слишком расплывчатый, чтобы начать работу.)",
       "answers": [
@@ -272,6 +286,7 @@
     },
     {
       "id": "b1.clarify-requirements.definition",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "What is your ___ of “urgent”? (Что для вас значит «срочно»? Начните с d.)",
       "answers": [
@@ -294,6 +309,7 @@
     },
     {
       "id": "b1.clarify-requirements.misunderstanding",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Let us avoid any ___. (Давайте избежим недоразумений.)",
       "answers": [
@@ -321,6 +337,7 @@
     },
     {
       "id": "b1.clarify-requirements.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Вы имеете в виду эту пятницу?»",
       "answers": [
@@ -341,6 +358,7 @@
     },
     {
       "id": "b1.clarify-requirements.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Do you mean ___ we need the full report?",
       "answers": [
@@ -359,6 +377,7 @@
     },
     {
       "id": "b1.clarify-requirements.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «указать точно»?",
       "answers": [
@@ -390,6 +409,7 @@
     },
     {
       "id": "b1.clarify-requirements.make-clear",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Please ___ which version you need. (Пожалуйста, чётко скажите, какая версия вам нужна.)",
       "answers": [
@@ -417,6 +437,7 @@
     },
     {
       "id": "b1.clarify-requirements.for-instance",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Do you mean a document, ___, a short report? (Вы имеете в виду документ, например, краткий отчёт? Начните с f.)",
       "answers": [
@@ -439,6 +460,7 @@
     },
     {
       "id": "b1.clarify-requirements.acceptance-criteria",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What are the ___ for this task? (Каковы критерии приёмки этой задачи?)",
       "answers": [
@@ -466,6 +488,7 @@
     },
     {
       "id": "b1.clarify-requirements.interpret",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "How should we ___ this comment? (Как нам понимать этот комментарий? Начните с i.)",
       "answers": [
@@ -488,6 +511,7 @@
     },
     {
       "id": "b1.clarify-requirements.rephrase",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ the question? (Можете перефразировать вопрос?)",
       "answers": [
@@ -515,6 +539,7 @@
     },
     {
       "id": "b1.clarify-requirements.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "What do you mean with “final”? Исправьте фразу.",
       "faulty": "What do you mean with “final”?",
@@ -531,6 +556,7 @@
     },
     {
       "id": "b1.clarify-requirements.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Вы имеете в виду, что встречу отменили?",
       "answers": [
@@ -549,6 +575,7 @@
     },
     {
       "id": "b1.clarify-requirements.spell-out",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ what you expect from us? (Можете подробно объяснить, чего вы от нас ждёте?)",
       "answers": [
@@ -576,6 +603,7 @@
     },
     {
       "id": "b1.clarify-requirements.double-check",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let me ___ the dates with the client. (Давайте я перепроверю даты с клиентом. Начните с d.)",
       "answers": [
@@ -598,6 +626,7 @@
     },
     {
       "id": "b1.clarify-requirements.level-of-detail",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What ___ do you need in the report? (Насколько подробным должен быть отчёт?)",
       "answers": [
@@ -625,6 +654,7 @@
     },
     {
       "id": "b1.clarify-requirements.nail-down",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We need to ___ the details this week. (На этой неделе нужно окончательно согласовать детали. Начните с n.)",
       "answers": [
@@ -647,6 +677,7 @@
     },
     {
       "id": "b1.clarify-requirements.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Client note: We need the new page soon. It should look modern and load fast. Please keep the old logo.\n\nWhat should stay the same? Answer with three words.",
       "answers": [
@@ -661,6 +692,7 @@
     },
     {
       "id": "b1.clarify-requirements.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Клиент пишет: «Сделайте отчёт покороче». Напишите 2 предложения, чтобы уточнить требование. Рубрика: спросите What do you mean by…? и проверьте догадку через Do you mean…?",
       "answers": [
@@ -676,6 +708,7 @@
     },
     {
       "id": "b1.clarify-requirements.precise",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I need a ___ number. (Мне нужно точное число.)",
       "answers": [
@@ -703,6 +736,7 @@
     },
     {
       "id": "b1.clarify-requirements.exact",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "What is the ___ size? (Какой точный размер? Начните с e.)",
       "answers": [
@@ -725,6 +759,7 @@
     },
     {
       "id": "b1.clarify-requirements.detail",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is there one more ___? (Есть ещё деталь?)",
       "answers": [
@@ -752,6 +787,7 @@
     },
     {
       "id": "b1.clarify-requirements.unclear",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The last point is ___. (Последний пункт неясен. Начните с u.)",
       "answers": [
@@ -774,6 +810,7 @@
     },
     {
       "id": "b1.clarify-requirements.confused",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I am ___ about the dates. (Я запутался в датах.)",
       "answers": [
@@ -801,6 +838,7 @@
     },
     {
       "id": "b1.clarify-requirements.assume-it-means",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I ___ by Friday. (Я считаю, что это значит до пятницы. Начните с a.)",
       "answers": [
@@ -823,6 +861,7 @@
     },
     {
       "id": "b1.clarify-requirements.correct-me",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please ___ if I am wrong. (Поправьте, если я ошибаюсь. Начните с c.)",
       "answers": [
@@ -845,6 +884,7 @@
     },
     {
       "id": "b1.clarify-requirements.if-i-understand-correctly",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___, you need two copies. (Если я правильно понимаю, нужно две копии.)",
       "answers": [
@@ -872,6 +912,7 @@
     },
     {
       "id": "b1.clarify-requirements.which-one",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___ do you mean? (Какой вы имеете в виду? Начните с w.)",
       "answers": [
@@ -894,6 +935,7 @@
     },
     {
       "id": "b1.clarify-requirements.what-exactly",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___ should I do? (Что именно мне сделать?)",
       "answers": [
@@ -921,6 +963,7 @@
     },
     {
       "id": "b1.clarify-requirements.go-over-again",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Can we ___ the list? (Можем ещё раз пройтись по списку? Начните с g.)",
       "answers": [
@@ -943,6 +986,7 @@
     },
     {
       "id": "b1.clarify-requirements.example-of",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Can you give an ___ the format? (Дайте пример формата.)",
       "answers": [
@@ -970,6 +1014,7 @@
     },
     {
       "id": "b1.clarify-requirements.in-what-way",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___ is it different? (Чем это отличается? Начните с i.)",
       "answers": [
@@ -992,6 +1037,7 @@
     },
     {
       "id": "b1.clarify-requirements.mean-the-same",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Do the two words ___? (Эти два слова значат одно? Начните с m.)",
       "answers": [
@@ -1014,6 +1060,7 @@
     },
     {
       "id": "b1.clarify-requirements.follow-you",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Sorry, I do not ___. (Извините, не понимаю вас.)",
       "answers": [
@@ -1041,6 +1088,7 @@
     },
     {
       "id": "b1.clarify-requirements.ask-a-follow-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "May I ___? (Можно уточнить? Начните с a.)",
       "answers": [
@@ -1063,6 +1111,7 @@
     },
     {
       "id": "b1.clarify-requirements.make-sure-of",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I want to ___ the time. (Хочу убедиться во времени.)",
       "answers": [
@@ -1090,6 +1139,7 @@
     },
     {
       "id": "b1.clarify-requirements.final-answer",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Is that your ___? (Это ваш окончательный ответ? Начните с f.)",
       "answers": [
@@ -1112,6 +1162,7 @@
     },
     {
       "id": "b1.clarify-requirements.wording",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is confusing. (Формулировка сбивает с толку.)",
       "answers": [
@@ -1139,6 +1190,7 @@
     },
     {
       "id": "b1.clarify-requirements.intention",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "What is the ___ of this rule? (Каков замысел этого правила? Начните с i.)",
       "answers": [

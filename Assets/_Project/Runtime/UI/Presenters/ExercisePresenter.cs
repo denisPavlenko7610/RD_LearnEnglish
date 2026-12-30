@@ -10,6 +10,7 @@ namespace LearnEnglish
 	internal sealed class ExercisePresenter
 	{
 		private const string PickedWordClass = "mistake-picked";
+		private const string ActiveGapClass = "gap-active";
 		private const string PictureResourcePath = "PictureChoiceArt/";
 		private const string PictureChoiceClass = "picture-choice";
 		private readonly EverydayView _view;
@@ -19,6 +20,9 @@ namespace LearnEnglish
 		private int _pickedWord = -1;
 		private readonly List<int> _placedLines = new();
 		private int[] _shownLines = Array.Empty<int>();
+		private string[] _bankWords = Array.Empty<string>();
+		private string[] _gapWords = Array.Empty<string>();
+		private int _activeGap = -1;
 
 		internal ExercisePresenter(EverydayView view)
 		{
@@ -33,10 +37,11 @@ namespace LearnEnglish
 			_view.PersonalVocabularyPresenter.CaptureNewSessionVocabulary();
 			_view.B(EverydayUi.homeButton).text = !_view.VocabularyPresenter.ReturnToVocabulary &&
 				!_view.PersonalVocabularyPresenter.ReturnToPersonalVocabulary &&
+				!_view.IsCourseLesson &&
 				_view.Session.Source == SessionPlanner.ManualPracticeSource
 					? _view.T("skipTopicButton")
 					: _view.NavigationPresenter.LessonReturnLabel();
-			bool hasSource = exercise.HasTranscript;
+			bool hasSource = exercise.HasTranscript && !_view.Session.UsesGaps;
 			_view.Show(EverydayUi.sourcePractice, hasSource);
 			_view.L(EverydayUi.sourceTranscript).text = exercise.transcript;
 			_view.L(EverydayUi.assistedStatus).text = string.Empty;
@@ -68,6 +73,7 @@ namespace LearnEnglish
 			_view.L(EverydayUi.lessonEvidence).text = _view.T(EvidenceKeyForExercise(exercise.id));
 			_view.L(EverydayUi.prompt).text = _view.Session.UsesMistake ? _view.T("mistakePrompt") :
 				_view.Session.UsesOrder ? _view.T("orderPrompt") :
+				_view.Session.UsesGaps ? _view.T("gapsPrompt") :
 				_view.Session.AlternateContext != null ? _view.T("contextReviewPrompt") :
 				_view.Session.UsesBlocks ? BlocksPrompt(exercise) :
 				exercise.HasTokens && !_view.Session.UsesAssembly ? _view.T("assemblyRecall") :
@@ -89,7 +95,7 @@ namespace LearnEnglish
 					? _view.T("pictureChoosePicture", _picture.Term)
 					: _view.T("pictureChooseWord");
 			_view.Show(EverydayUi.context, _picture == null && !_view.Session.UsesPairs && !_view.Session.UsesOrder &&
-				!string.IsNullOrEmpty(context));
+				!_view.Session.UsesGaps && !string.IsNullOrEmpty(context));
 			_view.Show(EverydayUi.pictureTextButton, listed != null);
 			if (listed != null)
 				_view.B(EverydayUi.pictureTextButton).text =
@@ -111,7 +117,8 @@ namespace LearnEnglish
 			_view.Show(EverydayUi.advanceButton, false);
 			_view.Show(EverydayUi.choices, _view.Session.UsesChoices);
 			_view.Show(EverydayUi.answerInput, !_view.Session.UsesChoices && !_view.Session.UsesTiles &&
-				!_view.Session.UsesPairs && !_view.Session.UsesMistake && !_view.Session.UsesOrder);
+				!_view.Session.UsesPairs && !_view.Session.UsesMistake && !_view.Session.UsesOrder &&
+				!_view.Session.UsesGaps);
 			_view.Show(EverydayUi.assembly, _view.Session.UsesTiles);
 			_view.Show("switchInput", _view.Session.CanSwitchInput);
 			_view.B("switchInput").text = _view.T(_view.Session.UsesBlocks ? "switchToTyping" : "switchToBlocks");
@@ -124,6 +131,7 @@ namespace LearnEnglish
 			_view.PairsPresenter.ConfigurePairs(exercise);
 			ConfigureMistake();
 			ConfigureOrder();
+			ConfigureGaps();
 			UpdateHintButton();
 			_view.L(EverydayUi.saveStatus).text = string.Empty;
 			_pictureOptions = _picture is { AskPicture: true }
@@ -303,8 +311,100 @@ namespace LearnEnglish
 				ShowAnswerFeedback(given);
 		}
 
+		private void ConfigureGaps()
+		{
+			var text = _view.Session.Gaps;
+			_view.Show("gaps", text != null);
+			_bankWords = text == null
+				? Array.Empty<string>()
+				: text.Bank.OrderBy(_ => UnityEngine.Random.value).ToArray();
+			_gapWords = new string[text?.Words.Length ?? 0];
+			_activeGap = text == null ? -1 : 0;
+			if (text == null)
+				return;
+
+			if (_bankWords.SequenceEqual(text.Bank))
+				Array.Reverse(_bankWords);
+			RenderGaps();
+		}
+
+		internal void PlaceGapWord(int index)
+		{
+			if (!_view.Session.UsesGaps || _view.Session.Answered || _activeGap < 0 || index >= _bankWords.Length ||
+				_gapWords.Contains(_bankWords[index]))
+				return;
+
+			_gapWords[_activeGap] = _bankWords[index];
+			_activeGap = Enumerable.Range(1, _gapWords.Length)
+				.Select(offset => (_activeGap + offset) % _gapWords.Length)
+				.Where(gap => _gapWords[gap] == null)
+				.DefaultIfEmpty(-1)
+				.First();
+			RenderGaps();
+			_view.FocusAndReveal(_activeGap < 0 ? _view.B(EverydayUi.checkButton) : FirstFreeGapWord());
+		}
+
+		internal void SelectGap(int index)
+		{
+			if (!_view.Session.UsesGaps || _view.Session.Answered || index >= _gapWords.Length)
+				return;
+
+			_gapWords[index] = null;
+			_activeGap = index;
+			RenderGaps();
+			_view.FocusAndReveal(FirstFreeGapWord());
+		}
+
+		private Button FirstFreeGapWord() => _view.GapWordButtons.First(button => button.enabledSelf);
+
+		private void RenderGaps()
+		{
+			var text = _view.Session.Gaps;
+			string[] placed = _gapWords.ToArray();
+			int active = _activeGap;
+			LessonText.Set(_view.L("gapText"), palette => LessonTextMarkup.Gaps(text, placed, active, palette));
+			for (int i = 0; i < _view.GapSlotButtons.Length; i++)
+			{
+				var slot = _view.GapSlotButtons[i];
+				bool used = i < placed.Length;
+				slot.EnableInClassList(EverydayView.Hidden, !used);
+				slot.EnableInClassList(ActiveGapClass, i == active);
+				if (used)
+					slot.text = _view.T("gapsSlot", i + 1, placed[i] ?? "…");
+			}
+			for (int i = 0; i < _view.GapWordButtons.Length; i++)
+			{
+				var word = _view.GapWordButtons[i];
+				bool used = i < _bankWords.Length;
+				word.EnableInClassList(EverydayView.Hidden, !used);
+				word.SetEnabled(used && active >= 0 && !placed.Contains(_bankWords[i]));
+				if (used)
+					word.text = _bankWords[i];
+			}
+			_view.B(EverydayUi.checkButton).SetEnabled(active < 0);
+		}
+
+		private void CheckGaps()
+		{
+			if (_view.Busy || _view.Session.Answered)
+				return;
+
+			if (_view.Session.SubmitGaps(_gapWords, _view.Clock.UtcNow))
+				ShowAnswerFeedback(string.Join(" ", _gapWords));
+		}
+
+		private string GivenGapWords()
+		{
+			string[] expected = _view.Session.Gaps.Words;
+			return string.Join(" · ", _gapWords.Select((word, i) =>
+				_view.T("gapsSlot", i + 1, word == expected[i] ? word : "<b><u>" + word + "</u></b>")));
+		}
+
 		private string ExpectedText()
 		{
+			if (_view.Session.UsesGaps)
+				return _view.T("gapsExpected", LessonTextMarkup.FilledGaps(_view.Session.Gaps));
+
 			var exercise = _view.Session.Current;
 			var order = ConversationOrder.For(exercise);
 			return _view.Session.UsesOrder
@@ -377,7 +477,14 @@ namespace LearnEnglish
 		{
 			if (_view.Session.UsesOrder)
 			{
-				ShowOrderHint();
+				ShowSingleHint(_view.T("orderHint", PlainText(_view.Session.Order.Lines[0])));
+				return;
+			}
+
+			if (_view.Session.UsesGaps)
+			{
+				int gap = Math.Max(_activeGap, 0);
+				ShowSingleHint(_view.T("gapsHint", gap + 1, _view.Session.Gaps.Words[gap]));
 				return;
 			}
 
@@ -409,11 +516,11 @@ namespace LearnEnglish
 			UpdateHintButton();
 		}
 
-		private void ShowOrderHint()
+		private void ShowSingleHint(string text)
 		{
 			_view.Session.UseHint();
 			_view.L(EverydayUi.referenceTitle).text = _view.T("hintTitle");
-			_view.L(EverydayUi.referenceText).text = _view.T("orderHint", PlainText(_view.Session.Order.Lines[0]));
+			_view.L(EverydayUi.referenceText).text = text;
 			ShowReferenceRule(false);
 			_view.L(EverydayUi.assistedStatus).text = _view.T("assisted");
 			_view.Show(EverydayUi.reference, true);
@@ -458,7 +565,8 @@ namespace LearnEnglish
 				2 => "hintButtonWordBank",
 				_ => "hintButtonModel"
 			};
-			_view.B(EverydayUi.hintButton).text = _view.T(_view.Session.UsesOrder ? "hintTitle" : key);
+			_view.B(EverydayUi.hintButton).text = _view.T(
+				_view.Session.UsesOrder || _view.Session.UsesGaps ? "hintTitle" : key);
 		}
 
 
@@ -580,6 +688,12 @@ namespace LearnEnglish
 				return;
 			}
 
+			if (_view.Session.UsesGaps)
+			{
+				CheckGaps();
+				return;
+			}
+
 			if (_view.Session.UsesMistake)
 			{
 				CheckMistake();
@@ -649,7 +763,7 @@ namespace LearnEnglish
 
 		private void ShowExplanation()
 		{
-			_view.Show(EverydayUi.explanation, !_view.Session.UsesOrder);
+			_view.Show(EverydayUi.explanation, !_view.Session.UsesOrder && !_view.Session.UsesGaps);
 			string explanation = _view.Session.AlternateContext?.explanation ?? _view.Session.Current.explanation;
 			LessonText.Set(_view.L(EverydayUi.explanation),
 				palette => LessonTextMarkup.Mixed(explanation, palette));
@@ -666,6 +780,12 @@ namespace LearnEnglish
 			if (outcome == AnswerOutcome.NeedsSelfCheck)
 			{
 				_view.L(EverydayUi.givenAnswer).text = _view.T("givenAnswer", PlainText(given.Trim()));
+				return;
+			}
+
+			if (_view.Session.UsesGaps)
+			{
+				_view.L(EverydayUi.givenAnswer).text = _view.T("givenAnswer", GivenGapWords());
 				return;
 			}
 

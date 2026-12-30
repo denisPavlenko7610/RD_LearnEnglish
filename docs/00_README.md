@@ -7,6 +7,7 @@ The core route targets A1-B2, and C1 is an optional preview.
 |---|---|
 | Product, curriculum and feedback rules | [GDD](02_GDD.md) |
 | Learning evidence and review scheduling | [Learning design](03_LEARNING_DESIGN.md) |
+| Topics by adventure season | [Season plan](SEASON_PLAN.md) |
 | Lesson format and authoring workflow | [Content specification](04_CONTENT_SPEC.md) and [templates](CONTENT_AUTHORING_TEMPLATES.md) |
 | Intended A1-B2 outcomes and their gaps | [Course outcome matrix](COURSE_OUTCOME_MATRIX.md) |
 | Screens, navigation and interaction | [UX and UI](05_UX_UI.md) |

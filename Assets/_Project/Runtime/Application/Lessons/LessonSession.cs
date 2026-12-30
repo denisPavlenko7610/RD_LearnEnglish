@@ -106,16 +106,27 @@ namespace LearnEnglish
 					: CardFormatPolicy.NeedsScaffolding(Profile.items.SingleOrDefault(x => x.id == Current.id));
 			}
 		}
-		public bool UsesOrder => !_forceTypedRecall && Current != null &&
+		public bool UsesOrder => !_forceTypedRecall &&
+			Current != null &&
 			CardFormatPolicy.UsesOrder(Current, CurrentSkillStep?.mode, NeedsScaffolding);
 		public ConversationOrder Order => UsesOrder ? ConversationOrder.For(Current) : null;
-		public bool UsesChoices => !_forceTypedRecall && Current != null && !UsesOrder &&
+		public bool UsesGaps => !_forceTypedRecall &&
+			Current != null &&
+			CardFormatPolicy.UsesGaps(Current, CurrentSkillStep?.mode, NeedsScaffolding);
+		public GappedText Gaps => UsesGaps ? GappedText.For(Current) : null;
+		public bool UsesChoices => !_forceTypedRecall &&
+			Current != null &&
+			!UsesOrder &&
+			!UsesGaps &&
 			CardFormatPolicy.UsesChoices(Current, CurrentSkillStep?.mode, NeedsScaffolding);
-		public bool UsesAssembly => !_forceTypedRecall && Current != null &&
+		public bool UsesAssembly => !_forceTypedRecall &&
+			Current != null &&
 			CardFormatPolicy.UsesAssembly(Current, CurrentSkillStep?.mode, NeedsScaffolding);
-		public bool UsesPairs => !_forceTypedRecall && Current != null &&
+		public bool UsesPairs => !_forceTypedRecall &&
+			Current != null &&
 			CardFormatPolicy.UsesPairs(Current, CurrentSkillStep?.mode, NeedsScaffolding);
-		public bool UsesMistake => !_forceTypedRecall && Current != null &&
+		public bool UsesMistake => !_forceTypedRecall &&
+			Current != null &&
 			CardFormatPolicy.UsesMistake(Current, CurrentSkillStep?.mode, NeedsScaffolding);
 		public SentenceMistake Mistake => UsesMistake ? SentenceMistake.For(Current) : null;
 		public AnswerBlocks Blocks { get; private set; }
@@ -123,26 +134,37 @@ namespace LearnEnglish
 		public bool UsesTiles => UsesAssembly || UsesBlocks;
 		public bool CanSwitchInput => Blocks != null && State == LessonSessionState.Presenting;
 		public bool PrefersTyping { get; set; }
-		private bool TypesAnswer => !UsesChoices && !UsesTiles && !UsesPairs && !UsesMistake && !UsesOrder;
+		private bool TypesAnswer => !UsesChoices &&
+			!UsesTiles &&
+			!UsesPairs &&
+			!UsesMistake &&
+			!UsesOrder &&
+			!UsesGaps;
 		private string CurrentEvidenceKind
 		{
 			get
 			{
-				if (Current != null && Current.HasTranscript && !IsColdRecall)
+				if (Current != null && Current.HasTranscript && !IsColdRecall && !UsesGaps)
 					return EvidenceChannel.Reading;
 
-				return UsesChoices || UsesPairs || UsesMistake || UsesOrder
+				return UsesChoices || UsesPairs || UsesMistake || UsesOrder || UsesGaps
 					? EvidenceChannel.Choice
 					: UsesTiles || _blocksSeen
 						? EvidenceChannel.Assembly
 						: EvidenceChannel.Writing;
 			}
 		}
+
 		public int PendingCount(DateTime utcNow)
 		{
-			var availableExerciseIds = new HashSet<string>(_curriculum.Exercises.Select(exercise => exercise.id), StringComparer.Ordinal);
+			var availableExerciseIds = new HashSet<string>(
+				_curriculum.Exercises.Select(exercise => exercise.id),
+				StringComparer.Ordinal
+			);
 			return Profile.items.Count(item => availableExerciseIds.Contains(item.id) &&
-				!_mappedExerciseIds.Contains(item.id) && LearningPolicy.NeedsReview(item, utcNow)) +
+					!_mappedExerciseIds.Contains(item.id) &&
+					LearningPolicy.NeedsReview(item, utcNow)
+				) +
 				(_skillProfile?.skills?.Count(progress => ReviewPolicy.NeedsReview(progress, utcNow)) ?? 0);
 		}
 
@@ -482,14 +504,19 @@ namespace LearnEnglish
 
 		public bool Submit(string answer, DateTime utcNow)
 		{
-			if (State != LessonSessionState.Presenting || Current == null || string.IsNullOrWhiteSpace(answer) ||
-				UsesMistake || UsesOrder)
+			if (State != LessonSessionState.Presenting ||
+				Current == null ||
+				string.IsNullOrWhiteSpace(answer) ||
+				UsesMistake ||
+				UsesOrder ||
+				UsesGaps)
 				return false;
 
 			bool writesAnswer = CurrentEvidenceKind != EvidenceChannel.Reading && (TypesAnswer || UsesBlocks);
 			AnswerEvaluation evaluation;
-			if (writesAnswer && (Current.openResponse ||
-				(TypesAnswer && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))))
+			if (writesAnswer &&
+				(Current.openResponse ||
+					(TypesAnswer && (Current.IsOpenResponse || CurrentIsPersonalVocabulary))))
 				evaluation = AnswerEvaluator.EvaluateOpenResponse(answer, Current.answers, CurrentEvidenceKind);
 			else if (writesAnswer && TypesAnswer)
 				evaluation = AnswerEvaluator.EvaluateTypedRecall(answer, Current.answers, CurrentEvidenceKind);
@@ -546,6 +573,20 @@ namespace LearnEnglish
 			return Record(
 				new AnswerEvaluation(
 					Order.IsCorrect(order) ? AnswerOutcome.Correct : AnswerOutcome.Incorrect,
+					CurrentEvidenceKind
+				),
+				utcNow
+			);
+		}
+
+		public bool SubmitGaps(IReadOnlyList<string> words, DateTime utcNow)
+		{
+			if (State != LessonSessionState.Presenting || Current == null || !UsesGaps || !Gaps.IsComplete(words))
+				return false;
+
+			return Record(
+				new AnswerEvaluation(
+					Gaps.IsCorrect(words) ? AnswerOutcome.Correct : AnswerOutcome.Incorrect,
 					CurrentEvidenceKind
 				),
 				utcNow
@@ -1119,6 +1160,22 @@ namespace LearnEnglish
 			}
 
 			SetPlanExercise(utcNow, _planSteps[_planIndex].isRepair);
+		}
+
+		public async Awaitable SetCoursePositionAsync(Unit unit, string startLevel = null)
+		{
+			if (State != LessonSessionState.Ready ||
+				CheckpointUnavailable ||
+				LastCheckpoint != null ||
+				_checkpoints.Saving)
+				throw new InvalidOperationException("The course position cannot change during a session.");
+
+			var snapshot = Profile.Copy();
+			snapshot.courseUnit = unit.id;
+			if (startLevel != null)
+				snapshot.courseStartLevel = startLevel;
+			await _checkpoints.SaveProfileAsync(snapshot, null);
+			Profile = snapshot;
 		}
 
 		public async Awaitable PersistAsync(double activeSeconds = 0d)

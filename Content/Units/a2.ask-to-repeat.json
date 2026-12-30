@@ -1,5 +1,6 @@
 {
   "id": "a2.ask-to-repeat",
+  "localization": "translate",
   "level": "A2",
   "title": "Попросить повторить",
   "goal": "Попросить собеседника повторить сказанное или говорить немного медленнее.",
@@ -18,6 +19,7 @@
   "exercises": [
     {
       "id": "a2.ask-to-repeat.recognition.address",
+      "localization": "translate",
       "prompt": "Что означает эта вежливая просьба?",
       "context": "At a reception desk, you did not hear the street name in an address. You ask: “Could you say that again, please?”",
       "answers": [
@@ -36,6 +38,7 @@
     },
     {
       "id": "a2.ask-to-repeat.assembly.address",
+      "localization": "translate",
       "prompt": "Соберите вежливую просьбу из слов.",
       "context": "Вы не расслышали номер дома, который назвали на стойке регистрации. Попросите повторить.",
       "answers": [
@@ -57,6 +60,7 @@
     },
     {
       "id": "a2.ask-to-repeat.recall.address",
+      "localization": "translate",
       "prompt": "Напишите просьбу по-английски.",
       "context": "На стойке регистрации вам быстро назвали адрес и номер дома. Попросите повторить номер немного медленнее.",
       "answers": [
@@ -72,6 +76,7 @@
     },
     {
       "id": "a2.ask-to-repeat.recognition.colleague",
+      "localization": "translate",
       "prompt": "Что именно вы просите сделать?",
       "context": "During a video call, your colleague gives the next steps very quickly. You ask: “Could you speak a bit more slowly, please?”",
       "answers": [
@@ -90,6 +95,7 @@
     },
     {
       "id": "a2.ask-to-repeat.assembly.colleague",
+      "localization": "translate",
       "prompt": "Соберите просьбу к коллеге.",
       "context": "Коллега быстро перечисляет шаги на видеозвонке. Попросите его говорить немного медленнее.",
       "answers": [
@@ -113,6 +119,7 @@
     },
     {
       "id": "a2.ask-to-repeat.recall.colleague",
+      "localization": "translate",
       "prompt": "Напишите просьбу по-английски.",
       "context": "Во время рабочего созвона коллега быстро назвал время встречи. Попросите повторить его медленнее.",
       "answers": [
@@ -125,6 +132,44 @@
       "explanation": "В новом рабочем контексте вы используете просьбу повторить информацию и замедлить речь.",
       "lesson": 1,
       "stage": "recall"
+    },
+    {
+      "id": "a2.ask-to-repeat.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В музее Tom быстро назвал номер зала, но вы его не расслышали. Как вежливо попросить повторить номер?",
+      "answers": [
+        "Could you repeat the gallery number, please?"
+      ],
+      "options": [
+        "Could you repeat the gallery number, please?",
+        "Could you tell me where the café is, please?",
+        "Could you turn the volume up, please?",
+        "Could you call the museum tomorrow, please?"
+      ],
+      "hint": "Попросите повторить именно ту информацию, которую вы не расслышали.",
+      "explanation": "Нужно повторить номер зала; остальные реплики спрашивают дорогу, меняют громкость или предлагают другой звонок.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.ask-to-repeat.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "На стойке станции Maya произносит название улицы, но вы не поняли, как оно пишется. Что вежливо спросить?",
+      "answers": [
+        "Could you spell the street name, please?"
+      ],
+      "options": [
+        "Could you spell the street name, please?",
+        "Could you repeat the bus time, please?",
+        "Could you tell me when the station closes, please?",
+        "Could you speak more loudly, please?"
+      ],
+      "hint": "Уточните написание названия, которое уже услышали.",
+      "explanation": "Вам нужно узнать написание названия улицы; другие варианты относятся ко времени автобуса, часам работы или громкости.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ]
 }

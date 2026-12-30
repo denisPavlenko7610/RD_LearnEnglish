@@ -1,5 +1,6 @@
 {
   "id": "a2.phrasal-morning",
+  "localization": "translate",
   "level": "A2",
   "title": "Проснуться, встать и выйти",
   "goal": "Различать wake up, get up и head out.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.phrasal-morning.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I hear the alarm at six, but I stay in bed. At six I ___.",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a2.phrasal-morning.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "I wake up at six, but I don’t ___ until seven. (Use two words for getting out of bed.)",
       "answers": [
@@ -48,6 +51,7 @@
     },
     {
       "id": "a2.phrasal-morning.03",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I get up at six, but I stay in bed until seven. Replace get up with the phrase for waking.",
       "faulty": "I get up at six, but I stay in bed until seven.",
@@ -62,6 +66,7 @@
     },
     {
       "id": "a2.phrasal-morning.04",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Нам нужно скоро выходить. Используйте head out.",
       "answers": [
@@ -83,8 +88,9 @@
     },
     {
       "id": "a2.phrasal-morning.head-out",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "It is eight o’clock. We should ___. (Уже восемь. Нам пора выходить.)",
+      "context": "It is eight o’clock, the taxi is waiting outside, and our bags are ready. We should ___. (Уже восемь. Нам пора выходить.)",
       "answers": [
         "head out"
       ],
@@ -110,6 +116,7 @@
     },
     {
       "id": "a2.phrasal-morning.get-dressed",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I take a shower and then I ___. (Я принимаю душ, потом одеваюсь. Два слова с get.)",
       "answers": [
@@ -132,8 +139,9 @@
     },
     {
       "id": "a2.phrasal-morning.get-ready",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "I need half an hour to ___ for work. (Мне нужно полчаса, чтобы собраться на работу.)",
+      "context": "I need half an hour to ___ for work: I choose my clothes, pack my bag, and check I have everything.",
       "answers": [
         "get ready"
       ],
@@ -141,7 +149,7 @@
         "get ready",
         "brush your teeth",
         "walk the dog",
-        "have a shower"
+        "make the bed"
       ],
       "hint": "Перед выходом на работу проверьте, что ничего не забыли.",
       "explanation": "Get ready — собраться, приготовиться: get ready for work.",
@@ -159,6 +167,7 @@
     },
     {
       "id": "a2.phrasal-morning.turn-on",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please ___ the lights. It is dark. (Включите свет. Темно. Два слова с turn.)",
       "answers": [
@@ -181,6 +190,7 @@
     },
     {
       "id": "a2.phrasal-morning.sleep-in",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "On Sundays I ___ until nine. (По воскресеньям я сплю до девяти.)",
       "answers": [
@@ -208,6 +218,7 @@
     },
     {
       "id": "a2.phrasal-morning.set-an-alarm",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I always ___ for six o’clock. (Я всегда завожу будильник на шесть. Три слова с set.)",
       "answers": [
@@ -232,15 +243,16 @@
     },
     {
       "id": "a2.phrasal-morning.make-the-bed",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "I get up and ___ every morning. (Я встаю и застилаю постель каждое утро.)",
+      "context": "I get up and ___ in the bedroom before breakfast, so the sheets and pillows are neat.",
       "answers": [
         "make the bed"
       ],
       "options": [
         "make the bed",
         "get dressed",
-        "bills included",
+        "have a shower",
         "set an alarm"
       ],
       "hint": "После подъёма спальня не должна оставаться в беспорядке.",
@@ -259,6 +271,7 @@
     },
     {
       "id": "a2.phrasal-morning.brush-your-teeth",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Don’t forget to ___ before bed. (Не забудьте почистить зубы перед сном. Три слова с brush.)",
       "answers": [
@@ -281,8 +294,9 @@
     },
     {
       "id": "a2.phrasal-morning.have-a-shower",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "I ___ before work. (Я принимаю душ перед работой.)",
+      "context": "I ___ before work, after I turn on the hot water and wash my hair.",
       "answers": [
         "have a shower",
         "take a shower"
@@ -291,7 +305,7 @@
         "have a shower",
         "walk the dog",
         "set an alarm",
-        "get ready"
+        "make the bed"
       ],
       "hint": "Перед работой выберите утреннюю процедуру, которой нужна горячая вода.",
       "explanation": "Have a shower — принять душ. Допустим и вариант take a shower.",
@@ -309,6 +323,7 @@
     },
     {
       "id": "a2.phrasal-morning.lock-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please ___ when you leave the office. (Пожалуйста, заприте всё, когда будете уходить из офиса. Два слова с lock.)",
       "answers": [
@@ -331,6 +346,7 @@
     },
     {
       "id": "a2.phrasal-morning.drop-off",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I ___ my daughter at school at eight. (Я отвожу дочь в школу в восемь.)",
       "answers": [
@@ -358,6 +374,7 @@
     },
     {
       "id": "a2.phrasal-morning.run-late",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "If you ___, please send me a message. (Если вы опаздываете, напишите мне. Два слова с run.)",
       "answers": [
@@ -380,6 +397,7 @@
     },
     {
       "id": "a2.phrasal-morning.leave-for",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We ___ the airport at five. (Мы выезжаем в аэропорт в пять.)",
       "answers": [
@@ -407,6 +425,7 @@
     },
     {
       "id": "a2.phrasal-morning.oversleep",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I am afraid I will ___ tomorrow. (Боюсь, что я просплю завтра. Начните с o.)",
       "answers": [
@@ -429,8 +448,9 @@
     },
     {
       "id": "a2.phrasal-morning.05",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "On Sunday I do not have to get up early. I can ___.",
+      "context": "On Sunday I do not have to get up early. I can ___ until nine.",
       "answers": [
         "sleep in"
       ],
@@ -447,8 +467,9 @@
     },
     {
       "id": "a2.phrasal-morning.06",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "It is time to go. Let’s ___.",
+      "context": "Our bags are ready, and we are standing by the front door. It is time to go. Let’s ___.",
       "answers": [
         "head out"
       ],
@@ -465,6 +486,7 @@
     },
     {
       "id": "a2.phrasal-morning.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "По воскресеньям я сплю подольше. Начните с On Sundays.",
       "answers": [
@@ -478,6 +500,7 @@
     },
     {
       "id": "a2.phrasal-morning.08",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Мне нужно полчаса, чтобы собраться.»",
       "answers": [
@@ -501,6 +524,7 @@
     },
     {
       "id": "a2.phrasal-morning.09",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Я заправляю постель каждое утро.»",
       "answers": [
@@ -522,6 +546,7 @@
     },
     {
       "id": "a2.phrasal-morning.10",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Anna wakes up at six, but she does not get up until half past six. She gets dressed, has breakfast and heads out at seven thirty.\n\nWhat time does Anna head out? Write the time in digits, for example 7:30.",
       "answers": [
@@ -536,6 +561,7 @@
     },
     {
       "id": "a2.phrasal-morning.get-out-of-bed",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I could hear the alarm but did not want to ___. (вылезти из постели)",
       "answers": [
@@ -563,6 +589,7 @@
     },
     {
       "id": "a2.phrasal-morning.roll-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I need to ___ my sleeves before I wash the dishes. (закатать, свернуть вверх)",
       "answers": [
@@ -585,6 +612,7 @@
     },
     {
       "id": "a2.phrasal-morning.rinse-out",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Could you ___ the cup after breakfast? (прополоскать изнутри)",
       "answers": [
@@ -612,6 +640,7 @@
     },
     {
       "id": "a2.phrasal-morning.tidy-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I need to ___ before I go to work. (прибраться)",
       "answers": [
@@ -634,19 +663,20 @@
     },
     {
       "id": "a2.phrasal-morning.pack-up",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "It is time to ___ and go home. (собрать вещи перед уходом)",
+      "context": "The meeting has ended. My colleagues will lock the office; my laptop, notebook and charger are still on the desk for me to put in my bag before I go home. It is time to ___. (собрать вещи перед уходом)",
       "answers": [
         "pack up"
       ],
       "options": [
         "pack up",
         "lock up",
-        "tidy up",
+        "get dressed",
         "drop off"
       ],
-      "hint": "Рабочий день окончен — проверьте, что на столе ничего не осталось.",
-      "explanation": "Pack up — собрать вещи перед уходом. It is time to pack up and go home.",
+      "hint": "Соберите ноутбук и записи со стола в сумку перед уходом.",
+      "explanation": "Pack up — собрать вещи перед уходом. The laptop and notes are still on the desk, so it is time to pack up.",
       "vocabularyTerm": "pack up",
       "vocabularyMeaning": "собрать вещи перед уходом",
       "vocabularyKind": "phrasal",
@@ -661,6 +691,7 @@
     },
     {
       "id": "a2.phrasal-morning.go-back",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I left my phone at home and had to ___. (вернуться туда, откуда ушли)",
       "answers": [
@@ -683,6 +714,7 @@
     },
     {
       "id": "a2.phrasal-morning.rush-out",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I had to ___ before I could finish my coffee. (выбежать в спешке)",
       "answers": [
@@ -710,6 +742,7 @@
     },
     {
       "id": "a2.phrasal-morning.warm-up",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "You should ___ before you run. (разогреться перед нагрузкой)",
       "answers": [
@@ -732,19 +765,20 @@
     },
     {
       "id": "a2.phrasal-morning.comb-your-hair",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "There is a mirror if you need to ___. (расчесать волосы)",
+      "context": "The wind has tangled your hair. There is a comb on the table if you need to ___. (расчесать волосы)",
       "answers": [
         "comb your hair"
       ],
       "options": [
         "comb your hair",
-        "get ready",
+        "brush your teeth",
         "set an alarm",
         "run late"
       ],
-      "hint": "У зеркала проверьте аккуратность отдельных прядей.",
-      "explanation": "Comb your hair — расчесать волосы. There is a mirror if you need to comb your hair.",
+      "hint": "После ветра выровняйте спутанные пряди расчёской.",
+      "explanation": "Comb your hair — расчесать волосы. The wind has tangled your hair, so use a comb.",
       "vocabularyTerm": "comb your hair",
       "vocabularyMeaning": "расчесать волосы",
       "vocabularyKind": "expressions",
@@ -759,6 +793,7 @@
     },
     {
       "id": "a2.phrasal-morning.grab-a-bite",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We can ___ before the train leaves. (быстро перекусить)",
       "answers": [
@@ -781,8 +816,9 @@
     },
     {
       "id": "a2.phrasal-morning.walk-the-dog",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
-      "context": "I need to ___ before breakfast. (выгулять собаку)",
+      "context": "I need to ___ before breakfast; the dog needs a short walk before I leave.",
       "answers": [
         "walk the dog"
       ],
@@ -808,6 +844,7 @@
     },
     {
       "id": "a2.phrasal-morning.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "My alarm did not ring and I missed the bus. I ___.",
       "answers": [
@@ -826,6 +863,7 @@
     },
     {
       "id": "a2.phrasal-morning.12",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We are leaving now. Remember to ___ before you go. (Запереть помещение, два слова.)",
       "answers": [
@@ -844,6 +882,7 @@
     },
     {
       "id": "a2.phrasal-morning.13",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I need to get dress before breakfast. Замените dress.",
       "faulty": "I need to get dress before breakfast.",
@@ -858,6 +897,7 @@
     },
     {
       "id": "a2.phrasal-morning.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Jo sets her alarm for 6:15 but stays in bed until 6:30. At 6:40 she takes the dog out.\n\nWhen does Jo get up? Write the time in digits.",
       "answers": [
@@ -872,6 +912,7 @@
     },
     {
       "id": "a2.phrasal-morning.15",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Where do I drop Kim off? Use two words.",
       "answers": [
@@ -881,11 +922,14 @@
       "hint": "Drop off — подвезти и высадить.",
       "explanation": "Утром Ким высаживают у библиотеки, а в шесть забирают.",
       "transcript": "Lift share note: I drop Kim off at the library before I drive to work. I pick her up at six. We both live near the station, so it is easy to share a lift in the morning. On Friday we will leave a little earlier because there is work on the road.",
+      "gaps": ["drop", "pick", "live", "easy", "leave"],
+      "gapDistractors": ["easily"],
       "lesson": 6,
       "stage": "use"
     },
     {
       "id": "a2.phrasal-morning.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Анна выключила будильник и снова уснула. Что она скажет?",
       "answers": [
@@ -904,6 +948,7 @@
     },
     {
       "id": "a2.phrasal-morning.16",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "What did Mark pack? Use two words.",
       "answers": [
@@ -918,6 +963,7 @@
     },
     {
       "id": "a2.phrasal-morning.17",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Pool notice: Please warm up before you enter the water. Leave your outdoor shoes in the changing room.\n\nWhat should you do before entering the water? Use two words.",
       "answers": [
@@ -931,6 +977,7 @@
     },
     {
       "id": "a2.phrasal-morning.18",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Pottery workshop: Pack up at 5:45. The caretaker will lock up at six. The front door will close then.\n\nWhen will the caretaker lock up? Write the time in digits.",
       "answers": [
@@ -947,6 +994,7 @@
     },
     {
       "id": "a2.phrasal-morning.19",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Сообщите соседу: «Я выхожу на работу в восемь». Используйте leave for и eight.",
       "answers": [
@@ -960,6 +1008,7 @@
     },
     {
       "id": "a2.phrasal-morning.20",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите себе напоминание: «Поставь будильник на семь». Начните с Set.",
       "answers": [
@@ -974,6 +1023,7 @@
     },
     {
       "id": "a2.phrasal-morning.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «заправить постель»?",
       "answers": [
@@ -1005,6 +1055,7 @@
     },
     {
       "id": "a2.phrasal-morning.21",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "По пути на тренировку вы забыли ключи. Напишите другу: «Мне нужно вернуться». Используйте go back.",
       "answers": [
@@ -1019,6 +1070,7 @@
     },
     {
       "id": "a2.phrasal-morning.22",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "После утренней уборки вы уходите из общей мастерской. Напишите: «Я запру помещение». Используйте lock up и полную форму I will.",
       "answers": [
@@ -1033,6 +1085,7 @@
     },
     {
       "id": "a2.phrasal-morning.23",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Ответьте за Сэма: «Мне нужно собрать вещи». Начните с I need to, используйте pack up.",
       "answers": [
@@ -1047,6 +1100,7 @@
     },
     {
       "id": "a2.phrasal-morning.24",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "На групповом выезде организатор пишет: “Please be ready by 7:20.” Передайте группе крайнее время готовности. Используйте We need to be ready и 7:20.",
       "answers": [

@@ -642,8 +642,6 @@ Button:disabled {
 }
 
 
-
-
 .intro .eyebrow {
     background-color: var(--accent-soft);
     border-radius: 12px;
@@ -1127,6 +1125,25 @@ Button:disabled {
     margin: 6px 8px;
 }
 
+.gap-text {
+    margin-bottom: 10px;
+    white-space: normal;
+}
+
+.assembly Button.gap-slot {
+    background-color: transparent;
+    border-color: var(--line);
+}
+
+.assembly Button.gap-slot.gap-active, .assembly Button.gap-slot.gap-active:hover {
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+.gap-bank {
+    margin-top: 8px;
+}
+
 .assembly #assemblyUndo {
     align-self: flex-start;
 }
@@ -1398,16 +1415,29 @@ Button:disabled {
 .choice-picture {
     width: 72px;
     height: 72px;
-    margin-bottom: 24px;
+    margin-bottom: 32px;
     align-self: center;
     flex-shrink: 0;
 }
 
 .choices Button.picture-choice {
-    min-height: 124px;
+    min-height: 168px;
+    padding: 52px 8px 12px;
     align-items: center;
     justify-content: center;
     -unity-text-align: lower-center;
+}
+
+.choices Button.picture-choice .option-number {
+    top: 8px;
+    left: 8px;
+    translate: 0 0;
+}
+
+.choices Button.picture-choice .answer-feedback-cue {
+    top: 8px;
+    right: 8px;
+    bottom: auto;
 }
 
 .picture-vocabulary-term {
@@ -1480,7 +1510,8 @@ Button:disabled {
 }
 
 .personal-vocabulary-toolbar TextField {
-    min-width: 240px;
+    flex-basis: 240px;
+    min-width: 0;
     flex-grow: 1;
 }
 
@@ -2185,6 +2216,8 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .progress-legend-item {
+    flex-basis: 240px;
+    flex-shrink: 1;
     min-width: 0;
 }
 
@@ -5110,7 +5143,8 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .choices Button {
-    min-width: 240px;
+    flex-basis: 240px;
+    min-width: 0;
 }
 
 .compact .look-race .subject-name {
@@ -5212,7 +5246,8 @@ TextField:focus .unity-text-field__input {
 }
 
 .compact .tool-button {
-    flex-basis: 45%;
+    flex-basis: 240px;
+    min-width: 0;
 }
 
 .tool-name, .tool-note {
@@ -5370,9 +5405,10 @@ TextField:focus .unity-text-field__input {
     flex-shrink: 0;
     flex-basis: auto;
     width: auto;
-    height: 76px;
-    padding-top: 4px;
-    padding-bottom: 4px;
+    height: auto;
+    min-height: 76px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .adventure-stage {
@@ -5908,4 +5944,58 @@ TextField:focus .unity-text-field__input {
 .assembly Button.word-token.mistake-picked, .assembly Button.word-token.mistake-picked:hover {
     background-color: var(--accent-soft);
     border-color: var(--accent);
+}
+
+.course-roadmap-strip {
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+}
+
+.course-roadmap-strip > .course-roadmap-row {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    max-width: 49%;
+    margin: 3px;
+    padding: 8px 10px;
+}
+
+.course-roadmap-strip .roadmap-unit-title {
+    flex-basis: auto;
+    width: 100%;
+}
+
+.course-roadmap-strip #roadmapUnitLevel, .course-roadmap-strip #roadmapUnitLevelSecond {
+    display: none;
+}
+
+.course-roadmap-strip .roadmap-unit-current {
+    white-space: normal;
+}
+
+.course-roadmap-strip > .placed-route {
+    border-left-width: 3px;
+    border-left-color: var(--ok);
+}
+
+.course-start-levels {
+    margin: 6px 0;
+}
+
+.course-roadmap-strip .roadmap-unit-title,
+.course-roadmap-strip .roadmap-unit-current {
+    margin-left: 0;
+}
+
+.course-roadmap-strip .roadmap-unit-current {
+    max-width: 100%;
+}
+
+.course-roadmap-strip .roadmap-unit-tally {
+    width: auto;
+}
+
+.course-roadmap-strip .roadmap-unit-bar {
+    margin-right: 6px;
 }

@@ -1,5 +1,6 @@
 {
   "id": "a2.phone-calls",
+  "localization": "translate",
   "level": "A2",
   "title": "Позвонить и уточнить информацию",
   "goal": "Начать короткий звонок, назвать его цель и переспросить важную деталь.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.phone-calls.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "You are calling a class organiser. What is a clear way to state your purpose?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a2.phone-calls.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "Could you ___ the start time, please? I did not hear it.",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "a2.phone-calls.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Можно поговорить с организатором занятия?»",
       "answers": [
@@ -65,6 +69,7 @@
     },
     {
       "id": "a2.phone-calls.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Message from the community centre: The Saturday class now starts at 6:30 p.m. Please call if you cannot attend.\n\nWhat time does the class start now? Write the time in digits.",
       "answers": [
@@ -80,6 +85,7 @@
     },
     {
       "id": "a2.phone-calls.05",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Спросите, осталось ли место в субботней группе.",
       "answers": [
@@ -96,6 +102,7 @@
     },
     {
       "id": "a2.phone-calls.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы звоните в общественный центр узнать о занятии в субботу. Кратко объясните причину звонка.",
       "answers": [
@@ -111,6 +118,7 @@
     },
     {
       "id": "a2.phone-calls.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Не могли бы вы перезвонить после пяти?",
       "answers": [
@@ -125,6 +133,7 @@
     },
     {
       "id": "a2.phone-calls.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы звоните в библиотеку узнать время закрытия сегодня. Попросите назвать время.",
       "answers": [
@@ -141,6 +150,44 @@
       },
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "a2.phone-calls.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "Вы звоните в мастерскую, и Leo отвечает. Вы хотите узнать, работает ли она в субботу. Как начать звонок?",
+      "answers": [
+        "I'm calling to ask about your Saturday opening hours."
+      ],
+      "options": [
+        "I'm calling to ask about your Saturday opening hours.",
+        "I'm calling to ask whether my library card is ready.",
+        "Could you tell me how to get to the workshop?",
+        "Could I speak to the manager about my order?"
+      ],
+      "hint": "Кратко назовите тему звонка, а не задавайте вопрос о другом.",
+      "explanation": "Звонок нужен, чтобы уточнить часы работы мастерской в субботу; остальные реплики касаются другой темы или просят маршрут.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.phone-calls.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "Вы звоните в библиотеку, и Sam спрашивает, чем помочь. Вам нужно узнать, свободна ли учебная комната сегодня вечером. Что сказать?",
+      "answers": [
+        "I'm calling to ask if the study room is available this evening."
+      ],
+      "options": [
+        "I'm calling to ask if the study room is available this evening.",
+        "I'm calling to ask about the Saturday class.",
+        "Could you tell me what time the library closes today?",
+        "I'm calling to report a problem with my phone."
+      ],
+      "hint": "Назовите цель звонка — свободное место в комнате в нужное время.",
+      "explanation": "Правильная реплика уточняет доступность комнаты сегодня вечером; остальные спрашивают о занятии, часах работы или сообщают о другой проблеме.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ],
   "descriptors": [],

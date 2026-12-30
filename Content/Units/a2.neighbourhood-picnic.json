@@ -1,5 +1,6 @@
 {
   "id": "a2.neighbourhood-picnic",
+  "localization": "translate",
   "level": "A2",
   "title": "План пикника с запасным вариантом",
   "goal": "Договориться о пикнике и понятном плане на случай дождя.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.neighbourhood-picnic.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The picnic is at 13:00. Which sentence gives the plan and a weather condition clearly?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "If it rains, we ___ meet in the community room.",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Предложите принести бутерброды, если будет солнечно.",
       "answers": [
@@ -66,6 +70,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "The neighbours will have a picnic at 13:00. If it rains, they will use the community room. Maya will bring lemonade; Sam will bring sandwiches.\n\nWhere will the picnic happen if it rains?\n\nAnswer with four words.",
       "answers": [
@@ -80,6 +85,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.05",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Ответьте за Sam: попросите каждый предложить по одной вещи.",
       "answers": [
@@ -96,6 +102,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите план пикника для соседей: время, место в хорошую погоду и запасной вариант.",
       "answers": [
@@ -110,6 +117,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Если пойдёт дождь, мы встретимся в комнате.",
       "answers": [
@@ -126,6 +134,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Maya пишет: “The forecast says rain later. Should we still meet in the park at one?” Ответьте коротким сообщением: подтвердите условный план и запасное место, затем попросите всех принести одну вещь.",
       "answers": [
@@ -141,6 +150,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.09",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Составьте две фразы для личного плана пикника: назовите основное место и запасной вариант на случай дождя.",
       "answers": [
@@ -156,6 +166,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.10",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Which bus should you take after 18:00?",
       "answers": [
@@ -170,6 +181,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.11",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Write two connected sentences about a picnic changed by rain. Facts: the group moved to the community room; Maya brought lemonade.",
       "answers": [
@@ -185,6 +197,7 @@
     },
     {
       "id": "a2.neighbourhood-picnic.12",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Maya writes: “Can you bring cups and plates to the picnic on Sunday? We will meet at one.” Reply: confirm you can bring plates, offer cups too, and confirm the time.",
       "answers": [
@@ -197,6 +210,44 @@
       "openResponse": true,
       "lesson": 2,
       "stage": "use"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В парке Anna спрашивает, что делать с пикником, если в час начнётся дождь. Вы договорились перейти в комнату общественного центра. Что ответить?",
+      "answers": [
+        "If it rains, we will move to the community room."
+      ],
+      "options": [
+        "If it rains, we will move to the community room.",
+        "If it rains, we will stay at the uncovered tables.",
+        "If it gets cold, we will move to the community room.",
+        "The picnic is next Sunday, not this one."
+      ],
+      "hint": "Назовите запасной план именно на случай дождя.",
+      "explanation": "Реплика совпадает с условием и согласованным запасным местом; остальные меняют условие, план или дату.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.neighbourhood-picnic.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В общественном саду Ben спрашивает, что принести к напиткам на пикник. Тарелки уже есть, но стаканов и салфеток не хватает. Что предложить?",
+      "answers": [
+        "I'll bring paper cups and napkins."
+      ],
+      "options": [
+        "I'll bring paper cups and napkins.",
+        "I'll bring the plates that we already have.",
+        "I'll bring a raincoat to the office.",
+        "I'll meet you at the library next month."
+      ],
+      "hint": "Предложите именно те принадлежности, которых пока не хватает.",
+      "explanation": "Стаканы и салфетки нужны для напитков; другие варианты повторяют уже готовое или не относятся к пикнику.",
+      "lesson": 2,
+      "stage": "recognise"
     }
   ],
   "descriptors": [],

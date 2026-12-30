@@ -63,6 +63,13 @@
                     <ui:VisualElement name="welcomeCard" class="progress-card welcome-card hidden">
                         <ui:Label name="welcomeTitle" class="card-title"/>
                         <ui:Label name="welcomeNote" class="small"/>
+                        <ui:VisualElement class="row course-start-levels">
+                            <ui:Button name="courseStartA1" class="ghost"/>
+                            <ui:Button name="courseStartA2" class="ghost"/>
+                            <ui:Button name="courseStartB1" class="ghost"/>
+                            <ui:Button name="courseStartB2" class="ghost"/>
+                            <ui:Button name="courseStartC1" class="ghost"/>
+                        </ui:VisualElement>
                         <ui:VisualElement class="welcome-tiles">
                         <ui:VisualElement class="welcome-tile">
                             <ui:VisualElement class="subject-icon welcome-icon-zero"/>
@@ -92,6 +99,7 @@
                             </ui:VisualElement>
                             <ui:VisualElement class="row hero-actions">
                                 <ui:Button name="continueButton" class="accent"/>
+                                <ui:Button name="courseSkipTopic" class="ghost hidden"/>
                                 <ui:Button name="reviewButton" class="ghost hidden"/>
                             </ui:VisualElement>
                         </ui:VisualElement>
@@ -1880,6 +1888,25 @@
                                 <ui:Button name="orderLine2" class="order-line hidden"/>
                                 <ui:Button name="orderLine3" class="order-line hidden"/>
                                 <ui:Button name="orderLine4" class="order-line hidden"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="gaps" class="assembly hidden">
+                            <ui:Label name="gapText" class="dialogue-text gap-text"/>
+                            <ui:VisualElement class="row">
+                                <ui:Button name="gapSlot0" class="word-token gap-slot hidden"/>
+                                <ui:Button name="gapSlot1" class="word-token gap-slot hidden"/>
+                                <ui:Button name="gapSlot2" class="word-token gap-slot hidden"/>
+                                <ui:Button name="gapSlot3" class="word-token gap-slot hidden"/>
+                                <ui:Button name="gapSlot4" class="word-token gap-slot hidden"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="row gap-bank">
+                                <ui:Button name="gapWord0" class="word-token hidden"/>
+                                <ui:Button name="gapWord1" class="word-token hidden"/>
+                                <ui:Button name="gapWord2" class="word-token hidden"/>
+                                <ui:Button name="gapWord3" class="word-token hidden"/>
+                                <ui:Button name="gapWord4" class="word-token hidden"/>
+                                <ui:Button name="gapWord5" class="word-token hidden"/>
+                                <ui:Button name="gapWord6" class="word-token hidden"/>
                             </ui:VisualElement>
                         </ui:VisualElement>
                         <ui:VisualElement name="pairs" class="pairs hidden">

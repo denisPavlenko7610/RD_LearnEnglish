@@ -12,6 +12,7 @@ VALIDATOR_PATH = ROOT / 'Tools/Validate-Content.py'
 SPEC = importlib.util.spec_from_file_location('validate_content', VALIDATOR_PATH)
 VALIDATOR = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(VALIDATOR)
+from ContentLocales import LOCALES, mark_problems, merge, overlay_problems
 from EnglishTextCheck import english_text_problems
 
 BUILD = run_path(str(ROOT / 'Tools/Build-Content.py'))
@@ -105,6 +106,15 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Card shows its own answer'):
             VALIDATOR.validate_visible_answers([card])
 
+    def test_gapped_text_needs_unique_ordered_words(self):
+        card = {'id': 'sample.01', 'transcript': 'Please take notes. We meet here. Wear a warm coat.',
+                'gaps': ['notes', 'meet', 'warm'], 'gapDistractors': ['look']}
+        VALIDATOR.validate_gapped_texts([card])
+        for change in ({'gaps': ['notes', 'meet']}, {'gaps': ['meet', 'notes', 'warm']}, {'gaps': ['notes', 'meet', 'wear']},
+                       {'gapDistractors': ['meet']}, {'dialogue': 'Ann: Hello.'}, {'gaps': []}):
+            with self.subTest(change=change), self.assertRaisesRegex(AssertionError, 'sample.01'):
+                VALIDATOR.validate_gapped_texts([{**card, **change}])
+
     def test_can_do_requires_a_typed_card(self):
         unit = {'id': 'sample', 'canDo': ['x'], 'exercises': [{'lesson': 1, 'pairs': [{}]}]}
 
@@ -138,6 +148,13 @@ class ContentValidatorFixtureTests(unittest.TestCase):
                 {'known.key': 'Known'},
                 {'Example.cs': 'T("known.key"); T("missing.runtime.key");'}
             )
+
+    def test_translated_interface_strings_report_missing_keys_and_placeholders(self):
+        source = {'title': 'Тема {0}', 'retry': 'Ещё раз', 'talkFox': 'Привет'}
+        partial = {'zh-Hans': [{'key': 'title', 'text': '主题'}, {'key': 'extra', 'text': '多余'}]}
+        self.assertEqual(3, len(VALIDATOR.translated_string_problems(source, partial, {'ru'})))
+        self.assertEqual(4, len(VALIDATOR.translated_string_problems(source, partial, {'ru', 'zh-Hans'})))
+        self.assertEqual(1, len(VALIDATOR.translated_string_problems(source, {}, {'ru', 'es'})))
 
     def test_localization_checks_ui_enum_keys_and_ignores_dynamic_prefixes(self):
         VALIDATOR.validate_localization_keys(
@@ -533,6 +550,33 @@ class ContentValidatorFixtureTests(unittest.TestCase):
                 for index in range(1, 5)
             ]
         }
+
+    def test_translation_overlay_keeps_english_content(self):
+        unit = source_units(['a0.hello'])[0]
+        overlay = json.loads((LOCALES / 'zh-Hans/Units/a0.hello.json').read_text(encoding='utf-8'))
+        self.assertEqual([], overlay_problems(unit, overlay, 'zh-Hans'))
+        merged = merge(unit, overlay)
+        self.assertNotEqual(unit['title'], merged['title'])
+        for before, after in zip(unit['exercises'], merged['exercises']):
+            for field in ('id', 'answers', 'options', 'tokens', 'dialogue'):
+                self.assertEqual(before.get(field), after.get(field))
+
+    def test_translation_overlay_reports_damaged_entries(self):
+        unit = source_units(['a0.hello'])[0]
+        overlay = json.loads((LOCALES / 'zh-Hans/Units/a0.hello.json').read_text(encoding='utf-8'))
+        overlay['exercises']['a0.hello.04']['texts']['context'] = 'x'
+        del overlay['exercises']['a0.hello.05']['texts']['hint']
+        overlay['exercises']['a0.hello.06']['source'] = 'old'
+        overlay['exercises']['a0.hello.unknown'] = {}
+        self.assertEqual(4, len(overlay_problems(unit, overlay, 'zh-Hans')))
+
+    def test_localization_marks_are_required_and_checked(self):
+        unit = source_units(['a0.hello'])[0]
+        self.assertEqual([], mark_problems(unit))
+        del unit['exercises'][0]['localization']
+        unit['exercises'][1]['localization'] = 'skip'
+        unit['localization'] = 'translate'
+        self.assertEqual(3, len(mark_problems(unit)))
 
 
 if __name__ == '__main__':

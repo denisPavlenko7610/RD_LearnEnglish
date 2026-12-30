@@ -185,6 +185,36 @@ LE-132 provides Dictionary pronunciation through the Application `IWordSpeech` p
 
 Lesson audio is not part of the current build (removed under LE-121). Voice recording remains local, permission-gated and explicitly removable; cloud transfer requires opt-in and data disclosure.
 
+## Explanation languages
+
+Storage was decided under LE-301 on 29 December 2026. `Tools/ContentLocales.py` checks and merges unit overlays; loading them in the app is
+LE-304 and does not exist yet. Product rules are in "Explanation languages" in the [GDD](02_GDD.md).
+
+- Every unit and exercise with Russian text carries `localization`: `translate` (same meaning in any language), `rewrite` (depends on
+  Russian, such as Cyrillic pronunciation notes or comparisons with Russian) or `russian-only` (no counterpart; no overlay; none today).
+  The validator requires the mark and rejects `translate` on text that names Russian or has a Cyrillic transcription. Runtime ignores it.
+- `JsonLocalizationProvider.Languages` is the list of offered languages, today only `ru`. A listed language loads its table on first
+  switch; a damaged table leaves the current language. The validator requires every Russian key and the same placeholders from a listed
+  language. An unlisted table may omit only `talk*` keys.
+- Russian stays inside the current sources. Another language is an overlay in `Content/Locales/<lang>/`, with a BCP 47 folder name:
+  `Units/<unit id>.json`, `Pictures.json`, `DailyWords.json`, `Dictionary.json`, `Missions.json`, `Stories.json` and `Adventures.json`.
+  Interface strings stay in `UIStrings.<lang>.json` beside the Russian table.
+- A unit overlay has `id`, `language`, one `unit` entry and one entry per exercise ID in `exercises`. An entry has `texts`, keyed by field
+  path (`hint`, `canDo.0`, `pairs.1`, `reviewContext.context`), and `source`, a hash of the Russian texts it was translated from. A later
+  change of the Russian text makes the entry outdated and fails the check.
+- Only allowlisted fields whose Russian value contains Cyrillic are translated, and all of them are required. English-only values are
+  inherited. The overlay has no place for answers, options, tokens or IDs, so a translation cannot change them. The number of `___` gaps
+  and line breaks must match.
+- The build turns the overlays of one language into one resource with arrays, because `JsonUtility` reads no dictionaries. Bootstrap loads
+  only the chosen language and merges it before `Curriculum.Validate`. Russian loads no overlay and its output stays byte-identical.
+- The language is a settings value. Saves keep IDs, never translated curriculum text, so a change needs no profile migration. It reloads
+  content and keeps the checkpoint.
+- Code must not use a meaning as an identity, because two senses may share one translation. `AnswerBlocks` compares `vocabularyMeaning`
+  today; LE-304 moves it to `senseId`.
+
+Rejected: a full translated copy of each unit, which would duplicate answers and drift; and per-field language maps inside the Russian
+units, which would load every language and put all translators in the same files.
+
 ## Tests and diagnostics
 
 EditMode Core tests: normalization, apostrophes, contractions, wrong negatives, numbers, pair evidence, all result kinds, interval boundaries, early reviews, failure/assistance, independent delayed recall, transfer context, plan reproducibility, cap, empty catalog, all review queue, manual/vocab isolation. Application tests fake repository/clock: pending save, failed retry, double submit, pause and checkpoint after commit. PlayMode: UXML binding, theme, keyboard, feedback, navigation, mic denied, save failure, return to vocabulary. Build smoke: normal release, offline, start/finish/reopen, verify profile. Local diagnostics are development-only by default and do not transmit data: aggregate v2 mode/outcome/count/seconds, and log UTF-8 JSON payload size plus successful RD.Save duration for v1/v2 profile writes. Aggregates cover the retained bounded v2 history only (at most 100 events per skill); v1 has no per-attempt mode/outcome/duration data. Logs exclude learner IDs, prompts, raw voice and profile payloads. Optimize only after reproducible measurements confirm a problem.

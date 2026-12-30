@@ -5,8 +5,8 @@ scope decisions. [Validation](VALIDATION.md) records executed checks and current
 
 ## Implemented scope
 
-- The offline PC app offers Today sessions with the route goal, plan composition and compact course progress
-  always visible, plus a separate Progress screen with the ordered course roadmap, skill evidence and weekly review.
+- The offline PC app continues authored lessons in course order, with starting-level selection and a topic skip on Today.
+  Progress shows a compact map of topic tiles, skill evidence and weekly review.
   Practice remains a separate catalog. Personal vocabulary is an optional Practice utility, not a primary navigation section.
 - The dictionary and optional personal vocabulary integrate system pronunciation where available. Android also has
   opt-in local daily-word reminders. Audio output and physical Android device behavior have separate verification limits.
@@ -48,7 +48,8 @@ adventure "Station Aurora" (food, A1) has six episodes where the learner is the 
 Done on 28 December 2026: all 15 hosts tell four three-part stories across exercise cards (LE-501).
 Done on 28 December 2026: companions can tell stories matched to the exercise theme (LE-502).
 Done on 28 December 2026: Selma and Hugo join the lesson rail (LE-509).
-Planned: owner review of the pilot, more seasons (LE-479, LE-483 to LE-497), and further host features (LE-498, LE-499, LE-504 to LE-508, LE-510 to LE-514, LE-520).
+Done on 29 December 2026: the [season plan](SEASON_PLAN.md) places all 145 topics (LE-488).
+Planned: owner review of the pilot, more seasons (LE-479, LE-485 to LE-487, LE-489 to LE-497, LE-522), and further host features (LE-498, LE-499, LE-504 to LE-508, LE-510 to LE-514, LE-520).
 
 ### Phase 2A order
 
@@ -57,7 +58,7 @@ Planned: owner review of the pilot, more seasons (LE-479, LE-483 to LE-497), and
 2. **Next, no new mechanics:** finish the scenes (LE-272), check every generated choice (LE-273), extend the shared
    plot from the six pilot topics (LE-274, done) to the others (LE-516, LE-517) and mix formats across a whole Today plan (LE-275, done).
 3. **New mechanics, one at a time:** find the mistake (LE-276), put a conversation in order (LE-277, done), picture choices for
-   beginners (LE-278), a short text with several gaps (LE-279). Each needs a GDD rule, authored UXML, keyboard and touch
+   beginners (LE-278), a short text with several gaps (LE-279, done for A2; B1 and B2 texts follow in LE-528). Each needs a GDD rule, authored UXML, keyboard and touch
    input, save and resume behavior and tests before content is written for it.
 4. **Deeper tasks:** rewrite for a new tone or tense (LE-280) and a closing real-life task per topic (LE-281), together
    with reading (LE-256), stories with consequences (LE-257) and missions beyond work (LE-263).

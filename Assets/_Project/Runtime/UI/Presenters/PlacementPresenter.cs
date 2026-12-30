@@ -254,13 +254,12 @@ namespace LearnEnglish
 			if (_placement == null || !_placement.Finished)
 				return;
 
-			string level = _placement.Result.Level;
+			int target = Array.IndexOf(Curriculum.Levels, _placement.Result.Level);
+			string level = CourseRoute.Available(_view.Curriculum).Select(unit => unit.level)
+				.LastOrDefault(candidate => Array.IndexOf(Curriculum.Levels, candidate) <= target);
 			ClosePlacement();
-			_view.RememberWelcome();
-			_view.Track = null;
-			_view.Subject = null;
-			_view.PracticePresenter.SelectLevel(level);
-			_view.StartTopic(true);
+			if (level != null)
+				_view.StartCourseAt(level);
 		}
 
 		private void ChooseAfterPlacement()

@@ -1,5 +1,6 @@
 {
   "id": "a2.shop-for-items",
+  "localization": "translate",
   "level": "A2",
   "title": "Выбрать подходящую вещь",
   "goal": "Уточнить наличие, размер, цвет и цену товара перед покупкой.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.shop-for-items.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A shopper wants to check whether a backpack comes in a smaller size. What should they ask?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a2.shop-for-items.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "I like this bag, but I need ___ colour. (другой)",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "a2.shop-for-items.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Попросите примерить вещь: «Могу я это примерить?»",
       "answers": [
@@ -63,6 +67,7 @@
     },
     {
       "id": "a2.shop-for-items.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "How much is a medium backpack, and is the rain cover included?",
       "answers": [
@@ -78,6 +83,7 @@
     },
     {
       "id": "a2.shop-for-items.05",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Ответьте за сотрудника магазина: сообщите, что синего цвета нет, но есть зелёный.",
       "answers": [
@@ -95,6 +101,7 @@
     },
     {
       "id": "a2.shop-for-items.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы выбираете рюкзак в магазине. Спросите, есть ли эта модель в среднем размере.",
       "answers": [
@@ -109,6 +116,7 @@
     },
     {
       "id": "a2.shop-for-items.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Эта сумка стоит дешевле?",
       "answers": [
@@ -123,6 +131,7 @@
     },
     {
       "id": "a2.shop-for-items.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Вы выбираете дождевик для прогулки. Спросите, есть ли эта модель в среднем размере.",
       "answers": [
@@ -139,6 +148,44 @@
       },
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "a2.shop-for-items.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В магазине одежды Maya показывает дождевик, который вы хотите примерить. Что вежливо спросить?",
+      "answers": [
+        "Could I try this on?"
+      ],
+      "options": [
+        "Could I try this on?",
+        "Could I return this tomorrow?",
+        "Does this come in a medium?",
+        "Could you tell me what time the shop closes?"
+      ],
+      "hint": "Спросите разрешение примерить вещь, которую вам показывают.",
+      "explanation": "Вы хотите примерить дождевик; остальные реплики спрашивают о возврате, размере или часах работы.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.shop-for-items.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В магазине электроники Tom говорит, что наушники стоят £35. Вы хотите узнать, входит ли чехол в эту цену. Что спросить?",
+      "answers": [
+        "Is the case included in the price?"
+      ],
+      "options": [
+        "Is the case included in the price?",
+        "Do you have these headphones in a larger size?",
+        "Could I try this jacket on?",
+        "Can I pay with cash?"
+      ],
+      "hint": "Уточните, входит ли чехол в указанную цену.",
+      "explanation": "Нужно уточнить, включён ли чехол в цену наушников; другие варианты спрашивают о размере, примерке или способе оплаты.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ],
   "descriptors": [],

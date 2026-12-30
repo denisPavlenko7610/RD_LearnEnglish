@@ -49,7 +49,7 @@ namespace LearnEnglish.Tests
 			var recallContexts = exercises.Where(x => x.stage == "recall").Select(x => x.context).ToArray();
 
 			Assert.That(unit.status, Is.EqualTo("validated"));
-			Assert.That(exercises.Length, Is.EqualTo(8));
+			Assert.That(exercises.Length, Is.EqualTo(10));
 			Assert.That(unit.modelPhrase, Is.EqualTo("Could we move our meeting to Thursday afternoon?"));
 			Assert.That(unit.rule, Does.Contain("Can we reschedule for this afternoon?"));
 			Assert.That(recallContexts.Any(context => context.Contains("звон")), Is.True);
@@ -70,7 +70,7 @@ namespace LearnEnglish.Tests
 
 			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
 			Assert.That(authoredUnit.canDo, Has.Length.EqualTo(1));
-			Assert.That(exercises.Length, Is.EqualTo(8));
+			Assert.That(exercises.Length, Is.EqualTo(10));
 			Assert.That(unit.modelPhrase, Is.EqualTo("I reported the bug yesterday."));
 			Assert.That(unit.rule, Does.Contain("yesterday"));
 			Assert.That(unit.rule, Does.Contain("ago"));
@@ -92,7 +92,7 @@ namespace LearnEnglish.Tests
 
 			Assert.That(authoredUnit.status, Is.EqualTo("validated"));
 			Assert.That(authoredUnit.canDo, Has.Length.EqualTo(1));
-			Assert.That(exercises.Length, Is.EqualTo(8));
+			Assert.That(exercises.Length, Is.EqualTo(10));
 			Assert.That(unit.modelPhrase, Is.EqualTo("The problem is that the app doesn't open when I tap the icon."));
 			Assert.That(unit.rule, Does.Contain("doesn't"));
 			Assert.That(unit.rule, Does.Contain("don't"));

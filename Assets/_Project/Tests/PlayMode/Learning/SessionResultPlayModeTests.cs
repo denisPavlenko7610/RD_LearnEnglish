@@ -209,14 +209,19 @@ namespace LearnEnglish.PlayTests
 			if (Shown("lessonIntro"))
 				Press("beginButton");
 
-			for (int index = 0; index < firstLesson.Length; index++)
+			for (int index = 0; index < firstLesson.Length - 1; index++)
 			{
 				Press("skipButton");
 				yield return WaitFor(() => Shown("advanceButton"), "manual lesson skip feedback");
 				Press("advanceButton");
-				if (index + 1 < firstLesson.Length && Shown("lessonIntro"))
+				if (Shown("lessonIntro"))
 					Press("beginButton");
 			}
+
+			Assert.That(Shown("choices"), Is.True);
+			Press("option0");
+			yield return WaitFor(() => Shown("advanceButton"), "last card answer feedback");
+			Press("advanceButton");
 
 			Assert.That(Shown("lessonDone"), Is.True);
 			Assert.That(Shown("doneWords"), Is.True);
@@ -234,7 +239,8 @@ namespace LearnEnglish.PlayTests
 			Assert.That(savedEntries, Has.Length.EqualTo(1));
 			Assert.That(savedEntries[0].term, Is.EqualTo(firstWord.vocabularyTerm));
 			Assert.That(savedEntries[0].meaning, Is.EqualTo(firstWord.vocabularyMeaning));
-			Assert.That(GetPrivateMember<LessonSession>(view, "Session").Profile.items, Is.Empty);
+			Assert.That(GetPrivateMember<LessonSession>(view, "Session").Profile.items.Select(item => item.id),
+				Is.EqualTo(new[] { firstLesson.Last().id }));
 			Assert.That(Shown("lessonDone"), Is.True);
 		}
 	}

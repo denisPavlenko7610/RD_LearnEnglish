@@ -176,6 +176,8 @@ namespace LearnEnglish.Tests
 						session.SubmitMistake(session.Mistake.Index, wrong ? "zzz" : session.Mistake.Fix, now);
 					else if (session.UsesOrder)
 						session.SubmitOrder(OrderFor(session, wrong), now);
+					else if (session.UsesGaps)
+						session.SubmitGaps(wrong ? session.Gaps.Words.Reverse().ToArray() : session.Gaps.Words, now);
 					else
 						session.Submit(wrong ? "zzz qqq" : session.Current.answers[0], now);
 					if (session.CanDoConfirmed)
@@ -215,6 +217,8 @@ namespace LearnEnglish.Tests
 		{
 			if (session.UsesOrder)
 				return CardFormat.Order;
+			if (session.UsesGaps)
+				return CardFormat.Gaps;
 			if (session.Current.HasTranscript || session.Current.IsDialogue)
 				return CardFormat.Text;
 			if (session.UsesChoices)

@@ -145,6 +145,9 @@ Use the copyable schemas and validation guidance in `CONTENT_AUTHORING_TEMPLATES
 4. Run automated validation for JSON, IDs, references, stages, alternatives, contexts, mission reachability/cycles, localization and project assets.
 5. Set `validated` only after automated validation passes. `reviewed`, `native` and `trialled` are optional factual labels and may be used only when their evidence exists; they are not required next steps. Keep unresolved material at `draft` and do not put drafts in Today/ReviewOnly.
 
+Every unit and exercise with Russian text needs a `localization` mark: `translate`, `rewrite` or `russian-only`. See "Explanation
+languages" in [Technical design](06_TECH_DESIGN.md#explanation-languages).
+
 ## Content beyond MVP
 
 Everyday life: introductions, shopping, returns, household problems, travel, emotions and opinions, calls, arrangements, and health as a language scenario without medical advice. Work: CVs, experience, architecture, bug reports, requirements, deadlines, estimates, trade-offs, conflict, documentation, code review, meetings and correspondence. Leisure: games, short stories, films without copying protected dialogue, and discussing ideas. Create six-lesson blocks rather than authoring the whole course at once.

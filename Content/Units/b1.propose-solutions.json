@@ -1,5 +1,6 @@
 {
   "id": "b1.propose-solutions",
+  "localization": "translate",
   "level": "B1",
   "title": "Предложить решение",
   "goal": "Предложить практичный вариант и показать, что решение ещё обсуждается.",
@@ -24,6 +25,7 @@
   "exercises": [
     {
       "id": "b1.propose-solutions.recognise-intent",
+      "localization": "translate",
       "prompt": "Выберите полезное действие, которое позволит удалённым коллегам участвовать в обсуждении.",
       "context": "Время обзора проекта уже согласовано, но часть команды будет работать из другого города.",
       "answers": [
@@ -42,6 +44,7 @@
     },
     {
       "id": "b1.propose-solutions.recognise-we-could",
+      "localization": "translate",
       "prompt": "Выберите вариант с We could, который предлагает возможность, а не сообщает о готовом решении.",
       "context": "Перед коротким design review коллегам нужно получить план обсуждения.",
       "answers": [
@@ -60,6 +63,7 @@
     },
     {
       "id": "b1.propose-solutions.build-we-could",
+      "localization": "translate",
       "prompt": "Соберите предложение, чтобы предложить поделиться повесткой до звонка.",
       "context": "Участники дизайн-обсуждения хотят заранее знать, что будут рассматривать.",
       "answers": [
@@ -81,6 +85,7 @@
     },
     {
       "id": "b1.propose-solutions.build-what-if",
+      "localization": "translate",
       "prompt": "Соберите вопрос-предложение о переносе обзора в онлайн.",
       "context": "Не все участники смогут присутствовать в офисе.",
       "answers": [
@@ -103,6 +108,7 @@
     },
     {
       "id": "b1.propose-solutions.recall-time",
+      "localization": "translate",
       "prompt": "Предложите по-английски перенести событие на четверг.",
       "context": "Обзор проекта назначен на среду, но ключевые участники заняты. Предложите четверг как вариант, не объявляя окончательное решение.",
       "answers": [
@@ -122,6 +128,7 @@
     },
     {
       "id": "b1.propose-solutions.recall-agenda",
+      "localization": "translate",
       "prompt": "Предложите по-английски отправить план до начала обсуждения.",
       "context": "Коллеги не уверены, с чего начать короткое обсуждение проекта. Вы предлагаете заранее отправить повестку.",
       "answers": [
@@ -135,6 +142,7 @@
     },
     {
       "id": "b1.propose-solutions.use-work",
+      "localization": "translate",
       "prompt": "Предложите по-английски практичный следующий шаг; допустимы обе изученные конструкции.",
       "context": "На короткий обзор проекта осталось десять минут, а команде нужно обсудить два нерешённых вопроса.",
       "answers": [
@@ -149,6 +157,7 @@
     },
     {
       "id": "b1.propose-solutions.use-everyday",
+      "localization": "translate",
       "prompt": "Предложите по-английски уместную альтернативу прогулке.",
       "context": "Вы с другом планировали прогулку по городу, но прогноз обещает сильный дождь. Предложите сходить в музей.",
       "answers": [
@@ -163,6 +172,7 @@
     },
     {
       "id": "b1.propose-solutions.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We ___ share the agenda before the meeting.",
       "answers": [
@@ -181,6 +191,7 @@
     },
     {
       "id": "b1.propose-solutions.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Предложите решение, не навязывая его.",
       "answers": [
@@ -199,6 +210,7 @@
     },
     {
       "id": "b1.propose-solutions.option",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Another ___ is to meet online. (Другой вариант — встретиться онлайн.)",
       "answers": [
@@ -226,6 +238,7 @@
     },
     {
       "id": "b1.propose-solutions.feasible",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Is this plan ___ with our budget? (Осуществим ли этот план при нашем бюджете? Начните с f.)",
       "answers": [
@@ -248,6 +261,7 @@
     },
     {
       "id": "b1.propose-solutions.brainstorm",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Let us ___ some ideas. (Давайте устроим мозговой штурм.)",
       "answers": [
@@ -275,6 +289,7 @@
     },
     {
       "id": "b1.propose-solutions.pros-and-cons",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us list the ___ of each option. (Давайте перечислим плюсы и минусы каждого варианта. Начните с p.)",
       "answers": [
@@ -297,6 +312,7 @@
     },
     {
       "id": "b1.propose-solutions.trial-run",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We could do a ___ next week. (Можно провести пробный запуск на следующей неделе.)",
       "answers": [
@@ -324,6 +340,7 @@
     },
     {
       "id": "b1.propose-solutions.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Может, начнём на час раньше?»",
       "answers": [
@@ -347,6 +364,7 @@
     },
     {
       "id": "b1.propose-solutions.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What if we ___ the meeting to Thursday?",
       "answers": [
@@ -365,6 +383,7 @@
     },
     {
       "id": "b1.propose-solutions.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «осуществимый»?",
       "answers": [
@@ -396,6 +415,7 @@
     },
     {
       "id": "b1.propose-solutions.middle-ground",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Can we find some ___? (Можем найти золотую середину?)",
       "answers": [
@@ -423,6 +443,7 @@
     },
     {
       "id": "b1.propose-solutions.benefit",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The main ___ is that it saves time. (Главное преимущество в том, что это экономит время. Начните с b.)",
       "answers": [
@@ -445,6 +466,7 @@
     },
     {
       "id": "b1.propose-solutions.drawback",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The only ___ is the price. (Единственный недостаток — цена.)",
       "answers": [
@@ -472,6 +494,7 @@
     },
     {
       "id": "b1.propose-solutions.give-it-a-try",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Why not ___? (Почему бы не попробовать? Начните с g.)",
       "answers": [
@@ -494,6 +517,7 @@
     },
     {
       "id": "b1.propose-solutions.cost-effective",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is this the most ___ solution? (Это самое выгодное решение?)",
       "answers": [
@@ -521,6 +545,7 @@
     },
     {
       "id": "b1.propose-solutions.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "We could to ask the client first. Исправьте фразу.",
       "answers": [
@@ -534,6 +559,7 @@
     },
     {
       "id": "b1.propose-solutions.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Мы могли бы попробовать новый инструмент.",
       "answers": [
@@ -548,6 +574,7 @@
     },
     {
       "id": "b1.propose-solutions.put-into-practice",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "When can we ___ the new idea? (Когда мы сможем применить новую идею на практике?)",
       "answers": [
@@ -575,6 +602,7 @@
     },
     {
       "id": "b1.propose-solutions.suggestion",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Thank you for your ___. (Спасибо за ваше предложение. Начните с s.)",
       "answers": [
@@ -597,6 +625,7 @@
     },
     {
       "id": "b1.propose-solutions.approach",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We could try a different ___. (Можно попробовать другой подход.)",
       "answers": [
@@ -624,6 +653,7 @@
     },
     {
       "id": "b1.propose-solutions.think-outside-the-box",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We need to ___ to solve this. (Чтобы решить это, нужно мыслить нестандартно. Начните с t.)",
       "answers": [
@@ -646,6 +676,7 @@
     },
     {
       "id": "b1.propose-solutions.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Ideas from the team: Lisa suggested a shorter weekly call. Omar asked, “What if we shared updates in writing?” Nobody has decided yet.\n\nWhat did Omar want to share in writing? Answer with one word.",
       "answers": [
@@ -660,6 +691,7 @@
     },
     {
       "id": "b1.propose-solutions.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Команда не успевает разбирать запросы клиентов. Напишите 2–3 предложения с предложением решения. Рубрика: используйте We could… и What if…? и не утверждайте, что решение уже принято.",
       "answers": [
@@ -675,6 +707,7 @@
     },
     {
       "id": "b1.propose-solutions.proposal-idea",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I have a ___. (У меня есть идея предложения.)",
       "answers": [
@@ -702,6 +735,7 @@
     },
     {
       "id": "b1.propose-solutions.alternative-idea",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Do you have an ___? (Есть другая идея? Начните с a.)",
       "answers": [
@@ -724,6 +758,7 @@
     },
     {
       "id": "b1.propose-solutions.split-the-work",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We could ___. (Можно разделить работу.)",
       "answers": [
@@ -751,6 +786,7 @@
     },
     {
       "id": "b1.propose-solutions.try-out",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We can ___ the new app. (Можно опробовать новое приложение. Начните с t.)",
       "answers": [
@@ -773,6 +809,7 @@
     },
     {
       "id": "b1.propose-solutions.move-forward-with",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We can ___ the plan. (Можно действовать по плану.)",
       "answers": [
@@ -800,6 +837,7 @@
     },
     {
       "id": "b1.propose-solutions.solve-this",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "How can we ___? (Как нам это решить? Начните с s.)",
       "answers": [
@@ -822,6 +860,7 @@
     },
     {
       "id": "b1.propose-solutions.quick-win",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This is a ___. (Это быстрый результат. Начните с q.)",
       "answers": [
@@ -844,6 +883,7 @@
     },
     {
       "id": "b1.propose-solutions.simplify",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We can ___ the form. (Форму можно упростить.)",
       "answers": [
@@ -871,6 +911,7 @@
     },
     {
       "id": "b1.propose-solutions.automate",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Could we ___ this? (Можно это автоматизировать? Начните с a.)",
       "answers": [
@@ -893,6 +934,7 @@
     },
     {
       "id": "b1.propose-solutions.share-the-load",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Let us ___. (Разделим нагрузку.)",
       "answers": [
@@ -920,6 +962,7 @@
     },
     {
       "id": "b1.propose-solutions.start-small",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We should ___. (Нужно начать с малого. Начните с s.)",
       "answers": [
@@ -942,6 +985,7 @@
     },
     {
       "id": "b1.propose-solutions.worth-trying",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The idea is ___. (Идея стоит того, чтобы попробовать.)",
       "answers": [
@@ -969,6 +1013,7 @@
     },
     {
       "id": "b1.propose-solutions.open-for-discussion",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The date is ___. (Дату можно обсудить. Начните с o.)",
       "answers": [
@@ -991,6 +1036,7 @@
     },
     {
       "id": "b1.propose-solutions.alternative-way",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Is there an ___? (Есть другой способ? Начните с a.)",
       "answers": [
@@ -1013,6 +1059,7 @@
     },
     {
       "id": "b1.propose-solutions.plan-ahead",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It helps to ___. (Полезно планировать заранее.)",
       "answers": [
@@ -1040,6 +1087,7 @@
     },
     {
       "id": "b1.propose-solutions.combine",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We could ___ the two ideas. (Можно объединить две идеи. Начните с c.)",
       "answers": [
@@ -1062,6 +1110,7 @@
     },
     {
       "id": "b1.propose-solutions.address-this",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "How should we ___? (Как нам этим заняться?)",
       "answers": [
@@ -1089,6 +1138,7 @@
     },
     {
       "id": "b1.propose-solutions.weigh-the-idea",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us ___ first. (Сначала обдумаем идею. Начните с w.)",
       "answers": [
@@ -1111,6 +1161,7 @@
     },
     {
       "id": "b1.propose-solutions.take-it-in-turns",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Let us ___ to present. (Будем представлять по очереди.)",
       "answers": [
@@ -1138,6 +1189,7 @@
     },
     {
       "id": "b1.propose-solutions.go-with",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us ___ option two. (Выберем второй вариант. Начните с g.)",
       "answers": [

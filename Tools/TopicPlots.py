@@ -5,6 +5,7 @@ MINIMUM_CAST = 3
 MINIMUM_SCENES = 6
 
 PLOTS = {
+    'a1.introductions': 'Who will show Ben around the community centre?',
     'a2.past-continuous': 'Who left a box without a name at the door?',
     'a2.delays-luggage': 'Will the suitcase with the present for Leo be found in time?',
     'a2.choosing-flat': 'What does the music in the advert for Flat B mean?',

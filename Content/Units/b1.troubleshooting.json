@@ -1,5 +1,6 @@
 {
   "id": "b1.troubleshooting",
+  "localization": "translate",
   "level": "B1",
   "title": "Рабочая техническая неполадка",
   "goal": "Описать знакомый технический сбой, перечислить уже выполненные проверки и запросить следующий шаг.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b1.troubleshooting.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A shared file looks out of date, but the connection is working. What should you check first?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b1.troubleshooting.02",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Когда начался перебой в работе сервиса?»",
       "answers": [
@@ -51,6 +54,7 @@
     },
     {
       "id": "b1.troubleshooting.error-message",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ appeared after the update. (После обновления появилось сообщение об ошибке.)",
       "answers": [
@@ -78,6 +82,7 @@
     },
     {
       "id": "b1.troubleshooting.service-interruption",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ lasted for about ten minutes. (Перебой в работе сервиса длился около десяти минут.)",
       "answers": [
@@ -100,6 +105,7 @@
     },
     {
       "id": "b1.troubleshooting.connection-timeout",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The upload stopped after a ___. (Загрузка остановилась после превышения времени ожидания соединения.)",
       "answers": [
@@ -127,6 +133,7 @@
     },
     {
       "id": "b1.troubleshooting.sync-status",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Check the ___ before editing the shared copy. (Проверьте статус синхронизации перед редактированием общей копии.)",
       "answers": [
@@ -149,6 +156,7 @@
     },
     {
       "id": "b1.troubleshooting.diagnostic-check",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The technician ran a ___ before changing any settings. (Техник провёл диагностическую проверку до изменения настроек.)",
       "answers": [
@@ -176,6 +184,7 @@
     },
     {
       "id": "b1.troubleshooting.reproduce-the-fault",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We could not ___ on the test device. (Нам не удалось повторить сбой на тестовом устройстве.)",
       "answers": [
@@ -198,6 +207,7 @@
     },
     {
       "id": "b1.troubleshooting.temporary-workaround",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Using the desktop version is a ___ until the mobile issue is fixed. (Использование настольной версии — временный обходной способ, пока проблему в мобильной версии не исправят.)",
       "answers": [
@@ -225,6 +235,7 @@
     },
     {
       "id": "b1.troubleshooting.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Что ответить, чтобы не проверять одно и то же дважды?",
       "answers": [
@@ -243,6 +254,7 @@
     },
     {
       "id": "b1.troubleshooting.restore-a-file",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "You can ___ from the version history. (Файл можно восстановить из истории версий.)",
       "answers": [
@@ -265,6 +277,7 @@
     },
     {
       "id": "b1.troubleshooting.support-request",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Include the error code in your ___. (Укажите код ошибки в обращении в службу поддержки.)",
       "answers": [
@@ -292,6 +305,7 @@
     },
     {
       "id": "b1.troubleshooting.version-history",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ shows who changed the shared file and when. (В истории версий видно, кто и когда изменил общий файл.)",
       "answers": [
@@ -314,6 +328,7 @@
     },
     {
       "id": "b1.troubleshooting.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «временный обходной способ»?",
       "answers": [
@@ -345,6 +360,7 @@
     },
     {
       "id": "b1.troubleshooting.03",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We have ___ the service twice, but the error message remains.",
       "answers": [
@@ -363,6 +379,7 @@
     },
     {
       "id": "b1.troubleshooting.04",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I have sent the support request yesterday. Исправьте фразу.",
       "answers": [
@@ -376,6 +393,7 @@
     },
     {
       "id": "b1.troubleshooting.05",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Запишите текст сообщения об ошибке перед повторным запуском приложения.",
       "answers": [
@@ -389,6 +407,7 @@
     },
     {
       "id": "b1.troubleshooting.06",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Support note: The shared file stopped updating at 10:15. The sync status is paused. The connection test passed, and the original copy is still available in version history.\n\nWhich check has already passed? Answer with two words.",
       "answers": [
@@ -402,6 +421,7 @@
     },
     {
       "id": "b1.troubleshooting.07",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "What did Sam ask Leah to check? Answer with a short phrase.",
       "answers": [
@@ -417,6 +437,7 @@
     },
     {
       "id": "b1.troubleshooting.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Опишите проблему поддержке: после перезапуска появляется сообщение об ошибке. Попросите проверить статус синхронизации.",
       "answers": [
@@ -430,6 +451,7 @@
     },
     {
       "id": "b1.troubleshooting.09",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Во сколько остановилась загрузка? Ответьте временем.",
       "answers": [
@@ -445,6 +467,7 @@
     },
     {
       "id": "b1.troubleshooting.10",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The latest shared file may be incomplete. What is a sensible step before restoring an older version?",
       "answers": [
@@ -463,6 +486,7 @@
     },
     {
       "id": "b1.troubleshooting.11",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Можете ли вы повторить сбой на другом устройстве?»",
       "answers": [
@@ -486,6 +510,7 @@
     },
     {
       "id": "b1.troubleshooting.12",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "If the issue happens again, ___ the exact time.",
       "answers": [
@@ -504,6 +529,7 @@
     },
     {
       "id": "b1.troubleshooting.13",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Вчерашняя проверка уже закончена. Исправьте фразу: The technician has checked the connection yesterday.",
       "answers": [
@@ -519,6 +545,7 @@
     },
     {
       "id": "b1.troubleshooting.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Recovery note: Make a separate copy before changing the shared file. Check version history and choose the latest complete version. If the sync status is paused, contact the team before editing again.\n\nWhat should you do before changing the shared file?",
       "answers": [
@@ -534,6 +561,7 @@
     },
     {
       "id": "b1.troubleshooting.15",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "What do they plan to check before restoring a copy?",
       "answers": [
@@ -550,6 +578,7 @@
     },
     {
       "id": "b1.troubleshooting.16",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Передайте поддержке: сбой повторяется только после подключения к гостевой сети; попросите подсказать следующий диагностический шаг.",
       "answers": [
@@ -564,6 +593,7 @@
     },
     {
       "id": "b1.troubleshooting.17",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "Заметка для команды: “Keep the current file, check version history and restore only the latest complete copy.”\n\nПередайте порядок действий коллеге по-английски.",
       "answers": [
@@ -577,6 +607,7 @@
     },
     {
       "id": "b1.troubleshooting.18",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Что говорящий пока не делал? Ответьте коротко.",
       "answers": [
@@ -592,6 +623,7 @@
     },
     {
       "id": "b1.troubleshooting.19",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A temporary workaround has restored access, but the cause is unknown. What should the update say?",
       "answers": [
@@ -610,6 +642,7 @@
     },
     {
       "id": "b1.troubleshooting.20",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We could restore a file ___ the version history shows the correct copy.",
       "answers": [
@@ -628,6 +661,7 @@
     },
     {
       "id": "b1.troubleshooting.21",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Поддержка попросила нас повторить сбой после обновления.",
       "answers": [
@@ -641,6 +675,7 @@
     },
     {
       "id": "b1.troubleshooting.22",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Incident update: The interruption began at 09:40 and affected shared uploads. The connection is stable again, but one file still shows a paused sync status. The support request includes the error code.\n\nWhat is still paused? Answer with two words.",
       "answers": [
@@ -655,6 +690,7 @@
     },
     {
       "id": "b1.troubleshooting.23",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите коллеге: вы сохранили копию, проверили историю версий и восстановите файл только после подтверждения нужной версии.",
       "answers": [
@@ -669,6 +705,7 @@
     },
     {
       "id": "b1.troubleshooting.24",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Ticket update: The diagnostic check passed on the office network. The same account showed a connection timeout on the guest network. The team has not changed the account settings.\n\nOn which network did the timeout occur? Answer with two words.",
       "answers": [
@@ -683,6 +720,7 @@
     },
     {
       "id": "b1.troubleshooting.25",
+      "localization": "translate",
       "prompt": "Напишите короткое обновление по тикету на английском.",
       "context": "Тикет: после перезапуска приложения ошибка синхронизации появилась снова. Проверка соединения прошла успешно, но причина пока неизвестна. Intent rubric: сообщите текущий статус, назовите уже выполненную проверку и попросите предложить следующий диагностический шаг.",
       "answers": [

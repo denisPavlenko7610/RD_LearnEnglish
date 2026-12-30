@@ -1,5 +1,6 @@
 {
   "id": "b2.architecture-options",
+  "localization": "translate",
   "level": "B2",
   "title": "Обсудить архитектурные варианты",
   "goal": "Сравнить технические подходы по ограничениям и предложить проверяемый выбор.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b2.architecture-options.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A shared queue is easier to monitor, while separate queues isolate failures but need more setup. Which summary is accurate?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b2.architecture-options.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "A shared service is simpler to monitor; ___, one failure could affect every team.",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "b2.architecture-options.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Предложите сравнить оба варианта на небольшом пилоте.",
       "answers": [
@@ -65,6 +69,7 @@
     },
     {
       "id": "b2.architecture-options.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Architecture note\nOption A uses one shared queue. It needs less setup and is easy to monitor, but a queue failure could interrupt all services. Option B uses separate queues. It requires more setup, but failures are isolated. The team expects to add three services next quarter.\n\nWhat is the main risk of Option A? Answer with five words.",
       "answers": [
@@ -78,6 +83,7 @@
     },
     {
       "id": "b2.architecture-options.05",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Какой дополнительный недостаток есть у отдельных очередей?",
       "answers": [
@@ -92,6 +98,7 @@
     },
     {
       "id": "b2.architecture-options.06",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Какой риск может затронуть все сервисы? Ответьте кратко.",
       "answers": [
@@ -108,6 +115,7 @@
     },
     {
       "id": "b2.architecture-options.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Перед выбором стоит сравнить стоимость поддержки.",
       "answers": [
@@ -122,6 +130,7 @@
     },
     {
       "id": "b2.architecture-options.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Обсуждение архитектуры: команда выбирает одну общую очередь или отдельные очереди для сервисов; на запуске будет три сервиса, позже их станет больше. Напишите рекомендацию. Рубрика: назовите ограничение масштаба, по одному trade-off вариантов, выберите шаг проверки; не объявляйте риск невозможным.",
       "answers": [
@@ -136,6 +145,7 @@
     },
     {
       "id": "b2.architecture-options.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A shared queue is simpler to monitor, ___ separate queues isolate failures.",
       "answers": [
@@ -154,6 +164,7 @@
     },
     {
       "id": "b2.architecture-options.scalable",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Is this design ___? (Эта архитектура масштабируется?)",
       "answers": [
@@ -181,6 +192,7 @@
     },
     {
       "id": "b2.architecture-options.latency",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "High ___ annoys users. (Большая задержка раздражает пользователей. Начните с l.)",
       "answers": [
@@ -203,6 +215,7 @@
     },
     {
       "id": "b2.architecture-options.single-point-of-failure",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "One server is a ___. (Один сервер — единая точка отказа.)",
       "answers": [
@@ -230,6 +243,7 @@
     },
     {
       "id": "b2.architecture-options.maintenance-overhead",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Two systems add ___. (Две системы увеличивают расходы на поддержку. Начните с m.)",
       "answers": [
@@ -252,6 +266,7 @@
     },
     {
       "id": "b2.architecture-options.decouple",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We can ___ the two services. (Можно разделить два сервиса.)",
       "answers": [
@@ -279,6 +294,7 @@
     },
     {
       "id": "b2.architecture-options.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Предложите: «Мы могли бы сначала сделать небольшой пилот».",
       "answers": [
@@ -301,6 +317,7 @@
     },
     {
       "id": "b2.architecture-options.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The choice depends ___ the expected load.",
       "answers": [
@@ -319,6 +336,7 @@
     },
     {
       "id": "b2.architecture-options.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «задержка (отклика)»?",
       "answers": [
@@ -350,6 +368,7 @@
     },
     {
       "id": "b2.architecture-options.load",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ rises at noon. (Нагрузка растёт в полдень.)",
       "answers": [
@@ -377,6 +396,7 @@
     },
     {
       "id": "b2.architecture-options.rollback",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Every release needs a ___ plan. (Для каждого релиза нужен план отката. Начните с r.)",
       "answers": [
@@ -399,6 +419,7 @@
     },
     {
       "id": "b2.architecture-options.proof-of-concept",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We built a ___. (Мы сделали прототип.)",
       "answers": [
@@ -426,6 +447,7 @@
     },
     {
       "id": "b2.architecture-options.fault-tolerance",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This design improves ___. (Эта схема повышает отказоустойчивость. Начните с f.)",
       "answers": [
@@ -448,6 +470,7 @@
     },
     {
       "id": "b2.architecture-options.deployment",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ takes ten minutes. (Развёртывание занимает десять минут.)",
       "answers": [
@@ -475,6 +498,7 @@
     },
     {
       "id": "b2.architecture-options.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "This option is more simple to maintain. Исправьте фразу.",
       "answers": [
@@ -488,6 +512,7 @@
     },
     {
       "id": "b2.architecture-options.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Оба подхода имеют свои риски.",
       "answers": [
@@ -503,6 +528,7 @@
     },
     {
       "id": "b2.architecture-options.isolate",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Separate queues ___ failures. (Отдельные очереди изолируют сбои.)",
       "answers": [
@@ -530,6 +556,7 @@
     },
     {
       "id": "b2.architecture-options.monolith",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The old ___ is hard to change. (Старый монолит сложно менять. Начните с m.)",
       "answers": [
@@ -552,6 +579,7 @@
     },
     {
       "id": "b2.architecture-options.out-of-the-box",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It works ___. (Это работает из коробки.)",
       "answers": [
@@ -579,6 +607,7 @@
     },
     {
       "id": "b2.architecture-options.migration-path",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "What is the ___? (Какой путь перехода? Начните с m.)",
       "answers": [
@@ -601,6 +630,7 @@
     },
     {
       "id": "b2.architecture-options.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Proposal: A single database is cheaper to run, but it is a single point of failure. A replicated database costs more and needs extra monitoring.\n\nWhat is the disadvantage of the replicated database besides cost? Answer with a short phrase.",
       "answers": [
@@ -617,6 +647,7 @@
     },
     {
       "id": "b2.architecture-options.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Сравните два способа хранения файлов: облако и свой сервер. Напишите 2–3 предложения. Рубрика: критерии, компромисс и предложение проверить.",
       "answers": [
@@ -632,6 +663,7 @@
     },
     {
       "id": "b2.architecture-options.component",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Each ___ is small. (Каждый компонент небольшой.)",
       "answers": [
@@ -659,6 +691,7 @@
     },
     {
       "id": "b2.architecture-options.dependency",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "This adds a ___. (Это добавляет зависимость. Начните с d.)",
       "answers": [
@@ -681,6 +714,7 @@
     },
     {
       "id": "b2.architecture-options.bottleneck",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The database is a ___. (База данных — узкое место.)",
       "answers": [
@@ -708,6 +742,7 @@
     },
     {
       "id": "b2.architecture-options.throughput",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ is low. (Пропускная способность низкая. Начните с t.)",
       "answers": [
@@ -730,6 +765,7 @@
     },
     {
       "id": "b2.architecture-options.redundancy",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Add some ___. (Добавьте резервирование.)",
       "answers": [
@@ -757,6 +793,7 @@
     },
     {
       "id": "b2.architecture-options.failover",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We tested the ___. (Проверили переключение на резерв. Начните с f.)",
       "answers": [
@@ -779,6 +816,7 @@
     },
     {
       "id": "b2.architecture-options.caching",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___ makes pages faster. (Кэширование ускоряет страницы. Начните с c.)",
       "answers": [
@@ -801,6 +839,7 @@
     },
     {
       "id": "b2.architecture-options.queue-system",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A ___ smooths peaks. (Очереди сглаживают пики.)",
       "answers": [
@@ -828,6 +867,7 @@
     },
     {
       "id": "b2.architecture-options.modular-design",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "A ___ is easier to change. (Модульную систему легче менять. Начните с m.)",
       "answers": [
@@ -850,6 +890,7 @@
     },
     {
       "id": "b2.architecture-options.legacy-system",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is slow. (Старая система медленная.)",
       "answers": [
@@ -877,6 +918,7 @@
     },
     {
       "id": "b2.architecture-options.migration",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The ___ takes a month. (Миграция займёт месяц. Начните с m.)",
       "answers": [
@@ -899,6 +941,7 @@
     },
     {
       "id": "b2.architecture-options.backup-copy",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Make a ___. (Сделайте копию.)",
       "answers": [
@@ -926,6 +969,7 @@
     },
     {
       "id": "b2.architecture-options.downtime-window",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We booked a ___. (Выделили окно простоя. Начните с d.)",
       "answers": [
@@ -948,6 +992,7 @@
     },
     {
       "id": "b2.architecture-options.data-store",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "One ___ is enough. (Хватит одного хранилища. Начните с d.)",
       "answers": [
@@ -970,6 +1015,7 @@
     },
     {
       "id": "b2.architecture-options.interface",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is simple. (Интерфейс простой.)",
       "answers": [
@@ -997,6 +1043,7 @@
     },
     {
       "id": "b2.architecture-options.security-review",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Book a ___. (Назначьте проверку безопасности. Начните с s.)",
       "answers": [
@@ -1019,6 +1066,7 @@
     },
     {
       "id": "b2.architecture-options.cost-of-ownership",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is high. (Владение обходится дорого.)",
       "answers": [
@@ -1046,6 +1094,7 @@
     },
     {
       "id": "b2.architecture-options.over-engineer",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Do not ___ it. (Не переусложняйте. Начните с o.)",
       "answers": [
@@ -1068,6 +1117,7 @@
     },
     {
       "id": "b2.architecture-options.room-to-grow",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This leaves ___. (Остаётся запас роста.)",
       "answers": [
@@ -1095,6 +1145,7 @@
     },
     {
       "id": "b2.architecture-options.step-by-step-rollout",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We plan a ___. (Планируем поэтапное внедрение. Начните с s.)",
       "answers": [

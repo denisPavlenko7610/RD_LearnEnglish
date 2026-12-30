@@ -1,5 +1,6 @@
 {
   "id": "a2.travel-changes",
+  "localization": "rewrite",
   "level": "A2",
   "title": "Изменения в дороге",
   "goal": "Понять сообщение о рейсе и уточнить маршрут.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.travel-changes.delay",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "There is a forty-minute ___ on this route. (Задержка.)",
       "answers": [
@@ -39,6 +41,7 @@
     },
     {
       "id": "a2.travel-changes.cancelled",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The flight was ___ because of heavy snow. (Рейс отменили. Британское написание на c.)",
       "answers": [
@@ -61,6 +64,7 @@
     },
     {
       "id": "a2.travel-changes.platform",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The train leaves from ___ three. (С платформы.)",
       "answers": [
@@ -88,6 +92,7 @@
     },
     {
       "id": "a2.travel-changes.entrance",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Meet me at the main ___ to the station. (У входа. На ent.)",
       "answers": [
@@ -110,6 +115,7 @@
     },
     {
       "id": "a2.travel-changes.return-ticket",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A ___ to York, please. I’m coming back tonight. (Туда и обратно.)",
       "answers": [
@@ -137,6 +143,7 @@
     },
     {
       "id": "a2.travel-changes.replacement-bus",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "No trains are running today. Take the ___ outside the station. (Автобус взамен поезда, два слова на r.)",
       "answers": [
@@ -159,6 +166,7 @@
     },
     {
       "id": "a2.travel-changes.departure-board",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Look at the ___ to see if the 9:15 train is late. (Табло отправлений)",
       "answers": [
@@ -186,6 +194,7 @@
     },
     {
       "id": "a2.travel-changes.ticket-office",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The machine is broken. Buy your ticket at the ___. (Билетная касса, два слова на t.)",
       "answers": [
@@ -208,6 +217,7 @@
     },
     {
       "id": "a2.travel-changes.track-number",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "In New York, check the ___ for your train on the screen. (Номер пути)",
       "answers": [
@@ -235,6 +245,7 @@
     },
     {
       "id": "a2.travel-changes.final-stop",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The bus goes no farther than the airport. That is its ___. (Конечная остановка, два слова на f.)",
       "answers": [
@@ -257,6 +268,7 @@
     },
     {
       "id": "a2.travel-changes.waiting-area",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Stay in the ___ until the gate opens. (Зона ожидания)",
       "answers": [
@@ -284,6 +296,7 @@
     },
     {
       "id": "a2.travel-changes.connecting-train",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Our first train is late, so we may miss the ___ to Leeds. (Поезд для пересадки, два слова на c.)",
       "answers": [
@@ -306,6 +319,7 @@
     },
     {
       "id": "a2.travel-changes.rail-pass",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I will take several trains this week, so I bought a ___. (Железнодорожный проездной)",
       "answers": [
@@ -333,6 +347,7 @@
     },
     {
       "id": "a2.travel-changes.seat-reservation",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "My ticket lets me travel, but I still need a ___ to be sure I can sit down. (Бронь места, два слова на s.)",
       "answers": [
@@ -355,6 +370,7 @@
     },
     {
       "id": "a2.travel-changes.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The 8:15 was ___. It will not run at all.",
       "answers": [
@@ -373,6 +389,7 @@
     },
     {
       "id": "a2.travel-changes.02",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I am going to York and coming back today. I need a ___.",
       "answers": [
@@ -391,6 +408,7 @@
     },
     {
       "id": "a2.travel-changes.03",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The train leaves from the platform three. Уберите лишнее слово.",
       "answers": [
@@ -404,6 +422,7 @@
     },
     {
       "id": "a2.travel-changes.04",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Поезд задерживается. Используйте delayed.",
       "answers": [
@@ -417,6 +436,7 @@
     },
     {
       "id": "a2.travel-changes.05",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Где билетная касса?»",
       "answers": [
@@ -437,6 +457,7 @@
     },
     {
       "id": "a2.travel-changes.06",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Я пропустил поезд для пересадки».",
       "answers": [
@@ -457,6 +478,7 @@
     },
     {
       "id": "a2.travel-changes.07",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "No trains to Bath today. The replacement bus leaves from the side entrance at 11:20.\n\nWhich entrance does the replacement bus leave from? Use two words.",
       "answers": [
@@ -470,6 +492,7 @@
     },
     {
       "id": "a2.travel-changes.off-peak-ticket",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is cheaper but cannot be used before 9:30. (билет для поездки вне часов пик)",
       "answers": [
@@ -497,6 +520,7 @@
     },
     {
       "id": "a2.travel-changes.travel-update",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The station posted a ___ at noon. (сообщение об изменениях в поездке)",
       "answers": [
@@ -519,6 +543,7 @@
     },
     {
       "id": "a2.travel-changes.next-available-train",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "You can use your ticket on the ___. (ближайший поезд, на который можно сесть)",
       "answers": [
@@ -546,6 +571,7 @@
     },
     {
       "id": "a2.travel-changes.through-ticket",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Can I buy a ___ that covers both trains? (единый билет на весь маршрут с пересадками)",
       "answers": [
@@ -568,6 +594,7 @@
     },
     {
       "id": "a2.travel-changes.ticket-barrier",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Scan your ticket at the ___. (турникет для проверки билетов)",
       "answers": [
@@ -595,6 +622,7 @@
     },
     {
       "id": "a2.travel-changes.coach",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We took a ___ to London instead of the train. (междугородний автобус)",
       "answers": [
@@ -617,6 +645,7 @@
     },
     {
       "id": "a2.travel-changes.railway-line",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ will be closed for repairs this weekend. (железнодорожная линия)",
       "answers": [
@@ -644,6 +673,7 @@
     },
     {
       "id": "a2.travel-changes.route-map",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Check the ___ to see where the bus turns. (схема маршрута)",
       "answers": [
@@ -666,6 +696,7 @@
     },
     {
       "id": "a2.travel-changes.change-trains",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We have to ___ at York. (пересесть с одного поезда на другой)",
       "answers": [
@@ -693,6 +724,7 @@
     },
     {
       "id": "a2.travel-changes.get-on-the-wrong-bus",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "It is easy to ___ when both leave from here. (сесть не на тот автобус)",
       "answers": [
@@ -715,6 +747,7 @@
     },
     {
       "id": "a2.travel-changes.leave-from",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Does the coach ___ the main entrance? (отправляться откуда-то)",
       "answers": [
@@ -742,6 +775,7 @@
     },
     {
       "id": "a2.travel-changes.08",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We have to ___ trains at York to get to Leeds.",
       "answers": [
@@ -760,6 +794,7 @@
     },
     {
       "id": "a2.travel-changes.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The 09:40 train will leave thirty minutes late. It is ___.",
       "answers": [
@@ -778,6 +813,7 @@
     },
     {
       "id": "a2.travel-changes.10",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "The coach to Leeds leaves ___ bay ten.",
       "answers": [
@@ -796,6 +832,7 @@
     },
     {
       "id": "a2.travel-changes.11",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Where does the replacement bus leaves from? Замените leaves.",
       "faulty": "Where does the replacement bus leaves from?",
@@ -810,6 +847,7 @@
     },
     {
       "id": "a2.travel-changes.12",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Соберите «Где мне пересесть на другой поезд?» Используйте change trains.",
       "answers": [
@@ -830,6 +868,7 @@
     },
     {
       "id": "a2.travel-changes.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Автобус отправляется от главного входа. Используйте The bus и leaves from.",
       "answers": [
@@ -843,6 +882,7 @@
     },
     {
       "id": "a2.travel-changes.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Rail notice: The 10:15 to York is delayed by twenty minutes. It will still leave from platform 4. The 10:40 is cancelled.\n\nWhen is the York train now expected to leave? Write the time in digits.",
       "answers": [
@@ -856,6 +896,7 @@
     },
     {
       "id": "a2.travel-changes.15",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "At which station should you change to a bus? Write the name.",
       "answers": [
@@ -870,6 +911,7 @@
     },
     {
       "id": "a2.travel-changes.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Вы только что слышали про автобус взамен. Что подскажете?",
       "answers": [
@@ -888,6 +930,7 @@
     },
     {
       "id": "a2.travel-changes.16",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Seat notice: Seats 10–14 are reserved from Leeds. You can sit in seat 12 before Leeds, but move when the passenger arrives.\n\nIs seat 12 available before Leeds? Write yes or no.",
       "answers": [
@@ -901,6 +944,7 @@
     },
     {
       "id": "a2.travel-changes.17",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Can you use it at 8:45 on Saturday? Write yes or no.",
       "answers": [
@@ -910,11 +954,14 @@
       "hint": "Saturday — выходной.",
       "explanation": "Ограничение по времени действует только в будние дни.",
       "transcript": "Your off-peak ticket is valid after 9:30 on weekdays. At weekends, you can use it at any time. Keep the ticket until the end of your journey. There may be a ticket check before you leave the station. Ask a member of staff if you are unsure which train to take.",
+      "gaps": ["valid", "until", "journey", "leave", "unsure"],
+      "gapDistractors": ["by"],
       "lesson": 6,
       "stage": "use"
     },
     {
       "id": "a2.travel-changes.18",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Ferry notice: The 14:00 ferry will depart from pier 2. Pier 1 is closed. For the next available ferry after 14:00, check the board.\n\nWhich pier does the 14:00 ferry leave from? Write the number.",
       "answers": [
@@ -930,6 +977,7 @@
     },
     {
       "id": "a2.travel-changes.19",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Спросите у сотрудника станции: «Этот билет действителен на следующий поезд?» Начните с Is this ticket, используйте valid и the next train.",
       "answers": [
@@ -944,6 +992,7 @@
     },
     {
       "id": "a2.travel-changes.20",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите другу: «Моё место — 12A». Используйте My seat is и номер в исходном виде.",
       "answers": [
@@ -957,6 +1006,7 @@
     },
     {
       "id": "a2.travel-changes.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «номер пути»?",
       "answers": [
@@ -988,6 +1038,7 @@
     },
     {
       "id": "a2.travel-changes.21",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "У входа на паром вы обнаружили ошибку. Спросите друга: «Мы сели не на тот паром?» Начните с Did we и используйте get on и ferry.",
       "answers": [
@@ -1002,6 +1053,7 @@
     },
     {
       "id": "a2.travel-changes.22",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "На междугороднем автобусе спросите водителя: «Это конечная остановка?» Используйте Is this и final stop.",
       "answers": [
@@ -1016,6 +1068,7 @@
     },
     {
       "id": "a2.travel-changes.23",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Спросите за Лену: «Поезд отправляется с шестой платформы?» Используйте Does the train и platform six.",
       "answers": [
@@ -1031,6 +1084,7 @@
     },
     {
       "id": "a2.travel-changes.24",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "Дневное объявление в порту: “The next ferry to the island leaves at half past four.” Передайте время по-английски, начав с The next ferry leaves at.",
       "answers": [

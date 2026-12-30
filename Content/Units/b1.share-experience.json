@@ -1,5 +1,6 @@
 {
   "id": "b1.share-experience",
+  "localization": "translate",
   "level": "B1",
   "cluster": "Projects and workplace",
   "title": "Рассказать об опыте",
@@ -25,6 +26,7 @@
   "exercises": [
     {
       "id": "b1.share-experience.recognise-experience",
+      "localization": "translate",
       "prompt": "Выберите фразу о профессиональном опыте без конкретной даты завершённого проекта.",
       "context": "На собеседовании спрашивают: “What tools have you used?” Вы хотите сказать, что работали с Figma в нескольких проектах; даты отдельного проекта не нужны.",
       "answers": [
@@ -43,6 +45,7 @@
     },
     {
       "id": "b1.share-experience.recognise-dated-project",
+      "localization": "translate",
       "prompt": "Выберите ответ о конкретном проекте, завершённом в указанном году.",
       "context": "На собеседовании спрашивают, над каким проектом вы работали в 2024 году; этот период закончился.",
       "answers": [
@@ -61,6 +64,7 @@
     },
     {
       "id": "b1.share-experience.build-experience",
+      "localization": "translate",
       "prompt": "Соберите фразу об опыте работы с Figma в нескольких проектах.",
       "context": "На собеседовании вас спрашивают об инструментах, с которыми вы работали; конкретная дата не важна.",
       "answers": [
@@ -83,6 +87,7 @@
     },
     {
       "id": "b1.share-experience.build-dated-project",
+      "localization": "translate",
       "prompt": "Соберите фразу о задаче, завершённой в 2024 году.",
       "context": "Вы рассказываете о конкретном обновлении системы бронирования, над которым работали в 2024 году.",
       "answers": [
@@ -106,6 +111,7 @@
     },
     {
       "id": "b1.share-experience.recall-interview",
+      "localization": "translate",
       "prompt": "Расскажите на английском об опыте работы с командами поддержки в нескольких проектах.",
       "context": "На собеседовании спрашивают, с какими командами вы работали. Назовите общий опыт без точных дат.",
       "answers": [
@@ -122,6 +128,7 @@
     },
     {
       "id": "b1.share-experience.recall-dated-project",
+      "localization": "translate",
       "prompt": "Назовите по-английски задачу, над которой вы работали в 2024 году.",
       "context": "Вас спрашивают о завершённой задаче в предыдущей должности: вы занимались обновлением функции онлайн-бронирования в 2024 году.",
       "answers": [
@@ -135,6 +142,7 @@
     },
     {
       "id": "b1.share-experience.use-interview",
+      "localization": "translate",
       "prompt": "Ответьте на два вопроса интервью: расскажите об инструментах, с которыми работали, и назовите задачу, завершённую в 2024 году.",
       "context": "Интервьюер спрашивает, с чем вы работали в нескольких проектах, а затем просит назвать конкретную задачу из 2024 года.",
       "answers": [
@@ -149,6 +157,7 @@
     },
     {
       "id": "b1.share-experience.use-community-event",
+      "localization": "translate",
       "prompt": "Представьтесь участникам волонтёрской группы: расскажите об опыте мероприятий и назовите завершённую задачу прошлого года.",
       "context": "На встрече местной группы по организации мероприятий вы рассказываете, что участвовали в нескольких событиях и составляли расписание для весенней ярмарки в прошлом году.",
       "answers": [
@@ -165,6 +174,7 @@
     },
     {
       "id": "b1.share-experience.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I have ___ with several online tools.",
       "answers": [
@@ -183,6 +193,7 @@
     },
     {
       "id": "b1.share-experience.challenge",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It was a real ___. (Это была настоящая трудность.)",
       "answers": [
@@ -210,6 +221,7 @@
     },
     {
       "id": "b1.share-experience.for-the-first-time",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I led a meeting ___. (Я впервые провёл встречу. Начните с f.)",
       "answers": [
@@ -232,6 +244,7 @@
     },
     {
       "id": "b1.share-experience.lesson-learned",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The main ___ was to plan early. (Главный урок — планировать заранее.)",
       "answers": [
@@ -259,6 +272,7 @@
     },
     {
       "id": "b1.share-experience.be-familiar-with",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I ___ this software. (Мне знакома эта программа. Начните с b.)",
       "answers": [
@@ -281,6 +295,7 @@
     },
     {
       "id": "b1.share-experience.overcome",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We had to ___ some problems. (Нам пришлось преодолеть некоторые трудности.)",
       "answers": [
@@ -308,6 +323,7 @@
     },
     {
       "id": "b1.share-experience.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Я никогда не работал в команде».",
       "answers": [
@@ -330,6 +346,7 @@
     },
     {
       "id": "b1.share-experience.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Have you ever ___ a presentation in English?",
       "answers": [
@@ -348,6 +365,7 @@
     },
     {
       "id": "b1.share-experience.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «впервые»?",
       "answers": [
@@ -379,6 +397,7 @@
     },
     {
       "id": "b1.share-experience.manage-to",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We ___ finish on time. (Нам удалось закончить вовремя.)",
       "answers": [
@@ -406,6 +425,7 @@
     },
     {
       "id": "b1.share-experience.rewarding",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The work was very ___. (Работа приносила большое удовлетворение. Начните с r.)",
       "answers": [
@@ -428,6 +448,7 @@
     },
     {
       "id": "b1.share-experience.stressful",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The first week was ___. (Первая неделя была напряжённой.)",
       "answers": [
@@ -455,6 +476,7 @@
     },
     {
       "id": "b1.share-experience.make-a-mistake",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I did ___ at first. (Поначалу я ошибся. Начните с m.)",
       "answers": [
@@ -477,6 +499,7 @@
     },
     {
       "id": "b1.share-experience.find-your-way",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It took me a month to ___. (Мне понадобился месяц, чтобы освоиться.)",
       "answers": [
@@ -504,6 +527,7 @@
     },
     {
       "id": "b1.share-experience.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I have visited Berlin last year. Исправьте фразу.",
       "answers": [
@@ -517,6 +541,7 @@
     },
     {
       "id": "b1.share-experience.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Я уже пробовал этот способ.",
       "answers": [
@@ -535,6 +560,7 @@
     },
     {
       "id": "b1.share-experience.since-then",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___, I have worked in sales. (С тех пор я работаю в продажах.)",
       "answers": [
@@ -562,6 +588,7 @@
     },
     {
       "id": "b1.share-experience.deal-with-customers",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I often ___. (Я часто работаю с клиентами. Начните с d.)",
       "answers": [
@@ -584,6 +611,7 @@
     },
     {
       "id": "b1.share-experience.on-my-own",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I finished the report ___. (Я закончил отчёт самостоятельно.)",
       "answers": [
@@ -611,6 +639,7 @@
     },
     {
       "id": "b1.share-experience.as-part-of",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I did this ___ a training course. (Я делал это в рамках учебного курса. Начните с a.)",
       "answers": [
@@ -633,6 +662,7 @@
     },
     {
       "id": "b1.share-experience.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Story: I have worked with volunteers for two years. Last autumn I organised a book sale. We collected 300 books and gave the money to the library.\n\nWhat did the group do with the money? Answer with a short phrase.",
       "answers": [
@@ -649,6 +679,7 @@
     },
     {
       "id": "b1.share-experience.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "На встрече вас просят рассказать об опыте в новом деле. Напишите 2–3 предложения. Рубрика: общий опыт (Present Perfect) и конкретная завершённая задача (Past Simple).",
       "answers": [
@@ -664,6 +695,7 @@
     },
     {
       "id": "b1.share-experience.experience-of",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I have ___ teaching. (У меня есть опыт преподавания.)",
       "answers": [
@@ -691,6 +723,7 @@
     },
     {
       "id": "b1.share-experience.have-been-to",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I ___ Rome twice. (Я был в Риме дважды. Начните с h.)",
       "answers": [
@@ -713,6 +746,7 @@
     },
     {
       "id": "b1.share-experience.never-before",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___ have I seen it. (Никогда раньше такого не видел.)",
       "answers": [
@@ -740,6 +774,7 @@
     },
     {
       "id": "b1.share-experience.unforgettable",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "It was an ___ day. (Это был незабываемый день. Начните с u.)",
       "answers": [
@@ -762,6 +797,7 @@
     },
     {
       "id": "b1.share-experience.exciting",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The trip was ___. (Поездка была захватывающей.)",
       "answers": [
@@ -789,6 +825,7 @@
     },
     {
       "id": "b1.share-experience.embarrassing",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "It was ___. (Было неловко. Начните с e.)",
       "answers": [
@@ -811,6 +848,7 @@
     },
     {
       "id": "b1.share-experience.nerve-racking",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The test was ___. (Тест был нервным. Начните с n.)",
       "answers": [
@@ -833,6 +871,7 @@
     },
     {
       "id": "b1.share-experience.proud",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I am ___ of that. (Я этим горжусь.)",
       "answers": [
@@ -860,6 +899,7 @@
     },
     {
       "id": "b1.share-experience.grateful",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I am ___ for the chance. (Благодарен за возможность. Начните с g.)",
       "answers": [
@@ -882,6 +922,7 @@
     },
     {
       "id": "b1.share-experience.learn-the-hard-way",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I had to ___. (Пришлось учиться на ошибках.)",
       "answers": [
@@ -909,6 +950,7 @@
     },
     {
       "id": "b1.share-experience.try-something-new",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I want to ___. (Хочу попробовать новое. Начните с t.)",
       "answers": [
@@ -931,6 +973,7 @@
     },
     {
       "id": "b1.share-experience.step-out-of-my-comfort-zone",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I had to ___. (Пришлось выйти из зоны комфорта.)",
       "answers": [
@@ -958,6 +1001,7 @@
     },
     {
       "id": "b1.share-experience.have-a-try",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I decided to ___. (Решил разок попробовать. Начните с h.)",
       "answers": [
@@ -980,6 +1024,7 @@
     },
     {
       "id": "b1.share-experience.turn-out-well",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "It may ___. (Возможно, всё выйдет хорошо. Начните с t.)",
       "answers": [
@@ -1002,6 +1047,7 @@
     },
     {
       "id": "b1.share-experience.go-badly",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The talk did not ___. (Выступление прошло неплохо.)",
       "answers": [
@@ -1029,6 +1075,7 @@
     },
     {
       "id": "b1.share-experience.look-back",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "When I ___, I smile. (Оглядываясь, улыбаюсь. Начните с l.)",
       "answers": [
@@ -1051,6 +1098,7 @@
     },
     {
       "id": "b1.share-experience.turning-point",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It was a ___ for me. (Это стало переломным моментом.)",
       "answers": [
@@ -1078,6 +1126,7 @@
     },
     {
       "id": "b1.share-experience.gain-insight",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I hope to ___. (Надеюсь лучше понять. Начните с g.)",
       "answers": [
@@ -1100,6 +1149,7 @@
     },
     {
       "id": "b1.share-experience.struggle-with",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I ___ maths. (Мне трудно с математикой.)",
       "answers": [
@@ -1127,6 +1177,7 @@
     },
     {
       "id": "b1.share-experience.feel-confident",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Now I ___. (Теперь я уверен в себе. Начните с f.)",
       "answers": [

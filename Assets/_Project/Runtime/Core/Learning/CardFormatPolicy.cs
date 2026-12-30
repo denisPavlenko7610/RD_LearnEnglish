@@ -11,7 +11,8 @@ namespace LearnEnglish.Core
 		Pairs,
 		Typing,
 		Mistake,
-		Order
+		Order,
+		Gaps
 	}
 
 	public static class CardFormatPolicy
@@ -38,6 +39,9 @@ namespace LearnEnglish.Core
 
 		public static bool UsesOrder(Exercise exercise, string skillMode, bool needsScaffolding) =>
 			exercise.arrange && string.IsNullOrEmpty(skillMode) && needsScaffolding;
+
+		public static bool UsesGaps(Exercise exercise, string skillMode, bool needsScaffolding) =>
+			exercise.HasGaps && string.IsNullOrEmpty(skillMode) && needsScaffolding;
 
 		public static bool StartsWithTyping(Unit unit, Exercise exercise, Profile profile)
 		{
@@ -68,9 +72,6 @@ namespace LearnEnglish.Core
 			var unit = curriculum.UnitById(step.unitId);
 			var exercise = unit?.exercises?.FirstOrDefault(item => item?.id == step.exerciseId) ??
 				throw new ArgumentException("Session step is not in the curriculum.", nameof(step));
-			if (exercise.HasTranscript)
-				return CardFormat.Text;
-
 			var skillProgress = step.isSkillStep
 				? skillProfile?.skills?.FirstOrDefault(progress => progress.skillId == step.skillId)
 				: null;
@@ -78,6 +79,10 @@ namespace LearnEnglish.Core
 			bool needsScaffolding = step.isSkillStep
 				? NeedsScaffolding(skillProgress)
 				: NeedsScaffolding(profile?.items?.FirstOrDefault(item => item.id == exercise.id));
+			if (UsesGaps(exercise, skillMode, needsScaffolding))
+				return CardFormat.Gaps;
+			if (exercise.HasTranscript)
+				return CardFormat.Text;
 			if (UsesOrder(exercise, skillMode, needsScaffolding))
 				return CardFormat.Order;
 			if (exercise.IsDialogue)

@@ -1,5 +1,6 @@
 {
   "id": "a2.agree-on-time",
+  "localization": "translate",
   "level": "A2",
   "title": "Договориться о времени",
   "goal": "Предложить время для встречи или визита и уточнить, подходит ли оно собеседнику.",
@@ -18,6 +19,7 @@
   "exercises": [
     {
       "id": "a2.agree-on-time.recognition.availability",
+      "localization": "translate",
       "prompt": "Что вы хотите узнать этим вопросом?",
       "context": "You plan to meet a friend for a walk. You ask: “Are you free on Friday afternoon?”",
       "answers": [
@@ -36,6 +38,7 @@
     },
     {
       "id": "a2.agree-on-time.assembly.availability",
+      "localization": "translate",
       "prompt": "Соберите вопрос из слов.",
       "context": "Предложите другу встретиться в пятницу вечером. Спросите, свободен ли он.",
       "answers": [
@@ -57,6 +60,7 @@
     },
     {
       "id": "a2.agree-on-time.recall.meeting",
+      "localization": "translate",
       "prompt": "Напишите вопрос по-английски.",
       "context": "Вы планируете встретиться с другом после работы в пятницу вечером. Спросите, свободен ли он.",
       "answers": [
@@ -71,6 +75,7 @@
     },
     {
       "id": "a2.agree-on-time.recognition-suitability",
+      "localization": "translate",
       "prompt": "Что означает этот вопрос?",
       "context": "You are arranging a visit. You ask: “Does 3 p.m. work for you?”",
       "answers": [
@@ -89,6 +94,7 @@
     },
     {
       "id": "a2.agree-on-time.assembly-suitability",
+      "localization": "translate",
       "prompt": "Соберите вопрос из слов.",
       "context": "Вы хотите зайти в гости к другу в воскресенье после обеда. Уточните, подходит ли ему это время.",
       "answers": [
@@ -110,6 +116,7 @@
     },
     {
       "id": "a2.agree-on-time.recognition-confirmation",
+      "localization": "translate",
       "prompt": "Что означает ответ собеседника?",
       "context": "A friend suggests meeting at 4 p.m. You reply: “Yes, that works for me.”",
       "answers": [
@@ -128,6 +135,7 @@
     },
     {
       "id": "a2.agree-on-time.recall-visit-reply",
+      "localization": "translate",
       "prompt": "Подтвердите время по-английски.",
       "context": "Гость предлагает зайти к вам в субботу в 15:00. Это время подходит. Подтвердите договорённость.",
       "answers": [
@@ -143,6 +151,7 @@
     },
     {
       "id": "a2.agree-on-time.recall-visit-question",
+      "localization": "translate",
       "prompt": "Напишите вопрос по-английски.",
       "context": "Вы хотите прийти в гости к другу в воскресенье после обеда. Уточните, подходит ли ему это время.",
       "answers": [
@@ -153,6 +162,44 @@
       "explanation": "Does Sunday afternoon work for you? — вежливый вопрос о том, удобно ли время визита.",
       "lesson": 1,
       "stage": "recall"
+    },
+    {
+      "id": "a2.agree-on-time.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В холле дома Maya предлагает встретиться в субботу в 15:00. Это время вам подходит. Что ответить?",
+      "answers": [
+        "Saturday at 3 p.m. works for me."
+      ],
+      "options": [
+        "Saturday at 3 p.m. works for me.",
+        "Could we meet on Sunday instead?",
+        "I can't meet that day.",
+        "Where is the café?"
+      ],
+      "hint": "Сверьте ответ с предложенными днём и временем.",
+      "explanation": "Saturday at 3 p.m. works for me. подтверждает именно предложенное время; другие варианты меняют день, отказываются или спрашивают о месте.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.agree-on-time.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В кафе Leo предлагает встретиться в пятницу после работы. В это время вы заняты, а суббота утром — единственное свободное время. Что ответить?",
+      "answers": [
+        "Friday after work doesn't work for me, but Saturday morning does."
+      ],
+      "options": [
+        "Friday after work doesn't work for me, but Saturday morning does.",
+        "Friday after work works for me.",
+        "Could we meet on Sunday afternoon instead?",
+        "I can't meet on Saturday."
+      ],
+      "hint": "Ответьте на предложение и назовите время, когда вы свободны.",
+      "explanation": "Правильная реплика вежливо отказывает на пятницу и предлагает свободное время; остальные противоречат вашим планам или не отвечают о времени.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ]
 }

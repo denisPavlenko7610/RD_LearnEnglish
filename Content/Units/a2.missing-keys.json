@@ -1,5 +1,6 @@
 {
   "id": "a2.missing-keys",
+  "localization": "translate",
   "level": "A2",
   "title": "Ключи пропали",
   "goal": "Поискать потерянную вещь и аккуратно сообщить о возможных местах.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a2.missing-keys.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Maya cannot find her keys. Where is the practical first place to check?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a2.missing-keys.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "Maya looked for the keys, but they were ___.",
       "answers": [
@@ -44,6 +47,7 @@
     },
     {
       "id": "a2.missing-keys.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Он положил ключи на кухонный стол».",
       "answers": [
@@ -67,6 +71,7 @@
     },
     {
       "id": "a2.missing-keys.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Maya checked the bag, the coat and the kitchen table. Leo found the keys under the cat bed.\n\nWhere were the keys?\n\nAnswer with five words.",
       "answers": [
@@ -80,6 +85,7 @@
     },
     {
       "id": "a2.missing-keys.05",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Ответьте за Maya: предположите место ключей без уверенности.",
       "answers": [
@@ -96,6 +102,7 @@
     },
     {
       "id": "a2.missing-keys.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Напишите Лео, что вы проверили сумку и ищете ключи в прихожей.",
       "answers": [
@@ -110,6 +117,7 @@
     },
     {
       "id": "a2.missing-keys.07",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Ключи могли остаться на кухне.",
       "answers": [
@@ -126,6 +134,7 @@
     },
     {
       "id": "a2.missing-keys.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Друг пишет: “I have lost my keys. Where should I look?” Ответьте коротким сообщением: предложите два места для проверки и попросите сообщить, если ключи найдутся.",
       "answers": [
@@ -141,6 +150,7 @@
     },
     {
       "id": "a2.missing-keys.09",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Для своей заметки о поиске ключей напишите два коротких предложения: что уже проверили и где поищете дальше.",
       "answers": [
@@ -156,6 +166,7 @@
     },
     {
       "id": "a2.missing-keys.10",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "What should you bring, and when is the desk open?",
       "answers": [
@@ -171,6 +182,7 @@
     },
     {
       "id": "a2.missing-keys.11",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Write a short account about looking for a lost library card. Facts: you checked your coat on Monday, then asked at the front desk.",
       "answers": [
@@ -186,6 +198,7 @@
     },
     {
       "id": "a2.missing-keys.12",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "A neighbour writes: “I found a key with a blue tag near the front door. Is it yours?” Reply: confirm it is yours, ask them to leave it at the front desk, and thank them.",
       "answers": [
@@ -198,6 +211,44 @@
       "openResponse": true,
       "lesson": 2,
       "stage": "use"
+    },
+    {
+      "id": "a2.missing-keys.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "У входа в квартиру Maya спрашивает, где вы уже искали ключи. Вы проверили пальто, но ещё не смотрели на кухонный стол. Что ответить?",
+      "answers": [
+        "I checked my coat, but I haven't looked on the kitchen table yet."
+      ],
+      "options": [
+        "I checked my coat, but I haven't looked on the kitchen table yet.",
+        "I found the keys on the kitchen table.",
+        "I checked the kitchen table, but I haven't looked in my coat.",
+        "I will order a new key tomorrow."
+      ],
+      "hint": "Сообщите, что уже проверили, и назовите место, которое осталось проверить.",
+      "explanation": "Правильная реплика точно описывает ход поиска; другие варианты сообщают о найденных ключах, меняют проверенные места или не отвечают на вопрос.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.missing-keys.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В библиотеке Tom спрашивает о ваших ключах. Вы пришли пешком из дома и не заходили на станцию. Вы помните, что вынули ключи у стойки регистрации, но не уверены, что забрали обратно. Что ответить?",
+      "answers": [
+        "I may have left them at the front desk; I'll ask there."
+      ],
+      "options": [
+        "I may have left them at the front desk; I'll ask there.",
+        "I may have left them at the station; I'll ask there.",
+        "I found your umbrella by the front door.",
+        "I definitely left them at the front desk."
+      ],
+      "hint": "Не выдавайте возможное место за подтверждённый факт; предложите следующий шаг.",
+      "explanation": "Реплика передаёт неуверенность и предлагает проверить стойку; остальные утверждают непроверенное или говорят о другом предмете.",
+      "lesson": 2,
+      "stage": "recognise"
     }
   ],
   "descriptors": [],

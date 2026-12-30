@@ -1,5 +1,6 @@
 {
   "id": "a1.bus-stop",
+  "localization": "translate",
   "level": "A1",
   "title": "Остановка и автобус",
   "goal": "Найти нужный автобус, спросить водителя, купить билет и сказать, где вы выйдете.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a1.bus-stop.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Does this bus ___ to the city centre?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a1.bus-stop.02",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите, едет ли этот автобус до вокзала.",
       "answers": [
@@ -56,6 +59,7 @@
     },
     {
       "id": "a1.bus-stop.03",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "Get ___ at the next stop. (Выйдите на следующей остановке.)",
       "answers": [
@@ -74,6 +78,7 @@
     },
     {
       "id": "a1.bus-stop.04",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и выберите ответ",
       "context": "Дополните совет водителя. Get off at the ___ stop. (На следующей.)",
       "answers": [
@@ -94,6 +99,7 @@
     },
     {
       "id": "a1.bus-stop.05",
+      "localization": "translate",
       "prompt": "Прочитайте и выберите ответ",
       "context": "Route 6 stops at the library. Route 9 stops at the station.\n\nКакой автобус едет до библиотеки? Ответьте номером.",
       "answers": [
@@ -112,6 +118,7 @@
     },
     {
       "id": "a1.bus-stop.06",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Друг ждёт вас у остановки и пишет: “Where will you get off?”\n\nОтветьте одним предложением: «Я выйду на следующей остановке». Используйте get off.",
       "answers": [
@@ -131,6 +138,7 @@
     },
     {
       "id": "a1.bus-stop.07",
+      "localization": "translate",
       "prompt": "Поймите реплику водителя",
       "context": "Водитель объясняет, как доехать до рынка. Какой автобус туда едет? Укажите номер цифрой.",
       "answers": [
@@ -146,6 +154,7 @@
     },
     {
       "id": "a1.bus-stop.08",
+      "localization": "translate",
       "prompt": "Сравните маршруты и напишите ответ",
       "context": "Bus 4: Park → Library → Station\nBus 7: Park → Museum → Hospital\n\nВы у парка и хотите доехать до музея. Напишите «Я сяду на автобус №7». Начните с I, используйте take и номер цифрой.",
       "answers": [
@@ -164,6 +173,7 @@
     },
     {
       "id": "a1.bus-stop.seat",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Excuse me, is this ___ free? (Это место свободно?)",
       "answers": [
@@ -191,6 +201,7 @@
     },
     {
       "id": "a1.bus-stop.timetable",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Where can I see the bus ___? (Где посмотреть расписание автобусов?)",
       "answers": [
@@ -218,6 +229,7 @@
     },
     {
       "id": "a1.bus-stop.fare",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What is the ___ to the airport? (Сколько стоит проезд до аэропорта?)",
       "answers": [
@@ -245,6 +257,7 @@
     },
     {
       "id": "a1.bus-stop.passenger",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Every ___ must show a ticket. (Каждый пассажир должен показать билет.)",
       "answers": [
@@ -272,6 +285,7 @@
     },
     {
       "id": "a1.bus-stop.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «место для сидения»?",
       "answers": [
@@ -303,6 +317,7 @@
     },
     {
       "id": "a1.bus-stop.late",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The bus is ten minutes ___ today. (Сегодня автобус опаздывает на десять минут.)",
       "answers": [
@@ -330,6 +345,7 @@
     },
     {
       "id": "a1.bus-stop.pay",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Can I ___ by card on the bus? (Можно заплатить картой в автобусе?)",
       "answers": [
@@ -357,6 +373,7 @@
     },
     {
       "id": "a1.bus-stop.ticket-machine",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I bought my ticket at the ___. (Я купил билет в автомате.)",
       "answers": [
@@ -384,6 +401,7 @@
     },
     {
       "id": "a1.bus-stop.single-ticket",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I only need a ___ to the market. I will walk back. (Мне нужен билет в один конец.)",
       "answers": [
@@ -412,6 +430,7 @@
     },
     {
       "id": "a1.bus-stop.wait-for",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I usually ___ the bus at this stop. (Я обычно жду автобус на этой остановке.)",
       "answers": [
@@ -439,6 +458,7 @@
     },
     {
       "id": "a1.bus-stop.every-ten-minutes",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A bus comes ___. (Автобус приходит каждые десять минут.)",
       "answers": [
@@ -467,6 +487,7 @@
     },
     {
       "id": "a1.bus-stop.city-centre",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I work in the ___, near the station. (Я работаю в центре города рядом с вокзалом.)",
       "answers": [
@@ -495,6 +516,7 @@
     },
     {
       "id": "a1.bus-stop.09",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "___ this bus go to the airport? (Этот автобус едет в аэропорт?)",
       "answers": [
@@ -513,6 +535,7 @@
     },
     {
       "id": "a1.bus-stop.10",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___ this the bus to the airport?",
       "answers": [
@@ -531,6 +554,7 @@
     },
     {
       "id": "a1.bus-stop.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Which bus ___ to the market?",
       "answers": [
@@ -549,6 +573,7 @@
     },
     {
       "id": "a1.bus-stop.12",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Когда следующий автобус?»",
       "answers": [
@@ -573,6 +598,7 @@
     },
     {
       "id": "a1.bus-stop.13",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "The bus to the airport leaves ___ the station at nine. (От вокзала. Одно слово.)",
       "answers": [
@@ -591,6 +617,7 @@
     },
     {
       "id": "a1.bus-stop.14",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "Does this bus goes to the station? Исправьте только форму глагола.",
       "faulty": "Does this bus goes to the station?",
@@ -605,6 +632,7 @@
     },
     {
       "id": "a1.bus-stop.15",
+      "localization": "translate",
       "prompt": "Прочитайте и выберите ответ",
       "context": "Bus 12 to the hospital\nMonday to Friday: every 20 minutes\nSaturday: every 40 minutes\nSunday: no bus\n\nHow many minutes are there between buses on Saturday? Answer with the number in digits.",
       "answers": [
@@ -623,6 +651,7 @@
     },
     {
       "id": "a1.bus-stop.16",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Notice at the stop: Bus 3 does not stop here today. Please use the stop on Green Street.\n\nWhere should passengers wait for bus 3 today? Write the street name only.",
       "answers": [
@@ -637,6 +666,7 @@
     },
     {
       "id": "a1.bus-stop.17",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Сколько фунтов стоит билет? Напишите только число цифрой.",
       "answers": [
@@ -652,6 +682,7 @@
     },
     {
       "id": "a1.bus-stop.18",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Мне нужен билет до вокзала, пожалуйста. Начните с I need.",
       "answers": [
@@ -666,6 +697,7 @@
     },
     {
       "id": "a1.bus-stop.19",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Подруга пишет: “When is your bus?” Ответьте: «Мой автобус в девять часов.» Начните с My bus is at и назовите время словом nine.",
       "answers": [
@@ -685,6 +717,7 @@
     },
     {
       "id": "a1.bus-stop.20",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "Турист не видит табло. На табло написано:\nStation — 9:15\n\nСкажите ему по-английски, во сколько отправляется автобус. Начните с The bus leaves at и назовите время цифрами.",
       "answers": [
@@ -699,6 +732,7 @@
     },
     {
       "id": "a1.bus-stop.21",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "Вы хотите узнать, где сесть. Допишите вопрос: Where can I get ___ bus 9? (Где я могу сесть на автобус 9?)",
       "answers": [
@@ -714,6 +748,7 @@
     },
     {
       "id": "a1.bus-stop.22",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Bus 21: Market → School → Park\nBus 34: Market → Station → Bridge\n\nYou are at the market and want to go to the bridge. Write the number of the bus.",
       "answers": [
@@ -729,6 +764,7 @@
     },
     {
       "id": "a1.bus-stop.23",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Подруга спрашивает: “Which bus goes to your office?” Ответьте: «Автобус 15 едет до моего офиса.» Начните с Bus 15.",
       "answers": [
@@ -744,6 +780,7 @@
     },
     {
       "id": "a1.bus-stop.24",
+      "localization": "translate",
       "prompt": "Поймите объявление на остановке",
       "context": "Диктор объявляет следующий автобус до вокзала. Какой у него номер? Укажите цифрой.",
       "answers": [
@@ -760,6 +797,7 @@
     },
     {
       "id": "a1.bus-stop.25",
+      "localization": "translate",
       "prompt": "Поймите реплику водителя",
       "context": "Вы едете в музей. Водитель говорит, где нужно выйти. Укажите по-английски название остановки.",
       "answers": [

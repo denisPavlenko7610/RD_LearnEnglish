@@ -3271,8 +3271,8 @@ Open tasks live in [TASKS.md](TASKS.md).
   - Priority assigned when selected: Medium.
   - Decision: 533 of 2160 cards have a picture that shows the word; the others left the catalog instead of keeping a
     single-colour or misleading picture. The owner approved the download and the removal on 28 December 2026.
-  - Evidence and limits: see [Validation](VALIDATION.md#le-521-colour-pictures-and-icons-28-december-2026). Full PlayMode
-    was not completed.
+  - Evidence and limits: see [Validation](VALIDATION.md#le-521-colour-pictures-and-icons-28-december-2026). PlayMode was run
+    class by class.
 
 - [x] **LE-183 - Compare the CI whitespace check with the merge base.** Pull requests now fetch full history and compare
   `HEAD` to the merge base with `origin/$GITHUB_BASE_REF`; local and non-pull-request runs retain the working-tree check.
@@ -3300,3 +3300,130 @@ Open tasks live in [TASKS.md](TASKS.md).
 - [x] **JL-300 - `b2.word-evidence` meaning hints.** Replaced 34 first-letter hints and their 34 matching review-context hints with short Russian meaning or use clues; answers and other exercise fields remain unchanged.
   - Priority assigned when selected: Medium.
   - Evidence and limits: the targeted audit confirmed 34 matching pairs / 68 hints, maximum 81 characters, no answer strings, first-three-letter prefixes or exact `vocabularyMeaning` leaks, and one correct option in each choice exercise. `Build-Content.py`, `Validate-Content.py` and `Build-Content.py --check` passed. `Test-ContentValidator.py` was not run under the temporary testing pause. See [Validation](VALIDATION.md#jl-300-b2word-evidence-meaning-hints).
+
+- [x] **LE-488 - Plan the seasons for A0 to B2.** [Season plan](SEASON_PLAN.md) lists all 145 topics: 85 join one of ten seasons and 60 stay
+  plain, with a lead, a question, six plot turns and a main topic per episode.
+  - Decision: an episode practises one main topic and a season is a setting, not one topic; the GDD now says so. Joining changes no topic,
+    ID or saved progress. No season existed for B2, so LE-522 was added.
+  - Evidence and limits: see [Validation](VALIDATION.md#le-488-season-plan-and-le-301-translation-storage). No episode was written.
+
+- [x] **LE-301 - Decide how translations are stored.** Overlays by language, unit and exercise ID in `Content/Locales/<lang>/`; the GDD, the
+  technical design and `AGENTS.md` agree. `Tools/ContentLocales.py` checks and merges them, and the content validator calls it.
+  - Sample: `a0.hello` in Simplified Chinese, an agent translation without native review.
+  - Evidence and limits: see [Validation](VALIDATION.md#le-488-season-plan-and-le-301-translation-storage). The app does not load overlays
+    yet (LE-303, LE-304).
+
+- [x] **LE-302 - Sort Russian-dependent exercises.** Every unit and exercise with Cyrillic has a `localization` mark, and the validator
+  checks it: 5,868 `translate`, 51 `rewrite`, no `russian-only`.
+  - Decision: `rewrite` covers Cyrillic pronunciation notes (A0) and texts that compare English with Russian. The marks were set by script
+    from those two signals plus a keyword search; the other texts were not read one by one.
+  - Evidence and limits: see [Validation](VALIDATION.md#le-302-localization-marks-and-le-303-interface-tables).
+
+- [x] **LE-303 - Load interface strings by language.** Unity 7000.0.0b2 EditMode: `JsonLocalizationProviderTests` passed 7/7.
+  [Validation](VALIDATION.md#le-302-localization-marks-and-le-303-interface-tables).
+
+- [x] `Sonnet / Sol` `Medium` **JL-163 — Tests for `JsonLocalizationProvider`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Localization/JsonLocalizationProvider.cs`. Tests:
+  `JsonLocalizationProviderTests.cs` (new file).
+  Refusals: `SetLocaleAsync(string locale, CancellationToken cancellationToken)`:
+  `arguments.Length > 0) text = string.Format(CultureInfo.InvariantCulture, text, arguments); return true; } public async Awaitable …` →
+  `ArgumentException` ("Unsupported locale.").
+  No test calls: `TryGet(string key, object[] arguments, out string text)`,
+  `SetLocaleAsync(string locale, CancellationToken cancellationToken)`. Cover the usual result and the boundary.
+  Coverage added: stored text with and without format arguments, missing-key result, supported locale and
+  unsupported-locale refusal.
+  Unity 7000.0.0b2 EditMode: `JsonLocalizationProviderTests` passed 7/7.
+
+- [x] `Sonnet / Sol` `Medium` **JL-164 — Tests for `PersonalVocabularyImportBackupRepository`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/PersonalVocabularyImportBackupRepository.cs`. Tests:
+  `PersonalVocabularyImportBackupRepositoryTests.cs` (new file).
+  Refusals: constructor `PersonalVocabularyImportBackupRepository(SaveStore store, SkillCatalog skillCatalog)`:
+  `store == null` → `ArgumentNullException`. `CreateVerifiedBackupAsync(PersonalVocabulary snapshot)`:
+  `snapshot == null` → `ArgumentNullException`; `JsonUtility.ToJson(detached) != JsonUtility.ToJson(restored)` →
+  `InvalidSaveDataException`.
+  Unity 7000.0.0b2 EditMode: `PersonalVocabularyImportBackupRepositoryTests` passed 4/4.
+
+- [x] `Sonnet / Sol` `Medium` **JL-165 — Tests for `PersonalVocabularyRepository`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/PersonalVocabularyRepository.cs`. Tests:
+  `PersonalVocabularyRepositoryTests.cs`.
+  Refusals: constructor `PersonalVocabularyRepository(SaveStore store, SkillCatalog skillCatalog)`: `store == null` →
+  `ArgumentNullException`. `LoadAsync()`: `data == null` → `ArgumentException` ("Empty personal vocabulary.");
+  `data == null) throw new ArgumentException("Empty personal vocabulary."); data.Validate(_skillCatalog); } catch (ArgumentException error` →
+  `InvalidSaveDataException` ("Invalid personal vocabulary; original files preserved.").
+  `SaveAsync(PersonalVocabulary snapshot)`: `WritesBlocked` → `InvalidOperationException` ("Unsupported personal
+  vocabulary data is preserved unchanged."); `snapshot == null` → `ArgumentNullException`.
+  Coverage added: null store and null snapshot refusals; a stored JSON `null` is rejected, preserved unchanged and
+  blocks subsequent writes. Existing coverage retains the missing-slot round trip and unsupported-version preservation.
+  Unity 7000.0.0b2 EditMode: `PersonalVocabularyRepositoryTests` passed 5/5.
+
+- [x] `Sonnet / Sol` `Medium` **JL-166 — Tests for `PersonalVocabularyTransferCodec`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/PersonalVocabularyTransferCodec.cs`. Tests:
+  `PersonalVocabularyTransferTests.cs`.
+  Refusals: `Serialize(PersonalVocabularyExportDocument document)`: `document == null` → `ArgumentNullException`.
+  No test calls: `VocabulariesMatch(PersonalVocabulary left, PersonalVocabulary right)`. Cover the usual result and the
+  boundary.
+  Coverage added: `Serialize(null)` parameter-name refusal; matching and differing snapshots; null left, right and both
+  snapshots return false.
+  Unity 7000.0.0b2 EditMode: `PersonalVocabularyTransferTests` passed 12/12.
+
+- [x] `Sonnet / Sol` `Medium` **JL-167 — Tests for `ProfileRepository`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/ProfileRepository.cs`. Tests: `SessionCheckpointTests.cs`.
+  Refusals: `LoadStateAsync()`: `data == null` → `ArgumentException` ("Empty profile.");
+  `data == null) throw new ArgumentException("Empty profile."); data.ToProfile().Validate(_curriculum); } catch (ArgumentException error` →
+  `InvalidSaveDataException` ("Invalid English profile; original files preserved.").
+  `SaveAsync(Profile snapshot, SessionCheckpoint checkpoint)`: `_checkpointUnavailable` → `InvalidOperationException` (
+  "Unavailable checkpoint must be explicitly discarded before saving.").
+  `DiscardUnavailableCheckpointAsync(Profile snapshot)`: `!_checkpointUnavailable` → `InvalidOperationException` ("There
+  is no unavailable checkpoint to discard.").
+  Coverage added: a stored JSON `null` is rejected with its original contents preserved; direct discard without an
+  unavailable checkpoint is refused without creating a save. Existing tests cover invalid profile data, blocked writes
+  while a checkpoint is unavailable, and successful explicit discard.
+  Unity 7000.0.0b2 EditMode: `SessionCheckpointTests` passed 12/12.
+
+- [x] `Sonnet / Sol` `Medium` **JL-168 — Tests for `ProfileDocument`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/ProfileRepository.cs`. Tests: `SessionCheckpointTests.cs`.
+  No test calls: `ToSaveState()`. Cover the usual result and the boundary.
+  Coverage added: `ToSaveState()` maps profile fields and returns an independent copy of a non-empty checkpoint; an
+  empty checkpoint becomes null.
+  Unity 7000.0.0b2 EditMode: `SessionCheckpointTests` passed 12/12.
+
+- [x] `Sonnet / Sol` `Medium` **JL-169 — Tests for `LocalProfileDiagnostics`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/ProfileRepository.cs`. Tests:
+  `LocalProfileDiagnosticsTests.cs` (new file).
+  Refusals: `GetJsonUtf8ByteCount(T snapshot)`: `ReferenceEquals(snapshot, null)` → `ArgumentNullException`.
+  `SaveAsync(SaveStore store, string slot, T snapshot)`: `store == null` → `ArgumentNullException`.
+  Coverage target: `LogLearningActivity(SkillProfile profile)` aggregate output and empty/null boundaries.
+  Coverage added: UTF-8 byte count and null snapshot/store refusals; successful measured save and persisted size;
+  aggregate logging, empty-profile silence and null-profile refusal.
+  Unity 7000.0.0b2 EditMode: `LocalProfileDiagnosticsTests` passed 7/7.
+
+- [x] `Sonnet / Sol` `Medium` **JL-170 — Tests for `SettingsRepository`.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/SettingsRepository.cs`. Tests: `SettingsTests.cs`.
+  Refusals: constructor `SettingsRepository(SaveStore store)`: `store == null` → `ArgumentNullException`. `LoadAsync()`:
+  `data == null` → `ArgumentException` ("Empty settings.");
+  `data == null) throw new ArgumentException("Empty settings."); data.Validate(); } catch (ArgumentException error` →
+  `InvalidSaveDataException` ("Invalid settings; original files preserved."). `SaveAsync(AppSettings snapshot)`:
+  `_preserveStoredFile` → `InvalidOperationException` ("Stored settings are unreadable and are preserved unchanged.").
+  Coverage added: null-store constructor refusal; stored JSON `null` falls back to default settings, preserves the
+  original file and blocks subsequent writes.
+  Unity 7000.0.0b2 EditMode: `SettingsTests` passed 41/41.
+
+- [x] `Sonnet / Sol` `Medium` **JL-171 — Tests for `SkillProfileRepository`, part 1.**
+  Code: `Assets/_Project/Runtime/Infrastructure/Persistence/SkillProfileRepository.cs`. Tests:
+  `SkillProfileRepositoryTests.cs`.
+  Steps: add focused EditMode tests for the null-store constructor, a null stored document, a checkpoint loaded without
+  a curriculum, and a null save snapshot. Keep the existing unsupported-version preservation test; do not change runtime
+  code or unrelated tests.
+  Behavior: invalid skill-profile data yields `InvalidSaveDataException` and is preserved; without a curriculum, a
+  stored checkpoint is marked unavailable and removed from the returned profile, and saving remains blocked until
+  explicit discard.
+  Check: Unity compilation without Console errors, then focused EditMode `SkillProfileRepositoryTests`. Junie Lite does
+  not run Unity Editor.
+  Coverage added: null-store and null-snapshot parameter refusals; stored JSON `null` error detail, file preservation
+  and write blocking; missing-curriculum checkpoint-unavailable behavior and blocked save. Existing coverage verifies
+  unsupported-version preservation and blocked writes.
+  Unity 7000.0.0b2 EditMode: `SkillProfileRepositoryTests` passed 12/12.
+
+- [x] **LE-525 - Remove the cancelled profile transfer from the GDD.** The "Перенос профиля" section records LE-172's decision: learning progress is stored only on-device; only personal vocabulary can be transferred.
+  - Evidence: `git grep -n "экспортировать профиль" -- docs/02_GDD.md` returned no matches; `git diff --check` passed.
+  - Limits: Documentation-only; no runtime behavior changed.

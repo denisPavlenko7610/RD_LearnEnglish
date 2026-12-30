@@ -27,6 +27,7 @@ namespace LearnEnglish.Core
 			texts.AddRange(exercise.options ?? Array.Empty<string>());
 			texts.AddRange(exercise.tokens ?? Array.Empty<string>());
 			texts.AddRange(exercise.distractors ?? Array.Empty<string>());
+			texts.AddRange(exercise.gapDistractors ?? Array.Empty<string>());
 			foreach (var pair in exercise.pairs ?? Array.Empty<MatchPair>())
 			{
 				texts.Add(pair.left);

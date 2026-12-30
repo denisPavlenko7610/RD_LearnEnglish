@@ -1,5 +1,6 @@
 {
   "id": "a2.explain-problem",
+  "localization": "translate",
   "level": "A2",
   "title": "Объяснить проблему",
   "goal": "Объяснить, в чём состоит проблема, и описать, когда она возникает.",
@@ -18,6 +19,7 @@
   "exercises": [
     {
       "id": "a2.explain-problem.recognition-app",
+      "localization": "translate",
       "prompt": "Что именно не работает?",
       "context": "In a support chat, a user says: “The problem is that the app doesn't open when I tap the icon.”",
       "answers": [
@@ -36,6 +38,7 @@
     },
     {
       "id": "a2.explain-problem.assembly-when",
+      "localization": "translate",
       "prompt": "Соберите фразу о неисправности.",
       "context": "Экран настроек работает некорректно каждый раз, когда вы его открываете.",
       "answers": [
@@ -59,6 +62,7 @@
     },
     {
       "id": "a2.explain-problem.recall-buttons",
+      "localization": "translate",
       "prompt": "Сообщите поддержке, что происходит после входа.",
       "context": "После входа в аккаунт несколько кнопок на странице не реагируют.",
       "answers": [
@@ -73,6 +77,7 @@
     },
     {
       "id": "a2.explain-problem.recognition-plural",
+      "localization": "translate",
       "prompt": "Выберите грамматически правильное описание нескольких кнопок.",
       "context": "A QA tester is describing several buttons that do not react.",
       "answers": [
@@ -91,6 +96,7 @@
     },
     {
       "id": "a2.explain-problem.assembly-upload",
+      "localization": "translate",
       "prompt": "Соберите сообщение для службы поддержки.",
       "context": "Файл не загружается, когда вы нажимаете Save.",
       "answers": [
@@ -114,6 +120,7 @@
     },
     {
       "id": "a2.explain-problem.recall-sign-in",
+      "localization": "translate",
       "prompt": "Опишите QA-команде проблему со входом.",
       "context": "During a test, the sign-in page stays blank after you enter your password.",
       "answers": [
@@ -132,6 +139,7 @@
     },
     {
       "id": "a2.explain-problem.recall-coffee-machine",
+      "localization": "translate",
       "prompt": "Объясните сотруднику кафе, когда возникает проблема.",
       "context": "The café worker asks when the coffee machine fails; it does not start when you press the Start button.",
       "answers": [
@@ -148,6 +156,7 @@
     },
     {
       "id": "a2.explain-problem.use-wifi",
+      "localization": "translate",
       "prompt": "Кратко объясните оператору, в чём проблема.",
       "context": "Your phone can see your home Wi-Fi network but cannot connect to it. Support asks: “What seems to be the problem?”",
       "answers": [
@@ -161,6 +170,44 @@
       "explanation": "The problem is that my phone doesn't connect to my home Wi-Fi. — Проблема в том, что телефон не подключается к домашнему Wi-Fi.",
       "lesson": 1,
       "stage": "use"
+    },
+    {
+      "id": "a2.explain-problem.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В библиотеке Leo спрашивает, почему общественный компьютер нужно перезапустить. Экран зависает каждый раз, когда вы открываете карту. Что ответить?",
+      "answers": [
+        "The computer freezes when I open the map."
+      ],
+      "options": [
+        "The computer freezes when I open the map.",
+        "The computer works normally when I open the map.",
+        "The printer freezes when I open the map.",
+        "The computer freezes when I open the music player."
+      ],
+      "hint": "Назовите устройство и действие, после которого возникает проблема.",
+      "explanation": "Компьютер зависает при открытии карты; другие варианты меняют результат, устройство или действие.",
+      "lesson": 1,
+      "stage": "recognise"
+    },
+    {
+      "id": "a2.explain-problem.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В кафе Sam спрашивает, что происходит с формой заказа. Она открывается, но не сохраняет запрос после нажатия Save. Что объяснить?",
+      "answers": [
+        "The form doesn't save my request when I press Save."
+      ],
+      "options": [
+        "The form doesn't save my request when I press Save.",
+        "The form saves my request when I press Save.",
+        "The café doesn't have any tables today.",
+        "My phone doesn't connect to Wi-Fi at home."
+      ],
+      "hint": "Скажите, что происходит с запросом после нажатия кнопки.",
+      "explanation": "Форма не сохраняет запрос после Save; остальные варианты отрицают проблему или говорят о другом вопросе.",
+      "lesson": 1,
+      "stage": "recognise"
     }
   ]
 }

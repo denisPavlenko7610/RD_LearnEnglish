@@ -110,6 +110,8 @@ namespace LearnEnglish
 		internal Button[] MistakeButtons { get; private set; }
 		internal Button[] OrderButtons { get; private set; }
 		internal Button[] PlacedOrderButtons { get; private set; }
+		internal Button[] GapSlotButtons { get; private set; }
+		internal Button[] GapWordButtons { get; private set; }
 
 		private void Awake() => CreatePresenters();
 
@@ -301,7 +303,13 @@ namespace LearnEnglish
 			B(EverydayUi.homeButton).clicked += VocabularyPresenter.BackFromLesson;
 			B("lessonExitStay").clicked += CancelLessonExit;
 			B("lessonExitConfirm").clicked += ConfirmLessonExit;
-			B(EverydayUi.welcomeZero).clicked += StartFromZero;
+			B(EverydayUi.welcomeZero).clicked += () => StartCourseAt("A0");
+			foreach (string level in Curriculum.Levels.Skip(1))
+			{
+				B("courseStart" + level).clicked += () => StartCourseAt(level);
+				B("courseStart" + level).text = level;
+			}
+			B("courseSkipTopic").clicked += SkipCourseTopic;
 			B(EverydayUi.welcomeChoose).clicked += ChooseMyself;
 			B(EverydayUi.rateEasy).clicked += () => RateLesson(DifficultyAnswer.TooEasy);
 			B(EverydayUi.rateRight).clicked += () => RateLesson(DifficultyAnswer.Right);
@@ -379,6 +387,19 @@ namespace LearnEnglish
 				PlacedOrderButtons[i].clicked += () => ExercisePresenter.ReturnLine(index);
 			}
 			L("orderEmpty").text = T("orderEmpty");
+			GapSlotButtons = Enumerable.Range(0, GappedText.MaxGaps).Select(i => Root.Q<Button>("gapSlot" + i)).ToArray();
+			for (int i = 0; i < GapSlotButtons.Length; i++)
+			{
+				int index = i;
+				GapSlotButtons[i].clicked += () => ExercisePresenter.SelectGap(index);
+			}
+			GapWordButtons = Enumerable.Range(0, GappedText.MaxBankWords).Select(i => Root.Q<Button>("gapWord" + i))
+				.ToArray();
+			for (int i = 0; i < GapWordButtons.Length; i++)
+			{
+				int index = i;
+				GapWordButtons[i].clicked += () => ExercisePresenter.PlaceGapWord(index);
+			}
 			B("switchInput").clicked += ExercisePresenter.SwitchInput;
 			B(EverydayUi.pictureTextButton).clicked += ExercisePresenter.TogglePictureText;
 			B(EverydayUi.levelA0).text = T("levelStart");
@@ -579,6 +600,8 @@ namespace LearnEnglish
 				target = MistakeButtons[0];
 			else if (Session.UsesOrder)
 				target = OrderButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
+			else if (Session.UsesGaps)
+				target = GapWordButtons.FirstOrDefault(button => button.enabledSelf);
 			else if (Session.UsesPairs)
 				target = PairsPresenter.PairLeftButtons.FirstOrDefault(button => !button.ClassListContains(Hidden));
 
@@ -725,7 +748,7 @@ namespace LearnEnglish
 
 		private bool ShouldWelcome() =>
 			!SettingsSession.Welcomed && Session.Profile.attempts == 0 &&
-			string.IsNullOrEmpty(Session.Profile.lastUnit);
+			string.IsNullOrEmpty(Session.Profile.lastUnit) && string.IsNullOrEmpty(Session.Profile.courseStartLevel);
 
 		internal void RememberWelcome()
 		{
@@ -735,13 +758,55 @@ namespace LearnEnglish
 			Show(EverydayUi.welcomeCard, false);
 		}
 
-		private void StartFromZero()
+		internal Unit CourseTopic => CourseRoute.NextTopic(Curriculum, Session.Profile);
+
+		internal void StartCourseAt(string level)
 		{
-			RememberWelcome();
+			var unit = CourseRoute.Available(Curriculum).FirstOrDefault(topic => topic.level == level);
+			if (unit != null)
+				SaveCoursePosition(unit, level, ContinueCourse);
+		}
+
+		private void SkipCourseTopic()
+		{
+			var current = CourseTopic;
+			var next = CourseRoute.Available(Curriculum).SkipWhile(unit => unit != current).Skip(1).FirstOrDefault();
+			if (next != null)
+				SaveCoursePosition(next, null, () =>
+				{
+					RenderTodayPreview();
+					ProgressPresenter.RenderHomeProgress();
+				});
+		}
+
+		private async void SaveCoursePosition(Unit unit, string level, Action complete)
+		{
+			bool saved = false;
+			await RunBusyAsync(
+				() => Session.SetCoursePositionAsync(unit, level),
+				null,
+				_ => L(EverydayUi.todayComposition).text = T("saveError"),
+				onSuccess: () => saved = true
+			);
+			if (this && saved)
+				complete();
+		}
+
+		private void ContinueCourse()
+		{
+			var unit = CourseTopic;
+			if (unit == null || Busy || LessonOpen)
+				return;
+			if (Session.Profile.courseUnit != unit.id)
+			{
+				SaveCoursePosition(unit, null, ContinueCourse);
+				return;
+			}
+
 			Track = null;
 			Subject = null;
-			SelectedUnitIndex = Math.Max(0, Array.FindIndex(Curriculum.units, x => x.level == "A0"));
-			StartTopic(true);
+			SelectedUnitIndex = Array.IndexOf(Curriculum.units, unit);
+			StartTopic(SessionPlanner.ManualPracticeSource, 2, courseLesson: true);
 		}
 
 		private void ChooseMyself()
@@ -764,6 +829,8 @@ namespace LearnEnglish
 			SettingsPresenter.SaveSettings(false);
 		}
 
+		internal bool IsCourseLesson { get; private set; }
+
 		private void Continue()
 		{
 			if (Session.CheckpointUnavailable)
@@ -776,7 +843,7 @@ namespace LearnEnglish
 				return;
 			}
 
-			ContinueToday(2);
+			ContinueCourse();
 		}
 
 		internal async Awaitable RunBusyAsync(
@@ -858,7 +925,7 @@ namespace LearnEnglish
 				{
 					RenderCheckpointRecovery();
 					RememberWelcome();
-					ContinueToday(2);
+					Root.schedule.Execute(ContinueCourse);
 				}
 			);
 		}
@@ -899,20 +966,6 @@ namespace LearnEnglish
 				: Curriculum.UnitFor(checkpoint.outcomes[checkpoint.cursor - 1].exerciseId));
 		}
 
-		private void ContinueToday(int maxRepairs, int maxPlanSteps = 0)
-		{
-			int saved = Array.FindIndex(Curriculum.units, x => x.id == Session.Profile.lastUnit);
-			if (saved >= 0)
-			{
-				SelectedUnitIndex = saved;
-				if (Track != Curriculum.units[saved].track)
-					Track = null;
-				if (!InSubject(Curriculum.units[saved]))
-					Subject = null;
-			}
-			StartTopic(SessionPlanner.TodaySource, maxRepairs, maxPlanSteps);
-		}
-
 		internal void StartTopic() => StartTopic(SessionPlanner.ManualPracticeSource);
 		internal void StartTopic(bool today) => StartTopic(
 			today ? SessionPlanner.TodaySource : SessionPlanner.ManualPracticeSource
@@ -921,11 +974,13 @@ namespace LearnEnglish
 
 		internal void StartTopic(string source) => StartTopic(source, 2);
 
-		internal void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0, bool includeMission = true)
+		internal void StartTopic(string source, int maxRepairs, int maxPlanSteps = 0, bool includeMission = true,
+			bool courseLesson = false)
 		{
 			if (Session.CheckpointUnavailable)
 				return;
 
+			IsCourseLesson = courseLesson;
 			PersonalVocabularyPresenter.BeginResultVocabularyCapture();
 			RememberWelcome();
 			ProgressPresenter.CaptureSessionBaseline();
@@ -1417,52 +1472,27 @@ namespace LearnEnglish
 		internal void RenderTodayPreview()
 		{
 			if (RenderPausedPlanPreview())
-				return;
-
-			var profile = Session.Profile;
-			var skillProfile = Session.SkillProfile;
-			int routeIndex = Array.FindIndex(Curriculum.units, unit => unit.id == profile.lastUnit);
-			var routeUnit = routeIndex >= 0 ? Curriculum.units[routeIndex] : Curriculum.units[SelectedUnitIndex];
-			var plan = BuildTodayPlan(new SessionRequest
 			{
-				source = SessionPlanner.TodaySource,
-				budget = PlanSteps,
-				seed = profile.attempts,
-				focus = SettingsSession.Focus,
-				resumeUnitId = routeUnit.id,
-				maxRepairs = 2
-			});
-			var knownExerciseIds = profile.items.Select(item => item.id).ToHashSet(StringComparer.Ordinal);
-			var knownSkillIds = skillProfile.skills
-				.Where(progress => progress.recognitionCount > 0 || progress.independentCount > 0)
-				.Select(progress => progress.skillId)
-				.ToHashSet(StringComparer.Ordinal);
-			int reviewCount = plan.steps.Count(step => step.isSkillStep
-				? step.isDueReview || step.isRepair
-				: knownExerciseIds.Contains(step.exerciseId));
-			int newGoalCount = plan.steps
-				.Where(step => step.isSkillStep
-					? !knownSkillIds.Contains(step.skillId)
-					: !knownExerciseIds.Contains(step.exerciseId))
-				.Select(step => step.unitId)
-				.Distinct(StringComparer.Ordinal)
-				.Count();
+				Show("courseSkipTopic", false);
+				Show(EverydayUi.continueButton, true);
+				return;
+			}
 
-			var plannedUnit = Curriculum.units.FirstOrDefault(unit => unit.id == plan.resumeUnitId) ?? routeUnit;
-			L(EverydayUi.eyebrow).text = T("todayEyebrow", PracticePresenter.LevelLabel(plannedUnit.level));
-			L(EverydayUi.headline).text = plannedUnit.title;
-			L(EverydayUi.subtitle).text = plannedUnit.goal;
-			L(EverydayUi.todayGoal).text = T("todayPlanTitle");
-			string composition = T(
-				"todayComposition",
-				plan.steps.Length,
-				reviewCount,
-				newGoalCount
-			);
-			L(EverydayUi.todayComposition).text = plan.mission == null
-				? composition
-				: composition + " · " + T("todayMissionIncluded");
-			B(EverydayUi.continueButton).text = T(routeIndex >= 0 ? "continueButton" : "todayStartButton");
+			var topic = CourseTopic;
+			var available = CourseRoute.Available(Curriculum);
+			foreach (string level in Curriculum.Levels.Skip(1))
+				B("courseStart" + level).SetEnabled(available.Any(unit => unit.level == level));
+			Show("courseSkipTopic", topic != null && topic != available.LastOrDefault());
+			Show(EverydayUi.continueButton, topic != null);
+			L(EverydayUi.eyebrow).text = topic == null ? string.Empty : PracticePresenter.LevelLabel(topic.level);
+			L(EverydayUi.headline).text = topic?.title ?? T("courseRouteFinished");
+			L(EverydayUi.subtitle).text = topic?.goal ?? string.Empty;
+			L(EverydayUi.todayGoal).text = T("courseRouteTitle");
+			L(EverydayUi.todayComposition).text = topic == null ? string.Empty :
+				T("courseRoutePosition", Array.IndexOf(available, topic) + 1, available.Length);
+			B(EverydayUi.continueButton).text = T("continueButton");
+			B("courseSkipTopic").text = T("skipTopicButton");
+			B("courseSkipTopic").SetEnabled(!Session.CheckpointUnavailable && !ShouldWelcome());
 		}
 
 		private bool RenderPausedPlanPreview()
@@ -1552,7 +1582,7 @@ namespace LearnEnglish
 							return;
 
 						RenderTodayPreview();
-						ContinueToday(2, ExtraPlanSteps);
+						Root.schedule.Execute(ContinueCourse);
 					}
 				);
 
@@ -1575,8 +1605,11 @@ namespace LearnEnglish
 			}
 			if (Session.Current == null)
 			{
+				bool continueCourse = IsCourseLesson;
 				Session.TryExit();
 				ShowHome();
+				if (continueCourse)
+					ContinueCourse();
 				return;
 			}
 

@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
+from ContentLocales import locale_problems, mark_problems
 from ContentThemes import THEMES, THEME_BY_UNIT
 from LessonPlan import lesson_problems
 from CoursePlan import CLUSTERS, LEXICAL_LESSONS, TEMPLATE_UNITS
@@ -124,6 +125,25 @@ def validate_arranged_dialogues(cards):
         lines = [line.strip() for line in card.get('dialogue', '').split('\n') if line.strip()]
         assert 3 <= len(lines) <= 5 and len(set(lines)) == len(lines), \
             f'Arranged dialogue needs three to five different lines: {card["id"]}'
+
+
+def validate_gapped_texts(cards):
+    for card in cards:
+        if 'gaps' not in card and 'gapDistractors' not in card:
+            continue
+        gaps, extra = card.get('gaps', []), card.get('gapDistractors', [])
+        assert not any(card.get(key) for key in ('tokens', 'pairs', 'dialogue', 'faulty', 'arrange', 'openResponse')), \
+            f'Text with gaps mixes formats: {card["id"]}'
+        bank = gaps + extra
+        assert 3 <= len(gaps) <= 5 and len(extra) <= 2 and len(set(bank)) == len(bank) and \
+            all(re.fullmatch(r"[a-z]+(?:['’-][a-z]+)*", word) for word in bank), \
+            f'Text with gaps needs three to five different lower-case words and at most two extra: {card["id"]}'
+        position = 0
+        for word in gaps:
+            found = list(re.finditer(rf"(?<![\w'’-]){re.escape(word)}(?![\w'’-])", card.get('transcript', ''), re.I))
+            assert len(found) == 1 and found[0].group() == word and found[0].start() >= position, \
+                f'Gap must occur once, in lower case and in text order: {card["id"]} {word}'
+            position = found[0].end()
 
 
 def validate_faulty_sentences(cards):
@@ -290,7 +310,42 @@ def check_localization(project_root=ROOT):
         )
     generated_keys.update(f'talkTopic_{theme}_{index}' for theme, _ in THEMES for index in range(2))
     validate_localization_keys(strings, sources, generated_keys)
+    if problems := translated_string_problems(strings, *read_translated_strings(project_root)):
+        raise AssertionError('Translated interface strings: ' + '; '.join(problems[:10]))
     return strings
+
+
+def read_translated_strings(project_root):
+    provider = project_root / 'Assets/_Project/Runtime/Infrastructure/Localization/JsonLocalizationProvider.cs'
+    declared = re.search(r'Languages \{ get; \} = Array\.AsReadOnly\(new\[\] \{([^}]*)\}',
+                         provider.read_text(encoding='utf-8'))
+    assert declared, 'JsonLocalizationProvider must declare its language list'
+    enabled = set(re.findall(r'"([^"]+)"', declared[1]))
+    tables = {}
+    for path in (project_root / 'Assets/_Project/Localization/Resources').glob('UIStrings.*.json'):
+        tables[path.name.split('.')[1]] = read_json(path).get('entries') or []
+    return tables, enabled
+
+
+def placeholders(text):
+    return set(re.findall(r'\{(\d+)', text))
+
+
+def translated_string_problems(source, tables, enabled):
+    problems = [f'{language} is offered but has no table' for language in sorted(enabled - {'ru'} - tables.keys())]
+    for language, entries in sorted(tables.items()):
+        strings = {entry.get('key'): str(entry.get('text', '')) for entry in entries}
+        if len(strings) != len(entries):
+            problems.append(f'{language} has duplicate keys')
+        problems += [f'{language} has an unknown key {key}' for key in strings if key not in source]
+        problems += [f'{language} misses {key}' for key in source
+                     if key not in strings and (language in enabled or not key.startswith('talk'))]
+        for key in strings.keys() & source.keys():
+            if not strings[key].strip():
+                problems.append(f'{language} has an empty {key}')
+            elif placeholders(strings[key]) != placeholders(source[key]):
+                problems.append(f'{language} changes the placeholders of {key}')
+    return problems
 
 
 
@@ -980,9 +1035,14 @@ def validate(curriculum=None):
     validate_doubled_punctuation(cards)
     validate_faulty_sentences(cards)
     validate_arranged_dialogues(cards)
+    validate_gapped_texts(cards)
     validate_format_variety(units)
     validate_topic_plots(units)
     validate_can_do_attainable(units)
+    if problems := [problem for unit in units for problem in mark_problems(unit)]:
+        raise AssertionError('Localization marks: ' + '; '.join(problems[:10]))
+    if problems := locale_problems():
+        raise AssertionError('Translation overlay: ' + '; '.join(problems[:10]))
     strings = check_localization()
     assert all('vocabularyPos_' + r['pos'] in strings for r in reference)
     assert not any('[[' in r['meaning'] or ']]' in r['meaning'] for r in reference), 'Wiki markup in vocabulary gloss'

@@ -32,6 +32,7 @@ namespace LearnEnglish.Tests
 				options = new[] { "option" },
 				tokens = new[] { "token" },
 				distractors = new[] { "distractor" },
+				gapDistractors = new[] { "gap distractor" },
 				pairs = new[] { new MatchPair { left = "left", right = "right" } },
 				vocabularyTerm = "term",
 				dialogue = "dialogue",
@@ -41,7 +42,7 @@ namespace LearnEnglish.Tests
 			};
 			Assert.That(CompanionChatter.CardTexts(exercise), Is.EquivalentTo(new[]
 			{
-				"prompt", "answer", "option", "token", "distractor", "left", "right", "term", "dialogue", "transcript",
+				"prompt", "answer", "option", "token", "distractor", "gap distractor", "left", "right", "term", "dialogue", "transcript",
 				"context", "review"
 			}));
 		}

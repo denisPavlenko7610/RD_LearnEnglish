@@ -12,7 +12,7 @@ namespace LearnEnglish.Core
 		private const long ClosingPenalty = 1_000_000L;
 		private const long NewBeforeReviewPenalty = 1_000L;
 		private const int BitsPerCount = 5;
-		private const int BitsPerFormat = 3;
+		private const int BitsPerFormat = 4;
 		private static readonly int FormatCount = Enum.GetValues(typeof(CardFormat)).Length;
 
 		public static SessionStep[] Arrange(

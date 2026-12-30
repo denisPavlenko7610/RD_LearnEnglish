@@ -181,6 +181,75 @@ namespace LearnEnglish.PlayTests
 			yield return WaitFor(() => !GetPrivateMember<bool>(view, "Busy"));
 		}
 
+		private Button GapWord(string word) =>
+			Enumerable.Range(0, GappedText.MaxBankWords).Select(i => Root.Q<Button>("gapWord" + i))
+				.Single(button => Shown(button.name) && button.text == word);
+
+		private void PressGapWord(string word) => Press(GapWord(word).name);
+
+		private static IEnumerator PressWithKeyboard(Button button)
+		{
+			for (int frame = 0; frame < 5; frame++)
+				yield return null;
+			button.Focus();
+			yield return null;
+			Assert.That(button.focusController.focusedElement, Is.SameAs(button));
+			using var submit = NavigationSubmitEvent.GetPooled();
+			submit.target = button;
+			button.SendEvent(submit);
+		}
+
+		[UnityTest]
+		public IEnumerator GapsAreFilledReturnedAndCheckedAsOneAnswer()
+		{
+			var curriculum = JsonUtility.FromJson<Curriculum>(
+				Resources.Load<TextAsset>(EnglishBootstrap.CurriculumResource).text
+			);
+			var unit = curriculum.units.Single(x => x.id == "a2.word-use");
+			var card = unit.exercises.Single(x => x.HasGaps);
+			var profile = new Profile();
+			foreach (var other in unit.exercises.Where(x => x != card))
+				profile = LearningPolicy.Record(profile, unit.id, other, true, false, DateTime.UtcNow);
+			Directory.CreateDirectory(_directory);
+			File.WriteAllText(Path.Combine(_directory, "adult-english-v1.json"), JsonUtility.ToJson(profile));
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+
+			var view = UnityEngine.Object.FindAnyObjectByType<EverydayView>();
+			SetPrivateMember(view, "SelectedUnitIndex", Array.FindIndex(curriculum.units, x => x.id == unit.id));
+			Press("startButton");
+			if (Shown("lessonIntro"))
+				Press("beginButton");
+			var session = GetPrivateMember<LessonSession>(view, "Session");
+			Assert.That(session.Current.id, Is.EqualTo(card.id));
+			Assert.That(Shown("gaps"), Is.True);
+			Assert.That(Shown("sourcePractice"), Is.False);
+			Assert.That(Shown("context"), Is.False);
+			Assert.That(Shown("answerInput"), Is.False);
+			var check = Root.Q<Button>("checkButton");
+			Assert.That(check.enabledSelf, Is.False);
+			Assert.That(Root.Q("gapSlot0").ClassListContains("gap-active"), Is.True);
+
+			string[] words = session.Gaps.Words;
+			PressGapWord(words[1]);
+			Assert.That(Root.Q("gapSlot1").ClassListContains("gap-active"), Is.True);
+			Press("gapSlot0");
+			Assert.That(Root.Q<Button>("gapSlot0").text, Does.Not.Contain(words[1]));
+			foreach (string word in words.SkipLast(1))
+				PressGapWord(word);
+			Assert.That(check.enabledSelf, Is.False);
+			yield return PressWithKeyboard(GapWord(words[^1]));
+			yield return WaitFor(() => check.enabledSelf);
+			yield return PressWithKeyboard(check);
+			yield return WaitFor(() => session.Answered);
+
+			Assert.That(session.Evaluation.Outcome, Is.EqualTo(AnswerOutcome.Correct));
+			Assert.That(Root.Q<Label>("expectedAnswer").text, Does.Contain(words[0]));
+			Assert.That(Shown("givenAnswer"), Is.False);
+			Assert.That(Shown("explanation"), Is.False);
+			yield return WaitFor(() => !GetPrivateMember<bool>(view, "Busy"));
+		}
+
 		[UnityTest]
 		public IEnumerator WrongTypedAnswerIsShownBesideTheAuthoredOneWithMarkedDifferences()
 		{

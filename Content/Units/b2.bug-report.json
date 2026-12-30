@@ -1,5 +1,6 @@
 {
   "id": "b2.bug-report",
+  "localization": "translate",
   "level": "B2",
   "title": "Составить воспроизводимый bug report",
   "goal": "Описать шаги воспроизведения, ожидаемое и фактическое поведение ошибки.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "b2.bug-report.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Which issue report is easiest to reproduce?",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "b2.bug-report.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "The issue occurs ___ I select Export.",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "b2.bug-report.03",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Сообщите: «Ошибка появляется после загрузки файла».",
       "answers": [
@@ -64,6 +68,7 @@
     },
     {
       "id": "b2.bug-report.04",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Issue 248\nEnvironment: desktop, version 3.2. Steps: open Reports; select Export; choose CSV. Expected: a CSV file is saved. Actual: progress reaches 100%, then the dashboard opens and no file appears.\n\nWhat should happen after export? Answer with five words.",
       "answers": [
@@ -77,6 +82,7 @@
     },
     {
       "id": "b2.bug-report.05",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "При каком условии не удаётся экспорт?",
       "answers": [
@@ -91,6 +97,7 @@
     },
     {
       "id": "b2.bug-report.06",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
       "context": "При каком размере отчёта воспроизводится ошибка? Ответьте кратко.",
       "answers": [
@@ -107,6 +114,7 @@
     },
     {
       "id": "b2.bug-report.07",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Опишите наблюдение: экспорт завершается на 100%, но CSV-файл не появляется.",
       "answers": [
@@ -121,6 +129,7 @@
     },
     {
       "id": "b2.bug-report.08",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Сценарий: на desktop версии 3.2 откройте Reports, выберите Export и CSV; индикатор доходит до 100%, но файл не появляется. Напишите bug report. Рубрика: укажите среду, шаги воспроизведения, ожидаемое и фактическое поведение; не выдумывайте причину.",
       "answers": [
@@ -135,6 +144,7 @@
     },
     {
       "id": "b2.bug-report.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Progress reaches 100%, but no file ___.",
       "answers": [
@@ -153,6 +163,7 @@
     },
     {
       "id": "b2.bug-report.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Какая реплика поможет больше всего?",
       "answers": [
@@ -171,6 +182,7 @@
     },
     {
       "id": "b2.bug-report.reproduce",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I cannot ___ the fault. (Я не могу воспроизвести неисправность.)",
       "answers": [
@@ -198,6 +210,7 @@
     },
     {
       "id": "b2.bug-report.intermittent",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The error is ___. (Ошибка появляется не всегда. Начните с i.)",
       "answers": [
@@ -220,6 +233,7 @@
     },
     {
       "id": "b2.bug-report.environment",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "State your ___ in the report. (Укажите в отчёте своё окружение.)",
       "answers": [
@@ -247,6 +261,7 @@
     },
     {
       "id": "b2.bug-report.steps-to-reproduce",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please list the ___. (Перечислите шаги воспроизведения. Начните с s.)",
       "answers": [
@@ -269,6 +284,7 @@
     },
     {
       "id": "b2.bug-report.expected-behaviour",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Describe the ___. (Опишите ожидаемое поведение.)",
       "answers": [
@@ -296,6 +312,7 @@
     },
     {
       "id": "b2.bug-report.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Напишите: «Приложение зависает после входа».",
       "answers": [
@@ -318,6 +335,7 @@
     },
     {
       "id": "b2.bug-report.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I ___ reproduce the crash three times.",
       "answers": [
@@ -336,6 +354,7 @@
     },
     {
       "id": "b2.bug-report.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «периодический, нерегулярный»?",
       "answers": [
@@ -367,6 +386,7 @@
     },
     {
       "id": "b2.bug-report.actual-behaviour",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The ___ is a blank page. (На деле открывается пустая страница.)",
       "answers": [
@@ -394,6 +414,7 @@
     },
     {
       "id": "b2.bug-report.severity",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "What is the ___ of this bug? (Насколько серьёзна эта ошибка? Начните с s.)",
       "answers": [
@@ -416,6 +437,7 @@
     },
     {
       "id": "b2.bug-report.screenshot",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I attached a ___. (Я приложил снимок экрана.)",
       "answers": [
@@ -443,6 +465,7 @@
     },
     {
       "id": "b2.bug-report.workaround",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Is there a ___? (Есть обходное решение? Начните с w.)",
       "answers": [
@@ -465,6 +488,7 @@
     },
     {
       "id": "b2.bug-report.regression",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This looks like a ___. (Похоже на регрессию.)",
       "answers": [
@@ -492,6 +516,7 @@
     },
     {
       "id": "b2.bug-report.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "The file don’t appear after export. Исправьте фразу.",
       "faulty": "The file don’t appear after export.",
@@ -509,6 +534,7 @@
     },
     {
       "id": "b2.bug-report.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Ошибка возникает только на этом устройстве.",
       "answers": [
@@ -525,6 +551,7 @@
     },
     {
       "id": "b2.bug-report.crash-report",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The app sends a ___. (Приложение отправляет отчёт о сбое.)",
       "answers": [
@@ -552,6 +579,7 @@
     },
     {
       "id": "b2.bug-report.log-file",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Check the ___. (Проверьте файл журнала. Начните с l.)",
       "answers": [
@@ -574,6 +602,7 @@
     },
     {
       "id": "b2.bug-report.freeze-up",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The screen may ___. (Экран может зависнуть.)",
       "answers": [
@@ -600,6 +629,7 @@
     },
     {
       "id": "b2.bug-report.click-through",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I will ___ the menu. (Я пройду по меню. Начните с c.)",
       "answers": [
@@ -622,6 +652,7 @@
     },
     {
       "id": "b2.bug-report.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Bug: On Android 14, tapping Save closes the app. It does not happen on the web version. No workaround has been found yet.\n\nWhere does the bug not happen? Answer with a short phrase.",
       "answers": [
@@ -638,6 +669,7 @@
     },
     {
       "id": "b2.bug-report.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Кнопка Print в приложении не реагирует на телефоне. Напишите краткий отчёт (2–3 предложения). Рубрика: окружение, шаги, ожидаемое и фактическое поведение без предположений о причине.",
       "answers": [
@@ -653,6 +685,7 @@
     },
     {
       "id": "b2.bug-report.defect",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "We logged a ___. (Мы занесли дефект.)",
       "answers": [
@@ -680,6 +713,7 @@
     },
     {
       "id": "b2.bug-report.stack-trace",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Attach the ___. (Приложите трассировку. Начните с s.)",
       "answers": [
@@ -702,6 +736,7 @@
     },
     {
       "id": "b2.bug-report.error-message",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Copy the ___. (Скопируйте сообщение об ошибке.)",
       "answers": [
@@ -729,6 +764,7 @@
     },
     {
       "id": "b2.bug-report.build-number",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "State the ___. (Укажите номер сборки. Начните с b.)",
       "answers": [
@@ -751,6 +787,7 @@
     },
     {
       "id": "b2.bug-report.console-output",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Copy the ___. (Скопируйте вывод консоли.)",
       "answers": [
@@ -778,6 +815,7 @@
     },
     {
       "id": "b2.bug-report.freeze",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The app may ___. (Приложение может зависать. Начните с f.)",
       "answers": [
@@ -800,6 +838,7 @@
     },
     {
       "id": "b2.bug-report.fail-silently",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "The save may ___. (Сохранение может молча не сработать. Начните с f.)",
       "answers": [
@@ -822,6 +861,7 @@
     },
     {
       "id": "b2.bug-report.trigger-a-fault",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A long name can ___. (Длинное имя может вызвать сбой.)",
       "answers": [
@@ -849,6 +889,7 @@
     },
     {
       "id": "b2.bug-report.affected-users",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Count the ___. (Посчитайте затронутых. Начните с a.)",
       "answers": [
@@ -871,6 +912,7 @@
     },
     {
       "id": "b2.bug-report.priority-level",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Set the ___. (Установите приоритет.)",
       "answers": [
@@ -898,6 +940,7 @@
     },
     {
       "id": "b2.bug-report.assign-a-ticket",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please ___ to me. (Назначьте заявку на меня. Начните с a.)",
       "answers": [
@@ -920,6 +963,7 @@
     },
     {
       "id": "b2.bug-report.close-a-ticket",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "You may ___. (Можно закрыть заявку.)",
       "answers": [
@@ -947,6 +991,7 @@
     },
     {
       "id": "b2.bug-report.reopen",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We had to ___ it. (Пришлось открыть снова. Начните с r.)",
       "answers": [
@@ -969,6 +1014,7 @@
     },
     {
       "id": "b2.bug-report.hotfix",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We shipped a ___. (Выпустили срочный фикс. Начните с h.)",
       "answers": [
@@ -991,6 +1037,7 @@
     },
     {
       "id": "b2.bug-report.release-notes",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Read the ___. (Прочитайте примечания.)",
       "answers": [
@@ -1018,6 +1065,7 @@
     },
     {
       "id": "b2.bug-report.user-report",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We got a ___. (Поступило сообщение пользователя. Начните с u.)",
       "answers": [
@@ -1040,6 +1088,7 @@
     },
     {
       "id": "b2.bug-report.consistently",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It fails ___. (Падает каждый раз.)",
       "answers": [
@@ -1067,6 +1116,7 @@
     },
     {
       "id": "b2.bug-report.rarely",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "It happens ___. (Это бывает редко. Начните с r.)",
       "answers": [
@@ -1089,6 +1139,7 @@
     },
     {
       "id": "b2.bug-report.since-the-update",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___, it has been slow. (После обновления тормозит.)",
       "answers": [
@@ -1116,6 +1167,7 @@
     },
     {
       "id": "b2.bug-report.fix-in-progress",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "A ___ is planned. (Исправление запланировано. Начните с f.)",
       "answers": [

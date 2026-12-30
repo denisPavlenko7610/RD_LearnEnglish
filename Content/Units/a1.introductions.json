@@ -1,5 +1,6 @@
 {
   "id": "a1.introductions",
+  "localization": "translate",
   "level": "A1",
   "title": "Знакомство и работа",
   "goal": "Представиться, спросить имя и профессию, сказать, откуда вы, и представить коллегу.",
@@ -12,6 +13,7 @@
   "exercises": [
     {
       "id": "a1.introductions.01",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I ___ a software developer.",
       "answers": [
@@ -30,6 +32,7 @@
     },
     {
       "id": "a1.introductions.02",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "My colleague ___ from London.",
       "answers": [
@@ -43,6 +46,7 @@
     },
     {
       "id": "a1.introductions.03",
+      "localization": "rewrite",
       "prompt": "Переведите на английский",
       "context": "Мы готовы.",
       "answers": [
@@ -57,8 +61,9 @@
     },
     {
       "id": "a1.introductions.04",
+      "localization": "translate",
       "prompt": "Прочитайте и выберите ответ",
-      "context": "My name is Alex. I am an engineer. I work in Kyiv.\n\nWhat is Alex’s job? Answer with the job only.",
+      "context": "В первый день Ben в общественном центре Maya просит вас помочь ему познакомиться с командой. В анкете Alex указано:\nMy name is Alex. I am an engineer. I work in Kyiv.\n\nWhat is Alex’s job? Answer with the job only.",
       "answers": [
         "an engineer",
         "engineer"
@@ -69,15 +74,16 @@
         "a teacher",
         "a doctor"
       ],
-      "hint": "Найдите предложение с I am.",
-      "explanation": "Alex говорит: I am an engineer.",
+      "hint": "В анкете профессия указана после I am.",
+      "explanation": "Alex says: I am an engineer. Фраза I am связывает имя человека с его профессией.",
       "lesson": 1,
       "stage": "recognise"
     },
     {
       "id": "a1.introductions.dialogue.office-introduction",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и выберите ответ",
-      "context": "What team does Maya work in? Answer with the department.",
+      "context": "Во время экскурсии по центру Ben спрашивает, в какой команде работает Maya. Ответьте названием отдела.",
       "answers": [
         "support",
         "the support team",
@@ -89,15 +95,16 @@
         "design",
         "finance"
       ],
-      "hint": "Посмотрите на последнюю реплику Майи.",
-      "explanation": "I work in support — «я работаю в службе поддержки». Sales относится к Бену.",
-      "dialogue": "Maya: Hi, I’m Maya. Is this your first day?\n\nBen: Yes, it is. I’m Ben. I work in sales.\n\nMaya: Nice to meet you, Ben. I work in support.",
+      "hint": "Посмотрите на последнюю реплику Maya.",
+      "explanation": "Maya говорит, что работает в support; Ben работает в sales, поэтому эти отделы не совпадают.",
+      "dialogue": "Maya: Ben, welcome to the community centre. Is this your first day?\n\nBen: Yes, it is. I’m Ben. I work in sales.\n\nMaya: Nice to meet you, Ben. I work in support.",
       "arrange": true,
       "lesson": 1,
       "stage": "recognise"
     },
     {
       "id": "a1.introductions.first-name",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What is your ___? — Anna. (Как ваше имя?)",
       "answers": [
@@ -125,6 +132,7 @@
     },
     {
       "id": "a1.introductions.surname",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "My ___ is Brown. (Моя фамилия Браун.)",
       "answers": [
@@ -153,6 +161,7 @@
     },
     {
       "id": "a1.introductions.job",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "What is your ___? — I am a nurse. (Кем вы работаете?)",
       "answers": [
@@ -180,6 +189,7 @@
     },
     {
       "id": "a1.introductions.teacher",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "My sister is a ___ at a school. (Моя сестра — учительница в школе.)",
       "answers": [
@@ -207,6 +217,7 @@
     },
     {
       "id": "a1.introductions.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «личное имя»?",
       "answers": [
@@ -238,6 +249,7 @@
     },
     {
       "id": "a1.introductions.nurse",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "She is a ___ in a hospital. (Она медсестра в больнице.)",
       "answers": [
@@ -265,6 +277,7 @@
     },
     {
       "id": "a1.introductions.manager",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Ask the ___ about your schedule. (Спросите руководителя о графике.)",
       "answers": [
@@ -277,14 +290,14 @@
         "nurse"
       ],
       "hint": "Этот человек помогает команде организовать работу и распределить задачи.",
-      "explanation": "Manager — человек, который руководит командой или отделом.",
+      "explanation": "Manager — руководитель команды или отдела. Например: Ask your manager about your work schedule.",
       "vocabularyTerm": "manager",
       "vocabularyMeaning": "руководитель, менеджер",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "The new ___ starts on Monday. (Новый руководитель начинает в понедельник. Начните с m.)",
         "hint": "К этому человеку можно обратиться, чтобы обсудить рабочий график.",
-        "explanation": "Manager — человек, который руководит командой или отделом."
+        "explanation": "Manager — руководитель команды или отдела. Например: Ask your manager about your work schedule."
       },
       "lesson": 2,
       "stage": "recognise",
@@ -292,6 +305,7 @@
     },
     {
       "id": "a1.introductions.student",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I am a ___ at a language school. (Я учусь в языковой школе.)",
       "answers": [
@@ -304,14 +318,14 @@
         "manager"
       ],
       "hint": "На языковых занятиях этот человек приходит учиться.",
-      "explanation": "Student — человек, который учится.",
+      "explanation": "Student — человек, который учится в школе, колледже или на курсе. О нём можно сказать: I am a student.",
       "vocabularyTerm": "student",
       "vocabularyMeaning": "студент, учащийся",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "Every ___ has a card. (У каждого студента есть карта. Начните с s.)",
         "hint": "Такой участник учебной группы может получить карточку.",
-        "explanation": "Student — человек, который учится."
+        "explanation": "Student — человек, который учится в школе, колледже или на курсе. О нём можно сказать: I am a student."
       },
       "lesson": 2,
       "stage": "recognise",
@@ -319,6 +333,7 @@
     },
     {
       "id": "a1.introductions.colleague",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "This is my ___, Anna. We work together. (Это моя коллега Анна.)",
       "answers": [
@@ -331,21 +346,40 @@
         "student"
       ],
       "hint": "С этим человеком можно вместе выполнять рабочие задачи.",
-      "explanation": "Colleague — человек, с которым вы работаете.",
+      "explanation": "Colleague — человек, с которым вы работаете. Представить его можно так: This is my colleague, Anna.",
       "vocabularyTerm": "colleague",
       "vocabularyMeaning": "коллега",
       "vocabularyKind": "words",
       "reviewContext": {
         "context": "My ___ helps me with new tasks. (Мой коллега помогает мне с новыми задачами. Начните с c.)",
         "hint": "В офисе этот человек может помочь вам разобраться с новой задачей.",
-        "explanation": "Colleague — человек, с которым вы работаете."
+        "explanation": "Colleague — человек, с которым вы работаете. Представить его можно так: This is my colleague, Anna."
       },
       "lesson": 2,
       "stage": "recognise",
       "senseId": "words.colleague"
     },
     {
+      "id": "a1.introductions.situational.01",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "На стойке регистрации общественного центра Tom знакомит Ben с командой. Вы ведёте занятия английского. Tom спрашивает о вашей профессии. Что ответить?",
+      "answers": [
+        "I am a teacher."
+      ],
+      "options": [
+        "I am a teacher.",
+        "I am from Canada.",
+        "I am a nurse."
+      ],
+      "hint": "Назовите свою профессию, а не страну.",
+      "explanation": "Реплика «I am a teacher.» отвечает на вопрос о профессии и совпадает с условием; «I am from Canada.» говорит о стране, а «I am a nurse.» меняет профессию.",
+      "lesson": 2,
+      "stage": "recognise"
+    },
+    {
       "id": "a1.introductions.country",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Spain is a ___ in Europe. (Испания — страна в Европе.)",
       "answers": [
@@ -373,6 +407,7 @@
     },
     {
       "id": "a1.introductions.nice-to-meet-you",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Hello, I am Tom. ___ (Рад познакомиться. Четыре слова.)",
       "answers": [
@@ -400,6 +435,7 @@
     },
     {
       "id": "a1.introductions.what-do-you-do",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "A: ___? B: I am a teacher. (А: Чем вы занимаетесь? Четыре слова.)",
       "answers": [
@@ -427,6 +463,7 @@
     },
     {
       "id": "a1.introductions.this-is",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___ my colleague, Anna. (Это моя коллега Анна.)",
       "answers": [
@@ -439,21 +476,40 @@
         "what do you do"
       ],
       "hint": "Так можно начать представление человека, который стоит рядом.",
-      "explanation": "This is … — так представляют человека, который рядом с вами.",
+      "explanation": "This is … — фраза, чтобы представить человека рядом с вами: This is my colleague, Anna.",
       "vocabularyTerm": "this is",
       "vocabularyMeaning": "это (при представлении)",
       "vocabularyKind": "expressions",
       "reviewContext": {
         "context": "___ Tom. He is from Canada. (Это Том. Он из Канады. Два слова. Начните с t.)",
         "hint": "Перед именем используйте эту форму, чтобы представить человека.",
-        "explanation": "This is … — так представляют человека, который рядом с вами."
+        "explanation": "This is … — фраза, чтобы представить человека рядом с вами: This is my colleague, Anna."
       },
       "lesson": 3,
       "stage": "recognise",
       "senseId": "expressions.this-is"
     },
     {
+      "id": "a1.introductions.situational.02",
+      "localization": "translate",
+      "prompt": "Выберите подходящую реплику.",
+      "context": "В кухне для сотрудников Ben спрашивает, кто сидит рядом. Это ваша коллега Anna. Как представить её?",
+      "answers": [
+        "This is my colleague, Anna."
+      ],
+      "options": [
+        "This is my colleague, Anna.",
+        "My name is Anna.",
+        "Nice to meet you, Ben."
+      ],
+      "hint": "Назовите Anna и скажите, что она ваша коллега.",
+      "explanation": "This is my colleague, Anna. представляет коллегу; My name is Anna. представило бы вас, а Nice to meet you, Ben. только приветствует Ben.",
+      "lesson": 3,
+      "stage": "recognise"
+    },
+    {
       "id": "a1.introductions.05",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Where ___ you from?",
       "answers": [
@@ -472,6 +528,7 @@
     },
     {
       "id": "a1.introductions.06",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Anna is my colleague. ___ job is support.",
       "answers": [
@@ -490,6 +547,7 @@
     },
     {
       "id": "a1.introductions.07",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "I am ___ engineer. (Я инженер.)",
       "answers": [
@@ -508,6 +566,7 @@
     },
     {
       "id": "a1.introductions.08",
+      "localization": "translate",
       "prompt": "Введите пропущенное слово или выражение",
       "context": "We ___ from Spain.",
       "answers": [
@@ -526,6 +585,7 @@
     },
     {
       "id": "a1.introductions.09",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Спросите: «Откуда вы?»",
       "answers": [
@@ -549,6 +609,7 @@
     },
     {
       "id": "a1.introductions.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Приятно познакомиться.»",
       "answers": [
@@ -571,6 +632,7 @@
     },
     {
       "id": "a1.introductions.11",
+      "localization": "rewrite",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I am teacher. Добавьте пропущенное слово.",
       "answers": [
@@ -584,6 +646,7 @@
     },
     {
       "id": "a1.introductions.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "He are from Italy. Исправьте форму be.",
       "faulty": "He are from Italy.",
@@ -598,22 +661,24 @@
     },
     {
       "id": "a1.introductions.13",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Мария представляется. Из какой она страны? Напишите страну.",
+      "context": "Во время знакомства с командой Ben просит вас прочитать анкету Maria и назвать её страну.",
       "answers": [
         "Poland"
       ],
       "options": [],
-      "hint": "Страна названа после слов I am from.",
-      "explanation": "Мария говорит: I am from Poland. Страна — Poland.",
-      "transcript": "My name is Maria. I am from Poland. I am a nurse.",
+      "hint": "В анкете Maria страна указана после I am from.",
+      "explanation": "Maria says: I am from Poland. Её профессия — nurse, а страна — Poland.",
+      "transcript": "Maria: My name is Maria. I am from Poland. I am a nurse.",
       "lesson": 4,
       "stage": "use"
     },
     {
       "id": "a1.introductions.14",
+      "localization": "translate",
       "prompt": "Прочитайте и выберите ответ",
-      "context": "Hi! I am Sam. I live in Leeds. I am a driver.\n\nWhere does Sam live? Answer with the city.",
+      "context": "Maya показывает Ben анкету Sam во время экскурсии:\nHi! I am Sam. I live in Leeds. I am a driver.\n\nWhere does Sam live? Answer with the city.",
       "answers": [
         "Leeds",
         "in Leeds"
@@ -624,15 +689,16 @@
         "Bristol",
         "Oxford"
       ],
-      "hint": "Город назван после слов I live in.",
-      "explanation": "Sam says: I live in Leeds. Он живёт в Лидсе.",
+      "hint": "Город Sam назван после слов I live in.",
+      "explanation": "Sam says: I live in Leeds. Leeds — город, где он живёт.",
       "lesson": 4,
       "stage": "recognise"
     },
     {
       "id": "a1.introductions.15",
+      "localization": "translate",
       "prompt": "Прочитайте и выберите ответ",
-      "context": "Name: Omar Hassan\nJob: driver\nCity: Bristol\n\nWhat is Omar’s job? Answer with one word.",
+      "context": "Ben замечает у входа анкету Omar Hassan:\nName: Omar Hassan\nJob: driver\nCity: Bristol\n\nWhat is Omar’s job? Answer with one word.",
       "answers": [
         "driver"
       ],
@@ -642,15 +708,16 @@
         "teacher",
         "doctor"
       ],
-      "hint": "Найдите строку Job.",
-      "explanation": "В строке Job написано driver — Омар водитель.",
+      "hint": "Профессия Omar указана в строке Job.",
+      "explanation": "Driver — человек, который водит автомобиль, автобус или такси по работе. В анкете Omar указано, что он driver.",
       "lesson": 4,
       "stage": "recognise"
     },
     {
       "id": "a1.introductions.16",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и выберите ответ",
-      "context": "What is Tom’s job? Answer with one word.",
+      "context": "Во время экскурсии Ben знакомится с новым дизайнером Tom. Прочитайте диалог и назовите профессию Tom одним словом.",
       "answers": [
         "designer",
         "a designer"
@@ -661,14 +728,15 @@
         "teacher",
         "driver"
       ],
-      "hint": "Анна спрашивает о должности, Том отвечает Yes, I am.",
-      "explanation": "Анна спрашивает: Are you the new designer? Том отвечает: Yes, I am. Значит, он дизайнер.",
-      "dialogue": "Anna: Hello, I am Anna. Are you the new designer?\n\nTom: Yes, I am. My name is Tom.\n\nAnna: Nice to meet you, Tom.",
+      "hint": "Anna спрашивает Tom, новый ли он дизайнер, и он подтверждает это.",
+      "explanation": "Tom отвечает Yes, I am на вопрос Are you the new designer? Значит, его профессия — designer.",
+      "dialogue": "Anna: Ben, this is Tom. Are you the new designer, Tom?\n\nTom: Yes, I am. My name is Tom.\n\nBen: Nice to meet you, Tom.",
       "lesson": 4,
       "stage": "recognise"
     },
     {
       "id": "a1.introductions.17",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Меня зовут Тим. Начните с My name.",
       "answers": [
@@ -682,6 +750,7 @@
     },
     {
       "id": "a1.introductions.18",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Я из Испании.",
       "answers": [
@@ -696,6 +765,7 @@
     },
     {
       "id": "a1.introductions.19",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Коллега спрашивает: “What is your job?” Ответьте: «Я врач.» Используйте doctor.",
       "answers": [
@@ -715,6 +785,7 @@
     },
     {
       "id": "a1.introductions.20",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Представьте коллегу: «Это моя коллега Анна.» Начните с This is.",
       "answers": [
@@ -729,6 +800,7 @@
     },
     {
       "id": "a1.introductions.21",
+      "localization": "translate",
       "prompt": "Передайте информацию по-английски",
       "context": "Гость не видит табличку. На табличке:\nManager: Ms Lee\n\nСкажите ему по-английски, кто менеджер. Начните с The manager is.",
       "answers": [
@@ -742,35 +814,38 @@
     },
     {
       "id": "a1.introductions.22",
+      "localization": "translate",
       "prompt": "Прочитайте диалог и ответьте по-английски.",
-      "context": "Вы знаете, что менеджер — Ms Lee, женщина. Допишите ответ: ___ is the manager. (Она — менеджер.)",
+      "context": "Во время экскурсии Ben спрашивает, кто руководит центром. Вы знаете, что менеджер — Ms Lee, женщина. Допишите: ___ is the manager.",
       "answers": [
         "She"
       ],
       "options": [],
-      "hint": "Ms Lee — женщина, нужно местоимение she.",
-      "explanation": "She is the manager. Для женщины вместо имени используют she.",
-      "dialogue": "Guest: Hello. Are you the manager?\n\nYou: No, I am a developer.\n\nGuest: Oh, sorry. Who is the manager?",
+      "hint": "Имя Ms Lee можно заменить местоимением для женщины.",
+      "explanation": "She is the manager. В ответе Ben вместо имени Ms Lee используется местоимение she.",
+      "dialogue": "Ben: Who is the manager?\n\nMaya: Ms Lee is the manager.\n\nBen: Thank you. I will meet her after the tour.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
     },
     {
       "id": "a1.introductions.23",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Name: Lucia Torres\nJob: nurse\nCity: Madrid\n\nWhat is Lucia’s job? Write one word.",
+      "context": "Ben читает ещё одну анкету команды:\nName: Lucia Torres\nJob: nurse\nCity: Madrid\n\nWhat is Lucia’s job? Write one word.",
       "answers": [
         "nurse"
       ],
       "options": [],
-      "hint": "Найдите строку Job.",
-      "explanation": "В строке Job написано nurse.",
+      "hint": "Профессия Lucia указана в строке Job.",
+      "explanation": "Nurse — медсестра или медбрат. Этот специалист заботится о пациентах и помогает врачу; в анкете Lucia указано nurse.",
       "transfer": true,
       "lesson": 5,
       "stage": "use"
     },
     {
       "id": "a1.introductions.24",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Новая коллега спрашивает: “Where are you from?” Ответьте: «Я из Италии.»",
       "answers": [
@@ -786,17 +861,34 @@
     },
     {
       "id": "a1.introductions.25",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
-      "context": "Питер представляется. Кем он работает? Напишите одно слово.",
+      "context": "В конце экскурсии Ben узнаёт, кто ведёт вечерний курс. Peter говорит о своей работе. Кем он работает? Напишите одно слово.",
       "answers": [
         "teacher",
         "a teacher"
       ],
       "options": [],
-      "hint": "Профессия названа после слов I am a.",
-      "explanation": "Питер говорит: I am a teacher. Профессия — teacher.",
-      "transcript": "Hello, I am Peter. I am a teacher from Canada.",
+      "hint": "Peter называет профессию после слов I am a.",
+      "explanation": "Peter говорит I am a teacher. В конце разговора Maya также обещает показать Ben центр.",
+      "dialogue": "Ben: Who will show me around the community centre?\n\nMaya: I will. Peter is our teacher for the evening course.\n\nPeter: Hello, I am Peter. I am a teacher from Canada.",
       "transfer": true,
+      "lesson": 5,
+      "stage": "use"
+    },
+    {
+      "id": "a1.introductions.open-response.01",
+      "localization": "translate",
+      "prompt": "Напишите короткое сообщение по-английски",
+      "context": "В первый день в центре новый коллега Ben спрашивает, кто вы и кем работаете. Поздоровайтесь, назовите своё имя и профессию.",
+      "answers": [
+        "Hello, Ben. I'm Alex. I'm a teacher.",
+        "Hi, Ben. My name is Alex. I am a teacher."
+      ],
+      "options": [],
+      "hint": "Поздоровайтесь, назовите имя и профессию; перед teacher нужен артикль.",
+      "explanation": "Сверьте ответ с примерами: в нём есть приветствие, имя и профессия с глаголом be и артиклем a.",
+      "openResponse": true,
       "lesson": 5,
       "stage": "use"
     }

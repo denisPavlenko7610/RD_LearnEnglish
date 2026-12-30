@@ -1,5 +1,6 @@
 {
   "id": "b1.disagree-politely",
+  "localization": "translate",
   "level": "B1",
   "cluster": "Projects and workplace",
   "title": "Вежливо не согласиться",
@@ -25,6 +26,7 @@
   "exercises": [
     {
       "id": "b1.disagree-politely.recognise-polite-disagreement",
+      "localization": "translate",
       "prompt": "Выберите вежливый ответ, который признаёт мысль собеседника, но не соглашается с его предложением.",
       "context": "На code review коллега предлагает удалить автоматические проверки ради экономии времени. Вы считаете, что тесты помогут находить регрессии.",
       "answers": [
@@ -43,6 +45,7 @@
     },
     {
       "id": "b1.disagree-politely.recognise-softened-doubt",
+      "localization": "translate",
       "prompt": "Выберите фразу, которая мягко выражает другое мнение о выборе транспорта.",
       "context": "Друг предлагает ехать на машине, а вы считаете, что автобус быстрее.",
       "answers": [
@@ -61,6 +64,7 @@
     },
     {
       "id": "b1.disagree-politely.build-acknowledge-and-disagree",
+      "localization": "translate",
       "prompt": "Соберите фразу: «Я понимаю вашу точку зрения, но тесты находят регрессии».",
       "context": "Обсуждение изменения в коде.",
       "answers": [
@@ -84,6 +88,7 @@
     },
     {
       "id": "b1.disagree-politely.build-softened-doubt",
+      "localization": "translate",
       "prompt": "Соберите фразу: «Не уверен, что это лучший план».",
       "context": "Вы выбираете план на вечер с другом.",
       "answers": [
@@ -106,6 +111,7 @@
     },
     {
       "id": "b1.disagree-politely.recall-code-review",
+      "localization": "translate",
       "prompt": "Вежливо не согласитесь с идеей убрать тесты и кратко объясните почему.",
       "context": "На code review коллега предлагает удалить проверки, чтобы быстрее закончить работу; вы хотите сохранить тесты для поиска регрессий.",
       "answers": [
@@ -120,6 +126,7 @@
     },
     {
       "id": "b1.disagree-politely.recall-transport-choice",
+      "localization": "translate",
       "prompt": "Вежливо объясните, почему вы предпочитаете автобус предложенной машине.",
       "context": "Друг предлагает ехать на машине, но сейчас автобус быстрее.",
       "answers": [
@@ -135,6 +142,7 @@
     },
     {
       "id": "b1.disagree-politely.use-work-review",
+      "localization": "translate",
       "prompt": "Ответьте на code review: не соглашайтесь с удалением проверок, сохраняя доброжелательный тон и предлагая разумный компромисс.",
       "context": "Команда торопится выпустить обновление, и коллега предлагает удалить все проверки входа. Вы хотите сохранить важные проверки и при необходимости убрать только дублирующие.",
       "answers": [
@@ -149,6 +157,7 @@
     },
     {
       "id": "b1.disagree-politely.use-everyday-choice",
+      "localization": "translate",
       "prompt": "Вежливо возразите соседу, который предлагает купить новый стол: вы считаете, что старый можно починить.",
       "context": "Вы вместе обустраиваете квартиру; сосед хочет заменить стол, а вы предлагаете сначала попробовать небольшой ремонт.",
       "answers": [
@@ -164,6 +173,7 @@
     },
     {
       "id": "b1.disagree-politely.09",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I see your point, ___ I think we need more time.",
       "answers": [
@@ -182,6 +192,7 @@
     },
     {
       "id": "b1.disagree-politely.scene",
+      "localization": "translate",
       "prompt": "Выберите подходящую реплику",
       "context": "Вы не хотите в палатку. Как не согласиться мягко?",
       "answers": [
@@ -200,6 +211,7 @@
     },
     {
       "id": "b1.disagree-politely.see-your-point",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I ___, but I am not sure. (Я понимаю вашу мысль, но не уверен.)",
       "answers": [
@@ -227,6 +239,7 @@
     },
     {
       "id": "b1.disagree-politely.see-it-differently",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I ___ on this. (Я смотрю на это иначе. Начните с s.)",
       "answers": [
@@ -249,6 +262,7 @@
     },
     {
       "id": "b1.disagree-politely.not-quite",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "That is ___ right. (Это не совсем верно.)",
       "answers": [
@@ -276,6 +290,7 @@
     },
     {
       "id": "b1.disagree-politely.with-respect",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___, I disagree. (При всём уважении, я не согласен. Начните с w.)",
       "answers": [
@@ -298,6 +313,7 @@
     },
     {
       "id": "b1.disagree-politely.actually",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___, the meeting is on Friday. (На самом деле встреча в пятницу.)",
       "answers": [
@@ -325,6 +341,7 @@
     },
     {
       "id": "b1.disagree-politely.10",
+      "localization": "translate",
       "prompt": "Соберите английскую фразу из слов.",
       "context": "Скажите: «Понимаю вас, но сомневаюсь».",
       "answers": [
@@ -348,6 +365,7 @@
     },
     {
       "id": "b1.disagree-politely.11",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I am not sure ___ that works.",
       "answers": [
@@ -366,6 +384,7 @@
     },
     {
       "id": "b1.disagree-politely.pairs",
+      "localization": "translate",
       "prompt": "Соедините слова и значения",
       "context": "Как по-английски: «смотреть иначе»?",
       "answers": [
@@ -397,6 +416,7 @@
     },
     {
       "id": "b1.disagree-politely.on-the-other-hand",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "It is cheap. ___, it is slow. (Это дёшево. С другой стороны, медленно.)",
       "answers": [
@@ -424,6 +444,7 @@
     },
     {
       "id": "b1.disagree-politely.tend-to-agree",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I ___ with Anna. (Я скорее согласен с Анной. Начните с t.)",
       "answers": [
@@ -446,6 +467,7 @@
     },
     {
       "id": "b1.disagree-politely.partly",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I ___ agree. (Отчасти согласен.)",
       "answers": [
@@ -473,6 +495,7 @@
     },
     {
       "id": "b1.disagree-politely.sceptical",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I am a bit ___ about that. (У меня есть некоторый скепсис. Начните с s.)",
       "answers": [
@@ -495,6 +518,7 @@
     },
     {
       "id": "b1.disagree-politely.counter",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Can I ___ that with an example? (Можно возразить на это примером?)",
       "answers": [
@@ -522,6 +546,7 @@
     },
     {
       "id": "b1.disagree-politely.12",
+      "localization": "translate",
       "prompt": "Исправьте английскую фразу целиком.",
       "context": "I am not agree with this. Исправьте фразу.",
       "faulty": "I am not agree with this.",
@@ -537,6 +562,7 @@
     },
     {
       "id": "b1.disagree-politely.13",
+      "localization": "translate",
       "prompt": "Переведите на английский",
       "context": "Возможно, но я смотрю на это иначе.",
       "answers": [
@@ -553,6 +579,7 @@
     },
     {
       "id": "b1.disagree-politely.open-to",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I am ___ other ideas. (Я открыт к другим идеям.)",
       "answers": [
@@ -580,6 +607,7 @@
     },
     {
       "id": "b1.disagree-politely.common-ground",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us find some ___. (Давайте найдём общую позицию. Начните с c.)",
       "answers": [
@@ -602,6 +630,7 @@
     },
     {
       "id": "b1.disagree-politely.respectfully",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Please disagree ___. (Возражайте, пожалуйста, уважительно.)",
       "answers": [
@@ -629,6 +658,7 @@
     },
     {
       "id": "b1.disagree-politely.consider",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Have you ___ the train? (Вы рассматривали поезд? Начните с c.)",
       "answers": [
@@ -651,6 +681,7 @@
     },
     {
       "id": "b1.disagree-politely.14",
+      "localization": "translate",
       "prompt": "Прочитайте и ответьте по-английски",
       "context": "Chat: Sara thinks the workshop should be on Monday. Ivan says, “I see your point, but many people work late on Mondays. Could we try Wednesday?”\n\nWhich day does Ivan suggest? Answer with one word.",
       "answers": [
@@ -665,6 +696,7 @@
     },
     {
       "id": "b1.disagree-politely.15",
+      "localization": "translate",
       "prompt": "Напишите короткое сообщение по-английски",
       "context": "Коллега предлагает провести все встречи утром. Вежливо возразите в 2–3 предложениях. Рубрика: признайте мысль, назовите свою позицию и причину.",
       "answers": [
@@ -680,6 +712,7 @@
     },
     {
       "id": "b1.disagree-politely.i-take-your-point",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___, but I disagree. (Понимаю вас, но не согласен. Начните с i.)",
       "answers": [
@@ -702,6 +735,7 @@
     },
     {
       "id": "b1.disagree-politely.i-am-not-so-sure",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___ about that. (Не так уж я в этом уверен.)",
       "answers": [
@@ -728,6 +762,7 @@
     },
     {
       "id": "b1.disagree-politely.to-be-honest",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___, I would not buy it. (Честно говоря, я бы не купил. Начните с t.)",
       "answers": [
@@ -750,6 +785,7 @@
     },
     {
       "id": "b1.disagree-politely.with-all-due-respect",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___, that is not right. (При всём уважении, это не так.)",
       "answers": [
@@ -777,6 +813,7 @@
     },
     {
       "id": "b1.disagree-politely.that-may-be-true",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___, but it costs more. (Возможно, но это дороже. Начните с t.)",
       "answers": [
@@ -799,6 +836,7 @@
     },
     {
       "id": "b1.disagree-politely.i-beg-to-differ",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___. (Позволю себе не согласиться.)",
       "answers": [
@@ -825,6 +863,7 @@
     },
     {
       "id": "b1.disagree-politely.have-reservations",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I ___ about it. (У меня есть оговорки. Начните с h.)",
       "answers": [
@@ -847,6 +886,7 @@
     },
     {
       "id": "b1.disagree-politely.see-the-other-side",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Try to ___. (Попробуйте увидеть другую сторону.)",
       "answers": [
@@ -874,6 +914,7 @@
     },
     {
       "id": "b1.disagree-politely.shared-view",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us find a ___. (Найдём общую позицию. Начните с s.)",
       "answers": [
@@ -896,6 +937,7 @@
     },
     {
       "id": "b1.disagree-politely.agree-to-differ",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "Let us ___. (Останемся при своих мнениях.)",
       "answers": [
@@ -923,6 +965,7 @@
     },
     {
       "id": "b1.disagree-politely.open-to-other-views",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "I am ___. (Я открыт к другим мнениям. Начните с o.)",
       "answers": [
@@ -945,6 +988,7 @@
     },
     {
       "id": "b1.disagree-politely.heated",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "The talk got ___. (Разговор стал горячим.)",
       "answers": [
@@ -972,6 +1016,7 @@
     },
     {
       "id": "b1.disagree-politely.calm-down",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Let us ___. (Давайте успокоимся. Начните с c.)",
       "answers": [
@@ -994,6 +1039,7 @@
     },
     {
       "id": "b1.disagree-politely.interrupt",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Sorry to ___. (Простите, что перебиваю. Начните с i.)",
       "answers": [
@@ -1016,6 +1062,7 @@
     },
     {
       "id": "b1.disagree-politely.fair-enough",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "___, we will try it. (Что ж, попробуем.)",
       "answers": [
@@ -1043,6 +1090,7 @@
     },
     {
       "id": "b1.disagree-politely.on-the-whole",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "___, I agree. (В целом я согласен. Начните с o.)",
       "answers": [
@@ -1065,6 +1113,7 @@
     },
     {
       "id": "b1.disagree-politely.up-to-a-point",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "I agree ___. (Согласен отчасти.)",
       "answers": [
@@ -1092,6 +1141,7 @@
     },
     {
       "id": "b1.disagree-politely.politely",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "Please answer ___. (Отвечайте вежливо. Начните с p.)",
       "answers": [
@@ -1114,6 +1164,7 @@
     },
     {
       "id": "b1.disagree-politely.suggest-instead",
+      "localization": "translate",
       "prompt": "Выберите подходящий вариант",
       "context": "May I ___ a test? (Можно вместо этого предложить тест?)",
       "answers": [
@@ -1141,6 +1192,7 @@
     },
     {
       "id": "b1.disagree-politely.misjudge",
+      "localization": "translate",
       "prompt": "Введите английское слово или выражение по смыслу.",
       "context": "We may ___ the risk. (Можем неверно оценить риск. Начните с m.)",
       "answers": [
