@@ -1074,6 +1074,12 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
 
 Roadmap link: after T28 and before optional scope is reconsidered.
 
+- [ ] **LE-281 — Topic closing task**
+    - Decision: reuse the topic cards’ open-response content and apply the GDD closing-task criteria. Topic authors
+      can prepare the models independently of the final placement and self-check flow.
+    - Remaining: topic coverage, final placement, and verification that both matching and novel answers leave the
+      learning record unchanged. The existing evaluator gives exact model matches a Correct outcome.
+
 - [x] **LE-119 — A1–B2 can-do matrix and gap analysis**
     - Result: Approved `docs/COURSE_OUTCOME_MATRIX.md` as the internal A1–B2 planning baseline, with 24 outcomes (six
       per level) and explicit scope exclusions. This approval is limited to curriculum planning; it is not external

@@ -148,7 +148,11 @@ that mostly check screens.
   self-check; at least one per B1 and B2 topic. Split into the topic cards; closes with them. Depends on LE-531–LE-669.
 - [ ] `Opus / Astra` `Medium` **LE-281 - Close each topic with a real-life task** that combines three of its targets in
   a new situation, such as a
-  note to a neighbour or a reply to a hotel. Reuse the open response and never claim mastery from it.
+  note to a neighbour or a reply to a hotel. Decision: reuse the same authored response as the topic cards, with at
+  least two models and a self-check even for exact matches. Adapt the shared typed-answer flow for this closing task
+  while preserving scoring for existing dialogues. Verify that exact and different responses both leave mastery and
+  review scheduling unchanged, and that the task appears after topic practice. Full coverage depends on the topic cards.
+  Depends on LE-531–LE-669.
 
 ## P2 — Story topics
 
@@ -520,7 +524,8 @@ LE-198. Counts are script heuristics; triage them.
    characters, at least six scenes, the last one a dialogue. Change only `context`, `hint`, `explanation`, `dialogue`
    and `transcript`; do not repeat a plot already in `PLOTS`.
 4. **Open response**: a short message for A1 and A2, a rewrite for a purpose (more polite, shorter, about the past) for
-   B1 and B2; two or more authored models, self-check only, no mastery.
+   B1 and B2; combine three topic targets in a new situation and provide at least two authored models. LE-281 owns
+   the final placement and self-check for every submission. Authoring can proceed before that runtime work.
 5. **Bare explanation**: add use, a typical partner word or a contrast. **Bare frame**: give a context in which only the
    intended answer fits.
 6. At most 50 changed items per batch, each followed by `python Tools/Build-Content.py`,

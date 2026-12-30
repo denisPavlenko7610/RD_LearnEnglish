@@ -259,6 +259,10 @@ A topic should feel like using English, not filling in the same form. These rule
   A plot changes scenes, not targets: exercise IDs and answers stay. Service roles (doctor, agent, staff) may speak. Six
   A2 topics are
   the pilot; the other topics follow in LE-516 and LE-517.
+- **Topic closing task.** After the topic practice, give the learner a new practical situation that combines three
+  targets from the topic. Use a short message at A1–A2 and a rewrite with a clear purpose at B1–B2. Show at least
+  two authored models for comparison after submission. Every submission, including an exact match to a model, uses
+  self-check and leaves mastery and review scheduling unchanged.
 - **Change the activity.** At most three cards in a row use the same instruction inside a topic.
 - **Mix a Today plan.** A format is what the learner does: choose, work with a text or dialogue, fill gaps in a text,
   put a conversation in order, build from blocks, match or
