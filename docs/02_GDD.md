@@ -105,6 +105,11 @@ ReviewOnly-план в том же интерфейсе упражнений и 
 The Dictionary launches one selected bundled exercise at a time. After answering or exiting, the learner returns to the
 same list with filters preserved. Dictionary practice preserves the course route, cursor and lastUnit.
 
+Review imported dictionary entries by sense before bundling them. Exclude slurs, personal insults and sexually explicit
+senses from bundled search, suggestions and practice. Keep neutral senses of the same spelling when relevant to the
+course, and keep neutral health, safety and travel vocabulary. Apply the decision to each sense and its examples when
+authoring or importing content. Learner-authored My Words entries retain their existing storage and practice behavior.
+
 The practice area also opens Words in Pictures, an offline Dictionary view that shows one illustration, English term and
 authored Russian gloss at a time. Learners can browse, search in either language, filter by topic, including Nature in
 the picture view, and optionally add cards to My Words for practice in the shared exercise flow. Browsing records no

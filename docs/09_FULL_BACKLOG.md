@@ -1475,6 +1475,11 @@ Open tasks live in [TASKS.md](TASKS.md).
   or bare demonstrative after listed separable phrasal verbs.
 - [x] **LE-167 - Remove wiki markup from dictionary glosses.** 320 entries cleaned; the importer strips it and the
   validator rejects it.
+- [x] **LE-205 - Decide a dictionary filter.**
+  - Decision: review imported entries by sense before bundling. Exclude slurs, personal insults and sexually explicit
+    senses. Retain relevant neutral senses and neutral practical vocabulary.
+  - Acceptance: the Dictionary policy in the GDD defines the review point and applies to bundled search, suggestions
+    and practice. This task records the decision. It does not audit the existing corpus.
 - [x] **LE-168 - Handle async UI failures with recovery.** Async operations log full exception details; mission,
   vocabulary and view continuations route failures to retryable or safe UI states. See
   [Validation](VALIDATION.md#current-verification).
