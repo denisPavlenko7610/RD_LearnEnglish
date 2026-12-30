@@ -1074,6 +1074,10 @@ Revisit the estimates after baseline. Learner trials are excluded from current s
 
 Roadmap link: after T28 and before optional scope is reconsidered.
 
+- [x] **LE-309 — Translation guide**
+  - Acceptance: [Localization](LOCALIZATION.md) defines 80 terms, editorial rules and conventions for all 13 planned
+    explanation languages. Locale wording remains subject to language review.
+
 - [ ] **LE-281 — Topic closing task**
     - Decision: reuse the topic cards’ open-response content and apply the GDD closing-task criteria. Topic authors
       can prepare the models independently of the final placement and self-check flow.
