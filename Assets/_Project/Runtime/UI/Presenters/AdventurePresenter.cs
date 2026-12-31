@@ -13,6 +13,8 @@ namespace LearnEnglish
 		private const int OptionCount = AdventureTask.MaximumOptions;
 		private const int TileCount = AdventureTask.MaximumTiles;
 		private const int ChoiceCount = 3;
+		private const string CoverPrefix = "season-cover-";
+		private const string PortraitPrefix = "partner-";
 		private const string RadioClass = "adventure-signal";
 		private const string LearnerClass = "adventure-own-line";
 		private readonly EverydayView _view;
@@ -22,6 +24,7 @@ namespace LearnEnglish
 		private bool _hintShown;
 		private bool _revealed;
 		private string _wrongOption;
+		private AdventureSeason _season;
 
 		internal AdventurePresenter(EverydayView view)
 		{
@@ -30,24 +33,26 @@ namespace LearnEnglish
 
 		internal AdventureSession Session { get; set; }
 		internal bool InScene => Session?.Episode != null;
-		private AdventureSeason Season => Session.Seasons[0];
 		private TextField Answer => _view.Root.Q<TextField>("adventureAnswer");
 		private bool Speaks => _view.VocabularyPresenter.WordSpeech?.IsAvailable == true;
 
 		internal void Bind()
 		{
 			bool available = Session?.Seasons.Length > 0;
-			_view.Show("adventureButton", available);
+			_view.Show("seasonShelf", available);
 			if (!available)
 				return;
 
-			_view.L("adventureButtonLabel").text = _view.T("adventureLabel");
-			_view.L("adventureButtonTitle").text = Season.title;
-			_view.L("adventureButtonQuestion").text = Season.question;
-			_view.B("adventureButton").clicked += OpenShelf;
+			_view.L("seasonShelfTitle").text = _view.T("adventureLabel");
+			SetButton("seasonToTopics", "adventureToTopics", ScrollToTopics);
+			for (int i = 0; i < AdventureCatalog.MaximumSeasons; i++)
+			{
+				int index = i;
+				SeasonCard(i).clicked += () => OpenSeason(index);
+			}
+
+			RenderSeasons();
 			_view.B("adventureBack").clicked += Back;
-			_view.L("adventureSeasonQuestion").text = Season.question;
-			_view.L("adventureSeasonNote").text = _view.T("adventureNote", Season.level);
 			_view.L("adventureWarning").text = _view.T("storyProgressReadOnly");
 			_view.L("adventureDoneTitle").text = _view.T("adventureDone");
 			_view.L("adventureNextTitle").text = _view.T("adventureNextTitle");
@@ -149,7 +154,51 @@ namespace LearnEnglish
 			return true;
 		}
 
-		private int EpisodeIndex => Array.IndexOf(Season.episodes, Session.Episode);
+		private int EpisodeIndex => Array.IndexOf(_season.episodes, Session.Episode);
+
+		private Button SeasonCard(int index) => _view.E("season" + index).Q<Button>();
+
+		internal void RenderSeasons()
+		{
+			var seasons = Session?.Seasons ?? Array.Empty<AdventureSeason>();
+			for (int i = 0; i < AdventureCatalog.MaximumSeasons; i++)
+			{
+				bool visible = i < seasons.Length;
+				_view.Show("season" + i, visible);
+				if (visible)
+					RenderSeason(SeasonCard(i), seasons[i]);
+			}
+		}
+
+		private void RenderSeason(Button card, AdventureSeason season)
+		{
+			int reached = Session.ReachedEpisode(season);
+			int completed = Session.CompletedEpisodes(season);
+			card.Q<Label>("seasonLevel").text = _view.T("adventureSeasonLevel", season.level);
+			card.Q<Label>("seasonTitle").text = season.title;
+			card.Q<Label>("seasonQuestion").text = season.question;
+			card.Q<Label>("seasonReached").text = reached < 0
+				? _view.T("adventureSeasonDone")
+				: _view.T("adventureSeasonReached", reached + 1, season.episodes.Length, season.episodes[reached].title);
+			card.Q("seasonProgress").style.width = Length.Percent(100f * completed / season.episodes.Length);
+			SetVariant(card.Q("seasonCover"), CoverPrefix, CoverPrefix + season.cover);
+			SetVariant(card.Q("seasonLead"), PortraitPrefix, DialogueCast.PortraitOf(season.lead));
+		}
+
+		private static void SetVariant(VisualElement element, string prefix, string variant)
+		{
+			foreach (string previous in element.GetClasses().Where(name => name.StartsWith(prefix, StringComparison.Ordinal)).ToArray())
+				element.RemoveFromClassList(previous);
+			element.AddToClassList(variant);
+		}
+
+		private void ScrollToTopics()
+		{
+			var scroll = _view.Root.Q<ScrollView>(nameof(EverydayUi.homeScreen));
+			var topics = _view.E("practiceFinder");
+			scroll.scrollOffset = new Vector2(0f, topics.worldBound.yMin - scroll.contentContainer.worldBound.yMin);
+			_view.B(_view.IsVisible("topicResults") ? "topicSearchClear" : nameof(EverydayUi.subjectAll)).Focus();
+		}
 
 		private void SetButton(string name, string key, Action action)
 		{
@@ -157,11 +206,12 @@ namespace LearnEnglish
 			_view.B(name).clicked += action;
 		}
 
-		private void OpenShelf()
+		private void OpenSeason(int index)
 		{
 			if (_view.Busy || _view.Session.CheckpointUnavailable)
 				return;
 
+			_season = Session.Seasons[index];
 			_view.Show(EverydayUi.homeScreen, false);
 			_view.Show("adventureScreen", true);
 			RenderShelf();
@@ -180,15 +230,17 @@ namespace LearnEnglish
 		{
 			_view.Show("adventureScene", false);
 			_view.Show("adventureShelf", true);
-			_view.L("adventureTitle").text = Season.title;
+			_view.L("adventureTitle").text = _season.title;
+			_view.L("adventureSeasonQuestion").text = _season.question;
+			_view.L("adventureSeasonNote").text = _view.T("adventureNote", _season.level);
 			_view.B("adventureBack").text = _view.NavigationPresenter.HomeLabel();
 			_view.Show("adventureWarning", Session.WritesBlocked);
-			for (int i = 0; i < Season.episodes.Length; i++)
+			for (int i = 0; i < _season.episodes.Length; i++)
 			{
-				bool open = Session.IsOpen(Season, i);
-				bool completed = Session.IsCompleted(Season, i);
-				bool started = Session.IsStarted(Season, i);
-				_view.L("adventureEpisodeTitle" + i).text = _view.T("adventureEpisode", i + 1, Season.episodes[i].title);
+				bool open = Session.IsOpen(_season, i);
+				bool completed = Session.IsCompleted(_season, i);
+				bool started = Session.IsStarted(_season, i);
+				_view.L("adventureEpisodeTitle" + i).text = _view.T("adventureEpisode", i + 1, _season.episodes[i].title);
 				_view.L("adventureEpisodeStatus" + i).text = _view.T(started ? "adventureStarted"
 					: completed ? "adventureCompleted"
 					: open ? "adventureReady" : "adventureLocked");
@@ -203,7 +255,7 @@ namespace LearnEnglish
 			if (_view.Busy || Session.HasPendingSave)
 				return;
 
-			Session.Open(Season, index);
+			Session.Open(_season, index);
 			_view.Show("adventureShelf", false);
 			_view.Show("adventureScene", true);
 			_view.L("adventureTitle").text = Session.Episode.title;
@@ -395,7 +447,7 @@ namespace LearnEnglish
 			_view.L("adventureMissedText").text = string.Join("\n", missed.Select(node => "•  " + MissedLine(node)));
 			_view.Show("adventureMissedText", missed.Count > 0);
 			_view.L("adventureTeaser").text = Session.Episode.teaser;
-			bool last = EpisodeIndex == Season.episodes.Length - 1;
+			bool last = EpisodeIndex == _season.episodes.Length - 1;
 			_view.Show("adventureNextTitle", !last);
 			_view.Show("adventureNextEpisode", !last);
 		}

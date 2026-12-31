@@ -15,22 +15,24 @@ Decided on 29 December 2026 (LE-488). This plan covers all 145 course topics; th
 - An episode title below is a plot turn for the author. A season task may change the turn, but a change of a main topic is made here first.
 - The lead is the character who carries the question. Leads outside the current speaker list need an entry in `AdventureNode.Speakers` and
   `ADVENTURE_SPEAKERS`; hosts without large art appear with their existing portrait.
+- A season stores its `lead` and `cover`. The cover is one of the ten city scenes in `Art/Scenes`, one per season, with the lead
+  character in front. The shelf in Practice has ten places, as many as this plan has seasons.
 - Season numbers are labels. Write the seasons in the order of the table, from A1 to B2.
 
 ## Seasons
 
-| Season | Title | Task | Level | Lead | Question |
-|---|---|---|---|---|---|
-| S0 | Station Aurora | done | A1 | Nora | Who emptied the station, and how did the learner get here? |
-| S1 | The house with one extra room | LE-489 | A1 | Vera | Who built the room that is not on the plan, and why are its notes addressed to the learner? |
-| S6 | The valley without wind | LE-494 | A1-A2 | Aravind | Why did the wind stop, and what do the plants repeat? |
-| S2 | The train outside the timetable | LE-490 | A2 | Arsen | Where does the train stop, and why do the passengers know the learner? |
-| S4 | The sleep laboratory | LE-492 | A2 | Jun | Why do five volunteers see the same dream? |
-| S5 | The market of lost things | LE-493 | A2 | Mark | What did the learner lose, and who is selling it? |
-| S3 | First shift at mission control | LE-491 | A2-B1 | Zoya | Who answers from a ship that was lost forty years ago? |
-| S7 | The message from next Tuesday | LE-495 | B1 | Rin | Who sends the messages, and can the learner change what they say? |
-| S8 | The unfinished film | LE-496 | B1 | Kai | What happens in the scene that the director left to the learner? |
-| S9 | The report with two endings | LE-522 | B2 | Nora | Which of two signed reports about a vanished invention is true? |
+| Season | Title | Task | Level | Lead | Cover | Question |
+|---|---|---|---|---|---|---|
+| S0 | Station Aurora | done | A1 | Nora | `midnight` | Who emptied the station, and how did the learner get here? |
+| S1 | The house with one extra room | LE-489 | A1 | Vera | `ember` | Who built the room that is not on the plan, and why are its notes addressed to the learner? |
+| S6 | The valley without wind | LE-494 | A1-A2 | Aravind | `meadow` | Why did the wind stop, and what do the plants repeat? |
+| S2 | The train outside the timetable | LE-490 | A2 | Arsen | `dusk` | Where does the train stop, and why do the passengers know the learner? |
+| S4 | The sleep laboratory | LE-492 | A2 | Jun | `lavender` | Why do five volunteers see the same dream? |
+| S5 | The market of lost things | LE-493 | A2 | Mark | `sunrise` | What did the learner lose, and who is selling it? |
+| S3 | First shift at mission control | LE-491 | A2-B1 | Zoya | `ocean` | Who answers from a ship that was lost forty years ago? |
+| S7 | The message from next Tuesday | LE-495 | B1 | Rin | `sky` | Who sends the messages, and can the learner change what they say? |
+| S8 | The unfinished film | LE-496 | B1 | Kai | `daylight` | What happens in the scene that the director left to the learner? |
+| S9 | The report with two endings | LE-522 | B2 | Nora | `forest` | Which of two signed reports about a vanished invention is true? |
 
 ## Episodes
 

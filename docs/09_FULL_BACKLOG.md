@@ -3094,6 +3094,13 @@ Open tasks live in [TASKS.md](TASKS.md).
     stay unfinished.
   - Decision: the other seasons (LE-489 to LE-496) wait at the owner's request.
   - Evidence: see [Validation](VALIDATION.md#station-aurora-pilot-adventure).
+- [x] **LE-487 - Show topics as a shelf of seasons.** Practice shows every season with a cover, its question and the episode reached;
+  any season opens its own episodes, so new seasons (LE-489 to LE-496, LE-522) can be played once written.
+  - Decision: seasons are cards in Practice above the topics, not a separate screen. "Сразу к темам" keeps the plain list one press away.
+  - Decision: a cover is one of the ten existing city scenes with the lead character in front, stored as `cover` and `lead` in the season.
+    No new art is needed, and each planned season has its own scene in the [season plan](SEASON_PLAN.md).
+  - Decision: the shelf has ten authored places, as many as the plan has seasons; content with more is rejected. Seasons are never locked.
+  - Evidence: see [Validation](VALIDATION.md#le-487-shelf-of-seasons).
 - [x] **LE-232 - Rework Progress.** One scroll area, the roadmap grouped by level with finished groups collapsed, and a topic row opens
   that topic.
   - Decision: the lists stay `ListView` with authored row templates, sized to their full content, because the project forbids building the

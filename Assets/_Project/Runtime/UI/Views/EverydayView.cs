@@ -523,7 +523,7 @@ namespace LearnEnglish
 			E("screenHeader").EnableInClassList(Hidden, !any);
 		}
 
-		private bool IsVisible(string name) => !E(name).ClassListContains(Hidden);
+		internal bool IsVisible(string name) => !E(name).ClassListContains(Hidden);
 
 		private bool ShowHeaderSlot(string name, bool visible)
 		{
@@ -724,6 +724,7 @@ namespace LearnEnglish
 			RenderCheckpointRecovery();
 			CompanionPresenter.ShowHome(pending, _lightReturnSuggested);
 			PracticePresenter.RenderTopic();
+			AdventurePresenter.RenderSeasons();
 			SettingsPresenter.RefreshDailyWordReminder();
 			NavigationPresenter.ShowHomeTarget();
 		}
@@ -741,7 +742,7 @@ namespace LearnEnglish
 			B(EverydayUi.vocabularyButton).SetEnabled(!unavailable);
 			B(EverydayUi.pictureVocabularyButton).SetEnabled(!unavailable);
 			B(EverydayUi.phrasebookButton).SetEnabled(!unavailable);
-			B("adventureButton").SetEnabled(!unavailable);
+			E("seasonShelf").SetEnabled(!unavailable);
 			B("storiesButton").SetEnabled(!unavailable && StoriesPresenter.StoryProgressSession != null);
 			B(EverydayUi.checkpointDiscard).SetEnabled(unavailable && !Busy);
 		}

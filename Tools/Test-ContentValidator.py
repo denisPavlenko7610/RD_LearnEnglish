@@ -213,6 +213,24 @@ class ContentValidatorFixtureTests(unittest.TestCase):
         content = {'transferLessons': [{'variants': [{'mode': 'TypedRecall'}, {'mode': 'Listening'}]}]}
         self.assertEqual(list(VALIDATOR.listening_content_paths(content)), ['$.transferLessons[0].variants[1].mode'])
 
+    def test_adventure_season_needs_its_own_cover_and_a_character_as_lead(self):
+        content = VALIDATOR.read_json(ROOT / 'Assets/_Project/Content/Resources/AdventureContent.json')
+        unit_ids = {unit['id'] for unit in self.units}
+        self.assertEqual(VALIDATOR.adventure_problems(content, unit_ids), [])
+
+        second = copy.deepcopy(content['seasons'][0])
+        second['id'], second['lead'] = 'adventure.second', 'Fox'
+        content['seasons'].append(second)
+        problems = VALIDATOR.adventure_problems(content, unit_ids)
+        self.assertIn('Season cover is used twice: midnight', problems)
+        self.assertIn('adventure.second needs a character as its lead', problems)
+
+        second['cover'] = 'unknown'
+        self.assertIn('Unknown season cover: unknown', VALIDATOR.adventure_problems(content, unit_ids))
+
+        content['seasons'] = [second] * (VALIDATOR.MAXIMUM_ADVENTURE_SEASONS + 1)
+        self.assertIn('The shelf shows at most 10 seasons', VALIDATOR.adventure_problems(content, unit_ids))
+
     def test_story_rejects_episode_count_outside_four_to_six(self):
         story = self.story_fixture()
         story['episodes'].pop()

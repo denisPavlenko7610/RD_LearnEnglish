@@ -161,12 +161,45 @@ namespace LearnEnglish.PlayTests
 			Assert.That(Root.Q<Label>("lessonTopic").text, Is.EqualTo("Заказ еды и оплата"));
 		}
 
+		[UnityTest]
+		public IEnumerator PracticeShowsEverySeasonWithItsReachedEpisode()
+		{
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
+			yield return FillSeasonShelf();
+			Assert.That(Root.Q("season1").Q("seasonCover").ClassListContains("season-cover-sunrise"), Is.True);
+			Assert.That(Root.Q("season1").Q("seasonLead").ClassListContains("partner-jun"), Is.True);
+
+			Press("seasonToTopics");
+			yield return null;
+			var home = Root.Q<ScrollView>("homeScreen");
+			Assert.That(Root.Q("practiceFinder").worldBound.yMin, Is.EqualTo(home.contentViewport.worldBound.yMin).Within(2f));
+			Assert.That(Root.panel.focusController.focusedElement, Is.SameAs(Root.Q("subjectAll")));
+
+			PressSeason(1);
+			Assert.That(Root.Q<Label>("adventureTitle").text, Is.EqualTo("Season 1"));
+			Press("adventureEpisodeOpen0");
+			Assert.That(Session.Season.id, Is.EqualTo("adventure.copy-1"));
+			yield return PlayUntil(() => Shown("adventureDone"));
+			Press("adventureShelfButton");
+			Press("adventureBack");
+
+			Assert.That(Reached(0), Does.StartWith("Серия 1 из 6"));
+			Assert.That(Reached(1), Does.StartWith("Серия 2 из 6"));
+			PressSeason(0);
+			Assert.That(Shown("adventureEpisodeOpen1"), Is.False);
+		}
+
+		private void PressSeason(int index) => Press(Root.Q("season" + index).Q<Button>());
+
+		private string Reached(int index) => Root.Q("season" + index).Q<Label>("seasonReached").text;
+
 		private IEnumerator OpenShelf()
 		{
 			SceneManager.LoadScene("Boot");
 			yield return WaitFor(() => Shown("homeScreen") && !string.IsNullOrWhiteSpace(Root.Q<Label>("headline").text));
 			Press("mainNavPractice");
-			Press("adventureButton");
+			PressSeason(0);
 			Assert.That(Shown("adventureShelf"), Is.True);
 		}
 

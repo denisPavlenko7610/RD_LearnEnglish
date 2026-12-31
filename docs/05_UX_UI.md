@@ -101,12 +101,15 @@ A conversation-order card shows shuffled lines as full-width buttons. Pressing a
 answer; pressing a placed line returns it. Focus moves to the next waiting line and then to Check, which works when
 every line is placed. The hint shows the first line.
 
-An adventure has its own card at the top of Practice. It opens a shelf with the question of the season and six episodes;
-locked episodes say what opens them. A scene shows the last two lines, one large speaker with a bubble, and the task,
+Practice starts with the shelf of seasons, up to ten cards in two columns or one column in the compact layout. A card
+shows the cover (a city scene and the lead character), level, title, question, the episode reached and a bar of finished
+episodes; the whole card is one button. “Сразу к темам” above the cards scrolls to the topic search and moves focus to
+the topic buttons, not to the search field, so no software keyboard opens. A season opens its six episodes; locked
+episodes say what opens them. A scene shows the last two lines, one large speaker with a bubble, and the task,
 choice or Continue in the same place. The fox narrates and the companion in the rail is hidden. Translation, hint and,
 after a hint or a mistake, the answer are one press away. Keys 1-4 answer or choose, Enter checks or continues, Escape
-goes back to the shelf. The end of an episode lists the lines that needed help and offers the next episode and ordinary
-cards of the linked topic.
+goes back to the episodes, then to Practice. The end of an episode lists the lines that needed help and offers the next
+episode and ordinary cards of the linked topic.
 
 On Today, the optional companion game opens a card below the host. Choose one of three English sentences by touch,
 mouse or keyboard. The card reveals the invented sentence and a short Russian explanation. A close button returns focus
@@ -218,8 +221,8 @@ The selected-topic preview shows the activity formats present in its authored ex
 and a rough content-based time estimate. The estimate is explicitly approximate, rounded up to five-minute blocks and
 never acts as a timer or limit.
 
-Practice has two steps on one screen: the catalog (track filters, topic search, a Topics group with a “Выбрать по
-уровню” control and equal subject cards, then a separate Tools group where each tool has an icon, a name and a short
+Practice has two steps on one screen: the catalog (track filters, the shelf of seasons, topic search, a Topics group with a
+“Выбрать по уровню” control and equal subject cards, then a separate Tools group where each tool has an icon, a name and a short
 description) and the selected topic (level tabs, preview, start, pager and ladder), with “К темам” returning to the
 catalog. Topic search takes Russian or English and matches the start of every typed word in the title first, then the
 goal, subject, topic type and level, then the rule, can-do statements and vocabulary; common endings are ignored. It

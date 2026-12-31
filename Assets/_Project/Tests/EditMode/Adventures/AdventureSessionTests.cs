@@ -85,6 +85,48 @@ namespace LearnEnglish.Tests
 		}
 
 		[Test]
+		public void ShelfShowsTheEpisodeReachedInEachSeason()
+		{
+			AddSecondSeason();
+			Restart();
+			var other = _catalog.seasons[1];
+			Assert.That(_session.Seasons, Is.EqualTo(new[] { Season, other }));
+
+			_session.Open(Season, 0);
+			Play(0, _ => true);
+			_session.Close();
+			_session.Open(other, 0);
+			Step(0);
+			_session.Close();
+
+			Assert.That(_session.ReachedEpisode(Season), Is.EqualTo(1));
+			Assert.That(_session.CompletedEpisodes(Season), Is.EqualTo(1));
+			Assert.That(_session.ReachedEpisode(other), Is.EqualTo(0));
+			Assert.That(_session.CompletedEpisodes(other), Is.EqualTo(0));
+			Assert.That(_session.IsOpen(other, 1), Is.False);
+		}
+
+		[Test]
+		public void FinishedSeasonHasNoReachedEpisodeUntilItIsReplayed()
+		{
+			for (int index = 0; index < Season.episodes.Length; index++)
+			{
+				_session.Open(Season, index);
+				Play(0, _ => true);
+				_session.Close();
+			}
+
+			Assert.That(_session.ReachedEpisode(Season), Is.EqualTo(-1));
+
+			_session.Open(Season, 2);
+			Step(0);
+			_session.Close();
+
+			Assert.That(_session.ReachedEpisode(Season), Is.EqualTo(2));
+			Assert.That(_session.CompletedEpisodes(Season), Is.EqualTo(Season.episodes.Length));
+		}
+
+		[Test]
 		public void AnEarlierChoiceChangesALaterLine()
 		{
 			string withLight = SeenIn(4, 0);
@@ -215,6 +257,24 @@ namespace LearnEnglish.Tests
 			Assert.Throws<ArgumentException>(() => Broken(season => season.episodes[0].nodes[2].task.answers = new[] { "absent" }));
 			Assert.Throws<ArgumentException>(() => Broken(season => season.episodes[0].nodes[0].variants =
 				new[] { new AdventureVariant { flag = "short-path", text = "Рано" } }));
+		}
+
+		[Test]
+		public void ValidationRejectsASeasonTheShelfCannotShow()
+		{
+			Assert.Throws<ArgumentException>(() => Broken(season => season.cover = "unknown"));
+			Assert.Throws<ArgumentException>(() => Broken(season => season.lead = AdventureNode.Narrator));
+
+			while (_catalog.seasons.Length <= AdventureCatalog.MaximumSeasons)
+				AddSecondSeason();
+			Assert.Throws<ArgumentException>(_catalog.Validate);
+		}
+
+		private void AddSecondSeason()
+		{
+			var copy = JsonUtility.FromJson<AdventureSeason>(JsonUtility.ToJson(Season));
+			copy.id = "adventure.copy-" + _catalog.seasons.Length;
+			_catalog.seasons = _catalog.seasons.Append(copy).ToArray();
 		}
 
 		private void Broken(Action<AdventureSeason> damage)

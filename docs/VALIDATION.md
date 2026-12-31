@@ -6760,3 +6760,23 @@ come back by click, and the last word and the check are submitted from the keybo
 windows the lower part needs scrolling.
 
 NOT RUN: touch on a real device, the other PlayMode tests and a player build.
+
+## LE-487 shelf of seasons
+
+30 December 2026, Unity 7000.0.0b2, open Editor. The scripts compiled without errors. `Validate-Content.py`,
+`Build-Content.py --check` and `git diff --check` passed; `Test-ContentValidator.py` passed 55/55.
+
+- The EditMode filter `Adventure` passed with no failure, including two seasons with separate progress, a finished and
+  replayed season, and rejected covers, leads and an eleventh season.
+- PlayMode: `AdventurePlayModeTests` 5/5, `TopicNavigationPlayModeTests` 7/7, `MainNavigationPlayModeTests` 8/8,
+  `SaveRecoveryPlayModeTests` 5/5, `VisibleFocusPlayModeTests` 1/1. After a final style edit only
+  `PracticeShowsEverySeasonWithItsReachedEpisode` was repeated from the first suite.
+- `ResponsiveLayoutPlayModeTests` passed 6/6 with a 1280x720 Game view. With the 2960x1440 Game view that was set
+  before, four cases timed out waiting for the 720 px panel height.
+- `TextScalePlayModeTests` passed 2/3. `LargestTextFitsNarrowViewport` fails on a roadmap title on Progress, the finding
+  already recorded under LE-283.
+- `CaptureFullSeasonShelf` filled all ten places with copies of the pilot at 600x720, 960x540 and 1280x720 and found no
+  clipped text in five design styles. A sample was viewed; it led to a solid background under the shelf heading.
+
+Only one real season exists, so the other places were checked with copies. NOT RUN: the full test run,
+`CaptureEveryScreenInEveryLook`, whose season step changed, a Player build and a device.

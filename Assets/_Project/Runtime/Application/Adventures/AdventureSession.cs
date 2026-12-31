@@ -55,6 +55,17 @@ namespace LearnEnglish
 		public bool IsStarted(AdventureSeason season, int index) =>
 			EntryFor(season.id)?.episodeId == season.episodes[index].id;
 
+		public int CompletedEpisodes(AdventureSeason season) =>
+			Enumerable.Range(0, season.episodes.Length).Count(index => IsCompleted(season, index));
+
+		public int ReachedEpisode(AdventureSeason season)
+		{
+			int started = Array.FindIndex(season.episodes, episode => episode.id == EntryFor(season.id)?.episodeId);
+			return started >= 0
+				? started
+				: Array.FindIndex(season.episodes, episode => EntryFor(season.id)?.completedEpisodeIds.Contains(episode.id) != true);
+		}
+
 		public void Open(AdventureSeason season, int index)
 		{
 			EnsureNoPendingSave();

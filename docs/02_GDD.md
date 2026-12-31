@@ -557,6 +557,9 @@ other seasons wait.
   least one
   choice with a visible consequence. No choice is punished, and every path teaches the same targets.
 - Tension comes from the mystery. No gore, cruelty, politics or religion, and the humour rule of the companions applies.
+- Practice shows the seasons as a shelf. Each season has a cover with its lead character, its question and the episode
+  reached. Every season can be started at any time; the level is information, not a lock. Ordinary topics never depend on
+  the shelf and stay one press away.
 - The fox narrates in Russian, everyone else speaks English. One speaker is on screen at a time and replaces the
   companion in the rail. The
   translation of a line, the hint and the answer are always available.

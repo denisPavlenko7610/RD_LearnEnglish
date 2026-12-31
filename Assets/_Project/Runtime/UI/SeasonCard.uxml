@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Button class="season-card">
+        <ui:VisualElement name="seasonCover" class="season-cover" picking-mode="Ignore">
+            <ui:VisualElement name="seasonLead" class="season-lead" picking-mode="Ignore"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="season-copy" picking-mode="Ignore">
+            <ui:Label name="seasonLevel" class="eyebrow" picking-mode="Ignore"/>
+            <ui:Label name="seasonTitle" class="card-title" picking-mode="Ignore"/>
+            <ui:Label name="seasonQuestion" class="small season-question" picking-mode="Ignore"/>
+            <ui:Label name="seasonReached" class="small" picking-mode="Ignore"/>
+            <ui:VisualElement class="subject-bar" picking-mode="Ignore"><ui:VisualElement name="seasonProgress" class="subject-bar-fill" picking-mode="Ignore"/></ui:VisualElement>
+        </ui:VisualElement>
+    </ui:Button>
+</ui:UXML>

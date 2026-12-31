@@ -5358,28 +5358,144 @@ TextField:focus .unity-text-field__input {
     height: 200px;
 }
 
-.adventure-card {
+.season-shelf {
     flex-shrink: 0;
-    margin: 0 0 14px;
-    padding: 16px 20px;
+    margin-bottom: 14px;
+}
+
+.season-head {
+    padding: 4px 8px 4px 16px;
+    border-radius: 12px;
+    background-color: var(--surface);
+}
+
+.season-head .ghost {
+    margin: 0;
+    color: var(--accent-text);
+}
+
+.season-card .season-copy .subject-bar {
+    margin: 8px 0 0;
+}
+
+.season-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin: 4px -4px 0;
+}
+
+.season-slot {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 46%;
+    min-width: 0;
+    padding: 4px;
+}
+
+.compact .season-slot {
+    flex-basis: 100%;
+}
+
+.season-card {
+    flex-direction: row;
+    align-items: stretch;
+    flex-grow: 1;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
     border-width: 2px;
     border-color: var(--accent-line);
     border-radius: 16px;
     background-color: var(--surface);
-    -unity-text-align: middle-left;
+    -unity-text-align: upper-left;
     white-space: normal;
+    overflow: hidden;
 }
 
-.adventure-card:hover {
+.season-card:hover {
     border-color: var(--accent);
 }
 
-.adventure-card .small, .adventure-card .card-title, .adventure-card .eyebrow {
+.season-cover {
+    width: 150px;
+    min-height: 150px;
+    flex-shrink: 0;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+}
+
+.compact .season-cover {
+    width: 116px;
+}
+
+.season-lead {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 140px;
+    background-size: contain;
+    background-position: bottom;
+}
+
+.season-copy {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    padding: 12px 16px;
+}
+
+.season-copy .small, .season-copy .card-title, .season-copy .eyebrow {
+    margin-top: 0;
     white-space: normal;
 }
 
-.adventure-card .small {
+.season-copy .season-question {
+    flex-grow: 1;
+    margin: 2px 0 6px;
     color: var(--text);
+}
+
+.season-cover-daylight {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityDaylight.png");
+}
+
+.season-cover-dusk {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityDusk.png");
+}
+
+.season-cover-ember {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityEmber.png");
+}
+
+.season-cover-forest {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityForest.png");
+}
+
+.season-cover-lavender {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityLavender.png");
+}
+
+.season-cover-meadow {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityMeadow.png");
+}
+
+.season-cover-midnight {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityMidnight.png");
+}
+
+.season-cover-ocean {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CityOcean.png");
+}
+
+.season-cover-sky {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CitySky.png");
+}
+
+.season-cover-sunrise {
+    background-image: url("project://database/Assets/_Project/Art/Scenes/CitySunrise.png");
 }
 
 .adventure-history {
@@ -5479,7 +5595,7 @@ TextField:focus .unity-text-field__input {
     background-image: url("project://database/Assets/_Project/Art/Icons/Radio.svg");
 }
 
-.look-manga .adventure-card, .look-manga .adventure-bubble, .look-race .adventure-card, .look-race .adventure-bubble {
+.look-manga .season-head, .look-race .season-head, .look-manga .season-card, .look-manga .adventure-bubble, .look-race .season-card, .look-race .adventure-bubble {
     border-radius: 4px;
 }
 

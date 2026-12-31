@@ -7,12 +7,17 @@ namespace LearnEnglish.Core
 	[Serializable]
 	public sealed class AdventureCatalog
 	{
+		public const int MaximumSeasons = 10;
+
 		public AdventureSeason[] seasons = Array.Empty<AdventureSeason>();
 
 		public void Validate()
 		{
 			if (seasons == null)
 				throw new ArgumentException("Adventure catalog has no seasons array.");
+
+			if (seasons.Length > MaximumSeasons)
+				throw new ArgumentException("Adventure catalog has more seasons than the shelf can show.");
 
 			var ids = new HashSet<string>(StringComparer.Ordinal);
 			foreach (var season in seasons)
@@ -30,12 +35,18 @@ namespace LearnEnglish.Core
 	{
 		public const string CurrentContentVersion = "adventure-v1";
 		public const int EpisodeCount = 6;
+		private static readonly string[] Covers =
+		{
+			"daylight", "dusk", "ember", "forest", "lavender", "meadow", "midnight", "ocean", "sky", "sunrise"
+		};
 
 		public string contentVersion;
 		public string id;
 		public string title;
 		public string question;
 		public string level;
+		public string lead;
+		public string cover;
 		public string status = UnitStatus.Draft;
 		public AdventureEpisode[] episodes = Array.Empty<AdventureEpisode>();
 
@@ -43,7 +54,8 @@ namespace LearnEnglish.Core
 		{
 			if (contentVersion != CurrentContentVersion || !StoryDefinition.IsStableId(id) ||
 				string.IsNullOrWhiteSpace(title) || string.IsNullOrWhiteSpace(question) ||
-				string.IsNullOrWhiteSpace(level) || !UnitStatus.IsKnown(status) || episodes?.Length != EpisodeCount)
+				string.IsNullOrWhiteSpace(level) || !AdventureNode.IsCharacter(lead) || Array.IndexOf(Covers, cover) < 0 ||
+				!UnitStatus.IsKnown(status) || episodes?.Length != EpisodeCount)
 				throw new ArgumentException("Invalid adventure season " + (id ?? "<missing>") + ".");
 
 			var episodeIds = new HashSet<string>(StringComparer.Ordinal);
@@ -138,6 +150,9 @@ namespace LearnEnglish.Core
 		public AdventureVariant[] variants = Array.Empty<AdventureVariant>();
 		public AdventureTask task;
 		public AdventureChoice[] choices = Array.Empty<AdventureChoice>();
+
+		public static bool IsCharacter(string speaker) => speaker is not (Narrator or Radio or Recording) &&
+			Array.IndexOf(Speakers, speaker) >= 0;
 
 		public bool HasTask => !string.IsNullOrEmpty(task?.kind);
 		public bool IsEnd => string.IsNullOrEmpty(next) && choices.Length == 0;

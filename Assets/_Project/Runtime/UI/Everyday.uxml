@@ -2,6 +2,7 @@
     <ui:Style src="Everyday.uss"/>
     <ui:Template name="Fox" src="Fox.uxml"/>
     <ui:Template name="RuleCard" src="RuleCard.uxml"/>
+    <ui:Template name="SeasonCard" src="SeasonCard.uxml"/>
     <ui:VisualElement name="appRoot" class="app">
         <ui:VisualElement class="rail">
             <ui:VisualElement class="rail-brand">
@@ -173,13 +174,24 @@
                     </ui:VisualElement>
                     <ui:VisualElement class="page-banner-art"><ui:VisualElement class="banner-character partner-jun partner-mood-determined" picking-mode="Ignore"/></ui:VisualElement>
                 </ui:VisualElement>
-                        <ui:Button name="adventureButton" class="adventure-card">
-                            <ui:VisualElement class="adventure-card-copy" picking-mode="Ignore">
-                                <ui:Label name="adventureButtonLabel" class="eyebrow" picking-mode="Ignore"/>
-                                <ui:Label name="adventureButtonTitle" class="card-title" picking-mode="Ignore"/>
-                                <ui:Label name="adventureButtonQuestion" class="small" picking-mode="Ignore"/>
+                        <ui:VisualElement name="seasonShelf" class="season-shelf">
+                            <ui:VisualElement class="row practice-head season-head">
+                                <ui:Label name="seasonShelfTitle" class="card-title"/>
+                                <ui:Button name="seasonToTopics" class="ghost"/>
                             </ui:VisualElement>
-                        </ui:Button>
+                            <ui:VisualElement class="season-grid">
+                                <ui:Instance template="SeasonCard" name="season0" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season1" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season2" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season3" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season4" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season5" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season6" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season7" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season8" class="season-slot"/>
+                                <ui:Instance template="SeasonCard" name="season9" class="season-slot"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
                         <ui:VisualElement name="practiceFinder" class="practice-finder">
                             <ui:TextField name="topicSearch"/>
                             <ui:VisualElement name="topicResults" class="hidden">

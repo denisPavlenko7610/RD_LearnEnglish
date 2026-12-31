@@ -49,7 +49,8 @@ Done on 28 December 2026: all 15 hosts tell four three-part stories across exerc
 Done on 28 December 2026: companions can tell stories matched to the exercise theme (LE-502).
 Done on 28 December 2026: Selma and Hugo join the lesson rail (LE-509).
 Done on 29 December 2026: the [season plan](SEASON_PLAN.md) places all 145 topics (LE-488).
-Planned: owner review of the pilot, more seasons (LE-479, LE-485 to LE-487, LE-489 to LE-497, LE-522), and further host features (LE-498, LE-499, LE-504 to LE-508, LE-510 to LE-514, LE-520).
+Done on 30 December 2026: Practice shows a shelf of seasons (LE-487).
+Planned: owner review of the pilot, more seasons (LE-479, LE-485, LE-486, LE-489 to LE-497, LE-522), and further host features (LE-498, LE-499, LE-504 to LE-508, LE-510 to LE-514, LE-520).
 
 ### Phase 2A order
 

@@ -40,27 +40,7 @@ namespace LearnEnglish.PlayTests
 		[Timeout(900000)]
 		public IEnumerator CaptureEveryScreenInEveryLook([Values(600, 960, 1280)] int width)
 		{
-			_width = width;
-			_height = width == 960 ? 540 : 720;
-			_output = Path.GetFullPath(Path.Combine("TestResults", "captures", _width + "x" + _height));
-			if (Directory.Exists(_output))
-				Directory.Delete(_output, true);
-			Directory.CreateDirectory(_output);
-			Application.runInBackground = true;
-			PlayModeWindow.GetRenderingResolution(out _previousWidth, out _previousHeight);
-			PlayModeWindow.SetCustomRenderingResolution((uint)_width, (uint)_height, "Capture " + _width + "x" + _height);
-
-			SceneManager.LoadScene("Boot");
-			yield return WaitFor(() => Shown("homeScreen"));
-			_panel = Object.FindAnyObjectByType<EverydayView>().GetComponent<UIDocument>().panelSettings;
-			_scaleMode = _panel.scaleMode;
-			_scale = _panel.scale;
-			_panel.scaleMode = PanelScaleMode.ConstantPixelSize;
-			_panel.scale = 1;
-			yield return WaitFor(
-				() => Mathf.Abs(Root.layout.width - _width) < 1 && Mathf.Abs(Root.layout.height - _height) < 1,
-				"narrow panel size"
-			);
+			yield return StartCapture(width, string.Empty);
 
 			yield return Visit("today-welcome");
 
@@ -96,7 +76,8 @@ namespace LearnEnglish.PlayTests
 			yield return Settle();
 			Press("storyLibraryBack");
 
-			yield return Open("adventureButton");
+			Press(Root.Q("season0").Q<Button>());
+			yield return Settle();
 			yield return Visit("adventure-shelf");
 			Press("adventureEpisodeOpen0");
 			yield return Visit("adventure-fox");
@@ -208,6 +189,41 @@ namespace LearnEnglish.PlayTests
 			yield return Visit("settings");
 
 			Assert.That(_findings, Is.Empty, string.Join("\n", _findings));
+		}
+
+		[UnityTest]
+		[Explicit("Writes captures of a full season shelf; run by name.")]
+		public IEnumerator CaptureFullSeasonShelf([Values(600, 960, 1280)] int width)
+		{
+			yield return StartCapture(width, "seasons-");
+			yield return FillSeasonShelf();
+			yield return Visit("practice-seasons");
+			Assert.That(_findings, Is.Empty, string.Join("\n", _findings));
+		}
+
+		private IEnumerator StartCapture(int width, string folder)
+		{
+			_width = width;
+			_height = width == 960 ? 540 : 720;
+			_output = Path.GetFullPath(Path.Combine("TestResults", "captures", folder + _width + "x" + _height));
+			if (Directory.Exists(_output))
+				Directory.Delete(_output, true);
+			Directory.CreateDirectory(_output);
+			Application.runInBackground = true;
+			PlayModeWindow.GetRenderingResolution(out _previousWidth, out _previousHeight);
+			PlayModeWindow.SetCustomRenderingResolution((uint)_width, (uint)_height, "Capture " + _width + "x" + _height);
+
+			SceneManager.LoadScene("Boot");
+			yield return WaitFor(() => Shown("homeScreen"));
+			_panel = Object.FindAnyObjectByType<EverydayView>().GetComponent<UIDocument>().panelSettings;
+			_scaleMode = _panel.scaleMode;
+			_scale = _panel.scale;
+			_panel.scaleMode = PanelScaleMode.ConstantPixelSize;
+			_panel.scale = 1;
+			yield return WaitFor(
+				() => Mathf.Abs(Root.layout.width - _width) < 1 && Mathf.Abs(Root.layout.height - _height) < 1,
+				"narrow panel size"
+			);
 		}
 
 		[UnityTest]

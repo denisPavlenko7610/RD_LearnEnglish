@@ -548,12 +548,23 @@ def story_catalog_problems(stories):
 
 
 ADVENTURE_SPEAKERS = {'Fox', 'Radio', 'Recording', 'Nora', 'Jun', 'Sam', 'Aravind'}
+ADVENTURE_COVERS = {'daylight', 'dusk', 'ember', 'forest', 'lavender', 'meadow', 'midnight', 'ocean', 'sky', 'sunrise'}
+MAXIMUM_ADVENTURE_SEASONS = 10
 ADVENTURE_KINDS = {'choose', 'listen', 'build', 'type'}
 
 
 def adventure_problems(content, unit_ids):
     problems = []
+    if len(content['seasons']) > MAXIMUM_ADVENTURE_SEASONS:
+        problems.append(f'The shelf shows at most {MAXIMUM_ADVENTURE_SEASONS} seasons')
+    for cover, count in Counter(season.get('cover') for season in content['seasons']).items():
+        if cover not in ADVENTURE_COVERS:
+            problems.append(f'Unknown season cover: {cover}')
+        elif count > 1:
+            problems.append(f'Season cover is used twice: {cover}')
     for season in content['seasons']:
+        if season.get('lead') not in ADVENTURE_SPEAKERS - {'Fox', 'Radio', 'Recording'}:
+            problems.append(f'{season["id"]} needs a character as its lead')
         if len(season['episodes']) != 6:
             problems.append(f'{season["id"]} needs six episodes')
         for episode in season['episodes']:

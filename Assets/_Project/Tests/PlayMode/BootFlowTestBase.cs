@@ -139,6 +139,26 @@ public class BootFlowTestBase
 		return summary;
 	}
 
+	protected IEnumerator FillSeasonShelf()
+	{
+		var catalog = GetPrivateMember<LearnEnglish.Core.AdventureCatalog>(
+			UnityEngine.Object.FindAnyObjectByType<EverydayView>(), "AdventurePresenter.Session._catalog");
+		while (catalog.seasons.Length < LearnEnglish.Core.AdventureCatalog.MaximumSeasons)
+		{
+			var copy = JsonUtility.FromJson<LearnEnglish.Core.AdventureSeason>(JsonUtility.ToJson(catalog.seasons[0]));
+			copy.id = "adventure.copy-" + catalog.seasons.Length;
+			copy.title = "Season " + catalog.seasons.Length;
+			copy.cover = "sunrise";
+			copy.lead = "Jun";
+			catalog.seasons = catalog.seasons.Append(copy).ToArray();
+		}
+
+		Press("mainNavProgress");
+		yield return WaitFor(() => Shown("progressScreen"));
+		Press("mainNavPractice");
+		yield return WaitFor(() => Shown("season9") && Root.Q("season9").worldBound.height > 0);
+	}
+
 	protected void PressVocabularyExercise()
 	{
 		Press(Root.Q("vocabularyRow0").Q<Button>(className: "vocabulary-entry"));
