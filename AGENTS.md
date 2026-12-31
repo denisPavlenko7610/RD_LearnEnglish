@@ -92,6 +92,7 @@ Think in English and respond in Russian. Code, documentation, tooling and commit
 ## Task records
 
 - Use `docs/TASKS.md` as the task entry point and keep backlog status and acceptance evidence in `docs/09_FULL_BACKLOG.md`.
+- When a small, clear fix is quicker to make than to describe as a task (for example, a formatting fix), make it directly instead of adding a task.
 - After acceptance, either keep the task marked complete with its stable ID or remove its card; removal is optional. A missing dependency ID does not block queue selection unless `docs/09_FULL_BACKLOG.md` explicitly records unfinished or blocked work. This does not bypass acceptance or Gate rules.
 
 ## Fix what you notice
