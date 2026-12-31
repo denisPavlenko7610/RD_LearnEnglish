@@ -1446,6 +1446,10 @@ Open tasks live in [TASKS.md](TASKS.md).
 - [ ] **LE-216 - Publish on Google Play.**
     - Done 22 December 2026: package `com.rd.learnenglish`, target API 36, app icon, `Android/Build release AAB` menu,
       store graphics and texts in `Store/`. Scripts compiled in Unity `7000.0.0b2` with zero console errors.
+    - Android icon follow-up (31 December 2026): Unity `PlayerSettings.GetPlatformIcons` confirmed that all six Android
+      adaptive launcher slots reference `Assets/_Project/Art/AppIcon.png` for foreground and background. No new AAB,
+      merged-manifest or device-icon check was run; release verification and resubmission remain open. See
+      [Validation](VALIDATION.md#android-launcher-icon-mapping).
     - Not run: release bundle build, merged manifest check, physical device.
     - Open: upload keystore, release bundle, device check, sending the changes for review.
     - Privacy policy published at https://denispavlenko7610.github.io/fox-english/privacy.html.

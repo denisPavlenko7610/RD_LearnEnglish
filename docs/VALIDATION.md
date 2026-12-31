@@ -8,6 +8,18 @@ Unity `7000.0.0b2`: EditMode 853/853, PlayMode 107/107, content validator withou
 
 Limits: uncommitted working tree; no physical device; bundle not installed or run; not yet uploaded to Play Console.
 
+## Android launcher icon mapping (31 December 2026)
+
+- The six Android adaptive launcher icon slots (432, 324, 216, 162, 108 and 81 px) reference
+  `Assets/_Project/Art/AppIcon.png` in their foreground and background layers. Unity `PlayerSettings.GetPlatformIcons`
+  confirmed each asset path; the optional monochrome layer remains unset.
+- `Tools/Run-Checks.ps1 -Unity`: Python syntax, curriculum/content/audit checks and whitespace passed; EditMode passed
+  **883/883**. The connected-editor PlayMode run ended without a summary. A separate batch run reported **101/130
+  passed, 22 failed, 7 skipped** in `TestResults/run-checks-playmode.xml`; failures span boot, companion, adventure,
+  mission and UI tests while related staged changes are present. Those tests and code were not changed for this icon task.
+- Limits: No new Android AAB build, merged-manifest check, physical-device icon check or Play Console resubmission.
+  PlayMode has outstanding failures, so this is not a passed release gate.
+
 ## Current verification
 
 ### LE-273 generated vocabulary-choice audit (partial)
